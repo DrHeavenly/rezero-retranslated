@@ -189,36 +189,36 @@
       "source_path": "raws_jp/arc_7/arc07_ch016_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch016_final.md",
       "source_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
-      "output_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
+      "output_sha256": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb",
       "last_repair": {
-        "run": "translations/work/arc07_ch016-repair-20261015",
-        "baseline_sha256": "b6e1f2a8d5edf0644db7d91ac7332cd678571fa453369e976917eeb38e85a2f9",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.536626+00:00"
+        "run": "translations/work/Q20261112-arc07_ch016-repair",
+        "baseline_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
+        "authorization": "User resumed main Arc 7 repair/retranslation rollout, then requested: Stop as soon as there is a natural stopping point. Finish active 016–018 wave and stop; no later chapters.",
+        "applied_utc": "2026-11-13T03:59:45.945825+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch017_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch017_final.md",
       "source_sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b",
-      "output_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+      "output_sha256": "31dcf277b077c5c73ee73ea8a60807f7b5e93f35ffe9b9469b6096dbe21625cc",
       "last_repair": {
-        "run": "translations/work/arc07_ch017-repair-20261015",
-        "baseline_sha256": "b2700546fd092d482819c28ce614c5b1f503ac62b102bc9ae1de1014eebd9c43",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.546098+00:00"
+        "run": "translations/work/Q20261112-arc07_ch017-repair",
+        "baseline_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+        "authorization": "User resumed main Arc 7 repair/retranslation rollout, then requested: Stop as soon as there is a natural stopping point. Finish active 016–018 wave and stop; no later chapters.",
+        "applied_utc": "2026-11-13T03:59:46.072407+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch018_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch018_final.md",
       "source_sha256": "8992ccb12e86981a7baa8fefb25afb026160318b4aad2eba0abd862d9c6fc392",
-      "output_sha256": "e8fd429e727f900e657f9ccfed32db80b26f964ea369a929fc38400b5a210471",
+      "output_sha256": "88798bfd9cedaea2b92d72b30c5e8890c859a58317b51a245eb54650bd7b1c11",
       "last_repair": {
-        "run": "translations/work/arc07_ch018-repair-20261015",
-        "baseline_sha256": "4f48c57368133bf522aa9b6c4781527406d0101572a4be6381a8b5f80396404c",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.556174+00:00"
+        "run": "translations/work/Q20261112-arc07_ch018-repair",
+        "baseline_sha256": "e8fd429e727f900e657f9ccfed32db80b26f964ea369a929fc38400b5a210471",
+        "authorization": "User resumed main Arc 7 repair/retranslation rollout, then requested: Stop as soon as there is a natural stopping point. Finish active 016–018 wave and stop; no later chapters.",
+        "applied_utc": "2026-11-13T03:59:46.192145+00:00"
       }
     },
     {

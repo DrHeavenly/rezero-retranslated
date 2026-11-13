@@ -58,9 +58,9 @@ Which was precisely why he could never stop thinking and moving.
 
 “—This situation is a lot like the first time Shaula killed me.”
 
-Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the sand-wind of the Augria Sand Dunes, they had been wiped out by long-range sniping from Shaula defending the sand sea from atop the tower.
+Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by long-range sniping from Shaula defending the sand sea from atop the tower.
 
-That baptism of fire in the sand sea had begun with Subaru’s head being blown clean off by a flash of white light before he could even register it, kicking off a hellish loop of trial and error.
+That baptism of fire in the sand sea had begun with Subaru being blown away by a flash of white light before he could even register it, opening a hellish battle.
 
 A situation where he knew neither what had happened nor what had killed him—where the only certainty was the fact that he had died—was an exact refrain of that first death on the sands.
 
@@ -72,7 +72,7 @@ The environment here was fundamentally different from the sand sea, where he had
 
 When it came to a *death* with zero warning, Shaula’s sniping naturally sprang to mind first.
 
-Which raised the question of whether he had been sniped here as well—except the spot where Subaru had died was inside a narrow back alley flanked on both sides by buildings, offering terrible sightlines.
+Which raised the question of whether he had been sniped here as well—except the spot where Subaru had died was inside a narrow back alley flanked on both sides by buildings that were not particularly tall, offering terrible sightlines.
 
 For a sniper, the only clear lines of fire ran straight down the alley to the front or rear, hardly ideal terrain for a long-range shot. Granted, since Subaru could not be sure how accurate his spatial memory of the alley was, there was always the outside chance it had actually been a sniper’s dream firing lane—
 
@@ -102,13 +102,13 @@ The most obvious motive would be playing the good Samaritan to lure Subaru into 
 
 After all, they had first met the O’Connell siblings outside the gates in the inspection queue.
 
-If the siblings had wanted to rob them without getting caught, talking Subaru’s group into following them somewhere secluded outside the walls—before ever entering Guaral with its city guards—would have been infinitely easier. And even if their target had been the cash from selling the witchbeast horn, the only reason Subaru had gotten a fair price from the buyer in the first place was Flop’s own hard bargaining on their behalf. —Keeping Subaru alive as a middleman made zero sense.
+If the siblings had wanted to rob them without getting caught, talking Subaru’s group into following them somewhere secluded outside the walls—before ever entering Guaral with its city guards—would have been infinitely easier. And even if their target had been the cash from selling the witchbeast horn, the only reason Subaru had gotten a fair price from the buyer in the first place was Flop’s own hard bargaining on their behalf. —Using Subaru as a middleman made zero sense.
 
 Deceiving Subaru’s group outside the walls, taking the horn for themselves, and cashing it in inside the city on their own would have been far simpler.
 
 No rational motive held water.
 
-Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Barring mindless witchbeasts with whom language did not register, that rule had never once been broken.
+Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Unless he was dealing with witchbeasts with whom language did not register, that ought to be an absolute rule.
 
 And so—
 
@@ -130,11 +130,11 @@ Subaru wanted the peace of mind of knowing that Flop and his sister Medium harbo
 
 Perhaps reading the conflict inside Subaru’s chest from his eyes, Flop narrowed his own handsome eyes.
 
-When the expression of groundless confidence and theatrical flair he usually wore dropped away, standing there was a remarkably perceptive, sharp-eyed young man.
+When the expression brimming with the groundless confidence and composure he himself spoke of dropped away, standing there was a remarkably perceptive, sharp-eyed young man.
 
 Before a tense Subaru, Flop gave a slow shake of his head.
 
-“It is no complicated tale. Quite simple, really! What my sister and I are doing for the benefit of you, your wife, and your little niece is…”
+“It is no complicated tale. Quite simple, really! What my sister and I are doing for the benefit of you, the missus, and niece-chan is…”
 
 “Is what?”
 
@@ -154,7 +154,7 @@ Before a frozen Subaru, Flop smoothed down his bangs with a “Listen well, now!
 
 In the back of Subaru’s mind, the vague image of an orphanage took shape.
 
-Though it took little imagination to guess that the conditions inside an orphanage in the Vollachian Empire were worlds apart from the modern social welfare facilities Subaru pictured.
+Though it took little imagination to guess that the conditions inside an orphanage in this world were worlds apart from the modern social welfare facilities Subaru pictured.
 
 When Flop called it a dreadful place, the reality had to be something beyond Subaru’s worst nightmares.
 
@@ -174,11 +174,11 @@ Leaning forward toward a taken-aback Subaru, his face lit up with earnest fervor
 
 “————”
 
-“Not even the adults wielding the rod were happy. So I became a merchant, resolving to lift both myself and my sister out of misery. And as much as lies within my power, I want to help as many other people as I can escape misery too—just like the person who led us out of that place on that night.”
+“Not even the adults using violence were happy. So I became a merchant, resolving to lift both myself and my sister out of misery. And as much as lies within my power, I want to help as many other people as I can escape misery too—just like the person who led us out of that place on that night.”
 
 “And that’s… your revenge against the world?”
 
-“Precisely so! My sister and I struggle every day to exact our revenge upon a world that forces misery onto people. Helping you and your wife is simply one part of that grand revenge!”
+“Precisely so! My sister and I struggle every day to exact our revenge upon a world that forces misery onto people. Helping you and the missus and the others is simply one part of that grand revenge!”
 
 Finishing his speech, Flop rubbed the bridge of his nose looking just the slightest bit bashful.
 
@@ -228,17 +228,17 @@ Whenever he was not backed into a corner where dying was the only way to save so
 
 Thankfully, Flop did not press Subaru on his unnatural excuse, readily agreeing to change course.
 
-Following Flop’s lead, they altered their planned route to the tavern—turning back from the alley they had been about to enter and sticking to the main thoroughfare so they would only have to duck into a side street at the very end.
+Following Flop’s lead, they altered their planned route to the tavern—turning back along the street they had planned to take and following a route from the main thoroughfare that kept alley travel to a minimum.
 
 Of course, if the sniper’s line of fire was trained directly on the front door of the tavern itself, Subaru might still come under attack when they got there. Yet if he knew ahead of time that the ambush was waiting right outside the tavern, there were plenty of ways to prepare for it.
 
-At best, seeing Subaru approach on high alert might even make the attacker call it off—
+If nothing else, seeing Subaru approach on high alert might even make the attacker call it off—
 
 “Well then, husband-kun, we’ll turn down this way—”
 
 Stepping past Subaru’s side, Flop turned to guide him back toward the alternate route.
 
-It happened in that exact instant. —Glancing back toward Subaru, Flop’s eyes flew wide open as though he had just spotted something right behind him.
+It happened in that exact instant. —Glancing back toward Subaru, Flop’s eyes flew wide open as though he had just noticed something.
 
 “—Oh.”
 
@@ -258,9 +258,9 @@ Drowning in surging blood and agony, Subaru understood that his throat had just 
 
 Clamping both hands over the wound in his neck, Subaru scrambled desperately for a way out amid the blinding pain and rapid blood loss.
 
-The gash was deep and wide, a major artery severed and pumping blood between his fingers. Tear off his jacket and wrap it tight around his neck to stanch the bleeding—no, first he had to get away from this spot, away from the attacker right behind him.
+The gash was deep and wide, a major blood vessel severed and pumping blood between his fingers. Tear off his jacket and wrap it tight around his neck to stanch the bleeding—no, first he had to get away from this spot, away from the attacker right behind him.
 
-Plus, Flop was right here. Sorry for doubting you earlier. Even if apologizing after suspecting him might be unforgivable, Flop was right here—
+Plus, Flop was right here. Sorry for doubting you earlier. Even if trusting him again after suspecting him might be unforgivable, Flop was right here—
 
 “Eh, m…”
 
@@ -268,11 +268,11 @@ Rem was back at the inn. Somehow, even bleeding from the neck, he had to make it
 
 Get back, get her out of the city, take her by the hand because it’s dangerous here. Even if she hates it, pull her along. As long as Rem stays alive. She has to stay alive. And for that, stop the bleeding from his neck.
 
-The blood, the blood, bl-bl-bl-bl-blood, stop the blood, stop it, stop-stop-stop-stop—
+The blood, the blood, bl-bl-bl-bl-bl-bl, blood, sto—stop it, stop-stop-sto-sto—
 
 “—Uh.”
 
-*—p.*
+*p.*
 
 ***
 
@@ -296,11 +296,11 @@ That earnest look in Flop’s eyes brought rushing back the final split second r
 
 Yes—his throat had been slit.
 
-His throat had been cut wide open, blood had spurted out, instinct had rung every alarm bell screaming that he had to run, and before even those alarm bells faded into silence, he had snapped straight back to this moment.
+His throat had been cut wide open, blood had spurted out, instinct had rung every alarm bell screaming that he had to run, until even those alarm bells faded into silence, and he had snapped straight back to this moment.
 
 Which meant he had died. He had *Returned by Death* a second time.
 
-And unlike the first instantaneous death, this one had been unmistakably personal—raw murderous intent given physical form.
+And unlike the first instantaneous death, this one had been a more definite expression of hostility given physical form.
 
 “…*Bwah!*”
 
@@ -312,7 +312,7 @@ Nor could he afford to stay standing in this spot for another second.
 
 “Feng shui? Still, with your face that pale, perhaps you ought to rest here a moment…”
 
-“No, resting here won’t help! It’s a chronic fit that won’t settle down unless Rem holds my hand!”
+“No, resting here won’t help! It’s a fit that won’t settle down unless Rem holds my hand!”
 
 “I-is that so… Now that sounds like quite the affliction!”
 
@@ -324,9 +324,9 @@ Ahead lay the original route where he had died the first time; behind lay the di
 
 Feeling as though either direction led straight into a fatal cul-de-sac, Subaru chose neither front nor back, bolting sideways down a cross-alley to get back out onto the main thoroughfare.
 
-Although the move had failed to save him a moment ago, the killer would surely hesitate to murder Subaru out in the open with dozens of witnesses watching. If he wanted to force the attacker to hold back, reaching the crowded main street was priority number one.
+Although the move had failed to save him a moment ago, the killer would surely hesitate to murder them—no, Subaru—out in public. If he wanted to force the attacker to hold back, reaching the crowded main street was priority number one.
 
-“Husband-kun! Your hand is ice-cold! We had best get you back to your wife to warm you up right away!”
+“Husband-kun! Your hand is ice-cold! We had best get you back to the missus to warm you up right away!”
 
 “Yeah, I wanna see Rem’s face as soon as humanly possible.”
 
@@ -344,15 +344,15 @@ While he still had no idea who was hunting him, he weighed the danger of running
 
 Cursing his own shortsightedness, Subaru bit his lip at the exact moment their view opened up.
 
-Bursting out of the side alley, Subaru and Flop emerged onto the city’s main thoroughfare. While the foot traffic moving left and right was modest compared to a royal capital, it was infinitely better than the deserted back alleys around the tavern.
+Bursting out of the side alley, Subaru and Flop emerged onto the city’s main thoroughfare. While the foot traffic moving left and right was modest compared to a major city, it was infinitely better than the deserted back alleys around the tavern.
 
-Even so, diving straight back to the inn was too risky. Avoiding that trap, he needed to figure out his next move right here.
+Even so, plunging into the crowd took courage. He needed to avoid doing that while deciding his next move.
 
 “If we came out at this spot on the avenue, the inn should be that way. Come, let us head—”
 
 “No good, Flop-san! We can’t go back to the inn! Meeting up with Rem right now is out of the question!”
 
-“Isn’t that the exact opposite of what you were saying ten seconds ago?!”
+“Isn’t that different from what you were saying a moment ago?!”
 
 He sounded like the textbook definition of an emotionally unstable lunatic, yet the fear of leading the killer to Rem kept Subaru’s feet planted. At the same time, jerking Flop around in circles without giving him a shred of explanation was unfair to the man.
 
@@ -366,17 +366,17 @@ Expecting Flop’s goodwill to swallow a story like that without question was as
 
 Subaru was painfully short on cards to play to break through this situation.
 
-Separated from Rem in an unfamiliar city where someone was actively hunting his life, accompanied only by the good-hearted yet non-combatant Flop, and possessing zero combat power of his own.
+Separated from Rem, who was so important to him, in an unfamiliar city where someone was actively hunting his life, accompanied only by the good-hearted yet non-combatant Flop, and having no strength of his own he could bring to bear.
 
 And without knowing who was after him, he did not even know what to watch out for.
 
-“Don’t tell me… the hunter from the forest…?!”
+“Don’t tell me… the Hunter…?!”
 
-When he defined his assailant as an unseen assassin, the first suspect to surface in Subaru’s mind was the *hunter*.
+When he defined his assailant as an unseen assassin, the first suspect to surface in Subaru’s mind was the Hunter.
 
 The lethal archer who had killed Subaru once in the Buddheim Jungle and targeted him a second time while he was with Rem. They had not crossed paths since that first day, yet what if that hunter had been shadowing Subaru’s every move all along?
 
-In the Buddheim Jungle, at the imperial camp, and at the Shudraq settlement, Subaru had always been surrounded by formidable fighters. To avoid tangling with armed opposition, the hunter could have waited until Subaru was alone with the non-combatant Flop to strike.
+In the Buddheim Jungle, at the imperial camp, and at the settlement of the People of Shudraq, Subaru had always been surrounded by formidable fighters. To avoid tangling with armed opposition, the Hunter could have waited until Subaru was alone with the non-combatant Flop to strike.
 
 “If that’s true, they’ve got the obsessive grudge of a bear that had its kill stolen! Why come after me this hard?! What did I ever do to—”
 
@@ -396,7 +396,7 @@ If it was Flop, he might actually believe Subaru and lend him his help.
 
 “Honestly, this really is way more of a Medium-san job than yours…”
 
-If the enemy was coming at him with pitiless lethal force, answering with stronger martial force was the only counterplay. Specifically, the strength of Medium, who was head and shoulders stronger than either Subaru or Flop.
+If the enemy was coming at him with pitiless lethal force, answering with stronger martial force might be the only counterplay. Specifically, the strength of Medium, who was head and shoulders stronger than either Subaru or Flop.
 
 With that in mind, Subaru opened his mouth to explain the situation to Flop—keeping *Return by Death* under wraps while telling him that someone was relentlessly hunting his life.
 
@@ -412,11 +412,11 @@ The instant he started speaking, however, Flop’s gaze snapped past Subaru’s 
 
 At the sharpness of Flop’s reaction, Subaru belatedly picked up on the exact same thing.
 
-“—Kh.”
+“—Hk.”
 
 Off in the distance, someone was screaming.
 
-Not just one person, either—dozens of voices were rising in screams, angry bellows, and panicked shouts. And second by second, those cries were joined by a mounting sense of urgency and a rumbling roar wholly distinct from human voices—
+Not just one person, either—several voices were rising in screams, angry bellows, and panicked shouts. And second by second, those cries were joined by a mounting sense of urgency and a sound distinct from the screams—
 
 “Wha—?!”
 
@@ -424,7 +424,7 @@ Flop’s breath caught in his throat as his eyes flew wide, and Subaru whipped h
 
 An instant later, seeing the exact same sight Flop had spotted, Subaru froze speechless.
 
-—A massive wheeled conveyance was hurtling straight down the street dead at Subaru and Flop.
+—Massive wheels were hurtling straight down the street dead at Subaru and Flop.
 
 “Husband-kun, watch—”
 
@@ -436,7 +436,7 @@ Unchecked, his momentum slammed him straight into a stone wall. Nor did it end t
 
 Tumbling head over heels and sprawling across the dirt, Subaru’s field of vision went pitch-black.
 
-Not because clouds had suddenly covered the sky. Something far more immediate and final had crushed his eyesight out of existence. What exactly had happened to his eyes, he could not tell, and he knew that finding out would do him zero good anyway.
+Not because clouds had suddenly covered the sky. Some other cause had blotted out his vision. He did not know what it was, and he knew that discovering the truth would do him no good.
 
 If there was one thing he could say for sure—
 
@@ -458,15 +458,15 @@ It was not that some part of him hurt. Natsuki Subaru himself *was* pain. And si
 
 Far off in the distance, a high-pitched ringing echoed inside his skull alongside a sound like a train whistle.
 
-Mingled with that ringing were the frantic cries of people scrambling in every direction—pandemonium in the truest sense of the word. *Screams of the damned*, what a fitting four-character idiom. Almost funny how well it fit.
+Mingled with that ringing were people’s cries of joy and sorrow flying about—no, there was no joy. *Screams of the damned* fit better. *Screams of the damned*—laughable. What a four-character idiom.
 
-In stark contrast to the theatrical ring of the phrase, what was actually happening to him was crushing, cold, and leaden.
+In stark contrast to the theatrical ring of the phrase, what was actually happening to him was heavy and hard.
 
 “*Ahi, oh, ah…*”
 
 He could not form words.
 
-The mouth trying to shape syllables had been smashed to pulp. With his teeth knocked out, the breeze blew freely through his mouth. Something in his chest or throat was torn open, leaking air with every ragged breath. There was blood, and noise, and *pain*.
+The mouth trying to shape syllables had been smashed to pulp. With his teeth knocked out, the breeze blew freely through his mouth. Something was torn open and leaking air. There was blood, and noise, and *pain*.
 
 Something, something, something—
 
@@ -488,7 +488,7 @@ Watching that familiar performance unfold right before his eyes, Subaru wrapped 
 
 —He had died again.
 
-“And on top of that… this time, that thing was… a dragon carriage…?”
+“And on top of that… on top of that, this time, that thing was… a dragon carriage…?”
 
 Chewed to pieces by the impact, sent flying until he could no longer move, the candle of his life guttering out as it burned down to nothing.
 
@@ -514,7 +514,7 @@ The killer was leaving the dying Subaru with zero clues to carry back.
 
 Once again, Flop voiced immediate concern at the pallor of Subaru’s face.
 
-The pandemonium out on the main avenue moments ago had clearly been caused by that runaway dragon carriage. And at the instant of impact, Flop had been reaching a hand out to pull Subaru out of the way.
+The pandemonium out on the main avenue moments ago had probably been caused by that runaway dragon carriage. And at the instant of impact, Flop had been reaching a hand out to pull Subaru out of the way.
 
 He had not made it in time, and Subaru had taken a fatal hit—yet it was almost impossible to believe that Flop, standing right beside him, had walked away unscathed. —He, too, must have been caught up in that wreck.
 
@@ -526,11 +526,11 @@ In both the first loop and the second loop, Flop had been standing right there a
 
 Which meant that in every loop up to now, Flop had very likely been murdered right alongside Subaru.
 
-Flop had already been dragged headfirst into Subaru’s lethal predicament.
+Had Flop already been dragged headfirst into Subaru’s lethal predicament?
 
 Refusing to let that stand, Subaru ground his back teeth together.
 
-“—Kh! Flop-san!”
+“—Hk! Flop-san!”
 
 “Wh-what is it?!”
 
@@ -542,7 +542,7 @@ Going by the previous three loops, the countdown to his death was already tickin
 
 Hell if he went forward, hell if he went back, hell if he detoured—a triple bind with no easy exit.
 
-Even so, he had to carve out a path to survival. —Not only for himself and Rem, and also to send this good-hearted older brother back alive to his waiting sister.
+Even so, he had to carve out a path to survival. —Not only for himself and Rem, but also to send this good-hearted older brother back alive to his waiting sister.
 
 And so—
 
@@ -560,7 +560,7 @@ Having learned that lesson the hard way, Subaru bulled past Flop’s confusion w
 
 “Let’s run! We’re ducking straight into that tavern right now! The details can wait till we’re inside!”
 
-“U-understood! Understood, so please stop yanking my arm like that! You’re going to muss my bangs!”
+“U-understood! Understood, so stop yanking my arm like that, if you please! You’re going to muss my bangs!”
 
 Dragged along by the arm at a dead sprint, a stumbling Flop let out a frantic yelp.
 
@@ -606,9 +606,9 @@ While Subaru had just heard Flop’s personal philosophy from the man’s own mo
 
 Wiping down a glass with a cloth, the barkeep shot a sharp sideways glare at Subaru.
 
-“He’s every bit the softhearted fool you just heard. Don’t go gettin’ any ideas about taking advantage of him, though. This idiot and his sister help out any stray soul they come across—which means there are plenty of rough customers in this city who owe the two of ’em a favor.”
+“He’s every bit the softhearted fool you just heard. Don’t go gettin’ any ideas about taking advantage of him, though. This idiot and his sister help out any stray soul they come across—which means there are plenty of people who owe the two of ’em a favor.”
 
-“…I have zero intention of repaying kindness with ingratitude. For every bit I’ve leaned on them, I plan to pay them back in full.”
+“…I have zero intention of repaying kindness with ingratitude. For every bit I’ve leaned on them, I plan to spoil them in return.”
 
 “Hahaha, now that is something to look forward to! The day I get spoiled rotten in return!”
 
@@ -620,11 +620,11 @@ Saved once again by Flop’s easygoing magnanimity, Subaru turned toward the tav
 
 “Passed out cold in the corner…? That’s really not the description you wanna hear when hiring a bodyguard.”
 
-Saying that, Subaru gingerly looked over toward where the barkeep was pointing. Across the dimly lit tavern, amid several rough-looking men nursing their drinks, he spotted a man slumped face-down across a table in the far corner.
+Saying that, Subaru gingerly looked over toward where the barkeep was pointing. Across the dimly lit tavern, amid several men rambling on over drinks, he spotted a man slumped face-down across a table in the far corner.
 
 With long, unkempt hair tied back loosely and a weapon—a curved single-edged katana—thrust through his sash, he was a man of around fifty.
 
-Lining the table where he lay sprawled were half a dozen empty glasses, making plain that he had been drinking heavily since well before sundown.
+Lining the table where he lay sprawled were several empty glasses, making plain that he had been drinking heavily since well before sundown.
 
 “…Wait, *that* guy is your best fighter?”
 
@@ -634,7 +634,7 @@ Lining the table where he lay sprawled were half a dozen empty glasses, making p
 
 Being warned twice in a row by a tavern keeper that a customer had a terrible drinking habit was a massive red flag.
 
-Still, beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, and rather raw fighting strength.
+Still, beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, but raw fighting strength.
 
 Someone with the martial skill to pull Subaru out of the lethal jaws closing around him right now.
 
@@ -646,7 +646,7 @@ With Flop in tow, Subaru steeled himself and walked over to the table where Rowa
 
 With a flushed red face and heavy, half-lidded eyes, what might otherwise have been passably rugged features were thoroughly ruined by a bulbous, booze-reddened nose.
 
-“Whaddaya want, boy? What business couldja possibly have with yours truly…?”
+“What is it, young fellow? What business have you with yours truuuly…?”
 
 “He’s completely hammered… Look, just listen to me. I’ve got a job for—*gah*, your breath reeks of booze!!”
 
@@ -672,15 +672,15 @@ With the barkeep vouching for the man a second time, Subaru turned back to Rowan
 
 Slouched untidily in his chair, Rowan was holding an empty glass upside down over his face, trying to catch the last clinging drop of liquor on the tip of his tongue.
 
-“Tch, outta booze. Hey, boys, buy a thirsty swordsman a round, wouldja?”
+“Tch, outta booze. Hey, young fellows, buy me a round, wouldja?”
 
 “Hm, so it’s liquor you want! Understood. Barkeep, bring this man a glass of—”
 
-“Hold it, hold it, hold it, Flop-san! Coming from a guy who’s been saved left and right by your generosity, I know I’m one to talk, except please tuck that goodwill back into your wallet for five seconds!”
+“Hold it, hold it, Flop-san! Coming from a guy who’s been saved left and right by your generosity, I know I’m one to talk, except please tuck that goodwill back into your wallet for now!”
 
 Stopping Flop before he could start buying rounds on request, Subaru stepped squarely in front of the pouting Rowan. Planting both hands hard on the tabletop, he leaned in.
 
-“Rowan-san, let’s cut straight to the chase. We’re not buying you a drink. Instead, we can pay you enough coin to buy all the liquor you want. I need you to take a job for us.”
+“Rowan-san, let’s cut straight to the chase. We’re not buying you a drink. Instead, we can pay you coin to buy liquor. I need you to take a job for us.”
 
 “Huuuh? A job, you saaay…?”
 
@@ -690,7 +690,7 @@ Braving the cloud of alcohol fumes at point-blank range, Subaru laid his terms f
 
 Hearing that, Rowan stared steadily back at Subaru through half-lidded eyes.
 
-“…Mighty rough edge to your voice there, boy. Don’t tell me you two are in some real hot water right now?”
+“…Mighty rough edge to your voice there, young fellow. Don’t tell me you two are in some real hot water right now?”
 
 “Yeah, the kind that’s no laughing matter. How about it? This right here is the absolute limit of what I can pay you, though.”
 
@@ -740,7 +740,7 @@ Hearing that agreement, Subaru felt the rigid tension that had locked his should
 
 “—. If you say you are fine with it, then I have no objection! Thankfully, we already paid for our rooms at the inn up front!”
 
-As far as the inn went, Subaru had already paid the bill in advance for both rooms, covering Flop and Medium’s share as well.
+As far as the lodging went, Subaru’s group had already paid, covering Flop and Medium’s shares as well, since they were staying together.
 
 So at the very least, throwing his whole purse at Rowan would not leave him stiffing Flop for tonight’s lodging.
 
@@ -756,19 +756,19 @@ Thrusting an open hand up in front of Subaru’s face, the swordsman fixed a pie
 
 “Rowan… san?”
 
-“…Funny presence out there. Don’t tell me you boys led a tail straight here?”
+“…Funny presence out there. Don’t tell me you, young fellow, were being followed?”
 
-“—Kh!”
+“—Hk!”
 
 At Rowan’s low, hushed growl, Subaru’s breath caught in his throat.
 
 Beside him, Flop blinked in confusion with a “What do you mean by that?”, whereas Subaru knew all too well what that presence outside meant.
 
-Not *don’t tell me*, and rather *just as I feared*. The sinister presence Rowan had picked up on—the tail that had followed Subaru here—was the very killer who had struck him down in the streets.
+Not *don’t tell me*, but rather *just as I feared*. The sinister presence Rowan had picked up on—the tail that had followed Subaru here—was the very killer who had struck him down in the streets.
 
 The enemy who had murdered Subaru three times in a row had not given up on him this time either.
 
-“Just who in the blazes have you got chasing you, boy?”
+“Just who in the blazes have you got chasing you?”
 
 “…Dead serious, I have no idea who they are. All I knew was that if I stayed out on the street, they were gonna come at me. That’s why I rushed in here to hire you.”
 
@@ -790,7 +790,7 @@ Looking at him closely, coupled with his unkempt hair and loose robes, Rowan’s
 
 “Rowan-san, what’s the enemy doing…?”
 
-“No need to shake in your boots, boy. Whoever the bastard is, if he steps in front of yours truly, I’ll cleave him clean in two. With a bellyful of good liquor in me, my blade’s in peak form.”
+“No need to shake in your boots, boy. Whoever the bastard is, if they step in front of yours truly, I’ll cleave them clean in two. With a bellyful of good liquor in me, my blade’s in peak form.”
 
 “Drunken sword instead of drunken fist, huh? Never heard of that style before.”
 
@@ -800,13 +800,13 @@ Stepping around to put Rowan between himself and the window the swordsman was gl
 
 “Flop-san, let’s leave this to Rowan-san.”
 
-“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and our new bodyguard fighting against, husband-kun?”
+“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and bodyguard-kun fighting against, husband-kun?”
 
 “Truth is, I don’t really—”
 
 Before Subaru could finish saying *know either*—an answer that would only fan Flop’s anxiety—the situation moved first.
 
-Not with an assassin crashing through the window, nor with Rowan vaulting outside to intercept the stalker in the alley.
+Not with the enemy charging straight in, nor with Rowan rushing outside to intercept them.
 
 “*Bubeh…*”
 
@@ -826,7 +826,7 @@ And between the two of them, Flop was the only one worried about the man’s wel
 
 “Fugafuga?! Is that your name, friend?! Hold on tight, Fugafuga-kun!”
 
-“N-no, Flop-san, I really don’t think that guy is giving his name…”
+“N-no, Flop-san, that man is…”
 
 As Flop dropped to a knee to help the fallen man up, the stranger’s muffled groans were clearly cries of agony rather than a polite self-introduction.
 
@@ -834,15 +834,15 @@ On top of that, for a man to come stumbling through the door under these exact c
 
 “*Fugah…*”
 
-“—Kh! Flop-san! Get back from him!”
+“—Hk! Flop-san! Get back from him!”
 
-Sprawled face-down on the floor, the man lunged a hand out to clamp onto the crouching Flop’s forearm.
+Sprawled face-down on the floor, the man grabbed the crouching Flop’s arm and tried to pull himself up.
 
-In that split second, a screaming premonition of dread made Subaru yank Flop violently backward by the collar, dragging him away from the man’s reach.
+In that split second, a screaming premonition of dread made Subaru pull Flop over backward, away from the man.
 
 —It happened the very next instant.
 
-“——Kkh!”
+“——Hkk!”
 
 Still groaning *fugah, fugah*, the man’s torso swelled grotesquely outward, glowing a blinding crimson from within for the span of a heartbeat.
 
@@ -858,7 +858,7 @@ Screams echoed off the walls as gouts of crimson light splashed across the room.
 
 Tossed together across the floor by the blast wave, Subaru and Flop stared wide-eyed at the tavern descending into a living hell.
 
-The mechanism that had blown the man’s body apart had almost certainly been an unstable fire magic stone. —And judging by how he had been groaning and swelling up right before detonation, the fire magic stone had likely been shoved inside his stomach.
+The mechanism that had blown the man’s body apart had probably been a fire magic stone he had been made to carry. —Judging by his agony, the fire magic stone might have been inside his body.
 
 Its detonation had sprayed fire across the whole room. And worse still, that was not all—
 
@@ -866,7 +866,7 @@ Its detonation had sprayed fire across the whole room. And worse still, that was
 
 Amid the roaring flames, one of the patrons caught in the blast clapped both hands over his face and shrieked in agony. Nor was he the only one—all around the room, the other men were screaming and clawing at their faces as well.
 
-From the crater at the center of the tavern where the human bomb had gone off, thick clouds of acrid smoke were billowing outward; every man who breathed it in or got it in his eyes was clutching at his face and howling in excruciating torment.
+Smoke streamed from the blasted center of the tavern, the epicenter of the explosion; the men it washed over covered their eyes and noses and howled in excruciating torment.
 
 And then—
 
@@ -876,15 +876,15 @@ And then—
 
 As a man streaming rivers of tears bellowed that call, the blinded patrons stampeded en masse toward the front doors. Seeing them shoving and piling toward the exit, Subaru reflexively opened his mouth to shout at them to stop.
 
-Because both the human bomb and the blinding, caustic smoke billowing in its wake felt deliberately engineered to sow panic inside the tavern and herd everyone out the front door.
+Because both the human bomb and the painful smoke billowing in its wake felt deliberately engineered to sow panic inside the tavern and herd everyone out the front door.
 
 Yet no matter how desperately Subaru shouted, nothing could halt a mob of grown men driven forward by blinding pain and panic.
 
 And as a result—
 
-“——Kh?!”
+“——Hk?!”
 
-A second explosion tore through the front entrance, blowing the entire crowd of men packed in the doorway to pieces at once.
+A second explosion tore through the front entrance, blasting the entire crowd of men packed in the doorway off their feet at once.
 
 Far larger than the first blast, the second detonation gave the men crowded at the exit zero chance to shield one another, incinerating them head-on in a wall of fire that charred them black on the spot.
 
@@ -896,11 +896,11 @@ Nightmare after nightmare was crashing down in rapid succession, refusing to reg
 
 “Pull yourself together, employer! If you keel over on me here, yours truly’s in a tight spot too!”
 
-“—Kh!”
+“—Hk!”
 
 Frozen in shock, Subaru felt a hand seize the back of his collar and haul him roughly to his feet. The one yanking him upright was Rowan, who had his own nose and mouth covered with the sleeve of his robe.
 
-Motioning with his free hand for them to stay low beneath the caustic smoke tormenting the others, Rowan barked over the roar of the flames:
+Motioning with his free hand for them to stay low beneath the smoke tormenting the others, Rowan barked over the roar of the flames:
 
 “Barkeep! We’re going out the back door! The front entrance is being watched!”
 
@@ -922,7 +922,7 @@ Fury at the monster who had orchestrated this massacre went without saying. Yet 
 
 In the first place, this was an enemy who had sent a runaway dragon carriage barreling down a crowded city avenue just to run Subaru over.
 
-That stunt alone must have maimed or killed any number of innocent bystanders. Which meant Subaru should have realized from the start that he was dealing with someone who cared nothing for collateral damage.
+That stunt alone must have caught a considerable number of people in its path. Which meant Subaru should have taken more seriously that he was dealing with someone who cared nothing for collateral damage.
 
 Because he had failed to anticipate that, every man who had simply happened to be drinking in this tavern had been dragged into the slaughter—
 
@@ -940,9 +940,9 @@ Inside the tavern where crimson flames were roaring higher by the second and bla
 
 “—Oh.”
 
-The streak of silver light clove the barred wooden door cleanly in two with a single stroke.
+The streak of silver light clove the closed wooden door cleanly in two with a single stroke.
 
-It was a quick-draw sword technique straight out of the *iaijutsu* Subaru knew from back home. Having unleashed a cut breathtaking enough to steal the eye, Rowan did not pause to admire his handiwork, driving a boot straight into the bisected door to kick the pieces outward.
+It was a quick-draw sword technique much like the *iaijutsu* Subaru knew from back home. Having unleashed a cut breathtaking enough to steal the eye, Rowan did not pause to admire his handiwork, driving a boot straight into the bisected door to kick the pieces outward.
 
 “Alright! Way’s open! Everybody keep your heads low!”
 
@@ -958,15 +958,15 @@ Right then, Subaru’s breath caught in his throat.
 
 Something snagged hard in his mind. —Tracing the cold, methodical logic of this ruthless enemy one step further.
 
-Shove a human bomb through the front door, use caustic smoke to herd the panicked survivors toward the street, and blow the front entrance sky-high with a planted magic stone as they crowded into the bottleneck.
+Shove a human bomb through the front door, use irritant-laden smoke to herd the panicked survivors toward the street, and blow the front entrance sky-high with a planted magic stone as they crowded into the bottleneck.
 
-With the front entrance collapsed in rubble, the back door had been barred shut from the outside as well. And when someone inside cut through that barred back door to escape into the rear alley—
+With the front entrance blocked, the back door had been sealed by some means as well. They were breaking through that seal to escape out the back—but…
 
 “Rowan-sa—”
 
 Realizing what was wrong, Subaru tried to shout a warning.
 
-That an enemy this methodical would never leave the only remaining exit unwatched. To voice that fatal realization, Subaru called out Rowan’s name. No answer came back.
+That an enemy this methodical would never ease up on the attack. To voice that unease, Subaru called out Rowan’s name. No answer came back.
 
 “————”
 
@@ -980,23 +980,23 @@ One look was enough to tell anyone that Rowan’s head had been crushed and he w
 
 Beholding that gruesome end, the barkeep’s eyes bulged wide as he sucked in a breath to scream.
 
-He never got the scream out. Swung from just beyond the veil of smoke and fire in the doorway, a heavy blade buried itself deep into the barkeep’s chest and ripped upward without mercy. With his ribcage wrenched violently open, spilling shattered bone and entrails across the floorboards, the barkeep went tumbling head over heels into the flames.
+He never got the scream out. A blow from beyond the flames pierced the barkeep’s chest as he drew a deep breath and tore his upper body open without mercy. His chest was wrenched open, spilling bones and entrails as he tumbled into the flames.
 
 The stench of scorching flesh rose immediately, unaccompanied by a single cry from the barkeep. Instant death.
 
 “————”
 
-Through the rolling black smoke and roaring flames, a figure stepped slowly into the doorway.
+Through the rolling black smoke and roaring flames, something slowly came into view.
 
-Stepping over the bisected remnants of the kicked-out back door was the silhouette of a man with a wet cloth wrapped around the lower half of his face.
+Stepping over the bisected remnants of the kicked-out back door was the silhouette of a man with a wet cloth wrapped around his face.
 
-Gripped tightly in the man’s hands was a long-hafted battle-axe—the very weapon, Subaru realized, that had crushed Rowan’s skull and butchered the barkeep in a single swing. And that was as far as Subaru’s comprehension could go.
+Gripped tightly in the man’s hands was a long-hafted battle-axe—the very weapon, Subaru realized, that had crushed Rowan’s skull and killed the barkeep instantly. And that was as far as Subaru’s comprehension could go.
 
 “Wh-who on earth are you?! Why are you doing something so monstrous?!”
 
 Beside a paralyzed, horror-struck Subaru, Flop—having witnessed the deaths of Rowan and the barkeep right alongside him—cried out in a trembling voice. Swallowed by terror as he was, Flop glared through the flames at the figure in the doorway with fierce, unyielding eyes.
 
-Staring in righteous hatred at the butcher who had slaughtered everyone in the tavern without a shred of mercy.
+As though he hated the villain who had mercilessly slaughtered the people in the tavern one after another.
 
 However—
 
@@ -1038,16 +1038,16 @@ And then—
 
 “—Not tellin’ you a thing, pal. Wouldn’t want you gettin’ away on me again, now would I?”
 
-To Subaru’s blood-vomiting scream, the man finally spoke at the very end.
+At last the man answered Subaru’s scream, which sounded as though he were coughing up blood.
 
 Hearing that familiar, matter-of-fact cadence and tone of voice, Subaru’s breath froze in his throat.
 
-Even as his brain raced to match that voice to the face he had heard it from before—
+Even as his brain tried to match that voice to one he had heard somewhere before—
 
 “*Buh—*”
 
-Faster than the name could surface, the downward-cleaving axe split Subaru’s skull in two.
+Before he could do so, the downward-cleaving axe split Subaru’s skull.
 
-A small, hard click echoed inside his head.
+A small, hard click echoed.
 
 It echoed.

@@ -1,0 +1,1763 @@
+{
+  "schema": 1,
+  "worker": "q016_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "telemetry": {
+    "provider_run_id": null,
+    "model_response_id": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+    "sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+    "sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81"
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+    "sha256": "9c28f6920e57e38156cf16cc1e3e9195467406224b544a7e7a3097ef209ab13e"
+  },
+  "frozen_inputs": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+      "expected_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
+      "actual_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
+      "matches": true
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch016-repair/references.md",
+      "expected_sha256": "1741bd824b02fe30387e2503bdbbf861f3fe546c4ccd99ba86014cf206371bc6",
+      "actual_sha256": "1741bd824b02fe30387e2503bdbbf861f3fe546c4ccd99ba86014cf206371bc6",
+      "matches": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/profiles/01_translating.md",
+        "expected_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "actual_sha256": null,
+        "verification": "expected hash recorded from run.json only; file not inspected under read scope"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/profiles/02_revising.md",
+        "expected_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "actual_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "verification": "sha256 matched"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/profiles/output.md",
+        "expected_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "actual_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "verification": "sha256 matched"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch016-repair/run.json",
+      "sha256": "e6d58d757d8fb0f60a7b28ba6582ef75443546d2734d7fbee23d0e9323c83527"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "frozen 02_revising.md, output.md, references.md, run.json",
+      "complete English draft, before Japanese source",
+      "complete Japanese comparison",
+      "source recheck of every edited paragraph",
+      "final source recheck of six passages adjusted during repair verification"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          205
+        ],
+        [
+          206,
+          410
+        ],
+        [
+          411,
+          615
+        ],
+        [
+          616,
+          815
+        ]
+      ],
+      "lines_read": 815,
+      "total_lines": 815,
+      "complete": true,
+      "body_paragraphs": 404,
+      "scene_dividers": 3,
+      "wordless_beats": 7
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+      "line_ranges": [
+        [
+          1,
+          205
+        ],
+        [
+          206,
+          410
+        ],
+        [
+          411,
+          615
+        ],
+        [
+          616,
+          815
+        ]
+      ],
+      "lines_compared": 815,
+      "total_lines": 815,
+      "complete": true,
+      "body_paragraphs": 404,
+      "ordinary_prose_and_dialogue_paragraphs": 397,
+      "body_paragraph_count_includes_wordless_beats": true,
+      "scene_dividers": {
+        "count": 3,
+        "lines": [
+          143,
+          457,
+          779
+        ]
+      },
+      "wordless_beats": {
+        "count": 7,
+        "lines": [
+          37,
+          205,
+          411,
+          621,
+          685,
+          775,
+          791
+        ],
+        "dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "embedded_initial_pause_fragments": {
+        "lines": [
+          219,
+          429
+        ],
+        "note": "Two-dash pauses inside longer dialogue paragraphs; distinct from the seven standalone wordless beats."
+      }
+    },
+    "candidate": {
+      "total_lines": 815,
+      "body_paragraphs": 404,
+      "scene_dividers": 3,
+      "wordless_beats": 7,
+      "heading_count": 1,
+      "paragraph_and_divider_positions_preserved": true,
+      "standalone_wordless_dash_counts_preserved": true
+    },
+    "edited_passages_rechecked_against_japanese": {
+      "lines": [
+        19,
+        21,
+        89,
+        103,
+        137,
+        141,
+        163,
+        203,
+        211,
+        237,
+        241,
+        267,
+        269,
+        307,
+        321,
+        335,
+        345,
+        375,
+        383,
+        483,
+        489,
+        499,
+        515,
+        533,
+        541,
+        585,
+        603,
+        605,
+        607,
+        609,
+        611,
+        615,
+        623,
+        631,
+        633,
+        671,
+        691,
+        693,
+        703,
+        707,
+        709,
+        711,
+        713,
+        747,
+        777,
+        803,
+        813
+      ],
+      "count": 47,
+      "complete": true,
+      "post_recheck_adjustments_rechecked_lines": [
+        103,
+        141,
+        321,
+        375,
+        499,
+        713
+      ]
+    },
+    "holly": {
+      "source_line": 21,
+      "no_long_vowel_tokens": 2,
+      "no_tilde_tokens": 0,
+      "candidate_carriers": [
+        "prouuud",
+        "propeeer"
+      ],
+      "note": "L127 ノータイム is Subaru’s loanword no-time, not a Holly sentence-final token."
+    }
+  },
+  "repair_scope": {
+    "finding_count": 49,
+    "distinct_changed_lines": 47,
+    "unchanged_body_paragraphs": 357,
+    "rationale": "Discrete source, reference, voice and paragraph-placement corrections were sufficient. Most original prose was retained; no chapter-wide reconstruction or independent polishing phase was performed."
+  },
+  "findings": [
+    {
+      "id": "Q016-R001",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          19,
+          19
+        ],
+        "text": "『アタイたちは一目でシュドラクってバレっからナ。仲間でついてけねーけド、怪しいもんとか持ってねーなら平気だロ』"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "before": "*“One look at us and anyone’d know we’re Shudraq. Can’t go in with you lot, though long as you ain’t carryin’ anything shady, you’ll be fine, would you.”*",
+      "after": "*“One look at us and anyone’d know we’re Shudraq. Can’t go in with you lot, though long as you ain’t carryin’ anything shady, you’ll be fine.”*",
+      "reason": "Kuna’s line ends in ロ, not シ; the added grumbled request tag has no source trigger and is ungrammatical here.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R002",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          21,
+          21
+        ],
+        "text": "『おどおどしないで堂々としてたらいいノー。レムとルイをちゃんと守るノー』"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          21,
+          21
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          21,
+          21
+        ]
+      },
+      "before": "*“Just don’t fidget around and walk in tall and prouud. Protect Rem and Louis nice and propeeer.”*",
+      "after": "*“Just don’t fidget around and walk in tall and prouuud. Protect Rem and Louis nice and propeeer.”*",
+      "reason": "The first of Holly’s two ノー tokens needs the specified three-vowel carrier on the final stretchable word; propeeer already carries the second.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R003",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          89,
+          89
+        ],
+        "text": "その全員と友好関係を築けたわけではなかったが、少なくとも心細くはなかった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "before": "He had not been on friendly terms with all of them, yet at the very least, they had not been flying blind.",
+      "after": "He had not been on friendly terms with all of them, yet at the very least, he had not felt quite so alone.",
+      "reason": "心細くはなかった describes Subaru’s emotional reassurance, rather than a guarantee of informed navigation.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R004",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          103,
+          103
+        ],
+        "text": "皇帝の座を追われたと、別れたアベルは自らの事情をそう語った。それが事実であるなら、帝国は現在、内紛の真っ只中と言える状態だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "before": "Before they parted ways, Abel had explained his own circumstances—that he had been driven from the Emperor’s throne. If that account was true, the Empire currently stood right on the brink of civil war.",
+      "after": "Before they parted ways, Abel had explained his own circumstances—that he had been driven from the Emperor’s throne. If that account was true, the Empire was now right in the midst of internal strife.",
+      "reason": "内紛の真っ只中 places the conditional situation amid internal strife already, not on the brink of a future war.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R005",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          137,
+          137
+        ],
+        "text": "「ナツキ・スバル、百八の特技――『他力本願』の本領発揮だ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "before": "“It’s time for Number One of Natsuki Subaru’s One Hundred and Eight Special Skills—*Reliance on Others*—to shine!”",
+      "after": "“It’s time for one of Natsuki Subaru’s one hundred and eight special skills—*Reliance on Others*—to shine!”",
+      "reason": "百八の特技 supplies the number of skills, with no first-place ranking; retains the pinned phrase.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R006",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          163,
+          163
+        ],
+        "text": "スバル的に最も印象深いのは、新ロズワール邸の傍にあるコスツールの街並みだが、やはり違う国であるという変化は大きなもののようだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          163,
+          163
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          163,
+          163
+        ]
+      },
+      "before": "The townscape most familiar to Subaru was Kostuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.",
+      "after": "The townscape that had left the strongest impression on Subaru was Kostuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.",
+      "reason": "最も印象深い identifies the strongest impression, not frequency or familiarity.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R007",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          203,
+          203
+        ],
+        "text": "『記憶』がない以上、レムには誰かと生活した記憶もない。スバルやルイ、『シュドラクの民』との生活が、レムの持つ経験の全てなのだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          203,
+          203
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          203,
+          203
+        ]
+      },
+      "before": "Without her *Memories*, Rem had no recollection of ever having lived alongside ordinary people in a town. Her days with Subaru, Louis, and the People of Shudraq made up the entirety of her lived experience.",
+      "after": "Without her *Memories*, Rem had no recollection of ever having lived with anyone. Her days with Subaru, Louis, and the People of Shudraq made up the entirety of her lived experience.",
+      "reason": "誰かと生活した記憶 is unrestricted; the original narrows it to ordinary people in towns without source support.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R008",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          211,
+          211
+        ],
+        "text": "――都市として、グァラルは活気に溢れているとは言い難い。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "before": "—As a city, Guaral could hardly be called overflowing with festive cheer.",
+      "after": "—As a city, Guaral could hardly be called brimming with life.",
+      "reason": "活気 concerns general liveliness, not festivities.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R009",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          237,
+          237
+        ],
+        "text": "そんなスバルたちの背後、ゆっくりと重たい車輪の音を立てて、一台の牛車――勇牛『ファロー』の引く、ファロー車がやってくる。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "before": "Right behind Subaru’s group, accompanied by the slow, heavy creak of wooden wheels, an ox-cart—a farrow cart drawn by a sturdy draft bull known as a *farrow*—came rolling through the gate.",
+      "after": "Right behind Subaru’s group, accompanied by the slow, heavy creak of wooden wheels, an ox-cart—a farrow cart drawn by a sturdy draft ox known as a *farrow*—came rolling through the gate.",
+      "reason": "勇牛 does not specify a male bull; ox retains the bovine draft-animal meaning without contradicting the scoped female Botecliff record.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R010",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          241,
+          241
+        ],
+        "text": "地竜やライガーのように荷車を引くことが多く、大荷物の運搬などで使われることが多い。速度はゆっくりで、地竜のような『風除けの加護』もないため、基本的には都市内で運用されることが一般的と聞く。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "before": "Like ground dragons and ligers, they were commonly hitched to carts to haul heavy cargo. Because their walking pace was slow and they lacked the Divine Protection of Wind Avoidance possessed by ground dragons, they were generally used for short-haul transport in and around cities.",
+      "after": "Like ground dragons and ligers, they were commonly hitched to carts to haul heavy cargo. Because their walking pace was slow and they lacked the Divine Protection of Wind Avoidance possessed by ground dragons, he had heard that they were generally used within cities.",
+      "reason": "都市内 and と聞く specify within-city use and reported knowledge; the original expands the range and drops the hearsay.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R011",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          267,
+          267
+        ],
+        "text": "「ははは、聞こえないように言っていないよ、妹よ。兄の声量を舐めちゃいけない」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "before": "“Hahaha, I wasn’t trying to keep you from hearing it, sister mine! Never underestimate the volume of your brother’s voice!”",
+      "after": "“Hahaha, I wasn’t trying to keep you from hearing it, sister of mine! Never underestimate the volume of your brother’s voice!”",
+      "reason": "Applies the frozen 妹よ address form while retaining the line’s existing voice.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R012",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          269,
+          269
+        ],
+        "text": "微妙に焦点のぼやけたフロップの回答、それを聞かされたのは、ゆっくりと進む牛車と並んで歩いている女性だった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "before": "The one on the receiving end of Flop’s cheerfully shameless declaration was a tall young woman walking right alongside the slow-moving farrow cart.",
+      "after": "The one on the receiving end of Flop’s somewhat off-the-point reply was a tall young woman walking right alongside the slow-moving farrow cart.",
+      "reason": "微妙に焦点のぼやけた describes an answer that misses the point, preserving the joke that he answers a hearing complaint as a question of volume.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R013",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          307,
+          307
+        ],
+        "text": "身内であるオットーと、長旅を共にしたアナスタシア。――後者は本人ではなく、それを装ったエキドナの演技だったのだが、知識面では当人と遜色なかったはずだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          307,
+          307
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          307,
+          307
+        ]
+      },
+      "before": "His close friend Otto, and Anastasia, with whom he had shared a long journey. —Though the latter had actually been Echidna playacting the part rather than Anastasia herself, her grasp of mercantile thinking had been indistinguishable from the genuine article.",
+      "after": "His close friend Otto, and Anastasia, with whom he had shared a long journey. —Though the latter had actually been Echidna playacting the part rather than Anastasia herself, her knowledge should have been on a par with the genuine article’s.",
+      "reason": "知識面では当人と遜色なかったはず retains Subaru’s inference rather than asserting an established identity of knowledge.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R014",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          321,
+          321
+        ],
+        "text": "「素朴さは否めないがね。しかし、組み立て式であることと、持ち運びのために工夫された仕組みが興味をそそった。重い荷物の運搬にも役立つだろう？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "before": "“Its rustic charm is undeniable, yes! However, its collapsible construction and the clever way it distributes weight for carrying caught my eye. It should prove quite handy for hauling heavy merchandise on foot, wouldn’t you say?”",
+      "after": "“I can’t deny it’s rustic, yes! However, its collapsible construction and the clever features that make it portable caught my eye. It should prove quite handy for hauling heavy merchandise on foot, wouldn’t you say?”",
+      "reason": "持ち運びのために工夫された仕組み does not specify weight distribution; removes the invented engineering explanation. 素朴さ concedes rustic simplicity rather than asserting charm.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R015",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          335,
+          335
+        ],
+        "text": "正直、交渉材料として魔獣の角を提案される可能性も覚悟していたため、スバル的にはむしろ肩透かしな条件だったと言える。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "before": "Since Subaru had honestly braced himself to have to offer up the witchbeast horn as collateral, the condition had almost felt like an anticlimax.",
+      "after": "Since Subaru had honestly braced himself to have to offer up the witchbeast horn as part of the bargain, the condition had almost felt like an anticlimax.",
+      "reason": "交渉材料 is a bargaining chip, not collateral for a secured obligation.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R016",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          345,
+          345
+        ],
+        "text": "とはいえ、旅の間も漂っていたそれを我慢し、目的地に到着してから話してくれたあたりは有情だったと言っておこう。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          345,
+          345
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          345,
+          345
+        ]
+      },
+      "before": "Still, the fact that she had endured that scent in silence throughout the four-day march and only brought it up after they safely reached their destination was a mercy in itself.",
+      "after": "Still, the fact that she had endured that scent in silence throughout the journey and only brought it up after they safely reached their destination was a mercy in itself.",
+      "reason": "The paragraph says 旅の間; it gives no four-day duration.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R017",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          375,
+          375
+        ],
+        "text": "「まさか、旅の兄妹設定が信じてもらえないとは……」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "before": "“I never dreamed our cover story as traveling brother and sister would get seen through in one second flat…”",
+      "after": "“I never dreamed our cover story as traveling brother and sister wouldn’t be believed…”",
+      "reason": "信じてもらえない expresses disbelief without a measured one-second interval.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R018",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          383,
+          383
+        ],
+        "text": "ともあれ、その眼力に敗北して、スバルの用意した兄妹設定から派生し、故郷から遠くの山へ呪われた指輪を捨てにいくというスペクタクル大長編は打ち切られた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          383,
+          383
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          383,
+          383
+        ]
+      },
+      "before": "In any event, defeated by her sharp eyes, the grand epic backstory Subaru had prepared spinning off from the sibling premise—traveling from their hometown to a distant mountain to cast a cursed ring into the fires—had been canceled before episode one.",
+      "after": "In any event, defeated by her sharp eyes, the grand epic backstory Subaru had prepared spinning off from the sibling premise—traveling from their hometown to a distant mountain to throw away a cursed ring—had been canceled.",
+      "reason": "The source supplies a distant mountain and a discarded cursed ring, without fire or an episode-one embellishment. The long epic remains explicit.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R019",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          483,
+          483
+        ],
+        "text": "今さらではあるが、スバルのルイに対する疑惑と警戒は解けていない。スバルの見ていないところで、二人を一緒にしておくことには抵抗がある。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          483,
+          483
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          483,
+          483
+        ]
+      },
+      "before": "Late in the game though it was, Subaru’s suspicion and wariness toward Louis had not gone away. Leaving Rem alone in a room with Louis where Subaru could not keep an eye on them went against every instinct he had.",
+      "after": "Late in the game though it was, Subaru’s suspicion and wariness toward Louis had not gone away. Leaving Rem in a room with Louis where Subaru could not keep an eye on them went against every instinct he had.",
+      "reason": "The Japanese objects to the pair being together outside Subaru’s sight; it does not say they are alone, and Medium is subsequently revealed as their roommate.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R020",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          489,
+          489
+        ],
+        "text": "そう言いながら、遅れて宿の部屋に入ってきたのはフロップだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          489,
+          489
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          489,
+          489
+        ]
+      },
+      "before": "Strolling into the inn room a few minutes behind him with that cheerful greeting was Flop.",
+      "after": "Strolling into the inn room behind him with that cheerful greeting was Flop.",
+      "reason": "遅れて specifies delayed arrival without a minute count.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R021",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          499,
+          499
+        ],
+        "text": "「いいってことさぁ。君は知恵によって自らを守った。『帝国民は精強たれ』の教えは、武に依って立つものばかりじゃぁない」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          499,
+          499
+        ]
+      },
+      "before": "“Think nothing of it! You protected yourself and yours through wit. The imperial maxim *‘Let the citizens of the Empire be strong’* does not apply solely to those who stand by martial might alone!”",
+      "after": "“Think nothing of it! You protected yourself through wit. The imperial maxim *let the people of the Empire be mighty* does not apply solely to those who stand by martial might alone!”",
+      "reason": "Uses the frozen rendering of the bracketed imperial precept. 自ら also refers to protecting oneself; removes the added and yours.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R022",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          515,
+          515
+        ],
+        "text": "彼と店主の間で交わされた壮絶な値段交渉は、法律の知識のない人間にとっての法廷バトルみたいな激しさを感じ取るのが関の山だった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          515,
+          515
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          515,
+          515
+        ]
+      },
+      "before": "The fierce haggling match that had unfolded between Flop and the shopkeeper had been like watching a high-stakes courtroom battle in a language Subaru barely spoke.",
+      "after": "The fierce haggling match that had unfolded between Flop and the shopkeeper had been like a courtroom battle to someone with no knowledge of the law: the intensity was about all Subaru could grasp.",
+      "reason": "法律の知識のない人間 and 関の山 compare Subaru’s limited comprehension to a legal layperson’s, not unfamiliarity with the spoken language.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R023",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          533,
+          533
+        ],
+        "text": "「しかし、奥さんを背負っての長旅だったんだろう？　今日はぐっすり休んで、さっきの話は明日にでもするかい？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          533,
+          533
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          533,
+          533
+        ]
+      },
+      "before": "“Still, you’ve just come off a long journey carrying your wife on your back, haven’t you? Why not get a good night’s sleep today and save that errand we discussed for tomorrow?”",
+      "after": "“Still, you’ve just come off a long journey carrying the missus on your back, haven’t you? Why not get a good night’s sleep today and save that errand we discussed for tomorrow?”",
+      "reason": "Carries Flop’s frozen 奥さん address form.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R024",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          541,
+          541
+        ],
+        "text": "「その意気やよし、だ。大切な誰かのためなら、重たい足を動かさなくてはならないときだってある。僕にとっての妹のように、旦那くんにとっての奥さんのように」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          541,
+          541
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          541,
+          541
+        ]
+      },
+      "before": "“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for your wife, husband-kun!”",
+      "after": "“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for the missus, husband-kun!”",
+      "reason": "Carries Flop’s frozen 奥さん address form.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R025",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          585,
+          585
+        ],
+        "text": "「本気でー？　あたしのゲンコ、めちゃめちゃ痛いよ？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          585,
+          585
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          585,
+          585
+        ]
+      },
+      "before": "“Wait, for real~? A whack from my fist hurts like crazy, you know?”",
+      "after": "“Wait, for real~? My knuckle rap hurts like crazy, you know?”",
+      "reason": "Uses the frozen ゲンコ rendering, retaining the warning of pain.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R026",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          603,
+          603
+        ],
+        "text": "「いくら『他力本願』が俺の百八の特技でも、限度ってもんがあるぜ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          603,
+          603
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          603,
+          603
+        ]
+      },
+      "before": "“Even if *Reliance on Others* is Number One of my One Hundred and Eight Special Skills, there’s a limit to how far I can push it.”",
+      "after": "“Even if *Reliance on Others* is one of my one hundred and eight special skills, there’s a limit to how far I can push it.”",
+      "reason": "The recurrence again supplies no first-place ranking; matches the source-supported correction at L137.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R027",
+      "category": "idiom",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          605,
+          605
+        ],
+        "text": "「なに、おんぶにだっこにならなければ、他者を頼るのは誤りではないと思うがね。僕と妹は二人旅だが、お互いに足りないところを補い合っている。そうでなければ、僕も妹もそれぞれの弱点が理由であっさり死にかねない。それも帝国流だ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "before": "“Come now, so long as you aren’t asking to be carried hand and foot the whole way, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the Imperial Way!”",
+      "after": "“Come now, so long as you aren’t leaving every last thing to others, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the imperial way!”",
+      "reason": "おんぶにだっこ is the idiom for complete dependence; follows the frozen idiom guidance.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R028",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          605,
+          605
+        ],
+        "text": "「なに、おんぶにだっこにならなければ、他者を頼るのは誤りではないと思うがね。僕と妹は二人旅だが、お互いに足りないところを補い合っている。そうでなければ、僕も妹もそれぞれの弱点が理由であっさり死にかねない。それも帝国流だ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          605,
+          605
+        ]
+      },
+      "before": "“Come now, so long as you aren’t asking to be carried hand and foot the whole way, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the Imperial Way!”",
+      "after": "“Come now, so long as you aren’t leaving every last thing to others, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the imperial way!”",
+      "reason": "Uses the frozen lowercase rendering of 帝国流 in ordinary speech.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R029",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          607,
+          607
+        ],
+        "text": "「帝国流……」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          607,
+          607
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          607,
+          607
+        ]
+      },
+      "before": "“The Imperial Way…”",
+      "after": "“The imperial way…”",
+      "reason": "Keeps the echoed 帝国流 consistent with the frozen lowercase term.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R030",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          609,
+          609
+        ],
+        "text": "ひらひらと手を振り、その手で自分の前髪を撫でるフロップ。彼の口から飛び出した『帝国流』という単語が、スバルの胸に重たく圧し掛かる。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          609,
+          609
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          609,
+          609
+        ]
+      },
+      "before": "Waving a hand airily before smoothing down his bangs, Flop casually dropped the phrase *the Imperial Way*, which settled with a heavy thud in Subaru’s chest.",
+      "after": "Waving a hand airily before smoothing down his bangs, Flop casually dropped the phrase *the imperial way*, which settled with a heavy thud in Subaru’s chest.",
+      "reason": "Keeps the conceptual 帝国流 italicized and consistent with the frozen lowercase term.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R031",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          611,
+          611
+        ],
+        "text": "たぶん、それこそがスバルが恐れている、形のない恐怖の源――価値観の相違だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          611,
+          611
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          611,
+          611
+        ]
+      },
+      "before": "That, more than anything else, was the source of the formless dread Subaru had been feeling ever since arriving in this country—the clash of fundamental values.",
+      "after": "That was probably the very source of the formless dread Subaru had been feeling ever since arriving in this country—the clash of fundamental values.",
+      "reason": "たぶん marks the narrator’s inference; restores that uncertainty.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R032",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          615,
+          615
+        ],
+        "text": "「皆が皆、武張った生き方や在り方に適応できるわけじゃない。重要なのは、与えられた枠組みの中、自分の折り合いをつけることだとも」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          615,
+          615
+        ]
+      },
+      "before": "“Not everyone can adapt to a martial, blood-and-iron way of life! What matters is finding one’s own way to make peace with the framework one is given.”",
+      "after": "“Not everyone can adapt to a martial way of life! What matters is finding one’s own way to make peace with the framework one is given.”",
+      "reason": "武張った denotes a martial way of life; removes the added blood-and-iron characterization.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R033",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          623,
+          623
+        ],
+        "text": "「覚えておきたまえ、旦那くん。僕や妹、君や奥さんが今日まで生きてこられたのは、挑まれた戦いに全勝してきたためだ。――どうだね、僕も帝国の男だろう？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          623,
+          623
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          623,
+          623
+        ]
+      },
+      "before": "“Mark my words well, husband-kun: the reason my sister and I, and you and your wife, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”",
+      "after": "“Mark my words well, husband-kun: the reason my sister and I, and you and the missus, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”",
+      "reason": "Carries Flop’s frozen 奥さん address form.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R034",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          631,
+          631
+        ],
+        "text": "「そんな絶望的なことばっかりじゃない、ってことか」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          631,
+          631
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          631,
+          631
+        ]
+      },
+      "before": "“So it’s not all hopeless bloodthirsty madness out here, huh.”",
+      "after": "“So it’s not all hopeless out here, huh.”",
+      "reason": "そんな絶望的なこと refers to the fear that Subaru’s values have no place; bloodthirsty madness is an added characterization.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R035",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          633,
+          633
+        ],
+        "text": "「そうは言っても、大抵の人の帝国流は腕力のことを語る場合が多いがね！　僕のこの考えも、弱虫の羽音と笑われるものだ。決して一般的ではないとも」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          633,
+          633
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          633,
+          633
+        ]
+      },
+      "before": "“Mind you, when most people speak of the Imperial Way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the buzzing of a weakling’s wings. It is by no means the mainstream view!”",
+      "after": "“Mind you, when most people speak of the imperial way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the wingbeat of a weak little bug. It is by no means the mainstream view!”",
+      "reason": "Uses the frozen lowercase term.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R036",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          633,
+          633
+        ],
+        "text": "「そうは言っても、大抵の人の帝国流は腕力のことを語る場合が多いがね！　僕のこの考えも、弱虫の羽音と笑われるものだ。決して一般的ではないとも」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          633,
+          633
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          633,
+          633
+        ]
+      },
+      "before": "“Mind you, when most people speak of the Imperial Way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the buzzing of a weakling’s wings. It is by no means the mainstream view!”",
+      "after": "“Mind you, when most people speak of the imperial way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the wingbeat of a weak little bug. It is by no means the mainstream view!”",
+      "reason": "Restores the pinned 弱虫の羽音 image, including the weak bug.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R037",
+      "category": "reference_alignment",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          671,
+          671
+        ],
+        "text": "「年中、どこかしらで火種が燻っているのが帝国なんだが、その火種が燃え広がる可能性が懸念されていてね。奥さんを心配させたくないから、君にだけ話すんだが」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          671,
+          671
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          671,
+          671
+        ]
+      },
+      "before": "“In the Empire, embers of unrest are always smoldering somewhere or other year-round, except this time there are concerns those embers could flare into a wider blaze. Since I have no wish to worry your wife, I’m mentioning this strictly to your ears alone.”",
+      "after": "“In the Empire, embers of unrest are always smoldering somewhere or other year-round, except this time there are concerns those embers could flare into a wider blaze. Since I have no wish to worry the missus, I’m mentioning this strictly to your ears alone.”",
+      "reason": "Carries Flop’s frozen 奥さん address form.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R038",
+      "category": "paragraph_structure",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          691,
+          691
+        ],
+        "text": "火種が燻ってこそ我が故郷と、そう嘯くフロップ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          691,
+          691
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          691,
+          691
+        ]
+      },
+      "before": "While Flop cheerfully joked that quietly smoldering embers were the natural state of his homeland, something in his words snagged hard in Subaru’s mind.",
+      "after": "Flop cheerfully joked that quietly smoldering embers were the natural state of his homeland.",
+      "reason": "Moves Subaru’s snagged reaction back to its own source paragraph at L693 rather than anticipating it here.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R039",
+      "category": "paragraph_structure",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          693,
+          693
+        ],
+        "text": "しかし、スバルは彼のその言葉に引っかかるものがあった。――彼の、皇帝が直々に指揮を執っているという話に、だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          693,
+          693
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          693,
+          693
+        ]
+      },
+      "before": "—Specifically, the part about the Emperor personally taking command in the capital.",
+      "after": "Yet something in his words snagged hard in Subaru’s mind—the part about the Emperor personally taking command.",
+      "reason": "Restores the reaction to the paragraph containing it and removes the unsupplied location from this repeated clause.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R040",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          703,
+          703
+        ],
+        "text": "そもそも、フロップが帝都のいざこざについて、スバルを騙そうとする理由が全く存在しないのだから、少なくとも彼は自分にとっての事実を話しているはずだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          703,
+          703
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          703,
+          703
+        ]
+      },
+      "before": "In the first place, Flop had zero reason to lie to Subaru about current events in the imperial capital, which meant he was repeating what was accepted as fact throughout the country.",
+      "after": "In the first place, Flop had zero reason to lie to Subaru about current events in the imperial capital, so at least he must have been telling Subaru what he himself believed to be true.",
+      "reason": "少なくとも彼は自分にとっての事実 makes a limited inference about Flop’s own beliefs, not nationwide acceptance.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R041",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          707,
+          707
+        ],
+        "text": "「アベルの奴が本当に皇帝なら、声明を発表したのはあいつ……？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          707,
+          707
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          707,
+          707
+        ]
+      },
+      "before": "“If that bastard Abel is really the Emperor, then who issued that proclamation in the capital…?”",
+      "after": "“If that bastard Abel is really the Emperor, then he’s the one who issued that proclamation…?”",
+      "reason": "声明を発表したのはあいつ…？ initially asks whether Abel issued it; the original substitutes a different, open identity question.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R042",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          709,
+          709
+        ],
+        "text": "――否、タイミング的におかしい気がする。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          709,
+          709
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          709,
+          709
+        ]
+      },
+      "before": "—No, the timing made no sense if it had come from Abel.",
+      "after": "—No, the timing seemed off.",
+      "reason": "タイミング的におかしい気がする is a tentative impression, not a conclusive impossibility.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R043",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          711,
+          711
+        ],
+        "text": "もちろん、皇帝の声明を出すなんてことは、皇帝本人がいなくても「秘書がやったことです」的な形で大臣がやったりできるのかもしれない。第一、アベルの言を信じるなら、皇帝の城に残っているのは他ならぬ皇帝を追い落とした人々だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          711,
+          711
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          711,
+          711
+        ]
+      },
+      "before": "Of course, issuing a written proclamation in the Emperor’s name was something a minister could easily pull off even in the Emperor’s absence. First and foremost, if Abel’s story was true, the ones currently occupying the imperial palace were the very conspirators who had ousted him.",
+      "after": "Of course, even without the Emperor himself present, perhaps a minister could issue a proclamation in his name, in a sort of “My secretary did it” arrangement. First and foremost, if Abel’s story was true, the ones currently occupying the imperial palace were the very conspirators who had ousted him.",
+      "reason": "Restores both できるのかもしれない uncertainty and the explicit secretary-did-it aside; removes the unsupported written format and ease of execution.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R044",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          713,
+          713
+        ],
+        "text": "皇帝への敬意など踏みつけて、名前の利用でも何でもするだろう。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          713,
+          713
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          713,
+          713
+        ]
+      },
+      "before": "Trampling over any respect for the Emperor to use his name and seal as they pleased would be child’s play for them.",
+      "after": "Trampling over any respect for the Emperor, they would use his name or do whatever else they wanted.",
+      "reason": "The source says they would exploit his name or anything else; it neither mentions a seal nor assesses how easy that would be.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R045",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          747,
+          747
+        ],
+        "text": "大げさに嘆かれたので大げさに返したが、それすらもスバルの強張った緊張をほぐすためのフロップの気遣いなのだろう。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          747,
+          747
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          747,
+          747
+        ]
+      },
+      "before": "Matching Flop’s theatrical apology with an exaggerated wave of his own, Subaru knew full well that the banter was Flop’s thoughtful way of loosening up his knotted nerves.",
+      "after": "Matching Flop’s theatrical apology with an exaggerated wave of his own, Subaru suspected that even the banter was Flop’s thoughtful way of loosening up his knotted nerves.",
+      "reason": "気遣いなのだろう presents an inference about Flop’s care, not certain knowledge.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R046",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          777,
+          777
+        ],
+        "text": "――どこかで、何か微かに硬い音が響いたのは。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          777,
+          777
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          777,
+          777
+        ]
+      },
+      "before": "—Somewhere nearby, a faint, hard click echoed through the air.",
+      "after": "—Somewhere, a faint, hard sound echoed through the air.",
+      "reason": "どこかで、何か微かに硬い音 withholds the kind and origin of the sound; click and nearby make it more specific than the source.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R047",
+      "category": "output_profile",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          813,
+          813
+        ],
+        "text": "「――『死に戻り』した？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          813,
+          813
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          813,
+          813
+        ]
+      },
+      "before": "“—I just Returned by Death?”",
+      "after": "“—Did I just *Return by Death*?”",
+      "reason": "Preserves the questioning realization and italic conceptual 『死に戻り』 with the canonical term.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R048",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          141,
+          141
+        ],
+        "text": "それを受け、何故かその顔が見えていないはずなのに、こちらにも見えないレムが顔をしかめたのが背中越しに伝わってきた気がした。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          141,
+          141
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          141,
+          141
+        ]
+      },
+      "before": "In response, even though neither of them could see the other’s face, Subaru distinctly felt Rem grimace right through the frame against his back.",
+      "after": "In response, even though neither of them could see the other’s face, Subaru felt as though he could sense Rem grimacing through the frame against his back.",
+      "reason": "気がした presents a felt impression of Rem’s unseen reaction rather than a distinctly perceived certainty.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q016-R049",
+      "category": "english_confusion",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          803,
+          803
+        ],
+        "text": "不意打ちのように汗が冷たくなり、スバルは自分の顔を覆った。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/draft.md",
+        "lines": [
+          803,
+          803
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          803,
+          803
+        ]
+      },
+      "before": "Break-out sweat turning ice-cold in an instant, Subaru clapped both hands over his face.",
+      "after": "His sweat turning ice-cold in an instant, Subaru clapped both hands over his face.",
+      "reason": "Removes the confusing break-out sweat construction while retaining the sudden cold-sweat reaction in the source.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch016-repair --normalize",
+    "selected_candidate": "reviewed.md",
+    "execution_count": 2,
+    "audited_execution_exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "stderr": "",
+    "normalization_changed_candidate": false,
+    "normalized_bytes_synchronized_to": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "note": "The first invocation returned the same zero-blocking-errors JSON; its exit code was not separately captured from the shell. The second invocation captured the checker exit code directly."
+  },
+  "verification_scope": {
+    "draft_byte_identical_to_initial_sha256": true,
+    "source_reference_and_read_profile_hashes_match_frozen_metadata": true,
+    "run_metadata_hash_unchanged": true,
+    "candidate_sha256_after_check": "9c28f6920e57e38156cf16cc1e3e9195467406224b544a7e7a3097ef209ab13e",
+    "findings_before_after_match_exact_input_output_lines": true,
+    "full_source_comparison_performed_by": "q016_repairer",
+    "independent_review_performed": false,
+    "acceptance_performed": false,
+    "commits_created": false
+  },
+  "limitations": [
+    "The mechanical checker explicitly does not measure semantic accuracy. The bilingual comparison and repair here are one worker’s work; a separate fresh reviewer has not reviewed this candidate yet.",
+    "The frozen 01_translating.md was not inspected under the assigned read scope. Its hash is reported from run.json with actual_sha256 null.",
+    "Provider-level run identifiers, token usage and timing telemetry are unavailable and are null."
+  ],
+  "reference_use": {
+    "packet": "translations/work/Q20261112-arc07_ch016-repair/references.md",
+    "targeted_canonical_lookups": [],
+    "shared_files_edited": false,
+    "new_shared_decisions_required": false
+  }
+}

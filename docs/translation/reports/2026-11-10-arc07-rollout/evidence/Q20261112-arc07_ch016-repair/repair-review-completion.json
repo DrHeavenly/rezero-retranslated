@@ -1,0 +1,901 @@
+{
+  "schema": 1,
+  "worker": "q016_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "provider_reported_model": null,
+    "provider_reported_reasoning_effort": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+    "sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+    "sha256": "9c28f6920e57e38156cf16cc1e3e9195467406224b544a7e7a3097ef209ab13e",
+    "required_sha256": "9c28f6920e57e38156cf16cc1e3e9195467406224b544a7e7a3097ef209ab13e",
+    "required_sha256_matches": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+    "sha256": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb"
+  },
+  "frozen_context": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch016-repair/run.json",
+      "sha256": "e6d58d757d8fb0f60a7b28ba6582ef75443546d2734d7fbee23d0e9323c83527"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch016-repair/references.md",
+      "sha256": "1741bd824b02fe30387e2503bdbbf861f3fe546c4ccd99ba86014cf206371bc6",
+      "matches_run_manifest": true
+    },
+    "verified_profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run_manifest": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run_manifest": true
+      }
+    },
+    "manifest_profile_hashes": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "unread_profile_note": "01_translating.md was not consulted or independently hashed; its hash is reproduced only from run.json."
+  },
+  "coverage": {
+    "english_first": true,
+    "complete_english_read_before_first_japanese_read": true,
+    "english_input_read_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        410
+      ],
+      [
+        411,
+        620
+      ],
+      [
+        621,
+        815
+      ]
+    ],
+    "japanese_comparison_read_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        410
+      ],
+      [
+        411,
+        620
+      ],
+      [
+        621,
+        815
+      ]
+    ],
+    "assigned_source_lines": [
+      1,
+      815
+    ],
+    "source_coverage_complete": true,
+    "every_source_paragraph_compared": true,
+    "source_totals": {
+      "physical_lines": 815,
+      "blank_lines": 407,
+      "nonblank_blocks_including_title_and_dividers": 408,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 397,
+      "scene_dividers": 3,
+      "isolated_wordless_beats": 7,
+      "body_blocks_including_wordless_beats_excluding_title_and_dividers": 404
+    },
+    "input_totals": {
+      "physical_lines": 815,
+      "blank_lines": 407,
+      "nonblank_blocks_including_title_and_dividers": 408,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 397,
+      "scene_dividers": 3,
+      "isolated_wordless_beats": 7,
+      "body_blocks_including_wordless_beats_excluding_title_and_dividers": 404
+    },
+    "output_totals": {
+      "physical_lines": 815,
+      "blank_lines": 407,
+      "nonblank_blocks_including_title_and_dividers": 408,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 397,
+      "scene_dividers": 3,
+      "isolated_wordless_beats": 7,
+      "body_blocks_including_wordless_beats_excluding_title_and_dividers": 404
+    },
+    "title_line": 1,
+    "prose_paragraph_source_lines": [
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      39,
+      41,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55,
+      57,
+      59,
+      61,
+      63,
+      65,
+      67,
+      69,
+      71,
+      73,
+      75,
+      77,
+      79,
+      81,
+      83,
+      85,
+      87,
+      89,
+      91,
+      93,
+      95,
+      97,
+      99,
+      101,
+      103,
+      105,
+      107,
+      109,
+      111,
+      113,
+      115,
+      117,
+      119,
+      121,
+      123,
+      125,
+      127,
+      129,
+      131,
+      133,
+      135,
+      137,
+      139,
+      141,
+      145,
+      147,
+      149,
+      151,
+      153,
+      155,
+      157,
+      159,
+      161,
+      163,
+      165,
+      167,
+      169,
+      171,
+      173,
+      175,
+      177,
+      179,
+      181,
+      183,
+      185,
+      187,
+      189,
+      191,
+      193,
+      195,
+      197,
+      199,
+      201,
+      203,
+      207,
+      209,
+      211,
+      213,
+      215,
+      217,
+      219,
+      221,
+      223,
+      225,
+      227,
+      229,
+      231,
+      233,
+      235,
+      237,
+      239,
+      241,
+      243,
+      245,
+      247,
+      249,
+      251,
+      253,
+      255,
+      257,
+      259,
+      261,
+      263,
+      265,
+      267,
+      269,
+      271,
+      273,
+      275,
+      277,
+      279,
+      281,
+      283,
+      285,
+      287,
+      289,
+      291,
+      293,
+      295,
+      297,
+      299,
+      301,
+      303,
+      305,
+      307,
+      309,
+      311,
+      313,
+      315,
+      317,
+      319,
+      321,
+      323,
+      325,
+      327,
+      329,
+      331,
+      333,
+      335,
+      337,
+      339,
+      341,
+      343,
+      345,
+      347,
+      349,
+      351,
+      353,
+      355,
+      357,
+      359,
+      361,
+      363,
+      365,
+      367,
+      369,
+      371,
+      373,
+      375,
+      377,
+      379,
+      381,
+      383,
+      385,
+      387,
+      389,
+      391,
+      393,
+      395,
+      397,
+      399,
+      401,
+      403,
+      405,
+      407,
+      409,
+      413,
+      415,
+      417,
+      419,
+      421,
+      423,
+      425,
+      427,
+      429,
+      431,
+      433,
+      435,
+      437,
+      439,
+      441,
+      443,
+      445,
+      447,
+      449,
+      451,
+      453,
+      455,
+      459,
+      461,
+      463,
+      465,
+      467,
+      469,
+      471,
+      473,
+      475,
+      477,
+      479,
+      481,
+      483,
+      485,
+      487,
+      489,
+      491,
+      493,
+      495,
+      497,
+      499,
+      501,
+      503,
+      505,
+      507,
+      509,
+      511,
+      513,
+      515,
+      517,
+      519,
+      521,
+      523,
+      525,
+      527,
+      529,
+      531,
+      533,
+      535,
+      537,
+      539,
+      541,
+      543,
+      545,
+      547,
+      549,
+      551,
+      553,
+      555,
+      557,
+      559,
+      561,
+      563,
+      565,
+      567,
+      569,
+      571,
+      573,
+      575,
+      577,
+      579,
+      581,
+      583,
+      585,
+      587,
+      589,
+      591,
+      593,
+      595,
+      597,
+      599,
+      601,
+      603,
+      605,
+      607,
+      609,
+      611,
+      613,
+      615,
+      617,
+      619,
+      623,
+      625,
+      627,
+      629,
+      631,
+      633,
+      635,
+      637,
+      639,
+      641,
+      643,
+      645,
+      647,
+      649,
+      651,
+      653,
+      655,
+      657,
+      659,
+      661,
+      663,
+      665,
+      667,
+      669,
+      671,
+      673,
+      675,
+      677,
+      679,
+      681,
+      683,
+      687,
+      689,
+      691,
+      693,
+      695,
+      697,
+      699,
+      701,
+      703,
+      705,
+      707,
+      709,
+      711,
+      713,
+      715,
+      717,
+      719,
+      721,
+      723,
+      725,
+      727,
+      729,
+      731,
+      733,
+      735,
+      737,
+      739,
+      741,
+      743,
+      745,
+      747,
+      749,
+      751,
+      753,
+      755,
+      757,
+      759,
+      761,
+      763,
+      765,
+      767,
+      769,
+      771,
+      773,
+      777,
+      781,
+      783,
+      785,
+      787,
+      789,
+      793,
+      795,
+      797,
+      799,
+      801,
+      803,
+      805,
+      807,
+      809,
+      811,
+      813,
+      815
+    ],
+    "scene_divider_source_and_output_lines": [
+      143,
+      457,
+      779
+    ],
+    "wordless_beat_source_and_output_lines": [
+      37,
+      205,
+      411,
+      621,
+      685,
+      775,
+      791
+    ],
+    "wordless_beat_dash_counts": [
+      {
+        "line": 37,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 205,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 411,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 621,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 685,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 775,
+        "source": 4,
+        "output": 4
+      },
+      {
+        "line": 791,
+        "source": 4,
+        "output": 4
+      }
+    ],
+    "blank_line_and_block_positions_match": true,
+    "reference_packet_bounded_read_ranges": [
+      [
+        1,
+        95
+      ],
+      [
+        96,
+        185
+      ],
+      [
+        186,
+        290
+      ],
+      [
+        291,
+        439
+      ]
+    ],
+    "changed_passage_recheck_source_lines": [
+      395,
+      397,
+      469,
+      695,
+      697,
+      719,
+      761
+    ],
+    "changed_passages_rechecked_after_correction": true,
+    "inspection_dimensions": [
+      "omissions and additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph and scene-divider structure",
+      "isolated wordless beats and dash counts",
+      "knowledge horizon and temporal viewpoint"
+    ],
+    "notable_retained_features": [
+      "The unexplained hard sound at L777 remains unexplained; the ending adds no killer, weapon, or cause of death.",
+      "The identical dialogue at L725/L781, L731/L789, and L735/L793 remains identical.",
+      "Vincent Vollachia at L675 remains distinct from the private alias; no later identity explanation was imported.",
+      "Holly has two sentence-final ノー tokens, both at L21, carried by two vowel stretches without tildes. The substring ノー in ノータイム at L127 is not a Holly marker.",
+      "Louis utterances at L61, L151, and L391 retain the packet’s compositional spellings."
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q016-V001",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          395,
+          395
+        ],
+        "prose_paragraph_ordinal": 194
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          395,
+          395
+        ],
+        "prose_paragraph_ordinal": 194
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          395,
+          395
+        ],
+        "prose_paragraph_ordinal": 194
+      },
+      "before": "Louis’s harmless-looking demeanor and gestures had also played no small part in keeping Flop and Medium from viewing Subaru’s group with suspicion.",
+      "after": "Louis’s harmless-looking demeanor and gestures also seemed to be one reason Flop and Medium had not viewed Subaru’s group with suspicion.",
+      "reason": "Restore the inferential ようだ and the source’s one-factor claim; the input makes the effect certain and intensifies its size.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V002",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          397,
+          397
+        ],
+        "prose_paragraph_ordinal": 195
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          397,
+          397
+        ],
+        "prose_paragraph_ordinal": 195
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          397,
+          397
+        ],
+        "prose_paragraph_ordinal": 195
+      },
+      "before": "Sanpaku-eyed Subaru aside, an injured Rem walking with a cane and a defenseless little girl like Louis hardly looked like a band of ne’er-do-wells sneaking into the city to cause trouble.",
+      "after": "Sanpaku-eyed Subaru aside, Rem, who had trouble walking, and a defenseless little girl like Louis hardly looked like a band of ne’er-do-wells sneaking into the city to cause trouble.",
+      "reason": "足の悪い describes difficulty with her legs, without identifying an injury as its cause. Remove that unsupported cause.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V003",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          469,
+          469
+        ],
+        "prose_paragraph_ordinal": 229
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          469,
+          469
+        ],
+        "prose_paragraph_ordinal": 229
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          469,
+          469
+        ],
+        "prose_paragraph_ordinal": 229
+      },
+      "before": "That had been one of the pieces of advice Otto had shared back when they were shooting the breeze in his room.",
+      "after": "If he remembered right, that had been one of the pieces of advice Otto had shared while Subaru was venting in his room.",
+      "reason": "Preserve Subaru’s tentative recollection expressed by だったか. 管を巻く describes venting or rambling complaints, rather than neutral mutual small talk.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V004",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          695,
+          695
+        ],
+        "prose_paragraph_ordinal": 340
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          695,
+          695
+        ],
+        "prose_paragraph_ordinal": 340
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          695,
+          695
+        ],
+        "prose_paragraph_ordinal": 340
+      },
+      "before": "“Wait—the Emperor himself is in the imperial capital handling the trouble right now?”",
+      "after": "“Wait—the Emperor himself is trying to handle the trouble in the imperial capital?”",
+      "reason": "The source asks whether the Emperor is addressing the capital’s disturbance; it does not assert that he is physically present there. Preserve this chapter’s evidential limit.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V005",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          697,
+          697
+        ],
+        "prose_paragraph_ordinal": 341
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          697,
+          697
+        ],
+        "prose_paragraph_ordinal": 341
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          697,
+          697
+        ],
+        "prose_paragraph_ordinal": 341
+      },
+      "before": "“When unrest stirs right at the foot of his own throne… in the most literal sense, His Excellency naturally moves in person! Indeed, an official proclamation was just issued declaring that no mercy will be shown to anyone seeking to capitalize on the disturbance.”",
+      "after": "“When unrest stirs right at the foot of his own throne… in the most literal sense, His Excellency would naturally take action! Indeed, an official proclamation was issued declaring that no mercy will be shown to anyone seeking to capitalize on the disturbance.”",
+      "reason": "Restore the conjectural だろう and avoid adding personal physical action or the unsupported recency marker “just.” The source reports a proclamation, without establishing physical presence.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V006",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          719,
+          719
+        ],
+        "prose_paragraph_ordinal": 352
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          719,
+          719
+        ],
+        "prose_paragraph_ordinal": 352
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          719,
+          719
+        ],
+        "prose_paragraph_ordinal": 352
+      },
+      "before": "Taking everything one heard at face value was a surefire way to sink in rough seas.",
+      "after": "Taking everything one saw at face value was a surefire way to sink in rough seas.",
+      "reason": "見たもの is what one sees, rather than what one hears. Preserve the sensory wording of Subaru’s maxim.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q016-V007",
+      "category": "source_accuracy",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch016_jp.md",
+        "lines": [
+          761,
+          761
+        ],
+        "prose_paragraph_ordinal": 373
+      },
+      "input_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/repair-stage1.md",
+        "lines": [
+          761,
+          761
+        ],
+        "prose_paragraph_ordinal": 373
+      },
+      "output_location": {
+        "path": "translations/work/Q20261112-arc07_ch016-repair/reviewed.md",
+        "lines": [
+          761,
+          761
+        ],
+        "prose_paragraph_ordinal": 373
+      },
+      "before": "“Wait—what if, in a pinch, I hired both of them to defect with us straight across the border to Lugunica, where they could fulfill the mercantile success story Otto never quite pulled off…”",
+      "after": "“Wait—what if, in a pinch, I hired both of them to flee with us straight across the border to Lugunica, where they could fulfill the mercantile success story Otto never quite pulled off…”",
+      "reason": "国外脱出 is escape from the country; “defect” adds political allegiance or betrayal not supplied by this speculative plan.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": {
+    "inspected_after_independent_full_source_comparison": true,
+    "read_scope": "reference_proposals field only",
+    "path": "translations/work/Q20261112-arc07_ch016-repair/repairer-completion.json",
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": [
+      "python3",
+      "tools/translation.py",
+      "check",
+      "translations/work/Q20261112-arc07_ch016-repair",
+      "--normalize"
+    ],
+    "exit_code": 0,
+    "stderr": "",
+    "output_sha256_before": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb",
+    "output_sha256_after": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb",
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    }
+  },
+  "supplemental_checks": {
+    "input_source_and_output_line_counts_verified": true,
+    "paragraph_blank_divider_and_wordless_beat_positions_verified": true,
+    "all_wordless_beats_have_four_dashes": true,
+    "repeated_dialogue_exactly_matches": true,
+    "only_seven_reported_input_paragraphs_changed": true,
+    "normalization_changed_final_bytes": false
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "disposition_reason": "Complete independent source comparison found a substantially faithful candidate; seven local source-supported corrections resolve the identified issues without requiring a fresh translation.",
+  "limitations": [
+    "Mechanical checking does not measure semantic accuracy; the bilingual comparison is the basis for the source-accuracy disposition.",
+    "No external provider telemetry was available; unavailable telemetry is null.",
+    "The initial combined context display truncated part of references.md; the complete 439-line packet was subsequently read in bounded, untruncated ranges. English and Japanese chapter reads were bounded and untruncated.",
+    "Later-chapter records present in the frozen packet were not used to resolve this chapter’s withheld identities or events.",
+    "No original draft, prior repair findings, other chapter prose, archive/evaluation prose, or provenance attestations were consulted. Only the repairer’s empty reference_proposals field was inspected after independent comparison.",
+    "No acceptance, commits, glossary changes, or writer/reviewer provenance attestations were performed."
+  ]
+}

@@ -1,0 +1,2820 @@
+{
+  "schema": 1,
+  "kind": "source_repairer_completion",
+  "worker": "q017_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "Requested worker configuration; consistent with the supplied runtime configuration."
+  },
+  "unavailable_telemetry": {
+    "provider_execution_record": null,
+    "model_execution_id": null,
+    "token_usage": null,
+    "reasoning_token_usage": null,
+    "latency_ms": null,
+    "cost": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+    "sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+    "sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+    "sha256": "5c7f86ca2a1ebf7c8b3c760e9db7dc0138793275e6dbb560ce7b16981d765683"
+  },
+  "frozen": {
+    "source_sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b",
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch017-repair/references.md",
+      "sha256": "9dea4ebe933fa8a2799a333499ca471fa8fa5b7cadedd3bde5a0d2e938b9aa2b",
+      "matches_run_json": true
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run_json": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run_json": true
+      },
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "hash_basis": "Declaration in frozen run.json only; writer profile was not read or independently hashed, following the assigned reading scope.",
+        "independently_verified": false
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261112-arc07_ch017-repair/run.json",
+      "sha256": "56e8f51361f01abab9e1f84108f30484f7d3a44c5485a1b657eb68ccc2b0bfe2",
+      "matches_initial_hash": true
+    }
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+      "reading_order": 1,
+      "ranges": [
+        {
+          "start_line": 1,
+          "end_line": 270
+        },
+        {
+          "start_line": 271,
+          "end_line": 530
+        },
+        {
+          "start_line": 531,
+          "end_line": 800
+        },
+        {
+          "start_line": 801,
+          "end_line": 1053
+        }
+      ],
+      "total_lines": 1053,
+      "nonblank_lines": 527,
+      "body_paragraphs_including_wordless_beats": 523,
+      "body_paragraphs_excluding_wordless_beats": 510,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        277,
+        477,
+        573
+      ],
+      "wordless_beats": 13,
+      "wordless_beat_lines": [
+        3,
+        175,
+        281,
+        343,
+        451,
+        481,
+        497,
+        709,
+        783,
+        955,
+        971,
+        987,
+        1005
+      ],
+      "wordless_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete": true
+    },
+    "japanese_full_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+      "reading_order": 2,
+      "ranges": [
+        {
+          "start_line": 1,
+          "end_line": 270
+        },
+        {
+          "start_line": 271,
+          "end_line": 530
+        },
+        {
+          "start_line": 531,
+          "end_line": 800
+        },
+        {
+          "start_line": 801,
+          "end_line": 1053
+        }
+      ],
+      "total_lines": 1053,
+      "nonblank_lines": 527,
+      "body_paragraphs_including_wordless_beats": 523,
+      "body_paragraphs_excluding_wordless_beats": 510,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        277,
+        477,
+        573
+      ],
+      "wordless_beats": 13,
+      "wordless_beat_lines": [
+        3,
+        175,
+        281,
+        343,
+        451,
+        481,
+        497,
+        709,
+        783,
+        955,
+        971,
+        987,
+        1005
+      ],
+      "wordless_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete": true
+    },
+    "candidate_structure": {
+      "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+      "reading_order": 3,
+      "ranges": [
+        {
+          "start_line": 1,
+          "end_line": 270
+        },
+        {
+          "start_line": 271,
+          "end_line": 530
+        },
+        {
+          "start_line": 531,
+          "end_line": 800
+        },
+        {
+          "start_line": 801,
+          "end_line": 1053
+        }
+      ],
+      "total_lines": 1053,
+      "nonblank_lines": 527,
+      "body_paragraphs_including_wordless_beats": 523,
+      "body_paragraphs_excluding_wordless_beats": 510,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        277,
+        477,
+        573
+      ],
+      "wordless_beats": 13,
+      "wordless_beat_lines": [
+        3,
+        175,
+        281,
+        343,
+        451,
+        481,
+        497,
+        709,
+        783,
+        955,
+        971,
+        987,
+        1005
+      ],
+      "wordless_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "complete": true
+    },
+    "one_to_one_body_paragraph_mapping": true,
+    "all_scene_break_positions_preserved": true,
+    "all_wordless_beat_positions_and_dash_counts_preserved": true,
+    "changed_body_paragraphs": 86,
+    "unchanged_body_paragraphs": 437,
+    "changed_passage_recheck": {
+      "source_lines": [
+        61,
+        63,
+        75,
+        105,
+        111,
+        133,
+        137,
+        157,
+        177,
+        181,
+        231,
+        235,
+        241,
+        261,
+        263,
+        271,
+        275,
+        299,
+        303,
+        315,
+        327,
+        329,
+        347,
+        349,
+        355,
+        369,
+        373,
+        375,
+        379,
+        399,
+        415,
+        419,
+        427,
+        439,
+        461,
+        463,
+        469,
+        491,
+        517,
+        529,
+        533,
+        545,
+        563,
+        609,
+        611,
+        623,
+        627,
+        637,
+        649,
+        675,
+        679,
+        683,
+        693,
+        743,
+        759,
+        761,
+        767,
+        771,
+        803,
+        809,
+        829,
+        837,
+        839,
+        841,
+        845,
+        861,
+        869,
+        879,
+        885,
+        887,
+        899,
+        903,
+        925,
+        943,
+        945,
+        963,
+        969,
+        983,
+        989,
+        991,
+        993,
+        999,
+        1041,
+        1045,
+        1049,
+        1051
+      ],
+      "candidate_lines": [
+        61,
+        63,
+        75,
+        105,
+        111,
+        133,
+        137,
+        157,
+        177,
+        181,
+        231,
+        235,
+        241,
+        261,
+        263,
+        271,
+        275,
+        299,
+        303,
+        315,
+        327,
+        329,
+        347,
+        349,
+        355,
+        369,
+        373,
+        375,
+        379,
+        399,
+        415,
+        419,
+        427,
+        439,
+        461,
+        463,
+        469,
+        491,
+        517,
+        529,
+        533,
+        545,
+        563,
+        609,
+        611,
+        623,
+        627,
+        637,
+        649,
+        675,
+        679,
+        683,
+        693,
+        743,
+        759,
+        761,
+        767,
+        771,
+        803,
+        809,
+        829,
+        837,
+        839,
+        841,
+        845,
+        861,
+        869,
+        879,
+        885,
+        887,
+        899,
+        903,
+        925,
+        943,
+        945,
+        963,
+        969,
+        983,
+        989,
+        991,
+        993,
+        999,
+        1041,
+        1045,
+        1049,
+        1051
+      ],
+      "after_final_byte_edits": true,
+      "normalized_bytes_changed": false,
+      "method": "Displayed and compared every changed Japanese/English paragraph; after five follow-up edits, displayed and compared those five exact paragraphs again. The final normalize/check made no byte changes."
+    }
+  },
+  "disposition_evidence": "The existing sequence, full coverage, paragraph mapping and chapter framing were retained. Corrections were confined to 86 of 523 body paragraphs; 437 body paragraphs remain byte-identical line by line. The findings below identify each local correction. No section required a replacement translation.",
+  "findings": [
+    {
+      "id": "Q017-R001",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 61,
+        "end_line": 61,
+        "body_paragraph": 30
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 61,
+        "end_line": 61,
+        "body_paragraph": 30
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 61,
+        "end_line": 61,
+        "body_paragraph": 30
+      },
+      "source_text": "プレアデス監視塔への道のり、アウグリア砂丘の『砂風』に挑んだスバルたちは、監視塔から砂海の防衛を行っていたシャウラの一撃に壊滅した。",
+      "before": "Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the sand-wind of the Augria Sand Dunes, they had been wiped out by long-range sniping from Shaula defending the sand sea from atop the tower.",
+      "after": "Along the approach to the Pleiades Watchtower, when Subaru and the others had braved the *sand-wind* of the Augria Sand Dunes, they had been wiped out by long-range sniping from Shaula defending the sand sea from atop the tower.",
+      "reason": "Preserve conceptual brackets on 砂風 as italics.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R002",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 63,
+        "end_line": 63,
+        "body_paragraph": 31
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 63,
+        "end_line": 63,
+        "body_paragraph": 31
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 63,
+        "end_line": 63,
+        "body_paragraph": 31
+      },
+      "source_text": "その砂海の洗礼の初撃は、反応すらできない白い光にスバルが消し飛ばされたことから始まった地獄のような戦いだった。",
+      "before": "That baptism of fire in the sand sea had begun with Subaru’s head being blown clean off by a flash of white light before he could even register it, kicking off a hellish loop of trial and error.",
+      "after": "That baptism of fire in the sand sea had begun with Subaru being blown away by a flash of white light before he could even register it, kicking off a hellish loop of trial and error.",
+      "reason": "The source says Subaru was blasted away, without specifying decapitation.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R003",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 75,
+        "end_line": 75,
+        "body_paragraph": 37
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 75,
+        "end_line": 75,
+        "body_paragraph": 37
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 75,
+        "end_line": 75,
+        "body_paragraph": 37
+      },
+      "source_text": "となると、今回も狙撃されたのかと思われるが、スバルが死亡したのは路地の中――高いというわけではないが、左右を建物に挟まれた見通しの悪い場所だ。",
+      "before": "Which raised the question of whether he had been sniped here as well—except the spot where Subaru had died was inside a narrow back alley flanked on both sides by buildings, offering terrible sightlines.",
+      "after": "Which raised the question of whether he had been sniped here as well—except the spot where Subaru had died was inside a narrow back alley flanked on both sides by buildings that were not particularly tall, offering terrible sightlines.",
+      "reason": "Restore the explicit qualification on the buildings’ height in the sightline analysis.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R004",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 105,
+        "end_line": 105,
+        "body_paragraph": 52
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 105,
+        "end_line": 105,
+        "body_paragraph": 52
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 105,
+        "end_line": 105,
+        "body_paragraph": 52
+      },
+      "source_text": "露見せずに事を済ませたいなら、衛兵が存在するグァラルの中に入る前に、門の外でどうとでも言いくるめて誘い出せば済むことだろう。『魔獣の角』を換金した金銭目当てだったとしても、結局、スバルが買い手に足元を見られずに済んだのは、他ならぬフロップの口添えあってのこと。――間にスバルを挟む意味がない。",
+      "before": "If the siblings had wanted to rob them without getting caught, talking Subaru’s group into following them somewhere secluded outside the walls—before ever entering Guaral with its city guards—would have been infinitely easier. And even if their target had been the cash from selling the witchbeast horn, the only reason Subaru had gotten a fair price from the buyer in the first place was Flop’s own hard bargaining on their behalf. —Keeping Subaru alive as a middleman made zero sense.",
+      "after": "If the siblings had wanted to rob them without getting caught, talking Subaru’s group into following them somewhere secluded outside the walls—before ever entering Guaral with its city guards—would have been infinitely easier. And even if their target had been the cash from selling the witchbeast horn, the only reason Subaru had gotten a fair price from the buyer in the first place was Flop’s own hard bargaining on their behalf. —Using Subaru as a middleman made zero sense.",
+      "reason": "The argument concerns inserting Subaru into the transaction, not keeping him alive.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R005",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 111,
+        "end_line": 111,
+        "body_paragraph": 55
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 111,
+        "end_line": 111,
+        "body_paragraph": 55
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 111,
+        "end_line": 111,
+        "body_paragraph": 55
+      },
+      "source_text": "スバルを殺したものはこれまで大勢いたが、皆、何かしら合理的な理由があった。言葉の通じない魔獣でもない限り、それは絶対のルールのはずだ。",
+      "before": "Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Barring mindless witchbeasts with whom language did not register, that rule had never once been broken.",
+      "after": "Plenty of people had killed Subaru up to now, and every single one of them had acted on some rational motive of their own. Unless he was dealing with witchbeasts with whom language did not register, that ought to be an absolute rule.",
+      "reason": "Preserve Subaru’s asserted expectation rather than certifying an exceptionless historical rule or adding mindlessness.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R006",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 133,
+        "end_line": 133,
+        "body_paragraph": 66
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 133,
+        "end_line": 133,
+        "body_paragraph": 66
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 133,
+        "end_line": 133,
+        "body_paragraph": 66
+      },
+      "source_text": "彼自身の語る、根拠のない自信と余裕に満ち溢れた表情が消えると、そこにあるのは理知的な風貌の美男子が一人だ。",
+      "before": "When the expression of groundless confidence and theatrical flair he usually wore dropped away, standing there was a remarkably perceptive, sharp-eyed young man.",
+      "after": "When the expression brimming with the groundless confidence and composure he himself spoke of dropped away, standing there was a remarkably perceptive, sharp-eyed young man.",
+      "reason": "Restore composure and the reference to Flop’s own account; the source does not say theatrical flair here.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R007",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 137,
+        "end_line": 137,
+        "body_paragraph": 68
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 137,
+        "end_line": 137,
+        "body_paragraph": 68
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 137,
+        "end_line": 137,
+        "body_paragraph": 68
+      },
+      "source_text": "「難しい話じゃない。簡単なことだよ。僕と妹が、君や奥さん、姪っ子ちゃんに良かれと思ってしていることは……」",
+      "before": "“It is no complicated tale. Quite simple, really! What my sister and I are doing for the benefit of you, your wife, and your little niece is…”",
+      "after": "“It is no complicated tale. Quite simple, really! What my sister and I are doing for the benefit of you, the missus, and niece-chan is…”",
+      "reason": "Apply the supplied address distinctions for 奥さん and 姪っ子ちゃん.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R008",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 157,
+        "end_line": 157,
+        "body_paragraph": 78
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 157,
+        "end_line": 157,
+        "body_paragraph": 78
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 157,
+        "end_line": 157,
+        "body_paragraph": 78
+      },
+      "source_text": "ただし、この世界の孤児院の環境や設備が、スバルのイメージする現代社会のそれと大きく異なる場所であろうことは想像に難くない。",
+      "before": "Though it took little imagination to guess that the conditions inside an orphanage in the Vollachian Empire were worlds apart from the modern social welfare facilities Subaru pictured.",
+      "after": "Though it took little imagination to guess that the conditions inside an orphanage in this world were worlds apart from the modern social welfare facilities Subaru pictured.",
+      "reason": "The comparison is with this world’s orphanages generally, not explicitly limited to the Empire.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R009",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 177,
+        "end_line": 177,
+        "body_paragraph": 88
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 177,
+        "end_line": 177,
+        "body_paragraph": 88
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 177,
+        "end_line": 177,
+        "body_paragraph": 88
+      },
+      "source_text": "「暴力を振るう大人たちでさえ、幸せではない。僕は商人となり、自分と妹を不幸から抜け出させることにした。そしてできるだけ、多くの人にも不幸から抜け出してほしいと思っている。あの夜、僕たちを連れ出してくれた人のように」",
+      "before": "“Not even the adults wielding the rod were happy. So I became a merchant, resolving to lift both myself and my sister out of misery. And as much as lies within my power, I want to help as many other people as I can escape misery too—just like the person who led us out of that place on that night.”",
+      "after": "“Not even the adults using violence were happy. So I became a merchant, resolving to lift both myself and my sister out of misery. And as much as lies within my power, I want to help as many other people as I can escape misery too—just like the person who led us out of that place on that night.”",
+      "reason": "No rod or other implement is specified in the source.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R010",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 181,
+        "end_line": 181,
+        "body_paragraph": 90
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 181,
+        "end_line": 181,
+        "body_paragraph": 90
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 181,
+        "end_line": 181,
+        "body_paragraph": 90
+      },
+      "source_text": "「そうだとも。僕と妹は、不幸を押し付ける世界に復讐するために足掻いている。君や奥さんたちを助けたのも、その一環さ」",
+      "before": "“Precisely so! My sister and I struggle every day to exact our revenge upon a world that forces misery onto people. Helping you and your wife is simply one part of that grand revenge!”",
+      "after": "“Precisely so! My sister and I struggle every day to exact our revenge upon a world that forces misery onto people. Helping you and the missus and the others is simply one part of that grand revenge!”",
+      "reason": "Preserve 奥さんたち’s group scope and the scoped address form.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R011",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 231,
+        "end_line": 231,
+        "body_paragraph": 115
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 231,
+        "end_line": 231,
+        "body_paragraph": 115
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 231,
+        "end_line": 231,
+        "body_paragraph": 115
+      },
+      "source_text": "その彼の案内に従い、酒場までの道のりを予定のものと変更する。進むはずだった道を引き返し、大通りから酒場まで路地は最低限しか通らないルートだ。",
+      "before": "Following Flop’s lead, they altered their planned route to the tavern—turning back from the alley they had been about to enter and sticking to the main thoroughfare so they would only have to duck into a side street at the very end.",
+      "after": "Following Flop’s lead, they altered their planned route to the tavern—turning back along the street they had planned to take and following a route from the main thoroughfare that kept alley travel to a minimum.",
+      "reason": "They turn back along their planned route; the source does not place them outside an alley they have yet to enter or restrict alley travel to the very end.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R012",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 235,
+        "end_line": 235,
+        "body_paragraph": 117
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 235,
+        "end_line": 235,
+        "body_paragraph": 117
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 235,
+        "end_line": 235,
+        "body_paragraph": 117
+      },
+      "source_text": "最悪、警戒するスバルの姿を見れば、相手の方から手を引く可能性も――、",
+      "before": "At best, seeing Subaru approach on high alert might even make the attacker call it off—",
+      "after": "If nothing else, seeing Subaru approach on high alert might even make the attacker call it off—",
+      "reason": "最悪 introduces a fallback possibility, not a best-case prediction.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R013",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 241,
+        "end_line": 241,
+        "body_paragraph": 120
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 241,
+        "end_line": 241,
+        "body_paragraph": 120
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 241,
+        "end_line": 241,
+        "body_paragraph": 120
+      },
+      "source_text": "その瞬間だった。――ちらとスバルを振り向いたフロップが、何かに気付いたようにその目を見張ったのは。",
+      "before": "It happened in that exact instant. —Glancing back toward Subaru, Flop’s eyes flew wide open as though he had just spotted something right behind him.",
+      "after": "It happened in that exact instant. —Glancing back toward Subaru, Flop’s eyes flew wide open as though he had just noticed something.",
+      "reason": "Do not add a location to what Flop notices at this instant.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R014",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 261,
+        "end_line": 261,
+        "body_paragraph": 130
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 261,
+        "end_line": 261,
+        "body_paragraph": 130
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 261,
+        "end_line": 261,
+        "body_paragraph": 130
+      },
+      "source_text": "傷は深く広く、重要な血管が切られて血が噴出している。脱いだ上着を首に巻いて止血を――否、まずこの場から、背後の敵から逃げることを優先しなくては。",
+      "before": "The gash was deep and wide, a major artery severed and pumping blood between his fingers. Tear off his jacket and wrap it tight around his neck to stanch the bleeding—no, first he had to get away from this spot, away from the attacker right behind him.",
+      "after": "The gash was deep and wide, a major blood vessel severed and pumping blood between his fingers. Tear off his jacket and wrap it tight around his neck to stanch the bleeding—no, first he had to get away from this spot, away from the attacker right behind him.",
+      "reason": "The source identifies an important blood vessel, not specifically an artery.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R015",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 263,
+        "end_line": 263,
+        "body_paragraph": 131
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 263,
+        "end_line": 263,
+        "body_paragraph": 131
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 263,
+        "end_line": 263,
+        "body_paragraph": 131
+      },
+      "source_text": "それに、フロップがこの場にいる。疑って悪かった。そのあと信じ直しても、許してもらえないかもしれないが、この場に、フロップが。",
+      "before": "Plus, Flop was right here. Sorry for doubting you earlier. Even if apologizing after suspecting him might be unforgivable, Flop was right here—",
+      "after": "Plus, Flop was right here. Sorry for doubting you earlier. Even if trusting him again after suspecting him might be unforgivable, Flop was right here—",
+      "reason": "そのあと信じ直しても concerns returning to trust, not an apology.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R016",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 271,
+        "end_line": 271,
+        "body_paragraph": 135
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 271,
+        "end_line": 271,
+        "body_paragraph": 135
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 271,
+        "end_line": 271,
+        "body_paragraph": 135
+      },
+      "source_text": "血を、血を、ちちちちちち、血を、止め、止めて、とめとめとめめめ――、",
+      "before": "The blood, the blood, bl-bl-bl-bl-blood, stop the blood, stop it, stop-stop-stop-stop—",
+      "after": "The blood, the blood, bl-bl-bl-bl-bl-bl, blood, sto—stop it, stop-stop-sto-sto—",
+      "reason": "Restore the six repeated blood-syllables and the stop-word’s progressive fragmentation into the following isolated p beat.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R017",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 275,
+        "end_line": 275,
+        "body_paragraph": 137
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 275,
+        "end_line": 275,
+        "body_paragraph": 137
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 275,
+        "end_line": 275,
+        "body_paragraph": 137
+      },
+      "source_text": "め。",
+      "before": "*—p.*",
+      "after": "*p.*",
+      "reason": "The isolated source め completes the fragmented stopping word; it has no leading dash.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R018",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 299,
+        "end_line": 299,
+        "body_paragraph": 148
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 299,
+        "end_line": 299,
+        "body_paragraph": 148
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 299,
+        "end_line": 299,
+        "body_paragraph": 148
+      },
+      "source_text": "喉を切られ、血が噴出し、逃げなくてはならないと本能が警鐘を鳴らして、しかし、その警鐘すらも聞こえなくなって、この瞬間に戻ってきた。",
+      "before": "His throat had been cut wide open, blood had spurted out, instinct had rung every alarm bell screaming that he had to run, and before even those alarm bells faded into silence, he had snapped straight back to this moment.",
+      "after": "His throat had been cut wide open, blood had spurted out, instinct had rung every alarm bell screaming that he had to run, until even those alarm bells faded into silence, and he had snapped straight back to this moment.",
+      "reason": "The alarm becomes inaudible before the return; the draft reversed that sequence.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R019",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 303,
+        "end_line": 303,
+        "body_paragraph": 150
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 303,
+        "end_line": 303,
+        "body_paragraph": 150
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 303,
+        "end_line": 303,
+        "body_paragraph": 150
+      },
+      "source_text": "それも、今度は最初の即死とは違う。もっと明確な、敵意を形にされて。",
+      "before": "And unlike the first instantaneous death, this one had been unmistakably personal—raw murderous intent given physical form.",
+      "after": "And unlike the first instantaneous death, this one had been a more definite expression of hostility given physical form.",
+      "reason": "Preserve the explicit contrast in clarity of hostility without adding a personal motive.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R020",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 315,
+        "end_line": 315,
+        "body_paragraph": 156
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 315,
+        "end_line": 315,
+        "body_paragraph": 156
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 315,
+        "end_line": 315,
+        "body_paragraph": 156
+      },
+      "source_text": "「いや、休んでも無駄だ！　レムに手を握ってもらわなきゃ収まらない発作なんだ！」",
+      "before": "“No, resting here won’t help! It’s a chronic fit that won’t settle down unless Rem holds my hand!”",
+      "after": "“No, resting here won’t help! It’s a fit that won’t settle down unless Rem holds my hand!”",
+      "reason": "The source does not describe a chronic condition.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R021",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 327,
+        "end_line": 327,
+        "body_paragraph": 162
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 327,
+        "end_line": 327,
+        "body_paragraph": 162
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 327,
+        "end_line": 327,
+        "body_paragraph": 162
+      },
+      "source_text": "先ほどは失敗したが、相手も人目のあるところでスバルたちを――否、スバルを殺そうとはするまい。相手を警戒させるなら、大通りへ向かうのが急務だ。",
+      "before": "Although the move had failed to save him a moment ago, the killer would surely hesitate to murder Subaru out in the open with dozens of witnesses watching. If he wanted to force the attacker to hold back, reaching the crowded main street was priority number one.",
+      "after": "Although the move had failed to save him a moment ago, the killer would surely hesitate to murder them—no, Subaru—out in public. If he wanted to force the attacker to hold back, reaching the crowded main street was priority number one.",
+      "reason": "Restore the self-correction from the pair to Subaru alone; do not invent a witness count.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R022",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 329,
+        "end_line": 329,
+        "body_paragraph": 163
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 329,
+        "end_line": 329,
+        "body_paragraph": 163
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 329,
+        "end_line": 329,
+        "body_paragraph": 163
+      },
+      "source_text": "「旦那くん！　手がものすごく冷たいぞ！　早く奥さんに温めてもらった方がいい！」",
+      "before": "“Husband-kun! Your hand is ice-cold! We had best get you back to your wife to warm you up right away!”",
+      "after": "“Husband-kun! Your hand is ice-cold! We had best get you back to the missus to warm you up right away!”",
+      "reason": "Preserve Flop’s scoped 奥さん address form.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R023",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 347,
+        "end_line": 347,
+        "body_paragraph": 172
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 347,
+        "end_line": 347,
+        "body_paragraph": 172
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 347,
+        "end_line": 347,
+        "body_paragraph": 172
+      },
+      "source_text": "路地を抜け、スバルとフロップは都市の大通りへと出ていた。左右、行き交う人の数は大都市と比べるべくもないが、隠れ家的酒場のある路地よりずっとマシだ。",
+      "before": "Bursting out of the side alley, Subaru and Flop emerged onto the city’s main thoroughfare. While the foot traffic moving left and right was modest compared to a royal capital, it was infinitely better than the deserted back alleys around the tavern.",
+      "after": "Bursting out of the side alley, Subaru and Flop emerged onto the city’s main thoroughfare. While the foot traffic moving left and right was modest compared to a major city, it was infinitely better than the deserted back alleys around the tavern.",
+      "reason": "大都市 is a large city, not specifically a royal capital.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R024",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 349,
+        "end_line": 349,
+        "body_paragraph": 173
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 349,
+        "end_line": 349,
+        "body_paragraph": 173
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 349,
+        "end_line": 349,
+        "body_paragraph": 173
+      },
+      "source_text": "とはいえ、人込みに飛び込むのは勇気がいる。それを避けつつ、次なる行動の指針を決めなくてはならない。",
+      "before": "Even so, diving straight back to the inn was too risky. Avoiding that trap, he needed to figure out his next move right here.",
+      "after": "Even so, plunging into the crowd took courage. He needed to avoid doing that while deciding his next move.",
+      "reason": "人込み means the crowd. The draft replaced his hesitation about entering it with a second decision about the inn.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R025",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 355,
+        "end_line": 355,
+        "body_paragraph": 176
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 355,
+        "end_line": 355,
+        "body_paragraph": 176
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 355,
+        "end_line": 355,
+        "body_paragraph": 176
+      },
+      "source_text": "「さっきと言っていることが違わないかい！？」",
+      "before": "“Isn’t that the exact opposite of what you were saying ten seconds ago?!”",
+      "after": "“Isn’t that different from what you were saying a moment ago?!”",
+      "reason": "No ten-second interval is specified.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R026",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 369,
+        "end_line": 369,
+        "body_paragraph": 183
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 369,
+        "end_line": 369,
+        "body_paragraph": 183
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 369,
+        "end_line": 369,
+        "body_paragraph": 183
+      },
+      "source_text": "大事な存在であるレムと離れ離れの状態で、襲われている場所は見知らぬ街。一緒にいるのは善良だが、戦闘力のないフロップ。スバル自身、発揮できる強みがない。",
+      "before": "Separated from Rem in an unfamiliar city where someone was actively hunting his life, accompanied only by the good-hearted yet non-combatant Flop, and possessing zero combat power of his own.",
+      "after": "Separated from Rem, who was so important to him, in an unfamiliar city where someone was actively hunting his life, accompanied only by the good-hearted yet non-combatant Flop, and having no strength of his own he could bring to bear.",
+      "reason": "The final clause concerns any usable strength, rather than an absolute statement of zero combat power. Restore the explicit importance of Rem to Subaru in 大事な存在であるレム.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R027",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 373,
+        "end_line": 373,
+        "body_paragraph": 185
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 373,
+        "end_line": 373,
+        "body_paragraph": 185
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 373,
+        "end_line": 373,
+        "body_paragraph": 185
+      },
+      "source_text": "「まさか、狩人……！？」",
+      "before": "“Don’t tell me… the hunter from the forest…?!”",
+      "after": "“Don’t tell me… the Hunter…?!”",
+      "reason": "Use the supplied roman title for Subaru’s 狩人 label.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R028",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 375,
+        "end_line": 375,
+        "body_paragraph": 186
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 375,
+        "end_line": 375,
+        "body_paragraph": 186
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 375,
+        "end_line": 375,
+        "body_paragraph": 186
+      },
+      "source_text": "目には見えない刺客、と相手のことを定義したとき、スバルの脳裏に最初に浮かび上がる可能性は『狩人』だ。",
+      "before": "When he defined his assailant as an unseen assassin, the first suspect to surface in Subaru’s mind was the *hunter*.",
+      "after": "When he defined his assailant as an unseen assassin, the first suspect to surface in Subaru’s mind was the Hunter.",
+      "reason": "Use the supplied roman title for the bracketed 狩人 label.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R029",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 379,
+        "end_line": 379,
+        "body_paragraph": 188
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 379,
+        "end_line": 379,
+        "body_paragraph": 188
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 379,
+        "end_line": 379,
+        "body_paragraph": 188
+      },
+      "source_text": "バドハイム密林や帝国の陣地、『シュドラクの民』の集落では常に誰かしらがスバルと共に行動していた。戦闘力のある相手と構えるのを避けるため、スバルが非力なフロップといるタイミングで行動に移したのでは。",
+      "before": "In the Buddheim Jungle, at the imperial camp, and at the Shudraq settlement, Subaru had always been surrounded by formidable fighters. To avoid tangling with armed opposition, the hunter could have waited until Subaru was alone with the non-combatant Flop to strike.",
+      "after": "In the Buddheim Jungle, at the imperial camp, and at the settlement of the People of Shudraq, Subaru had always been surrounded by formidable fighters. To avoid tangling with armed opposition, the Hunter could have waited until Subaru was alone with the non-combatant Flop to strike.",
+      "reason": "Preserve the source’s explicitly bracketed people-name using the supplied form. Keep the Hunter label consistent in this continuing reference.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R030",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 399,
+        "end_line": 399,
+        "body_paragraph": 198
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 399,
+        "end_line": 399,
+        "body_paragraph": 198
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 399,
+        "end_line": 399,
+        "body_paragraph": 198
+      },
+      "source_text": "相手が容赦のない暴力をぶつけてくるのなら、より強い力をぶつけるしかないのかもしれない。スバルやフロップより明確に強い、ミディアムの力を。",
+      "before": "If the enemy was coming at him with pitiless lethal force, answering with stronger martial force was the only counterplay. Specifically, the strength of Medium, who was head and shoulders stronger than either Subaru or Flop.",
+      "after": "If the enemy was coming at him with pitiless lethal force, answering with stronger martial force might be the only counterplay. Specifically, the strength of Medium, who was head and shoulders stronger than either Subaru or Flop.",
+      "reason": "Restore かもしれない: Subaru considers this possibility rather than declaring it the sole solution.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R031",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 415,
+        "end_line": 415,
+        "body_paragraph": 206
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 415,
+        "end_line": 415,
+        "body_paragraph": 206
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 415,
+        "end_line": 415,
+        "body_paragraph": 206
+      },
+      "source_text": "「――っ」",
+      "before": "“—Kh.”",
+      "after": "“—Hk.”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R032",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 419,
+        "end_line": 419,
+        "body_paragraph": 208
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 419,
+        "end_line": 419,
+        "body_paragraph": 208
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 419,
+        "end_line": 419,
+        "body_paragraph": 208
+      },
+      "source_text": "それも一人ではなく、複数の人が悲鳴や怒号、大きな声を上げている。そして、その声は徐々に切迫感と、悲鳴とは異なる音を乗算して――、",
+      "before": "Not just one person, either—dozens of voices were rising in screams, angry bellows, and panicked shouts. And second by second, those cries were joined by a mounting sense of urgency and a rumbling roar wholly distinct from human voices—",
+      "after": "Not just one person, either—several voices were rising in screams, angry bellows, and panicked shouts. And second by second, those cries were joined by a mounting sense of urgency and a sound distinct from the screams—",
+      "reason": "複数 does not establish dozens of people. The accumulating sound is not yet identified as a roar.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R033",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 427,
+        "end_line": 427,
+        "body_paragraph": 212
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 427,
+        "end_line": 427,
+        "body_paragraph": 212
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 427,
+        "end_line": 427,
+        "body_paragraph": 212
+      },
+      "source_text": "――巨大な車輪が、スバルとフロップ目掛けて迫りくるところだったのだ。",
+      "before": "—A massive wheeled conveyance was hurtling straight down the street dead at Subaru and Flop.",
+      "after": "—Massive wheels were hurtling straight down the street dead at Subaru and Flop.",
+      "reason": "The initial perception is 車輪, wheels; the carriage is identified only after this death. Correct number agreement after restoring the initial perception as wheels.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R034",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 439,
+        "end_line": 439,
+        "body_paragraph": 218
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 439,
+        "end_line": 439,
+        "body_paragraph": 218
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 439,
+        "end_line": 439,
+        "body_paragraph": 218
+      },
+      "source_text": "急に空が曇ったわけではない。もっと他の、異なる理由が視界を潰したのだ。その原因はわからないし、真相を突き止めても碌なことにならないとわかる。",
+      "before": "Not because clouds had suddenly covered the sky. Something far more immediate and final had crushed his eyesight out of existence. What exactly had happened to his eyes, he could not tell, and he knew that finding out would do him zero good anyway.",
+      "after": "Not because clouds had suddenly covered the sky. Some other cause had blotted out his vision. He did not know what it was, and he knew that discovering the truth would do him no good.",
+      "reason": "Restore the unidentified cause of blindness; crushed eyes and physical destruction are not established here.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R035",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 461,
+        "end_line": 461,
+        "body_paragraph": 229
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 461,
+        "end_line": 461,
+        "body_paragraph": 229
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 461,
+        "end_line": 461,
+        "body_paragraph": 229
+      },
+      "source_text": "それに紛れて聞こえてくるのは、飛び交う人々の悲喜こもごも――否、喜びはない。阿鼻叫喚の方が適切だ。阿鼻叫喚、笑える。なんて四字熟語なのか。",
+      "before": "Mingled with that ringing were the frantic cries of people scrambling in every direction—pandemonium in the truest sense of the word. *Screams of the damned*, what a fitting four-character idiom. Almost funny how well it fit.",
+      "after": "Mingled with that ringing were people’s cries of joy and sorrow flying about—no, there was no joy. *Screams of the damned* fit better. *Screams of the damned*—laughable. What a four-character idiom.",
+      "reason": "Restore the aborted 悲喜こもごも description, its explicit removal of joy, and the repeated replacement idiom.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R036",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 463,
+        "end_line": 463,
+        "body_paragraph": 230
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 463,
+        "end_line": 463,
+        "body_paragraph": 230
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 463,
+        "end_line": 463,
+        "body_paragraph": 230
+      },
+      "source_text": "音の響きに反して、起きている出来事が重くて硬すぎる。",
+      "before": "In stark contrast to the theatrical ring of the phrase, what was actually happening to him was crushing, cold, and leaden.",
+      "after": "In stark contrast to the theatrical ring of the phrase, what was actually happening to him was heavy and hard.",
+      "reason": "Restore the source’s weight/hardness contrast with the phrase’s sound, without adding coldness.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R037",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 469,
+        "end_line": 469,
+        "body_paragraph": 233
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 469,
+        "end_line": 469,
+        "body_paragraph": 233
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 469,
+        "end_line": 469,
+        "body_paragraph": 233
+      },
+      "source_text": "言葉を発しようとした口がズタズタだ。歯がなくなり、口の風通しがいい。どこかが裂けて空気が漏れている。血と、音と、『痛み』がある。",
+      "before": "The mouth trying to shape syllables had been smashed to pulp. With his teeth knocked out, the breeze blew freely through his mouth. Something in his chest or throat was torn open, leaking air with every ragged breath. There was blood, and noise, and *pain*.",
+      "after": "The mouth trying to shape syllables had been smashed to pulp. With his teeth knocked out, the breeze blew freely through his mouth. Something was torn open and leaking air. There was blood, and noise, and *pain*.",
+      "reason": "The torn location is unspecified; chest/throat and ragged breaths were added.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R038",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 491,
+        "end_line": 491,
+        "body_paragraph": 243
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 491,
+        "end_line": 491,
+        "body_paragraph": 243
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 491,
+        "end_line": 491,
+        "body_paragraph": 243
+      },
+      "source_text": "「しかも……しかも今度は、あれは、竜車、か……？」",
+      "before": "“And on top of that… this time, that thing was… a dragon carriage…?”",
+      "after": "“And on top of that… on top of that, this time, that thing was… a dragon carriage…?”",
+      "reason": "Restore the repeated しかも in Subaru’s shaken utterance.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R039",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 517,
+        "end_line": 517,
+        "body_paragraph": 256
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 517,
+        "end_line": 517,
+        "body_paragraph": 256
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 517,
+        "end_line": 517,
+        "body_paragraph": 256
+      },
+      "source_text": "直前の、大通りの狂乱は竜車が暴走したことへの反応だったのだろう。そして、激突の瞬間、フロップはスバルを助けようと手を伸ばしていた。",
+      "before": "The pandemonium out on the main avenue moments ago had clearly been caused by that runaway dragon carriage. And at the instant of impact, Flop had been reaching a hand out to pull Subaru out of the way.",
+      "after": "The pandemonium out on the main avenue moments ago had probably been caused by that runaway dragon carriage. And at the instant of impact, Flop had been reaching a hand out to pull Subaru out of the way.",
+      "reason": "The source だろう marks an inference, not certainty.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R040",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 529,
+        "end_line": 529,
+        "body_paragraph": 262
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 529,
+        "end_line": 529,
+        "body_paragraph": 262
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 529,
+        "end_line": 529,
+        "body_paragraph": 262
+      },
+      "source_text": "すでにフロップは、スバルの置かれた状況に巻き込まれてしまったのでは。",
+      "before": "Flop had already been dragged headfirst into Subaru’s lethal predicament.",
+      "after": "Had Flop already been dragged headfirst into Subaru’s lethal predicament?",
+      "reason": "Restore the conjectural question しまったのでは, rather than stating the inference as fact.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R041",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 533,
+        "end_line": 533,
+        "body_paragraph": 264
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 533,
+        "end_line": 533,
+        "body_paragraph": 264
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 533,
+        "end_line": 533,
+        "body_paragraph": 264
+      },
+      "source_text": "「――っ！　フロップさん！」",
+      "before": "“—Kh! Flop-san!”",
+      "after": "“—Hk! Flop-san!”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R042",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 545,
+        "end_line": 545,
+        "body_paragraph": 270
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 545,
+        "end_line": 545,
+        "body_paragraph": 270
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 545,
+        "end_line": 545,
+        "body_paragraph": 270
+      },
+      "source_text": "だとしても、生存への道を探らなくてはならない。――スバルとレムだけではなく、手助けしてくれた善良な兄を、妹の下へ返さなくては。",
+      "before": "Even so, he had to carve out a path to survival. —Not only for himself and Rem, and also to send this good-hearted older brother back alive to his waiting sister.",
+      "after": "Even so, he had to carve out a path to survival. —Not only for himself and Rem, but also to send this good-hearted older brother back alive to his waiting sister.",
+      "reason": "Repair the broken English coordination expressing the source’s expanded rescue goal.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R043",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 563,
+        "end_line": 563,
+        "body_paragraph": 279
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 563,
+        "end_line": 563,
+        "body_paragraph": 279
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 563,
+        "end_line": 563,
+        "body_paragraph": 279
+      },
+      "source_text": "「わ、わかった！　わかったから引っ張らないでくれたまえ！　前髪が乱れる！」",
+      "before": "“U-understood! Understood, so please stop yanking my arm like that! You’re going to muss my bangs!”",
+      "after": "“U-understood! Understood, so stop yanking my arm like that, if you please! You’re going to muss my bangs!”",
+      "reason": "Apply the supplied Flop rendering for the marked くれたまえ request.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R044",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 609,
+        "end_line": 609,
+        "body_paragraph": 301
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 609,
+        "end_line": 609,
+        "body_paragraph": 301
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 609,
+        "end_line": 609,
+        "body_paragraph": 301
+      },
+      "source_text": "「聞いての通りのお人好しだ。だが、あまり都合よく考えるなよ？　この馬鹿と妹は誰彼構わず助けるお人好しだが、その分、こいつらに恩のある奴は多い」",
+      "before": "“He’s every bit the softhearted fool you just heard. Don’t go gettin’ any ideas about taking advantage of him, though. This idiot and his sister help out any stray soul they come across—which means there are plenty of rough customers in this city who owe the two of ’em a favor.”",
+      "after": "“He’s every bit the softhearted fool you just heard. Don’t go gettin’ any ideas about taking advantage of him, though. This idiot and his sister help out any stray soul they come across—which means there are plenty of people who owe the two of ’em a favor.”",
+      "reason": "The source does not characterize those indebted to the siblings as rough customers.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R045",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 611,
+        "end_line": 611,
+        "body_paragraph": 302
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 611,
+        "end_line": 611,
+        "body_paragraph": 302
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 611,
+        "end_line": 611,
+        "body_paragraph": 302
+      },
+      "source_text": "「……俺も、恩知らずになるつもりはねぇよ。甘えた分は甘やかすつもりだ」",
+      "before": "“…I have zero intention of repaying kindness with ingratitude. For every bit I’ve leaned on them, I plan to pay them back in full.”",
+      "after": "“…I have zero intention of repaying kindness with ingratitude. For every bit I’ve leaned on them, I plan to spoil them in return.”",
+      "reason": "Restore the 甘えた／甘やかす wordplay and its setup for Flop’s answer about being spoiled.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R046",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 623,
+        "end_line": 623,
+        "body_paragraph": 308
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 623,
+        "end_line": 623,
+        "body_paragraph": 308
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 623,
+        "end_line": 623,
+        "body_paragraph": 308
+      },
+      "source_text": "言いながら、スバルがおずおずと店主の指差した方を見る。すると、薄暗い店内、複数の男たちが管を巻く中、端のテーブル席で突っ伏している男を見つけた。",
+      "before": "Saying that, Subaru gingerly looked over toward where the barkeep was pointing. Across the dimly lit tavern, amid several rough-looking men nursing their drinks, he spotted a man slumped face-down across a table in the far corner.",
+      "after": "Saying that, Subaru gingerly looked over toward where the barkeep was pointing. Across the dimly lit tavern, amid several men rambling on over drinks, he spotted a man slumped face-down across a table in the far corner.",
+      "reason": "Restore 管を巻く as drunken rambling; nursing drinks does not convey it.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R047",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 627,
+        "end_line": 627,
+        "body_paragraph": 310
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 627,
+        "end_line": 627,
+        "body_paragraph": 310
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 627,
+        "end_line": 627,
+        "body_paragraph": 310
+      },
+      "source_text": "彼の突っ伏したテーブルには空いたグラスがいくつも並んでおり、まだ明るいうちからずいぶんと派手に飲んだのだとわかる。",
+      "before": "Lining the table where he lay sprawled were half a dozen empty glasses, making plain that he had been drinking heavily since well before sundown.",
+      "after": "Lining the table where he lay sprawled were several empty glasses, making plain that he had been drinking heavily since well before sundown.",
+      "reason": "The source gives no exact count of glasses.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R048",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 637,
+        "end_line": 637,
+        "body_paragraph": 315
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 637,
+        "end_line": 637,
+        "body_paragraph": 315
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 637,
+        "end_line": 637,
+        "body_paragraph": 315
+      },
+      "source_text": "よほどの酔客と考えられるが、背に腹は代えられない。今、必要なのは人間性や肝臓の強さではなく、腕っ節が立つこと。",
+      "before": "Still, beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, and rather raw fighting strength.",
+      "after": "Still, beggars could not be choosers. What Subaru needed right this second was neither a saintly personality nor a healthy liver, but raw fighting strength.",
+      "reason": "Repair the broken neither/nor/but coordination of the source’s explicit contrast.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R049",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 649,
+        "end_line": 649,
+        "body_paragraph": 321
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 649,
+        "end_line": 649,
+        "body_paragraph": 321
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 649,
+        "end_line": 649,
+        "body_paragraph": 321
+      },
+      "source_text": "「なんでえ、兄さん。某に何の御用でございぃ……？」",
+      "before": "“Whaddaya want, boy? What business couldja possibly have with yours truly…?”",
+      "after": "“What is it, young fellow? What business have you with yours truuuly…?”",
+      "reason": "Restore the young-man address and the slurred formal/archaic question, including the raw’s elongated ending; boy made the address belittling.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R050",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 675,
+        "end_line": 675,
+        "body_paragraph": 334
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 675,
+        "end_line": 675,
+        "body_paragraph": 334
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 675,
+        "end_line": 675,
+        "body_paragraph": 334
+      },
+      "source_text": "「ちっ、酒が足りねえや。おい、兄さんら、一杯奢ってくれよぉ」",
+      "before": "“Tch, outta booze. Hey, boys, buy a thirsty swordsman a round, wouldja?”",
+      "after": "“Tch, outta booze. Hey, young fellows, buy me a round, wouldja?”",
+      "reason": "兄さんら addresses the young men; the draft replaced that with boys and an added self-description as a thirsty swordsman.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R051",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 679,
+        "end_line": 679,
+        "body_paragraph": 336
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 679,
+        "end_line": 679,
+        "body_paragraph": 336
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 679,
+        "end_line": 679,
+        "body_paragraph": 336
+      },
+      "source_text": "「待ってくれ待ってくれ、フロップさん！　あんたの優しさに救われてる俺が言うのもなんだけど、ちょっと今は善意を財布にしまってくれ！」",
+      "before": "“Hold it, hold it, hold it, Flop-san! Coming from a guy who’s been saved left and right by your generosity, I know I’m one to talk, except please tuck that goodwill back into your wallet for five seconds!”",
+      "after": "“Hold it, hold it, Flop-san! Coming from a guy who’s been saved left and right by your generosity, I know I’m one to talk, except please tuck that goodwill back into your wallet for now!”",
+      "reason": "Preserve the source’s two repeated requests to wait, rather than adding a third. No five-second interval is specified.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R052",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 683,
+        "end_line": 683,
+        "body_paragraph": 338
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 683,
+        "end_line": 683,
+        "body_paragraph": 338
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 683,
+        "end_line": 683,
+        "body_paragraph": 338
+      },
+      "source_text": "「ロウアンさん、単刀直入でいこう。俺たちはあんたに酒は奢らない。ただ、あんたが酒を買うための報酬を支払える。仕事を引き受けてほしいんだ」",
+      "before": "“Rowan-san, let’s cut straight to the chase. We’re not buying you a drink. Instead, we can pay you enough coin to buy all the liquor you want. I need you to take a job for us.”",
+      "after": "“Rowan-san, let’s cut straight to the chase. We’re not buying you a drink. Instead, we can pay you coin to buy liquor. I need you to take a job for us.”",
+      "reason": "The offer is payment for liquor, without an unlimited-quantity promise.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R053",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 693,
+        "end_line": 693,
+        "body_paragraph": 343
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 693,
+        "end_line": 693,
+        "body_paragraph": 343
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 693,
+        "end_line": 693,
+        "body_paragraph": 343
+      },
+      "source_text": "「……やけに語気が荒い。兄さんたち、さては結構危うい立場かぁ？」",
+      "before": "“…Mighty rough edge to your voice there, boy. Don’t tell me you two are in some real hot water right now?”",
+      "after": "“…Mighty rough edge to your voice there, young fellow. Don’t tell me you two are in some real hot water right now?”",
+      "reason": "Retain the adult 兄さん address instead of a belittling boy.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R054",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 743,
+        "end_line": 743,
+        "body_paragraph": 368
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 743,
+        "end_line": 743,
+        "body_paragraph": 368
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 743,
+        "end_line": 743,
+        "body_paragraph": 368
+      },
+      "source_text": "宿代に関しては、同部屋となったフロップとミディアムの分も、スバルたち持ちという形ですでに支払いが済んでいる。",
+      "before": "As far as the inn went, Subaru had already paid the bill in advance for both rooms, covering Flop and Medium’s share as well.",
+      "after": "As far as the lodging went, Subaru’s group had already paid, covering Flop and Medium’s shares as well, since they were staying together.",
+      "reason": "Remove the unsupported two-room count while retaining that the siblings’ shared lodging has already been paid for.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R055",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 759,
+        "end_line": 759,
+        "body_paragraph": 376
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 759,
+        "end_line": 759,
+        "body_paragraph": 376
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 759,
+        "end_line": 759,
+        "body_paragraph": 376
+      },
+      "source_text": "「……妙な気配だ。さては兄さん、つけられてやがったな？」",
+      "before": "“…Funny presence out there. Don’t tell me you boys led a tail straight here?”",
+      "after": "“…Funny presence out there. Don’t tell me you, young fellow, were being followed?”",
+      "reason": "The address is singular 兄さん and the question concerns being tailed, not an accusation addressed to both men.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R056",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 761,
+        "end_line": 761,
+        "body_paragraph": 377
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 761,
+        "end_line": 761,
+        "body_paragraph": 377
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 761,
+        "end_line": 761,
+        "body_paragraph": 377
+      },
+      "source_text": "「――っ」",
+      "before": "“—Kh!”",
+      "after": "“—Hk!”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R057",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 767,
+        "end_line": 767,
+        "body_paragraph": 380
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 767,
+        "end_line": 767,
+        "body_paragraph": 380
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 767,
+        "end_line": 767,
+        "body_paragraph": 380
+      },
+      "source_text": "まさかではなく、やはりというべきだろう。ロウアンが感じ取った妙な気配、スバルをつけてきた存在というのは、路地でスバルを襲った敵だ。",
+      "before": "Not *don’t tell me*, and rather *just as I feared*. The sinister presence Rowan had picked up on—the tail that had followed Subaru here—was the very killer who had struck him down in the streets.",
+      "after": "Not *don’t tell me*, but rather *just as I feared*. The sinister presence Rowan had picked up on—the tail that had followed Subaru here—was the very killer who had struck him down in the streets.",
+      "reason": "Repair the English contrast between surprise and confirmation of a fear.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R058",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 771,
+        "end_line": 771,
+        "body_paragraph": 382
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 771,
+        "end_line": 771,
+        "body_paragraph": 382
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 771,
+        "end_line": 771,
+        "body_paragraph": 382
+      },
+      "source_text": "「いったい、誰に追われてる？」",
+      "before": "“Just who in the blazes have you got chasing you, boy?”",
+      "after": "“Just who in the blazes have you got chasing you?”",
+      "reason": "No form of address is present in this question.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R059",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 803,
+        "end_line": 803,
+        "body_paragraph": 398
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 803,
+        "end_line": 803,
+        "body_paragraph": 398
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 803,
+        "end_line": 803,
+        "body_paragraph": 398
+      },
+      "source_text": "「任せるも何も、僕は状況がよくわかっていないのだがね！　旦那くんと護衛くんは、いったい何と戦っているんだ？」",
+      "before": "“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and our new bodyguard fighting against, husband-kun?”",
+      "after": "“Leave it to him or not, I still have no idea what is going on here! Just what on earth are you and bodyguard-kun fighting against, husband-kun?”",
+      "reason": "Preserve Flop’s marked 護衛くん address rather than replacing it with an unmarked description.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R060",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 809,
+        "end_line": 809,
+        "body_paragraph": 401
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 809,
+        "end_line": 809,
+        "body_paragraph": 401
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 809,
+        "end_line": 809,
+        "body_paragraph": 401
+      },
+      "source_text": "ただし、相手が真っ向から乗り込んできたり、迎え撃つためにロウアンが外へ飛び出していったりといった展開ではない。",
+      "before": "Not with an assassin crashing through the window, nor with Rowan vaulting outside to intercept the stalker in the alley.",
+      "after": "Not with the enemy charging straight in, nor with Rowan rushing outside to intercept them.",
+      "reason": "The hypothetical actions do not specify a window entry or a stalker in the alley.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R061",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 829,
+        "end_line": 829,
+        "body_paragraph": 411
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 829,
+        "end_line": 829,
+        "body_paragraph": 411
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 829,
+        "end_line": 829,
+        "body_paragraph": 411
+      },
+      "source_text": "「い、いや、フロップさん、その人は……」",
+      "before": "“N-no, Flop-san, I really don’t think that guy is giving his name…”",
+      "after": "“N-no, Flop-san, that man is…”",
+      "reason": "Retain Subaru’s interrupted line rather than completing the explanation before the narration supplies it.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R062",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 837,
+        "end_line": 837,
+        "body_paragraph": 415
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 837,
+        "end_line": 837,
+        "body_paragraph": 415
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 837,
+        "end_line": 837,
+        "body_paragraph": 415
+      },
+      "source_text": "「――っ！　フロップさん！　離れろ！」",
+      "before": "“—Kh! Flop-san! Get back from him!”",
+      "after": "“—Hk! Flop-san! Get back from him!”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R063",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 839,
+        "end_line": 839,
+        "body_paragraph": 416
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 839,
+        "end_line": 839,
+        "body_paragraph": 416
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 839,
+        "end_line": 839,
+        "body_paragraph": 416
+      },
+      "source_text": "うつ伏せに倒れた男が、屈み込んだフロップの腕を掴んで体を起こそうとした。",
+      "before": "Sprawled face-down on the floor, the man lunged a hand out to clamp onto the crouching Flop’s forearm.",
+      "after": "Sprawled face-down on the floor, the man grabbed the crouching Flop’s arm and tried to pull himself up.",
+      "reason": "Restore the man’s completed grasp and attempt to rise; the draft changed it to a lunge to seize Flop.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R064",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 841,
+        "end_line": 841,
+        "body_paragraph": 417
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 841,
+        "end_line": 841,
+        "body_paragraph": 417
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 841,
+        "end_line": 841,
+        "body_paragraph": 417
+      },
+      "source_text": "瞬間、嫌な予感がしたスバルはフロップを後ろへ引き倒し、男から遠ざける。",
+      "before": "In that split second, a screaming premonition of dread made Subaru yank Flop violently backward by the collar, dragging him away from the man’s reach.",
+      "after": "In that split second, a screaming premonition of dread made Subaru pull Flop over backward, away from the man.",
+      "reason": "The source specifies pulling him over backward, with no collar grip or merely prospective reach.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R065",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 845,
+        "end_line": 845,
+        "body_paragraph": 419
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 845,
+        "end_line": 845,
+        "body_paragraph": 419
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 845,
+        "end_line": 845,
+        "body_paragraph": 419
+      },
+      "source_text": "「――ッッ！」",
+      "before": "“——Kkh!”",
+      "after": "“——Hkk!”",
+      "reason": "Carry the doubled glottal ッッ as Hkk while retaining both source dashes.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R066",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 861,
+        "end_line": 861,
+        "body_paragraph": 427
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 861,
+        "end_line": 861,
+        "body_paragraph": 427
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 861,
+        "end_line": 861,
+        "body_paragraph": 427
+      },
+      "source_text": "男の体が吹き飛んだカラクリは、おそらく火の魔石を持たされていたためだ。――あの苦しみ方を見ると、火の魔石は男の体内にあったのかもしれない。",
+      "before": "The mechanism that had blown the man’s body apart had almost certainly been an unstable fire magic stone. —And judging by how he had been groaning and swelling up right before detonation, the fire magic stone had likely been shoved inside his stomach.",
+      "after": "The mechanism that had blown the man’s body apart had probably been a fire magic stone he had been made to carry. —Judging by his agony, the fire magic stone might have been inside his body.",
+      "reason": "Restore the two levels of inference; instability, a stone forcibly shoved into his stomach, and swelling as evidence were additions. Preserve the externally imposed carrying expressed by 持たされていた.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R067",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 869,
+        "end_line": 869,
+        "body_paragraph": 431
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 869,
+        "end_line": 869,
+        "body_paragraph": 431
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 869,
+        "end_line": 869,
+        "body_paragraph": 431
+      },
+      "source_text": "消し飛び、爆心地となった店の中央、そこからたなびく煙を浴びた男たちが、その目や鼻を覆い、凄まじい苦痛を味わった絶叫を上げている。",
+      "before": "From the crater at the center of the tavern where the human bomb had gone off, thick clouds of acrid smoke were billowing outward; every man who breathed it in or got it in his eyes was clutching at his face and howling in excruciating torment.",
+      "after": "Smoke streamed from the blasted center of the tavern, the epicenter of the explosion; the men it washed over covered their eyes and noses and howled in excruciating torment.",
+      "reason": "Restore eyes and noses, without inventing a crater or a confirmed corrosive substance.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R068",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 879,
+        "end_line": 879,
+        "body_paragraph": 436
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 879,
+        "end_line": 879,
+        "body_paragraph": 436
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 879,
+        "end_line": 879,
+        "body_paragraph": 436
+      },
+      "source_text": "爆発した男と、その後の痛みを伴う煙。そのどちらも、店内の混乱を助長し、店外へ逃げるのを誘導しているように感じられたからだ。",
+      "before": "Because both the human bomb and the blinding, caustic smoke billowing in its wake felt deliberately engineered to sow panic inside the tavern and herd everyone out the front door.",
+      "after": "Because both the human bomb and the painful smoke billowing in its wake felt deliberately engineered to sow panic inside the tavern and herd everyone out the front door.",
+      "reason": "The source establishes painful/irritating smoke, not chemical corrosion.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R069",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 885,
+        "end_line": 885,
+        "body_paragraph": 439
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 885,
+        "end_line": 885,
+        "body_paragraph": 439
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 885,
+        "end_line": 885,
+        "body_paragraph": 439
+      },
+      "source_text": "「――ッ！？」",
+      "before": "“——Kh?!”",
+      "after": "“——Hk?!”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R070",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 887,
+        "end_line": 887,
+        "body_paragraph": 440
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 887,
+        "end_line": 887,
+        "body_paragraph": 440
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 887,
+        "end_line": 887,
+        "body_paragraph": 440
+      },
+      "source_text": "二つ目の爆発が発生し、入口に殺到した男たちがまとめて吹き飛ばされる。",
+      "before": "A second explosion tore through the front entrance, blowing the entire crowd of men packed in the doorway to pieces at once.",
+      "after": "A second explosion tore through the front entrance, blasting the entire crowd of men packed in the doorway off their feet at once.",
+      "reason": "吹き飛ばす describes the men being blown away, not specifically bodily dismemberment.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R071",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 899,
+        "end_line": 899,
+        "body_paragraph": 446
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 899,
+        "end_line": 899,
+        "body_paragraph": 446
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 899,
+        "end_line": 899,
+        "body_paragraph": 446
+      },
+      "source_text": "「――っ」",
+      "before": "“—Kh!”",
+      "after": "“—Hk!”",
+      "reason": "Carry the source’s glottal choke with the scoped Hk form, rather than Kh.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R072",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 903,
+        "end_line": 903,
+        "body_paragraph": 448
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 903,
+        "end_line": 903,
+        "body_paragraph": 448
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 903,
+        "end_line": 903,
+        "body_paragraph": 448
+      },
+      "source_text": "彼は男たちを苦しめた煙を吸わないよう、姿勢を低くしろと手で示し、",
+      "before": "Motioning with his free hand for them to stay low beneath the caustic smoke tormenting the others, Rowan barked over the roar of the flames:",
+      "after": "Motioning with his free hand for them to stay low beneath the smoke tormenting the others, Rowan barked over the roar of the flames:",
+      "reason": "The source does not establish caustic chemistry.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R073",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 925,
+        "end_line": 925,
+        "body_paragraph": 459
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 925,
+        "end_line": 925,
+        "body_paragraph": 459
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 925,
+        "end_line": 925,
+        "body_paragraph": 459
+      },
+      "source_text": "あれだって、相当数の人間が巻き込まれていたはずだ。ならば、周囲の被害を顧みない手合いであると、もっと真剣に考えるべきだった。",
+      "before": "That stunt alone must have maimed or killed any number of innocent bystanders. Which meant Subaru should have realized from the start that he was dealing with someone who cared nothing for collateral damage.",
+      "after": "That stunt alone must have caught a considerable number of people in its path. Which meant Subaru should have taken more seriously that he was dealing with someone who cared nothing for collateral damage.",
+      "reason": "The source infers many people were caught up and says he should have considered the danger more seriously; it does not specify their injuries or say he should have known from the start.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R074",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 943,
+        "end_line": 943,
+        "body_paragraph": 468
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 943,
+        "end_line": 943,
+        "body_paragraph": 468
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 943,
+        "end_line": 943,
+        "body_paragraph": 468
+      },
+      "source_text": "走った銀色の光が、閉ざされた扉を一刀の下に切り捨てた。",
+      "before": "The streak of silver light clove the barred wooden door cleanly in two with a single stroke.",
+      "after": "The streak of silver light clove the closed wooden door cleanly in two with a single stroke.",
+      "reason": "At this point the door is known to be closed, not specifically barred.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R075",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 945,
+        "end_line": 945,
+        "body_paragraph": 469
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 945,
+        "end_line": 945,
+        "body_paragraph": 469
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 945,
+        "end_line": 945,
+        "body_paragraph": 469
+      },
+      "source_text": "それは、スバルの知る居合に近い剣技。思わず見惚れるほどの一刀を放ちながら、しかしロウアンはそれを誇らず、扉の残りを蹴破る。",
+      "before": "It was a quick-draw sword technique straight out of the *iaijutsu* Subaru knew from back home. Having unleashed a cut breathtaking enough to steal the eye, Rowan did not pause to admire his handiwork, driving a boot straight into the bisected door to kick the pieces outward.",
+      "after": "It was a quick-draw sword technique much like the *iaijutsu* Subaru knew from back home. Having unleashed a cut breathtaking enough to steal the eye, Rowan did not pause to admire his handiwork, driving a boot straight into the bisected door to kick the pieces outward.",
+      "reason": "The technique is described as close to the iai Subaru knows, rather than identified as exactly that technique.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R076",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 963,
+        "end_line": 963,
+        "body_paragraph": 478
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 963,
+        "end_line": 963,
+        "body_paragraph": 478
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 963,
+        "end_line": 963,
+        "body_paragraph": 478
+      },
+      "source_text": "そして入口を塞ぎ、裏口も何らかの方法で封鎖。その封鎖を突破して、スバルたちは裏口から逃れるわけだが――、",
+      "before": "With the front entrance collapsed in rubble, the back door had been barred shut from the outside as well. And when someone inside cut through that barred back door to escape into the rear alley—",
+      "after": "With the front entrance blocked, the back door had been sealed by some means as well. They were breaking through that seal to escape out the back—but…",
+      "reason": "Preserve the unspecified sealing method and the group’s intended escape; barred from outside was an invented mechanism.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R077",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 969,
+        "end_line": 969,
+        "body_paragraph": 481
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 969,
+        "end_line": 969,
+        "body_paragraph": 481
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 969,
+        "end_line": 969,
+        "body_paragraph": 481
+      },
+      "source_text": "周到な相手であれば、攻撃の手を緩めることなどありえないのではないかと。その違和感を伝えるべく、スバルはロウアンを呼んだ。返事はなかった。",
+      "before": "That an enemy this methodical would never leave the only remaining exit unwatched. To voice that fatal realization, Subaru called out Rowan’s name. No answer came back.",
+      "after": "That an enemy this methodical would never ease up on the attack. To voice that unease, Subaru called out Rowan’s name. No answer came back.",
+      "reason": "Subaru anticipates no letup in attack; he does not yet formulate a specific only-exit ambush in the source.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R078",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 983,
+        "end_line": 983,
+        "body_paragraph": 488
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 983,
+        "end_line": 983,
+        "body_paragraph": 488
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 983,
+        "end_line": 983,
+        "body_paragraph": 488
+      },
+      "source_text": "だが、それもできなかった。炎の向こうから振るわれた一撃が、大きく息を吸った店主の胸に突き刺さり、その上半身を容赦なくひっぺがす。胸が強引にめくられ、内側の骨や内臓をばらまいて転がった店主が、炎の中にゴロゴロと転がった。",
+      "before": "He never got the scream out. Swung from just beyond the veil of smoke and fire in the doorway, a heavy blade buried itself deep into the barkeep’s chest and ripped upward without mercy. With his ribcage wrenched violently open, spilling shattered bone and entrails across the floorboards, the barkeep went tumbling head over heels into the flames.",
+      "after": "He never got the scream out. A blow from beyond the flames pierced the barkeep’s chest as he drew a deep breath and tore his upper body open without mercy. His chest was wrenched open, spilling bones and entrails as he tumbled into the flames.",
+      "reason": "Restore the inhalation and keep the blow unidentified until the axe is revealed; remove the added upward blade trajectory and shattered-bone detail.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R079",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 989,
+        "end_line": 989,
+        "body_paragraph": 491
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 989,
+        "end_line": 989,
+        "body_paragraph": 491
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 989,
+        "end_line": 989,
+        "body_paragraph": 491
+      },
+      "source_text": "立ち込める黒煙、炎の向こうからゆっくりと何かが姿を見せる。",
+      "before": "Through the rolling black smoke and roaring flames, a figure stepped slowly into the doorway.",
+      "after": "Through the rolling black smoke and roaring flames, something slowly came into view.",
+      "reason": "The source first presents something unidentified, then identifies the male silhouette in the next paragraph.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R080",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 991,
+        "end_line": 991,
+        "body_paragraph": 492
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 991,
+        "end_line": 991,
+        "body_paragraph": 492
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 991,
+        "end_line": 991,
+        "body_paragraph": 492
+      },
+      "source_text": "切り裂かれ、蹴破られた扉を乗り越えて姿を見せたのは、その顔に濡らした布を巻きつけた男の人影だった。",
+      "before": "Stepping over the bisected remnants of the kicked-out back door was the silhouette of a man with a wet cloth wrapped around the lower half of his face.",
+      "after": "Stepping over the bisected remnants of the kicked-out back door was the silhouette of a man with a wet cloth wrapped around his face.",
+      "reason": "The source does not specify that only the lower face is wrapped.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R081",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 993,
+        "end_line": 993,
+        "body_paragraph": 493
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 993,
+        "end_line": 993,
+        "body_paragraph": 493
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 993,
+        "end_line": 993,
+        "body_paragraph": 493
+      },
+      "source_text": "男はその手に長柄の斧を握りしめており、それがロウアンの頭を砕き、店主を即死させたのだとスバルは理解する。だが、理解はそこまでだ。",
+      "before": "Gripped tightly in the man’s hands was a long-hafted battle-axe—the very weapon, Subaru realized, that had crushed Rowan’s skull and butchered the barkeep in a single swing. And that was as far as Subaru’s comprehension could go.",
+      "after": "Gripped tightly in the man’s hands was a long-hafted battle-axe—the very weapon, Subaru realized, that had crushed Rowan’s skull and killed the barkeep instantly. And that was as far as Subaru’s comprehension could go.",
+      "reason": "The source states the barkeep’s immediate death, not that both victims were struck with a single swing.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R082",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 999,
+        "end_line": 999,
+        "body_paragraph": 496
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 999,
+        "end_line": 999,
+        "body_paragraph": 496
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 999,
+        "end_line": 999,
+        "body_paragraph": 496
+      },
+      "source_text": "容赦なく、次々と酒場の人間を惨殺した悪しき輩を憎むように。",
+      "before": "Staring in righteous hatred at the butcher who had slaughtered everyone in the tavern without a shred of mercy.",
+      "after": "As though he hated the villain who had mercilessly slaughtered the people in the tavern one after another.",
+      "reason": "Restore the narrator’s ように qualification; the draft directly assigned righteous hatred and implied everyone had died.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R083",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 1041,
+        "end_line": 1041,
+        "body_paragraph": 517
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 1041,
+        "end_line": 1041,
+        "body_paragraph": 517
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 1041,
+        "end_line": 1041,
+        "body_paragraph": 517
+      },
+      "source_text": "と、血を吐くようなスバルの絶叫に、最後に男が応じる。",
+      "before": "To Subaru’s blood-vomiting scream, the man finally spoke at the very end.",
+      "after": "At last the man answered Subaru’s scream, which sounded as though he were coughing up blood.",
+      "reason": "Restore 血を吐くような as a comparison, not literal blood vomiting.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R084",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 1045,
+        "end_line": 1045,
+        "body_paragraph": 519
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 1045,
+        "end_line": 1045,
+        "body_paragraph": 519
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 1045,
+        "end_line": 1045,
+        "body_paragraph": 519
+      },
+      "source_text": "その声を、どこかで聞いたものと照合しようとして。",
+      "before": "Even as his brain raced to match that voice to the face he had heard it from before—",
+      "after": "Even as his brain tried to match that voice to one he had heard somewhere before—",
+      "reason": "The recollection is of a voice heard somewhere before, not an explicitly remembered face.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R085",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 1049,
+        "end_line": 1049,
+        "body_paragraph": 521
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 1049,
+        "end_line": 1049,
+        "body_paragraph": 521
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 1049,
+        "end_line": 1049,
+        "body_paragraph": 521
+      },
+      "source_text": "それより早く、振り下ろされる斧の一撃がスバルの頭蓋を割った。",
+      "before": "Faster than the name could surface, the downward-cleaving axe split Subaru’s skull in two.",
+      "after": "Before he could do so, the downward-cleaving axe split Subaru’s skull.",
+      "reason": "The source establishes a split skull without specifying complete bisection. The source interrupts the attempt to match the voice, without specifically saying a name was about to surface.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    },
+    {
+      "id": "Q017-R086",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch017_jp.md",
+        "start_line": 1051,
+        "end_line": 1051,
+        "body_paragraph": 522
+      },
+      "input": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/draft.md",
+        "start_line": 1051,
+        "end_line": 1051,
+        "body_paragraph": 522
+      },
+      "output": {
+        "path": "translations/work/Q20261112-arc07_ch017-repair/repair-stage1.md",
+        "start_line": 1051,
+        "end_line": 1051,
+        "body_paragraph": 522
+      },
+      "source_text": "小さな硬い音が、した。",
+      "before": "A small, hard click echoed inside his head.",
+      "after": "A small, hard click echoed.",
+      "reason": "The small hard sound has no specified location; retain the parallel to the earlier unexplained sound.",
+      "resolution": "repaired_in_candidate",
+      "unresolved": false
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": {
+    "normalization_check_runs": 2,
+    "initial_check": {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch017-repair --normalize",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_changed_bytes": false
+    },
+    "final_check": {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch017-repair --normalize",
+      "exit_code": 0,
+      "stdout": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "stderr": "",
+      "candidate_sha256_before_normalize": "5c7f86ca2a1ebf7c8b3c760e9db7dc0138793275e6dbb560ce7b16981d765683",
+      "candidate_sha256_after_normalize": "5c7f86ca2a1ebf7c8b3c760e9db7dc0138793275e6dbb560ce7b16981d765683",
+      "normalization_changed_bytes": false,
+      "temporary_reviewed_removed": true
+    },
+    "draft_sha256_before": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+    "draft_sha256_after": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
+    "draft_byte_identity": true,
+    "source_hash_matches_frozen": true,
+    "reference_hash_matches_frozen": true,
+    "read_profile_hashes_match_frozen": true,
+    "run_metadata_hash_unchanged": true,
+    "temporary_reviewed_absent": true
+  },
+  "verification_scope": {
+    "review": "Complete English-first read, followed by complete Japanese comparison with the frozen references; exact changed paragraphs rechecked after editing.",
+    "knowledge_boundary": "No later chapter prose, historical translations, evaluation candidates or benchmark prose was consulted. No identity was supplied for the attacker; the source’s interrupted voice-recognition ending remains interrupted.",
+    "external_reference_lookups": [],
+    "independent_polishing_phase": false,
+    "acceptance_performed": false,
+    "commits_created": false,
+    "limitations": [
+      "The mechanical command returned an empty checks array and explicitly does not measure semantic accuracy.",
+      "This report records the repairer’s comparison only; the separate fresh review of the exact candidate remains outside this worker task.",
+      "The frozen writer-profile hash is reported from run.json, without reading that profile, as required by the reading scope."
+    ]
+  }
+}

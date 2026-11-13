@@ -16,9 +16,9 @@ Looking ahead at the inspection being conducted at the entrance to the city, Sub
 
 Encircled on all four sides by defensive walls, Guaral restricted entry and exit through two grand main gates, one to the east and one to the west. The checkpoint was permanently stationed at the main gate, where even from a distance burly gate guards could be seen glaring out with stern, forbidding faces.
 
-*“One look at us and anyone’d know we’re Shudraq. Can’t go in with you lot, though long as you ain’t carryin’ anything shady, you’ll be fine, would you.”*
+*“One look at us and anyone’d know we’re Shudraq. Can’t go in with you lot, though long as you ain’t carryin’ anything shady, you’ll be fine.”*
 
-*“Just don’t fidget around and walk in tall and prouud. Protect Rem and Louis nice and propeeer.”*
+*“Just don’t fidget around and walk in tall and prouuud. Protect Rem and Louis nice and propeeer.”*
 
 Those had been the parting words of Kuna and Holly before they split up outside the city.
 
@@ -86,7 +86,7 @@ In the first place, the only time Subaru, Rem, and Louis had traveled strictly b
 
 Ever since then—at the imperial soldiers’ camp, at the Shudraq settlement, and along the trail here to Guaral—there had always been locals who knew the Empire traveling alongside them.
 
-He had not been on friendly terms with all of them, yet at the very least, they had not been flying blind.
+He had not been on friendly terms with all of them, yet at the very least, he had not felt quite so alone.
 
 “From here on out, though, it’s a different story.”
 
@@ -100,7 +100,7 @@ From this point forward, the three of them had to walk the uncharted territory o
 
 Shaking his head, Subaru considered the broader state of affairs inside the Empire.
 
-Before they parted ways, Abel had explained his own circumstances—that he had been driven from the Emperor’s throne. If that account was true, the Empire currently stood right on the brink of civil war.
+Before they parted ways, Abel had explained his own circumstances—that he had been driven from the Emperor’s throne. If that account was true, the Empire was now right in the midst of internal strife.
 
 Abel had said that the Emperor’s absence was being kept hidden from the general public, yet secrets had a way of leaking, and an atmosphere of unrest always spread through the air.
 
@@ -134,11 +134,11 @@ Which meant they simply needed not to go through on their own.
 
 “In other words…”
 
-“It’s time for Number One of Natsuki Subaru’s One Hundred and Eight Special Skills—*Reliance on Others*—to shine!”
+“It’s time for one of Natsuki Subaru’s one hundred and eight special skills—*Reliance on Others*—to shine!”
 
 Flashing a grin and a thumbs-up, Subaru delivered his answer.
 
-In response, even though neither of them could see the other’s face, Subaru distinctly felt Rem grimace right through the frame against his back.
+In response, even though neither of them could see the other’s face, Subaru felt as though he could sense Rem grimacing through the frame against his back.
 
 ***
 
@@ -160,7 +160,7 @@ Galling as it was to admit, the fact remained that Louis’s presence had genuin
 
 Taking in the atmosphere of the streets, Subaru compared it against the towns of the Kingdom of Lugunica in his head.
 
-The townscape most familiar to Subaru was Kostuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.
+The townscape that had left the strongest impression on Subaru was Kostuul near the new Roswaal Mansion, and crossing the border into a different country clearly made for a stark change of scenery.
 
 Distinct as the Royal Capital, Kostuul, and Priestella were from one another, they all shared an underlying atmosphere unique to the Kingdom. Here in Guaral, that shared feel was entirely absent.
 
@@ -200,7 +200,7 @@ Lifting her brows slightly, her pale-blue eyes held a mixture of surprise and fa
 
 As noted earlier, every place and situation Rem had experienced up to now had been an extreme exception to normal life.
 
-Without her *Memories*, Rem had no recollection of ever having lived alongside ordinary people in a town. Her days with Subaru, Louis, and the People of Shudraq made up the entirety of her lived experience.
+Without her *Memories*, Rem had no recollection of ever having lived with anyone. Her days with Subaru, Louis, and the People of Shudraq made up the entirety of her lived experience.
 
 “————”
 
@@ -208,7 +208,7 @@ Watching Rem narrow her eyes as she took in the bustling street, Subaru closed o
 
 For now, he folded up the empty carrying frame and waited until her initial wonder settled down.
 
-—As a city, Guaral could hardly be called overflowing with festive cheer.
+—As a city, Guaral could hardly be called brimming with life.
 
 Between the long inspection queue at the gate and the rugged, dark-toned buildings lining the streets, the city was far removed from any glamorous impression. Its population was perhaps several thousand people in all.
 
@@ -234,11 +234,11 @@ And all of that good fortune was thanks to Rem’s quick thinking back at the ga
 
 Shifting instantly from the soft gaze she had turned on the streetscape, Rem’s sharp look made Subaru clutch his chest.
 
-Right behind Subaru’s group, accompanied by the slow, heavy creak of wooden wheels, an ox-cart—a farrow cart drawn by a sturdy draft bull known as a *farrow*—came rolling through the gate.
+Right behind Subaru’s group, accompanied by the slow, heavy creak of wooden wheels, an ox-cart—a farrow cart drawn by a sturdy draft ox known as a *farrow*—came rolling through the gate.
 
 A *farrow* was a domesticated beast of burden, much like a ground dragon or a giant hound known as a *liger*.
 
-Like ground dragons and ligers, they were commonly hitched to carts to haul heavy cargo. Because their walking pace was slow and they lacked the Divine Protection of Wind Avoidance possessed by ground dragons, they were generally used for short-haul transport in and around cities.
+Like ground dragons and ligers, they were commonly hitched to carts to haul heavy cargo. Because their walking pace was slow and they lacked the Divine Protection of Wind Avoidance possessed by ground dragons, he had heard that they were generally used within cities.
 
 And then—
 
@@ -264,9 +264,9 @@ Before Subaru’s eyes, the young man smoothed a hand over his long bangs once m
 
 “An-chan, an-chan, I’m standing right here and I can hear every word!”
 
-“Hahaha, I wasn’t trying to keep you from hearing it, sister mine! Never underestimate the volume of your brother’s voice!”
+“Hahaha, I wasn’t trying to keep you from hearing it, sister of mine! Never underestimate the volume of your brother’s voice!”
 
-The one on the receiving end of Flop’s cheerfully shameless declaration was a tall young woman walking right alongside the slow-moving farrow cart.
+The one on the receiving end of Flop’s somewhat off-the-point reply was a tall young woman walking right alongside the slow-moving farrow cart.
 
 Sharing the exact same golden hair color and strikingly similar features as Flop, she was a tall woman dressed in an outfit that boldly bared her shoulders and legs, her voluminous hair parted into numerous distinct tails in an eye-catching style.
 
@@ -304,7 +304,7 @@ That had been the number-one criterion Subaru looked for when choosing someone t
 
 “All those hours talking shop with Otto and Anastasia-san really paid off here…”
 
-His close friend Otto, and Anastasia, with whom he had shared a long journey. —Though the latter had actually been Echidna playacting the part rather than Anastasia herself, her grasp of mercantile thinking had been indistinguishable from the genuine article.
+His close friend Otto, and Anastasia, with whom he had shared a long journey. —Though the latter had actually been Echidna playacting the part rather than Anastasia herself, her knowledge should have been on a par with the genuine article’s.
 
 Schooled primarily by those two, Subaru held a certain baseline trust in merchants as a breed.
 
@@ -318,7 +318,7 @@ And the bargaining chip that had strongly piqued their interest had been—
 
 “Still, are you really sure this carrying frame is enough in return? Sure, I put a little ingenuity into building it, except it’s homemade through and through, you know?”
 
-“Its rustic charm is undeniable, yes! However, its collapsible construction and the clever way it distributes weight for carrying caught my eye. It should prove quite handy for hauling heavy merchandise on foot, wouldn’t you say?”
+“I can’t deny it’s rustic, yes! However, its collapsible construction and the clever features that make it portable caught my eye. It should prove quite handy for hauling heavy merchandise on foot, wouldn’t you say?”
 
 “…Well, as long as you’re happy with the trade, Flop-san, I’ve got no complaints.”
 
@@ -332,7 +332,7 @@ The sole condition the O’Connell siblings had named for their cooperation was 
 
 Upon spotting the frame carrying Rem, Flop had admired its unusual and clever construction, promising on the spot to vouch for them at the checkpoint in exchange for it.
 
-Since Subaru had honestly braced himself to have to offer up the witchbeast horn as collateral, the condition had almost felt like an anticlimax.
+Since Subaru had honestly braced himself to have to offer up the witchbeast horn as part of the bargain, the condition had almost felt like an anticlimax.
 
 “Once we got into town, I was planning to build a better one out of proper materials anyway—and at worst, there was a decent chance Rem wouldn’t agree to ride in it anymore.”
 
@@ -342,7 +342,7 @@ Since Subaru had honestly braced himself to have to offer up the witchbeast horn
 
 Leaning on her cane, Rem quietly poked at the subject of the Witch’s lingering scent.
 
-Still, the fact that she had endured that scent in silence throughout the four-day march and only brought it up after they safely reached their destination was a mercy in itself.
+Still, the fact that she had endured that scent in silence throughout the journey and only brought it up after they safely reached their destination was a mercy in itself.
 
 Watching that exchange between Subaru and Rem, Flop shrugged his shoulders with a theatrical “Tut-tut, now that won’t do.” While his gesture practically radiated mock dismay, there was a specific reason behind his commentary.
 
@@ -372,7 +372,7 @@ That cover story had been born when the siblings asked about their relationship 
 
 He *had* prepared a cover story in advance, only for it to get shot down immediately.
 
-“I never dreamed our cover story as traveling brother and sister would get seen through in one second flat…”
+“I never dreamed our cover story as traveling brother and sister wouldn’t be believed…”
 
 “Flop-san and Medium-san are actual traveling siblings themselves, and the two of them look remarkably alike. Between me, you, and this child, claiming to be siblings was a stretch from the very start, you know.”
 
@@ -380,7 +380,7 @@ Against merchants who made their living navigating a world of truths and falseho
 
 Though in fairness, the one who had blown the sibling cover story wide open had been Medium, loudly declaring, *“They don’t look alike at all, an-chan!”*
 
-In any event, defeated by her sharp eyes, the grand epic backstory Subaru had prepared spinning off from the sibling premise—traveling from their hometown to a distant mountain to cast a cursed ring into the fires—had been canceled before episode one.
+In any event, defeated by her sharp eyes, the grand epic backstory Subaru had prepared spinning off from the sibling premise—traveling from their hometown to a distant mountain to throw away a cursed ring—had been canceled.
 
 Stymied by that sudden derailment, Subaru had fumbled for a backup answer—and what had saved him from that jam was Rem’s quick-witted interjection: *“I am his wife.”*
 
@@ -392,9 +392,9 @@ Stymied by that sudden derailment, Subaru had fumbled for a backup answer—and 
 
 Having her head stroked by Rem, Louis let out a small, ticklish coo.
 
-Louis’s harmless-looking demeanor and gestures had also played no small part in keeping Flop and Medium from viewing Subaru’s group with suspicion.
+Louis’s harmless-looking demeanor and gestures also seemed to be one reason Flop and Medium had not viewed Subaru’s group with suspicion.
 
-Sanpaku-eyed Subaru aside, an injured Rem walking with a cane and a defenseless little girl like Louis hardly looked like a band of ne’er-do-wells sneaking into the city to cause trouble.
+Sanpaku-eyed Subaru aside, Rem, who had trouble walking, and a defenseless little girl like Louis hardly looked like a band of ne’er-do-wells sneaking into the city to cause trouble.
 
 “Why…”
 
@@ -466,7 +466,7 @@ Given their situation, splurging was best avoided, yet he wrote this off as a ne
 
 *“Whenever you’re staying overnight somewhere, it’s best to cross cheap inns and sleeping rough right off your list. Folks with the strength to defend themselves like Emilia-sama or Garfiel are one thing, whereas people like you and me, Natsuki-san, are prime targets for anyone looking to try something shady.”*
 
-That had been one of the pieces of advice Otto had shared back when they were shooting the breeze in his room.
+If he remembered right, that had been one of the pieces of advice Otto had shared while Subaru was venting in his room.
 
 Thinking about it calmly, it was basic common sense, though when travel funds ran low, safety was always the first thing people were tempted to skimp on.
 
@@ -480,13 +480,13 @@ Grumbling to himself, Subaru rolled onto his side on the bed and glared at the w
 
 On the other side of that wall, in the adjoining room, Rem and Louis were staying together. —When they checked into the inn here in Guaral, splitting the rooms by gender had been the natural decision, yet Subaru remained deeply uneasy about the arrangement.
 
-Late in the game though it was, Subaru’s suspicion and wariness toward Louis had not gone away. Leaving Rem alone in a room with Louis where Subaru could not keep an eye on them went against every instinct he had.
+Late in the game though it was, Subaru’s suspicion and wariness toward Louis had not gone away. Leaving Rem in a room with Louis where Subaru could not keep an eye on them went against every instinct he had.
 
 Still, Rem had flatly vetoed the suggestion of all three of them sharing a single room. Which had left no choice except to settle on this arrangement—
 
 “My, my, husband-kun! Looking wonderfully melted into the mattress there, aren’t you? Splendid, splendid!”
 
-Strolling into the inn room a few minutes behind him with that cheerful greeting was Flop.
+Strolling into the inn room behind him with that cheerful greeting was Flop.
 
 Tossing his travel bag onto the other bed across from the one Subaru was sprawled on, he smoothed down his long bangs and flashed a wink.
 
@@ -496,7 +496,7 @@ They had rented this twin room from the start with the plan of Flop and Subaru s
 
 “Uh, sorry again. Owing you guys for everything from top to bottom…”
 
-“Think nothing of it! You protected yourself and yours through wit. The imperial maxim *‘Let the citizens of the Empire be strong’* does not apply solely to those who stand by martial might alone!”
+“Think nothing of it! You protected yourself through wit. The imperial maxim *let the people of the Empire be mighty* does not apply solely to those who stand by martial might alone!”
 
 “…Hearing you say that takes a load off my mind.”
 
@@ -512,7 +512,7 @@ The witchbeast horn Louis had carried on her back was already out of their hands
 
 Following Kuna and Holly’s advice, they had cashed it in at a trading house here in Guaral—and for the price negotiations, Flop had tagged along of his own accord and stepped in on their behalf.
 
-The fierce haggling match that had unfolded between Flop and the shopkeeper had been like watching a high-stakes courtroom battle in a language Subaru barely spoke.
+The fierce haggling match that had unfolded between Flop and the shopkeeper had been like a courtroom battle to someone with no knowledge of the law: the intensity was about all Subaru could grasp.
 
 Thanks to Flop’s intervention, however, the witchbeast horn had been converted cleanly into imperial gold coins.
 
@@ -530,7 +530,7 @@ While his unfiltered way of speaking looked liable to stir up needless friction 
 
 And since Subaru himself had just been saved by that exact approach, he could only tip his hat to the man.
 
-“Still, you’ve just come off a long journey carrying your wife on your back, haven’t you? Why not get a good night’s sleep today and save that errand we discussed for tomorrow?”
+“Still, you’ve just come off a long journey carrying the missus on your back, haven’t you? Why not get a good night’s sleep today and save that errand we discussed for tomorrow?”
 
 “That’s a super tempting offer, except… I’ll pass on resting. We need to reach our destination even a single day sooner, so we can’t afford to waste any time.”
 
@@ -538,7 +538,7 @@ Torn by the siren song of the soft mattress beneath him, Subaru forcibly peeled 
 
 Seeing Subaru hop down from the bed with those words, Flop puffed out his chest with a hearty “Grand indeed!”
 
-“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for your wife, husband-kun!”
+“That is a fine spirit you have there! For the sake of someone precious, there are times when a man must force his heavy legs to keep moving. Just as I do for my sister, and just as you do for the missus, husband-kun!”
 
 “When you praise me that hard, it actually makes me squirm a little! …So, could I ask you to show me the way?”
 
@@ -582,7 +582,7 @@ Waving through the doorway to Medium, who was playfully wrestling with Louis as 
 
 “Medium-san, I’m counting on you to watch these two. If the kid causes any trouble, don’t hold back—give her a good whack.”
 
-“Wait, for real~? A whack from my fist hurts like crazy, you know?”
+“Wait, for real~? My knuckle rap hurts like crazy, you know?”
 
 “Yeah, unless it hurts, she won’t learn her lesson.”
 
@@ -600,19 +600,19 @@ He was already leaning heavily enough on Flop and Medium as it was.
 
 Piling any more worry or burden onto them was the last thing he wanted to do.
 
-“Even if *Reliance on Others* is Number One of my One Hundred and Eight Special Skills, there’s a limit to how far I can push it.”
+“Even if *Reliance on Others* is one of my one hundred and eight special skills, there’s a limit to how far I can push it.”
 
-“Come now, so long as you aren’t asking to be carried hand and foot the whole way, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the Imperial Way!”
+“Come now, so long as you aren’t leaving every last thing to others, leaning on others is no mistake at all! My sister and I travel as a pair, and each of us makes up for what the other lacks. Without that partnership, both my sister and I could easily perish on account of our respective blind spots. That, too, is the imperial way!”
 
-“The Imperial Way…”
+“The imperial way…”
 
-Waving a hand airily before smoothing down his bangs, Flop casually dropped the phrase *the Imperial Way*, which settled with a heavy thud in Subaru’s chest.
+Waving a hand airily before smoothing down his bangs, Flop casually dropped the phrase *the imperial way*, which settled with a heavy thud in Subaru’s chest.
 
-That, more than anything else, was the source of the formless dread Subaru had been feeling ever since arriving in this country—the clash of fundamental values.
+That was probably the very source of the formless dread Subaru had been feeling ever since arriving in this country—the clash of fundamental values.
 
 In that sense, Flop’s way of thinking was easy for Subaru to understand and felt close to his own. At the same time, it stood in stark contrast to every other impression Subaru had formed of the Vollachian Empire so far.
 
-“Not everyone can adapt to a martial, blood-and-iron way of life! What matters is finding one’s own way to make peace with the framework one is given.”
+“Not everyone can adapt to a martial way of life! What matters is finding one’s own way to make peace with the framework one is given.”
 
 “Finding a way to make peace with it, huh.”
 
@@ -620,7 +620,7 @@ In that sense, Flop’s way of thinking was easy for Subaru to understand and fe
 
 “————”
 
-“Mark my words well, husband-kun: the reason my sister and I, and you and your wife, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”
+“Mark my words well, husband-kun: the reason my sister and I, and you and the missus, have survived down to this very day is that we have won every single battle brought to our doorstep! —How about that? That makes me a true man of the Empire too, wouldn’t you say?”
 
 Turning a warm grin toward Subaru, Flop’s profile practically invited applause.
 
@@ -628,9 +628,9 @@ Staring at him for a long beat, Subaru felt as though he had just received an un
 
 He had almost begun to fear that here in the Empire, that way of thinking had no place whatsoever.
 
-“So it’s not all hopeless bloodthirsty madness out here, huh.”
+“So it’s not all hopeless out here, huh.”
 
-“Mind you, when most people speak of the Imperial Way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the buzzing of a weakling’s wings. It is by no means the mainstream view!”
+“Mind you, when most people speak of the imperial way, they really do mean raw martial brawn! Even this philosophy of mine gets laughed off by most as the wingbeat of a weak little bug. It is by no means the mainstream view!”
 
 Beside a heartened Subaru, Flop made sure to caution him against getting overly optimistic.
 
@@ -668,7 +668,7 @@ Good as they were for hauling heavy freight, however, their slow pace made them 
 
 Subaru’s brow twitched upward, though Flop—seemingly oblivious to the sharpness of Subaru’s reaction—folded his arms with a “Quite so.”
 
-“In the Empire, embers of unrest are always smoldering somewhere or other year-round, except this time there are concerns those embers could flare into a wider blaze. Since I have no wish to worry your wife, I’m mentioning this strictly to your ears alone.”
+“In the Empire, embers of unrest are always smoldering somewhere or other year-round, except this time there are concerns those embers could flare into a wider blaze. Since I have no wish to worry the missus, I’m mentioning this strictly to your ears alone.”
 
 “Appreciate the consideration. …By the way, does that unrest have anything to do with the Emperor?”
 
@@ -688,35 +688,35 @@ As though surprised by the unexpected angle of the question, Flop widened his ey
 
 “Huh?”
 
-While Flop cheerfully joked that quietly smoldering embers were the natural state of his homeland, something in his words snagged hard in Subaru’s mind.
+Flop cheerfully joked that quietly smoldering embers were the natural state of his homeland.
 
-—Specifically, the part about the Emperor personally taking command in the capital.
+Yet something in his words snagged hard in Subaru’s mind—the part about the Emperor personally taking command.
 
-“Wait—the Emperor himself is in the imperial capital handling the trouble right now?”
+“Wait—the Emperor himself is trying to handle the trouble in the imperial capital?”
 
-“When unrest stirs right at the foot of his own throne… in the most literal sense, His Excellency naturally moves in person! Indeed, an official proclamation was just issued declaring that no mercy will be shown to anyone seeking to capitalize on the disturbance.”
+“When unrest stirs right at the foot of his own throne… in the most literal sense, His Excellency would naturally take action! Indeed, an official proclamation was issued declaring that no mercy will be shown to anyone seeking to capitalize on the disturbance.”
 
 “An official proclamation from the Emperor…”
 
 There was not the slightest ring of falsehood in Flop’s matter-of-fact explanation.
 
-In the first place, Flop had zero reason to lie to Subaru about current events in the imperial capital, which meant he was repeating what was accepted as fact throughout the country.
+In the first place, Flop had zero reason to lie to Subaru about current events in the imperial capital, so at least he must have been telling Subaru what he himself believed to be true.
 
 And if so, that left Subaru with a massive contradiction.
 
-“If that bastard Abel is really the Emperor, then who issued that proclamation in the capital…?”
+“If that bastard Abel is really the Emperor, then he’s the one who issued that proclamation…?”
 
-—No, the timing made no sense if it had come from Abel.
+—No, the timing seemed off.
 
-Of course, issuing a written proclamation in the Emperor’s name was something a minister could easily pull off even in the Emperor’s absence. First and foremost, if Abel’s story was true, the ones currently occupying the imperial palace were the very conspirators who had ousted him.
+Of course, even without the Emperor himself present, perhaps a minister could issue a proclamation in his name, in a sort of “My secretary did it” arrangement. First and foremost, if Abel’s story was true, the ones currently occupying the imperial palace were the very conspirators who had ousted him.
 
-Trampling over any respect for the Emperor to use his name and seal as they pleased would be child’s play for them.
+Trampling over any respect for the Emperor, they would use his name or do whatever else they wanted.
 
 Still—
 
 “I’d better keep the possibility that Abel is just a delusional lunatic in the back of my head, too.”
 
-Taking everything one heard at face value was a surefire way to sink in rough seas.
+Taking everything one saw at face value was a surefire way to sink in rough seas.
 
 Not that this was the open ocean, or even perpetually storm-tossed, yet keeping that level of skepticism was the mindset Subaru wanted to maintain while navigating the Empire.
 
@@ -744,7 +744,7 @@ Watching the merchant’s earnest demonstration, Subaru held his breath for a be
 
 “You don’t have to apologize that hard! I got these eyes from my parents anyway, so I’m honestly not half as bothered by them as I joke about!”
 
-Matching Flop’s theatrical apology with an exaggerated wave of his own, Subaru knew full well that the banter was Flop’s thoughtful way of loosening up his knotted nerves.
+Matching Flop’s theatrical apology with an exaggerated wave of his own, Subaru suspected that even the banter was Flop’s thoughtful way of loosening up his knotted nerves.
 
 Trading that light back-and-forth, Subaru and Flop rounded the corner onto the street they were looking for.
 
@@ -758,7 +758,7 @@ With a sweep of his hand, Flop indicated a tucked-away tavern near the end of th
 
 Weighing trust and safety on the scales, Flop and Medium would honestly have been a dream choice, yet Subaru could not pile any more debts or trouble onto their shoulders.
 
-“Wait—what if, in a pinch, I hired both of them to defect with us straight across the border to Lugunica, where they could fulfill the mercantile success story Otto never quite pulled off…”
+“Wait—what if, in a pinch, I hired both of them to flee with us straight across the border to Lugunica, where they could fulfill the mercantile success story Otto never quite pulled off…”
 
 “Heeeey, husband-kun? Are you quite alright there?”
 
@@ -774,7 +774,7 @@ Just as he started to get the words out—
 
 “————”
 
-—Somewhere nearby, a faint, hard click echoed through the air.
+—Somewhere, a faint, hard sound echoed through the air.
 
 ***
 
@@ -800,7 +800,7 @@ They were repeating the exact same conversation they had shared just minutes ear
 
 “Hey, hey, hey, hold on a second…”
 
-Break-out sweat turning ice-cold in an instant, Subaru clapped both hands over his face.
+His sweat turning ice-cold in an instant, Subaru clapped both hands over his face.
 
 Seeing that, Flop raised his voice with a cheerful “Not hiding your face—loosening it up!”, yet Subaru had zero room left in his head to play along.
 
@@ -810,6 +810,6 @@ This was his first time in Guaral, and he hardly knew the layout of the city. Ev
 
 Which meant—
 
-“—I just Returned by Death?”
+“—Did I just *Return by Death*?”
 
 In the middle of a seemingly ordinary street, without the faintest clue what had just happened to him, Subaru’s cheeks stiffened for a reason wholly different from a moment ago as he whispered those words.

@@ -1,0 +1,802 @@
+{
+  "schema": 1,
+  "worker": "q018_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "runtime_telemetry": {
+    "model": null,
+    "reasoning_effort": null,
+    "tokens": null,
+    "note": "Independent provider telemetry was unavailable; configuration is recorded separately."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch018_jp.md",
+    "sha256": "8992ccb12e86981a7baa8fefb25afb026160318b4aad2eba0abd862d9c6fc392"
+  },
+  "input": {
+    "path": "translations/work/Q20261112-arc07_ch018-repair/repair-stage1.md",
+    "sha256": "09c1c5b55ce85e808d86a98e39c56c3e1d9d2d78aed2448806ee35cdd13bd2e4",
+    "expected_sha256": "09c1c5b55ce85e808d86a98e39c56c3e1d9d2d78aed2448806ee35cdd13bd2e4",
+    "expected_hash_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261112-arc07_ch018-repair/reviewed.md",
+    "sha256": "88798bfd9cedaea2b92d72b30c5e8890c859a58317b51a245eb54650bd7b1c11",
+    "mechanically_passing_exact_bytes": true
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261112-arc07_ch018-repair/run.json",
+      "sha256": "cf68d2bfe0abd31591ac5ef03f7a55918ba9713c23dd2ba4968c1a0c5c0faca7"
+    },
+    "references": {
+      "path": "translations/work/Q20261112-arc07_ch018-repair/references.md",
+      "sha256": "22bdc61e34c05a9c131b279f301e8121755ece41d9f7f080847627a194204891",
+      "matches_run_manifest": true
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261112-arc07_ch018-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run_manifest": true,
+        "read": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261112-arc07_ch018-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run_manifest": true,
+        "read": true
+      },
+      "01_translating.md": {
+        "path": "translations/work/Q20261112-arc07_ch018-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "hash_provenance": "run.json declaration only; writer profile was not read or independently hashed",
+        "read": false,
+        "matches_run_manifest": null
+      }
+    }
+  },
+  "coverage": {
+    "order": "Complete English candidate first; then full Japanese comparison; then corrected-passage recheck. No original draft or prior findings were read.",
+    "english_first": {
+      "path": "translations/work/Q20261112-arc07_ch018-repair/repair-stage1.md",
+      "complete": true,
+      "bounded_reads": [
+        {
+          "lines": [
+            1,
+            270
+          ],
+          "physical_lines_read": 270,
+          "prose_paragraphs": 130,
+          "scene_dividers": 1,
+          "wordless_beats": 3,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            271,
+            540
+          ],
+          "physical_lines_read": 270,
+          "prose_paragraphs": 133,
+          "scene_dividers": 1,
+          "wordless_beats": 1,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            541,
+            810
+          ],
+          "physical_lines_read": 270,
+          "prose_paragraphs": 132,
+          "scene_dividers": 1,
+          "wordless_beats": 2,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            811,
+            1063
+          ],
+          "physical_lines_read": 253,
+          "prose_paragraphs": 126,
+          "scene_dividers": 0,
+          "wordless_beats": 1,
+          "untruncated": true
+        }
+      ],
+      "totals": {
+        "physical_lines": 1063,
+        "bytes": 58307,
+        "nonempty_blocks": 532,
+        "title_count": 1,
+        "body_prose_paragraphs": 521,
+        "scene_divider_count": 3,
+        "scene_divider_lines": [
+          35,
+          389,
+          587
+        ],
+        "wordless_beat_count": 7,
+        "wordless_beats": [
+          {
+            "line": 39,
+            "dash_count": 4
+          },
+          {
+            "line": 61,
+            "dash_count": 4
+          },
+          {
+            "line": 201,
+            "dash_count": 4
+          },
+          {
+            "line": 355,
+            "dash_count": 4
+          },
+          {
+            "line": 545,
+            "dash_count": 4
+          },
+          {
+            "line": 645,
+            "dash_count": 4
+          },
+          {
+            "line": 969,
+            "dash_count": 4
+          }
+        ],
+        "blank_lines": 531,
+        "ends_with_newline": true
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch018_jp.md",
+      "complete": true,
+      "bounded_reads": [
+        {
+          "lines": [
+            1,
+            220
+          ],
+          "physical_lines_read": 220,
+          "prose_paragraphs": 105,
+          "scene_dividers": 1,
+          "wordless_beats": 3,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            221,
+            440
+          ],
+          "physical_lines_read": 220,
+          "prose_paragraphs": 108,
+          "scene_dividers": 1,
+          "wordless_beats": 1,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            441,
+            660
+          ],
+          "physical_lines_read": 220,
+          "prose_paragraphs": 107,
+          "scene_dividers": 1,
+          "wordless_beats": 2,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            661,
+            880
+          ],
+          "physical_lines_read": 220,
+          "prose_paragraphs": 110,
+          "scene_dividers": 0,
+          "wordless_beats": 0,
+          "untruncated": true
+        },
+        {
+          "lines": [
+            881,
+            1063
+          ],
+          "physical_lines_read": 183,
+          "prose_paragraphs": 91,
+          "scene_dividers": 0,
+          "wordless_beats": 1,
+          "untruncated": true
+        }
+      ],
+      "totals": {
+        "physical_lines": 1063,
+        "bytes": 57523,
+        "nonempty_blocks": 532,
+        "title_count": 1,
+        "body_prose_paragraphs": 521,
+        "scene_divider_count": 3,
+        "scene_divider_lines": [
+          35,
+          389,
+          587
+        ],
+        "wordless_beat_count": 7,
+        "wordless_beats": [
+          {
+            "line": 39,
+            "dash_count": 4
+          },
+          {
+            "line": 61,
+            "dash_count": 4
+          },
+          {
+            "line": 201,
+            "dash_count": 4
+          },
+          {
+            "line": 355,
+            "dash_count": 4
+          },
+          {
+            "line": 545,
+            "dash_count": 4
+          },
+          {
+            "line": 645,
+            "dash_count": 4
+          },
+          {
+            "line": 969,
+            "dash_count": 4
+          }
+        ],
+        "blank_lines": 531,
+        "ends_with_newline": true
+      },
+      "all_prose_paragraphs_compared": true
+    },
+    "final_output": {
+      "physical_lines": 1063,
+      "bytes": 57860,
+      "nonempty_blocks": 532,
+      "title_count": 1,
+      "body_prose_paragraphs": 521,
+      "scene_divider_count": 3,
+      "scene_divider_lines": [
+        35,
+        389,
+        587
+      ],
+      "wordless_beat_count": 7,
+      "wordless_beats": [
+        {
+          "line": 39,
+          "dash_count": 4
+        },
+        {
+          "line": 61,
+          "dash_count": 4
+        },
+        {
+          "line": 201,
+          "dash_count": 4
+        },
+        {
+          "line": 355,
+          "dash_count": 4
+        },
+        {
+          "line": 545,
+          "dash_count": 4
+        },
+        {
+          "line": 645,
+          "dash_count": 4
+        },
+        {
+          "line": 969,
+          "dash_count": 4
+        }
+      ],
+      "blank_lines": 531,
+      "ends_with_newline": true
+    },
+    "classification_note": "Prose paragraph totals include narration, dialogue, and voiced cries/chokes; they exclude the title, scene dividers, and isolated wholly wordless dash beats. Every nonempty block occupies one physical line, with blank-line separation.",
+    "source_content_checks": [
+      "omissions and additions",
+      "meaning and tactical relationships",
+      "speaker and agency",
+      "withheld identities and material uncertainty",
+      "earlier-chapter knowledge horizon and temporal viewpoint",
+      "character register and literary devices",
+      "paragraph alignment, scene dividers, and wordless-beat dash counts"
+    ],
+    "changed_passage_recheck": {
+      "complete": true,
+      "source_and_output_lines": [
+        69,
+        261,
+        435,
+        469,
+        569,
+        577,
+        635,
+        637,
+        839,
+        887,
+        921,
+        953,
+        971,
+        975,
+        1023
+      ],
+      "supporting_context_lines": [
+        [
+          231,
+          239
+        ],
+        [
+          353,
+          371
+        ],
+        [
+          883,
+          941
+        ],
+        [
+          997,
+          1027
+        ]
+      ],
+      "recorded_before_after_matches_actual_files": true
+    },
+    "structure_alignment": {
+      "same_total_lines": true,
+      "same_nonempty_block_positions": true,
+      "same_scene_divider_positions": true,
+      "same_wordless_beat_positions_and_dash_counts": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q018-V001",
+      "category": "Completed action",
+      "locations": {
+        "source_lines": [
+          69,
+          69
+        ],
+        "input_lines": [
+          69,
+          69
+        ],
+        "output_lines": [
+          69,
+          69
+        ],
+        "source_prose_paragraph": 31,
+        "input_prose_paragraph": 31,
+        "output_prose_paragraph": 31
+      },
+      "before": "While protecting his own eyes and lungs from the smoke with a wet cloth, he had stepped in to murder Subaru personally and with absolute certainty.",
+      "after": "While protecting his own eyes and lungs from the smoke with a wet cloth, he had personally and unerringly killed Subaru.",
+      "reason": "The source says 直接、確実に、スバルを殺した: he killed Subaru, rather than merely stepping in with intent to murder him.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V002",
+      "category": "Injury extent",
+      "locations": {
+        "source_lines": [
+          261,
+          261
+        ],
+        "input_lines": [
+          261,
+          261
+        ],
+        "output_lines": [
+          261,
+          261
+        ],
+        "source_prose_paragraph": 126,
+        "input_prose_paragraph": 126,
+        "output_prose_paragraph": 126
+      },
+      "before": "Wearing an expression devoid of any particular heat, Todd ran a thumb lightly along the edge of the axe blade that had just sheared through both of Subaru’s arms.",
+      "after": "Wearing an expression devoid of any particular heat, Todd ran a thumb lightly along the edge of the axe blade that had just wrecked both of Subaru’s arms.",
+      "reason": "両腕を破壊した says both arms were damaged. Only the right forearm was severed; the left palm and fingers were split/crushed at source L235. “Sheared through both” wrongly implies two severed arms.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V003",
+      "category": "Unsupported tactical specificity",
+      "locations": {
+        "source_lines": [
+          435,
+          435
+        ],
+        "input_lines": [
+          435,
+          435
+        ],
+        "output_lines": [
+          435,
+          435
+        ],
+        "source_prose_paragraph": 211,
+        "input_prose_paragraph": 211,
+        "output_prose_paragraph": 211
+      },
+      "before": "Had Todd already known where Rem was staying, a man as calculating as Todd would have used her as a hostage right from the start to lure Subaru into an inescapable trap. Ironic as it was, Subaru’s faith in Todd’s ruthless cunning was the strongest proof that Rem was still safe at the inn.",
+      "after": "Had Todd already known where Rem was staying, he would have used her in a more calculated plan to kill Subaru. Ironic as it was, Subaru’s faith in Todd’s ruthless cunning was the strongest proof that Rem had not fallen into his hands.",
+      "reason": "The source conjectures that Todd would use Rem to kill Subaru more methodically and takes his cunning as proof she is not in his hands. It does not specify taking her hostage, doing so from the start, or an inescapable trap.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V004",
+      "category": "Unsupported audience and qualification",
+      "locations": {
+        "source_lines": [
+          469,
+          469
+        ],
+        "input_lines": [
+          469,
+          469
+        ],
+        "output_lines": [
+          469,
+          469
+        ],
+        "source_prose_paragraph": 228,
+        "input_prose_paragraph": 228,
+        "output_prose_paragraph": 228
+      },
+      "before": "What excuse Todd planned to give the city garrison after burning down a tavern or stampeding a dragon carriage through a main thoroughfare, Subaru had no idea—and Todd clearly did not care as long as the threat was dead first.",
+      "after": "What excuse Todd planned to give those around him after killing Subaru was a complete mystery—and he gave no thought at all to what came afterward.",
+      "reason": "周り leaves the audience of any excuse unspecified; the garrison is not identified. その後のことなど、一切考慮していない states no consideration of the aftermath, without the added qualification about first killing the threat.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V005",
+      "category": "Motive contradiction",
+      "locations": {
+        "source_lines": [
+          569,
+          569
+        ],
+        "input_lines": [
+          569,
+          569
+        ],
+        "output_lines": [
+          569,
+          569
+        ],
+        "source_prose_paragraph": 277,
+        "input_prose_paragraph": 277,
+        "output_prose_paragraph": 277
+      },
+      "before": "If he fled, he needed to sprint straight back to the inn, grab Rem and Louis, and bolt out the city gates—bringing Flop and Medium along with them so Todd could not take vengeance on the siblings after Subaru left.",
+      "after": "If he fled, he needed to sprint straight back to the inn, grab Rem and Louis, and bolt out the city gates—bringing Flop and Medium along with them because the siblings would be in danger too.",
+      "reason": "彼らも危険だろう says the siblings would also be at risk. “Vengeance” reintroduces the revenge motive explicitly rejected in L353–371.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V006",
+      "category": "Omitted physical image",
+      "locations": {
+        "source_lines": [
+          577,
+          577
+        ],
+        "input_lines": [
+          577,
+          577
+        ],
+        "output_lines": [
+          577,
+          577
+        ],
+        "source_prose_paragraph": 281,
+        "input_prose_paragraph": 281,
+        "output_prose_paragraph": 281
+      },
+      "before": "Even as he kept a wary eye on the alley behind them, Subaru’s eyes went wide with a sudden, ferocious realization.",
+      "after": "Even as he kept a wary eye on the alley behind them, Subaru’s eyes suddenly went bloodshot.",
+      "reason": "目を血走らせた specifies bloodshot eyes. The candidate replaced that bodily sign with widened eyes and an explanatory realization.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V007",
+      "category": "Unsupported account in dialogue",
+      "locations": {
+        "source_lines": [
+          635,
+          635
+        ],
+        "input_lines": [
+          635,
+          635
+        ],
+        "output_lines": [
+          635,
+          635
+        ],
+        "source_prose_paragraph": 309,
+        "input_prose_paragraph": 309,
+        "output_prose_paragraph": 309
+      },
+      "before": "“…A really bad customer from before spotted me in town. I managed to buy us a little time with a bluff, except we can’t stay here another minute. I know we literally just got here, and I’m sorry.”",
+      "after": "“…A dangerous guy spotted me. I managed to buy us a little time, but we can’t stay here long. I know we just got here, and I’m sorry.”",
+      "reason": "マズい奴 is a dangerous/troublesome man, not a customer. Subaru’s spoken account here does not explain that he used a bluff; preserving his abbreviated explanation also respects the subsequent misunderstanding.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V008",
+      "category": "Polite dialogue and question",
+      "locations": {
+        "source_lines": [
+          637,
+          637
+        ],
+        "input_lines": [
+          637,
+          637
+        ],
+        "output_lines": [
+          637,
+          637
+        ],
+        "source_prose_paragraph": 310,
+        "input_prose_paragraph": 310,
+        "output_prose_paragraph": 310
+      },
+      "before": "“Leaving the city immediately, is it. Understood. Louis-chan, please pick up our luggage.”",
+      "after": "“We are leaving the city, is that it? I understand. Louis-chan, please pick up our luggage.”",
+      "reason": "街を出る、ですか is a polite confirmation question. Restore its interrogative force and complete English clauses for both this and わかりました under the frozen Rem register rule; retain the mandatory please for 持ってください.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V009",
+      "category": "Invented choreography and weapon detail",
+      "locations": {
+        "source_lines": [
+          839,
+          839
+        ],
+        "input_lines": [
+          839,
+          839
+        ],
+        "output_lines": [
+          839,
+          839
+        ],
+        "source_prose_paragraph": 410,
+        "input_prose_paragraph": 410,
+        "output_prose_paragraph": 410
+      },
+      "before": "Flipping through the air and landing hard on her boots, Medium blinked in surprise at the man who had just knocked her back—Jamal, gripping a longsword in each hand just like her.",
+      "after": "Medium was stunned by the impact. The man who had just knocked her back was Jamal, gripping a sword in each hand just like her.",
+      "reason": "The source gives Medium’s surprise and identifies the dual-wielding Jamal. It does not describe a flip, a landing, or specify longswords.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V010",
+      "category": "Premature cart movement and inference",
+      "locations": {
+        "source_lines": [
+          887,
+          887
+        ],
+        "input_lines": [
+          887,
+          887
+        ],
+        "output_lines": [
+          887,
+          887
+        ],
+        "source_prose_paragraph": 434,
+        "input_prose_paragraph": 434,
+        "output_prose_paragraph": 434
+      },
+      "before": "Wait—seeing her plant her feet to hold Jamal back as the cart thundered past, Subaru realized she was about to get left behind and opened his mouth to shout—",
+      "after": "Wait—was she planning to stay behind and hold Jamal back? Subaru desperately opened his mouth to shout that she could not—",
+      "reason": "Subaru suspects Medium intends to remain behind; the cart does not reach their fight until L911. The candidate made it thunder past already and presented her being left behind as established.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V011",
+      "category": "Action timing",
+      "locations": {
+        "source_lines": [
+          921,
+          921
+        ],
+        "input_lines": [
+          921,
+          921
+        ],
+        "output_lines": [
+          921,
+          921
+        ],
+        "source_prose_paragraph": 451,
+        "input_prose_paragraph": 451,
+        "output_prose_paragraph": 451
+      },
+      "before": "Using the rope, Medium pushed off in a leap to return to the farrow cart’s bed.",
+      "after": "Relying on the rope, Medium planted her foot to leap back into the farrow cart’s bed.",
+      "reason": "戻ろうと踏み込む is her step/preparation to leap back. She is still in the jumping posture at L929 when Jamal attacks; “pushed off in a leap” prematurely completed the takeoff.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V012",
+      "category": "Omitted evaluation",
+      "locations": {
+        "source_lines": [
+          953,
+          953
+        ],
+        "input_lines": [
+          953,
+          953
+        ],
+        "output_lines": [
+          953,
+          953
+        ],
+        "source_prose_paragraph": 467,
+        "input_prose_paragraph": 467,
+        "output_prose_paragraph": 467
+      },
+      "before": "From the moment they arrived at the gates of Guaral to this very second, the O’Connell siblings had been saving their skins nonstop.",
+      "after": "Yet the siblings’ thanks were misplaced. From the moment they arrived at the gates of Guaral to this very second, the O’Connell siblings had been saving their skins nonstop.",
+      "reason": "Restore だが、兄妹の感謝は見当違い: Subaru considers the siblings’ gratitude misplaced, since he and Rem have been the ones receiving their help.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V013",
+      "category": "Invented architecture",
+      "locations": {
+        "source_lines": [
+          971,
+          971
+        ],
+        "input_lines": [
+          971,
+          971
+        ],
+        "output_lines": [
+          971,
+          971
+        ],
+        "source_prose_paragraph": 475,
+        "input_prose_paragraph": 475,
+        "output_prose_paragraph": 475
+      },
+      "before": "Rattling and bouncing violently, the cart shot out from beneath the long stone tunnel of the main gate into the open daylight outside the walls.",
+      "after": "Rattling and bouncing violently, the cart shot through the main gate and outside the city.",
+      "reason": "The source says they pass through the gate and outside amid violent shaking. It supplies no long stone tunnel.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V014",
+      "category": "Unsupported architectural specificity",
+      "locations": {
+        "source_lines": [
+          975,
+          975
+        ],
+        "input_lines": [
+          975,
+          975
+        ],
+        "output_lines": [
+          975,
+          975
+        ],
+        "source_prose_paragraph": 477,
+        "input_prose_paragraph": 477,
+        "output_prose_paragraph": 477
+      },
+      "before": "—Directly from atop the parapet of the city gate overhead, a lone figure gripping a battle-axe in both hands dropped straight down out of the sky dead at Subaru’s head.",
+      "after": "—Directly from above the gate, a lone figure with a battle-axe raised overhead dropped straight toward Subaru.",
+      "reason": "門の真上 supplies the position directly above the gate, without naming a parapet. Retain the raised axe and attack toward Subaru.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    },
+    {
+      "id": "Q018-V015",
+      "category": "Reach relationship",
+      "locations": {
+        "source_lines": [
+          1023,
+          1023
+        ],
+        "input_lines": [
+          1023,
+          1023
+        ],
+        "output_lines": [
+          1023,
+          1023
+        ],
+        "source_prose_paragraph": 501,
+        "input_prose_paragraph": 501,
+        "output_prose_paragraph": 501
+      },
+      "before": "Caught off guard, Todd staggered, opening a gap between their locked blades. Yet that put Subaru within Todd’s striking range instead. He raised the long haft for another blow.",
+      "after": "Caught off guard, Todd staggered, opening a gap between their locked blades. Yet that distance favored Todd’s reach. He raised the long haft for another blow.",
+      "reason": "かえってトッドの射程 means the newly opened distance favors Todd’s weapon reach. “Put Subaru within Todd’s striking range instead” wrongly suggests he had been outside that range during the weapon lock.",
+      "resolution": "corrected; rechecked against assigned Japanese source",
+      "unresolved": false
+    }
+  ],
+  "finding_count": 15,
+  "reference_proposals": [],
+  "reference_proposal_count": 0,
+  "repairer_reference_proposals_review": {
+    "path": "translations/work/Q20261112-arc07_ch018-repair/repairer-completion.json",
+    "field_read": "reference_proposals only",
+    "read_after_independent_comparison": true,
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "mechanical_results": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch018-repair --normalize",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      }
+    },
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261112-arc07_ch018-repair",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      }
+    }
+  ],
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checking reports no semantic-accuracy measurement; semantic findings come from this full-source bilingual comparison.",
+    "No external canonical lookup was needed. Later-chapter facts in the scoped packet were not imported into the chapter.",
+    "The writer-profile hash is recorded from the frozen run manifest only, since this reviewer did not read the writer profile.",
+    "No writer/reviewer provenance beyond this actual review is asserted; no acceptance, commits, or writer.json/reviewer.json attestations were performed."
+  ]
+}
