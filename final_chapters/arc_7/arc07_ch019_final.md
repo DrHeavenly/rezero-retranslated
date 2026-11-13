@@ -1,489 +1,489 @@
-# Chapter 19 — An Odious Reunion
+# Chapter 19 — An Infuriating Reunion
 
-—Sprawled spread-eagle atop the hard-packed earth, the man did not move.
+—The man lay spread-eagled on the hard earth, unmoving.
 
 “————”
 
 He was neither dead nor asleep.
 
-Simply keeping his eyes shut and methodically evening out his ragged breathing, he quietly sorted through his thoughts.
+He simply kept his eyes closed, carefully steadying his ragged breathing as he quietly put his thoughts in order.
 
-Assembling them, assembling them, assembling them—
+Piecing them together, piecing them together, piecing them together—
 
-“Hey, you still breathing down there?”
+“Hey, you alive?”
 
 “—Yeah, I’m alive.”
 
-Called down to from directly overhead, he opened his eyelids to find a familiar man’s face peering down at him.
+A voice came from directly above him. When he opened his eyes, he saw a familiar man’s face.
 
-That the fellow’s boorish impression lost none of its punch even when viewed upside down felt like a rare talent in its own right. Not that that observation had any bearing on resolving their current predicament.
+It struck him as a rare talent to look just as uncouth even upside down. In any case, that had nothing to do with resolving their present situation.
 
-“Where’d those bastards go?”
+“What happened to our friends?”
 
-“Smashed right through our cordon, knocked you off the wagon, and bolted down the highway without looking back. As for you… do something about that already. Just looking at it hurts like hell.”
+“They broke through us, knocked you down, and ran off as fast as they could. You… do something about that, will you? It hurts just looking at it.”
 
-“That? …Oh, this thing.”
+“That? …Oh, this.”
 
-Scratching his head as he pushed himself upright, he glanced down at his own flank where the other man was pointing. Buried deep in his side was a thick wooden arrow shaft.
+Sitting up and scratching his head, he looked down at his side, where the other man was pointing. A thick arrow was buried deep in it.
 
-Driven into his left side just below the ribcage, had it struck a few inches higher, it might well have skewered his heart.
+It had sunk into his left flank. Had it landed a little higher, might it have pierced his heart?
 
-A wound where he had kept his life by a hair’s breadth, yet he felt little emotional stir over it—neither at the grisly sight of the shaft jutting from his ribs, nor at the fact that his own flesh had been pierced through.
+The wound had come perilously close to killing him, but he felt little about that. Nor was it just the sight of it—he felt little about his own flesh having been pierced, either.
 
-“Doesn’t actually hurt half as bad as it looks, you know. Gonna make moving around a pain for a while, though…”
+“It actually doesn’t hurt as much as it looks, you know? Won’t be moving around too easily for a while, though…”
 
-“Idiot. Who said I was worried about how *you* feel? I’m saying it hurts *me* just having to look at the damn thing. Yank it out already.”
+“Idiot. Who said I was worried about you? I’m saying it hurts me to look at it. Hurry up and pull it out.”
 
-“Pretty rough thing to say to a wounded man, pal. —Hup.”
+“You’re pretty rough on an injured man, pal. —There we go.”
 
-Told off by a grimacing comrade, he obligingly wrapped a hand around the protruding shaft. With arrow wounds, the tricky part was that if you did not pull the shaft out before the surrounding muscle swelled and clamped down, you were not getting it out cleanly at all.
+At the other man’s grimacing insistence, he reluctantly took hold of the arrow sticking out of him. The trouble with arrow wounds was that unless you pulled the arrow out before the flesh tightened around it, it would no longer come free.
 
-Thankfully, since little time had passed since impact, one firm heave was enough to wrench the arrowhead free.
+Fortunately, it had not been in him for long. A firm tug was enough to pull it out.
 
-As for the blood welling from the puncture, he tore a strip of cloth from his hem and stuffed it straight into the wound to plug the bleeding by force.
+He tore a scrap from his clothes and stuffed it into the wound, forcibly stanching the flow of blood.
 
-“There, arrow’s out just like you ordered. What’s your next move?”
+“Well, there’s your arrow, just as ordered. What next?”
 
-“Since you’re banged up, you fall back and rest. I’m taking a handful of men and running those bastards down to crush ’em flat. Gonna teach that lot which one of us is the prey around here…”
+“If it’s a bad wound, fall back and rest. I’ll take a few men and crush those bastards who ran. Teach them they’re the prey here…”
 
-“—Now that’d be a terrible move, Jamal.”
+“—That’d be a bad move, Jamal.”
 
-“What’d you say?”
+“What?”
 
-Raising a hand, he checked the man—Jamal—who had just announced his plan of action.
+He raised a hand to stop the man—Jamal—as he laid out their next move.
 
-Wanting to chase down a fleeing enemy to pay them back for making fools of the garrison was understandable enough. Yet charging blindly ahead out of wounded pride was a surefire way to get themselves slaughtered instead.
+He understood wanting to pursue the fleeing enemy to pay them back for making a fool of him. But if they rushed blindly into the attack, they would be the ones made to suffer.
 
-“Stop and think about it for a second. Why the hell did that bunch stroll right through the front gates of Guaral in broad daylight? Given what they pulled on us back at the forest camp, it was basic common sense that survivors from our force would have fallen back to this city.”
+“Think about it. Why’d they come strutting right into Guaral? After what they did, it should’ve been obvious we’d be in this city.”
 
-“…Unless they’re a pack of brainless morons who didn’t think two steps ahead.”
+“…Unless they’re just a bunch of thoughtless morons.”
 
-“—They marched straight in here knowing we’d be here. And even stationed an ambush party in wait right outside the city walls.”
+“—They came here on purpose. Even had someone lying in ambush outside the city.”
 
-Jamal’s gaze flicked down to the bloodied arrow lying on the dirt, a low rumble rising in his throat.
+Jamal glanced at the freshly extracted arrow and swallowed.
 
-Boorish as he looked, Jamal was a seasoned warrior with the eyes to gauge the terrifying draw weight and pinpoint accuracy of the shot that had plucked Todd off the moving wagon from afar.
+Despite appearances, Jamal was an accomplished warrior. He had the eye to gauge just how much skill lay behind the power and precision of the shot that had brought his companion down.
 
-Naturally, he had to have arrived at the exact same conclusion.
+Naturally, he must have reached the same conclusion.
 
-“Wait—if that’s true, then what those bastards were really after was…!”
+“Then what they’re after is…!”
 
-“Luring the imperial soldiers stationed inside Guaral out onto the open plains to hunt us down piecemeal. If we marched out with the entire city garrison in full force, that’d be one thing—chasing after them with a small pursuit squad, though, would be dancing right into the palm of their hand. —Which begs the question of who’s really the prey here.”
+“Luring us imperial soldiers out of Guaral and hunting us down. If we went after them with everything we’ve got, that’d be one thing, but send a small force in pursuit and we’re playing right into their hands. —Who’s the prey now?”
 
 “————”
 
-Grinding his teeth in frustration, Jamal glared down the highway in the direction their quarry had fled.
+Grinding his teeth in frustration, Jamal glared in the direction their enemy had fled.
 
-While Jamal looked as though his guts were boiling over with fury, Todd could not honestly say he shared the sentiment. Rather than anger, what filled Todd’s chest right now was a cold, grudging admiration.
+He could see that Jamal was consumed by a seething fury, and he understood all too painfully how that felt—no, he would not say that. Admiration filled his heart more than anger.
 
-Brazenly using himself as live bait inside the city walls to capitalize on their fury and lure a reckless pursuit force out into a waiting kill zone.
+Boldly using himself as bait, exploiting their carelessness to lure his foolish enemies out with perfect success.
 
-An unmistakable nightmare of an enemy—a natural-born child of war.
+An unmistakably formidable enemy, a born child of war.
 
-“…Failing to finish him off back there was a real blunder on my part.”
+“…Really did screw up by not killing him.”
 
-Gazing down the highway in the same direction as Jamal, Todd murmured that honest reflection.
+He murmured the words with feeling, looking in the same direction as Jamal.
 
-Then, letting out a short breath with a “Well” as he switched gears:
+Then he took a breath, as though rallying himself, and said, “Well,”
 
-“We’ll get plenty of chances for payback soon enough. —Because those bastards are definitely coming back here.”
+“We’ll get a chance to pay them back. —They’ll be coming again anyway.”
 
-“And when they do, I’m showing ’em zero mercy.”
+“And when they do, I won’t show any mercy.”
 
-To Jamal’s growled vow, Todd gave a wordless nod of agreement.
+At that reply, heavy with suppressed anger, he nodded silently in agreement.
 
-Writing this clash off as a loss on the ledger, he moved on to the immediate practicalities—
+For now, he would count this battle as a defeat. Having done so—
 
 “Jamal.”
 
-“Yeah? …What’re you holding your arms up like that for?”
+“Yeah. …What’s with the hands?”
 
-Sitting on the dirt with his legs stretched out in front of him, Todd held both arms up toward Jamal, making the bigger man scowl in bewilderment.
+Jamal frowned at him as he stretched out both hands, his legs still sprawled on the ground.
 
-Tilting his head at his comrade’s lack of intuition, Todd added a cheerful “Can’t you tell just by looking?”
+Tilting his head at the man’s slowness on the uptake, he went on, “Isn’t it obvious?”
 
-“Piggyback ride.”
+“Piggyback.”
 
-“Die on your own two feet!”
+“Go die on your own!”
 
-What a terribly unsympathetic friend, Todd thought, shrugging his shoulders.
+He shrugged at the remarkably unfriendly answer.
 
 ***
 
-Treading hard across the packed earth, he strode forward in long, ground-eating steps with the wind whistling past his shoulders.
+Planting his feet hard on the firm ground, he strode forward, his shoulders cutting through the air.
 
-As the cart drew closer to their destination, his impatience had grown impossible to contain; before the wagon even rolled to a full stop in the clearing, he had vaulted straight over the side rail onto the dirt.
+As they drew closer to their destination, he could no longer rein in the impatience that had him leaning out of the ox cart. At last, with the moment nearly upon him, he had leaped out.
 
-Voices called out from behind trying to hold him back, yet none of them registered in his ears.
+He thought he heard various voices around him trying to stop him, but none of it registered.
 
-Shaking them all off, he marched in a dead straight line for the building at the heart of the village. Bursting through the doorway of the largest timber structure in the center of the settlement, he drew the gazes of everyone gathered inside at once.
+Shaking them off, he headed straight for the building he sought. He charged into the particularly large timber-framed building in the center of the settlement, and several people inside turned their eyes toward him.
 
-And then—
+Then—
 
-“—So you have returned. Sooner than expected.”
+“—You have returned. Sooner than I expected.”
 
-Delivering that remark without a shred of shame was the haughty man wearing the *oni mask*.
+The one who said it with such brazen composure was an arrogant man wearing an oni mask.
 
-Saying not a single word in answer to that *just-as-planned* attitude, Subaru charged straight across the dirt floor. Without breaking stride, he shot a hand out and ruthlessly wrenched the *oni mask* clean off the seated man’s face.
+Without a word for that air of taking everything for granted, he advanced straight toward him. Carried by his momentum, he reached up and ruthlessly tore the oni mask from the face of the man looking down at him.
 
-Offering no particular resistance as the mask was stripped away, the man’s striking, handsome features were laid bare.
+The mask came off with little resistance, revealing the man’s exquisite features.
 
-Seizing the collar of that insufferably handsome bastard with both hands, Subaru hauled him upright to his feet. Then, winding his right arm all the way back to drive a haymaker square into the center of that face—
+He seized the insufferable beauty by the collar and hauled him to his feet. Then he drew back his fist to slam it into that face—
 
 “Wait, Subaru.”
 
-A split second before his fist could fly, a strong hand caught his cocked right arm from behind and held it fast.
+Just before he could knock him flying, someone forcibly caught his drawn-back right arm from behind.
 
-It was the tall woman with red-dyed hair tips—Mizelda, Chieftain of this settlement. Boiling over, Subaru opened his mouth to demand why she was stopping him after everything this man had pulled.
+Mizelda, the tall chieftain of this settlement, her hair dyed red at the tips, had stopped him. He started to open his mouth to protest her interference even now.
 
-Before he could get a syllable out, however, Mizelda prefaced her intervention with a calm “Listen to me”:
+But Mizelda spoke first. “Listen,” she began.
 
-“Not the face. Anywhere else is permitted.”
+“Leave his face alone. Anywhere else is fine.”
 
-“Oraaaah—!!”
+“Raaah—!!”
 
-“—Kh!”
+“—Hk.”
 
-Receiving Mizelda’s unwavering ruling, Subaru paused for the span of a single beat, lowered his aim, and drove his right fist with everything he had straight into the man’s exposed solar plexus.
+A beat after receiving Mizelda’s unwavering answer, he drove his fist into the man’s stretched-out torso.
 
-Perhaps having braced himself to take a punch to the jaw instead, the man let out a sharp, winded grunt as the gut punch doubled him slightly backward. One punch to the stomach hardly settled the mountain of grievances Subaru was carrying, yet—
+Perhaps the man had braced for a punch to the face. Caught elsewhere, he gave a pained groan and staggered back. That alone could hardly clear away all the frustration that had built up, but—
 
-“Don’t you dare think this makes us even, you piece of shit…!”
+“Don’t think that makes us even, you bastard…!”
 
-“—Hmph, an avaricious fellow, are you not.”
+“—Hmph. What a greedy man you are.”
 
-Stooping to pick up the fallen *oni mask* beside his foot and fitting it back over his face without missing a beat, the man—Abel—never lost his sharp tongue.
+Picking up the oni mask that had fallen beside him and putting it back on was Abel, who always had a comeback.
 
-Having planted a solid blow into the gut of the man responsible for his pent-up fury, Subaru let out a ragged breath.
+Having struck the man responsible for all his pent-up frustration, Subaru let out a harsh breath.
 
-After all, landing that single punch had been the entire reason he had turned around and ridden more than three days back the way they had come.
+He had retraced more than three days’ journey just to land that one punch.
 
 ***
 
-“Behold, sister mine! This is the settlement of the famed People of Shudraq! Tucked away in the deepest reaches of an uncharted jungle, just as the rumors say! What a grand discovery!”
+“Look, if you please, sister of mine! This is apparently the settlement of the famous People of Shudraq! Deep within an uncharted wilderness, just as the rumors say! What a discovery!”
 
-“Ooooh! That’s amazing, an-chan! Look, look! Every single woman here has rock-hard abs just like me—rock-hard! An-chan, rock-hard!”
+“Whoa! Amazing, an-chan! Look, look! Everyone’s got ripped abs like me! Ripped! An-chan, they’re ripped!”
 
-“Rock-hard indeed!”
+“Absolutely shredded!”
 
-Echoing cheerfully up into the sky above the settlement were the carefree exclamations of a pair of siblings who knew no fear regardless of where they stood.
+The carefree siblings’ impressions echoed into the sky above the settlement, as heedless of their surroundings as ever.
 
-Trading those unfiltered impressions were Flop and Medium, the O’Connell siblings who had wound up being brought back to the settlement of the People of Shudraq by force of circumstance.
+Trading their candid opinions were the O’Connell siblings, Flop and Medium, whom circumstances had swept into an invitation to the settlement of the People of Shudraq.
 
-Out in the middle of the village square, standing atop their farrow cart, the siblings were surrounded by a crowd of curious Shudraq women. Evidently their unflappable nature knew no borders; despite drawing the stares of dozens of armed tribal warriors, neither of them showed a trace of fear, wariness, or unease.
+Sitting on the ox cart in the middle of the square, the siblings were surrounded by Shudraq who had gathered out of curiosity. Their unflinching nature apparently held true regardless of place or surroundings. Even with so many eyes on them, they showed not a trace of fear, wariness, or anxiety—quite the unshakable pair.
 
-Given that they were outsiders surrounded by an isolated jungle tribe about whom next to nothing was known in the outside world, fearing for their lives would have been the far more normal human reaction.
+Given that they were, in fact, surrounded by a little-known, uncivilized tribe, feeling that their lives or safety were in danger would have seemed the more normal and appropriate response.
 
-“Quite the noisy lot you have dragged back with you. Are those two essential personnel for your journey home? If so, you and I have markedly different standards of value.”
+“You have brought back a remarkably noisy lot. Are those the people you require for your journey? If so, you and I have different values.”
 
-“I’m not gonna deny that our values are worlds apart. What you and I see when we look at people couldn’t be more different. Even so, talking about them like that after what happened is way out of line.”
+“Can’t argue with the different values part. You and I see things very differently. But even so, that attitude’s a bit much.”
 
-“Hoh?”
+“Oh?”
 
-Seated on the dirt floor of the assembly hall, Subaru and Abel faced each other across the fire pit just as they had done several days earlier.
+Subaru and Abel sat facing each other on the assembly hall floor, just as they had a few days before.
 
-Despite having taken Subaru’s retaliatory punch square in the gut minutes ago, Abel showed zero sign of remorse in word or deed. Not that Subaru had ever expected an apology from the man.
+Abel had taken Subaru’s punitive punch to the stomach a short while ago, yet nothing in his words or behavior suggested remorse. Subaru had neither wanted an apology from him nor thought he would give one.
 
-Still, he could not let that dismissive remark about Flop and Medium slide.
+But he could not let the remarks about Flop and his sister pass.
 
 Because—
 
-“Abel-san, those two were dragged into this entirely because of us. When we were stranded outside the city gates, they showed us kindness. …For no other reason than that.”
+“Abel-san, we are the ones who got those people involved. They were kind to us when we were stranded outside the city. …For that reason alone.”
 
 “————”
 
-Stepping in to explain the reason behind Subaru’s anger was Rem.
+It was Rem who explained the reason for Subaru’s anger in his stead.
 
-Unlike their previous meeting here, the assembly hall had not been cleared of people this time; several others besides Subaru and Abel were sitting in on the discussion.
+Unlike last time, the assembly hall had not been cleared, and others besides Subaru and Abel were taking part in the discussion.
 
-Seated neatly beside Subaru were Rem, along with Kuna and Holly, who had served as their escorts; flanking Abel sat the sisters Mizelda and Taritta.
+Beside Subaru sat Rem, kneeling formally, along with Kuna and Holly, who had accompanied them. Beside Abel were the sisters Mizelda and Taritta.
 
-As for Louis, Utakata—being close to her in age—was looking after her outside. Right about now, the two girls were probably out in the square by the farrow cart watching Flop and Medium mingle with the Shudraq.
+As for Louis, Utakata, who was close to her in age, was looking after her. By now they were probably at the ox cart in the square, where the Shudraq were gathered around Flop and Medium.
 
 In any case—
 
-“Only thanks to the cooperation of those two were we able to make it back here safely. And in exchange for helping us, Flop-san and his sister have been put in the position of being hunted by the city’s soldiers…”
+“With their help, we were able to return safely. But now Flop-san and his sister have become targets for the city’s soldiers as well…”
 
-“Incorrect—allow me to correct you. Those hunting us and that pair outside are not soldiers of a mere city. They are soldiers of the Empire. The men who serve this nation have become your enemies.”
+“Incorrect. Allow me to correct you. It is not the city’s soldiers who are after us and those people outside. They are the Empire’s soldiers. Those who serve this nation have become your enemies.”
 
 “————”
 
-From behind the *oni mask*, Abel’s cold words pierced straight into Subaru and Rem.
+Abel’s cold words pierced Subaru and Rem from behind his oni mask.
 
-At that dry, pitiless correction, Rem could only lower her pale-blue eyes in silence. And Subaru, too, understood all too well that what the man said was an undeniable fact.
+At that dry pronouncement, all Rem could do was lower her pale-blue eyes, dispirited. Subaru understood, too, that it was a fact they could scarcely deny.
 
-Yet understanding a fact in one’s head and accepting how it had been brought about were two entirely separate matters.
+But understanding it and accepting it emotionally were separate matters.
 
-“Getting marked by the imperial soldiers back at the field camp was my own blunder. Making enemies of them was the direct result of the choice I made.”
+“It was my mistake that got those imperial soldiers at the camp after me. Them becoming my enemies was the result of what I chose to do, too.”
 
-“Indeed it was. A score you forged with your own hands before you ever made contact with the People of Shudraq.”
+“Indeed. A feud you had already begun before you ever came into contact with the People of Shudraq.”
 
-“And I’m not making any excuses for that score. The one who turned them into enemies was 100 percent me. —Even so, I should’ve been the only one who had to pay the bill for it!”
+“I can’t make excuses for that feud. I’m definitely the one who made enemies of them. —But I should’ve been the only one who had to pay for it, damn it.”
 
-While the root of the enmity lay with Subaru’s actions in the jungle, the issue right now was what Abel had done with it.
+It was true that most of the fault lay with Subaru, but the issue here was Abel’s attitude.
 
-From the very start, Abel had known the danger waiting for Subaru’s group if they walked into Guaral. He had known full well that survivors from the destroyed imperial camp would have fallen back to the nearest city, and that Subaru would run straight into them.
+He must have understood from the outset the danger of Subaru and the others entering Guaral. He must have realized they might encounter the surviving imperial soldiers and be attacked.
 
-Which was precisely why—
+That was precisely why—
 
-“Before we ever left this village, you ordered Kuna and Holly to wait in ambush outside the city gates after dropping us off—so that when we got chased out of town for our lives, they could cover our escape!”
+“You told Kuna and Holly beforehand to wait outside the city for us. So if we ran out of the city with people on our tail, they’d be there to back us up.”
 
-“Yup, yup, that was a super close caaall. If Kuna and I hadn’t been waiting out there, Subaru’s head would’ve been split clean in two by that axe by nooow.”
+“True, true, that was a close caaall. If Kuna and I hadn’t been there, an ax would’ve split Subaru’s head clean in two by nooow.”
 
-Sitting cross-legged on the dirt with her cheeks stuffed full of round dumplings, Holly chimed in without a care in the world. Unlike Kuna, who wore an awkward grimace beside her, Holly was completely oblivious to the heavy tension in the room.
+Sitting heavily cross-legged and stuffing her cheeks with round dumplings, Holly made the carefree declaration. Unlike Kuna, who looked uncomfortable beside her, she had not grasped the atmosphere in the room.
 
-Of course, Subaru was deeply grateful to Holly and Kuna for saving his life. Without that long-range shot at the gate, his skull really would have been split open on the back of the cart.
+Of course, Subaru was grateful for their help. Without it, there was a good chance his head really would have been split open.
 
-“Kuna’s sharp eyes spotting the target from afar, and Holly’s bow arm making the impossible shot… A long-range sniping combo combining both of their specialties.”
+“Kuna’s eyes kept watch, and Holly’s arm saved us… Sniping with a bow from long range, combining both your skills.”
 
-“…Didn’t hear word one beforehand about things gettin’ *that* hairy out there, though.”
+“…Nobody told me it was gonna get that hairy, though.”
 
-The lack of bite in Kuna’s muttered follow-up was proof that she felt a pang of guilt toward Subaru’s group for keeping them in the dark.
+The lack of force in Kuna’s addition showed how guilty she felt toward Subaru and the others.
 
-Though in truth, any guilt on Kuna’s part was misplaced. It was the parting hint she had dropped outside the gates of Guaral—*“Don’t forget—I’ve got my eyes on you”*—that had tipped Subaru off that they were still watching from the plains.
+That said, her guilt was misplaced. Before they entered Guaral, the words she had left him with at their parting had given Subaru a hint.
 
-Without that clue from her, Subaru never would have known to gamble on bolting out the front gate into their line of fire.
+Without that warning, he probably would not have been able to secure the help Holly had described.
 
 However—
 
-“That gratitude only applies to Kuna and Holly. —Toward *you*, who foresaw every bit of that mess from the start and sent us in blind anyway, I have zero intention of playing nice.”
+“That only goes for Kuna and Holly. —You knew exactly what was gonna happen. I’m not about to go easy on you.”
 
-Which was the exact reason the very first thing he had done upon returning to the village was plant his fist in Abel’s gut.
+That was why the first thing he had done on his return was deliver that punitive punch to Abel.
 
-Had Abel shown even a flicker of remorse after taking that punch, the conversation might have gone differently. Yet true to form, far from showing remorse, Abel did not even pretend to feel bad about it.
+If Abel had shown any remorse after taking it, things might have been different. But just as Subaru had largely expected, Abel was not even abashed, let alone repentant.
 
-From his unchanging, lofty perch, he treated Subaru’s fury as little more than an amusing tantrum.
+Still viewing everything from his lofty perch, he was toying with their anger.
 
-Even now, the piercing glint in his eyes behind the *oni mask* remained completely unclouded.
+Even now, there was not the slightest shadow over the sharp gaze behind the oni mask.
 
-Looking for all the world as though he were about to say *And what of it?* out loud.
+He looked ready to say, “What of it?” at any moment.
 
-“Hey, quit sitting there in silence and say something for yourself!”
+“Hey, how about you quit sitting there in silence and say something?”
 
-“—And what of it?”
+“—What of it?”
 
-“…You actually said it word for word, you bastard.”
+“…He actually went and said it.”
 
-Having his worst expectation confirmed on the spot, Subaru ground his molars together and sharpened his glare.
+His infuriating prediction had come true. At Abel’s words, Subaru ground his teeth and sharpened his glare.
 
-Abel, however, brushed aside Subaru’s accusing stare as though it were a passing breeze.
+But Abel coolly brushed aside that accusing gaze.
 
-“You come storming back here at full tilt and strike me once, only to line up a string of tedious complaints? In the first place, I warned you before you ever set foot outside this village—that the road you were choosing would be no easy one.”
+“You come storming back, strike me, and then offer nothing but a string of petty grievances? To begin with, I warned you from the outset. —It would not be an easy road.”
 
-“Guh…!”
+“Gh…!”
 
-“Know that what befell you is the price of lunging at immediate comfort and failing to use your own head. That the nearest fortified city to a burned-out military camp would be the primary destination for its routed survivors is self-evident.”
+“Know that this is your due for leaping at the prospect of immediate peace without using your head. The city nearest a burned encampment is the likeliest destination for its defeated survivors. It is self-evident.”
 
-“If it was that obvious to you… then you could’ve just told me that up front before we left!!”
+“Then… then you should’ve just said that in the first place, damn it!”
 
-Sitting with one knee drawn up, Abel delivered words that jabbed unerringly into Subaru’s own blind spots.
+With one knee raised, Abel delivered words that drove home Subaru’s inexperience one after another.
 
-Subaru was already painfully aware of his own shortsightedness, and he was not denying his share of the blame. His failure to think ahead had combined with the fallout of his earlier actions in the forest to blow up in his face.
+But Subaru already understood his own fault and acknowledged it. His lack of forethought, and the unhappy chain of events his earlier actions had set in motion, had blown up in his face.
 
-Yet knowing full well that a lethal trap was waiting for them in Guaral and deliberately sending them in without a word went way beyond tough love—it was practically pushing them into a minefield to see what would blow up.
+Yet Abel’s choice to overlook a danger he knew was there was simply aiding the enemy—if viewing them as allies and enemies missed the point, then it was as good as setting a trap for him.
 
-“You knew every single bit of it from the start! That we’d run into the surviving imperial soldiers inside Guaral, that we’d have to flee the city for our lives, and that in the middle of that panic Rem might—”
-
-“————”
-
-“Anyway! You knew all of it ahead of time, and you kept your mouth shut on purpose!”
-
-Letting his anger carry his tongue too far had nearly made him blurt out the part about dying five times in the streets. Catching himself at the last fraction of a second, Subaru kept his eyes fixed squarely on Abel so he would not glance at Rem beside him.
-
-While Subaru burned with righteous fury, Abel watched him with cool—no, ice-cold—detachment.
-
-With those all-seeing eyes of his, just how many moves ahead was this man looking across the board?
-
-And if he could see that far ahead, for what purpose had he sent Subaru’s group out on a string of three days’ march only to reel them back in?
-
-“Answer me, you bastard! Why the hell did you put us through—”
-
-“I merely spared myself needless effort.”
-
-“Needless effort…?”
-
-In answer to Subaru’s ferocious glare, Abel spoke in a tone indistinguishable from a bored sigh.
-
-As Subaru blinked at that phrasing, Abel slowly ran a hand across the packed dirt floor of the assembly hall, scooping a handful of dry earth into his palm.
-
-“Fools of your stamp place far greater weight upon what they behold with their own eyes than upon the counsel of the wise. More eloquent than any words spoken from my mouth is the harshness of the rain falling upon your own head.”
+“You knew everything from the start. That we might run into the surviving imperial soldiers in Guaral, that we might come scrambling out of the city, that in all the confusion Rem might…”
 
 “————”
 
-“Thanks to that rain, the truth has been driven home to your bones, has it not? —That there is nowhere for you lot to run.”
+“Anyway! You knew all of it. And you kept your mouth shut.”
 
-As he spoke, Abel tilted his palm and let the dry dirt trickle away between his fingers.
+If he let his momentum carry him, words he should not say nearly came spilling out. Reining himself in at once, Subaru focused his anger on Abel, avoiding the face of Rem beside him.
 
-With that simple gesture alone, Subaru felt as though the inescapable reality of their encirclement had been shoved squarely in front of his eyes.
+The flames of Subaru’s anger rose, while Abel watched coolly—no, coldly.
 
-For a man who had sat upon the throne of the Sacred Vollachian Empire, bending others to his design through words and circumstances alike was second nature.
+Just how much of the world could this man see through with that penetrating gaze?
 
-Before a battle-hardened ruler of his caliber, Subaru’s indignant protests sounded no different from a monkey screeching against the bars of its cage.
+And if he could see through it, what was his purpose in toying with Subaru and the others?
 
-And in point of fact, all Subaru could do was clutch his head in frustration.
+“Answer me, you bastard. Why did you put us…”
 
-“…At the end of the day, what is it you want from me?”
+“I merely dispensed with unnecessary trouble.”
 
-“My objective is as I already stated to you. To take back what was stolen from me. To that end, the Empire as it presently stands is my enemy. And as you have just learned, it is your enemy as well.”
+“Unnecessary trouble…?”
 
-“—. So you’re telling me to join your war?”
+Confronted by Subaru’s fury, as though he might lunge forward and bite, Abel spoke in a sound indistinguishable from a sigh.
 
-“For the moment, I have merely explained that I have no reason to wish you harm.”
+Subaru blinked at the answer. Abel slowly brushed his hand over the assembly hall’s earthen floor, scooping some dry soil into his palm.
 
-Into the ears of a head-clutching Subaru, Abel’s words seeped like slow-acting poison.
-
-Refusing to hand over a simple yes-or-no demand, Abel’s way of speaking carried both the wily evasiveness of a veteran schemer and the unmistakable edge of a ruler testing a subordinate’s mettle.
-
-Time and again, without spelling it out in crayon, Abel had hammered the same demand at Subaru:
-
-*Use your own head, see the board as it is, and make your own choice.*
-
-Right now, too, Abel was telling him that if Subaru wanted to sit across from him as an equal at the negotiating table, he first had to climb up onto the same stage of reality.
-
-And His Excellency the Emperor had zero intention of waiting around patiently while Subaru dragged his feet.
-
-“…So you’re saying every bit of this has been dancing in the palm of your hand? Makes me sick.”
-
-“—. Regrettably, those whom I can roll about in the palm of my hand are only a portion of mankind. It is precisely because I failed to keep rein on the portion that refused to roll that I am presently sitting here upon the dirt.”
+“The likes of you place greater weight on what your own foolish eyes see than on a wise man’s counsel. The harshness of the raindrops that fall upon you speaks more eloquently than anything I could say.”
 
 “————”
 
-Delivered in answer to Subaru’s bitter mutter, that remark sounded almost like self-mockery coming from Abel.
+“And so you have learned it keenly. —You have nowhere to run.”
 
-His face remained hidden behind the mask, and the cadence of his voice did not waver by a hair. Even so, the words carried a distinct note of self-deprecation—the very first time Subaru had ever heard Abel turn his sharp tongue upon himself.
+As he spoke, the soil trickled from Abel’s palm.
 
-And that admission was proof of just how coldly and clearly the man viewed his own predicament.
+That one small gesture gave Subaru the illusion that his complete lack of a way out had been laid before him with terrible clarity.
 
-An uncrowned Emperor who had allowed a rebellion by his own subjects to drive him from the throne.
+For the Emperor of the Sacred Vollachian Empire, manipulating others with skillful words would be easy.
 
-Having to sit cross-legged on the dirt floor of a tribal assembly hall deep in the jungle was, to a man of his pride, an inexcusable disgrace that no words could dress up.
+Before an emperor who had weathered every battle and intrigue, Subaru’s pleas amounted to the screeching of a caged monkey.
+
+And in fact, Subaru could only clutch his head.
+
+“…What is it you want to do, anyway?”
+
+“I have already told you my aim. To reclaim what was taken from me. To that end, the Empire as it now stands is my enemy. It is your enemy as well.”
+
+“—You’re telling me to help you?”
+
+“For the moment, I have explained that I have no reason to harm you.”
+
+With Subaru clutching his head, Abel’s words seeped into him like poison.
+
+Abel’s way of speaking kept any clear answer out of reach, baffling Subaru with what seemed like an old hand’s cunning. At the same time, it also felt as though he were testing him.
+
+Time and again, without stating it outright, Abel had kept telling Subaru.
+
+Think with your own head, and choose.
+
+Here, too, Abel was challenging him to rise to his level if he wished to argue. As things stood, Subaru had not even reached the same debating ground as him.
+
+And His Excellency the Emperor was not kind enough to wait for Subaru to quietly step onto the stage.
+
+“…You’re saying you’ve got everything in the palm of your hand? I don’t like it.”
+
+“—Unfortunately, only some people are in the palm of my hand. It is precisely because I failed to rein in some of the others that I am sitting on the dirt now.”
 
 “————”
 
-Staring straight across the fire at Abel, Subaru fell into quiet thought.
+The answer to Subaru’s bitter words sounded like Abel mocking himself.
 
-He had to figure out not only what he and Rem were going to do from here on out, but also what Abel was actually banking on. Getting played like a fiddle by this man a second time and walking into another meat grinder was the last thing he could afford.
+His expression was hidden, and his tone had not changed. Yet it had sounded self-mocking. A rarity—no, it was the first time Subaru had heard Abel mock himself.
 
-What, concretely, did Abel want out of Subaru’s group?
+And it proved that he had an unmistakably clear grasp of reality.
 
-Even Subaru was not conceited enough to think the Emperor of Vollachia had gone to the trouble of staging a six-day object lesson purely to recruit Natsuki Subaru’s personal fighting strength. In terms of raw martial value, Subaru wasn’t worth a single Shudraq warrior.
+An uncrowned emperor who had allowed his subordinates to rebel and been driven from his throne.
 
-Which meant if Abel had a reason for wanting Subaru back in his camp, it had to be something attached to Subaru’s trip to Guaral—
+For him, sitting on the dirt floor of the People of Shudraq’s assembly hall deep in the forest must have been proof of a failure for which he could make no excuse.
 
-“—Husband-kun! The folks of this village are wonderfully cheerful and broad-minded! Color me thoroughly impressed!”
+“————”
 
-“Uwaaaah?!”
+Looking straight at Abel, Subaru quietly reflected.
 
-Right in the middle of Subaru’s tense, silent deduction, a ringing voice shattered the atmosphere.
+There was the question of what he, what all of them, should do from here, but he also did not understand Abel’s true intentions. He had no desire to be drawn into his schemes again and suffer the same sort of misfortune.
 
-Striding briskly through the entrance of the assembly hall with his resonant baritone echoing off the timber rafters, Flop made his grand entrance. Sweeping a warm gaze across the circle of faces seated around the fire, he beamed.
+What, really, was Abel thinking?
 
-“My, my, do forgive the delay in paying my respects! I take it the ladies gathered here are the representatives of this fine settlement. And oho—lookalikes of Miss Kuna and Miss Holly are here as well!”
+Even Subaru could not believe Abel would resort to all manner of schemes to draw him into his camp. He doubted Abel saw that much value in him.
 
-“…It’s actually us.”
+If, despite that, Abel had a reason to want to keep Subaru close, it would be an interest in something else attached to him rather than Subaru himself—
 
-“Yuuup.”
+“—Husband-kun! The people here are positively delightful and generous of spirit! I am impressed!”
 
-“Is that so! Pardon my discourtesy!”
+“Whoaah?!”
 
-Smoothing down his long golden bangs with one hand, Flop stepped smartly into the center of the assembly hall and offered a courtly bow accompanied by a winning smile.
+Subaru had been holding his breath, right in the middle of his serious deliberations.
 
-“Allow me to introduce myself properly: I am Flop O’Connell! Together with my little sister Medium and our trusty Botecliff, I ply the trade of a traveling merchant. Through various twists and turns of fate, it seems we have come to share the road with husband-kun here, his wife, and their little niece on their eventful journey. I look forward to your kind acquaintance from here on out!”
+Flop slipped through the assembly hall entrance, his clear, beautiful voice ringing out. Looking over the faces gathered inside, he said,
 
-“He seems half polite and half utterly lacking in manners…”
+“Well now, my apologies for being so late with my greetings! I take it those present here are the representatives of this settlement. Oh my! And the spitting images of Miss Kuna and Miss Holly!”
 
-On the receiving end of Flop’s hurricane-force self-introduction, Taritta pressed a hand to her temple as if nursing a sudden headache. Glancing sideways at her older sister beside her, she murmured:
+“It’s us.”
 
-“Sister, how shall we handle this? Shall I order the outsider to step back outside…”
+“It iiis.”
 
-“Let me see… No, he is a handsome fellow. Let us keep him in the room.”
+“Is that so! My mistake!”
+
+Smoothing back his long bangs, Flop briskly made his way to the center of the assembly hall, where he gave a bow with an affable smile.
+
+“Allow me to introduce myself. I am Flop O’Connell! I travel as a merchant with my sister Medium and Botecliff. For various reasons, it seems I have come to accompany husband-kun, the missus, and niece-chan on their madcap journey. I look forward to our acquaintance, everyone!”
+
+“He seems to know his manners, and yet he seems not to…”
+
+At Flop’s vigorous greeting, Taritta looked as though she had developed a headache. Then, glancing at Mizelda beside her, she asked,
+
+“Sister, what shall we do? Shall we order the outsider to withdraw…”
+
+“Let us see… No, he is handsome. We shall keep him in the room.”
 
 “Sister…”
 
-With her arms folded across her chest, Mizelda ruled on Flop’s standing based purely on his face.
+Arms folded, Mizelda had decided how to treat Flop based on his face.
 
-While Mizelda’s criteria were refreshingly simple to follow, Taritta—tasked with supporting her sister as chieftain—looked ready to groan aloud. Granted, if good looks had been Mizelda’s *only* yardstick for letting men stay in the village, sanpaku-eyed Subaru would have been tossed out on his ear on day one, so there was presumably more to her judgment than that.
+It was a very simple, easily understood piece of Mizelda reasoning, but it must have been a headache for Taritta, who supported her sister in her duties as chieftain. Of course, if that were Mizelda’s only criterion, Subaru would not be allowed to stay in the settlement, so he assumed there must be something else to it.
 
-“Oh, right—Mizelda-san, let me double-check one thing right now. Flop-san and his sister are here as my guests, or rather because I dragged them back here on my own call. So please don’t make them take the Rite of Blood and Life…”
+“Oh, right, Mizelda-san, there’s one thing I wanted to check. Flop-san’s my guest, or, well, I brought him here on my own say-so. But making him take the Rite of Blood and Life…”
 
-“The Rite of Blood and Life? Could that be a traditional welcoming ceremony passed down in this settlement?! Now that is a cultural experience I would love to try for myself!”
+“The Rite of Blood and Life? Could that be some traditional welcoming ceremony passed down in this settlement?! I would dearly love to experience it for myself!”
 
-“It’s traditional alright, except as welcoming ceremonies go, it’s way too lethal for comfort.”
+“It’s a traditional ceremony, but it’s pretty rough for a welcome.”
 
-Enthusiastic as Flop sounded about trying local customs, even he would surely think twice if told the ceremony involved being locked in a pit with a ten-meter giant snake. Though the terrifying possibility that Flop might *still* say yes even after hearing that made Subaru doubly determined to veto the idea right now.
+Flop was eager to attempt the rite, but even he would probably balk if presented with the possibility of being made to fight a Witchbeast. The frightening thing was that he might not change his attitude even after hearing that. In any case, Subaru did not want him put through it.
 
-“—I could tell even through the wall earlier, yet what a clamorous fellow.”
+“—I could tell as much with a wall between us, but you are a noisy fellow.”
 
-And the one person in the room who looked thoroughly unimpressed by Flop’s sunny entrance was the cold-blooded Emperor behind the *oni mask*.
+And the one who did not welcome Flop’s behavior was the coldhearted emperor in the oni mask.
 
-Between Flop, who radiated the warmth of midday sunlight, and Abel, whose veins ran with ice water, the contrast could hardly have been starker. Terrified that Flop was about to say something to offend the man, Subaru felt his own blood run cold.
+Flop, with the warmth of sunshine, and Abel, with ice in his veins, made a striking contrast. At the very least, Subaru could see no reason for Abel to like Flop, and that froze his own blood.
 
-“Oho! Now that is an unusual mask you have there… Could you be the elder of this settlement, perchance? I once read somewhere that the person wearing the most distinctive attire in a tribe is always someone of special station!”
+“Oh my! What an unusual mask… Could you be the head of this settlement? I read somewhere that people in special dress hold special positions!”
 
-And true to Subaru’s worst fears, the very first words out of Flop’s mouth to Abel were a cheerful remark about his mask.
+Their first encounter thus began with Flop remarking on Abel’s outlandish appearance.
 
-While it was an understandable guess based on the striking *oni mask* alone, mistaking Abel for a member of the People of Shudraq took a heroic leap of imagination—seeing as everything below the mask was tailored menswear completely foreign to the tribe’s jungle attire. Looking at him objectively, Abel’s current outfit was an absurd mismatch from neck to toe.
+The conspicuous oni mask made Flop’s conclusion understandable, but it was hard to see Abel as one of the Shudraq. Everything aside from the mask was culturally far removed from the other Shudraq. Looking at him again, his getup was hopelessly mismatched.
 
-“Your line of reasoning is not entirely off the mark, though your powers of observation leave much to be desired. A moment ago, you stated that you ply the trade of a traveling merchant…”
+“Your reasoning is not poor, but you lack attentiveness and judgment. You said earlier that you make your living as a traveling merchant…”
 
-“Indeed I do! Loading our wares onto the cart drawn by our darling sister Botecliff, we travel from town to town across the Empire conducting business… Yes, we are wandering siblings who drift wherever the wind carries us!”
+“Ah, indeed I do! We load our wares onto the ox cart drawn by my sister Botecliff and travel all over the Empire to trade… We are wandering siblings, roaming with the wind!”
 
-Pressing a hand to his chest, Flop delivered that reply almost as if singing an aria.
+A hand to his chest, Flop answered as though singing.
 
-Right on cue, from out in the village square beyond the timber walls came Medium’s booming cheer: *“That’s my an-chan for you!”* Even separated by a wall and fifty paces, the siblings’ wavelength remained undefeated.
+From the square outside came a voice crying, “That’s my an-chan!” Even with a wall between them, the siblings’ bond was strong.
 
-Even that heartwarming display of sibling harmony, however, did nothing to thaw the frost behind Abel’s mask.
+But that display of their heartwarming relationship apparently offered nothing to thaw Abel’s frozen heart.
 
-Listening to Flop’s reply, Abel gave a short, dry snort.
+At Flop’s answer, Abel gave a quiet snort. “Hmph.”
 
-“—Natsuki Subaru, you said you picked these two up at the city, did you not?”
+“—Natsuki Subaru, you said you picked these up in the city.”
 
-“Quit talking about people like stray objects you find on the side of the road! Besides, if we’re being accurate about how it went down, Flop-san and his sister were the ones who picked *us* up.”
+“Don’t treat people like objects. Besides, to be accurate about what happened, it’d be more correct to say Flop-san picked us up.”
 
-“What matters is the essence of the result. I have no time to waste quibbling over semantics. Even so, for once I shall commend you for returning here as you did. Well done.”
+“The substance is what matters. There is no time to dwell on trifles. But for the first time, I shall praise you for returning as you have. Well done.”
 
-“Coming from you, that doesn’t feel like a compliment at all… What are you scheming now?”
+“Doesn’t feel like I’m being praised… What’re you plotting?”
 
-Subaru had fully expected Abel to write Flop off as a noisy nuisance.
+Frankly, Subaru’s assessment was that Flop and Abel would be a poor match.
 
-Which was why Subaru had originally asked Flop to wait outside in the square until he could smooth things over inside first; having Abel praise him for bringing Flop back caught Subaru completely off guard.
+That was why he had asked Flop to wait in the square, intending to introduce him when the moment was right. But Abel’s response was not what Subaru had expected.
 
-Of course, what interested Abel was certainly not Flop’s sunny personality. Nor was it Medium’s booming voice outside. Which left only one thing Abel could possibly want from Flop:
+Of course, Abel’s interest was not in Flop’s character. Nor, naturally, would it be in Medium, of whom he knew only the volume of her voice. That left a clear answer.
 
-“Merchant—how well acquainted are you with the city of Guaral?”
+“Merchant, how well acquainted are you with Guaral?”
 
-“Now that is an excellent question, village-chief-kun! I pride myself on having quite the wide circle of acquaintances inside Guaral! After all, venturing too far afield in this country is a quick way to lose one’s life, so even as traveling merchants, sticking to familiar routes and cities we know inside and out is the secret to longevity!”
+“An excellent question, village-chief-kun! I pride myself on being rather well connected in Guaral. After all, it is plain as day that venturing too far afield would cost me my life! Even as a traveling merchant, one must grow accustomed to the road by going back and forth between familiar places!”
 
-“…Sounds like a razor-thin line between cautious and cowardly, would you…”
+“There’s a pretty thin line between careful and chicken…”
 
-At Flop’s ever-upbeat declaration of prudent self-preservation, Kuna let out an exasperated sigh beside Subaru.
+Kuna let out an exasperated sigh at Flop’s answer and the cheerful confidence that filled it, as always.
 
-Behind the *oni mask*, however, Abel fell silent upon hearing Flop’s answer. —No, Subaru’s ears picked up a faint sound beneath that silence.
+But upon hearing it, Abel fell silent behind his oni mask—no, Subaru’s ears had faintly caught something other than silence.
 
-The low, satisfied rumble of a chuckle deep in Abel’s throat.
+It was a small sound from Abel’s throat.
 
-“A stroke of fortune. Quite the prize you have brought back, Natsuki Subaru. —A traveling merchant well acquainted with the city should know of at least one or two unguarded ways inside.”
+“A stroke of fortune. You have found a prize, Natsuki Subaru. —A traveling merchant acquainted with the city would surely know a back way or two.”
 
-“Hey, hold on a second, Abel. ‘Ways inside’? What are you talking about?”
+“Hey, wait, Abel. A back way? What are you talking about?”
 
-“Seeking answers from others yet again? It seems you still have not grasped the meaning of the questions I have put to you time and again. To such willful ignorance, I have no words left to hand out for free.”
+“Again you seek an answer from another? It appears you have failed to grasp the meaning of my repeated questions. I have no words to spare for such benighted ignorance.”
 
 “————”
 
-Infuriating as every single syllable out of the man’s mouth was, Subaru could not snap back an easy denial.
+Every word he said was infuriating, but Subaru could not talk back.
 
-Walking out of this assembly hall and turning his back on Abel a second time was no longer an option—not when Natsuki Subaru had just learned firsthand how hopelessly stranded they were on their own. And so, galling as it was, he forced himself to follow the thread of Abel’s logic.
+Natsuki Subaru was far too isolated and helpless to break off the discussion, turn his back, and walk away. And so, infuriating as it was, he thought.
 
-—No, he barely even needed to think to see where Abel was pointing.
+—No, even without thinking, he had a fair idea of what Abel intended.
 
-From the question Abel had just asked Flop, the target was crystal clear.
+The question he had just asked Flop made it plain.
 
-“Abel, don’t tell me you’re planning to…”
+“Abel, you can’t mean…”
 
-“Even a slow-turning head can arrive at the answer once it is put to use. Indeed—it is just as you think.”
+“Even a sluggish mind can find an answer if put to use. Yes, it is as you think.”
 
-Meeting the stare of a trembling-lipped, stiff-cheeked Subaru, the piercing eyes behind the *oni mask* gleamed with cold, unwavering resolve.
+Abel looked back at Subaru, whose lips trembled and whose cheeks had gone rigid. The penetrating gaze behind the oni mask spoke of a merciless course of action.
 
-And so that everyone else gathered in the hall would hear it clearly as well, Abel spoke:
+Then, as though to make it known to everyone besides Subaru as well, Abel said,
 
-“—We shall bring down the fortified city of Guaral. As our next foothold, I require that city.”
+“—We shall bring down the fortified city of Guaral. I need that city as my next base.”

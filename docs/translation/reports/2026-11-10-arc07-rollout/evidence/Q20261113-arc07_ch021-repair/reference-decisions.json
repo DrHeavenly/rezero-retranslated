@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch021",
+  "decided_utc": "2026-11-13T18:46:49.594484+00:00",
+  "decisions": [
+    {
+      "proposal": "Q021-VP001",
+      "disposition": "adopted-source-scoped",
+      "canonical": "女系部族 → matrilineal tribe; explicit 女性だけ → all-female",
+      "basis": "Separate complete-source reviewer source evidence at ch021 L59/L169 and explicit 女性だけ at L341; shared index had no conflicting demographic rendering.",
+      "shared_file": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "d85a5b3323bb52cbb4c66d4d56b6284671acfdf8e124faa4ee3d65c205d0f952",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

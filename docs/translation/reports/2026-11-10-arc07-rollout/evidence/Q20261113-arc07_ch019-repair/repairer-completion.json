@@ -1,0 +1,966 @@
+{
+  "schema": 1,
+  "worker": "q019_repairer",
+  "agent_identity": "/root/q019_repairer",
+  "role": "source repairer; rejected localized-repair attempt",
+  "disposition": "fresh_translation_required",
+  "never_accept": true,
+  "output_status": "unchanged diagnostic baseline; not an acceptable candidate",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": {
+    "actual_model": null,
+    "actual_effort": null,
+    "tokens": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+    "sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+    "sha256": "89206f3d4ce4fe823f0054475a45e936027303cecb0b3e975e181639e5d7ac42"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+    "sha256": "89206f3d4ce4fe823f0054475a45e936027303cecb0b3e975e181639e5d7ac42"
+  },
+  "frozen": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+      "sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3"
+    },
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch019-repair/references.md",
+      "sha256": "d629ec5ef398e8cf92c555437a36ab239877b649b22bb2075674159d0915dbb6"
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261113-arc07_ch019-repair/run.json",
+      "sha256": "274e646007474c5400a6e0eca2994fb4ce62dabd36e757371e8b243e804b34d0"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input",
+      "complete Japanese source with paragraph comparison"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          489
+        ]
+      ],
+      "total_lines": 489,
+      "body_paragraphs_excluding_dividers": 242
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+      "line_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          489
+        ]
+      ],
+      "total_lines": 489,
+      "body_paragraphs_excluding_dividers": 242,
+      "nonempty_body_blocks_including_dividers": 244,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          111,
+          161
+        ]
+      },
+      "wordless_beats": {
+        "count": 9,
+        "locations": [
+          {
+            "line": 5,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 73,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 193,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 209,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 287,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 311,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 349,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 361,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          },
+          {
+            "line": 471,
+            "source_dash_count": 4,
+            "input_dash_count": 4,
+            "output_dash_count": 4
+          }
+        ]
+      },
+      "voiced_glottal_choke_lines": [
+        145
+      ]
+    },
+    "output": {
+      "total_lines": 489,
+      "body_paragraphs_excluding_dividers": 242,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          111,
+          161
+        ]
+      },
+      "wordless_beats_count": 9
+    },
+    "comparison_scope": "Complete paragraph-by-paragraph comparison across all three scenes. Findings enumerate concrete examples supporting rejection; they are not an exhaustive catalog of every possible defect."
+  },
+  "findings": [
+    {
+      "id": "Q019-R001",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          65,
+          77,
+          85,
+          93,
+          101,
+          103,
+          109
+        ],
+        "text": [
+          "　こう見えて一角の武人であるジャマルには、こちらを捉えた矢の威力と精度がどれほど高度なものだったのかを推し量る目がある。",
+          "　内心、腸が煮えくり返るような激怒に支配されている様子のジャマルだが、その心情は痛いほどわかる。――とは言わない。怒りより、感嘆が胸中を占めていた。",
+          "　ジャマルと同じ方角を眺めながら、しみじみとそう呟く。",
+          "　怒りを押し殺した相槌に、賛同を示すように無言で頷いた。",
+          "　地面に足を投げ出したまま、両手を伸ばしたこちらの様子にジャマルが眉を寄せる。",
+          "　その察しの悪さに首を傾げながら、「見りゃわかるだろ」と言葉を継いで、",
+          "　何とも、友達甲斐のない返事だと肩をすくめた。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          65,
+          77,
+          85,
+          93,
+          101,
+          103,
+          109
+        ],
+        "before": "Todd is named repeatedly, beginning with “the shot that had plucked Todd off the moving wagon from afar.”"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          65,
+          77,
+          85,
+          93,
+          101,
+          103,
+          109
+        ],
+        "after": "Todd is named repeatedly, beginning with “the shot that had plucked Todd off the moving wagon from afar.”"
+      },
+      "reason": "The entire first source scene withholds the focal man’s proper name. Supplying Todd resolves an identity the assigned source never names here. The source only identifies Jamal at L49/53.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R002",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          79
+        ],
+        "text": [
+          "　我が身を堂々と囮として使い、油断に乗じてまんまと愚かな敵を釣り出す。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          79
+        ],
+        "before": "Brazenly using himself as live bait inside the city walls to capitalize on their fury and lure a reckless pursuit force out into a waiting kill zone."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          79
+        ],
+        "after": "Brazenly using himself as live bait inside the city walls to capitalize on their fury and lure a reckless pursuit force out into a waiting kill zone."
+      },
+      "reason": "JP says he openly uses himself as bait and takes advantage of carelessness to lure foolish enemies out. “Their fury,” a waiting kill zone and a pursuit force add tactical particulars and replace the source’s carelessness.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R003",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          107
+        ],
+        "text": [
+          "「一人で死ね！」"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          107
+        ],
+        "before": "“Die on your own two feet!”"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          107
+        ],
+        "after": "“Die on your own two feet!”"
+      },
+      "reason": "JP says “Die alone!” (一人で死ね). The English changes the rejection of carrying him into an invented insistence on standing.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R004",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          115
+        ],
+        "text": [
+          "　目的地に近付くにつれ、牛車から身を乗り出させるような逸る気持ちは抑えが効かず、ついにはその瞬間を目前に、体は勢いよく飛び出していた。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          115
+        ],
+        "before": "before the wagon even rolled to a full stop in the clearing, he had vaulted straight over the side rail onto the dirt."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          115
+        ],
+        "after": "before the wagon even rolled to a full stop in the clearing, he had vaulted straight over the side rail onto the dirt."
+      },
+      "reason": "JP describes rising impatience and his body springing out just before arrival. The clearing, a rolling stop, side rail and vault are invented physical staging.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R005",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          127
+        ],
+        "text": [
+          "　その、当然と言わんばかりの態度に何も言わず、真っ直ぐに前へ突き進む。そのまま勢いに任せ、見下ろす男の鬼面を伸ばした手で容赦なくむしり取る。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          127
+        ],
+        "before": "Saying not a single word in answer to that *just-as-planned* attitude, Subaru charged straight across the dirt floor."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          127
+        ],
+        "after": "Saying not a single word in answer to that *just-as-planned* attitude, Subaru charged straight across the dirt floor."
+      },
+      "reason": "JP does not name Subaru until Mizelda’s vocative at L133 (narrative naming L157); EN127 names him early. “Just-as-planned” also strengthens a matter-of-course attitude into a claim of planning.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R006",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          147,
+          149
+        ],
+        "text": [
+          "　ブレないミゼルダの回答を受け、一拍ののち、伸び切った胴体へと拳を打ち込んだ。",
+          "　顔面を殴られる覚悟があったのか、それを外された男が苦鳴をこぼして後ろへ下がる。それだけで、溜まった鬱憤の全部が晴れるわけではないが――、"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          147,
+          149
+        ],
+        "before": "drove his right fist with everything he had straight into the man’s exposed solar plexus. / the gut punch doubled him slightly backward."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          147,
+          149
+        ],
+        "after": "drove his right fist with everything he had straight into the man’s exposed solar plexus. / the gut punch doubled him slightly backward."
+      },
+      "reason": "JP gives an extended torso as the target, then says the man groans and moves backward after the expected facial blow is redirected. Solar plexus targeting and being doubled backward are added, with the actual backward movement lost.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R007",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          185
+        ],
+        "text": [
+          "　先ほど、スバルの制裁の一撃を腹に喰らったアベルだが、その言動には反省の意思が見られない。謝罪が欲しいとも、するとも思っていなかった相手だ。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          185
+        ],
+        "before": "Not that Subaru had ever expected an apology from the man."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          185
+        ],
+        "after": "Not that Subaru had ever expected an apology from the man."
+      },
+      "reason": "JP states Subaru neither wanted nor expected an apology. The draft drops his lack of desire for one, altering the premise of his anger.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R008",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          225
+        ],
+        "text": [
+          "　彼は最初から、スバルたちがグァラルに入った場合の危険性を理解していたはず。生き残りの帝国兵と遭遇し、攻撃される可能性に気付いていたはずだ。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          225
+        ],
+        "before": "He had known full well that survivors from the destroyed imperial camp would have fallen back to the nearest city, and that Subaru would run straight into them."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          225
+        ],
+        "after": "He had known full well that survivors from the destroyed imperial camp would have fallen back to the nearest city, and that Subaru would run straight into them."
+      },
+      "reason": "JP says Abel should have understood the danger and recognized the possibility of encountering and being attacked by surviving soldiers. Draft asserts specific advance certainty, removes the source’s possibility wording and adds a retreat-to-nearest-city explanation here.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R009",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          235
+        ],
+        "text": [
+          "　もちろん、ホーリィたちの助力にスバルは感謝している。彼女たちの協力がなければ、頭を割られる被害は現実のものとなっていた可能性が高い。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          235
+        ],
+        "before": "Without that long-range shot at the gate, his skull really would have been split open on the back of the cart."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          235
+        ],
+        "after": "Without that long-range shot at the gate, his skull really would have been split open on the back of the cart."
+      },
+      "reason": "JP says that without their cooperation the head-splitting harm was highly likely to have become real. The draft changes likelihood to certainty and adds the shot/gate/cart specifics to this statement.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R010",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          243
+        ],
+        "text": [
+          "　とはいえ、クーナの抱いている罪悪感はお門違いのものと言える。グァラルへ入る前、別れ際に彼女がくれた言葉がスバルにヒントを与えてくれた。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          243
+        ],
+        "before": "It was the parting hint she had dropped outside the gates of Guaral—*“Don’t forget—I’ve got my eyes on you”*—that had tipped Subaru off that they were still watching from the plains."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          243
+        ],
+        "after": "It was the parting hint she had dropped outside the gates of Guaral—*“Don’t forget—I’ve got my eyes on you”*—that had tipped Subaru off that they were still watching from the plains."
+      },
+      "reason": "JP mentions only that her parting words before entering Guaral gave Subaru a clue. The exact quoted words and the conclusion about watching from the plains are absent from this source paragraph and should not be supplied from other chapters.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R011",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          283
+        ],
+        "text": [
+          "　しかし、危険があるとわかっていて、それを見過ごしたアベルの行いはシンプルな利敵行為――敵味方の観点が的外れなら、罠に嵌めたも同然だ。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          283
+        ],
+        "before": "went way beyond tough love—it was practically pushing them into a minefield to see what would blow up."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          283
+        ],
+        "after": "went way beyond tough love—it was practically pushing them into a minefield to see what would blow up."
+      },
+      "reason": "JP explicitly calls Abel’s overlooking the danger an act aiding the enemy, then conditionally revises that to being equivalent to trapping them if the friend/enemy framing is wrong. The minefield/tough-love replacement drops that argumentative distinction and invents an experiment-like motive.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R012",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          285
+        ],
+        "text": [
+          "「お前は最初から全部わかってた。俺たちがグァラルで、生き残りの帝国兵と出くわす可能性も、都市から泡食って逃げ出す可能性も、そのどさくさでレムが……」"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          285
+        ],
+        "before": "That we’d run into the surviving imperial soldiers inside Guaral, that we’d have to flee the city for our lives"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          285
+        ],
+        "after": "That we’d run into the surviving imperial soldiers inside Guaral, that we’d have to flee the city for our lives"
+      },
+      "reason": "JP twice says “the possibility” (可能性) of meeting the soldiers and fleeing in panic. Those epistemic limits are omitted in the draft.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R013",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          291
+        ],
+        "text": [
+          "　勢いに任せて口を開けば、言うべきでない言葉も飛び出しかける。とっさにそれを自制して、スバルは隣にいるレムの顔を見ないよう、アベルに怒りを集中した。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          291
+        ],
+        "before": "Letting his anger carry his tongue too far had nearly made him blurt out the part about dying five times in the streets."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          291
+        ],
+        "after": "Letting his anger carry his tongue too far had nearly made him blurt out the part about dying five times in the streets."
+      },
+      "reason": "JP withholds the words he must not say and describes stopping himself and avoiding looking at Rem after the unfinished “Rem…” in L285. It supplies neither five deaths nor streets here. The draft invents a specific disclosure and resolves the withheld thought.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R014",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          297
+        ],
+        "text": [
+          "　そして、見通していながら何のために、スバルたちを翻弄するのか。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          297
+        ],
+        "before": "for what purpose had he sent Subaru’s group out on a string of three days’ march only to reel them back in?"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          297
+        ],
+        "after": "for what purpose had he sent Subaru’s group out on a string of three days’ march only to reel them back in?"
+      },
+      "reason": "JP asks for what purpose Abel toys with them despite seeing ahead. The string/reeling scenario and duration are supplied as a new explanation of the manipulation.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R015",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          335
+        ],
+        "text": [
+          "　明瞭な答えを掴ませないアベルの話術は、スバルを煙に巻くような老獪さを備えているようであり、一方でスバルを試しているようにも感じられる。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          335
+        ],
+        "before": "the unmistakable edge of a ruler testing a subordinate’s mettle."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          335
+        ],
+        "after": "the unmistakable edge of a ruler testing a subordinate’s mettle."
+      },
+      "reason": "JP says it also feels as if Abel is testing Subaru. The status relationship, “mettle” and “unmistakable” replace a subjective impression with a definite hierarchical interpretation.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R016",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          339
+        ],
+        "text": [
+          "　自分の頭で思考し、選び取れと。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          339
+        ],
+        "before": "*Use your own head, see the board as it is, and make your own choice.*"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          339
+        ],
+        "after": "*Use your own head, see the board as it is, and make your own choice.*"
+      },
+      "reason": "JP tells him to think with his own head and choose. The inserted instruction to see a board introduces an absent game metaphor and extra demand.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R017",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          359
+        ],
+        "text": [
+          "　深い森の中、『シュドラクの民』の集会場の土に腰を下ろしている状況こそが、彼にとっては言い訳のしようのない失態の証左なのだろう。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          359
+        ],
+        "before": "was, to a man of his pride, an inexcusable disgrace that no words could dress up."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          359
+        ],
+        "after": "was, to a man of his pride, an inexcusable disgrace that no words could dress up."
+      },
+      "reason": "JP tentatively reads his sitting on the Shudraq hall’s dirt as evidence of a failure for which he likely has no excuse. Draft turns this inference into a certain judgment about pride and disgrace.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R018",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          369
+        ],
+        "text": [
+          "　スバルも、まさかアベルがあれこれ手を凝らしてまで自分を自陣に引き入れようと画策するとは思わない。そこまでの価値、彼はスバルに見出さないだろう。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          369
+        ],
+        "before": "staging a six-day object lesson purely to recruit Natsuki Subaru’s personal fighting strength. In terms of raw martial value, Subaru wasn’t worth a single Shudraq warrior."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          369
+        ],
+        "after": "staging a six-day object lesson purely to recruit Natsuki Subaru’s personal fighting strength. In terms of raw martial value, Subaru wasn’t worth a single Shudraq warrior."
+      },
+      "reason": "JP only says Subaru does not believe Abel would scheme so elaborately to bring him into his camp, because Abel would not see that much value in him. The six-day lesson, combat recruitment motive and comparison to a Shudraq warrior are absent.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R019",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          371
+        ],
+        "text": [
+          "　にも拘らず、アベルがスバルを手元に起きたがる理由があるとすれば、それはスバル自身というよりも、他の付属物への関心――、"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          371
+        ],
+        "before": "it had to be something attached to Subaru’s trip to Guaral—"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          371
+        ],
+        "after": "it had to be something attached to Subaru’s trip to Guaral—"
+      },
+      "reason": "JP contrasts interest in Subaru himself with interest in other things attached to him; it does not locate the interest specifically in his Guaral trip. The inserted trip narrows the inference.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R020",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          391
+        ],
+        "text": [
+          "「改めまして、僕はフロップ・オコーネル！　妹のミディアムとボテクリフと一緒に行商をしているものだ。色々理由があって旦那くんと奥さんと姪っ子ちゃんの珍道中に同道する立場となったらしい。以後、皆様によろしくお願いするよ！」"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          391
+        ],
+        "before": "husband-kun here, his wife, and their little niece"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          391
+        ],
+        "after": "husband-kun here, his wife, and their little niece"
+      },
+      "reason": "The supplied address choices are husband-kun / the missus / niece-chan for 旦那くん / 奥さん / 姪っ子ちゃん. The latter two distinctions are lost in this line.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R021",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          413
+        ],
+        "text": [
+          "　儀式への挑戦に前向きなフロップだが、さしもの彼も魔獣と戦わされる可能性を提示されたら及び腰になるだろう。あるいはそれを聞いても態度が変わらない可能性もあるのが怖いのだが、とにかく、それをさせたくはない。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          413
+        ],
+        "before": "the ceremony involved being locked in a pit with a ten-meter giant snake."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          413
+        ],
+        "after": "the ceremony involved being locked in a pit with a ten-meter giant snake."
+      },
+      "reason": "JP says only that being told of the possibility of being made to fight a Witchbeast would likely make even Flop hesitate. The pit, snake and measurement are not supplied here; possibility is turned into a definite ceremony description.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R022",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          419
+        ],
+        "text": [
+          "　日差しの温かみのあるフロップと、冷たい血の流れるアベルとでは実に対照的だ。少なくとも、アベルがフロップを好む理由がなさそうだと、スバルの方の血が凍る。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          419
+        ],
+        "before": "Terrified that Flop was about to say something to offend the man, Subaru felt his own blood run cold."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          419
+        ],
+        "after": "Terrified that Flop was about to say something to offend the man, Subaru felt his own blood run cold."
+      },
+      "reason": "JP freezes Subaru’s blood because he sees no reason Abel would like Flop. The draft substitutes a prediction that Flop is about to say something offensive.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R023",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          425
+        ],
+        "text": [
+          "　目立つ鬼面からフロップがそう判断するのも無理はないが、アベルをシュドラクの人間とみなすのは難しい。なにせ、鬼面以外の部分が文化的に他のシュドラクとはかけ離れている。改めて見ると、ちぐはぐすぎる格好だ。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          425
+        ],
+        "before": "tailored menswear completely foreign to the tribe’s jungle attire."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          425
+        ],
+        "after": "tailored menswear completely foreign to the tribe’s jungle attire."
+      },
+      "reason": "JP says the parts other than the mask are culturally far removed from the Shudraq. Specific tailored menswear and a description of tribal jungle clothing add visual information absent here.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R024",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          433
+        ],
+        "text": [
+          "　すると建物の外、広場の方から「さすが、あんちゃんだー！」という声が聞こえた。壁一枚隔てていても、絆の深い兄妹である。"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          433
+        ],
+        "before": "Even separated by a wall and fifty paces, the siblings’ wavelength remained undefeated."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          433
+        ],
+        "after": "Even separated by a wall and fifty paces, the siblings’ wavelength remained undefeated."
+      },
+      "reason": "JP says their bond remains deep even separated by a single wall. Fifty paces is invented distance; “wavelength remained undefeated” adds a comic device in place of the stated bond.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R025",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          457
+        ],
+        "text": [
+          "「慎重と臆病の紙一重って感じだナ……」"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          457
+        ],
+        "before": "“…Sounds like a razor-thin line between cautious and cowardly, would you…”"
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          457
+        ],
+        "after": "“…Sounds like a razor-thin line between cautious and cowardly, would you…”"
+      },
+      "reason": "JP ends with a straightforward reflective ナ and ellipsis, with no シ tag marker. “Would you” is an ungrammatical added tag and violates the scoped Kuna tag rule rather than carrying this source ending.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    },
+    {
+      "id": "Q019-R026",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "lines": [
+          465
+        ],
+        "text": [
+          "「僥倖だ。拾い物だぞ、ナツキ・スバル。――都市に親しんだ行商なら、抜け道の一つや二つに心当たりはあろう」"
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/draft.md",
+        "lines": [
+          465
+        ],
+        "before": "at least one or two unguarded ways inside."
+      },
+      "output": {
+        "path": "translations/work/Q20261113-arc07_ch019-repair/repair-stage1.md",
+        "lines": [
+          465
+        ],
+        "after": "at least one or two unguarded ways inside."
+      },
+      "reason": "JP says a traveling merchant familiar with the city will know an alternative/back way or two. “Unguarded” asserts a security condition not stated in the source.",
+      "resolution": "unresolved; unchanged diagnostic baseline; requires fresh source-only translation"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 26,
+  "decision_reason": "Source-expanding narration, changed certainty, premature or unsupported identity disclosure, replacement of source reasoning, and invented concrete details recur across all three scenes. Correcting these as a purported localized repair would become a substantial reconstruction. Retain the immutable baseline as evidence and use a separate source-only fresh translation.",
+  "checks": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch019-repair --normalize",
+    "candidate_selected": "reviewed.md",
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied immutable draft bytes to repair-stage1.md and temporary reviewed.md; normalized/checked reviewed.md; synchronized reviewed.md bytes to repair-stage1.md; removed reviewed.md. Normalization changed no bytes.",
+    "draft_byte_identical_to_initial": true,
+    "normalization_changed_bytes": false,
+    "temporary_reviewed_removed": true,
+    "verification_scope": "Mechanical check validates only its stated properties. The source comparison rejects this prose despite that check. No English repair edits were made, so there are no changed passages to recheck; source findings were checked against the complete Japanese read."
+  },
+  "limitations": [
+    "No fresh translation was attempted in this repair task.",
+    "The diagnostic stage1 is deliberately byte-identical to the rejected original and must never be accepted.",
+    "No historical/evaluation prose, other production chapters, targeted canonical lookup, subagents, acceptance or commits were used.",
+    "Reference/profile hash computation did not entail reading the writer-only profile prose."
+  ],
+  "coordinator_notification": "Coordinator approved unchanged diagnostic stage1 plus fresh_translation_required / never_accept after receiving the distributed-defect assessment."
+}

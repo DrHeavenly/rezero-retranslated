@@ -237,24 +237,24 @@
       "source_path": "raws_jp/arc_7/arc07_ch020_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch020_final.md",
       "source_sha256": "87a4649119272cf955e9fefc4e42172795f9bcfcd15ffe377303bde55f836449",
-      "output_sha256": "0ba287738732e770957140820cc9e085a13faa5d44c619f26ef0baac3e0af9ee",
+      "output_sha256": "ba48018a55cb6a735084ae412f511659b262d61171e3feec1c573efc9281e6ae",
       "last_repair": {
-        "run": "translations/work/arc07_ch020-repair-20261015",
-        "baseline_sha256": "431586427321bd929e501fdcf09e30e2e75c925e795881a3560f92d7886555f6",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.571129+00:00"
+        "run": "translations/work/Q20261113-arc07_ch020-repair",
+        "baseline_sha256": "0ba287738732e770957140820cc9e085a13faa5d44c619f26ef0baac3e0af9ee",
+        "authorization": "User: Read handoff and resume plan. Resume the ongoing main Arc 7 source repair/retranslation rollout; 019–021 wave independently reviewed before acceptance.",
+        "applied_utc": "2026-11-13T18:50:07.734314+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch021_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch021_final.md",
       "source_sha256": "840ddb69aa577ee704e14781dae5351cc7dccf915cef4b22d2a4dc1fde55bc4a",
-      "output_sha256": "39bb2a09bd0cea11f72cc123521cda160532bf127d7cbb27572adc7be2071030",
+      "output_sha256": "d85a5b3323bb52cbb4c66d4d56b6284671acfdf8e124faa4ee3d65c205d0f952",
       "last_repair": {
-        "run": "translations/work/arc07_ch021-repair-20261015",
-        "baseline_sha256": "7f29fbc7ff247430a43d46d3b91d8f78c5472531ff4346340574920200e96291",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.577119+00:00"
+        "run": "translations/work/Q20261113-arc07_ch021-repair",
+        "baseline_sha256": "39bb2a09bd0cea11f72cc123521cda160532bf127d7cbb27572adc7be2071030",
+        "authorization": "User: Read handoff and resume plan. Resume the ongoing main Arc 7 source repair/retranslation rollout; 019–021 wave independently reviewed before acceptance.",
+        "applied_utc": "2026-11-13T18:50:07.833216+00:00"
       }
     },
     {

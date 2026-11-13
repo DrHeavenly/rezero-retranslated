@@ -15,6 +15,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Names
 - **Pikhtatt / Flanders** (ピックタット／フランダース) — names introduced in Arc 7 ch. 1.
 - **the People of Shudraq** (『シュドラクの民』) — roman Title Case; bare シュドラク → **Shudraq** (wiki tie-break, settled over "Shudrak" after a wave-2 split; KB proposal).
+- **女系部族 → matrilineal tribe** — preserve the female-line description of the People of Shudraq; use **all-female** where the source explicitly says 女性だけ. Chapter 21 L59/L169 versus L341 distinguishes the claims (Q021-VP001, 2026-11-13 rollout); do not infer additional membership facts.
 - **Mizelda** (ミゼルダ) — Shudraq chieftain. Voice: clipped, proud, declarative; the Shudraq katakana-final accent (…ナ/…ダ/…ゾ) is carried as blunt clipped declaratives, never an orthographic gimmick.
 - **Taritta** (タリッタ) — Mizelda's sister; addresses her as "Sister" (姉上). Settled over "Talitta" (wiki tie-break).
 - **Utakata** (ウタカタ) — Shudraq girl; self-refers as "Uu", uses clipped name-syllables for others (Su/Uu/Mi/Ho). Abel puns on 泡沫/utakata in ch. 13.
@@ -104,6 +105,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - 勝利の凱歌 → **the song of victory**; 鎮魂の歌 → **the requiem** — the twinned pair sung by the same mouths in ch. 12 (l.351/655); each identical at any recurrence.
 - 惰弱死すべき、脆弱死すべき、弱卒死すべし → **"The feeble ought to die, the fragile ought to die, the weakling soldier shall die"** — the Empire's succession maxim (ch. 14 l.77); fixed formula for recurrences.
 - Utakata's clipped-name set gains **Ta** (ター = Taritta, ch. 14 l.399) — completes Su/Uu/Mi/Ho/Ta.
+- Utakata’s **ルー → Lu** — clipped address for Louis in ch. 20 L793, identified in the surrounding source at L797–803 (Q020-P001 / Q020-VP001, 2026-11-13 rollout). Keep the form scoped to Utakata’s speech.
 - Holly tail variant: ch. 14 l.539 uses ノー (long vowel) where prior sites use ノ～ — carried as elongated vowels without the "~" at that line; logged, not normalized.
 - 一兵卒 → **"a mere foot soldier"** (ch. 14 l.205) — distinct from the rank 兵卒 → "foot soldier" (ch. 8 ladder).
 - **black stag** (『黒鹿』) — deer-like species; lowercase species per the farrow/liger precedent, quoted only at the ch. 15 naming site.

@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch020",
+  "decided_utc": "2026-11-13T18:50:01.808242+00:00",
+  "decisions": [
+    {
+      "proposals": [
+        "Q020-P001",
+        "Q020-VP001"
+      ],
+      "disposition": "adopted-source-scoped",
+      "canonical": "Utakata ルー → Lu for Louis",
+      "basis": "Repairer and separate independent reviewer source evidence at L793 and identification L797–803; no conflicting shared record.",
+      "shared_file": "glossary/arc_7.md",
+      "reviewed_bytes_already_match": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "ba48018a55cb6a735084ae412f511659b262d61171e3feec1c573efc9281e6ae",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

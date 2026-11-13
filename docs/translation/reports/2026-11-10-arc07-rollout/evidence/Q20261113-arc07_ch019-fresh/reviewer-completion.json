@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "kind": "production-complete-source-review",
+  "chapter": "arc07_ch019",
+  "agent": "/root/q019_fresh_review",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": {
+    "actual_backend_model": null,
+    "tokens": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+    "sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch019-fresh/draft.md",
+    "sha256": "4111b016643232936153a9533deb24c720318f436d7d57d2e4e2e6c29c360388"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch019-fresh/reviewed.md",
+    "sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616"
+  },
+  "frozen_reference": {
+    "path": "translations/work/Q20261113-arc07_ch019-fresh/references.md",
+    "sha256": "d629ec5ef398e8cf92c555437a36ab239877b649b22bb2075674159d0915dbb6"
+  },
+  "read_profiles": [
+    {
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    {
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  ],
+  "read_sequence": [
+    {
+      "phase": "instructions_and_frozen_packet",
+      "paths": [
+        "translations/work/Q20261113-arc07_ch019-fresh/review-task.txt",
+        "translations/work/Q20261113-arc07_ch019-fresh/profiles/02_revising.md",
+        "translations/work/Q20261113-arc07_ch019-fresh/profiles/output.md",
+        "translations/work/Q20261113-arc07_ch019-fresh/references.md",
+        "translations/work/Q20261113-arc07_ch019-fresh/run.json"
+      ],
+      "complete": true
+    },
+    {
+      "phase": "english_first",
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/draft.md",
+      "ranges_inclusive": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          489
+        ]
+      ],
+      "complete": true,
+      "untruncated": true
+    },
+    {
+      "phase": "complete_bilingual_source_comparison",
+      "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+      "ranges_inclusive": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          489
+        ]
+      ],
+      "english_correspondence": "Same numbered lines of the complete English-first draft, one unit per source paragraph.",
+      "complete": true,
+      "untruncated": true
+    },
+    {
+      "phase": "writer_reference_proposals_only",
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/writer-completion.json",
+      "fields_read": [
+        "reference_proposals"
+      ],
+      "proposal_count": 0
+    },
+    {
+      "phase": "changed_passage_recheck",
+      "source_ranges_inclusive": [
+        [
+          159,
+          167
+        ]
+      ],
+      "output_ranges_inclusive": [
+        [
+          159,
+          167
+        ]
+      ],
+      "complete": true
+    }
+  ],
+  "coverage": {
+    "english_lines_read": 489,
+    "english_total_lines": 489,
+    "source_lines_compared": 489,
+    "source_total_lines": 489,
+    "source_nonblank_units_including_title": 245,
+    "english_nonblank_units_including_title": 245,
+    "source_body_units_including_dividers": 244,
+    "english_body_units_including_dividers": 244,
+    "source_prose_units_excluding_title_and_dividers": 242,
+    "english_prose_units_excluding_title_and_dividers": 242,
+    "source_dividers": 2,
+    "english_dividers": 2,
+    "all_source_lines_compared": true,
+    "complete_english_read_before_source_prose": true
+  },
+  "review_dimensions": [
+    "meaning",
+    "omissions and additions",
+    "agency and speaker",
+    "ambiguity and temporal viewpoint",
+    "voice and source devices",
+    "paragraph alignment",
+    "dividers",
+    "isolated wordless beats and dash counts"
+  ],
+  "findings": [
+    {
+      "id": "Q019-V001",
+      "category": "reference-governed voice device",
+      "severity": "minor",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch019_jp.md",
+        "line": 163
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch019-fresh/reviewed.md",
+        "line": 163
+      },
+      "source_excerpt": "見たまえ、妹よ！",
+      "before": "Look, sister of mine!",
+      "after": "Look, if you please, sister of mine!",
+      "reason": "The frozen Flop voice record specifies “if you please” for たまえ. Restored that courteous theatrical address while retaining the sound surrounding English.",
+      "resolution": "corrected and rechecked against Japanese lines 159–167 and the frozen reference packet"
+    }
+  ],
+  "finding_count": 1,
+  "reference_proposals": [],
+  "reference_proposal_count": 0,
+  "writer_reference_proposals_resolution": {
+    "received": [],
+    "unresolved": [],
+    "shared_files_edited": false
+  },
+  "disposition": "review_complete_candidate_ready_for_coordinator_acceptance",
+  "unresolved_count": 0,
+  "unresolved_details": [],
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch019-fresh --normalize",
+    "exit_code": 0,
+    "blocking_errors": 0,
+    "result": {
+      "errors": [],
+      "source_body_units": 244,
+      "english_body_units": 244,
+      "source_dividers": 2,
+      "english_dividers": 2,
+      "schema": 1,
+      "checked_utc": "2026-11-13T18:47:11.955795+00:00",
+      "candidate": "reviewed.md",
+      "output_sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616",
+      "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+      "reference_sha256": "d629ec5ef398e8cf92c555437a36ab239877b649b22bb2075674159d0915dbb6",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      },
+      "pins_sha256": null,
+      "semantic_accuracy": "not measured by this command"
+    },
+    "artifact": {
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/checks.json",
+      "sha256": "2d31049f96df2f9804f0eef724b476d1812f2e3501a733b67d32cf900d308eb7"
+    },
+    "post_check_diff": "Only the reported line 163 voice-device correction differs from draft.md."
+  },
+  "attestation": {
+    "command": "python3 tools/translation.py attest translations/work/Q20261113-arc07_ch019-fresh reviewer --agent /root/q019_fresh_review --model gpt-6.1-sol --effort high --complete --unresolved 0",
+    "exit_code": 0,
+    "recorded": true,
+    "result": {
+      "role": "reviewer",
+      "agent": "/root/q019_fresh_review",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "scope": "complete-source-review",
+      "completed_utc": "2026-11-13T18:47:16.376207+00:00",
+      "source_sha256": "ecbf1adbc01fe0d74efb33f09df250eb271f0bd7aefc25990b5a53f6c72035c3",
+      "reference_sha256": "d629ec5ef398e8cf92c555437a36ab239877b649b22bb2075674159d0915dbb6",
+      "output_sha256": "976ae149dacfda5cf278cea03b6e69b5fa5e6ce49f1a97b75f83dad5ce79d616",
+      "unresolved_material_issues": 0,
+      "draft_sha256": "4111b016643232936153a9533deb24c720318f436d7d57d2e4e2e6c29c360388"
+    },
+    "artifact": {
+      "path": "translations/work/Q20261113-arc07_ch019-fresh/reviewer.json",
+      "sha256": "9cef6fd81bc52333db9334ec4b8671010e2304517dee263fad06d4709b2cdf1f"
+    }
+  },
+  "limitations": [
+    "Human-style bilingual judgment was performed by this reviewer agent; no external canonical lookup or later chapter prose was consulted.",
+    "Mechanical checking does not measure semantic accuracy.",
+    "Backend telemetry and token usage were unavailable; their values are null."
+  ],
+  "scope_compliance": {
+    "prior_final_or_repair_prose_read": false,
+    "writer_findings_or_other_completion_fields_read": false,
+    "historical_or_evaluation_prose_read": false,
+    "other_chapters_read": false,
+    "subagents_used": false,
+    "acceptance_run": false,
+    "commits_created": false,
+    "shared_reference_files_modified": false
+  }
+}

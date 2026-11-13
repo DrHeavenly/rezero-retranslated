@@ -1,0 +1,340 @@
+{
+  "schema": 1,
+  "worker": "q021_review",
+  "actual_agent_identity": "/root/q021_review",
+  "role": "independent-full-source-reviewer",
+  "completed_utc": "2026-11-13T18:45:27.723394+00:00",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "configuration_basis": "Coordinator dispatch states inherited gpt-6.1-sol high; runtime telemetry is unavailable.",
+  "actual_model_telemetry": null,
+  "actual_reasoning_effort_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch021_jp.md",
+    "sha256": "840ddb69aa577ee704e14781dae5351cc7dccf915cef4b22d2a4dc1fde55bc4a"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch021-repair/repair-stage1.md",
+    "sha256": "1b3100679cb98a55dc4ee488e3b65209b0eea1d4595d1ff6faabdaa2c6c5eb2c"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch021-repair/reviewed.md",
+    "sha256": "d85a5b3323bb52cbb4c66d4d56b6284671acfdf8e124faa4ee3d65c205d0f952"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch021-repair/references.md",
+    "sha256": "7a73814848c9647d15ef4d6cbebf05e1805311f1d6cca967fbcae059df78fc97"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261113-arc07_ch021-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch021-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch021-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261113-arc07_ch021-repair/run.json",
+    "sha256": "26e62d0df99840f6f82cad1851bdf4f017464352c4c458bc9dfa375ce746fc83"
+  },
+  "coverage": {
+    "method": "Read the complete English candidate first, then read and compare the complete Japanese, paragraph by paragraph, against that candidate. Rechecked all four changed lines against Japanese after editing. No original draft, prior repair findings, historical translations, evaluations, or benchmark prose read.",
+    "read_sequence": [
+      {
+        "stage": 1,
+        "path": "translations/work/Q20261113-arc07_ch021-repair/repair-stage1.md",
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            305
+          ],
+          [
+            306,
+            447
+          ]
+        ],
+        "complete": true
+      },
+      {
+        "stage": 2,
+        "path": "raws_jp/arc_7/arc07_ch021_jp.md",
+        "ranges": [
+          [
+            1,
+            155
+          ],
+          [
+            156,
+            305
+          ],
+          [
+            306,
+            447
+          ]
+        ],
+        "complete": true
+      },
+      {
+        "stage": 3,
+        "kind": "changed_passage_recheck",
+        "paths": [
+          "raws_jp/arc_7/arc07_ch021_jp.md",
+          "translations/work/Q20261113-arc07_ch021-repair/reviewed.md"
+        ],
+        "ranges": [
+          [
+            59,
+            59
+          ],
+          [
+            113,
+            113
+          ],
+          [
+            169,
+            169
+          ],
+          [
+            379,
+            379
+          ]
+        ],
+        "complete": true
+      }
+    ],
+    "source": {
+      "physical_lines": 447,
+      "blank_lines": 223,
+      "heading_count": 1,
+      "heading_line": 1,
+      "body_blocks": 223,
+      "prose_paragraphs": 216,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        49,
+        203,
+        329
+      ],
+      "wordless_beats": 4,
+      "wordless_beat_lines": [
+        343,
+        393,
+        397,
+        443
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "input": {
+      "physical_lines": 447,
+      "blank_lines": 223,
+      "heading_count": 1,
+      "heading_line": 1,
+      "body_blocks": 223,
+      "prose_paragraphs": 216,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        49,
+        203,
+        329
+      ],
+      "wordless_beats": 4,
+      "wordless_beat_lines": [
+        343,
+        393,
+        397,
+        443
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "output": {
+      "physical_lines": 447,
+      "blank_lines": 223,
+      "heading_count": 1,
+      "heading_line": 1,
+      "body_blocks": 223,
+      "prose_paragraphs": 216,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        49,
+        203,
+        329
+      ],
+      "wordless_beats": 4,
+      "wordless_beat_lines": [
+        343,
+        393,
+        397,
+        443
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "structural_comparison": "All 216 prose paragraphs, 3 scene dividers, and 4 isolated wordless beats remain one-to-one at matching line positions; four dashes remain in each wordless beat. One English H1 replaces the Japanese title.",
+    "checks_considered": [
+      "omissions and additions",
+      "meaning and negation",
+      "speaker and agency",
+      "withheld identities and knowledge horizon",
+      "register and voice",
+      "literary devices and imagery",
+      "paragraph/divider/wordless-beat structure"
+    ],
+    "post_independent_repairer_proposal_inspection": {
+      "path": "translations/work/Q20261113-arc07_ch021-repair/repairer-completion.json",
+      "field_only": "reference_proposals",
+      "value": []
+    }
+  },
+  "findings": [
+    {
+      "id": "Q021-V001",
+      "category": "source-meaning",
+      "source_lines": [
+        59,
+        169
+      ],
+      "input_lines": [
+        59,
+        169
+      ],
+      "output_lines": [
+        59,
+        169
+      ],
+      "before": [
+        {
+          "line": 59,
+          "text": "Famous for rarely stepping foot outside their forest, they were a people Zikr himself had never laid eyes on in person. Having heard that they were an all-female tribe, however, he had looked forward to the chance of meeting them at least once."
+        },
+        {
+          "line": 169,
+          "text": "Even if the enemy was an all-female tribe like the People of Shudraq, he would root out every last drop of their bloodline to ensure they never threatened the Empire’s rear again."
+        }
+      ],
+      "after": [
+        {
+          "line": 59,
+          "text": "Famous for rarely stepping foot outside their forest, they were a people Zikr himself had never laid eyes on in person. Having heard that they were a matrilineal tribe, however, he had looked forward to the chance of meeting them at least once."
+        },
+        {
+          "line": 169,
+          "text": "Even if the enemy was a matrilineal tribe like the People of Shudraq, he would root out every last drop of their bloodline to ensure they never threatened the Empire’s rear again."
+        }
+      ],
+      "reason": "女系部族 specifies a female-line/matrilineal tribe; it does not assert that every member is female. Preserve the source distinction from 女性だけの旅芸人の一座 at L341, where all-female is explicit.",
+      "resolution": "corrected_in_reviewed.md; changed passages reread against Japanese"
+    },
+    {
+      "id": "Q021-V002",
+      "category": "source-meaning",
+      "source_lines": [
+        113
+      ],
+      "input_lines": [
+        113
+      ],
+      "output_lines": [
+        113
+      ],
+      "before": [
+        {
+          "line": 113,
+          "text": "Even so, wanting to understand the thoughts and temperaments of the men marching under his banner, Zikr made a habit of holding such informal drinking sessions on every campaign. —Though looking back on that particular night, he might have let his tongue loosen a touch too far."
+        }
+      ],
+      "after": [
+        {
+          "line": 113,
+          "text": "Even so, wanting to understand the thoughts and preferences of the men marching under his banner, Zikr made a habit of holding such informal drinking sessions on every campaign. —Though looking back on that particular night, he might have let his tongue loosen a touch too far."
+        }
+      ],
+      "reason": "考えや嗜好 is thoughts and preferences/tastes. Temperaments substitutes personality dispositions for what Zikr wants to learn about his subordinates.",
+      "resolution": "corrected_in_reviewed.md; changed passages reread against Japanese"
+    },
+    {
+      "id": "Q021-V003",
+      "category": "source-meaning",
+      "source_lines": [
+        379
+      ],
+      "input_lines": [
+        379
+      ],
+      "output_lines": [
+        379
+      ],
+      "before": [
+        {
+          "line": 379,
+          "text": "Having approved the banquet ostensibly to let his officers blow off steam, Zikr had completely forgotten that pretext as he held his breath for the dancing princess to begin."
+        }
+      ],
+      "after": [
+        {
+          "line": 379,
+          "text": "Although the banquet had originally been meant to reward the officers and men and let them vent their discontent, Zikr had completely forgotten that purpose as he held his breath for the dancing princess to begin."
+        }
+      ],
+      "reason": "The banquet really was intended to reward the officers and men and let them vent their dissatisfaction (将兵たちをねぎらい、不満を吐き出させる). Ostensibly/pretext wrongly recasts that sincere purpose as an excuse and omits the reward purpose and enlisted men. Restore both purposes and his forgetting them.",
+      "resolution": "corrected_in_reviewed.md; changed passages reread against Japanese"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q021-VP001",
+      "source_lines": [
+        59,
+        169,
+        341
+      ],
+      "suggested_scope": "glossary/arc_7.md; Shudraq terminology where 女系部族 appears",
+      "proposal": "Render 女系部族 as matrilineal tribe; reserve all-female for wording that explicitly asserts only women, such as 女性だけ at chapter 21 L341.",
+      "reason": "The candidate twice collapsed a female-line tribe description into an assertion about every member. The distinction matters to source-limited demographic claims.",
+      "status": "pending_coordinator_reconciliation"
+    }
+  ],
+  "repairer_reference_proposal_dispositions": [],
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch021-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "post_normalization_sha256": "d85a5b3323bb52cbb4c66d4d56b6284671acfdf8e124faa4ee3d65c205d0f952"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Runtime model/effort telemetry is unavailable; configured values are reported from the dispatch.",
+    "The mechanical command reports blocking/format status and does not measure semantic accuracy. Independent full-source comparison provides the semantic review.",
+    "No external canonical lookup was needed or performed. The shared reference proposal is a source-supported lexical distinction, not an assertion of later story facts."
+  ],
+  "provenance": "This is a fresh reviewer completion only. No writer.json or reviewer.json attestation, acceptance, commit, or edits outside the assigned reviewed.md and repair-review-completion.json were made."
+}

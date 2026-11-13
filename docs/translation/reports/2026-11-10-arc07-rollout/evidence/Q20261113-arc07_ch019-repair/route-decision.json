@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch019",
+  "repair_run": "translations/work/Q20261113-arc07_ch019-repair",
+  "disposition": "fresh_translation_required",
+  "never_accept": true,
+  "basis": "repairer-completion.json",
+  "repair_report_sha256": "ac0a7e8e62ed8f848166b155f18a218afb0f1959d78734e27072ea08e924b77d",
+  "baseline_unchanged": true,
+  "fresh_run": "translations/work/Q20261113-arc07_ch019-fresh",
+  "decided_utc": "2026-11-13T18:39:35.520468+00:00"
+}
