@@ -1,0 +1,346 @@
+{
+  "schema": 1,
+  "worker": "q039_review",
+  "role": "independent-full-source-reviewer",
+  "worker_identity": "/root/q039_review",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "actual_model_telemetry": null,
+  "actual_reasoning_effort_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch039_jp.md",
+    "sha256": "baa868c6d53655344ae50662b89040fa50ba66a7493d2fc42feeccc925042a3e"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch039-repair/repair-stage1.md",
+    "sha256": "10b9f818052478ad4089aadfb269da0cfccd2bdf395339819c923768b947dd01"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch039-repair/reviewed.md",
+    "sha256": "1c0348b1e8cfc3bd98e5888e025808c5d677d6e036c457e9fb42e952e11add48"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch039-repair/references.md",
+    "sha256": "7c8b1c5b336a7803c3d4a881c82eb354e4e3fac31ebadb172f023358f7672eba"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261113-arc07_ch039-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch039-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch039-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "method": "Complete English candidate read first, followed by complete paragraph-by-paragraph Japanese comparison; every changed passage then rechecked bilingually.",
+    "english_first_read_ranges": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        440
+      ],
+      [
+        441,
+        660
+      ],
+      [
+        661,
+        857
+      ]
+    ],
+    "japanese_comparison_read_ranges": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        440
+      ],
+      [
+        441,
+        660
+      ],
+      [
+        661,
+        857
+      ]
+    ],
+    "english_first_completed_before_japanese": true,
+    "source_line_total": 857,
+    "input_line_total": 857,
+    "output_line_total": 857,
+    "source_nonempty_line_total": 429,
+    "input_nonempty_line_total": 429,
+    "output_nonempty_line_total": 429,
+    "title_count": 1,
+    "body_paragraphs_including_wordless_beats": 425,
+    "prose_paragraphs_excluding_wordless_beats": 417,
+    "scene_divider_count": 3,
+    "scene_divider_lines": [
+      155,
+      371,
+      793
+    ],
+    "isolated_wordless_beat_count": 8,
+    "isolated_wordless_beat_lines": [
+      7,
+      71,
+      219,
+      343,
+      523,
+      751,
+      795,
+      855
+    ],
+    "wordless_dash_counts": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "source_input_output_paragraph_structure_matches": true,
+    "changed_paragraph_lines_rechecked": [
+      43,
+      113,
+      147,
+      171,
+      397,
+      401,
+      429,
+      481,
+      637,
+      641,
+      701,
+      779
+    ],
+    "checks_considered": [
+      "omissions/additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "knowledge horizon and temporal viewpoint",
+      "voice and literary devices",
+      "paragraph, divider and wordless-beat structure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q039-V001",
+      "source_lines": [
+        43
+      ],
+      "input_lines": [
+        43
+      ],
+      "output_lines": [
+        43
+      ],
+      "before": "“With what mouth do you dare claim…!”",
+      "after": "“You have the nerve…!”",
+      "reason": "The idiom どの口で attacks her hypocrisy; the literal mouth phrase causes translation-created confusion.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V002",
+      "source_lines": [
+        113
+      ],
+      "input_lines": [
+        113
+      ],
+      "output_lines": [
+        113
+      ],
+      "before": "At Olbart’s shameless clowning, Cufman barked his name in undisguised exasperation.",
+      "after": "At Olbart’s shameless clowning, Cufman barked his name in undisguised anger.",
+      "reason": "怒りも露わ explicitly describes anger, not merely exasperation.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V003",
+      "source_lines": [
+        147
+      ],
+      "input_lines": [
+        147
+      ],
+      "output_lines": [
+        147
+      ],
+      "before": "Turning his gaze away from the man—the Stargazer—Vincent narrowed his eyes toward the open sky beyond the mended wall where the three rebels had vanished.",
+      "after": "Turning his gaze away from the man—the *Stargazer*—Vincent narrowed his eyes toward the open sky beyond the mended wall where the three rebels had vanished.",
+      "reason": "『星詠み』 is a bracketed conceptual role, requiring italics under the output profile.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V004",
+      "source_lines": [
+        171
+      ],
+      "input_lines": [
+        171
+      ],
+      "output_lines": [
+        171
+      ],
+      "before": "Popping her head out from under the rubble, Medium let out a dusty “Keho” of a cough and blinked her eyes wide.",
+      "after": "Popping her head out from under the rubble, Medium gave a dusty cough and blinked her eyes wide.",
+      "reason": "Ordinary けほ coughing is rendered in English rather than transliterated sound-symbolism, as required by the output profile.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V005",
+      "source_lines": [
+        397
+      ],
+      "input_lines": [
+        397
+      ],
+      "output_lines": [
+        397
+      ],
+      "before": "“Please stop, Natsumi, you are going to make me die of mortification…”",
+      "after": "“Please stop, I am going to die…”",
+      "reason": "Taritta says やめてください、死んでしまいます. Mortification wrongly specifies embarrassment, while the following narration identifies fearful deference.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V006",
+      "source_lines": [
+        401
+      ],
+      "input_lines": [
+        401
+      ],
+      "output_lines": [
+        401
+      ],
+      "before": "While her modesty was endearing, as far as Subaru was concerned, letting Abel off the hook was deeply unsatisfying. Was there really nobody in this camp capable of putting this guy in his place?",
+      "after": "Her reaction showed how daunting the prospect was to her, but as far as Subaru was concerned, letting Abel off the hook was deeply unsatisfying. Was there really nobody in this camp capable of putting this guy in his place?",
+      "reason": "恐れ多い describes being awed/intimidated by the prospect; the candidate adds Subaru finding her modesty endearing, which the source does not express.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V007",
+      "source_lines": [
+        429
+      ],
+      "input_lines": [
+        429
+      ],
+      "output_lines": [
+        429
+      ],
+      "before": "So long as Beatrice and Ram were safe back home, they should at least be able to tell that Subaru and Rem were still alive, yet having no way to send them any word beyond that was endlessly frustrating.",
+      "after": "With Beatrice and Ram there, they should at least be able to tell that Subaru and Rem were still alive, yet having no way to send them any word beyond that was endlessly frustrating.",
+      "reason": "ベアトリスやラムがいる限り grounds knowledge of their survival in the two being there; the candidate adds an uncertain safety condition not stated here.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V008",
+      "source_lines": [
+        481
+      ],
+      "input_lines": [
+        481
+      ],
+      "output_lines": [
+        481
+      ],
+      "before": "“Isn’t it obvious? —He came because he read that I would come to the Demon City.”",
+      "after": "“That is obvious. —He came because he read that I would come to the Demon City.”",
+      "reason": "決まっている is an assertive statement; the contracted question drifts from Abel’s imperious diction.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V009",
+      "source_lines": [
+        637,
+        641
+      ],
+      "input_lines": [
+        637,
+        641
+      ],
+      "output_lines": [
+        637,
+        641
+      ],
+      "before": "high count",
+      "after": "High Count",
+      "reason": "上級伯 uses the project rank rendering High Count; retained consistently at both source occurrences.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V010",
+      "source_lines": [
+        701
+      ],
+      "input_lines": [
+        701
+      ],
+      "output_lines": [
+        701
+      ],
+      "before": "All that remained was to wait for tomorrow and hear Yorna’s answer in person.",
+      "after": "All that remained was to wait for tomorrow and Yorna’s response.",
+      "reason": "The source says to await tomorrow’s response; it does not assert an in-person delivery.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q039-V011",
+      "source_lines": [
+        779
+      ],
+      "input_lines": [
+        779
+      ],
+      "output_lines": [
+        779
+      ],
+      "before": "As he closed his eyes, consciousness began slipping swiftly away into the dark.",
+      "after": "As he closed his eyes, consciousness began slipping slowly away into the dark.",
+      "reason": "ゆっくり means slowly; swiftly reverses the explicitly described pace.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_reference_proposals_inspection": {
+    "performed_only_after_independent_comparison": true,
+    "field_read": "reference_proposals",
+    "count": 0,
+    "prior_repair_findings_read": false
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch039-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_passing_output_sha256": "1c0348b1e8cfc3bd98e5888e025808c5d677d6e036c457e9fb42e952e11add48"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Model and reasoning-effort runtime telemetry are unavailable; configured values reflect the task dispatch.",
+    "The first combined profile/reference read was truncated; the entire reference packet was subsequently reread in bounded untruncated ranges 1–160, 161–300 and 301–398 before the candidate/source comparison.",
+    "Mechanical checks do not measure semantic accuracy."
+  ],
+  "acceptance_performed": false
+}

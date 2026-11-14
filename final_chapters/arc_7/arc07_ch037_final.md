@@ -1,8 +1,8 @@
 # Chapter 37 — The Lady of the Crimson Lapis Castle
 
-—Towering at the center of the Demon City of Chaosflame stood the Crimson Lapis Castle.
+—Towering at the center of the Demon City of Chaos Flame stood the Crimson Lapis Castle.
 
-Within a cityscape built by plastering chaos atop disorder like a wedding cake devoid of any unifying design—a Demon City crisscrossed by beams and scaffolds of mismatched materials and styles that defied comprehension unless viewed as some avant-garde art installation—that castle gleaming alternately in crimson and blue stood out with an eerie splendor all its own.
+Within a cityscape built by plastering chaos atop disorder like a wedding cake devoid of any unifying design—a Demon City crisscrossed by beams and scaffolds of mismatched materials and styles that defied comprehension without a certain artistic sensibility—that castle gleaming alternately in crimson and blue stood out with an eerie splendor all its own.
 
 To begin with, “lapis” originally denoted a deep blue, making crowning it with the word “crimson” a contradiction in terms. Yet one look at the exterior of the Crimson Lapis Castle was enough to convince anyone that the name fit to perfection.
 
@@ -28,9 +28,9 @@ Which meant the only reason a man who could not possibly be here was sitting rig
 
 “—An impostor disguised as the Emperor.”
 
-Murmuring those words strictly inside his mouth, Subaru twisted his cheek at the sheer absurdity of their luck.
+Murmuring those words strictly inside his mouth, Subaru twisted his cheek at how painfully obvious they sounded.
 
-They had already deduced beforehand that someone wearing Abel’s face and acting the part of the Emperor was sitting on the throne. Even so, both the uncanny perfection of the likeness and running straight into him out of nowhere had floored Subaru—though by that same token, there was zero room for doubt.
+They had already been told beforehand that someone had Abel’s exact appearance and acted like him. Even so, both the uncanny perfection of the likeness and running straight into him out of nowhere had floored Subaru—though by that same token, there was zero room for doubt.
 
 One of the Nine Divine Generals, and the body double standing in for Emperor Vincent Vollachia—
 
@@ -40,7 +40,7 @@ One of the Nine Divine Generals, and the body double standing in for Emperor Vin
 
 Right behind Subaru as he stood frozen in shock, a heart-stopping near-miss played out.
 
-Spotting a familiar face among the earlier guests, Medium had started to call out to him with a friendly wave. Clamping a hand over Medium’s mouth in the nick of time, Al pulled her a step back. Though Medium was taller than Al, she obediently went along with the one-armed man’s sudden grab despite her surprise.
+Spotting a familiar face among the earlier guests, Medium had started to call out to him in a friendly tone. Clamping a hand over Medium’s mouth in the nick of time, Al pulled her a step back. Though Medium was taller than Al, she obediently went along with the one-armed man’s sudden grab despite her surprise.
 
 By the skin of their teeth, Medium’s greeting was aborted before it could carry across the hall.
 
@@ -58,15 +58,15 @@ Be that as it may—
 
 Beside Al as he drew Medium back, Subaru nodded with a grave look on his face.
 
-Double-booking an audience with an unexpected party—and the single worst party imaginable to collide with, at that. Purely in hindsight, the fact that Abel had not accompanied them to the castle was the one silver lining in this storm cloud.
+Double-booking an audience with an unexpected party—and the single worst party imaginable to collide with, at that. Purely in hindsight, the fact that Abel had not accompanied them to the castle was a small mercy.
 
-Had the real Abel walked into this room, the finals of the True Emperor of Vollachia Showdown would have kicked off on the spot.
+Had the real Abel walked into this room, the True Emperor of Vollachia Showdown would have kicked off on the spot.
 
 “Though part of me wonders if that might actually have been a way to settle things…”
 
 Stealing a glance at the three bodyguards attending the Abel-faced man, Subaru felt a brief tug of temptation.
 
-While there was no telling how many soldiers they had stationed inside or outside the city walls, right here in this hall, the impostor’s personal escort numbered a mere three men—meaning if they wanted to rip the mask off the fake Emperor who was ordinarily guarded by tens of thousands of Imperial soldiers back in the capital, there might never be a better chance than right now.
+While there was no telling how many soldiers they had stationed inside or outside the city walls, right here in this hall, the impostor’s personal escort numbered a mere three men—meaning if they wanted to rip the mask off the fake Emperor who was ordinarily guarded by tens of thousands of Imperial soldiers back in the imperial capital, there might never be a better chance than right now.
 
 “—No, jumping to that is far too rash.”
 
@@ -74,7 +74,7 @@ If Abel’s words were to be believed, the throne of the Emperor was anything bu
 
 Precisely because he had to stay on constant guard against having his throat slit in his sleep, Abel refused to so much as close both eyes in front of others. For the position of Emperor, where that level of paranoia was the daily norm, even an impostor playing the role would never expose himself in front of strangers without ironclad protection.
 
-Which meant either the three bodyguards he had brought with him were monsters in human form, or he had some other ace up his sleeve.
+Which meant either the three bodyguards he had brought with him were exceptionally formidable fighters, or he had some other ace up his sleeve.
 
 “Wanna bump shoulders with ’em a little and test the waters?”
 
@@ -90,7 +90,7 @@ Thanks to that, Subaru wasted less time on mental detours and could focus on sif
 
 At the very least, right now their top priority was finding a way to get through this audience without incurring the wrath of the fake Emperor’s party. Beyond that, Subaru also wanted to figure out why the other side had come here in the first place.
 
-Why had they shown up in Chaosflame at this exact timing?
+Why had they shown up in Chaos Flame at this exact timing?
 
 And in the form of the Emperor himself paying a personal visit, no less, even if the man under the crown was a fake.
 
@@ -106,13 +106,13 @@ Having been yanked backward without explanation and left with a hand clamped ove
 
 “The more excuses you pile on, the deeper the suspicions of sexual harassment grow, you know.”
 
-“Don’t really get what you guys are talking about, buuut more importantly!”
+“Don’t really get what you guys are talking about, but more importantly!”
 
 As Subaru gave Al’s excuse a flat stare, Medium took a deep, full-body breath and thrust both index fingers crisply at the two of them.
 
 When her sheer intensity made both Subaru and Al lean back in unison,
 
-“Um, listen, I still don’t really get the whole picture here, buuut… that Abel-chin over there is a different guy from the Abel-chin we know, right?”
+“Um, listen, I still don’t really get the whole picture here… that Abel-chin over there is a different guy from the Abel-chin we know, right?”
 
 “Oh, yeah, you nailed it in one. After all, the real one’s supposed to be kicking back at that inn downtown waiting for us to come back, right? Which is why we’re in a real bind right now…”
 
@@ -132,13 +132,13 @@ Needless to say, even if they had realized it earlier, they would not have had t
 
 Giving them zero breathing room to do even that, the deerkin guide girl announced that their time was up.
 
-Reappearing at the front of the hall, the girl bowed her large-antlered head toward both Subaru’s party and the fake Emperor’s retinue. Then, sliding open the double doors at the far end of the hall, she called out, “Right this way, milady.”
+Reappearing at the front of the hall, the girl bowed her large-antlered head toward both Subaru’s party and the fake Emperor’s retinue. Then, sliding open the doors at the far end of the hall, she called out, “Right this way, milady.”
 
 And as a figure stepped unhurriedly into the chamber, laying eyes upon her allowed Subaru to finally put a name to the nagging impression the deerkin girl had given him earlier.
 
 What the deerkin girl had reminded Subaru of was a *kamuro*.
 
-In bygone eras of Japan, a *kamuro* was a young apprentice girl working in the pleasure quarters, attending to the daily needs of a high-ranking courtesan while learning etiquette and the traditional arts amidst the glittering red-light district.
+In bygone eras of Japan, a *kamuro* was a young apprentice girl working in the pleasure quarters, attending to the daily needs of a courtesan while learning etiquette and the traditional arts amidst the glittering red-light district.
 
 Her surprisingly stylish kimono and hair ornaments had surely planted that association in Subaru’s mind.
 
@@ -148,7 +148,7 @@ Above all, the unmistakable clincher was the woman whom the young girl served—
 
 The reason the word *kamuro* clicked so vividly in Subaru’s head was none other than the figure who now graced the hall.
 
-Forgetting to breathe and staring wide-eyed at the person before him was an instinctive human reaction when one’s heart was captivated and one’s awareness hijacked by something overwhelmingly, breathtakingly beautiful.
+Forgetting to breathe and staring wide-eyed at the person before him was an instinctive human reaction when beauty or something overwhelming seized one’s heart and took control of one’s awareness.
 
 “—My, we certainly do have a great many guests visiting us today, do we not?”
 
@@ -180,17 +180,17 @@ Saying so, the beauty sank onto the backrest-equipped floor chair prepared at th
 
 Dropping a spark into the bowl of the *kiseru* she held, the beauty drew the rising purple smoke deep into her lungs and smiled bewitchingly.
 
-Seated squarely in the place of honor above, looking down upon the guest she had welcomed to the lower floor—the Emperor of Vollachia.
+Seated squarely in the place of honor above, looking down upon the guest she had welcomed to the lower seat—the Emperor of Vollachia.
 
 “————”
 
 Her regal, resplendent figure, her archaic courtesan speech, and the way she wore her kimono with her slender shoulders deliberately bared—taken together with the *kamuro* attending her—brought the words *courtesan* and *oiran* straight to Subaru’s mind.
 
-Needless to say, Subaru had never seen a historical pleasure quarter or an *oiran* in real life. It was strictly secondhand knowledge picked up from period dramas and fiction set in old Japan, yet no other comparison could possibly fit.
+Needless to say, Subaru had never seen a historical pleasure quarter or a courtesan in real life. It was strictly secondhand knowledge picked up from period dramas and fiction set in old Japan, yet no other comparison could possibly fit.
 
 —No, claiming that no other words could describe her was going too far.
 
-In this chamber, there was unmistakably another title that defined who she was. While it was true that she was a peerless beauty styled like a grand courtesan, before any of that, she held the seat of the Seventh among the Nine Divine Generals—
+In this chamber, there was unmistakably another title that defined who she was. While it was true that she was a peerless beauty styled like a grand courtesan, before any of that, she held the seat of the Seven among the Nine Divine Generals—
 
 “—Yorna Mishigure.”
 
@@ -208,7 +208,7 @@ Far more than that, what stole Subaru’s breath away was the sight of Vincent a
 
 Gazing quietly at one another as their eyes locked, the two of them looked as magnificent as a painted masterpiece.
 
-A bewitching, resplendent beauty, and a dark-visaged Emperor miraculously uniting dignified fierceness with imperial majesty. How would today’s face-to-face meeting between the two of them go down in the annals of Imperial history?
+A bewitching, resplendent beauty, and an Emperor of bewitching beauty miraculously uniting dignity with imperial majesty. How would today’s face-to-face meeting between the two of them go down in the annals of Imperial history?
 
 Whether it led down a path of amity or a path of bloodshed would depend entirely on what came next.
 
@@ -220,7 +220,7 @@ Surviving the shock of running into them and witnessing Yorna’s entrance had t
 
 So long as the impostor needed to play the part of the true Emperor, there had to be some legitimate pretext for the trip. And conversely, why had Yorna welcomed the Emperor—with whom she was supposedly on terrible terms—into her castle?
 
-Though if one simply chalked it up to her official rank making it impossible to refuse an imperial visit, that explanation went only so far.
+Though if one simply chalked it up to her official rank making it impossible to refuse an imperial visit, that would settle the question.
 
 “Well, well, Your Excellency, it certainly has been a long time.”
 
@@ -230,11 +230,11 @@ Before the racking brains of Subaru, Yorna curved the corners of her eyes in a s
 
 “Invitations, you say?”
 
-Leaving both her lounging posture and the pipe smoke blown in his direction unremarked upon, Vincent furrowed his brow in displeasure.
+Leaving both her lounging posture and the pipe smoke unremarked upon, Vincent furrowed his brow in displeasure.
 
 Folding his slender arms, he tapped an elbow with one finger as though in thought,
 
-“By your ‘invitations,’ do you refer to the times you repeatedly raised armies against me? If so, I believe I delivered my replies in a form plain for the eye to see.”
+“By your ‘invitations,’ do you refer to the times you repeatedly raised armies against me? If so, I delivered my replies in a form plain for the eye to see, did I not?”
 
 “Yes, you certainly did. Even so, my head remains firmly attached to my neck as you can see. And today, it seems you have not brought that troublesome brat along with you, either.”
 
@@ -254,33 +254,33 @@ Brief as their exchange had been, to Subaru’s eyes the dynamic between the two
 
 Al seemed to have arrived at the exact same guess as Subaru, making Subaru clench his back teeth.
 
-Part of it was not wanting one of the Empire’s supreme military powerhouses to be someone who mobilized armies over a lover’s quarrel, and part of it was finding it impossible to fathom how anyone could harbor romantic feelings for a guy like Abel, who treated other people like dirt.
+Part of it was not wanting one of the Empire’s supreme military powerhouses to be someone who mobilized armies over personal grudges, and part of it was finding it impossible to fathom how anyone could harbor romantic feelings for a guy like Abel, who treated other people like dirt.
 
 Those two points were enough to make Subaru’s cheeks stiffen, yet there was an even more pressing problem on top of them.
 
 Namely, the pretext Subaru’s group had used to request an audience with Yorna at the castle gate in the first place.
 
-They had pitched their visit under the banner of *Abel ticks us off* to catch her interest, never once anticipating that it would land in front of someone head over heels for the Emperor.
+They had pitched their visit under the banner of *Abel ticks us off* to catch her interest, never once anticipating that it would land in front of someone favorably disposed toward Abel.
 
 If Subaru and Al’s worst fears were on the mark, their opening pitch must have rubbed Yorna the wrong way entirely. And yet, despite that, she had invited Subaru’s party up into her castle anyway.
 
 And seated them in the exact same room as none other than Vincent’s party, at that.
 
-“First General Yorna, that posture of yours before His Excellency is unforgivable lèse-majesté by any measure! What do you think you are doing?!”
+“First General Yorna, is that posture not disrespectful by any measure? What are you thinking?”
 
 “Hm?”
 
 Paying no heed to Subaru’s group sweating over their precarious position, the conversation on the imperial side pressed ahead.
 
-Speaking up in place of the silent Vincent and making Yorna arch a single brow was the bodyguard with yellowish-green hair attending the Emperor.
+Speaking up in place of the silent Vincent and making Yorna arch a single brow was the apparent bodyguard with yellowish-green hair attending the Emperor.
 
-With short, spiky hair from which two long strands jutted out like insect antennae, the man looked to be around Vincent’s age, or perhaps a few years older.
+With short, spiky hair from which long strands jutted out like insect antennae, the man looked to be around Vincent’s age, or perhaps a few years older.
 
 Wearing a sand-colored cloak over light black armor, both his chiseled features and his wiry build gave off the sharp, taut impression of drawn steel wire. And right now, his piercing glare was fixed squarely on Yorna in open condemnation.
 
 “And the gentleman attending His Excellency might be…?”
 
-“I am Cufman Iluluks. On this occasion, I have been ordered to attend His Excellency. While I intended to keep strictly to my role as an escort… your conduct here is too flagrant to overlook!”
+“I am Cufman Iluluks. On this occasion, I have been ordered to attend His Excellency. While I intended to keep strictly to my role as an escort… your conduct here is too flagrant to overlook.”
 
 “My conduct, you say? Pray tell, what might you mean by that?”
 
@@ -292,7 +292,7 @@ Keeping his glare locked on Yorna, he flung an arm out toward Subaru and the oth
 
 “To begin with, why have you seated outsiders in this chamber alongside His Excellency?! While this may be your castle, it is at the same time a territory of the Empire… Have you forgotten even something so basic?!”
 
-“How could I ever forget? I belong wholly to His Excellency, body and soul.”
+“How could I ever forget? I belong to His Excellency, as I should.”
 
 “That is not what I am speaking of! And you lot sitting over there are no better!”
 
@@ -306,7 +306,7 @@ Still, now that the spotlight had been swung onto them, he could use it as an ex
 
 “Now that would be most regrettable. My hours in a day are limited, you see, so if you let today slip by, there is no telling when the next opportunity might come around.”
 
-“Do not hold them back! Can you not see how uncomfortable you are making them as well?!”
+“Do not hold them back! Surely these ladies feel awkward enough already!”
 
 “Yes, yes, precisely what the gentleman said!”
 
@@ -314,21 +314,21 @@ When Yorna tried to stop Subaru’s group from leaving for some unfathomable rea
 
 However—
 
-“Yorna Mishigure, what are you scheming?”
+“Yorna Mishigure, what are you thinking?”
 
 Cutting abruptly through the back-and-forth was the voice of Vincent Vollachia—the fake Emperor himself.
 
-The instant he spoke, the bristling Cufman immediately stepped back and fell silent. Despite the voice and face being the exact ones Subaru had grown used to arguing with every day, Subaru felt his own insides clench tight.
+The instant he spoke, the bristling Cufman immediately stepped back and fell silent. Despite the voice and face being the exact ones Subaru had grown so used to, Subaru felt his own insides clench tight.
 
 Even knowing full well that the man was an impostor, the crushing weight of his presence was the genuine article.
 
-“Answer me. What are you scheming?”
+“Answer me. What are you thinking?”
 
-Having silenced both his retainer and the uninvited guests with a single breath, Vincent put the question to Yorna a second time.
+Having silenced both his retainer and the uninvited guests, Vincent put the question to Yorna a second time.
 
 Meeting that question and the wave of imperial pressure behind it, Yorna narrowed her eyes ever so slightly. Lifting her pipe unhurriedly to her lips, she drew the curling purple smoke into her lungs and exhaled a sweet breath, deliberately drawing out the pause before answering.
 
-At her insolence in making the Emperor wait yet again, Cufman’s cheek twitched visibly—
+At her insolence in making the Emperor wait yet again, Cufman’s cheek twitched slightly—
 
 “Needless to say, my thoughts are always with Your Excellency… with His Excellency the Emperor of Vollachia.”
 
@@ -344,11 +344,11 @@ Desperate to cut off that catastrophic flow of conversation, Subaru cleared his 
 
 “Forgive the interruption, yet allow me to renew my proposal. It is clear that we are out of place here, and that you have matters to discuss that are not meant for outside ears. If you would permit us to withdraw for today…”
 
-“My, my, what a fainthearted thing to say now, after coming all this way.”
+“My, my, what a fainthearted thing to say.”
 
 As Subaru bowed from the waist to politely excuse his party from the hall, Yorna’s voice cut him off mid-sentence.
 
-For a fleeting instant, glimpsing a gleam of childlike mischief flickering behind the veil of purple smoke in Yorna’s eyes, Subaru let out a silent *Ah* as he realized his fatal miscalculation.
+For a fleeting instant, glimpsing a gleam of childlike mischief flickering behind the veil of purple smoke in Yorna’s eyes, Subaru let out a silent *Ah* as he realized his miscalculation.
 
 If they had intended to turn tail and run, they should have bolted the very second they laid eyes on the other guest’s face.
 
@@ -356,6 +356,6 @@ Because he had hesitated at that crossroads, he was now left to pay the price in
 
 After all—
 
-“I already heard all about it from Tanza, you see. …You folks came here today with the bold ambition of inviting me to become the enemy of His Excellency the Emperor, did you not?”
+“I heard all about it from Tanza, you see. …You folks came here with the bold ambition of inviting me to join you as enemies of His Excellency the Emperor, did you not?”
 
 Right in front of the fake Emperor himself, she spilled every last bit of their hand right out onto the table.

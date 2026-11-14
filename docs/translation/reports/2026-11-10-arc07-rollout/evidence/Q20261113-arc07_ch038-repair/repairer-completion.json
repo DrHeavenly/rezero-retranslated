@@ -1,0 +1,725 @@
+{
+  "schema": 1,
+  "worker": "q038_repairer",
+  "worker_identity": "/root/q038_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "model_telemetry": null,
+    "reasoning_effort_telemetry": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+    "sha256": "3f20b97f2a9a5e1155eca3ea84a28cf758c1d36cb98d33439222ba56db0076c3"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+    "sha256": "d782ebd4341f8a21fa4095345066070375ee35ea3c88ad738ea1157f81439cf0"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+    "sha256": "2215512a602ecc140888c85beca9e553b2153d9c50d13adaf8e2289ed69d920a"
+  },
+  "frozen": {
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch038-repair/run.json",
+      "sha256": "8bbed779ed886243041159f97c9a8865be60a5a242f74b842ff1ad7d906df4b1"
+    },
+    "source_sha256": "3f20b97f2a9a5e1155eca3ea84a28cf758c1d36cb98d33439222ba56db0076c3",
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch038-repair/references.md",
+      "sha256": "4f1c7e12594120d67aa9ca15cfb2e8b59d8659775f3e4749e8e28b6f07c0e04b"
+    },
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "profile_verification": "02_revising.md and output.md bytes verified against frozen run hashes; 01_translating.md hash carried from run metadata without reading its prose."
+  },
+  "coverage": {
+    "english_first": {
+      "complete": true,
+      "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          460
+        ],
+        [
+          461,
+          729
+        ]
+      ],
+      "total_lines": 729,
+      "total_nonblank_lines": 365,
+      "body_paragraphs": 363,
+      "body_paragraphs_include_wordless_beats": true,
+      "scene_dividers": 1,
+      "wordless_beats": 5
+    },
+    "japanese_comparison": {
+      "complete": true,
+      "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          540
+        ],
+        [
+          541,
+          729
+        ]
+      ],
+      "total_lines": 729,
+      "total_nonblank_lines": 365,
+      "body_paragraphs": 363,
+      "body_paragraphs_include_wordless_beats": true,
+      "scene_dividers": 1,
+      "scene_divider_lines": [
+        513
+      ],
+      "wordless_beats": 5,
+      "wordless_beat_lines": [
+        43,
+        101,
+        155,
+        191,
+        727
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "output": {
+      "total_lines": 729,
+      "body_paragraphs": 363,
+      "scene_dividers": 1,
+      "wordless_beats": 5,
+      "changed_body_paragraphs": 27,
+      "unchanged_body_paragraphs": 336,
+      "heading_count": 1
+    },
+    "method": "Read complete English before beginning Japanese. Compared every source paragraph and its aligned English paragraph, including heading, divider and isolated wordless beats. Re-read all 27 changed source/output pairs after normalization; rechecked the final line-525 wording against the same source after its last edit."
+  },
+  "findings": [
+    {
+      "id": "Q038-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 21,
+        "text": "　と、その神算鬼謀ぶりにアルやミディアムの喝采を浴びたものだった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 21
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 21
+      },
+      "before": "Back at the inn, that display of uncanny generalship had earned him a round of applause from Al and Medium.",
+      "after": "That display of uncanny generalship had earned him a round of applause from Al and Medium.",
+      "reason": "The source reports their applause without locating it at an inn; removed the unsupported location.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 49,
+        "text": "　それは責任の所在がヨルナにあるから、ではない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 49
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 49
+      },
+      "before": "And that was not merely because the responsibility for the seating arrangement lay with Yorna.",
+      "after": "And that was not because the responsibility lay with Yorna.",
+      "reason": "それは責任の所在がヨルナにあるから、ではない rejects this explanation; “not merely” instead retained it as a partial cause.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 53,
+        "text": "　実際、勇んで立ち上がったカフマから伝わってくる闘気は、グァラルの都市庁舎で遭遇したアラキアと同質の、強者としての脅威をスバルに味わわせた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 53
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 53
+      },
+      "before": "Indeed, the fighting spirit rolling off Cufman as he rose to his feet carried the exact same caliber of pressure as Arakiya back at the city hall in Guaral—making Subaru taste the overwhelming menace of the truly strong.",
+      "after": "Indeed, the fighting spirit rolling off Cufman as he rose to his feet carried the same kind of pressure as Arakiya back at the city hall in Guaral—making Subaru taste the overwhelming menace of the truly strong.",
+      "reason": "同質 compares the kind of menace, not an exact caliber of power.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 81,
+        "text": "　皇帝に反逆者を献上するという場面にしては、空気が張り詰めすぎている。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 81
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 81
+      },
+      "before": "For a scene where a loyal general presented traitors to her sovereign, the atmosphere between them was far too taut.",
+      "after": "For a scene where traitors were being presented to the Emperor, the atmosphere between them was far too taut.",
+      "reason": "The source does not call Yorna a loyal general; that added characterization preempted the uncertainty being considered.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 93,
+        "text": "「たわけ。一方的に過ぎれば、それは兎に犬を狩らせるのと同じこと。ただの残虐を遊興とするほど、余も帝国に飽いてはいない」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 93
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 93
+      },
+      "before": "“Fool. When a contest is too one-sided, it is no different from setting hounds to hunt a rabbit. I have not grown so bored with the Empire as to take mere slaughter for sport.”",
+      "after": "“Fool. When a contest is too one-sided, it is no different from setting a rabbit to hunt a hound. I have not grown so bored with the Empire as to take mere slaughter for sport.”",
+      "reason": "兎に犬を狩らせる makes the rabbit hunt the dog. Preserved the immutable source’s unusual agency rather than silently reversing it.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 103,
+        "text": "　面と向かい、反乱分子と突き合わされて、その心中に吹き荒れる嵐は如何に。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 103
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 103
+      },
+      "before": "Brought face-to-face with self-proclaimed rebels plotting against his throne, what sort of storm was raging behind that mask?",
+      "after": "Brought face-to-face with self-proclaimed rebels plotting against his throne, what sort of storm was raging within him?",
+      "reason": "The source asks about his inner turmoil; it does not put him behind a mask.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 113,
+        "text": "「――っ！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 113
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 113
+      },
+      "before": "“——Kh!”",
+      "after": "“——Hk!”",
+      "reason": "The isolated voiced choke っ uses the scoped Hk spelling, not Kh.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 147,
+        "text": "　ヨルナはもちろん、カフマもスバルたちが太刀打ちできる相手とは思えない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 147
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 147
+      },
+      "before": "Leaving Yorna aside, even Cufman alone looked like someone Subaru’s group stood zero chance of beating in a straight fight.",
+      "after": "Yorna was beyond them, of course, and even Cufman looked like someone Subaru’s group stood zero chance of beating in a straight fight.",
+      "reason": "ヨルナはもちろん explicitly includes Yorna as an opponent beyond their ability, rather than leaving her aside.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 245,
+        "text": "「あぁ、わっちも罪な女でありんす。こうして、男たちがわっちの身代欲しさに奪い合う姿を見せられると、何とも滾ってきなしんす」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 245
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 245
+      },
+      "before": "“Aaah, what a sinful woman I am. Being shown men vying with one another for my hand like this truly sets my blood simmering.”",
+      "after": "“Aaah, what a sinful woman I am. Being shown men vying with one another for my wealth like this truly sets my blood simmering.”",
+      "reason": "身代 is her wealth/property, not her hand in marriage; restored the object of their rivalry.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 255,
+        "text": "「閣下！　自分にお命じください！　あのものたちを……」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 255
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 255
+      },
+      "before": "“Your Excellency! Please give me the order! Allow me to dispose of those insolent—”",
+      "after": "“Your Excellency! Please give me the order! Those people…”",
+      "reason": "あのものたちを trails off before naming the action. Removed the added spoken completion and insult.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 283,
+        "text": "「自分で忠臣とか言い出すと、勝手な真似して粛清される奴の前段階っぽく聞こえてこんか？　ワシ、嫌じゃぜ、前途ある若者の首とか抉んの」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 283
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 283
+      },
+      "before": "“When a guy starts callin’ himself a ‘loyal vassal’ out loud, doesn’t that sound just like the opening act for somebody who oversteps his bounds and gets purged for it? I’d really hate to have to twist the head off a promising young fella like you, y’know.”",
+      "after": "“When a guy starts callin’ himself a ‘loyal vassal’ out loud, doesn’t that sound just like the opening act for somebody who oversteps his bounds and gets purged for it? I’d really hate to have to gouge into the neck of a promising young fella like you, y’know.”",
+      "reason": "首とか抉んの threatens gouging the neck; the prior version substituted twisting a head off.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 305,
+        "text": "「その呼び名、ワシあんまし好きじゃねえのよな。『悪辣翁』とかひどすぎんじゃろ。そんな性悪ジジイに見えっかよ、ワシ。まぁ、直接聞かれたら見えるなんて言えんか。言えんわな、かかかっか！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 305
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 305
+      },
+      "before": "“Can’t say I’m a big fan of that nickname, y’know. ‘Wicked Elder’ is way too harsh, ain’t it? Do I really look like that nasty an old geezer to you? Well, I guess if I ask you straight to your face, you ain’t gonna say yes anyway. Course you wouldn’t, ka-ka-kakka!”",
+      "after": "“Can’t say I’m a big fan of that nickname, y’know. ‘Wicked Elder’ is way too harsh, ain’t it? Do I really look like that nasty an old geezer to you? Well, I guess if I ask you straight to your face, you ain’t gonna say yes anyway. Course you wouldn’t. Ka-ka-kakka!”",
+      "reason": "Aligned the source laugh with the frozen canonical Ka-ka-kakka! spelling.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 315,
+        "text": "　すでに敵方に取られていると思しき『九神将』であり、なおかつ序列が高いとされるものたちばかりの狙い撃ちにスバルは頭を抱えたくなる。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 315
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 315
+      },
+      "before": "Seeing the enemy camp snap up one member of the Nine Divine Generals after another—and seemingly cherry-picking the highest-ranked seats among them, at that—made Subaru want to clutch his head in despair.",
+      "after": "Seeing what looked like members of the Nine Divine Generals already snapped up by the enemy camp—and seemingly cherry-picked from the highest-ranked seats among them, at that—made Subaru want to clutch his head in despair.",
+      "reason": "取られていると思しき marks uncertainty about those already on the enemy side; restored that qualification.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 335,
+        "text": "「その状況でまだ女言葉続けてるナツミちゃんも大概だが、オレだって考えなしに飛び出したわけじゃねぇ。いや、考えあったわけじゃねぇが……なぁ、爺さん！　オレだよ、オレオレ！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 335
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 335
+      },
+      "before": "“Keeping up the polite lady talk in a spot like this is pretty wild itself, Natsumi-chan, buuut it’s not like I’m jumping in without thinking here. Wait, okay, maybe I didn’t think it through that hard, buuut… Hey, gramps! It’s me, it’s me!”",
+      "after": "“Keeping up the polite lady talk in a spot like this is pretty wild itself, Natsumi-chan, buuut it’s not like I’m jumping in without thinking here. Wait, okay, not that I had a plan, buuut… Hey, gramps! It’s me, it’s me!”",
+      "reason": "いや、考えあったわけじゃねぇが retracts the suggestion that Al had a plan, rather than merely conceding he did not think very hard.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 391,
+        "text": "「いらんって言ったの、あいつじゃったけどな」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 391
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 391
+      },
+      "before": "“Though as I recall, you were the one who said you didn’t want anything back then.”",
+      "after": "“Though as I recall, he was the one who said he didn’t want anything back then.”",
+      "reason": "あいつ is Olbart’s third-person aside about Al to the Emperor; the input changed it to direct address to Al.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 419,
+        "text": "「わたくしたちの……主から、ヨルナ様への恋文です」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 419
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 419
+      },
+      "before": "“A love letter to Lady Yorna… from our master.”",
+      "after": "“From our… master, a love letter to Lady Yorna.”",
+      "reason": "Retained the hesitation at 主 and the source order: master first, then the love-letter description, as explained by the following paragraph.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 489,
+        "text": "　首をひねったアルと、力強い言葉をくれるミディアム。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 489
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 489
+      },
+      "before": "Al cracked his neck with a shrug, while Medium answered with a beaming, powerhouse grin.",
+      "after": "Al tilted his head, while Medium answered with forceful words.",
+      "reason": "首をひねった is a head tilt; the input added a neck crack, shrug and beaming grin that the source does not supply.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 525,
+        "text": "　深緑の色をした茨、それはのたくる蛇のようにスバルへと押し寄せ、圧倒的な質量がその視界を覆い尽くした。逃げ場のない面制圧、一本一本がスバルの腕に匹敵する太さの針を備えた茨の蔦、それは獲物を絞り上げ、命を最後の一滴まで絞り尽くす必殺だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 525
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 525
+      },
+      "before": "Dark-green thorny vines writhed forward like a nest of vipers, their overwhelming mass blotting out Subaru’s entire field of vision. A wall-to-wall saturation attack leaving nowhere to run—each individual vine as thick as Subaru’s arm and bristling with vicious needles, built to constrict its prey and wring out every last drop of life.",
+      "after": "Dark-green thorny vines writhed forward like a nest of vipers, their overwhelming mass blotting out Subaru’s entire field of vision. A wall-to-wall saturation attack leaving nowhere to run—the thorny vines, each bearing needles as thick as Subaru’s arm, were built to constrict their prey and wring out every last drop of life.",
+      "reason": "スバルの腕に匹敵する太さの針 specifies arm-thick needles; the input transferred that thickness to the vines.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 533,
+        "text": "　だが、身を硬くしたスバルを襲ったのは痛みではなく、後ろに引き倒されてついた尻餅の衝撃と、スバルの前に出て、茨を青龍刀で受けたアルの言葉だった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 533
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 533
+      },
+      "before": "Yet what hit the stiffened Subaru was not pain, but the jolt of landing hard on his rear as he was yanked backward—and the voice of Al stepping right in front of him to meet the surging thorns with his *dadao* broadsword.",
+      "after": "Yet what hit the stiffened Subaru was not pain, but the jolt of landing hard on his rear as he was yanked backward—and the voice of Al stepping right in front of him to meet the surging thorns with his broadsword.",
+      "reason": "青龍刀 is the generic broadsword type under the frozen terminology; removed the extra italic dadao label.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 551,
+        "text": "「――っ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 551
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 551
+      },
+      "before": "“——Kh.”",
+      "after": "“——Hk.”",
+      "reason": "The isolated voiced choke っ uses the scoped Hk spelling, not Kh.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 593,
+        "text": "「ありゃ『虫籠族』だ！　体の中に入れた虫で攻撃してくんだよ！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 593
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 593
+      },
+      "before": "“That guy’s one of the Bug Cage tribe! He fights using insects bred inside his own body!”",
+      "after": "“That guy’s one of the insect-cage folk! He fights using insects put inside his own body!”",
+      "reason": "Applied the frozen 虫籠族 spelling to the identical people name here. 入れた says the insects were put inside him, without asserting breeding inside the body.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 651,
+        "text": "「悪ぃんじゃが、一応、ワシも仕事はせんといけねえわけじゃぜ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 651
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 651
+      },
+      "before": "“Sorry ’bout this, buuut technically speaking, I gotta look like I’m doing my job here too, y’know.”",
+      "after": "“Sorry ’bout this, buuut technically speaking, I gotta do my job here too, y’know.”",
+      "reason": "仕事はせんといけねえ says he must do his job; “look like” added a claim that his action was only for appearances.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 661,
+        "text": "「ナツミちゃん！　何ともないよ！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 661
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 661
+      },
+      "before": "“Natsumi-chan! It didn’t hurt a bit!”",
+      "after": "“Natsumi-chan! Nothing’s wrong!”",
+      "reason": "何ともない reports being all right/unharmed, rather than specifically asserting the blow caused no pain.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 679,
+        "text": "　何の用意もなく飛び降りただけなら、それは単なる自殺行為でしかない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 679
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 679
+      },
+      "before": "Jumping out of a keep thirty meters up with zero plan would have been nothing more than a double suicide.",
+      "after": "Jumping out of a keep thirty meters up with zero plan would have been nothing more than suicide.",
+      "reason": "自殺行為 denotes suicidal action; removed the added double-suicide framing.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 685,
+        "text": "「とど、いてぇぇぇ！！」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 685
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 685
+      },
+      "before": "“Reaaaaach!!”",
+      "after": "“Rea—aaach!!”",
+      "reason": "とど、いてぇぇぇ breaks the shouted plea partway through. Retained the interruption as well as the elongated shout.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 709,
+        "text": "　そのまま、反動が収まるのを待って、一人ずつ鞭をよじ登って梁に戻るのがベスト。そこまでかかる時間と、右腕の壊死を比較しながらスバルは奥歯を噛み――、"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 709
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 709
+      },
+      "before": "Ideally, once the swing lost momentum, they would climb the whip one by one up onto the beam. Weighing the time that would take against the imminent tearing apart of his right arm, Subaru ground his back teeth—",
+      "after": "Ideally, once the swing lost momentum, they would climb the whip one by one up onto the beam. Weighing the time that would take against his right arm dying, Subaru ground his back teeth—",
+      "reason": "壊死 is tissue death, rather than the arm being torn apart.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    },
+    {
+      "id": "Q038-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 729,
+        "text": "　――猛烈な音を立てながら屋根を突き破り、三人は城下の厩、その干し草の上へともつれ合いながら飛び込んだのだった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/draft.md",
+        "line": 729
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch038-repair/repair-stage1.md",
+        "line": 729
+      },
+      "before": "—and with an ear-splitting crash, the three of them smashed straight through a wooden roof at the base of the castle, plunging in a tangled heap into a mountain of fresh hay inside the castle stables.",
+      "after": "—With an ear-splitting crash, the three of them smashed straight through a roof, plunging in a tangled heap onto the hay in a stable in the town below the castle.",
+      "reason": "城下 locates the stable in the castle town, not inside the castle. Restored the opening dash and removed unsupported freshness/mountain detail.",
+      "resolution": "corrected; rechecked against the cited Japanese paragraph"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q038-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "line": 593
+      },
+      "term": "虫籠族",
+      "proposal": "Extend the existing insect-cage folk rendering to the identical people designation at chapter 038 line 593.",
+      "basis": "Frozen glossary/arc_7.md:141 supplies insect-cage folk for 虫籠族 in chapter 086; the same spelling is used in this candidate without importing any later facts.",
+      "status": "proposed; shared files unchanged"
+    },
+    {
+      "id": "Q038-P002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch038_jp.md",
+        "lines": [
+          533,
+          579
+        ]
+      },
+      "term": "青龍刀",
+      "proposal": "Extend the existing lowercase broadsword weapon-type rendering to Al’s 青龍刀 in chapter 038.",
+      "basis": "Frozen glossary/arc_7.md:222 records broadsword for Al’s generic weapon type in chapter 102; chapter 038 uses the identical term. Removed an added italic dadao at line 533; the other occurrence already said broadsword.",
+      "status": "proposed; shared files unchanged"
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "invocation_count": 2,
+    "final_result": {
+      "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch038-repair --normalize",
+      "exit_code": 0,
+      "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+      "stderr": "",
+      "candidate_sha256_before_normalization": "2215512a602ecc140888c85beca9e553b2153d9c50d13adaf8e2289ed69d920a",
+      "candidate_sha256_after_normalization": "2215512a602ecc140888c85beca9e553b2153d9c50d13adaf8e2289ed69d920a",
+      "draft_sha256_before": "d782ebd4341f8a21fa4095345066070375ee35ea3c88ad738ea1157f81439cf0",
+      "draft_sha256_after": "d782ebd4341f8a21fa4095345066070375ee35ea3c88ad738ea1157f81439cf0",
+      "temporary_reviewed_removed": true
+    },
+    "blocking_errors": 0,
+    "normalization_changed_final_candidate": false,
+    "semantic_accuracy": "not measured by this command"
+  },
+  "verification_scope": {
+    "complete_source_comparison": true,
+    "changed_passages_source_recheck": true,
+    "draft_exact_bytes_preserved": true,
+    "source_and_frozen_references_preserved": true,
+    "paragraph_and_blank_line_positions_match_source": true,
+    "scene_divider_and_wordless_beats_preserved": true,
+    "independent_fresh_reviewer_completed": false,
+    "acceptance_performed": false
+  },
+  "limitations": [
+    "The source at line 93 unusually says to make a rabbit hunt a dog; the repair preserves that source agency and does not emend the Japanese.",
+    "This is the repairer’s complete comparison. A separate fresh reviewer has not yet reviewed these exact bytes."
+  ],
+  "completed_utc": "2026-11-14T01:17:29.077266+00:00"
+}

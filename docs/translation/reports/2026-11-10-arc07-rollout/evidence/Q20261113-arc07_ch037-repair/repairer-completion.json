@@ -1,0 +1,1299 @@
+{
+  "schema": 1,
+  "worker": "q037_repairer",
+  "worker_identity": "/root/q037_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+    "sha256": "e65943d0ca18f57f8a908b4f5b32995955034e23b7036e3cd59e540d741af157"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+    "sha256": "dd6b6547dd70488fdd001dee2b45043ab96f19ae3476c08d6a444b36c4374159"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+    "sha256": "2a44c01161aee5049eba581dad57f6909de15d445c538131fb2204ccfe9c9be0"
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/run.json",
+      "sha256": "c269168243d9e9e7b350bdcec63995ea875252b9d8e8dfbbc6112015d4dcdd38"
+    },
+    "reference": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/references.md",
+      "sha256": "f0f5ba5ea83f6c681a4c15f39edce08e5e9787c7283e97689c04f089ea1d8adf"
+    },
+    "profiles": [
+      {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "verification": "byte hash matched frozen run metadata"
+      },
+      {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "verification": "byte hash matched frozen run metadata"
+      }
+    ],
+    "unread_writer_profile": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "verification": "Expected frozen hash from run.json; writer profile not read."
+    }
+  },
+  "coverage": {
+    "read_order": [
+      "profiles/02_revising.md",
+      "profiles/output.md",
+      "references.md",
+      "run.json",
+      "complete draft.md",
+      "complete Japanese source"
+    ],
+    "english_first": {
+      "total_lines": 361,
+      "body_line_range": [
+        3,
+        361
+      ],
+      "body_paragraphs": 180,
+      "body_paragraph_range": [
+        1,
+        180
+      ],
+      "scene_dividers": 0,
+      "scene_divider_lines": [],
+      "wordless_beat_count": 7,
+      "wordless_beats": [
+        {
+          "line": 17,
+          "dash_count": 4
+        },
+        {
+          "line": 47,
+          "dash_count": 2
+        },
+        {
+          "line": 147,
+          "dash_count": 4
+        },
+        {
+          "line": 167,
+          "dash_count": 4
+        },
+        {
+          "line": 185,
+          "dash_count": 4
+        },
+        {
+          "line": 241,
+          "dash_count": 4
+        },
+        {
+          "line": 335,
+          "dash_count": 4
+        }
+      ],
+      "covered_line_ranges": [
+        [
+          1,
+          185
+        ],
+        [
+          186,
+          361
+        ]
+      ],
+      "complete": true
+    },
+    "japanese_comparison": {
+      "total_lines": 361,
+      "body_line_range": [
+        3,
+        361
+      ],
+      "body_paragraphs": 180,
+      "body_paragraph_range": [
+        1,
+        180
+      ],
+      "scene_dividers": 0,
+      "scene_divider_lines": [],
+      "wordless_beat_count": 7,
+      "wordless_beats": [
+        {
+          "line": 17,
+          "dash_count": 4
+        },
+        {
+          "line": 47,
+          "dash_count": 2
+        },
+        {
+          "line": 147,
+          "dash_count": 4
+        },
+        {
+          "line": 167,
+          "dash_count": 4
+        },
+        {
+          "line": 185,
+          "dash_count": 4
+        },
+        {
+          "line": 241,
+          "dash_count": 4
+        },
+        {
+          "line": 335,
+          "dash_count": 4
+        }
+      ],
+      "covered_line_ranges": [
+        [
+          1,
+          185
+        ],
+        [
+          186,
+          361
+        ]
+      ],
+      "complete": true
+    },
+    "output": {
+      "total_lines": 361,
+      "body_line_range": [
+        3,
+        361
+      ],
+      "body_paragraphs": 180,
+      "body_paragraph_range": [
+        1,
+        180
+      ],
+      "scene_dividers": 0,
+      "scene_divider_lines": [],
+      "wordless_beat_count": 7,
+      "wordless_beats": [
+        {
+          "line": 17,
+          "dash_count": 4
+        },
+        {
+          "line": 47,
+          "dash_count": 2
+        },
+        {
+          "line": 147,
+          "dash_count": 4
+        },
+        {
+          "line": 167,
+          "dash_count": 4
+        },
+        {
+          "line": 185,
+          "dash_count": 4
+        },
+        {
+          "line": 241,
+          "dash_count": 4
+        },
+        {
+          "line": 335,
+          "dash_count": 4
+        }
+      ]
+    },
+    "changed_passage_recheck": {
+      "complete": true,
+      "lines": [
+        3,
+        5,
+        31,
+        33,
+        43,
+        61,
+        63,
+        69,
+        77,
+        93,
+        109,
+        115,
+        135,
+        141,
+        151,
+        189,
+        193,
+        211,
+        223,
+        233,
+        237,
+        257,
+        269,
+        275,
+        277,
+        283,
+        295,
+        309,
+        317,
+        321,
+        325,
+        327,
+        331,
+        347,
+        351,
+        359
+      ],
+      "method": "Read each changed candidate paragraph beside its complete Japanese paragraph; repaired the resulting missing comma at L327 and rechecked that paragraph again."
+    },
+    "paragraph_structure": "One body paragraph per source paragraph, with matching blank-line positions and all seven isolated wordless beats/dash counts retained."
+  },
+  "findings": [
+    {
+      "id": "Q037-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          3,
+          3
+        ]
+      },
+      "before": "—Towering at the center of the Demon City of Chaosflame stood the Crimson Lapis Castle.",
+      "after": "—Towering at the center of the Demon City of Chaos Flame stood the Crimson Lapis Castle.",
+      "reason": "Apply the scoped place spelling Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          5,
+          5
+        ]
+      },
+      "before": "Within a cityscape built by plastering chaos atop disorder like a wedding cake devoid of any unifying design—a Demon City crisscrossed by beams and scaffolds of mismatched materials and styles that defied comprehension unless viewed as some avant-garde art installation—that castle gleaming alternately in crimson and blue stood out with an eerie splendor all its own.",
+      "after": "Within a cityscape built by plastering chaos atop disorder like a wedding cake devoid of any unifying design—a Demon City crisscrossed by beams and scaffolds of mismatched materials and styles that defied comprehension without a certain artistic sensibility—that castle gleaming alternately in crimson and blue stood out with an eerie splendor all its own.",
+      "reason": "Source requires artistic sensibility to comprehend the city, rather than treating it as an avant-garde installation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          31,
+          31
+        ]
+      },
+      "before": "Murmuring those words strictly inside his mouth, Subaru twisted his cheek at the sheer absurdity of their luck.",
+      "after": "Murmuring those words strictly inside his mouth, Subaru twisted his cheek at how painfully obvious they sounded.",
+      "reason": "白々しさ describes the hollowness of stating the obvious, not absurd luck.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          33,
+          33
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          33,
+          33
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          33,
+          33
+        ]
+      },
+      "before": "They had already deduced beforehand that someone wearing Abel’s face and acting the part of the Emperor was sitting on the throne. Even so, both the uncanny perfection of the likeness and running straight into him out of nowhere had floored Subaru—though by that same token, there was zero room for doubt.",
+      "after": "They had already been told beforehand that someone had Abel’s exact appearance and acted like him. Even so, both the uncanny perfection of the likeness and running straight into him out of nowhere had floored Subaru—though by that same token, there was zero room for doubt.",
+      "reason": "聞かされていた is received information, not deduction; source does not separately assert here that the person sits on the throne.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          43,
+          43
+        ]
+      },
+      "before": "Spotting a familiar face among the earlier guests, Medium had started to call out to him with a friendly wave. Clamping a hand over Medium’s mouth in the nick of time, Al pulled her a step back. Though Medium was taller than Al, she obediently went along with the one-armed man’s sudden grab despite her surprise.",
+      "after": "Spotting a familiar face among the earlier guests, Medium had started to call out to him in a friendly tone. Clamping a hand over Medium’s mouth in the nick of time, Al pulled her a step back. Though Medium was taller than Al, she obediently went along with the one-armed man’s sudden grab despite her surprise.",
+      "reason": "Remove the invented wave; source has an attempted friendly greeting.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "before": "Double-booking an audience with an unexpected party—and the single worst party imaginable to collide with, at that. Purely in hindsight, the fact that Abel had not accompanied them to the castle was the one silver lining in this storm cloud.",
+      "after": "Double-booking an audience with an unexpected party—and the single worst party imaginable to collide with, at that. Purely in hindsight, the fact that Abel had not accompanied them to the castle was a small mercy.",
+      "reason": "Apply the scoped 不幸中の幸い rendering.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "before": "Had the real Abel walked into this room, the finals of the True Emperor of Vollachia Showdown would have kicked off on the spot.",
+      "after": "Had the real Abel walked into this room, the True Emperor of Vollachia Showdown would have kicked off on the spot.",
+      "reason": "Remove the added tournament finals stage.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "before": "While there was no telling how many soldiers they had stationed inside or outside the city walls, right here in this hall, the impostor’s personal escort numbered a mere three men—meaning if they wanted to rip the mask off the fake Emperor who was ordinarily guarded by tens of thousands of Imperial soldiers back in the capital, there might never be a better chance than right now.",
+      "after": "While there was no telling how many soldiers they had stationed inside or outside the city walls, right here in this hall, the impostor’s personal escort numbered a mere three men—meaning if they wanted to rip the mask off the fake Emperor who was ordinarily guarded by tens of thousands of Imperial soldiers back in the imperial capital, there might never be a better chance than right now.",
+      "reason": "Retain the scoped 帝都 distinction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          77,
+          77
+        ]
+      },
+      "before": "Which meant either the three bodyguards he had brought with him were monsters in human form, or he had some other ace up his sleeve.",
+      "after": "Which meant either the three bodyguards he had brought with him were exceptionally formidable fighters, or he had some other ace up his sleeve.",
+      "reason": "よほどの強者 establishes great strength; monsters in human form adds a characterization.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "before": "Why had they shown up in Chaosflame at this exact timing?",
+      "after": "Why had they shown up in Chaos Flame at this exact timing?",
+      "reason": "Apply the scoped place spelling Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          109,
+          109
+        ]
+      },
+      "before": "“Don’t really get what you guys are talking about, buuut more importantly!”",
+      "after": "“Don’t really get what you guys are talking about, but more importantly!”",
+      "reason": "Remove an invented vowel elongation absent from the source.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "before": "“Um, listen, I still don’t really get the whole picture here, buuut… that Abel-chin over there is a different guy from the Abel-chin we know, right?”",
+      "after": "“Um, listen, I still don’t really get the whole picture here… that Abel-chin over there is a different guy from the Abel-chin we know, right?”",
+      "reason": "Retain the hesitation without inventing an elongated but.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "before": "Reappearing at the front of the hall, the girl bowed her large-antlered head toward both Subaru’s party and the fake Emperor’s retinue. Then, sliding open the double doors at the far end of the hall, she called out, “Right this way, milady.”",
+      "after": "Reappearing at the front of the hall, the girl bowed her large-antlered head toward both Subaru’s party and the fake Emperor’s retinue. Then, sliding open the doors at the far end of the hall, she called out, “Right this way, milady.”",
+      "reason": "Source specifies door/doors, not double doors.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          141,
+          141
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          141,
+          141
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          141,
+          141
+        ]
+      },
+      "before": "In bygone eras of Japan, a *kamuro* was a young apprentice girl working in the pleasure quarters, attending to the daily needs of a high-ranking courtesan while learning etiquette and the traditional arts amidst the glittering red-light district.",
+      "after": "In bygone eras of Japan, a *kamuro* was a young apprentice girl working in the pleasure quarters, attending to the daily needs of a courtesan while learning etiquette and the traditional arts amidst the glittering red-light district.",
+      "reason": "Source explanation does not specify the courtesans’ rank.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "before": "Forgetting to breathe and staring wide-eyed at the person before him was an instinctive human reaction when one’s heart was captivated and one’s awareness hijacked by something overwhelmingly, breathtakingly beautiful.",
+      "after": "Forgetting to breathe and staring wide-eyed at the person before him was an instinctive human reaction when beauty or something overwhelming seized one’s heart and took control of one’s awareness.",
+      "reason": "Restore beauty or an overwhelming stimulus; original narrowed this to overwhelming beauty.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "before": "Needless to say, Subaru had never seen a historical pleasure quarter or an *oiran* in real life. It was strictly secondhand knowledge picked up from period dramas and fiction set in old Japan, yet no other comparison could possibly fit.",
+      "after": "Needless to say, Subaru had never seen a historical pleasure quarter or a courtesan in real life. It was strictly secondhand knowledge picked up from period dramas and fiction set in old Japan, yet no other comparison could possibly fit.",
+      "reason": "This paragraph uses the broader 遊女, not 花魁.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          193,
+          193
+        ]
+      },
+      "before": "In this chamber, there was unmistakably another title that defined who she was. While it was true that she was a peerless beauty styled like a grand courtesan, before any of that, she held the seat of the Seventh among the Nine Divine Generals—",
+      "after": "In this chamber, there was unmistakably another title that defined who she was. While it was true that she was a peerless beauty styled like a grand courtesan, before any of that, she held the seat of the Seven among the Nine Divine Generals—",
+      "reason": "Apply the scoped 『漆』 seat label the Seven, distinct from ordinal/rank wording.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "before": "A bewitching, resplendent beauty, and a dark-visaged Emperor miraculously uniting dignified fierceness with imperial majesty. How would today’s face-to-face meeting between the two of them go down in the annals of Imperial history?",
+      "after": "A bewitching, resplendent beauty, and an Emperor of bewitching beauty miraculously uniting dignity with imperial majesty. How would today’s face-to-face meeting between the two of them go down in the annals of Imperial history?",
+      "reason": "魔貌 describes bewitching facial beauty rather than dark complexion; 凛々しさ does not assert fierceness.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "before": "Though if one simply chalked it up to her official rank making it impossible to refuse an imperial visit, that explanation went only so far.",
+      "after": "Though if one simply chalked it up to her official rank making it impossible to refuse an imperial visit, that would settle the question.",
+      "reason": "そう言ってしまえばそこまで acknowledges a sufficient explanation, rather than saying it explains only part of the matter.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          233,
+          233
+        ]
+      },
+      "before": "Leaving both her lounging posture and the pipe smoke blown in his direction unremarked upon, Vincent furrowed his brow in displeasure.",
+      "after": "Leaving both her lounging posture and the pipe smoke unremarked upon, Vincent furrowed his brow in displeasure.",
+      "reason": "Remove the added direction of the smoke.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          237,
+          237
+        ]
+      },
+      "before": "“By your ‘invitations,’ do you refer to the times you repeatedly raised armies against me? If so, I believe I delivered my replies in a form plain for the eye to see.”",
+      "after": "“By your ‘invitations,’ do you refer to the times you repeatedly raised armies against me? If so, I delivered my replies in a form plain for the eye to see, did I not?”",
+      "reason": "Replace invented I believe uncertainty with the assertive rhetorical confirmation of であろう.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "before": "Part of it was not wanting one of the Empire’s supreme military powerhouses to be someone who mobilized armies over a lover’s quarrel, and part of it was finding it impossible to fathom how anyone could harbor romantic feelings for a guy like Abel, who treated other people like dirt.",
+      "after": "Part of it was not wanting one of the Empire’s supreme military powerhouses to be someone who mobilized armies over personal grudges, and part of it was finding it impossible to fathom how anyone could harbor romantic feelings for a guy like Abel, who treated other people like dirt.",
+      "reason": "私怨 is a personal grudge, not an established lovers’ quarrel.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "before": "“First General Yorna, that posture of yours before His Excellency is unforgivable lèse-majesté by any measure! What do you think you are doing?!”",
+      "after": "“First General Yorna, is that posture not disrespectful by any measure? What are you thinking?”",
+      "reason": "Restore the measured initial questions; source has neither exclamations nor unforgivable lèse-majesté here, before the later escalation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          275,
+          275
+        ]
+      },
+      "before": "Speaking up in place of the silent Vincent and making Yorna arch a single brow was the bodyguard with yellowish-green hair attending the Emperor.",
+      "after": "Speaking up in place of the silent Vincent and making Yorna arch a single brow was the apparent bodyguard with yellowish-green hair attending the Emperor.",
+      "reason": "Retain 護衛と思しき, the qualified identification.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "before": "With short, spiky hair from which two long strands jutted out like insect antennae, the man looked to be around Vincent’s age, or perhaps a few years older.",
+      "after": "With short, spiky hair from which long strands jutted out like insect antennae, the man looked to be around Vincent’s age, or perhaps a few years older.",
+      "reason": "Remove the unsupported count of antenna-like strands.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          283,
+          283
+        ]
+      },
+      "before": "“I am Cufman Iluluks. On this occasion, I have been ordered to attend His Excellency. While I intended to keep strictly to my role as an escort… your conduct here is too flagrant to overlook!”",
+      "after": "“I am Cufman Iluluks. On this occasion, I have been ordered to attend His Excellency. While I intended to keep strictly to my role as an escort… your conduct here is too flagrant to overlook.”",
+      "reason": "Source initial rebuke has no exclamation, before the later shouted reply.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "before": "“How could I ever forget? I belong wholly to His Excellency, body and soul.”",
+      "after": "“How could I ever forget? I belong to His Excellency, as I should.”",
+      "reason": "Remove the added body-and-soul pledge; ちゃんと emphasizes properly belonging.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "before": "“Do not hold them back! Can you not see how uncomfortable you are making them as well?!”",
+      "after": "“Do not hold them back! Surely these ladies feel awkward enough already!”",
+      "reason": "Retain 彼女たち, the disguise-sensitive reference to them as women, and their discomfort.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          317,
+          317
+        ]
+      },
+      "before": "“Yorna Mishigure, what are you scheming?”",
+      "after": "“Yorna Mishigure, what are you thinking?”",
+      "reason": "Retain the direct 何を考えている question without asserting scheming.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "before": "The instant he spoke, the bristling Cufman immediately stepped back and fell silent. Despite the voice and face being the exact ones Subaru had grown used to arguing with every day, Subaru felt his own insides clench tight.",
+      "after": "The instant he spoke, the bristling Cufman immediately stepped back and fell silent. Despite the voice and face being the exact ones Subaru had grown so used to, Subaru felt his own insides clench tight.",
+      "reason": "Remove invented daily-argument history; source only establishes familiar voice and face.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "before": "“Answer me. What are you scheming?”",
+      "after": "“Answer me. What are you thinking?”",
+      "reason": "Match the repeated source question, without adding scheming.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "before": "Having silenced both his retainer and the uninvited guests with a single breath, Vincent put the question to Yorna a second time.",
+      "after": "Having silenced both his retainer and the uninvited guests, Vincent put the question to Yorna a second time.",
+      "reason": "Remove the invented single-breath description.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          331,
+          331
+        ]
+      },
+      "before": "At her insolence in making the Emperor wait yet again, Cufman’s cheek twitched visibly—",
+      "after": "At her insolence in making the Emperor wait yet again, Cufman’s cheek twitched slightly—",
+      "reason": "Retain 微かに, a slight twitch rather than a conspicuous one.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "before": "“My, my, what a fainthearted thing to say now, after coming all this way.”",
+      "after": "“My, my, what a fainthearted thing to say.”",
+      "reason": "Remove the added after-coming-all-this-way clause.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          351,
+          351
+        ]
+      },
+      "before": "For a fleeting instant, glimpsing a gleam of childlike mischief flickering behind the veil of purple smoke in Yorna’s eyes, Subaru let out a silent *Ah* as he realized his fatal miscalculation.",
+      "after": "For a fleeting instant, glimpsing a gleam of childlike mischief flickering behind the veil of purple smoke in Yorna’s eyes, Subaru let out a silent *Ah* as he realized his miscalculation.",
+      "reason": "Remove the added fatal assessment.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q037-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/draft.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "before": "“I already heard all about it from Tanza, you see. …You folks came here today with the bold ambition of inviting me to become the enemy of His Excellency the Emperor, did you not?”",
+      "after": "“I heard all about it from Tanza, you see. …You folks came here with the bold ambition of inviting me to join you as enemies of His Excellency the Emperor, did you not?”",
+      "reason": "Retain the visitors’ enemy-making purpose, rather than assigning becoming the enemy solely to Yorna. Remove unsupported already.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch037-repair --normalize",
+    "exit_code": 0,
+    "selected_candidate": "reviewed.md",
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied repair-stage1.md bytes to temporary reviewed.md; ran the requested check; copied normalized reviewed.md bytes back to repair-stage1.md and removed temporary reviewed.md.",
+    "normalization_changed_bytes": false,
+    "checked_sha256": "2a44c01161aee5049eba581dad57f6909de15d445c538131fb2204ccfe9c9be0"
+  },
+  "verification": {
+    "draft_byte_identity_preserved": true,
+    "draft_before_sha256": "dd6b6547dd70488fdd001dee2b45043ab96f19ae3476c08d6a444b36c4374159",
+    "draft_after_sha256": "dd6b6547dd70488fdd001dee2b45043ab96f19ae3476c08d6a444b36c4374159",
+    "source_and_reference_match_frozen_hashes": true,
+    "temporary_reviewed_removed": true,
+    "scope": "Complete English-first reading, complete paragraph-by-paragraph Japanese comparison, targeted changed-paragraph recheck, frozen hashes and mechanical structure/check. No acceptance or commits.",
+    "limitations": [
+      "Mechanical check does not measure semantic accuracy. The separate fresh reviewer has not yet reviewed this exact candidate."
+    ]
+  },
+  "repair_scope_assessment": "Sound English remained throughout. Corrections address local source distortions, unsupported details, register escalation, qualified identification, disguise-sensitive reference, and scoped terminology; chapter reconstruction was not required."
+}

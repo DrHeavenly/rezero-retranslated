@@ -265,3 +265,8 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 - **レイディ → Leidi** — Zikr’s borrowed windhorse in ch. 34; preserve the source’s contrast with **レディ → Lady** and Medium’s **レディちん → Lady-chin** (Q034-P001 / Q034-VP001). Retain these source-compatible project forms without claiming an external canonical spelling.
 - Louis’s exact consonantal growl **がうーっ！ → Gauuh—!** at ch. 34 L737, with animal-like quality confirmed by the surrounding source (Q034-P002 / Q034-VP002). This scoped form preserves が, the prolonged うー and terminal っ. It is distinct from vowel-only **あうー → Auuh**; other cries remain governed by the closed compositional table.
+
+## Quality rollout: ch 038 (settled 2026-11-13)
+
+- **虫籠族 → insect-cage folk** also applies to the identical people designation in ch. 38 (Q038-P001 / Q038-VP001). Preserve only the explanation supplied by that chapter.
+- **青龍刀 → broadsword** also applies to Al’s generic weapon type in ch. 38 (Q038-P002 / Q038-VP002), extending the settled ch. 102 scope. Keep ordinary roman lowercase, without turning it into a proper weapon name.

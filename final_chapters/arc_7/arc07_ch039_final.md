@@ -26,7 +26,7 @@ Seeing that reaction only made Cufman’s sharp eyes blaze hotter with anger,
 
 “…He hardly gave the impression of being young enough to call a ‘youngster.’”
 
-“Let’s set that quibble aside. Frankly speaking, from where I’m standing, just about everybody in the world looks like a toddler learning to walk. I’ve been an old geezer since before the day you were born, y’know.”
+“Let’s set that quibble aside. Frankly speaking, from where I’m standing, just about everybody in the world looks like a toddler learning to walk. I’ve been an old geezer since the day you were born, y’know.”
 
 Pointing a thumb at himself, Olbart crinkled his wizened face into a grin. Cufman opened his mouth to press the old man further over his flippant attitude, yet before he could speak, Olbart tacked on an “And besides,”
 
@@ -40,7 +40,7 @@ Reminded of his duty, Cufman hung his head in shame for letting the blood rush t
 
 “Why, what a cruel thing to hear. To speak of a frail, delicate woman like myself as though I were some dangerous beast… Never in my life have I suffered such a grave humiliation.”
 
-“With what mouth do you dare claim…!”
+“You have the nerve…!”
 
 Mocked by her transparently fake tears, Cufman turned his ire squarely back onto Yorna. Meeting his glare with an amused “Kufu” in her throat, however, Yorna gently lowered the hand from her eye.
 
@@ -84,7 +84,7 @@ And yet, Yorna Mishigure’s words were not denied.
 
 Because regardless of how anyone felt about her insolence, everyone in the room knew that what she stated was the plain truth.
 
-Here within the Demon City of Chaosflame, Yorna Mishigure wielded absolute power.
+Here within the Demon City of Chaos Flame, Yorna Mishigure wielded absolute power.
 
 Therefore—
 
@@ -94,7 +94,7 @@ Anyone who viewed that concession as a defeat for the Emperor of Vollachia knew 
 
 All they needed to do was trust that there was no error in Vincent’s judgment.
 
-“You have my gratitude. That will give me ample time to savor the letter and consider my reply as well.”
+“You have my gratitude. That will give me time to consider my reply to the letter as well.”
 
 Dutiful in phrasing alone while showing not a shred of humility in her bearing or expression, Yorna accepted Vincent’s leave and answered thus.
 
@@ -110,7 +110,7 @@ Now that Vincent himself had acknowledged the outcome, rehashing it would serve 
 
 “Elder Olbart!”
 
-At Olbart’s shameless clowning, Cufman barked his name in undisguised exasperation.
+At Olbart’s shameless clowning, Cufman barked his name in undisguised anger.
 
 Swaying the smoke curling from her pipe, Yorna watched the two of them with an amused laugh. Narrowing his eyes at the display from his Generals, Vincent gave a small snort through his nose.
 
@@ -144,7 +144,7 @@ And with that wry smile still on his lips, he continued.
 
 As Vincent folded his arms and dropped the pitch of his voice by a notch, the robed man shrank his shoulders.
 
-Turning his gaze away from the man—the Stargazer—Vincent narrowed his eyes toward the open sky beyond the mended wall where the three rebels had vanished.
+Turning his gaze away from the man—the *Stargazer*—Vincent narrowed his eyes toward the open sky beyond the mended wall where the three rebels had vanished.
 
 And then—
 
@@ -168,7 +168,7 @@ Between the shattered roofing timbers of the building they had smashed through a
 
 Shaking the cobwebs from his head, Subaru immediately called out for the two companions who had fallen with him. Answering right away from beneath a pile of splintered wood nearby, Medium wiggled a hand free as Subaru scrambled over to shove the debris aside and haul her out.
 
-Popping her head out from under the rubble, Medium let out a dusty “Keho” of a cough and blinked her eyes wide.
+Popping her head out from under the rubble, Medium gave a dusty cough and blinked her eyes wide.
 
 “Uwah—, I seriously thought we were gonna die! Are you okay, Natsumi-chan?”
 
@@ -188,7 +188,7 @@ As the swirling dust finally began to settle, Subaru saw that they had crashed i
 
 The only reason Subaru and the others had survived plummeting helplessly from that dizzying height was that the mountain of hay stored inside had acted as a giant cushion. Without it, Subaru at the very least would have met a grisly end looking like a squashed tomato on the cobbles.
 
-Here in Vollachia, where healing magic was scarce outside of rare exceptions like Rem, suffering a critical injury was practically a death sentence. In that sense, the environment of the Empire was far easier to die in than Lugunica.
+It was not just Rem: in Vollachia, where healing magic was scarce, anyone who suffered a serious wound had little chance of surviving. In that sense, the environment of the Empire was far easier to die in than Lugunica.
 
 Though of course, one could also point to the Empire’s cutthroat survival-of-the-fittest mentality as the bigger hazard.
 
@@ -246,7 +246,7 @@ And to make good on that promise, this man named Al had thrown himself into a li
 
 Pressing a hand over his fake bust, Subaru pledged that genuine resolve straight to Al’s face.
 
-Without Al, the Natsuki Subaru standing here right now would never have survived the last five minutes. And so, from this moment forward, Natsuki Subaru would keep fighting without ever forgetting the debt he owed Al.
+Without Al, the Natsuki Subaru standing here right now would not have been alive at this moment. And so, from this moment forward, Natsuki Subaru would keep fighting without ever forgetting the debt he owed Al.
 
 Even if his life were to be snuffed out in the very next breath—
 
@@ -300,7 +300,7 @@ For a girl with such doll-like, adorable features, remarkably little emotion sho
 
 “In no small measure, we just declared ourselves enemies of His Majesty the Emperor… And you expect us to believe his retainers will simply let us walk away? Are you telling us that Lady Yorna forced them to accept that?”
 
-“Yes. Within this Demon City, no one can defy Lady Yorna. And Lord Vincent is well aware of that fact.”
+“Yes. Within this Demon City, no one can defy Lady Yorna. And I believe Lord Vincent is aware of that fact.”
 
 “Oh…”
 
@@ -372,7 +372,7 @@ High up on the topmost keep of that kaleidoscopic castle where crimson swirled w
 
 “I see, so that one had already arrived here.”
 
-“Do you really have nothing else to say to us besides that?! Like ‘Excuse me,’ or ‘I am sorry,’ or ‘My deepest apologies for nearly getting you killed’?!”
+“Do you really have nothing else to say to us besides that?! Like ‘Excuse me,’ or ‘I am sorry,’ or ‘My deepest apologies’?!”
 
 Having dragged themselves back to the inn half-dead and reported the full story of how they had delivered the letter, Subaru grimaced fiercely at Abel’s very first words and rounded on him with venom in his voice.
 
@@ -394,11 +394,11 @@ Between the pitch-black iron helmet and the layers of white bandages, the sheer 
 
 “There, did you hear that, Abel?! That is how a normal person reacts! As Emperor, why do you not try taking a page out of the book of Taritta-san, the new Chieftain of the Shudraq?!”
 
-“Please stop, Natsumi, you are going to make me die of mortification…”
+“Please stop, I am going to die…”
 
 Held up by Subaru as a shining example of leadership to lecture the Emperor, Taritta turned pale as a sheet and shook her head frantically.
 
-While her modesty was endearing, as far as Subaru was concerned, letting Abel off the hook was deeply unsatisfying. Was there really nobody in this camp capable of putting this guy in his place?
+Her reaction showed how daunting the prospect was to her, but as far as Subaru was concerned, letting Abel off the hook was deeply unsatisfying. Was there really nobody in this camp capable of putting this guy in his place?
 
 At times like this, having to fight using borrowed strength left Subaru acutely aware of his own lack of clout.
 
@@ -418,7 +418,7 @@ In short order, Louis was scooped up under Medium’s arm and hauled right back 
 
 “…Goodness gracious, what has gotten into her today? Ever since we got back to the inn, she has been trying nonstop to tackle me.”
 
-“When all’s said and done, just means you’re the one she’s most attached to, bro. She won’t even look twice in my direction. Not that I’m dying for her to get attached to me after she chomped my hand, mind you.”
+“When all’s said and done, just means you’re the one she’s most attached to, bro. She won’t even look twice in my direction. Not that I’m dying for her to get attached to me, mind you.”
 
 Catching Subaru’s sigh, Al—looking like a budget Halloween costume gone wrong—grumbled from the floor. Right beside him, Taritta was wiping the sweat from her brow with a look of quiet satisfaction at her bandaging handiwork, proving her aesthetic sense was something else too.
 
@@ -426,19 +426,19 @@ Finding another person who could give Emilia and Beatrice a run for their money 
 
 Nearly twenty days had passed since Subaru had been flung into Vollachia.
 
-So long as Beatrice and Ram were safe back home, they should at least be able to tell that Subaru and Rem were still alive, yet having no way to send them any word beyond that was endlessly frustrating.
+With Beatrice and Ram there, they should at least be able to tell that Subaru and Rem were still alive, yet having no way to send them any word beyond that was endlessly frustrating.
 
 He wanted to blaze a trail back to Emilia and the others as fast as humanly possible.
 
 “And despite how urgent things are, this masked man over here refuses to tell us vital information beforehand…”
 
-“Hmph, calling me a ‘masked man’ to my face, are you? If I am a masked man, then what does that make the lot of you? A pack of fools and jesters?”
+“Hmph, calling me a ‘masked man’ to my face, are you? If I am a masked man, then what does that make the lot of you? A fool and a jester?”
 
 “Well, we really do look like a budget Halloween party right now, can’t deny that.”
 
 Hitting the nail right on the head with the exact comparison Subaru had just made inside his own head, Al’s chime-in alongside Abel’s retort left Subaru grinding his back teeth with a “Grrr.”
 
-In point of fact, between the cross-dressing Subaru, the *oni*-masked Abel, and the helmeted mummy Al, the three of them looked like entrants in a costume contest. Even in a city like Chaosflame teeming with every imaginable race, they looked like they were trying way too hard not to get lost in the crowd.
+In point of fact, between the cross-dressing Subaru, the *oni*-masked Abel, and the helmeted mummy Al, the three of them looked like entrants in a costume contest. Even in a city like Chaos Flame teeming with every imaginable race, they looked like they were trying way too hard not to get lost in the crowd.
 
 Though naturally, since Subaru’s cross-dressing was strictly for practical strategic reasons, lumping him in with the other two was completely unfair.
 
@@ -460,7 +460,7 @@ At that question, Abel gave a single nod behind his *oni mask* with an “Indeed
 
 At Al’s closing summary, Abel, sitting with folded arms atop the bed, gave a silent nod of confirmation.
 
-Among the traitorous Nine Divine Generals, the very first to turn on him, and likely the man in whom Abel had placed the greatest trust. And now that very man was sitting upon the Emperor’s throne as Abel’s stand-in—no, as his usurper.
+Among the traitorous Nine Divine Generals, the very first to turn on him, and likely a man in whom Abel had placed great trust. And now that very man was sitting upon the Emperor’s throne as Abel’s stand-in—no, as his usurper.
 
 “Chisha… What purpose do you suppose brought that fake Emperor all the way out to this Demon City?”
 
@@ -470,7 +470,7 @@ Among the traitorous Nine Divine Generals, the very first to turn on him, and li
 
 Securing the Nine Divine Generals, the living symbols of the Vollachian Empire’s military might, was the decisive key that would determine victory or defeat.
 
-To get their hands on one of those keys, Subaru’s group had traveled all the way to Chaosflame. Yet judging from Abel’s phrasing just now, only one conclusion made sense.
+To get their hands on one of those keys, Subaru’s group had traveled all the way to Chaos Flame. Yet judging from Abel’s phrasing just now, only one conclusion made sense.
 
 “Then did they come here to win Yorna Mishigure over to their side as well?”
 
@@ -478,13 +478,13 @@ To get their hands on one of those keys, Subaru’s group had traveled all the w
 
 “——? Then what did he come here for?”
 
-“Isn’t it obvious? —He came because he read that I would come to the Demon City.”
+“That is obvious. —He came because he read that I would come to the Demon City.”
 
-Hearing Abel’s answer, Subaru blinked, question marks floating above his head before the logic clicked.
+Hearing Abel’s answer, Subaru did not understand, question marks floating above his head.
 
 Equally bewildered for a second, Al raised his hand with an “Abel-chan,”
 
-“Wait, you’re saying the fake Emperor over there read ahead of time that you’d head for Chaosflame, Abel-chan? Are you serious? ’Cause if that’s true, that’s bad news.”
+“Wait, you’re saying the fake Emperor over there read ahead of time that you’d head for Chaos Flame, Abel-chan? Are you serious? ’Cause if that’s true, that’s bad news.”
 
 “That one traces my lines of thought with considerable accuracy. To begin with, given where I was teleported from the throne room, the fall of the fortified city of Guaral, and the current deployment of the Nine Divine Generals… naturally, the list of viable strongholds narrows down to the Demon City.”
 
@@ -512,7 +512,7 @@ Even so—
 
 As Al nodded in realization, Subaru too grimaced in reluctant agreement.
 
-At last, what Abel was driving at clicked completely for Subaru as well. In other words, the fake Vincent’s aim had been to turn Yorna into an invalid ballot—neither ally nor active front-line enemy to the capital, but permanently closed off to the real Abel.
+At last, what Abel was driving at clicked completely for Subaru as well. In other words, the fake Vincent’s aim had been to leave Yorna hanging as an invalid ballot—neither enemy nor ally.
 
 And to accomplish that, the impostor had traveled to her castle in person to engineer a decisive, irreversible breakdown in relations between Yorna and “Vincent Vollachia.”
 
@@ -570,9 +570,9 @@ Given Abel’s spelled-out explanation, Subaru’s eyes went round. Beside him, 
 
 In a sense, you could call it the ultimate no-illusions marriage condition.
 
-Becoming the Emperor’s favored consort—in other words, the Empress—was apparently Yorna’s true aim. True enough, from that seat she could wield immense power and wealth across the entire Empire without having to win the Imperial Selection Ceremony herself.
+Becoming the Emperor’s favored consort—in other words, the Emperor’s wife—was apparently Yorna’s true aim. True enough, from that seat she could wield immense power and wealth across the entire Empire without becoming Emperor herself.
 
-Ruling over the Demon City of Chaosflame alone was apparently not enough to satisfy the greed of that breathtaking foxkin beauty.
+Ruling over the Demon City of Chaos Flame alone was apparently not enough to satisfy the greed of that breathtaking foxkin beauty.
 
 “Going by what you just told us, then, what did you write to her in that letter?”
 
@@ -602,19 +602,19 @@ Out of the Nine Divine Generals, securing a majority of five was the victory con
 
 Yet while Subaru’s group was still scrambling just to land their very first general, having three of the Nine Divine Generals already lined up on the enemy side would put them in a massive hole right out of the gate.
 
-“By the way, from what I’ve heard, that old geezer holds the seat of the Third. Which means they’ve already got Little Miss Arakiya at the Second, Gramps at the Third, and that strategist Chisha at the Fourth.”
+“By the way, from what I’ve heard, that old geezer holds the seat of the Three. Which means they’ve already got Little Miss Arakiya at the Two, Gramps at the Three, and that strategist Chisha at the Four.”
 
 “They have practically swept the entire top half of the rankings!”
 
 At Al’s grim report, Subaru threw his hands up.
 
-If the numbering of the seats corresponded directly to raw combat strength, the gap in firepower was already bordering on hopeless. Since Yorna was the Seventh, Subaru had every reason to clutch his head.
+If the numbering of the seats corresponded directly to raw combat strength, the gap in firepower was already bordering on hopeless. Since Yorna was the Seven, Subaru had every reason to clutch his head.
 
 “Cease your squawking. …In all likelihood, Olbart has not truly joined the enemy camp. As matters stand, he is merely obeying the summons of the throne in his capacity as one of the Nine Divine Generals.”
 
 “…And what is your basis for thinking so?”
 
-“Because Olbart Dunkelken, too, is a man whose movements can never be fully predicted. If he intends to tip the scales, he will wait until he sees which way the wind blows. While a simple command from the throne was enough to set Arakiya in motion, wrapping a wily old fox like Olbart around one’s finger is no simple matter.”
+“Because Olbart Dunkelken, too, is a man whose movements can never be fully predicted. If one is to change the situation, one must first secure a path to victory. That may have been enough to move Arakiya, but wrapping a wily old fox like Olbart around one’s finger is no simple matter.”
 
 “Does that not ultimately boil down to admitting that you never actually had any of the Nine Divine Generals under control yourself…?”
 
@@ -634,11 +634,11 @@ Their friendly back-and-forth up in the keep had certainly hinted at some histor
 
 “It had to do with the Gladiator Island, did it not? Something about playing a part in resolving an incident there…”
 
-“Ooh, yeah, that. Though there really ain’t much to add to what came up earlier, y’know? Eight years back, when I was still fighting as a gladiator in Vollachia, I got dragged into a rebellion that broke out on the island. Some gladiators took a high count who was visiting to watch the deathmatches hostage and demanded their freedom.”
+“Ooh, yeah, that. Though there really ain’t much to add to what came up earlier, y’know? Eight years back, when I was still fighting as a gladiator in Vollachia, I got dragged into a rebellion that broke out on the island. Some gladiators took a High Count who was visiting to watch the deathmatches hostage and demanded their freedom.”
 
 “That sounds like a major incident… and you resolved it, Al?”
 
-“Strictly speaking, it was me and Little Miss Arakiya back when she was still a little girl. And as for the high count who was supposedly taken hostage… well, I’ll tell you the rest of that story another time.”
+“Strictly speaking, it was me and Little Miss Arakiya back when she was still a little girl. And as for the High Count who was supposedly taken hostage… well, I’ll tell you the rest of that story another time.”
 
 Trailing off vaguely on the back half of the story, Al scratched the side of his neck in awkwardness. While he clearly had his reasons for not wanting to get into the weeds right now, even without the omitted details, the broad strokes were clear enough.
 
@@ -698,7 +698,7 @@ Gratefully picking up the lifeline Al tossed out, Subaru nodded with an “Indee
 
 Despite being blindsided by the worst possible curveball at the castle, thanks to Al and Medium, they had managed to play the best possible opening move toward winning Yorna Mishigure over.
 
-All that remained was to wait for tomorrow and hear Yorna’s answer in person.
+All that remained was to wait for tomorrow and Yorna’s response.
 
 “…Now that the tension is off, all of today’s exhaustion is hitting me at once.”
 
@@ -732,13 +732,13 @@ Having supposedly been quarantined in the adjoining room, Louis lunged out as if
 
 If it were any other child begging for attention like this, Subaru would never have minded. When the child in question was Louis, however, he could not drop his guard for a second—especially not when he was this exhausted.
 
-Without a word, Subaru brought two fingers up to Louis’s forehead and flicked her pale brow, making her recoil a step with an “Ah-uh—”
+Without a word, Subaru brought a finger up to Louis’s forehead and flicked her pale brow, making her recoil a step with an “Ah-uh—”
 
 “I do not have the energy to deal with you tonight. Now then, please step aside.”
 
 “Aah, uah!”
 
-“Aaah, she snuck out of bed again! Sorry about that, Natsumi-chan! Come on, Louis-chan, back this way! You’re sleeping with me tonight!”
+“Aaah, she snuck out of bed again! Sorry about that, Natsumi-chan! Come on, Louis-chan, back this way! You’re coming with me!”
 
 As Louis rubbed her forehead, Medium’s long arms reached out from behind and scooped the girl right up off the floor. Even as she was carried off, Louis kicked her legs wildly, flailing with all her might to jump back toward Subaru.
 
@@ -776,15 +776,15 @@ Placing the wig inside a fine-mesh net, he gently washed it by pressing it in wa
 
 Only after finishing the bare minimum of upkeep did Subaru finally collapse face-first onto the bed.
 
-As he closed his eyes, consciousness began slipping swiftly away into the dark.
+As he closed his eyes, consciousness began slipping slowly away into the dark.
 
 “Once tomorrow… comes…”
 
-The pieces on the board would move again.
+The situation would move again.
 
-When the pieces moved, what they could see would change. When what they could see changed, a path forward would open. And when that path opened, it would bring him one step closer to his goal—to the place where everyone he had been separated from was waiting.
+When the situation moved, what they could see would change. When what they could see changed, a path forward would open. And when that path opened, it would bring him one step closer to his goal—to the place where everyone he had been separated from was waiting.
 
-“Rem, Beako… Emilia-tan…”
+“Rem, Beako… Emilia… tan…”
 
 With a dull ache pulsing through his chest, here in this foreign land, Subaru whispered the names of those he held dear.
 
@@ -832,7 +832,7 @@ Instead, as if he had completely misjudged the height of the bed, his feet had w
 
 “How the heck could I miss the floor…”
 
-While Subaru was the first to admit his legs were slightly on the shorter side compared to models like Julius, they had never been short enough to interfere with getting out of a normal bed. Short legs or not, he had lived in this body for eighteen years.
+While Subaru was the first to admit his legs were slightly on the shorter side, they had never been short enough to interfere with getting out of a normal bed. Short legs or not, he had lived in this body for eighteen years.
 
 Thinking there was no way his sense of distance could be that badly off, he pushed himself up off the floor—and froze.
 
@@ -848,7 +848,7 @@ Half-crawling across the floorboards, Subaru lunged for the hand mirror tucked i
 
 Staring at what was reflected in the glass, Subaru whispered in stunned disbelief.
 
-Reflected inside the mirror trembling in his small hands was none other than Natsuki Subaru.
+Reflected inside the mirror trembling in his hands was none other than Natsuki Subaru.
 
 Except—
 

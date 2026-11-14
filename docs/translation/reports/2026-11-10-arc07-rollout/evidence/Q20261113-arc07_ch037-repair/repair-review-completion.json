@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "worker": "q037_review",
+  "worker_identity": "/root/q037_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "configuration_basis": "Coordinator assignment; inherited configuration. Runtime telemetry unavailable."
+  },
+  "completed_utc": "2026-11-14T01:18:59.606251+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch037_jp.md",
+    "sha256": "e65943d0ca18f57f8a908b4f5b32995955034e23b7036e3cd59e540d741af157"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/repair-stage1.md",
+    "sha256": "2a44c01161aee5049eba581dad57f6909de15d445c538131fb2204ccfe9c9be0"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/reviewed.md",
+    "sha256": "67296d9da8af1aef4e044307d4edd155eb51b8652e0d113e94c37c157abf24fe"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/references.md",
+    "sha256": "f0f5ba5ea83f6c681a4c15f39edce08e5e9787c7283e97689c04f089ea1d8adf"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch037-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261113-arc07_ch037-repair/run.json",
+    "sha256": "c269168243d9e9e7b350bdcec63995ea875252b9d8e8dfbbc6112015d4dcdd38"
+  },
+  "coverage": {
+    "method": "Complete English-first read, followed by complete Japanese comparison against the English; every paragraph compared in source order. Changed passages rechecked against Japanese after editing.",
+    "read_order": [
+      {
+        "file": "repair-stage1.md",
+        "bounded_line_ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            361
+          ]
+        ],
+        "phase": "English-first complete read before Japanese"
+      },
+      {
+        "file": "raws_jp/arc_7/arc07_ch037_jp.md",
+        "bounded_line_ranges": [
+          [
+            1,
+            180
+          ],
+          [
+            181,
+            361
+          ]
+        ],
+        "phase": "Complete bilingual source comparison"
+      }
+    ],
+    "source_total_lines": 361,
+    "input_total_lines": 361,
+    "output_total_lines": 361,
+    "source_title_lines": 1,
+    "source_body_paragraphs": 180,
+    "output_body_paragraphs": 180,
+    "source_prose_paragraphs_excluding_dash_beats": 173,
+    "source_narration_paragraphs": 118,
+    "source_non_dash_dialogue_paragraphs": 55,
+    "source_dialogue_detail": {
+      "lexical_speech_paragraphs": 54,
+      "muffled_vocalization_paragraphs": 1,
+      "muffled_vocalization_lines": [
+        97
+      ]
+    },
+    "source_scene_dividers": 0,
+    "output_scene_dividers": 0,
+    "wordless_dash_beats": [
+      {
+        "source_line": 17,
+        "output_line": 17,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 47,
+        "output_line": 47,
+        "source_dash_count": 2,
+        "output_dash_count": 2,
+        "question_mark": true
+      },
+      {
+        "source_line": 147,
+        "output_line": 147,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 167,
+        "output_line": 167,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 185,
+        "output_line": 185,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 241,
+        "output_line": 241,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      },
+      {
+        "source_line": 335,
+        "output_line": 335,
+        "source_dash_count": 4,
+        "output_dash_count": 4,
+        "question_mark": false
+      }
+    ],
+    "structure": "One H1, one English body paragraph per Japanese body paragraph; all seven isolated dash beats retained in position and with matching dash counts. No scene dividers in source.",
+    "changed_passages_rechecked_source_lines": [
+      183,
+      263
+    ],
+    "independence": "No original draft, prior repair findings, historical/evaluation prose, or other chapters read. Only repairer reference_proposals field inspected after completing the independent comparison."
+  },
+  "findings": [
+    {
+      "id": "Q037-V001",
+      "category": "seating terminology",
+      "source_location": {
+        "line": 183,
+        "body_paragraph": 91
+      },
+      "input_location": {
+        "line": 183
+      },
+      "output_location": {
+        "line": 183
+      },
+      "before": "the guest she had welcomed to the lower floor—the Emperor of Vollachia.",
+      "after": "the guest she had welcomed to the lower seat—the Emperor of Vollachia.",
+      "reason": "下座 is the lower-ranking seat/place in the same audience chamber, contrasted with 上座; “lower floor” can incorrectly place the Emperor on another storey.",
+      "resolution": "corrected_and_rechecked_against_source"
+    },
+    {
+      "id": "Q037-V002",
+      "category": "degree and uncertainty",
+      "source_location": {
+        "line": 263,
+        "body_paragraph": 131
+      },
+      "input_location": {
+        "line": 263
+      },
+      "output_location": {
+        "line": 263
+      },
+      "before": "never once anticipating that it would land in front of someone head over heels for the Emperor.",
+      "after": "never once anticipating that it would land in front of someone favorably disposed toward Abel.",
+      "reason": "The source says アベルに好意的な相手, someone favorably disposed toward Abel. “Head over heels” overstates that degree and makes the immediately preceding speculation about romantic attraction sound established. The source names Abel here.",
+      "resolution": "corrected_and_rechecked_against_source"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_reference_proposals_inspected_after_independent_comparison": true,
+  "repairer_reference_proposal_count": 0,
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch037-repair --normalize",
+    "candidate": "reviewed.md",
+    "result": {
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_output_hash_recorded_after_normalization": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Runtime model/effort telemetry unavailable; configuration recorded from coordinator assignment. Mechanical check does not measure semantic accuracy; semantic assessment is the complete independent bilingual comparison."
+  ]
+}
