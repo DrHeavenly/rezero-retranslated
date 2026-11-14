@@ -4,15 +4,15 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Stopped after the user-authorized chapter 050: 109 of 116 main identities improved (94.0%); 7 remain.** Six fresh production translations and 103 saved repairs. All main identities through 050 are improved. No active workers. Remain stopped until explicit user resume.
+**Complete: 116 of 116 Arc 7 main identities improved (100%).** Six fresh production translations and 110 saved repairs. All A/B identities are preserved. No active workers, pending main identities, reference proposals or unresolved material issues remain.
 
-Latest completed wave **049/050**: **37/28 repairer findings** and **3/2 further independent-review corrections**. Both separate fresh reviewers completed English-first/full-Japanese comparison and found repair sufficient. No reference proposals or unresolved material issues remain. Exact reviewed bytes passed mechanics and were applied with original backups.
+The November 14 resume completed the final seven identities: **051, 052, 053, 054, 054B, 055 and 055B**, each as a saved repair with a separate fresh English-first/full-Japanese reviewer. Repairer / further reviewer finding counts were **17/0, 9/0, 11/2, 50/0, 21/4, 40/3 and 17/0**, respectively. Exact reviewed bytes passed mechanics and were applied through `translation.py accept --replace --saved-repair`, with original backups. Saved repairs preserve existing publication exceptions without invented original writer provenance.
 
-This resume completed **046–050: five saved repairs**. Prior wave 046/047/048 had 20/14/22 repairer findings and 1/0/0 further independent-review corrections. Q046-P001/Q046-VP001 scopes Soul Marriage Art and source-coined Od Marriage Art; Q046-P002/Q046-VP002 and Q048-P001/Q048-VP001 extend generic broadsword terminology. Reviewed wording already matched adopted choices; frozen packets and candidates were unchanged during reconciliation. The 046 report honestly preserves a preliminary baseline-selected check after setup failure; original bytes stayed unchanged and the final exact reviewed candidate passed checks. Hash-check timing and coordinator confirmations are recorded honestly in actual reports/dispatch evidence.
+Shared choices were settled in `glossary/arc_7.md`: source-scoped Araki (051), Battle Insect General (054), heavenly command in this chapter’s context (055), and Schult’s source-scoped formal register (055B). All reviewed candidates already matched adopted choices; no frozen reference packets or reviewed bytes changed during reconciliation. Actual reports, dispatch identities, checks, decisions and acceptance evidence are archived under `evidence/`; generated working prose remains local under `translations/work/`.
 
-All **116** immutable Japanese hashes, **109** completed final/backup hashes, completed mechanics/publication predicates, and **7** remaining baseline final hashes were verified after acceptance. Saved repairs retain existing publication exceptions without invented original writer provenance. Actual reports, dispatch identities, reference decisions, checks and acceptance evidence are archived under evidence/; generated working prose remains local under translations/work/. No tool code changed.
+Final validation confirms **all 116 immutable Japanese hashes**, current completed final and original-backup hashes, mechanical checks and publication predicates. Six finals have production receipts; 110 saved repairs retain their existing publication exceptions. Coverage attestations and mechanical checks are evidence of the recorded process, not a guarantee of semantic infallibility. Prior source-anomaly and telemetry qualifications remain in historical notes and actual reports.
 
-Remaining main identities: **051, 052, 053, 054, 054B, 055, 055B**. Next on explicit resume: **051/052/053**. Do not start later work until the user resumes. Extras and dialogue maps remain excluded. User manages allowance and provides warnings; do not redeem resets automatically.
+The user resumed with “Read handoff and resume plan.” This authorized main-identity rollout is now complete. No further translation dispatch is pending. Extras and dialogue maps remain excluded. No tool code changed; unavailable telemetry is null. The completed local handoff is cleared.
 
 ## Historical session notes
 
@@ -91,3 +91,22 @@ November 14 stopping wave 043/044/045: 130/99/158 repairer findings; 5/11/1 furt
 November 14 wave 046/047/048: 20/14/22 repairer findings and 1/0/0 further independent-review findings. All shared proposals settled without frozen-packet or candidate changes; exact reviewed bytes accepted with original backups. Total 107/116. Next 049/050; stop after 050.
 
 November 14 stopping wave 049/050: 37/28 repairer findings and 3/2 further independent-review findings; no proposals or unresolved issues. Exact reviewed bytes accepted with original backups. This resume completed 046–050, five saved repairs. Stopped at user-authorized 050, 109/116 improved, 7 remaining. No active workers or later-source dispatches. Next 051/052/053 on explicit resume.
+
+Prior checkpoint before this resume:
+
+**Stopped after the user-authorized chapter 050: 109 of 116 main identities improved (94.0%); 7 remain.** Six fresh production translations and 103 saved repairs. All main identities through 050 are improved. No active workers. Remain stopped until explicit user resume.
+
+Latest completed wave **049/050**: **37/28 repairer findings** and **3/2 further independent-review corrections**. Both separate fresh reviewers completed English-first/full-Japanese comparison and found repair sufficient. No reference proposals or unresolved material issues remain. Exact reviewed bytes passed mechanics and were applied with original backups.
+
+This resume completed **046–050: five saved repairs**. Prior wave 046/047/048 had 20/14/22 repairer findings and 1/0/0 further independent-review corrections. Q046-P001/Q046-VP001 scopes Soul Marriage Art and source-coined Od Marriage Art; Q046-P002/Q046-VP002 and Q048-P001/Q048-VP001 extend generic broadsword terminology. Reviewed wording already matched adopted choices; frozen packets and candidates were unchanged during reconciliation. The 046 report honestly preserves a preliminary baseline-selected check after setup failure; original bytes stayed unchanged and the final exact reviewed candidate passed checks. Hash-check timing and coordinator confirmations are recorded honestly in actual reports/dispatch evidence.
+
+All **116** immutable Japanese hashes, **109** completed final/backup hashes, completed mechanics/publication predicates, and **7** remaining baseline final hashes were verified after acceptance. Saved repairs retain existing publication exceptions without invented original writer provenance. Actual reports, dispatch identities, reference decisions, checks and acceptance evidence are archived under evidence/; generated working prose remains local under translations/work/. No tool code changed.
+
+Remaining main identities: **051, 052, 053, 054, 054B, 055, 055B**. Next on explicit resume: **051/052/053**. Do not start later work until the user resumes. Extras and dialogue maps remain excluded. User manages allowance and provides warnings; do not redeem resets automatically.
+
+
+Wave 051/052/053 (November 14 resume): 051: 17 repairer findings, 0 further independent-review findings; 052: 9 repairer findings, 0 further independent-review findings; 053: 11 repairer findings, 2 further independent-review findings. All assigned saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 054/054b/055.
+
+Wave 054/054b/055 (November 14 resume): 054: 50 repairer findings, 0 further independent-review findings; 054b: 21 repairer findings, 4 further independent-review findings; 055: 40 repairer findings, 3 further independent-review findings. All assigned saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 055b.
+
+Wave 055b (November 14 resume): 055b: 17 repairer findings, 0 further independent-review findings. All assigned saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next none.

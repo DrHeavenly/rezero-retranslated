@@ -1,0 +1,684 @@
+{
+  "schema": 1,
+  "worker": "q052_repairer",
+  "agent_identity": "/root/q052_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch052_jp.md",
+    "sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch052-repair/draft.md",
+    "sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch052-repair/repair-stage1.md",
+    "sha256": "234d5267dea3109a52dd797e62a8afac21c34cfa608a3331dfd17a93df862397"
+  },
+  "frozen_inputs": {
+    "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
+    "reference": {
+      "path": "translations/work/Q20261114-arc07_ch052-repair/references.md",
+      "sha256": "dce7c28bac1f4a41039d5d99ab86f7d91ac0ffaabdb0a7b16bfdc88f57080a41"
+    },
+    "profiles_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run": {
+      "path": "translations/work/Q20261114-arc07_ch052-repair/run.json",
+      "sha256": "fedcea9f71274b39cfdaca7d5f1c5c6c58daa43526c0929f93b8da702d7b51cd"
+    }
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch052-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          591
+        ]
+      ],
+      "lines_total": 591,
+      "complete_before_japanese_read": true,
+      "body_paragraphs_total": 293
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch052_jp.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          591
+        ]
+      ],
+      "lines_total": 591,
+      "body_paragraphs_total": 293,
+      "complete": true
+    },
+    "candidate": {
+      "lines_total": 591,
+      "body_paragraphs_total": 293,
+      "scene_dividers": [
+        377,
+        423
+      ],
+      "scene_dividers_total": 2,
+      "wordless_beats": [
+        {
+          "line": 51,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 165,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 233,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 311,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 343,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        },
+        {
+          "line": 381,
+          "source_dash_count": 4,
+          "output_dash_count": 4
+        }
+      ],
+      "wordless_beats_total": 6
+    },
+    "changed_lines_rechecked_against_source": [
+      3,
+      7,
+      29,
+      67,
+      79,
+      129,
+      137,
+      291,
+      409,
+      419,
+      441,
+      459,
+      461,
+      489,
+      557,
+      561,
+      567,
+      571,
+      573,
+      575,
+      577,
+      579,
+      581,
+      589,
+      591
+    ],
+    "repeated_final_refrain_counts": {
+      "573": 1,
+      "575": 3,
+      "577": 5,
+      "579": 10,
+      "581": 54
+    }
+  },
+  "findings": [
+    {
+      "id": "Q052-R001",
+      "category": "terminology",
+      "changes": [
+        {
+          "source_lines": [
+            3,
+            3
+          ],
+          "input_lines": [
+            3,
+            3
+          ],
+          "output_lines": [
+            3,
+            3
+          ],
+          "before": "—Using the Soul Marriage technique on the castle, channeling her Od even into inanimate objects.",
+          "after": "—Using the *Soul Marriage Art* on the castle, channeling her Od even into inanimate objects."
+        },
+        {
+          "source_lines": [
+            7,
+            7
+          ],
+          "input_lines": [
+            7,
+            7
+          ],
+          "output_lines": [
+            7,
+            7
+          ],
+          "before": "Abel had said that her Soul Marriage technique being cast on at least the hundred people who had pursued Subaru and the others was abnormal enough on its own, yet it went far beyond that.",
+          "after": "Abel had said that her *Soul Marriage Art* being cast on at least the hundred people who had pursued Subaru and the others was abnormal enough on its own, yet it went far beyond that."
+        },
+        {
+          "source_lines": [
+            67,
+            67
+          ],
+          "input_lines": [
+            67,
+            67
+          ],
+          "output_lines": [
+            67,
+            67
+          ],
+          "before": "Meanwhile, although Yorna might have exposed the terrifying nature of her Soul Marriage technique,",
+          "after": "Meanwhile, although Yorna might have exposed the terrifying nature of her *Soul Marriage Art*,"
+        },
+        {
+          "source_lines": [
+            129,
+            129
+          ],
+          "input_lines": [
+            129,
+            129
+          ],
+          "output_lines": [
+            129,
+            129
+          ],
+          "before": "Nor did Subaru know how many people in the city were under Yorna’s Soul Marriage technique. In other words, leaving those bombs alone was far too reckless.",
+          "after": "Nor did Subaru know how many people in the city were under Yorna’s *Soul Marriage Art*. In other words, leaving those bombs alone was far too reckless."
+        }
+      ],
+      "reason": "The source names bracketed 魂婚術 at all four sites; apply the frozen reference form Soul Marriage Art and conceptual italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R002",
+      "category": "character_device",
+      "changes": [
+        {
+          "source_lines": [
+            29,
+            29
+          ],
+          "input_lines": [
+            29,
+            29
+          ],
+          "output_lines": [
+            29,
+            29
+          ],
+          "before": "“Kakakakka! I ain’t gonna be blotted out that easily… Whoa!?”",
+          "after": "“Ka-ka-kakka! I ain’t gonna be blotted out that easily… Whoa!?”"
+        },
+        {
+          "source_lines": [
+            291,
+            291
+          ],
+          "input_lines": [
+            291,
+            291
+          ],
+          "output_lines": [
+            291,
+            291
+          ],
+          "before": "“Kakakakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, buuut ain’t love something that doesn’t sprout that easily?”",
+          "after": "“Ka-ka-kakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, buuut ain’t love something that doesn’t sprout that easily?”"
+        }
+      ],
+      "reason": "Both source occurrences of かかかっか use Olbart’s frozen reference laugh spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R003",
+      "category": "proper_name",
+      "changes": [
+        {
+          "source_lines": [
+            137,
+            137
+          ],
+          "input_lines": [
+            137,
+            137
+          ],
+          "output_lines": [
+            137,
+            137
+          ],
+          "before": "The arm gripping the *kiseru* swung all the way through, and at the exact same time, the smoke overflowing from the tip of the *kiseru* traced the exact same trajectory, the mass-bearing purple smoke flashing across the sky of Chaosflame like a horizontal slash.",
+          "after": "The arm gripping the *kiseru* swung all the way through, and at the exact same time, the smoke overflowing from the tip of the *kiseru* traced the exact same trajectory, the mass-bearing purple smoke flashing across the sky of Chaos Flame like a horizontal slash."
+        },
+        {
+          "source_lines": [
+            441,
+            441
+          ],
+          "input_lines": [
+            441,
+            441
+          ],
+          "output_lines": [
+            441,
+            441
+          ],
+          "before": "Swept out in a wide, single horizontal arc, the strike of the *kiseru* carried tremendous speed and destructive power, spreading purple smoke wide across the sky of Chaosflame.",
+          "after": "Swept out in a wide, single horizontal arc, the strike of the *kiseru* carried tremendous speed and destructive power, spreading purple smoke wide across the sky of Chaos Flame."
+        }
+      ],
+      "reason": "カオスフレーム uses the frozen project spelling Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R004",
+      "category": "title_format",
+      "changes": [
+        {
+          "source_lines": [
+            79,
+            79
+          ],
+          "input_lines": [
+            79,
+            79
+          ],
+          "output_lines": [
+            79,
+            79
+          ],
+          "before": "“Good grief, you sure say things that make an old man’s ears ache. Even so, if the ‘Third’ gets stubbornly stalled out by the ‘Seventh,’ I couldn’t complain even if His Excellency chewed me out for it.”",
+          "after": "“Good grief, you sure say things that make an old man’s ears ache. Even so, if the Third gets stubbornly stalled out by the ‘Seventh,’ I couldn’t complain even if His Excellency chewed me out for it.”"
+        },
+        {
+          "source_lines": [
+            79,
+            79
+          ],
+          "input_lines": [
+            79,
+            79
+          ],
+          "output_lines": [
+            79,
+            79
+          ],
+          "before": "“Good grief, you sure say things that make an old man’s ears ache. Even so, if the Third gets stubbornly stalled out by the ‘Seventh,’ I couldn’t complain even if His Excellency chewed me out for it.”",
+          "after": "“Good grief, you sure say things that make an old man’s ears ache. Even so, if the Third gets stubbornly stalled out by the Seventh, I couldn’t complain even if His Excellency chewed me out for it.”"
+        }
+      ],
+      "reason": "The source-bracketed ranks are proper titles; the output profile calls for roman Title Case rather than added quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R005",
+      "category": "conceptual_brackets",
+      "changes": [
+        {
+          "source_lines": [
+            409,
+            409
+          ],
+          "input_lines": [
+            409,
+            409
+          ],
+          "output_lines": [
+            409,
+            409
+          ],
+          "before": "Into every bit of that emotion, into all of that swirling affection, only “sadness” was packed tight.",
+          "after": "Into every bit of that emotion, into all of that swirling affection, only *sadness* was packed tight."
+        },
+        {
+          "source_lines": [
+            459,
+            459
+          ],
+          "input_lines": [
+            459,
+            459
+          ],
+          "output_lines": [
+            459,
+            459
+          ],
+          "before": "Covering his face with both hands, battered by both pain and “comprehension,” Subaru let out a bloodcurdling shriek.",
+          "after": "Covering his face with both hands, battered by both pain and *comprehension*, Subaru let out a bloodcurdling shriek."
+        },
+        {
+          "source_lines": [
+            461,
+            461
+          ],
+          "input_lines": [
+            461,
+            461
+          ],
+          "output_lines": [
+            461,
+            461
+          ],
+          "before": "He had “comprehended” it. That one of his eyeballs had burst, and the other had popped out. While his brain had refused to comprehend it, he had been able to ignore the pain.",
+          "after": "He had *comprehended* it. That one of his eyeballs had burst, and the other had popped out. While his brain had refused to comprehend it, he had been able to ignore the pain."
+        },
+        {
+          "source_lines": [
+            591,
+            591
+          ],
+          "input_lines": [
+            591,
+            591
+          ],
+          "output_lines": [
+            591,
+            591
+          ],
+          "before": "—Not Natsuki Subaru’s Return by Death, but something else entirely.",
+          "after": "—Not Natsuki Subaru’s *Return by Death*, but something else entirely."
+        }
+      ],
+      "reason": "Preserve the source’s conceptual 『』 distinction as italics, following the output profile. Line 459 retains its English comma outside the emphasis.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R006",
+      "category": "english_confusion",
+      "changes": [
+        {
+          "source_lines": [
+            419,
+            419
+          ],
+          "input_lines": [
+            419,
+            419
+          ],
+          "output_lines": [
+            419,
+            419
+          ],
+          "before": "While sobbing, the loving affection grieved its sadness, and at the very end, tied together into:",
+          "after": "While sobbing, the loving affection grieved its sadness, and at the very end, concluded:"
+        }
+      ],
+      "reason": "最後に結ばれる closes the lament in the final utterance; the literal \"tied together into\" leaves the English clause without a clear grammatical relation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R007",
+      "category": "source_punctuation",
+      "changes": [
+        {
+          "source_lines": [
+            489,
+            489
+          ],
+          "input_lines": [
+            489,
+            489
+          ],
+          "output_lines": [
+            489,
+            489
+          ],
+          "before": "“Uah-uh! Ah-uah—!”",
+          "after": "“Uah-uh! Ah-uah—”"
+        }
+      ],
+      "reason": "The second raw cry ends in っ without an exclamation mark; preserve its terminal cutoff without adding punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R008",
+      "category": "temporal_viewpoint",
+      "changes": [
+        {
+          "source_lines": [
+            557,
+            557
+          ],
+          "input_lines": [
+            557,
+            557
+          ],
+          "output_lines": [
+            557,
+            557
+          ],
+          "before": "He could tell he was dying. It hurt so much and was so agonizing, and then he was pulled away from it. Yet right away he came back to this exact spot, and died, and yet it hurt, and the explosion was red.",
+          "after": "He could tell he had died. It hurt so much and was so agonizing, and then he was pulled away from it. Yet right away he came back to this exact spot, and died, and yet it hurt, and the explosion was red."
+        }
+      ],
+      "reason": "After たぶん、死んだ。死んだのだ。, 死んでるのはわかる recognizes his death in the repeating sequence. \"Was dying\" shifts that recognition to an unfinished process.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q052-R009",
+      "category": "repeated_semantic_device",
+      "changes": [
+        {
+          "source_lines": [
+            561,
+            561
+          ],
+          "input_lines": [
+            561,
+            561
+          ],
+          "output_lines": [
+            561,
+            561
+          ],
+          "before": "—This is wrong.",
+          "after": "—This is different."
+        },
+        {
+          "source_lines": [
+            567,
+            567
+          ],
+          "input_lines": [
+            567,
+            567
+          ],
+          "output_lines": [
+            567,
+            567
+          ],
+          "before": "“Thih ih, wroh… hk.”",
+          "after": "“Thih ih, dih… hk.”"
+        },
+        {
+          "source_lines": [
+            571,
+            571
+          ],
+          "input_lines": [
+            571,
+            571
+          ],
+          "output_lines": [
+            571,
+            571
+          ],
+          "before": "“Wroh… noh, mihne… hk.”",
+          "after": "“Dih… noh, mihne… hk.”"
+        },
+        {
+          "source_lines": [
+            573,
+            573
+          ],
+          "input_lines": [
+            573,
+            573
+          ],
+          "output_lines": [
+            573,
+            573
+          ],
+          "before": "Wrong.",
+          "after": "Different."
+        },
+        {
+          "source_lines": [
+            575,
+            575
+          ],
+          "input_lines": [
+            575,
+            575
+          ],
+          "output_lines": [
+            575,
+            575
+          ],
+          "before": "Wrong, wrong, wrong.",
+          "after": "Different, different, different."
+        },
+        {
+          "source_lines": [
+            577,
+            577
+          ],
+          "input_lines": [
+            577,
+            577
+          ],
+          "output_lines": [
+            577,
+            577
+          ],
+          "before": "Wrong, wrong, wrong, wrong, wrong.",
+          "after": "Different, different, different, different, different."
+        },
+        {
+          "source_lines": [
+            579,
+            579
+          ],
+          "input_lines": [
+            579,
+            579
+          ],
+          "output_lines": [
+            579,
+            579
+          ],
+          "before": "Wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong.",
+          "after": "Different, different, different, different, different, different, different, different, different, different."
+        },
+        {
+          "source_lines": [
+            581,
+            581
+          ],
+          "input_lines": [
+            581,
+            581
+          ],
+          "output_lines": [
+            581,
+            581
+          ],
+          "before": "Wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong—.",
+          "after": "Different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different—."
+        },
+        {
+          "source_lines": [
+            589,
+            589
+          ],
+          "input_lines": [
+            589,
+            589
+          ],
+          "output_lines": [
+            589,
+            589
+          ],
+          "before": "“Wrong… hk!”",
+          "after": "“Different… hk!”"
+        }
+      ],
+      "reason": "The repeated 違う identifies a difference from Subaru’s own Return by Death, revealed explicitly at line 591. \"Different\" preserves that repeated recognition through the refrain and slurred speech. Repetition counts are retained.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch052-repair --normalize",
+    "exit_code": 0,
+    "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+    "stderr": "",
+    "reported_result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "temporary_candidate": "reviewed.md",
+    "normalized_bytes_synchronized_to": "translations/work/Q20261114-arc07_ch052-repair/repair-stage1.md",
+    "temporary_candidate_removed": true,
+    "draft_byte_identity_verified": true,
+    "draft_original_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22"
+  },
+  "verification_scope": {
+    "complete_english_first_read": true,
+    "complete_bilingual_comparison": true,
+    "all_changed_passages_rechecked_after_normalization": true,
+    "source_paragraph_and_divider_alignment_verified": true,
+    "wordless_dash_counts_verified": true,
+    "shared_files_edited": false,
+    "accepted": false,
+    "committed": false
+  },
+  "limitations": [
+    "The mechanical command does not measure semantic accuracy; the source comparison was performed by this repairer.",
+    "No independent fresh-reviewer attestation is supplied; the exact candidate still requires the separately assigned review.",
+    "Runtime model, effort, and usage telemetry were unavailable."
+  ],
+  "scope_note": "Most prose was sound and was retained. Corrections address source terminology and formatting, character device spelling, a punctuation addition, a confusing literal rendering, temporal viewpoint, and the repeated recognition leading into the final distinction."
+}

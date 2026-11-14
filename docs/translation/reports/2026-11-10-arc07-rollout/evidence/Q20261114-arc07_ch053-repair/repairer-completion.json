@@ -1,0 +1,728 @@
+{
+  "schema": 1,
+  "worker": "q053_repairer",
+  "actual_agent_identity": "/root/q053_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "token_usage": null,
+    "elapsed_time_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+    "sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+    "sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+    "sha256": "b18c9fa222c9a1be7b5415b11e8bf2ea8f11054f46ff06043abed741a476490a"
+  },
+  "frozen": {
+    "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+    "reference": {
+      "path": "translations/work/Q20261114-arc07_ch053-repair/references.md",
+      "sha256": "8e587ce738ace318bdc7ec38c79cab2cb795463b12def301fa3c440959496104"
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "unread_translating_profile_hash_from_run_metadata": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "run_metadata": {
+      "path": "translations/work/Q20261114-arc07_ch053-repair/run.json",
+      "sha256": "9344d0bdc7777683e5ca05aa859e8e261c52ec7826fe9d6bfdef520494c4645d"
+    }
+  },
+  "coverage": {
+    "order": "Complete English first, then complete Japanese comparison, then changed-passage recheck after candidate edits and mechanical check.",
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+      "completed_line_ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          750
+        ],
+        [
+          751,
+          1001
+        ]
+      ],
+      "full_read": true,
+      "total_lines": 1001,
+      "nonempty_lines": 501,
+      "heading_lines": [
+        1
+      ],
+      "body_paragraphs_including_wordless_beats": 495,
+      "ordinary_body_paragraphs": 489,
+      "scene_divider_count": 5,
+      "scene_divider_lines": [
+        113,
+        341,
+        549,
+        581,
+        677
+      ],
+      "isolated_wordless_beat_count": 6,
+      "isolated_wordless_beats": [
+        {
+          "line": 53,
+          "dash_count": 4
+        },
+        {
+          "line": 439,
+          "dash_count": 4
+        },
+        {
+          "line": 721,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 937,
+          "dash_count": 4
+        },
+        {
+          "line": 951,
+          "dash_count": 4
+        }
+      ]
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+      "completed_line_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          430
+        ],
+        [
+          431,
+          640
+        ],
+        [
+          641,
+          830
+        ],
+        [
+          831,
+          1001
+        ]
+      ],
+      "full_read": true,
+      "total_lines": 1001,
+      "nonempty_lines": 501,
+      "heading_lines": [
+        1
+      ],
+      "body_paragraphs_including_wordless_beats": 495,
+      "ordinary_body_paragraphs": 489,
+      "scene_divider_count": 5,
+      "scene_divider_lines": [
+        113,
+        341,
+        549,
+        581,
+        677
+      ],
+      "isolated_wordless_beat_count": 6,
+      "isolated_wordless_beats": [
+        {
+          "line": 53,
+          "dash_count": 4
+        },
+        {
+          "line": 439,
+          "dash_count": 4
+        },
+        {
+          "line": 721,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 937,
+          "dash_count": 4
+        },
+        {
+          "line": 951,
+          "dash_count": 4
+        }
+      ]
+    },
+    "candidate_structure": {
+      "total_lines": 1001,
+      "nonempty_lines": 501,
+      "heading_lines": [
+        1
+      ],
+      "body_paragraphs_including_wordless_beats": 495,
+      "ordinary_body_paragraphs": 489,
+      "scene_divider_count": 5,
+      "scene_divider_lines": [
+        113,
+        341,
+        549,
+        581,
+        677
+      ],
+      "isolated_wordless_beat_count": 6,
+      "isolated_wordless_beats": [
+        {
+          "line": 53,
+          "dash_count": 4
+        },
+        {
+          "line": 439,
+          "dash_count": 4
+        },
+        {
+          "line": 721,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 937,
+          "dash_count": 4
+        },
+        {
+          "line": 951,
+          "dash_count": 4
+        }
+      ]
+    },
+    "changed_paragraph_count": 22,
+    "changed_passage_recheck_lines": [
+      13,
+      93,
+      187,
+      233,
+      235,
+      273,
+      305,
+      415,
+      417,
+      475,
+      547,
+      571,
+      573,
+      575,
+      577,
+      579,
+      599,
+      627,
+      855,
+      861,
+      987,
+      997
+    ],
+    "changed_passage_recheck": "Each changed complete English paragraph was displayed beside the corresponding complete Japanese paragraph after normalization; all changed passages rechecked."
+  },
+  "findings": [
+    {
+      "id": "Q053-R001",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          13,
+          599
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          13,
+          599
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          13,
+          599
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 13,
+          "source": "　強く屋根瓦が踏まれる衝撃が足を伝って、猛然と振り抜かれる煙管と紫煙。それが横薙ぎにカオスフレームの空を薙ぎ払い、薙ぎ払い、薙ぎ払い――、",
+          "before": "The impact of roof tiles being stomped hard traveled up through his feet, followed by the fiercely swung *kiseru* pipe and purple smoke. In a horizontal sweep, it mowed across the sky of Chaosflame, mowed across it, mowed across it—,",
+          "after": "The impact of roof tiles being stomped hard traveled up through his feet, followed by the fiercely swung *kiseru* pipe and purple smoke. In a horizontal sweep, it mowed across the sky of Chaos Flame, mowed across it, mowed across it—,"
+        },
+        {
+          "line": 599,
+          "source": "　吠えるヨルナが煙管を振るい、カオスフレームの空にいくつもの爆炎が生まれる。",
+          "before": "Roaring, Yorna swung her *kiseru*, giving birth to multiple fiery explosions across the sky of Chaosflame.",
+          "after": "Roaring, Yorna swung her *kiseru*, giving birth to multiple fiery explosions across the sky of Chaos Flame."
+        }
+      ],
+      "reason": "Apply the frozen project spelling to カオスフレーム; no change of location or scope.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R002",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          93,
+          187,
+          235,
+          417,
+          627,
+          987,
+          997
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          93,
+          187,
+          235,
+          417,
+          627,
+          987,
+          997
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          93,
+          187,
+          235,
+          417,
+          627,
+          987,
+          997
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 93,
+          "source": "　ぐっと奥歯を噛みしめて、ヨルナが覇気の衰えない声でオルバルトに答える。それを聞いたオルバルトは「かかかっか！」と声を高くして笑った。",
+          "before": "Clenching her back teeth hard, Yorna answered Olbart in a voice whose spirit had not waned. Hearing that, Olbart raised his voice in a high “Kakakakka!” of a laugh.",
+          "after": "Clenching her back teeth hard, Yorna answered Olbart in a voice whose spirit had not waned. Hearing that, Olbart raised his voice in a high “Ka-ka-kakka!” of a laugh."
+        },
+        {
+          "line": 187,
+          "source": "「かかかっか！　派手で見栄えして、面白ぇ技じゃぜ！」",
+          "before": "“Kakakakka! Flashy and impressive-looking—what an interesting technique!”",
+          "after": "“Ka-ka-kakka! Flashy and impressive-looking—what an interesting technique!”"
+        },
+        {
+          "line": 235,
+          "source": "「かかかっか！　ひでえ言われようじゃぜ！　そもそも、『九神将』に選ばれたときからワシなんて元々ジジイじゃからな？　老いて腐っても、そこらの奴よりよっぽど強ぇから選ばれてんのよ。しかし、もったいねえ娘っ子じゃな」",
+          "before": "“Kakakakka! What a harsh way to put it! In the first place, I was already an old geezer back when I got picked for the Nine Divine Generals, y’know? Even old and rotten, I got picked ‘cause I’m way stronger than the average chump. Still, what a waste of a girl you are.”",
+          "after": "“Ka-ka-kakka! What a harsh way to put it! In the first place, I was already an old geezer back when I got picked for the Nine Divine Generals, y’know? Even old and rotten, I got picked ‘cause I’m way stronger than the average chump. Still, what a waste of a girl you are.”"
+        },
+        {
+          "line": 417,
+          "source": "「かかかっか！　痛ぇ痛ぇ！」",
+          "before": "“Kakakakka! Ow, ow!”",
+          "after": "“Ka-ka-kakka! Ow, ow!”"
+        },
+        {
+          "line": 627,
+          "source": "「かかかっか！　派手で見栄えして、面白ぇ技じゃぜ！」",
+          "before": "“Kakakakka! Flashy and impressive-looking—what an interesting technique!”",
+          "after": "“Ka-ka-kakka! Flashy and impressive-looking—what an interesting technique!”"
+        },
+        {
+          "line": 987,
+          "source": "「かかかっか！　誰が見ても負けじゃろ。勝ち負けまで関係ねえなんて言い出したら、そりゃもうシノビじゃなく、ケダモノじゃぜ」",
+          "before": "“Kakakakka! In anyone’s eyes, it’s my loss, right? If I started saying winning and losing don’t matter either, I wouldn’t be a *shinobi* anymore—just a brute beast.”",
+          "after": "“Ka-ka-kakka! In anyone’s eyes, it’s my loss, right? If I started saying winning and losing don’t matter either, I wouldn’t be a *shinobi* anymore—just a brute beast.”"
+        },
+        {
+          "line": 997,
+          "source": "　背中にしがみつくスバルのそれを聞きながら、オルバルトは「かかかっか！」と笑って、",
+          "before": "Listening to Subaru clinging to his back, Olbart laughed with a “Kakakakka!”,",
+          "after": "Listening to Subaru clinging to his back, Olbart laughed with a “Ka-ka-kakka!”,"
+        }
+      ],
+      "reason": "Restore the frozen canonical spelling of Olbart’s かかかっか laugh, including inline quoted uses.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R003",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          233
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          233
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          233
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 233,
+          "source": "「――。老いても腐っても、『九神将』でござりんすか」",
+          "before": "“—. Even old and rotten, you are still one of the Nine Divine Generals, is it.”",
+          "after": "“—. Even old and rotten, you are still one of the Nine Divine Generals, are you?”"
+        }
+      ],
+      "reason": "Repair the malformed English question corresponding to ヨルナ’s でござりんすか while retaining the aging/rottenness wording that Olbart echoes.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R004",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          305
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          305
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          305
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 305,
+          "source": "「あ、うううう――っ！」",
+          "before": "“Ah, uuuuh——!”",
+          "after": "“Ah, uh-uh-uh-uh——!”"
+        }
+      ],
+      "reason": "Render the four short う morae in あ、うううう――っ compositionally; retain both the source long dash and terminal glottal-stop dash.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R005",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          273
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          273
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          273
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 273,
+          "source": "　ぐるりと、お腹の中身がひっくり返る感覚があり、頭が揺れた。一瞬、赤い視界と痛みがちらつくが、あれとは比べようのないレベルの支障だ。",
+          "before": "With a lurch, the contents of his stomach felt like they were flipping upside down, and his head swam. For an instant, red vision and pain flickered across his mind, yet it was a level of hindrance incomparable to *that*.",
+          "after": "With a lurch, the contents of his stomach felt like they were flipping upside down, and his head swam. For an instant, red vision and pain flickered across his mind, but this was nothing beside *that*."
+        }
+      ],
+      "reason": "Clarify that the teleportation nausea is negligible beside the remembered ocular agony; the prior English made the direction of comparison unclear.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R006",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          415
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          415
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          415
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 415,
+          "source": "　その強烈な一発に、さすがのオルバルトもダメージを受けたと――、",
+          "before": "Just as Subaru cheered in triumph, thinking that even Olbart must have taken damage from a direct hit that powerful—,",
+          "after": "Surely even Olbart must have taken damage from that powerful blow—,"
+        }
+      ],
+      "reason": "Remove an added triumph reaction from this paragraph. The source suspends his inference here and gives the triumphant cry separately at L421.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R007",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          475
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          475
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          475
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 475,
+          "source": "　シノビ＝忍者の印象を受けたときから、とんでもなく厄介な相手だとは思っていた。思ってはいたが、ここまで『悪辣』とは思ってもみなかった。",
+          "before": "Ever since getting the impression of *shinobi* = ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* “wicked.”",
+          "after": "Ever since getting the impression of *shinobi* = ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* *wicked*."
+        }
+      ],
+      "reason": "Preserve conceptual 『悪辣』 as italics, retaining the wicked root of the source epithet.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R008",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          547
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          547
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          547
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 547,
+          "source": "　またしても、避けられない『死』がナツキ・スバルを呑み込んでいく。",
+          "before": "Once again, inescapable “death” swallowed Natsuki Subaru whole.",
+          "after": "Once again, inescapable *death* swallowed Natsuki Subaru whole."
+        }
+      ],
+      "reason": "Use conceptual italics for 『死』 as required by the output profile.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R009",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          571,
+          573,
+          575,
+          579
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          571,
+          573,
+          575,
+          579
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          571,
+          573,
+          575,
+          579
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 571,
+          "source": "　これは、『死に戻り』じゃない。",
+          "before": "This wasn’t Return by Death.",
+          "after": "This wasn’t *Return by Death*."
+        },
+        {
+          "line": 573,
+          "source": "　ナツキ・スバルを取り巻いてきた、『死に戻り』ではないモノ。",
+          "before": "It was something that wasn’t the Return by Death that had surrounded Natsuki Subaru up to now.",
+          "after": "It was something that wasn’t the *Return by Death* that had surrounded Natsuki Subaru up to now."
+        },
+        {
+          "line": 575,
+          "source": "『死に戻り』が慈悲深いなんて、ちっとも考えたくなかった。",
+          "before": "He had never wanted to think for a second that Return by Death was merciful.",
+          "after": "He had never wanted to think for a second that *Return by Death* was merciful."
+        },
+        {
+          "line": 579,
+          "source": "　――『死に戻り』に愛があると思えるぐらい、これは愛のない所業だった。",
+          "before": "—So much so that it made him think there was love in Return by Death, this was an act devoid of any love at all.",
+          "after": "—So much so that it made him think there was love in *Return by Death*, this was an act devoid of any love at all."
+        }
+      ],
+      "reason": "Use conceptual italics at all four source-marked 『死に戻り』 occurrences.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R010",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          577
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          577
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          577
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 577,
+          "source": "　だけど、この十秒間と、延々と重ね続ける喪失と比べたら、それはあまりにも。",
+          "before": "Yet compared to these ten seconds and the losses piling up without end, it was simply far too much.",
+          "after": "Yet compared to these ten seconds and the losses piling up without end, it seemed so…"
+        }
+      ],
+      "reason": "Remove the misleading completed judgment “far too much,” which reverses/confuses the comparison with earlier Return by Death; preserve the source’s unfinished comparison before the next paragraph explains the absence of love.",
+      "resolution": "resolved in candidate"
+    },
+    {
+      "id": "Q053-R011",
+      "source_locations": {
+        "path": "raws_jp/arc_7/arc07_ch053_jp.md",
+        "lines": [
+          855,
+          861
+        ]
+      },
+      "input_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/draft.md",
+        "lines": [
+          855,
+          861
+        ]
+      },
+      "output_locations": {
+        "path": "translations/work/Q20261114-arc07_ch053-repair/repair-stage1.md",
+        "lines": [
+          855,
+          861
+        ]
+      },
+      "occurrences": [
+        {
+          "line": 855,
+          "source": "　子どもだろうと容赦なく、その命を奪うために手加減しない『悪辣翁』の目と、何度も無力感を味わって、今も泣きそうなのを必死で堪える子どもの涙目が。",
+          "before": "The eyes of the “Wicked Elder,” who showed no mercy even to a child and held nothing back to take his life, met the teary eyes of a child who had tasted helplessness over and over and was desperately holding back tears even now.",
+          "after": "The eyes of the Wicked Elder, who showed no mercy even to a child and held nothing back to take his life, met the teary eyes of a child who had tasted helplessness over and over and was desperately holding back tears even now."
+        },
+        {
+          "line": 861,
+          "source": "　ナツキ・スバルを殺すために、『悪辣翁』の手から手裏剣が放たれる――。",
+          "before": "In order to kill Natsuki Subaru, shuriken were loosed from the hands of the “Wicked Elder”—.",
+          "after": "In order to kill Natsuki Subaru, shuriken were loosed from the hands of the Wicked Elder—."
+        }
+      ],
+      "reason": "Render 『悪辣翁』 as the roman proper epithet supplied in the frozen references; remove quotation marks that suggest an independent quoted label.",
+      "resolution": "resolved in candidate"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch053-repair --normalize",
+      "exit_code": 0,
+      "stdout": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "candidate_staging": "Copied repair-stage1.md bytes to temporary reviewed.md, checked/normalized reviewed.md, synchronized its bytes back to repair-stage1.md, removed reviewed.md.",
+      "normalizer_changed_bytes": false
+    }
+  ],
+  "verification": {
+    "draft_byte_identical_to_initial": true,
+    "draft_initial_and_final_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+    "source_reference_and_read_profile_hashes_match_frozen_run": true,
+    "paragraph_and_blank_line_structure_retained": true,
+    "scene_dividers_and_wordless_beats_retained": true,
+    "temporary_reviewed_removed": true,
+    "final_sha256": "b18c9fa222c9a1be7b5415b11e8bf2ea8f11054f46ff06043abed741a476490a",
+    "changed_line_count": 22
+  },
+  "limitations": [
+    "This is the source repairer’s full comparison, not the independent fresh reviewer’s judgment; the exact candidate still requires that review.",
+    "Actual model, effort, token, and elapsed-time telemetry are unavailable; configuration above records the requested worker setup.",
+    "Mechanical checks do not measure semantic accuracy."
+  ],
+  "acceptance_performed": false,
+  "commit_performed": false
+}

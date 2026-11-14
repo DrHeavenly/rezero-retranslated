@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch055b",
+  "decided_utc": "2026-11-14T19:55:47.738683+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q055b-P001",
+        "Q055b-VP001"
+      ],
+      "decision": "adopt chapter-scoped formal clause treatment for Schult’s であります, preserve explicit -sama, avoid mechanically added gendered vocatives and render echoes by local function",
+      "record": "glossary/arc_7.md",
+      "basis": "Repairer and separate complete-source reviewer support source-marked formality including solitary self-talk; targeted shared-index search found no existing binding Schult register entry. No rigid rule for other chapters is established.",
+      "candidate_already_matches": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

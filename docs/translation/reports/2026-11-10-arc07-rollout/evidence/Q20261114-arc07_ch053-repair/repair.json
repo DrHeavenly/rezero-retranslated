@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scope": "requested-saved-repairs",
+  "agent": "/root/q053_repairer",
+  "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+  "finding_ids": [
+    "Q053-R001",
+    "Q053-R002",
+    "Q053-R003",
+    "Q053-R004",
+    "Q053-R005",
+    "Q053-R006",
+    "Q053-R007",
+    "Q053-R008",
+    "Q053-R009",
+    "Q053-R010",
+    "Q053-R011",
+    "Q053-V001",
+    "Q053-V002"
+  ],
+  "finding_evidence": [
+    "repairer-completion.json",
+    "repair-review-completion.json",
+    "reference-decisions.json"
+  ],
+  "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+  "reference_sha256": "8e587ce738ace318bdc7ec38c79cab2cb795463b12def301fa3c440959496104",
+  "baseline_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+  "output_sha256": "9e8b8e26d45b11c7e9e4365b63f5e30fe349dac086da94a020b85ec9fc7d50bd",
+  "unresolved_material_issues": 0,
+  "actual_review_scope": "Complete-source repair followed by a separate fresh complete bilingual review of exact stage1 and corrected final bytes; no original authorship invented.",
+  "independent_reviewer": "/root/q053_review",
+  "dispatch_identity_basis": "Separate native fresh agent IDs; explicitly configured gpt-6.1-sol high.",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "prepared_utc": "2026-11-14T19:39:51.073422+00:00"
+}

@@ -1,10 +1,10 @@
 # Chapter 52 — A Heart in Love Will Not Yield
 
-—Using the Soul Marriage technique on the castle, channeling her Od even into inanimate objects.
+—Using the *Soul Marriage Art* on the castle, channeling her Od even into inanimate objects.
 
 That must be the reality behind Yorna’s outrageous phenomenon of using spiraling roof tiles as footholds.
 
-Abel had said that her Soul Marriage technique being cast on at least the hundred people who had pursued Subaru and the others was abnormal enough on its own, yet it went far beyond that.
+Abel had said that her *Soul Marriage Art* being cast on at least the hundred people who had pursued Subaru and the others was abnormal enough on its own, yet it went far beyond that.
 
 If she was sharing a portion of her Od even with her own castle and her *kiseru* pipe—
 
@@ -26,7 +26,7 @@ Even if someone told him she was actually wiped out from sharing her power with 
 
 “Since that is the very soil of this land, lamenting it will do no good. From my perspective, Elder Olbart’s techniques are more than troublesome enough… Best to blot them out right here.”
 
-“Kakakakka! I ain’t gonna be blotted out that easily… Whoa!?”
+“Ka-ka-kakka! I ain’t gonna be blotted out that easily… Whoa!?”
 
 Laughing with his mouth wide open, Olbart reacted to the hostility an instant later and leapt backward.
 
@@ -64,7 +64,7 @@ At the moment of collision, Olbart plunged silently into the surging wave of til
 
 In fact, Olbart had not yet shown the bottom of his true strength.
 
-Meanwhile, although Yorna might have exposed the terrifying nature of her Soul Marriage technique,
+Meanwhile, although Yorna might have exposed the terrifying nature of her *Soul Marriage Art*,
 
 “While fleeing about like that, can Elder Olbart fulfill his aim, I wonder?”
 
@@ -76,7 +76,7 @@ Still, Subaru had a hunch that even if the fight continued at this pace, neither
 
 And it seemed Subaru and Louis watching from the sidelines weren’t the only ones who had that impression.
 
-“Good grief, you sure say things that make an old man’s ears ache. Even so, if the ‘Third’ gets stubbornly stalled out by the ‘Seventh,’ I couldn’t complain even if His Excellency chewed me out for it.”
+“Good grief, you sure say things that make an old man’s ears ache. Even so, if the Third gets stubbornly stalled out by the Seventh, I couldn’t complain even if His Excellency chewed me out for it.”
 
 “Then what will you do?”
 
@@ -126,7 +126,7 @@ With just that alone—,
 
 Though the size of the bombs was small, the power hidden within them was a complete unknown.
 
-Nor did Subaru know how many people in the city were under Yorna’s Soul Marriage technique. In other words, leaving those bombs alone was far too reckless.
+Nor did Subaru know how many people in the city were under Yorna’s *Soul Marriage Art*. In other words, leaving those bombs alone was far too reckless.
 
 Yorna made the exact same judgment in an instant. Therefore—,
 
@@ -134,7 +134,7 @@ Yorna made the exact same judgment in an instant. Therefore—,
 
 Planting her feet hard enough to shatter the roof, Yorna swung her arm back wide. Gripped in that hand was the *kiseru* that had also been used to attack Olbart.
 
-The arm gripping the *kiseru* swung all the way through, and at the exact same time, the smoke overflowing from the tip of the *kiseru* traced the exact same trajectory, the mass-bearing purple smoke flashing across the sky of Chaosflame like a horizontal slash.
+The arm gripping the *kiseru* swung all the way through, and at the exact same time, the smoke overflowing from the tip of the *kiseru* traced the exact same trajectory, the mass-bearing purple smoke flashing across the sky of Chaos Flame like a horizontal slash.
 
 —That mass-bearing purple smoke caught every last one of the scattered bombs.
 
@@ -288,7 +288,7 @@ He thought Yorna was a good person, and she was beautiful, but even so.
 
 “Little one! If you love me, even those wounds…”
 
-“Kakakakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, buuut ain’t love something that doesn’t sprout that easily?”
+“Ka-ka-kakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, buuut ain’t love something that doesn’t sprout that easily?”
 
 “Be silent!”
 
@@ -406,7 +406,7 @@ And yet, the affection nearly filling this place, this eternal darkness, to the 
 
 *“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you—”*
 
-Into every bit of that emotion, into all of that swirling affection, only “sadness” was packed tight.
+Into every bit of that emotion, into all of that swirling affection, only *sadness* was packed tight.
 
 Sadness, sad, sorrow, sadly grieving, making affection sob.
 
@@ -416,7 +416,7 @@ A sobbing that made one want to die just from hearing it did not stop.
 
 Grieving affection, affection is sad, affection is sorrow, affection itself grieving sadly.
 
-While sobbing, the loving affection grieved its sadness, and at the very end, tied together into:
+While sobbing, the loving affection grieved its sadness, and at the very end, concluded:
 
 *“—Where are you?”*
 
@@ -438,7 +438,7 @@ He knew, and that was as far as he knew.
 
 Immediately after he let out a stunned voice, a heavy *boom* rang out as Yorna’s foot stomped hard enough to shatter the castle roof. Swung back at the exact same time was the golden *kiseru* held in her hand.
 
-Swept out in a wide, single horizontal arc, the strike of the *kiseru* carried tremendous speed and destructive power, spreading purple smoke wide across the sky of Chaosflame.
+Swept out in a wide, single horizontal arc, the strike of the *kiseru* carried tremendous speed and destructive power, spreading purple smoke wide across the sky of Chaos Flame.
 
 Subaru knew what that was being done for, and what was about to happen.
 
@@ -456,9 +456,9 @@ Then the reason the other half of his vision had gone dark was—,
 
 “Ah, gih, gyaaaaaaaaah—!!”
 
-Covering his face with both hands, battered by both pain and “comprehension,” Subaru let out a bloodcurdling shriek.
+Covering his face with both hands, battered by both pain and *comprehension*, Subaru let out a bloodcurdling shriek.
 
-He had “comprehended” it. That one of his eyeballs had burst, and the other had popped out. While his brain had refused to comprehend it, he had been able to ignore the pain.
+He had *comprehended* it. That one of his eyeballs had burst, and the other had popped out. While his brain had refused to comprehend it, he had been able to ignore the pain.
 
 Yet when he understood from the very start what had happened, that pain could not be ignored.
 
@@ -486,7 +486,7 @@ Right beside him, a hand was pinning down Subaru as he tried to thrash around, a
 
 No, what hurt was his face. His eyes and ears. So if only somewhere else hurt more, if only this pain would go somewhere else instead.
 
-“Uah-uh! Ah-uah—!”
+“Uah-uh! Ah-uah—”
 
 With a *thud-thud*, he banged his head against the ground. A strong force pulled him up. Put into a full nelson from behind, he couldn’t move. It hurt, hurting was scary. I hate it, I’m scared, I’m gonna die.
 
@@ -554,31 +554,31 @@ Feeling that, listening to a world taut with a shrill ringing sound, lamenting t
 
 Most likely, he had died. He had died.
 
-He could tell he was dying. It hurt so much and was so agonizing, and then he was pulled away from it. Yet right away he came back to this exact spot, and died, and yet it hurt, and the explosion was red.
+He could tell he had died. It hurt so much and was so agonizing, and then he was pulled away from it. Yet right away he came back to this exact spot, and died, and yet it hurt, and the explosion was red.
 
 Even knowing that, Subaru repeated *“Why?”* inside his head over and over.
 
-—This is wrong.
+—This is different.
 
 Vaguely, that sensation echoed inside his head, nearly pushed aside by the pain and the redness. Yet this was an absolute sensation he must never let go of.
 
 His eyeball ruptured, his eyeball popped out, his eardrums burst, it hurt so much he wanted to cry, knowing he was about to die a horrible death again right after this, wishing it would just hurry up and pull him away from the pain—dribbling tears, snot, drool, and urine, inside his desperate head, he thought this:
 
-“Thih ih, wroh… hk.”
+“Thih ih, dih… hk.”
 
 “Uah-uh! Ah-uh, uuh!”
 
-“Wroh… noh, mihne… hk.”
+“Dih… noh, mihne… hk.”
 
-Wrong.
+Different.
 
-Wrong, wrong, wrong.
+Different, different, different.
 
-Wrong, wrong, wrong, wrong, wrong.
+Different, different, different, different, different.
 
-Wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong.
+Different, different, different, different, different, different, different, different, different, different.
 
-Wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong, wrong—.
+Different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different—.
 
 “Thih ih… hk!”
 
@@ -586,6 +586,6 @@ Before the pain could fill the inside of his head completely, he thought of what
 
 Throwing Subaru into this world of red and pain over and over again—this, this was—,
 
-“Wrong… hk!”
+“Different… hk!”
 
-—Not Natsuki Subaru’s Return by Death, but something else entirely.
+—Not Natsuki Subaru’s *Return by Death*, but something else entirely.

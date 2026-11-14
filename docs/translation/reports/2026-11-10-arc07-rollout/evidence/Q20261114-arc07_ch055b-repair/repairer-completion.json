@@ -1,0 +1,2325 @@
+{
+  "schema": 1,
+  "worker": "q055b_repairer",
+  "agent_identity": "/root/q055b_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "completed_utc": "2026-11-14T19:52:53.654676+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+    "sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+    "sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+    "sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0"
+  },
+  "frozen_inputs": {
+    "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
+    "reference": {
+      "path": "translations/work/Q20261114-arc07_ch055b-repair/references.md",
+      "sha256": "823f2d1c634025bbfbe8e28faa0e7fc3522545b248aed0735264023358941389"
+    },
+    "profiles_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "verified_against_run_json": true
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          727
+        ]
+      ],
+      "total_lines": 727,
+      "completed_before_japanese_read": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          727
+        ]
+      ],
+      "total_lines": 727,
+      "body_paragraphs": 361,
+      "textual_body_paragraphs_excluding_wordless_beats": 354,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          307,
+          461
+        ]
+      },
+      "isolated_wordless_beats": {
+        "count": 7,
+        "lines": [
+          247,
+          297,
+          333,
+          425,
+          675,
+          685,
+          709
+        ],
+        "dash_counts": [
+          4,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "nonblank_lines_including_heading_and_dividers": 364
+    },
+    "output": {
+      "total_lines": 727,
+      "body_paragraphs": 361,
+      "scene_dividers": {
+        "count": 2,
+        "lines": [
+          307,
+          461
+        ]
+      },
+      "isolated_wordless_beats": {
+        "count": 7,
+        "lines": [
+          247,
+          297,
+          333,
+          425,
+          675,
+          685,
+          709
+        ],
+        "dash_counts": [
+          4,
+          2,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "paragraph_and_blank_line_positions_match_source": true
+    },
+    "changed_lines_rechecked_against_japanese": [
+      1,
+      5,
+      21,
+      31,
+      39,
+      47,
+      61,
+      69,
+      75,
+      77,
+      83,
+      89,
+      101,
+      105,
+      123,
+      127,
+      135,
+      139,
+      151,
+      159,
+      163,
+      173,
+      183,
+      185,
+      187,
+      197,
+      201,
+      211,
+      213,
+      215,
+      227,
+      235,
+      237,
+      241,
+      243,
+      245,
+      249,
+      263,
+      273,
+      283,
+      287,
+      315,
+      323,
+      349,
+      371,
+      379,
+      381,
+      387,
+      391,
+      397,
+      443,
+      447,
+      453,
+      483,
+      485,
+      493,
+      513,
+      519,
+      533,
+      547,
+      581,
+      591,
+      595,
+      605,
+      615,
+      639,
+      647,
+      655,
+      659,
+      671,
+      693
+    ],
+    "changed_line_count": 71
+  },
+  "findings": [
+    {
+      "id": "Q055b-R001",
+      "category": "output_profile",
+      "reason": "The output profile requires the supplied title in the H1 without extra title quotation marks.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              1,
+              1
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              1,
+              1
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              1,
+              1
+            ]
+          },
+          "before": "# Chapter 55B — “Walled City Rhapsody”",
+          "after": "# Chapter 55B — Walled City Rhapsody"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R002",
+      "category": "voice_and_added_meaning",
+      "reason": "Schult’s repeated であります is a stiff formal auxiliary, not an explicit address to a male or female listener. The draft adds 60 gendered vocatives, including in soliloquies and repeatedly after an existing -sama address. Remove those addresses while retaining uncontracted formal clauses, -sama, and the emphatic/hesitant fragments.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              5,
+              5
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              5,
+              5
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              5,
+              5
+            ]
+          },
+          "before": "“Uuh~, I messed up again, sir… I really am no good at all, sir…”",
+          "after": "“Uuh~, I messed up again… I really am no good at all…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              21,
+              21
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              21,
+              21
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              21,
+              21
+            ]
+          },
+          "before": "“Not being able to be of any use at all makes me hate myself, sir…”",
+          "after": "“Not being able to be of any use at all makes me hate myself…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              31,
+              31
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              31,
+              31
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              31,
+              31
+            ]
+          },
+          "before": "“Both Priscilla-sama and Al-sama tell me that I do not need to be in a hurry to change, ma’am, however…”",
+          "after": "“Both Priscilla-sama and Al-sama tell me that I do not need to be in a hurry to change, however…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              39,
+              39
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              39,
+              39
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              39,
+              39
+            ]
+          },
+          "before": "“Rather than Al-sama’s method of taking ten whole days off after practicing swings for a single day, Heinkel-sama’s method of continuing every day suited me much better, sir. Because I do not want to disappoint Al-sama, I cannot tell Al-sama that, sir, however…”",
+          "after": "“Rather than Al-sama’s method of taking ten whole days off after practicing swings for a single day, Heinkel-sama’s method of continuing every day suited me much better. Because I do not want to disappoint Al-sama, I cannot tell Al-sama that, however…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              47,
+              47
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              47,
+              47
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              47,
+              47
+            ]
+          },
+          "before": "“She is just like Yae-sama, sir. …I wonder if Yae-sama is doing well, sir…”",
+          "after": "“She is just like Yae-sama. …I wonder if Yae-sama is doing well…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              61,
+              61
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              61,
+              61
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              61,
+              61
+            ]
+          },
+          "before": "“Because when we are together with Priscilla-sama, everyone is brimming with happiness, sir.”",
+          "after": "“Because when we are together with Priscilla-sama, everyone is brimming with happiness.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              69,
+              69
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              69,
+              69
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              69,
+              69
+            ]
+          },
+          "before": "“Mumu! Indeed, ma’am!”",
+          "after": "“Mumu! Indeed!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              77,
+              77
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              77,
+              77
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              77,
+              77
+            ]
+          },
+          "before": "“Priscilla-sama is relaxing at the mansion, sir, Flop-sama. Were you in the middle of taking a stroll together with Utakata-sama, sir?”",
+          "after": "“Priscilla-sama is relaxing at the mansion, Flop-sama. Were you in the middle of taking a stroll together with Utakata-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              89,
+              89
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              89,
+              89
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              89,
+              89
+            ]
+          },
+          "before": "“Eeeh!? T-that is amazing, sir! Can you tell, Flop-sama, sir!?”",
+          "after": "“Eeeh!? T-that is amazing! Can you tell, Flop-sama!?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              101,
+              101
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              101,
+              101
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              101,
+              101
+            ]
+          },
+          "before": "“You are like the prince of a flower field, sir.”",
+          "after": "“You are like the prince of a flower field.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              105,
+              105
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              105,
+              105
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              105,
+              105
+            ]
+          },
+          "before": "“Is that all right, sir? Were you not in the middle of a stroll…”",
+          "after": "“Is that all right? Were you not in the middle of a stroll…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              123,
+              123
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              123,
+              123
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              123,
+              123
+            ]
+          },
+          "before": "“Things just do not go well, sir. How did you and Utakata-sama become the admirable people you are now, Flop-sama, sir?”",
+          "after": "“Things just do not go well. How did you and Utakata-sama become the admirable people you are now, Flop-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              127,
+              127
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              127,
+              127
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              127,
+              127
+            ]
+          },
+          "before": "“Phi-lo-so-phy… Is that what it is, sir…”",
+          "after": "“Phi-lo-so-phy… Is that what it is…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              135,
+              135
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              135,
+              135
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              135,
+              135
+            ]
+          },
+          "before": "“Ma, ma’am? Who is…”",
+          "after": "“Ma? Who is…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "before": "“I-is that so, ma’am… hk.”",
+          "after": "“I-is that so…Hk.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              159,
+              159
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              159,
+              159
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              159,
+              159
+            ]
+          },
+          "before": "“The same answer… Then were you raised by the Shudraq people the exact same way as Utakata-sama too, Flop-sama, sir?”",
+          "after": "“The same answer… Then were you raised by the Shudraq people the exact same way as Utakata-sama too, Flop-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              163,
+              163
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              163,
+              163
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              163,
+              163
+            ]
+          },
+          "before": "“…Is that so, sir.”",
+          "after": "“…Is that so.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              173,
+              173
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              173,
+              173
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              173,
+              173
+            ]
+          },
+          "before": "“Your answer from a moment ago… the one about it being the same answer as Utakata-sama’s, sir?”",
+          "after": "“Your answer from a moment ago… the one about it being the same answer as Utakata-sama’s?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              183,
+              183
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              183,
+              183
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              183,
+              183
+            ]
+          },
+          "before": "“W-what a dreadful place, sir…! If they are in a place like that, what on earth are children supposed to do, sir!?”",
+          "after": "“W-what a dreadful place…! If they are in a place like that, what on earth are children supposed to do!?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "before": "“Burn it down in a night raid, sir!”",
+          "after": "“Burn it down!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              197,
+              197
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              197,
+              197
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              197,
+              197
+            ]
+          },
+          "before": "“…You were saved by someone, sir. That was truly wonderful, sir.”",
+          "after": "“…You were saved by someone. That was truly wonderful.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              201,
+              201
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              201,
+              201
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              201,
+              201
+            ]
+          },
+          "before": "“I understand, sir. …Because I too was saved by Priscilla-sama, sir.”",
+          "after": "“I understand. …Because I too was saved by Priscilla-sama.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              211,
+              211
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              211,
+              211
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              211,
+              211
+            ]
+          },
+          "before": "“I want you to never give up, sir! Ah! However, I would like you to tell me a little more concretely, sir. How are you doing your best, Flop-sama, sir?”",
+          "after": "“I want you to never give up! Ah! However, I would like you to tell me a little more concretely. How are you doing your best, Flop-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              215,
+              215
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              215,
+              215
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              215,
+              215
+            ]
+          },
+          "before": "“Ooh, sir!”",
+          "after": "“Ooh, indeed!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              227,
+              227
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              227,
+              227
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              227,
+              227
+            ]
+          },
+          "before": "“In order to grow strong… sir! I respect that, sir!”",
+          "after": "“In order to grow strong… is that so! I respect that!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              235,
+              235
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              235,
+              235
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              235,
+              235
+            ]
+          },
+          "before": "“N-negative, sir? What do you mean by that?”",
+          "after": "“N-negative? What do you mean by that?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "before": "“Being beaten is awful, sir. However, when your younger sister was gently stroking those bruises, what were you doing, Flop-sama, sir?”",
+          "after": "“Being beaten is awful. However, when your younger sister was gently stroking those injuries, what were you doing, Flop-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              263,
+              263
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              263,
+              263
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              263,
+              263
+            ]
+          },
+          "before": "“I want to become strong like your younger sister too, Flop-sama, sir…!”",
+          "after": "“I want to become strong like your younger sister too, Flop-sama…!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              273,
+              273
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              273,
+              273
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              273,
+              273
+            ]
+          },
+          "before": "“The bow, ma’am? However, I also have my sword practice… No, I shall do it, ma’am! I shall do both, ma’am! That way, I can become twice as strong, ma’am!”",
+          "after": "“The bow? However, I also have my sword practice… No, I shall do it! I shall do both! That way, I can become twice as strong!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              283,
+              283
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              283,
+              283
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              283,
+              283
+            ]
+          },
+          "before": "“I would like to meet that Ta-sama as well, ma’am. Why do you want to become a master of the bow and arrow, Utakata-sama, ma’am?”",
+          "after": "“I would like to meet that Ta-sama as well. Why do you want to become a master of the bow and arrow, Utakata-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              287,
+              287
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              287,
+              287
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              287,
+              287
+            ]
+          },
+          "before": "“I see, ma’am. …Ma’am!?”",
+          "after": "“I see. …What!?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "before": "“P-Priscilla-sama is at the mansion, sir… hk.”",
+          "after": "“P-Priscilla-sama is at the mansion…Hk.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "before": "“Heinkel-sama! You were safe, sir!”",
+          "after": "“Heinkel-sama! Are you all right!?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              591,
+              591
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              591,
+              591
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              591,
+              591
+            ]
+          },
+          "before": "“H-Heinkel-sama, you are bright red, sir! A-are you badly injured somewhere, sir!?”",
+          "after": "“H-Heinkel-sama, you are bright red! A-are you badly injured somewhere!?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              595,
+              595
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              595,
+              595
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              595,
+              595
+            ]
+          },
+          "before": "“R-really? Really and truly, sir…?”",
+          "after": "“R-really? Really and truly…?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              615,
+              615
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              615,
+              615
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              615,
+              615
+            ]
+          },
+          "before": "“We were just about to head to Priscilla-sama’s side, sir! What are you going to do, Heinkel-sama, sir?”",
+          "after": "“We were just about to head to Priscilla-sama’s side! What are you going to do, Heinkel-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              659,
+              659
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              659,
+              659
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              659,
+              659
+            ]
+          },
+          "before": "“Understood, sir. I too shall do my best together with Flop-sama and Utakata-sama, sir. So please be careful not to get injured, Heinkel-sama…”",
+          "after": "“Understood. I too shall do my best together with Flop-sama and Utakata-sama. So please be careful not to get injured, Heinkel-sama…”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              693,
+              693
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              693,
+              693
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              693,
+              693
+            ]
+          },
+          "before": "“Heinkel-sama, you look like you are in pain, sir.”",
+          "after": "“Heinkel-sama, you look like you are in pain.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              655,
+              655
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              655,
+              655
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              655,
+              655
+            ]
+          },
+          "before": "“Utakata-sama too… ma’am.”",
+          "after": "“Utakata-sama too… is that so?”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R003",
+      "category": "output_profile",
+      "reason": "The source uses proper group/title/name labels, which the output profile sets in roman Title Case rather than quotation marks. Preserve all actual names and supplied rank wording.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              83,
+              83
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              83,
+              83
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              83,
+              83
+            ]
+          },
+          "before": "Both Flop and Utakata were people Schult too had met for the first time after coming to Guaral. From what he had heard, Flop was a peddler who did business while traveling from town to town, and Utakata was a warrior of a tribe called the “People of Shudraq.”",
+          "after": "Both Flop and Utakata were people Schult too had met for the first time after coming to Guaral. From what he had heard, Flop was a peddler who did business while traveling from town to town, and Utakata was a warrior of a tribe called the People of Shudraq."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              315,
+              315
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              315,
+              315
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              315,
+              315
+            ]
+          },
+          "before": "And though fewer in number than the Imperial soldiers, possessing individual strength never to be underestimated were the jungle hunting tribe, the “People of Shudraq,” and the acting chieftain leading them, Mizelda.",
+          "after": "And though fewer in number than the Imperial soldiers, possessing individual strength never to be underestimated were the jungle hunting tribe, the People of Shudraq, and the acting chieftain leading them, Mizelda."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              379,
+              379
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              379,
+              379
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              379,
+              379
+            ]
+          },
+          "before": "“The ‘Flying Dragon General,’ Madelline Eschart… She commands flying dragons. Which means—”",
+          "after": "“The Flying Dragon General, Madelline Eschart… She commands flying dragons. Which means—”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              381,
+              381
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              381,
+              381
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              381,
+              381
+            ]
+          },
+          "before": "“Son of a bitch, one of the ‘Nine Divine Generals,’ huh…!”",
+          "after": "“Son of a bitch, one of the Nine Divine Generals, huh…!”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              387,
+              387
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              387,
+              387
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              387,
+              387
+            ]
+          },
+          "before": "Even regarding the supreme military strength possessed by the Empire, the “Nine Divine Generals,” he had at least heard their names and epithets.",
+          "after": "Even regarding the supreme military strength possessed by the Empire, the Nine Divine Generals, he had at least heard their names and epithets."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              391,
+              391
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              391,
+              391
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              391,
+              391
+            ]
+          },
+          "before": "Aside from them, of course, there was the Kingdom’s strongest, the “Sword Saint,” however—,",
+          "after": "Aside from them, of course, there was the Kingdom’s strongest, the Sword Saint, however—,"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              397,
+              397
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              397,
+              397
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              397,
+              397
+            ]
+          },
+          "before": "Naturally, there were likely differences in strength even among the “Nine Divine Generals,” yet having an existence who shared the same title as a monster like that come attacking was nothing short of a nightmare to Heinkel.",
+          "after": "Naturally, there were likely differences in strength even among the Nine Divine Generals, yet having an existence who shared the same title as a monster like that come attacking was nothing short of a nightmare to Heinkel."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              443,
+              443
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              443,
+              443
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              443,
+              443
+            ]
+          },
+          "before": "If Zikr’s conjecture was correct, the one attacking was one of the “Nine Divine Generals.” With what resolve were they going to stand against an opponent who held the rank of a First General of the Empire?",
+          "after": "If Zikr’s conjecture was correct, the one attacking was one of the Nine Divine Generals. With what resolve were they going to stand against an opponent who held the rank of a First General of the Empire?"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              453,
+              453
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              453,
+              453
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              453,
+              453
+            ]
+          },
+          "before": "Slowly, his hand reached for the sword hanging at his hip—the blade bearing the name of “Astrea”—and Heinkel gripped the hilt tight.",
+          "after": "Slowly, his hand reached for the sword hanging at his hip—the blade bearing the name of Astrea—and Heinkel gripped the hilt tight."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              519,
+              519
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              519,
+              519
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              519,
+              519
+            ]
+          },
+          "before": "And though strictly individual fighting strength, the capability of Priscilla, who had not fallen short even against one of the “Nine Divine Generals.”",
+          "after": "And though strictly individual fighting strength, the capability of Priscilla, who had not fallen short even against one of the Nine Divine Generals."
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R004",
+      "category": "reference_alignment",
+      "reason": "Apply the scoped reference’s pinned Princess-kun and Redhead-san address spellings, preserving each -kun/-san distinction.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              75,
+              75
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              75,
+              75
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              75,
+              75
+            ]
+          },
+          "before": "“Why, if it isn’t butler-kun standing there. That princess-kun isn’t with you today, I see.”",
+          "after": "“Why, if it isn’t butler-kun standing there. That Princess-kun isn’t with you today, I see.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              639,
+              639
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              639,
+              639
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              639,
+              639
+            ]
+          },
+          "before": "“I can’t say for sure that using redhead-san as our bodyguard is the right move.”",
+          "after": "“I can’t say for sure that using Redhead-san as our bodyguard is the right move.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              647,
+              647
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              647,
+              647
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              647,
+              647
+            ]
+          },
+          "before": "“We’re thinking of aiming for a basement while evading the eyes and noses of the flying dragons. Could I ask you to accompany us just as far as a nearby restaurant or warehouse, redhead-san? There, we’ll put up a smokescreen… or rather, a nose-screen, I suppose. Once we do that, we can manage on our own the rest of the way.”",
+          "after": "“We’re thinking of aiming for a basement while evading the eyes and noses of the flying dragons. Could I ask you to accompany us just as far as a nearby restaurant or warehouse, Redhead-san? There, we’ll put up a smokescreen… or rather, a nose-screen, I suppose. Once we do that, we can manage on our own the rest of the way.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              671,
+              671
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              671,
+              671
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              671,
+              671
+            ]
+          },
+          "before": "“W-wait, wait, wait, redhead-san! Please wait a second! Are you saying that protecting that princess-kun’s mood is more important to you than protecting the town? That’s…”",
+          "after": "“W-wait, wait, wait, Redhead-san! Please wait a second! Are you saying that protecting that Princess-kun’s mood is more important to you than protecting the town? That’s…”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R005",
+      "category": "source_accuracy",
+      "reason": "焼き討ち is an incendiary attack; the source does not specify that the proposed burning takes place at night.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              185,
+              185
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              185,
+              185
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              185,
+              185
+            ]
+          },
+          "before": "“If it was Uu, Uu’d burn it down in a night raid.”",
+          "after": "“If it was Uu, Uu’d burn it down.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              187,
+              187
+            ]
+          },
+          "before": "“Burn it down in a night raid, sir!”",
+          "after": "“Burn it down!”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R006",
+      "category": "wordless_beat",
+      "reason": "Preserve the raw’s two-dash questioning pause rather than reducing it to one dash.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              151,
+              151
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              151,
+              151
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              151,
+              151
+            ]
+          },
+          "before": "“—? Ma’s dead, so she doesn’t get delighted. Fu’s saying weird stuff.”",
+          "after": "“——? Ma’s dead, so she doesn’t get delighted. Fu’s saying weird stuff.”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R007",
+      "category": "source_accuracy",
+      "reason": "傷 refers to wounds/injuries without limiting them to bruises. Keep the broader injuries through the story’s repeated references.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              237,
+              237
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              237,
+              237
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              237,
+              237
+            ]
+          },
+          "before": "“Mhm, it’s simple. —Whenever I got beaten by the adults, you see, Medium would always gently stroke my bruises for the longest time.”",
+          "after": "“Mhm, it’s simple. —Whenever I got beaten by the adults, you see, Medium would always gently stroke my injuries for the longest time.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              241,
+              241
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              241,
+              241
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              241,
+              241
+            ]
+          },
+          "before": "Schult was bewildered by the gap between his calm manner of speaking and the content of what was being told. Even if she had stroked his bruises from being beaten, he could not see how that connected to being a catalyst for growing strong.",
+          "after": "Schult was bewildered by the gap between his calm manner of speaking and the content of what was being told. Even if she had stroked his injuries from being beaten, he could not see how that connected to being a catalyst for growing strong."
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              243,
+              243
+            ]
+          },
+          "before": "“Being beaten is awful, sir. However, when your younger sister was gently stroking those bruises, what were you doing, Flop-sama, sir?”",
+          "after": "“Being beaten is awful. However, when your younger sister was gently stroking those injuries, what were you doing, Flop-sama?”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              249,
+              249
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              249,
+              249
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              249,
+              249
+            ]
+          },
+          "before": "“So the very first time I couldn’t shield her completely and she got beaten by an adult herself, Medium was shocked from the bottom of her heart. When a bruise from being beaten gets stroked, it hurts, you know. It doesn’t heal it, or make the pain go away. Most regrettably.”",
+          "after": "“So the very first time I couldn’t shield her completely and she got beaten by an adult herself, Medium was shocked from the bottom of her heart. When an injury from being beaten gets stroked, it hurts, you know. It doesn’t heal it, or make the pain go away. Most regrettably.”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R008",
+      "category": "voice",
+      "reason": "Flop’s recollection has a quiet declarative stop here, consistent with the explicitly calm narration, rather than an added exclamation.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              245,
+              245
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              245,
+              245
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              245,
+              245
+            ]
+          },
+          "before": "“Me? I was smiling! I was happy about Medium’s feelings, and if I didn’t smile, Medium, whom I had shielded, would have worried herself sick over it, after all.”",
+          "after": "“Me? I was smiling. I was happy about Medium’s feelings, and if I didn’t smile, Medium, whom I had shielded, would have worried herself sick over it, after all.”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R009",
+      "category": "voice",
+      "reason": "These Flop lines contain hesitation or a plain conjunction, not a drawn-out vowel. Carry the raw pause with an ellipsis where supplied.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              213,
+              213
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              213,
+              213
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              213,
+              213
+            ]
+          },
+          "before": "“Mhm, let’s see. I gave it various thoughts, buuut… here, rather than myself, let’s talk about my younger sister. About my lively sister who’s taller than me and skilled in a fight.”",
+          "after": "“Mhm, let’s see. I gave it various thoughts, but… here, rather than myself, let’s talk about my younger sister. About my lively sister who’s taller than me and skilled in a fight.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              483,
+              483
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              483,
+              483
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              483,
+              483
+            ]
+          },
+          "before": "“Husband-kun tried to keep casualties as low as possible, buuut… it looks like our opponent this time doesn’t have that kind of consideration.”",
+          "after": "“Husband-kun tried to keep casualties as low as possible, but… it looks like our opponent this time doesn’t have that kind of consideration.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              605,
+              605
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              605,
+              605
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              605,
+              605
+            ]
+          },
+          "before": "“Calling me hard to figure out stings a little, buuut that’s right indeed! Even so, I was only running around with butler-kun and Miss Utakata in tow, you see. Having you show up is a huge relief.”",
+          "after": "“Calling me hard to figure out stings a little, but that’s right indeed! Even so, I was only running around with butler-kun and Miss Utakata in tow, you see. Having you show up is a huge relief.”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R010",
+      "category": "source_accuracy",
+      "reason": "常人――否、凡人 shifts from ordinary people to the self-deprecating sense of mediocre people. “Common men” blurs that distinction into social class.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              323,
+              323
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              323,
+              323
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              323,
+              323
+            ]
+          },
+          "before": "A difference in eye level meant a difference in the scenery they could see. Ordinary people—no, common men—could never see eye to eye with those who could see further into the distance, perceiving things invisible to ordinary people.",
+          "after": "A difference in eye level meant a difference in the scenery they could see. Ordinary people—no, mediocre people—could never see eye to eye with those who could see further into the distance, perceiving things invisible to ordinary people."
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R011",
+      "category": "source_accuracy",
+      "reason": "屋上 is the rooftop; the following paragraph already explains that Mizelda uses the stairs rather than jumping out.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              349,
+              349
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              349,
+              349
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              349,
+              349
+            ]
+          },
+          "before": "Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the top floor of City Hall.",
+          "after": "Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of City Hall."
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R012",
+      "category": "wordless_beat",
+      "reason": "Preserve both dashes in Zikr’s wordless pause.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              371,
+              371
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              371,
+              371
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              371,
+              371
+            ]
+          },
+          "before": "“—. That number of flying dragons is far from ordinary. Even the imperial capital could not mobilize flying dragon riders on that scale… That being the case, there is only one possibility.”",
+          "after": "“——. That number of flying dragons is far from ordinary. Even the imperial capital could not mobilize flying dragon riders on that scale… That being the case, there is only one possibility.”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R013",
+      "category": "source_accuracy",
+      "reason": "The source describes the remembered person only as 恩人 and does not supply a gender. Preserve that withholding and translate 口を酸っぱくして as repeated insistence rather than a literal sour mouth. Set conceptual 大人 in italics per the output profile.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              547,
+              547
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              547,
+              547
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              547,
+              547
+            ]
+          },
+          "before": "With a gruff, rough-around-the-edges attitude, that benefactor had nonetheless talked until his mouth went sour and never bent that principle of his. So Flop too wanted to be an “adult” worthy of that.",
+          "after": "With a gruff, rough-around-the-edges attitude, that benefactor had nonetheless repeated that principle over and over and never bent it. So Flop too wanted to be an *adult* worthy of that."
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R014",
+      "category": "output_profile",
+      "reason": "The source’s conceptual 無血開城 label takes italics under the output profile.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              485,
+              485
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              485,
+              485
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              485,
+              485
+            ]
+          },
+          "before": "Using the bold measure of dressing as a woman, Subaru had aimed for the “bloodless surrender” of the city.",
+          "after": "Using the bold measure of dressing as a woman, Subaru had aimed for the *bloodless surrender* of the city."
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R015",
+      "category": "voiced_beat",
+      "reason": "Carry the source’s clipped fear squeak ひっ as an English squeak rather than the unclear “Hih.”",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              493,
+              493
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              493,
+              493
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              493,
+              493
+            ]
+          },
+          "before": "“Hih.”",
+          "after": "“Eek!”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R016",
+      "category": "source_accuracy",
+      "reason": "Schult asks whether Heinkel is safe (ご無事だったでありますか), rather than announcing that he was safe; this sets up his immediate fear at the blood.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              581,
+              581
+            ]
+          },
+          "before": "“Heinkel-sama! You were safe, sir!”",
+          "after": "“Heinkel-sama! Are you all right!?”"
+        }
+      ]
+    },
+    {
+      "id": "Q055b-R017",
+      "category": "voiced_beat",
+      "reason": "Use the established Hk glottal carrier at each isolated っ, capitalized as its own voiced fragment.",
+      "resolution": "corrected",
+      "changes": [
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              139,
+              139
+            ]
+          },
+          "before": "“I-is that so, ma’am… hk.”",
+          "after": "“I-is that so…Hk.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              447,
+              447
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              447,
+              447
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              447,
+              447
+            ]
+          },
+          "before": "“Dammit, dammit, dammit, every last one of you bastards… hk.”",
+          "after": "“Dammit, dammit, dammit, every last one of you bastards…Hk.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              513,
+              513
+            ]
+          },
+          "before": "“P-Priscilla-sama is at the mansion, sir… hk.”",
+          "after": "“P-Priscilla-sama is at the mansion…Hk.”"
+        },
+        {
+          "source_location": {
+            "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+            "lines": [
+              533,
+              533
+            ]
+          },
+          "input_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/draft.md",
+            "lines": [
+              533,
+              533
+            ]
+          },
+          "output_location": {
+            "path": "translations/work/Q20261114-arc07_ch055b-repair/repair-stage1.md",
+            "lines": [
+              533,
+              533
+            ]
+          },
+          "before": "“T-that person just now… hk.”",
+          "after": "“T-that person just now…Hk.”"
+        }
+      ]
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q055b-P001",
+      "topic": "Schult’s formal であります register",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+          "lines": [
+            5,
+            5
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+          "lines": [
+            31,
+            39
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch055b_jp.md",
+          "lines": [
+            273,
+            287
+          ]
+        }
+      ],
+      "proposal": "For Schult, carry であります in stiff, uncontracted formal clauses and preserve source -sama addresses. Do not mechanically append sir/ma’am, especially in soliloquies; auxiliary-only echoes may need a short formal English response in context. This candidate removes the added gendered vocatives.",
+      "reason": "The scoped packet has no Schult voice entry. This source repeatedly uses the auxiliary both alone and without any interlocutor, so gendered listener addresses introduce information and can replace the content of an echo (notably L287).",
+      "status": "proposed_for_coordinator_and_fresh_reviewer"
+    }
+  ],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch055b-repair --normalize",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "method": "Temporarily copied repair-stage1.md to reviewed.md, ran normalize/check, copied normalized bytes back, and removed reviewed.md. draft.md was never normalized.",
+      "normalization_changed_bytes": false
+    },
+    {
+      "name": "Exact input preservation",
+      "result": "pass",
+      "draft_sha256_before_and_after": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1"
+    },
+    {
+      "name": "Frozen hashes, paragraph positions, dividers, isolated wordless-beat dash counts, and report excerpts",
+      "result": "pass"
+    }
+  ],
+  "verification_scope": {
+    "performed": "One repairer read the full English first, compared every source paragraph, then reread all final changed passages next to the Japanese. Confirmed exact input preservation and mechanical layout/hash properties. Substantially retained the original English; no chapter reconstruction.",
+    "limitations": [
+      "This is the repairer’s source comparison, not the separate fresh reviewer’s review; the candidate still needs that review.",
+      "The proposed Schult register treatment is source-grounded but not an existing pinned reference choice; it is explicitly proposed for coordinator/reviewer consideration.",
+      "Mechanical check does not measure semantic accuracy.",
+      "No targeted reference lookup or external canonical spelling verification was needed; supplied reference choices and source naming scope were retained."
+    ],
+    "acceptance_performed": false,
+    "commit_performed": false
+  }
+}

@@ -283,3 +283,19 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 - **魂婚術 → Soul Marriage Art** also applies throughout ch. 46. Its explicitly coined, source-marked parallel **オド婚術 → Od Marriage Art** at L67 preserves the 術 component; use conceptual italics where bracketed (Q046-P001 / Q046-VP001). Preserve the assigned chapter’s explanation without importing later facts.
 - **青龍刀 → broadsword** also applies to Al’s generic weapon in ch. 46 and ch. 48 (Q046-P002 / Q046-VP002; Q048-P001 / Q048-VP001), extending the settled ch. 38/102 scope. Keep ordinary roman lowercase.
+
+## Quality rollout: ch 051 (settled 2026-11-14)
+
+- Exact source form **アラキ → Araki** in Olbart’s utterance at ch. 51 L495 (Q051-P001 / Q051-VP001). Preserve this source-scoped form rather than expanding it to Arakiya. Whether it is an intentional shortening or a textual slip is unestablished; no source emendation or further identity explanation is implied.
+
+## Quality rollout: ch 054 (settled 2026-11-14)
+
+- **闘蟲将 → Battle Insect General** — Cufman Iluluks’s explicit epithet at ch. 54 L301 (Q054-P001 / Q054-VP001). Preserve the battle/fighting and insect components; the source supplies no cage component. Use roman Title Case for the source-marked title, without introducing it elsewhere. Both repairer and separate complete-source reviewer support this source-compatible project form; no external canonical English title is claimed.
+
+## Quality rollout: ch 055 (settled 2026-11-14)
+
+- **天命 → heavenly command** also applies to the unnamed man’s explanation and Taritta’s repetitions in ch. 55 (Q055-P001 / Q055-VP001), supported by this chapter’s own linkage to stars, guidance, transmission and fulfillment. Preserve the hesitant split repetition at L281 and the source’s withheld identity. This extends the settled ch. 57/109/110 term scope without importing later facts.
+
+## Quality rollout: ch 055B (settled 2026-11-14)
+
+- **Schult’s であります in ch. 55B** — carry the source-marked formality through stiff, uncontracted clauses where appropriate; preserve explicit **-sama** addresses. Do not mechanically add **sir/ma’am**, especially in solitary self-talk; auxiliary-only echoes follow their local conversational function (Q055b-P001 / Q055b-VP001). Repairer and separate complete-source reviewer support this chapter-scoped treatment. This does not establish a rigid device for every later occurrence.

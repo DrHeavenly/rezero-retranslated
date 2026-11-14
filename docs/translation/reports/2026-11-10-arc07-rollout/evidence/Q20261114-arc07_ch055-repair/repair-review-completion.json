@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "worker": "q055_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "telemetry_note": "Configuration supplied by coordinator; self-introspection telemetry unavailable."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch055_jp.md",
+    "sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch055-repair/repair-stage1.md",
+    "sha256": "8faa3c5da015a7662993d841886cbfd2ecb43b2bbbe0c019bc393335f013c96c",
+    "required_sha256": "8faa3c5da015a7662993d841886cbfd2ecb43b2bbbe0c019bc393335f013c96c",
+    "required_hash_matches": true
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch055-repair/reviewed.md",
+    "sha256": "22b1d35e6ee16e33d98bb850ac291aea9d09168698fbd7d03c2847486b71bec6"
+  },
+  "frozen_inputs": {
+    "run": {
+      "path": "translations/work/Q20261114-arc07_ch055-repair/run.json",
+      "sha256": "472c38e39e26e95f40adcb83ba7545520a15db0196d40f84f8ff871408546f1e"
+    },
+    "references": {
+      "path": "translations/work/Q20261114-arc07_ch055-repair/references.md",
+      "sha256": "5a359f1d307f1d42873355e3de54e574df6be9f594477c16568819bd99a60d3c",
+      "matches_run": true
+    },
+    "reviewer_profile": {
+      "path": "translations/work/Q20261114-arc07_ch055-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "matches_run": true
+    },
+    "output_profile": {
+      "path": "translations/work/Q20261114-arc07_ch055-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "matches_run": true
+    },
+    "writer_profile_sha256_from_run_only": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+  },
+  "coverage": {
+    "sequence": "Complete English candidate first; then complete Japanese comparison; then only repairer reference_proposals inspected. No original draft or prior repair findings read.",
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch055-repair/repair-stage1.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          420
+        ],
+        [
+          421,
+          630
+        ],
+        [
+          631,
+          811
+        ]
+      ],
+      "total_lines": 811,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch055_jp.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          210
+        ],
+        [
+          211,
+          420
+        ],
+        [
+          421,
+          630
+        ],
+        [
+          631,
+          811
+        ]
+      ],
+      "total_lines": 811,
+      "complete": true,
+      "paragraphs_compared": 388
+    },
+    "structure": {
+      "source_and_candidate_total_lines": 811,
+      "source_and_candidate_blank_lines": 405,
+      "source_and_candidate_nonblank_blocks": 406,
+      "chapter_headings": 1,
+      "prose_paragraphs_excluding_dividers_and_wordless_beats": 388,
+      "scene_divider_count": 2,
+      "scene_divider_lines": [
+        117,
+        453
+      ],
+      "isolated_wordless_beat_count": 15,
+      "isolated_wordless_beat_lines": [
+        13,
+        37,
+        153,
+        179,
+        217,
+        273,
+        291,
+        363,
+        377,
+        423,
+        469,
+        525,
+        589,
+        673,
+        759
+      ],
+      "wordless_dash_count_each": 4,
+      "output_structure_matches_source": true
+    },
+    "changed_passage_rechecks": [
+      539,
+      551,
+      559
+    ],
+    "review_dimensions": [
+      "omissions and additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph, divider and wordless-beat structure"
+    ],
+    "knowledge_horizon": "Preserved this chapter’s own naming, withheld grey-haired man identity, character uncertainty, and temporal viewpoint. No later-reference facts added."
+  },
+  "findings": [
+    {
+      "id": "Q055-V001",
+      "category": "source-marked voice and agency",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch055_jp.md",
+        "line": 539
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/repair-stage1.md",
+        "line": 539
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/reviewed.md",
+        "line": 539
+      },
+      "before": "“Little one, I am going to swing us around. Be careful not to bite your tongue!”",
+      "after": "“Little one, I shall swing you about. Take care not to bite your tongue!”",
+      "reason": "振り回しんす is a transitive warning that she will swing the child about; the courtesan-marked しんす／なんし line requires the established elevated register. Restored this with shall and take care while retaining the warning.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q055-V002",
+      "category": "agency, English grammar, and tactical meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch055_jp.md",
+        "line": 551
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/repair-stage1.md",
+        "line": 551
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/reviewed.md",
+        "line": 551
+      },
+      "before": "Firing a single tile into one of the shadow’s arms by way of a feint, the tile couldn’t even pierce the shadow; the part that touched it simply vanished, swallowed up to disappear into the void.",
+      "after": "She fired a single tile into one of the shadow’s arms to hold it in check, but the tile could not even pierce the shadow; the part that touched it simply vanished, and it was swallowed up and disappeared into the void.",
+      "reason": "The initial participial clause wrongly attached the firing action to the tile. The source has Yorna fire it, and 牽制 denotes keeping the opponent in check, rather than a deceptive feint. Made Yorna the acting subject and retained the tile’s failed penetration and disappearance.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q055-V003",
+      "category": "source-marked voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch055_jp.md",
+        "line": 559
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/repair-stage1.md",
+        "line": 559
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch055-repair/reviewed.md",
+        "line": 559
+      },
+      "before": "“Being on the receiving end like this is really quite infuriating.”",
+      "after": "“To be on the receiving end like this is most vexing.”",
+      "reason": "The sentence ends in courtesan-marked ありんす. Replaced the neutral modern phrasing really quite infuriating with most vexing to carry the frozen elevated old-fashioned register, without changing her anger at suffering unilateral attacks.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q055-VP001",
+      "term": "天命",
+      "proposed_english": "heavenly command",
+      "scope": "Arc 7 main chapter 055 only, unnamed man’s explanation and Taritta’s repetitions.",
+      "source_locations": [
+        279,
+        281,
+        289,
+        321,
+        375,
+        379,
+        389,
+        447
+      ],
+      "reason": "This chapter directly ties 天命 to stars and their reading/guidance (283, 339), something handed down (375, 379, 389), and an obligation that may be fulfilled (379). Heavenly command preserves the common term in this source without supplying the speaker’s identity or later facts. The hesitant split テン、メイ at 281 remains hesitantly segmented in English.",
+      "status": "supported_for_coordinator_reconciliation",
+      "candidate_uses_proposal": true
+    }
+  ],
+  "repairer_proposal_dispositions": [
+    {
+      "proposal_id": "Q055-P001",
+      "disposition": "supported",
+      "reviewer_proposal_id": "Q055-VP001",
+      "reason": "Independently supported by the assigned chapter’s own explicit stars/guidance, handing-down, and fulfillment language. Limit extension to this chapter’s source occurrences; no identity inference."
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch055-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_sha256_after_check": "22b1d35e6ee16e33d98bb850ac291aea9d09168698fbd7d03c2847486b71bec6",
+    "normalization_changed_output_bytes": false
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Model and effort telemetry unavailable; only configured values are attested.",
+    "Mechanical checks do not establish semantic accuracy; the complete bilingual comparison is the reviewer’s own assessment.",
+    "No acceptance, commit, writer.json, or reviewer.json attestation performed."
+  ]
+}

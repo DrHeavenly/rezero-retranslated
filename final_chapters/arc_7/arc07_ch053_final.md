@@ -10,7 +10,7 @@ The raspy voice of an old man, and the anger-filled voice of a woman. And then�
 
 “Ha, aaaaaaaaah!!”
 
-The impact of roof tiles being stomped hard traveled up through his feet, followed by the fiercely swung *kiseru* pipe and purple smoke. In a horizontal sweep, it mowed across the sky of Chaosflame, mowed across it, mowed across it—,
+The impact of roof tiles being stomped hard traveled up through his feet, followed by the fiercely swung *kiseru* pipe and purple smoke. In a horizontal sweep, it mowed across the sky of Chaos Flame, mowed across it, mowed across it—,
 
 —And once again, a chain of roaring explosions rang out, bringing that bright-red, searing agony.
 
@@ -90,7 +90,7 @@ Shaking his blood-reddened right hand, Olbart looked down at Yorna as blood tric
 
 “…I have no reason to reveal a maiden’s secret to a coward who lays hands on children.”
 
-Clenching her back teeth hard, Yorna answered Olbart in a voice whose spirit had not waned. Hearing that, Olbart raised his voice in a high “Kakakakka!” of a laugh.
+Clenching her back teeth hard, Yorna answered Olbart in a voice whose spirit had not waned. Hearing that, Olbart raised his voice in a high “Ka-ka-kakka!” of a laugh.
 
 After laughing, he waved his blood-soaked sleeve,
 
@@ -184,7 +184,7 @@ At the same time, roof tiles flipped up to the left and right of Olbart, slammin
 
 However—,
 
-“Kakakakka! Flashy and impressive-looking—what an interesting technique!”
+“Ka-ka-kakka! Flashy and impressive-looking—what an interesting technique!”
 
 Twisting his small frame, Olbart leisurely dodged the smashing strike of the roof tiles.
 
@@ -230,9 +230,9 @@ Waving his hand lightly, the eccentric old man grinned a “Yo” with a face fu
 
 “That’s a *shinobi*’s technique for slipping out of a spot with no gaps. Satisfied?”
 
-“—. Even old and rotten, you are still one of the Nine Divine Generals, is it.”
+“—. Even old and rotten, you are still one of the Nine Divine Generals, are you?”
 
-“Kakakakka! What a harsh way to put it! In the first place, I was already an old geezer back when I got picked for the Nine Divine Generals, y’know? Even old and rotten, I got picked ‘cause I’m way stronger than the average chump. Still, what a waste of a girl you are.”
+“Ka-ka-kakka! What a harsh way to put it! In the first place, I was already an old geezer back when I got picked for the Nine Divine Generals, y’know? Even old and rotten, I got picked ‘cause I’m way stronger than the average chump. Still, what a waste of a girl you are.”
 
 “What did you say?”
 
@@ -270,7 +270,7 @@ Confirming that, Subaru clenched his back teeth.
 
 “Ugh… hk.”
 
-With a lurch, the contents of his stomach felt like they were flipping upside down, and his head swam. For an instant, red vision and pain flickered across his mind, yet it was a level of hindrance incomparable to *that*.
+With a lurch, the contents of his stomach felt like they were flipping upside down, and his head swam. For an instant, red vision and pain flickered across his mind, but this was nothing beside *that*.
 
 Now, he could only pray that with Subaru and Louis gone, Yorna would be able to fight to her heart’s content—,
 
@@ -302,7 +302,7 @@ In an instant, Louis kicked her slender leg up at the approaching grin. However,
 
 Spinning round and round, Louis’s white leg went flying as it sprayed blood, and a shriek rang out.
 
-“Ah, uuuuh——!”
+“Ah, uh-uh-uh-uh——!”
 
 Widening his eyes at the sight of the screaming Louis, Subaru reached out to pull her close.
 
@@ -412,9 +412,9 @@ Leaping into the air, Yorna’s fierce axe kick plunged straight down from direc
 
 His split-second reaction delayed, the leg he kicked up to intercept her didn’t make it in time, and Olbart’s body took the impact head-on, folding backward. Crashing headfirst into the roof just like that, Olbart’s figure vanished into the interior of the Crimson Lapis Castle with a thunderous roar.
 
-Just as Subaru cheered in triumph, thinking that even Olbart must have taken damage from a direct hit that powerful—,
+Surely even Olbart must have taken damage from that powerful blow—,
 
-“Kakakakka! Ow, ow!”
+“Ka-ka-kakka! Ow, ow!”
 
 “No way!?”
 
@@ -472,7 +472,7 @@ Swallowed up by the blast wind erupting right beside her, Yorna’s body was blo
 
 Both the hole he had fallen through and the arm he had cut off and thrown away—he rigged traps into everything and used them all.
 
-Ever since getting the impression of *shinobi* = ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* “wicked.”
+Ever since getting the impression of *shinobi* = ninja, Subaru had thought he would be an outrageously troublesome opponent. He had thought so, yet he had never imagined he would be *this* *wicked*.
 
 And Subaru’s shuddering in terror and Olbart’s turning around happened at almost the exact same time.
 
@@ -512,7 +512,7 @@ Immediately after, light overflowed from the black ball exploding beneath their 
 
 Blood sprayed bright red, shards flying even into his eyes and mouth carved up his insides as well, sharp agony swallowed his entire body whole, and his limbs were torn off and sent flying.
 
-“What’s packed inside is a surprise until you eat it. Fun, ain’t it?”
+“What’s packed inside is a surprise until it hits you. Fun, ain’t it?”
 
 The pain was red again, and something like that only made him doubt his sanity, and—
 
@@ -544,7 +544,7 @@ Because he couldn’t find one, and cried, and crouched there, unable to move ag
 
 “All that high-pitched bawling—a kid’s crying is unbearable to listen to. —Shut your trap.”
 
-Once again, inescapable “death” swallowed Natsuki Subaru whole.
+Once again, inescapable *death* swallowed Natsuki Subaru whole.
 
 ***
 
@@ -568,15 +568,15 @@ A red world, sensations ruled solely by pain, and a helplessness where nothing h
 
 His head felt ready to break. His heart felt ready to die.
 
-This wasn’t Return by Death.
+This wasn’t *Return by Death*.
 
-It was something that wasn’t the Return by Death that had surrounded Natsuki Subaru up to now.
+It was something that wasn’t the *Return by Death* that had surrounded Natsuki Subaru up to now.
 
-He had never wanted to think for a second that Return by Death was merciful.
+He had never wanted to think for a second that *Return by Death* was merciful.
 
-Yet compared to these ten seconds and the losses piling up without end, it was simply far too much.
+Yet compared to these ten seconds and the losses piling up without end, it seemed so…
 
-—So much so that it made him think there was love in Return by Death, this was an act devoid of any love at all.
+—So much so that it made him think there was love in *Return by Death*, this was an act devoid of any love at all.
 
 ***
 
@@ -596,7 +596,7 @@ Even so, the conditioned reflex already etched into his soul made Subaru close h
 
 “Ha, aaaaaaaaah!!”
 
-Roaring, Yorna swung her *kiseru*, giving birth to multiple fiery explosions across the sky of Chaosflame.
+Roaring, Yorna swung her *kiseru*, giving birth to multiple fiery explosions across the sky of Chaos Flame.
 
 Scorching wind, shockwaves, and roaring explosions surged over Subaru and Louis as well, and at this moment, landing flat on his backside was unavoidable no matter how many times he did it.
 
@@ -624,7 +624,7 @@ While he was fumbling, Yorna’s back wedged itself directly in front of Subaru�
 
 Knocking away every last shuriken with the *kiseru* in her hand, she then sent the roof tiles undulating in payback against Olbart, slamming a strike of the castle itself in from left and right to pincer him.
 
-“Kakakakka! Flashy and impressive-looking—what an interesting technique!”
+“Ka-ka-kakka! Flashy and impressive-looking—what an interesting technique!”
 
 Making the most of his agility, Olbart dodged this completely.
 
@@ -852,13 +852,13 @@ As he spoke, Olbart moved to throw the shuriken drawn from both sleeves.
 
 Olbart’s eyes and Subaru’s eyes collided head-on.
 
-The eyes of the “Wicked Elder,” who showed no mercy even to a child and held nothing back to take his life, met the teary eyes of a child who had tasted helplessness over and over and was desperately holding back tears even now.
+The eyes of the Wicked Elder, who showed no mercy even to a child and held nothing back to take his life, met the teary eyes of a child who had tasted helplessness over and over and was desperately holding back tears even now.
 
 Yet whatever he saw in those teary eyes, Olbart’s yellow eyes shifted in an instant, their gleam intensifying.
 
 Not aiming at Subaru merely as a tool to draw Yorna’s attention.
 
-In order to kill Natsuki Subaru, shuriken were loosed from the hands of the “Wicked Elder”—.
+In order to kill Natsuki Subaru, shuriken were loosed from the hands of the Wicked Elder—.
 
 Shuriken devoid of any playfulness came flying.
 
@@ -898,7 +898,7 @@ And having teleported and jumped through Louis’s power, Subaru—,
 
 Fiercely clung to the back of Olbart’s head right in front of his eyes.
 
-Clinging for dear life to the small-statured old man, he hung on tight enough to bite into his white hair. Even Olbart could not react to being grappled in the split second of an unexpected teleportation.
+Clinging for dear life to the small-statured old man, he hung on as if about to sink his teeth into that white hair. Even Olbart could not react to being grappled in the split second of an unexpected teleportation.
 
 Onto the old man, who was not much different from him in height, little Subaru grappled with everything he had.
 
@@ -984,7 +984,7 @@ At Yorna’s quiet words, her line of sight toward Olbart dropped a notch lower.
 
 It was nothing complicated. Olbart had simply plopped down cross-legged right where he stood. With Subaru still clinging to his back, Olbart bared his teeth in a grin,
 
-“Kakakakka! In anyone’s eyes, it’s my loss, right? If I started saying winning and losing don’t matter either, I wouldn’t be a *shinobi* anymore—just a brute beast.”
+“Ka-ka-kakka! In anyone’s eyes, it’s my loss, right? If I started saying winning and losing don’t matter either, I wouldn’t be a *shinobi* anymore—just a brute beast.”
 
 After saying that, Olbart slapped his knee with his hand and looked up at the sky with an “I lose, I lose!”
 
@@ -994,7 +994,7 @@ Beneath the blue sky, atop the beautiful castle slowly repairing itself, one sec
 
 Sniffling and sobbing, Subaru kept appealing.
 
-Listening to Subaru clinging to his back, Olbart laughed with a “Kakakakka!”,
+Listening to Subaru clinging to his back, Olbart laughed with a “Ka-ka-kakka!”,
 
 “When you rub it in that many times, it starts ticking me off, y’know. —Shut your trap.”
 

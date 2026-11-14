@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch051",
+  "decided_utc": "2026-11-14T19:38:50.042255+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q051-P001",
+        "Q051-VP001"
+      ],
+      "decision": "adopt source-scoped Araki for アラキ at chapter 51 L495; do not expand or establish shortening versus textual slip",
+      "record": "glossary/arc_7.md",
+      "basis": "Repairer and separate complete-source reviewer independently support exact source form; targeted shared-index lookup provides only distinct full-name Arakiya.",
+      "candidate_already_matches": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

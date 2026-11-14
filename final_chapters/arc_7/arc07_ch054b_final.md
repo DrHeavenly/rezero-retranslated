@@ -50,11 +50,11 @@ Thinking thus, she firmed her relaxed cheeks, let out a small sigh, and nodded�
 
 Bouncing up with a hop, Schult clapped a hand to his head in a salute. Though slightly surprised by Schult’s enthusiasm, the girl—Rem—nodded, and together the two of them headed toward the one who had summoned her.
 
-Toward Priscilla Barielle, Rem’s temporary mistress in the walled city of Guaral.
+Toward Priscilla Barielle, Rem’s temporary mistress in the fortified city of Guaral.
 
 ***
 
-Roughly ten days had passed since the fall of the walled city of Guaral—since an absurdly foolish operation had been carried out, ultimately completing the capture of the city with minimal human casualties.
+Roughly ten days had passed since the fall of the fortified city of Guaral—since an absurdly foolish operation had been carried out, ultimately completing the capture of the city with minimal human casualties.
 
 Fortunately, there had been little turmoil in the city, thanks in large part to the competence of the Imperial soldiers’ commander, Zikr Osman, and the leadership of Mizelda, whose influence had not waned even after handing the position of chieftain over to her younger sister.
 
@@ -82,7 +82,7 @@ Not merely a difference in standpoint, it was the way of speaking of someone loo
 
 A single beat of pause followed her answer, and then, with a faint chuckle sounding in her throat,
 
-“You revile me as cowardly, then? I see, you are reckless to a fault, Rem.”
+“You revile me as underhanded, then? I see, you are reckless to a fault, Rem.”
 
 “If my life were on the line, I believe it would be reckless. However, I believe you are not someone so short-tempered as to do such a thing, Priscilla-san.”
 
@@ -106,7 +106,7 @@ Although she occasionally committed absurdities for reasons beyond comprehension
 
 Resting her cheek in her hand atop a luxurious chair, Priscilla had a book spread open on her lap. Conducting herself like the mistress of a palace or a grand mansion suited her remarkably well, yet this place was strictly borrowed.
 
-Currently staying in the walled city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding City Hall, the mansion was the largest building in the city, and she was extravagantly wasting a space spacious enough to house twenty or thirty people.
+Currently staying in the fortified city, Priscilla had requisitioned the largest mansion in the city and was spending leisurely days using it as her residence. Excluding City Hall, the mansion was the largest building in the city, and she was extravagantly wasting a space spacious enough to house twenty or thirty people.
 
 Of course, there had been pushback from the mansion’s original owner regarding the requisition, yet that had been settled with a small amount of bloodshed through the Imperial way—a barbaric way.
 
@@ -118,7 +118,7 @@ Briefly, Rem flicked her gaze toward a corner of the room.
 
 In the room where those who served as Priscilla’s attendants had been gathered at her summons, aside from Rem and the smiling Schult, one other person had shown up as well.
 
-That very man was the one who had wielded a sword in the “duel” over the handling of the mansion.
+That very man was the one who had wielded a sword in the *duel* over the handling of the mansion.
 
 “Heinkel-san.”
 
@@ -128,7 +128,7 @@ That very man was the one who had wielded a sword in the “duel” over the han
 
 Answering Rem’s call in a low voice, the man made a sour face at her follow-up question. Just like that, he roughly mussed his own red hair,
 
-“Nothing worth talking about. I was simply amazed at what a fearless girl you are, talking to Miss Priscilla like that.”
+“Nothing worth talking about. I was simply shaking my head at what a fearless girl you are, talking to Miss Priscilla like that.”
 
 “After reckless comes fearless, is it? That is not really the case, however…”
 
@@ -138,7 +138,7 @@ Clicking his tongue softly, the man waved the hand that had been scratching his 
 
 With fiery red hair, a well-trained tall frame, and features whose natural ruggedness was ruined by unshaven stubble, the man was one of Priscilla’s subordinates, named Heinkel.
 
-After Priscilla had decided on her own authority to remain in the walled city of Guaral, the two who had come flying over from their original base had been this Heinkel and Schult. Adding that helmeted man—Al—to these two made up the personnel of Priscilla’s attendants.
+After Priscilla had decided on her own authority to remain in the fortified city of Guaral, the two who had come flying over from their original base had been this Heinkel and Schult. Adding that helmeted man—Al—to these two made up the personnel of Priscilla’s attendants.
 
 “Of course, right now Rem-sama is one of our comrades too, sir!”
 
@@ -156,7 +156,7 @@ Needless to say, what would contribute the most to pinning down Rem’s uncertai
 
 “…That person.”
 
-She knew that the existence of the black-haired boy who had left the walled city and set off on a journey to fulfill the role assigned to him—Natsuki Subaru—would make Rem’s ambiguous position certain.
+She knew that the existence of the black-haired boy who had left the fortified city and set off on a journey to fulfill the role assigned to him—Natsuki Subaru—would make Rem’s ambiguous position certain.
 
 However, being unable to accept that obediently and lend an ear to his words was also Rem’s honest feeling.
 
@@ -208,11 +208,11 @@ Stomping heavily over toward Priscilla atop the dais, he pointed at Rem and open
 
 Tracing the cover of the book resting on her lap, Priscilla glared at Heinkel and declared thus.
 
-There was no particularly strong anger in Priscilla’s tone of voice, yet Heinkel gasped as though a sword had been thrust at his throat, backing up a step, then two.
+There was no particularly strong anger in Priscilla’s tone of voice, yet Heinkel gasped as though a sword had been thrust at him, backing up a step, then two.
 
 To Rem, Heinkel’s display of fear felt far too exaggerated.
 
-Of course, she had seen with her own eyes how Priscilla’s skill was preeminent, and how her swordsmanship had driven back a powerhouse of the Empire called one of the “Nine Divine Generals.” Even setting that fact aside, that Priscilla possessed peerless strength was a truth Rem felt on her very skin.
+Of course, she had seen with her own eyes how Priscilla’s skill was preeminent, and how her swordsmanship had driven back a powerhouse of the Empire called one of the Nine Divine Generals. Even setting that fact aside, that Priscilla possessed peerless strength was a truth Rem felt on her very skin.
 
 However—,
 
@@ -226,7 +226,7 @@ A whole bundle of ordinary Imperial soldiers would likely be no match for that c
 
 Despite that, Heinkel’s display of fear seemed like the height of overreaction.
 
-Then again, Rem was an amateur even at being “herself.” In the world visible to the strong, there might be a way of looking at things that someone like Rem could not enter into.
+Then again, Rem was an amateur even at being *herself*. In the world visible to the strong, there might be a way of looking at things that someone like Rem could not enter into.
 
 In any case—,
 
@@ -262,7 +262,7 @@ For that matter, to begin with—,
 
 “That is right, ma’am! Heinkel-sama looks after me a lot, ma’am, but I am just going up to him on my own, ma’am! Whenever Heinkel-sama is by himself, he always looks lonely, ma’am, so I thought I would keep him from being lonely…”
 
-“Oh, is that how it was? You are very kind, Schult-san.”
+“Oh, is that how it was? You are very kind, are you not, Schult-san?”
 
 “Ehehehe, ma’am.”
 
@@ -338,13 +338,13 @@ For Rem, who had so little to go on, that was precious material for judging what
 
 “Priscilla-san?”
 
-“If it is an answer to your earlier question, that mediocrity shall lay the preparations. That ‘General’ and the People of Shudraq can be used suitably as well. That being so, as for me…”
+“If it is an answer to your earlier question, that mediocrity shall lay the preparations. That General and the People of Shudraq can be used suitably as well. That being so, as for me…”
 
 “Priscilla-san will…?”
 
-Drawing a faint breath, Rem waited for the rest of Priscilla’s words. Unconsciously, beside Rem, Schult too clenched his fists in anticipation, waiting for his mistress’s answer.
+With a faint catch of her breath, Rem waited for the rest of Priscilla’s words. Unconsciously, beside Rem, Schult too clenched his fists in anticipation, waiting for his mistress’s answer.
 
-Meeting the gazes of the pair, Priscilla narrowed her slit-like eyes,
+Meeting the gazes of the pair, Priscilla narrowed her long, narrow eyes,
 
 “—A bath, no doubt. Float flower petals upon the water, and burn incense.”
 
@@ -392,7 +392,7 @@ However—,
 
 “For someone like me who cannot do many things well, that is an extravagant refusal.”
 
-Having seen Subaru off on his journey, Rem remained in the walled city and was kept by Priscilla’s side. At the root of that lay a hunger for the lost existence known as “Rem,” and a search for a means, a catalyst, to break free from her current inadequate self.
+Having seen Subaru off on his journey, Rem remained in the fortified city and was kept by Priscilla’s side. At the root of that lay a hunger for the lost existence known as *Rem*, and a search for a means, a catalyst, to break free from her current inadequate self.
 
 For Rem, who suffered because not a single thing went as she wished, Priscilla’s way of being—enjoying things not going as she wished—was something she could not comprehend.
 
@@ -402,7 +402,7 @@ Even if, because of that, Priscilla were to write her off as an uninteresting gi
 
 Yet toward Rem, who had spoken with even tragic resolve, Priscilla’s reaction was unexpectedly soft.
 
-To the wide-eyed Rem, Priscilla looked at her with eyes like someone gazing upon a troublesome pup,
+To the wide-eyed Rem, Priscilla looked at her with eyes like someone gazing upon a troublesome dog,
 
 “The world is simply beautiful as it is.”
 
@@ -428,7 +428,7 @@ From the direction of the mansion’s bathhouse came Schult’s urgent shriek. P
 
 Her eyes met Priscilla’s, who jerked her white chin to order, “Go.”
 
-“I will not do whatever you please, Priscilla-san.”
+“I will not let you do as you please with me, Priscilla-san, you know.”
 
 “However, you cannot ignore Schult’s screams either. There, it is my victory.”
 
@@ -488,7 +488,7 @@ Reaching out to pull her arm and tell her to go back inside, Rem’s action was 
 
 Turning back, Priscilla’s finger gently, softly pressed against Rem’s lips. Before the involuntarily wide-eyed Rem, Priscilla’s blood-colored eyes flickered,
 
-“Look to the sky, Rem. —It would appear our ‘vay-cay-shun’ is at an end.”
+“Look to the sky, Rem. —It would appear our *vay-cay-shun* is at an end.”
 
 They were words whose meaning she did not understand, yet the atmosphere in her tone of voice left Rem with no hesitation.
 
@@ -516,11 +516,11 @@ Rem’s skin, her very soul, sensed that Priscilla’s warning had taken on vivi
 
 Draping the blue sky around their entire bodies, striding across the grand expanse as though they owned it, were beings slicing through the wind shoulder to shoulder with the white clouds—the greatest creatures in this world, a flock of winged dragons.
 
-“—The walled city, Guaral.”
+“—The fortified city, Guaral.”
 
-Rolling the name of the target city across her tongue, boiling fighting spirit heated the blood throughout her entire body.
+The name of the target city rolled across a tongue, and boiling fighting spirit heated the blood throughout the speaker’s entire body.
 
-Responding to that rising fighting spirit, the morale of the companions flying around her grew hotter as well. Neighing cries mingled with the beating of wings striking the sky, swelling the anticipation for the hunting hour fast approaching before their eyes.
+Responding to that rising fighting spirit, the morale of the companions flying nearby grew hotter as well. Neighing cries mingled with the beating of wings striking the sky, swelling the anticipation for the hunting hour fast approaching before their eyes.
 
 To fault that as premature would be nothing less than an insult to the dragons, the hunters of the azure sky.
 
@@ -530,15 +530,15 @@ Any creature whose blood did not surge at this anticipation was a coward unworth
 
 “I know. Just like the old geezer said, let’s do our job properly.”
 
-The appeal rising up from beneath her feet was the anticipation for the hunt spilled by the one whose back she was borrowing.
+The appeal rising up from underfoot was the anticipation for the hunt spilled by the one lending its back.
 
-Atop the back of the flying dragon flapping its wings, the figure with her short arms folded showed understanding toward that excitement.
+Atop the back of the flying dragon flapping its wings, the figure with short arms folded showed understanding toward that excitement.
 
-Sky-blue hair trimmed even at the shoulders, and blazing golden eyes. The gorgeous attire wrapping her seemingly slender frame did not express the slightest fraction of that existence’s ferocity and savagery.
+Sky-blue hair trimmed even at the shoulders, and blazing golden eyes. The gorgeous attire wrapping the seemingly slender frame did not express the slightest fraction of that existence’s ferocity and savagery.
 
-At a glance, some might even describe her as adorable. However, that would only last until they laid eyes upon the head of that figure, and the two black horns present there.
+At a glance, some might even describe the figure as adorable. However, that would only last until they laid eyes upon the head of that figure, and the two black horns present there.
 
-Even in the Vollachian Empire, where the horned races were not few in number, the chance to lay eyes upon those “black horns” was rare—no, utterly impossible.
+Even in the Vollachian Empire, where the horned races were not few in number, the chance to lay eyes upon those *black horns* was rare—no, utterly impossible.
 
 Because that was nothing less than proof of an existence that ought not to exist anymore.
 
@@ -548,12 +548,12 @@ To the call of the figure sprouting black horns that ought not to exist, countle
 
 With the sun at their backs, crossing the blue sky, an embodiment of ruin surging forward like clouds and mist.
 
-A calamity where, once they swooped down, roars and screams would echo out, and every last life would be crushed and wiped away.
+A calamity where, once they swooped down, shouts and screams would echo out, and every last life would be crushed and wiped away.
 
-By a strange coincidence, at the exact same moment a “Great Disaster” was nearly destroying a city in a far-off land, a calamity of a different form closed in upon the city protected by ramparts.
+By a strange coincidence, at the exact same moment the Great Disaster was nearly destroying a city in a far-off land, a calamity of a different form closed in upon the city protected by ramparts.
 
 Before the curtain rose on an absolute, inescapable, cruel hunt, that existence—Madelline Eschart—narrowed her golden eyes, twisting her cheeks into a grin.
 
-“Nine” of the “Nine Divine Generals,” the “Flying Dragon General” ordered to annihilate the city, declared:
+The Ninth of the Nine Divine Generals, the Flying Dragon General ordered to annihilate the city, declared:
 
 “Tremble in fear, and flee in panic. There is nowhere for you to run. —The dragons have come.”

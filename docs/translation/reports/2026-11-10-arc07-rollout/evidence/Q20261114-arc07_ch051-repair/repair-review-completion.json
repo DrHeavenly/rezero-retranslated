@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "worker": "q051_review",
+  "role": "independent-full-source-reviewer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "actual_model_telemetry": null,
+  "actual_reasoning_effort_telemetry": null,
+  "telemetry_note": "Configuration is supplied by the coordinator task; self-introspection telemetry is unavailable.",
+  "completed_utc": "2026-11-14T19:38:25.505424+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch051_jp.md",
+    "sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch051-repair/repair-stage1.md",
+    "sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch051-repair/reviewed.md",
+    "sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5"
+  },
+  "expected_input_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+  "input_hash_verified": true,
+  "frozen_references": {
+    "path": "translations/work/Q20261114-arc07_ch051-repair/references.md",
+    "sha256": "b924fbb839e3d668b4d3f72cea72c3329a790470b6a966c779beebfb5d0bd138"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261114-arc07_ch051-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261114-arc07_ch051-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261114-arc07_ch051-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "english_first": true,
+    "read_order": [
+      "profiles/02_revising.md, profiles/output.md, references.md and run.json",
+      "complete repair-stage1.md",
+      "complete Japanese source comparison",
+      "repairer-completion.json reference_proposals field only"
+    ],
+    "english_bounded_read_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 180
+      },
+      {
+        "start_line": 181,
+        "end_line": 360
+      },
+      {
+        "start_line": 361,
+        "end_line": 515
+      }
+    ],
+    "japanese_bounded_read_ranges": [
+      {
+        "start_line": 1,
+        "end_line": 250
+      },
+      {
+        "start_line": 251,
+        "end_line": 515
+      }
+    ],
+    "all_assigned_source_lines_compared": true,
+    "source_line_count": 515,
+    "input_line_count": 515,
+    "output_line_count": 515,
+    "source_nonempty_blocks": 258,
+    "input_nonempty_blocks": 258,
+    "output_nonempty_blocks": 258,
+    "title_blocks": 1,
+    "body_prose_paragraphs_including_dialogue_excluding_wordless_beats_and_dividers": 252,
+    "scene_dividers": {
+      "count": 1,
+      "source_lines": [
+        325
+      ],
+      "output_lines": [
+        325
+      ],
+      "output_marker": "***"
+    },
+    "wordless_beats": {
+      "count": 4,
+      "source_lines": [
+        117,
+        295,
+        311,
+        467
+      ],
+      "output_lines": [
+        117,
+        295,
+        311,
+        467
+      ],
+      "source_dash_count_each": 4,
+      "output_em_dash_count_each": 4
+    },
+    "blank_lines_each": 257,
+    "scope": [
+      "omissions and additions",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identities and ambiguity",
+      "knowledge horizon and temporal viewpoint",
+      "voice and literary devices",
+      "paragraph, divider and isolated wordless-beat structure"
+    ],
+    "conclusion": "All 252 prose/dialogue paragraphs, four wordless beats, one scene divider and the heading were compared. No source-supported correction to the supplied candidate was necessary. Source-specific Araki at L495 is retained; no later identity/context was added."
+  },
+  "findings": [],
+  "reference_proposals": [
+    {
+      "id": "Q051-VP001",
+      "japanese": "アラキ",
+      "proposed_english": "Araki",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch051_jp.md",
+        "line": 495
+      },
+      "scope": "Olbart’s utterance at Arc 7 main chapter 051 L495 only.",
+      "reason": "The source supplies アラキ, while the scoped packet supplies the distinct full-name form Arakiya. Preserve the supplied source form rather than expanding or silently correcting it. This review does not determine whether the source form is intentional shortening or a typo.",
+      "repairer_proposal_id": "Q051-P001",
+      "repairer_proposal_disposition": "supported; pending coordinator reconciliation",
+      "candidate_status": "Araki retained unchanged"
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch051-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_output_identical_to_input": true
+  },
+  "changed_passage_recheck": {
+    "changed_passage_count": 0,
+    "note": "No prose edits or normalization byte changes; no changed passage required rechecking."
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checking does not assess semantic accuracy; accuracy conclusions come from the complete independent bilingual comparison.",
+    "Model and reasoning-effort execution telemetry could not be independently introspected."
+  ],
+  "provenance_note": "No original draft, prior repair findings, historical/evaluation prose, writer/reviewer attestation or other chapter prose was read. Only the repairer reference_proposals field was inspected after independent full-source comparison. No acceptance or commit performed."
+}

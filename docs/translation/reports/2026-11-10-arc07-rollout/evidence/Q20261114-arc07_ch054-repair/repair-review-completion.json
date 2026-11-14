@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "worker": "q054_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_reasoning_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "telemetry_limitation": "Configuration supplied by the coordinator; runtime self-introspection telemetry is unavailable."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch054_jp.md",
+    "sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch054-repair/repair-stage1.md",
+    "sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch054-repair/reviewed.md",
+    "sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261114-arc07_ch054-repair/references.md",
+    "sha256": "0fc02219682fd1f31d9146db5cdb8170c8055a5ec7a25b962f2643b4c5b00030"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261114-arc07_ch054-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261114-arc07_ch054-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261114-arc07_ch054-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "method": "Complete English-first read followed by independent comparison of every Japanese paragraph against the candidate. Source wording, agency, voice, withheld identity, temporal viewpoint, literary devices, paragraph structure, scene dividers and isolated wordless beats were reviewed. No original draft, prior repair findings, historical/evaluation prose or other chapter prose was read.",
+    "english_first_complete": true,
+    "english_first_bounded_line_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        540
+      ],
+      [
+        541,
+        720
+      ],
+      [
+        721,
+        900
+      ],
+      [
+        901,
+        1089
+      ]
+    ],
+    "japanese_complete": true,
+    "japanese_bounded_line_ranges": [
+      [
+        1,
+        180
+      ],
+      [
+        181,
+        360
+      ],
+      [
+        361,
+        540
+      ],
+      [
+        541,
+        720
+      ],
+      [
+        721,
+        900
+      ],
+      [
+        901,
+        1089
+      ]
+    ],
+    "source_totals": {
+      "total_lines": 1089,
+      "nonempty_blocks": 545,
+      "heading_count": 1,
+      "body_blocks": 538,
+      "prose_paragraphs_excluding_isolated_wordless_beats": 526,
+      "isolated_wordless_beats": [
+        {
+          "line": 97,
+          "dash_count": 4
+        },
+        {
+          "line": 205,
+          "dash_count": 4
+        },
+        {
+          "line": 217,
+          "dash_count": 4
+        },
+        {
+          "line": 291,
+          "dash_count": 4
+        },
+        {
+          "line": 333,
+          "dash_count": 4
+        },
+        {
+          "line": 455,
+          "dash_count": 4
+        },
+        {
+          "line": 515,
+          "dash_count": 4
+        },
+        {
+          "line": 555,
+          "dash_count": 4
+        },
+        {
+          "line": 675,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 811,
+          "dash_count": 4
+        },
+        {
+          "line": 1011,
+          "dash_count": 4
+        }
+      ],
+      "scene_divider_count": 6,
+      "scene_divider_lines": [
+        91,
+        253,
+        685,
+        807,
+        987,
+        1051
+      ],
+      "love_repetition_counts": [
+        [
+          1053,
+          1
+        ],
+        [
+          1055,
+          3
+        ],
+        [
+          1057,
+          5
+        ],
+        [
+          1059,
+          39
+        ]
+      ]
+    },
+    "input_totals": {
+      "total_lines": 1089,
+      "nonempty_blocks": 545,
+      "heading_count": 1,
+      "body_blocks": 538,
+      "prose_paragraphs_excluding_isolated_wordless_beats": 526,
+      "isolated_wordless_beats": [
+        {
+          "line": 97,
+          "dash_count": 4
+        },
+        {
+          "line": 205,
+          "dash_count": 4
+        },
+        {
+          "line": 217,
+          "dash_count": 4
+        },
+        {
+          "line": 291,
+          "dash_count": 4
+        },
+        {
+          "line": 333,
+          "dash_count": 4
+        },
+        {
+          "line": 455,
+          "dash_count": 4
+        },
+        {
+          "line": 515,
+          "dash_count": 4
+        },
+        {
+          "line": 555,
+          "dash_count": 4
+        },
+        {
+          "line": 675,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 811,
+          "dash_count": 4
+        },
+        {
+          "line": 1011,
+          "dash_count": 4
+        }
+      ],
+      "scene_divider_count": 6,
+      "scene_divider_lines": [
+        91,
+        253,
+        685,
+        807,
+        987,
+        1051
+      ],
+      "love_repetition_counts": [
+        [
+          1053,
+          1
+        ],
+        [
+          1055,
+          3
+        ],
+        [
+          1057,
+          5
+        ],
+        [
+          1059,
+          39
+        ]
+      ]
+    },
+    "output_totals": {
+      "total_lines": 1089,
+      "nonempty_blocks": 545,
+      "heading_count": 1,
+      "body_blocks": 538,
+      "prose_paragraphs_excluding_isolated_wordless_beats": 526,
+      "isolated_wordless_beats": [
+        {
+          "line": 97,
+          "dash_count": 4
+        },
+        {
+          "line": 205,
+          "dash_count": 4
+        },
+        {
+          "line": 217,
+          "dash_count": 4
+        },
+        {
+          "line": 291,
+          "dash_count": 4
+        },
+        {
+          "line": 333,
+          "dash_count": 4
+        },
+        {
+          "line": 455,
+          "dash_count": 4
+        },
+        {
+          "line": 515,
+          "dash_count": 4
+        },
+        {
+          "line": 555,
+          "dash_count": 4
+        },
+        {
+          "line": 675,
+          "dash_count": 4
+        },
+        {
+          "line": 777,
+          "dash_count": 4
+        },
+        {
+          "line": 811,
+          "dash_count": 4
+        },
+        {
+          "line": 1011,
+          "dash_count": 4
+        }
+      ],
+      "scene_divider_count": 6,
+      "scene_divider_lines": [
+        91,
+        253,
+        685,
+        807,
+        987,
+        1051
+      ],
+      "love_repetition_counts": [
+        [
+          1053,
+          1
+        ],
+        [
+          1055,
+          3
+        ],
+        [
+          1057,
+          5
+        ],
+        [
+          1059,
+          39
+        ]
+      ]
+    },
+    "changed_passage_recheck": "No changes were necessary; reviewed.md is an exact byte copy of repair-stage1.md.",
+    "repairer_proposal_read_order": "Only reference_proposals from repairer-completion.json was inspected, after the complete independent Japanese comparison."
+  },
+  "findings": [],
+  "reference_proposals": [
+    {
+      "id": "Q054-VP001",
+      "relation": "disposition_on_repairer_proposal",
+      "repairer_proposal_id": "Q054-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch054_jp.md",
+        "lines": [
+          301,
+          301
+        ]
+      },
+      "japanese": "闘蟲将",
+      "proposed_english": "Battle Insect General",
+      "disposition": "supported_for_coordinator_reconciliation",
+      "reason": "闘 contributes battle/fighting, 蟲 contributes insects, and 将 contributes general. The preceding source L297 explicitly places Cufman’s armaments inside his body; L301 supplies the epithet. The candidate’s roman Title Case rendering is source-compatible, and no additional title or identity is introduced outside its source occurrence.",
+      "scope": "Cufman Iluluks’s source-marked epithet at Arc 7 chapter 54 L301.",
+      "external_canonical_spelling_claim": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch054-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "normalized_output_sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2",
+    "input_unchanged": true,
+    "frozen_hashes_match_run": true,
+    "source_input_output_structural_totals_match": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checks do not measure semantic accuracy; the independent full-source bilingual review supplies that assessment.",
+    "No external canonical English title is claimed for Battle Insect General.",
+    "No acceptance or commit was performed; no writer/reviewer provenance attestations were fabricated."
+  ]
+}

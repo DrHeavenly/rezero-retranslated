@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_utc": "2026-11-14T06:40:06.477309+00:00",
-  "status": "stopped-at-authorized-chapter-050",
+  "updated_utc": "2026-11-14T19:56:31.019957+00:00",
+  "status": "complete-main-arc-quality-rollout",
   "authorization": "User: Start this approach now; continue improvement and make work easily resumable. Session limit warning will come from user.",
   "scope": "Arc 7 main chapters and B variants, 116 identities; extras excluded.",
   "model": "gpt-6.1-sol",
@@ -5231,12 +5231,340 @@
       "reference_proposals_pending": 0,
       "reference_decisions": "translations/work/Q20261114-arc07_ch050-repair/reference-decisions.json",
       "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch051",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch051-repair",
+      "source": "raws_jp/arc_7/arc07_ch051_jp.md",
+      "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
+      "baseline_final": "final_chapters/arc_7/arc07_ch051_final.md",
+      "baseline_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3",
+      "source_characters": 11689,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q051_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:32:59.369716+00:00"
+        },
+        {
+          "agent": "/root/q051_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:36:59.215816+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+      "repair_record": "translations/work/Q20261114-arc07_ch051-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch051-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch051-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch052",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch052-repair",
+      "source": "raws_jp/arc_7/arc07_ch052_jp.md",
+      "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
+      "baseline_final": "final_chapters/arc_7/arc07_ch052_final.md",
+      "baseline_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22",
+      "source_characters": 11052,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q052_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:32:59.370149+00:00"
+        },
+        {
+          "agent": "/root/q052_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:36:00.149535+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "234d5267dea3109a52dd797e62a8afac21c34cfa608a3331dfd17a93df862397",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "234d5267dea3109a52dd797e62a8afac21c34cfa608a3331dfd17a93df862397",
+      "repair_record": "translations/work/Q20261114-arc07_ch052-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch052-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch052-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch053",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch053-repair",
+      "source": "raws_jp/arc_7/arc07_ch053_jp.md",
+      "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
+      "baseline_final": "final_chapters/arc_7/arc07_ch053_final.md",
+      "baseline_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+      "source_characters": 18439,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q053_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:32:59.370277+00:00"
+        },
+        {
+          "agent": "/root/q053_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:36:49.819108+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "b18c9fa222c9a1be7b5415b11e8bf2ea8f11054f46ff06043abed741a476490a",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "9e8b8e26d45b11c7e9e4365b63f5e30fe349dac086da94a020b85ec9fc7d50bd",
+      "repair_record": "translations/work/Q20261114-arc07_ch053-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch053-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch053-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch054",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch054-repair",
+      "source": "raws_jp/arc_7/arc07_ch054_jp.md",
+      "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
+      "baseline_final": "final_chapters/arc_7/arc07_ch054_final.md",
+      "baseline_sha256": "fd0f0af6e3db07936c405dc26a1318353123e71ba2a99481ec97de4abd33a72f",
+      "source_characters": 22089,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q054_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:40:15.100891+00:00"
+        },
+        {
+          "agent": "/root/q054_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:44:44.273611+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2",
+      "repair_record": "translations/work/Q20261114-arc07_ch054-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch054-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch054-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch054b",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch054b-repair",
+      "source": "raws_jp/arc_7/arc07_ch054b_jp.md",
+      "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
+      "baseline_final": "final_chapters/arc_7/arc07_ch054b_final.md",
+      "baseline_sha256": "a680601ae477fff1874b5ad6ac0008ea0801ea660ae94493bb480c16c0ce33ca",
+      "source_characters": 12079,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q054b_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:40:15.101249+00:00"
+        },
+        {
+          "agent": "/root/q054b_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:44:27.762464+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "e30253dc5e86d6c0732bb8e1001d81dd411840505b0d0910cc8214ae39f6bd50",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "41e5681fcc9c7570d53e28d35c4aa3e07c687093b5031efeaa66411fca8b6dce",
+      "repair_record": "translations/work/Q20261114-arc07_ch054b-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch054b-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch054b-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch055",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch055-repair",
+      "source": "raws_jp/arc_7/arc07_ch055_jp.md",
+      "source_sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc",
+      "baseline_final": "final_chapters/arc_7/arc07_ch055_final.md",
+      "baseline_sha256": "6cfcfc7acb6c4a8ed45e3232fa7ac9d3069cb1110b6ed187e0087b167d425ea3",
+      "source_characters": 15524,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q055_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:40:15.101372+00:00"
+        },
+        {
+          "agent": "/root/q055_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:45:13.017675+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "8faa3c5da015a7662993d841886cbfd2ecb43b2bbbe0c019bc393335f013c96c",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "22b1d35e6ee16e33d98bb850ac291aea9d09168698fbd7d03c2847486b71bec6",
+      "repair_record": "translations/work/Q20261114-arc07_ch055-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch055-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch055-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
+    },
+    {
+      "identity": "arc07_ch055b",
+      "route": "repair",
+      "run": "translations/work/Q20261114-arc07_ch055b-repair",
+      "source": "raws_jp/arc_7/arc07_ch055b_jp.md",
+      "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
+      "baseline_final": "final_chapters/arc_7/arc07_ch055b_final.md",
+      "baseline_sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1",
+      "source_characters": 16718,
+      "state": "saved-repair-applied",
+      "workers": [
+        {
+          "agent": "/root/q055b_repairer",
+          "role": "source-repairer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repairer-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:47:57.907187+00:00"
+        },
+        {
+          "agent": "/root/q055b_review",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; explicitly configured gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T19:53:19.779975+00:00"
+        }
+      ],
+      "unresolved": 0,
+      "usage": {
+        "tokens": null,
+        "allowance_before": null,
+        "allowance_after": null
+      },
+      "stage1_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0",
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0",
+      "repair_record": "translations/work/Q20261114-arc07_ch055b-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261114-arc07_ch055b-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261114-arc07_ch055b-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
     }
   ],
   "next_actions": [
-    "Remain stopped at the user-authorized chapter 050 checkpoint until explicit resume.",
-    "On later resume, next main wave is 051/052/053; remaining variants 054B and 055B must be preserved.",
-    "Never accept rejected 009/019/042 repair runs. No extras or dialogue maps."
+    "Arc 7 main-identity quality rollout is complete: 116/116. No remaining authorized translation dispatches.",
+    "Preserve rejected repair evidence for 009/019/042; never accept those rejected candidates. Extras and dialogue maps remain excluded."
   ],
   "resource_policy": "User manages monetary allowance and will warn when nearing session limit. Record actual available telemetry, but do not make dollar figures the durable rollout plan or assume automatic resets.",
   "completed_unique_chapters": [
@@ -5290,6 +5618,13 @@
     "arc07_ch048",
     "arc07_ch049",
     "arc07_ch050",
+    "arc07_ch051",
+    "arc07_ch052",
+    "arc07_ch053",
+    "arc07_ch054",
+    "arc07_ch054b",
+    "arc07_ch055",
+    "arc07_ch055b",
     "arc07_ch056",
     "arc07_ch056b",
     "arc07_ch057",
@@ -5359,16 +5694,16 @@
       "source_and_frozen_reference_provenance_reused_without_modification": true
     }
   ],
-  "session_instruction": "User: Resume, next checkpoint is 50. All main identities through 050 are now improved with independent complete-source reviews and checked acceptance. Stop here until explicit resume.",
+  "session_instruction": "User: Read handoff and resume plan. Completed all seven remaining main identities including 054B/055B, with separate fresh complete-source reviews and checked saved-repair acceptance.",
   "completion_counts": {
     "production_accepted_fresh_sources": 6,
-    "saved_source_repairs": 103,
-    "unique_sources_improved": 109,
-    "remaining_main_identities": 7
+    "saved_source_repairs": 110,
+    "unique_sources_improved": 116,
+    "remaining_main_identities": 0
   },
   "active_workers": [],
   "unresolved_material_issues": 0,
-  "background_dispatch_note": "No active workers. Final authorized wave 049/050 accepted after independent complete-source reviews; no 051 or later work started.",
+  "background_dispatch_note": "No active workers. All seven resumed identities applied; full 116-identity raw/final/backup/mechanical/publication validation passed.",
   "finish_line": {
     "rounded_percent": 70,
     "target_completed_identities": 81,
@@ -5388,14 +5723,6 @@
       "arc07_ch021"
     ],
     "superseded_by_user_stop": true
-  },
-  "stop_request": {
-    "requested_utc": "2026-11-14T06:25:36.745146+00:00",
-    "scope_extended_through": "arc07_ch050",
-    "target_completed_identities": 109,
-    "reason": "User: Resume, next checkpoint is 50.",
-    "actual_completed_identities": 109,
-    "stopped_utc": "2026-11-14T06:40:06.477309+00:00"
   },
   "resource_warning": "Prior warning was lifted by user resume; user will provide any new warning. No automatic resets.",
   "prior_stop_checkpoints": [
@@ -5424,6 +5751,85 @@
       "actual_completed_identities": 104,
       "stopped_utc": "2026-11-14T06:20:58.803669+00:00",
       "reason": "Reached user-authorized chapter 045 stopping point."
+    },
+    {
+      "requested_utc": "2026-11-14T06:25:36.745146+00:00",
+      "scope_extended_through": "arc07_ch050",
+      "target_completed_identities": 109,
+      "reason": "User: Resume, next checkpoint is 50.",
+      "actual_completed_identities": 109,
+      "stopped_utc": "2026-11-14T06:40:06.477309+00:00"
     }
-  ]
+  ],
+  "completed_utc": "2026-11-14T19:56:31.019819+00:00",
+  "latest_resume_summary": {
+    "requested": "Read handoff and resume plan",
+    "verified_base_branch": "main",
+    "verified_base_commit": "46e0b71",
+    "starting_improved": 109,
+    "ending_improved": 116,
+    "saved_repairs_applied": [
+      {
+        "identity": "arc07_ch051",
+        "repairer_findings": 17,
+        "independent_review_findings": 0,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch051-repair",
+        "output_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5"
+      },
+      {
+        "identity": "arc07_ch052",
+        "repairer_findings": 9,
+        "independent_review_findings": 0,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch052-repair",
+        "output_sha256": "234d5267dea3109a52dd797e62a8afac21c34cfa608a3331dfd17a93df862397"
+      },
+      {
+        "identity": "arc07_ch053",
+        "repairer_findings": 11,
+        "independent_review_findings": 2,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch053-repair",
+        "output_sha256": "9e8b8e26d45b11c7e9e4365b63f5e30fe349dac086da94a020b85ec9fc7d50bd"
+      },
+      {
+        "identity": "arc07_ch054",
+        "repairer_findings": 50,
+        "independent_review_findings": 0,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch054-repair",
+        "output_sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2"
+      },
+      {
+        "identity": "arc07_ch054b",
+        "repairer_findings": 21,
+        "independent_review_findings": 4,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch054b-repair",
+        "output_sha256": "41e5681fcc9c7570d53e28d35c4aa3e07c687093b5031efeaa66411fca8b6dce"
+      },
+      {
+        "identity": "arc07_ch055",
+        "repairer_findings": 40,
+        "independent_review_findings": 3,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch055-repair",
+        "output_sha256": "22b1d35e6ee16e33d98bb850ac291aea9d09168698fbd7d03c2847486b71bec6"
+      },
+      {
+        "identity": "arc07_ch055b",
+        "repairer_findings": 17,
+        "independent_review_findings": 0,
+        "unresolved": 0,
+        "run": "translations/work/Q20261114-arc07_ch055b-repair",
+        "output_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0"
+      }
+    ],
+    "reference_proposals_pending": 0,
+    "frozen_packets_changed": false,
+    "candidates_changed_during_reference_reconciliation": false,
+    "tool_code_changed": false,
+    "unavailable_telemetry": null
+  }
 }

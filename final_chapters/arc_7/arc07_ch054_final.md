@@ -1,4 +1,4 @@
-# Chapter 54 — The Utopia of Chaosflame
+# Chapter 54 — The Utopia of Chaos Flame
 
 “Ugh, ugh, auh… hk.”
 
@@ -6,9 +6,9 @@
 
 Sniffling noisily, Subaru couldn’t stop sobbing. With Subaru still plastered to his back, Olbart shrugged his shoulders and idly scratched his cheek with a finger.
 
-—It had been a staggering, harrowing experience.
+—It had been a staggering, staggering experience.
 
-The ten seconds of despair that had befallen Subaru, and the eleventh second onward that lay beyond overcoming them—just how many “deaths” had he tasted before finally arriving there?
+The ten seconds of despair that had befallen Subaru, and the eleventh second onward that lay beyond overcoming them—just how many *deaths* had he tasted before finally arriving there?
 
 It felt like a miracle that he hadn’t despaired, had his heart shattered, and had his worn-down soul vanish altogether.
 
@@ -44,7 +44,7 @@ Hearing Subaru’s halting words of thanks, tears welled up in Louis’s big, ro
 
 Streaming down Louis’s cheeks in great fat drops, her tears fell with a momentum as though she didn’t know how to stop them.
 
-“Louis, you’re—you’re crying, so…”
+“Louis, you’re crying, you’re crying, so…”
 
 “Uuh, uuh!”
 
@@ -106,9 +106,9 @@ Remaining squarely seated on the roof, he scratched the inside of his ear with h
 
 “Ugh… B-but that was…”
 
-“Now, now, you’re better off leaving it at that, squirt. —After all, if we make it so anything goes, the one who comes out furthest ahead is me. Kakakakka!”
+“Now, now, you’d do well to hear me out, squirt. —After all, if we make it so anything goes, the one who comes out furthest ahead is me. Ka-ka-kakka!”
 
-At Olbart throwing his head back in a roaring laugh, Subaru bit his tongue.
+At Olbart throwing his head back in a roaring laugh, Subaru faltered.
 
 In fact, what Olbart said was right. If they raised an objection to Olbart’s abuse of the rules here, and as a result it turned into a no-holds-barred situation ignoring the rules altogether, there would probably be no way anywhere to overcome the *shinobi* Olbart.
 
@@ -118,7 +118,7 @@ Olbart had numerous hidden techniques up his sleeve, and didn’t hesitate to dr
 
 “zat right? In that case, you definitely oughta kill that guy off. Sounds like a nasty piece of work, and a royal pain in the neck to boot.”
 
-“Then to be consistent, Elder Olbart ought to agree with the idea of my putting an end to your breathing right here and now.”
+“Then to be consistent, Elder Olbart ought to agree with the idea of my finishing you off right here and now.”
 
 “Whoa, whoa, you sure hate my guts. Well, only natural, I s’pose.”
 
@@ -142,7 +142,7 @@ Nonchalantly, Olbart said something utterly chilling.
 
 At the same time, Subaru praised himself for having walked a truly perilous, razor-thin tightrope.
 
-Even if Yorna had defeated Olbart, if Olbart had died, the “infantilization” on Subaru and the others would never have been undone. He would have stayed in the state of “Nachuki Shubaru” forever.
+Even if Yorna had defeated Olbart, if Olbart had died, the *infantilization* on Subaru and the others would never have been undone. He would have stayed in the state of “Nachuki Shubaru” forever.
 
 Merely thinking about something like that sent a shiver down his spine.
 
@@ -152,7 +152,7 @@ Placing the *kiseru* pipe between her lips and drawing purple smoke into her lun
 
 When asking for her cooperation, Subaru had conveyed as honest information as possible while leaving out the complicated circumstances. Included among what he had left out was the fact that Subaru had shrunk due to the influence of Olbart’s technique.
 
-Once the “infantilization” was undone by Olbart’s hand, Subaru would return to his original body.
+Once the *infantilization* was undone by Olbart’s hand, Subaru would return to his original body.
 
 When that happened, he intended to apologize with everything he had and ask Yorna to forgive him. —Surely that wouldn’t cause all of her goodwill toward him to flip completely upside down, he thought.
 
@@ -178,7 +178,7 @@ At the sharpness of that gaze, Olbart tilted his head with a “What’s up?”
 
 “There is no asking what is the matter. I had Tanza deliver word for the envoys to come to the castle. —Where has that Tanza gone?”
 
-With a sharp *hiss*, the air rapidly chilled to the core, enough to make one’s throat seize up.
+The air rapidly chilled to the core, enough to draw a sharp gasp.
 
 Yorna’s anger always bared itself whenever harm was inflicted upon the residents of the city or upon children. All the more so when it came to Tanza, who fulfilled both conditions of being a resident of the city and a child.
 
@@ -206,7 +206,7 @@ In the end, it meant that from the very moment they ran into her, they had been 
 
 The more he touched upon Yorna’s character, the more the question sprouted inside Subaru of whether they really ought to drag her into the great war of the Vollachian Empire.
 
-It was the exact same with the feelings of the people living in Chaosflame—the people called the horned races—who had blocked Subaru and the others’ path along the way.
+It was the exact same with the feelings of the people living in Chaos Flame—the people called the horned races—who had blocked Subaru and the others’ path along the way.
 
 Having gone through painful experiences and been ostracized, they wanted to protect the peaceful home they had finally found.
 
@@ -254,19 +254,19 @@ So he answered.
 
 —Slightly before Olbart spilled the truth under Yorna’s questioning.
 
-The place was a single inn located within the Demon City of Chaosflame.
+The place was a single inn located within the Demon City of Chaos Flame.
 
 An ordinary inn, neither particularly large nor lavishly adorned. —Yet in truth, the building’s walls and interior were constructed sturdily enough that under normal circumstances, not even sound could pass through them.
 
-In Chaosflame, that place—whose atmosphere differed almost uniquely from the rest of the city—was a lodging facility for dignitaries prepared against the remotest of emergencies.
+In Chaos Flame, that place—whose atmosphere differed almost uniquely from the rest of the city—was a lodging facility for dignitaries prepared against the remotest of emergencies.
 
 Due to its interior layout, the room serving as the stage had had its dividing walls removed, joining three rooms together into a single spacious chamber. Even so, among those who used this inn, only a tiny handful of figures of high standing ever lodged in this spacious room.
 
 Neither high-class furnishings, nor artworks to delight the eye, nor fine wines to soothe the tongue were prepared here, because the majority of those who used it were pragmatists.
 
-In that sense as well, the nature of this inn occupied a foreign position within Chaosflame.
+In that sense as well, the nature of this inn occupied a foreign position within Chaos Flame.
 
-Called a lawless zone, the Demon City stood as a symbol of “freedom.” Contrary to that chaotic state of being, beneath Yorna, the ruler of the Demon City, the residents of Chaosflame were surprisingly unified in will.
+Called a lawless zone, the Demon City stood as a symbol of *freedom*. Contrary to that chaotic state of being, beneath Yorna, the ruler of the Demon City, the residents of Chaos Flame were surprisingly unified in will.
 
 Among people who held up a sort of shared illusion, a spirit of showing no mercy to outside enemies while extending compassion toward internal troubles breathed strong, and for that very reason, preparations like this inn were unnecessary to them.
 
@@ -298,11 +298,11 @@ He held nothing in his thrust-out hand, yet he had no need for weapons. Every ma
 
 His declaration that he would leave not even their bones behind was no mere threat, but simple fact.
 
-—Because that was the true worth of the “Insect Cage General,” Cufman Iluluks.
+—Because that was the true worth of the Battle Insect General, Cufman Iluluks.
 
 “Hey, Abel-chan, are you serious?”
 
-Before Cufman’s fighting spirit, the one who let out a voice taut with heavy vigilance was the masked boy, Al. Carrying an unwieldy *qinglongdao* on his back, at the boy’s words, Abel flicked his gaze toward him,
+Before Cufman’s fighting spirit, the one who let out a voice taut with heavy vigilance was the masked boy, Al. The boy carried a broadsword he could not wield on his back. At his words, Abel flicked his gaze toward him,
 
 “How many times must you ask that before your resolve is settled?”
 
@@ -352,13 +352,13 @@ In any case, both Al and Medium were malfunctioning.
 
 His eyes bloodshot, the anger of Cufman, who held deep loyalty toward the Emperor, neared its limit.
 
-Unwittingly brushing against the truth of Abel’s identity, Cufman fell half a step short of the reality. Such was the strength of the “recognition inhibition” effect of the *oni mask* obtained at the Shudraq settlement.
+Unwittingly brushing against the truth of Abel’s identity, Cufman fell half a step short of the reality. Such was the strength of the *recognition inhibition* effect of the *oni mask* obtained at the Shudraq settlement.
 
 Aside from those to whom the wearer intended to reveal their identity, and those who held firm proof of the wearer’s identity, virtually no one could overcome the effect of this mask.
 
 In other words—,
 
-“I can play along with this farce of yours with children in tow no longer! Regardless of yesterday’s decree…”
+“I can play along with this farce of yours with children in tow no longer! Regardless of what happened yesterday…”
 
 “—Calm yourself, Cufman Iluluks.”
 
@@ -368,7 +368,7 @@ Widening his eyes, Cufman turned around to find, at the back of the room, the fi
 
 Black hair and dark eyes; his dignified, extraordinarily well-featured countenance was so piercingly clear that he seemed to see through all things, unwavering even before uninvited guests.
 
-So much so that even Abel was impressed that the other man’s was quite a well-made “mask” in its own right.
+So much so that even Abel was impressed that the other man’s was quite a well-made *mask* in its own right.
 
 Paying no mind to Abel’s admiration, the handsome man in the back looked over Abel and his two companions in turn,
 
@@ -400,9 +400,9 @@ On that point, the current engagement worked in Abel’s group’s favor. After 
 
 Giving a snort, Abel touched the chin of his *oni mask* as he glared at the other man—the figure whom Subaru called the fake Emperor and whose true identity was already known to them: Chisha Gold disguised as Vincent.
 
-Right beside Abel, the complicated, sour faces Al and Medium were making were likely proof that to the two of them, who stood outside the effect of the “recognition inhibition,” this conversation with Vincent sounded like an exchange between two identical voices.
+Right beside Abel, the complicated, sour faces Al and Medium were making were likely proof that to the two of them, who stood outside the effect of the *recognition inhibition*, this conversation with Vincent sounded like an exchange between two identical voices.
 
-The disguise of Chisha, the “White Spider,” was flawless.
+The disguise of Chisha, the White Spider, was flawless.
 
 That voice, that bearing—if made to act as Vincent Vollachia’s body double, there was surely no second person in this world who could pull it off as masterfully as Chisha Gold.
 
@@ -456,9 +456,9 @@ Yet if one asked whether that gave Tanza the despair of having been abandoned, t
 
 Dwelling within Tanza’s round eyes was likely the exact same light, the exact same flame of resolve, that had dwelled there when she first decided to take on this battle, this defiance.
 
-Even Abel could easily imagine that as one of the horned races, Tanza’s life had been neither smooth nor bright. All the more so as a deerkin of Chaosflame—the very race that had been the root cause of the rebellion Yorna Mishigure had raised in the past.
+Even Abel could easily imagine that as one of the horned races, Tanza’s life had been neither smooth nor bright. All the more so as a deerkin of Chaos Flame—the very race that had been the root cause of the rebellion Yorna Mishigure had raised in the past.
 
-Indeed, it would be no wonder if Tanza herself had a connection to that victim.
+Perhaps it would be no wonder if Tanza herself had a connection to that victim.
 
 “Vincent-sama, I have caused you great trouble. However, everything regarding this matter was orchestrated by me alone, while keeping silent to my mistress, Yorna-sama.”
 
@@ -482,19 +482,19 @@ All of it was—,
 
 “Ah…”
 
-“Please, I earnestly beg this of you. Please… hk.”
+“Please, please, I beg of you. Please… hk.”
 
 Making her small voice tremble, Tanza pleaded thus, and Medium’s eyes went wide at her words.
 
 To Al and Medium, the motive Tanza harbored seemed somewhat unexpected. Broadly speaking, maintaining the position of the horned races had been the objective of the residents who had attacked them along the way.
 
-That if they lost Yorna Mishigure’s protection, they would lose their peaceful home of the Demon City of Chaosflame, and harsh days like wandering endlessly through the wilderness would begin anew. Out of fear of that.
+That if they lost Yorna Mishigure’s protection, they would lose their peaceful home of the Demon City of Chaos Flame, and harsh days like wandering endlessly through the wilderness would begin anew. Out of fear of that.
 
 To no small degree, what the residents of the Demon City harbored was likely that same emotion.
 
 Yet on the other hand, that the emotion harbored by the majority of the Demon City’s residents leaned closer to Tanza’s was well within the scope of Abel’s imagination.
 
-What had convinced him of that was the existence of the Soul Marriage technique permeating the people of the city.
+What had convinced him of that was the existence of the *Soul Marriage Art* permeating the people of the city.
 
 That was a secret art that could not be established through one-sided feelings alone.
 
@@ -520,13 +520,13 @@ And speaking solely with regard to the true nature of the Demon City, Tanza coul
 
 “No.”
 
-Shaking her head side to side, Tanza denied Abel’s suspicion. However, stopping her head facing straight ahead, Tanza wore a terribly fleeting expression and looked down,
+Shaking her head side to side, Tanza denied Abel’s suspicion. However, stopping her head facing straight ahead, Tanza wore a terribly fragile expression and looked down,
 
 “However, I can tell. —Because seeing Yorna-sama wear a face so very much like a maiden’s was something I had witnessed for the very first time.”
 
 “A maiden’s face, is it.”
 
-“Yorna-sama answers the affection directed toward her. Yet for that personage to yearn for someone so deeply of her own accord… So long as the answer to that lies within that letter—”
+“Yorna-sama answers the affection directed toward her. Yet for that personage to yearn for someone so deeply of her own accord… Since the answer to that lies within that letter—”
 
 “You judged that Yorna Mishigure would not refuse. Therefore,”
 
@@ -540,7 +540,7 @@ Yet Tanza was trying to take responsibility for even the portion Olbart had been
 
 That was simply far too—,
 
-“—How admirable.”
+“—How beautiful.”
 
 A voiceless sound took shape solely within his mouth where no one could hear it.
 
@@ -582,7 +582,7 @@ In view of that, the existence called Tanza was an unwieldy poison as well. Howe
 
 Judging thus, Abel fixed his gaze on Tanza seated on the floor,
 
-“I have no intention of taking your life. However, I will have you withdraw the orders you issued to your brethren.”
+“I have no intention of taking your life. However, I will have you withdraw the orders you issued to your kin.”
 
 “…Then what of my request from a moment ago?”
 
@@ -592,7 +592,7 @@ Judging thus, Abel fixed his gaze on Tanza seated on the floor,
 
 At Abel stating that so unequivocally, Tanza’s throat seized up.
 
-From her perspective, it was a prophecy that the very situation she had wanted to stop even at the cost of her own life was going to happen. However, Tanza was laboring under a misconception. And a desperate misconception at that.
+From her perspective, it was a prophecy that the very situation she had wanted to stop even at the cost of her own life was going to happen. However, Tanza was laboring under a misconception. And a disastrous misconception at that.
 
 Because—,
 
@@ -670,7 +670,7 @@ Unable to hear what answer lay beyond that, Tanza blinked her round eyes. To Tan
 
 “B-but I…”
 
-“You lost. However, that means you defied your fate and challenged it. —I too wish to be thus.”
+“You lost. However, that means you took up the challenge. —I too wish to be thus.”
 
 “————”
 
@@ -700,7 +700,7 @@ At her vehemence, Abel closed one eye, tracing a finger across the forehead of h
 
 “Guh…”
 
-“Should you prove unusable, I shall have no choice but to mercilessly leave you behind. Even if you are Priscilla’s clown, do not think that serves as an indulgence. Bear that well in mind.”
+“Should you prove unusable, I shall have no choice but to mercilessly leave you behind. Even if you are Priscilla’s clown, do not think that excuses you. Bear that well in mind.”
 
 “I-I know… It ain’t like I wanna stay in a state like this forever either.”
 
@@ -714,7 +714,7 @@ There was no strength in the voice he talked back with, and Al’s fear had not 
 
 “Y-yeah…”
 
-“—. In any event, those two will surely stick to the policy of searching for Olbart as well. In that case, we should find them in the course of searching for Olbart. Now that we have a lead on the ‘abyss with a fine view.’”
+“—. In any event, those two will surely stick to the policy of searching for Olbart as well. In that case, we should find them in the course of searching for Olbart. Provided we can find a lead on the *abyss with a fine view*.”
 
 Folding his arms, Abel murmured that, and Medium widened her eyes with an “Eh?”
 
@@ -786,7 +786,7 @@ Glancing sideways at Medium’s surprise, Abel casually brushed Al’s grabbing 
 
 “My thoughts have nothing to do with Medium’s misplaced suspicions. It is simply something necessary.”
 
-“Necessary!? What is! Why only bro… when me and Miss Medium get turned back!?”
+“Necessary!? What is! Why only bro… what about me and Miss Medium!?”
 
 “Because the two of you do not meet the conditions. You have only one arm, and Medium’s hair and eye colors do not match.”
 
@@ -810,9 +810,9 @@ Rather than the castle itself, it was a gesture meant to glare at something far 
 
 “————”
 
-Still sitting cross-legged, Olbart folded his short arms and answered nonchalantly. Hearing that astonishing answer of his, Subaru was utterly dumbfounded.
+Still sitting cross-legged, Olbart folded his short arms and answered nonchalantly. Hearing that astonishing answer of his, Subaru was utterly exasperated.
 
-He wasn’t dumbfounded because it had been completely outside his imagination.
+He wasn’t exasperated because it had been completely outside his imagination.
 
 “I figured if she wasn’t at the castle, maybe she was at our inn…”
 
@@ -820,7 +820,7 @@ He wasn’t dumbfounded because it had been completely outside his imagination.
 
 “That really gives me the creeps, so quit it already…”
 
-It was probably Olbart’s brand of joke, yet not a single one of his jokes was funny. As ever, the man himself looked to be in high spirits with a “Kakakakka!”, which was probably his secret to a long life.
+It was probably Olbart’s brand of joke, yet not a single one of his jokes was funny. As ever, the man himself looked to be in high spirits with a “Ka-ka-kakka!”, which was probably his secret to a long life.
 
 Not caring about others, not building up stress, and laughing often. Truly a fine role model.
 
@@ -830,7 +830,7 @@ Not caring about others, not building up stress, and laughing often. Truly a fin
 
 “Something like the more hated someone is, the longer they live…”
 
-“Kakakakka! Can’t argue with that one. Ow.”
+“Ka-ka-kakka! Can’t argue with that one. Ow.”
 
 “Ah-uh!”
 
@@ -916,9 +916,9 @@ With that settled, right as Subaru moved to head down from the castle together w
 
 “Whoa, wait, wait, squirt. Ain’t you gonna turn back to normal first? Or have you taken a liking to the current you instead? Not that I mind either way, though.”
 
-“Ah, sorry, no, no. I’ll turn back, I’ll turn back, please turn me back. Well, I’ve gotten pretty used to this state too, buuut it’d cause trouble with clothes and stuff.”
+“Ah, sorry, no, no. I’ll turn back, I’ll turn back, I will. Well, I’ve gotten pretty used to this state too, buuut it’d cause trouble with clothes and stuff.”
 
-“Kakakakka! What a gutsy thing to worry about.”
+“Ka-ka-kakka! What a gutsy thing to worry about.”
 
 Called back by Olbart from behind, Subaru stepped across the roof tiles and turned around.
 
@@ -964,11 +964,11 @@ Sent off by Yorna’s faint wry smile and Louis’s earnest face, Subaru walked 
 
 Giving a brief reply to Subaru’s timid question, Olbart’s outstretched hand gently touched around the pit of Subaru’s stomach.
 
-According to Abel’s conjecture, Olbart’s “infantilization” technique interfered with one’s Od, which meant the Od might be located right around the heart.
+According to Abel’s conjecture, Olbart’s *infantilization* technique interfered with one’s Od, which meant the Od might be located right around the heart.
 
 At the same time, the memory came back to him that yesterday, when fleeing from the castle keep right beneath their feet, he really had taken a painless blow from Olbart.
 
-With that as the trigger, his Od had been interfered with, and Subaru’s “infantilization” had occurred.
+With that as the trigger, his Od had been interfered with, and Subaru’s *infantilization* had occurred.
 
 It had probably only been a few hours since his body shrank, yet it felt like the greatest predicament he had faced since coming to the Empire. Though in the first place, it had been nothing *but* predicaments in the Empire.
 
@@ -978,9 +978,9 @@ Even without limiting it to the Empire, those ten seconds of despair had been on
 
 Suddenly, he remembered what he had been trying not to think about.
 
-Those ten seconds of despair—that endless repetition of death and resumption that had felt like an inescapable hell—had been something distinctly different from the “Return by Death” Subaru knew.
+Those ten seconds of despair—that endless repetition of death and resumption that had felt like an inescapable hell—had been something distinctly different from the *Return by Death* Subaru knew.
 
-What on earth had brought that about, and what had happened to the Authority of Return by Death dwelling within Subaru—,
+What on earth had brought that about, and what had happened to the Authority of *Return by Death* dwelling within Subaru—,
 
 *“—Found you.”*
 
@@ -1056,7 +1056,7 @@ And then—,
 
 —I love you. I love you. I love you. I love you. I love you.
 
-—I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.
+—I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you.
 
 It was a curse-like affection that transcended every dimension, painting over the existence called Natsuki Subaru and refusing ever to let go.
 
@@ -1064,7 +1064,7 @@ He had known a loveless, hellish world.
 
 Natsuki Subaru had learned that even so, he had been loved.
 
-Yet at the exact same time, he ought to have known that not all “love” is something to be affirmed.
+Yet at the exact same time, he ought to have known that not all *love* is something to be affirmed.
 
 Precisely because he had remained ignorant of that, there was a price to pay.
 
@@ -1084,6 +1084,6 @@ Subaru did not know. He did not know anything at all.
 
 If there was just one thing that could be said in a situation where no one knew anything:
 
-The utopia of those who had been ostracized, the Demon City of Chaosflame.
+The utopia of those who had been ostracized, the Demon City of Chaos Flame.
 
-—The collapse of that utopia had been brought about by the karma of none other than Natsuki Subaru.
+—The collapse of that utopia would be brought about by the karma of none other than Natsuki Subaru.

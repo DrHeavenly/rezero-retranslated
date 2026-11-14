@@ -1,0 +1,1099 @@
+{
+  "schema": 1,
+  "worker": "q054b_repairer",
+  "agent_identity": "/root/q054b_repairer",
+  "role": "source_repairer",
+  "completed_utc": "2026-11-14T19:43:55.382013+00:00",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "configuration_evidence": "Parent dispatch explicitly states this configuration.",
+    "observed_runtime_model": null,
+    "observed_runtime_reasoning_effort": null
+  },
+  "telemetry": {
+    "token_usage": null,
+    "elapsed_runtime_seconds": null,
+    "runtime_model": null,
+    "runtime_reasoning_effort": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+    "sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+    "sha256": "a680601ae477fff1874b5ad6ac0008ea0801ea660ae94493bb480c16c0ce33ca",
+    "immutable_original_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+    "sha256": "e30253dc5e86d6c0732bb8e1001d81dd411840505b0d0910cc8214ae39f6bd50"
+  },
+  "frozen": {
+    "run": {
+      "path": "translations/work/Q20261114-arc07_ch054b-repair/run.json",
+      "sha256": "10de5c27abdaf0be240c2a9ee1e28e5781c1df60623d840b23efe1d5fff470e7"
+    },
+    "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
+    "reference": {
+      "path": "translations/work/Q20261114-arc07_ch054b-repair/references.md",
+      "sha256": "637aca7fe77f61d2e0b2b771b6c8be15dff930c5f592849a5af3ce918e5abe3f",
+      "matches_run": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "verification": "Recorded from run.json only; not opened under repairer read scope."
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run": true
+      }
+    }
+  },
+  "coverage": {
+    "order": "Complete English input read first, followed by complete Japanese source comparison; changed passages rechecked against Japanese after candidate normalization/synchronization.",
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          370
+        ],
+        [
+          371,
+          559
+        ]
+      ],
+      "total_lines": 559,
+      "nonblank_blocks": 280,
+      "heading_count": 1,
+      "body_paragraphs_including_wordless_beats": 276,
+      "prose_or_voiced_dialogue_paragraphs": 273,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        55,
+        439,
+        513
+      ],
+      "wordless_beats": 3,
+      "wordless_beat_lines": [
+        115,
+        289,
+        383
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+      "line_ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          380
+        ],
+        [
+          381,
+          559
+        ]
+      ],
+      "total_lines": 559,
+      "nonblank_blocks": 280,
+      "heading_count": 1,
+      "body_paragraphs_including_wordless_beats": 276,
+      "prose_or_voiced_dialogue_paragraphs": 273,
+      "scene_dividers": 3,
+      "scene_divider_lines": [
+        55,
+        439,
+        513
+      ],
+      "wordless_beats": 3,
+      "wordless_beat_lines": [
+        115,
+        289,
+        383
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4
+      ],
+      "voiced_glottal_beat_lines": [
+        205,
+        529
+      ],
+      "complete_source_comparison": true
+    },
+    "output": {
+      "total_lines": 559,
+      "nonblank_blocks": 280,
+      "body_paragraphs_including_wordless_beats": 276,
+      "prose_or_voiced_dialogue_paragraphs": 273,
+      "scene_dividers": 3,
+      "wordless_beats": 3,
+      "source_block_positions_match": true
+    },
+    "changed_passages_rechecked": {
+      "line_ranges": [
+        [
+          53,
+          53
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          215,
+          215
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          341,
+          341
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          491,
+          491
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          541,
+          541
+        ],
+        [
+          553,
+          553
+        ],
+        [
+          557,
+          557
+        ]
+      ],
+      "changed_body_paragraphs": 26,
+      "candidate_bytes_final_at_recheck": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q054b-R001",
+      "before": "walled city",
+      "after": "fortified city",
+      "reason": "Apply the frozen glossary/arc_7.md:37 rendering of 城郭都市グァラル; preserve the distinct B-variant chapter identity.",
+      "resolution": "corrected",
+      "occurrence_count": 7,
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            53,
+            53
+          ],
+          [
+            57,
+            57
+          ],
+          [
+            109,
+            109
+          ],
+          [
+            141,
+            141
+          ],
+          [
+            159,
+            159
+          ],
+          [
+            395,
+            395
+          ],
+          [
+            519,
+            519
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            53,
+            53
+          ],
+          [
+            57,
+            57
+          ],
+          [
+            109,
+            109
+          ],
+          [
+            141,
+            141
+          ],
+          [
+            159,
+            159
+          ],
+          [
+            395,
+            395
+          ],
+          [
+            519,
+            519
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            53,
+            53
+          ],
+          [
+            57,
+            57
+          ],
+          [
+            109,
+            109
+          ],
+          [
+            141,
+            141
+          ],
+          [
+            159,
+            159
+          ],
+          [
+            395,
+            395
+          ],
+          [
+            519,
+            519
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R002",
+      "before": "You revile me as cowardly, then?",
+      "after": "You revile me as underhanded, then?",
+      "reason": "卑怯 responds to Rem calling the argument unfair (ズルい); cowardice incorrectly turns the accusation into fearfulness.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            79,
+            85
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            85,
+            85
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            85,
+            85
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R003",
+      "before": "I was simply amazed at what a fearless girl you are, talking to Miss Priscilla like that.",
+      "after": "I was simply shaking my head at what a fearless girl you are, talking to Miss Priscilla like that.",
+      "reason": "呆れてただけだ conveys exasperated disbelief, rather than an admiring or neutral sense of amazement.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            131,
+            131
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            131,
+            131
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            131,
+            131
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R004",
+      "before": "the “duel” over the handling of the mansion",
+      "after": "the *duel* over the handling of the mansion",
+      "reason": "Render conceptual source brackets 『決闘』 in italics under the frozen output profile.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            121,
+            121
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            121,
+            121
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            121,
+            121
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R005",
+      "before": "one of the “Nine Divine Generals.”",
+      "after": "one of the Nine Divine Generals.",
+      "reason": "The supplied group title 九神将 takes roman Title Case rather than quotation marks.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            215,
+            215
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            215,
+            215
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            215,
+            215
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R006",
+      "before": "an amateur even at being “herself.”",
+      "after": "an amateur even at being *herself*.",
+      "reason": "Preserve the conceptual emphasis of 『自分』 through italics, as the frozen output profile requires.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            229,
+            229
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            229,
+            229
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            229,
+            229
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R007",
+      "before": "You are very kind, Schult-san.",
+      "after": "You are very kind, are you not, Schult-san?",
+      "reason": "Restore the sentence-final ね marker in amnesiac Rem’s dialogue using the scoped required tag device.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            265,
+            265
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            265,
+            265
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            265,
+            265
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R008",
+      "before": "That ‘General’ and the People of Shudraq",
+      "after": "That General and the People of Shudraq",
+      "reason": "General is the supplied rank title for 『将』 and should be roman Title Case rather than quoted.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            341,
+            341
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            341,
+            341
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            341,
+            341
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R009",
+      "before": "Drawing a faint breath, Rem waited",
+      "after": "With a faint catch of her breath, Rem waited",
+      "reason": "息を呑み means catching one’s breath in suspense; merely drawing breath loses the reaction to the anticipated answer.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            345,
+            345
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            345,
+            345
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            345,
+            345
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R010",
+      "before": "Priscilla narrowed her slit-like eyes,",
+      "after": "Priscilla narrowed her long, narrow eyes,",
+      "reason": "切れ長 describes the natural elongated shape of the eyes; slit-like adds a different appearance.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            347,
+            347
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            347,
+            347
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            347,
+            347
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R011",
+      "before": "the lost existence known as “Rem,”",
+      "after": "the lost existence known as *Rem*,",
+      "reason": "Retain the conceptual identity emphasis of 『レム』 with the required italics.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            395,
+            395
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            395,
+            395
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            395,
+            395
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R012",
+      "before": "“I will not do whatever you please, Priscilla-san.”",
+      "after": "“I will not let you do as you please with me, Priscilla-san, you know.”",
+      "reason": "私は、プリシラさんの自由にはなりません refuses being subject to Priscilla’s control. Clarify that agency and restore the marked よ tag under Rem’s scoped voice rule.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            431,
+            431
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            431,
+            431
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            431,
+            431
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R013",
+      "before": "our ‘vay-cay-shun’ is at an end.",
+      "after": "our *vay-cay-shun* is at an end.",
+      "reason": "Preserve the unfamiliar sounded-out borrowed word 『ばけえしょん』 while using the required conceptual italics.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            491,
+            491
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            491,
+            491
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            491,
+            491
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R014",
+      "before": "Rolling the name of the target city across her tongue, boiling fighting spirit heated the blood throughout her entire body.",
+      "after": "The name of the target city rolled across a tongue, and boiling fighting spirit heated the blood throughout the speaker’s entire body.",
+      "reason": "The Japanese leaves the aerial speaker unnamed and ungendered here. Remove the added feminine identification and the English dangling agency while retaining the tongue/blood imagery.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            521,
+            521
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            521,
+            521
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            521,
+            521
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R015",
+      "before": "The appeal rising up from beneath her feet was the anticipation for the hunt spilled by the one whose back she was borrowing.",
+      "after": "The appeal rising up from underfoot was the anticipation for the hunt spilled by the one lending its back.",
+      "reason": "Continue the source’s ungendered presentation of the unnamed figure rather than supplying feminine pronouns.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            533,
+            533
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            533,
+            533
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            533,
+            533
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R016",
+      "before": "the figure with her short arms folded",
+      "after": "the figure with short arms folded",
+      "reason": "The source still calls the person only 人影; remove an added gender cue before the naming at L555.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            535,
+            535
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            535,
+            535
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            535,
+            535
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R017",
+      "before": "The gorgeous attire wrapping her seemingly slender frame",
+      "after": "The gorgeous attire wrapping the seemingly slender frame",
+      "reason": "Keep the unnamed figure’s description ungendered, matching the source’s withholding.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            537,
+            537
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            537,
+            537
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            537,
+            537
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R018",
+      "before": "At a glance, some might even describe her as adorable. However, that would only last until they laid eyes upon the head of that figure, and the two black horns present there.",
+      "after": "At a glance, some might even describe the figure as adorable. However, that would only last until they laid eyes upon the head of that figure, and the two black horns present there.",
+      "reason": "Do not add a feminine pronoun to a source passage that still withholds the figure’s identity.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            539,
+            539
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            539,
+            539
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            539,
+            539
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R019",
+      "before": "those “black horns”",
+      "after": "those *black horns*",
+      "reason": "Preserve the emphasized conceptual 『黒角』 using italics under the output profile.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            541,
+            541
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            541,
+            541
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            541,
+            541
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R020",
+      "before": "a “Great Disaster” was nearly destroying a city",
+      "after": "the Great Disaster was nearly destroying a city",
+      "reason": "大災 is the named disaster, fixed as the Great Disaster in glossary/arc_7.md:9; use the proper term and its definite article.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            553,
+            553
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            553,
+            553
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            553,
+            553
+          ]
+        ]
+      }
+    },
+    {
+      "id": "Q054b-R021",
+      "before": "“Nine” of the “Nine Divine Generals,” the “Flying Dragon General” ordered to annihilate the city, declared:",
+      "after": "The Ninth of the Nine Divine Generals, the Flying Dragon General ordered to annihilate the city, declared:",
+      "reason": "『玖』 denotes the figure’s numbered place among the Nine Divine Generals; express the rank naturally as the Ninth and render supplied rank/group titles in roman Title Case.",
+      "resolution": "corrected",
+      "source": {
+        "path": "raws_jp/arc_7/arc07_ch054b_jp.md",
+        "line_ranges": [
+          [
+            557,
+            557
+          ]
+        ]
+      },
+      "input": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/draft.md",
+        "line_ranges": [
+          [
+            557,
+            557
+          ]
+        ]
+      },
+      "output": {
+        "path": "translations/work/Q20261114-arc07_ch054b-repair/repair-stage1.md",
+        "line_ranges": [
+          [
+            557,
+            557
+          ]
+        ]
+      }
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch054b-repair --normalize",
+      "candidate_selected": "reviewed.md",
+      "temporary_candidate_copied_from": "repair-stage1.md",
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_changed_bytes": false,
+      "normalized_bytes_synchronized_to": "repair-stage1.md",
+      "temporary_reviewed_removed": true
+    },
+    {
+      "kind": "hash_and_structure_verification",
+      "source_matches_frozen_hash": true,
+      "references_match_frozen_hash": true,
+      "read_profiles_match_frozen_hashes": true,
+      "draft_matches_initial_sha256": true,
+      "all_nonblank_source_block_positions_preserved": true,
+      "scene_divider_positions_preserved": true,
+      "wordless_beats_and_dash_counts_preserved": true
+    }
+  ],
+  "verification_scope": {
+    "performed": "Full English-first read and full bilingual source comparison by this repairer; localized source-supported corrections; exact normalized candidate rechecked at each changed paragraph; mechanical and structural verification.",
+    "limitations": [
+      "This completion reports the repairer’s work; the separate fresh reviewer has not reviewed this candidate yet.",
+      "The mechanical check does not measure semantic accuracy.",
+      "Runtime model, effort, token usage and elapsed-time telemetry are unavailable; configured model and effort are reported from the parent dispatch.",
+      "The frozen writer-profile hash is recorded from run.json; that profile was not opened under this role’s read scope."
+    ],
+    "targeted_reference_lookups": [],
+    "historical_or_evaluation_prose_consulted": false,
+    "subagents_used": false,
+    "accepted": false,
+    "committed": false
+  }
+}

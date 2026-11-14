@@ -4,9 +4,9 @@ A warm breeze bathed in sunlight softly stroked Subaru’s bangs.
 
 Feeling that ticklish sensation, Subaru took in the feel of the girl’s hand joined with his, and the breathing of the tall beauty standing behind him.
 
-The place was the very top of the Crimson Lapis Castle—higher still than the spacious room on the topmost floor, stepping upon the castle’s roof tiles at the “place closest to the sky” that commanded a sweeping view of Chaosflame.
+The place was the very top of the Crimson Lapis Castle—higher still than the spacious room on the topmost floor, stepping upon the castle’s roof tiles at the *place closest to the sky* that commanded a sweeping view of Chaos Flame.
 
-Right at the spot closest to the “abyss with a fine view” that Subaru had deduced.
+Right at the spot closest to the *abyss with a fine view* that Subaru had deduced.
 
 “Olbart-san, I seriously think you’ve got a rotten personality.”
 
@@ -22,7 +22,7 @@ And then—,
 
 “Yeah, that’s right, how your belly’s holding up. After all, winding up in this state right after waking up, you didn’t even have time to eat a meal, right? How your belly’s doing affects how both your head and your body work, y’know.”
 
-Saying that, Olbart set down the gourd and pulled another bundle from his robe. Before the slightly wary Subaru, Olbart let out a small “Kakaka” of a laugh and untied the bundle.
+Saying that, Olbart set down the gourd and pulled another bundle from his robe. Before the slightly wary Subaru, Olbart let out a small “Ka-ka-ka” of a laugh and untied the bundle.
 
 Wrapped inside that bundle were round, black objects about the size of golf balls.
 
@@ -46,7 +46,7 @@ Saying that, Olbart tossed the ration pill he had been rolling on his palm into 
 
 Then, opening his mouth to show that he had eaten it all up,
 
-“In the end, it means old habits die hard. This jumbled mess of food with everything crammed into it regardless of taste or looks is the finest feast there is for me. Doesn’t hearing that bring a tear to your eye? Guess not. Kakakakka!”
+“In the end, it means old habits die hard. This jumbled mess of food with everything crammed into it regardless of taste or looks is the finest feast there is for me. Doesn’t hearing that bring a tear to your eye? Guess not. Ka-ka-kakka!”
 
 As Olbart laughed and clacked his teeth, Subaru felt something eerie in that reaction.
 
@@ -88,7 +88,7 @@ Sensing the intent behind that gaze, Subaru nodded deeply.
 
 “Sorry, but I tattled on you. Going by your rules, Olbart-san, it’s not breaking the rules, right? Your side had people attack us, too.”
 
-“Kakakakka! What a cheeky squirt you are. Still, that’s the right answer. Since our side started it, I ain’t gonna do anything so unsightly as whine when you hit back. Even so…”
+“Ka-ka-kakka! What a cheeky squirt you are. Still, that’s the right answer. Since our side started it, I ain’t gonna do anything so unsightly as whine when you hit back. Even so…”
 
 “Even so?”
 
@@ -106,7 +106,7 @@ For instance—,
 
 “And with a smile and a loud voice, at that. That is how a little one ought to be. I would like Tanza to follow your example as well. In any event—”
 
-Her lips softening into a smile as she praised Subaru’s pluckiness, Yorna lowered the tone of her voice. As her eyes narrowed smoothly, the congenial atmosphere headed toward its end.
+Her lips softening into a smile as she praised Subaru’s boyish mischief, Yorna lowered the tone of her voice. As her eyes narrowed smoothly, the congenial atmosphere headed toward its end.
 
 Because—,
 
@@ -120,9 +120,9 @@ Feeling the prickling pressure of Yorna’s intimidation—the aftermath of what
 
 —Downstairs, having been spotted by Yorna right after entering the castle and having touched upon a side of Yorna’s character he hadn’t known yesterday, Subaru had once again taken a huge gamble.
 
-Regarding the situation they had been placed in, and the game of “hide-and-seek” taking place in Chaosflame, he had tattled to Yorna while holding back as little as possible.
+Regarding the situation they had been placed in, and the game of *hide-and-seek* taking place in Chaos Flame, he had tattled to Yorna while holding back as little as possible.
 
-Of course, he hadn’t touched upon Abel’s true identity, and he had kept it a secret that Subaru and the others had been “infantilized” at Olbart’s hands. What mattered was that Subaru and the others were playing “hide-and-seek” with Olbart, and that Tanza was cooperating with him.
+Of course, he hadn’t touched upon Abel’s true identity, and he had kept it a secret that Subaru and the others had been *infantilized* at Olbart’s hands. What mattered was that Subaru and the others were playing *hide-and-seek* with Olbart, and that Tanza was cooperating with him.
 
 In order to appeal to her as sincerely as possible and patiently dispel her doubts, Subaru had resolved to face her with everything he had and confessed the circumstances to Yorna.
 
@@ -144,13 +144,13 @@ At that reaction, Subaru told himself that this was a stroke of good fortune bro
 
 That they had parted ways with the scheming Abel.
 
-That they had managed to reach the Crimson Lapis Castle thanks to Ubilluk’s “advice.”
+That they had managed to reach the Crimson Lapis Castle thanks to Ubilluk’s *advice*.
 
 That they had been found directly by Yorna rather than by a lookout.
 
 That the one with him had been Louis rather than Al or Medium.
 
-And that Subaru, who was most strongly affected by the “infantilization,” had taken the gamble.
+And that Subaru, who was most strongly affected by the *infantilization*, had taken the gamble.
 
 The biggest reason Yorna had lent an ear to Subaru’s words was that she had accepted them as containing no lies—as the earnest plea of a child.
 
@@ -162,7 +162,7 @@ Though he had never imagined for a second that someone like that would be one of
 
 “Who on earth was it that said Yorna-san was out of her mind…?”
 
-In theory, it was probably because she didn’t approve at all of “survival of the fittest,” which was treated as common sense in Vollachia, that she was talked about that way.
+In theory, it was probably because she didn’t approve at all of *survival of the fittest*, which was treated as common sense in Vollachia, that she was talked about that way.
 
 At the very least, having been treated this kindly by her, Subaru had no option other than to think so.
 
@@ -190,9 +190,9 @@ Indeed, even Subaru, who wasn’t the one those words were directed at, held his
 
 Having silenced Olbart’s fast-talking mouth, Yorna brought the *kiseru* she had been toying with in her hand to her lips, slowly filling her lungs with purple smoke,
 
-“Unfortunately, I have no intention of hearing Tanza’s pleas or thoughts from any mouth other than that child’s own. Much less after they have been traced over by the tongue of the ‘Wicked Elder’—it would be unbearable to listen to.”
+“Unfortunately, I have no intention of hearing Tanza’s pleas or thoughts from any mouth other than that child’s own. Much less after they have been traced over by the tongue of the Wicked Elder—it would be unbearable to listen to.”
 
-“Kakaka, you sure hate my guts.”
+“Ka-ka-ka, you sure hate my guts.”
 
 “You have more than enough reason within yourself to know why, do you not?”
 
@@ -226,7 +226,7 @@ He could tell that the further into the second half of her words she went, the h
 
 Yet he could tell. Because Subaru had seen many people get truly angry.
 
-People who were truly angry staked their very lives on setting their emotions ablaze. So if you stood beside them, you could tell. That a very pure anger was right there.
+People who were truly angry put their whole lives into setting their emotions ablaze. So if you stood beside them, you could tell. That a very pure anger was right there.
 
 “Uuh…”
 
@@ -244,7 +244,7 @@ Still sitting on the roof, Olbart deftly kept one eye focused on Yorna while tur
 
 “H-how are you doing that…?”
 
-“Kakakakka! Body control is the most basic of basics for a *shinobi*. Right hand and left hand, right foot and left foot—if you can’t do different things with each of ‘em, you can’t cut it as a *shinobi*. So?”
+“Ka-ka-kakka! Body control is the most basic of basics for a *shinobi*. Right hand and left hand, right foot and left foot—if you can’t do different things with each of ‘em, you can’t cut it as a *shinobi*. So?”
 
 “Eh?”
 
@@ -268,17 +268,17 @@ Hearing the proposal Subaru put forth, Olbart widened only his left eye. Keeping
 
 What Olbart wanted was that secret of the Emperor or whatever it was that Abel had.
 
-Subaru didn’t know the detailed circumstances, but if they handed that over, it should be easy for Olbart to back down too. Originally, “hide-and-seek” had been like a test of wits for him to believe that information.
+Subaru didn’t know the detailed circumstances, but if they handed that over, it should be easy for Olbart to back down too. Originally, *hide-and-seek* had been like a test of wits for him to believe that information.
 
 “The promise was three times, and this is only the second time we found you, buuut… cut us some slack there. We properly managed to climb all the way up to the top of the castle somehow, after all.”
 
 “Hmm… By the way, was it you who figured out this was my hiding spot? Not one of the others, like that young buck in the *oni mask*?”
 
-“Y-yeah, that’s right. With the ‘abyss with a fine view,’ I just happened to think of it. …Though there was one other place I had in mind, too.”
+“Y-yeah, that’s right. With the *abyss with a fine view*, I just happened to think of it. …Though there was one other place I had in mind, too.”
 
 Perhaps Abel and the others were heading toward that other place right now.
 
-Either way, sooner or later, Abel and the others would surely arrive at the answer and come to the Crimson Lapis Castle too. Subaru had cheated with Louis’s teleportation and Ubilluk’s “advice.”
+Either way, sooner or later, Abel and the others would surely arrive at the answer and come to the Crimson Lapis Castle too. Subaru had cheated with Louis’s teleportation and Ubilluk’s *advice*.
 
 Still, if he scored an achievement right here, it might make it easier to persuade Abel and the others regarding how to handle Louis. And if it still looked tough, there was also the option of getting Yorna on his side.
 
@@ -370,7 +370,7 @@ Bathed in Yorna’s gaze, Olbart bared his teeth in a laugh with a “Hah,”
 
 “That you intend to defeat me within this city is a surprise. If you have gone senile, I recommend ceding your seat among the Nine Divine Generals to the younger generation.”
 
-“Kakakakka! That’s impossible. Since I intend to live the longest out of all the Nine Divine Generals.”
+“Ka-ka-kakka! That’s impossible. Since I intend to live the longest out of all the Nine Divine Generals.”
 
 In midair and atop the roof, the two locked gazes, exchanged their intent to attack, and readied themselves against each other.
 
@@ -404,9 +404,9 @@ Its length and weight looked somewhat unreliable for a blunt weapon, yet Olbart 
 
 With a high-pitched clang, the *kunai* hidden in Olbart’s sleeve shattered to pieces.
 
-Naturally, it must have been made of fitting material, yet the *kunai* snapped clean in two while Yorna’s *kiseru* suffered no damage at all. What on earth was Yorna’s *kiseru* made of?
+Naturally, it must have been made of fitting material, yet the *kunai* broke while Yorna’s *kiseru* suffered no damage at all. What on earth was Yorna’s *kiseru* made of?
 
-“Kakaka, you’re supposed to be kind to the elderly, y’know. Tormenting an old man makes you one outrageous girl.”
+“Ka-ka-ka, you’re supposed to be kind to the elderly, y’know. Tormenting an old man makes you one outrageous girl.”
 
 “I do not deny that there are old men worthy of kindness. However, I cannot possibly believe Elder Olbart is one of them. Therefore,”
 
@@ -492,7 +492,7 @@ It was a scene where a sudden illusion, or perhaps psychokinesis, had been displ
 
 What she manipulated was neither fire, nor ice, nor wind, nor earth, but the parts of the building itself.
 
-“Gaaah, you really are a pain in the neck, girl. So this is that, huh? The magic trick Cecilus and Arakiya were talking about. How the heck are you pulling it off?”
+“Gaaah, you really are a pain in the neck, girl. So this is that, huh? The magic trick Cecilus and Araki were talking about. How the heck are you pulling it off?”
 
 “I believe I told you already. A secret art impossible for a *shinobi* incapable of loving others… Though I may not look it, I am a woman who treats things with great care, you see.”
 
@@ -506,10 +506,10 @@ As the footing beneath them warped, Louis clung to the arm of the breathless Sub
 
 The building repaired itself just like watching footage of a wound slowly healing played back at many times normal speed.
 
-Combining Yorna being a user of the Soul Marriage technique as Abel had conjectured with her words from a moment ago, a single hypothesis surfaced in his mind for what had just occurred.
+Combining Yorna being a user of the *Soul Marriage Art* as Abel had conjectured with her words from a moment ago, a single hypothesis surfaced in his mind for what had just occurred.
 
 It was a very, very absurd idea, yet Yorna Mishigure was—,
 
-“Sh-she’s using the Soul Marriage technique on the castle too…?”
+“Sh-she’s using the *Soul Marriage Art* on the castle too…?”
 
 Yes, before the mistress of the Demon City displaying a literal disregard for all common sense, he could only be struck speechless.

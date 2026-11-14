@@ -609,43 +609,85 @@
       "source_path": "raws_jp/arc_7/arc07_ch051_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch051_final.md",
       "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
-      "output_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3"
+      "output_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch051-repair",
+        "baseline_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:39:51.043913+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch052_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch052_final.md",
       "source_sha256": "6d073d618f26701fc483143cbb4914b2060f45035fd79d59e7124980b5b13d43",
-      "output_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22"
+      "output_sha256": "234d5267dea3109a52dd797e62a8afac21c34cfa608a3331dfd17a93df862397",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch052-repair",
+        "baseline_sha256": "521fa01f8fd03eae5f6dc3881c881165eb36ace1b11336a48db256299925fe22",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:39:51.062004+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch053_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch053_final.md",
       "source_sha256": "5e744966c25df3fb4bd410f7aaeccbffca6d8b7bd8b6b609058852fae379a8e2",
-      "output_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310"
+      "output_sha256": "9e8b8e26d45b11c7e9e4365b63f5e30fe349dac086da94a020b85ec9fc7d50bd",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch053-repair",
+        "baseline_sha256": "aca8338978137f90d6fd48c7312a07c7df4b6ed648d6cf1201b993cdaec72310",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:39:51.080037+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch054_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch054_final.md",
       "source_sha256": "843b53a3b5e25d6e65ca48c098a19b0d694bc9b8161ab7b549c79b4c76d0458b",
-      "output_sha256": "fd0f0af6e3db07936c405dc26a1318353123e71ba2a99481ec97de4abd33a72f"
+      "output_sha256": "df665c57cc07895c7c9a9fbf2ca64d3a510daa3ca652513f40dd481c1e52b4d2",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch054-repair",
+        "baseline_sha256": "fd0f0af6e3db07936c405dc26a1318353123e71ba2a99481ec97de4abd33a72f",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:47:48.053976+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch054b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch054b_final.md",
       "source_sha256": "381111418e6c02bd9f4977dff7245f6294b622b6bb9028377c71cada38aa64a3",
-      "output_sha256": "a680601ae477fff1874b5ad6ac0008ea0801ea660ae94493bb480c16c0ce33ca"
+      "output_sha256": "41e5681fcc9c7570d53e28d35c4aa3e07c687093b5031efeaa66411fca8b6dce",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch054b-repair",
+        "baseline_sha256": "a680601ae477fff1874b5ad6ac0008ea0801ea660ae94493bb480c16c0ce33ca",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:47:48.069860+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch055_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch055_final.md",
       "source_sha256": "9dc5f953b9275fc852ace871523e47bb504fb37aaa5b5eec9faa2045605e27cc",
-      "output_sha256": "6cfcfc7acb6c4a8ed45e3232fa7ac9d3069cb1110b6ed187e0087b167d425ea3"
+      "output_sha256": "22b1d35e6ee16e33d98bb850ac291aea9d09168698fbd7d03c2847486b71bec6",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch055-repair",
+        "baseline_sha256": "6cfcfc7acb6c4a8ed45e3232fa7ac9d3069cb1110b6ed187e0087b167d425ea3",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:47:48.084620+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch055b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch055b_final.md",
       "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
-      "output_sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1"
+      "output_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch055b-repair",
+        "baseline_sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1",
+        "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T19:55:47.798876+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch056_jp.md",

@@ -1,6 +1,6 @@
 # Chapter 55 — Demon City Rhapsody
 
-—At the heart of the Demon City of Chaosflame, the collapse of the Crimson Lapis Castle and the deluge of shadows.
+—At the heart of the Demon City of Chaos Flame, the collapse of the Crimson Lapis Castle and the deluge of shadows.
 
 That was the true identity of the thunderous roar shaking the city, and the nightmarish sight witnessed by all who were present.
 
@@ -16,13 +16,13 @@ Inside a room of the inn prepared in the Demon City for outside visitors, a viol
 
 One stared with wide, transfixed eyes; one stiffened their entire body in fierce vigilance; one let out a shriek and fell flat on their backside; and one tried to hold themselves together by staying close to the shaken.
 
-Yet though their reactions differed, the true nature of what had assaulted them was equally a “threat.”
+Yet though their reactions differed, the true nature of what had assaulted them was equally a *threat*.
 
 And even while they were seized by it and ensnared in instinctive terror, the irreversible situation—,
 
 ““—Silence, all of you!!””
 
-In an instant, what sliced through the time frozen by the threat was a sharply echoing pair of “overlapping” voices.
+In an instant, what sliced through the time frozen by the threat was a sharply echoing pair of *overlapping* voices.
 
 Two voices reverberating through the room—identical in quality, they struck the eardrums and roused even the brains on the verge of freezing up behind them.
 
@@ -70,7 +70,7 @@ His course was dead straight, heading toward the Crimson Lapis Castle collapsing
 
 Glancing sidelong at Cufman’s flight, the man in the *oni mask*—Abel—barked a sharp question. Directed at the point of that question was the handsome black-haired man who had received Cufman’s bow, Vincent.
 
-Sitting upon the throne of the Emperor of the Vollachian Empire, the man narrowed his eyes faintly at Abel’s question,
+The man who held the office of Emperor of the Vollachian Empire narrowed his eyes faintly at Abel’s question,
 
 “My retinue is as you see. Cufman Iluluks, and the absent Olbart Dunkelken. Even if the one other person is present, he is of little use.”
 
@@ -128,7 +128,7 @@ However—,
 
 So long as the resulting outcome was the same, Taritta did not agonize deeply over it.
 
-From the start, she was aware that she wasn’t built for complicated thinking. Were this her elder sister Mizelda, even if their heads were built much the same, she would surely pull the right answer straight out of instinctive intuition.
+From the start, she was aware that she wasn’t very bright. Were this her elder sister Mizelda, even if their heads were built much the same, she would surely pull the right answer straight out of instinctive intuition.
 
 However, Taritta did not have the same nose for things as her sister. She probably didn’t have the talent, either. She had nothing of the sort.
 
@@ -140,9 +140,9 @@ Therefore, even when the air among her pursuers shifted, Taritta did not change 
 
 “Gah, guh… hk.”
 
-“You cannot pull it off. No matter how much strength you possess.”
+“You cannot break free. No matter how much strength you possess.”
 
-Choking the man whose airway was blocked by Taritta’s jacket, she tightened her hold as he struggled with bloodshot eyes.
+She tightened her hold on the man whose airway was blocked by her jacket, as he struggled with bloodshot eyes.
 
 His right eye ablaze, the sheepkin man was desperate to escape her hold, yet Taritta, using the sleeve of her removed jacket to constrict his neck, had severed the tendons in his arms to hinder his movements.
 
@@ -164,7 +164,7 @@ Thanks to that, Taritta’s techniques worked on them, allowing her to continue 
 
 —Though if she had been allowed to let them die, things would have been much quicker.
 
-*“—Try not to kill too many of them.”*
+“—Try not to kill too many of them.”
 
 Because that single line had crossed her mind, Taritta had been forced into a fairly hard fight.
 
@@ -208,7 +208,7 @@ Abruptly yanked back to reality by it, Taritta readied the dagger in her hand an
 
 Right before rendering the other person’s limbs unusable, Taritta stopped the hand swinging her knife in the nick of time.
 
-Right in front of her eyes, clutching his head in an awkward attempt to protect himself, was a gentle-looking, gray-haired young man clad in a hooded blue robe.
+Right in front of her eyes, clutching his head in an awkward attempt to protect himself, was a gentle-looking, gray-haired man clad in a hooded blue robe.
 
 Though he was a man with handsome, neat features, the flame common to her pursuers was not lit in his eyes, and above all, the amateurish air of his bearing gave off no sense of danger.
 
@@ -216,7 +216,7 @@ Even so, that did not erase the fact that he had slipped past Taritta’s vigila
 
 “————”
 
-“Oh dear, oh my, I seem to have bought myself quite a bit of distrust, haven’t I? I for one am just an ordinary citizen who happened to be passing by here, though…”
+“Oh dear, oh my, I seem to have bought myself quite a bit of distrust, haven’t I? Myself, I’m just an ordinary citizen who happened to be passing by here, though…”
 
 “…An ordinary citizen could not look at this and remain unfazed, I think.”
 
@@ -236,7 +236,7 @@ For an instant, her attention was nearly drawn in by the smile of the handsome-f
 
 “—Hk.”
 
-“Ah, don’t gouge me, don’t gouge me! I may be shady, but I for one am not your enemy!”
+“Ah, don’t gouge me, don’t gouge me! Myself, I may be shady, but I’m not your enemy!”
 
 Her wariness, which had nearly loosened for just a fraction of a second moments ago, snapped taut all at once.
 
@@ -252,7 +252,7 @@ The sole possibility was that Abel and the others, who had parted ways with Tari
 
 “How do you know I am of the Shudraq…!”
 
-“Oh my, the more I say, the deeper I dig myself in, it feels like. It’s always like this with me.”
+“Oh my, the more I say, the deeper I dig myself in, it feels like. Myself, I always seem to do this.”
 
 Smiling wryly, the gentle-looking man acted as though deepening his familiarity with Taritta, yet in contrast, Taritta only strengthened her wariness toward him and her revulsion at his eeriness.
 
@@ -264,7 +264,7 @@ And Taritta had an idea of just how that planted seed of suspicion would sprout,
 
 Because—,
 
-“—The Defilement of the Shudraq.”
+“—The Defilement of Shudraq.”
 
 “—Ah.”
 
@@ -276,17 +276,17 @@ Why had this man spoken those words? —No, how did he know them?
 
 Because the man who had spoken those words to Taritta before was already—,
 
-“It is a Mandate of Heaven, you see. Taritta-san, who became the Defilement of the Shudraq.”
+“It is a heavenly command, you see. Taritta-san, who became the Defilement of Shudraq.”
 
-“A Mandate… of Heaven…?”
+“A heavenly… command…?”
 
-“It refers to what could be called the alignment of the stars, or their guidance. That every person has their own appointed fate, I suppose you could saaay. Reading that is my job, you see.”
+“It refers to what could be called the alignment of the stars, or their guidance. That every person has their own appointed fate, I suppose you could saaay. Myself, I read those things for a living.”
 
 Telling the stunned Taritta that, the gentle-looking man shook his head side to side with a “Nooo.”
 
 Then, placing a hand to his own chest and piercing straight through Taritta with both eyes,
 
-“Perhaps I ought to call it *our* Mandate of Heaven, instead.”
+“Perhaps I ought to call it *our* heavenly command, instead.”
 
 “————”
 
@@ -318,11 +318,11 @@ Shading his eyes with a hand, the gentle-looking man gazed at the collapsing cas
 
 She even suspected that this unfazed man himself might be the cause of that abnormal catastrophe. Yet as though sensing Taritta’s suspicion, he shrugged his shoulders,
 
-“Right after talking about Mandates of Heaven and all that, it’s rather awkward to admit, but I for one have nothing to do with that. In the first place, that’s the Kingdom of Lugunica’s problem, isn’t it? It’s outside my department.”
+“Right after talking about heavenly commands and all that, it’s rather awkward to admit this. Myself, I have nothing to do with that. In the first place, that’s the Kingdom of Lugunica’s problem, isn’t it? Myself, I’m not in charge of that.”
 
 “Outside your department… the Kingdom of Lugunica…?”
 
-“Could it be that child isn’t aware of being a Stargazer? If so, His Excellency has embarked on quite a bold gamble as well… Though given his hand, perhaps he had no choice?”
+“Could it be that child isn’t aware of being a *Stargazer*? If so, His Excellency has embarked on quite a bold gamble as well… Though given his hand, perhaps he had no choice?”
 
 “Stop spouting nonsense…! If you know something—!”
 
@@ -350,13 +350,13 @@ However, a hair’s breadth before she surrendered herself to that violent impul
 
 “Whoopsie!”
 
-“Disappear! Right this instant…!”
+“Please get out of my sight! Right this instant…!”
 
 Clenching her teeth, Taritta hurled the gentle-looking man’s body out into the street by the scruff of his neck.
 
 Managing to keep from tumbling on his long legs, the man rubbed his roughly handled neck with a hand as he peered at Taritta’s face with an “Are you sure about this?”
 
-“Literally, it feels like choking my own neck to say it, buuut… you might never get another chance to run into me like this again, you know.”
+“This is like tightening the noose around my own neck—literally—but… you might never get another chance to run into me like this again, you know.”
 
 “Then that is for the best. Looking at your face feels just like…”
 
@@ -372,11 +372,11 @@ At that gesture, the gentle-looking man sighed, gazing from afar toward the coll
 
 “I… will? I have no such power…”
 
-“—The Mandate of Heaven has already been handed down. You know what it is, don’t you, Defilement of the Shudraq?”
+“—The heavenly command has already been handed down. You know what it is, don’t you, Defilement of Shudraq?”
 
 “————”
 
-“Whether you fulfill it or not is up to you. Though from the perspective of someone upon whom no Mandate of Heaven has been handed down, I cannot help envying you for having a signpost to follow.”
+“Whether you fulfill it or not is up to you. Though from the perspective of someone upon whom no heavenly command has been handed down, I cannot help envying you for having a signpost to follow.”
 
 Leaving those words behind, the gentle-looking man pulled his hood over his head, turned his back on Taritta, and broke into a run.
 
@@ -386,7 +386,7 @@ Partly because from the bottom of her heart, she wanted nothing more to do with 
 
 Yet above all, the biggest reason was the final words he had left behind—,
 
-“—The Mandate of Heaven… has been handed down.”
+“—The heavenly command… has been handed down.”
 
 She wished she had no idea what he meant. Yet she did have an idea.
 
@@ -410,7 +410,7 @@ Turning around hurriedly, she saw a girl running toward her while waving a hand�
 
 Facing Medium as she ran up, Taritta fired off questions in rapid succession.
 
-Both her being alone and her searching for Taritta like this were unexpected. Of course, in a situation where the Crimson Lapis Castle was collapsing, continuing the game of “hide-and-seek” with Olbart would have been strange too, yet she didn’t think they had been able to talk things out to call it off.
+Both her being alone and her searching for Taritta like this were unexpected. Of course, in a situation where the Crimson Lapis Castle was collapsing, continuing the game of *hide-and-seek* with Olbart would have been strange too, yet she didn’t think they had been able to talk things out to call it off.
 
 To Taritta’s questions, Medium, slightly out of breath, answered,
 
@@ -424,7 +424,7 @@ To Taritta’s questions, Medium, slightly out of breath, answered,
 
 Widening her eyes, Taritta couldn’t help being astonished at the words she was told.
 
-At the edge of her vision, the black shadow was expanding its unthinkable damage on a scale that forced even Taritta, shaken by her exchange with the gentle-looking man, to stay conscious of reality.
+At the edge of her vision, the black shadow was poised to spread damage on an unthinkable scale, forcing even Taritta, shaken by her exchange with the gentle-looking man, to stay conscious of reality.
 
 Neither stopping that thing nor challenging it was an idea that would ever have occurred to Taritta on her own.
 
@@ -444,7 +444,7 @@ At the relief of Medium as she gave a big nod, Taritta felt an ache deep inside 
 
 The anguish that had been endlessly, ceaselessly tormenting Taritta. Forgotten while she immersed herself in battle, before a great battle it now asserted its existence once more, pressing her for the moment of decision.
 
-“—The Mandate of Heaven.”
+“—The heavenly command.”
 
 Solely inside her mouth, Taritta murmured the words spoken to her by the vanished gentle-looking man.
 
@@ -460,7 +460,7 @@ As though rejoicing at having its name called, she felt the anguish leap deep in
 
 By a hair’s breadth, Yorna yanked back the girl called Louis as she tried to lunge forward without hesitation.
 
-Just like that, obeying the instinctive threat screaming through every nerve in her body, without even minding the tiles of the castle keep bursting apart beneath her, she leapt backward with a powerful kick-off.
+Just like that, obeying the instinctive alarm screaming through every nerve in her body, without even minding the tiles of the castle keep bursting apart beneath her, she leapt backward with a powerful kick-off.
 
 Cracked open by her thick-soled heels, the impact taken by the tiles propagated to the surrounding tiles, spreading the destruction.
 
@@ -520,23 +520,23 @@ And that was the mission she had to fulfill as the mistress of the Demon City, t
 
 The instant she thought that, a change occurred in the darkness right before Yorna’s eyes.
 
-Having swallowed half of the Crimson Lapis Castle and moving to take even the lower levels and castle walls into its darkness, the portion of the shadow occupying the castle keep writhed, stretching “hands” out toward Yorna and Louis in midair.
+Having swallowed half of the Crimson Lapis Castle and moving to take even the lower levels and castle walls into its darkness, the portion of the shadow occupying the castle keep writhed, stretching *hands* out toward Yorna and Louis in midair.
 
 “————”
 
-What stretched out toward them was literally, indescribably, “hands.”
+What stretched out toward them was literally *hands*; there was no other way to describe them.
 
 Black hands reached out toward Yorna and the Louis she held in her arms. And not just one or two of them, either—ten or twenty of them came stretching out all at once in an overwhelming display.
 
 Taking on the appearance of shadow puppets stretched long by the sunlight, the reason the reaching shadows gave off no pastoral calm was that the arms, which ought to have been expressionless, were overflowing with emotion.
 
-The emotion appealed by that vast mass of shadows, by those black arms, was one alone: “hunger.”
+The emotion conveyed by that vast mass of shadows, by those black arms, was one alone: *hunger*.
 
-Not “hunger” in the simple sense of an empty stomach.
+Not *hunger* in the simple sense of an empty stomach.
 
-It meant a bottomless “hunger” that craved to take in anything and everything.
+It meant a bottomless *hunger* that craved to take in anything and everything.
 
-“Little one, I am going to swing us around. Be careful not to bite your tongue!”
+“Little one, I shall swing you about. Take care not to bite your tongue!”
 
 “Uh, ah-uh—!”
 
@@ -548,7 +548,7 @@ Therefore, widening her eyes, Yorna drew in the tiles that had burst apart in he
 
 With light, rhythmic clacks, using the flying tiles as footholds, Yorna’s figure ascended high into the air.
 
-Firing a single tile into one of the shadow’s arms by way of a feint, the tile couldn’t even pierce the shadow; the part that touched it simply vanished, swallowed up to disappear into the void.
+She fired a single tile into one of the shadow’s arms to hold it in check, but the tile could not even pierce the shadow; the part that touched it simply vanished, and it was swallowed up and disappeared into the void.
 
 Keeping her conjecture that it must never be touched intact, Yorna followed her footholds up into the high sky.
 
@@ -556,7 +556,7 @@ If the reaching arms of shadow couldn’t keep up with Yorna’s continuous tile
 
 Even so—,
 
-“Being on the receiving end like this is really quite infuriating.”
+“To be on the receiving end like this is most vexing.”
 
 Not being chased around.
 
@@ -582,7 +582,7 @@ Therefore—,
 
 Toward the shadow swallowing the castle, Yorna stretched out her long, slender fingers.
 
-Nothing was fired from them, nor was it a necessary motion. She simply wanted to thrust it at the shadow to make it know that this was the manifestation of her wrath.
+Nothing was fired from them, nor was it a necessary motion. She simply wanted to thrust her fingers toward the shadow to make it know that this was the manifestation of her wrath.
 
 —In an instant, the colossal shadow that had swallowed the Crimson Lapis Castle was blasted from the inside by a ferocious impact.
 
@@ -610,7 +610,7 @@ Yet at the girl’s reaction, which could well be called admiration, Yorna could
 
 “Uuh?”
 
-“Even should a new castle be built, the castle that loved those days is that castle alone… Is finding it accursed when love is crushed due to the inadequacy of my own feelings, I wonder?”
+“Even should a new castle be built, the castle that loved those days is that castle alone… Is it because my feelings fall short that I find the crushing of love so accursed?”
 
 Looking down upon the Crimson Lapis Castle, more than half swallowed by the shadow and no longer retaining its original form, Yorna’s chest was struck by a bitter ache.
 
@@ -636,7 +636,7 @@ Looking down, calling out to Yorna were the residents of the Demon City gatherin
 
 From the perspective of the black shadow, that must have looked like far too mouthwatering a prey.
 
-“Little ones, run—!”
+“All of you, flee—!”
 
 Spurred on by boiling warning signals, Yorna called out to the residents below to evacuate.
 
@@ -662,9 +662,9 @@ Sprouting thorny vines from both outstretched arms and beating the translucent w
 
 Both at his curious appearance, and at the surprise that he had protected Yorna’s residents.
 
-In the past, under the pretext of suppressing Yorna’s rebellion, Emperor Vincent had dispatched an army to subjugate Chaosflame.
+In the past, under the pretext of suppressing Yorna’s rebellion, Emperor Vincent had dispatched an army to subjugate Chaos Flame.
 
-Within that army, Cufman had been one of those who had rampaged through Chaosflame.
+Within that army, Cufman had been one of those who had rampaged through Chaos Flame.
 
 For that man to act to protect Yorna’s residents meant—,
 
@@ -708,7 +708,7 @@ While she had no intention of getting in his way, Yorna felt it would be wrong t
 
 “For protecting my children just now, you have my gratitude.”
 
-“—. As a General, I merely did what was natural!”
+“—. As a *General*, I merely did what was natural!”
 
 Momentarily flustered by Yorna’s gratitude, Cufman nevertheless gave that reply.
 
@@ -790,7 +790,7 @@ Yet even more than that—,
 
 Despite the man’s high-handed manner of speaking, her hesitation and resistance lasted only a split second.
 
-Yorna had something she must protect: the Demon City of Chaosflame and its residents. What was needed to protect them was someone who possessed the ability to bring this crisis properly under control.
+Yorna had something she must protect: the Demon City of Chaos Flame and its residents. What was needed to protect them was someone who possessed the ability to bring this crisis properly under control.
 
 Not in the sense of strength to fight, but what ought to be called the strength to govern.
 

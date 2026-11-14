@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "scope": "requested-saved-repairs",
+  "agent": "/root/q055b_repairer",
+  "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
+  "finding_ids": [
+    "Q055b-R001",
+    "Q055b-R002",
+    "Q055b-R003",
+    "Q055b-R004",
+    "Q055b-R005",
+    "Q055b-R006",
+    "Q055b-R007",
+    "Q055b-R008",
+    "Q055b-R009",
+    "Q055b-R010",
+    "Q055b-R011",
+    "Q055b-R012",
+    "Q055b-R013",
+    "Q055b-R014",
+    "Q055b-R015",
+    "Q055b-R016",
+    "Q055b-R017"
+  ],
+  "finding_evidence": [
+    "repairer-completion.json",
+    "repair-review-completion.json",
+    "reference-decisions.json"
+  ],
+  "source_sha256": "baf788ab0cab29a661b9698fd3a20c305fff17362142de2cc359ac8b0d9d4126",
+  "reference_sha256": "823f2d1c634025bbfbe8e28faa0e7fc3522545b248aed0735264023358941389",
+  "baseline_sha256": "c3ad6353be2c406d80e62d04e465bee2651b9209d838bcd8b46de0517f98d6c1",
+  "output_sha256": "5ee7076c1dd287e5fe91632f40c2016c16801d45782523296c51c4866ca539f0",
+  "unresolved_material_issues": 0,
+  "actual_review_scope": "Complete-source repair followed by a separate fresh complete bilingual review of exact stage1 and corrected final bytes; no original authorship invented.",
+  "independent_reviewer": "/root/q055b_review",
+  "dispatch_identity_basis": "Separate native fresh agent IDs; explicitly configured gpt-6.1-sol high.",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "prepared_utc": "2026-11-14T19:55:47.783761+00:00"
+}
