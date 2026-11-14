@@ -30,7 +30,7 @@ Looking at Priscilla gazing down at Subaru and Abel amidst this suffocating tens
 
 “Oh, through my head, you say? You, who so inopportunely failed even to make it in time for your allies’ crisis?”
 
-“——Kh.”
+“——Hk.”
 
 At the needless provocation, Taritta’s cheeks stiffened, and Priscilla leisurely turned to face her.
 
@@ -58,7 +58,7 @@ Yet now that she had cut down Arakiya, she had sheathed it back into empty air. 
 
 Without waiting for Priscilla’s reply, Abel went on to tell Taritta to put away her weapon. Even told that, however, there was no way Taritta could simply accept it.
 
-Keeping her arrow nocked, Taritta pressed back with a “Even so… kh.”
+Keeping her arrow nocked, Taritta pressed back with an “Even so…Hk.”
 
 “That woman is clearly dangerous.”
 
@@ -76,7 +76,7 @@ With half her body scorched by flames and her abdomen pierced through by branche
 
 “Taritta-san, please call out to her. Hold her here…!”
 
-“Sister, Sister… kh!!”
+“Sister, Sister…Hk!!”
 
 In an instant, the atmosphere from a moment ago evaporated, and Taritta rushed to Mizelda’s side. Then, just as Rem had asked, she grasped her older sister’s hand and began calling out “Sister” over and over.
 
@@ -118,7 +118,7 @@ Clenching his back teeth hard, he set all of that aside for now and focused on w
 
 Just as Rem was giving her all to save the life right before her eyes.
 
-Subaru, too, would do what he must to bring reality even a step closer to the bloodless surrender he had envisioned.
+Subaru, too, would do what he must to bring reality even a step closer to the *bloodless surrender* he had envisioned.
 
 ***
 
@@ -150,7 +150,7 @@ Laughing cheerfully despite her battered appearance, Medium apologized for the e
 
 Medium was apologetic over having been unable to help during Arakiya’s assault. Yet being apologized to for that was entirely uncalled for. In the first place, neither Medium nor Flop had ever been in a position where they needed to get dragged into this fight.
 
-“Both an-chan and I still have a long way to go with our training! Time for some serious self-reflection!”
+“Both an-chan and I still have a long way to go with our training! Time to reflect, time to reflect!”
 
 “No, you didn’t do anything wrong, Medium-san! The only reason you couldn’t move was because you shielded Flop-san, Utakata, and… Louis.”
 
@@ -172,11 +172,11 @@ You don’t need to stick with us any further, Subaru tried to continue.
 
 However, those hesitant words were easily drowned out as she widened her eyes with a bright, sun-like “Ah!”
 
-“I’m gonna go help an-chan over there! With how delicate an-chan is, carrying the injured folks around looks super tough for him!”
+“I’m gonna go help an-chan over there! With how delicate an-chan is, he can’t even carry the injured folks, so it looks super tough for him!”
 
 “Ah, yeah.”
 
-“See ya later then, Natsumi-chan! And Mr. Masked Guy, super glad you didn’t fall!”
+“See ya later then, Natsumi-chan! And Mr. Masked Guy, you didn’t fall—what a relief, what a relief!”
 
 Waving her hand in big, energetic swings, Medium restlessly dashed off.
 
@@ -400,7 +400,7 @@ In an instant, the gazes of the two collided with searing heat, to the point whe
 
 There was a man who pulled off the equivalent of strolling brazenly into a powder keg on the verge of exploding while puffing on a cigarette.
 
-Slipping effortlessly into an atmosphere no one else could breach and grinning sheepishly was Al. Remaining on his feet without taking a seat, bathed in the scorching gazes of both Abel and Priscilla, he went on,
+Slipping effortlessly into an atmosphere no one else could breach and grinning blithely was Al. Remaining on his feet without taking a seat, bathed in the scorching gazes of both Abel and Priscilla, he went on,
 
 “Despite how she looks, the Princess has her cute side too, y’know? The second she figured out we had to rush to Guaral at top speed, she had our flying dragon pushed hard enough to run it into the ground. That’s just how much she couldn’t wait for this touching reunion… Gwah?!”
 
@@ -408,7 +408,7 @@ Slipping effortlessly into an atmosphere no one else could breach and grinning s
 
 Circling behind Priscilla as he spoke in an attempt to defend her humanity, Al found his master paying not a shred of heed to his consideration as she slammed her fan into his gut with ferocious force.
 
-Letting out a shriek, Al doubled over like a folding ruler and dropped to one knee on the spot.
+Letting out a shriek, Al doubled over and dropped to one knee on the spot.
 
 “To presume to speak for my inner thoughts is the height of arrogance. Since when did you become so grand? Even a jester ought to know his place.”
 
@@ -464,7 +464,7 @@ Even to a man who seemed as glibly unchanging as ever, change still came. Within
 
 “…Well, the Nine Divine Generals are the strongest lineup in the Empire, right? In the Kingdom of Lugunica, they’d be like Reinhard or Julius.”
 
-In all likelihood, if the strongest members within the Kingdom of Lugunica were selected, most of those chosen would be powerhouses from the Knight Order. To say nothing of Reinhard and Julius, Marcos, the Commander of the Royal Guard, and Roswaal, the Chief Court Magician, might be included as well.
+In all likelihood, if the strongest members within the Kingdom of Lugunica were selected, most of those chosen would be powerhouses from the Knight Order. To say nothing of Reinhard and Julius, Marcos, the Commander of the Royal Guard, and Roswaal, the Chief Court Mage, might be included as well.
 
 Personally, Subaru would want to add Wilhelm and Garfiel to that roster and assemble an all-star lineup before facing the Nine Divine Generals.
 
@@ -498,7 +498,7 @@ Subaru understood that it was a person’s name, and specifically the name of th
 
 To Subaru’s question as his cheeks stiffened, Abel nodded with his arms crossed.
 
-In this setting, neither Abel nor Zikr had any reason to speak lies or jokes, meaning what he had just been told was the simple truth.
+In this setting, neither Abel nor Zikr had any reason to speak lies or jokes, meaning what he had just been told was presumably the simple truth.
 
 The strongest man in the Empire, possessing strength equal to Reinhard: Cecilus Segmunt.
 
@@ -518,7 +518,7 @@ Staring only at the bleak side of things here would lead to zero progress.
 
 In point of fact, Subaru and the others had managed to claim this fortified city while keeping casualties to an absolute minimum. And in a situation where they had been completely isolated and without support, even if it was hard to say definitively whether they were friend or foe, they had managed to add Priscilla and Al as reinforcements.
 
-As for the wounded Shudraq, Rem would surely do her utmost to heal them. Mizelda too would return to the front lines and treat them once more to her exhausting theory that handsome men could do no wrong.
+As for the wounded Shudraq, Rem would surely do her utmost to heal them. Mizelda too would return to the front lines and treat them once more to her exhausting theory that handsome men could do anything.
 
 And so—
 
@@ -564,7 +564,7 @@ However—
 
 “…I don’t understand you at all.”
 
-Shaking his head at Priscilla, who spoke with cool detachment while placing Arakiya’s life on the scales, Subaru frowned.
+Subaru shook his head at Priscilla, who spoke with cool detachment while placing Arakiya’s life on the scales.
 
 Looking at how things had ended, their relationship seemed hostile, yet judging by Arakiya’s demeanor, the two of them must have once shared a close bond as well. And yet Priscilla’s attitude was terribly severed and cold.
 
@@ -592,7 +592,7 @@ Even so—
 
 Once more, Subaru repeated a statement that could easily throw his life away.
 
-In that split second, right before Subaru’s eyes, he had the illusion that Priscilla’s eyes narrowed with an icy click. And the scorching death that would make Subaru pay for his rashness—
+In that split second, right before Subaru’s eyes, he had the illusion that Priscilla’s eyes narrowed with an icy click. And the scorching *death* that would make Subaru pay for his rashness—
 
 “—Even I may err, you say. How utterly vexing.”
 
@@ -606,7 +606,7 @@ Casting a sideways glance at Subaru’s reaction, Priscilla snapped her fan open
 
 “Before lopping off her head, it would be just as well to explore what uses she may serve.”
 
-“—Kh, you tryin’ to boss us around? An outsider like you?”
+“——Hk, you tryin’ to boss us around? An outsider like you?”
 
 “If you believe you can ignore me, by all means, try.”
 

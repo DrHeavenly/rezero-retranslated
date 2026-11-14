@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "worker": "q025_review",
+  "worker_identity": "/root/q025_review_resumed",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "inherited_configured_model": "gpt-6.1-sol",
+    "inherited_configured_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null,
+    "reason": "Requested/inherited configuration supplied in dispatch; independent runtime telemetry unavailable."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+    "sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+    "sha256": "edb2755582ccdf1ac3c3d0e46efcaff7e5b19ab8127ec9ed5f6e0c7a3ad37010"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch025-repair/reviewed.md",
+    "sha256": "db7766bcce3b0c60602855a9a0b5f8f933a1d6507c14b8242ce4c7977f39dbd7"
+  },
+  "frozen": {
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch025-repair/references.md",
+      "sha256": "912674e5c5ee111a7dc2dc92432974ac9b0e84e45a4515b223cafa2b9eebd2ad"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    }
+  },
+  "coverage": {
+    "method": "Complete English candidate read first; then complete Japanese read and paragraph-by-paragraph bilingual comparison; all four corrected passages reread against Japanese after editing.",
+    "read_order": [
+      {
+        "sequence": 1,
+        "kind": "English input",
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "bounded_line_ranges": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            400
+          ],
+          [
+            401,
+            583
+          ]
+        ],
+        "complete": true
+      },
+      {
+        "sequence": 2,
+        "kind": "Japanese source",
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "bounded_line_ranges": [
+          [
+            1,
+            200
+          ],
+          [
+            201,
+            400
+          ],
+          [
+            401,
+            583
+          ]
+        ],
+        "complete": true
+      }
+    ],
+    "source_line_count": 583,
+    "input_line_count": 583,
+    "output_line_count": 583,
+    "source_heading_count": 1,
+    "source_body_paragraph_count": 291,
+    "source_prose_and_dialogue_paragraph_count_excluding_wordless_beats": 278,
+    "source_scene_divider_count": 0,
+    "source_wordless_beat_count": 13,
+    "source_wordless_beat_lines": [
+      9,
+      47,
+      91,
+      163,
+      179,
+      293,
+      333,
+      409,
+      433,
+      451,
+      471,
+      477,
+      539
+    ],
+    "source_wordless_dash_count_each": 4,
+    "output_wordless_beat_lines": [
+      9,
+      47,
+      91,
+      163,
+      179,
+      293,
+      333,
+      409,
+      433,
+      451,
+      471,
+      477,
+      539
+    ],
+    "output_wordless_dash_count_each": 4,
+    "source_body_paragraph_range": [
+      1,
+      291
+    ],
+    "compared_body_paragraph_range": [
+      1,
+      291
+    ],
+    "unread_lines": 0,
+    "assessed": [
+      "omission/addition",
+      "meaning",
+      "speaker and agency",
+      "withheld identity and knowledge horizon",
+      "voice and literary devices",
+      "paragraph and wordless-beat structure"
+    ],
+    "post_edit_source_recheck_lines": [
+      51,
+      69,
+      203,
+      219
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q025-V001",
+      "source_lines": [
+        51,
+        51
+      ],
+      "input_lines": [
+        51,
+        51
+      ],
+      "output_lines": [
+        51,
+        51
+      ],
+      "before": "Standing silent under that gaze was the brown-skinned, silver-haired demi-human—Imperial First General of the Second Seat, Arakiya.",
+      "after": "Standing silent under that gaze was the brown-skinned, silver-haired half-beast—Imperial First General of the Second Seat, Arakiya.",
+      "reason": "半獣人 specifies a half-beast, whereas demi-human is the broader category.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q025-V002",
+      "source_lines": [
+        69,
+        69
+      ],
+      "input_lines": [
+        69,
+        69
+      ],
+      "output_lines": [
+        69,
+        69
+      ],
+      "before": "Still clueless as to why Priscilla was even in Guaral in the first place, Subaru could only tell that the two of them shared a deep connection from the past.",
+      "after": "Still clueless as to why Priscilla had come here in the first place, Subaru could only tell that the two of them shared a deep connection from the past.",
+      "reason": "この場に参じた refers to her arrival at this scene; naming Guaral narrows and relocates the question without a source token.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q025-V003",
+      "source_lines": [
+        203,
+        203
+      ],
+      "input_lines": [
+        203,
+        203
+      ],
+      "output_lines": [
+        203,
+        203
+      ],
+      "before": "Arakiya’s mastery over supernatural phenomena was a bottomless nightmare.",
+      "after": "The variety of Arakiya’s supernatural powers was a threat with no apparent limit.",
+      "reason": "その多彩さ identifies the variety of her powers as the bottomless threat, rather than her mastery.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    },
+    {
+      "id": "Q025-V004",
+      "source_lines": [
+        219,
+        219
+      ],
+      "input_lines": [
+        219,
+        219
+      ],
+      "output_lines": [
+        219,
+        219
+      ],
+      "before": "Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, thick-backed curved broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.",
+      "after": "Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, broad-bladed broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.",
+      "reason": "身幅 describes the breadth of the blade, not thickness of its spine; retain the settled generic broadsword term.",
+      "resolution": "corrected; changed passage rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q025-VP001",
+      "type": "scoped_name_spelling",
+      "source_term": "プリスカ・ベネディクト",
+      "proposed_english": "Priska Benedict",
+      "source_lines": [
+        111,
+        113,
+        557,
+        565
+      ],
+      "scope": "Name as supplied in Arc 7 chapter 025; retain short Priska before the full surname is introduced at line 557. Do not explain her relationship to Abel.",
+      "reason": "The full earlier name recurs and should have a stable project spelling. The existing candidate spelling is a source-compatible transliteration; targeted canonical reference lookup returned no record. No external canonical Latin spelling is claimed.",
+      "status": "proposed_for_coordinator_reconciliation"
+    }
+  ],
+  "repairer_proposal_disposition": {
+    "inspected_field_only": "reference_proposals",
+    "proposal_count": 0,
+    "dispositions": []
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch025-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_passing_sha256": "db7766bcce3b0c60602855a9a0b5f8f933a1d6507c14b8242ce4c7977f39dbd7"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "No independent runtime model/effort telemetry was available.",
+    "Canonical Latin spelling of the proposed Priska Benedict entry was not externally verified; a targeted repository reference lookup found no record.",
+    "Mechanical checking does not measure semantic accuracy; semantic conclusions come from the complete bilingual comparison."
+  ],
+  "scope_compliance": {
+    "read_prior_repair_findings_before_comparison": false,
+    "read_original_draft": false,
+    "read_other_chapter_or_archive_prose": false,
+    "acceptance_performed": false,
+    "commits_performed": false,
+    "writer_or_reviewer_attestations_created": false
+  }
+}

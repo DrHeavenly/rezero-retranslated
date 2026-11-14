@@ -1,0 +1,226 @@
+{
+  "schema": 1,
+  "worker": "q027_review",
+  "role": "independent-full-source-reviewer",
+  "actual_worker_identity": "/root/q027_review_resumed",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "configuration_basis": "Requested/inherited configuration supplied in reviewer dispatch.",
+    "runtime_model_telemetry": null,
+    "runtime_reasoning_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch027_jp.md",
+    "sha256": "a00cd13f1da8550ddc6bd8c510083210ecc250d73f817cb219dfc90f40dece95"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch027-repair/repair-stage1.md",
+    "sha256": "6444c915bb58b589a335acad13f38ae68cc68dd3da107af87d415cad74925bc3",
+    "required_sha256_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch027-repair/reviewed.md",
+    "sha256": "3783fea95a367adb1f96bc891b45432afec928f9e27c02156faeea8246ebc637"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch027-repair/references.md",
+    "sha256": "fcf35854acc90fafdcbf8346316a6af4d7084a1b60692d87d68f0f08ee0bd1bf"
+  },
+  "frozen_profiles": {
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch027-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch027-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261113-arc07_ch027-repair/run.json",
+    "sha256": "aab116642a114825e0f3adfe42bbc168a929d4573584a6d5ca6223b18fcd8299",
+    "source_reference_and_read_profile_hashes_match": true
+  },
+  "coverage": {
+    "reading_order": "Complete English candidate first, then complete Japanese source comparison. No prior repair findings were consulted.",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch027-repair/repair-stage1.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          643
+        ]
+      ],
+      "complete": true,
+      "line_total": 643,
+      "nonblank_total": 322,
+      "heading_total": 1,
+      "body_prose_paragraph_total": 310,
+      "scene_divider_total": 3,
+      "wordless_beat_total": 8
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch027_jp.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          643
+        ]
+      ],
+      "complete": true,
+      "line_total": 643,
+      "nonblank_total": 322,
+      "heading_total": 1,
+      "body_prose_paragraph_total": 310,
+      "scene_divider_total": 3,
+      "wordless_beat_total": 8
+    },
+    "classification": "Prose paragraph totals include ordinary narration and spoken dialogue, but exclude the heading, scene dividers, and isolated dialogue consisting solely of dashes. Voiced grunts are included as dialogue paragraphs.",
+    "scene_divider_lines": [
+      153,
+      277,
+      613
+    ],
+    "wordless_beat_lines": [
+      93,
+      117,
+      131,
+      155,
+      201,
+      259,
+      345,
+      425
+    ],
+    "wordless_dash_counts_source_and_output": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    "comparison_scope": [
+      "Every source paragraph checked for omissions and unsupported additions",
+      "Meaning, agency and speaker attribution",
+      "Withheld identities, ambiguity and early-chapter temporal viewpoint",
+      "Voice and literary devices",
+      "One-to-one paragraphs, divider positions and isolated wordless beats"
+    ],
+    "changed_passage_source_recheck_ranges": [
+      [
+        427,
+        431
+      ],
+      [
+        479,
+        483
+      ]
+    ],
+    "final_output": {
+      "line_total": 643,
+      "nonblank_total": 322,
+      "heading_total": 1,
+      "body_prose_paragraph_total": 310,
+      "scene_divider_total": 3,
+      "wordless_beat_total": 8,
+      "changed_lines": [
+        429,
+        481
+      ]
+    },
+    "repairer_reference_proposals_inspected_only_after_independent_comparison": true
+  },
+  "findings": [
+    {
+      "id": "Q027-V001",
+      "category": "uncertainty",
+      "source_lines": [
+        429,
+        429
+      ],
+      "input_lines": [
+        429,
+        429
+      ],
+      "output_lines": [
+        429,
+        429
+      ],
+      "source_excerpt": "熱した刃で傷付けられなければ、こういう傷はつかないだろう。",
+      "before": "The slashed wound had been burned at the exact same time, leaving behind a horrific scar. —Unless inflicted by a heated blade, a wound like this could never be made.",
+      "after": "The slashed wound had been burned at the exact same time, leaving behind a horrific scar. —A wound like this could probably only have been made with a heated blade.",
+      "reason": "The ending だろう frames the heated-blade explanation as Todd’s inference. The categorical could never suppresses that uncertainty. Probably restores it without supplying new knowledge.",
+      "resolution": "corrected; rechecked against Japanese lines 427–431"
+    },
+    {
+      "id": "Q027-V002",
+      "category": "unsupported_specificity",
+      "source_lines": [
+        481,
+        481
+      ],
+      "input_lines": [
+        481,
+        481
+      ],
+      "output_lines": [
+        481,
+        481
+      ],
+      "source_excerpt": "切り落とされたそれは猛烈な勢いでトッドを狙い、とっさにジャマルが対処したものだ。",
+      "before": "Glancing back, he saw a thick, heavy arrow plunged into the ground at his feet. Sliced in two, it had been hurtling toward Todd with ferocious speed before Jamal reflexively struck it down.",
+      "after": "Glancing back, he saw a thick, heavy arrow plunged into the ground at his feet. It had been hurtling toward Todd with ferocious speed before Jamal reflexively cut it down.",
+      "reason": "The source describes Jamal cutting down the incoming arrow, without stating that it was divided specifically into two pieces. Remove that added physical detail while retaining the interception and its actor.",
+      "resolution": "corrected; rechecked against Japanese lines 479–483"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_reference_proposal_disposition_note": "Only the reference_proposals field was inspected after independent comparison; it was an empty list, so no dispositions were needed.",
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch027-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_sha256": "3783fea95a367adb1f96bc891b45432afec928f9e27c02156faeea8246ebc637",
+    "additional_structure_verification": {
+      "source_input_output_line_totals_match": true,
+      "all_nonblank_positions_match": true,
+      "scene_divider_positions_match": true,
+      "wordless_beat_positions_and_dash_counts_match": true,
+      "only_changed_lines": [
+        429,
+        481
+      ]
+    }
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Runtime model and effort telemetry were unavailable; only the requested/inherited configuration is recorded.",
+    "The mechanical command does not measure semantic accuracy; the full bilingual comparison is the reviewer’s independent judgment."
+  ]
+}

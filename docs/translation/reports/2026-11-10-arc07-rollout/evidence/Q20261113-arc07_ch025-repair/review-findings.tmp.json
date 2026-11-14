@@ -1,0 +1,78 @@
+[
+  {
+    "id": "Q025-V001",
+    "source_lines": [
+      51,
+      51
+    ],
+    "input_lines": [
+      51,
+      51
+    ],
+    "output_lines": [
+      51,
+      51
+    ],
+    "before": "Standing silent under that gaze was the brown-skinned, silver-haired demi-human—Imperial First General of the Second Seat, Arakiya.",
+    "after": "Standing silent under that gaze was the brown-skinned, silver-haired half-beast—Imperial First General of the Second Seat, Arakiya.",
+    "reason": "半獣人 specifies a half-beast, whereas demi-human is the broader category.",
+    "resolution": "corrected; changed passage rechecked against Japanese"
+  },
+  {
+    "id": "Q025-V002",
+    "source_lines": [
+      69,
+      69
+    ],
+    "input_lines": [
+      69,
+      69
+    ],
+    "output_lines": [
+      69,
+      69
+    ],
+    "before": "Still clueless as to why Priscilla was even in Guaral in the first place, Subaru could only tell that the two of them shared a deep connection from the past.",
+    "after": "Still clueless as to why Priscilla had come here in the first place, Subaru could only tell that the two of them shared a deep connection from the past.",
+    "reason": "この場に参じた refers to her arrival at this scene; naming Guaral narrows and relocates the question without a source token.",
+    "resolution": "corrected; changed passage rechecked against Japanese"
+  },
+  {
+    "id": "Q025-V003",
+    "source_lines": [
+      203,
+      203
+    ],
+    "input_lines": [
+      203,
+      203
+    ],
+    "output_lines": [
+      203,
+      203
+    ],
+    "before": "Arakiya’s mastery over supernatural phenomena was a bottomless nightmare.",
+    "after": "The variety of Arakiya’s supernatural powers was a threat with no apparent limit.",
+    "reason": "その多彩さ identifies the variety of her powers as the bottomless threat, rather than her mastery.",
+    "resolution": "corrected; changed passage rechecked against Japanese"
+  },
+  {
+    "id": "Q025-V004",
+    "source_lines": [
+      219,
+      219
+    ],
+    "input_lines": [
+      219,
+      219
+    ],
+    "output_lines": [
+      219,
+      219
+    ],
+    "before": "Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, thick-backed curved broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.",
+    "after": "Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, broad-bladed broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.",
+    "reason": "身幅 describes the breadth of the blade, not thickness of its spine; retain the settled generic broadsword term.",
+    "resolution": "corrected; changed passage rechecked against Japanese"
+  }
+]

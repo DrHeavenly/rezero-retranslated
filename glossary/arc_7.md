@@ -239,3 +239,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 002 (settled 2026-11-12)
 
 - Exact impact cry **ぜんこきゅうっ！ → Zenkokyuu!** at ch. 2 L31 (Q002-P001 / Q002-VP001). Retain this occurrence as a romanized cry; no semantic expansion, origin or allusion is established. Do not generalize this spelling beyond this occurrence.
+
+## Quality rollout: ch 025 (settled 2026-11-13)
+
+- **プリスカ・ベネディクト → Priska Benedict** — retain the source-compatible project spelling in ch. 25 (Q025-VP001), matching the existing shared imperial-name record in glossary/if_routes.md. Preserve the short **Priska** until the source supplies the full name; do not add explanations of her relationship to Abel. This records project spelling, not an external canonical Latin name.

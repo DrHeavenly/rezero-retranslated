@@ -1,0 +1,443 @@
+{
+  "schema": 1,
+  "worker": "q026_repairer",
+  "actual_worker_identity": "/root/q026_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "model_telemetry": null,
+    "effort_telemetry": null,
+    "runtime_usage_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+    "sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+    "sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+    "sha256": "bdaff594517975632abe19d2fd50bbcae3ae198703f2d11ce1ca3c0f29e63108"
+  },
+  "frozen_inputs": {
+    "source": {
+      "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+      "sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
+      "matches_run": true
+    },
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch026-repair/references.md",
+      "sha256": "ed9cc4dcfe622c96d7b74467b3000298ebfd192f21c7b21cc4672f821602ed9b",
+      "matches_run": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "expected_sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "matches_frozen": true
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "expected_sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_frozen": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "expected_sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_frozen": true
+      }
+    },
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch026-repair/run.json",
+      "sha256": "6474b1b3b04f5754c8272e50c849d6ecb9b4a7df753668eac5424c9e1de962e6"
+    }
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+      "completed_before_japanese_read": true,
+      "line_ranges": [
+        [
+          1,
+          100
+        ],
+        [
+          101,
+          250
+        ],
+        [
+          251,
+          420
+        ],
+        [
+          421,
+          635
+        ]
+      ],
+      "total_lines": 635,
+      "covered_lines": 635,
+      "title_lines": 1,
+      "body_paragraphs": 315,
+      "body_paragraphs_excluding_wordless_beats": 307,
+      "scene_dividers": {
+        "total": 2,
+        "lines": [
+          123,
+          273
+        ]
+      },
+      "wordless_beats": {
+        "total": 8,
+        "lines": [
+          9,
+          85,
+          113,
+          211,
+          347,
+          371,
+          417,
+          551
+        ],
+        "dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+      "line_ranges": [
+        [
+          1,
+          170
+        ],
+        [
+          171,
+          340
+        ],
+        [
+          341,
+          490
+        ],
+        [
+          491,
+          635
+        ]
+      ],
+      "total_lines": 635,
+      "covered_lines": 635,
+      "title_lines": 1,
+      "body_paragraphs": 315,
+      "body_paragraphs_excluding_wordless_beats": 307,
+      "scene_dividers": {
+        "total": 2,
+        "lines": [
+          123,
+          273
+        ]
+      },
+      "wordless_beats": {
+        "total": 8,
+        "lines": [
+          9,
+          85,
+          113,
+          211,
+          347,
+          371,
+          417,
+          551
+        ],
+        "dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "method": "Complete sequential source read and paragraph-by-paragraph comparison with the previously read English; aligned nonblank paragraph positions checked across all 635 lines."
+    },
+    "candidate_structure": {
+      "total_lines": 635,
+      "body_paragraphs": 315,
+      "body_paragraphs_excluding_wordless_beats": 307,
+      "scene_dividers": {
+        "total": 2,
+        "lines": [
+          123,
+          273
+        ]
+      },
+      "wordless_beats": {
+        "total": 8,
+        "lines": [
+          9,
+          85,
+          113,
+          211,
+          347,
+          371,
+          417,
+          551
+        ],
+        "dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "changed_passage_recheck": {
+      "completed": true,
+      "source_lines": [
+        33,
+        61,
+        79,
+        121,
+        153,
+        179,
+        467,
+        521,
+        595,
+        609
+      ],
+      "scope": "All 10 changed paragraphs re-read beside their Japanese after candidate creation and mechanical normalization; normalization changed no bytes."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q026-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 33
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 33
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 33
+      },
+      "before": "“——Kh.”",
+      "after": "“——Hk.”",
+      "reason": "Voiced choke っ was reversed to Kh; carry the pinned Hk form.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 61
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 61
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 61
+      },
+      "before": "Keeping her arrow nocked, Taritta pressed back with a “Even so… kh.”",
+      "after": "Keeping her arrow nocked, Taritta pressed back with an “Even so…Hk.”",
+      "reason": "Carry the voiced final っ as Hk and attach the hesitation to it; correct the article required by the retained English.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 79
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 79
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 79
+      },
+      "before": "“Sister, Sister… kh!!”",
+      "after": "“Sister, Sister…Hk!!”",
+      "reason": "Carry the voiced final っ as the pinned Hk form.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 121
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 121
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 121
+      },
+      "before": "Subaru, too, would do what he must to bring reality even a step closer to the bloodless surrender he had envisioned.",
+      "after": "Subaru, too, would do what he must to bring reality even a step closer to the *bloodless surrender* he had envisioned.",
+      "reason": "Restore the conceptual bracket emphasis on 『無血開城』 under the output profile.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 153
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 153
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 153
+      },
+      "before": "“Both an-chan and I still have a long way to go with our training! Time for some serious self-reflection!”",
+      "after": "“Both an-chan and I still have a long way to go with our training! Time to reflect, time to reflect!”",
+      "reason": "Restore the deliberate 反省反省 repetition instead of collapsing it into an added intensifier.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 179
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 179
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 179
+      },
+      "before": "“See ya later then, Natsumi-chan! And Mr. Masked Guy, super glad you didn’t fall!”",
+      "after": "“See ya later then, Natsumi-chan! And Mr. Masked Guy, you didn’t fall—what a relief, what a relief!”",
+      "reason": "Restore Medium’s repeated よかったよかった without adding an unsupported intensifier.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 467
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 467
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 467
+      },
+      "before": "Chief Court Magician",
+      "after": "Chief Court Mage",
+      "reason": "Apply the supplied reference title for 筆頭宮廷魔導師.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 521
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 521
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 521
+      },
+      "before": "her exhausting theory that handsome men could do no wrong",
+      "after": "her exhausting theory that handsome men could do anything",
+      "reason": "イケメン万能論 describes universal ability, not moral infallibility.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 595
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 595
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 595
+      },
+      "before": "And the scorching death that would make Subaru pay for his rashness—",
+      "after": "And the scorching *death* that would make Subaru pay for his rashness—",
+      "reason": "Restore the conceptual bracket emphasis on 『死』 under the output profile.",
+      "resolution": "repaired"
+    },
+    {
+      "id": "Q026-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch026_jp.md",
+        "line": 609
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/draft.md",
+        "line": 609
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch026-repair/repair-stage1.md",
+        "line": 609
+      },
+      "before": "“—Kh, you tryin’",
+      "after": "“——Hk, you tryin’",
+      "reason": "Restore both source dashes in ――っ and the pinned Hk choke spelling.",
+      "resolution": "repaired"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "verification": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch026-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "temporary_candidate": "repair-stage1.md copied to reviewed.md; checked normalized bytes synchronized back; reviewed.md removed",
+    "normalization_changed_bytes": false,
+    "original_draft_sha256_verified": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+    "source_and_frozen_hashes_verified": true,
+    "scope": "Mechanical command plus original-byte hash, one-to-one paragraph positions, two divider positions and all eight four-dash wordless beats. Source accuracy was assessed through the complete bilingual comparison, not inferred from the command.",
+    "limitations": [
+      "This is repairer completion evidence; an independent fresh reviewer has not yet reviewed this candidate.",
+      "Runtime model/effort/usage telemetry is unavailable."
+    ]
+  },
+  "scope_rationale": "The original English carries the complete chapter coherently. Ten local changes repair voiced chokes, repeated phrases, two conceptual emphases, one scoped title and one ability-versus-morality mistranslation. No chapter reconstruction was required; sound prose was retained."
+}

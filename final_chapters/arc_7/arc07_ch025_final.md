@@ -48,9 +48,9 @@ And facing the culprit behind that devastation—
 
 Narrowing her crimson eyes, Priscilla fixed her gaze squarely on her opponent.
 
-Standing silent under that gaze was the brown-skinned, silver-haired demi-human—Imperial First General of the Second Seat, Arakiya.
+Standing silent under that gaze was the brown-skinned, silver-haired half-beast—Imperial First General of the Second Seat, Arakiya.
 
-Ranked second in martial might across the entire Vollachian Empire, she had just demonstrated overwhelming power worthy of that title. Meeting Priscilla’s iron-willed gaze with her uncovered crimson right eye, Arakiya—no, wait.
+Said to rank second in martial might across the entire Vollachian Empire, she had just demonstrated overwhelming power worthy of that title. Meeting Priscilla’s iron-willed gaze with her uncovered crimson right eye, Arakiya—no, wait.
 
 “Prin… cess…”
 
@@ -60,13 +60,13 @@ In its place surged violent agitation—and an equally overwhelming wave of shee
 
 “Princess, Princess, Priiinceeess…!”
 
-All trace of her lethal battle aura evaporating into thin air, Arakiya repeated that title over and over as if testing whether she was dreaming.
+All trace of her lethal battle aura evaporating into thin air, Arakiya repeated that title over and over as if reassuring herself.
 
 Like a lost child reuniting with a parent, or younger siblings reaching for their bond with an older brother or sister, it offered a glimpse of the weak clinging desperately to the strong.
 
 —What history bound Priscilla and Arakiya together, no bystander could guess.
 
-Still clueless as to why Priscilla was even in Guaral in the first place, Subaru could only tell that the two of them shared a deep connection from the past.
+Still clueless as to why Priscilla had come here in the first place, Subaru could only tell that the two of them shared a deep connection from the past.
 
 And that that connection had just broken the will to fight of the deadliest threat in the room.
 
@@ -86,7 +86,7 @@ That wish went unfulfilled.
 
 Accompanying Priscilla’s short, biting command was a horizontal flash of crimson steel.
 
-Just inches in front of Arakiya’s bare toes as she stepped forward, the treasured blade carved a line across the stone floor—erupting into a wall of crimson flame that barred her path.
+Just inches in front of Arakiya’s bare toes as she stepped forward, a crimson flash swept past—and crimson flames flared up to bar her path.
 
 “————”
 
@@ -94,13 +94,13 @@ In height, the flames rose no higher than a campfire, reaching barely to Arakiya
 
 With her long legs, Arakiya could have hopped over a fire of that size without breaking stride—yet she froze dead in her tracks as though an unscalable wall had just risen between them.
 
-Staring wide-eyed at the flames at her feet, Arakiya took the brunt of Priscilla’s icy voice:
+Wide-eyed at the unexpected act, Arakiya heard Priscilla’s icy voice continue:
 
 “Arakiya—for what purpose did you just attempt to approach my side?”
 
 “Eh…?”
 
-“Do not tell me you imagined my heart would leap at this reunion and welcome you into my arms? If so, there is no cure for your simplemindedness.”
+“Do not tell me you imagined my heart would leap at this reunion and welcome you into my arms? If so, your heedlessness is beyond belief.”
 
 Every syllable out of Priscilla’s mouth dripped with open contempt and exasperation, slamming the door shut on Arakiya’s joy.
 
@@ -128,7 +128,7 @@ Not anger, but a flame of resolve and determination.
 
 “…Whatever Princess thinks of me… is fine. It hurts, though. Still, I already made up my mind.”
 
-“—. Hoh, made up your mind, have you? Let us see if it suffices to reclaim my interest. Speak—what have you resolved to do?”
+“—. Hoh, made up your mind, have you? Can you reclaim my interest? Speak—what have you resolved to do?”
 
 Whether she meant it or not, Priscilla met Arakiya’s quiet appeal with that provocative prompt. At that, Arakiya jerked her chin up and cried out, “I am going to!”
 
@@ -140,7 +140,7 @@ The target of Arakiya’s sudden explosion of emotion was not Priscilla standing
 
 Swinging her single crimson eye past Priscilla’s shoulder, Arakiya locked her sights squarely onto the man still standing out on the shattered balcony—Abel.
 
-“—I’ll kill His Lying Excellency—!!”
+“That liar, His Excellency—!!”
 
 Her eye blazing with fanatical purpose, Arakiya launched her slender frame high into the air, vaulting clean over Priscilla’s line of fire on a direct trajectory toward the balcony.
 
@@ -148,7 +148,7 @@ That leap was far beyond ordinary human ability. But from the second strongest w
 
 The problem was that the only person with the power to stop her was Priscilla.
 
-“Crap, she’s going for Abel…! Priscilla, stop her!”
+“Crap, Abel’s…! Priscilla!”
 
 “Cease your clamoring, common fool. And mind your tongue—by whose leave do you address me without honorifics?”
 
@@ -156,7 +156,7 @@ The problem was that the only person with the power to stop her was Priscilla.
 
 “—I told you to cease your clamoring.”
 
-Keeping her crimson sword lowered at her side, Priscilla made no move to chase after Arakiya.
+With her treasured sword lowered at her side, Priscilla refused to listen to Subaru’s appeal.
 
 After that threatening command left Subaru unable to guess her next move, his breath caught in his throat as Arakiya’s airborne figure closed the distance to Abel like an arrow loosed from a bow.
 
@@ -174,11 +174,11 @@ Still unable to understand—
 
 Even knowing it was pointless, Subaru tried to rush to him, only for his legs to give out on the very first step. Stumbling and falling, he could only stretch out his hand as Arakiya closed in on Abel—
 
-—The chain of events that unfolded in the next split second blew past Subaru’s expectations entirely.
+—The chain of events that unfolded in the next split second blew past Subaru’s understanding entirely.
 
 “————”
 
-Keeping his eyes locked on the incoming Arakiya, Abel stamped his boot down with all his weight onto the fractured stone slab of the balcony floor. With a thunderous crack, the network of fissures gave way at once, sending the entire stone balcony collapsing into the abyss below!
+Keeping his eyes locked on the incoming Arakiya, Abel stamped down hard on the balcony floor. The cracks in the half-collapsed balcony immediately widened, and the footing gave way all at once.
 
 Naturally, Abel should have fallen helplessly with the rubble—or so it seemed. But he did not.
 
@@ -186,7 +186,7 @@ Instead, Abel hung suspended in midair—his raised right hand gripping the top-
 
 Hiding that lifeline beneath the hand resting on the railing, Abel had deliberately collapsed his own footing.
 
-Had his attacker been an ordinary soldier, collapsing the floor beneath their landing spot might have sent them plunging to the ground below.
+Had his attacker been an ordinary soldier, collapsing the footing might have caught them in the fall and sent them plunging to the floor below.
 
 His attacker, however, was the Second of the Nine Divine Generals.
 
@@ -196,11 +196,11 @@ Arakiya bared her teeth at Abel, who swung like a pendulum from his lifeline.
 
 She had lost the footing she meant to land on after her leap. But her strength lay in having supernatural powers as well as superhuman physical ability.
 
-Twisting in midair as her bare legs shimmered like heat haze, both of her legs from the knees down transformed into roaring jets of pure flame—propelling and stabilizing her body in midair like a thruster-equipped flight unit!
+When her legs shimmered like heat haze, they turned to flame from the knees down, letting her control her posture in midair like a mobile weapon firing thrusters from its legs.
 
 Fire that burned Mizelda, a violent tornado that scattered the soldiers, taffy-like supports that held up the falling pillars, a gale that disarmed Rem, and now turning part of her own body into flame.
 
-Arakiya’s mastery over supernatural phenomena was a bottomless nightmare.
+The variety of Arakiya’s supernatural powers was a threat with no apparent limit.
 
 “Die, Your Excellency—!”
 
@@ -212,11 +212,11 @@ That certainty alone narrowed Subaru’s dark pupils with urgency and tension.
 
 Until—
 
-“—Man, oh man, bro! Till I heard your voice a second ago, not even I recognized that was you under all that makeup!”
+“—Man, oh man, bro! Till I heard your voice a second ago, not even I recognized that was you!”
 
 In an instant, a figure cut in between the murderous Arakiya and the dangling Abel.
 
-Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, thick-backed curved broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.
+Streaking across the pillar Rem had toppled and Arakiya had fixed in place, the figure swung a heavy, broad-bladed broadsword into the outstretched branch from the side. Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.
 
 Landing after his full-power sneak attack was effortlessly parried, the newcomer stamped his boot and groaned aloud, “Daaaah!”
 
@@ -232,13 +232,13 @@ That man was—
 
 “—Al?!”
 
-“Yo, bro! Never figured on bumping into you on the far side of the national border! Much as I’d love to hear the story behind that gorgeous makeover of yours and celebrate this crazy reunion…”
+“Yo, bro! Never figured on bumping into you on the far side of the national border! Much as I’d love to give my thoughts on that outfit of yours and celebrate this crazy reunion…”
 
 Tilting his head and raising an absurdly easygoing voice was Priscilla’s knight—or rather, attendant—Al.
 
 He answered Subaru in his usual easygoing drawl while keeping the hovering Arakiya, her legs turned to flame, at bay.
 
-Whether Subaru should be more amazed that Al had managed to intercept Arakiya in midair, or that an ordinary-looking tree branch had just parried a heavy steel broadsword without a nick, he could not decide.
+Whether Subaru should be more amazed that Al had managed to fend off even one blow from Arakiya, or that an ordinary-looking tree branch had just parried a heavy steel broadsword without a nick, he could not decide.
 
 “Feel free to be impressed, bro—took me more than one try to get it right, lemme tell you!”
 
@@ -252,11 +252,11 @@ Her outfit was scanty, but there was nothing lecherous in his gaze. Only somethi
 
 Indeed, Al let out a long, impressed “Haaah,” then said—
 
-“Look how big you’ve grown, Arakiya. Knew you’d grow up to be a stunner, and damn if you didn’t!”
+“Look how big you’ve grown. Knew you’d grow up to be a stunner.”
 
 “…Who are you?”
 
-“Ouch, ‘Who are you?’ cuts a guy deep! After all those times you and I trusted each other with our lives back in the day!”
+“Ouch, ‘Who are you?’ cuts a guy deep! After we trusted each other with our lives!”
 
 When Arakiya knitted her brows at the helmeted swordsman addressing her as an old acquaintance, Al kicked a chunk of broken masonry at her slender body to keep her at bay and hopped back a step.
 
@@ -264,11 +264,11 @@ Watching his efforts, Priscilla called to him briefly, “Al,” then said—
 
 “You know full well why I brought you rather than Schult. Do your job.”
 
-“I’m doing it, I’m doing it! Does it look like I’m up here having a picnic with a cute girl?! Let my guard down for half a second against her and I’m mincemeat in ten seconds flat!”
+“I’m doing it! Does it look like I’m up here having fun with a cute girl?! Let my guard down and I’m mincemeat in ten seconds flat!”
 
 “Were you turned into mincemeat, your outward appearance would scarcely suffer by comparison.”
 
-“Hey, even I look way more handsome in one piece than as mincemeat—whoa, watch it?!”
+“Hey, even I look better in one piece than as mincemeat—whoa?!”
 
 Distracted by his master’s heartless encouragement, Al nearly lost his life to a strike from Arakiya.
 
@@ -292,7 +292,7 @@ Which meant the one person who could change this situation was Priscilla, whose 
 
 “————”
 
-“Do not turn those begging eyes upon me, common fool. While I may commend the passable craftsmanship of that painted face of yours, imagining that such a look entitles you to order me about is insolence of the highest order.”
+“Do not turn those begging eyes upon me, common fool. While I may commend that artificial beauty of yours, imagining you can move me with it is insolence of the highest order.”
 
 “Guh…!”
 
@@ -304,11 +304,11 @@ And then—
 
 “I beg of you—please lend us your strength.”
 
-“—. Hmph, a commendably humble manner of speaking. Compared to that noisy fool on the floor, you at least know a modicum of courtesy.”
+“—. Hmph, a commendably humble manner of speaking. Compared to that common fool, you at least know a modicum of courtesy.”
 
-“…Then will you—”
+“…In that case—”
 
-“Do not be hasty. Besides—watch closely. The pieces on the board have already aligned to shift the tide.”
+“Do not be hasty. Besides—watch closely. Everything is already in place for the situation to change.”
 
 Rem’s plea sent a chill down Subaru’s back at the prospect of her getting on Priscilla’s bad side, but Priscilla did nothing rash. She tipped her chin toward the battlefield.
 
@@ -344,7 +344,7 @@ It was the dangling Abel whose voice rang out, more stern than angry, more impos
 
 As though he had been certain this moment would come.
 
-“Save the explanation for later, Your Excellency—here goes!!”
+“You can explain it afterward!!”
 
 Answering Abel’s forceful command, Al leaped.
 
@@ -382,7 +382,7 @@ Arakiya reverted her malfunctioning legs back to flesh and bone and set her feet
 
 “O-ooooooooh—!!”
 
-Vaulting through the rubble with a primal, blood-curdling war cry, the shadow attacked Arakiya with a heavy hunting knife gripped in a reverse hold, striking on hunting instinct.
+Sending rubble flying with a primal, blood-curdling war cry, the shadow attacked Arakiya with a heavy hunting knife gripped in a reverse hold, striking on hunting instinct.
 
 For an instant, the sheer force of that attack nearly put the attacker’s identity beyond comprehension.
 
@@ -426,7 +426,7 @@ It tore through her insides, destroying vital organs wholesale, threatening to d
 
 At the exact instant Arakiya’s attention shifted away, believing she had eliminated the obstacle—
 
-Frothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely. She bared her blood-stained teeth in a ferocious, predatory grin and clamped both of her hands like iron manacles around Arakiya’s right wrist holding the branch!
+Frothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely. She bared her blood-stained teeth in a ferocious grin and clamped both hands around Arakiya’s right hand holding the branch!
 
 Gripping hard, harder still, Mizelda held her immobile.
 
@@ -444,7 +444,7 @@ Unable to come together as one, they would lose that once-in-a-lifetime opening.
 
 Except—
 
-“—Stand proud, daughter of the Oni. It was your plea that bought this single swing of my blade.”
+“—Stand proud, daughter of the oni. It was your plea that bought this single swing of my blade.”
 
 Except it was their allies who could not reach her. A third party was another matter.
 
@@ -458,9 +458,9 @@ But she could not.—The instant she recognized that presence, she became unable
 
 “Prin—”
 
-Unable to bring herself to swing a weapon at Priscilla even to save her own life, Arakiya took the blazing crimson slash of Priscilla’s treasured sword squarely across her back!
+Still unable to sever her attachment to Priscilla, Arakiya took the crimson slash squarely across her back!
 
-In a blinding eruption of crimson flame and scorching blood, Arakiya’s slender frame arched convulsively—
+Blood spurted out and burned in the flame as Arakiya’s body lurched violently.
 
 “I told you, Arakiya.—Have your resolve settled before you next meet me.”
 
@@ -490,7 +490,7 @@ Mizelda, burned all over, flung away by the gale, and now pierced through the ab
 
 Kneeling beside her, Rem caught her breath and pressed both palms against her body with a desperate expression, trying to keep her alive with the faint glow of healing magic.
 
-“Is this the time to sit there gaping, Natsuki Subaru? Lend me a hand at once.”
+“Is this the time to sit there gaping? Lend me a hand.”
 
 “—Ah!”
 
@@ -560,9 +560,9 @@ Unable to move or speak, Subaru was answered for by Abel.
 
 From one knee on the floor, Abel addressed Priscilla by a different name. Yet it was the same name Arakiya had let slip before she fell.
 
-Giving a cool, dismissive snort at that name, Priscilla lifted her chin:
+Giving a small snort at that name, Priscilla said:
 
-“Regrettably, Priska Benedict was defeated in battle and died an unsightly death. One who lies buried beneath a gravestone does not speak so boldly.”
+“Regrettably, Priska Benedict was defeated in battle and met a gruesome end. Would one already in the grave speak so boldly before you?”
 
 “…I see. Then who are you now, and by what name do you go?”
 

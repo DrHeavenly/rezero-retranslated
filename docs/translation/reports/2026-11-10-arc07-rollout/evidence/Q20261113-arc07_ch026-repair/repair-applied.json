@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "saved-repair",
+  "applied_utc": "2026-11-14T00:47:31.018947+00:00",
+  "production_acceptance": false,
+  "source_path": "raws_jp/arc_7/arc07_ch026_jp.md",
+  "final_path": "final_chapters/arc_7/arc07_ch026_final.md",
+  "baseline_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+  "output_sha256": "6ef0d70da3699e60276e9ba4d1540cca746b0540bc5e20f62ffafef38bd5ae51",
+  "source_sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
+  "backup_path": "archive/superseded/Q20261113-arc07_ch026-repair",
+  "evidence": {
+    "schema": 1,
+    "scope": "requested-saved-repairs",
+    "agent": "/root/q026_repairer",
+    "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+    "finding_ids": [
+      "Q026-R001",
+      "Q026-R002",
+      "Q026-R003",
+      "Q026-R004",
+      "Q026-R005",
+      "Q026-R006",
+      "Q026-R007",
+      "Q026-R008",
+      "Q026-R009",
+      "Q026-R010",
+      "Q026-V001",
+      "Q026-V002",
+      "Q026-V003",
+      "Q026-V004",
+      "Q026-V005"
+    ],
+    "finding_evidence": [
+      "repairer-completion.json",
+      "repair-review-completion.json",
+      "reference-decisions.json"
+    ],
+    "source_sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
+    "reference_sha256": "ed9cc4dcfe622c96d7b74467b3000298ebfd192f21c7b21cc4672f821602ed9b",
+    "baseline_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+    "output_sha256": "6ef0d70da3699e60276e9ba4d1540cca746b0540bc5e20f62ffafef38bd5ae51",
+    "unresolved_material_issues": 0,
+    "actual_review_scope": "Complete-source repair followed by a separate fresh complete bilingual review of exact stage1 and corrected final bytes; no original authorship invented.",
+    "independent_reviewer": "/root/q026_review_resumed",
+    "dispatch_identity_basis": "Separate native fresh agent IDs; inherit parent gpt-6.1-sol high.",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "prepared_utc": "2026-11-14T00:47:31.014621+00:00"
+  }
+}

@@ -42,7 +42,7 @@ At the very least, that was what Todd himself would do. If it was to stay alive,
 
 Hence, he had immediately chosen flight and decided without hesitation to abandon the fortified city. And yet the reason he had reversed that decision and stayed behind was that he had confirmed the presence of “reinforcements” heading toward the city.
 
-“No mistaking it. That’s the woman I saw two years ago when I served in the campaign to subjugate the barbarians. —It’s the Second, First General Arakiya.”
+“No mistaking it. That’s the woman I saw two years ago when I served in the campaign to subjugate the barbarians. —It was First General Arakiya, the Second.”
 
 Watching the scantily clad woman lightly vault over the closed main gate and leisurely enter the city, Jamal had snorted roughly and declared as much.
 
@@ -68,7 +68,7 @@ There was no need to coordinate directly with the Divine General.
 
 They simply needed to make themselves more useful to the First General than the city hall soldiers who had been pinned down and rendered useless. If they detained and interrogated the enemy and assumed command by default, they would surely earn the First General’s favor as well.
 
-If they managed that, they might be promoted by their superiors and open up a fast track back to the Imperial Capital.
+If they managed that, they might be promoted by their superiors and open up a fast track back to the imperial capital.
 
 “Alright, we’re turning back, Jamal. We’ll help retake the city hall too.”
 
@@ -132,7 +132,7 @@ And he was made painfully aware of the fact that Natsumi, who had salvaged his o
 
 Before the woman in red had cut in, Arakiya alone had been more than enough to handle everything with room to spare.
 
-Now, however, the situation had changed, and the outcome was no longer clear. To tip the tilted scales back to their side, would the deadweights of Todd and Jamal alone be enough?
+Now, however, the situation had changed, and the outcome was no longer clear. To tip the tilted scales back to their side, would the weights of Todd and Jamal alone be enough?
 
 “Todd…!”
 
@@ -180,7 +180,7 @@ However—
 
 Saying that with veins bulging on his forehead, Jamal was someone Todd could find no words to persuade.
 
-Initially, right after the fall of the city hall when its flag had been burned, persuading Jamal had been bone-breaking work.
+Initially, right after the fall of the city hall when its flag had been burned, persuading Jamal had been backbreaking work.
 
 Even so, back then it had still been a situation where guiding Jamal’s emotions was relatively easy. Todd had managed to get him to sheathe his half-drawn sword and follow along, however grudgingly.
 
@@ -196,7 +196,7 @@ Besides, if he did, he would be unable to keep the promise he had made to bring 
 
 “Haaah?”
 
-“…I get how you feel. Still, calm down. Now that First General Arakiya has been defeated, we have no chance of winning even if we charge in. Are you gonna die a pointless death and make your little sister cry?”
+“…I get how you feel, pal. Still, calm down. Now that First General Arakiya has been defeated, we have no chance of winning even if we charge in. Are you gonna die a pointless death and make your little sister cry?”
 
 “————”
 
@@ -234,7 +234,7 @@ Halting the feet that had been about to walk away, Todd stared intently at Jamal
 
 “Don’t tell me you actually thought I was gonna charge in there ready to die for nothing.”
 
-“Yeah, I did. Here I thought dying a dog’s death was your fondest wish.”
+“Yeah, I did. Here I thought dying a dog’s death was your fondest wish, pal.”
 
 “Don’t screw with me! I’ve been going along with you overthinking every little clever thing, but I’ve got a head on my shoulders too! I can tell the difference between what can be done and what can’t.”
 
@@ -308,7 +308,7 @@ Todd killed only because there was a need to kill; if he did not have to kill, h
 
 As for their all-too-quick change of allegiance, if they had simply sided with the stronger party in order to survive, there was no reason to fault them for it. Of course, they had ended up paying for their misjudgment with their lives.
 
-And so, eliminating the meddlesome guards as they went, he and Jamal pressed on toward their destination.
+And so, eliminating the guards in their way as they went, he and Jamal pressed on toward their destination.
 
 Beneath the city hall lay a dungeon where, by custom, criminals awaiting the city lord’s verdict at trial were held. Having been taken prisoner, Arakiya had most likely been placed in that dungeon as well.
 
@@ -330,7 +330,7 @@ In other words—
 
 “Looks like sneaking around ends here.”
 
-“…Why do you look so happy about that?”
+“…Why do you look so happy about that, pal?”
 
 With an unavoidable fight right in front of them, Jamal’s gleeful demeanor was beyond Todd’s comprehension.
 
@@ -380,17 +380,17 @@ Todd hesitated for a split second over whether to call him back, but said nothin
 
 If the man himself was eager and saved Todd the trouble, there was no need to dampen his spirits.
 
-“Mmh, who goes theeeere?!”
+“Mmh, who are yooou?!”
 
 “Like I need to answer you! You bastards dirtied the Sword Wolf of the Vollachian Empire. Don’t go acting like you won on a battlefield where I wasn’t even around!”
 
-“Some weirdo just popped out, y’knooow!”
+“Some weirdo just popped ooout!”
 
 Spotting Jamal stepping out into the hall, the Shudraq woman readied the great spear beside her. Facing her, Jamal drew his twin swords, a manic grin spreading across his face as he lunged at her.
 
 For all his problematic behavior, Jamal’s skill was the genuine article. At the very least, on the level of facing a member of the Shudraq, he would not fall behind.
 
-“Take that, and that, and that, and that, and that, and that, and thaaat!”
+“Take that, and that, and that, and that, and that, and that, and that, and thaaat!”
 
 “—Kh! He’s a strong ooone!”
 
@@ -406,7 +406,7 @@ Wetting his lips with his tongue, Todd dashed out a beat behind Jamal, slipping 
 
 “Ah! His partner is… Kyauh!”
 
-“Do you look like you’ve got time to look away?! Haaah?!”
+“Have you got time to look away?! Haaah?!”
 
 Aided by a rare display of quick thinking from Jamal, Todd slammed his axe into the lock of the cell with all his might.
 
@@ -426,7 +426,7 @@ Thus, this was the very first time Todd had ever laid eyes on a First General—
 
 Unconscious, Arakiya had been laid face down because of the slash she had taken across her back. A gruesome scar was carved across her back, and on top of that, it had been cauterized shut.
 
-The slashed wound had been burned at the exact same time, leaving behind a horrific scar. —Unless inflicted by a heated blade, a wound like this could never be made.
+The slashed wound had been burned at the exact same time, leaving behind a horrific scar. —A wound like this could probably only have been made with a heated blade.
 
 “That woman in red, just what did she…”
 
@@ -478,11 +478,11 @@ All that remained was—
 
 The instant the whistling of wind reached his ears, a blade swung right behind Todd’s back.
 
-Glancing back, he saw a thick, heavy arrow plunged into the ground at his feet. Sliced in two, it had been hurtling toward Todd with ferocious speed before Jamal reflexively struck it down.
+Glancing back, he saw a thick, heavy arrow plunged into the ground at his feet. It had been hurtling toward Todd with ferocious speed before Jamal reflexively cut it down.
 
 A single shot aimed with pinpoint accuracy at Todd and Jamal as they fled through the city.
 
-Beyond a shadow of a doubt, it was the exact same archer who had shot through Todd’s torso several days ago.
+It was almost certainly the exact same archer who had shot through Todd’s torso several days ago.
 
 —They were being watched.
 
@@ -504,7 +504,7 @@ At Todd’s words, Jamal’s single eye narrowed sharply.
 
 Meeting Jamal’s gaze asking for a plan, Todd let out a deep breath and closed one eye.
 
-“The second we dash out, the enemy will try to snipe us. I need you to take the lead and cut down the arrows just like you did a second ago. Not just one shot—there’ll be two, three, and more coming right after. I’ll run at full speed so I don’t drop the First General.”
+“The second we dash out, the enemy will try to snipe us. I need you to take the lead, pal, and cut down the arrows just like you did a second ago. Not just one shot—there’ll be two, three, and more coming right after. I’ll run at full speed so I don’t drop the First General.”
 
 “Hah, that ain’t like you. That’s your big plan? That’s just a hail-mary gamble, ain’t it?”
 
@@ -512,7 +512,7 @@ Meeting Jamal’s gaze asking for a plan, Todd let out a deep breath and closed 
 
 “Huh? How do you figure?”
 
-“Because I’ve still got a pretty damn strong card left in my hand—namely, you.”
+“Because I’ve still got a pretty damn strong card left in my hand—namely, you, pal.”
 
 The plan he had laid out essentially dumped everything onto Jamal’s swordsmanship.
 
@@ -530,7 +530,7 @@ And then, turning his broad, sturdy back toward Todd,
 
 “Fine by me, I’ll take that bet. Every once in a while, a stupid gamble like this ain’t half bad.”
 
-“If I weren’t around, I get the feeling you’d be making nothing but gambles like this, though.”
+“If I weren’t around, I get the feeling you’d be making nothing but gambles like this, though, pal.”
 
 “Shut your trap. —Just keep your mouth shut and stick right behind my back, you bastard.”
 
@@ -560,7 +560,7 @@ Planting his feet against the earth, he swung his blades as though dancing, slic
 
 By rights, he had been scheduled to enjoy the dancing of the entertainer invited to the city hall tomorrow.
 
-Laughing at how that had fallen through and left him as the one dancing instead, Jamal gave it everything he had—a dance of all his might, a performance of all his soul, a flurry of swordplay with everything on the line.
+Laughing at how that had fallen through and left him as the one dancing instead, Jamal gave it everything he had—a dance with all his might, a performance with all his might, a flurry of swordplay with all his might.
 
 Even as he furiously deflected the onslaught, Jamal marveled at Todd’s grit as well.
 
@@ -596,7 +596,7 @@ Yet in the very end, Todd too had chosen to muster every last drop of his streng
 
 “Did Kachua dirty with this, can’t be helped. She’s an Imperial noble too, even if only barely. She must’ve been prepared for you and me to end up like this sooner or later.”
 
-Thinking of the little sister he had left behind in the Imperial Capital, Jamal felt a faint pang in his chest. Yet that was immediately drowned out by his fighting spirit toward the enemies before him, the scent of blood painting over everything else.
+Thinking of the little sister he had left behind in the imperial capital, Jamal felt a faint pang in his chest. Yet that was immediately drowned out by his fighting spirit toward the enemies before him, the scent of blood painting over everything else.
 
 Feeling that come over him was a relief. —To the very marrow of his bones, he was a Sword Wolf of the Vollachian Empire.
 
@@ -612,7 +612,7 @@ Having been able to stay true to himself until the very, very end was the greate
 
 ***
 
-“…Right until the very, very end, you really were an idiot, my friend.”
+“…Right until the very, very end, you really were an idiot, pal.”
 
 Listening to Jamal’s ferocious roars echoing in the distance, Todd muttered to himself as he slipped through the city wall.
 
@@ -622,13 +622,13 @@ Just as Jamal had said, it wasn’t like him.
 
 Entrusting his life to a desperate hail-mary scheme was something Todd would never do even if it killed him. —No, precisely so that he would not die, he would never pull a stunt like that.
 
-“By having them chase after you when you bolted out of the alley, their attention got drawn clean away from me. Well, I did do Kachua dirty with this, though…”
+“By having them chase after you when you bolted out of the alley, pal, their attention got drawn clean away from me. Well, I did do Kachua dirty with this, though…”
 
 He could no longer fulfill his promise to bring her brother back alive, and his fiancée would surely be heartbroken.
 
-In order to comfort her in her grief, he wanted to return to the Imperial Capital as soon as possible. Fortunately, in exchange for losing Jamal, he had gotten his hands on another ticket back to the Imperial Capital.
+In order to comfort her in her grief, he wanted to return to the imperial capital as soon as possible. Fortunately, in exchange for losing Jamal, he had gotten his hands on another ticket back to the imperial capital.
 
-And a trump card that promised to lead to a far, far bigger stepping stone than Jamal, whose prospects of even making Third General had been dubious at best.
+And a trump card that seemed likely to lead to a far, far bigger stepping stone than Jamal, whose prospects of even making Third General had been dubious at best.
 
 “…Prin… cess…”
 

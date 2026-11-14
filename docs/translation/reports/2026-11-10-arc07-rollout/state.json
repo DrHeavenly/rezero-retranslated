@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_utc": "2026-11-13T19:17:52.071348+00:00",
-  "status": "checkpointed-review-pending",
+  "updated_utc": "2026-11-14T00:47:58.414807+00:00",
+  "status": "wave-accepted",
   "authorization": "User: Start this approach now; continue improvement and make work easily resumable. Session limit warning will come from user.",
   "scope": "Arc 7 main chapters and B variants, 116 identities; extras excluded.",
   "model": "gpt-6.1-sol",
@@ -3973,7 +3973,7 @@
       "baseline_final": "final_chapters/arc_7/arc07_ch025_final.md",
       "baseline_sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda",
       "source_characters": 11346,
-      "state": "review-interrupted",
+      "state": "saved-repair-applied",
       "workers": [
         {
           "agent": "/root/q025_repairer",
@@ -3993,16 +3993,32 @@
           "completion": "repair-review-completion.json",
           "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
           "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        },
+        {
+          "agent": "/root/q025_review_resumed",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T00:45:08.965294+00:00"
         }
       ],
-      "unresolved": null,
+      "unresolved": 0,
       "usage": {
         "tokens": null,
         "allowance_before": null,
         "allowance_after": null
       },
       "stage1_sha256": "edb2755582ccdf1ac3c3d0e46efcaff7e5b19ab8127ec9ed5f6e0c7a3ad37010",
-      "phase1_extent": "localized_repairs"
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "db7766bcce3b0c60602855a9a0b5f8f933a1d6507c14b8242ce4c7977f39dbd7",
+      "repair_record": "translations/work/Q20261113-arc07_ch025-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261113-arc07_ch025-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261113-arc07_ch025-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
     },
     {
       "identity": "arc07_ch026",
@@ -4013,7 +4029,7 @@
       "baseline_final": "final_chapters/arc_7/arc07_ch026_final.md",
       "baseline_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
       "source_characters": 13846,
-      "state": "review-interrupted",
+      "state": "saved-repair-applied",
       "workers": [
         {
           "agent": "/root/q026_repairer",
@@ -4033,16 +4049,32 @@
           "completion": "repair-review-completion.json",
           "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
           "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        },
+        {
+          "agent": "/root/q026_review_resumed",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T00:45:08.965294+00:00"
         }
       ],
-      "unresolved": null,
+      "unresolved": 0,
       "usage": {
         "tokens": null,
         "allowance_before": null,
         "allowance_after": null
       },
       "stage1_sha256": "bdaff594517975632abe19d2fd50bbcae3ae198703f2d11ce1ca3c0f29e63108",
-      "phase1_extent": "localized_repairs"
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "6ef0d70da3699e60276e9ba4d1540cca746b0540bc5e20f62ffafef38bd5ae51",
+      "repair_record": "translations/work/Q20261113-arc07_ch026-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261113-arc07_ch026-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261113-arc07_ch026-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
     },
     {
       "identity": "arc07_ch027",
@@ -4053,7 +4085,7 @@
       "baseline_final": "final_chapters/arc_7/arc07_ch027_final.md",
       "baseline_sha256": "608150fff1b37246bd268989683ead04716a91ef7588387ba4fa9165bbd382a0",
       "source_characters": 13212,
-      "state": "review-interrupted",
+      "state": "saved-repair-applied",
       "workers": [
         {
           "agent": "/root/q027_repairer",
@@ -4073,21 +4105,37 @@
           "completion": "repair-review-completion.json",
           "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
           "interruption_note": "Reviewer stopped without output when the Codex session hit its usage limit (Nov 13); no reviewed.md or completion report. Dispatch a new fresh complete-source reviewer from the unchanged repair-stage1.md."
+        },
+        {
+          "agent": "/root/q027_review_resumed",
+          "role": "independent-full-source-reviewer",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "status": "complete",
+          "completion": "repair-review-completion.json",
+          "configured_model_provenance": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high.",
+          "started_utc": "2026-11-14T00:45:08.965294+00:00"
         }
       ],
-      "unresolved": null,
+      "unresolved": 0,
       "usage": {
         "tokens": null,
         "allowance_before": null,
         "allowance_after": null
       },
       "stage1_sha256": "6444c915bb58b589a335acad13f38ae68cc68dd3da107af87d415cad74925bc3",
-      "phase1_extent": "localized_repairs"
+      "phase1_extent": "localized_repairs",
+      "output_sha256": "3783fea95a367adb1f96bc891b45432afec928f9e27c02156faeea8246ebc637",
+      "repair_record": "translations/work/Q20261113-arc07_ch027-repair/repair-applied.json",
+      "backup": "archive/superseded/Q20261113-arc07_ch027-repair",
+      "reference_proposals_pending": 0,
+      "reference_decisions": "translations/work/Q20261113-arc07_ch027-repair/reference-decisions.json",
+      "review_disposition": "repair_sufficient_retranslation_not_required"
     }
   ],
   "next_actions": [
-    "Dispatch new fresh gpt-6.1-sol high complete-source reviewers for 025/026/027 using each run's existing review-task.txt (verify repair-stage1.md hash = stage1_sha256 first).",
-    "Reconcile all wave proposals and check exact reviewed hashes before acceptance. Continue remaining main identities.",
+    "Prepare and dispatch next main wave 028/029/030 with gpt-6.1-sol high source repairers, then separate fresh complete-source reviewers.",
+    "Reconcile all wave proposals, check exact reviewed bytes and accept before later dispatch.",
     "Never accept rejected 009/019/042 repairs. No extras/dialogue maps."
   ],
   "resource_policy": "User manages monetary allowance and will warn when nearing session limit. Record actual available telemetry, but do not make dollar figures the durable rollout plan or assume automatic resets.",
@@ -4116,6 +4164,9 @@
     "arc07_ch022",
     "arc07_ch023",
     "arc07_ch024",
+    "arc07_ch025",
+    "arc07_ch026",
+    "arc07_ch027",
     "arc07_ch042",
     "arc07_ch056",
     "arc07_ch056b",
@@ -4186,16 +4237,16 @@
       "source_and_frozen_reference_provenance_reused_without_modification": true
     }
   ],
-  "session_instruction": "User (Nov 13, Claude session): checkpoint now; leave reviews for gpt-6.1-sol on next resume. Prior instruction otherwise stands: continue remaining Arc 7 main identities with gpt-6.1-sol high workers and separate fresh complete-source reviewers.",
+  "session_instruction": "User (Nov 13): Read handoff and resume plan. Continue remaining Arc 7 main identities with gpt-6.1-sol high workers and separate fresh complete-source reviewers.",
   "completion_counts": {
     "production_accepted_fresh_sources": 6,
-    "saved_source_repairs": 78,
-    "unique_sources_improved": 84,
-    "remaining_main_identities": 32
+    "saved_source_repairs": 81,
+    "unique_sources_improved": 87,
+    "remaining_main_identities": 29
   },
   "active_workers": [],
   "unresolved_material_issues": 0,
-  "background_dispatch_note": "No active workers. 025/026/027 repairs complete; their reviewers were interrupted by the Codex usage limit.",
+  "background_dispatch_note": "No active workers; latest reviewed wave accepted.",
   "finish_line": {
     "rounded_percent": 70,
     "target_completed_identities": 81,

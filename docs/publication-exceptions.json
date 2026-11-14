@@ -297,36 +297,36 @@
       "source_path": "raws_jp/arc_7/arc07_ch025_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch025_final.md",
       "source_sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb",
-      "output_sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda",
+      "output_sha256": "db7766bcce3b0c60602855a9a0b5f8f933a1d6507c14b8242ce4c7977f39dbd7",
       "last_repair": {
-        "run": "translations/work/arc07_ch025-repair-20261015",
-        "baseline_sha256": "22d6affb5e35e793475613a4691e202e1feb2c80dda8b9f2749bcdeb493d0056",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.611683+00:00"
+        "run": "translations/work/Q20261113-arc07_ch025-repair",
+        "baseline_sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda",
+        "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T00:47:31.005767+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch026_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch026_final.md",
       "source_sha256": "8d1e945964f051000243f6b5789f22b33e3197e4cd5693050af58b34ffc167b9",
-      "output_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+      "output_sha256": "6ef0d70da3699e60276e9ba4d1540cca746b0540bc5e20f62ffafef38bd5ae51",
       "last_repair": {
-        "run": "translations/work/arc07_ch026-repair-20261015",
-        "baseline_sha256": "52cd1fbca7286217e4b99e501b723e418688bf6d8f4f2f83a9132241912f6c44",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.617365+00:00"
+        "run": "translations/work/Q20261113-arc07_ch026-repair",
+        "baseline_sha256": "d5fffe49252e55d94ee6d98a6975563ecfd683c3dec4b993658eb06995e7829a",
+        "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T00:47:31.018947+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch027_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch027_final.md",
       "source_sha256": "a00cd13f1da8550ddc6bd8c510083210ecc250d73f817cb219dfc90f40dece95",
-      "output_sha256": "608150fff1b37246bd268989683ead04716a91ef7588387ba4fa9165bbd382a0",
+      "output_sha256": "3783fea95a367adb1f96bc891b45432afec928f9e27c02156faeea8246ebc637",
       "last_repair": {
-        "run": "translations/work/arc07_ch027-repair-20261015",
-        "baseline_sha256": "bfa2df90ff377cd9141ad680e11658290de694cf190a299b2d2650bcf16d539a",
-        "authorization": "You can make all the corrections now. Try to keep the style consistent with the existing translation",
-        "applied_utc": "2026-10-15T20:33:48.623535+00:00"
+        "run": "translations/work/Q20261113-arc07_ch027-repair",
+        "baseline_sha256": "608150fff1b37246bd268989683ead04716a91ef7588387ba4fa9165bbd382a0",
+        "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T00:47:31.031742+00:00"
       }
     },
     {

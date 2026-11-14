@@ -1,0 +1,1141 @@
+{
+  "schema": 1,
+  "kind": "source_repair_completion",
+  "worker": "q025_repairer",
+  "actual_identity": "/root/q025_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "Parent dispatch specified inherited configuration; no independent runtime model telemetry available."
+  },
+  "telemetry": {
+    "actual_model": null,
+    "actual_effort": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+    "sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+    "sha256": "c7abf2a4b88bc0493ce90fd9f3bcd33b233c9e3a711c80b2129ae21212be3cda"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+    "sha256": "edb2755582ccdf1ac3c3d0e46efcaff7e5b19ab8127ec9ed5f6e0c7a3ad37010"
+  },
+  "frozen": {
+    "source_sha256": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb",
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch025-repair/references.md",
+      "sha256": "912674e5c5ee111a7dc2dc92432974ac9b0e84e45a4515b223cafa2b9eebd2ad"
+    },
+    "profiles": {
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "manifest_profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch025-repair/run.json",
+      "sha256": "614d78ac47e1b5f9c18890abdf726074a7abb3fe76f3800b8e7e149ae5d4c7ff"
+    },
+    "profile_scope_note": "Read 02_revising.md and output.md only; 01_translating.md hash is recorded from the frozen run manifest, not independently inspected."
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          583
+        ]
+      ],
+      "total_lines": 583,
+      "complete": true,
+      "completed_before_source_comparison": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          583
+        ]
+      ],
+      "total_lines": 583,
+      "source_body_paragraphs": 291,
+      "compared_body_paragraphs": 291,
+      "complete": true
+    },
+    "structure": {
+      "source_headers": 1,
+      "input_headers": 1,
+      "output_headers": 1,
+      "source_body_paragraphs": 291,
+      "input_body_paragraphs": 291,
+      "output_body_paragraphs": 291,
+      "source_scene_dividers": 0,
+      "output_scene_dividers": 0,
+      "source_wordless_beats": 13,
+      "output_wordless_beats": 13,
+      "wordless_beat_lines": [
+        9,
+        47,
+        91,
+        163,
+        179,
+        293,
+        333,
+        409,
+        433,
+        451,
+        471,
+        477,
+        539
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "paragraph_and_blank_line_alignment": "One-to-one by line, all 583 lines checked."
+    },
+    "changed_paragraphs": 33,
+    "retained_body_paragraphs": 258,
+    "post_edit_source_recheck": {
+      "source_lines": [
+        53,
+        63,
+        89,
+        97,
+        103,
+        131,
+        143,
+        151,
+        159,
+        177,
+        181,
+        189,
+        199,
+        215,
+        235,
+        241,
+        255,
+        259,
+        267,
+        271,
+        295,
+        307,
+        309,
+        311,
+        347,
+        385,
+        429,
+        447,
+        461,
+        463,
+        493,
+        563,
+        565
+      ],
+      "all_changed_passages_rechecked": true,
+      "normalization_changed_bytes": false
+    }
+  },
+  "findings": [
+    {
+      "id": "Q025-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          53,
+          53
+        ]
+      },
+      "before": "Ranked second in martial might across the entire Vollachian Empire, she had just demonstrated overwhelming power worthy of that title. Meeting Priscilla’s iron-willed gaze with her uncovered crimson right eye, Arakiya—no, wait.",
+      "after": "Said to rank second in martial might across the entire Vollachian Empire, she had just demonstrated overwhelming power worthy of that title. Meeting Priscilla’s iron-willed gaze with her uncovered crimson right eye, Arakiya—no, wait.",
+      "reason": "Restores the reportative qualification であるとされ rather than asserting the ranking directly.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          63,
+          63
+        ]
+      },
+      "before": "All trace of her lethal battle aura evaporating into thin air, Arakiya repeated that title over and over as if testing whether she was dreaming.",
+      "after": "All trace of her lethal battle aura evaporating into thin air, Arakiya repeated that title over and over as if reassuring herself.",
+      "reason": "何度も確かめるように does not specify testing whether she is dreaming; removes that invented mental scenario.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          89,
+          89
+        ]
+      },
+      "before": "Just inches in front of Arakiya’s bare toes as she stepped forward, the treasured blade carved a line across the stone floor—erupting into a wall of crimson flame that barred her path.",
+      "after": "Just inches in front of Arakiya’s bare toes as she stepped forward, a crimson flash swept past—and crimson flames flared up to bar her path.",
+      "reason": "The source describes the sweep of red light and rising fire, without a blade carving a line in the floor.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "before": "Staring wide-eyed at the flames at her feet, Arakiya took the brunt of Priscilla’s icy voice:",
+      "after": "Wide-eyed at the unexpected act, Arakiya heard Priscilla’s icy voice continue:",
+      "reason": "Restores the stated object of surprise, Priscilla’s unexpected act, instead of specifying that Arakiya stares at the fire.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          103,
+          103
+        ]
+      },
+      "before": "“Do not tell me you imagined my heart would leap at this reunion and welcome you into my arms? If so, there is no cure for your simplemindedness.”",
+      "after": "“Do not tell me you imagined my heart would leap at this reunion and welcome you into my arms? If so, your heedlessness is beyond belief.”",
+      "reason": "Restores Priscilla’s exasperation at Arakiya’s heedlessness; the source does not diagnose incurable simplemindedness.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          131,
+          131
+        ]
+      },
+      "before": "“—. Hoh, made up your mind, have you? Let us see if it suffices to reclaim my interest. Speak—what have you resolved to do?”",
+      "after": "“—. Hoh, made up your mind, have you? Can you reclaim my interest? Speak—what have you resolved to do?”",
+      "reason": "Preserves the direct provocative question 妾の関心を呼び戻せるか.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          143,
+          143
+        ]
+      },
+      "before": "“—I’ll kill His Lying Excellency—!!”",
+      "after": "“That liar, His Excellency—!!”",
+      "reason": "Restores the unfinished accusative threat 嘘つき閣下を rather than supplying an unspoken killing verb.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "before": "“Crap, she’s going for Abel…! Priscilla, stop her!”",
+      "after": "“Crap, Abel’s…! Priscilla!”",
+      "reason": "Restores Subaru’s interrupted alarm and name-call; removes the added explicit imperative to stop Arakiya.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          159,
+          159
+        ]
+      },
+      "before": "Keeping her crimson sword lowered at her side, Priscilla made no move to chase after Arakiya.",
+      "after": "With her treasured sword lowered at her side, Priscilla refused to listen to Subaru’s appeal.",
+      "reason": "Restores the narrated refusal to listen; the input substitutes an account of not pursuing Arakiya.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          177,
+          177
+        ]
+      },
+      "before": "—The chain of events that unfolded in the next split second blew past Subaru’s expectations entirely.",
+      "after": "—The chain of events that unfolded in the next split second blew past Subaru’s understanding entirely.",
+      "reason": "理解 is comprehension, not expectation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "before": "Keeping his eyes locked on the incoming Arakiya, Abel stamped his boot down with all his weight onto the fractured stone slab of the balcony floor. With a thunderous crack, the network of fissures gave way at once, sending the entire stone balcony collapsing into the abyss below!",
+      "after": "Keeping his eyes locked on the incoming Arakiya, Abel stamped down hard on the balcony floor. The cracks in the half-collapsed balcony immediately widened, and the footing gave way all at once.",
+      "reason": "Removes the added thunderous sound and abyss while retaining the complete collapse action and causal order.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "before": "Had his attacker been an ordinary soldier, collapsing the floor beneath their landing spot might have sent them plunging to the ground below.",
+      "after": "Had his attacker been an ordinary soldier, collapsing the footing might have caught them in the fall and sent them plunging to the floor below.",
+      "reason": "階下 is the floor below; the input instead places the potential fall at ground level.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          199,
+          199
+        ]
+      },
+      "before": "Twisting in midair as her bare legs shimmered like heat haze, both of her legs from the knees down transformed into roaring jets of pure flame—propelling and stabilizing her body in midair like a thruster-equipped flight unit!",
+      "after": "When her legs shimmered like heat haze, they turned to flame from the knees down, letting her control her posture in midair like a mobile weapon firing thrusters from its legs.",
+      "reason": "Retains the source’s mobile-weapon/vernier simile and posture control; removes added twisting and propulsion detail.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "before": "“—Man, oh man, bro! Till I heard your voice a second ago, not even I recognized that was you under all that makeup!”",
+      "after": "“—Man, oh man, bro! Till I heard your voice a second ago, not even I recognized that was you!”",
+      "reason": "The source attributes recognition to hearing Subaru’s voice without adding an explicit makeup explanation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          235,
+          235
+        ]
+      },
+      "before": "“Yo, bro! Never figured on bumping into you on the far side of the national border! Much as I’d love to hear the story behind that gorgeous makeover of yours and celebrate this crazy reunion…”",
+      "after": "“Yo, bro! Never figured on bumping into you on the far side of the national border! Much as I’d love to give my thoughts on that outfit of yours and celebrate this crazy reunion…”",
+      "reason": "Restores the neutral promise to comment on the outfit; the source does not praise a gorgeous makeover.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "before": "Whether Subaru should be more amazed that Al had managed to intercept Arakiya in midair, or that an ordinary-looking tree branch had just parried a heavy steel broadsword without a nick, he could not decide.",
+      "after": "Whether Subaru should be more amazed that Al had managed to fend off even one blow from Arakiya, or that an ordinary-looking tree branch had just parried a heavy steel broadsword without a nick, he could not decide.",
+      "reason": "Restores the source’s emphasis on defending even a single exchange rather than intercepting her in midair.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          255,
+          255
+        ]
+      },
+      "before": "“Look how big you’ve grown, Arakiya. Knew you’d grow up to be a stunner, and damn if you didn’t!”",
+      "after": "“Look how big you’ve grown. Knew you’d grow up to be a stunner.”",
+      "reason": "Removes the added concluding emphatic oath and confirmation after the source’s trailing reflection.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "before": "“Ouch, ‘Who are you?’ cuts a guy deep! After all those times you and I trusted each other with our lives back in the day!”",
+      "after": "“Ouch, ‘Who are you?’ cuts a guy deep! After we trusted each other with our lives!”",
+      "reason": "Removes the unsupported claim of repeated occasions, retaining the stated past mutual trust.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          267,
+          267
+        ]
+      },
+      "before": "“I’m doing it, I’m doing it! Does it look like I’m up here having a picnic with a cute girl?! Let my guard down for half a second against her and I’m mincemeat in ten seconds flat!”",
+      "after": "“I’m doing it! Does it look like I’m up here having fun with a cute girl?! Let my guard down and I’m mincemeat in ten seconds flat!”",
+      "reason": "Restores playing/having fun rather than a picnic and removes the added half-second timing.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "before": "“Hey, even I look way more handsome in one piece than as mincemeat—whoa, watch it?!”",
+      "after": "“Hey, even I look better in one piece than as mincemeat—whoa?!”",
+      "reason": "Restores the comparison to being battered/mincemeat without adding a claim of handsomeness.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          295,
+          295
+        ]
+      },
+      "before": "“Do not turn those begging eyes upon me, common fool. While I may commend the passable craftsmanship of that painted face of yours, imagining that such a look entitles you to order me about is insolence of the highest order.”",
+      "after": "“Do not turn those begging eyes upon me, common fool. While I may commend that artificial beauty of yours, imagining you can move me with it is insolence of the highest order.”",
+      "reason": "Restores praise of the fabricated beauty rather than passable craftsmanship, and preserves 動かす without narrowing it to issuing orders.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          307,
+          307
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          307,
+          307
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          307,
+          307
+        ]
+      },
+      "before": "“—. Hmph, a commendably humble manner of speaking. Compared to that noisy fool on the floor, you at least know a modicum of courtesy.”",
+      "after": "“—. Hmph, a commendably humble manner of speaking. Compared to that common fool, you at least know a modicum of courtesy.”",
+      "reason": "Removes the added noisy/on-the-floor descriptors in Priscilla’s comparison.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          309,
+          309
+        ]
+      },
+      "before": "“…Then will you—”",
+      "after": "“…In that case—”",
+      "reason": "Preserves Rem’s unfinished conditional response, without adding a request predicate not spoken in the source.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          311,
+          311
+        ]
+      },
+      "before": "“Do not be hasty. Besides—watch closely. The pieces on the board have already aligned to shift the tide.”",
+      "after": "“Do not be hasty. Besides—watch closely. Everything is already in place for the situation to change.”",
+      "reason": "Removes the invented board-and-pieces metaphor from Priscilla’s explanation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          347,
+          347
+        ]
+      },
+      "before": "“Save the explanation for later, Your Excellency—here goes!!”",
+      "after": "“You can explain it afterward!!”",
+      "reason": "Restores Al’s request for a later explanation without an added address or battle cry.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          385,
+          385
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          385,
+          385
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          385,
+          385
+        ]
+      },
+      "before": "Vaulting through the rubble with a primal, blood-curdling war cry, the shadow attacked Arakiya with a heavy hunting knife gripped in a reverse hold, striking on hunting instinct.",
+      "after": "Sending rubble flying with a primal, blood-curdling war cry, the shadow attacked Arakiya with a heavy hunting knife gripped in a reverse hold, striking on hunting instinct.",
+      "reason": "瓦礫を吹き飛ばし describes scattering rubble, not vaulting through it.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          429,
+          429
+        ]
+      },
+      "before": "Frothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely. She bared her blood-stained teeth in a ferocious, predatory grin and clamped both of her hands like iron manacles around Arakiya’s right wrist holding the branch!",
+      "after": "Frothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely. She bared her blood-stained teeth in a ferocious grin and clamped both hands around Arakiya’s right hand holding the branch!",
+      "reason": "Restores the specified grip on the right hand and removes the added iron-manacle metaphor.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          447,
+          447
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          447,
+          447
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          447,
+          447
+        ]
+      },
+      "before": "“—Stand proud, daughter of the Oni. It was your plea that bought this single swing of my blade.”",
+      "after": "“—Stand proud, daughter of the oni. It was your plea that bought this single swing of my blade.”",
+      "reason": "The source uses 鬼 as a species designation, not an English proper title.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          461,
+          461
+        ]
+      },
+      "before": "Unable to bring herself to swing a weapon at Priscilla even to save her own life, Arakiya took the blazing crimson slash of Priscilla’s treasured sword squarely across her back!",
+      "after": "Still unable to sever her attachment to Priscilla, Arakiya took the crimson slash squarely across her back!",
+      "reason": "Restores the narrated inability to sever attachment, rather than replacing it with an explicit life-saving weapon-choice explanation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "before": "In a blinding eruption of crimson flame and scorching blood, Arakiya’s slender frame arched convulsively—",
+      "after": "Blood spurted out and burned in the flame as Arakiya’s body lurched violently.",
+      "reason": "Restores the causal image of the spurting blood burning in the flames; the input substitutes a joint eruption of flame and blood.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          493,
+          493
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          493,
+          493
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          493,
+          493
+        ]
+      },
+      "before": "“Is this the time to sit there gaping, Natsuki Subaru? Lend me a hand at once.”",
+      "after": "“Is this the time to sit there gaping? Lend me a hand.”",
+      "reason": "Removes the unspoken name address and added urgency marker from Abel’s two clipped clauses.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          563,
+          563
+        ]
+      },
+      "before": "Giving a cool, dismissive snort at that name, Priscilla lifted her chin:",
+      "after": "Giving a small snort at that name, Priscilla said:",
+      "reason": "Removes the added chin lift and evaluative characterization not narrated in this paragraph.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q025-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch025_jp.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/draft.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+        "lines": [
+          565,
+          565
+        ]
+      },
+      "before": "“Regrettably, Priska Benedict was defeated in battle and died an unsightly death. One who lies buried beneath a gravestone does not speak so boldly.”",
+      "after": "“Regrettably, Priska Benedict was defeated in battle and met a gruesome end. Would one already in the grave speak so boldly before you?”",
+      "reason": "Restores 無残 as a gruesome end rather than an unsightly death and preserves the rhetorical question 口を利くものか.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch025-repair --normalize",
+      "exit_code": 0,
+      "candidate": "reviewed.md (temporary byte-copy of repair-stage1.md)",
+      "result": {
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_changed_bytes": false,
+      "normalized_bytes_synchronized_to": "translations/work/Q20261113-arc07_ch025-repair/repair-stage1.md",
+      "temporary_reviewed_removed": true
+    }
+  ],
+  "verification_scope": {
+    "full_english_read": true,
+    "full_bilingual_comparison": true,
+    "source_recheck_of_all_edits": true,
+    "input_byte_identity_verified": true,
+    "source_and_scoped_reference_hashes_verified": true,
+    "source_paragraph_divider_and_wordless_structure_verified": true,
+    "independent_review": "Pending separate fresh reviewer; this worker is the source repairer only.",
+    "limitations": [
+      "No external canonical lookup was needed; no historical, evaluation, benchmark, or other chapter prose was consulted.",
+      "Raw L543 repeats 腕 in an anatomically odd description. Retained the input’s contextual ample-chest reading of the crossed-arm pose; raw text remains unchanged."
+    ]
+  },
+  "route_rationale": "Sound prose and one-to-one paragraph coverage remain. Thirty-three bounded paragraph corrections restore source meaning, qualification, devices and action details without reconstructing the chapter. No acceptance, commits, shared-reference edits, or original writer/reviewer attestations were performed."
+}

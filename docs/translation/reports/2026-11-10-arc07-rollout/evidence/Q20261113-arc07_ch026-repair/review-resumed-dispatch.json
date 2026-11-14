@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch026",
+  "agent": "/root/q026_review_resumed",
+  "role": "independent-full-source-reviewer",
+  "started_utc": "2026-11-14T00:45:08.965294+00:00",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high."
+  },
+  "task_file": "translations/work/Q20261113-arc07_ch026-repair/review-task.txt",
+  "input_sha256": "bdaff594517975632abe19d2fd50bbcae3ae198703f2d11ce1ca3c0f29e63108",
+  "supersedes_interrupted_review_without_outputs": true
+}

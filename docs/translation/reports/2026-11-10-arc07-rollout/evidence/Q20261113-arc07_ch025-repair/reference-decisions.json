@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch025",
+  "decided_utc": "2026-11-14T00:47:22.539473+00:00",
+  "decisions": [
+    {
+      "proposal_id": "Q025-VP001",
+      "decision": "adopt_source_scoped_existing_project_spelling",
+      "english": "Priska Benedict",
+      "basis": "Independent source review and existing glossary/if_routes.md:10 shared imperial-name record agree. Preserve source naming horizon.",
+      "candidate_already_matches": true,
+      "durable_reference": "glossary/arc_7.md"
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "db7766bcce3b0c60602855a9a0b5f8f933a1d6507c14b8242ce4c7977f39dbd7",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

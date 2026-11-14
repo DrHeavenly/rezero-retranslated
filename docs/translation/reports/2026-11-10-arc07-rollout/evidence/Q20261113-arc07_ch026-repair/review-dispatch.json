@@ -1,0 +1,12 @@
+{
+  "agent": "/root/q026_review",
+  "role": "independent-full-source-reviewer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "status": "running",
+  "completion": "repair-review-completion.json",
+  "configured_model_provenance": "Separate native fresh spawn inherits parent gpt-6.1-sol high; no override.",
+  "dispatched_utc": "2026-11-13T19:14:28.125969+00:00",
+  "task_file": "review-task.txt",
+  "input_sha256": "bdaff594517975632abe19d2fd50bbcae3ae198703f2d11ce1ca3c0f29e63108"
+}
