@@ -4,17 +4,13 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**Stopped after the user-authorized chapter 045: 104 of 116 main identities improved (89.7%); 12 remain.** Six fresh production translations and 98 saved repairs. All main identities through 045 are improved. No active workers. Remain stopped until explicit user resume; the earlier 70% target remains superseded.
+**107 of 116 main identities improved (92.2%); 9 remain.** Six fresh production translations and 101 saved repairs. Latest completed wave **046/047/048**: 20/14/22 repairer findings and 1/0/0 further independent-review corrections. Each candidate has separate full-source bilingual review, zero unresolved issues, passing exact-byte checks and an original backup.
 
-Latest completed wave: **043/044/045**, fresh repair runs `Q20261114-arc07_ch0NN-repair`. Repairer findings: **130/99/158**; further separate independent-review corrections: **5/11/1**. Every reviewer completed English-first and full-Japanese comparison and found repair sufficient. Zero unresolved material issues, exact-byte passing mechanics and original backups for all three. Q043-VP001 extends the source-marked Wicked Elder scope and records paired Wicked Kid wording; the reviewed candidate already matched adopted choices. No frozen packet or reviewed candidate changed during reconciliation. No other wave proposals.
+Q046-P001/Q046-VP001 scopes Soul Marriage Art and the source-coined Od Marriage Art; Q046-P002/Q046-VP002 and Q048-P001/Q048-VP001 extend generic broadsword terminology. Reviewed wording already matched adopted choices. Frozen packets and candidates were unchanged during reconciliation. The 046 repairer honestly records a preliminary baseline-selected check after a failed setup script; baseline bytes remained unchanged, and final checks target the actual reviewed candidate.
 
-The original November 13 run for 043 was interrupted before any candidate or completion report when the user requested a stop. Its metadata and honest interruption note remain preserved. A separate fresh November 14 run/worker started from the unchanged saved baseline and completed repair/review; the interrupted run is superseded, not accepted.
+User resumed with **“Resume, next checkpoint is 50.”** Next and final authorized wave is **049/050**, then stop at expected 109/116. No 051 or later dispatches, extras or dialogue maps. No active workers at this accepted-wave checkpoint.
 
-This session applied **025–041 and 043–045: 20 saved repairs**, each separately reviewed, reconciled and applied with an original backup. 042 already had an accepted fresh translation. Prior latest sources 040/041 had 46/89 repairer findings and 4/2 further independent-review corrections. No new tool code or method trials.
-
-All **116** immutable Japanese hashes, **104** current final/backup hashes, completed final mechanics/publication predicates, and **12** remaining baseline final hashes were verified after acceptance. Saved repairs retain existing publication exceptions without invented original writer provenance. Actual completion reports, dispatch provenance, reference decisions, checks and acceptance evidence are archived under evidence/; generated working prose remains local under translations/work/.
-
-Remaining main identities: **046, 047, 048, 049, 050, 051, 052, 053, 054, 054B, 055, 055B**. Next on explicit resume: **046/047/048**. Extras and dialogue maps remain excluded. User manages allowance and gives session warnings; do not redeem resets automatically.
+All 116 immutable Japanese hashes, all 107 current final/backup hashes, completed mechanics/publication predicates and all 9 remaining baseline final hashes verified after acceptance. Saved repairs preserve existing publication exceptions without invented original writer provenance. Actual reports and acceptance evidence are archived under evidence/; generated prose stays local under translations/work/. Workers use gpt-6.1-sol high; unavailable telemetry is null. No tool code changed.
 
 ## Historical session notes
 
@@ -89,3 +85,5 @@ Stopping checkpoint (November 13): 040 saved repair accepted after 46 repairer a
 November 14 resume: 041 completed fresh independent review with two corrections and no proposals/unresolved issues; accepted exact bytes with original backup. Total 101/116. User extended scope through chapter 045; next 043/044/045.
 
 November 14 stopping wave 043/044/045: 130/99/158 repairer findings; 5/11/1 further independent-review findings. All source-local proposals settled, exact reviewed bytes accepted with original backups. Stopped at requested chapter 045, 104/116 improved, 12 remaining. No active workers. The earlier interrupted 043 run has no candidate/completion and is superseded by the completed November 14 run.
+
+November 14 wave 046/047/048: 20/14/22 repairer findings and 1/0/0 further independent-review findings. All shared proposals settled without frozen-packet or candidate changes; exact reviewed bytes accepted with original backups. Total 107/116. Next 049/050; stop after 050.

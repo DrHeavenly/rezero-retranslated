@@ -278,3 +278,8 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 043 (settled 2026-11-14)
 
 - **悪辣翁 → the Wicked Elder** also applies to the source-marked epithet in ch. 43, extending the settled ch. 40 scope. Olbart’s offered paired nickname **悪辣坊 → Wicked Kid** preserves the same **wicked** root (Q043-VP001); retain that root in nearby **悪辣** references. Preserve the source’s offering/refusal and do not introduce either title where omitted. These are source-compatible project forms, not externally canonical English titles.
+
+## Quality rollout: ch 046–048 (settled 2026-11-14)
+
+- **魂婚術 → Soul Marriage Art** also applies throughout ch. 46. Its explicitly coined, source-marked parallel **オド婚術 → Od Marriage Art** at L67 preserves the 術 component; use conceptual italics where bracketed (Q046-P001 / Q046-VP001). Preserve the assigned chapter’s explanation without importing later facts.
+- **青龍刀 → broadsword** also applies to Al’s generic weapon in ch. 46 and ch. 48 (Q046-P002 / Q046-VP002; Q048-P001 / Q048-VP001), extending the settled ch. 38/102 scope. Keep ordinary roman lowercase.

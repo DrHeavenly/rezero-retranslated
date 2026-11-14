@@ -80,7 +80,7 @@ He was relieved by that. But right after feeling relieved, he found himself in t
 
 “I can’t move something like this…”
 
-The fallen support pole was as thick as Subaru’s torso, and whether he pushed or pulled, it wouldn’t budge an inch. Even if he wanted to use the principle of leverage, he couldn’t find a suitable fulcrum.
+The fallen support pole was as thick as Subaru’s torso, and whether he pushed or pulled, it wouldn’t budge an inch. Even if he wanted to use the *principle of leverage*, he couldn’t find a suitable weight.
 
 And while he was searching for a way to pull Louis out, he spotted something else.
 
@@ -178,7 +178,7 @@ The sheer destructive power of the boy’s attacks was enough to make her head s
 
 Medium thought he was just like a newborn baby born with a huge body.
 
-Since she had never seen a newborn baby born with a huge body, she was just putting what she felt into words, but the description felt spot-on to her.
+Since she had never seen a newborn baby born with a huge body, she was only going by how it felt, but the description felt spot-on to her.
 
 For the moment, she was getting by with just keeping that baby occupied, however—,
 
@@ -308,7 +308,7 @@ She smiled, and thought, *Punching people too much doesn’t feel good at all~!*
 
 Thinking that, she slammed a full-strength horizontal sweep into the boy’s head, sending his small body flying.
 
-A blow that would ordinarily have lopped a head clean off sideways did no more to the sturdy boy than a hard punch. Even so, having managed to take care of one of them, she turned to back up Al and Abel—,
+A blow that would ordinarily have cleaved a head horizontally in two did no more to the sturdy boy than a hard punch. Even so, having managed to take care of one of them, she turned to back up Al and Abel—,
 
 “You pesky little…!”
 
@@ -386,17 +386,17 @@ The oxkin man’s eyes widened, staring intently back at Abel. At the oxkin’s 
 
 As the man planted his feet into the dirt, his left eye blazed red.
 
-Even without the effect of Yorna’s Soul Marriage technique, with the man’s thick arms, snapping Abel’s neck would surely be a simple matter.
+Even without the effect of Yorna’s *Soul Marriage Art*, with the man’s thick arms, snapping Abel’s neck would surely be a simple matter.
 
 And the resolve to kill required to snap that neck was something they had already settled within themselves.
 
 Despite that, Abel folded his arms imposingly, piercing his opponent with the dark eyes behind his *oni mask*—,
 
-“Whether it is easy or not, that answer lies beyond action. Therefore, you may try. If you possess the vessel for it, the flame shall praise you. However—”
+“Whether it is easy or not, that answer lies beyond action. Therefore, you may try. If you have the mettle for it, the flame shall praise you. However—”
 
 “H-however?”
 
-“If you fall short of the vessel, the flame shall burn even your soul to ash. —Now, what will you do?”
+“If you lack that mettle, the flame shall burn even your soul to ash. —Now, what will you do?”
 
 “————”
 
@@ -404,7 +404,7 @@ With his arms still folded, Abel declared that without blinking, and the oxkin m
 
 He was being overwhelmed by the slender man standing calmly before him. Needless to say, if it came down to brute force, the man would unmistakably win. And yet, what was this unfazed attitude?
 
-Could the answer to that be pregnant within the specious-sounding words he had just spoken?
+Could the answer to that be hidden in the specious-sounding words he had just spoken?
 
 “Try and see. —Whether you yourself can surpass the flame known as judgment.”
 
@@ -420,7 +420,7 @@ Right there, the grinding sound of clenched teeth echoed, echoed, echoed—,
 
 “U-uoooooh—!!”
 
-With the sound of grinding teeth cracking, as if pushed onward by that pain, the man swung both arms high.
+His clenched teeth cracked audibly, and as if pushed onward by that pain, the man swung both arms high.
 
 Far from merely snapping his neck, it was a blow meant to crush Abel’s life along with his entire body. If the man’s log-thick arms landed a single blow, Abel’s slender frame would be mangled and squashed flat.
 
@@ -440,7 +440,7 @@ She saw that, saw Louis stir faintly beneath the wreckage, and then—,
 
 “Uuh!”
 
-In a flash, the vanished Louis shot straight up from below through the chin of the oxkin who had raised both arms.
+In a flash, the vanished Louis had struck the oxkin who had raised both arms square in the chin from directly below.
 
 ***
 
@@ -530,7 +530,7 @@ Freely peeling back the ground and walls, teleporting short distances in the bli
 
 It was obvious that this was not some transcendent power a young girl had been born with—no, Natsuki Subaru knew even the source of that power.
 
-That was, that was, that was a power that should not exist, a ■■ that ought to have vanished—.
+That was, that was, that was a power that should not exist, a ■■ that had to vanish—.
 
 “I had thought she was no ordinary girl, and now it makes sense.”
 
@@ -566,7 +566,7 @@ Suddenly released and dropping to the ground, Medium had Louis leap straight int
 
 Within Medium’s field of vision, every last one of the people who had gathered in the street was lying flat on the ground.
 
-All by herself, Louis had beaten down more than ten enemies.
+All by herself, Louis had beaten down ten or more enemies.
 
 “So you and the clown did not expose your true colors. Very well.”
 
@@ -590,11 +590,11 @@ Where he pointed was Al, who remained crouching on the dirt without moving. Wond
 
 To Subaru, who had rushed to his side and shaken his shoulder, Al shouted in a fierce voice. Keeping his head lowered, he raised his trembling hand and clenched his right fist tight,
 
-“—I’m useless.”
+“—Useless.”
 
 “…Th-that’s not true.”
 
-“I’m useless, dammit. The way I am right now, I’m gonna die.”
+“Useless, dammit. The way I am right now, I’m gonna die.”
 
 “—? What do you”
 
@@ -612,7 +612,7 @@ Medium’s emotional voice, and Abel’s quiet voice answering her. Turning arou
 
 There was unmistakable fear on the face of the boy as he pushed himself up.
 
-Subaru understood how he felt. He hadn’t shrunk; he was a life-sized child. When the adults had been thoroughly thrashed, and he was being looked down upon by the ones who had done it—and by a man in an *oni mask* at that—there was no way he wouldn’t be terrified.
+Subaru understood how he felt. He hadn’t shrunk; he really was a child. When the adults had been thoroughly thrashed, and he was being looked down upon by the ones who had done it—and by a man in an *oni mask* at that—there was no way he wouldn’t be terrified.
 
 Toward that frightened boy, Abel showed no mercy whatsoever.
 

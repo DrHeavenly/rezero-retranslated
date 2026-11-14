@@ -10,7 +10,7 @@ However, since she had been selected as one of the Nine Divine Generals, and had
 
 To think that everyone in the city possessed the exact same amount of power as that very strong Yorna.
 
-“There’s no way something that scary could be real! Soul Marriage or whatever…”
+“There’s no way something that scary could be real! *Soul Marriage Art* or whatever…”
 
 “Do you think I am spouting baseless nonsense? Then how do you explain the phenomenon of your shrunken limbs? The Kingdom and the Empire differ in the foundations of their techniques and the studies they have cultivated. Naturally, there are things that bring about phenomena beyond your imagination. Lost arts are too numerous to count.”
 
@@ -26,7 +26,7 @@ Even if he couldn’t keep up with the conversation, his body at the very least 
 
 “Even so, while I had considered it as a possibility, I did not think it would truly be the case.”
 
-“…Going by the way you put that, Abel-chan, does that mean you didn’t know big sis was a user of the Soul Marriage technique either?”
+“…Going by the way you put that, Abel-chan, does that mean you didn’t know big sis was a user of the *Soul Marriage Art* either?”
 
 “Even now, I suspect whether there might be some other explanation. That is how far removed from sanity the deed is.”
 
@@ -56,7 +56,7 @@ At that answer, Al shook his head and replied, “Nothin’,” looking as thoug
 
 “What did you mean just now about it not being the act of a sane mind?”
 
-“—. I believe I told you. The Soul Marriage technique cedes a portion of one’s own soul to another. The soul is, namely, the Od at the root of one’s being.”
+“—. I believe I told you. The *Soul Marriage Art* cedes a portion of one’s own soul to another. The soul is, namely, the Od at the root of one’s being.”
 
 “Od… ceding it, huh.”
 
@@ -64,7 +64,7 @@ Ruminating on the words, Al’s voice trembled at that fact.
 
 An Od was, just as Abel had said, the root of a being’s existence—something at the center not just of the body, but of the more spiritual part of oneself, like a spring from which mana welled up.
 
-In this world, it was often treated as the exact same thing as the “soul.” So the “Soul Marriage technique” could probably also be called the “Od Marriage technique.” Though Subaru wasn’t entirely confident about that.
+In this world, it was often treated as the exact same thing as the *soul*. So the *Soul Marriage Art* could probably also be called the *Od Marriage Art*. Though Subaru wasn’t entirely confident about that.
 
 “But why do they get stronger when their souls stick together?”
 
@@ -96,15 +96,15 @@ And hearing Subaru’s doubt, Abel nodded and said, “That is it.”
 
 “That is why I said it is not the act of a sane mind.”
 
-“When you say the Soul Marriage technique is bad news, that’s what you mean?”
+“When you say the *Soul Marriage Art* is bad news, that’s what you mean?”
 
-“You may think of the Soul Marriage technique itself as being able to form the sort of contractual relationship forged with a spirit, regardless of the target. However, the act of bestowing it upon an unspecified multitude is difficult to believe.”
+“You may think of the *Soul Marriage Art* itself as being able to form the sort of contractual relationship forged with a spirit, regardless of the target. However, the act of bestowing it upon an unspecified multitude is difficult to believe.”
 
 “————”
 
 “Though I said a portion, it is still the ceding of one’s soul. It is nothing less than tearing what forms the very foundation of oneself into countless pieces and handing them out indiscriminately. Maintaining one’s ego through such a thing could never be done by ordinary means. Or perhaps… no, that is fruitless speculation.”
 
-Slowly shaking his head, Abel recounted the abnormality of Yorna’s Soul Marriage technique.
+Slowly shaking his head, Abel recounted the abnormality of Yorna’s *Soul Marriage Art*.
 
 Honestly, Subaru didn’t grasp the situation as clearly as Abel did, but he managed to understand that it was something very frightening.
 
@@ -148,7 +148,7 @@ Leaving aside the troubled Subaru, who couldn’t shake off Louis’s hand, Al s
 
 Al’s gaze was directed at Abel; the *oni mask* and the cloth mask, the adult and the child, were facing each other. Looked down upon by Abel, Al pointed a thumb at his own chest,
 
-“The guys who jumped us are under the influence of big sis Yorna’s Soul Marriage technique. Which means the one who had ‘em jump us is big sis Yorna too. Q.E.D., right?”
+“The guys who jumped us are under the influence of big sis Yorna’s *Soul Marriage Art*. Which means the one who had ‘em jump us is big sis Yorna too. Q.E.D., right?”
 
 “—. That would be the answer reached by taking the current situation most directly at face value.”
 
@@ -158,7 +158,7 @@ Al’s gaze was directed at Abel; the *oni mask* and the cloth mask, the adult a
 
 “Huh?”
 
-When Subaru timidly interjected, Al reacted in a rough voice. Seeing Subaru’s shoulders flinch at the sound, Al said, “My bad,” touching the scabbard of the *qinglongdao* strapped to his back,
+When Subaru timidly interjected, Al reacted in a rough voice. Seeing Subaru’s shoulders flinch at the sound, Al said, “My bad,” touching the scabbard of the broadsword strapped to his back,
 
 “Didn’t mean to spook you. …You’re saying there’s another possibility, bro?”
 
@@ -168,7 +168,7 @@ When Subaru timidly interjected, Al reacted in a rough voice. Seeing Subaru’s 
 
 Though Subaru felt some resistance to Al’s blunt way of putting it, he nodded.
 
-Even without clearly knowing the range or conditions of the Soul Marriage technique, that sort of mischief might be possible. If so, they wouldn’t know whether Yorna was really a bad person or not.
+Even without clearly knowing the range or conditions of the *Soul Marriage Art*, that sort of mischief might be possible. If so, they wouldn’t know whether Yorna was really a bad person or not.
 
 “By any chance, should our enemy be Yorna Mishigure, we will have no move left to make other than fleeing the Demon City. We would not be able to continue the contest with Olbart, either.”
 
@@ -206,7 +206,7 @@ Subaru felt the exact same frustration at her words. They were just one step sho
 
 Putting a hand to his mouth, Subaru tried desperately to recall everything that had happened up to this point.
 
-The various events and troubles that had occurred in this Demon City since arriving in Chaosflame. Meeting Yorna and the fake Emperors in the Crimson Lapis Castle. The next morning, the sudden “infantilization,” the game of “hide-and-seek” proposed by the Wicked Elder, and the scary people lying in ambush—.
+The various events and troubles that had occurred in this Demon City since arriving in Chaos Flame. Meeting Yorna and the fake Emperors in the Crimson Lapis Castle. The next morning, the sudden *infantilization*, the game of *hide-and-seek* proposed by the Wicked Elder, and the scary people lying in ambush—.
 
 While Taritta was holding them back for them, he had to find a way out somehow.
 
@@ -224,7 +224,7 @@ What had caught his attention was Taritta, who was doing her best for them. —N
 
 He had watched from afar as those hundred people fought Taritta. There had been something strange about that. It was probably—,
 
-“When you get right down to it! We don’t know if it’s really the Soul Marriage technique, or if big sis Yorna’s our enemy or not, or even if old man Olbart’s lying through his teeth!”
+“When you get right down to it! We don’t know if it’s really the *Soul Marriage Art*, or if big sis Yorna’s our enemy or not, or even if old man Olbart’s lying through his teeth!”
 
 “——Hk.”
 
@@ -240,7 +240,7 @@ And carrying that irritation with him, Al stepped right up into Abel’s face,
 
 “Make certain of what?”
 
-“Whether the toughness of those people is due to the Soul Marriage technique or not.”
+“Whether the toughness of those people is due to the *Soul Marriage Art* or not.”
 
 Flinging those words at the pressing Al, Abel pointed outside the alleyway.
 
@@ -250,11 +250,11 @@ It was simply the bustle of the street, existing right out there.
 
 “What’re you gonna do on the street…”
 
-“We select one passerby and inflict harm upon them at random. By doing so, we shall be able to ascertain whether Yorna Mishigure’s Soul Marriage technique encompasses everyone in the city, or not.”
+“We select one passerby and inflict harm upon them at random. By doing so, we shall be able to ascertain whether Yorna Mishigure’s *Soul Marriage Art* encompasses everyone in the city, or not.”
 
 “————”
 
-“If the wound heals, they are under the influence of the Soul Marriage technique. If they remain injured, or lose their life, they are outside the influence of the Soul Marriage technique—namely, we can rule out the conjecture that she is a user of the Soul Marriage technique as an error.”
+“If the wound heals, they are under the influence of the *Soul Marriage Art*. If they remain injured, or lose their life, they are outside the influence of the *Soul Marriage Art*—namely, we can rule out the conjecture that she is a user of the *Soul Marriage Art* as an error.”
 
 Matter-of-factly, his finger still pointed toward the street, Abel continued.
 
@@ -264,7 +264,7 @@ No one would take such a ridiculous idea seriously—,
 
 “I see… But there’s also the pattern where someone’s excluded from being a resident, like us, right? What do we do if we pull one of those?”
 
-“By looking at their footwear, one can distinguish between residents and outsiders. Of course, there is also the possibility that only those who surrounded the outside of the inn are under the influence of the Soul Marriage technique. In that case, it will serve as proof that Yorna Mishigure consciously made a move against us.”
+“By looking at their footwear, one can distinguish between residents and outsiders. Of course, there is also the possibility that only those who surrounded the outside of the inn are under the influence of the *Soul Marriage Art*. In that case, it will serve as proof that Yorna Mishigure consciously made a move against us.”
 
 Abel nodded as if to say that information would be gained either way, and Subaru could tell that Al had fallen silent because the idea warranted consideration.
 
@@ -308,7 +308,7 @@ Not just among allies, even among enemies, it was better for there to be fewer d
 
 Told that he was holding back, Subaru’s cheeks stiffened and he blinked.
 
-He did not understand the intent behind Abel’s words. Only that the dark eyes behind the *oni mask* were staring fixedly at Subaru, trying to probe the depths of Subaru’s true feelings within eyes that housed an incomparably weaker light.
+He did not understand the intent behind Abel’s words. Only that the dark eyes behind the *oni mask* were staring fixedly at Subaru, trying to probe the depths of Subaru’s true feelings within Subaru’s eyes, which housed an incomparably weaker light.
 
 He didn’t understand, didn’t understand, didn’t understand.
 
@@ -382,7 +382,7 @@ And yet, not only had he immediately regretted it and tried to go back, he hadn�
 
 *Why? How?* Questions bounced around inside his head, a sensation like his organs were being wrung out.
 
-That the people fighting Taritta had had the exact same burning eyes as the boy. That if that was the effect of the Soul Marriage technique Abel spoke of, they had been granted a portion of Yorna’s power. That in order to verify that, he had boldly dashed out to make himself the sacrifice.
+That the people fighting Taritta had had the exact same burning eyes as the boy. That if that was the effect of the *Soul Marriage Art* Abel spoke of, they had been granted a portion of Yorna’s power. That in order to verify that, he had boldly dashed out to make himself the sacrifice.
 
 All of those things were beyond the comprehension of Subaru as he spun and fell into the blue sky.
 
@@ -398,7 +398,7 @@ The voice that had receded from the ground now echoed out as it hurtled back tow
 
 He didn’t know how high up he had gone, but he had to break his fall. Yet he couldn’t recall how to break a fall on the spot. In the first place, when falling from an insanely high place, would breaking his fall even do anything? At this rate he would slam into the ground, his whole body would splatter apart, or his head would be crushed, or his neck would snap, and he would die—.
 
-—He felt as though “death” was coming right up close to him again.
+—He felt as though *death* was coming right up close to him again.
 
 “Al-chin!”
 
@@ -420,7 +420,7 @@ Having been spared from dying, Subaru let out a dumbfounded voice.
 
 Managing to push himself up, he finally understood what had happened. —Al and Medium, the two of them had saved Subaru with split-second judgment.
 
-In order to catch Subaru as he fell from the sky, the two had leapt onto the tent of a street stall, severed the tent’s moorings, and pulled it taut into a makeshift cushion.
+In order to catch Subaru as he fell from the sky, the two had leapt at the tent of a street stall, severed the tent’s moorings, and pulled it taut into a makeshift cushion.
 
 Thanks to that, Subaru had been spared from being slammed into the ground, and his life had been saved.
 
@@ -436,7 +436,7 @@ The two who had worked so hard to catch Subaru were not unscathed either.
 
 In the field of vision of Subaru, who had pushed himself up, were the figures of the two lying collapsed on the street.
 
-Naturally, Al and Medium, who were under the influence of the “infantilization,” could not perform as they usually did. Having stretched the tent out to catch the falling Subaru, they had been blown away by the impact.
+Naturally, Al and Medium, who were under the influence of the *infantilization*, could not perform as they usually did. Having stretched the tent out to catch the falling Subaru, they had been blown away by the impact.
 
 And the bad news continued still—,
 

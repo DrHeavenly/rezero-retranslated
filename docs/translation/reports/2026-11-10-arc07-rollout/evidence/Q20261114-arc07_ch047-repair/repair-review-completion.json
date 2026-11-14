@@ -1,0 +1,129 @@
+{
+  "schema": 1,
+  "worker": "q047_review",
+  "role": "independent-full-source-reviewer",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "actual_model_telemetry": null,
+  "actual_reasoning_effort_telemetry": null,
+  "completed_utc": "2026-11-14T06:30:46.488058+00:00",
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch047_jp.md",
+    "sha256": "6ccaa5562b6322c2d5e2c9fc3fdb83eb928c86beb054aeb806230d7f66675fa7"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch047-repair/repair-stage1.md",
+    "sha256": "d3e2127bcd138147875963f46d50ce9f99ebef6246ce702edb90a6a3ccb7d2f2"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch047-repair/reviewed.md",
+    "sha256": "d3e2127bcd138147875963f46d50ce9f99ebef6246ce702edb90a6a3ccb7d2f2"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261114-arc07_ch047-repair/references.md",
+    "sha256": "879753e816b026de9c48ca5f5d97379e6facc7b0f36090b93edd9b8b7c2658c4"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261114-arc07_ch047-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261114-arc07_ch047-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261114-arc07_ch047-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "method": "Complete English candidate read first, followed by full Japanese comparison against every corresponding English paragraph; all bounded reads were untruncated.",
+    "english_first_read_ranges": [
+      [
+        1,
+        230
+      ],
+      [
+        231,
+        430
+      ],
+      [
+        431,
+        625
+      ]
+    ],
+    "japanese_comparison_read_ranges": [
+      [
+        1,
+        220
+      ],
+      [
+        221,
+        430
+      ],
+      [
+        431,
+        625
+      ]
+    ],
+    "source_line_total": 625,
+    "input_line_total": 625,
+    "output_line_total": 625,
+    "source_nonempty_unit_total": 313,
+    "title_total": 1,
+    "body_prose_paragraph_total_including_dialogue": 306,
+    "scene_divider_total": 2,
+    "scene_divider_lines": [
+      153,
+      445
+    ],
+    "isolated_wordless_beat_total": 4,
+    "isolated_wordless_beat_lines": [
+      135,
+      201,
+      285,
+      401
+    ],
+    "wordless_beat_dash_counts": {
+      "135": 4,
+      "201": 4,
+      "285": 4,
+      "401": 4
+    },
+    "omissions_additions_meaning_speaker_agency_uncertainty_voice_devices_structure_checked": true,
+    "knowledge_horizon_and_withheld_identity_checked": true,
+    "changed_passage_recheck": "No changes required; reviewed.md is byte-identical to the independently reviewed input."
+  },
+  "findings": [],
+  "reference_proposals": [],
+  "repairer_proposal_dispositions": [],
+  "repairer_proposals_inspection": {
+    "field": "reference_proposals",
+    "inspected_only_after_independent_comparison": true,
+    "proposal_count": 0,
+    "other_fields_read": false
+  },
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch047-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_bytes_sha256": "d3e2127bcd138147875963f46d50ce9f99ebef6246ce702edb90a6a3ccb7d2f2"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "assessment": "The complete repaired candidate preserves the source meaning, agency, chapter-local knowledge horizon and paragraph structure. No necessary source-supported corrections or shared reference additions were identified.",
+  "limitations": [
+    "Mechanical checking does not establish semantic accuracy; that assessment comes from this independent complete-source comparison.",
+    "Requested model and effort are recorded from the assignment; actual execution telemetry is unavailable."
+  ],
+  "provenance": {
+    "prior_repair_findings_read": false,
+    "original_draft_read": false,
+    "archive_or_evaluation_prose_read": false,
+    "writer_or_reviewer_attestations_created": false
+  }
+}

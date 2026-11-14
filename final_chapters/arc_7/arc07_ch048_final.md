@@ -22,7 +22,7 @@ With a tremendous rampage, Louis had beaten down nearly ten enemies in the blink
 
 —The power Louis had used in her rampage was unmistakably the exact same thing he had seen in the tower of sand.
 
-It was not a power originating from Louis, but the very power stolen from someone else who had worked hard to hone it. In other words, what she had used was Gluttony’s—.
+It was not a power originating from Louis, but the very power stolen from someone else who had worked hard to hone it. In other words, what she had used was *Gluttony*’s—.
 
 “…G-get off me.”
 
@@ -46,7 +46,7 @@ Paying no heed to her resistance, he somehow managed to roll up her clothes and 
 
 Sure enough, although there were traces of bleeding, there was no wound.
 
-Feeling utterly bewildered as though bewitched by a fox, Subaru sat dazed as Louis roughly shoved his chest with both hands. Though what would happen if Louis shoved him in earnest was already proven by the numerous figures lying collapsed across the street.
+Feeling utterly bewildered, as though someone had played a trick on him, Subaru sat dazed as Louis roughly shoved his chest with both hands. Though what would happen if Louis shoved him in earnest was already proven by the numerous figures lying collapsed across the street.
 
 Regardless—,
 
@@ -84,13 +84,13 @@ Pitifully, the boy rolled his eyes back, let out a groan, and toppled onto his s
 
 Once again, in the span of a blink, Louis’s figure had vanished into thin air and appeared in another spot.
 
-The short-range warp used by Gluttony, which had been shown time and again in the tower of sand—seeing her wield it with complete mastery, Subaru felt a wrenching ache in his chest.
+The short-range warp used by *Gluttony*, which had been shown time and again in the tower of sand—seeing her wield it with complete mastery, Subaru felt a wrenching ache in his chest.
 
 The fact that that power remained meant that she really was Louis—Louis Arneb.
 
 The girl of the white world who had torn Subaru’s heart apart and tried to strip away his soul completely and utterly.
 
-The very girl who had mistaken Return by Death for a blessing, and had called Subaru a monster.
+The very girl who had mistaken *Return by Death* for a blessing, and had called Subaru a monster.
 
 “We must track down that wretch Olbart with all haste.”
 
@@ -136,7 +136,7 @@ And with his face laid bare for the first time in a while, Abel looked down at S
 
 Glared at head-on by his bare face, Subaru’s momentum rapidly deflated.
 
-Though he had called them “comrades” to his face, that phrasing might have angered Abel. In the first place, Subaru himself felt a twinge of guilt at describing Abel as a “comrade.”
+Though he had called them *comrades* to his face, that phrasing might have angered Abel. In the first place, Subaru himself felt a twinge of guilt at describing Abel as a *comrade*.
 
 He reflected that he had blurted it out in the heat of the moment. However, voicing that reflection here would sound like apologizing, so he couldn’t say it.
 
@@ -164,7 +164,7 @@ And the demi-humans grouped together as the horned races had a similar past as w
 
 “But why would people like that come after us? I get that they were feared because of their horns, but I don’t get why!”
 
-“Even if you have become a young child, use your head a little. For those who bear a history of persecution for possessing horns, the nature of this city… of Chaosflame, is salvation.”
+“Even if you have become a young child, use your head a little. For those who bear a history of persecution for possessing horns, the nature of this city… of Chaos Flame, is salvation.”
 
 “Salvation… Does that mean it’s a good place?”
 
@@ -302,7 +302,7 @@ At Abel’s nod of affirmation, Subaru couldn’t help making a sour face.
 
 Abel’s conjecture based on Olbart’s rotten personality was right on the mark. Yes, the reason for Subaru’s sour face was that he too was intuitively convinced of it.
 
-The very act of proposing a game of “hide-and-seek” had been a metaphor for having hidden Tanza away.
+The very act of proposing a game of *hide-and-seek* had been a metaphor for having hidden Tanza away.
 
 “But if we got attacked because of that, isn’t that breaking the rules?!”
 
@@ -310,9 +310,9 @@ The very act of proposing a game of “hide-and-seek” had been a metaphor for 
 
 “Guh… hk, such dirty thinking…!”
 
-“Therefore, we shall prioritize pinpointing Olbart’s whereabouts. By doing so, Tanza’s whereabouts shall be exposed at the same time. Though once their scheme is exposed, our reason to abide by ‘hide-and-seek’ may vanish as well.”
+“Therefore, we shall prioritize pinpointing Olbart’s whereabouts. By doing so, Tanza’s whereabouts shall be exposed at the same time. Though once their scheme is exposed, our reason to abide by *hide-and-seek* may vanish as well.”
 
-Subaru understood that Olbart and Tanza might be together. Yet he didn’t really understand how that led to even the game of “hide-and-seek” coming to an end.
+Subaru understood that Olbart and Tanza might be together. Yet he didn’t really understand how that led to even the game of *hide-and-seek* coming to an end.
 
 Furrowing his brows over that, Subaru was making a scowl. From Subaru’s hand, Abel turned back and roughly snatched the *oni mask*.
 
@@ -354,7 +354,7 @@ The mental composure he had possessed as an adult was gradually being lost as a 
 
 “That damn geezer, I’m gonna make him pay for sure…!”
 
-“For that purpose as well, we shall need to track down the whereabouts of this ‘abyss with a fine view.’”
+“For that purpose as well, we shall need to track down the whereabouts of this *abyss with a fine view*.”
 
 “Yeah… Come to think of it, we were on our way to a shop, though.”
 
@@ -394,7 +394,7 @@ Catching Subaru’s gaze, Abel did not open the mouth of the bag, yet said,
 
 Halfway through speaking, as Abel tapped the *oni mask* with a finger, Subaru was made to realize how off-the-mark his worry was.
 
-Since that *oni mask* had the effect of “recognition inhibition,” the very idea of “standing out” was mistaken to begin with. Because it had no effect on allies like Subaru and the others, the gap between how it actually looked and how people around them reacted was super bewildering, though.
+Since that *oni mask* had the effect of *recognition inhibition*, the very idea of “standing out” was mistaken to begin with. Because it had no effect on allies like Subaru and the others, the gap between how it actually looked and how people around them reacted was super bewildering, though.
 
 “Then what we’re doing hasn’t changed? We’re all going to the tavern to look for people who’ll help us look for that old man?”
 
@@ -404,7 +404,7 @@ Since that *oni mask* had the effect of “recognition inhibition,” the very i
 
 “If that wretch Olbart and Tanza orchestrated this from the very beginning, they will quickly anticipate the measure of increasing our numbers as well. Were it Olbart alone, he would hold no influence in the Demon City, but with Tanza added in, it is a different story. That girl holds the position of Yorna Mishigure’s attendant.”
 
-Being the attendant to Yorna, who held the highest position in Chaosflame, was like being her secretary. In other words, Tanza was roughly second only to Yorna in authority in this city.
+Being the attendant to Yorna, who held the highest position in Chaos Flame, was like being her secretary. In other words, Tanza was roughly second only to Yorna in authority in this city.
 
 Or rather, it meant she could act with that authority.
 
@@ -452,7 +452,7 @@ And Subaru, too, had desperately pleaded with her, “Don’t die.”
 
 Looking at the hesitant Subaru, Al said that in a low voice.
 
-At the dark gaze through the cloth mask, Subaru held his breath and looked down. —He recalled how, several days ago on the journey to Chaosflame, he had withheld the circumstances surrounding Louis from Al.
+At the dark gaze through the cloth mask, Subaru held his breath and looked down. —He recalled how, several days ago on the journey to Chaos Flame, he had withheld the circumstances surrounding Louis from Al.
 
 Back then too, Subaru had been unable to decide how to handle Louis, and had put his answer on hold.
 
@@ -474,7 +474,7 @@ And inside Subaru’s young, clumsy head, he couldn’t make up a plausible lie 
 
 Therefore—,
 
-“She—Louis is… a Sin Archbishop of Gluttony.”
+“She—Louis is… a Sin Archbishop of *Gluttony*.”
 
 Yes, he could do nothing but confess the truth clearly.
 
@@ -512,7 +512,7 @@ However, he was made to realize that far from optimism, that had been nothing mo
 
 “————”
 
-That was the unmistakable, certain “fear” that flickered across Medium’s eyes.
+That was the unmistakable, certain *fear* that flickered across Medium’s eyes.
 
 “Bro, that’s one unfunny joke.”
 
@@ -522,7 +522,7 @@ That was the unmistakable, certain “fear” that flickered across Medium’s e
 
 Shocked by Medium’s reaction, Subaru was unable to respond appropriately to Al’s ensuing words either.
 
-Raising his voice, Al roughly yanked out the *qinglongdao* strapped to his back. Of course, since it was not something that could be held with a child’s single thin arm, the drawn blade buried its tip into the ground.
+Raising his voice, Al roughly yanked out the broadsword strapped to his back. Of course, since it was not something that could be held with a child’s single thin arm, the drawn blade buried its tip into the ground.
 
 Even so, if he put his weight into swinging it around, it wasn’t unusable. Pouring such sharp intent into his eyes, Al’s gaze turned toward Subaru and Louis behind him.
 
@@ -532,7 +532,7 @@ Even so, if he put his weight into swinging it around, it wasn’t unusable. Pou
 
 “Me and Priscilla… the Princess didn’t take any damage. But that was just luck. Your own people, bro, and the people of folks you know went through hell. And that thing there is one of the causes of it.”
 
-Leaning against the *qinglongdao* stuck in the ground, Al raged, and Subaru couldn’t talk back to him.
+Leaning against the broadsword stuck in the ground, Al raged, and Subaru couldn’t talk back to him.
 
 Al was completely right. In anyone’s eyes, the one doing the wrong thing was Subaru. He shouldn’t have been bringing Louis along, nor should he have left her free.
 
@@ -600,7 +600,7 @@ Looking up, Al shouted that, yet Louis’s feet did not stop as she kicked off t
 
 Clinging to Subaru from behind, Louis hopped and bounded, kicking off the walls of the buildings facing the street to climb onto the rooftops, and effortlessly moved on to the next street over, and the street beyond that.
 
-In Chaosflame, where footholds existed all over town and patchwork paths were built however people pleased, Louis’s elusive wildness was truly in its element.
+In Chaos Flame, where footholds existed all over town and patchwork paths were built however people pleased, Louis’s elusive wildness was truly in its element.
 
 “Bwah!”
 
@@ -638,11 +638,11 @@ With someone like this, when he didn’t know what she was thinking or what she 
 
 It was a grave matter concerning a person’s life or death, and the future of the Empire, he thought.
 
-For a child of barely ten years old to decide such a huge problem while exposed to the ruthless eyes of an adult was strange. —Yes, it was wrong.
+For a child of only about ten years old to decide such a huge problem while exposed to the ruthless eyes of an adult was strange. —Yes, it was wrong.
 
 “Surely the original me can make a proper judgment. So…”
 
-As soon as possible, he had to undo this “infantilization” and make his comeback from the boy Natsuki Subaru to the youth Natsuki Subaru.
+As soon as possible, he had to undo this *infantilization* and make his comeback from the boy Natsuki Subaru to the youth Natsuki Subaru.
 
 If he did that, he would surely be able to agonize over this and that regarding Louis, give a proper answer to his comrades’ judgment, and arrive at a convincing conclusion.
 
@@ -654,6 +654,6 @@ For that sake—,
 
 Responding to Subaru as he snapped his face up, Louis raised both hands with an eager look on her face.
 
-Looking down upon the scenery of the Demon City from a lofty foothold, what to an onlooker was two small children fuming together made enemies of both the residents of Chaosflame and the Emperor driven from his throne, holding high their ambition to track down the head of the *shinobi*.
+Looking down upon the scenery of the Demon City from a lofty foothold, what to an onlooker was two small children fuming together made enemies of both the residents of Chaos Flame and the Emperor driven from his throne, holding high their ambition to track down the head of the *shinobi*.
 
-—Unintentionally, Subaru and Louis had become both “it” in a game of hide-and-seek, and the ones being chased by “it” in a game of tag.
+—Unintentionally, Subaru and Louis had become both “it” in a game of *hide-and-seek*, and the ones being chased by “it” in a game of *tag*.
