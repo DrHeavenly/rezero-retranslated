@@ -58,7 +58,7 @@ Subaru understood all too painfully the self-reproach and helplessness Rem was f
 
 “Mizelda, you have no intention of changing your mind, I take it.”
 
-To Abel’s question as he stepped forward, Mizelda nodded from where she sat propped against the fixture.
+To Abel’s question as he stepped forward, Mizelda nodded from where she sat on the fixture.
 
 Touching her fingers to the bandaged stump of her severed leg,
 
@@ -86,7 +86,7 @@ It was the clearest proof of respect shown by an Emperor stripped of his throne 
 
 And then—
 
-“—Hear me, my sisters!”
+“—Hear me, my kin!”
 
 Tightening the smile on her face, Mizelda raised her head and lifted her voice.
 
@@ -122,7 +122,7 @@ After a stretch of silence, Taritta gave a hesitant, wordless nod.
 
 “————”
 
-The complex emotion that flickered across Mizelda’s eyes as she watched that went unseen by Taritta, whose head was bowed. —And it was a sanctuary upon which no one other than Mizelda herself had any right to remark.
+The complex emotion that flickered across Mizelda’s eyes as she watched that went unseen by Taritta, whose head was bowed. —And it was a sanctuary upon which no one other than her had any right to remark.
 
 ***
 
@@ -282,7 +282,7 @@ In answer to his words of appreciation, Rem looked down in frustration at both o
 
 Rem’s words did not continue past that point.
 
-They did not continue because the rest went without saying, and because she knew that putting it into words would turn it into a blade that cut into herself—while also knowing that even a sliver of pain would offer her an excuse of comfort.
+They did not continue because the rest went without saying, and because she knew that putting it into words would turn it into a blade that cut into herself—while also knowing that even a sliver of pain would offer her some comfort.
 
 Giving voice to weakness hurts both oneself and others. In exchange, it lightens the weight in one’s chest by just a fraction. And Rem refused to let her own burden be lightened.
 
@@ -298,7 +298,7 @@ The regret that one could have done more torments a person far worse than an unr
 
 It was not her life. Even so, the magnitude of losing one of one’s four limbs was not hard to imagine.
 
-Right nearby, Al himself was a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting Gluttony in the heat of battle.
+Right nearby, Al himself was a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting *Gluttony* in the heat of battle.
 
 It was a terribly shocking event, yet it was not a tragedy so distant that it could never happen. Rather, for those who placed themselves upon the battlefield, calling it an ever-present tragedy might be more accurate.
 
@@ -330,7 +330,7 @@ However—
 
 Steadily, with earnest emotion dwelling in her pale-blue eyes, Rem was looking at Subaru.
 
-He did not know whether the answer she sought was something Subaru was capable of providing. Before Subaru lay only two choices: whether the old Rem “could have” or “could not have” done it.
+He did not know whether the answer she sought was something Subaru was capable of providing. Before Subaru lay only two choices: whether the old Rem *could have* or *could not have* done it.
 
 Which of the two would serve as salvation for Rem?
 
@@ -340,7 +340,7 @@ Which of the two would serve as salvation for Rem?
 
 “————”
 
-“Healing magic isn’t omnipotent either. Within those limits, you did the absolute best anyone could have done, Rem.”
+“Healing magic isn’t omnipotent either. I’m sure you did your best within those limits, Rem.”
 
 After several seconds of agonizing thought that felt far longer inside Subaru’s head, he gave that answer.
 
@@ -368,9 +368,9 @@ If anyone were to curse their own lack of strength, that blame ought to rain dow
 
 “All of it is my fault.”
 
-After grandly preaching a “bloodless surrender,” reality had invited a result far removed from it.
+After grandly preaching a *bloodless surrender*, reality had invited a result far removed from it.
 
-Arakiya’s intrusion had left scores of people wounded, and her subsequent recapture had claimed the lives of multiple city guards as well. Though no one in their immediate circle had died, looking at Mizelda’s missing leg, how could anyone possibly call this “bloodless”?
+Arakiya’s intrusion had left scores of people wounded, and her subsequent recapture had claimed the lives of multiple city guards as well. Though no one in their immediate circle had died, looking at Mizelda’s missing leg, how could anyone possibly call this *bloodless*?
 
 He had failed. Piling failure upon failure, letting chances to recover slip through his fingers and stacking up mistakes.
 
@@ -380,7 +380,7 @@ Following Abel’s words from earlier—reward for merit and punishment for faul
 
 Had Subaru been Abel’s subordinate, this was a disaster where it would be no wonder if his head were lopped off on the spot.
 
-—At worst, even if it meant using Return by Death.
+—At worst, even if it meant using *Return by Death*.
 
 To the point where that very thought flashed across the back of his mind.
 
@@ -394,7 +394,7 @@ Abruptly, those words struck the eardrums of the brooding Subaru.
 
 Jerking his head up on reflex, his eyes met Rem’s head-on as she stared fixedly at him.
 
-Rem’s eyes, which had been glistening with self-reproach until moments ago, now housed an even fiercer intensity as she looked straight at Subaru.
+Rem’s eyes, which had been glistening with self-reproach until moments ago, for some reason now housed even stronger self-reproach as she looked straight at Subaru.
 
 “Why does this become your fault?”
 
@@ -426,7 +426,7 @@ Asked “Why?” a second time, Subaru caught his breath.
 
 If asked why, Subaru believed it was because that was the responsibility of one who possessed power.
 
-Just as Rem lamented the insufficiency of her healing magic, Subaru too regretted and lamented what his own Authority had failed to cover. And with Return by Death, that scope was vastly larger.
+Just as Rem lamented the insufficiency of her healing magic, Subaru too regretted and lamented what his own Authority had failed to cover. And with *Return by Death*, that scope was vastly larger.
 
 Because if Subaru exercised his power, the future could be made either better or worse.
 
@@ -442,9 +442,9 @@ The truth of the Authority Subaru possessed was the one thing he could never rev
 
 How could he ever reveal a truth when merely speaking of it might sentence the listener to death?
 
-Pain was frightening. The pain inflicted whenever he tried to confess Return by Death was terrifying.
+Pain was frightening. The pain inflicted whenever he tried to confess *Return by Death* was terrifying.
 
-Who could ever grow used to the excruciating agony of having their bare heart crushed in a vise, no matter how many times they tasted it?
+Who could ever grow used to the excruciating agony of having their heart gripped, no matter how many times they tasted it?
 
 Yet what was truly terrifying was not pain, but loss.
 
@@ -484,7 +484,7 @@ Gently stroking that golden hair, Rem held her breath for a beat before quietly 
 
 “Ah…”
 
-“Please do not try to carry everything through all by yourself. There is no need for you to take responsibility for our actions.”
+“Please do not try to carry everything through all by yourself. There is no need for you to take responsibility for our actions…”
 
 Overwhelmed by the torrent of words washing over him, Subaru opened and closed his mouth soundlessly.
 
@@ -506,7 +506,7 @@ Unsteadily, unsteadily, Subaru walked through the halls of the city hall as thou
 
 He had set no destination. In the first place, he was not even clear on when he had started walking. Before he knew it, his feet had been moving, and even now his awareness remained lost in a hazy fog.
 
-“——Kh.”
+“——Hk.”
 
 Abruptly, he collided head-on with a hard impact.
 

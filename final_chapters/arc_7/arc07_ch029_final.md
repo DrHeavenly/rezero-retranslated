@@ -62,11 +62,11 @@ Al’s attempt to smooth over Subaru’s doubts was burned to ashes by an extrem
 
 Silencing Al’s Peanut Gallery commentary, Subaru steered things back on track with a “To begin with,”
 
-“I don’t get how this Nine Divine Generals system works in the first place. I’m picturing nine generals answering directly to the Emperor, so aren’t they all stationed back in the Imperial Capital?”
+“I don’t get how this Nine Divine Generals system works in the first place. I’m picturing nine generals answering directly to the Emperor, so aren’t they all stationed back in the imperial capital?”
 
-“A First General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the Imperial Capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the Capital?”
+“A First General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the imperial capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the imperial capital?”
 
-“Indeed. Although such occurrences decreased dramatically under His Excellency’s reign, the embers of rebellion never truly cease smoldering across the Empire. Defending the Empire is not so simple a matter that guarding the Imperial Capital alone makes it impregnable.”
+“Indeed. Although such occurrences decreased dramatically under His Excellency’s reign, the embers of rebellion never truly cease smoldering across the Empire. Defending the Empire is not so simple a matter that guarding the imperial capital alone makes it impregnable.”
 
 “…So in other words, the Nine Divine Generals in question are scattered all over the Empire too.”
 
@@ -80,9 +80,9 @@ Simply flying through the sky and raining down fireballs would probably be enoug
 
 “When you think about it like that, that guy’s a pretty shameless cheat unit himself… Kinda makes me curious where he’d rank if you stacked him up against the Nine Divine Generals.”
 
-“Don’t really get what you’re talkin’ about, buuut ain’t you gettin’ off track, Natsumi?”
+“Don’t really get what you’re talkin’ about, but ain’t you gettin’ off track, Natsumi?”
 
-“My bad. Anyway, I get that the Nine Divine Generals are scattered across the country now. In that case, am I right in assuming that not all of them were involved in the coup d’état in the Imperial Capital?”
+“My bad. Anyway, I get that the Nine Divine Generals are scattered across the country now. In that case, am I right in assuming that not all of them were involved in the coup d’état in the imperial capital?”
 
 “Both from what I witnessed myself and viewed realistically, that would be the case.”
 
@@ -132,9 +132,9 @@ At the single sentence delivered after such a heavy pause, Subaru’s thoughts g
 
 Wondering what on earth the problem could possibly be, the words he had just been told slowly sank into his brain. *He has no popularity*—so the information was properly digested.
 
-“Are YOU really the one to talk?!”
+“Are you really the one to talk?”
 
-“It is a fact. Although that one holds the seat of the First among the Empire’s First Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”
+“It is a fact. Although that one holds the seat of the One among the Empire’s First Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”
 
 “Then don’t put a guy like that in the position of a general!”
 
@@ -142,7 +142,7 @@ Wondering what on earth the problem could possibly be, the words he had just bee
 
 As Subaru snapped at Abel over his assessment of Cecilus, Al caught Subaru in a half nelson from behind. Holding Subaru back with his single arm, Al tilted his head to look at Abel,
 
-“In practice, you haven’t given him anything beyond the title of the First, right? Imagine if you’d actually handed him authority matching his rank. Smooth-talking bastards would’ve used him left and right, don’tcha think?”
+“In practice, you haven’t given him anything beyond the title of the One, right? Imagine if you’d actually handed him authority matching his rank. Smooth-talking bastards would’ve used him left and right, don’tcha think?”
 
 “Needless to say, I could never allow that one to be used by anyone other than myself. Had there been any such danger, I would have disposed of it much sooner.”
 
@@ -180,7 +180,7 @@ One could view it as him tailoring his opinion out of consideration for Abel, th
 
 In other words—
 
-“The lazy shortcut of securing the First of the Nine Divine Generals to tip the scales in a single stroke will not fly, it seems. Even when a jester racks a brain he does not possess, not a single worthwhile ‘idea’ surfaces.”
+“The lazy shortcut of securing the One of the Nine Divine Generals to tip the scales in a single stroke will not fly, it seems. Even when a jester racks a brain he does not possess, not a single worthwhile ‘idea’ surfaces.”
 
 “Shut up! Don’t go blaming me for that guy having zero popularity too! For crying out loud, when neither the Emperor nor his top general has any popularity, no wonder a coup d’état broke out!”
 
@@ -238,7 +238,7 @@ Accepting Flop’s slightly offbeat consideration, Subaru heard that the medical
 
 The relief was simply that the care of the wounded was finished. The anxiety was over having to hear the results of that care.
 
-He had raised the banner of a “bloodless surrender,” and that aim had already ended in failure.
+He had raised the banner of a *bloodless surrender*, and that aim had already ended in failure.
 
 Seven city guards had lost their lives when Arakiya was carried off. What remained was whether anyone among the wounded upstairs had been added to that toll.
 
@@ -246,7 +246,7 @@ Seven city guards had lost their lives when Arakiya was carried off. What remain
 
 “Eh…”
 
-“Everyone was in quite a dire state, mind you. Still, it is surely thanks to your wife and your little niece giving it their absolute all. The quick work of Miss Taritta and Miss Utakata helped a great deal as well. Needless to say, my sister and I pitched in with everything we had too!”
+“Everyone was in quite a dire state, mind you. Still, it is surely thanks to the missus and niece-chan giving it their absolute all. The quick work of Miss Taritta and Miss Utakata helped a great deal as well. Needless to say, my sister and I pitched in with everything we had too!”
 
 Reading Subaru’s inner thoughts from the look on his face, Flop gave him the answer upfront.
 
@@ -274,7 +274,7 @@ Paying no heed to Subaru’s emotion, Abel cut into the conversation in an even,
 
 Hearing the unfamiliar word “healer,” Subaru furrowed his brow, while Flop too pressed a finger to his lips with a “Healer…” in thought.
 
-“By that, could you perhaps mean… husband-kun’s wife?”
+“By that, could you perhaps mean… husband-kun’s missus?”
 
 “Who else would I mean? Do you suppose there was anyone else up there capable of wielding healing magic aside from that girl?”
 
@@ -302,7 +302,7 @@ Regardless of how Abel phrased it, Rem’s well-being was Subaru’s top priorit
 
 “She hasn’t pushed herself too hard and collapsed or anything, has she?”
 
-“You need not worry on that score, husband-kun. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking wife is truly a wonderful thing.”
+“You need not worry on that score, husband-kun. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking missus is truly a wonderful thing.”
 
 “I see… That’s a relief, then.”
 
@@ -324,15 +324,15 @@ Emilia’s gentle nature and the way of the Vollachian Empire would mix like oil
 
 Since Emilia had a slightly muscle-brained streak when it came to tackling problems, there was a chance she might vibe with the Imperial way on a surface level, yet the cruelty of the Empire went far beyond that. —The Empire did not suit Emilia.
 
-“—A wife other than your main little missy, huh.”
+“—A wife other than your little missy, huh.”
 
 “…Just so we’re clear, that’s strictly the cover story we’re going with for convenience’s sake. Though if I’m being honest, she’s a girl I’ve sworn to treasure every bit that much. No matter what it takes, I’m bringing her home.”
 
 “————”
 
-Keeping his hand on his chin, Al gave a low murmur as Subaru offered that explanation.
+Subaru offered that explanation to Al, who had murmured quietly with his hand still at his chin.
 
-Since they were both stranded inside the Empire, there was no chance of strange rumors spreading from Al’s mouth, yet Subaru had no desire to invite weird assumptions. Nor did he want cold water thrown on his resolve.
+Since they were both in the Empire, there was no chance of strange rumors spreading from Al’s mouth, yet Subaru had no desire to invite weird assumptions. Nor did he want cold water thrown on his resolve.
 
 “That dandy over there—he was called a merchant, was he not? Are you Abel’s subordinate as well?”
 
@@ -372,7 +372,7 @@ In the eyes of Flop, who never went without a bright, cheerful smile and had mai
 
 “Were you a true merchant, you would be more careful in how you broach a subject. On that score, I cannot possibly see you as suited to being a merchant.”
 
-“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …husband-kun, there was something I left unsaid in what I told you just a moment ago.”
+“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …Husband-kun, there was something missing from what I told you just a moment ago.”
 
 “————”
 
@@ -406,7 +406,7 @@ No matter how tough a physique she possessed, how far Rem’s less-than-full-str
 
 “Mizelda-san…”
 
-Saying so as she sat propped against a fixture by the wall, Mizelda gave a faint smile.
+Saying so as she sat on a fixture by the wall, Mizelda gave a faint smile.
 
 From the smile of Mizelda, one of the mighty warrior women, the untamed, feral presence she had shown Subaru and the others so many times until now had fallen away.
 

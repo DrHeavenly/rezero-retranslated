@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch028",
+  "decided_utc": "2026-11-14T00:56:18.428294+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q028-P001",
+        "Q028-VP001"
+      ],
+      "decision": "adopt_scoped_epithet_application_of_existing_source_term_rule",
+      "english": "the Steel-Folk, Moguro Hagane",
+      "basis": "Repairer and fresh complete-source reviewer agree; standing shared source-term rule applies.",
+      "durable_reference": "glossary/arc_7.md",
+      "candidate_already_matches": true
+    }
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "6b117d100e638032459871686853db76bcc5ed855a8546369bc7172392eaafcf",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

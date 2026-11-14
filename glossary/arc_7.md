@@ -243,3 +243,11 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 025 (settled 2026-11-13)
 
 - **プリスカ・ベネディクト → Priska Benedict** — retain the source-compatible project spelling in ch. 25 (Q025-VP001), matching the existing shared imperial-name record in glossary/if_routes.md. Preserve the short **Priska** until the source supplies the full name; do not add explanations of her relationship to Abel. This records project spelling, not an external canonical Latin name.
+
+## Quality rollout: ch 029 (settled 2026-11-13)
+
+- **『壱』 → the One**, distinct from **一将 → First General** — preserve the bracketed Nine Divine Generals seat label separately from the rank in ch. 29 (Q029-P001 / Q029-VP001). This applies the existing shared seat-system convention from glossary/if_routes.md to the source’s explicit contrast. Do not replace rank occurrences with seat wording.
+
+## Quality rollout: ch 028 (settled 2026-11-13)
+
+- **『鋼人』モグロ・ハガネ → the Steel-Folk, Moguro Hagane** — the ch. 28 epithet follows the standing 鋼人 → steel-folk source-term rule, with proper-title capitalization (Q028-P001 / Q028-VP001). The repairer and separate complete-source reviewer support this scoped treatment. Do not add an explanation of his nature or conflate 鋼人 with 刃金人.

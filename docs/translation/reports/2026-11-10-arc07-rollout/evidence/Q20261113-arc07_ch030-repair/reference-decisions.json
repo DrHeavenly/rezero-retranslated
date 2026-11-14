@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch030",
+  "decided_utc": "2026-11-14T00:53:23.018498+00:00",
+  "decisions": [],
+  "pending_proposals": 0,
+  "reviewed_sha256": "8b22ad34669c88361686d3e096517d245035fd7ef8c29eada4b9d92fd37b10e8",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

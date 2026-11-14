@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "worker": "q029_review",
+  "actual_worker_identity": "/root/q029_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "parent-supplied inherited configuration",
+    "telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+    "sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+    "sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+    "expected_sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+    "hash_verified": true
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch029-repair/reviewed.md",
+    "sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+    "exact_copy_of_input": true
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch029-repair/references.md",
+    "sha256": "a73472e36206c32205b94feb4b8c99c6be08fde1ae0e73f1fc65f70e0a12c8df"
+  },
+  "frozen_profiles": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "coverage": {
+    "read_order": "Complete English candidate first; complete Japanese paragraph comparison second; only then inspected repairer reference_proposals.",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+      "bounded_line_ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          300
+        ],
+        [
+          301,
+          427
+        ]
+      ],
+      "line_count": 427,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+      "bounded_line_ranges": [
+        [
+          1,
+          150
+        ],
+        [
+          151,
+          300
+        ],
+        [
+          301,
+          427
+        ]
+      ],
+      "line_count": 427,
+      "complete": true,
+      "every_source_paragraph_compared": true
+    },
+    "source_totals": {
+      "lines": 427,
+      "nonblank_blocks": 214,
+      "title_blocks": 1,
+      "body_prose_paragraphs": 209,
+      "scene_dividers": 1,
+      "wordless_beats": 3
+    },
+    "candidate_totals": {
+      "lines": 427,
+      "nonblank_blocks": 214,
+      "h1_blocks": 1,
+      "body_prose_paragraphs": 209,
+      "scene_dividers": 1,
+      "wordless_beats": 3
+    },
+    "scene_divider_lines": [
+      391
+    ],
+    "wordless_beats": [
+      {
+        "source_line": 331,
+        "output_line": 331,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 377,
+        "output_line": 377,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 417,
+        "output_line": 417,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      }
+    ],
+    "checks_performed": [
+      "omissions and additions",
+      "meaning and agency",
+      "speaker attribution",
+      "knowledge horizon and withheld identity",
+      "register and voice",
+      "literary devices",
+      "paragraph and scene-divider alignment",
+      "isolated wordless beats and dash counts"
+    ],
+    "changed_passages_recheck": "No changes were necessary; full reviewed candidate is an exact byte copy of the independently compared input."
+  },
+  "findings": [],
+  "reference_proposals": [
+    {
+      "id": "Q029-VP001",
+      "related_repairer_proposal_id": "Q029-P001",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            137,
+            137
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            145,
+            145
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            183,
+            183
+          ]
+        }
+      ],
+      "proposal": "Explicitly record for Arc 7 that the bracketed seat label 壱 is the One, while 一将 is First General.",
+      "basis": "L137 distinguishes 帝国一将 from the separately bracketed 壱 seat; L145 and L183 repeat the seat. The frozen IF references already provide the same seat distinction, and the candidate correctly keeps it here.",
+      "disposition": "endorse_for_coordinator_reconciliation",
+      "external_canonical_claim": false
+    }
+  ],
+  "repairer_reference_proposal_dispositions": [
+    {
+      "id": "Q029-P001",
+      "disposition": "endorsed",
+      "reviewer_proposal_id": "Q029-VP001",
+      "inspected_after_complete_independent_comparison": true
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch029-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "checked_output_sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+    "normalization_changed_output": false
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical checks do not measure semantic accuracy; semantic disposition is based on this independent complete English-first and Japanese comparison. Model/runtime telemetry unavailable."
+  ],
+  "prior_material_access": "Did not read draft.md, prior repair findings, other chapter prose, archives, evaluations or benchmarks. Inspected only repairer-completion.json reference_proposals after independent comparison.",
+  "provenance_note": "No writer.json/reviewer.json attestations created; no acceptance or commits performed."
+}

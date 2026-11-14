@@ -1,0 +1,1076 @@
+{
+  "schema": 1,
+  "worker": "q028_repairer",
+  "worker_identity": "/root/q028_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "actual_model_telemetry": null,
+  "actual_effort_telemetry": null,
+  "token_usage": null,
+  "elapsed_seconds_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+    "sha256": "3f5b43c0838f7886e8c3f2f0320ebbd82ae77b8980611219a2d764a3be649532"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+    "sha256": "9f5fe8ad7e4be6b5191c823267df91c70c969c7a24d31bdae43a0fb787e50f96"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+    "sha256": "e83fd26a043b4146594144d4d238362d1bc719c84df99482a61152c93e2877a1"
+  },
+  "frozen_inputs": {
+    "source_matches_run": true,
+    "reference": {
+      "path": "translations/work/Q20261113-arc07_ch028-repair/references.md",
+      "sha256": "92a2f3d2b9b7037071299665667a67130768a3ce28212f55f77369786ca1e295",
+      "matches_run": true
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "matches_run": true,
+        "content_read": false
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "matches_run": true,
+        "content_read": true
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "matches_run": true,
+        "content_read": true
+      }
+    },
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch028-repair/run.json",
+      "sha256": "7765743afc94544ee0e3d1a2cc3d07450110d0f7d92a156d032f835dbb0e2ab2"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input first",
+      "complete Japanese source paragraph comparison",
+      "changed passages rechecked against Japanese"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          543
+        ]
+      ],
+      "line_count": 543,
+      "body_line_range": [
+        3,
+        543
+      ],
+      "body_paragraphs": 271,
+      "complete": true
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+      "line_ranges": [
+        [
+          1,
+          543
+        ]
+      ],
+      "line_count": 543,
+      "body_line_range": [
+        3,
+        543
+      ],
+      "body_paragraphs": 271,
+      "complete": true
+    },
+    "candidate": {
+      "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+      "line_count": 543,
+      "body_paragraphs": 271,
+      "paragraph_alignment": "one candidate paragraph for each Japanese body paragraph; all nonempty line positions match"
+    },
+    "source_body_paragraph_definition": "All nonempty source lines after the title, including isolated wordless beats; 271 total, 265 excluding the six isolated wordless beats.",
+    "scene_dividers": {
+      "source_total": 0,
+      "candidate_total": 0,
+      "preserved": true
+    },
+    "wordless_beats": {
+      "source_total": 6,
+      "candidate_total": 6,
+      "source_lines": [
+        145,
+        287,
+        351,
+        367,
+        375,
+        541
+      ],
+      "candidate_lines": [
+        145,
+        287,
+        351,
+        367,
+        375,
+        541
+      ],
+      "source_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "candidate_dash_counts": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "preserved": true
+    },
+    "holly_markers": {
+      "source_no_long_vowel_tokens": 5,
+      "source_no_tilde_tokens": 0,
+      "source_lines": [
+        7,
+        33,
+        87,
+        91
+      ],
+      "rendering_rechecked": "Five no-tilde triple-vowel carriers: truuue, riiight, meee, Natsumiii, uuup."
+    },
+    "changed_lines_rechecked_against_source": [
+      23,
+      27,
+      107,
+      147,
+      185,
+      201,
+      211,
+      217,
+      221,
+      223,
+      225,
+      229,
+      231,
+      243,
+      253,
+      259,
+      265,
+      321,
+      323,
+      355,
+      371,
+      397,
+      453,
+      465,
+      485,
+      495,
+      531,
+      539
+    ],
+    "changed_paragraph_count": 28,
+    "unchanged_body_paragraph_count": 243
+  },
+  "findings": [
+    {
+      "id": "Q028-R001",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          23,
+          23
+        ]
+      },
+      "source_excerpt": "　アベルに譲る、という意思表示だろう。",
+      "before": "A gesture indicating that she would yield the floor to Abel.",
+      "after": "It was probably a gesture indicating that she would yield the floor to Abel.",
+      "reason": "The narrator infers the gesture’s meaning (だろう); the input asserted it.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R002",
+      "category": "voice",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "source_excerpt": "「――ッ、だからっテ」",
+      "before": "“—Kh, even so!”",
+      "after": "“—Hk, even so!”",
+      "reason": "The standalone glottal ッ follows the scoped Hk carrier.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R003",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          107,
+          107
+        ]
+      },
+      "source_excerpt": "　その七人という戦死者の数が、スバルの胸にぐさりと深く突き刺さる。――最上階、アラキアの攻撃で負傷したシュドラクと帝国兵、レムが懸命な治療を続けてくれている彼らに死者の報告はない。報告はないが――、",
+      "before": "That number—seven dead—drove deep into Subaru’s chest like a blade. —Up on the top floor, among the Shudraq and Imperial soldiers wounded by Arakiya’s attack whom Rem was tirelessly continuing to treat, there had been no reports of fatalities. None there, and yet—",
+      "after": "That number—seven dead—drove deep into Subaru’s chest like a blade. —Up on the top floor, among the Shudraq and Imperial soldiers wounded by Arakiya’s attack whom Rem was tirelessly continuing to treat, there had been no reports of fatalities. No reports, and yet—",
+      "reason": "The repeated 報告はない concerns absence of reports, not confirmed absence of fatalities.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R004",
+      "category": "clarity",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          147,
+          147
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          147,
+          147
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          147,
+          147
+        ]
+      },
+      "source_excerpt": "「過ったのは策ではない。俺の見立てだ。プリシラ、貴様であれど、俺の軍師の献策を愚弄するのは許さん。俺の裁可だ。責は俺にある」",
+      "before": "“What erred was not the stratagem. It was my estimation. Priscilla, even if it is you, I shall not permit you to mock the counsel of my military advisor. The sanction was mine. The responsibility lies with me.”",
+      "after": "“The fault was not in the stratagem. It was in my estimation. Priscilla, even if it is you, I shall not permit you to mock the counsel of my military advisor. The sanction was mine. The responsibility lies with me.”",
+      "reason": "過ったのは策ではない。俺の見立てだ locates his error in his assessment; “What erred” causes translation-induced English confusion.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R005",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "source_excerpt": "　スバルの行動一つで救える命は、十や百では利かないのではないか。",
+      "before": "Wouldn’t the number of lives that could be saved or lost by a single action of Subaru’s run far past ten or a hundred?",
+      "after": "Wouldn’t the number of lives that could be saved by a single action of Subaru’s run far past ten or a hundred?",
+      "reason": "The question at 救える命 concerns the scale of lives he can save. The lost alternative was added.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R006",
+      "category": "device",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          201,
+          201
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          201,
+          201
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          201,
+          201
+        ]
+      },
+      "source_excerpt": "「あれは、アルが何かしたわけじゃ……」",
+      "before": "“Wait, that wasn’t something Al did…?”",
+      "after": "“Wait, that wasn’t something Al did…”",
+      "reason": "The unfinished raw line trails in ellipsis, rather than closing as a punctuated question.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R007",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "source_excerpt": "「アラキアは『精霊喰らい』だ。大気中の精霊を喰らい、その力を取り込む性質がある」",
+      "before": "“Arakiya is a Spirit Eater. She possesses the nature of devouring spirits in the atmosphere and absorbing their power into herself.”",
+      "after": "“Arakiya is a *Spirit Eater*. She possesses the nature of devouring spirits in the atmosphere and absorbing their power into herself.”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R008",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "source_excerpt": "　ヴォラキア帝国がルグニカ王国とは異なるルール、異なる土壌に仕上がっていることはこれまでにも察せられたが、『精霊喰らい』とはまたかなりの際物だ。",
+      "before": "He had already gathered thus far that the Vollachian Empire was built upon different rules and a different soil from the Kingdom of Lugunica, yet a “Spirit Eater” was quite the extreme anomaly.",
+      "after": "He had already gathered thus far that the Vollachian Empire was built upon different rules and a different soil from the Kingdom of Lugunica, yet a *Spirit Eater* was quite the extreme anomaly.",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R009",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "source_excerpt": "「絶対にベア子と引き合わせたくねぇな……その『精霊喰らい』って一般的なのか？」",
+      "before": "“I definitely never wanna introduce her to Beako… Is that ‘Spirit Eater’ thing common?”",
+      "after": "“I definitely never wanna introduce her to Beako… Is that *Spirit Eater* thing common?”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R010",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          223,
+          223
+        ]
+      },
+      "source_excerpt": "「そんなこともない。『精霊喰らい』は元々、ヴォラキアの辺境に住まう部族にのみ伝わる秘術の一つよ。じゃが、強力な特性故に滅ぼされ、宿し方も失伝した」",
+      "before": "“Not at all. The art of the Spirit Eater was originally one of the secret arts passed down solely within a tribe dwelling on the frontier of Vollachia. However, because of its potent nature, the tribe was wiped out, and the method of housing it was lost.”",
+      "after": "“Not at all. The art of the *Spirit Eater* was originally one of the secret arts passed down solely within a tribe dwelling on the frontier of Vollachia. However, because of its potent nature, the tribe was wiped out, and the method of housing it was lost.”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R011",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "source_excerpt": "「少なくとも、俺の知る限り、アラキア以外に『精霊喰らい』は確認されていない。いれば丁重に保護したろうよ。あれは観測者の……いや、今は関係ない」",
+      "before": "“At the very least, so far as I know, no Spirit Eater aside from Arakiya has been confirmed. Had there been any, they would have been placed under careful protection. That is the Observers’… no, that is beside the point right now.”",
+      "after": "“At the very least, so far as I know, no *Spirit Eater* aside from Arakiya has been confirmed. Had there been any, they would have been placed under careful protection. That is the Observers’… no, that is beside the point right now.”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R012",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "source_excerpt": "　スバルも、『精霊喰らい』が一般的ではないと聞いて、ベアトリスが齧られる心配がなくなったことに安堵しつつ、「それで？」と聞き返す。",
+      "before": "Relieved to hear that Spirit Eaters were not common and that he no longer had to worry about Beatrice getting nibbled on, Subaru asked back, “So then?”",
+      "after": "Relieved to hear that *Spirit Eaters* were not common and that he no longer had to worry about Beatrice getting nibbled on, Subaru asked back, “So then?”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R013",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          231,
+          231
+        ]
+      },
+      "source_excerpt": "「『精霊喰らい』のアラキアを、どうやって惑わせたんだ？」",
+      "before": "“How did you throw off Arakiya, a Spirit Eater?”",
+      "after": "“How did you throw off Arakiya, a *Spirit Eater*?”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R014",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          243,
+          243
+        ]
+      },
+      "source_excerpt": "「アラキアは『精霊喰らい』の特性故に、その手の影響を受けやすい。とはいえ、精霊を取り込むには相応以上の耐性があることが前提条件。その前提を超えて、アラキアをマナに酔わせようとすれば……」",
+      "before": "“Because of her nature as a Spirit Eater, Arakiya is susceptible to influences of that sort. That being said, taking spirits into oneself presupposes possessing more than a commensurate resistance to it. To surpass that threshold and intoxicate Arakiya with mana…”",
+      "after": "“Because of her nature as a *Spirit Eater*, Arakiya is susceptible to influences of that sort. That being said, taking spirits into oneself presupposes possessing more than a commensurate resistance to it. To surpass that threshold and intoxicate Arakiya with mana…”",
+      "reason": "The source brackets 精霊喰らい as the ability/concept being explained here; preserve its emphasis under the output profile. The epithet in the final roll call remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R015",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "source_excerpt": "「『血命の儀』の際、魔獣の角を折るのに指輪を壊したはずだ。あれがそうだ」",
+      "before": "“During the Rite of Blood and Life, you broke a ring in order to snap the demonic beast’s horn, did you not? That was one of them.”",
+      "after": "“During the Rite of Blood and Life, you broke a ring in order to snap the Witchbeast’s horn, did you not? That was one of them.”",
+      "reason": "Use the project’s established Witchbeast term for 魔獣, retaining the source’s creature rather than introducing a separate generic class.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R016",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          259,
+          259
+        ]
+      },
+      "source_excerpt": "　戦いのどさくさで仕方なく、指輪ごとエルギーナの角を殴って爆砕、魔獣の角をへし折ったが、代わりにスバルの腕と指輪はボロボロの状態になって。",
+      "before": "In the heat of battle, left with no other choice, he had punched the Elgina’s horn ring and all, blasting it apart and snapping the demonic beast’s horn in exchange for leaving both his own arm and the ring in tatters.",
+      "after": "In the heat of battle, left with no other choice, he had punched the Elgina’s horn ring and all, blasting it apart and snapping the Witchbeast’s horn in exchange for leaving both his own arm and the ring in tatters.",
+      "reason": "Use the project’s established Witchbeast term for 魔獣, retaining the source’s creature rather than introducing a separate generic class.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R017",
+      "category": "meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          265,
+          265
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          265,
+          265
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          265,
+          265
+        ]
+      },
+      "source_excerpt": "「まんまと、アラキア嬢ちゃんはマナ酔いしてあの様ってわけだ。まぁ、その様の嬢ちゃんにあっさりやられちまったオレなわけだが」",
+      "before": "“And the Arakiya girl came down with a textbook case of mana sickness and ended up like that. Well, even with her in that state, I still got taken down without a fight.”",
+      "after": "“And the Arakiya girl came down with a textbook case of mana sickness and ended up like that. Well, even with her in that state, I still got taken down easily.”",
+      "reason": "あっさりやられた says Al was easily beaten; it does not say he put up no fight.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R018",
+      "category": "idiom",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          321,
+          321
+        ]
+      },
+      "source_excerpt": "「疑ってもおらぬ。故に、わざわざここまで足を運んだ。正確には、翼に運ばせたという方が適切じゃがな」",
+      "before": "“I do not suspect you of it. That is precisely why I took the trouble of coming all this way on foot. Or rather, to be precise, having wings carry me here would be the more fitting description.”",
+      "after": "“I do not suspect you of it. That is precisely why I took the trouble of coming all this way. Or rather, to be precise, having wings carry me here would be the more fitting description.”",
+      "reason": "足を運んだ is the idiom for visiting/coming. The input adds a literal claim of walking, which the next sentence explicitly replaces with winged transport. Retain the source’s self-correction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R019",
+      "category": "uncertainty",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          323,
+          323
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          323,
+          323
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          323,
+          323
+        ]
+      },
+      "source_excerpt": "　片目をつむったまま、アベルに答えたプリシラが視線を上に向ける。それが示すのは天井ではなく、その先にある夜空だろう。",
+      "before": "Keeping one eye closed as she answered Abel, Priscilla turned her gaze upward. What she indicated was not the ceiling, but the night sky beyond it.",
+      "after": "Keeping one eye closed as she answered Abel, Priscilla turned her gaze upward. What she indicated was probably not the ceiling, but the night sky beyond it.",
+      "reason": "The narrator marks the inferred target of her gaze with だろう.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R020",
+      "category": "format",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          355,
+          355
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          355,
+          355
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          355,
+          355
+        ]
+      },
+      "source_excerpt": "　プリシラが問題視しているのは、スバルが提案し、アベルが認めた『無血開城』――それをやり切れなかったことではなく、そもそもの着想の問題だ。",
+      "before": "What Priscilla took issue with was the “bloodless surrender” Subaru had proposed and Abel had approved—not the fact that they had failed to see it through completely, but the very conception of the idea in the first place.",
+      "after": "What Priscilla took issue with was the *bloodless surrender* Subaru had proposed and Abel had approved—not the fact that they had failed to see it through completely, but the very conception of the idea in the first place.",
+      "reason": "The source concept 『無血開城』 requires italics under the output profile.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R021",
+      "category": "addition",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "source_excerpt": "　クーナとホーリィは『シュドラクの民』として付き従う戦意を宿し、ズィクルは神々しいものと対峙したように頭を垂れる。アルはプリシラの反応を気にして彼女を向き、真っ向から断言されたプリシラはその目を細めて、",
+      "before": "Kuna and Holly kindled the fighting spirit of the People of Shudraq following their chief’s pact, while Zikr bowed his head as though standing before something divine. Al glanced toward Priscilla, curious to see how she would react, and Priscilla, having been answered so squarely, narrowed her eyes,",
+      "after": "Kuna and Holly kindled the fighting spirit to follow him as the People of Shudraq, while Zikr bowed his head as though standing before something divine. Al glanced toward Priscilla, curious to see how she would react, and Priscilla, having been answered so squarely, narrowed her eyes,",
+      "reason": "The source says they show fighting spirit to follow as the People of Shudraq. It contains no chief’s pact.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R022",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "source_excerpt": "「見張らせていたチシャ・ゴールド……九神将の『肆』の叛意は見抜けなんだ」",
+      "before": "“I failed to see through the treasonous intent of the one I had set to keep watch over him—Chisha Gold… the Fourth of the Nine Divine Generals.”",
+      "after": "“I failed to see through the treasonous intent of the one I had set to keep watch over him—Chisha Gold… the Four of the Nine Divine Generals.”",
+      "reason": "Apply the scoped seat-name convention for 『壱』–『玖』: the One … the Nine. 『肆』 is the Four.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R023",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          453,
+          453
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          453,
+          453
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          453,
+          453
+        ]
+      },
+      "source_excerpt": "「今さらなんだが、アベルが皇帝って名乗り出るのはどうなんだ？　そうすれば、帝都でしれっと政をやってる奴らは謀反した裏切り者って話に……」",
+      "before": "“Might be a little late to ask this, but what if Abel publicly steps forward and declares that he’s the Emperor? If he does that, the bastards running the government back in the Imperial Capital like nothing happened get exposed as treasonous traitors…”",
+      "after": "“Might be a little late to ask this, but what if Abel publicly steps forward and declares that he’s the Emperor? If he does that, the bastards running the government back in the imperial capital like nothing happened get exposed as treasonous traitors…”",
+      "reason": "The scoped 帝都 rendering is the lowercase “imperial capital”; retain the full designation consistently.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R024",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          465,
+          465
+        ]
+      },
+      "source_excerpt": "「俺が名乗り出て、自ら帝都を取り戻す意思を表明すれば歓迎はされよう。だが、それが俺を支持することとはならん。奪われたものは奪い返す。それが流儀だ」",
+      "before": "“Were I to step forward and declare my intent to reclaim the Imperial Capital myself, it would be welcomed. However, that would not translate into supporting me. What is stolen, one steals back. That is the way of this land.”",
+      "after": "“Were I to step forward and declare my intent to reclaim the imperial capital myself, it would be welcomed. However, that would not translate into supporting me. What is stolen, one steals back. That is the way of this land.”",
+      "reason": "The scoped 帝都 rendering is the lowercase “imperial capital”; retain the full designation consistently.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R025",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          485,
+          485
+        ]
+      },
+      "source_excerpt": "「俺たちがいるのが東の地、城塞都市グァラルがここだ。そして、奪還すべき帝都ルプガナはおよそ帝国の中央にある」",
+      "before": "“Where we stand now is the eastern lands; the fortified city of Guaral is right here. And the Imperial Capital of Lupugana, which we must reclaim, lies roughly at the center of the Empire.”",
+      "after": "“Where we stand now is the eastern lands; the fortified city of Guaral is right here. And the imperial capital of Lupugana, which we must reclaim, lies roughly at the center of the Empire.”",
+      "reason": "The scoped 帝都 rendering is the lowercase “imperial capital”; retain the full designation consistently.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R026",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          495,
+          495
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          495,
+          495
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          495,
+          495
+        ]
+      },
+      "source_excerpt": "「帝国の各都市は各々の都市長や領主が管理している。グァラルの例に漏れず、いずれの都市も自治戦力を有し、有事の際には戦いも辞さない。――これらを傘下に加え、帝都を奪還するための戦力を確保する」",
+      "before": "“Each city of the Empire is administered by its respective city lord or feudal lord. Guaral being no exception, every city maintains its own autonomous military force and will not hesitate to fight in times of crisis. —We shall bring these under our banner and secure the military strength needed to retake the Imperial Capital.”",
+      "after": "“Each city of the Empire is administered by its respective city lord or feudal lord. Guaral being no exception, every city maintains its own autonomous military force and will not hesitate to fight in times of crisis. —We shall bring these under our banner and secure the military strength needed to retake the imperial capital.”",
+      "reason": "The scoped 帝都 rendering is the lowercase “imperial capital”; retain the full designation consistently.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R027",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          531,
+          531
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          531,
+          531
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          531,
+          531
+        ]
+      },
+      "source_excerpt": "「帝国民は精強たれ。『九神将』こそが、その習わしの体現だ。すなわち、ヴォラキア帝国の覇者たらんとすれば、『九神将』を束ねることは外せぬ」",
+      "before": "“The people of the Empire must be strong. The Nine Divine Generals are the very embodiment of that creed. Namely, if one wishes to stand as the supreme ruler of the Vollachian Empire, binding the Nine Divine Generals to one’s side cannot be omitted.”",
+      "after": "“Let the people of the Empire be mighty. The Nine Divine Generals are the very embodiment of that creed. Namely, if one wishes to stand as the supreme ruler of the Vollachian Empire, binding the Nine Divine Generals to one’s side cannot be omitted.”",
+      "reason": "Use the settled wording of the repeated imperial precept 帝国民は精強たれ. The raw has no conceptual brackets at this occurrence, so it remains roman.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q028-R028",
+      "category": "terminology",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          539,
+          539
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/draft.md",
+        "lines": [
+          539,
+          539
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch028-repair/repair-stage1.md",
+        "lines": [
+          539,
+          539
+        ]
+      },
+      "source_excerpt": "「――『青き雷光』セシルス・セグムント。『精霊喰らい』アラキア。『悪辣翁』オルバルト・ダンクルケン。『白蜘蛛』チシャ・ゴールド。『獅子騎士』ゴズ・ラルフォン。『呪具師』グルービー・ガムレット。『極彩色』ヨルナ・ミシグレ。『鋼人』モグロ・ハガネ。そして『飛竜将』マデリン・エッシャルト」",
+      "before": "“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel Man, Mogro Hagane. And the Flying Dragon General, Madelline Eschart.”",
+      "after": "“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel-Folk, Moguro Hagane. And the Flying Dragon General, Madelline Eschart.”",
+      "reason": "Apply the supplied 鋼人 → steel-folk term as a Title Case epithet and the supplied canonical Moguro spelling. Record an epithet-scope proposal for coordinator reconciliation.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q028-P001",
+      "kind": "scope_clarification",
+      "status": "proposed_for_coordinator_reconciliation",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch028_jp.md",
+        "lines": [
+          539,
+          539
+        ]
+      },
+      "source_term": "『鋼人』モグロ・ハガネ",
+      "proposed_entry": "For the ch. 28 L539 epithet, use the Steel-Folk, Moguro Hagane, applying the standing 鋼人 → steel-folk source-term rule in Title Case and the settled Moguro spelling. Explicitly record whether the epithet shares the people-term rendering; any desired epithet exception should be reconciled centrally.",
+      "reason": "The frozen record explicitly says to apply steel-folk by source term, but discusses peoples; this occurrence is presented as a proper epithet. The candidate follows the supplied rule without adding any explanation of the character’s nature.",
+      "candidate_treatment": "The Steel-Folk, Moguro Hagane",
+      "blocking_prose_issue": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch028-repair --normalize",
+    "exit_code": 0,
+    "stdout": "{\n  \"candidate\": \"reviewed.md\",\n  \"blocking_errors\": 0,\n  \"checks\": [],\n  \"semantic_accuracy\": \"not measured by this command\"\n}\n",
+    "stderr": "",
+    "candidate_sha256_before_normalize": "e83fd26a043b4146594144d4d238362d1bc719c84df99482a61152c93e2877a1",
+    "candidate_sha256_after_normalize": "e83fd26a043b4146594144d4d238362d1bc719c84df99482a61152c93e2877a1",
+    "draft_sha256_before": "9f5fe8ad7e4be6b5191c823267df91c70c969c7a24d31bdae43a0fb787e50f96",
+    "draft_sha256_after": "9f5fe8ad7e4be6b5191c823267df91c70c969c7a24d31bdae43a0fb787e50f96",
+    "temporary_reviewed_removed": true
+  },
+  "verification": {
+    "scope": "Complete English-first read, complete Japanese comparison, all 28 changed source/input/output paragraphs rechecked, exact paragraph and wordless-beat counts, frozen-hash comparisons, mechanical check and draft immutability.",
+    "draft_unchanged": true,
+    "source_unchanged": true,
+    "temporary_reviewed_removed": true,
+    "candidate_normalization_changed_bytes": false,
+    "fresh_retranslation_required": false,
+    "repair_rationale": "The chapter’s prose and complete source structure remain sound. Source-supported corrections are confined to individual phrases and formatting; no paragraph requires reconstruction.",
+    "limitations": [
+      "The mechanical command explicitly does not measure semantic accuracy; semantic conclusions are from this worker’s full comparison.",
+      "This is the repairer report, not an independent fresh-review attestation.",
+      "The epithet scope proposal awaits coordinator reconciliation.",
+      "Actual runtime model, effort, token and elapsed-time telemetry are unavailable; configured values are assignment metadata."
+    ]
+  }
+}

@@ -20,11 +20,11 @@ Wrinkling the bridge of her nose in frustration, Kuna had her words cut short by
 
 Speaking the exact same words at the exact same time were Abel and Priscilla, sitting motionless at the round table. The two exchanged a brief glance, and Priscilla closed her eyes.
 
-A gesture indicating that she would yield the floor to Abel.
+It was probably a gesture indicating that she would yield the floor to Abel.
 
 “…They are the sort to slip into enemy territory with minimal numbers, accomplish their sole objective, and withdraw. For a pair to split up in that manner makes their respective roles obvious. Both the nerve to decide it could be done and the judgment to pull off their escape are worthy of appraisal. Even if we send pursuers after them, they will not be caught.”
 
-“—Kh, even so!”
+“—Hk, even so!”
 
 “In less than half a day, Arakiya too will wake. Once that happens, any pursuers will have no chance of victory. If that prompts her to change her mind and return to the city, we will be wiped out in an instant. Let me be clear: a stroke of fortune like the one earlier will not happen twice. At the very least, facing her with our current forces can only be called reckless.”
 
@@ -104,7 +104,7 @@ And then—
 
 When he asked for the exact death toll, Kuna hesitated for a moment before answering him.
 
-That number—seven dead—drove deep into Subaru’s chest like a blade. —Up on the top floor, among the Shudraq and Imperial soldiers wounded by Arakiya’s attack whom Rem was tirelessly continuing to treat, there had been no reports of fatalities. None there, and yet—
+That number—seven dead—drove deep into Subaru’s chest like a blade. —Up on the top floor, among the Shudraq and Imperial soldiers wounded by Arakiya’s attack whom Rem was tirelessly continuing to treat, there had been no reports of fatalities. No reports, and yet—
 
 “…So much for a bloodless surrender.”
 
@@ -144,7 +144,7 @@ And to Priscilla, who seemed to be an old acquaintance of his, that was apparent
 
 “————”
 
-“What erred was not the stratagem. It was my estimation. Priscilla, even if it is you, I shall not permit you to mock the counsel of my military advisor. The sanction was mine. The responsibility lies with me.”
+“The fault was not in the stratagem. It was in my estimation. Priscilla, even if it is you, I shall not permit you to mock the counsel of my military advisor. The sanction was mine. The responsibility lies with me.”
 
 “Oh…”
 
@@ -178,13 +178,13 @@ Sounding like advice or counsel on one hand, and like lecturing an obstinate chi
 
 In a sense, that was probably the sound argument.
 
-In fact, it was just as Al said. He could not save everyone, and once he decided to try saving everyone, there was no end to it. That was why, up to now, Subaru had never managed to save every single person.
+In fact, it was just as Al said. He could not save everyone, and once he decided to try saving everyone, there was no end to it. That was why, up to now, Subaru had not taken it upon himself to save every single person.
 
 War, however, was on a different scale. —Could he really call that choice the right one here?
 
-Wouldn’t the number of lives that could be saved or lost by a single action of Subaru’s run far past ten or a hundred?
+Wouldn’t the number of lives that could be saved by a single action of Subaru’s run far past ten or a hundred?
 
-“This farce has gone on quite long enough.”
+“What an utter farce.”
 
 Paying no heed to the exchange between Subaru and Al, the glaring match between Priscilla and Abel continued.
 
@@ -198,7 +198,7 @@ At Priscilla’s question, Abel nodded without hesitation.
 
 Hearing her mention the method used to drive off Arakiya, Subaru frowned as something clicked in his mind too. —In the midst of Al and Arakiya trading blows, there had been a moment when Arakiya’s condition had suddenly turned strange.
 
-“Wait, that wasn’t something Al did…?”
+“Wait, that wasn’t something Al did…”
 
 “Hm? Wasn’t me. For starters, if that had been my doing, I would’ve handled what came right after a little more smoothly, don’tcha think? I got knocked away and sent flying over the edge, remember?”
 
@@ -208,27 +208,27 @@ Now that he mentioned it, if it had been Al’s handiwork, the follow-through af
 
 Following the exchange between the two, every eye in the conference hall converged on Abel. If anyone had set something up on the spot, he was the only candidate, and beneath those gathered gazes Abel gave an irritated snort.
 
-“Arakiya is a Spirit Eater. She possesses the nature of devouring spirits in the atmosphere and absorbing their power into herself.”
+“Arakiya is a *Spirit Eater*. She possesses the nature of devouring spirits in the atmosphere and absorbing their power into herself.”
 
 “A Spirit… Eater…?”
 
 At the utterly unfamiliar yet ominous-sounding term, Subaru’s eyes went wide in spite of himself.
 
-He had already gathered thus far that the Vollachian Empire was built upon different rules and a different soil from the Kingdom of Lugunica, yet a “Spirit Eater” was quite the extreme anomaly.
+He had already gathered thus far that the Vollachian Empire was built upon different rules and a different soil from the Kingdom of Lugunica, yet a *Spirit Eater* was quite the extreme anomaly.
 
 Subaru himself was a minor spirit arts user who borrowed the power of spirits, yet this sounded completely alien to that—and put bluntly—
 
-“I definitely never wanna introduce her to Beako… Is that ‘Spirit Eater’ thing common?”
+“I definitely never wanna introduce her to Beako… Is that *Spirit Eater* thing common?”
 
-“Not at all. The art of the Spirit Eater was originally one of the secret arts passed down solely within a tribe dwelling on the frontier of Vollachia. However, because of its potent nature, the tribe was wiped out, and the method of housing it was lost.”
+“Not at all. The art of the *Spirit Eater* was originally one of the secret arts passed down solely within a tribe dwelling on the frontier of Vollachia. However, because of its potent nature, the tribe was wiped out, and knowledge of how to acquire that ability was lost.”
 
-“At the very least, so far as I know, no Spirit Eater aside from Arakiya has been confirmed. Had there been any, they would have been placed under careful protection. That is the Observers’… no, that is beside the point right now.”
+“At the very least, so far as I know, no *Spirit Eater* aside from Arakiya has been confirmed. Had there been any, they would have been placed under careful protection. That is the Observers’… no, that is beside the point right now.”
 
 Disliking the digression, Abel shook his head and brought the discussion back on track with a “Let us return to the matter at hand.”
 
-Relieved to hear that Spirit Eaters were not common and that he no longer had to worry about Beatrice getting nibbled on, Subaru asked back, “So then?”
+Relieved to hear that *Spirit Eaters* were not common and that he no longer had to worry about Beatrice getting nibbled on, Subaru asked back, “So then?”
 
-“How did you throw off Arakiya, a Spirit Eater?”
+“How did you throw off Arakiya, a *Spirit Eater*?”
 
 “I did not throw her off. —I merely induced mana sickness in her.”
 
@@ -240,7 +240,7 @@ Even hearing the words “mana sickness,” it did not immediately click for Sub
 
 “If I remember right, that’s where people whose bodies are hypersensitive to mana get sick easily when they go somewhere with a super thick concentration of mana… something like that, right?”
 
-“Because of her nature as a Spirit Eater, Arakiya is susceptible to influences of that sort. That being said, taking spirits into oneself presupposes possessing more than a commensurate resistance to it. To surpass that threshold and intoxicate Arakiya with mana…”
+“Because of her nature as a *Spirit Eater*, Arakiya is susceptible to influences of that sort. That being said, taking spirits into oneself presupposes possessing more than a commensurate resistance to it. To surpass that threshold and intoxicate Arakiya with mana…”
 
 “Indeed, I was forced to expend a secret treasure. Including the one spent by that one there, my stock of them is now exhausted.”
 
@@ -250,19 +250,19 @@ Even told he had used a secret treasure, nothing rang a bell at all.
 
 “What do you mean by secret treasure? What of yours did I ever use, and when…?”
 
-“During the Rite of Blood and Life, you broke a ring in order to snap the demonic beast’s horn, did you not? That was one of them.”
+“During the Rite of Blood and Life, you broke a ring in order to snap the Witchbeast’s horn, did you not? That was one of them.”
 
 “Ah…”
 
 It had completely slipped his mind, yet now that Abel mentioned it, the memory of borrowing a magic-casting ring came back to him.
 
-In the heat of battle, left with no other choice, he had punched the Elgina’s horn ring and all, blasting it apart and snapping the demonic beast’s horn in exchange for leaving both his own arm and the ring in tatters.
+In the heat of battle, left with no other choice, he had punched the Elgina’s horn ring and all, blasting it apart and snapping the Witchbeast’s horn in exchange for leaving both his own arm and the ring in tatters.
 
 Which meant Abel had used something on par with that during the fight against Arakiya.
 
-“Timed with bringing down the balcony, I crushed a ring I had kept concealed underfoot. It took time for the mana contained within to spill out and saturate the surroundings, however…”
+“Timed with bringing down the balcony, I crushed underfoot a ring I had kept concealed. It took time for the mana contained within to spill out and saturate the surroundings, however…”
 
-“And the Arakiya girl came down with a textbook case of mana sickness and ended up like that. Well, even with her in that state, I still got taken down without a fight.”
+“And the Arakiya girl came down with a textbook case of mana sickness and ended up like that. Well, even with her in that state, I still got taken down easily.”
 
 “In the middle of that chaos, you were pulling off a trick like that…?”
 
@@ -318,9 +318,9 @@ When Subaru recited her familiar philosophy from memory, Priscilla gave a snort.
 
 “Though it should go without saying, those assassins were not sent on my orders.”
 
-“I do not suspect you of it. That is precisely why I took the trouble of coming all this way on foot. Or rather, to be precise, having wings carry me here would be the more fitting description.”
+“I do not suspect you of it. That is precisely why I took the trouble of coming all this way. Or rather, to be precise, having wings carry me here would be the more fitting description.”
 
-Keeping one eye closed as she answered Abel, Priscilla turned her gaze upward. What she indicated was not the ceiling, but the night sky beyond it.
+Keeping one eye closed as she answered Abel, Priscilla turned her gaze upward. What she indicated was probably not the ceiling, but the night sky beyond it.
 
 Or more specifically, not merely the sky, but a creature that claimed the sky as its own domain—
 
@@ -352,7 +352,7 @@ In any event, the conversation had nearly gone completely off the rails again, b
 
 Sharpening his gaze as his fitness to be Emperor was questioned to his face, Abel glared back at Priscilla.
 
-What Priscilla took issue with was the “bloodless surrender” Subaru had proposed and Abel had approved—not the fact that they had failed to see it through completely, but the very conception of the idea in the first place.
+What Priscilla took issue with was the *bloodless surrender* Subaru had proposed and Abel had approved—not the fact that they had failed to see it through completely, but the very conception of the idea in the first place.
 
 Measured against the Vollachian way, softness was fatal. And in fact, because Subaru’s execution had been too soft, lives had been lost. He could not deny her misgivings.
 
@@ -368,7 +368,7 @@ It was a declaration every bit as fiery as—or perhaps even more passionate tha
 
 Hearing Abel’s resolve, the expressions of everyone in the conference hall shifted as well.
 
-Kuna and Holly kindled the fighting spirit of the People of Shudraq following their chief’s pact, while Zikr bowed his head as though standing before something divine. Al glanced toward Priscilla, curious to see how she would react, and Priscilla, having been answered so squarely, narrowed her eyes,
+Kuna and Holly kindled the fighting spirit to follow him as the People of Shudraq, while Zikr bowed his head as though standing before something divine. Al glanced toward Priscilla, curious to see how she would react, and Priscilla, having been answered so squarely, narrowed her eyes,
 
 “Even if your spirit has not flagged, reality does not match it. In point of fact, have you not been driven from the throne?”
 
@@ -394,7 +394,7 @@ Uncharacteristic of him, it was a reaction bordering on weakness, shown for the 
 
 The cause of that vulnerability was not the Chancellor who had betrayed him, but—
 
-“I failed to see through the treasonous intent of the one I had set to keep watch over him—Chisha Gold… the Fourth of the Nine Divine Generals.”
+“I failed to see through the treasonous intent of the one I had set to keep watch over him—Chisha Gold… the Four of the Nine Divine Generals.”
 
 “—Impossible! First General Chisha?!”
 
@@ -450,7 +450,7 @@ If he had earned such deep respect from a man like Zikr, then this Goz must be a
 
 Before Subaru could interject with a pointless question, Priscilla, having finished listening to the account, murmured that. Sharing her view, Subaru raised a hand with a “Hey,”
 
-“Might be a little late to ask this, but what if Abel publicly steps forward and declares that he’s the Emperor? If he does that, the bastards running the government back in the Imperial Capital like nothing happened get exposed as treasonous traitors…”
+“Might be a little late to ask this, but what if Abel publicly steps forward and declares that he’s the Emperor? If he does that, the bastards running the government back in the imperial capital like nothing happened get exposed as treasonous traitors…”
 
 “Hate to break it to you, bro, but hoping that’ll get the angry masses or the military to string up the coup regime for a bloodbath is a pipe dream.”
 
@@ -462,7 +462,7 @@ Subaru’s proposal was shot down, and Abel supplemented Al’s words.
 
 The Emperor driven from his throne folded his arms, furrowing his shapely brows ever so slightly,
 
-“Were I to step forward and declare my intent to reclaim the Imperial Capital myself, it would be welcomed. However, that would not translate into supporting me. What is stolen, one steals back. That is the way of this land.”
+“Were I to step forward and declare my intent to reclaim the imperial capital myself, it would be welcomed. However, that would not translate into supporting me. What is stolen, one steals back. That is the way of this land.”
 
 “Not just possessions or land, but even the Emperor’s throne…”
 
@@ -482,7 +482,7 @@ At the command, Zikr barked an order to an Imperial soldier standing by in the c
 
 Spread wide across the surface was a world map depicting the entire world, Vollachia included.
 
-“Where we stand now is the eastern lands; the fortified city of Guaral is right here. And the Imperial Capital of Lupugana, which we must reclaim, lies roughly at the center of the Empire.”
+“Where we stand now is the eastern lands; the fortified city of Guaral is right here. And the imperial capital of Lupugana, which we must reclaim, lies roughly at the center of the Empire.”
 
 “…Vollachia is pretty damn huge.”
 
@@ -492,7 +492,7 @@ This world was governed by four great nations dividing the land into four quarte
 
 Even the Buddheim Jungle, which Subaru and the others had gone through such hardship to make it out of, occupied only a tiny fraction of the land when viewed against the entirety of Vollachia.
 
-“Each city of the Empire is administered by its respective city lord or feudal lord. Guaral being no exception, every city maintains its own autonomous military force and will not hesitate to fight in times of crisis. —We shall bring these under our banner and secure the military strength needed to retake the Imperial Capital.”
+“Each city of the Empire is administered by its respective city lord or feudal lord. Guaral being no exception, every city maintains its own autonomous military force and will not hesitate to fight in times of crisis. —We shall bring these under our banner and secure the military strength needed to retake the imperial capital.”
 
 “…I get that that’s the classic textbook progression in a nation-conquering strategy game.”
 
@@ -500,7 +500,7 @@ Even the Buddheim Jungle, which Subaru and the others had gone through such hard
 
 “Well, obviously. Taking just Guaral alone was this massive of an ordeal. I can’t see that going smoothly over and over.”
 
-As Abel pointed at the map and explained his plan, Subaru managed to follow the logic. He could follow the logic, yet that was strictly on paper; how it felt in practice was another story entirely.
+As Abel pointed at the map and explained his plan, Subaru managed to follow the logic. He could follow the logic, yet that was one thing; his feelings were another story entirely.
 
 As had been said just moments ago, this was not a game. A method that worked in a tactical RPG was never going to work so easily in real life.
 
@@ -528,7 +528,7 @@ Which left—
 
 Raising a finger at the question that had naturally arisen, Abel gave a nod to the shaken Subaru. Then, sweeping his gaze across the faces of everyone else in the room besides Subaru,
 
-“The people of the Empire must be strong. The Nine Divine Generals are the very embodiment of that creed. Namely, if one wishes to stand as the supreme ruler of the Vollachian Empire, binding the Nine Divine Generals to one’s side cannot be omitted.”
+“Let the people of the Empire be mighty. The Nine Divine Generals are the very embodiment of that creed. Namely, if one wishes to stand as the supreme ruler of the Vollachian Empire, binding the Nine Divine Generals to one’s side cannot be omitted.”
 
 “Which means, in other words…”
 
@@ -536,7 +536,7 @@ Receiving Abel’s words and realizing what followed from them, Subaru widened h
 
 And then—
 
-“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel Man, Mogro Hagane. And the Flying Dragon General, Madelline Eschart.”
+“—The Blue Lightning, Cecilus Segmunt. The Spirit Eater, Arakiya. The Wicked Elder, Olbart Dunkelken. The White Spider, Chisha Gold. The Lion Knight, Goz Ralphon. The Cursed Tool Master, Groovy Gamlet. The Polychrome, Yorna Mishigure. The Steel-Folk, Moguro Hagane. And the Flying Dragon General, Madelline Eschart.”
 
 “————”
 

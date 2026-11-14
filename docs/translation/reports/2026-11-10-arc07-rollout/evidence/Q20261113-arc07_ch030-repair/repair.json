@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "scope": "requested-saved-repairs",
+  "agent": "/root/q030_repairer",
+  "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+  "finding_ids": [
+    "Q030-R001",
+    "Q030-R002",
+    "Q030-R003",
+    "Q030-R004",
+    "Q030-R005",
+    "Q030-R006",
+    "Q030-R007",
+    "Q030-R008",
+    "Q030-R009",
+    "Q030-R010",
+    "Q030-R011",
+    "Q030-R012",
+    "Q030-R013",
+    "Q030-R014",
+    "Q030-R015",
+    "Q030-R016"
+  ],
+  "finding_evidence": [
+    "repairer-completion.json",
+    "repair-review-completion.json",
+    "reference-decisions.json"
+  ],
+  "source_sha256": "fddd68cbb609cb504dad3a87ca08c56d23f1fa2a8766d3d2275878920ab3d939",
+  "reference_sha256": "2df07a07b888e0fb3afe402b3c2c59dcf6043244693e1bf62e1e2dce012104ee",
+  "baseline_sha256": "80f3a2ffcea3039fdf1dd69171b06ef74277fea804ee9ce73e82187b8670c9f7",
+  "output_sha256": "8b22ad34669c88361686d3e096517d245035fd7ef8c29eada4b9d92fd37b10e8",
+  "unresolved_material_issues": 0,
+  "actual_review_scope": "Complete-source repair followed by a separate fresh complete bilingual review of exact stage1 and corrected final bytes; no original authorship invented.",
+  "independent_reviewer": "/root/q030_review",
+  "dispatch_identity_basis": "Separate native fresh agent IDs; inherit parent gpt-6.1-sol high.",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "prepared_utc": "2026-11-14T00:56:18.501283+00:00"
+}

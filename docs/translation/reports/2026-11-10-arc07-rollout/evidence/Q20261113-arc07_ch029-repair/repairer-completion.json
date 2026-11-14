@@ -1,0 +1,777 @@
+{
+  "schema": 1,
+  "worker": "q029_repairer",
+  "actual_worker_identity": "/root/q029_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "runtime_model_telemetry": null,
+  "runtime_effort_telemetry": null,
+  "token_usage": null,
+  "elapsed_time_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+    "sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+    "sha256": "75dd8c719d19caef07416a31357819b9176751ee05c1e5867b6b8653e86878a0"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+    "sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c"
+  },
+  "frozen_hashes": {
+    "source_sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88",
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch029-repair/references.md",
+      "sha256": "a73472e36206c32205b94feb4b8c99c6be08fde1ae0e73f1fc65f70e0a12c8df"
+    },
+    "profiles": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json": {
+      "path": "translations/work/Q20261113-arc07_ch029-repair/run.json",
+      "sha256": "51122a1d64fc447f35c0c1b45c225dcb5b019df7ce622bc0578c9d16627b106b"
+    },
+    "all_match_run_metadata": true
+  },
+  "coverage": {
+    "english_first": {
+      "complete": true,
+      "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          145
+        ],
+        [
+          146,
+          285
+        ],
+        [
+          286,
+          427
+        ]
+      ],
+      "total_lines": 427,
+      "order": "Complete English read before reading Japanese chapter prose."
+    },
+    "japanese_comparison": {
+      "complete": true,
+      "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+      "line_ranges": [
+        [
+          1,
+          145
+        ],
+        [
+          146,
+          285
+        ],
+        [
+          286,
+          427
+        ]
+      ],
+      "total_lines": 427,
+      "body_paragraphs": 212,
+      "body_paragraph_definition": "All nonempty body blocks excluding the heading and scene divider; includes the three isolated wordless beats.",
+      "prose_paragraphs_excluding_wordless_beats": 209,
+      "scene_dividers": {
+        "total": 1,
+        "lines": [
+          391
+        ]
+      },
+      "wordless_beats": {
+        "total": 3,
+        "lines": [
+          331,
+          377,
+          417
+        ],
+        "source_dash_counts": [
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "candidate_structure": {
+      "total_lines": 427,
+      "body_paragraphs": 212,
+      "prose_paragraphs_excluding_wordless_beats": 209,
+      "scene_dividers": {
+        "total": 1,
+        "lines": [
+          391
+        ]
+      },
+      "wordless_beats": {
+        "total": 3,
+        "lines": [
+          331,
+          377,
+          417
+        ],
+        "output_dash_counts": [
+          4,
+          4,
+          4
+        ]
+      },
+      "paragraph_and_divider_line_alignment_with_source": true
+    },
+    "changed_passages_rechecked_against_japanese": {
+      "complete": true,
+      "line_ranges": [
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          409,
+          409
+        ]
+      ],
+      "after_last_byte_edit": true
+    },
+    "context_decisions": [
+      {
+        "source_line": 71,
+        "decision": "Retained the input’s across-the-Empire geography. The raw has 帝都 here, but L67–69 explain why all nine cannot stay in the imperial capital and L85 explicitly confirms 国のあちこち. Read as an evident local source typo in this exchange; no raw changed."
+      }
+    ],
+    "assessment": "The complete source and draft retain consistent paragraph coverage and largely sound English. Eighteen local paragraph repairs suffice; chapter reconstruction is not required."
+  },
+  "findings": [
+    {
+      "id": "Q029-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          65,
+          65
+        ]
+      },
+      "before": "“I don’t get how this Nine Divine Generals system works in the first place. I’m picturing nine generals answering directly to the Emperor, so aren’t they all stationed back in the Imperial Capital?”",
+      "after": "“I don’t get how this Nine Divine Generals system works in the first place. I’m picturing nine generals answering directly to the Emperor, so aren’t they all stationed back in the imperial capital?”",
+      "reason": "Apply the frozen 帝都 rendering, including its lowercase form.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          67,
+          67
+        ]
+      },
+      "before": "“A First General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the Imperial Capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the Capital?”",
+      "after": "“A First General is a cornerstone of the nation. Look upon the needlessly vast territory of the Empire. Even if the imperial capital lies at the center of the realm, how could they respond swiftly to emergencies if every last one of them remained in the imperial capital?”",
+      "reason": "Both 帝都 tokens refer to the imperial capital; restore the frozen form rather than bare Capital.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          69,
+          69
+        ]
+      },
+      "before": "“Indeed. Although such occurrences decreased dramatically under His Excellency’s reign, the embers of rebellion never truly cease smoldering across the Empire. Defending the Empire is not so simple a matter that guarding the Imperial Capital alone makes it impregnable.”",
+      "after": "“Indeed. Although such occurrences decreased dramatically under His Excellency’s reign, the embers of rebellion never truly cease smoldering across the Empire. Defending the Empire is not so simple a matter that guarding the imperial capital alone makes it impregnable.”",
+      "reason": "Apply the frozen 帝都 rendering, including its lowercase form.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          83,
+          83
+        ]
+      },
+      "before": "“Don’t really get what you’re talkin’ about, buuut ain’t you gettin’ off track, Natsumi?”",
+      "after": "“Don’t really get what you’re talkin’ about, but ain’t you gettin’ off track, Natsumi?”",
+      "reason": "Kuna has rough ee-stem elision here, not an independent drawn-out conjunction; retain the rough English carriers and remove the unsupported drawl.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          85,
+          85
+        ]
+      },
+      "before": "“My bad. Anyway, I get that the Nine Divine Generals are scattered across the country now. In that case, am I right in assuming that not all of them were involved in the coup d’état in the Imperial Capital?”",
+      "after": "“My bad. Anyway, I get that the Nine Divine Generals are scattered across the country now. In that case, am I right in assuming that not all of them were involved in the coup d’état in the imperial capital?”",
+      "reason": "Apply the frozen 帝都 rendering, including its lowercase form.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          135,
+          135
+        ]
+      },
+      "before": "“Are YOU really the one to talk?!”",
+      "after": "“Are you really the one to talk?”",
+      "reason": "The source is a question without an exclamation mark or marked shouted emphasis; remove the added capitals and shout punctuation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "before": "“It is a fact. Although that one holds the seat of the First among the Empire’s First Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”",
+      "after": "“It is a fact. Although that one holds the seat of the One among the Empire’s First Generals, it possesses no authority whatsoever. Even were authority granted to it, it could do nothing with it. All that one is capable of doing is cutting people down.”",
+      "reason": "Keep the seat label 壱 distinct from the rank 一将, following the supplied One/First General distinction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          145,
+          145
+        ]
+      },
+      "before": "“In practice, you haven’t given him anything beyond the title of the First, right? Imagine if you’d actually handed him authority matching his rank. Smooth-talking bastards would’ve used him left and right, don’tcha think?”",
+      "after": "“In practice, you haven’t given him anything beyond the title of the One, right? Imagine if you’d actually handed him authority matching his rank. Smooth-talking bastards would’ve used him left and right, don’tcha think?”",
+      "reason": "Preserve the same explicit 壱 seat label as at source L137.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "before": "“The lazy shortcut of securing the First of the Nine Divine Generals to tip the scales in a single stroke will not fly, it seems. Even when a jester racks a brain he does not possess, not a single worthwhile ‘idea’ surfaces.”",
+      "after": "“The lazy shortcut of securing the One of the Nine Divine Generals to tip the scales in a single stroke will not fly, it seems. Even when a jester racks a brain he does not possess, not a single worthwhile ‘idea’ surfaces.”",
+      "reason": "Preserve the explicit 壱 seat label, distinct from the First General rank.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          241,
+          241
+        ]
+      },
+      "before": "He had raised the banner of a “bloodless surrender,” and that aim had already ended in failure.",
+      "after": "He had raised the banner of a *bloodless surrender*, and that aim had already ended in failure.",
+      "reason": "The source marks 無血開城 with conceptual 『』; apply the output profile’s italic carrier.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          249,
+          249
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          249,
+          249
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          249,
+          249
+        ]
+      },
+      "before": "“Everyone was in quite a dire state, mind you. Still, it is surely thanks to your wife and your little niece giving it their absolute all. The quick work of Miss Taritta and Miss Utakata helped a great deal as well. Needless to say, my sister and I pitched in with everything we had too!”",
+      "after": "“Everyone was in quite a dire state, mind you. Still, it is surely thanks to the missus and niece-chan giving it their absolute all. The quick work of Miss Taritta and Miss Utakata helped a great deal as well. Needless to say, my sister and I pitched in with everything we had too!”",
+      "reason": "Restore Flop’s frozen address distinctions for 奥さん and 姪っ子ちゃん.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          277,
+          277
+        ]
+      },
+      "before": "“By that, could you perhaps mean… husband-kun’s wife?”",
+      "after": "“By that, could you perhaps mean… husband-kun’s missus?”",
+      "reason": "Restore Flop’s frozen 奥さん → the missus form while retaining the possessive relationship stated here.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          305,
+          305
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          305,
+          305
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          305,
+          305
+        ]
+      },
+      "before": "“You need not worry on that score, husband-kun. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking wife is truly a wonderful thing.”",
+      "after": "“You need not worry on that score, husband-kun. Naturally, because she worked so tirelessly, she is quite exhausted, yet it is strictly within the bounds of what rest will mend. To have such a hardworking missus is truly a wonderful thing.”",
+      "reason": "Restore Flop’s 奥さん address form in this description as well.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          327,
+          327
+        ]
+      },
+      "before": "“—A wife other than your main little missy, huh.”",
+      "after": "“—A wife other than your little missy, huh.”",
+      "reason": "The source says a wife other than the girl; it does not designate her the main partner or rank the women.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          333,
+          333
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          333,
+          333
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          333,
+          333
+        ]
+      },
+      "before": "Keeping his hand on his chin, Al gave a low murmur as Subaru offered that explanation.",
+      "after": "Subaru offered that explanation to Al, who had murmured quietly with his hand still at his chin.",
+      "reason": "The source narrates Subaru explaining himself to the Al who has just murmured, rather than a new simultaneous murmur by Al.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          335,
+          335
+        ]
+      },
+      "before": "Since they were both stranded inside the Empire, there was no chance of strange rumors spreading from Al’s mouth, yet Subaru had no desire to invite weird assumptions. Nor did he want cold water thrown on his resolve.",
+      "after": "Since they were both in the Empire, there was no chance of strange rumors spreading from Al’s mouth, yet Subaru had no desire to invite weird assumptions. Nor did he want cold water thrown on his resolve.",
+      "reason": "The source only places both men in the Empire; it does not say Al is stranded there.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          375,
+          375
+        ]
+      },
+      "before": "“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …husband-kun, there was something I left unsaid in what I told you just a moment ago.”",
+      "after": "“I have been told the very same thing by quite a number of people, so I do have my own thoughts on the matter, though I shall set them aside for now. …Husband-kun, there was something missing from what I told you just a moment ago.”",
+      "reason": "言葉足らず describes an incomplete account without explicitly claiming intentional withholding; capitalize the address at the start of the sentence.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q029-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+        "lines": [
+          409,
+          409
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/draft.md",
+        "lines": [
+          409,
+          409
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch029-repair/repair-stage1.md",
+        "lines": [
+          409,
+          409
+        ]
+      },
+      "before": "Saying so as she sat propped against a fixture by the wall, Mizelda gave a faint smile.",
+      "after": "Saying so as she sat on a fixture by the wall, Mizelda gave a faint smile.",
+      "reason": "腰掛けた places Mizelda seated on the object, not propped against it.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q029-P001",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            137,
+            137
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            145,
+            145
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch029_jp.md",
+          "lines": [
+            183,
+            183
+          ]
+        }
+      ],
+      "proposal": "Make explicit in the Arc 7 references that the Nine Divine Generals seat label 壱 is the One, while 一将 remains First General.",
+      "basis": "The source distinguishes 帝国一将 from the separately bracketed 壱 seat at L137 and repeats the seat label at L145/L183. The frozen IF reference already supplies One for the same seat system; the candidate applies that distinction here.",
+      "status": "proposed_for_coordinator_reconciliation",
+      "external_canonical_claim": false
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch029-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "temporary_candidate_procedure": "Copied repair-stage1.md to reviewed.md, ran normalize/check, synchronized reviewed.md bytes back to repair-stage1.md, and removed reviewed.md.",
+    "normalization_changed_bytes": false,
+    "draft_sha256_unchanged": true,
+    "temporary_reviewed_removed": true
+  },
+  "verification_scope": {
+    "full_bilingual_comparison": true,
+    "independent_fresh_review_completed": false,
+    "original_writer_identity": null,
+    "original_reviewer_identity": null,
+    "limitations": [
+      "Mechanical check does not measure semantic accuracy. This is the repairer’s own full source comparison; a separate fresh reviewer still needs to review the exact candidate."
+    ],
+    "writes": "Only assigned candidate, completion report and temporary checking files within this run. No acceptance, final-file edits, shared-reference edits or commits."
+  }
+}

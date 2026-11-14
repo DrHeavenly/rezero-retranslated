@@ -4,11 +4,11 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**87 of 116 main identities improved (75.0%); 29 remain.** 6 fresh production translations and 81 saved repairs. Every applied candidate has a separate complete-source bilingual review, exact-byte mechanical checks and an original backup. Saved repairs preserve existing publication exceptions without invented original writer provenance.
+**90 of 116 main identities improved (77.6%); 26 remain.** 6 fresh production translations and 84 saved repairs. Every applied candidate has a separate complete-source bilingual review, exact-byte mechanical checks and an original backup. Saved repairs preserve existing publication exceptions without invented original writer provenance.
 
-Latest completed wave: **025/026/027**, saved repairs. 025: 33 repairer findings, 4 further independent-review findings; 026: 10 repairer findings, 5 further independent-review findings; 027: 22 repairer findings, 2 further independent-review findings. Zero unresolved material issues. Shared proposals are settled in each run's reference-decisions.json; actual reports and acceptance evidence are archived under evidence/. All 116 immutable Japanese hashes, current completed final/backup hashes, mechanics and publication predicates, and remaining baseline final hashes have been verified.
+Latest completed wave: **028/029/030**, saved repairs. 028: 28 repairer findings, 5 further independent-review findings; 029: 18 repairer findings, 0 further independent-review findings; 030: 16 repairer findings, 0 further independent-review findings. Zero unresolved material issues. Shared proposals are settled in each run's reference-decisions.json; actual reports and acceptance evidence are archived under evidence/. All 116 immutable Japanese hashes, current completed final/backup hashes, mechanics and publication predicates, and remaining baseline final hashes have been verified.
 
-User resumed November 13 with “Read handoff and resume plan.” Continue remaining main identities in three-source waves; **next 028/029/030**. No active workers at this checkpoint. The superseded 70% target is not a stopping rule. Extras and dialogue maps remain excluded. User manages allowance and warns near session limits; never redeem resets automatically.
+User resumed November 13 with “Read handoff and resume plan.” Continue remaining main identities in three-source waves; **next 031/032/033**. No active workers at this checkpoint. The superseded 70% target is not a stopping rule. Extras and dialogue maps remain excluded. User manages allowance and warns near session limits; never redeem resets automatically.
 
 ## Historical session notes
 
@@ -69,3 +69,5 @@ Wave 013–015: 23/26/40 repair findings (013 covers 31 changed paragraphs) and 
 Stopping wave 016–018: 49/86/106 repair findings and 7/3/15 further independent-review corrections; zero unresolved issues or reference proposals. All accepted with original backups. This resumed session completed 010–018: nine saved repairs, each separately reviewed. User requested a natural stop before the original rounded 70% finish line; stopped at 78/116 (67.2%). No active workers or later chapters started. Next on later resume: 019/020/021. No tool code changed.
 
 Wave 025/026/027 (November 13 resume): 025: 33 repairer findings, 4 further independent-review findings; 026: 10 repairer findings, 5 further independent-review findings; 027: 22 repairer findings, 2 further independent-review findings. All three saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 028/029/030.
+
+Wave 028/029/030 (November 13 resume): 028: 28 repairer findings, 5 further independent-review findings; 029: 18 repairer findings, 0 further independent-review findings; 030: 16 repairer findings, 0 further independent-review findings. All three saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 031/032/033.
