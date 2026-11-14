@@ -1,0 +1,3702 @@
+{
+  "schema": 1,
+  "worker": "q045_repairer",
+  "worker_identity": "/root/q045_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "observed_model": null,
+  "observed_effort": null,
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+    "sha256": "d9488f9efa20625fa70efdc0e0887b314e018e1c4ec1ba8d61b41545e4631745"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+    "sha256": "c884ef845567309e8a78a611f534f76dc77ea75b4f58b96aae052aff7a850aa7"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+    "sha256": "28014f1c2cded8c3bedc3b4f9ca1673892820b9e62c5a7d254cb795959ef5eda"
+  },
+  "frozen_hashes": {
+    "source_sha256": "d9488f9efa20625fa70efdc0e0887b314e018e1c4ec1ba8d61b41545e4631745",
+    "references": {
+      "path": "translations/work/Q20261114-arc07_ch045-repair/references.md",
+      "sha256": "1eeb7a4222208e4a56d04b1298b7e10594858a4c1cadb493ead4c131fc5f7e78"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "verification": "frozen_run_metadata_only_not_read"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "verification": "computed_from_bytes"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+        "verification": "computed_from_bytes"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261114-arc07_ch045-repair/run.json",
+      "sha256": "fe25e05857317957d962c49118c8eca2248a0e95fa9ace49e1e036ebbbe2c368"
+    }
+  },
+  "coverage": {
+    "reading_order": "Complete English input first, then complete Japanese source, followed by source rechecks of edited passages.",
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          335
+        ],
+        [
+          336,
+          510
+        ],
+        [
+          511,
+          675
+        ]
+      ],
+      "covered_lines": 675,
+      "total_lines": 675,
+      "complete": true
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+      "line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          530
+        ],
+        [
+          531,
+          675
+        ]
+      ],
+      "covered_lines": 675,
+      "total_lines": 675,
+      "complete": true
+    },
+    "source_body_paragraphs": {
+      "total": 334,
+      "covered": 334,
+      "includes_wordless_beats": true,
+      "prose_or_dialogue_paragraphs_excluding_wordless": 330,
+      "line_ranges": [
+        [
+          3,
+          217
+        ],
+        [
+          221,
+          461
+        ],
+        [
+          465,
+          615
+        ],
+        [
+          619,
+          675
+        ]
+      ]
+    },
+    "scene_dividers": {
+      "source_total": 3,
+      "output_total": 3,
+      "source_lines": [
+        219,
+        463,
+        617
+      ],
+      "output_lines": [
+        219,
+        463,
+        617
+      ],
+      "preserved": true
+    },
+    "wordless_beats": {
+      "source_total": 4,
+      "output_total": 4,
+      "source_lines": [
+        223,
+        445,
+        531,
+        575
+      ],
+      "output_lines": [
+        223,
+        445,
+        531,
+        575
+      ],
+      "source_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "output_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "preserved": true
+    },
+    "title_reviewed": true,
+    "paragraph_and_blank_line_alignment_preserved": true,
+    "changed_body_paragraphs": 158,
+    "unchanged_body_paragraphs": 176,
+    "source_recheck_after_edits": "All changed passages compared against their Japanese source paragraphs; later recheck corrections reread in paired Japanese/English output; final proper-title styling at L285 rechecked against source. Mechanical normalization changed no candidate bytes."
+  },
+  "findings": [
+    {
+      "id": "Q045-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 7,
+        "body_paragraph": 3
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 7
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 7
+      },
+      "source_text": "もっとも、その諺すら出てくるのに少し時間がかかったところに、スバルの置かれた状況の厄介さが如実に表れている。",
+      "before": "Except the fact that it took him several seconds just to dredge up that simple proverb showed all too clearly how badly his current condition was hampering him.",
+      "after": "Except the fact that even that proverb took a little time to surface showed all too clearly how troublesome his current situation was.",
+      "reason": "Source says a little time, without specifying several seconds or explicitly naming an impairment.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 15,
+        "body_paragraph": 7
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 15
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 15
+      },
+      "source_text": "「包囲されていまス。敵意というよリ、警戒心のような印象ですガ……」",
+      "before": "“We are completely surrounded. What I sense from them feels less like bloodthirsty malice and more like focused vigilance, however…”",
+      "after": "“We are surrounded. What I sense from them feels less like hostility and more like vigilance, however…”",
+      "reason": "Removes added bloodthirst and degree of focus from the distinction between hostility and vigilance.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 17,
+        "body_paragraph": 8
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 17
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 17
+      },
+      "source_text": "「一人や二人ならまだしも、百近いとなると見過ごせまい」",
+      "before": "“Were it one or two lookouts, we might slip past them, yet nearly a hundred pairs of eyes cannot be ignored.”",
+      "after": "“Were it one or two, perhaps we could overlook them, yet nearly a hundred cannot be ignored.”",
+      "reason": "Source does not propose slipping past lookouts.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 21,
+        "body_paragraph": 10
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 21
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 21
+      },
+      "source_text": "その言葉にタリッタが顎を引くと、それを横目にアベルの視線がスバルに向いた。鬼面越しに黒い瞳が細められ、鋭い眼差しに心を射竦められる。",
+      "before": "When Taritta gave a tense nod in agreement, Abel’s gaze shifted sideways from her to land squarely on Subaru. Behind the *oni mask*, his dark eyes narrowed, pinning Subaru’s chest with a piercing stare.",
+      "after": "When Taritta gave a tense nod in agreement, Abel’s gaze shifted sideways from her to land squarely on Subaru. Behind the oni mask, his dark eyes narrowed, pinning Subaru with a piercing stare.",
+      "reason": "The stare arrests Subaru emotionally, not specifically in his chest; raw 鬼面 is unbracketed.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 41,
+        "body_paragraph": 20
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 41
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 41
+      },
+      "source_text": "直前、弱ったスバルを慰めてくれたミディアムの声が、それをやめさせた。",
+      "before": "The worried voice of Medium, who had held him in her arms just minutes ago when he was falling apart, stopped that stubborn impulse in its tracks.",
+      "after": "The voice of Medium, who had just comforted him in his distress, stopped that stubborn impulse in its tracks.",
+      "reason": "Does not locate the comfort minutes ago or specify that she held him in her arms.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 43,
+        "body_paragraph": 21
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 43
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 43
+      },
+      "source_text": "ここで意固地になっても何の解決にもならない。ましてや、その意固地の結果、被害を被るのはスバルだけでなく、ミディアム含めた仲間たちも同じなのだ。",
+      "before": "Digging his heels in out of pride here wouldn’t solve a thing. Worse, if his stubbornness got them killed, Subaru wouldn’t be the only one paying the price—Medium and everyone else in this hallway would pay it with him.",
+      "after": "Digging his heels in out of pride here wouldn’t solve a thing. Worse, if his stubbornness caused harm, Subaru wouldn’t be the only one paying the price—Medium and the rest of their companions would too.",
+      "reason": "被害 is harm, not an explicit prediction of death.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 49,
+        "body_paragraph": 24
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 49
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 49
+      },
+      "source_text": "「……さっきの、妙な様子はそれかよ」",
+      "before": "“…Wait, so that’s why you zoned out and yelled your friend’s name on the stairs just now?”",
+      "after": "“…So that’s why you were acting weird just now.”",
+      "reason": "Source neither mentions stairs nor says he yelled a friend’s name.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 55,
+        "body_paragraph": 27
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 55
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 55
+      },
+      "source_text": "スバルに起こった出来事、それはアルにとっても他人事ではないのだと。",
+      "before": "Because whatever side effect was hitting Subaru’s shrunken body was hardly someone else’s problem for Al and Medium.",
+      "after": "Because what had happened to Subaru was hardly someone else’s problem for Al.",
+      "reason": "This paragraph scopes the realization to Al, not Medium as well.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 59,
+        "body_paragraph": 29
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 59
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 59
+      },
+      "source_text": "「……大事な、家族の名前が出てこなかった。いや！　ええと、出てくるのに時間がかかったって感じなんだけど」",
+      "before": "“…The name of someone super precious to me—someone who’s practically family—wouldn’t come out when I tried to say it. Wait! Uh, it’s not that I forgot her, it just took way longer than normal to pull her name up!”",
+      "after": "“…The name of a precious member of my family wouldn’t come out. Wait! Uh, it’s more like it took a while to come out.”",
+      "reason": "家族 is family directly, not someone practically family; preserves his hesitant correction without adding an emphatic denial of forgetting.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 81,
+        "body_paragraph": 40
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 81
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 81
+      },
+      "source_text": "一歩、距離を詰めたアベルの問いかけは強く、嘘を許さない切れ味があった。",
+      "before": "Closing the distance by a single step, Abel’s question carried an uncompromising edge that brooked zero vagueness or self-pity.",
+      "after": "Closing the distance by a single step, Abel’s question carried an uncompromising edge that brooked no lies.",
+      "reason": "Source specifies lies, not self-pity or vagueness.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 83,
+        "body_paragraph": 41
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 83
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 83
+      },
+      "source_text": "脳が痺れるような感覚があり、目の前の男から意識を引き剥がせなくなる。そうして沈黙するスバルに、アベルは「どちらだ」となおも重ねて問いかけた。",
+      "before": "Feeling as though his brain were being pinned to the wall by those dark eyes, Subaru couldn’t look away. When Subaru hesitated for a beat, Abel repeated, “Which is it?” in a lower voice.",
+      "after": "Feeling as though his brain had gone numb, Subaru couldn’t tear his attention away from the man before him. As Subaru fell silent, Abel repeated, “Which is it?”",
+      "reason": "Restores the numbing sensation and removes invented lowering of voice.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 85,
+        "body_paragraph": 42
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 85
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 85
+      },
+      "source_text": "「周囲を見れなくなった挙句、よもや自分の頭の中も見通せなくなったか」",
+      "before": "“After losing your ability to read the room around you, have you now lost the ability to look inside your own head as well?”",
+      "after": "“After losing your ability to look at what is around you, have you now lost the ability to look inside your own head as well?”",
+      "reason": "周囲を見る means observing surroundings, rather than reading social cues.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 93,
+        "body_paragraph": 46
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 93
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 93
+      },
+      "source_text": "スバル自身、自分で言って何が違うのかわからない言い訳だった。だから、アベルがそれを無下に切り捨てなかったのが意外に思える。",
+      "before": "Even to Subaru’s own ears, the difference between forgetting something and not being able to recall it sounded like a desperate excuse. Which made it all the more surprising that Abel didn’t brush it off as nonsense.",
+      "after": "Even to Subaru himself, it was an excuse whose distinction he couldn’t explain. Which made it all the more surprising that Abel didn’t brush it off.",
+      "reason": "Subaru cannot tell the difference himself; draft supplied a more analytical account of his understanding.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 97,
+        "body_paragraph": 48
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 97
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 97
+      },
+      "source_text": "「どう違うってんだ。この状況で拘るようなことかよ？」",
+      "before": "“What difference does that even make, Abel-chan? Is splitting hairs over how his memory’s glitching really what we should be doing while we’re surrounded?”",
+      "after": "“What difference does that make? Is this really something to get hung up on right now?”",
+      "reason": "Removes added address and explanatory memory-glitch terminology.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 103,
+        "body_paragraph": 51
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 103
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 103
+      },
+      "source_text": "不機嫌にアルが喉を唸らせ、しかしアベルはそれ以上答えない。",
+      "before": "Though Al gave a dissatisfied grunt through his cloth mask, Abel did not bother explaining the mechanics to him.",
+      "after": "Though Al gave a dissatisfied grunt, Abel offered no further answer.",
+      "reason": "Source does not specify the mask here or frame the unoffered answer as technical mechanics.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 105,
+        "body_paragraph": 52
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 105
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 105
+      },
+      "source_text": "彼は困惑するスバルとアルを余所に、外に耳を澄ませるタリッタを振り返り、",
+      "before": "Leaving the puzzled Subaru and Al behind, Abel turned back toward Taritta as she kept her ear pressed near the back door,",
+      "after": "Leaving the puzzled Subaru and Al behind, Abel turned back toward Taritta as she listened to the sounds outside,",
+      "reason": "No ear pressed against the door is specified.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 117,
+        "body_paragraph": 58
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 117
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 117
+      },
+      "source_text": "彼の思考の速度に追いつけずにいたスバルは、振り向く彼に思わずのけ反る。そののけ反った距離を詰め、アベルはずいとスバルに顔を寄せると、問う。",
+      "before": "Still struggling to keep up with the speed at which Abel was connecting the dots, Subaru reflexively leaned back as the *oni mask* loomed closer. Closing that exact distance in a single stride, Abel leaned down until the mask was inches from Subaru’s face and asked:",
+      "after": "Still struggling to keep up with the speed of Abel’s thoughts, Subaru reflexively leaned back as he turned. Closing that same distance, Abel brought his face close to Subaru’s and asked,",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面. Recheck: Removes invented stride count, leaning down and precise inches.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 127,
+        "body_paragraph": 63
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 127
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 127
+      },
+      "source_text": "鬼面越しの問いを重ねられ、スバルは息を詰めて身を硬くする。",
+      "before": "Pinned by that repeated demand from behind the *oni mask*, Subaru’s breath hitched as his small body stiffened.",
+      "after": "Pinned by that repeated demand from behind the oni mask, Subaru’s breath hitched as his small body stiffened.",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 129,
+        "body_paragraph": 64
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 129
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 129
+      },
+      "source_text": "そう言われてもわからない。なにせ、『死に戻り』する以前のことを思い出しても、あまりに突然のことで全く理解できなかった『死』だった。",
+      "before": "How was he supposed to know the exact trigger condition?! Even looking back at the end of the previous loop, that blinding flash of crimson had killed them so fast on the street that he hadn’t even seen who fired it!",
+      "after": "How was he supposed to know?! Even looking back at what had happened before his *Return by Death*, the *death* had come so suddenly that he hadn’t understood it at all.",
+      "reason": "Restores the source’s explicit conceptual terms; removes invented description of the killing flash and shooter.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 131,
+        "body_paragraph": 65
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 131
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 131
+      },
+      "source_text": "もっと情報があれば、それこそ適切な対処法を提示することだって――。",
+      "before": "If he had more information to go on, he would gladly hand it over without being asked—",
+      "after": "If he had more information, he might even be able to suggest a suitable way to deal with this—",
+      "reason": "Source speaks of offering a countermeasure, not merely handing over information.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 135,
+        "body_paragraph": 67
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 135
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 135
+      },
+      "source_text": "だが、そんなスバルの逡巡と混乱を踏みつけ、アベルは問いを投げつける。それにスバルが答えられずにいると、鬼面はその怒りの形相のままに幼い肩を掴み、",
+      "before": "Trampling right over Subaru’s hesitation and confusion, Abel hurled the command a third time. And when Subaru choked on his words, Abel’s hands shot out and seized Subaru by both small shoulders,",
+      "after": "Trampling right over Subaru’s hesitation and confusion, Abel hurled the demand at him. And when Subaru still couldn’t answer, the oni mask kept its wrathful expression as Abel seized Subaru’s small shoulders,",
+      "reason": "Restores the mask’s angry expression as the grammatical image, removing extra physical timing.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 143,
+        "body_paragraph": 71
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 143
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 143
+      },
+      "source_text": "またしても、衝動的に『死に戻り』で得た情報を明かしてしまった。再び、禁忌を犯したペナルティが襲ってくる可能性に怯える。が、何も起こらない。",
+      "before": "Once again, under Abel’s pressure, he had impulsively blurted out knowledge that could only have come from Return by Death! Bracing himself for time to freeze and the Witch’s shadowy hand to crush his heart a second time, Subaru squeezed his eyes shut. —Yet nothing happened.",
+      "after": "Once again, he had impulsively blurted out information gained through *Return by Death*. He trembled at the possibility of once more suffering the penalty for breaking the taboo. Yet nothing happened.",
+      "reason": "No closed eyes, detailed Witch-hand scenario or literal second punishment is stated here; source brackets the ability name.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 145,
+        "body_paragraph": 72
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 145
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 145
+      },
+      "source_text": "周囲の時間が止まることも、スバルの愚かしさを償わせる魔手も、実現しない。",
+      "before": "Neither did the hallway around them freeze solid, nor did the unseen hand reach into his ribcage to punish his loose tongue.",
+      "after": "Neither did time around them freeze, nor did the sinister hand appear to make Subaru pay for his foolishness.",
+      "reason": "Removes added ribcage anatomy and freezing hallway material.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 147,
+        "body_paragraph": 73
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 147
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 147
+      },
+      "source_text": "ただ、その代わりに――、",
+      "before": "Instead, what erupted right in front of his chest was—",
+      "after": "Instead—",
+      "reason": "Source introduces Louis’s intervention without placing an eruption at his chest.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 151,
+        "body_paragraph": 75
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 151
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 151
+      },
+      "source_text": "と、スバルとアベルの間に唸りながら割って入るルイが、スバルを背後に庇いながら、強硬な態度に出たアベルを真正面から睨みつけていた。",
+      "before": "Growling fiercely as she wedged her small body directly between Subaru and Abel, Louis shielded Subaru behind her back and glared straight up into the *oni mask*.",
+      "after": "Growling fiercely as she wedged her small body directly between Subaru and Abel, Louis shielded Subaru behind her back and glared straight up into the oni mask.",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 153,
+        "body_paragraph": 76
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 153
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 153
+      },
+      "source_text": "肩を掴んだ腕を振りほどかれ、アベルが不愉快げな目をルイに向ける。しかし、そのルイにはすぐに心強い味方、ミディアムが並んだ。",
+      "before": "Having his grip knocked off Subaru’s shoulders by the girl’s charge, Abel narrowed his eyes in annoyance down at Louis. And half a second later, a second pint-sized defender stepped up right beside Louis—Medium.",
+      "after": "Having his grip shaken off Subaru’s shoulders, Abel turned an annoyed look on Louis. But a stalwart ally, Medium, immediately stepped up beside her.",
+      "reason": "No precise half-second delay is given.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 167,
+        "body_paragraph": 83
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 167
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 167
+      },
+      "source_text": "「そう？　ならいいんだけど、スバルちん、強い子強い子」",
+      "before": "“Really? Well, if you say so, okay—good boy, strong boy, Subaru-chin!”",
+      "after": "“Really? Well, if you say so, okay—strong boy, strong boy, Subaru-chin!”",
+      "reason": "Carries identical repeated 強い子 rather than changing the first to good boy.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 171,
+        "body_paragraph": 85
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 171
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 171
+      },
+      "source_text": "その手つきの優しさと、「強い子」と褒められることにまたしても羞恥を覚える。ただ実際、弾む胸がゆっくりと落ち着くのは否定しようがなかった。",
+      "before": "Between the gentle warmth of her hand and getting praised with a “good boy, strong boy” like a little kid, Subaru’s ears burned bright red. Even so, there was no denying that her touch helped slow his racing heart back down.",
+      "after": "Between the gentle warmth of her hand and getting praised with a “strong boy,” Subaru felt embarrassed all over again. Even so, there was no denying that her touch helped slow his racing heart back down.",
+      "reason": "Source singles out 強い子 in the narration and states embarrassment without adding red ears.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 173,
+        "body_paragraph": 86
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 173
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 173
+      },
+      "source_text": "どうか、本当にどうかしている。",
+      "before": "Something really, truly was wrong with him today.",
+      "after": "Something was wrong—really, truly wrong.",
+      "reason": "The source’s repetition describes his state, without limiting it to today.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 175,
+        "body_paragraph": 87
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 175
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 175
+      },
+      "source_text": "ミディアムに慰められて感じる安堵感もそうだが、それ以上の問題はアベルに対する言葉にし難い抵抗感と、恐れのような感情だ。",
+      "before": "Not just how easily he leaned on Medium’s comfort—what unsettled him far more was the overwhelming intimidation and helplessness he had just felt when Abel grabbed his shoulders.",
+      "after": "Not just the relief he felt at Medium’s comfort—what unsettled him far more was the indescribable resistance he felt toward Abel, and something like fear.",
+      "reason": "Restores 抵抗感 and the tentative description of fear, rather than replacing them with helplessness.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 191,
+        "body_paragraph": 95
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 191
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 191
+      },
+      "source_text": "そう、アルの言う通り、そう表現するのが適切だ。事実として、今のスバルとアベルとのやり取りは、子どもと大人の力関係のそれに近い。",
+      "before": "Yes, what Al had just pointed out hit the nail right on the head. In that exchange a second ago, the power dynamic between Abel and Subaru had been that of an adult and a ten-year-old child.",
+      "after": "Yes, what Al had just pointed out hit the nail right on the head. In fact, that exchange between Abel and Subaru had been close to the power dynamic of an adult and a child.",
+      "reason": "Source gives neither an exact age nor an unqualified identity of the dynamic.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 193,
+        "body_paragraph": 96
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 193
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 193
+      },
+      "source_text": "外見だけの話ではなく、その中身まで、それに引きずられつつあるかのように。",
+      "before": "Not just his physical body had been regressed to ten years old—his mind and emotional resilience were slowly being dragged backward to match his child’s body too!",
+      "after": "As if not just his appearance, but what was inside him too, was being dragged along with it.",
+      "reason": "Restores the tentative かのように, rather than declaring mental regression as established fact.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 195,
+        "body_paragraph": 97
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 195
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 195
+      },
+      "source_text": "「――聞け。布陣した相手に目星がついた」",
+      "before": "“—Listen up. I have deduced the identity of those surrounding this building.”",
+      "after": "“—Listen up. I have an idea who is arrayed against us.”",
+      "reason": "目星 is a working identification, not a completed definitive deduction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 205,
+        "body_paragraph": 102
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 205
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 205
+      },
+      "source_text": "「オルバルトめが提示した条件と、タリッタが感じ取った百もの敵勢……ありえん可能性を除外していけば、自然と可能性は絞られる」",
+      "before": "“Put together the rules set forth by that fellow Olbart, the nearly one hundred hostiles Taritta sensed outside, and the trigger condition where they wait for us to step out of the inn… Eliminate the impossible, and only one culprit remains.”",
+      "after": "“Put together the conditions set forth by that fellow Olbart and the nearly one hundred hostiles Taritta sensed… Eliminate the impossible, and the possibilities naturally narrow.”",
+      "reason": "Source mentions two clues and narrowing possibilities, not the extra trigger clue or a sole culprit yet.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 209,
+        "body_paragraph": 104
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 209
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 209
+      },
+      "source_text": "「――カオスフレームだ」",
+      "before": "“—Chaosflame.”",
+      "after": "“—Chaos Flame.”",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 211,
+        "body_paragraph": 105
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 211
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 211
+      },
+      "source_text": "「カオスフレームって……この街のこと？」",
+      "before": "“Chaosflame… Wait, you mean this city itself?!”",
+      "after": "“Chaos Flame… Wait, you mean this city itself?!”",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 217,
+        "body_paragraph": 108
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 217
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 217
+      },
+      "source_text": "「カオスフレーム……すなわち、魔都の住人。宿を外から囲い、こちらへ仕掛ける機を窺っているのは、この街の住人共で相違あるまいよ」",
+      "before": "“Chaosflame… which is to say, the residents of this Demon City themselves. Those surrounding this inn from the outside and waiting for the moment we step out to attack us are none other than the citizens of this city.”",
+      "after": "“Chaos Flame… which is to say, the residents of this Demon City themselves. Those surrounding this inn and waiting for the chance to attack us must be the citizens of this city.”",
+      "reason": "Source says an opportunity to attack, not explicitly stepping out at this point; applies frozen place spelling.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R038",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 221,
+        "body_paragraph": 109
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 221
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 221
+      },
+      "source_text": "――敵はカオスフレームの住人と、はっきりとそう言い切ったアベル。",
+      "before": "—The enemies surrounding them were the ordinary citizens of Chaosflame itself, Abel declared without a shred of doubt.",
+      "after": "—The enemies surrounding them were the ordinary citizens of Chaos Flame itself, Abel declared without a shred of doubt.",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R039",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 227,
+        "body_paragraph": 112
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 227
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 227
+      },
+      "source_text": "それは当然だろう。いきなり、都市の人間が敵に回ったと言われても。",
+      "before": "How could they not be? Being told out of nowhere that the random townsfolk walking the streets outside had mobilized by the hundreds to murder them defied common sense.",
+      "after": "How could they not be? Being told out of nowhere that the people of the city had turned against them was a lot to take in.",
+      "reason": "Removes a newly asserted mobilization to murder them.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R040",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 231,
+        "body_paragraph": 114
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 231
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 231
+      },
+      "source_text": "「極々自然な思考だ。そも、宿の包囲に百人単位の手勢を駆り出せる勢力が限られる。その時点ですでに二択……皇帝一行と、魔都の戦力。だが、チシャめは俺に化けている。俺がせぬことは、奴にも容易にはできん」",
+      "before": "“It is the most elementary deduction possible. To begin with, within this city, the number of factions capable of mobilizing a hundred fighters at a moment’s notice to surround an inn is strictly limited. From the outset, there are only two possibilities: the fake Emperor’s retinue, or the forces of the Demon City itself. However, that fellow Chisha is currently impersonating me. What I would never do as Emperor, he cannot easily do either.”",
+      "after": "“It is the most elementary deduction possible. To begin with, the factions capable of mobilizing a hundred fighters to surround an inn are limited. From the outset, there are only two possibilities: the Emperor’s retinue, or the forces of the Demon City. However, that fellow Chisha is impersonating me. What I would never do, he cannot easily do either.”",
+      "reason": "Removes unsupported speed of mobilization while preserving elimination reasoning.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R041",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 235,
+        "body_paragraph": 116
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 235
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 235
+      },
+      "source_text": "「のこのこと、手勢を率いて魔都へくるような暴挙だ」",
+      "before": "“Marching a hundred Imperial soldiers openly into the heart of the Demon City while paying a personal visit to Yorna.”",
+      "after": "“Such a reckless act as marching into the Demon City at the head of his own troops.”",
+      "reason": "Source does not specify an openly paraded hundred-man personal visit here.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R042",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 237,
+        "body_paragraph": 117
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 237
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 237
+      },
+      "source_text": "断定的な物言いに頷きそうになるが、それが確定的な情報なのかスバルには判断がつかない。王様に同行する兵士が百人、それが多いのか少ないのか。",
+      "before": "While Abel stated that as an ironclad rule, Subaru didn’t know enough about Imperial court protocol to judge whether bringing a hundred guards along was really that unthinkable for an Emperor.",
+      "after": "While Abel stated that as an ironclad rule, Subaru couldn’t judge whether it was certain information. A hundred soldiers accompanying a king—was that a lot or a little?",
+      "reason": "Restores Subaru’s actual quantity question without inventing court-protocol knowledge.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R043",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 239,
+        "body_paragraph": 118
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 239
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 239
+      },
+      "source_text": "それぐらいいても、全然おかしくない気がするのだが。",
+      "before": "Having a hundred elite soldiers escorting the monarch of a superpower actually sounded pretty standard to Subaru’s ears.",
+      "after": "Having that many along didn’t seem strange at all.",
+      "reason": "No elite status or superpower claim in the source.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R044",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 245,
+        "body_paragraph": 121
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 245
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 245
+      },
+      "source_text": "挙手したミディアムの問いに、アベルがちらとスバルの方を見る。その視線の意図を察せずにいると、彼は鬼面の額に触れ、しばしの思案のあと、",
+      "before": "When Medium raised her hand to ask, Abel glanced briefly toward Subaru as if expecting him to know, then touched the forehead of his *oni mask* and answered after a beat,",
+      "after": "When Medium raised her hand to ask, Abel glanced briefly toward Subaru. Subaru couldn’t fathom what that look meant; Abel touched the forehead of his oni mask and, after a little thought, answered,",
+      "reason": "Restores explicitly unknown intent instead of supplying an expectation that Subaru knows.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R045",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 247,
+        "body_paragraph": 122
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 247
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 247
+      },
+      "source_text": "「三万はくだらぬ。だが、保有戦力の話ではない。皇帝が同行させるか否か、それが今の話の焦点だ。そして――」",
+      "before": "“Never fewer than thirty thousand. However, the question here is not how many troops the throne commands, but whether I would bring a hundred soldiers into Chaosflame for yesterday’s audience. And on that point—”",
+      "after": "“Never fewer than thirty thousand. However, the question here is not how many troops are at his disposal, but whether the Emperor would bring them along. And on that point—”",
+      "reason": "Removes the added hundred-man/yesterday-audience specificity.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R046",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 255,
+        "body_paragraph": 126
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 255
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 255
+      },
+      "source_text": "その話を聞いても、相手がうっかりした可能性があるようにスバルは感じたが、それを言っても聞き入れてはもらえないだろうから口を閉じていた。",
+      "before": "Even if Chisha had secretly smuggled a hundred men into town just in case, deploying them in broad daylight to surround an inn would immediately tip Yorna off that he had violated her turf.",
+      "after": "Even after hearing that, Subaru still felt it was possible the impostor had simply slipped up. But he kept quiet, knowing that saying so wouldn’t get him anywhere.",
+      "reason": "Original substitutes an invented smuggling/turf argument for Subaru’s doubt and decision to stay silent.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R047",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 259,
+        "body_paragraph": 128
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 259
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 259
+      },
+      "source_text": "「こちらへの手出し無用を皇帝が謳い、オルバルトもそれに従う姿勢を見せた。そうである以上、手勢をこちらへ差し向けるのは道理に合わぬ」",
+      "before": "“Yesterday inside the keep, the impostor explicitly decreed before Yorna that no hand would be laid upon you once you cleared the castle walls, and Olbart confirmed this morning that that order still stands. Mobilizing a hundred soldiers to slaughter us outside our inn would openly contradict his own imperial decree.”",
+      "after": "“The Emperor declared that no hand was to be laid upon us, and Olbart showed that he would obey. Given that, sending his troops against us would make no sense.”",
+      "reason": "Removes extra decree location, wall condition and confirmation timing absent from this paragraph.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R048",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 263,
+        "body_paragraph": 130
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 263
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 263
+      },
+      "source_text": "「では聞くが、俺がその理屈を許すと思うか？」",
+      "before": "“Then allow me to ask you this: do you imagine *I* would ever resort to so pathetic and transparent an excuse?”",
+      "after": "“Then allow me to ask you this: do you imagine I would allow that reasoning?”",
+      "reason": "The source asks whether he would permit that logic, not whether he would personally resort to it.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R049",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 269,
+        "body_paragraph": 133
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 269
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 269
+      },
+      "source_text": "偽皇帝がアベルに化けている以上、その判断基準は皇帝状態のアベルと同一のはずだ。つまり、アベルが許さないことは偽皇帝も許せない。",
+      "before": "So long as Chisha was playing the role of Emperor Vincent Vollachia in front of Yorna, Olbart, and Cufman, he had to adhere strictly to how Vincent Vollachia operated.",
+      "after": "So long as the fake Emperor was impersonating Abel, his standards of judgment should match Abel’s as Emperor. Which meant the fake Emperor couldn’t allow anything Abel wouldn’t allow.",
+      "reason": "Restores tentative はず and removes invented named audience and full imperial name.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R050",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 271,
+        "body_paragraph": 134
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 271
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 271
+      },
+      "source_text": "そうすると、偽皇帝もとても心が狭い素振りを続けなくてはならないわけだ。",
+      "before": "Which meant the fake Emperor’s hands were tied by Abel’s own insufferable pride.",
+      "after": "Which meant the fake Emperor had to keep acting terribly narrow-minded too.",
+      "reason": "Restores the continuing performance of narrow-mindedness rather than describing tied hands.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R051",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 275,
+        "body_paragraph": 136
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 275
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 275
+      },
+      "source_text": "「カフマ……昨日の、堅物そうだった男の人か」",
+      "before": "“Cufman… You mean that super serious-looking guy with the thorny vines from yesterday?”",
+      "after": "“Cufman… You mean that serious-looking guy from yesterday?”",
+      "reason": "Source mentions neither vines nor other combat details.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R052",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 277,
+        "body_paragraph": 137
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 277
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 277
+      },
+      "source_text": "「あれは皇帝には従順だが、道理に合わぬことは一将相手でも躊躇なく意見する。オルバルトの老獪さも、カフマの信条は曲げられぬだろう」",
+      "before": "“While he is unconditionally loyal to the Emperor, whenever an order violates martial honor, he will remonstrate without hesitation even against a First General. Not even Olbart’s wily tongue could bend Cufman’s principles on that score.”",
+      "after": "“While he is obedient to the Emperor, whenever something defies reason, he will remonstrate without hesitation even against a First General. Not even Olbart’s cunning could bend Cufman’s principles on that score.”",
+      "reason": "道理 is reason/propriety, not a specific martial-honor code.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R053",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 279,
+        "body_paragraph": 138
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 279
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 279
+      },
+      "source_text": "「あの兄ちゃんに、そこまで力があんの？」",
+      "before": "“Wait, that guy with the green hair has enough clout to talk back to the Nine Divine Generals?”",
+      "after": "“That guy has that much clout?”",
+      "reason": "Removes invented hair color and leaves question scope as in source.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R054",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 285,
+        "body_paragraph": 141
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 285
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 285
+      },
+      "source_text": "その言葉が事実なら、昨日の紅瑠璃城には『九神将』クラスの人材が二人――否、偽皇帝もその一人なのだから、三人もいたことになる。",
+      "before": "If that credential was true, yesterday inside the keep of the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!",
+      "after": "If that was true, yesterday inside the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!",
+      "reason": "Source names the castle, not specifically the keep; retains the proper collective title Nine Divine Generals in roman type.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R055",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 287,
+        "body_paragraph": 142
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 287
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 287
+      },
+      "source_text": "それは確かに、下手な兵力を連れてくるよりも頼りになる人員かもしれない。",
+      "before": "No wonder the fake Emperor hadn’t needed to bring a hundred foot soldiers along to guard him.",
+      "after": "That might indeed be more reliable company than bringing along a poorly matched force.",
+      "reason": "Restores tentative assessment without asserting why he needed no hundred foot soldiers.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R056",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 291,
+        "body_paragraph": 144
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 291
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 291
+      },
+      "source_text": "自然と、アベルの言った推測が現実味を帯びてくる。",
+      "before": "By process of elimination, Abel’s conclusion was the only one left standing.",
+      "after": "By process of elimination, Abel’s conclusion began to look more plausible.",
+      "reason": "現実味を帯びてくる is growing plausibility, not certainty that it is the only remaining conclusion.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R057",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 293,
+        "body_paragraph": 145
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 293
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 293
+      },
+      "source_text": "すなわち、外で待ち構えているのは魔都カオスフレームの住人であり、それらを動かせる親玉は――、",
+      "before": "The hundred people surrounding their inn right now were the citizens of the Demon City of Chaosflame—and the only person in the world who could command the citizens of Chaosflame to move as one was—",
+      "after": "Those waiting outside were the residents of Chaos Flame, the Demon City—and the person directing them was—",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面. Recheck: Removes unsupported worldwide exclusivity of who can command these people.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R058",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 297,
+        "body_paragraph": 147
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 297
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 297
+      },
+      "source_text": "「……他には考えにくいんじゃねぇか？　そもそも、オレらのこと知ってて、狙わせるだけの理由がある奴って他にいねぇんだし」",
+      "before": "“…Hard to think of anybody else who could pull that off in this town, right? Besides, she’s the only other person here who even knows who we are and where we’re staying.”",
+      "after": "“…Hard to think of anybody else, right? Besides, who else knows about us and has a reason to set people on us?”",
+      "reason": "The reason for targeting them is source information; knowing their lodgings is invented.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R059",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 301,
+        "body_paragraph": 149
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 301
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 301
+      },
+      "source_text": "魔都カオスフレーム、その住人を手駒として動かせる人物。当然、その条件で最初に思い浮かぶのは、この魔都の支配者たるヨルナ・ミシグレだ。",
+      "before": "If the residents of Chaosflame had surrounded their inn, the order had to have come from the ruler of the Demon City, Yorna Mishigure.",
+      "after": "Someone who could move the residents of Chaos Flame like pawns—naturally, the first person who came to mind was the ruler of the Demon City, Yorna Mishigure.",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面. Recheck: Restores first person suspected instead of a logically necessary culprit.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R060",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 303,
+        "body_paragraph": 150
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 303
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 303
+      },
+      "source_text": "しかし、オルバルト同様――否、オルバルト以上にその心中の読み切れない彼女が、この状況をお膳立てし、全てを仕組んだ黒幕だというのか。",
+      "before": "Yet why would Yorna send her messenger Tanza to politely invite them to the castle at noon, and then surround their inn with a hundred citizens to kill them the second they stepped out the door to come?!",
+      "after": "Yet could she, whose thoughts were as unreadable as Olbart’s—no, even more so—really be the mastermind who had arranged all this?",
+      "reason": "Restores the comparison and general suspicion instead of substituting invitation timing details.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R061",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 305,
+        "body_paragraph": 151
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 305
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 305
+      },
+      "source_text": "そんな疑念を込めたスバルの問いに、アベルは鬼面の額を指で叩いて、",
+      "before": "When Subaru put that glaring contradiction to Abel, Abel tapped the forehead of his *oni mask* with one finger,",
+      "after": "When Subaru put that suspicion to Abel, Abel tapped the forehead of his oni mask with one finger,",
+      "reason": "Applies frozen Chaos Flame spelling and/or removes conceptual italics from unbracketed 鬼面. Recheck: The question expresses suspicion, not the substituted invitation contradiction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R062",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 309,
+        "body_paragraph": 153
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 309
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 309
+      },
+      "source_text": "と、短く応じた。",
+      "before": "And delivered that curt, three-word reply.",
+      "after": "And delivered that curt reply.",
+      "reason": "Removes erroneous claim that the preceding four-word English sentence contains three words.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R063",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 311,
+        "body_paragraph": 154
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 311
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 311
+      },
+      "source_text": "「腑に落ちないって、ええと、納得できないってことだよな？　なんで？」",
+      "before": "“‘It makes no sense’—wait, even *you* don’t get why she’s doing it?! Why?!”",
+      "after": "“Doesn’t make sense… Um, you mean you can’t accept it? Why?”",
+      "reason": "Restores Subaru’s clarifying question rather than claiming Abel does not understand.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R064",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 313,
+        "body_paragraph": 155
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 313
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 313
+      },
+      "source_text": "「問えば、何事も答えが返ってくると考えるのは傲慢であろうよ。――親書だ」",
+      "before": "“Assuming that every question in this world comes with a neat, ready-made answer just because you ask me is the height of arrogance. —The reason it makes no sense lies in the personal letter I sent her.”",
+      "after": "“Assuming that every question will receive an answer simply because you ask is the height of arrogance. —The letter.”",
+      "reason": "Restores abrupt identifying answer instead of giving the full letter explanation before Subaru asks.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R065",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 317,
+        "body_paragraph": 157
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 317
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 317
+      },
+      "source_text": "いらない一言を付け加え、アベルがスバルの質問にそう答える。",
+      "before": "After tossing in his mandatory daily insult, Abel pointed to the letter Subaru had delivered yesterday.",
+      "after": "After tossing in that unnecessary remark, Abel gave that answer to Subaru’s question.",
+      "reason": "Source has an unnecessary comment, without a daily-insult joke.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R066",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 319,
+        "body_paragraph": 158
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 319
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 319
+      },
+      "source_text": "親書とは、昨日ヨルナに届けた手紙のことだ。その手紙を届けることが昨日の目的であり、今日のお呼びがかかった理由になっているはず。",
+      "before": "Getting that letter into Yorna’s hands had been the entire goal of yesterday’s suicide mission, and Tanza had explicitly confirmed this morning that Yorna had read it and wanted to meet the sender.",
+      "after": "The letter was the one Subaru had delivered to Yorna yesterday. Getting it into her hands had been their goal then, and it should have been the reason for today’s summons.",
+      "reason": "Restores uncertain inference about summons and removes the invented explicit confirmation by Tanza here.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R067",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 321,
+        "body_paragraph": 159
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 321
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 321
+      },
+      "source_text": "その手紙になんと書いたのか、詳しいことをアベルは教えてくれなかったが。",
+      "before": "While Abel had refused to tell them word for word what he wrote in the letter—",
+      "after": "While Abel hadn’t told them in detail what he had written in the letter—",
+      "reason": "Not telling them does not establish refusal to tell them.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R068",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 323,
+        "body_paragraph": 160
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 323
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 323
+      },
+      "source_text": "「親書には、あれの欲するものを褒美とする旨を書いた」",
+      "before": "“In that missive, I wrote explicitly that upon my reclaiming the throne, I shall grant her the prize she desires above all else.”",
+      "after": "“In that missive, I wrote that I would reward her with what she desires.”",
+      "reason": "Source does not explicitly say upon reclaiming the throne or above all else.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R069",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 327,
+        "body_paragraph": 162
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 327
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 327
+      },
+      "source_text": "「お嫁さん？」",
+      "before": "“You proposed to her in the letter?!”",
+      "after": "“A bride?”",
+      "reason": "Medium’s line asks お嫁さん, without asserting he proposed in the letter.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R070",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 329,
+        "body_paragraph": 163
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 329
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 329
+      },
+      "source_text": "親書の内容にアベルが触れると、アルとミディアムが立て続けにそう口にする。",
+      "before": "When Abel confirmed what he had offered, Al and Medium blurted out those translations back-to-back.",
+      "after": "When Abel touched on the letter’s contents, Al and Medium spoke in quick succession.",
+      "reason": "The source reports their speech, not translations of his offer.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R071",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 331,
+        "body_paragraph": 164
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 331
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 331
+      },
+      "source_text": "昨日の話では、ヨルナが欲しがっているのは『皇帝』であり、それはアベルに限らず、『皇帝の地位』だという話になっていたはずだ。",
+      "before": "According to what Abel had told them last night, what Yorna was in love with wasn’t Abel as an individual, but the position of favored consort to the Emperor of Vollachia.",
+      "after": "According to yesterday’s discussion, what Yorna wanted was the *Emperor*, and that meant the *position of Emperor*, rather than Abel specifically.",
+      "reason": "Restores both bracketed terms and avoids converting the Emperor’s own position into the favored consort’s position.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R072",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 333,
+        "body_paragraph": 165
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 333
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 333
+      },
+      "source_text": "だから、ヨルナの欲しいものをあげると書いたなら、そういうことのはず。",
+      "before": "Which meant promising to give her what she desired was literally a written marriage proposal from the true Emperor.",
+      "after": "Which meant promising to give her what she desired should amount to that.",
+      "reason": "Restores tentative implication rather than declaring a literal proposal from true Emperor.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R073",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 335,
+        "body_paragraph": 166
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 335
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 335
+      },
+      "source_text": "「そういうの、手紙で伝えるのってどうなんだ？」",
+      "before": "“Wait, proposing marriage by letter without showing your face—isn’t that peak cowardice for a guy?!”",
+      "after": "“Is a letter really the way to tell someone something like that?”",
+      "reason": "Removes added cowardice accusation and failure to show face. Recheck: Keeps the question about the suitability of conveying it by letter in natural English.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R074",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 337,
+        "body_paragraph": 167
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 337
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 337
+      },
+      "source_text": "「貴様の尺度で問題を矮小化するな。どうあれ、あれは欲するものを得られる。だからこそ、城にこちらを呼びつけた。にも拘わらず、手勢を差し向けるのは筋が通らん」",
+      "before": "“Do not reduce matters of state to the scale of your puny romantic sensibilities. Regardless of the medium, joining my banner guarantees her the exact prize she covets. And it was to answer that proposal that she summoned us to her castle at noon. Sending an armed mob to slaughter us before we can arrive contradicts her own self-interest entirely.”",
+      "after": "“Do not diminish the matter by judging it on your own scale. Regardless, she would gain what she desires. That is why she summoned us to the castle. Sending her forces against us nevertheless makes no sense.”",
+      "reason": "No guarantee tied explicitly to joining his banner, deadline or slaughter claim appears in this line.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R075",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 339,
+        "body_paragraph": 168
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 339
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 339
+      },
+      "source_text": "「あー、殺したくなるぐらい、アベルちゃんの嫁になるのが嫌って可能性は……」",
+      "before": "“Aaah, wait—what if the idea of marrying you repulsed her so badly she decided to murder us on the spot, Abel-chan…?”",
+      "after": "“Aaah, wait—what if she hated the idea of becoming your wife enough to kill over it, Abel-chan…?”",
+      "reason": "Does not introduce a stated plan to murder the entire party on the spot.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R076",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 343,
+        "body_paragraph": 170
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 343
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 343
+      },
+      "source_text": "直接話していてこの態度なのだから、結婚しようという相手にも偉そうに接している可能性はとても高いとスバルは考えた。",
+      "before": "Given how Abel talked to people face-to-face, Subaru figured the odds that his written proposal read like an imperial tax audit were sky-high.",
+      "after": "Given how Abel talked to people face-to-face, Subaru figured the odds that he had been just as high-handed with the woman he was proposing to were very high.",
+      "reason": "Replaces added tax-audit comparison with the actual repeated high-handedness inference.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R077",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 347,
+        "body_paragraph": 172
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 347
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 347
+      },
+      "source_text": "「必要があればそれをする。感情は二の次だ。プリシラではあるまいに」",
+      "before": "“If I judged flowery flattery necessary to move her, I would have written it without hesitation. Personal sentiment is secondary to results. She is not Priscilla, to throw away what she covets over a bruised ego.”",
+      "after": "“I would do so if necessary. Feelings are secondary. She is not Priscilla.”",
+      "reason": "Removes invented flowery flattery and bruised-ego explanation; keeps the source’s elliptical reference.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R078",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 349,
+        "body_paragraph": 173
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 349
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 349
+      },
+      "source_text": "「オレはあのお姉ちゃん、厄介さでは姫さんに通じるもんがあると思ったなぁ！」",
+      "before": "“Personally, I got the vibe that Yorna-nee-san is every bit as much of a loose cannon as my Princess, man!”",
+      "after": "“Personally, I thought that big sis had something in common with my Princess when it came to being trouble!”",
+      "reason": "Yorna-nee-san invents a named honorific absent from あのお姉ちゃん.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R079",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 353,
+        "body_paragraph": 175
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 353
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 353
+      },
+      "source_text": "ただ、確信を持った言い方をされたので、アベルの言い分にも一理あるように思えてしまう。――それに、昨日のヨルナのことを思い出しても思うのだ。",
+      "before": "Even so, setting aside jokes about Abel’s terrible letter-writing etiquette, one memory from yesterday kept nagging at Subaru’s mind too:",
+      "after": "Yet the certainty in Abel’s voice made his reasoning seem to have merit. And remembering Yorna yesterday brought another thought to mind.",
+      "reason": "Restores the stated persuasive force of Abel’s certainty.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R080",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 355,
+        "body_paragraph": 176
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 355
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 355
+      },
+      "source_text": "『わっちもこの魔都の主、侍従もいる前で嘘偽りは言わぬでありんす』",
+      "before": "*“I am the lady of this Demon City; before the eyes of my own attendants, I do not speak falsehoods.”*",
+      "after": "“I too am the mistress of this Demon City; with my own attendants present, I shall speak no falsehood.”",
+      "reason": "Preserves elevated courtesan register without italicizing an entire remembered speech.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R081",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 359,
+        "body_paragraph": 178
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 359
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 359
+      },
+      "source_text": "でも、あのあとで厩舎に落ちたスバルたちのところに、ヨルナの従者であるタンザは「ヨルナはスバルたちを認めた」と、そう言った。",
+      "before": "And afterward, when Subaru and the others had fallen into the stables, Yorna’s attendant Tanza had told them, “Lady Yorna has acknowledged you.”",
+      "after": "And afterward, when Subaru and the others had fallen into the stables, Yorna’s attendant Tanza had told them, “Yorna has acknowledged you.”",
+      "reason": "Source embedded summary uses Yorna’s name; Lady Yorna is an added address/honorific. Recheck: Preserves the source’s embedded quotation without adding Lady.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R082",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 369,
+        "body_paragraph": 183
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 369
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 369
+      },
+      "source_text": "アベルの言った襲撃の要件――相手が襲ってくる理由的な意味だが、今のところそれは外に出ることだと考えている。しかし、相手がこっちを襲ってくる準備をしている以上、いつ無理やりに押し入ってくるかはわからない。",
+      "before": "While stepping outside had been the immediate trigger in the previous loop, if they stayed barricaded inside the inn forever, sooner or later the hundred people outside would storm the building.",
+      "after": "The condition for attack Abel had mentioned—what would prompt them to strike—was currently thought to be stepping outside. But with the enemy prepared to attack, there was no telling when they might force their way in.",
+      "reason": "Restores current working inference, without certainty they eventually will storm the inn.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R083",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 371,
+        "body_paragraph": 184
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 371
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 371
+      },
+      "source_text": "それに加えて、スバルたちは『かくれんぼ』の真っ最中だ。",
+      "before": "And on top of that, the two-hour clock on their hide-and-seek game with Olbart was ticking away with every minute they stayed trapped in here!",
+      "after": "And on top of that, Subaru and the others were in the middle of *hide-and-seek*.",
+      "reason": "Removes added two-hour clock and per-minute countdown wording; source brackets the game.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R084",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 377,
+        "body_paragraph": 187
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 377
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 377
+      },
+      "source_text": "「『見晴らしのいい奈落』の手掛かりがなければ、それも一考したがな」",
+      "before": "“Had he not given us the hint ‘an abyss with a fine view,’ checking the inn again would have been worth a look. As it stands, he is not in this building.”",
+      "after": "“Had he not given us the hint *an abyss with a fine view*, I would have considered that as well.”",
+      "reason": "Preserves the conditional answer without adding a separate declaration he is not in the building; source brackets the clue conceptually.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R085",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 379,
+        "body_paragraph": 188
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 379
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 379
+      },
+      "source_text": "そうアベルに却下され、アルが残念そうに首をひねる。",
+      "before": "When Abel shot down that slim hope, Al rolled his neck with a sigh.",
+      "after": "When Abel shot down that hope, Al tilted his head in disappointment.",
+      "reason": "首をひねる is a puzzled head tilt, not rolling his neck with an added sigh.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R086",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 381,
+        "body_paragraph": 189
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 381
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 381
+      },
+      "source_text": "実はスバルも、もう一回オルバルトが最初の部屋に隠れているのは考えた。ただ、いくら考えても『見晴らしのいい奈落』と繋がらなくて言わなかったのだが。",
+      "before": "Truth be told, Subaru had briefly wondered the exact same thing, yet no matter how hard you stretched it, a second-floor inn room wasn’t *an abyss with a fine view.*",
+      "after": "Truth be told, Subaru had considered Olbart hiding in the first room again too. But no matter how hard he thought, he couldn’t connect that to *an abyss with a fine view*, so he hadn’t said it.",
+      "reason": "No room-floor detail is supplied; restores the reason for silence.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R087",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 385,
+        "body_paragraph": 191
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 385
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 385
+      },
+      "source_text": "当然ながら、打って出る以外に選択肢がない。問題は、その選択肢を成功させるために、いったいどんな作戦を打つべきかということだ。",
+      "before": "They had to break through the encirclement outside and get into the city. The only question was *how* to break through a hundred-person ambush when half their party was ten years old.",
+      "after": "They had to go out and fight their way through. The only question was what plan could make that succeed.",
+      "reason": "Restores the strategic question without inserting a party age/count statement.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R088",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 391,
+        "body_paragraph": 194
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 391
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 391
+      },
+      "source_text": "瞬間、アベルが言い放ったのは、およそ一番残酷に思える指示だった。",
+      "before": "Without a blink of hesitation, Abel issued the single most cold-blooded order imaginable.",
+      "after": "In that instant, Abel issued what seemed like the cruelest possible order.",
+      "reason": "Restores the subjective seeming of およそ一番残酷に思える.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R089",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 397,
+        "body_paragraph": 197
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 397
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 397
+      },
+      "source_text": "「アベルちゃん、わかる話がもっとマシな策は……」",
+      "before": "“Hold on, Abel-chan, I get the basic idea of using a decoy, buuut isn’t there a plan that doesn’t leave Taritta-chan all by herself against a hundred people…?”",
+      "after": "“Abel-chan, I get it, but isn’t there a better plan…?”",
+      "reason": "Removes added explicit hundred-against-one question.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R090",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 399,
+        "body_paragraph": 198
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 399
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 399
+      },
+      "source_text": "「ない。現状、持てる手札で打てる最善の手筋だ。貴様たちが縮んでいなければ、他の手段を模索する術もあったろうが」",
+      "before": "“There is not. With the cards currently in our hand, this is the sole viable play. Had the three of you not allowed yourselves to be shrunk into children, other formations would have been possible.”",
+      "after": "“There is not. With the cards currently in our hand, this is the best play. Had you not been shrunk, we could have explored other options.”",
+      "reason": "Best available move is not the sole viable move; no number three in this line.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R091",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 401,
+        "body_paragraph": 199
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 401
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 401
+      },
+      "source_text": "「一言多い！」",
+      "before": "“Quit rubbing salt in the wound!”",
+      "after": "“One word too many!”",
+      "reason": "Restores Subaru’s specific complaint about the gratuitous remark.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R092",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 411,
+        "body_paragraph": 204
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 411
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 411
+      },
+      "source_text": "「タリッタさん！　いくら何でも……」",
+      "before": "“Taritta-san! You can’t seriously take on a hundred people solo…!”",
+      "after": "“Taritta-san! No matter how you look at it…”",
+      "reason": "Preserves unfinished protest instead of completing a new tactical assertion.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R093",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 417,
+        "body_paragraph": 207
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 417
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 417
+      },
+      "source_text": "「タリッタ、荷を渡せ。それはこの先で必要になる」",
+      "before": "“Taritta, hand me the travel bag. I shall require its contents once we reach the tavern.”",
+      "after": "“Taritta, hand me the bag. We shall need it later.”",
+      "reason": "Source leaves later purpose undisclosed; tavern destination is added.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R094",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 425,
+        "body_paragraph": 211
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 425
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 425
+      },
+      "source_text": "タリッタの担いだ荷をアベルが受け取り、細い方に鞄が担がれる。そのまま、アベルの続けた段取りに、名指しで指名されたミディアムが目を丸くした。",
+      "before": "Slinging the heavy travel bag Taritta handed him over his own slender shoulder, Abel assigned the spotter role without missing a beat, making Medium’s big blue eyes go round.",
+      "after": "Taking the bag Taritta had carried, Abel slung it over his slender shoulder. At his next assignment, Medium’s eyes went round as she heard herself named.",
+      "reason": "Removes unsupported weight and eye color, while retaining bag transfer and reaction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R095",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 429,
+        "body_paragraph": 213
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 429
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 429
+      },
+      "source_text": "「縮んでいようと、機を見る目は残ったままだ。この中では貴様が適任だろう」",
+      "before": "“Even if your limbs have shrunk, your eye for reading the flow of a melee remains intact. Among those remaining here, you are best suited to call the opening.”",
+      "after": "“Even if you have shrunk, your eye for an opening remains intact. Among those here, you are best suited.”",
+      "reason": "機を見る目 is spotting opportunity, without specifying reading melee flow.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R096",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 431,
+        "body_paragraph": 214
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 431
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 431
+      },
+      "source_text": "「ん～、わかった。あたしも、ちゃんと注意して見てる！　だから、タリッタちゃんも気を付けてね」",
+      "before": "“Mmmm—got it! I’ll keep my eyes super-duper peeled for the gap! So you be super careful out there too, okay, Taritta-chan?!”",
+      "after": "“Mmmm—got it! I’ll watch carefully too! So be careful out there, Taritta-chan.”",
+      "reason": "Avoids adding superlative enthusiasm and a second question/exclamation to her straightforward promise.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R097",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 435,
+        "body_paragraph": 216
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 435
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 435
+      },
+      "source_text": "スバルを置き去りに、とんとん拍子に話が進んでしまっている。",
+      "before": "Leaving the protesting Subaru behind, the operational plan locked into place in seconds flat.",
+      "after": "Leaving Subaru behind, the plan moved ahead smoothly.",
+      "reason": "とんとん拍子 describes smooth progress, not a seconds-flat decision time.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R098",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 447,
+        "body_paragraph": 222
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 447
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 447
+      },
+      "source_text": "なんて、当たり前すぎて励ましにもならないことを口走るのかと、自分で自分が嫌になった。役立つ意見や、必勝の策が授けられないなら、せめてタリッタの士気を鼓舞するような発言をすべきだ。",
+      "before": "The instant those pathetic, trembling words left his mouth, a wave of self-loathing washed over Subaru. If he couldn’t come up with a brilliant strategy to keep her safe, the least he could do as a comrade was send her off with words that lifted her spirits instead of sounding like he expected a funeral!",
+      "after": "Why had he blurted out something so obvious that it didn’t even serve as encouragement? He hated himself for it. If he couldn’t offer a useful idea or a winning strategy, the least he could do was say something to lift Taritta’s spirits.",
+      "reason": "Removes invented funeral comparison and restores self-questioning.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R099",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 453,
+        "body_paragraph": 225
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 453
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 453
+      },
+      "source_text": "薄く微笑んで、タリッタの体が外へ弾かれるように飛び出す。",
+      "before": "Offering a faint, genuine smile over her shoulder, Taritta kicked the back door open and launched herself out into the alley like an arrow loosed from a bow.",
+      "after": "Offering a faint smile, Taritta launched herself out into the alley as though propelled forward.",
+      "reason": "Source does not specify a kicked door or arrow simile.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R100",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 455,
+        "body_paragraph": 226
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 455
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 455
+      },
+      "source_text": "その直前、敵地へ向かうタリッタの背に、アベルが最後の言葉を投げかけた。",
+      "before": "And in the split second before she crossed the threshold into enemy fire, Abel tossed one final piece of advice after her back.",
+      "after": "And just before she headed out into enemy territory, Abel tossed one final remark after her.",
+      "reason": "Source describes enemy territory, not crossing a threshold into enemy fire.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R101",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 459,
+        "body_paragraph": 228
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 459
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 459
+      },
+      "source_text": "「タリッタ、手を抜く必要はない。本気でやれ。――この都市の人間は、誰であろうと容易く殺せはせぬ」",
+      "before": "“Taritta, there is no need to hold back. Strike to kill with everything you have. —For within this Demon City, no matter whom you strike down, they will not easily die.”",
+      "after": "“Taritta, there is no need to hold back. Give it your all. —For within this city, no one can be killed easily.”",
+      "reason": "本気でやれ does not explicitly command her to strike to kill; restores scope of the warning.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R102",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 471,
+        "body_paragraph": 233
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 471
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 471
+      },
+      "source_text": "――否、姉のミゼルダより、タリッタは族長を託された身だ。",
+      "before": "—No, having been named by her elder sister Mizelda to succeed her as Chieftain of the clan, Taritta stood above the rest.",
+      "after": "—No, Taritta had been entrusted with the Chieftain’s role by her elder sister Mizelda.",
+      "reason": "This paragraph states the responsibility bestowed on her; excellence is explained next.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R103",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 473,
+        "body_paragraph": 234
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 473
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 473
+      },
+      "source_text": "故に、タリッタは同族のシュドラクたちの中でも、ひと際それらの技能に秀でている必要がある。そして、実際そうだ。",
+      "before": "Even among her fellow warriors of the Shudraq, her instincts and precision with a bow were second to none.",
+      "after": "And so, even among her fellow Shudraq, Taritta needed to stand out in those skills. In fact, she did.",
+      "reason": "Those skills refer to terrain/situation assessment, not second-to-none archery or instincts.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R104",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 479,
+        "body_paragraph": 237
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 479
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 479
+      },
+      "source_text": "周囲、戦意を宿したものはおおよそ百人だが、裏口から飛び出したタリッタを捕捉した敵意はそのうちの二十に満たない。",
+      "before": "While roughly a hundred hostiles were deployed in a wide ring around the inn as a whole, fewer than twenty of them had direct line of sight on the back alley she had just burst into.",
+      "after": "While roughly a hundred people around her bore a will to fight, fewer than twenty had registered Taritta bursting out the back door.",
+      "reason": "Source describes detection/hostility rather than exact direct line of sight.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R105",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 481,
+        "body_paragraph": 238
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 481
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 481
+      },
+      "source_text": "加えて、その中で素早く動けるものはもっと数が減るだろう。",
+      "before": "And among those twenty, only a handful had the reflexes to react to her sudden charge right away.",
+      "after": "And among those, even fewer would be able to move quickly.",
+      "reason": "Preserves inferred comparative speed rather than inventing a handful reacting immediately.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R106",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 483,
+        "body_paragraph": 239
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 483
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 483
+      },
+      "source_text": "ひとまず、振り向けたものから足を――、",
+      "before": "Ordinarily, to hold off a crowd without slaughtering civilians, she would start by pinning their legs to immobilize the front row—",
+      "after": "For now, she would start with the legs of those who had turned toward her—",
+      "reason": "Preserves incomplete tactical thought without inventing a civilian-sparing rationale.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R107",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 487,
+        "body_paragraph": 241
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 487
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 487
+      },
+      "source_text": "本気でやれと、飛び出す直前にアベルに忠告されたことが脳裏を過った。",
+      "before": "Flashing through her head were the parting words Abel had spoken right before she leaped out the door: *Strike to kill with everything you have.*",
+      "after": "Flashing through her head was Abel’s parting warning: Give it your all.",
+      "reason": "Synchronizes recalled warning without adding explicit killing command.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R108",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 489,
+        "body_paragraph": 242
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 489
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 489
+      },
+      "source_text": "アベルは傲慢で、顔のいい男だ。ミゼルダの好む男の条件を満たした人物で、タリッタはあまり得意な相手ではない。押しの弱い自分は流されやすく、姉やアベルのような性質の相手と対峙すると、自分の意見が何一つ言えなくなる。",
+      "before": "Abel was an arrogant, sharp-tongued man with a handsome face. While he checked every box of the type of domineering man her sister Mizelda liked, Taritta herself had a hard time dealing with people like him. Because she was naturally diffident and slow to organize her thoughts into words, whenever someone forceful like her sister or Abel barked orders at her, she always ended up getting swept along without voicing her own mind.",
+      "after": "Abel was an arrogant man with a handsome face. While he checked the boxes of the sort of man Mizelda liked, Taritta herself had trouble with people like him. Naturally diffident and easily swept along, she couldn’t voice a single opinion when faced with someone like her sister or Abel.",
+      "reason": "Removes added sharp tongue and barked orders; leaves thought-organization difficulty in its own next paragraph.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R109",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 491,
+        "body_paragraph": 243
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 491
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 491
+      },
+      "source_text": "だから、タリッタは話を聞いてくれる相手がいい。特に自分は意見をまとめるのに時間がかかるので、急かされると目が回ってしまうことも多々ある。",
+      "before": "Left to her own preferences, Taritta much preferred talking with someone gentle who waited patiently for her to find her words.",
+      "after": "Left to her own preferences, Taritta much preferred someone who listened. She took time to organize her thoughts, and being hurried often left her head spinning.",
+      "reason": "Restores effect of being hurried, not merely the preferred conversational behavior.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R110",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 493,
+        "body_paragraph": 244
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 493
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 493
+      },
+      "source_text": "そうした観点で言えば、グァラルに残してきたフロップなどとても――、",
+      "before": "Someone warm and attentive like Flop, whom they had left behind in Guaral—",
+      "after": "From that point of view, someone like Flop, whom they had left behind in Guaral, was very—",
+      "reason": "Restores interrupted evaluation and does not complete the romantic implication for the reader.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R111",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 497,
+        "body_paragraph": 246
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 497
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 497
+      },
+      "source_text": "一瞬の羞恥に顔を赤くしながら、タリッタは腹いせのように弓の弦を引き絞った。",
+      "before": "Flushing crimson at where her mind had wandered mid-ambush, Taritta channeled her embarrassment into hauling her bowstring back to her ear until the wood groaned.",
+      "after": "Flushing in a moment of embarrassment, Taritta pulled back her bowstring as if taking her feelings out on it.",
+      "reason": "No ear-level draw or groaning wood in source.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R112",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 499,
+        "body_paragraph": 247
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 499
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 499
+      },
+      "source_text": "そして刹那ののちには、弓につがえられた矢が放たれる――それも、同時に三本。タリッタの弓術、それが本領を発揮し、三本の矢がそれぞれ別の獲物を狙った。",
+      "before": "And in the next fraction of a second, she loosed—not one arrow, but three arrows nocked simultaneously. Unleashing the full mastery of her Shudraq archery, the three arrows split in midair to hunt three separate targets at once.",
+      "after": "And in the next instant, she loosed—not one arrow, but three at once. Taritta’s archery came into its own as the three arrows each sought a different target.",
+      "reason": "No physical splitting of arrows; full personal skill is not asserted as complete mastery of all Shudraq archery.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R113",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 503,
+        "body_paragraph": 249
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 503
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 503
+      },
+      "source_text": "飛び出したタリッタに向き直り、踏み出そうとした三人の男、それらの首と胸をそれぞれ射抜いて、瞬時の戦闘力を奪った。",
+      "before": "Catching the three men closest to the door right as they lunged forward to intercept her, the broadheads punched clean through their throats and chests, dropping all three in their tracks before they could take a second step.",
+      "after": "Catching three men as they turned toward her and started forward, her arrows pierced their necks and chests, instantly taking them out of the fight.",
+      "reason": "No broadhead specification, clean-through wounds or second-step timing in source.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R114",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 505,
+        "body_paragraph": 250
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 505
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 505
+      },
+      "source_text": "「狩りハ、いいでス」",
+      "before": "“Hunting… truly suits me best.”",
+      "after": "“Hunting is nice.”",
+      "reason": "Source evaluates hunting; the suitability is narrated in the following paragraph.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R115",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 507,
+        "body_paragraph": 251
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 507
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 507
+      },
+      "source_text": "誰とも話さなくていいから、タリッタには向いていた。",
+      "before": "Because on the hunt, she did not need to string complicated words together.",
+      "after": "Because on the hunt, she did not need to speak to anyone. It suited her.",
+      "reason": "Restores not needing to converse, rather than not needing complicated phrasing.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R116",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 509,
+        "body_paragraph": 252
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 509
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 509
+      },
+      "source_text": "獲物は、タリッタが話すのを望んでいない。タリッタも、獲物と気持ちを通わせることなど望まない。対話らしい対話は、放たれた矢の会敵だけ。",
+      "before": "The quarry did not ask Taritta to make speeches, and Taritta did not need to explain her heart to the quarry. The only conversation required was the flight of her arrows meeting the enemy’s charge.",
+      "after": "The quarry did not want Taritta to speak, and Taritta did not want to share her feelings with the quarry. The only conversation required was the flight of her arrows meeting the enemy.",
+      "reason": "望まない is mutual lack of desire to communicate, not an inability or need to explain.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R117",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 515,
+        "body_paragraph": 255
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 515
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 515
+      },
+      "source_text": "咆哮を上げて、射抜かれた男たちと入れ替わりに小路へ飛び込んでくる複数の影。",
+      "before": "Raising a wordless roar, half a dozen figures leaped over the fallen men to charge down the narrow alleyway at her.",
+      "after": "Raising a roar, several figures rushed into the alley, replacing the fallen men.",
+      "reason": "Removes invented number six and physical leap over fallen men.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R118",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 517,
+        "body_paragraph": 256
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 517
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 517
+      },
+      "source_text": "最初にタリッタの視界に入ったのは、見上げるほど大きな体躯をした牛人の獣人だ。その頭頂部に短く太い角を生やした男が、猛然と体躯を活かした吶喊をぶちかます。",
+      "before": "Filling Taritta’s vision at the head of the pack was a towering bullkin beastman easily twice her bulk. With a pair of thick, curved horns jutting from his skull, the bullkin lowered his head and launched a bone-crushing bull rush straight down the center of the alley.",
+      "after": "Filling Taritta’s vision first was a towering bullkin beastman she had to look up at. With short, thick horns jutting from his skull, he launched a furious charge using all his bulk.",
+      "reason": "Restores short horns instead of curved horns and removes invented twice-her-bulk measure.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R119",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 521,
+        "body_paragraph": 258
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 521
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 521
+      },
+      "source_text": "かといって、後ろや横に逃げ場はない。上へ飛んでも、足を掴まれる可能性が高い。",
+      "before": "Yet the narrow alley walls left her nowhere to dodge left or right, and if she simply jumped straight up, the men behind him would snatch her ankles out of the air.",
+      "after": "Yet there was nowhere to escape behind her or to either side, and if she jumped up, someone would likely catch her feet.",
+      "reason": "Restores the blocked backward route and source uncertainty about being caught.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R120",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 527,
+        "body_paragraph": 261
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 527
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 527
+      },
+      "source_text": "その行動が予想外だったのか、目を見開いた牛人が喉を引きつらせる。その牛人の顔面へと、タリッタはその足を伸ばし、鼻面を蹴り砕きながら足場とした。",
+      "before": "Caught completely off guard by his quarry sprinting straight into his horns, the bullkin’s eyes went wide. Right before his horns could gore her waist, Taritta whipped one long leg up and planted the sole of her boot squarely atop the bridge of the bullkin’s snout, crushing his nose flat as she used his face as a springboard.",
+      "after": "Caught off guard, the bullkin’s eyes widened and his throat tightened. Taritta stretched a leg toward his face, crushing his nose with her kick as she used it as a foothold.",
+      "reason": "No waist-goring near miss or boot/bridge placement is specified.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R121",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 533,
+        "body_paragraph": 264
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 533
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 533
+      },
+      "source_text": "くるくると回りながら、先ほどは見渡せなかった背後も含めた三百六十度の視界を確保し、建物の陰や屋根の上、都市に張り巡らされた足場、そういった位置からこちらへ攻撃を仕掛けようとする輩まで、いっぺんに捕捉する。",
+      "before": "Spinning gracefully upside down in midair, she secured an unobstructed three-hundred-and-sixty-degree view of the surrounding rooftops, alleyways, and overhead scaffolding—instantly locking onto every sniper and ambusher waiting above and behind the inn as well.",
+      "after": "Spinning in midair, she secured a full three-hundred-and-sixty-degree view, including what had been behind her. At once, she located everyone poised to attack from behind buildings, atop roofs, and on the scaffolding spread throughout the city.",
+      "reason": "Removes unsupported snipers and restores the building shadows and attackers’ intent.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R122",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 537,
+        "body_paragraph": 266
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 537
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 537
+      },
+      "source_text": "言いながら、背負った矢筒の矢をまとめて指に挟んで引き抜き、目まぐるしい速度で弓につがえ、三連射を怒涛の勢いで繰り返し、敵を削る。",
+      "before": "Even as she murmured that assessment, her fingers blurred back to the quiver on her back, snatching arrows three at a time, nocking, and loosing volley after volley in a storm of feathered death from midair.",
+      "after": "Even as she spoke, she pulled a handful of arrows from the quiver on her back, nocking them at dizzying speed and unleashing repeated bursts of three shots to whittle down the enemy.",
+      "reason": "三連射 is three-shot bursts here, distinct from the explicit simultaneous triple shot earlier.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R123",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 539,
+        "body_paragraph": 267
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 539
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 539
+      },
+      "source_text": "捕捉した敵の数と、矢玉の数が釣り合わない。仕方なしに、優先度の高い敵から削るしかないと、タリッタは長年の勘で力量の高いものから狙った。",
+      "before": "With nearly a hundred enemies closing in and only a single quiver on her back, she did not have enough arrows for everyone. Relying on her hunter’s instinct, she prioritized the fastest and deadliest figures on the rooftops first.",
+      "after": "The number of enemies she had spotted outstripped her supply of arrows. With no choice but to prioritize, she relied on years of instinct to target the most capable first.",
+      "reason": "Source prioritizes capability without assigning those targets exclusively to rooftops.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R124",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 547,
+        "body_paragraph": 271
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 547
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 547
+      },
+      "source_text": "アベルの忠告に従い、容赦のない急所攻撃、全員の胸と首、狙えるものは目や口を狙って致命傷を負わせる算段、おおよそ三十の敵へと攻撃を叩き込んだ。",
+      "before": "Following Abel’s explicit command not to hold back, she aimed strictly for instant-kill vitals—hearts, throats, and open mouths or eyes whenever a clean line presented itself—dropping nearly thirty attackers before her boots touched the cobbles again.",
+      "after": "Following Abel’s warning, she mercilessly targeted vital points, aiming for chests and necks—and eyes or mouths where she could—to inflict fatal wounds on roughly thirty enemies.",
+      "reason": "Removes invented landing deadline and converts unsupported instant-kill certainty to intended fatal wounds.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R125",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 551,
+        "body_paragraph": 273
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 551
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 551
+      },
+      "source_text": "あとは可能な限り、使った矢を回収して囮役を務めるしかないと――、",
+      "before": "Now she just needed to snatch her arrows back from the corpses lying at her feet to replenish her ammunition—",
+      "after": "Now she could only recover as many of her arrows as possible and keep serving as the decoy—",
+      "reason": "Source does not call the fallen corpses and emphasizes continuation of her role.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R126",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 555,
+        "body_paragraph": 275
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 555
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 555
+      },
+      "source_text": "射抜かれ、倒れたものから矢を取り戻そうとしたタリッタの足が止まる。",
+      "before": "Right as Taritta stepped forward to yank her arrows out of the first three men she had dropped, her boots froze on the cobbles.",
+      "after": "Right as Taritta went to retrieve her arrows from those she had shot down, her feet stopped.",
+      "reason": "No restriction to first three men or cobblestone detail.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R127",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 557,
+        "body_paragraph": 276
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 557
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 557
+      },
+      "source_text": "タリッタも、シュドラクの戦士としてこれまで数え切れないほどの獣を射抜いてきた。多少形が違えど、生き物の急所を射抜いた手応えは弓を弾いたときにわかる。",
+      "before": "As a hunter of the Shudraq, Taritta had loosed arrows into the vitals of countless beasts over her life. Even when the target was humanoid rather than four-legged, the unmistakable sensation transmitted through the bowstring when a broadhead severed a spine or pierced a heart was something her hands never misread.",
+      "after": "As a Shudraq warrior, Taritta had shot countless beasts in her life. Even when the shape was a little different, she could tell when she had struck a living creature’s vital point from the feel of the shot.",
+      "reason": "Removes invented broadhead/spinal anatomy and tactile severing mechanism.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R128",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 563,
+        "body_paragraph": 279
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 563
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 563
+      },
+      "source_text": "それなのに、呻きながら立ち上がるものたちは誰一人、命を失っていない。",
+      "before": "And yet, groaning as they pushed themselves back up off the bloodstained cobbles, not a single one of the thirty had died.",
+      "after": "And yet, groaning as they pushed themselves back up, not a single one of those she had shot had died.",
+      "reason": "Avoids treating an earlier approximate thirty as an exact count; removes added bloodstained cobbles.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R129",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 565,
+        "body_paragraph": 280
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 565
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 565
+      },
+      "source_text": "仮に死ななくとも、瀕死の状態には陥るはずだった。だが、立ち上がったものたちは瀕死どころか、戦意すら失っていない目でタリッタを睨みつけていた。",
+      "before": "Even if some freak toughness had kept them from dying instantly, having an arrow lodged through the windpipe or heart should have left them choking in their own blood on the ground. Instead, the men rising back to their feet glared at Taritta with eyes brimming with undiminished fighting spirit.",
+      "after": "Even if they hadn’t died, they should at least have been on the verge of death. Instead, the men rising back to their feet glared at Taritta with eyes brimming with undiminished fighting spirit.",
+      "reason": "Removes invented choking-on-blood consequences and arrow placement here.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R130",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 573,
+        "body_paragraph": 284
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 573
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 573
+      },
+      "source_text": "――その右目を、赤々とした炎が覆っていたのだ。",
+      "before": "—Blazing inside the socket of his right eye was a roaring, blood-red flame.",
+      "after": "—His right eye was covered in a bright red flame.",
+      "reason": "Source flame covers the eye, without locating a roar inside the socket.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R131",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 579,
+        "body_paragraph": 287
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 579
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 579
+      },
+      "source_text": "タリッタに射抜かれ、倒れたものたちは全員、右目と左目の違いはあれど、それぞれの片目に赤い炎を宿し、タリッタを見据えている。",
+      "before": "Every single one of the thirty men and women Taritta had shot down was rising to their feet with that exact same crimson flame burning inside either their right or left eye as they fixed their gazes on her.",
+      "after": "Everyone Taritta had shot down was staring at her with a red flame in one eye, though it differed from person to person whether it was the right or the left.",
+      "reason": "Preserves the full eye distribution without adding an exact thirty-person count or early gender identification.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R132",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 585,
+        "body_paragraph": 290
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 585
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 585
+      },
+      "source_text": "そして驚くべきは、それと同じ炎が牛人たちの負った傷口を焼いて、癒すこと。",
+      "before": "Most astonishing of all, however, was that the exact same crimson fire was erupting from their open wounds—cauterizing and knitting their torn flesh back together before her eyes.",
+      "after": "Most astonishing of all was that the same flames burned and healed the wounds of the bullkin and the others.",
+      "reason": "No explicit eruption from wounds or cauterizing/knitting mechanism.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R133",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 587,
+        "body_paragraph": 291
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 587
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 587
+      },
+      "source_text": "牛人の蹴り砕かれた鼻も、射抜かれたものたちの矢傷も、根こそぎに。",
+      "before": "Both the bullkin’s crushed snout and the gaping arrow holes through the throats and chests of the fallen were burned clean away in seconds, leaving unbroken skin behind.",
+      "after": "Both the bullkin’s crushed nose and the others’ arrow wounds were healed completely.",
+      "reason": "No seconds duration or unbroken-skin detail.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R134",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 591,
+        "body_paragraph": 293
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 591
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 591
+      },
+      "source_text": "その光景と、先のアベルの忠告が重なり、タリッタは吐息と共にそうこぼした。",
+      "before": "Connecting this surreal nightmare to Abel’s cryptic warning at the door, Taritta let out a quiet, rueful breath.",
+      "after": "Connecting that sight with Abel’s earlier warning, Taritta let out those words on a breath.",
+      "reason": "No nightmare evaluation or ruefulness is specified beyond the spoken complaint and sigh.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R135",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 593,
+        "body_paragraph": 294
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 593
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 593
+      },
+      "source_text": "確実かはわからないが、アベルは少なからずこの事態を予想していたのだろう。ならば、もっとわかりやすく言葉を尽くしてもらいたかったものだ。",
+      "before": "She couldn’t be certain, but Abel had probably suspected that the townspeople of Chaosflame possessed this undying regeneration. If he knew that much, spelling it out in plain words beforehand really wouldn’t have killed him!",
+      "after": "She couldn’t be certain, but Abel had probably anticipated this to some extent. If so, she wished he had taken the time to explain more clearly.",
+      "reason": "No established undying regeneration knowledge; restores uncertain partial anticipation.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R136",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 595,
+        "body_paragraph": 295
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 595
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 595
+      },
+      "source_text": "などと、話をどんどん進める相手は得意ではないと、そう思ったばかりの頭で都合のいいことを望んでしまう。",
+      "before": "Even in the middle of a battlefield, she couldn’t help wishing people would explain things a little more patiently.",
+      "after": "Convenient of her to wish for that, just after thinking how poorly she handled people who hurried conversations along.",
+      "reason": "Restores the self-directed irony linking back to her conversational difficulty.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R137",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 601,
+        "body_paragraph": 298
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 601
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 601
+      },
+      "source_text": "故に、自分の役割に集中するという点では、これはうまくいっていると言っていい。",
+      "before": "And in terms of keeping every eye in the district glued to her while Abel and the children slipped out the side, these undying townspeople getting back up to swarm her actually worked in her favor.",
+      "after": "And in terms of concentrating on her own role, she could say things were going well.",
+      "reason": "Removes invented route out the side and a claimed causal advantage of their resurrection.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R138",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 607,
+        "body_paragraph": 301
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 607
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 607
+      },
+      "source_text": "射抜かれたものたちが、自分の体から抜け落ちた矢を次々と折っていく。回収するはずの矢玉の当てが外れ、タリッタは得意の弓術を封じられた状態だ。",
+      "before": "As the healing flames pushed the arrowheads out of their chests and throats, the risen townspeople grabbed the fallen arrows and snapped the wooden shafts in two one after another. With her plan of recovering her spent arrows cut off, Taritta’s signature archery was effectively sealed for the rest of the fight.",
+      "after": "Those she had shot grabbed the arrows that fell from their bodies and snapped them one after another. With her plan of recovering her spent arrows cut off, Taritta’s signature archery was effectively sealed.",
+      "reason": "Removes invented flame-expulsion mechanism and categorical rest-of-fight time limit.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R139",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 613,
+        "body_paragraph": 304
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 613
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 613
+      },
+      "source_text": "そう言いながら、タリッタは身を低くして、着せられた礼服の内に仕込んだ短剣と、放つ矢を失った弓を一緒に構える。",
+      "before": "Dropping her stance low, Taritta drew the hunting dagger concealed beneath her butler’s tailcoat in one hand while gripping the heavy wooden stave of her bow as a melee staff in the other.",
+      "after": "Dropping her stance low, Taritta readied both the dagger hidden beneath the formal clothes she had been dressed in and her bow, now without arrows to loose.",
+      "reason": "Source specifies formal clothes without a butler-tailcoat style or melee-staff description.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R140",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 621,
+        "body_paragraph": 307
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 621
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 621
+      },
+      "source_text": "傷口を燃やし、その瞳を燃やした人々の姿に、走りながらスバルは声を震わせる。",
+      "before": "Stealing a look back from the mouth of a side alley at the crowd of townspeople with crimson flames blazing in their eyes and wounds, Subaru’s voice trembled as he ran.",
+      "after": "Subaru’s voice trembled as he ran, watching the people whose wounds and eyes were aflame.",
+      "reason": "No specified side-alley mouth or backward glance.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R141",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 625,
+        "body_paragraph": 309
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 625
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 625
+      },
+      "source_text": "正直、奥手で大人しい性格のタリッタは、シュドラクの中でどの程度の力量にあるのか、スバルはかなり彼女を見くびっていたと言っていい。",
+      "before": "In all honesty, because Taritta was always so soft-spoken, hesitant, and easily flustered in conversation, part of Subaru had subconsciously underestimated her combat prowess compared to her fiery sister.",
+      "after": "In all honesty, because Taritta was shy and quiet, Subaru had considerably underestimated her strength among the Shudraq.",
+      "reason": "Restores comparison with Shudraq generally, rather than her fiery sister specifically.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R142",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 631,
+        "body_paragraph": 312
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 631
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 631
+      },
+      "source_text": "あの正確な狙いと速射、圧倒的多数を相手に繰り広げる大立ち回りを見るに、もしかしたらミゼルダに匹敵するか、あるいは彼女より腕が立つようにも思えて。",
+      "before": "Yet watching her loose triple-arrow curving volleys while flipping upside down off a charging minotaur’s face to drop thirty people in ten seconds flat made Subaru wonder if she might actually surpass even Mizelda in pure combat technique!",
+      "after": "Yet watching that accurate aim, rapid fire, and magnificent display against overwhelming numbers made Subaru wonder whether she might match even Mizelda—or surpass her.",
+      "reason": "Removes invented ten-second timing and recounted minotaur-face choreography.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R143",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 633,
+        "body_paragraph": 313
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 633
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 633
+      },
+      "source_text": "「それでも……っ」",
+      "before": "“And even against skill like that… hk!”",
+      "after": "“Even so… hk!”",
+      "reason": "Preserves incomplete thought instead of supplying its conclusion in dialogue.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R144",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 635,
+        "body_paragraph": 314
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 635
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 635
+      },
+      "source_text": "技量の高さが窺えるタリッタを以てしても、あの刺客たちの異質さは拭えない。",
+      "before": "Even after taking fatal head and heart shots from Taritta’s godlike archery, the ambushers had gotten right back up without a single fatality.",
+      "after": "Even Taritta’s evident skill couldn’t dispel the strangeness of those attackers.",
+      "reason": "Restores evaluation rather than replacing it with a recap of wounds and universal survival.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R145",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 637,
+        "body_paragraph": 315
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 637
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 637
+      },
+      "source_text": "そもそも、彼らはその見た目も奇妙だ。なにせ、全員が鎧も着ていなければ、武器らしい武器も持っていない。武装していないのだ。",
+      "before": "Worse still, looking closely at the hundred people swarming the alley behind them, none of them were wearing armor or carrying military-grade weapons.",
+      "after": "For a start, their appearance was strange. None wore armor or carried anything that could really be called a weapon. They were unarmed.",
+      "reason": "Source says weaponless, not merely lacking military-grade weapons.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R146",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 639,
+        "body_paragraph": 316
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 639
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 639
+      },
+      "source_text": "その外見は見るからに、昨日からこのカオスフレームですれ違った大勢と同じ――この魔都で暮らす、一見目を引く風体をしているだけの市民に他ならない。",
+      "before": "Every single one of them was dressed in ordinary everyday clothes—the exact same diverse townsfolk of Chaosflame whom Subaru’s group had passed on the streets yesterday!",
+      "after": "Their appearance was just like the many people Subaru’s group had passed since yesterday in Chaos Flame—citizens of this Demon City whose striking looks were all that stood out about them.",
+      "reason": "Restores the qualifying unusual appearances instead of describing only ordinary clothes.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R147",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 641,
+        "body_paragraph": 317
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 641
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 641
+      },
+      "source_text": "そんな市民たちが、スバルたちを取り囲んだ挙句、タリッタの超絶技巧による矢の攻撃を受けて、致命傷を浴びながらも平然と立ち上がっていく。",
+      "before": "Ordinary citizens of the Demon City had surrounded their inn on cue, taken lethal arrows through the throat and chest without dying, and were now charging back into the fray with glowing red flames burning in one eye.",
+      "after": "Those same citizens had surrounded Subaru’s group and, even after receiving fatal wounds from Taritta’s masterful arrows, were calmly getting to their feet.",
+      "reason": "Removes added on-cue coordination and relocates flaming-eye detail to its actual source paragraph.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R148",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 643,
+        "body_paragraph": 318
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 643
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 643
+      },
+      "source_text": "遠目に見た限り、刺客たちには女性や子どもも含まれていて、集められた屈強な戦士たちでないことに、タリッタも動揺しているのではないか。",
+      "before": "In the distance, Subaru had even glimpsed ordinary women and young teenagers mixed into the crowd—a sight that must have been jarring for the kindhearted Taritta to fight against too.",
+      "after": "From what Subaru could see at a distance, women and children were mixed in among the attackers. Perhaps the fact that they weren’t an assembly of hardened warriors was troubling Taritta too.",
+      "reason": "Restores children rather than specifically teenagers and keeps speculation about Taritta’s reaction.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R149",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 651,
+        "body_paragraph": 322
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 651
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 651
+      },
+      "source_text": "「やはり、都市全体に『魂婚術』を張り巡らせているか」",
+      "before": "“Just as I suspected, she has spread the Soul Marriage technique—*konkon-jutsu*—across the entire city.”",
+      "after": "“Just as I suspected, she has spread the *Soul Marriage Art*—konkon-jutsu—across the entire city.”",
+      "reason": "Applies frozen 魂婚術 terminology and source italics without adding romanized Japanese to exposition. Recheck: Preserves the existing phonetic carrier so Al’s Kon-kon echo and the title remain motivated; applies frozen Art terminology and brackets.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R150",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 653,
+        "body_paragraph": 323
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 653
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 653
+      },
+      "source_text": "「コンコン……？　おいおい、アベルちゃんよ、なんなんだそりゃ」",
+      "before": "“*Kon-kon*…? Whoa, whoa, Abel-chan, what the heck is that supposed to mean?”",
+      "after": "“Kon-kon…? Whoa, whoa, Abel-chan, what the heck is that supposed to mean?”",
+      "reason": "Retains the source’s sound-based echo and removes unsupported italic conceptual styling of Al’s phonetic question.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R151",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 655,
+        "body_paragraph": 324
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 655
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 655
+      },
+      "source_text": "「タリッタと向き合い、引かぬもの共のカラクリだ」",
+      "before": "“It is the mechanism behind those people standing back up against Taritta’s arrows.”",
+      "after": "“It is the mechanism behind those people facing Taritta without backing down.”",
+      "reason": "引かぬ is not backing down, not specifically standing back up after arrows.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R152",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 657,
+        "body_paragraph": 325
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 657
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 657
+      },
+      "source_text": "どたどたと走るアル、その質問にアベルが答えになり切らない答えを返す。",
+      "before": "As Al pounded down the cobbles on his short legs, Abel answered his question with an unfamiliar term.",
+      "after": "As Al pounded along, Abel gave his question an answer that didn’t quite answer it.",
+      "reason": "Restores explicit inadequacy of the answer rather than merely noting an unfamiliar term.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R153",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 659,
+        "body_paragraph": 326
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 659
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 659
+      },
+      "source_text": "その内容はうまく頭に入ってこないが、はっきりとわかったことが一つ。――アベルには、あの燃える瞳と刺客たちの関係に心当たりがあるということだ。",
+      "before": "While the name of the technique meant nothing to Subaru, one thing was crystal clear: Abel knew the exact secret behind those burning crimson eyes and undying townspeople!",
+      "after": "The words wouldn’t quite sink in for Subaru, but one thing was clear: Abel had some idea of the connection between those burning eyes and the attackers.",
+      "reason": "Restores limited 心当たり rather than exact secret knowledge of undying people.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R154",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 663,
+        "body_paragraph": 328
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 663
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 663
+      },
+      "source_text": "「――。古き文献に語られる、失伝したはずの秘術の一つだ。『魂婚術』と呼ばれ、己の魂の一部を他者に分け与えることで、そのものの価値を上積みする」",
+      "before": "“——. It is an ancient secret art recorded in the old chronicles, long thought to have been lost to history. Known as the Soul Marriage technique, by dividing a portion of one’s own soul and bestowing it upon others, the caster elevates the vessel and worth of those bound to them.”",
+      "after": "“—. It is one of the secret arts recorded in ancient texts, thought to have been lost. Known as the *Soul Marriage Art*, it adds to another’s worth by bestowing a portion of one’s own soul upon them.”",
+      "reason": "Removes added vessel concept; preserves source uncertainty and frozen name.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R155",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 665,
+        "body_paragraph": 329
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 665
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 665
+      },
+      "source_text": "「わっかんねぇ！　それ、どういうことだよ！」",
+      "before": "“That still doesn’t explain how they’re surviving arrows through the heart! Put it in plain language!”",
+      "after": "“I don’t get it! What does that mean?!”",
+      "reason": "Source protests incomprehension without specifically asking about arrows through hearts.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R156",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 667,
+        "body_paragraph": 330
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 667
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 667
+      },
+      "source_text": "「有体に言えば、『魂婚術』で結ばれた魂同士は力の一部を共有する。そしてこの都市において、『魂婚術』の使い手は一人――」",
+      "before": "“Put plainly, souls bound together through Soul Marriage share a portion of their power with one another. And within this Demon City, there is only one practitioner of the Soul Marriage technique—”",
+      "after": "“Put plainly, souls bound together through the *Soul Marriage Art* share a portion of their power. And within this city, there is only one practitioner of the *Soul Marriage Art*—”",
+      "reason": "Uses source-bracketed full art name at both sites, rather than bare Soul Marriage at first.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R157",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 669,
+        "body_paragraph": 331
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 669
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 669
+      },
+      "source_text": "スバルとアルに左右から急かされ、アベルが可能な限り噛み砕いた回答をする。",
+      "before": "Hounded from both sides by the sprinting Subaru and Al, Abel spelled out the bottom line as concisely as he could.",
+      "after": "Hounded from both sides by Subaru and Al, Abel explained as plainly as he could.",
+      "reason": "噛み砕く concerns comprehensibility, not concision or a bottom-line summary.",
+      "resolution": "corrected_in_candidate"
+    },
+    {
+      "id": "Q045-R158",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch045_jp.md",
+        "line": 675,
+        "body_paragraph": 334
+      },
+      "input_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/draft.md",
+        "line": 675
+      },
+      "output_location": {
+        "path": "translations/work/Q20261114-arc07_ch045-repair/repair-stage1.md",
+        "line": 675
+      },
+      "source_text": "「――この魔都を構成する全てのものが、ヨルナ・ミシグレの力を共有しているということだ。故にこの都市は、軍勢を差し向けようと容易くは落ちぬ地であるのよ」",
+      "before": "“—Every single citizen who makes up this Demon City shares directly in the power of Yorna Mishigure herself. And that is the true reason why, even if the Empire marches an entire army against Chaosflame, this city does not easily fall.”",
+      "after": "“—Everything that makes up this Demon City shares in the power of Yorna Mishigure. That is why this city cannot easily be taken, even by an army sent against it.”",
+      "reason": "全てのもの is all things, not merely citizens; no specified Empire subject or directness claim.",
+      "resolution": "corrected_in_candidate"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "repair_scope": "Subtractive/local changes preserve the chapter’s existing structure and sound English. No scene or chapter was rebuilt. Repairs remove unsupported tactical, physical, temporal and emotional details; restore source uncertainty, speaker/agency, omitted reasoning, terminology and repetitions. 176 source body paragraphs remain byte-identical. The existing konkon-jutsu phonetic carrier is retained at L651 to motivate Al’s Kon-kon echo and the chapter title, with the frozen Soul Marriage Art rendering.",
+  "checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch045-repair --normalize",
+      "selected_candidate": "reviewed.md",
+      "result": {
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_changed_candidate_bytes": false,
+      "scope": "Stage1 copied temporarily to reviewed.md, checked, normalized bytes synchronized back, temporary file removed."
+    },
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch045-repair --normalize",
+      "selected_candidate": "reviewed.md",
+      "result": {
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "normalization_changed_candidate_bytes": false,
+      "scope": "Repeated after source-supported correction of proper collective-title styling at L285; normalized bytes synchronized to final candidate and temporary reviewed.md removed."
+    }
+  ],
+  "verification": {
+    "input_sha256_before_repairs": "c884ef845567309e8a78a611f534f76dc77ea75b4f58b96aae052aff7a850aa7",
+    "input_sha256_after_repairs": "c884ef845567309e8a78a611f534f76dc77ea75b4f58b96aae052aff7a850aa7",
+    "input_byte_identical": true,
+    "source_and_references_match_frozen_run": true,
+    "read_profiles_match_frozen_run": true,
+    "temporary_reviewed_removed": true,
+    "candidate_lines": 675,
+    "candidate_body_paragraphs": 334,
+    "actual_changed_line_numbers": [
+      7,
+      15,
+      17,
+      21,
+      41,
+      43,
+      49,
+      55,
+      59,
+      81,
+      83,
+      85,
+      93,
+      97,
+      103,
+      105,
+      117,
+      127,
+      129,
+      131,
+      135,
+      143,
+      145,
+      147,
+      151,
+      153,
+      167,
+      171,
+      173,
+      175,
+      191,
+      193,
+      195,
+      205,
+      209,
+      211,
+      217,
+      221,
+      227,
+      231,
+      235,
+      237,
+      239,
+      245,
+      247,
+      255,
+      259,
+      263,
+      269,
+      271,
+      275,
+      277,
+      279,
+      285,
+      287,
+      291,
+      293,
+      297,
+      301,
+      303,
+      305,
+      309,
+      311,
+      313,
+      317,
+      319,
+      321,
+      323,
+      327,
+      329,
+      331,
+      333,
+      335,
+      337,
+      339,
+      343,
+      347,
+      349,
+      353,
+      355,
+      359,
+      369,
+      371,
+      377,
+      379,
+      381,
+      385,
+      391,
+      397,
+      399,
+      401,
+      411,
+      417,
+      425,
+      429,
+      431,
+      435,
+      447,
+      453,
+      455,
+      459,
+      471,
+      473,
+      479,
+      481,
+      483,
+      487,
+      489,
+      491,
+      493,
+      497,
+      499,
+      503,
+      505,
+      507,
+      509,
+      515,
+      517,
+      521,
+      527,
+      533,
+      537,
+      539,
+      547,
+      551,
+      555,
+      557,
+      563,
+      565,
+      573,
+      579,
+      585,
+      587,
+      591,
+      593,
+      595,
+      601,
+      607,
+      613,
+      621,
+      625,
+      631,
+      633,
+      635,
+      637,
+      639,
+      641,
+      643,
+      651,
+      653,
+      655,
+      657,
+      659,
+      663,
+      665,
+      667,
+      669,
+      675
+    ],
+    "only_assigned_source_compared": true,
+    "targeted_reference_lookups": [],
+    "acceptance_performed": false,
+    "commits_performed": false
+  },
+  "limitations": [
+    "This is the repairer’s source comparison; the independent fresh review of this exact candidate remains for a separate worker.",
+    "The mechanical command measures its stated checks and explicitly does not measure semantic accuracy.",
+    "Observed runtime model, effort and other telemetry were unavailable; configuration is reported from the assignment.",
+    "The writer profile was not read; its frozen hash is copied from run.json and is labeled as such."
+  ]
+}

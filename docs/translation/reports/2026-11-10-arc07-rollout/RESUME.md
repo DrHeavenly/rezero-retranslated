@@ -4,13 +4,17 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**101 of 116 main identities improved (87.1%); 15 remain.** Six fresh production translations and 95 saved repairs. Latest completed sources **040/041** have separate fresh complete-source reviews, settled proposals, exact-byte passing mechanical checks and original backups. Repairer findings: 46/89; further independent-review corrections: 4/2. Zero unresolved material issues.
+**Stopped after the user-authorized chapter 045: 104 of 116 main identities improved (89.7%); 12 remain.** Six fresh production translations and 98 saved repairs. All main identities through 045 are improved. No active workers. Remain stopped until explicit user resume; the earlier 70% target remains superseded.
 
-User explicitly resumed after a session-usage warning, then extended the authorized scope **through main chapter 045**. Next wave is 043/044/045; 042 already has an accepted fresh translation. Stop after 045, expected 104/116 improved. Do not dispatch later sources. Extras and dialogue maps remain excluded.
+Latest completed wave: **043/044/045**, fresh repair runs `Q20261114-arc07_ch0NN-repair`. Repairer findings: **130/99/158**; further separate independent-review corrections: **5/11/1**. Every reviewer completed English-first and full-Japanese comparison and found repair sufficient. Zero unresolved material issues, exact-byte passing mechanics and original backups for all three. Q043-VP001 extends the source-marked Wicked Elder scope and records paired Wicked Kid wording; the reviewed candidate already matched adopted choices. No frozen packet or reviewed candidate changed during reconciliation. No other wave proposals.
 
-The earlier 043 repairer was interrupted by the two-chapter stop request before any candidate or completion report. Its prepared baseline, frozen files and honest coordinator-interruption-note.json are preserved under translations/work/Q20261113-arc07_ch043-repair and archived evidence/. Start a fresh repair run/worker from the unchanged baseline, not a purported completed partial repair.
+The original November 13 run for 043 was interrupted before any candidate or completion report when the user requested a stop. Its metadata and honest interruption note remain preserved. A separate fresh November 14 run/worker started from the unchanged saved baseline and completed repair/review; the interrupted run is superseded, not accepted.
 
-Q040-P001/Q040-VP001 settled the source-scoped Wicked Elder epithet and repeated wicked root, matching the existing shared imperial record. Reviewed bytes already matched adopted decisions; no frozen packet or candidate changed during reconciliation. All 116 immutable raw hashes, 101 completed final/backup hashes, mechanics/publication predicates, and 15 remaining baseline hashes verified. Full actual reports and acceptance evidence are archived under evidence/; generated working prose stays local under translations/work/.
+This session applied **025–041 and 043–045: 20 saved repairs**, each separately reviewed, reconciled and applied with an original backup. 042 already had an accepted fresh translation. Prior latest sources 040/041 had 46/89 repairer findings and 4/2 further independent-review corrections. No new tool code or method trials.
+
+All **116** immutable Japanese hashes, **104** current final/backup hashes, completed final mechanics/publication predicates, and **12** remaining baseline final hashes were verified after acceptance. Saved repairs retain existing publication exceptions without invented original writer provenance. Actual completion reports, dispatch provenance, reference decisions, checks and acceptance evidence are archived under evidence/; generated working prose remains local under translations/work/.
+
+Remaining main identities: **046, 047, 048, 049, 050, 051, 052, 053, 054, 054B, 055, 055B**. Next on explicit resume: **046/047/048**. Extras and dialogue maps remain excluded. User manages allowance and gives session warnings; do not redeem resets automatically.
 
 ## Historical session notes
 
@@ -83,3 +87,5 @@ Wave 037/038/039 (November 13 resume): 037: 36 repairer findings, 2 further inde
 Stopping checkpoint (November 13): 040 saved repair accepted after 46 repairer and 4 independent-review findings; 041 completed repair saved pending fresh review after session-usage warning; 043 interrupted before candidate/report. Stop at 100/116 until explicit resume. No active workers.
 
 November 14 resume: 041 completed fresh independent review with two corrections and no proposals/unresolved issues; accepted exact bytes with original backup. Total 101/116. User extended scope through chapter 045; next 043/044/045.
+
+November 14 stopping wave 043/044/045: 130/99/158 repairer findings; 5/11/1 further independent-review findings. All source-local proposals settled, exact reviewed bytes accepted with original backups. Stopped at requested chapter 045, 104/116 improved, 12 remaining. No active workers. The earlier interrupted 043 run has no candidate/completion and is superseded by the completed November 14 run.

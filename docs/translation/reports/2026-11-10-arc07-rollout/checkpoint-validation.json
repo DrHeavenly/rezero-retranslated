@@ -1,16 +1,16 @@
 {
-  "checked_utc": "2026-11-14T06:01:36.925132+00:00",
+  "checked_utc": "2026-11-14T06:20:59.126963+00:00",
   "all_116_raw_source_hashes_unchanged": true,
   "current_completed_finals_match_recorded_hashes": true,
   "production_acceptance_predicates_pass": true,
   "saved_repairs_match_existing_publication_exceptions": true,
   "all_completed_backups_match_baseline_hashes": true,
   "all_completed_final_mechanical_checks_pass": true,
-  "completed_count": 101,
+  "completed_count": 104,
   "production_accepted_fresh_sources": 6,
-  "saved_source_repairs": 95,
-  "unique_sources_improved": 101,
-  "remaining_main_identities": 15,
+  "saved_source_repairs": 98,
+  "unique_sources_improved": 104,
+  "remaining_main_identities": 12,
   "active_workers": 0,
   "remaining_finals_match_initial_hashes": true,
   "current_runs": {
@@ -114,7 +114,10 @@
     "arc07_ch038": "translations/work/Q20261113-arc07_ch038-repair",
     "arc07_ch039": "translations/work/Q20261113-arc07_ch039-repair",
     "arc07_ch040": "translations/work/Q20261113-arc07_ch040-repair",
-    "arc07_ch041": "translations/work/Q20261113-arc07_ch041-repair"
+    "arc07_ch041": "translations/work/Q20261113-arc07_ch041-repair",
+    "arc07_ch043": "translations/work/Q20261114-arc07_ch043-repair",
+    "arc07_ch044": "translations/work/Q20261114-arc07_ch044-repair",
+    "arc07_ch045": "translations/work/Q20261114-arc07_ch045-repair"
   },
   "telemetry": {
     "tokens": null

@@ -274,3 +274,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 040 (settled 2026-11-13)
 
 - **悪辣翁 → the Wicked Elder** — Olbart’s explicit epithet in ch. 40 (Q040-P001 / Q040-VP001), matching the existing shared imperial-name record. Preserve the repeated **wicked** root with **悪辣** and **悪辣百般** at L385/L391; do not introduce the epithet where the assigned source withholds it. No external canonical English naming is claimed.
+
+## Quality rollout: ch 043 (settled 2026-11-14)
+
+- **悪辣翁 → the Wicked Elder** also applies to the source-marked epithet in ch. 43, extending the settled ch. 40 scope. Olbart’s offered paired nickname **悪辣坊 → Wicked Kid** preserves the same **wicked** root (Q043-VP001); retain that root in nearby **悪辣** references. Preserve the source’s offering/refusal and do not introduce either title where omitted. These are source-compatible project forms, not externally canonical English titles.

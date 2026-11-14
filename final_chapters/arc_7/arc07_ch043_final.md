@@ -4,9 +4,9 @@
 
 “————”
 
-Olbart Dunkelken, the culprit behind the “infantilization” that had struck Subaru and his companions.
+Olbart Dunkelken, the culprit behind the *infantilization* that had struck Subaru and his companions.
 
-In response to Subaru’s party seeking negotiations to make him undo the infantilization, the condition Olbart had presented was a bizarre one that left every listener baffled, thoroughly fitting for an old man—no, an eccentric old monster—who had toyed with them body and soul up to this point.
+In response to Subaru’s party seeking negotiations to make him undo the *infantilization*, the condition Olbart had presented was a bizarre one that left every listener baffled, thoroughly fitting for an old man—no, an eccentric old monster—who had toyed with them body and soul up to this point.
 
 After all—
 
@@ -14,15 +14,15 @@ After all—
 
 Having been bracing himself in terror for whatever impossible demand the old man was about to spring on them, Subaru haltingly repeated the words he had just been told.
 
-At the tone of Subaru’s voice, Olbart, holding both hands open, furrowed his bushy brows in puzzlement,
+At the tone of Subaru’s voice, Olbart, his hands now free, furrowed his bushy brows in puzzlement,
 
 “What’s with that question mark on the end? Don’t tell me you’re gonna claim you don’t even know what a game of tag is?”
 
 “Of course I know what the word means. It’s just not a word that has any business popping up in a situation like this.”
 
-No matter how you dressed it up, “tag” was nothing more than a children’s playground game.
+No matter how you dressed it up, *tag* was nothing more than a children’s playground game.
 
-It was hard to imagine the word carrying any hidden double meaning. Though when it came to a game of tag played back in a *shinobi* village, there was every possibility that some lethal house rules were baked into it.
+It was hard to imagine the word carrying any hidden double meaning. Though when it came to a game of tag played back in a *shinobi* village, there was every possibility that some unique house rules were baked into it.
 
 For instance—
 
@@ -30,9 +30,9 @@ For instance—
 
 “Ka-ka-kakka! Course not, don’t be silly! If a bloodthirsty game like that caught on back home, our *shinobi* clan would get wiped out in the blink of an eye! And by my own two hands as chief, no less! Wouldn’t that be super bad news?”
 
-Olbart laughed off Subaru’s concern, yet judging from his slaughter in the previous loop and everything he had said so far, Subaru was convinced the old man would not hesitate to stain his hands with the blood of his own kin if he felt like it.
+Olbart laughed off Subaru’s concern, yet judging from his atrocities and everything he had said so far, Subaru was convinced the old man would not hesitate to stain his hands with the blood of his own kin if necessary.
 
-Frankly, even if Subaru learned that the *shinobi* village had already been wiped out by Olbart himself, it would hardly come as a shock.
+Frankly, even if Subaru learned that the *shinobi* village had already been wiped out, it would hardly come as a shock.
 
 “—This game of tag you speak of: how does it work?”
 
@@ -50,7 +50,7 @@ Opening his mouth wide enough to unhinge his jaw, Olbart cackled without a shred
 
 Indeed, Abel’s point was spot-on, and Olbart’s setup was thoroughly wicked. Regardless of who won or lost this game of tag, Olbart intended to get his hands on the information he wanted.
 
-Whether he got it through a fair trade at the end of the game or by torturing them half to death afterward—letting them compete for how they would spill the beans was the entire point of this “game of tag.”
+Whether he got it through negotiations or through torture—letting them choose how they would spill the beans was the entire point of this *game of tag*.
 
 “So, as for the rules of the game, there’s really nothing special to it, y’know. One side runs away, and the other side tries to catch ’em… Oh, and having me be the one running away works out way better for me. Chasing a big group of folks around town is way too hard on an old geezer’s stamina, see.”
 
@@ -74,17 +74,17 @@ And when it came to raw physical ability, even all of them combined did not come
 
 As Olbart swept his gaze across the faces in the room and shrugged his shoulders, Taritta ground her back teeth.
 
-Just as the old monster pointed out, Taritta’s bow remained drawn and aimed straight at Olbart’s chest. Yet Olbart himself ignored the arrow with complete nonchalance, even using it as a lever to taunt her.
+Just as the old monster pointed out, Taritta’s bow remained drawn and aimed straight at Olbart. Yet Olbart himself ignored it with complete nonchalance, even using it as a lever to taunt her.
 
 Subaru could feel Taritta’s frustration and mortification in his bones. Right now, however, their top priority had to be—
 
 “What do you mean by loosening the win condition?”
 
-“Talking about how we play the game, see. Instead of making you actually catch hold of me, how ’bout we say you win just by *finding* me? Though if we go with that rule, we’ll make it a best of three—no, three rounds total.”
+“Talking about how we play the game, see. Instead of making you actually catch hold of me, how ’bout we say you win just by finding me? Though if we go with that rule, we’ll make it three rounds.”
 
 “Three rounds…”
 
-“I hide three times. And you folks find me all three times. Fail to find me three times before time’s up, and you lose. Though if we do it that way, it’s less a ‘game of tag’ and more a ‘game of finding’… Sounds kinda clunky on the tongue, don’t it?”
+“I hide three times. And you folks find me all three times. Fail to do that, and you lose. Though if we do it that way, it’s less a ‘game of tag’ and more a ‘game of finding’… Sounds kinda clunky on the tongue, don’t it?”
 
 Tilting his head, Olbart frowned at the phrasing.
 
@@ -118,7 +118,7 @@ Catching Al’s objection without missing a beat, Olbart shrugged his shoulders.
 
 “————”
 
-“Truth be told, I’m dying to hear what you folks have to say. Still, if I let myself get fed a pack of cheap lies and end up having His Excellency doubt my loyalty over nothing, my retirement fund goes right out the window, right? To make sure that doesn’t happen, I racked this sluggish old brain of mine to come up with a fair test for you.”
+“Truth be told, I’m dying to hear what you folks have to say. Still, if I let myself get fed a pack of cheap lies and only end up having my loyalty to His Excellency questioned, my retirement fund goes right out the window, right? To make sure that doesn’t happen, I racked this sluggish old brain of mine to come up with a proposal like this.”
 
 Wagging both raised index fingers back and forth, Olbart answered Al in an easygoing drawl.
 
@@ -126,11 +126,11 @@ Needless to say, that explanation hardly wiped away Al’s suspicion. Even so, o
 
 Subaru certainly was not naive enough to buy that speech as Olbart’s unvarnished heart of hearts, either.
 
-Yet they lacked both the time and the leverage to strip away the veteran *shinobi*’s layers of bluffing.
+Yet they lacked both the time and the material to uncover what the veteran *shinobi* was thinking.
 
 Even as they stood here arguing, the noon deadline appointed by Yorna was ticking closer second by second.
 
-Faced with the rigged two-way choice Olbart had laid before them—where neither option was anything to celebrate—there was zero chance of conjuring some magical third option out of thin air.
+Faced with the constrained two-way choice Olbart had laid before them—where neither option could be called ideal—the chance of finding a way to turn things around from here was almost zero.
 
 Or rather, just maneuvering the old monster into offering this non-lethal game at all was already the best result they could possibly have wrung out of this deadly encounter.
 
@@ -142,7 +142,7 @@ Or rather, just maneuvering the old monster into offering this non-lethal game a
 
 “——. Ka-ka-kakka.”
 
-Having arrived at the exact same conclusion as Subaru, Abel fixed his gaze on Olbart and moved to lock down the terms.
+Having apparently reached the same conclusion ahead of Subaru, Abel fixed his gaze on Olbart and moved the discussion forward.
 
 Demanding crystal-clear rules for the game meant two things went without saying: that they were accepting the contest, and which of the two games they were choosing.
 
@@ -156,21 +156,21 @@ And then—
 
 —Following that declaration, three main rules were hammered out between the two sides.
 
-First was an ironclad pledge that neither side would inflict physical harm upon the other during the game.
+First was an ironclad pledge that *neither side would inflict physical harm upon the other* during the game.
 
-Given that Olbart could slaughter their entire party in the blink of an eye if he felt like it, what held him back from doing so right now was the fake Emperor’s ceasefire order and wariness of Yorna—plus the carrot of the Yang Sword’s secret.
+Given that Olbart could slaughter their entire party with ease if he felt like it, what held him back from doing so right now was the fake Emperor’s order and wariness of Yorna.
 
-Even so, since Subaru knew firsthand how easily the old man would cross that line if provoked, locking in a mutual non-aggression rule was mandatory.
+Even so, since he would break that prohibition depending on the circumstances, locking in this promise was mandatory.
 
-Second was restricting all hiding spots strictly within the city walls of Chaosflame.
+Second was restricting *all hiding spots to within the city*.
 
-If Olbart’s claim of giving them a fair shot at winning meant anything, bounding the playing field was essential. Naturally, even restricted to the city proper, Chaosflame was a massive metropolis.
+If Olbart’s claim of giving them a fair shot at winning meant anything, bounding the playing field was essential. Naturally, even restricted to the city proper, Chaos Flame was a massive metropolis.
 
 To compensate for that size, however, a supplementary condition Subaru wrung out of the old man would do the heavy lifting.
 
-And third was defining the exact condition for counting a “find.”
+And third was clarifying the *victory conditions*.
 
-Since they had chosen hide-and-seek specifically because it gave them better odds than tag, leaving any loophole where finding him still required physically tackling him would defeat the entire purpose.
+Since they had chosen *hide-and-seek* specifically because it gave them better odds, nobody could fault them for pursuing every chance of victory.
 
 Therefore—
 
@@ -186,13 +186,13 @@ It was a thoroughly unforgiving worldview, quintessential to an Empire that wors
 
 Claiming that neither good luck nor bad luck existed, and that every outcome in life was solely the result of one’s own strength or lack thereof. For anyone who needed a place to catch their breath when life beat them down, an ideology like that was suffocating beyond belief.
 
-During his truant days back in Japan, for instance, a kid like Subaru would not have lasted a single day in this Empire.
+During his days of not attending school back in Japan, for instance, Subaru would have had nowhere to turn in this Empire.
 
 “Besides, since there’s three of you who got shrunk down by my trick, having you find me three times to turn all three of you back matches up nice and neat, don’t it? For an excuse I just made up on the spot, that actually sounds pretty reasonable!”
 
 “In that case, each time we find you once, will you undo your technique on one of the three?”
 
-“Whoa, look at you trying to take a mile when I give an inch! Scratch that excuse I just made up, then—all three at the end or nothing!”
+“Whoa, look at you trying to take advantage! Scratch that excuse I just made up, then!”
 
 Waving both hands vigorously in front of his face, Olbart shot down Abel’s attempt to lock in partial payouts.
 
@@ -202,7 +202,7 @@ Which meant—
 
 “Alrighty then, let’s get this show on the road, shall we?”
 
-“Olbart-san, one last tiny confirmation… Hiding somewhere physically impossible for us to reach is against the rules, right? If you burrow fifty feet underground or sit atop a spire with no stairs, we can’t exactly call that a fair game.”
+“Olbart-san, one last tiny confirmation… Hiding somewhere physically impossible for us to reach is against the rules. If you hide somewhere inaccessible, there’s nothing we can do.”
 
 “Man, you really are a nitpicky little squirt, ain’tcha. —Well, I totally would’ve done that if you hadn’t brought it up, mind you!”
 
@@ -210,11 +210,11 @@ Which meant—
 
 “Just so we’re clear, when I said I’m not dead set on winning at all costs, I meant every word of it, y’know? Still, don’t go forgetting what this game is: it’s a litmus test to measure what you folks are made of.”
 
-In other words, how thorough they were in plugging loopholes before the game even started was part of the test itself.
+In other words, they were being judged on their resourcefulness, vigilance, and quick thinking too.
 
-For all his folksy, easygoing demeanor, Olbart’s standards for judging worth were razor-sharp and pitiless. If he decided they were dull-witted amateurs not worth his time, he would exploit any gap in the rules without mercy.
+For all his easygoing, unhurried demeanor, Olbart could be ruthless in dismissing people. If he decided they were not worth his attention, he would strike at their weak points without mercy.
 
-Had Subaru not explicitly banned unreachable hiding spots just now, the old man really would have failed them on the spot for not thinking of it.
+Had Subaru not brought it up just now, the old man probably really would have hidden somewhere inaccessible.
 
 Although—
 
@@ -228,7 +228,7 @@ Feeling a fresh chill at how sharp the old monster was, Subaru exchanged a glanc
 
 “And if I win, you folks get to wait ten years to grow back up the natural way! Well, unless His Excellency and that fox girl change their minds about the truce first, in which case I’ll come pry your secrets out of you the old-fashioned *shinobi* way.”
 
-At the old monster’s cheerful reminder that defeat meant either a decade stuck as children or *shinobi* torture, Subaru swallowed a cold lump in his throat and fixed Olbart squarely in his dark eyes.
+With that hint at interrogation methods handed down in the *shinobi* village—methods akin to torture—the old monster sent a chill through Subaru, who kept Olbart reflected in his own dark eyes.
 
 And right before the old man could bolt for his first hiding spot, Subaru called in the key condition he had negotiated.
 
@@ -236,13 +236,13 @@ And right before the old man could bolt for his first hiding spot, Subaru called
 
 In a genuine battle of stealth against a master *shinobi*, asking the hider to tell you where he was going to hide would have been laughed out of the room.
 
-Yet Olbart did not laugh. Because giving them a riddle-like hint at the start of each round was the exact handicap Subaru had gotten Olbart to agree to so that a city-wide game of hide-and-seek could actually be finished before noon.
+Yet Olbart did not laugh. This was the very condition Subaru had gotten him to agree to for the sake of victory in their game of *hide-and-seek*.
 
-Now that Subaru and the others had been infantilized, what Olbart wanted to test through this game was not their raw leg speed or combat power, but the sharpness of their wits and lateral thinking.
+Now that Subaru and the others had undergone *infantilization*, what Olbart wanted to assess was not their combat power or physical abilities, but the sharpness of their wits and imagination mentioned earlier.
 
 Put simply, it boiled down to the old man’s baseline rule: *I don’t make deals with idiots.*
 
-“For round one, let’s start with a little warm-up… I’ll hide somewhere right near this inn—‘behind the eyelids,’ let’s say.”
+“For round one, let’s start with a little warm-up… I’ll hide somewhere right near this inn—*behind the eyelids*, let’s say.”
 
 “—‘Behind… the eyelids.’”
 
@@ -252,13 +252,13 @@ Giving a casual wave of his hand, Olbart turned his back on Subaru and the other
 
 “————”
 
-Not a single person in the room failed to feel the temptation to lunge at Olbart’s back right here and settle both the game and their infantilization in one blow.
+Surely not a single person in the room failed to wish they could lunge at Olbart right here and settle both the game and their *infantilization* in one blow.
 
 Yet not a single one of them acted on that reckless impulse. And holding back was the only right answer.
 
 “Ka-ka-kakka.”
 
-Right before pulling the door shut behind him, Olbart let out a low, raspy chuckle, as if he had read every ounce of their hesitation through his shoulder blades.
+Right before the door closed, Olbart let out a low chuckle. Had he sensed the reason for their hesitation?
 
 Right down to that parting laugh, every move the old man made lived up to the name “the Wicked Elder.”
 
@@ -270,15 +270,15 @@ Once the door clicked shut behind Olbart, leaving only allies inside the room ag
 
 Inside the room now that the enemy had departed, Abel instructed Taritta to stand down.
 
-As Taritta slowly lowered her bow, bitter mortification was written all over her face. And small wonder. Throughout the entire encounter, she had kept an arrow trained on Olbart’s heart from point-blank range, and the old man had treated her as though she were invisible.
+As Taritta lowered her bow, bitter mortification was written all over her face. And small wonder. Even with her bow trained on him, Olbart had remained utterly unruffled.
 
-For a warrior of the Shudraq—and the woman newly entrusted with succeeding her sister as Chieftain—having an enemy brush off her drawn bow like a child’s toy was an unbearable humiliation.
+For a warrior of the Shudraq—no, for Taritta, already entrusted with becoming their next Chieftain—the old monster’s attitude was tantamount to making a mockery of the Shudraq’s strength.
 
 She felt she had allowed Olbart to look down upon the People of Shudraq as a whole.
 
 And all because her own strength fell short.
 
-When Taritta had asked to come along to the Demon City in the first place, it had been to find the confidence she needed to carry the mantle of Chieftain.
+When Taritta had come along to the Demon City in the first place, it had been to find the push she needed to resolve to take over as Chieftain.
 
 —At this rate, far from building her confidence, this trip was only crushing it further.
 
@@ -296,17 +296,17 @@ Then again, after getting toyed with from start to finish by Olbart, anyone woul
 
 “You mean a chance for us to get turned back to normal, right, Subaru-chin?”
 
-Sitting cross-legged on the floor, Medium was holding down the squirming Louis in her lap. Now that their body sizes were not all that different, Medium was keeping Louis pinned not through raw muscle, but through practiced grappling leverage.
+Sitting cross-legged on the floor, Medium was holding down the squirming Louis. Now that their body sizes were not all that different, Medium was keeping Louis in place through technique rather than raw muscle.
 
-No doubt another skill she had honed back at that orphanage where she grew up.
+Probably another skill she had honed back at that orphanage where she grew up.
 
 Meeting Medium’s clear blue eyes as she wrangled Louis, Subaru nodded with a “Yeah.”
 
-“If we’d soured his mood back there and he walked out for good, the three of us would be stuck in these shrunken bodies indefinitely… Both for our future life plans and for surviving this war, we can’t accept staying ten years old. Getting turned back is an absolute must.”
+“If we’d soured his mood back there, our bodies would’ve stayed shrunk… Both for our future life plans and for what we do next, we can’t accept that. Getting turned back is an absolute must.”
 
 “…Which is why jumping him all at once while he was in the room was an option too, y’know.”
 
-“Don’t even joke about that. The only reason all of us are still breathing right now is that Olbart-san decided to play by that fake Emperor’s ceasefire order. If we’d made him get serious in here, he would’ve slaughtered us before we could blink.”
+“Don’t be ridiculous. The only reason we didn’t die is that Olbart-san intended to follow that Emperor’s order. If he’d gotten serious, we couldn’t have done a thing.”
 
 “——. You say that like you just watched it happen with your own two eyes, bro.”
 
@@ -314,7 +314,7 @@ Looking away from Subaru, Al muttered that remark in a tone heavy with skepticis
 
 What Al called “sounding like you watched it happen” was, of course, the result of Subaru literally cheating across timelines, so Al’s observation was dead-on. Subaru really had watched it happen with his own two eyes.
 
-Even the massacre Al thought sounded impossible had played out in cold blood just twenty minutes ago.
+Even the events Al thought impossible could happen, however much he might not want to admit it.
 
 Even so—
 
@@ -322,11 +322,11 @@ Even so—
 
 Keeping his gaze averted, Al did not argue the point any further.
 
-Having crossed blades with Olbart up in the keep yesterday, Al knew better than anyone else in the room just how terrifying the old man was. Deep down, he surely knew how slim their odds would have been if Olbart had gone for the throat.
+Having seen a glimpse of Olbart’s power up in the keep yesterday, Al surely understood how slim their odds would be if the old monster, who presumably had not been serious then, showed his true strength.
 
-Which was why Al himself had held back from swinging at Olbart’s back as the old man walked out the door.
+Which was probably why Al himself had held back from swinging at Olbart’s back as the old man walked out the door.
 
-“Either way, we’re racing the clock here. If we’re going up to the castle to meet Yorna at noon, I’m gonna need time to put my Natsumi makeup and wig back on afterward too. Setting aside thirty minutes for prep leaves us… barely two hours to find him three times.”
+“Either way, we’re racing the clock here. If we’re going to meet Yorna, I’m gonna need time to put my makeup on too. I’d like thirty minutes for all the prep, so that leaves us… a little over two hours.”
 
 “So you really do still need to dress up as a woman even like this…”
 
@@ -340,7 +340,7 @@ Or wait—
 
 “Don’t tell me you’re actually in shock learning that Olbart-san has been plotting to assassinate you this whole time?”
 
-“Fool. That that fellow harbored ambitions disproportionate to his station has been known to me from the start. Even so, I had not anticipated that his prize was the Emperor’s own head. I had dismissed such an act as offering him nothing to gain, never imagining that all he sought was a final thrill before death and infamy in the history books.”
+“Fool. That that fellow harbored ambitions disproportionate to his station has been known to me from the start. Even so, I had not anticipated that his prize was the Emperor’s own head. I had dismissed such an act as offering him nothing to gain, never imagining that all he sought was one final sense of accomplishment and infamy after his death.”
 
 Abel gave a slight shrug of his slender shoulders, as if declaring such a mindset utterly beyond comprehension.
 
@@ -348,15 +348,15 @@ Even after being betrayed, driven from his throne, and backed into the ultimate 
 
 To a ruler whose supreme imperative was surviving to retake his crown, throwing away one’s own life just to leave a notorious stain on history must have looked like sheer lunacy.
 
-On that specific point, complicated as his feelings were, Subaru felt the exact same way. Dying just to be talked about after you were gone held zero appeal for him.
+On that specific point, complicated as his feelings were, Subaru felt the exact same way. Being praised after he died held no appeal for him.
 
-If Subaru ever died for good, what he wanted most was for the people he loved to forget all about him and live happily.
+After he died, Subaru wanted the people he loved who remained behind to forget about him.
 
-Rather than leaving them behind to grieve and suffer over his death, he would much rather have every memory of him vanish the instant his heart stopped beating.
+Rather than leaving them to grieve and suffer over his death, he felt it would be fine if everything became a memory the instant he died and they forgot him.
 
 Though naturally, he had zero intention of sharing that personal philosophy with Abel.
 
-“…Still, for a master *shinobi*, Olbart-san actually has a pretty massive blind spot, huh. Harboring an ambition to kill the Emperor for years, and yet he didn’t notice who you were sitting right across the room from him.”
+“…Still, Olbart-san actually has a pretty massive blind spot, huh. Harboring an ambition like that, and yet he didn’t notice who you were sitting right across the room from him.”
 
 To brush past his own dark thoughts, Subaru steered the conversation toward that observation instead.
 
@@ -376,7 +376,7 @@ Heaving a deep, long-suffering sigh, Abel explained,
 
 “This mask possesses an enchantment that distorts the perception of onlookers—concealing the true identity of whoever wears it.”
 
-“Wha—hk?! Wait, you mean a recognition-blocking enchantment—just like Emilia-tan’s cloak?! Hold on, didn’t you pick that mask up back at the Shudraq settlement…?”
+“Wha—?! Wait, you mean *recognition interference*?! But wasn’t that mask originally at the Shudraq settlement…?”
 
 “Y-Yes, that is right. According to our clan’s lore, long ago when an Emperor of Vollachia first forged a pact of friendship with the Shudraq, he used that mask to visit our forest without his identity being discovered…”
 
@@ -390,23 +390,23 @@ Having that bombshell dropped on him out of nowhere left Subaru’s jaw hanging 
 
 “Your idiocy truly knows no bounds. Whenever a person conceals his face, a commensurate reason accompanies the act. Or did you imagine I had come to this Demon City on a sightseeing holiday?”
 
-“Even without roasting me like that, would it have killed you to explain what the mask does in one sentence when you put it on yesterday?!”
+“Even without roasting me like that, you could’ve explained it in one sentence from the start…!”
 
-True, Subaru had been at fault for writing the mask off as just another one of Abel’s weird quirks without asking, yet Abel assuming everyone would magically deduce it was an ancient imperial artifact without a word of explanation was every bit as bad.
+True, Subaru had been at fault for writing the mask off as just another one of Abel’s weird quirks without asking, yet Abel assuming everyone would understand without a word of explanation was every bit as bad.
 
-Thanks to that communication gap, in the previous loop Subaru had thrown away their lives revealing Abel’s face under a completely false assumption!
+Thanks to that, Subaru had endured needless embarrassment and needless worry.
 
 Wait—at the same time, knowing how the mask worked finally explained why Olbart had called Abel “masked youngster” without recognizing his voice or mannerisms!
 
 All that cold sweat Subaru had sweated worrying that Abel’s haughty speech would blow his cover through the mask had been completely unnecessary so long as the mask stayed on!
 
-“Hey, hey, Al-chin, Al-chin! Abel-chin says he’s got a special reason for hiding his face—does that mean you’ve got a cool secret reason for hiding yours too?!”
+“Hey, hey, Al-chin, Al-chin! Abel-chin says there’s a reason for hiding your face—does that mean you’ve got a reason for hiding yours too?”
 
-“In my case, like I told you earlier, it’s just a personal complex about the scars on my face… Wait, never mind my face! The hide-and-seek clock is already ticking! We’ve gotta get moving right now!”
+“In my case, it’s a personal complex about the scars on my face… Wait, never mind my face! The hide-and-seek game’s already started! We’ve gotta get moving!”
 
 Pointing a hand toward the window, Al gestured out toward the sprawling streets of the Demon City.
 
-Counted among the largest cities in the entire Vollachian Empire, Chaosflame covered an area easily five times the size of the fortified city of Guaral.
+Counted among the largest cities in the Vollachian Empire, Chaos Flame covered an area that Subaru reckoned might be roughly five times the size or more of the fortified city of Guaral.
 
 Tracking down the chieftain of the *shinobi* hiding somewhere inside a city that size was a tall order by any measure.
 
@@ -418,15 +418,15 @@ Especially with barely two hours on the clock, a search party of six people, and
 
 For round one, at least, Subaru had a very specific hunch he wanted to test right out of the gate.
 
-Olbart had called this first round a “warm-up”—and unintentionally, that gave Subaru the exact opening he needed to test the old man’s psychology right back.
+This was a preliminary test for their game of *hide-and-seek*—unintentionally, Subaru had the same aim as Olbart. He had an idea worth trying once to gauge how the old monster thought.
 
 Right beside Subaru, Abel folded his arms and nodded with an “Of course.”
 
-“There are several measures to take. Though naturally, my aim differs from what that jester is thinking.”
+“There are several measures to take. Though I expect my aim differs from what that jester is thinking.”
 
 “Demoting me from military advisor straight back to jester just because I didn’t know about your magic mask is way too petty, man. …Not that I’m attached to being your military advisor or anything.”
 
-Still smarting from having his ancient artifact mistaken for a weird fashion statement, Abel’s icy reply made Subaru curl his lip and grumble under his breath.
+Perhaps Abel had really taken offense at his *oni mask* disguise being treated as a weird quirk. His icy reply left Subaru with nothing to do but curl his lip and grumble.
 
 Either way, every second they spent standing in the sitting room was burning through their two-hour window.
 
@@ -436,9 +436,9 @@ Either way, every second they spent standing in the sitting room was burning thr
 
 “I’m talking relatively compared to right now!”
 
-Shoving aside Al’s self-deprecating reality check about their average Japanese proportions, the party quickly strapped on the bare minimum of gear they could carry.
+Shoving aside Al’s quip that they had both been short-legged, the party quickly strapped on the bare minimum of gear they could carry.
 
-Al slung his heavy broadsword across his back scabbard and all, while Medium strapped just one of her twin machetes behind her waist. Subaru hooked his whip to his belt as well, though inside this ten-year-old body he had zero confidence he could crack it properly.
+Al slung his broadsword across his back scabbard and all, while Medium strapped just one of her twin machetes behind her waist. Subaru brought his whip along as well, though he honestly had no confidence he could use it.
 
 Rounding out the group were the two intact adults, Abel and Taritta, plus—
 
@@ -450,7 +450,7 @@ Rounding out the group were the two intact adults, Abel and Taritta, plus—
 
 Since leaving Louis behind unsupervised was out of the question, Medium pumped a small fist in answer to Louis’s cheer.
 
-In all honesty, bringing Louis along carried a high risk of her slowing them down. Thankfully, since the rules forbade Olbart from changing his hiding spot mid-round once he settled in, even if he heard the noisy Louis coming from a block away, he was not allowed to relocate to dodge them—or so Subaru had to hope.
+In all honesty, bringing Louis along carried a high risk of her slowing them down. Thankfully, since Olbart was forbidden to change his hiding spot, Subaru wanted to believe that even if he detected the noisy Louis approaching, he probably wouldn’t move away from them.
 
 “Wait, what if Gramps sneaks around from spot to spot behind our backs and then claims he was sitting in the final spot the whole time?”
 
@@ -462,7 +462,7 @@ In all honesty, bringing Louis along carried a high risk of her slowing them dow
 
 To Al’s lingering skepticism, Abel stated the core truth of the test without hesitation.
 
-And on that point, Subaru agreed completely. While trusting Olbart’s good nature was out of the question, given what the old man was actually after, Olbart *wanted* Subaru’s party to prove they were the real deal holding genuine information about the Yang Sword.
+And on that point, Subaru agreed completely. While taking Olbart’s own words on trust was difficult, given that the old man was after the Emperor’s life, it would suit him better if Subaru’s party’s aims and the information they held were both genuine and credible.
 
 In short, Olbart wanted to be impressed enough by their wits to feel justified in hearing them out.
 
@@ -472,21 +472,21 @@ Which brought up one nagging question—
 
 “Regrettably for you, we do not have the leisure for me to deliver a lengthy lecture on the history of the Emperors of Vollachia. Leaving your shallow tricks aside, the measure I intend to set in motion cannot be executed from inside this inn room.”
 
-“Tch, fine, keep your secrets for now.”
+“Tch, fine, I get it.”
 
-Clicking his tongue at Abel’s refusal to elaborate until they were outside, Subaru let the question drop for the moment.
+Clicking his tongue at a deflection that made it clear Abel had no intention of explaining, Subaru let the question drop for the moment.
 
-Even so, going by how Olbart had reacted earlier, there was clearly some supernatural defense mechanism called the Yang Sword protecting the Emperor of Vollachia that even the Third of the Nine Divine Generals had been unable to bypass on his own.
+Even so, if that conversation with Olbart was true, Abel—the Emperor of Vollachia—seemed to possess some kind of protection, and while it remained in place, he could not be harmed.
 
 “Come to think of it…”
 
-Looking back over every loop since arriving in Vollachia, Subaru realized he had never once witnessed Abel’s dead body with his own two eyes.
+Looking back over every loop since arriving in Vollachia, Subaru realized he had never once witnessed Abel lose his life.
 
-Even though Subaru had been thrown into one lethal crisis after another and died multiple times since arriving in the Empire, he had never once stayed alive long enough to see Abel killed in front of him. —Situationally, of course, there were loops where Abel had almost certainly died right after Subaru did.
+Even though Subaru had been thrown into one lethal crisis after another since arriving in the Empire, and had actually died and experienced *Return by Death*, he had never once been present for Abel’s death. —Situationally, of course, there had been times when he thought Abel must have died.
 
-Just ten minutes ago when Olbart had slaughtered the room, or back when Todd had burned the entire Buddheim Jungle and the Shudraq settlement to ash, Abel could hardly have survived on his own after Subaru died.
+When Olbart had revealed his true nature in the previous loop, for instance, or when Todd had burned Buddheim Forest along with the Shudraq settlement, the captive Abel should not have survived.
 
-Still, because Subaru had never personally seen how Abel fought when cornered, he wanted to be sure of one thing:
+Still, that was only what the circumstances suggested; Subaru had never directly confirmed Abel’s death. —Which was why he wanted to be sure of one thing:
 
 “Those ‘flames of the Yang Sword’ you mentioned—do you still have them protecting you right now?”
 
@@ -494,7 +494,7 @@ Still, because Subaru had never personally seen how Abel fought when cornered, h
 
 “…There’s zero benefit in me doing that.”
 
-Grimacing at Abel’s dry barb, Subaru dropped the subject for good and turned to face the room.
+Grimacing at Abel’s dry barb, Subaru gave up pressing for an answer this time.
 
 Looking around at the faces of his companions now that everyone was ready to step out—
 
@@ -504,7 +504,7 @@ Looking around at the faces of his companions now that everyone was ready to ste
 
 “Pay it no heed, Taritta. It is meaningless drivel not worth listening to.”
 
-Since it really was just a pep-talk joke to lighten the mood, Subaru settled for wrinkling his nose at Abel in silent protest.
+Since it really was no more than a joke, Abel was right, but Subaru settled for furrowing his brow in silent protest.
 
 Then, taking a deep breath, Subaru shouted “Anyway!” in a voice deliberately louder than necessary,
 
@@ -516,73 +516,73 @@ Then, taking a deep breath, Subaru shouted “Anyway!” in a voice deliberately
 
 “…Sure are full of pep, my little bros and sis.”
 
-Dressed in ill-fitting clothes with the sleeves and pant legs rolled up in thick cuffs, Subaru led the charge toward the front door. Behind him, Medium and Louis pumped their small fists in the air while Al let out a bemused sigh.
+Subaru was full of enthusiasm, his makeshift clothes leaving him looking decidedly awkward. Behind him, Medium and Louis pumped their small fists in the air while Al let out a sigh.
 
-Bringing up the rear were Taritta, her eyes taut with responsibility as their sole intact guard, and Abel, walking out empty-handed behind his *oni mask* with his usual imperial arrogance.
+Meanwhile, Taritta, now their greatest fighting strength, had tension and anxiety in her eyes. Abel’s expression remained hidden behind his *oni mask*, and his empty hands showed his usual arrogance.
 
-Filing out into the hallway together, the entire party stepped outside the suite to begin searching for Olbart’s first hiding spot.
+With that lineup, the entire party stepped out of the room together.
 
-And right after pulling the front door of their room shut with a loud, echoing bang and taking one heavy stomp down the corridor—
+Their first task was to locate Olbart’s first hiding spot. Full of enthusiasm, Subaru pulled the door shut with a loud bang and took a forceful step forward—
 
 “—And now we turn right around.”
 
 “Heh?”
 
-Pivoting on the heel of the foot he had just stomped down, Subaru spun a hundred and eighty degrees in place. Watching Subaru whirl right back toward the door they had exited half a second ago, Al let out a bewildered squeak.
+Pushing off the floor with the foot he had just stepped forward on, Subaru spun a hundred and eighty degrees. Watching him whirl right back toward the door they had just exited, Al let out a bewildered squeak.
 
 Without missing a beat, Subaru grabbed the doorknob and flung the door of their suite wide open again.
 
-Pointing his small finger straight into the center of the room they had just vacated—
+Pointing into the room they had just vacated—
 
-“—Found you, Olbart-san!”
+“—Fooound you, Olbart-san!”
 
-“Ka-ka-kakka! Whoa, whoa, figuring a trick like that out in half a second shows a mighty twisted personality on you, kiddo! Getting caught red-handed before I even finished pouring my tea has got this old man blushing beet red—talk about embarrassing!”
+“Ka-ka-kakka! Whoa, whoa, figuring a trick like that out right away shows a mighty twisted personality on you, kiddo! Getting seen through right off the bat has got this old man blushing beet red—talk about embarrassing!”
 
-Having slipped right back into their room the exact instant Subaru’s party walked out the door, Olbart stood by the table with the teapot in hand, roaring with delighted laughter as Subaru notched their first win.
+Having slipped right back into their room as Subaru’s party walked out, Olbart roared with delighted laughter at Subaru’s first declaration, the boy’s finger pointing straight at him.
 
 ***
 
 “Are you serious, bro…?!”
 
-Staring into the sitting room where Olbart had been about to pour himself a fresh cup of tea, Al’s jaw dropped.
+Staring into the sitting room where Olbart had been about to replace his cold tea, Al’s jaw dropped.
 
 Right behind him, Medium and Louis chimed in with an “Ah, it’s Grandpa!” and an “Aah!”, while Taritta peered over their heads with her eyes wide as saucers.
 
 Last to look back inside the doorway, Abel narrowed his eyes behind the *oni mask*,
 
-“I see—‘behind the eyelids,’ indeed.”
+“I see—*behind the eyelids*, indeed.”
 
 Looking down at the boyish profile of Subaru beside him, Abel murmured in quiet recognition.
 
 “Did you know from the very start that he would hide inside this room?”
 
-“Between the phrasing ‘behind the eyelids’—meaning the closest blind spot right under your nose—and him saying it was near this inn, our own room was my number-one suspect from the start. Whenever the type of person who loves riddles sets up a game like this, they *always* pull the ‘hiding at the starting line’ trick at least once.”
+“Between the phrasing *behind the eyelids* and him saying it was near this inn, this room was my number-one suspect from the start. The type of person who sets up a game like this always tries this trick at least once.”
 
 What had flashed through Subaru’s mind the instant he heard the hint was a fond memory from a lifetime ago—the very first time he had met Beatrice back at the old Roswaal Mansion.
 
-Using her Door Crossing magic to create an endless looping hallway, Beatrice had tried to leave Subaru wandering through the mansion forever. Unfortunately for her, Subaru had seen straight through the trick on his first pass and realized that the room he had just stepped out of was the goal itself.
+Using magic to create a looping hallway, Beatrice had tried to leave Subaru walking through the same space forever. Unfortunately for her, Subaru had seen straight through the trick at a glance and quickly realized that the starting point was the goal itself.
 
 Looking back now, he kinda wished he had humored the adorable Beatrice’s prank a little longer—except today’s opponent was not a cute spirit girl, but a spiteful old monster who deserved zero mercy.
 
-And so, twisting his ten-year-old face into the most insufferably smug grin he could muster, Subaru gloated for all he was worth.
+And so, twisting his young face into the most insufferably smug grin he could muster, Subaru gloated for all he was worth.
 
 “Honestly, I read you like an open book, ‘Wicked Elder.’”
 
-“Whoa, whoa, kick an old man while he’s down, why don’tcha! If the youngsters back in my village ever saw me get busted that fast, I’d never hear the end of it! Tell you what, kiddo: how ’bout you take over the family title and call yourself ‘the Wicked Kid’ from now on?”
+“Whoa, whoa, kick an old man while he’s down, why don’tcha! I could never let the youngsters back in my village see this disgrace! How ’bout you call yourself ‘the Wicked Kid’ from now on?”
 
 “I’ll politely pass on that title, thanks. Besides, I haven’t done anything wicked enough to earn a name like that.”
 
-“Now *that’s* false modesty if I ever heard it! —Seeing as you deliberately shouted ‘Let’s head out!’ at the top of your lungs just to bait me into slipping through the window behind your backs! Mighty fine acting job there, kiddo!”
+“Now that’s false modesty if I ever heard it! —Seeing as you deliberately shouted for everybody to head out at the top of your lungs just so I’d hear! Mighty fine acting job there, kiddo!”
 
-As Olbart arched a bushy white brow and wagged a knowing finger at him, Subaru scratched his cheek.
+As Olbart arched a brow and fixed him with a sharp look, Subaru scratched his cheek.
 
-Well, against a master *shinobi*, laying the bait on that thick was bound to be noticed once the trap sprung. Even if Olbart had realized mid-slip that Subaru was baiting him, however, the rules of the game forbade the old man from changing his pre-selected hiding spot once the round began.
+Well, laying it on that thick was bound to give away his intent. Even if Olbart had seen through Subaru’s plan, however, the old man could not have changed his hiding spot.
 
 Because locking in the hiding spot and giving a matching hint beforehand was the core structure of their contest.
 
 “That wraps up round one in record time, buuut you are counting that as one official find, right? You’re not gonna get sore and call a mulligan just because I turned down the ‘Wicked Kid’ title, are you?”
 
-Having the old man claim the first round didn’t count because it ended in ten seconds would be a disaster.
+Having the old man claim the first round didn’t count because the result was anticlimactic would be a disaster.
 
 At Subaru’s pointed confirmation, however, Olbart closed one eye with an “Of course it counts!”
 
@@ -592,21 +592,21 @@ At Subaru’s pointed confirmation, however, Olbart closed one eye with an “Of
 
 “Yeah, couldn’t ask for a better start.”
 
-As Medium jumped up and down cheering beside him, Subaru rubbed his chest in genuine relief.
+As Medium cheered in delight beside him, Subaru rubbed his chest in relief.
 
-They had cleared Olbart’s opening riddle—because at bottom, this game of “hide-and-seek” was really a battle of wits disguised as a playground game.
+They had cleared Olbart’s opening riddle—because this was a kind of test in the guise of *hide-and-seek*. They were being made to solve test questions, one might say.
 
-A three-question entrance exam to prove to Olbart that they were worth dealing with as equals.
+They were being tested to see whether they would meet Olbart’s standards.
 
-“And clearing that first question was all thanks to Beako…”
+“And all of that was thanks to Beako’s…”
 
-Right as Subaru started to thank Beatrice inside his head and tried to picture her adorable face—
+About to finish saying that he owed it to her, Subaru tried to picture the adorable girl in his mind.
 
-—for a fraction of a second, the image inside his mind flickered white and blurred.
+But for a moment, his thoughts went white and stopped.
 
 “————”
 
-A faint, nameless static—like a tiny splinter catching under a fingernail—scratched at the back of his mind.
+A faint sense that something was off, a tiny snag, left his mind feeling as raw as a hangnail.
 
 Before Subaru could pause to examine what that strange mental hiccup had been, however—
 
@@ -616,13 +616,13 @@ Before Subaru could pause to examine what that strange mental hiccup had been, h
 
 “Hmm… For my next hiding spot, let’s see now…”
 
-Clasping his hands behind the small of his back, Olbart tilted his head and whole torso sideways in thought. After mulling it over for barely three seconds, the old monster curled his lips into a wide grin,
+Clasping his hands behind the small of his back, Olbart tilted his head and torso sideways in thought. He did not ponder for long before curling his lips into a wide grin,
 
-“—Let’s call the next spot ‘an abyss with a fine view’!”
+“—Let’s call the next spot *an abyss with a fine view*!”
 
-“An abyss…”
+“With a fine view…”
 
-“…with a fine view?”
+“An abyss?”
 
 Taritta and Al repeated the two halves of the phrase, chewing over the contradictory hint for round two.
 
@@ -630,7 +630,7 @@ Having dropped that riddle in their laps, Olbart had no intention of giving them
 
 “You blew past my expectations in round one, kiddo, buuut the real game starts from here on out!”
 
-Flashing a toothy white grin, the old man kicked lightly off the floorboards and flipped backward through the air like a feather. Flinging the sitting room window wide open mid-bound, Olbart perched effortlessly atop the narrow wooden sill.
+Flashing a toothy white grin, the old man leaped lightly backward. Flinging the sitting room window wide open, Olbart casually set a foot on the sill.
 
 And right before the wide eyes of Subaru and his companions, he leaped straight out into the bustling city below.
 
@@ -640,7 +640,7 @@ And right before the wide eyes of Subaru and his companions, he leaped straight 
 
 Rushing to the open window and leaning out to scan the street and rooftops below, Al clutched his cloth-wrapped head and cursed.
 
-Once Olbart committed to vanishing into the cityscape, tracking him by sight was flatly impossible. Watching that blinding speed firsthand drove home once again just how right they had been to pick hide-and-seek over a footrace.
+Once Olbart committed to fleeing, catching him would be difficult indeed. His overwhelming speed drove home once again just how right they had been to pick hide-and-seek over a game of tag.
 
 In any case—
 
@@ -656,15 +656,15 @@ For the second hiding spot’s hint—*an abyss with a fine view*—in all hones
 
 “Sorry to let you down, guys, but nothing’s clicking right off the bat this time. Back there I didn’t read his mind; I just recognized a classic trope.”
 
-“Aw, gotcha~, sorry for putting you on the spot! Leaving all the thinking to you isn’t fair anyway! Let’s all put our heads together and figure it out!”
+“Aw, gotcha~, sorry! I shouldn’t leave it all to you! Let’s put our heads together!”
 
-“Yes, quite right. Although working through riddles is not my strong suit either, I will do my best to think alongside you.”
+“Yes, quite right. I am not good at using my head either, but I will think about it.”
 
 When Subaru bowed his head apologetically, Medium and Taritta answered with warm encouragement.
 
-Hiding at the starting line in round one had been a classic trope Subaru could snipe without knowing the city’s geography.
+The first hiding spot being the starting point had fulfilled a familiar convention.
 
-And because testing that hunch had taken all of ten seconds without costing them any travel time, it had been a zero-risk gamble. From round two onward, however—
+It was also easy to try because even if he had been wrong, they would have lost almost no time. From here onward, however—
 
 “From here on out, we’re in a straight-up race against the clock across an unfamiliar city.”
 
@@ -672,9 +672,9 @@ And because testing that hunch had taken all of ten seconds without costing them
 
 “What do you mean, ‘figures as much’…? Even if you didn’t have high hopes for me, saying it that bluntly still stings, man.”
 
-Right as the real game of hide-and-seek began, his own hometown buddy slashed him across the back.
+Right as the real game of *hide-and-seek* began, an ally slashed him across the back.
 
-While Subaru was the first to admit he was no genius detective, a little tact between friends wouldn’t have hurt. Even among close buddies, basic courtesy applied.
+While Subaru accepted that assessment as fair, he still wished Al would dress his words up a little. Even close friends had a dress code, after all.
 
 Instead of laughing, however, Al waved a hand vaguely with an “Aaah, nah, that’s not what I meant,”
 
@@ -682,63 +682,63 @@ Instead of laughing, however, Al waved a hand vaguely with an “Aaah, nah, that
 
 “Hm? I don’t follow you at all, man. Are you saying hanging around you lowers my IQ by osmosis or something? How does that mechanic even work?”
 
-“That’s not quite it either, buuut it’s kinda hard to explain… Wait, why *did* I think that just now?”
+“That’s not quite it either, buuut it’s kinda hard to explain… right?”
 
-“Don’t ask me to agree when you don’t even know what you’re saying yourself!”
+“How am I supposed to agree? I don’t even know what you mean.”
 
-Strangely enough, halfway through his own sentence, Al tilted his head as though he had lost the thread of what he meant to say too.
+Strangely enough, Al himself did not sound certain as he said it.
 
 Leaving the puzzled Al aside, standing around puzzling over his weird remark wouldn’t get them any closer to finding Olbart. Cracking the riddle of *an abyss with a fine view* had to come first.
 
-“Since ‘behind the eyelids’ turned out to be a metaphor for this room right under our noses, ‘an abyss with a fine view’ has gotta be a figurative way of describing some landmark in the city…”
+“Since *behind the eyelids* turned out to be a metaphor for this room right under our noses, *an abyss with a fine view* has gotta be a figurative way of describing some landmark in the city…”
 
 “If it boasts ‘a fine view,’ would that not point to a high vantage point?”
 
 “Wait, doesn’t ‘abyss’ mean a super deep hole, though? If it’s a hole, shouldn’t it be down in the ground instead of up high?”
 
-Or perhaps there was a specific spot in Chaosflame known to locals by that exact oxymoron.
+Or perhaps there was a spot in Chaos Flame that could be described that way.
 
 Either way, staring at the four walls of their inn room would never give them enough information about the city to solve it. They needed to get out onto the streets and gather information on foot.
 
 “…Can’t seem to get my gears turning smoothly today. Come to think of it, Abel-chan, what about that move of yours you mentioned earlier?”
 
-“As I told you before, it is not something that can be set in motion inside these four walls. We require a place where as many people gather as possible… and specifically, an establishment frequented by travelers and outsiders from beyond the city.”
+“As I told you before, it is not something that can be set in motion inside these four walls. We require a place where as many people gather as possible… particularly somewhere outsiders come and go.”
 
 “A hangout for out-of-towners, huh? Wonder where a spot like that would be in this crazy town…”
 
-As Al tilted his head over Abel’s requirement, Subaru mulled it over.
+Al tilted his head over where to put Abel’s plan into action.
 
-While Abel still refused to spell out what he intended to do once they got there, knowing how the man operated, he wouldn’t show his hand until they arrived on site anyway. Frustrating as his secrecy was, right now their goals aligned: a busy gathering spot for travelers was also the best place to ask around about landmarks matching Olbart’s riddle.
+They did not know why Abel wanted somewhere outsiders came and went, but he probably would not explain even if asked until it was time to act. It was not quite helping the enemy, but it did make him difficult to work with.
 
-And so—
+Even though Subaru knew, of course, that Abel would play his cards without mercy to win.
 
-“If we’re looking for a place where tons of travelers and locals pass through to swap stories, that’s gotta be… uh, you know, a place where folks go to drink alcohol.”
+“If we’re looking for somewhere lots of people come and go, that’s gotta be… uh, you know, a place where folks go to drink alcohol.”
 
 “Do you mean… a tavern?”
 
-“Right, a tavern! That’s the word! Heading for a big tavern first should let us kill two birds with one stone.”
+“Right, there. I think somewhere like that would be a good place to head.”
 
-Ignoring how weirdly long it had taken him to recall the everyday word *tavern*, Subaru proposed the destination.
+It was debatable whether searching for Olbart without a detour or helping Abel carry out his plan would be more useful, but for now, prioritizing Abel seemed the best course.
 
 With no objections from the room, the six of them stepped out of their suite for real this time and headed downstairs.
 
 “Trailing a pack of children behind us through the streets could hardly be better suited for drawing unwanted eyes.”
 
-“When four out of the six people in our party are kid-sized, complaining about it isn’t gonna change anything! Besides, if we’re talking about standing out in a crowd, a grown man strolling down the street in a bright red *oni mask* beats a bunch of kids hands down! Or wait—does that recognition-blocking magic on your mask make it look like an ordinary face to passersby?”
+“When four out of the six people in our party are kids, complaining about it isn’t gonna change anything! Besides, if we’re talking about avoiding attention, an *oni mask* makes that impossible anyway. Or wait—does that recognition… uh, the mask’s effect make you look like you have a different face?”
 
 “It conceals the wearer’s true identity; to the eye, it remains an *oni mask* all the same.”
 
-“Then you’re the biggest eye-magnet in the group by a mile…!”
+“Then you’re definitely gonna stand out…!”
 
 Brushing aside Abel’s completely backwards complaint, Subaru drooped his small shoulders with a sigh.
 
-Stopping briefly at the front desk by the inn’s entrance to ask the innkeeper for directions to the busiest tavern in the district, the six of them stepped out into the bustling thoroughfare. Following the innkeeper’s directions, they set off down the street together.
+After greeting a member of the inn’s staff at the entrance and asking where to find a tavern, they stepped out into the thoroughfare. The entire group set off toward it to help Abel achieve his aim.
 
-And barely a few blocks down the road, a practical thought crossed Subaru’s mind:
+And along the way, a thought crossed Subaru’s mind:
 
 “Wait, instead of all six of us marching into the tavern together, wouldn’t it be smarter to split into two teams? One team to canvass the streets for Olbart-san’s hiding spot, and the other team to go to the tavern with Abel—”
 
-Right as Subaru turned his head to propose splitting up—
+Right as Subaru was about to propose splitting up—
 
 “—Huh?”
 
@@ -752,7 +752,7 @@ And then—
 
 “Ueh?”
 
-With his retinas still stinging from the phantom flash of crimson light, a raspy voice struck Subaru’s eardrums the instant he blinked.
+His eyes burned by the red light, Subaru blinked, and a sudden voice struck his eardrums.
 
 When a bewildered squeak slipped from Subaru’s throat at the sudden shift, a low, wheezing laugh echoed right in front of his nose. Hearing that unmistakable cackle, Subaru’s eyes flew wide open.
 
@@ -762,7 +762,7 @@ When a bewildered squeak slipped from Subaru’s throat at the sudden shift, a l
 
 Standing right in front of him, his small shoulders shaking with laughter, was the wizened old *shinobi*.
 
-The transition was so instantaneous and seamless that Subaru could only blink several times in utter incomprehension. Swallowing hard, he reflexively blurted out the phrase on the tip of his tongue:
+It was so sudden that Subaru could only blink several times in utter incomprehension. Swallowing hard, he made the declaration he knew he should:
 
 “O-Olbart-san, I found you!”
 
@@ -772,16 +772,16 @@ The transition was so instantaneous and seamless that Subaru could only blink se
 
 Right as he tried to claim their second find, the sheer wrongness of everything around him hit Subaru like a bucket of ice water.
 
-Not just Olbart’s baffled reaction—what towered over everything else was the scenery surrounding him. Even though he had been walking down a sunlit street in the middle of Chaosflame half a second ago, Subaru was standing indoors inside a wooden room.
+Not just Olbart’s baffled reaction and words—what stood out most was the scenery surrounding him. Even though he should have been out on a street in the Demon City, Subaru was standing inside a room.
 
 —No, not just “some room.”
 
 “…You’ve gotta be kidding me.”
 
-Subaru was standing inside the sitting room of their suite at the inn. —The exact room they had left behind minutes ago.
+Subaru was standing inside their room at the inn. —The very room they had only just left.
 
-And the fact that Olbart was standing right in front of him snapping his fingers over the name *hide-and-seek* meant only one thing:
+And the fact that he was standing there, talking face-to-face with Olbart—
 
 “————”
 
-Even under rules where nobody was supposed to die, Subaru had just triggered Return by Death.
+Even under rules where nobody was supposed to die, he had to accept that he had experienced *Return by Death*.
