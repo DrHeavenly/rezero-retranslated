@@ -1,0 +1,397 @@
+{
+  "schema": 1,
+  "worker": "q034_review",
+  "actual_identity": "/root/q034_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "inherited configuration supplied by coordinator",
+    "runtime_model_telemetry": null,
+    "runtime_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+    "sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+    "sha256": "97bec14ff959422a9b6ca25aab431965e3c41c6e7b3dcdcaea9d7fb611d70829"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/reviewed.md",
+    "sha256": "71de5a670a4f3c448a5787fbdebc42dd73b1431bb124d6fb405ca860a4b2ec7b"
+  },
+  "frozen_reference": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/references.md",
+    "sha256": "e7cb1bdfb8177d7c52e46decebff037468db844e0c86813c9dafaca7bc70f80d"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "prose_read": false
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "prose_read": true
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+      "prose_read": true
+    }
+  },
+  "run_manifest": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/run.json",
+    "sha256": "bcf80ecbf036001f92f7ae6e89c4bebdec15810f7bf096e5fdb8e2605d2b9bb3"
+  },
+  "coverage": {
+    "order": "complete English input first, then complete Japanese paragraph comparison, then changed-passage recheck; only afterward inspected repairer reference_proposals",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+      "bounded_untruncated_read_ranges": [
+        [
+          1,
+          190
+        ],
+        [
+          191,
+          380
+        ],
+        [
+          381,
+          570
+        ],
+        [
+          571,
+          760
+        ],
+        [
+          761,
+          935
+        ]
+      ],
+      "totals": {
+        "physical_lines": 935,
+        "nonblank_blocks_including_heading": 468,
+        "headings": 1,
+        "body_blocks": 467,
+        "prose_paragraphs_including_dialogue": 456,
+        "scene_dividers": 1,
+        "wordless_beats": 10,
+        "scene_divider_lines": [
+          449
+        ],
+        "wordless_beat_lines": [
+          105,
+          119,
+          255,
+          579,
+          699,
+          725,
+          783,
+          797,
+          829,
+          903
+        ],
+        "wordless_dash_count_each": 4,
+        "standalone_source_text_block": {
+          "line": 187,
+          "source": "重複",
+          "output": "An overlap."
+        }
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+      "bounded_untruncated_read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          480
+        ],
+        [
+          481,
+          640
+        ],
+        [
+          641,
+          800
+        ],
+        [
+          801,
+          935
+        ]
+      ],
+      "totals": {
+        "physical_lines": 935,
+        "nonblank_blocks_including_heading": 468,
+        "headings": 1,
+        "body_blocks": 467,
+        "prose_paragraphs_including_dialogue": 456,
+        "scene_dividers": 1,
+        "wordless_beats": 10,
+        "scene_divider_lines": [
+          449
+        ],
+        "wordless_beat_lines": [
+          105,
+          119,
+          255,
+          579,
+          699,
+          725,
+          783,
+          797,
+          829,
+          903
+        ],
+        "wordless_dash_count_each": 4,
+        "standalone_source_text_block": {
+          "line": 187,
+          "source": "重複",
+          "output": "An overlap."
+        }
+      },
+      "all_source_paragraphs_compared": true
+    },
+    "changed_passage_rechecks": [
+      [
+        225,
+        233
+      ],
+      [
+        581,
+        587
+      ],
+      [
+        827,
+        841
+      ]
+    ],
+    "output_totals": {
+      "physical_lines": 935,
+      "nonblank_blocks_including_heading": 468,
+      "headings": 1,
+      "body_blocks": 467,
+      "prose_paragraphs_including_dialogue": 456,
+      "scene_dividers": 1,
+      "wordless_beats": 10,
+      "scene_divider_lines": [
+        449
+      ],
+      "wordless_beat_lines": [
+        105,
+        119,
+        255,
+        579,
+        699,
+        725,
+        783,
+        797,
+        829,
+        903
+      ],
+      "wordless_dash_count_each": 4,
+      "standalone_source_text_block": {
+        "line": 187,
+        "source": "重複",
+        "output": "An overlap."
+      }
+    },
+    "review_dimensions": [
+      "omissions/additions",
+      "mistranslation",
+      "speaker/agency",
+      "withheld identity and ambiguity",
+      "voice and literary devices",
+      "paragraph/divider/wordless-beat structure"
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q034-V001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/reviewed.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "category": "modality_and_temporal_viewpoint",
+      "before": "The stone tablet and the *Stargazer*—two entities holding parallel roles in their respective nations had both overlooked the plight of those standing in the most exalted positions of their lands.",
+      "after": "The stone tablet and the *Stargazer*—the situation could be read as two entities holding parallel roles in their respective nations both having overlooked the plight of those standing in the most exalted positions of their lands.",
+      "reason": "そうとも取れる状況だ frames the parallel as a possible reading of the situation. The input asserted that both entities had overlooked their rulers as settled fact; restored the source qualification.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q034-V002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/reviewed.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "category": "modality_and_temporal_viewpoint",
+      "before": "Enough so that she repeated the words quietly to herself, tucking them away inside her chest.",
+      "after": "Enough so that she seemed to have quietly tucked the words away inside her chest.",
+      "reason": "胸に留めてくれたと思われるぐらいには marks an inference about Taritta taking the words to heart. Restored that inference and removed the redundant added retelling of her already quoted repetition.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    },
+    {
+      "id": "Q034-V003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          835,
+          835
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          835,
+          835
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/reviewed.md",
+        "lines": [
+          835,
+          835
+        ]
+      },
+      "category": "modality_and_temporal_viewpoint",
+      "before": "“Indeed, I do not mind. —I knew that you would say as much.”",
+      "after": "“Indeed, I do not mind. —That is what you would say.”",
+      "reason": "貴様は、そう言うだろうよ characterizes Subaru’s response without an explicit past statement that Abel already knew it. Removed added retrospective foreknowledge while retaining the opaque assessment that Subaru cannot interpret.",
+      "resolution": "corrected_and_rechecked_against_Japanese"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q034-VP001",
+      "related_repairer_proposal": "Q034-P001",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+          "lines": [
+            7,
+            11
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+          "lines": [
+            273,
+            273
+          ]
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+          "lines": [
+            851,
+            851
+          ]
+        }
+      ],
+      "proposal": "Record Leidi for Zikr’s windhorse レイディ, preserving the contrast with Lady (レディ) and Medium’s Lady-chin (レディちん).",
+      "reason": "The source directly contrasts the horse name with the word for a lady at L7/L11, repeats レイディ at L273, and uses レディちん at L851. These English forms preserve that source distinction without importing an identity or explanation. No external canonical Latin spelling is claimed.",
+      "disposition": "source_supported; recommend coordinator reconciliation; retained in candidate"
+    },
+    {
+      "id": "Q034-VP002",
+      "related_repairer_proposal": "Q034-P002",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+          "lines": [
+            737,
+            741
+          ]
+        }
+      ],
+      "proposal": "Add the chapter-scoped Louis growl がうーっ！ → Gauuh—! at ch. 34 L737.",
+      "reason": "The consonantal が is explicit, and L741 confirms an animal-like growl. The frozen vowel-only table lacks that mora; the existing form preserves it, the prolonged うー and terminal っ. Scope this as the actual growl rather than replacing the vowel-only あうー mapping.",
+      "disposition": "source_supported; recommend coordinator reconciliation; retained in candidate"
+    }
+  ],
+  "repairer_proposal_dispositions": [
+    {
+      "id": "Q034-P001",
+      "disposition": "supported",
+      "reviewer_proposal": "Q034-VP001"
+    },
+    {
+      "id": "Q034-P002",
+      "disposition": "supported",
+      "reviewer_proposal": "Q034-VP002"
+    }
+  ],
+  "unresolved_count": 0,
+  "unresolved": [],
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch034-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "passing_output_sha256": "71de5a670a4f3c448a5787fbdebc42dd73b1431bb124d6fb405ca860a4b2ec7b"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Mechanical check does not measure semantic accuracy; semantic findings derive from the complete bilingual comparison.",
+    "No independent runtime model/effort telemetry is available.",
+    "Targeted references.py lookup for バドハイム / Buddheim and 竜歴石 / Dragon Tablet returned no reference record. Existing source-compatible renderings were retained; no externally verified Latin spelling is claimed."
+  ],
+  "scope_compliance": {
+    "draft_or_prior_findings_read_before_comparison": false,
+    "repairer_fields_read": [
+      "reference_proposals"
+    ],
+    "shared_reference_files_modified": false,
+    "acceptance_or_commits_performed": false,
+    "writer_or_reviewer_attestations_created": false
+  }
+}

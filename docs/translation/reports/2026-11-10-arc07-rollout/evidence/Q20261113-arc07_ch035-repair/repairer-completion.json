@@ -1,0 +1,692 @@
+{
+  "schema": 1,
+  "worker": "q035_repairer",
+  "actual_identity": "/root/q035_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+    "sha256": "39fe2d2da3b1512d4f756a9ec5165d8daeb08e894724b41b7d1bef7b6691a056"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+    "sha256": "424ea41c85cbc94ed43c55b54eb18fabd42ae827468553cc940e432d85dba96c"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+    "sha256": "ef46f65d32800408f6aa49e04fe3cf522b34d78b201e151216ccc3e53e32b607"
+  },
+  "frozen_hashes": {
+    "source_sha256": "39fe2d2da3b1512d4f756a9ec5165d8daeb08e894724b41b7d1bef7b6691a056",
+    "reference_sha256": "1c577d0efca3a2453c60c3a7b1757af96429e212e079d69cfe82cc9865ca6d3e",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json_sha256": "20eb3a716a78a06ce255ad7e355886bdd85314971e8b4e7ea4d170711d52518b"
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+      "line_ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          593
+        ]
+      ],
+      "total_lines": 593,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+      "line_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          480
+        ],
+        [
+          481,
+          593
+        ]
+      ],
+      "total_lines": 593,
+      "complete": true
+    },
+    "source_body_paragraphs": 295,
+    "input_body_paragraphs": 295,
+    "output_body_paragraphs": 295,
+    "body_paragraph_definition": "All nonblank body blocks, including dialogue and wordless beats, excluding the H1/title and scene dividers.",
+    "scene_dividers": {
+      "total": 1,
+      "source_lines": [
+        183
+      ],
+      "output_lines": [
+        183
+      ]
+    },
+    "wordless_beats": {
+      "total": 12,
+      "source": [
+        {
+          "line": 51,
+          "dash_count": 4
+        },
+        {
+          "line": 123,
+          "dash_count": 4
+        },
+        {
+          "line": 187,
+          "dash_count": 4
+        },
+        {
+          "line": 219,
+          "dash_count": 4
+        },
+        {
+          "line": 275,
+          "dash_count": 4
+        },
+        {
+          "line": 301,
+          "dash_count": 4
+        },
+        {
+          "line": 333,
+          "dash_count": 4
+        },
+        {
+          "line": 373,
+          "dash_count": 4
+        },
+        {
+          "line": 409,
+          "dash_count": 4
+        },
+        {
+          "line": 497,
+          "dash_count": 4
+        },
+        {
+          "line": 553,
+          "dash_count": 4
+        },
+        {
+          "line": 575,
+          "dash_count": 4
+        }
+      ],
+      "output": [
+        {
+          "line": 51,
+          "dash_count": 4
+        },
+        {
+          "line": 123,
+          "dash_count": 4
+        },
+        {
+          "line": 187,
+          "dash_count": 4
+        },
+        {
+          "line": 219,
+          "dash_count": 4
+        },
+        {
+          "line": 275,
+          "dash_count": 4
+        },
+        {
+          "line": 301,
+          "dash_count": 4
+        },
+        {
+          "line": 333,
+          "dash_count": 4
+        },
+        {
+          "line": 373,
+          "dash_count": 4
+        },
+        {
+          "line": 409,
+          "dash_count": 4
+        },
+        {
+          "line": 497,
+          "dash_count": 4
+        },
+        {
+          "line": 553,
+          "dash_count": 4
+        },
+        {
+          "line": 575,
+          "dash_count": 4
+        }
+      ]
+    },
+    "unchanged_body_paragraphs": 278,
+    "changed_body_paragraphs": 17,
+    "changed_passages_rechecked_against_source": true
+  },
+  "findings": [
+    {
+      "id": "Q035-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          27,
+          27
+        ]
+      },
+      "before": "“There were plenty of other kids at the home besides me and an-chan, after all. Some of ’em were way smaller than me, too, and since life there wasn’t much fun at all, you’d at least want your hair brushed nice and smooth, right?”",
+      "after": "“There were plenty of other kids at the home besides me and an-chan, after all. Some of ’em were way smaller than me, too, and since life there wasn’t much fun at all, you’d at least want to let your hair grow freely, right?”",
+      "reason": "髪の毛くらい伸び伸びしたい refers to freedom to grow their hair, not wanting it brushed smooth.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          93,
+          93
+        ]
+      },
+      "before": "Rewarding service, and meting out retribution for folly.",
+      "after": "Repayment for service, and repayment for folly.",
+      "reason": "Preserves the deliberate repeated 報い and parallel clauses, encompassing both reward and punishment.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          97,
+          97
+        ]
+      },
+      "before": "Looking back, even during the Rite of Blood and Life at the Shudraq settlement, he had fiercely demanded that Subaru, on the verge of bleeding out, state what he desired. Behind that fierce insistence lay the exact same creed.",
+      "after": "Looking back, even during the Rite of Blood and Life at the Shudraq settlement, he had desperately urged Subaru, on the verge of death, to state what he desired. Behind that desperation lay the exact same creed.",
+      "reason": "Both 必死 sites convey desperation; 落命寸前 is near death rather than specifically bleeding out.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          115,
+          115
+        ]
+      },
+      "before": "“Every station is accompanied by commensurate responsibilities. Should a fool shoulder a burden heavier than he can bear, he will simply be crushed beneath it. One’s stature and pride, too, can only be honed through daily self-affirmation.”",
+      "after": "“Every station is accompanied by commensurate responsibilities. Should a fool shoulder a burden heavier than he can bear, he will simply be crushed beneath it. One’s stature and pride, too, can only be honed through recognizing who one is each day.”",
+      "reason": "自認 is recognition of oneself, not affirmation; retains the daily practice and self-conception link to L121.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          121,
+          121
+        ]
+      },
+      "before": "“A false, fabricated self-recognition will inevitably lay bare its base metal before long. You appear remarkably practiced at putting on a front, yet by that same measure, patching things back together once that veneer is stripped away will require all the more labor.”",
+      "after": "“A false, fabricated sense of self will inevitably lay bare its base metal before long. You appear remarkably practiced at putting on a front, yet by that same measure, patching things back together once that veneer is stripped away will require all the more labor.”",
+      "reason": "Preserves 作られた自認 as a fabricated sense of self, linked to the recognition of oneself at L115.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          155,
+          155
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          155,
+          155
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          155,
+          155
+        ]
+      },
+      "before": "“Yes, I am quite alright. Goodness gracious, that man always speaks as though he knows everything… Medium-san, did you understand what he was trying to say just now?”",
+      "after": "“Yes, I am quite alright. Goodness gracious, that man is always so cryptic… Medium-san, did you understand what he was trying to say just now?”",
+      "reason": "意味深 refers to suggestive or cryptic speech, rather than a claim to know everything.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          175,
+          175
+        ]
+      },
+      "before": "No matter how many words he strung together, he could not fully convey his gratitude and admiration, leaving Subaru feeling a touch wistful. Even so, Medium happily accepted Subaru’s simple words of praise with a beaming smile.",
+      "after": "No matter how many words he strung together, he could not fully convey his gratitude and admiration, leaving Subaru feeling a touch frustrated. Even so, Medium happily accepted Subaru’s hollow words of praise with a beaming smile.",
+      "reason": "もどかしい is frustration at being unable to convey his feelings; 中身のない preserves his self-deprecating assessment of the praise.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          211,
+          211
+        ]
+      },
+      "before": "Across the swaying flames, Taritta’s face, propped above one raised knee on the bare ground, was lit in shades of red. The flickering glow of the fire suited her brown skin remarkably well.",
+      "after": "Across the swaying flames, Taritta sat on the bare ground with one knee raised, her face lit in shades of red. The flickering glow of the fire suited her brown skin remarkably well.",
+      "reason": "Source places Taritta on the ground with one knee raised; it does not place her face propped above her knee.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          273,
+          273
+        ]
+      },
+      "before": "“My Sister and I are separated in age by three years. Yet the reason my Sister feels so immense to me is not because of a mere three-year difference in age. After all, how could it be?”",
+      "after": "“My Sister and I are separated in age by three years. Yet the reason my Sister feels so immense to me is not because of a mere three-year difference in age. After all, is that not so?”",
+      "reason": "だって、そうでしょう is a request for agreement rather than a question asking how the age difference could be the reason.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          341,
+          341
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          341,
+          341
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          341,
+          341
+        ]
+      },
+      "before": "And yet here Subaru was, telling her she was free to let go of that burden if she needed to.",
+      "after": "And yet here Subaru was, saying he did not mind letting go of such an asset.",
+      "reason": "それを手放しても構わない refers to Subaru being prepared to lose the precious military asset just described, rather than Taritta letting go of her own burden.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          359,
+          359
+        ]
+      },
+      "before": "“We can never become anything other than ‘ourselves,’ you see.”",
+      "after": "“We can never become anything other than *ourselves*, you see.”",
+      "reason": "Applies the output profile’s italics convention to conceptual 『自分』.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          361,
+          361
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          361,
+          361
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          361,
+          361
+        ]
+      },
+      "before": "And so, the best anyone can do is become a “self” that they can at least bring themselves to like, accept, and take a little pride in.",
+      "after": "And so, the best anyone can do is become a *self* that they can at least bring themselves to like, accept, and take a little pride in.",
+      "reason": "Applies the output profile’s italics convention to the repeated conceptual 『自分』.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          365,
+          365
+        ]
+      },
+      "before": "“…How insufferably preachy of me.”",
+      "after": "“…How irritating.”",
+      "reason": "鼻につきますわね leaves the target of irritation unstated; the original English added an explicit self-directed judgment of preachiness.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          517,
+          517
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          517,
+          517
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          517,
+          517
+        ]
+      },
+      "before": "“——Kh.”",
+      "after": "“—Hk”",
+      "reason": "The isolated voiced choke ――っ takes the scoped Hk carrier rather than Kh.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          535,
+          535
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          535,
+          535
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          535,
+          535
+        ]
+      },
+      "before": "He had heard somewhere that the way the human brain was wired made doing that in real life next to impossible, yet seeing Abel actually doing it right in front of his eyes forced him to accept that it was not impossible after all.",
+      "after": "He had heard somewhere that the way the human brain was wired made doing that difficult, yet seeing Abel actually doing it right in front of his eyes forced him to accept that it was not impossible after all.",
+      "reason": "難しい means difficult; the original overstated it as next to impossible before the explicit 不可能ではない contrast.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          587,
+          587
+        ]
+      },
+      "before": "Grimacing in bitterness, Subaru claimed a spot on the bench as far away from Abel as he could get, loosened his clothes, and lay down carefully so as not to crush his wig.",
+      "after": "Grimacing in bitterness, Subaru claimed a spot on the bench as far away from Abel as he could get, loosened his clothes, and lay down carefully so as not to damage his wig.",
+      "reason": "ウィッグが痛まぬ refers to preventing damage generally, not specifically crushing it.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q035-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch035_jp.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/draft.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch035-repair/repair-stage1.md",
+        "lines": [
+          593,
+          593
+        ]
+      },
+      "before": "—Their arrival at the Demon City of Chaosflame was now right before their eyes.",
+      "after": "—Their arrival at the Demon City of Chaos Flame was now right before their eyes.",
+      "reason": "Applies the frozen scoped spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch035-repair --normalize",
+    "attempts": 2,
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "candidate_handling": "Copied stage1 to temporary reviewed.md for each check; synchronized normalized bytes back to stage1 and removed reviewed.md. Neither normalization changed candidate bytes. Second check includes the corrected conceptual-term formatting at L359.",
+    "draft_unchanged": true
+  },
+  "verification_scope": "Read all original English before Japanese, then compared every Japanese paragraph in the assigned source. Rechecked the 17 changed paragraphs against Japanese after candidate edits; verified exact paragraph/divider/wordless-beat positions and dash counts, frozen hashes and unchanged draft bytes. No historical/evaluation/other chapter prose or external references consulted. No acceptance performed.",
+  "limitations": [
+    "Mechanical check reports structural/mechanical results only and does not establish semantic accuracy. A separate fresh review of this exact candidate remains required."
+  ],
+  "reference_lookup_performed": false
+}

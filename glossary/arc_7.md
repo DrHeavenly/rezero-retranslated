@@ -260,3 +260,8 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 - **『弐』 → the Two**, **『漆』 → the Seven** — source-scoped Nine Divine Generals seat labels in ch. 32, extending the shared One … Nine convention (Q032-P001 / Q032-VP001). Keep rank wording such as **一将 → First General** separate.
 - **カオスフレーム → Chaos Flame** — ch. 32 place name, matching the existing shared imperial spelling (Q032-P002 / Q032-VP002). Preserve source-governed naming and explanations.
+
+## Quality rollout: ch 034 (settled 2026-11-13)
+
+- **レイディ → Leidi** — Zikr’s borrowed windhorse in ch. 34; preserve the source’s contrast with **レディ → Lady** and Medium’s **レディちん → Lady-chin** (Q034-P001 / Q034-VP001). Retain these source-compatible project forms without claiming an external canonical spelling.
+- Louis’s exact consonantal growl **がうーっ！ → Gauuh—!** at ch. 34 L737, with animal-like quality confirmed by the surrounding source (Q034-P002 / Q034-VP002). This scoped form preserves が, the prolonged うー and terminal っ. It is distinct from vowel-only **あうー → Auuh**; other cries remain governed by the closed compositional table.

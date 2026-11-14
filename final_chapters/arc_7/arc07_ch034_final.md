@@ -4,19 +4,19 @@ Not quite at a leisurely, idyllic pace, the carriage rolled steadily down the hi
 
 Swaying her massive chestnut frame, the windhorse escorted the carriage carrying Subaru and the others with a delicate touch that belied her brawny build.
 
-“Leave it to Leidi rather than Lady… You can really tell she’s Zikr-san’s beloved steed.”
+“That’s Leidi, rather than Lady, for you… You can really tell she’s Zikr-san’s beloved steed.”
 
 Watching the windhorse’s dashing figure, Subaru pictured her owner and mused aloud.
 
 The name of the beloved steed they had borrowed from Zikr was “Leidi”—a near miss from the word meaning a noble lady, leaving Subaru marveling at the sheer gravitational pull of the “Womanizer’s” destiny.
 
-In any case, thanks in no small part to Leidi’s tireless efforts, the party’s journey toward the Demon City of Chaosflame was making brisk headway. If they kept up this smooth pace, they were projected to arrive in roughly four days.
+In any case, thanks in no small part to Leidi’s tireless efforts, the party’s journey toward the Demon City of Chaos Flame was making brisk headway. If they kept up this smooth pace, they were projected to arrive in roughly four days.
 
 “Still, just getting there isn’t our only goal. Leaving aside the advance reputation of the Divine General we’re going to meet, just the ring of ‘Demon City’ is plenty intimidating on its own.”
 
 The “Demon City”—a city crowned with the word *demon*. It was impossible to imagine things going smoothly there.
 
-He had heard it was a salad bowl of countless diverse races, yet would that alone really earn a city a name crowned with both “chaos” and “demon”?
+He had heard it was a salad bowl of countless diverse races, yet would that alone really earn a city a name crowned with both *chaos* and *demon*?
 
 Including the fact that it was ruled by one of the Nine Divine Generals notorious for raising rebellions left and right, everything about the place set off alarm bells in Subaru’s head. —Which was another reason he had not brought Rem along.
 
@@ -58,7 +58,7 @@ Put simply, Natsuki Subaru was his grounded, everyday self, whereas Natsumi Schw
 
 “Nobody asked for the philosophy lesson!”
 
-Even as Al loudly objected, Subaru looked down at his own outfit and renewed his appreciation for it.
+Even as Al loudly objected, Subaru looked down at his own body and reassessed his appearance.
 
 Right now, Natsumi Schwarz had been brought to life through a wig and makeup, yet unlike when she had disguised herself as a dancer, the role demanded of her going forward was a much more intellectual one.
 
@@ -68,7 +68,7 @@ Her collared, crimson-toned outfit was a one-of-a-kind piece modeled after a Vol
 
 Trousers on the bottom, rugged boots on his feet, and a military cap adorned with a bird’s feather atop his head.
 
-This was the completed form of the “female military advisor,” Natsumi Schwarz.
+This was the completed form of the *female military advisor*, Natsumi Schwarz.
 
 “Well, I guess it leans closer to a female officer than a female military advisor. When you think of a woman in military uniform, dressing in men’s attire is a classic trope, right?”
 
@@ -96,7 +96,7 @@ Having apparently been turning some weighty matter over in his mind with a grim 
 
 While Subaru had his own thoughts about an atmosphere so wound-up that not a single joke or bit of banter was allowed to land, he had no intention of turning a cultural difference into a sweeping critique of the Empire.
 
-At most, he simply registered Abel as a massive pain in the neck to deal with on a personal level. And since Abel’s actual replies were sharp and quick on the uptake, on a surface level it was not a frustration Subaru had ever really felt before.
+At most, he simply registered Abel as a massive pain in the neck to deal with on a personal level. Even that was a frustration he had never felt in their surface-level exchanges, since Abel’s actual replies were sharp and quick on the uptake.
 
 Needless to say, the moment their core creeds or values clashed, things went way beyond surface-level friction.
 
@@ -170,7 +170,7 @@ The age gap between Subaru and Al right now was nothing more than the result of 
 
 As Subaru’s thoughts drifted down a side road, Al’s casual banter pulled him back to reality.
 
-Blinking his eyes, Subaru gave a “Yeah” and nodded at the “classic trope” Al had brought up.
+Blinking his eyes, Subaru gave a “Yeah” and nodded at the *classic trope* Al had brought up.
 
 “Definitely a classic trope. A bewitching female sorcerer wraps the Emperor around her little finger and slowly turns him into a puppet dancing on her strings… plunging a once-prosperous empire into ruin.”
 
@@ -178,9 +178,9 @@ Blinking his eyes, Subaru gave a “Yeah” and nodded at the “classic trope�
 
 “However?”
 
-“Though neither a sorcerer nor a woman, it is a fact that there was one known as a ‘Stargazer.’”
+“Though neither a sorcerer nor a woman, it is a fact that there was one known as a *Stargazer*.”
 
-“—A ‘Stargazer’?”
+“—A *Stargazer*?”
 
 At the word spoken from Abel’s lips, Subaru’s and Al’s questioning voices overlapped.
 
@@ -210,23 +210,23 @@ The vast majority of vassals and citizens alike had mourned their passing, with 
 
 “And when you’re dealing with a slab of stone, asking it to explain its answers is a pipe dream anyway.”
 
-“True enough when you’re dealing with a stone slab, buuut this ‘Stargazer’ is a living person, right? What kind of role did that person play in the Imperial court, Abel-chan?”
+“True enough when you’re dealing with a stone slab, buuut this *Stargazer* is a living person, right? What kind of role did that person play in the Imperial court, Abel-chan?”
 
-“——. It is not far removed from your understanding. For the power of a Stargazer exists to preserve the Empire by peering into tomorrow.”
+“——. It is not far removed from your understanding. For the power of a *Stargazer* exists to preserve the Empire by peering into tomorrow.”
 
-Abel’s answer to the question matched the exact impression one got from the title “Stargazer.” And yet, if there was a single glaring problem with that—
+Abel’s answer to the question matched the exact impression one got from the title *Stargazer*. And yet, if there was a single glaring problem with that—
 
 “…Wait, then didn’t they fail to foresee this? Seeing as you got kicked off your throne and all.”
 
-“I just told you, did I not? The power of the Stargazer exists for the preservation of the Empire. —That does not necessarily go hand in hand with my personal safety.”
+“I just told you, did I not? The power of the *Stargazer* exists for the preservation of the Empire. —That does not necessarily go hand in hand with my personal safety.”
 
 “Wait a second… doesn’t that mean you getting chased off the throne is what’s best for the Empire?!”
 
-“At the very least, it would mean that the Stargazer judged it to be so.”
+“At the very least, it would mean that the *Stargazer* judged it to be so.”
 
 Answering matter-of-factly, Abel quietly folded his arms.
 
-The stone tablet and the Stargazer—two entities holding parallel roles in their respective nations had both overlooked the plight of those standing in the most exalted positions of their lands.
+The stone tablet and the *Stargazer*—the situation could be read as two entities holding parallel roles in their respective nations both having overlooked the plight of those standing in the most exalted positions of their lands.
 
 It almost made one want to suspect some deeper connection between what had happened in the Kingdom and the Empire, and yet—
 
@@ -250,11 +250,11 @@ Frankly, while he had far more bad memories than good ones in the Empire, there 
 
 “Though whether it’s safe to include you on that list is making me pretty nervous…”
 
-“Whatever you may say, and whatever the Stargazer may see in tomorrow, my answer is already decided.”
+“Whatever you may say, and whatever the *Stargazer* may see in tomorrow, my answer is already decided.”
 
 “————”
 
-“Even if the Stargazer has judged that I cannot be left upon the throne, I shall not obey. If the Stargazer chants that the Empire will perish so long as I remain, then I shall simply overturn that prophecy with my own hands.”
+“Even if the *Stargazer* has judged that I cannot be left upon the throne, I shall not obey. If the *Stargazer* chants that the Empire will perish so long as I remain, then I shall simply overturn that prophecy with my own hands.”
 
 Abel’s declaration carried a heat a touch too fierce to be called matter-of-fact.
 
@@ -278,7 +278,7 @@ Fitting her tall, slender frame onto the driver’s bench, Medium held the reins
 
 “I can see a bunch of people milling around up ahead! Can you see ’em too, Natsumi-chan?”
 
-“Uh, let’s see… I think I can maybe make out something smaller than a speck of dust.”
+“Uh, let’s see… I think I can maybe make out something even tinier than a tiny pea.”
 
 Leaning out the carriage window, Subaru squinted down the road, yet he could not be sure of the “milling around” Medium was talking about. Either it was a matter of the angle, or simply a difference in raw eyesight.
 
@@ -336,7 +336,7 @@ Arakiya’s companion meant, of course, the individual who had carried her out o
 
 At Abel’s concern and Al’s observation, an unpleasant possibility crossed Subaru’s mind.
 
-Narrowing it down to the Imperial soldiers who had been stationed in that fortified city, Subaru had a very specific candidate in mind for a “sharp customer.” And that candidate—an object of genuine dread for Subaru—had been nowhere to be found among the Imperial soldiers who surrendered after the fall of the city hall.
+Narrowing it down to the Imperial soldiers who had been stationed in that fortified city, Subaru had a very specific candidate in mind for a *sharp customer*. And that candidate—an object of genuine dread for Subaru—had been nowhere to be found among the Imperial soldiers who surrendered after the fall of the city hall.
 
 Most likely, he had blended in among the soldiers who abandoned the city and fled.
 
@@ -368,7 +368,7 @@ At that command to hold their course, Subaru shot a dubious look at Abel.
 
 “I wish to know their objective. If it concerns the fall of Guaral, their response is far too swift. And if it concerns my whereabouts, I wish to sound out what the soldiers have been told to look for.”
 
-“And I’m asking you: what are we supposed to do if they find you?! Poking a hornet’s nest like this is gonna plunge us straight into a breakneck car chase!”
+“Like. I. Said. What are we supposed to do if they find you?! Poking a hornet’s nest like this is gonna plunge us straight into a breakneck car chase!”
 
 Of course, getting slapped in irons right there on the spot was a very real possibility too.
 
@@ -448,7 +448,7 @@ Leaning out the window toward the Imperial soldiers hailing their carriage, Suba
 
 ***
 
-—The Imperial soldiers who flagged down the carriage did not take the presence of a carriage carrying only three “women”—Medium, Taritta, and Subaru—along with Al all that seriously.
+—The Imperial soldiers who flagged down the carriage did not take the presence of a carriage carrying only three *women*—Medium, Taritta, and Subaru—along with Al all that seriously.
 
 What they asked about was the party’s identity and the purpose of their journey.
 
@@ -460,7 +460,7 @@ At present, reflecting Subaru’s personal tastes, Taritta was dressed in a butl
 
 At any rate, facing Subaru’s party in that setup, the Imperial soldiers manning the checkpoint suspected nothing.
 
-Only when Subaru informed them that their destination was Chaosflame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.
+Only when Subaru informed them that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.
 
 “Can’t say I’d really recommend heading to the Demon City, little miss.”
 
@@ -556,7 +556,7 @@ The level of polish behind Natsumi Schwarz was one small fruit of humanity’s l
 
 Without the trailblazers who had come before him, Subaru’s cross-dressing would never have passed muster even at a grade-school talent show. Making it passable had taken the wishes and painstaking efforts of countless predecessors.
 
-And precisely because of that heritage, he carried a sense of pride that refused to half-ass what those techniques made possible.
+And precisely because of that heritage, he felt he could not treat what it had made possible carelessly.
 
 “…I envy that you have such confidence in yourself. I do not have that.”
 
@@ -584,7 +584,7 @@ Something in what he said seemed to have struck a chord with her after all.
 
 “An ideal version of myself is something I can picture…”
 
-Enough so that she repeated the words quietly to herself, tucking them away inside her chest.
+Enough so that she seemed to have quietly tucked the words away inside her chest.
 
 “Still, leaving the deserters aside, I wonder what that wanted guy they’re chasing after pulled off. Word about Abel-chan not having spread yet is a massive relief for us, sure, but that was a pretty large-scale dragnet.”
 
@@ -618,13 +618,13 @@ The cause of Subaru’s indignation was partly having that tall order dumped in 
 
 While Subaru had been talking with the soldiers, thuds and rustling noises had echoed from the underside of the carriage time and time again, putting Subaru through the wringer trying to cover for them.
 
-In the end, Subaru had put on the act of a famished noble lady with a “Even a lower count’s house faces hard times these days…” and passed the noises off as his stomach rumbling—an outrage that left a permanent blemish on the elegant reputation of Natsumi Schwarz.
+In the end, Subaru had put on the act of a famished noble lady with an “Even a lower count’s house faces hard times these days…” and passed the noises off as his stomach rumbling—an outrage that left a blemish on the elegant reputation of Natsumi Schwarz.
 
 “It would appear His Majesty the Emperor lacks sufficient awareness of his own current position.”
 
 “Ooh, look at you fuming, bro. Well, after a stunt like that, I think you’ve earned the right to chew him out.”
 
-As Subaru rolled up his sleeves to give the reckless Emperor a piece of his mind, Al voiced his full agreement.
+As Subaru psyched himself up to give the reckless Emperor a piece of his mind, Al voiced his full agreement.
 
 And so, as Al pried up the floorboards, Subaru leaned over to peer down into the swaying undercarriage compartment, ready to hurl his complaints straight at the face that appeared—
 
@@ -658,9 +658,9 @@ Slapping the dust from his soiled traveling clothes, Abel ran a hand through his
 
 “Hmph. It seems she missed you dearly. Enough to choose staying with you over remaining behind with Utakata or your woman.”
 
-“H-How can you say that so nonchalantly…?! Wait, were you down there under the floorboards with her this whole time?!”
+“H-How can you say that so nonchalantly…?! Were you yourself all right down there under the floorboards with her?!”
 
-“How could things possibly have been fine down there? With her thrashing about needlessly in the undercarriage, even my blood ran cold wondering how you lot would talk your way out of it if the soldiers noticed us on account of that girl.”
+“How could things possibly have been fine down there? With her thrashing about needlessly in the undercarriage, even my blood ran cold wondering what excuse I could give if the soldiers noticed us on account of that girl.”
 
 Closing the floorboards and returning to his seat, Abel’s words made everything click into place inside Subaru’s head.
 
@@ -668,7 +668,7 @@ Right in the middle of the Imperial soldiers inspecting their carriage, the rack
 
 More than likely, Louis, who had already been hiding down in the undercarriage compartment, had started playfully pawing at Abel when he climbed down there to hide. While Subaru had no idea how Abel had tried to keep her quiet, clearly the Emperor had zero talent for soothing children.
 
-“If you cannot even keep one kid quiet, just what CAN you do…?”
+“Then just what can you do…?”
 
 “You have been slandering my name at every turn today, yet what do you intend to do with that one?”
 
@@ -712,7 +712,7 @@ And frustratingly enough, Subaru shared that exact same view.
 
 Tilting her head, Louis looked up at him with an utterly clueless face.
 
-As things stood, ever since they had been flung to Vollachia, Louis had not once shown her face as that vicious Sin Archbishop of Gluttony. Yet there was no guarantee she would stay that way forever, and if her true nature ever resurfaced, Subaru knew that any harm she caused would rest squarely on his shoulders.
+As things stood, ever since they had been flung to Vollachia, Louis had not once shown her face as that vicious Sin Archbishop of *Gluttony*. Yet there was no guarantee she would stay that way forever, and if her true nature ever resurfaced, Subaru knew that any harm she caused would rest squarely on his shoulders.
 
 After all, Subaru had both the absolute conviction that she was a dangerous existence, and countless opportunities to prevent any future tragedy before it could happen.
 
@@ -744,7 +744,7 @@ It was a thoroughly ungrateful stunt, just like an unfriendly stray cat biting t
 
 “Uwooh, that hurt like hell! That’s what I get for trying to stick up for you!”
 
-“W-Why, you little…! So sinking your teeth into other people really is your stock-in-trade after all, is it not?!”
+“W-Why, you little…! So feeding on other people really is your stock-in-trade after all, is it not?!”
 
 “Uuh! Aah! Aah-uuh!”
 
@@ -752,7 +752,7 @@ It was a thoroughly ungrateful stunt, just like an unfriendly stray cat biting t
 
 Clinging tightly around Subaru’s waist, Louis shook her head furiously from side to side. Subaru struggled to pry her off, yet the tight corset he wore kept him from twisting around properly.
 
-Thankfully, Subaru could still recognize Al’s “name” and who he was, and Al himself did not seem to have had his “memories” eaten or lost track of who he was. Even so, checking for any hidden damage would have to come—
+Thankfully, Subaru could still recognize Al’s *name* and who he was, and Al himself did not seem to have had his *memories* eaten or lost track of who he was. Even so, checking for any hidden damage would have to come—
 
 “—Please calm down, all of you!!”
 
@@ -760,7 +760,7 @@ Thankfully, Subaru could still recognize Al’s “name” and who he was, and A
 
 “Uuh?!”
 
-As Subaru and Al raised a frantic ruckus, Louis got swept up in the noise and started bawling at the top of her lungs like a child throwing a tantrum.
+As Subaru and Al raised a frantic ruckus, Louis got swept up in the noise and started yelling at the top of her lungs like a child throwing a tantrum.
 
 Cutting through the din, Taritta raised her voice and stepped between them.
 
@@ -788,7 +788,7 @@ Seeing Subaru’s cheeks stiffen like that, Taritta and Al looked at him with pu
 
 In the end, this entire mess had been invited by Subaru’s own half-baked indecisiveness.
 
-If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of Gluttony. Unlike Rem, who had lost her wariness toward the Witch Cult along with her memories, explaining that to the people in this carriage would immediately convey the threat she posed.
+If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of *Gluttony*. Unlike Rem, who had lost her wariness toward the Witch Cult along with her *memories*, explaining that to the people in this carriage would immediately convey the threat she posed.
 
 And once they knew the gravity of the situation, they would stop treating Louis like the ordinary child she appeared to be. And then, in order to eliminate this unstable element—
 
@@ -800,15 +800,15 @@ In order to eliminate her, what would they do?
 
 Still held in Taritta’s arms, Louis tilted her head at Subaru’s stare.
 
-The moment Subaru and Al stopped making a racket, Louis settled right down at the exact same time. As Subaru had learned over the past two weeks, Louis only kicked up a fuss when the people around her were being loud and chaotic.
+The moment Subaru and Al stopped making a racket, Louis settled right down at the exact same time. As Subaru had learned over their time together, Louis only kicked up a fuss when the people around her were being loud and chaotic.
 
 So long as everyone around her stayed calm, Louis never tried to make a scene on her own. The reason she got along so well with Utakata was that Utakata was an unusually calm, collected young girl herself.
 
 Was even that behavior merely camouflage for Louis Arneb to blend in with those around her?
 
-Or had the vicious, irredeemably wicked girl who had confronted Subaru inside that white world at the Pleiades Watchtower been the mask she wore?
+Was this the guise worn by the vicious, irredeemably wicked girl who had confronted Subaru inside that white world at the Pleiades Watchtower?
 
-He knew in his head that he ought to assume the former and deal with her accordingly. And yet—
+He knew in his head that he ought to assume that and deal with her accordingly. And yet—
 
 “—Let me tell you now, our objective on this journey is neither sport nor pleasure.”
 
@@ -832,7 +832,7 @@ The instant Subaru made that declaration, the dark eyes that had been resting on
 
 “Since this is no pleasure trip, she must prove that she can be of use. …That is what you mean to say, is it not?”
 
-“Indeed, I do not mind. —I knew that you would say as much.”
+“Indeed, I do not mind. —That is what you would say.”
 
 “…Now that is a rather difficult appraisal to interpret.”
 
@@ -926,7 +926,7 @@ However, Abel merely gave a small “Hmph” through his nose and said nothing a
 
 Tossing that irritated remark at Abel’s demeanor, Subaru smoothed down his long black hair and settled onto the bench a short distance away from both Al and Abel.
 
-Carrying a lingering sense of unease over what lay ahead, their journey toward the Demon City of Chaosflame rolled on.
+Carrying a lingering sense of unease over what lay ahead, their journey toward the Demon City of Chaos Flame rolled on.
 
 And as the cheerful, squealing voices of the girls centered around Louis drifted back from the driver’s bench—
 

@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch034",
+  "decided_utc": "2026-11-14T01:13:15.366755+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q034-P001",
+        "Q034-VP001"
+      ],
+      "decision": "adopt_source_scoped_Leidi_Lady_Lady_chin_forms",
+      "candidate_already_matches": true
+    },
+    {
+      "proposal_ids": [
+        "Q034-P002",
+        "Q034-VP002"
+      ],
+      "decision": "adopt_exact_chapter_scoped_consonantal_growl",
+      "english": "Gauuh\u2014!",
+      "candidate_already_matches": true
+    }
+  ],
+  "basis": "Repairer and separate complete-source reviewer agree; scoped source devices preserved.",
+  "durable_references": [
+    "glossary/arc_7.md",
+    "GLOSSARY.md"
+  ],
+  "pending_proposals": 0,
+  "reviewed_sha256": "71de5a670a4f3c448a5787fbdebc42dd73b1431bb124d6fb405ca860a4b2ec7b",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

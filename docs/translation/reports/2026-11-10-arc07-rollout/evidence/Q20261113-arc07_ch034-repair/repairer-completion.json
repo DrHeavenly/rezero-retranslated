@@ -1,0 +1,1387 @@
+{
+  "schema": 1,
+  "worker": "q034_repairer",
+  "actual_worker_identity": "/root/q034_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "requested_model": "gpt-6.1-sol",
+    "requested_effort": "high",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "observed_model": null,
+    "observed_effort": null,
+    "runtime_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+    "sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+    "sha256": "b387379013b9d96c7b13884f456337173f9757a37c661a56fae8514bab8abe35"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+    "sha256": "97bec14ff959422a9b6ca25aab431965e3c41c6e7b3dcdcaea9d7fb611d70829"
+  },
+  "frozen_hashes": {
+    "source_sha256": "b529ec0966339e296a50b57916c7ef027a9634815117c326d235c9c6ce860942",
+    "reference_packet": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/references.md",
+      "sha256": "e7cb1bdfb8177d7c52e46decebff037468db844e0c86813c9dafaca7bc70f80d"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run_metadata": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/run.json",
+      "sha256": "bcf80ecbf036001f92f7ae6e89c4bebdec15810f7bf096e5fdb8e2605d2b9bb3"
+    }
+  },
+  "coverage": {
+    "reading_order": [
+      "frozen revising/output profiles, reference packet and run metadata",
+      "complete English draft, lines 1–935",
+      "complete Japanese source, lines 1–935, compared against English",
+      "all changed passages rechecked against Japanese"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          935
+        ]
+      ],
+      "complete": true,
+      "counts": {
+        "line_count": 935,
+        "nonempty_lines": 468,
+        "body_paragraph_count_including_wordless_beats": 466,
+        "ordinary_body_paragraph_count": 456,
+        "scene_divider_count": 1,
+        "scene_divider_lines": [
+          449
+        ],
+        "wordless_beat_count": 10,
+        "wordless_beats": [
+          {
+            "line": 105,
+            "dash_count": 4
+          },
+          {
+            "line": 119,
+            "dash_count": 4
+          },
+          {
+            "line": 255,
+            "dash_count": 4
+          },
+          {
+            "line": 579,
+            "dash_count": 4
+          },
+          {
+            "line": 699,
+            "dash_count": 4
+          },
+          {
+            "line": 725,
+            "dash_count": 4
+          },
+          {
+            "line": 783,
+            "dash_count": 4
+          },
+          {
+            "line": 797,
+            "dash_count": 4
+          },
+          {
+            "line": 829,
+            "dash_count": 4
+          },
+          {
+            "line": 903,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+      "ranges": [
+        [
+          1,
+          935
+        ]
+      ],
+      "complete": true,
+      "counts": {
+        "line_count": 935,
+        "nonempty_lines": 468,
+        "body_paragraph_count_including_wordless_beats": 466,
+        "ordinary_body_paragraph_count": 456,
+        "scene_divider_count": 1,
+        "scene_divider_lines": [
+          449
+        ],
+        "wordless_beat_count": 10,
+        "wordless_beats": [
+          {
+            "line": 105,
+            "dash_count": 4
+          },
+          {
+            "line": 119,
+            "dash_count": 4
+          },
+          {
+            "line": 255,
+            "dash_count": 4
+          },
+          {
+            "line": 579,
+            "dash_count": 4
+          },
+          {
+            "line": 699,
+            "dash_count": 4
+          },
+          {
+            "line": 725,
+            "dash_count": 4
+          },
+          {
+            "line": 783,
+            "dash_count": 4
+          },
+          {
+            "line": 797,
+            "dash_count": 4
+          },
+          {
+            "line": 829,
+            "dash_count": 4
+          },
+          {
+            "line": 903,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "candidate": {
+      "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+      "ranges": [
+        [
+          1,
+          935
+        ]
+      ],
+      "counts": {
+        "line_count": 935,
+        "nonempty_lines": 468,
+        "body_paragraph_count_including_wordless_beats": 466,
+        "ordinary_body_paragraph_count": 456,
+        "scene_divider_count": 1,
+        "scene_divider_lines": [
+          449
+        ],
+        "wordless_beat_count": 10,
+        "wordless_beats": [
+          {
+            "line": 105,
+            "dash_count": 4
+          },
+          {
+            "line": 119,
+            "dash_count": 4
+          },
+          {
+            "line": 255,
+            "dash_count": 4
+          },
+          {
+            "line": 579,
+            "dash_count": 4
+          },
+          {
+            "line": 699,
+            "dash_count": 4
+          },
+          {
+            "line": 725,
+            "dash_count": 4
+          },
+          {
+            "line": 783,
+            "dash_count": 4
+          },
+          {
+            "line": 797,
+            "dash_count": 4
+          },
+          {
+            "line": 829,
+            "dash_count": 4
+          },
+          {
+            "line": 903,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "paragraph_alignment": "One body paragraph per source paragraph; identical line/blank-line positions retained. Source 重複 at L187 retained as its own paragraph, An overlap. All isolated four-dash wordless beats retained.",
+    "changed_passages_rechecked": [
+      7,
+      13,
+      19,
+      61,
+      71,
+      99,
+      173,
+      181,
+      183,
+      213,
+      215,
+      217,
+      221,
+      225,
+      229,
+      253,
+      257,
+      281,
+      339,
+      371,
+      451,
+      463,
+      559,
+      621,
+      627,
+      661,
+      663,
+      671,
+      715,
+      747,
+      755,
+      763,
+      791,
+      803,
+      809,
+      811,
+      929
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q034-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          7,
+          7
+        ]
+      },
+      "before": "“Leave it to Leidi rather than Lady… You can really tell she’s Zikr-san’s beloved steed.”",
+      "after": "“That’s Leidi, rather than Lady, for you… You can really tell she’s Zikr-san’s beloved steed.”",
+      "reason": "さすが praises the horse; the original Leave it to wording makes the Lady/Leidi name comparison sound like an instruction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          13,
+          13
+        ]
+      },
+      "before": "In any case, thanks in no small part to Leidi’s tireless efforts, the party’s journey toward the Demon City of Chaosflame was making brisk headway. If they kept up this smooth pace, they were projected to arrive in roughly four days.",
+      "after": "In any case, thanks in no small part to Leidi’s tireless efforts, the party’s journey toward the Demon City of Chaos Flame was making brisk headway. If they kept up this smooth pace, they were projected to arrive in roughly four days.",
+      "reason": "Apply the frozen scoped spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          463,
+          463
+        ]
+      },
+      "before": "Only when Subaru informed them that their destination was Chaosflame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.",
+      "after": "Only when Subaru informed them that their destination was Chaos Flame did the soldiers show a meaningful hesitation with an “About that…”, suggesting that the Demon City had a bad reputation among the rank-and-file soldiers as well.",
+      "reason": "Apply the frozen scoped spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          929,
+          929
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          929,
+          929
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          929,
+          929
+        ]
+      },
+      "before": "Carrying a lingering sense of unease over what lay ahead, their journey toward the Demon City of Chaosflame rolled on.",
+      "after": "Carrying a lingering sense of unease over what lay ahead, their journey toward the Demon City of Chaos Flame rolled on.",
+      "reason": "Apply the frozen scoped spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          61,
+          61
+        ]
+      },
+      "before": "Even as Al loudly objected, Subaru looked down at his own outfit and renewed his appreciation for it.",
+      "after": "Even as Al loudly objected, Subaru looked down at his own body and reassessed his appearance.",
+      "reason": "認識を改める is a reassessment, not renewed appreciation of his outfit.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          99,
+          99
+        ]
+      },
+      "before": "At most, he simply registered Abel as a massive pain in the neck to deal with on a personal level. And since Abel’s actual replies were sharp and quick on the uptake, on a surface level it was not a frustration Subaru had ever really felt before.",
+      "after": "At most, he simply registered Abel as a massive pain in the neck to deal with on a personal level. Even that was a frustration he had never felt in their surface-level exchanges, since Abel’s actual replies were sharp and quick on the uptake.",
+      "reason": "The absence of frustration is scoped to surface exchanges with Abel; the original can imply an unfamiliar kind of frustration across Subaru’s life.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          281,
+          281
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          281,
+          281
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          281,
+          281
+        ]
+      },
+      "before": "“Uh, let’s see… I think I can maybe make out something smaller than a speck of dust.”",
+      "after": "“Uh, let’s see… I think I can maybe make out something even tinier than a tiny pea.”",
+      "reason": "Restore the comic repeated tiny-bean comparison 豆粒よりも豆粒 rather than replacing it with dust.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          371,
+          371
+        ]
+      },
+      "before": "“And I’m asking you: what are we supposed to do if they find you?! Poking a hornet’s nest like this is gonna plunge us straight into a breakneck car chase!”",
+      "after": "“Like. I. Said. What are we supposed to do if they find you?! Poking a hornet’s nest like this is gonna plunge us straight into a breakneck car chase!”",
+      "reason": "Carry the deliberately separated emphasis だ・か・ら.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          559,
+          559
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          559,
+          559
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          559,
+          559
+        ]
+      },
+      "before": "And precisely because of that heritage, he carried a sense of pride that refused to half-ass what those techniques made possible.",
+      "after": "And precisely because of that heritage, he felt he could not treat what it had made possible carelessly.",
+      "reason": "無下にはできない expresses not treating the result with disregard; pride and half-ass added an unsupported motive/register.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          621,
+          621
+        ]
+      },
+      "before": "In the end, Subaru had put on the act of a famished noble lady with a “Even a lower count’s house faces hard times these days…” and passed the noises off as his stomach rumbling—an outrage that left a permanent blemish on the elegant reputation of Natsumi Schwarz.",
+      "after": "In the end, Subaru had put on the act of a famished noble lady with an “Even a lower count’s house faces hard times these days…” and passed the noises off as his stomach rumbling—an outrage that left a blemish on the elegant reputation of Natsumi Schwarz.",
+      "reason": "Remove unsupported permanence from the reputational damage and repair the article before Even.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          627,
+          627
+        ]
+      },
+      "before": "As Subaru rolled up his sleeves to give the reckless Emperor a piece of his mind, Al voiced his full agreement.",
+      "after": "As Subaru psyched himself up to give the reckless Emperor a piece of his mind, Al voiced his full agreement.",
+      "reason": "意気込む describes resolve; the original invents the physical action of rolling up sleeves.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          661,
+          661
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          661,
+          661
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          661,
+          661
+        ]
+      },
+      "before": "“H-How can you say that so nonchalantly…?! Wait, were you down there under the floorboards with her this whole time?!”",
+      "after": "“H-How can you say that so nonchalantly…?! Were you yourself all right down there under the floorboards with her?!”",
+      "reason": "大丈夫だったんですの asks whether Abel was all right, not whether he had been with Louis the whole time; restores the question answered at L663.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          663,
+          663
+        ]
+      },
+      "before": "“How could things possibly have been fine down there? With her thrashing about needlessly in the undercarriage, even my blood ran cold wondering how you lot would talk your way out of it if the soldiers noticed us on account of that girl.”",
+      "after": "“How could things possibly have been fine down there? With her thrashing about needlessly in the undercarriage, even my blood ran cold wondering what excuse I could give if the soldiers noticed us on account of that girl.”",
+      "reason": "Abel describes his own fear of having to explain discovery; the source does not assign the hypothetical explanation to you lot.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          671,
+          671
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          671,
+          671
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          671,
+          671
+        ]
+      },
+      "before": "“If you cannot even keep one kid quiet, just what CAN you do…?”",
+      "after": "“Then just what can you do…?”",
+      "reason": "Retain the broad reproach in だったら、あなたっていったい何ができますの without adding a specific condition or capitalized emphasis.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          747,
+          747
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          747,
+          747
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          747,
+          747
+        ]
+      },
+      "before": "“W-Why, you little…! So sinking your teeth into other people really is your stock-in-trade after all, is it not?!”",
+      "after": "“W-Why, you little…! So feeding on other people really is your stock-in-trade after all, is it not?!”",
+      "reason": "食い物にする is a predatory exploitation idiom with an eating double meaning; merely sinking teeth into people narrows the accusation to this bite.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          763,
+          763
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          763,
+          763
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          763,
+          763
+        ]
+      },
+      "before": "As Subaru and Al raised a frantic ruckus, Louis got swept up in the noise and started bawling at the top of her lungs like a child throwing a tantrum.",
+      "after": "As Subaru and Al raised a frantic ruckus, Louis got swept up in the noise and started yelling at the top of her lungs like a child throwing a tantrum.",
+      "reason": "うるさく喚き始める describes loud yelling, without establishing tears or crying.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          803,
+          803
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          803,
+          803
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          803,
+          803
+        ]
+      },
+      "before": "The moment Subaru and Al stopped making a racket, Louis settled right down at the exact same time. As Subaru had learned over the past two weeks, Louis only kicked up a fuss when the people around her were being loud and chaotic.",
+      "after": "The moment Subaru and Al stopped making a racket, Louis settled right down at the exact same time. As Subaru had learned over their time together, Louis only kicked up a fuss when the people around her were being loud and chaotic.",
+      "reason": "これまでの時間 supplies no exact two-week duration.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          809,
+          809
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          809,
+          809
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          809,
+          809
+        ]
+      },
+      "before": "Or had the vicious, irredeemably wicked girl who had confronted Subaru inside that white world at the Pleiades Watchtower been the mask she wore?",
+      "after": "Was this the guise worn by the vicious, irredeemably wicked girl who had confronted Subaru inside that white world at the Pleiades Watchtower?",
+      "reason": "The raw continues the hypothesis that current Louis is camouflage worn by her evil self. The original reverses it into an alternative where the evil self was the mask.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          811,
+          811
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          811,
+          811
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          811,
+          811
+        ]
+      },
+      "before": "He knew in his head that he ought to assume the former and deal with her accordingly. And yet—",
+      "after": "He knew in his head that he ought to assume that and deal with her accordingly. And yet—",
+      "reason": "Remove former, which depended on the false opposing alternatives introduced in the original L809.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          181,
+          181
+        ]
+      },
+      "before": "“Though neither a sorcerer nor a woman, it is a fact that there was one known as a ‘Stargazer.’”",
+      "after": "“Though neither a sorcerer nor a woman, it is a fact that there was one known as a *Stargazer*.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          183,
+          183
+        ]
+      },
+      "before": "“—A ‘Stargazer’?”",
+      "after": "“—A *Stargazer*?”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          213,
+          213
+        ]
+      },
+      "before": "“True enough when you’re dealing with a stone slab, buuut this ‘Stargazer’ is a living person, right? What kind of role did that person play in the Imperial court, Abel-chan?”",
+      "after": "“True enough when you’re dealing with a stone slab, buuut this *Stargazer* is a living person, right? What kind of role did that person play in the Imperial court, Abel-chan?”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          215,
+          215
+        ]
+      },
+      "before": "“——. It is not far removed from your understanding. For the power of a Stargazer exists to preserve the Empire by peering into tomorrow.”",
+      "after": "“——. It is not far removed from your understanding. For the power of a *Stargazer* exists to preserve the Empire by peering into tomorrow.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          217,
+          217
+        ]
+      },
+      "before": "Abel’s answer to the question matched the exact impression one got from the title “Stargazer.” And yet, if there was a single glaring problem with that—",
+      "after": "Abel’s answer to the question matched the exact impression one got from the title *Stargazer*. And yet, if there was a single glaring problem with that—",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          221,
+          221
+        ]
+      },
+      "before": "“I just told you, did I not? The power of the Stargazer exists for the preservation of the Empire. —That does not necessarily go hand in hand with my personal safety.”",
+      "after": "“I just told you, did I not? The power of the *Stargazer* exists for the preservation of the Empire. —That does not necessarily go hand in hand with my personal safety.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          225,
+          225
+        ]
+      },
+      "before": "“At the very least, it would mean that the Stargazer judged it to be so.”",
+      "after": "“At the very least, it would mean that the *Stargazer* judged it to be so.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          229,
+          229
+        ]
+      },
+      "before": "The stone tablet and the Stargazer—two entities holding parallel roles in their respective nations had both overlooked the plight of those standing in the most exalted positions of their lands.",
+      "after": "The stone tablet and the *Stargazer*—two entities holding parallel roles in their respective nations had both overlooked the plight of those standing in the most exalted positions of their lands.",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          253,
+          253
+        ]
+      },
+      "before": "“Whatever you may say, and whatever the Stargazer may see in tomorrow, my answer is already decided.”",
+      "after": "“Whatever you may say, and whatever the *Stargazer* may see in tomorrow, my answer is already decided.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          257,
+          257
+        ]
+      },
+      "before": "“Even if the Stargazer has judged that I cannot be left upon the throne, I shall not obey. If the Stargazer chants that the Empire will perish so long as I remain, then I shall simply overturn that prophecy with my own hands.”",
+      "after": "“Even if the *Stargazer* has judged that I cannot be left upon the throne, I shall not obey. If the *Stargazer* chants that the Empire will perish so long as I remain, then I shall simply overturn that prophecy with my own hands.”",
+      "reason": "Render source-bracketed 星詠み as an italic conceptual role label under the output profile; do not identify its holder.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          71,
+          71
+        ]
+      },
+      "before": "This was the completed form of the “female military advisor,” Natsumi Schwarz.",
+      "after": "This was the completed form of the *female military advisor*, Natsumi Schwarz.",
+      "reason": "Render conceptual 『女軍師』 in italics rather than quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          173,
+          173
+        ]
+      },
+      "before": "Blinking his eyes, Subaru gave a “Yeah” and nodded at the “classic trope” Al had brought up.",
+      "after": "Blinking his eyes, Subaru gave a “Yeah” and nodded at the *classic trope* Al had brought up.",
+      "reason": "Render source-bracketed conceptual 『お約束』 in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          339,
+          339
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          339,
+          339
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          339,
+          339
+        ]
+      },
+      "before": "Narrowing it down to the Imperial soldiers who had been stationed in that fortified city, Subaru had a very specific candidate in mind for a “sharp customer.” And that candidate—an object of genuine dread for Subaru—had been nowhere to be found among the Imperial soldiers who surrendered after the fall of the city hall.",
+      "after": "Narrowing it down to the Imperial soldiers who had been stationed in that fortified city, Subaru had a very specific candidate in mind for a *sharp customer*. And that candidate—an object of genuine dread for Subaru—had been nowhere to be found among the Imperial soldiers who surrendered after the fall of the city hall.",
+      "reason": "Render source-bracketed conceptual 『切れ者』 in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          451,
+          451
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          451,
+          451
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          451,
+          451
+        ]
+      },
+      "before": "—The Imperial soldiers who flagged down the carriage did not take the presence of a carriage carrying only three “women”—Medium, Taritta, and Subaru—along with Al all that seriously.",
+      "after": "—The Imperial soldiers who flagged down the carriage did not take the presence of a carriage carrying only three *women*—Medium, Taritta, and Subaru—along with Al all that seriously.",
+      "reason": "Render source-marked conceptual 『女性』 in italics, retaining the ironic framing.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          755,
+          755
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          755,
+          755
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          755,
+          755
+        ]
+      },
+      "before": "Thankfully, Subaru could still recognize Al’s “name” and who he was, and Al himself did not seem to have had his “memories” eaten or lost track of who he was. Even so, checking for any hidden damage would have to come—",
+      "after": "Thankfully, Subaru could still recognize Al’s *name* and who he was, and Al himself did not seem to have had his *memories* eaten or lost track of who he was. Even so, checking for any hidden damage would have to come—",
+      "reason": "Render the source-bracketed Gluttony-related concepts 名前 and 記憶 in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          715,
+          715
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          715,
+          715
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          715,
+          715
+        ]
+      },
+      "before": "As things stood, ever since they had been flung to Vollachia, Louis had not once shown her face as that vicious Sin Archbishop of Gluttony. Yet there was no guarantee she would stay that way forever, and if her true nature ever resurfaced, Subaru knew that any harm she caused would rest squarely on his shoulders.",
+      "after": "As things stood, ever since they had been flung to Vollachia, Louis had not once shown her face as that vicious Sin Archbishop of *Gluttony*. Yet there was no guarantee she would stay that way forever, and if her true nature ever resurfaced, Subaru knew that any harm she caused would rest squarely on his shoulders.",
+      "reason": "Render source-bracketed conceptual 『暴食』 in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          791,
+          791
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          791,
+          791
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          791,
+          791
+        ]
+      },
+      "before": "If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of Gluttony. Unlike Rem, who had lost her wariness toward the Witch Cult along with her memories, explaining that to the people in this carriage would immediately convey the threat she posed.",
+      "after": "If he wanted them to understand the wariness he harbored toward Louis, his only option was to come clean about the fact that Louis was a Sin Archbishop of *Gluttony*. Unlike Rem, who had lost her wariness toward the Witch Cult along with her *memories*, explaining that to the people in this carriage would immediately convey the threat she posed.",
+      "reason": "Render the source-bracketed concepts 暴食 and 記憶 in italics.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q034-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/draft.md",
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch034-repair/repair-stage1.md",
+        "lines": [
+          19,
+          19
+        ]
+      },
+      "before": "He had heard it was a salad bowl of countless diverse races, yet would that alone really earn a city a name crowned with both “chaos” and “demon”?",
+      "after": "He had heard it was a salad bowl of countless diverse races, yet would that alone really earn a city a name crowned with both *chaos* and *demon*?",
+      "reason": "Render source-bracketed conceptual words 混沌 and 魔 in italics.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q034-P001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          7,
+          11
+        ]
+      },
+      "additional_source_locations": [
+        273,
+        851
+      ],
+      "proposal": "Record Zikr’s borrowed windhorse as Leidi (レイディ); preserve Lady as the contrasted レディ word and Medium’s Lady-chin (レディちん) at L851.",
+      "reason": "The name gag distinguishes レイディ from レディ, and Medium later uses the latter form with ちん. Candidate retains the source-compatible existing English choices; no external canonical Latin spelling is claimed.",
+      "candidate_handling": "Retained Leidi / Lady / Lady-chin; no shared files changed."
+    },
+    {
+      "id": "Q034-P002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch034_jp.md",
+        "lines": [
+          737,
+          737
+        ]
+      },
+      "proposal": "Add a narrowly scoped Louis growl mapping がうーっ！ → Gauuh—! at ch. 34 L737, distinct from the vowel-only あうー mapping.",
+      "reason": "The frozen closed compositional vowel table does not include the consonantal が mora. The line is explicitly an animal-like growl during the bite; deleting its consonant would erase that device.",
+      "candidate_handling": "Retained existing Gauuh—! and recorded the reference-table gap for reconciliation; no shared files changed."
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch034-repair --normalize",
+    "executions": 2,
+    "last_exit_code": 0,
+    "last_result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "selection_method": "Copied repair-stage1.md to temporary reviewed.md, ran normalize/check, synchronized reviewed.md bytes back to repair-stage1.md, removed reviewed.md.",
+    "last_normalization_changed_bytes": false,
+    "draft_byte_identical": true,
+    "temporary_reviewed_removed": true
+  },
+  "verification_scope": {
+    "full_source_comparison": true,
+    "source_and_frozen_hashes_verified": true,
+    "changed_passages_rechecked_after_edits": true,
+    "paragraph_divider_wordless_structure_verified": true,
+    "independent_fresh_reviewer_still_required": true,
+    "limitations": [
+      "No runtime model/effort telemetry was available beyond the assigned configuration.",
+      "Mechanical checking reports formatting/structural status and does not measure semantic accuracy.",
+      "Two reference proposals require coordinator reconciliation; no external canonical spelling was researched."
+    ]
+  }
+}

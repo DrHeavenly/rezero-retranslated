@@ -24,7 +24,7 @@ Though it might sound rude to put it this way, Medium gave the impression of tac
 
 When Subaru asked where she had picked up such a practiced touch, the story above had come tumbling out.
 
-“There were plenty of other kids at the home besides me and an-chan, after all. Some of ’em were way smaller than me, too, and since life there wasn’t much fun at all, you’d at least want your hair brushed nice and smooth, right?”
+“There were plenty of other kids at the home besides me and an-chan, after all. Some of ’em were way smaller than me, too, and since life there wasn’t much fun at all, you’d at least want to let your hair grow freely, right?”
 
 “So that is why you are so good at looking after younger children. You are naturally attentive and caring, Medium-san, so that makes complete sense.”
 
@@ -90,11 +90,11 @@ While Subaru could not claim to grasp the entirety of Abel’s thinking either,
 
 “I am not so admirable. I told you before, did I not? —Rewards for merit, and punishment for transgression.”
 
-Rewarding service, and meting out retribution for folly.
+Repayment for service, and repayment for folly.
 
 That was Abel’s creed as a ruler, and apparently his immovable way of being.
 
-Looking back, even during the Rite of Blood and Life at the Shudraq settlement, he had fiercely demanded that Subaru, on the verge of bleeding out, state what he desired. Behind that fierce insistence lay the exact same creed.
+Looking back, even during the Rite of Blood and Life at the Shudraq settlement, he had desperately urged Subaru, on the verge of death, to state what he desired. Behind that desperation lay the exact same creed.
 
 Namely—
 
@@ -112,13 +112,13 @@ Toward Subaru, who took those words as irony, however, Abel replied without even
 
 “——? What do you mean by that?”
 
-“Every station is accompanied by commensurate responsibilities. Should a fool shoulder a burden heavier than he can bear, he will simply be crushed beneath it. One’s stature and pride, too, can only be honed through daily self-affirmation.”
+“Every station is accompanied by commensurate responsibilities. Should a fool shoulder a burden heavier than he can bear, he will simply be crushed beneath it. One’s stature and pride, too, can only be honed through recognizing who one is each day.”
 
 Answering Subaru’s question, Abel’s gaze slowly turned toward him.
 
 Looking over Subaru as he sat before the campfire, Abel’s eyes traveled across his black hair and attire as though inspecting them,
 
-“A false, fabricated self-recognition will inevitably lay bare its base metal before long. You appear remarkably practiced at putting on a front, yet by that same measure, patching things back together once that veneer is stripped away will require all the more labor.”
+“A false, fabricated sense of self will inevitably lay bare its base metal before long. You appear remarkably practiced at putting on a front, yet by that same measure, patching things back together once that veneer is stripped away will require all the more labor.”
 
 “————”
 
@@ -148,11 +148,11 @@ An embodiment of the strongest woman, possessing the heart of steel that Subaru 
 
 As Subaru wrestled with that inner conflict, Medium’s hand gently patted his head.
 
-Still sitting cross-legged, Medium had deftly scooted her rear across the ground to sit right beside him. Matching her tall frame, her palm was large enough that it felt like she could easily palm Subaru’s entire head in one hand.
+Still sitting cross-legged, Medium had deftly lifted her rear and shifted right beside him. Matching her tall frame, her palm was large enough that it felt like she could easily palm Subaru’s entire head in one hand.
 
 And that big, warm palm wrapped gently and softly around Subaru’s bruised heart.
 
-“Yes, I am quite alright. Goodness gracious, that man always speaks as though he knows everything… Medium-san, did you understand what he was trying to say just now?”
+“Yes, I am quite alright. Goodness gracious, that man is always so cryptic… Medium-san, did you understand what he was trying to say just now?”
 
 “Nuh-uh, not a bit! Still, I could tell you were making a really pained face, Natsumi-chan, and patting your head like this is about the only thing I know how to do.”
 
@@ -172,7 +172,7 @@ Well aware of where she fell short, yet never letting it weigh her down, her way
 
 “Uhehehe~”
 
-No matter how many words he strung together, he could not fully convey his gratitude and admiration, leaving Subaru feeling a touch wistful. Even so, Medium happily accepted Subaru’s simple words of praise with a beaming smile.
+No matter how many words he strung together, he could not fully convey his gratitude and admiration, leaving Subaru feeling a touch frustrated. Even so, Medium happily accepted Subaru’s hollow words of praise with a beaming smile.
 
 Curled up on her lap, Louis too looked thoroughly content, as if warmed by her sunny disposition.
 
@@ -208,7 +208,7 @@ A papier-mâché prop patched together out of piled-up excuses—that was Natsuk
 
 Having listened to the end of Subaru’s story, Taritta nodded with downcast eyes.
 
-Across the swaying flames, Taritta’s face, propped above one raised knee on the bare ground, was lit in shades of red. The flickering glow of the fire suited her brown skin remarkably well.
+Across the swaying flames, Taritta sat on the bare ground with one knee raised, her face lit in shades of red. The flickering glow of the fire suited her brown skin remarkably well.
 
 Speaking of suiting her well, the same held true for the outfit she wore to conceal her identity as one of the Shudraq.
 
@@ -270,7 +270,7 @@ Yet seeing the dampness in Taritta’s downcast eyes and hearing the tremor in h
 
 Because Subaru could sense that she was speaking right now because she genuinely wanted to let it out.
 
-“My Sister and I are separated in age by three years. Yet the reason my Sister feels so immense to me is not because of a mere three-year difference in age. After all, how could it be?”
+“My Sister and I are separated in age by three years. Yet the reason my Sister feels so immense to me is not because of a mere three-year difference in age. After all, is that not so?”
 
 “————”
 
@@ -338,7 +338,7 @@ If Abel overheard him saying something like this, the man would be livid. Just a
 
 That held true both for their forces as a whole and for this small party traveling together.
 
-And yet here Subaru was, telling her she was free to let go of that burden if she needed to.
+And yet here Subaru was, saying he did not mind letting go of such an asset.
 
 “Are you saying… that I am not needed…?”
 
@@ -356,13 +356,13 @@ To Taritta, who was older than him and had likely wrestled with this particular 
 
 Even if that someone is flesh and blood or right by your side, and no matter how fiercely you admire them, envy them, or have their silhouette burned into your retinas until it scorches you from within, you can never become them.
 
-“We can never become anything other than ‘ourselves,’ you see.”
+“We can never become anything other than *ourselves*, you see.”
 
-And so, the best anyone can do is become a “self” that they can at least bring themselves to like, accept, and take a little pride in.
+And so, the best anyone can do is become a *self* that they can at least bring themselves to like, accept, and take a little pride in.
 
 Repeating cycles of disappointment, dejection, and the smallest scraps of accomplishment, like a butterfly struggling out of its chrysalis.
 
-“…How insufferably preachy of me.”
+“…How irritating.”
 
 In a whisper too soft for Taritta’s ears to catch, Subaru muttered to himself.
 
@@ -514,7 +514,7 @@ And in that sense, the reason Abel was sleeping so silently right now was surely
 
 “—What is it? Staring at someone like that is the height of ill manners.”
 
-“——Kh.”
+“—Hk”
 
 Making his way into the carriage, Subaru had leaned over to peer at Abel’s sleeping face in the middle of his allotted space—only for a sudden voice to make him jump out of his skin. Nearly letting out a shriek before clamping it down in his throat, Subaru squeaked in a cracked voice, “You were awake?!”
 
@@ -532,7 +532,7 @@ The steady gleam dwelling within that dark eye proved beyond a shadow of a doubt
 
 Subaru remembered an old movie where an assassin talked about having the habit of sleeping with one eye open.
 
-He had heard somewhere that the way the human brain was wired made doing that in real life next to impossible, yet seeing Abel actually doing it right in front of his eyes forced him to accept that it was not impossible after all.
+He had heard somewhere that the way the human brain was wired made doing that difficult, yet seeing Abel actually doing it right in front of his eyes forced him to accept that it was not impossible after all.
 
 Accepting it as a physical fact, however, was a whole different matter from feeling okay about it.
 
@@ -584,10 +584,10 @@ There had been moments when he wondered if the two of them might be able to meet
 
 He raised his voice in a flash of temper, yet no reply came back from Abel.
 
-Grimacing in bitterness, Subaru claimed a spot on the bench as far away from Abel as he could get, loosened his clothes, and lay down carefully so as not to crush his wig.
+Grimacing in bitterness, Subaru claimed a spot on the bench as far away from Abel as he could get, loosened his clothes, and lay down carefully so as not to damage his wig.
 
 Half out of spite toward Abel, Subaru considered forcing himself to stay awake all night too—yet unsure what point that would even serve, or whether sleeping or staying awake was the right way to get back at him, his consciousness soon faded into white.
 
 Carrying all manner of unresolved problems, anxieties, and tangled relationships aboard, the carriage journey rolled on.
 
-—Their arrival at the Demon City of Chaosflame was now right before their eyes.
+—Their arrival at the Demon City of Chaos Flame was now right before their eyes.

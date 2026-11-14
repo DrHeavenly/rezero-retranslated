@@ -1,0 +1,1035 @@
+{
+  "schema": 1,
+  "kind": "source_repair_completion",
+  "worker": "q036_repairer",
+  "worker_identity": "/root/q036_repairer",
+  "disposition": "localized_repairs",
+  "configured_model": "gpt-6.1-sol",
+  "configured_reasoning_effort": "high",
+  "telemetry": {
+    "actual_model": null,
+    "actual_reasoning_effort": null,
+    "tokens": null,
+    "provider_run_id": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+    "sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+    "sha256": "cd2f5b17c705ed92459779f7f69aebaa2911200fe89a039921ba686579cae9d7"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+    "sha256": "3f38ff9e6e7434ee63654cfa82c032e91fa463bb60c7d614f1bdba670557fc7e"
+  },
+  "frozen_hashes": {
+    "source_sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d",
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch036-repair/references.md",
+      "sha256": "db865f85f8e84b07abd34f422ae5f775bae206ea244b419ffade5ecf74115715"
+    },
+    "profiles": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "run_json_sha256": "d6ed544bc320233d14312fcdf0e4f1380e11e8a2f172226c0c6ea8405c9337d7"
+  },
+  "coverage": {
+    "reading_order": [
+      "complete English input",
+      "complete Japanese source comparison"
+    ],
+    "english_first": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          220
+        ],
+        [
+          221,
+          440
+        ],
+        [
+          441,
+          585
+        ]
+      ],
+      "total_lines": 585,
+      "body_range": [
+        3,
+        585
+      ],
+      "body_paragraphs_excluding_dividers": 291,
+      "body_blocks_including_dividers": 292,
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        229
+      ],
+      "isolated_wordless_beats": [
+        {
+          "line": 125,
+          "dash_count": 4
+        },
+        {
+          "line": 149,
+          "dash_count": 4
+        }
+      ],
+      "interrupted_vocal_beat_lines": [
+        567
+      ]
+    },
+    "japanese_comparison": {
+      "complete": true,
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          585
+        ]
+      ],
+      "total_lines": 585,
+      "body_range": [
+        3,
+        585
+      ],
+      "body_paragraphs_excluding_dividers": 291,
+      "body_blocks_including_dividers": 292,
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        229
+      ],
+      "isolated_wordless_beats": [
+        {
+          "line": 125,
+          "dash_count": 4
+        },
+        {
+          "line": 149,
+          "dash_count": 4
+        }
+      ],
+      "interrupted_vocal_beat_lines": [
+        567
+      ]
+    },
+    "candidate": {
+      "total_lines": 585,
+      "body_range": [
+        3,
+        585
+      ],
+      "body_paragraphs_excluding_dividers": 291,
+      "body_blocks_including_dividers": 292,
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        229
+      ],
+      "isolated_wordless_beats": [
+        {
+          "line": 125,
+          "dash_count": 4
+        },
+        {
+          "line": 149,
+          "dash_count": 4
+        }
+      ],
+      "interrupted_vocal_beat_lines": [
+        567
+      ]
+    },
+    "paragraph_alignment": "One source body paragraph per candidate body paragraph; blank-line and scene-break positions preserved.",
+    "changed_passage_recheck": {
+      "complete": true,
+      "lines": [
+        11,
+        19,
+        21,
+        25,
+        31,
+        35,
+        43,
+        57,
+        73,
+        75,
+        81,
+        95,
+        97,
+        101,
+        129,
+        145,
+        147,
+        163,
+        169,
+        223,
+        233,
+        237,
+        253,
+        257,
+        259,
+        261,
+        281,
+        315,
+        351,
+        355,
+        407,
+        427,
+        499,
+        517,
+        545,
+        551,
+        557,
+        573,
+        575,
+        577
+      ],
+      "scope": "All changed candidate passages re-read beside their Japanese source; subsequently adjusted lines 73, 101, 257, 499 and 575 rechecked after those edits. Normalization changed no bytes."
+    }
+  },
+  "findings": [
+    {
+      "id": "Q036-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 11,
+        "text": "「あれが、魔都カオスフレーム……」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 11
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 11
+      },
+      "before": "“So that’s the Demon City of Chaosflame…”",
+      "after": "“So that’s the Demon City of Chaos Flame…”",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 19,
+        "text": "　しかし、カオスフレームの街並みには、そうした統一感というものが感じられない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 19
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 19
+      },
+      "before": "Looking at the streets of Chaosflame, however, there was not the slightest trace of any such unity.",
+      "after": "Looking at the streets of Chaos Flame, however, there was not the slightest trace of any such unity.",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 21,
+        "text": "　まさしく、『混沌』を冠する都市らしい、雑多で適当な主義主張の坩堝だった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 21
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 21
+      },
+      "before": "True to a city crowned with the name “Chaos,” it was a sprawling, slapdash melting pot of competing tastes and assertions.",
+      "after": "True to a city crowned with the name *Chaos*, it was a sprawling, slapdash melting pot of competing tastes and assertions.",
+      "reason": "Preserve conceptual 『混沌』 typography.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 25,
+        "text": "　だが、カオスフレームにはそれがない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 25
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 25
+      },
+      "before": "In Chaosflame, no such divisions existed.",
+      "after": "In Chaos Flame, no such divisions existed.",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 31,
+        "text": "　規律や整頓、総じて『まともさ』と無縁の都市――魔都と、そう呼ばれるだけはある。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 31
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 31
+      },
+      "before": "A city utterly divorced from order, tidiness, and “common sense” as a whole—it certainly lived up to being called the Demon City.",
+      "after": "A city utterly divorced from order, tidiness, and *common sense* as a whole—it certainly lived up to being called the Demon City.",
+      "reason": "Preserve conceptual 『まともさ』 typography.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 35,
+        "text": "「――『巨人の一突き』であっさり崩れそうな街並みに見えるよな」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 35
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 35
+      },
+      "before": "“—Looks like the kinda cityscape that’d crumble right down from ‘a giant’s single thrust,’ doesn’t it?”",
+      "after": "“—Looks like the kinda cityscape that’d crumble right down from *a giant’s single thrust*, doesn’t it?”",
+      "reason": "Preserve the bracketed proverbial expression as a conceptual term.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 43,
+        "text": "「アルもカオスフレームは初めてなのか。じゃあ、ずっとヴォラキアの西側に？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 43
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 43
+      },
+      "before": "“This is your first time in Chaosflame too, Al? Wait, does that mean you spent the whole time out in western Vollachia?”",
+      "after": "“This is your first time in Chaos Flame too, Al? Wait, does that mean you spent the whole time out in western Vollachia?”",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 57,
+        "text": "「いや、何にも。……そういや、『巨人の一突き』って？」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 57
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 57
+      },
+      "before": "“Nah, nothing. …Come to think of it, what’s ‘a giant’s single thrust’ supposed to mean?”",
+      "after": "“Nah, nothing. …Come to think of it, what’s *a giant’s single thrust* supposed to mean?”",
+      "reason": "Preserve the bracketed proverbial expression as a conceptual term.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 73,
+        "text": "「そもそも、オレはそんなもん飲んでなかったっての」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 73
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 73
+      },
+      "before": "“To begin with, I wasn’t old enough to be drinking beer back then anyway.”",
+      "after": "“To begin with, I didn’t drink that stuff.”",
+      "reason": "Al denies drinking it; he does not explicitly say he was underage.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 75,
+        "text": "　苦笑を交えたアルの言葉に、スバルは彼が異世界に召喚された年代を思い出し、「確かにそうか」と内心で納得した。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 75
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 75
+      },
+      "before": "At Al’s wry reply, Subaru recalled how many years ago Al had been summoned to this world and silently nodded to himself with an *Oh right, that makes sense.*",
+      "after": "At Al’s wry reply, Subaru recalled when Al had been summoned to this world and silently nodded to himself with an *Oh right, that makes sense.*",
+      "reason": "年代 concerns when he was summoned, not an explicit number of elapsed years.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 81,
+        "text": "　街に出入り可能な大正門、都市の北と南にそれぞれ設置されたそこで検問が行われ、都市に出入りする人間の素性や滞在の目的が問い質されていた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 81
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 81
+      },
+      "before": "At the grand main gates set into the northern and southern walls—the only ways in or out of the city—inspections had been carried out to question travelers on their identities and the purpose of their stay.",
+      "after": "At the grand main gates set into the northern and southern walls, inspections had been carried out to question travelers on their identities and the purpose of their stay.",
+      "reason": "The source identifies the north and south main gates without declaring them the only possible entrances.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 95,
+        "text": "　馬車の中をぐるりと見回し、通行の許可を出したのは都市の衛士の役割を負っているはずの単眼族――顔の中央、大きな瞳を一つだけ有する種族の男だった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 95
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 95
+      },
+      "before": "Giving the inside of their carriage a single cursory glance before waving them straight through was a man of the one-eyed clan serving as the city’s gatekeeper—a race possessing a single large eye set squarely in the center of the face.",
+      "after": "Giving the inside of their carriage a single cursory glance before waving them straight through was a man of the one-eyed folk serving as the city’s gatekeeper—a race possessing a single large eye set squarely in the center of the face.",
+      "reason": "Apply frozen 単眼族 terminology.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 97,
+        "text": "　パッと見ただけで入場の許可が下り、スバルとしては拍子抜けだ。あるいは、あの特徴的な単眼には何やら特別なものを見る力でも宿っているのだろうか。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 97
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 97
+      },
+      "before": "Granted permission to enter after barely half a second’s look, Subaru felt all the wind go out of his sails. Or wait—did that distinctive single eye perhaps house some special power of sight that saw right through disguises?",
+      "after": "Granted permission to enter after just a quick look, Subaru felt all the wind go out of his sails. Or wait—did that distinctive single eye perhaps house some special power of sight that saw right through disguises?",
+      "reason": "Remove the invented numerical inspection duration from パッと見ただけ.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 101,
+        "text": "「深読みしているようだが、単眼族にそのような力はないぞ。多少、二つ目よりも遠くが見られるとは聞くが、概ね、目の働きに違いはない」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 101
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 101
+      },
+      "before": "“You appear to be reading far too deeply into it, yet the one-eyed clan possesses no such power. I have heard they can see somewhat farther into the distance than those with two eyes, yet in general, their vision functions no differently.”",
+      "after": "“You appear to be reading far too deeply into it, yet the one-eyed folk possess no such power. I have heard they can see somewhat farther into the distance than those with two eyes, yet in general, their vision functions no differently.”",
+      "reason": "Apply frozen 単眼族 terminology. Maintain plural agreement after the terminology correction.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 129,
+        "text": "　その後、彼女の口から同じ不安や悩みが語られることはなかったが、あれ以降、タリッタが悩みから解放されたというわけでもない。あるいは、彼女が族長を引き継ぐという決定的な出来事をなし得ても、それは消えないかもしれない不安だ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 129
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 129
+      },
+      "before": "Since that night, Taritta had not voiced those same anxieties or troubles again, yet that hardly meant she had been freed from them either. Even if she managed to pull off some decisive feat worthy of succeeding her sister as Chieftain, the deeper guilt she carried might not simply vanish.",
+      "after": "Since that night, Taritta had not voiced those same anxieties or troubles again, yet that hardly meant she had been freed from them either. Even if she managed to take the decisive step of succeeding as Chieftain, that anxiety might not simply vanish.",
+      "reason": "族長を引き継ぐ is the decisive event itself; the source names continuing anxiety, not deeper guilt or a qualifying feat.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 145,
+        "text": "　爬虫類めいた姿形を持った蜥蜴人の一団が店を開き、多くの腕を持った多腕族、異様に髪が長い集団はファッションなのか種族的特徴なのか、それもわからない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 145
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 145
+      },
+      "before": "A group of reptile-like lizardkin had set up an open-air stall, while a multi-armed clan with several pairs of arms and a group with abnormally long hair passed by—leaving Subaru unable to tell whether the hair was a local fashion statement or a racial trait.",
+      "after": "A group of reptile-like lizardkin had opened a shop, while a multi-armed clan with many arms and a group with abnormally long hair passed by—leaving Subaru unable to tell whether the hair was a local fashion statement or a racial trait.",
+      "reason": "店を開き does not specify an open-air stall. 多くの腕 does not specify paired arms.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 147,
+        "text": "　かと思えば石塊そのものが歩いているような種族がいたり、体の一部が別の種族と混交したようなキメラめいた存在も目についた。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 147
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 147
+      },
+      "before": "Elsewhere, there were folk who looked like walking boulders of solid stone, alongside chimera-like beings whose bodies appeared to blend traits from several different races at once.",
+      "after": "Elsewhere, there were folk who looked like walking boulders of solid stone, alongside chimera-like beings with parts of their bodies appearing to blend with another race.",
+      "reason": "The source describes body parts mixed with another race, not necessarily several races at once.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 163,
+        "text": "　しかし、スバルの目の前にあるカオスフレームはどうだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 163
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 163
+      },
+      "before": "Yet what about Chaosflame unfolding right before Subaru’s eyes?",
+      "after": "Yet what about Chaos Flame unfolding right before Subaru’s eyes?",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 169,
+        "text": "　獣人が爪や牙を丸めず、蜥蜴人が鱗を磨かず、異形異様とされるものたちが顔や体を布で覆わない。――それが、スバルの目には新鮮に映った。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 169
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 169
+      },
+      "before": "Beastkin did not file down their claws or fangs; lizardkin did not dull the sheen of their scales; those who would be branded monstrous or grotesque elsewhere did not hide their faces or bodies beneath hoods and cloaks. —To Subaru’s eyes, that sight looked remarkably fresh.",
+      "after": "Beastkin did not file down their claws or fangs; lizardkin did not polish their scales; those who would be branded monstrous or grotesque elsewhere did not hide their faces or bodies beneath hoods and cloaks. —To Subaru’s eyes, that sight looked remarkably fresh.",
+      "reason": "鱗を磨かず means not polishing the scales; the draft reverses the action.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 223,
+        "text": "　その名前を口にするアベル、彼の表情は面に遮られて見えない。ただ、彼自身はその存在を、『九神将』きっての問題人物であり、自らの帝位奪還のために欠かせぬ存在である相手をどう考えているのだろうか。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 223
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 223
+      },
+      "before": "As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—the single most troublesome figure among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?",
+      "after": "As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—one of the most troublesome figures among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?",
+      "reason": "きっての establishes a foremost problem figure without requiring unique singular supremacy.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 233,
+        "text": "　ヴォラキア帝国の最強格、『九神将』の一人であり、『漆』の位を与えられた女性。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 233
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 233
+      },
+      "before": "One of the Nine Divine Generals standing at the pinnacle of the Vollachian Empire’s strength, a woman granted the seat of the Seventh.",
+      "after": "One of the Nine Divine Generals standing at the pinnacle of the Vollachian Empire’s strength, a woman granted the seat of the Seven.",
+      "reason": "Apply the frozen 『漆』 seat label, distinct from the rank.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R022",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 237,
+        "text": "　ホウレンソウのできない皇帝に代わり、スバルに『九神将』の情報をもたらしてくれたのはズィクルだったが、その人間性において彼が言葉を濁したのは、そのヨルナと『壱』のセシルスの二人だけだった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 237
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 237
+      },
+      "before": "Stepping in for the Emperor, who was constitutionally incapable of basic reporting, communicating, and consulting, Zikr had been the one to brief Subaru on the Nine Divine Generals—and when it came to personal character, the only two generals Zikr had struggled to find polite words for were this Yorna and the First, Cecilus.",
+      "after": "Stepping in for the Emperor, who was constitutionally incapable of basic reporting, communicating, and consulting, Zikr had been the one to brief Subaru on the Nine Divine Generals—and when it came to personal character, the only two generals Zikr had struggled to find polite words for were this Yorna and the One, Cecilus.",
+      "reason": "Apply the frozen 『壱』 seat label, distinct from the rank.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R023",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 253,
+        "text": "　アベルの論じた意見はさすが皇帝といった形で興味深かったが、それが直近のヨルナ攻略に役立つかと言われれば、あまり効果的ではない。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 253
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 253
+      },
+      "before": "While Abel’s philosophical treatise had been fascinating in a way fitting for an Emperor, if you asked whether it was of any practical use for winning Yorna over today, the answer was a resounding no.",
+      "after": "While Abel’s philosophical treatise had been fascinating in a way fitting for an Emperor, if you asked whether it was of any practical use for winning Yorna over today, it was not particularly effective.",
+      "reason": "あまり効果的ではない is limited usefulness, not an emphatic absolute rejection.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R024",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 257,
+        "text": "　人も物も雑多で無秩序に溢れ返って見えるカオスフレームだが、そうした混沌を煮詰めた鍋にあっても崩壊しない『秩序』が成り立っている。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 257
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 257
+      },
+      "before": "On the surface, Chaosflame looked like an overflowing pot of mismatched people and things without a shred of rules, yet even inside that boiling pot of chaos, an “order” that kept the city from tearing itself apart held firm.",
+      "after": "On the surface, Chaos Flame looked like an overflowing pot of mismatched people and things without a shred of rules, yet even inside that boiling pot of chaos, an *order* that kept the city from tearing itself apart held firm.",
+      "reason": "Apply frozen カオスフレーム → Chaos Flame spelling. Preserve conceptual 『秩序』 typography.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R025",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 259,
+        "text": "　アベルは、その秩序こそがヨルナ・ミシグレだと語ったのだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 259
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 259
+      },
+      "before": "And Abel had stated that the linchpin of that order was none other than Yorna Mishigure herself.",
+      "after": "And Abel had stated that Yorna Mishigure herself was that order.",
+      "reason": "Preserve the source’s identification of Yorna with the order itself.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R026",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 261,
+        "text": "　すなわち、ヨルナにはこの混沌をひとまとめにし、鍋の外へと溢れさせないだけの実力と才気、それが備わっているのだと。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 261
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 261
+      },
+      "before": "In other words, Yorna possessed the raw strength and the charisma required to bind all of this chaos together and keep it from boiling over the rim of the pot.",
+      "after": "In other words, Yorna possessed the strength and the talent required to bind all of this chaos together and keep it from boiling over the rim of the pot.",
+      "reason": "実力と才気 specifies ability and talent, rather than charisma.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R027",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 281,
+        "text": "「ミディアムさんやタリッタさん、アベルをちゃん付けなんですから、わたくしもそうしていただくのが自然ではありませんかしら」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 281
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 281
+      },
+      "before": "“Since Medium-san calls both Taritta-san and Abel with ‘-chan’ or ‘-chin,’ would it not be most natural for you to address me in the same manner?”",
+      "after": "“Since you call Medium-san, Taritta-san, and Abel ‘-chan,’ would it not be most natural for you to address me in the same manner?”",
+      "reason": "Al is the person adding -chan to the three named addressees; Medium is not the speaker of those addresses.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R028",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 315,
+        "text": "「俺が持ち出した皇帝の証は、すでにどちらも砕け散った。片方は貴様が、もう片方はグァラルの都市庁舎でだ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 315
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 315
+      },
+      "before": "“Both of the proofs of the Emperor that I carried out of the palace have already been shattered. One by your hand, and the other at the city hall in Guaral.”",
+      "after": "“Both of the proofs of the Emperor that I brought with me have already been shattered. One by your hand, and the other at the city hall in Guaral.”",
+      "reason": "持ち出した does not specify a palace as the point of departure.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R029",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 351,
+        "text": "「目下、貴様の役目は手紙をヨルナ・ミシグレへ渡すことだ。ただし、それが俺からの……皇帝からの親書であることは伏せておけ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 351
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 351
+      },
+      "before": "“For the moment, your role is to hand that letter over to Yorna Mishigure. However, keep the fact that it is a personal letter from me… from the Emperor, strictly concealed until it is in her hands.”",
+      "after": "“For the moment, your role is to hand that letter over to Yorna Mishigure. However, keep the fact that it is a personal letter from me… from the Emperor, strictly concealed.”",
+      "reason": "Preserve the instruction to conceal the imperial sender without adding an explicit deadline.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R030",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 355,
+        "text": "「念のため、だ。手紙に目を通させれば悪いようにはされまいが、手紙を渡す前の変心までは俺にも読めん。故に、工夫しろ」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 355
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 355
+      },
+      "before": "“As a precaution. Once her eyes pass over the letter, we will not be treated poorly, yet even I cannot read what whim might strike her before the letter reaches her hands. Therefore, devise a way.”",
+      "after": "“As a precaution. Once her eyes pass over the letter, we should not be treated poorly, yet even I cannot read what whim might strike her before the letter reaches her hands. Therefore, devise a way.”",
+      "reason": "されまい is Abel’s prediction, not an unqualified guarantee.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R031",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 407,
+        "text": "　そして、役に立つはずがないルイのお守に手を割かれることも避けたかったため、結果的にこういう分け方となったわけだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 407
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 407
+      },
+      "before": "And because Subaru also wanted to avoid having their hands tied looking after Louis, who would be worse than useless during negotiations, dividing the party up this way had been the logical result.",
+      "after": "And because Subaru also wanted to avoid having their hands tied looking after Louis, who could be no help during negotiations, dividing the party up this way had been the logical result.",
+      "reason": "役に立つはずがない says she cannot help, without explicitly claiming active harm.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R032",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 427,
+        "text": "　実際、その思いつきが前向きに働いたからこそ、こうして入城が許されたのだろう。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 427
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 427
+      },
+      "before": "And since that brainstorm had worked like a charm and gotten them inside the castle walls, he had every right to feel pleased with himself.",
+      "after": "And since that brainstorm had worked in their favor, it was presumably what had gotten them inside the castle walls.",
+      "reason": "Retain the source’s causal conjecture (だろう) and remove the added judgment about his right to feel pleased.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R033",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 499,
+        "text": "「それ言い出すと、オレらもまさにそれだわな、ナツミちゃん」"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 499
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 499
+      },
+      "before": "“When you put it like that, that applies doubly to us too, doesn’t it, Natsumi-chan?”",
+      "after": "“When you put it like that, that’s exactly our situation too, isn’t it, Natsumi-chan?”",
+      "reason": "まさにそれ is precisely the same case, not a doubled degree. Maintain the agreeing tag after restoring precisely-the-same-situation wording.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R034",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 517,
+        "text": "　好き放題に括った髪を揺らし、腰の裏の双剣に触れながらミディアムが首を傾げる。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 517
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 517
+      },
+      "before": "Swaying her wildly tied-up golden hair and resting a hand on the twin machetes at the small of her back, Medium tilted her head.",
+      "after": "Swaying her wildly tied-up hair and resting a hand on the twin machetes at the small of her back, Medium tilted her head.",
+      "reason": "This source sentence does not supply the hair color.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R035",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 545,
+        "text": "　使者が下座に座らされ、上座の城主の登場を待つところも同じだ。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 545
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 545
+      },
+      "before": "Even the way visiting envoys were seated in the lower place of honor to await the lord’s entrance at the raised dais was the exact same.",
+      "after": "Even the way visiting envoys were seated in the lower seats to await the lord’s entrance at the raised dais was the exact same.",
+      "reason": "下座 denotes the lower-ranking seating, opposite 上座; it is not a place of honor.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R036",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 551,
+        "text": "　先客の前や後ろに控えるのも妙な気がしたので、やや距離を置きつつ、広間の左右にそれぞれ位置取りする形だ。時代劇だと、不思議と城主の正面を開けて家臣が左右に展開するパターンが散見されるので、それと同じ形になってしまった。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 551
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 551
+      },
+      "before": "Sitting directly in front of or behind the other party felt awkward, so keeping a polite distance, the two groups ended up positioned on the left and right sides of the hall respectively. In period dramas, retainers always seemed to split neatly to the left and right while leaving the center aisle directly in front of the lord wide open, and somehow they had fallen into that exact formation here too.",
+      "after": "Sitting directly in front of or behind the other party felt awkward, so keeping a polite distance, the two groups ended up positioned on the left and right sides of the hall respectively. In period dramas, retainers often seemed to split neatly to the left and right while leaving the center aisle directly in front of the lord wide open, and somehow they had fallen into that exact formation here too.",
+      "reason": "散見される describes a recurring observation, without always.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R037",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 557,
+        "text": "　おそらく、その人物が彼らの代表で、残りの三人はその護衛といったところか。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 557
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 557
+      },
+      "before": "Presumably, that unarmed individual was their representative, while the three behind him were his bodyguards.",
+      "after": "Presumably, that unarmed individual was their representative, while the three behind them were their bodyguards.",
+      "reason": "人物 remains ungendered at this point; preserve the source’s reveal of 男 at the final line.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R038",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 573,
+        "text": "　しかし、顔を伏せ、正面の上座へと体を向けたスバルを見ると、さしたる興味もないのか視線が外れ、その注意も散逸した。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 573
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 573
+      },
+      "before": "Seeing Subaru with his face bowed toward the floor and his body angled toward the empty dais up front, however, the man seemed to lose interest at once, turning his gaze away as his attention drifted elsewhere.",
+      "after": "Seeing Subaru with his face bowed toward the floor and his body angled toward the empty dais up front, however, the person seemed to lose interest at once, turning their gaze away as their attention drifted elsewhere.",
+      "reason": "The source still uses no gendered noun or pronoun for this person before 男 at line 585.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R039",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 575,
+        "text": "　それを感じ取り、スバルは心の臓の爆発的な拍動に静かに息を吐く。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 575
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 575
+      },
+      "before": "Sensing that the man had looked away, Subaru let out a silent, shaky breath as his heart hammered explosively against his ribs.",
+      "after": "Sensing that the other person had looked away, Subaru let out a silent breath as his heart hammered explosively against his ribs.",
+      "reason": "The source says he breathes out quietly, without describing a shaky breath. Keep gender withheld until the final source line.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q036-R040",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 577,
+        "text": "　そのスバルの様子を見て、後ろのアルとミディアムは妙に思ったようだが、じきに二人もスバルが味わったものと同じ衝撃を味わうことになるだろう。"
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/draft.md",
+        "line": 577
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 577
+      },
+      "before": "Behind him, Al and Medium seemed to find Subaru’s sudden stiffness strange, yet before long the two of them would undoubtedly taste the exact same shock that had just hit Subaru like a lightning bolt.",
+      "after": "Behind him, Al and Medium seemed to find Subaru’s sudden stiffness strange, yet before long the two of them would probably taste the exact same shock Subaru had just felt.",
+      "reason": "Retain the forecast’s だろう uncertainty and remove the added lightning-bolt simile.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch036-repair --normalize",
+    "invocations": 2,
+    "exit_code_each": [
+      0,
+      0
+    ],
+    "candidate_selected": "reviewed.md",
+    "final_result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "procedure": "Copied repair-stage1.md to temporary reviewed.md; ran check with --normalize; copied checked bytes back to repair-stage1.md and removed reviewed.md. Repeated after two small final wording corrections.",
+    "normalization_changed_bytes": false
+  },
+  "verification": {
+    "draft_unchanged": true,
+    "method": "Reconstructing the input from the output by restoring the first captured before-text for every edited line yields byte-identical draft.md. Current input SHA is recorded above for coordinator comparison. draft.md was never selected for normalization.",
+    "source_and_frozen_hashes_match_run_json": true,
+    "temporary_reviewed_removed": true,
+    "changed_body_paragraph_count": 40,
+    "retained_body_paragraph_count": 251,
+    "scope": "Full assigned source and English input only; frozen profiles and reference packet. No historical, evaluation, benchmark, or other-chapter English consulted. No acceptance, shared-reference mutation, or commits."
+  },
+  "limitations": [
+    "The mechanical check measures no semantic accuracy; the separate fresh reviewer has not yet reviewed this exact candidate."
+  ],
+  "repair_scope_reason": "Most chapter prose remains accurate and readable. Corrections are local source-meaning, speaker/agency, uncertainty, withheld-gender, unsupported-detail and frozen-terminology repairs; the chapter did not require reconstruction."
+}

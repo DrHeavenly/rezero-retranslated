@@ -8,7 +8,7 @@ Ordinarily, Subaru would have warned her not to get in the way of steering the w
 
 Besides, looking out at that exact same view, Subaru himself was more than a little overwhelmed.
 
-“So that’s the Demon City of Chaosflame…”
+“So that’s the Demon City of Chaos Flame…”
 
 Swallowing hard, Subaru could not keep the awe from showing across his whole body.
 
@@ -16,23 +16,23 @@ Back in Lugunica, he had been blown away by the picturesque beauty of the Waterg
 
 In Subaru’s understanding, a city was a collective built for large numbers of people to live together, which meant some unified style or set of rules ought to govern its buildings as well.
 
-Looking at the streets of Chaosflame, however, there was not the slightest trace of any such unity.
+Looking at the streets of Chaos Flame, however, there was not the slightest trace of any such unity.
 
-True to a city crowned with the name “Chaos,” it was a sprawling, slapdash melting pot of competing tastes and assertions.
+True to a city crowned with the name *Chaos*, it was a sprawling, slapdash melting pot of competing tastes and assertions.
 
 At the very center of the city, standing out more than anything else, was a castle painted in a glossy crimson lacquer, with the surrounding cityscape expanding outward in concentric rings around it. At a glance, the layout resembled the Royal Capital of Lugunica, except the Royal Capital had clear-cut divisions between the noble quarter, the commoner district, and the slums.
 
-In Chaosflame, no such divisions existed.
+In Chaos Flame, no such divisions existed.
 
 Right next door to a glittering mansion stood a crumbling ruin; along a street lined with low-slung buildings, a spire more than twice their height jutted abruptly into the sky; bordering a lush, overgrown park lay a barren stretch of sand.
 
 Crisscrossing high above those mismatched streets were countless haphazardly spliced beams and wooden scaffolds, making the entire city look from afar as though it were draped in a giant spiderweb.
 
-A city utterly divorced from order, tidiness, and “common sense” as a whole—it certainly lived up to being called the Demon City.
+A city utterly divorced from order, tidiness, and *common sense* as a whole—it certainly lived up to being called the Demon City.
 
 One look was enough to tell beyond a shadow of a doubt that this was a place where chaos ran rampant.
 
-“—Looks like the kinda cityscape that’d crumble right down from ‘a giant’s single thrust,’ doesn’t it?”
+“—Looks like the kinda cityscape that’d crumble right down from *a giant’s single thrust*, doesn’t it?”
 
 As Subaru narrowed his eyes at the sheer jumble of the approaching city, Al called out from beside him. Holding a hand up to the forehead of his helmet to shade his eyes, he offered that remark at the sight of the Demon City.
 
@@ -40,9 +40,9 @@ Not that it mattered, but did shading one’s eyes over the visor of an iron hel
 
 “I’ve lived in Vollachia for a long stretch myself, buuut this is my first time coming out to the eastern side, so it’s pretty fresh.”
 
-“This is your first time in Chaosflame too, Al? Wait, does that mean you spent the whole time out in western Vollachia?”
+“This is your first time in Chaos Flame too, Al? Wait, does that mean you spent the whole time out in western Vollachia?”
 
-“Less ‘the western side’ and more one specific spot, really. There’s a colosseum floating right in the middle of a lake called the Gladiator Island. I spent my whole time there fighting as a gladiator.”
+“Less ‘the western side’ and more one specific spot, really. There’s a colosseum called the Gladiator Island floating right in the middle of a lake. I spent my whole time there fighting as a gladiator.”
 
 “A colosseum gladiator…”
 
@@ -54,7 +54,7 @@ Much like the story of how he lost his arm, the things Al tossed out so casually
 
 “Hm? Did you say something, bro?”
 
-“Nah, nothing. …Come to think of it, what’s ‘a giant’s single thrust’ supposed to mean?”
+“Nah, nothing. …Come to think of it, what’s *a giant’s single thrust* supposed to mean?”
 
 “Huh? Did people not use that saying back in your neck of the woods, bro? Means an earthquake or a disaster like that.”
 
@@ -70,15 +70,15 @@ Even so, while Subaru knew plenty of proverbs involving *oni*, he could not reca
 
 “Really? Even though I can totally picture you kicking back with a beer and watching a baseball game on TV.”
 
-“To begin with, I wasn’t old enough to be drinking beer back then anyway.”
+“To begin with, I didn’t drink that stuff.”
 
-At Al’s wry reply, Subaru recalled how many years ago Al had been summoned to this world and silently nodded to himself with an *Oh right, that makes sense.*
+At Al’s wry reply, Subaru recalled when Al had been summoned to this world and silently nodded to himself with an *Oh right, that makes sense.*
 
 In any case, while they were trading that idle chatter, the carriage carrying their party pulled up right in front of the Demon City, arriving at the entrance to the chaotic metropolis.
 
 When it came to entering and leaving a city, the freshest example in Subaru’s mind was the checkpoint at Guaral.
 
-At the grand main gates set into the northern and southern walls—the only ways in or out of the city—inspections had been carried out to question travelers on their identities and the purpose of their stay.
+At the grand main gates set into the northern and southern walls, inspections had been carried out to question travelers on their identities and the purpose of their stay.
 
 Of course, since that checkpoint had let Subaru’s group slip right through, whether it had actually functioned properly was open to debate—though Subaru chose to excerpt Zikr’s generous assessment that “the soldiers must have had their eyes dazzled by the sheer loveliness of Miss Natsumi and her companions” and file it away as a win for their side.
 
@@ -92,13 +92,13 @@ Every major city in Lugunica had similar gate checks too. Figuring this gate wou
 
 “Uuh!”
 
-Giving the inside of their carriage a single cursory glance before waving them straight through was a man of the one-eyed clan serving as the city’s gatekeeper—a race possessing a single large eye set squarely in the center of the face.
+Giving the inside of their carriage a single cursory glance before waving them straight through was a man of the one-eyed folk serving as the city’s gatekeeper—a race possessing a single large eye set squarely in the center of the face.
 
-Granted permission to enter after barely half a second’s look, Subaru felt all the wind go out of his sails. Or wait—did that distinctive single eye perhaps house some special power of sight that saw right through disguises?
+Granted permission to enter after just a quick look, Subaru felt all the wind go out of his sails. Or wait—did that distinctive single eye perhaps house some special power of sight that saw right through disguises?
 
 “Perhaps that very ability is the reason he was appointed as gatekeeper here.”
 
-“You appear to be reading far too deeply into it, yet the one-eyed clan possesses no such power. I have heard they can see somewhat farther into the distance than those with two eyes, yet in general, their vision functions no differently.”
+“You appear to be reading far too deeply into it, yet the one-eyed folk possess no such power. I have heard they can see somewhat farther into the distance than those with two eyes, yet in general, their vision functions no differently.”
 
 “I should think not! Seeing as he just waved a carriage this suspicious straight through without a second glance!”
 
@@ -126,7 +126,7 @@ Whereas Subaru was shocked by the city’s lax security, hers came from her ingr
 
 Their quiet talk around the campfire before arriving at the Demon City came back to Subaru’s mind.
 
-Since that night, Taritta had not voiced those same anxieties or troubles again, yet that hardly meant she had been freed from them either. Even if she managed to pull off some decisive feat worthy of succeeding her sister as Chieftain, the deeper guilt she carried might not simply vanish.
+Since that night, Taritta had not voiced those same anxieties or troubles again, yet that hardly meant she had been freed from them either. Even if she managed to take the decisive step of succeeding as Chieftain, that anxiety might not simply vanish.
 
 Subaru earnestly hoped they could reach a resolution that brought peace to her heart, and yet—
 
@@ -142,9 +142,9 @@ The one-eyed gatekeeper had left quite an impression on his own, yet once inside
 
 Starting with the more familiar types, all manner of beastkin walked the streets—not just catkin and dogkin, but rabbitkin and lionkin as well, races divided sharply between the petite and the towering.
 
-A group of reptile-like lizardkin had set up an open-air stall, while a multi-armed clan with several pairs of arms and a group with abnormally long hair passed by—leaving Subaru unable to tell whether the hair was a local fashion statement or a racial trait.
+A group of reptile-like lizardkin had opened a shop, while a multi-armed clan with many arms and a group with abnormally long hair passed by—leaving Subaru unable to tell whether the hair was a local fashion statement or a racial trait.
 
-Elsewhere, there were folk who looked like walking boulders of solid stone, alongside chimera-like beings whose bodies appeared to blend traits from several different races at once.
+Elsewhere, there were folk who looked like walking boulders of solid stone, alongside chimera-like beings with parts of their bodies appearing to blend with another race.
 
 “————”
 
@@ -160,13 +160,13 @@ Consequently, Subaru had heard that many demi-humans whose racial traits showed 
 
 The Sanctuary, home to Garfiel and the others, had been one such refuge as well.
 
-Yet what about Chaosflame unfolding right before Subaru’s eyes?
+Yet what about Chaos Flame unfolding right before Subaru’s eyes?
 
 Not only did countless diverse races walk shoulder to shoulder here without hesitation, what struck Subaru most of all was how every single one of them carried their posture.
 
 With their spines held straight and tall, everyone proudly asserted what they were in broad daylight.
 
-Beastkin did not file down their claws or fangs; lizardkin did not dull the sheen of their scales; those who would be branded monstrous or grotesque elsewhere did not hide their faces or bodies beneath hoods and cloaks. —To Subaru’s eyes, that sight looked remarkably fresh.
+Beastkin did not file down their claws or fangs; lizardkin did not polish their scales; those who would be branded monstrous or grotesque elsewhere did not hide their faces or bodies beneath hoods and cloaks. —To Subaru’s eyes, that sight looked remarkably fresh.
 
 “You asked earlier what sort of law holds sway in this place, did you not?”
 
@@ -220,7 +220,7 @@ Remaining seated on the bench himself, what he pointed toward was something they
 
 Abel’s resonant voice struck sharply against the eardrums of the faintly shivering Subaru.
 
-As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—the single most troublesome figure among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?
+As Abel spoke that name aloud, his expression remained hidden behind the *oni mask*. Even so, how did Abel himself view that woman—one of the most troublesome figures among the Nine Divine Generals, and yet an indispensable piece for reclaiming his imperial throne?
 
 A Demon City where a chaotic jumble of structures rose vertically and horizontally alike, and where people without a shred of uniformity crossed paths at every turn.
 
@@ -230,11 +230,11 @@ Standing at the very heart of that city, its glossy outer walls gleaming with an
 
 —Regarding Yorna Mishigure, the information Subaru had been given beforehand was sparse.
 
-One of the Nine Divine Generals standing at the pinnacle of the Vollachian Empire’s strength, a woman granted the seat of the Seventh.
+One of the Nine Divine Generals standing at the pinnacle of the Vollachian Empire’s strength, a woman granted the seat of the Seven.
 
 A dangerous figure who, despite holding the rank of an Imperial General and being counted among the Emperor’s own blades, had raised the banner of rebellion time and time again, plunging the realm into needless turmoil.
 
-Stepping in for the Emperor, who was constitutionally incapable of basic reporting, communicating, and consulting, Zikr had been the one to brief Subaru on the Nine Divine Generals—and when it came to personal character, the only two generals Zikr had struggled to find polite words for were this Yorna and the First, Cecilus.
+Stepping in for the Emperor, who was constitutionally incapable of basic reporting, communicating, and consulting, Zikr had been the one to brief Subaru on the Nine Divine Generals—and when it came to personal character, the only two generals Zikr had struggled to find polite words for were this Yorna and the One, Cecilus.
 
 Which boiled down to—
 
@@ -250,15 +250,15 @@ Speaking of things in common brought Abel’s lecture on “order” back to min
 
 Feeling a dull headache coming on, Subaru brushed the hair from his forehead with his fingers and murmured under his breath.
 
-While Abel’s philosophical treatise had been fascinating in a way fitting for an Emperor, if you asked whether it was of any practical use for winning Yorna over today, the answer was a resounding no.
+While Abel’s philosophical treatise had been fascinating in a way fitting for an Emperor, if you asked whether it was of any practical use for winning Yorna over today, it was not particularly effective.
 
 Still, Abel had not launched into that speech merely to flex his intellect over Subaru; he had been driving at a very specific point. —The order governing the Demon City.
 
-On the surface, Chaosflame looked like an overflowing pot of mismatched people and things without a shred of rules, yet even inside that boiling pot of chaos, an “order” that kept the city from tearing itself apart held firm.
+On the surface, Chaos Flame looked like an overflowing pot of mismatched people and things without a shred of rules, yet even inside that boiling pot of chaos, an *order* that kept the city from tearing itself apart held firm.
 
-And Abel had stated that the linchpin of that order was none other than Yorna Mishigure herself.
+And Abel had stated that Yorna Mishigure herself was that order.
 
-In other words, Yorna possessed the raw strength and the charisma required to bind all of this chaos together and keep it from boiling over the rim of the pot.
+In other words, Yorna possessed the strength and the talent required to bind all of this chaos together and keep it from boiling over the rim of the pot.
 
 No doubt that was the exact reason Abel had neither stripped Yorna of her seat among the Nine Divine Generals nor executed her, despite her being a dangerous rebel who had risen up against him time and again.
 
@@ -278,7 +278,7 @@ While the rich expressive beauty of the Japanese language was enough to move the
 
 What they needed here was an outward form of address that sounded natural to everyone else’s ears.
 
-“Since Medium-san calls both Taritta-san and Abel with ‘-chan’ or ‘-chin,’ would it not be most natural for you to address me in the same manner?”
+“Since you call Medium-san, Taritta-san, and Abel ‘-chan,’ would it not be most natural for you to address me in the same manner?”
 
 “So what, call you ‘Natsumi-chan’? Uwah, I just broke out in goosebumps!”
 
@@ -312,7 +312,7 @@ The envelope containing the letter was sealed shut with beeswax, making it impos
 
 On the wax seal of the letter entrusted to Subaru, however, no such crest had been stamped.
 
-“Both of the proofs of the Emperor that I carried out of the palace have already been shattered. One by your hand, and the other at the city hall in Guaral.”
+“Both of the proofs of the Emperor that I brought with me have already been shattered. One by your hand, and the other at the city hall in Guaral.”
 
 “Ah… during the Rite of Blood and Life and the *Arakiya Panic*, yes. Yet without any seal proving who sent it, will she even bother to read it? And even assuming she reads it, will she believe it is genuine?”
 
@@ -348,11 +348,11 @@ Now that Abel mentioned it, they were dealing with a woman who had raised rebell
 
 Naturally, that meant Abel and Yorna mixed like oil and water—or worse, like a powder keg with smoldering embers right beside it. Viewed in that light, it was a wonder Abel had come all the way to the Demon City in person at all.
 
-“For the moment, your role is to hand that letter over to Yorna Mishigure. However, keep the fact that it is a personal letter from me… from the Emperor, strictly concealed until it is in her hands.”
+“For the moment, your role is to hand that letter over to Yorna Mishigure. However, keep the fact that it is a personal letter from me… from the Emperor, strictly concealed.”
 
 “Wait, why? If we don’t tell them who it’s from, won’t we just get turned away at the gate?”
 
-“As a precaution. Once her eyes pass over the letter, we will not be treated poorly, yet even I cannot read what whim might strike her before the letter reaches her hands. Therefore, devise a way.”
+“As a precaution. Once her eyes pass over the letter, we should not be treated poorly, yet even I cannot read what whim might strike her before the letter reaches her hands. Therefore, devise a way.”
 
 “Devise a way…”
 
@@ -404,7 +404,7 @@ The three who had entered the Crimson Lapis Castle as envoys were Subaru, Al, an
 
 Since Abel could not come to the castle himself, someone naturally needed to stay behind at the inn to guard him.
 
-And because Subaru also wanted to avoid having their hands tied looking after Louis, who would be worse than useless during negotiations, dividing the party up this way had been the logical result.
+And because Subaru also wanted to avoid having their hands tied looking after Louis, who could be no help during negotiations, dividing the party up this way had been the logical result.
 
 “Initially, I did consider the possibility that the lady of this castle might have a fondness for rare curiosities.”
 
@@ -424,7 +424,7 @@ While Subaru had some thoughts about Al shamelessly piggybacking on Medium’s n
 
 Tasked with delivering Abel’s letter as an envoy while strictly forbidden from using Abel’s name, Subaru had racked his brains at a loss before hitting upon a flash of inspiration.
 
-And since that brainstorm had worked like a charm and gotten them inside the castle walls, he had every right to feel pleased with himself.
+And since that brainstorm had worked in their favor, it was presumably what had gotten them inside the castle walls.
 
 “The secret hint to unlocking the castle gates was simply: *Abel ticks me off.*”
 
@@ -496,7 +496,7 @@ Whether you called it high-handed or tearing up the rulebook, it was an outrageo
 
 For all she knew, the other party might have come to discuss confidential matters they did not want strangers overhearing.
 
-“When you put it like that, that applies doubly to us too, doesn’t it, Natsumi-chan?”
+“When you put it like that, that’s exactly our situation too, isn’t it, Natsumi-chan?”
 
 “…Hearing you actually call me that gives me goosebumps right back.”
 
@@ -514,7 +514,7 @@ Naturally, stopping her here would not change a thing. If the one who had ordere
 
 “So, what’re we gonna do?”
 
-Swaying her wildly tied-up golden hair and resting a hand on the twin machetes at the small of her back, Medium tilted her head.
+Swaying her wildly tied-up hair and resting a hand on the twin machetes at the small of her back, Medium tilted her head.
 
 Content to follow Subaru’s lead without complaint, she was surprisingly good at taking direction in situations like this. Despite giving the impression of being free-spirited and driven by impulse, Medium was remarkably obedient whenever someone gave her clear instructions.
 
@@ -542,19 +542,19 @@ Gratefully accepting the thought behind Al’s words, the three of them stepped 
 
 Apart from not being floored with tatami mats, the atmosphere of the spacious hall strongly resembled the audience chambers seen in historical dramas where a feudal lord held council with his retainers.
 
-Even the way visiting envoys were seated in the lower place of honor to await the lord’s entrance at the raised dais was the exact same.
+Even the way visiting envoys were seated in the lower seats to await the lord’s entrance at the raised dais was the exact same.
 
 “Let us sit as far over on this side as we can.”
 
 Making his way into the hall, Subaru settled down on the side opposite where the earlier guests were seated.
 
-Sitting directly in front of or behind the other party felt awkward, so keeping a polite distance, the two groups ended up positioned on the left and right sides of the hall respectively. In period dramas, retainers always seemed to split neatly to the left and right while leaving the center aisle directly in front of the lord wide open, and somehow they had fallen into that exact formation here too.
+Sitting directly in front of or behind the other party felt awkward, so keeping a polite distance, the two groups ended up positioned on the left and right sides of the hall respectively. In period dramas, retainers often seemed to split neatly to the left and right while leaving the center aisle directly in front of the lord wide open, and somehow they had fallen into that exact formation here too.
 
 Finding that odd coincidence vaguely amusing, Subaru cast a sidelong glance across the hall to size up the other guests.
 
 There were four of them in the other party, and just like Subaru’s group, they had been allowed to keep their weapons on them. Among the four, only one was unarmed, seated a half-step ahead of the other three.
 
-Presumably, that unarmed individual was their representative, while the three behind him were his bodyguards.
+Presumably, that unarmed individual was their representative, while the three behind them were their bodyguards.
 
 “Every single one of those guards looks far more dependable than Al…”
 
@@ -570,11 +570,11 @@ In that split second, shock seized Subaru’s throat, his cheeks and neck freezi
 
 A voiceless gasp slipped from his lips, and as he reflexively ducked his head down, the person in question caught the faint sound and glanced briefly over in their direction.
 
-Seeing Subaru with his face bowed toward the floor and his body angled toward the empty dais up front, however, the man seemed to lose interest at once, turning his gaze away as his attention drifted elsewhere.
+Seeing Subaru with his face bowed toward the floor and his body angled toward the empty dais up front, however, the person seemed to lose interest at once, turning their gaze away as their attention drifted elsewhere.
 
-Sensing that the man had looked away, Subaru let out a silent, shaky breath as his heart hammered explosively against his ribs.
+Sensing that the other person had looked away, Subaru let out a silent breath as his heart hammered explosively against his ribs.
 
-Behind him, Al and Medium seemed to find Subaru’s sudden stiffness strange, yet before long the two of them would undoubtedly taste the exact same shock that had just hit Subaru like a lightning bolt.
+Behind him, Al and Medium seemed to find Subaru’s sudden stiffness strange, yet before long the two of them would probably taste the exact same shock Subaru had just felt.
 
 Because—
 

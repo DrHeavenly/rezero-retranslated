@@ -1,0 +1,14 @@
+{
+  "agent": "/root/q035_review",
+  "role": "independent-full-source-reviewer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "status": "running",
+  "completion": "repair-review-completion.json",
+  "configured_model_provenance": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high.",
+  "started_utc": "2026-11-14T01:09:03.087019+00:00",
+  "schema": 1,
+  "identity": "arc07_ch035",
+  "task_file": "review-task.txt",
+  "input_sha256": "ef46f65d32800408f6aa49e04fe3cf522b34d78b201e151216ccc3e53e32b607"
+}

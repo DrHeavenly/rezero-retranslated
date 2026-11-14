@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "worker": "q036_review",
+  "role": "independent-full-source-reviewer",
+  "identity": "/root/q036_review",
+  "configured_model": "gpt-6.1-sol",
+  "configured_effort": "high",
+  "model_telemetry": null,
+  "effort_telemetry": null,
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+    "sha256": "8b265a7eda2f995d902b9658a934ac8db6b2ef01938e758fbebee7f70fc92c6d"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+    "sha256": "3f38ff9e6e7434ee63654cfa82c032e91fa463bb60c7d614f1bdba670557fc7e"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch036-repair/reviewed.md",
+    "sha256": "9a69c7d5fcda4a68f94fa0c02a4d763d476c330ac8b0204e5c40a87c9cae1215"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch036-repair/references.md",
+    "sha256": "db865f85f8e84b07abd34f422ae5f775bae206ea244b419ffade5ecf74115715"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261113-arc07_ch036-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch036-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch036-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "english_first": true,
+    "independent_comparison_completed_before_repairer_proposals_read": true,
+    "prior_repair_findings_read": false,
+    "english_read_ranges": [
+      [
+        1,
+        200
+      ],
+      [
+        201,
+        400
+      ],
+      [
+        401,
+        585
+      ]
+    ],
+    "japanese_read_ranges": [
+      [
+        1,
+        150
+      ],
+      [
+        151,
+        300
+      ],
+      [
+        301,
+        450
+      ],
+      [
+        451,
+        585
+      ]
+    ],
+    "english_input": {
+      "lines": 585,
+      "blank_lines": 292,
+      "nonblank_blocks": 293,
+      "headings": 1,
+      "body_blocks_including_divider": 292,
+      "prose_paragraphs_excluding_divider_and_wordless_beats": 288
+    },
+    "japanese_source": {
+      "lines": 585,
+      "blank_lines": 292,
+      "nonblank_blocks": 293,
+      "headings": 1,
+      "body_blocks_including_divider": 292,
+      "prose_paragraphs_excluding_divider_and_wordless_beats": 288
+    },
+    "output": {
+      "lines": 585,
+      "blank_lines": 292,
+      "nonblank_blocks": 293,
+      "headings": 1,
+      "body_blocks_including_divider": 292,
+      "prose_paragraphs_excluding_divider_and_wordless_beats": 288
+    },
+    "counting_note": "Each nonblank source body line is one block. The 288 prose/dialogue paragraphs include Louis’s two nonverbal utterances (L3 and L93), but exclude the scene divider, the two dash-only beats, and the isolated nonlexical gasp.",
+    "scene_dividers": [
+      {
+        "source_line": 229,
+        "output_line": 229,
+        "source": "△▼△▼△▼△",
+        "output": "***"
+      }
+    ],
+    "wordless_beats": [
+      {
+        "source_line": 125,
+        "output_line": 125,
+        "kind": "dash-only",
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 149,
+        "output_line": 149,
+        "kind": "dash-only",
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 567,
+        "output_line": 567,
+        "kind": "nonlexical gasp",
+        "source_dash_count": 2,
+        "output_dash_count": 2
+      }
+    ],
+    "scope": "Complete title and every body paragraph compared for omissions/additions, source meaning, speaker and agency, uncertainty/identity withholding, knowledge horizon, voice/literary devices, and structure. Sound prose retained; changed passage rechecked against Japanese L45."
+  },
+  "findings": [
+    {
+      "id": "Q036-V001",
+      "category": "English modifier attachment / place-name meaning",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch036_jp.md",
+        "line": 45
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/repair-stage1.md",
+        "line": 45
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch036-repair/reviewed.md",
+        "line": 45
+      },
+      "source_excerpt": "剣奴孤島って、湖の真ん中に浮いてるコロシアムがあんだよ。",
+      "before": "“Less ‘the western side’ and more one specific spot, really. There’s a colosseum floating right in the middle of a lake called the Gladiator Island. I spent my whole time there fighting as a gladiator.”",
+      "after": "“Less ‘the western side’ and more one specific spot, really. There’s a colosseum called the Gladiator Island floating right in the middle of a lake. I spent my whole time there fighting as a gladiator.”",
+      "reason": "The source names the colosseum/island location 剣奴孤島, while the input attaches “called the Gladiator Island” to “a lake,” giving the lake that name. Moving the name next to “colosseum” preserves the source’s identification without adding context.",
+      "resolution": "corrected and rechecked against Japanese L45"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_proposal_dispositions": [],
+  "repairer_proposal_review": {
+    "field_read": "reference_proposals only",
+    "read_after_independent_comparison": true,
+    "proposal_count": 0
+  },
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch036-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "passing_output_sha256": "9a69c7d5fcda4a68f94fa0c02a4d763d476c330ac8b0204e5c40a87c9cae1215",
+    "source_input_output_line_and_block_counts_match": true
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Configured model and effort are reported from task/session assignment; actual backend telemetry is unavailable.",
+    "Mechanical checks do not establish semantic accuracy; the semantic conclusion rests on this independent complete bilingual comparison."
+  ],
+  "provenance_note": "Independent review of the assigned repair-stage1 candidate only. No original draft, prior repair findings, archived/evaluation prose, acceptance, commits, or writer/reviewer attestation files used or created."
+}
