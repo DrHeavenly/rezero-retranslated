@@ -1,0 +1,879 @@
+{
+  "schema": 1,
+  "worker": "q050_repairer",
+  "worker_identity": "/root/q050_repairer",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high"
+  },
+  "telemetry": {
+    "actual_model": null,
+    "actual_reasoning_effort": null,
+    "token_usage": null,
+    "elapsed_seconds": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+    "sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+    "sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md",
+    "sha256": "a37357183345182d2726a142feb24646233667cbdacefb262a1cc14970d2c174"
+  },
+  "frozen": {
+    "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
+    "reference_path": "translations/work/Q20261114-arc07_ch050-repair/references.md",
+    "reference_sha256": "06e0facab3a610c74ff58223acede412b88d164261b373f5a3895b4c59df6aba",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "profile_verification": "02_revising.md and output.md independently hashed; 01_translating.md hash recorded from frozen run.json without reading its writer instructions.",
+    "run_path": "translations/work/Q20261114-arc07_ch050-repair/run.json",
+    "run_sha256": "61d8c29613dc4982745dbe1cde4a31e082253a7f6fef4516eed194ba9545d806"
+  },
+  "coverage": {
+    "read_order": "Complete English draft first; then complete Japanese comparison; then all changed paragraphs rechecked against source.",
+    "english_first": {
+      "path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          500
+        ],
+        [
+          501,
+          727
+        ]
+      ],
+      "covered_lines": 727,
+      "stats": {
+        "total_lines": 727,
+        "body_line_range": [
+          3,
+          727
+        ],
+        "body_paragraphs": 359,
+        "scene_dividers": {
+          "total": 4,
+          "lines": [
+            73,
+            227,
+            371,
+            693
+          ]
+        },
+        "wordless_beats": {
+          "total": 4,
+          "locations": [
+            {
+              "line": 259,
+              "dash_count": 4
+            },
+            {
+              "line": 333,
+              "dash_count": 4
+            },
+            {
+              "line": 447,
+              "dash_count": 4
+            },
+            {
+              "line": 667,
+              "dash_count": 4
+            }
+          ]
+        }
+      }
+    },
+    "japanese": {
+      "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "ranges": [
+        [
+          1,
+          250
+        ],
+        [
+          251,
+          380
+        ],
+        [
+          381,
+          500
+        ],
+        [
+          501,
+          727
+        ]
+      ],
+      "covered_lines": 727,
+      "stats": {
+        "total_lines": 727,
+        "body_line_range": [
+          3,
+          727
+        ],
+        "body_paragraphs": 359,
+        "scene_dividers": {
+          "total": 4,
+          "lines": [
+            73,
+            227,
+            371,
+            693
+          ]
+        },
+        "wordless_beats": {
+          "total": 4,
+          "locations": [
+            {
+              "line": 259,
+              "dash_count": 4
+            },
+            {
+              "line": 333,
+              "dash_count": 4
+            },
+            {
+              "line": 447,
+              "dash_count": 4
+            },
+            {
+              "line": 667,
+              "dash_count": 4
+            }
+          ]
+        }
+      },
+      "bounded_read_note": "The initial combined source read truncated the middle chunk in the tool response. All lines 251–500 were subsequently reread in two smaller numbered chunks."
+    },
+    "candidate": {
+      "total_lines": 727,
+      "body_line_range": [
+        3,
+        727
+      ],
+      "body_paragraphs": 359,
+      "scene_dividers": {
+        "total": 4,
+        "lines": [
+          73,
+          227,
+          371,
+          693
+        ]
+      },
+      "wordless_beats": {
+        "total": 4,
+        "locations": [
+          {
+            "line": 259,
+            "dash_count": 4
+          },
+          {
+            "line": 333,
+            "dash_count": 4
+          },
+          {
+            "line": 447,
+            "dash_count": 4
+          },
+          {
+            "line": 667,
+            "dash_count": 4
+          }
+        ]
+      }
+    },
+    "unchanged_body_paragraphs": 331,
+    "changed_body_paragraphs": 28,
+    "paragraph_alignment": "One source body paragraph per output body paragraph, with identical blank-line positions; dividers and wordless dash counts preserved."
+  },
+  "findings": [
+    {
+      "source_lines": [
+        13,
+        13
+      ],
+      "input_lines": [
+        13,
+        13
+      ],
+      "output_lines": [
+        13,
+        13
+      ],
+      "before": "Ubilluk, who had said he worked a job called a “consultant” whose details were a complete mystery—even though the impression of a scammer hadn’t faded from him one bit, his observation felt like it had been fairly on the mark.",
+      "after": "Ubilluk, who had said he worked a job called a *consultant* whose details were a complete mystery—even though the impression of a scammer hadn’t faded from him one bit, his observation felt like it had been fairly on the mark.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R001",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        17,
+        17
+      ],
+      "input_lines": [
+        17,
+        17
+      ],
+      "output_lines": [
+        17,
+        17
+      ],
+      "before": "“…I might’ve figured out the ‘abyss with a fine view.’”",
+      "after": "“…I might’ve figured out the *abyss with a fine view*.”",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R002",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        23,
+        23
+      ],
+      "input_lines": [
+        23,
+        23
+      ],
+      "output_lines": [
+        23,
+        23
+      ],
+      "before": "The answer to the riddle “the back of your eyelids” had been the first room.",
+      "after": "The answer to the riddle *the back of your eyelids* had been the first room.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R003",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        25,
+        25
+      ],
+      "input_lines": [
+        25,
+        25
+      ],
+      "output_lines": [
+        25,
+        25
+      ],
+      "before": "So naturally, “an abyss with a fine view” was a riddle too, and the answer had to be somewhere.",
+      "after": "So naturally, *an abyss with a fine view* was a riddle too, and the answer had to be somewhere.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R004",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        39,
+        39
+      ],
+      "input_lines": [
+        39,
+        39
+      ],
+      "output_lines": [
+        39,
+        39
+      ],
+      "before": "In the “abyss with a fine view” Olbart had presented, “having a fine view” and an “abyss” were words as different as opposites to begin with.",
+      "after": "In the *abyss with a fine view* Olbart had presented, *having a fine view* and an *abyss* were words as different as opposites to begin with.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R005",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        47,
+        47
+      ],
+      "input_lines": [
+        47,
+        47
+      ],
+      "output_lines": [
+        47,
+        47
+      ],
+      "before": "There was no such place among the places Subaru had visited in Chaosflame.",
+      "after": "There was no such place among the places Subaru had visited in Chaos Flame.",
+      "reason": "Apply scoped canonical spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected",
+      "id": "Q050-R006",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        55,
+        55
+      ],
+      "input_lines": [
+        55,
+        55
+      ],
+      "output_lines": [
+        55,
+        55
+      ],
+      "before": "Something described as “an abyss with a fine view” that wasn’t limited only to Chaosflame.",
+      "after": "Something described as *an abyss with a fine view* that wasn’t limited only to Chaos Flame.",
+      "reason": "Apply scoped canonical spelling カオスフレーム → Chaos Flame. Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R007",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        69,
+        69
+      ],
+      "input_lines": [
+        69,
+        69
+      ],
+      "output_lines": [
+        69,
+        69
+      ],
+      "before": "To the place closest to the “abyss with a fine view” where Olbart was hiding—,",
+      "after": "To the place closest to the *abyss with a fine view* where Olbart was hiding—,",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R008",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        75,
+        75
+      ],
+      "input_lines": [
+        75,
+        75
+      ],
+      "output_lines": [
+        75,
+        75
+      ],
+      "before": "Ubilluk’s one-sided “advice” had led Subaru to that answer.",
+      "after": "Ubilluk’s one-sided *advice* had led Subaru to that answer.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R009",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        77,
+        77
+      ],
+      "input_lines": [
+        77,
+        77
+      ],
+      "output_lines": [
+        77,
+        77
+      ],
+      "before": "“An abyss with a fine view”—or put another way, “a hole with a good vista.”",
+      "after": "*An abyss with a fine view*—or put another way, *a hole with a good vista*.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R010",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        89,
+        89
+      ],
+      "input_lines": [
+        89,
+        89
+      ],
+      "output_lines": [
+        89,
+        89
+      ],
+      "before": "—That he was “falling” toward the blue sky.",
+      "after": "—That he was *falling* toward the blue sky.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R011",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        97,
+        97
+      ],
+      "input_lines": [
+        97,
+        97
+      ],
+      "output_lines": [
+        97,
+        97
+      ],
+      "before": "That he was falling into an endless, deep-blue, bottomless “hole.”",
+      "after": "That he was falling into an endless, deep-blue, bottomless *hole*.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R012",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        101,
+        101
+      ],
+      "input_lines": [
+        101,
+        101
+      ],
+      "output_lines": [
+        101,
+        101
+      ],
+      "before": "Subaru figured that place was the true identity of the “abyss with a fine view” Olbart had spoken of.",
+      "after": "Subaru figured that place was the true identity of the *abyss with a fine view* Olbart had spoken of.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R013",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        113,
+        113
+      ],
+      "input_lines": [
+        113,
+        113
+      ],
+      "output_lines": [
+        113,
+        113
+      ],
+      "before": "Rather, this time around, Louis properly understood what Subaru was thinking. She was pointing at the building closest to the sky in this city, in Chaosflame.",
+      "after": "Rather, this time around, Louis properly understood what Subaru was thinking. She was pointing at the building closest to the sky in this city, in Chaos Flame.",
+      "reason": "Apply scoped canonical spelling カオスフレーム → Chaos Flame.",
+      "resolution": "corrected",
+      "id": "Q050-R014",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        131,
+        131
+      ],
+      "input_lines": [
+        131,
+        131
+      ],
+      "output_lines": [
+        131,
+        131
+      ],
+      "before": "Making it so that the steps to return to normal required going to the Crimson Lapis Castle first felt like just the sort of nasty scheme Olbart, who was called the “Wicked Elder,” would come up with.",
+      "after": "Making it so that the steps to return to normal required going to the Crimson Lapis Castle first felt like just the sort of nasty scheme Olbart, who was called the Wicked Elder, would come up with.",
+      "reason": "Render the supplied epithet 悪辣翁 as the established roman Title Case title.",
+      "resolution": "corrected",
+      "id": "Q050-R015",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        137,
+        137
+      ],
+      "input_lines": [
+        137,
+        137
+      ],
+      "output_lines": [
+        137,
+        137
+      ],
+      "before": "While “infantilized,” he couldn’t pass himself off as Natsumi Schwarz with his shrunken appearance. Or rather, if he could do that, they could have put off the game of hide-and-seek with Olbart for later.",
+      "after": "After undergoing *infantilization*, he couldn’t pass himself off as Natsumi Schwarz with his shrunken appearance. Or rather, if he could do that, they could have put off the game of hide-and-seek with Olbart for later.",
+      "reason": "Preserve 幼児化 as the scoped technical concept infantilization with the required italic carrier.",
+      "resolution": "corrected",
+      "id": "Q050-R016",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        155,
+        155
+      ],
+      "input_lines": [
+        155,
+        155
+      ],
+      "output_lines": [
+        155,
+        155
+      ],
+      "before": "If two children showed up—one whom she doted on, and one when she didn’t know what he even was—there was no need to even think about whose story she would believe.",
+      "after": "If two children showed up—one whom she doted on, and one whose identity was a mystery to her—there was no need to even think about whose story she would believe.",
+      "reason": "Repair the broken relative construction for 得体の知れない子ども; keep the contrast between her favored child and an unknown child.",
+      "resolution": "corrected",
+      "id": "Q050-R017",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        293,
+        293
+      ],
+      "input_lines": [
+        293,
+        293
+      ],
+      "output_lines": [
+        293,
+        293
+      ],
+      "before": "Their destination was the “abyss with a fine view,” and even if that was the very top of the castle, climbing up from the outside by relying on Louis’s warp looked difficult.",
+      "after": "Their destination was the *abyss with a fine view*, and even if that was the very top of the castle, climbing up from the outside by relying on Louis’s warp looked difficult.",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R018",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        301,
+        301
+      ],
+      "input_lines": [
+        301,
+        301
+      ],
+      "output_lines": [
+        301,
+        301
+      ],
+      "before": "Along the way, they had fought several times against pursuers who had inherited a portion of Yorna’s power through the Soul Marriage technique.",
+      "after": "Along the way, they had fought several times against pursuers who had inherited a portion of Yorna’s power through the *Soul Marriage Art*.",
+      "reason": "Retain 術 and apply the scoped 魂婚術 → Soul Marriage Art term with conceptual italics.",
+      "resolution": "corrected",
+      "id": "Q050-R019",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        325,
+        325
+      ],
+      "input_lines": [
+        325,
+        325
+      ],
+      "output_lines": [
+        325,
+        325
+      ],
+      "before": "From his experience up to now, Subaru couldn’t say he had good luck even if you tore his mouth open.",
+      "after": "From his experience up to now, Subaru could never claim to have good luck.",
+      "reason": "Render the emphatic refusal idiom 口が裂けても rather than literal physical mouth-tearing.",
+      "resolution": "corrected",
+      "id": "Q050-R020",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        361,
+        361
+      ],
+      "input_lines": [
+        361,
+        361
+      ],
+      "output_lines": [
+        361,
+        361
+      ],
+      "before": "In an instant, a spine-freezing voice came from directly behind them, making Subaru’s shoulders jump.",
+      "after": "In an instant, a voice from directly behind them made Subaru’s blood run cold, and his shoulders jerked.",
+      "reason": "Render 背筋が凍る as the scoped English fear idiom while preserving the voice from behind and Subaru’s startled movement.",
+      "resolution": "corrected",
+      "id": "Q050-R021",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        369,
+        369
+      ],
+      "input_lines": [
+        369,
+        369
+      ],
+      "output_lines": [
+        369,
+        369
+      ],
+      "before": "Stood the beauty of the very person they must never run into, Yorna Mishigure.",
+      "after": "There stood the beautiful Yorna Mishigure—the very person they must never run into.",
+      "reason": "Repair the malformed inversion “Stood the beauty of the very person” while preserving the source’s beauty and forbidden encounter.",
+      "resolution": "corrected",
+      "id": "Q050-R022",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        529,
+        529
+      ],
+      "input_lines": [
+        529,
+        529
+      ],
+      "output_lines": [
+        529,
+        529
+      ],
+      "before": "“You are faces I have not seen before. Nor have you received my ‘love letter.’”",
+      "after": "“You are faces I have not seen before. Nor have you received my *love letter*.”",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R023",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        531,
+        531
+      ],
+      "input_lines": [
+        531,
+        531
+      ],
+      "output_lines": [
+        531,
+        531
+      ],
+      "before": "*Faces unknown to me, faces I have not seen before*—those were words she had said earlier too. The phrasing “love letter” that followed wasn’t something that rang a bell either, so Subaru nodded with a “Y-yes.”",
+      "after": "*Faces unknown to me, faces I have not seen before*—those were words she had said earlier too. The phrasing *love letter* that followed wasn’t something that rang a bell either, so Subaru nodded with a “Y-yes.”",
+      "reason": "Preserve the source-marked conceptual/lexical emphasis using italics, as required by the frozen output profile.",
+      "resolution": "corrected",
+      "id": "Q050-R024",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        555,
+        555
+      ],
+      "input_lines": [
+        555,
+        555
+      ],
+      "output_lines": [
+        555,
+        555
+      ],
+      "before": "“—. You seem to be harboring quite complicated feelings, are you not?”",
+      "after": "“—. You seem to be harboring quite complicated feelings.”",
+      "reason": "Remove the mismatched English tag “are you not?”; the source is a contemplative observation, not a request for confirmation.",
+      "resolution": "corrected",
+      "id": "Q050-R025",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        635,
+        635
+      ],
+      "input_lines": [
+        635,
+        635
+      ],
+      "output_lines": [
+        635,
+        635
+      ],
+      "before": "Back then, Subaru hadn’t understood what that meant at all. When he heard about the Soul Marriage technique from Abel, he had thought it meant that power.",
+      "after": "Back then, Subaru hadn’t understood what that meant at all. When he heard about the *Soul Marriage Art* from Abel, he had thought it meant that power.",
+      "reason": "Retain 術 and apply the scoped 魂婚術 → Soul Marriage Art term with conceptual italics.",
+      "resolution": "corrected",
+      "id": "Q050-R026",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        699,
+        699
+      ],
+      "input_lines": [
+        699,
+        699
+      ],
+      "output_lines": [
+        699,
+        699
+      ],
+      "before": "“Kakakakka, what a fine view, what a fine view.”",
+      "after": "“Ka-ka-kakka! What a fine view, what a fine view.”",
+      "reason": "Apply the frozen canonical spelling of Olbart’s source laugh かかかっか.",
+      "resolution": "corrected",
+      "id": "Q050-R027",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    },
+    {
+      "source_lines": [
+        717,
+        717
+      ],
+      "input_lines": [
+        717,
+        717
+      ],
+      "output_lines": [
+        717,
+        717
+      ],
+      "before": "“Even for making it all the way to me, this is a lineup that cranks the unexpectedness way too high, really.”",
+      "after": "“Even if someone made it all the way to me, this is a far more unexpected lineup than I bargained for, really.”",
+      "reason": "Clarify the source’s concession and humorous surprise at the unexpected arrivals; the original “Even for making it” lacks a coherent English relation.",
+      "resolution": "corrected",
+      "id": "Q050-R028",
+      "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "input_path": "translations/work/Q20261114-arc07_ch050-repair/draft.md",
+      "output_path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_checks": [
+    {
+      "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch050-repair --normalize",
+      "execution_count": 2,
+      "exit_code": 0,
+      "result": {
+        "candidate": "reviewed.md",
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command"
+      },
+      "temporary_candidate": "repair-stage1.md copied to reviewed.md for the check; normalized bytes synchronized back, then reviewed.md removed.",
+      "normalization_changed_bytes": false
+    }
+  ],
+  "verification": {
+    "draft_sha256_before_check": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a",
+    "draft_byte_identical": true,
+    "source_and_frozen_hashes_match": true,
+    "temporary_reviewed_removed": true,
+    "changed_passages_rechecked": [
+      13,
+      17,
+      23,
+      25,
+      39,
+      47,
+      55,
+      69,
+      75,
+      77,
+      89,
+      97,
+      101,
+      113,
+      131,
+      137,
+      155,
+      293,
+      301,
+      325,
+      361,
+      369,
+      529,
+      531,
+      555,
+      635,
+      699,
+      717
+    ],
+    "scope": "Full source coverage and local correction review. No writer/reviewer attestations, acceptance, commits, shared-reference edits, later-chapter reads, or independent polishing pass.",
+    "limitations": [
+      "Mechanical checking does not measure semantic accuracy. A separate fresh reviewer has not yet reviewed this candidate.",
+      "Actual runtime model/effort, token use, and duration telemetry are unavailable."
+    ]
+  }
+}

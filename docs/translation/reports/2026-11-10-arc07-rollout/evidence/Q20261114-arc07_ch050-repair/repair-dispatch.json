@@ -1,0 +1,14 @@
+{
+  "agent": "/root/q050_repairer",
+  "role": "source-repairer",
+  "model": "gpt-6.1-sol",
+  "effort": "high",
+  "status": "running",
+  "completion": "repairer-completion.json",
+  "configured_model_provenance": "Separate native fresh spawn with no conversation history; inherits parent gpt-6.1-sol high.",
+  "started_utc": "2026-11-14T06:32:50.962962+00:00",
+  "schema": 1,
+  "identity": "arc07_ch050",
+  "task_file": "repair-task.txt",
+  "input_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a"
+}

@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "worker": "q049_review",
+  "actual_identity": "/root/q049_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "basis": "Inherited configuration supplied by coordinator",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch049_jp.md",
+    "sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch049-repair/repair-stage1.md",
+    "sha256": "76940b9026b8e3111cd1ded26d6b6133727954abcd1c96479c2d8b06a51b5af6"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch049-repair/reviewed.md",
+    "sha256": "0bc94753d57e094fc695d6a4c9c214b44ee285b31c7f0e8cd66904c08b1faf9a"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261114-arc07_ch049-repair/references.md",
+    "sha256": "d2fa0dab5503cf4c4d2b2db38166d8033d07521d3c323030445b814c4aebb646"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261114-arc07_ch049-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261114-arc07_ch049-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261114-arc07_ch049-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "method": "Complete English candidate read first, followed by complete Japanese paragraph-by-paragraph comparison against that English; only afterwards the repairer reference_proposals field was inspected. No original draft, repair findings, history, archive or evaluation prose consulted.",
+    "reading_order": [
+      {
+        "path": "translations/work/Q20261114-arc07_ch049-repair/repair-stage1.md",
+        "kind": "English-first",
+        "bounded_line_ranges": [
+          [
+            1,
+            240
+          ],
+          [
+            241,
+            480
+          ],
+          [
+            481,
+            707
+          ]
+        ],
+        "complete": true
+      },
+      {
+        "path": "raws_jp/arc_7/arc07_ch049_jp.md",
+        "kind": "complete Japanese comparison",
+        "bounded_line_ranges": [
+          [
+            1,
+            240
+          ],
+          [
+            241,
+            480
+          ],
+          [
+            481,
+            707
+          ]
+        ],
+        "complete": true
+      }
+    ],
+    "source_totals": {
+      "lines": 707,
+      "nonblank_blocks": 354,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 343,
+      "wordless_beats": 6,
+      "body_paragraphs_including_wordless_beats": 349,
+      "scene_dividers": 4
+    },
+    "input_totals": {
+      "lines": 707,
+      "nonblank_blocks": 354,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 343,
+      "wordless_beats": 6,
+      "body_paragraphs_including_wordless_beats": 349,
+      "scene_dividers": 4
+    },
+    "output_totals": {
+      "lines": 707,
+      "nonblank_blocks": 354,
+      "title_blocks": 1,
+      "prose_paragraphs_excluding_wordless_beats": 343,
+      "wordless_beats": 6,
+      "body_paragraphs_including_wordless_beats": 349,
+      "scene_dividers": 4
+    },
+    "scene_divider_lines": [
+      75,
+      211,
+      327,
+      689
+    ],
+    "wordless_beat_lines": [
+      65,
+      317,
+      473,
+      517,
+      619,
+      647
+    ],
+    "wordless_beat_dash_counts": {
+      "source": 4,
+      "output": 4
+    },
+    "examined": [
+      "omissions and additions",
+      "meaning",
+      "speaker and agency",
+      "identity withholding and temporal knowledge horizon",
+      "register and voice",
+      "literary devices",
+      "paragraph correspondence",
+      "scene dividers",
+      "wordless beats"
+    ],
+    "changed_passages_rechecked_against_japanese": [
+      231,
+      237,
+      331,
+      399,
+      461
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q049-V001",
+      "category": "frozen project name spelling",
+      "locations": {
+        "source_lines": [
+          231,
+          237,
+          399
+        ],
+        "input_lines": [
+          231,
+          237,
+          399
+        ],
+        "output_lines": [
+          231,
+          237,
+          399
+        ]
+      },
+      "before": "Chaosflame",
+      "after": "Chaos Flame",
+      "reason": "カオスフレーム is explicitly settled as Chaos Flame in the frozen scoped reference packet. All three occurrences restored to that form.",
+      "resolution": "corrected and source-rechecked"
+    },
+    {
+      "id": "Q049-V002",
+      "category": "unsupported intensity",
+      "locations": {
+        "source_lines": [
+          331
+        ],
+        "input_lines": [
+          331
+        ],
+        "output_lines": [
+          331
+        ]
+      },
+      "before": "Bloodthirsty men appeared, searching for traces of the vanished fugitives.",
+      "after": "Men appeared, fired up and searching for traces of the vanished fugitives.",
+      "reason": "血気に逸った describes the men as heated or carried away by their vigor; it does not establish a desire for bloodshed. Removed the added murderous characterization.",
+      "resolution": "corrected and source-rechecked"
+    },
+    {
+      "id": "Q049-V003",
+      "category": "speaker attribution clarity",
+      "locations": {
+        "source_lines": [
+          461
+        ],
+        "input_lines": [
+          461
+        ],
+        "output_lines": [
+          461
+        ]
+      },
+      "before": "and with a low “Uh?”, Subaru’s wariness toward Ubilluk was transmitted to Louis as well.",
+      "after": "and Louis gave a low “Uh?”, picking up Subaru’s wariness toward Ubilluk as well.",
+      "reason": "The source explicitly identifies Louis as uttering 「う？」. The English attached the vocal beat to a clause whose only grammatical subject was Subaru’s wariness, leaving its speaker unclear. Restored explicit Louis attribution.",
+      "resolution": "corrected and source-rechecked"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_proposal_dispositions": [],
+  "repairer_reference_proposals_inspection": {
+    "field_only": "reference_proposals",
+    "inspected_after_independent_complete_comparison": true,
+    "count": 0
+  },
+  "unresolved_count": 0,
+  "mechanical_results": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch049-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "normalized_bytes_changed": false,
+    "exact_final_sha256": "0bc94753d57e094fc695d6a4c9c214b44ee285b31c7f0e8cd66904c08b1faf9a"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "Model and effort are supplied configuration labels; actual runtime telemetry is unavailable.",
+    "Mechanical checks do not measure semantic accuracy; source accuracy assessment comes from the independent complete-source comparison."
+  ]
+}

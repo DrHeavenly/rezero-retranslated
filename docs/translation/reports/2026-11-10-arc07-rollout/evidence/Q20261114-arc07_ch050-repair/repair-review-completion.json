@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "worker": "q050_review",
+  "actual_identity": "/root/q050_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "model_telemetry": null,
+    "effort_telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+    "sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d"
+  },
+  "input": {
+    "path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md",
+    "sha256": "a37357183345182d2726a142feb24646233667cbdacefb262a1cc14970d2c174"
+  },
+  "output": {
+    "path": "translations/work/Q20261114-arc07_ch050-repair/reviewed.md",
+    "sha256": "76c70bd976cb4217194cea00b4c0501186d5ed85e1b49a931122f8386a8ee6a6"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261114-arc07_ch050-repair/references.md",
+    "sha256": "06e0facab3a610c74ff58223acede412b88d164261b373f5a3895b4c59df6aba"
+  },
+  "frozen_profiles": {
+    "01_translating.md": {
+      "path": "translations/work/Q20261114-arc07_ch050-repair/profiles/01_translating.md",
+      "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+    },
+    "02_revising.md": {
+      "path": "translations/work/Q20261114-arc07_ch050-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261114-arc07_ch050-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "coverage": {
+    "method": "Complete English-first read, followed by full Japanese paragraph-by-paragraph comparison against the complete English candidate. All source paragraphs, dialogue, heading, scene dividers and isolated wordless beats inspected. Necessary changed passages then rechecked against Japanese.",
+    "english_first_read": {
+      "path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          540
+        ],
+        [
+          541,
+          727
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "line_count": 727,
+        "nonempty_line_count": 364,
+        "blank_line_count": 363,
+        "heading_count": 1,
+        "prose_paragraph_count": 355,
+        "scene_divider_count": 4,
+        "scene_divider_lines": [
+          73,
+          227,
+          371,
+          693
+        ],
+        "wordless_beat_count": 4,
+        "wordless_beat_lines": [
+          259,
+          333,
+          447,
+          667
+        ],
+        "wordless_beat_dash_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "body_block_count": 363
+      }
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+      "bounded_untruncated_line_ranges": [
+        [
+          1,
+          240
+        ],
+        [
+          241,
+          480
+        ],
+        [
+          481,
+          727
+        ]
+      ],
+      "complete": true,
+      "totals": {
+        "line_count": 727,
+        "nonempty_line_count": 364,
+        "blank_line_count": 363,
+        "heading_count": 1,
+        "prose_paragraph_count": 355,
+        "scene_divider_count": 4,
+        "scene_divider_lines": [
+          73,
+          227,
+          371,
+          693
+        ],
+        "wordless_beat_count": 4,
+        "wordless_beat_lines": [
+          259,
+          333,
+          447,
+          667
+        ],
+        "wordless_beat_dash_counts": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "body_block_count": 363
+      }
+    },
+    "output_totals": {
+      "line_count": 727,
+      "nonempty_line_count": 364,
+      "blank_line_count": 363,
+      "heading_count": 1,
+      "prose_paragraph_count": 355,
+      "scene_divider_count": 4,
+      "scene_divider_lines": [
+        73,
+        227,
+        371,
+        693
+      ],
+      "wordless_beat_count": 4,
+      "wordless_beat_lines": [
+        259,
+        333,
+        447,
+        667
+      ],
+      "wordless_beat_dash_counts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "body_block_count": 363
+    },
+    "changed_passage_source_recheck_ranges": [
+      [
+        235,
+        237
+      ],
+      [
+        459,
+        465
+      ]
+    ],
+    "source_review_dimensions": [
+      "omission/addition",
+      "mistranslation",
+      "speaker and agency",
+      "withheld identity and uncertainty",
+      "voice and literary devices",
+      "paragraph and scene-divider structure",
+      "isolated wordless beats"
+    ],
+    "knowledge_horizon": "Kept the source-disclosed identities, Subaru’s tentative reasoning, mistaken inference about Yorna, and the later correction. Imported no later-chapter identity or plot facts.",
+    "prior_findings_isolation": "No original draft, prior repair findings, history, archive or evaluation prose read. After completing independent comparison, inspected only repairer-completion.json reference_proposals; it was empty."
+  },
+  "findings": [
+    {
+      "id": "Q050-V001",
+      "category": "translation-caused English construction error",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+        "line": 237
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md",
+        "line": 237
+      },
+      "before": "Handling her required paying the utmost caution.",
+      "after": "Handling her required exercising the utmost caution.",
+      "reason": "細心の注意を払う means exercise the utmost caution. The candidate conflated pay attention with exercise caution, producing a malformed English verb-object construction. The minimal correction retains the source’s scope and strength.",
+      "resolution": "corrected; rechecked against Japanese lines 235–237"
+    },
+    {
+      "id": "Q050-V002",
+      "category": "translation-caused English construction error",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch050_jp.md",
+        "line": 461
+      },
+      "candidate_location": {
+        "path": "translations/work/Q20261114-arc07_ch050-repair/repair-stage1.md",
+        "line": 461
+      },
+      "before": "Devoting herself to my sake is all well and good",
+      "after": "Devoting herself to me is all well and good",
+      "reason": "わっちのために尽くす describes Tanza’s devotion/service to Yorna. “Devoting herself to my sake” is an invalid English construction; making Yorna the object of devotion restores the stated meaning without changing the contrast with Tanza’s obligations to friends.",
+      "resolution": "corrected; rechecked against Japanese lines 459–465"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_reference_proposals_inspected_after_independent_comparison": true,
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261114-arc07_ch050-repair --normalize",
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_output_sha256": "76c70bd976cb4217194cea00b4c0501186d5ed85e1b49a931122f8386a8ee6a6"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "assessment": "Full-source comparison found the repaired candidate complete and source-faithful, with two localized English construction errors corrected. Sound prose retained. No omission, wrong agency, premature identity disclosure, material unresolved ambiguity, or structural mismatch requiring a fresh translation was found.",
+  "limitations": [
+    "Model/effort runtime telemetry was unavailable; configuration above records the assigned inherited configuration.",
+    "Mechanical validation does not measure semantic accuracy; the source-accuracy assessment is from this independent complete-source comparison.",
+    "This report attests only this review of repair-stage1.md; it asserts no writer or earlier reviewer provenance."
+  ]
+}

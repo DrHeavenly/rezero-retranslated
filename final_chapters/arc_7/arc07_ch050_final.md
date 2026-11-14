@@ -10,19 +10,19 @@ Looking all around, Subaru made sure there was no one there. After carefully con
 
 As Subaru ruminated on the words Ubilluk had told him, Louis tilted her head.
 
-Ubilluk, who had said he worked a job called a “consultant” whose details were a complete mystery—even though the impression of a scammer hadn’t faded from him one bit, his observation felt like it had been fairly on the mark.
+Ubilluk, who had said he worked a job called a *consultant* whose details were a complete mystery—even though the impression of a scammer hadn’t faded from him one bit, his observation felt like it had been fairly on the mark.
 
 Whether Ubilluk had truly been able to see what Subaru wanted or not, he didn’t really know, however—,
 
-“…I might’ve figured out the ‘abyss with a fine view.’”
+“…I might’ve figured out the *abyss with a fine view*.”
 
 Ubilluk’s words that the answer was within Subaru had become a hint.
 
 Surely it didn’t mean the vanished Olbart was secretly hiding inside Subaru’s body. That had been a figure of speech, and Olbart’s hint was a riddle too.
 
-The answer to the riddle “the back of your eyelids” had been the first room.
+The answer to the riddle *the back of your eyelids* had been the first room.
 
-So naturally, “an abyss with a fine view” was a riddle too, and the answer had to be somewhere.
+So naturally, *an abyss with a fine view* was a riddle too, and the answer had to be somewhere.
 
 And for the answer Ubilluk spoke of to be within Subaru meant,
 
@@ -36,7 +36,7 @@ And for the answer Ubilluk spoke of to be within Subaru meant,
 
 “It’s about what ‘abyss-like’ actually means.”
 
-In the “abyss with a fine view” Olbart had presented, “having a fine view” and an “abyss” were words as different as opposites to begin with.
+In the *abyss with a fine view* Olbart had presented, *having a fine view* and an *abyss* were words as different as opposites to begin with.
 
 Having a fine view meant having a good vista. An abyss meant a deep hole. A hole with a good vista didn’t make proper sense at all.
 
@@ -44,7 +44,7 @@ Which meant one of them was a lie. And since you couldn’t lie about having a f
 
 “Something abyss-like that isn’t an abyss…”
 
-There was no such place among the places Subaru had visited in Chaosflame.
+There was no such place among the places Subaru had visited in Chaos Flame.
 
 It was surely the same for Abel and the others, who hadn’t left the inn. —In the first place, he didn’t really know how familiar even Olbart was with the Demon City.
 
@@ -52,7 +52,7 @@ Still, he didn’t think Olbart had been able to walk around much either. Becaus
 
 So it had to be a place whose answer wouldn’t get muddled even in a city he didn’t know very well.
 
-Something described as “an abyss with a fine view” that wasn’t limited only to Chaosflame.
+Something described as *an abyss with a fine view* that wasn’t limited only to Chaos Flame.
 
 That was—,
 
@@ -66,15 +66,15 @@ He didn’t think his meaning had gotten across. Still, so long as he could conf
 
 There was little time left. He was anxious about what would happen if he was wrong, but all he could do was try.
 
-To the place closest to the “abyss with a fine view” where Olbart was hiding—,
+To the place closest to the *abyss with a fine view* where Olbart was hiding—,
 
 “—We have to go to the place closest to the sky.”
 
 ***
 
-Ubilluk’s one-sided “advice” had led Subaru to that answer.
+Ubilluk’s one-sided *advice* had led Subaru to that answer.
 
-“An abyss with a fine view”—or put another way, “a hole with a good vista.”
+*An abyss with a fine view*—or put another way, *a hole with a good vista*.
 
 An abyss wasn’t just an ordinary hole, but a deep hole where you fell and fell forever. Or to put it even further, a hole so deep it seemed to have no end.
 
@@ -86,7 +86,7 @@ What was more, in real time just a little while ago.
 
 The sheepkin boy who had grabbed Subaru’s arm when the blood rushed to his head and he dashed out. Thrown high into the sky while being apologized to, Subaru had spun round and round and thought over and over again.
 
-—That he was “falling” toward the blue sky.
+—That he was *falling* toward the blue sky.
 
 Of course, looking at what had actually happened, that was a mistake.
 
@@ -94,11 +94,11 @@ In reality, Subaru had been hurled into the air, and seen from around him, he ha
 
 That he was falling toward the blue sky.
 
-That he was falling into an endless, deep-blue, bottomless “hole.”
+That he was falling into an endless, deep-blue, bottomless *hole*.
 
 “That’s the true identity of the hole with a good vista… So, the place closest to the sky in this city.”
 
-Subaru figured that place was the true identity of the “abyss with a fine view” Olbart had spoken of.
+Subaru figured that place was the true identity of the *abyss with a fine view* Olbart had spoken of.
 
 And so he had decided to aim for the highest place, however—,
 
@@ -110,7 +110,7 @@ As Louis energetically swung their joined hands and pointed into the distance wi
 
 It wasn’t because Louis, unable to keep up with the talk, was fooling around.
 
-Rather, this time around, Louis properly understood what Subaru was thinking. She was pointing at the building closest to the sky in this city, in Chaosflame.
+Rather, this time around, Louis properly understood what Subaru was thinking. She was pointing at the building closest to the sky in this city, in Chaos Flame.
 
 It was just that that very building was the cause of Subaru’s headache.
 
@@ -128,13 +128,13 @@ Originally, the whole reason they had ended up playing hide-and-seek with Olbart
 
 Olbart knew the reason Subaru and the others wanted to return to normal, too.
 
-Making it so that the steps to return to normal required going to the Crimson Lapis Castle first felt like just the sort of nasty scheme Olbart, who was called the “Wicked Elder,” would come up with.
+Making it so that the steps to return to normal required going to the Crimson Lapis Castle first felt like just the sort of nasty scheme Olbart, who was called the Wicked Elder, would come up with.
 
 The problem was—,
 
 “How are we supposed to get inside the castle…?”
 
-While “infantilized,” he couldn’t pass himself off as Natsumi Schwarz with his shrunken appearance. Or rather, if he could do that, they could have put off the game of hide-and-seek with Olbart for later.
+After undergoing *infantilization*, he couldn’t pass himself off as Natsumi Schwarz with his shrunken appearance. Or rather, if he could do that, they could have put off the game of hide-and-seek with Olbart for later.
 
 He couldn’t tell Yorna their circumstances. All the more so in a situation where Yorna’s attendant Tanza seemed to be Olbart’s collaborator.
 
@@ -152,7 +152,7 @@ Maybe it would be better to just tattle on Tanza’s misdeeds instead.
 
 “Wait, wait, that’s jumping the gun way too much. There’s a chance Yorna-san would take Tanza’s side too. Or rather, that possibility is way higher.”
 
-If two children showed up—one whom she doted on, and one when she didn’t know what he even was—there was no need to even think about whose story she would believe.
+If two children showed up—one whom she doted on, and one whose identity was a mystery to her—there was no need to even think about whose story she would believe.
 
 Even if he thought of the plan to tattle to Yorna about Tanza’s scheme, it was better not to carry it out.
 
@@ -234,7 +234,7 @@ While it felt like teaching a puppy a trick, the reality was nothing so easygoin
 
 He had no intention of treating Louis like a dog, and a puppy would have been much cuter. At the very least, with a puppy you wouldn’t need to tremble in fear over when it might lunge at someone and gravely injure them.
 
-Handling her required paying the utmost caution.
+Handling her required exercising the utmost caution.
 
 “Stop.”
 
@@ -290,7 +290,7 @@ And that was not letting Louis take anyone’s life.
 
 “…Clinging to the outer wall and jumping up while taking breaks is impossible, huh.”
 
-Their destination was the “abyss with a fine view,” and even if that was the very top of the castle, climbing up from the outside by relying on Louis’s warp looked difficult.
+Their destination was the *abyss with a fine view*, and even if that was the very top of the castle, climbing up from the outside by relying on Louis’s warp looked difficult.
 
 They would probably slip and fall somewhere along the way, and no matter how stealthily they avoided people’s eyes, clambering up the castle wall would get them spotted by someone.
 
@@ -298,7 +298,7 @@ All the more so because this was Yorna Mishigure’s castle.
 
 “Getting spotted by Yorna-san would be the worst of all.”
 
-Along the way, they had fought several times against pursuers who had inherited a portion of Yorna’s power through the Soul Marriage technique.
+Along the way, they had fought several times against pursuers who had inherited a portion of Yorna’s power through the *Soul Marriage Art*.
 
 Even possessing powerful strength, as amateurs at fighting they had been no match for Louis, yet Yorna, a member of the Nine Divine Generals, would surely be in another league entirely.
 
@@ -322,7 +322,7 @@ Though he couldn’t help wondering how the castle of the city’s ruler could b
 
 With a castle wall, even pressing an ear against it wouldn’t let you hear sounds from the other side. So when passing through the castle wall at first, whether or not they were spotted by someone was completely up to luck.
 
-From his experience up to now, Subaru couldn’t say he had good luck even if you tore his mouth open.
+From his experience up to now, Subaru could never claim to have good luck.
 
 Even so—,
 
@@ -358,7 +358,7 @@ Even with Louis’s teleportation, and no matter how much they suppressed their 
 
 “—If you get spotted, what will you do, I wonder?”
 
-In an instant, a spine-freezing voice came from directly behind them, making Subaru’s shoulders jump.
+In an instant, a voice from directly behind them made Subaru’s blood run cold, and his shoulders jerked.
 
 That shock was transmitted to Louis through their joined hands as well, and she too widened her eyes in open surprise. As if snapped back by a spring, Subaru and Louis whipped around to look behind them.
 
@@ -366,7 +366,7 @@ Right there—,
 
 “Two little ones holding hands—what an adorable sight it is. Even I cannot help my cheeks softening into a smile.”
 
-Stood the beauty of the very person they must never run into, Yorna Mishigure.
+There stood the beautiful Yorna Mishigure—the very person they must never run into.
 
 ***
 
@@ -458,7 +458,7 @@ It had been a much simpler, gentler question.
 
 In fact, after answering Subaru like that, Yorna closed one eye with a “Good grief,”
 
-“Tanza is a troubling child as well. Devoting herself to my sake is all well and good, yet if she forgets a promise made to her friends, she cannot serve as an attendant.”
+“Tanza is a troubling child as well. Devoting herself to me is all well and good, yet if she forgets a promise made to her friends, she cannot serve as an attendant.”
 
 “F-friends…”
 
@@ -526,9 +526,9 @@ He didn’t know whether he could take this as good luck, but it was far better 
 
 “Eh…”
 
-“You are faces I have not seen before. Nor have you received my ‘love letter.’”
+“You are faces I have not seen before. Nor have you received my *love letter*.”
 
-*Faces unknown to me, faces I have not seen before*—those were words she had said earlier too. The phrasing “love letter” that followed wasn’t something that rang a bell either, so Subaru nodded with a “Y-yes.”
+*Faces unknown to me, faces I have not seen before*—those were words she had said earlier too. The phrasing *love letter* that followed wasn’t something that rang a bell either, so Subaru nodded with a “Y-yes.”
 
 “From outside the city… um, together with a scary adult.”
 
@@ -552,7 +552,7 @@ True, hiding Louis’s identity had been bad. Yet if the result of not hiding it
 
 If there was anything he had to apologize for, it was failing to hide it to the very end and letting it slip halfway through.
 
-“—. You seem to be harboring quite complicated feelings, are you not?”
+“—. You seem to be harboring quite complicated feelings.”
 
 Suddenly slowing her walking pace, Yorna glanced back and tapped the space between her own eyebrows with a finger. There was nothing on the skin her white finger touched. She was indicating the space between Subaru’s eyebrows, not her own.
 
@@ -632,7 +632,7 @@ Tasting a sensation that struck him right in the chest, Subaru felt terribly ash
 
 Yesterday, when he had asked Tanza about Yorna, the deerkin girl had answered like that.
 
-Back then, Subaru hadn’t understood what that meant at all. When he heard about the Soul Marriage technique from Abel, he had thought it meant that power.
+Back then, Subaru hadn’t understood what that meant at all. When he heard about the *Soul Marriage Art* from Abel, he had thought it meant that power.
 
 Yet most likely, the true meaning Tanza had wanted to convey wasn’t that.
 
@@ -696,7 +696,7 @@ Still, because he didn’t currently have a head capable of properly thinking th
 
 Basking in the clear wind unique to high places, he pressed his lips to the gourd tucked in his robe. Wetting his parched throat with gulps of sake, he rested his chin in his hand as he looked down at the view below.
 
-“Kakakakka, what a fine view, what a fine view.”
+“Ka-ka-kakka! What a fine view, what a fine view.”
 
 Looking down upon the sprawling cityscape where various styles mingled in a chaotic jumble, the old frame rumbled in its throat.
 
@@ -714,7 +714,7 @@ Tilting the gourd with a swig and wiping the sake spilling from the corner of hi
 
 It was quite a mouthwatering sight for an old man who loved chaos—.
 
-“Even for making it all the way to me, this is a lineup that cranks the unexpectedness way too high, really.”
+“Even if someone made it all the way to me, this is a far more unexpected lineup than I bargained for, really.”
 
 Directly in front of the eccentric old man as he said that, three figures stepped onto the tiles of the castle keep.
 

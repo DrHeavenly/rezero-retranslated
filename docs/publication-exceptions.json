@@ -585,13 +585,25 @@
       "source_path": "raws_jp/arc_7/arc07_ch049_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch049_final.md",
       "source_sha256": "fc10536f7510f214b8da5583696365d98d090733673b3884fb2554b1a6dad669",
-      "output_sha256": "24e4ddb9a720c37297516bff3956b95bd3bea779dd3496e6cffeeb313f6ac9c0"
+      "output_sha256": "0bc94753d57e094fc695d6a4c9c214b44ee285b31c7f0e8cd66904c08b1faf9a",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch049-repair",
+        "baseline_sha256": "24e4ddb9a720c37297516bff3956b95bd3bea779dd3496e6cffeeb313f6ac9c0",
+        "authorization": "User: Resume, next checkpoint is 50. Continue Arc 7 main-source repair/retranslation through 050 with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T06:39:23.085008+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch050_final.md",
       "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
-      "output_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a"
+      "output_sha256": "76c70bd976cb4217194cea00b4c0501186d5ed85e1b49a931122f8386a8ee6a6",
+      "last_repair": {
+        "run": "translations/work/Q20261114-arc07_ch050-repair",
+        "baseline_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a",
+        "authorization": "User: Resume, next checkpoint is 50. Continue Arc 7 main-source repair/retranslation through 050 with separate fresh complete-source reviews.",
+        "applied_utc": "2026-11-14T06:39:23.103818+00:00"
+      }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch051_jp.md",

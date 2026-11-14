@@ -80,7 +80,7 @@ It had been an act carried out on impulse, and could hardly be called a judgment
 
 Even so, had he been pressured into deciding right there on the spot, he surely would have regretted it. To avoid that—in order not to regret it—he had chosen to act that way; that much he could state clearly.
 
-And right now, Subaru was already “regretting” having made that judgment.
+And right now, Subaru was already *regretting* having made that judgment.
 
 Because—,
 
@@ -90,9 +90,9 @@ Because—,
 
 Putting Louis’s small body into a full nelson from behind, Subaru pried the struggling girl off. The one he pried her off of was a pursuer who had been straddled by Louis and knocked unconscious.
 
-Having parted ways with Abel and the others, while leaping across the footholds stretched throughout the city and searching for Olbart in order to somehow return the “infantilized” Subaru to normal, they had been caught up to by the enemy.
+Having parted ways with Abel and the others, while leaping across the footholds stretched throughout the city and searching for Olbart in order to somehow return the *infantilized* Subaru to normal, they had been caught up to by the enemy.
 
-Apparently, the pursuers had a grasp on both the “infantilized” Subaru’s appearance and Louis’s appearance—even though she had not attended the audience at the castle keep—as targets, meaning Abel’s conjecture had likely been right on the mark.
+Apparently, the pursuers had a grasp on both the *infantilized* Subaru’s appearance and Louis’s appearance—even though she had not attended the audience at the castle keep—as targets, meaning Abel’s conjecture had likely been right on the mark.
 
 In other words, Olbart and Tanza were in league, and the pursuers—the people of the horned races—shared the information the two of them held.
 
@@ -102,7 +102,7 @@ As a result, pursuers had appeared before Subaru as he moved together with Louis
 
 Louis’s combat strength, which she had displayed in the street as well, had exploded forth, and the pursuers had been swiftly neutralized.
 
-That in itself was something to be grateful for. Even before his limbs had shrunk, Subaru’s fighting strength had been a sorry thing. Even against townsfolk who didn’t know how to fight, so long as they had received a portion of Yorna’s power through the Soul Marriage technique, he wouldn’t have stood a chance.
+That in itself was something to be grateful for. Even before his limbs had shrunk, Subaru’s fighting strength had been a sorry thing. Even against townsfolk who didn’t know how to fight, so long as they had received a portion of Yorna’s power through the *Soul Marriage Art*, he wouldn’t have stood a chance.
 
 However, the problem was that Louis didn’t stop attacking even after neutralizing the pursuers.
 
@@ -186,13 +186,13 @@ Glaring at each other without having an answer for how to handle Louis would jus
 
 Nor did he want to come to dislike himself for being unable to persuade everyone properly.
 
-“Louis, let’s go. We’re gonna look for the ‘abyss with a fine view’—for Olbart-san.”
+“Louis, let’s go. We’re gonna look for the *abyss with a fine view*—for Olbart-san.”
 
 “Uah-uh.”
 
 Saying that, Subaru joined hands with Louis and pulled her along as he started walking.
 
-She had originally been a girl who might wander off anywhere, and ever since she had started using her power—the Authority of Gluttony—it could be said that that anxiety had grown even larger.
+She had originally been a girl who might wander off anywhere, and ever since she had started using her power—the Authority of *Gluttony*—it could be said that that anxiety had grown even larger.
 
 Therefore—,
 
@@ -214,7 +214,7 @@ Murmuring that weakly was the best he could manage.
 
 Not having a grasp of the city’s layout, having trouble communicating with his companion, and purely the fact that Subaru probably just had bad luck seemed to be the causes.
 
-In any case, running around the Demon City while being pursued, unable to properly search for the “abyss with a fine view,” they were having their time whittled away second by second.
+In any case, running around the Demon City while being pursued, unable to properly search for the *abyss with a fine view*, they were having their time whittled away second by second.
 
 “Louis! Don’t fight! Run, run, run, run!”
 
@@ -228,17 +228,17 @@ As Subaru leapt onto her small back and forced her into a piggyback posture, Lou
 
 Shouting that as they gave chase were the horned beastmen patrolling the Demon City.
 
-Apparently, the pursuers really consisted only of those with horns. In terms of residents of Chaosflame, they saw plenty of hornless demi-humans as well, yet it seemed the order to capture Subaru and the others had not been issued to them.
+Apparently, the pursuers really consisted only of those with horns. In terms of residents of Chaos Flame, they saw plenty of hornless demi-humans as well, yet it seemed the order to capture Subaru and the others had not been issued to them.
 
 “Looked like that girl Tanza was doing this on her own…”
 
 Though the deerkin girl Tanza held a position like Yorna’s secretary, there was likely a limit to the scope of people she could mobilize on her own orders.
 
-Indeed, if every single resident of Chaosflame became “it” in this game of tag, there would be no way to escape at all, so that girl too seemed to be fighting right at the very limit of how far she could abuse her authority.
+Indeed, if every single resident of Chaos Flame became “it” in this game of tag, there would be no way to escape at all, so that girl too seemed to be fighting right at the very limit of how far she could abuse her authority.
 
 Though since that very limit was more than enough to corner them, from Subaru’s perspective, he couldn’t help wishing she would go a little easier on them.
 
-“Ugh… They’re gaining on us! Louis, don’t turn to fight them! We’re running away just like this!”
+“Ugh… They’re still after us! Louis, don’t turn to fight them! We’re running away just like this!”
 
 “Uuh?”
 
@@ -256,9 +256,9 @@ In fact, just earlier, had Subaru not stopped her, Louis might have dropped them
 
 Louis’s baby-like or toddler-like innocence had not been lost.
 
-Yet while retaining that innocence, the power of Gluttony had returned to Louis. To Subaru, that felt no different from the original “Louis Arneb” he had feared going on a rampage.
+Yet while retaining that innocence, the power of *Gluttony* had returned to Louis. To Subaru, that felt no different from the original *Louis Arneb* he had feared going on a rampage.
 
-If by some chance this Louis were to return to being “Louis Arneb”—,
+If by some chance this Louis were to return to being *Louis Arneb*—,
 
 “—That’d mean Abel and the others were right.”
 
@@ -282,7 +282,7 @@ However—,
 
 “They’re… persistent…!”
 
-Perhaps it was only natural since their efforts to shake them off consisted solely of fleeing blindly, yet they couldn’t easily lose the pursuing beastmen. Against pursuers who knew the local terrain and housed flames—Yorna’s Soul Marriage technique—in one eye, the gap was closing rather than widening.
+Perhaps it was only natural since their efforts to shake them off consisted solely of fleeing blindly, yet they couldn’t easily lose the pursuing beastmen. Against pursuers who knew the local terrain and housed flames—Yorna’s *Soul Marriage Art*—in one eye, the gap was closing rather than widening.
 
 “At this rate—”
 
@@ -304,7 +304,7 @@ Looking over, they saw a slender-faced young man beckoning to Subaru and Louis. 
 
 “You’re being chased, right? From the looks of it, the other side is faaairly serious too. I won’t steer you wrong, so listening quietly here is the right answer, I tell you.”
 
-Meeting Subaru’s wary gaze, the young man put on a winning smile as he beckoned. Then, to the breathless Subaru and Louis, what he pointed to with his hand was a cart left on the road.
+Meeting Subaru’s wary gaze, the young man put on a winning smile as he beckoned. Then, to Subaru and Louis, who held their breath, what he pointed to with his hand was a cart left on the road.
 
 A cart loaded with numerous barrels in its bed; the young man pointed squarely at the gap between those barrels,
 
@@ -316,7 +316,7 @@ A cart loaded with numerous barrels in its bed; the young man pointed squarely a
 
 “————”
 
-“Stiiill, I for one think obeying quietly here is the wiser policy.”
+“Stiiill, myself, I think obeying quietly here is the wiser policy.”
 
 Waving both empty hands lightly, the young man smiled to show he bore no ill will.
 
@@ -328,11 +328,11 @@ Therefore—,
 
 “They should’ve come this way!”
 
-Bloodthirsty men appeared, searching for traces of the vanished fugitives. In the course of doing so, they set their eyes on the young man leaning his back against the wall, and on the single cart.
+Men appeared, fired up and searching for traces of the vanished fugitives. In the course of doing so, they set their eyes on the young man leaning his back against the wall, and on the single cart.
 
 “Hey, you there! Did two kids come by here?”
 
-“Eh? Could it be you’re asking me? I’m sorry to say, I for one was just taking a breather right here…”
+“Eh? Could it be you’re asking me? I’m sorry to say, myself, I was just taking a breather right here…”
 
 “Yeah, and I’m asking if you saw anyone while taking that breather… Aah, forget it!”
 
@@ -342,7 +342,7 @@ Giving up on pressing the young man, he redirected his attention toward the cart
 
 “Say, what’s this cargo?”
 
-“Weell now, what do you think it is? What kind of merchant do I look like to you?”
+“Weell now, what do you think it is? Myself, I wonder, what kind of merchant do I look like to you?”
 
 “Tch.”
 
@@ -358,7 +358,7 @@ Leaving only those words behind, he took his comrades and walked away from the s
 
 To their retreating backs, the young man called out, “Please fix the barrels before you gooo,” but receiving no reply from them, he shrugged his slender shoulders.
 
-“Goood grief, what high-handed people they were. I for one find that rather questionable.”
+“Goood grief, what high-handed people they were. Myself, I find that rather questionable.”
 
 Grumbling as if talking to himself, in the now-deserted street, the young man approached the cart. And rather than looking into the bed loaded with cargo, he crouched down and peered underneath it.
 
@@ -376,7 +376,7 @@ When there was a cart loaded with barrels, it was natural to think of hiding in 
 
 “Still, since there was no time to run, we hid underneath the bed.”
 
-“I think that was quite a good judgment. I for one am terrible at telling lies, so if they had pressed me a little roughly, I would’ve spilled everything right away.”
+“I think that was quite a good judgment. Myself, I am terrible at telling lies, so if they had pressed me a little roughly, I would’ve spilled everything right away.”
 
 “…Well, it’s not like you’re our ally, so I wouldn’t blame you.”
 
@@ -396,11 +396,11 @@ Asked by the flat-eyed Subaru, the young man rubbed his own head with a troubled
 
 Smiling wryly, he did not appear to be a demi-human as far as Subaru could see. Not only did he have no horns, he had no animal-like ears, nor any such traits on his skin or nails.
 
-In that case, he gave off the air of someone from outside Chaosflame.
+In that case, he gave off the air of someone from outside Chaos Flame.
 
 “You’re…”
 
-“Ah, I for one am called Ubilluk. I understand why you’d feel like doubting me, though there reeeally isn’t much I can tell you.”
+“Ah, myself, I am called Ubilluk. I understand why you’d feel like doubting me, though there reeeally isn’t much I can tell you.”
 
 “What do you mean, there isn’t much you can tell us?”
 
@@ -414,11 +414,11 @@ Since he was hauling a cart, Subaru figured he was a merchant, though.
 
 “Is that what they call a merchant’s intuition?”
 
-“A merchant’s… Ah, you mean this? Hahaha, not at all. I for one am neither a merchant nor anything of the sort. And this cart isn’t mine either, you see.”
+“A merchant’s… Ah, you mean this? Hahaha, not at all. Myself, I am neither a merchant nor anything of the sort. And this cart isn’t mine either, you see.”
 
 “Eh!? B-but to those people just now—”
 
-“I for one never said a single word about being a merchant. Nor, of course, did I ever say this cart belonged to me. This is just a cart that haaappened to be sitting right here. Isn’t it probably from that shop right over there?”
+“Myself, I never said a single word about being a merchant. Nor, of course, did I ever say this cart belonged to me. This is just a cart that haaappened to be sitting right here. Isn’t it probably from that shop right over there?”
 
 Saying that, Ubilluk pointed at a nearby shop, rattling off guesses at random: “Maybe that one? Or perhaps the one over there.” He was fooling around, yet he didn’t look like he was entirely fooling around.
 
@@ -454,17 +454,17 @@ And so, pulling Louis by the hand, Subaru offered a brief thanks and started wal
 
 However—,
 
-“Now waaaait just a moment, please. Don’t be so cold—let’s help each other out. The spirit of mutual aid is a beautiful thing, I for one think.”
+“Now waaaait just a moment, please. Don’t be so cold—let’s help each other out. Myself, I think the spirit of mutual aid is a beautiful thing.”
 
 Saying that, Ubilluk trotted around in front of them on his thin, long legs.
 
-Instantly, the Shady Dangerous Adult Index inside Subaru spiked, putting Ubilluk’s position in jeopardy. Specifically, Subaru’s grip tightened around Louis’s hand, and with a low “Uh?”, Subaru’s wariness toward Ubilluk was transmitted to Louis as well.
+Instantly, the Shady Dangerous Adult Index inside Subaru spiked, putting Ubilluk’s position in jeopardy. Specifically, Subaru’s grip tightened around Louis’s hand, and Louis gave a low “Uh?”, picking up Subaru’s wariness toward Ubilluk as well.
 
 Depending on how things went, Louis might leap out as if having obtained Subaru’s backing, beat Ubilluk to a pulp, and stuff him into a barrel.
 
 “Ubilluk-san, is your body on the flexible side?”
 
-“Me? Well, from my experience in my old line of work, having a flexible body let me handle all sorts of things, so I used to be in the flexible camp, though what on earth are you asking me?”
+“Me? Well, from my experience in my old line of work, having a flexible body let me handle all sorts of things, so I used to be in the flexible camp. Myself, I have to ask, what on earth are you asking me?”
 
 “N-no, nothing… By helping each other out, do you have something you want us to help you with?”
 
@@ -478,11 +478,11 @@ This time, in addition to that, he felt as though a new Adult I Don’t Want to 
 
 In any case, he was someone Subaru did not want to stick around with for long.
 
-“Hahaha… Oh my, the air is colder than I expected. This feels just like when I was surrounded by everyone who disliked me. Am I disliked?”
+“Hahaha… Oh my, the air is colder than I expected. This feels just like when I was surrounded by everyone who disliked me. Myself, I’m disliked?”
 
 “If possible, I’d rather not come to dislike you, though…”
 
-“Oooh, an honest one. Well then, since you seem to be in a hurry, and you’re honest, and I for one like honest people, let’s talk seriously for a moment.”
+“Oooh, an honest one. Well then, you seem to be in a hurry, and you’re honest, and myself, I like honest people, so let’s talk seriously for a moment.”
 
 “—Hk.”
 
@@ -502,7 +502,7 @@ There was no problem with her name becoming known, yet he felt he had let slip i
 
 “Ubilluk-san! What’s this serious talk? If it’s nothing, we’ve gotta go!”
 
-“—I for one had no intention of walking around town much today, you see.”
+“—Myself, I had no intention of walking around town much today, you see.”
 
 “Eh?”
 
@@ -526,7 +526,7 @@ Just when he had wondered if some grand, far-reaching reason was hidden behind i
 
 “You just felt like taking a walk, went outside, and we showed up where you were resting?”
 
-“Haaah, I suppose you could put it that way too. Stiiill, I for one think you could also put it like this. —That all of this is the guidance of the stars.”
+“Haaah, I suppose you could put it that way too. Stiiill, myself, I think you could also put it like this. —That all of this is the guidance of the stars.”
 
 “Of the stars… Like fate, or that sort of thing…”
 
@@ -536,7 +536,7 @@ Had those words been spoken in the prologue of a story, in a scene where a boy a
 
 With this lineup, there wasn’t a shred of romance to be found.
 
-“Could it be that you’re exasperated with me?”
+“Myself, I’m exasperating you?”
 
 “Um, it’s fine. Even if your version of being serious isn’t all that serious, Ubilluk-san, we won’t be meeting again anyway, so it doesn’t bother me that much.”
 
@@ -550,11 +550,11 @@ Though a rude honest thought had inadvertently slipped out, Ubilluk did not look
 
 Only for a single instant did Subaru get the impression that even this thoroughly flippant, syrupy Ubilluk harbored somewhat complicated feelings toward that friend.
 
-“In any case, meeting here must be fate of some kind. Hmm, I know! Actually, I for one work a job giving little consultations and such. How about it, won’t you consult me?”
+“In any case, meeting here must be fate of some kind. Hmm, I know! Actually, myself, I work a job giving little consultations and such. How about it, won’t you consult me?”
 
-“There it is at last! No thank you… Wait, they said on TV that answering ‘kekkou desu’ gets twisted by scammers to mean ‘fine, go ahead.’ I don’t want any!”
+“There it is at last! No, that’s all right… Wait, they said on TV that scammers twist ‘that’s all right’ to suit them. I don’t want any!”
 
-“It’s not a hard sell or anything, and I didn’t come here to trick you, you know? I for one simply wish to fulfill the role assigned to me.”
+“It’s not a hard sell or anything, and I didn’t come here to trick you, you know? Myself, I simply wish to fulfill the role assigned to me.”
 
 “The role assigned to you?”
 
@@ -588,7 +588,7 @@ He couldn’t drag Ubilluk into a situation like that, he thought.
 
 However—,
 
-“Ah, you don’t need to worry about that. I did say I would give you a consultation, but I for one am a consultant who doesn’t need to hear anything in particular to do fine.”
+“Ah, you don’t need to worry about that. I did say I would give you a consultation, but myself, I am a consultant who doesn’t need to hear anything in particular to do fine.”
 
 “How is that even possible!?”
 
@@ -632,7 +632,7 @@ He felt like it was close to the sort of phrasing fortune-tellers on TV had ofte
 
 “I feel like there aren’t many people who aren’t searching for an answer…”
 
-“Hmm, I don’t think it’s a talk on a scale as grand as all of life, though. Unfortunately, I for one am not the sort who can see movements of the stars that large.”
+“Hmm, I don’t think it’s a talk on a scale as grand as all of life, though. Unfortunately, myself, I am not the sort who can see movements of the stars that large.”
 
 “Like horoscopes…”
 
@@ -640,7 +640,7 @@ He felt like it was close to the sort of phrasing fortune-tellers on TV had ofte
 
 “But we already know the reason we’re being chased by those people—”
 
-Perhaps confident in his own ability as a consultant, Ubilluk tried to edge closer to the right answer by digging into Subaru’s thoughts.
+Perhaps confident in his own ability as a consultant, Ubilluk tried to bring him closer to the right answer by digging into Subaru’s thoughts.
 
 While Subaru couldn’t help sensing a slight air of a scammer grasping at straws, as he engaged with him seriously, a faint snag caught inside Subaru’s mind.
 
@@ -648,11 +648,11 @@ While Subaru couldn’t help sensing a slight air of a scammer grasping at straw
 
 That snag felt like something very important.
 
-Of course, he didn’t know how far he could trust what he felt inside his shrunken head. Still, even if he couldn’t trust little Subaru’s “thoughts,” there should be room to trust little Subaru’s “intuition” regardless of the size of his body.
+Of course, he didn’t know how far he could trust what he felt inside his shrunken head. Still, even if he couldn’t trust little Subaru’s *thoughts*, there should be room to trust little Subaru’s *intuition* regardless of the size of his body.
 
 Speaking of the problem Subaru and the others were currently facing, that was—,
 
-“—The ‘abyss with a fine view.’”
+“—The *abyss with a fine view*.”
 
 That answer was already within Subaru, Ubilluk had pointed out.
 
@@ -684,7 +684,7 @@ Waving a hand at him, Subaru called out,
 
 “Ubilluk-san, I won’t steer you wrong, so you should go back to your parents’ house! Stay out of trouble so it’s not dangerous, and you should quit scamming people too!”
 
-Pouring his gratitude into those words, he offered him just that one piece of unsolicited “advice” in Subaru’s own way.
+Pouring his gratitude into those words, he offered him just that one piece of unsolicited *advice* in Subaru’s own way.
 
 ***
 
@@ -704,4 +704,4 @@ Turning his eyes once more in the direction the children had departed, Ubilluk c
 
 And then—,
 
-“—Though it is the duty of a Stargazer, I wonder what on earth the stars desire.”
+“—Though it is the duty of a *Stargazer*, I wonder what on earth the stars desire.”
