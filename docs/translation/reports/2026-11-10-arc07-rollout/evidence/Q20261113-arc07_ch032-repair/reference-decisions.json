@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch032",
+  "decided_utc": "2026-11-14T01:05:14.880741+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q032-P001",
+        "Q032-VP001"
+      ],
+      "decision": "adopt_scoped_seat_rank_distinction",
+      "candidate_already_matches": true
+    },
+    {
+      "proposal_ids": [
+        "Q032-P002",
+        "Q032-VP002"
+      ],
+      "decision": "cross_reference_existing_Chaos_Flame_spelling",
+      "candidate_already_matches": true
+    }
+  ],
+  "basis": "Repairer and separate complete-source reviewer agree; existing shared imperial records match.",
+  "durable_reference": "glossary/arc_7.md",
+  "pending_proposals": 0,
+  "reviewed_sha256": "a2eff0d8534d3753e1af8ee20755d53b7f3a14a8e54b8de692fac426848a989c",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

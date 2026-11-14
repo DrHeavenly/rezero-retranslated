@@ -32,9 +32,9 @@ And naturally so. After all, Subaru had been told by none other than Rem—
 
 “—Did what that little missy said to you really hit you that hard?”
 
-“——Kh.”
+“——Hk.”
 
-“Whoa, scary! Don’t look at me with eyes like that. Dressed the way you are, it gives me the chills.”
+“Whoa, scary! Don’t look at me with eyes like that. Even dressed the way you are, you give me the chills.”
 
 As Subaru’s head snapped up as though spring-loaded, Al gave a theatrical shrug of his shoulders.
 
@@ -170,7 +170,7 @@ Even knowing full well that he could reduce the number of people who lost arms o
 
 “I’m a hypocrite.”
 
-Knowing that the Authority granted to him was almighty, and yet unable to take that decisive step.
+Knowing that the Authority granted to him was immensely powerful, and yet unable to take that decisive step.
 
 Natsuki Subaru was far, far too powerless and selfish.
 
@@ -210,15 +210,15 @@ Seeing Subaru’s reaction, Al gave a deep nod with a “Damn straight.”
 
 “Y-Yeah, I gave it, buuut…”
 
-“Back then, I told you straight up, didn’t I? That broadcasting yourself across the city like that meant you were gonna be carrying a ‘heroic illusion’ on your back from here on out.”
+“Back then, I told you straight up, didn’t I? That broadcasting yourself across the city like that meant you were gonna be carrying a *hero-fantasy* on your back from here on out.”
 
 Under suffocating tension, the city had been attacked by the Sin Archbishops, and countless people had been trapped in a desperate plight.
 
-Amidst that crisis, when a role had been demanded of him and Subaru had been hesitating to take that final step forward, the words Al had spoken to him had been “heroic illusion,” as Subaru recalled.
+Amidst that crisis, when a role had been demanded of him and Subaru had been hesitating to take that final step forward, the words Al had spoken to him had been *hero-fantasy*, as Subaru recalled.
 
 An existence shouldering the expectations and hopes of the masses all on his own, never permitted to lose.
 
-Carrying upon his back the “illusion” named “hero” that everyone wished him to be.
+Carrying upon his back the *fantasy* named *hero* that everyone wished him to be.
 
 And back then, Subaru had answered all too lightly.
 
@@ -244,7 +244,7 @@ As for Priscilla, even if she knew of them, it was dubious whether she had bothe
 
 “————”
 
-At Al’s critical words, Subaru caught his breath once again.
+Al’s words struck home, and Subaru caught his breath once again.
 
 He realized that his broadcast back in the Watergate City had rippled out not only to the people who had been on the verge of being swallowed up by fear and anxiety in that city, but to others beyond them as well.
 
@@ -278,7 +278,7 @@ Echoing endlessly inside his head was that fatal single line Rem had spoken to h
 
 That he was a hero—so Rem had told him.
 
-They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling before the sleeping Rem, driven him to take on the impossible trials of the closed-off Sanctuary and the mansion, played a vital part in his desperate struggle to save the Watergate City after it fell into enemy hands, and shaken the very soul of an amnesiac Natsuki Subaru to conquer the Pleiades Watchtower.
+They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling before the sleeping Rem, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a vital part in his desperate struggle to save the Watergate City after it fell into enemy hands, and shaken the very soul of an amnesiac Natsuki Subaru to conquer the Pleiades Watchtower.
 
 And that—
 
@@ -312,7 +312,7 @@ And then—
 
 Leaning his face right up close, the cold iron of Al’s helmet bumped against Subaru’s forehead.
 
-Yet without even noticing that their foreheads were pressing together, Al appealed to Subaru with fierce, unwavering sincerity. The impact that fact had on Subaru was immense. Above all, Al’s words rang true once, twice, and ten times over.
+Yet without even noticing that their foreheads were pressing together, Al appealed to Subaru with fierce, unwavering sincerity. The impact that fact had on Subaru was immense. Above all, Al’s words seemed to make a good deal of sense.
 
 Lost expectations and respect—for Subaru, the bitterest memory of all was, of course, his disgrace at the Royal Castle.
 
@@ -362,7 +362,7 @@ More than likely, no matter how much he turned it over in his head, he would nev
 
 Still, there was one thing he could say for certain.
 
-This arrogant Authority possessed by Natsuki Subaru was indispensable for making the “heroic illusion” he had to carry upon his back into the genuine article.
+This arrogant Authority possessed by Natsuki Subaru was indispensable for making the *hero-fantasy* he had to carry upon his back into the genuine article.
 
 And so, from here on out as well, he would surely keep agonizing over how to live with this Authority.
 
@@ -512,11 +512,11 @@ Puffing out his chest, straightening his spine, and striding forward with wide s
 
 “—Rem’s…”
 
-—because otherwise, the one anchor allowing him to affirm himself as her hero would be lost forever.
+—because otherwise, the one anchor allowing him to affirm himself as her hero would be lost.
 
 ***
 
-“—‘Heroic illusion,’ huh.”
+“—*Hero-fantasy*, huh.”
 
 As he jogged along, a quiet murmur echoed solely inside his iron helmet.
 

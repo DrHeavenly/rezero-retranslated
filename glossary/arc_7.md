@@ -251,3 +251,12 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 ## Quality rollout: ch 028 (settled 2026-11-13)
 
 - **『鋼人』モグロ・ハガネ → the Steel-Folk, Moguro Hagane** — the ch. 28 epithet follows the standing 鋼人 → steel-folk source-term rule, with proper-title capitalization (Q028-P001 / Q028-VP001). The repairer and separate complete-source reviewer support this scoped treatment. Do not add an explanation of his nature or conflate 鋼人 with 刃金人.
+
+## Quality rollout: ch 033 (settled 2026-11-13)
+
+- Utakata’s **レー → Re** — clipped address for Rem at ch. 33 L699/L723 (Q033-VP001), supported by the separate complete-source reviewer. Preserve the clipped form rather than expanding it.
+
+## Quality rollout: ch 032 (settled 2026-11-13)
+
+- **『弐』 → the Two**, **『漆』 → the Seven** — source-scoped Nine Divine Generals seat labels in ch. 32, extending the shared One … Nine convention (Q032-P001 / Q032-VP001). Keep rank wording such as **一将 → First General** separate.
+- **カオスフレーム → Chaos Flame** — ch. 32 place name, matching the existing shared imperial spelling (Q032-P002 / Q032-VP002). Preserve source-governed naming and explanations.

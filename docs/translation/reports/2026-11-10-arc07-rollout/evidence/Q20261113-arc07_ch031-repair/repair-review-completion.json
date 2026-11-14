@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "worker": "q031_review",
+  "actual_worker_identity": "/root/q031_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "telemetry_note": "Model and effort are inherited configuration supplied by coordinator; independent runtime telemetry is unavailable."
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+    "sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+    "sha256": "46eb652875d34bf73dc9c428ab1c9beca205208f73f26735a9bcd127ad4b5db2"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch031-repair/reviewed.md",
+    "sha256": "22861474eb12169b07339163c335f71346d47a2bae237e012b31053ec7001d3b"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch031-repair/references.md",
+    "sha256": "53ce09602b915d8cd1fdcac748114282b2474c123f3713a6cb2a9126bd8658c0"
+  },
+  "frozen_profiles": {
+    "02_revising.md": {
+      "path": "translations/work/Q20261113-arc07_ch031-repair/profiles/02_revising.md",
+      "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+    },
+    "output.md": {
+      "path": "translations/work/Q20261113-arc07_ch031-repair/profiles/output.md",
+      "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    }
+  },
+  "run_manifest_profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "coverage": {
+    "read_order": [
+      "complete English candidate",
+      "complete Japanese source comparison",
+      "repairer reference_proposals field only"
+    ],
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+      "bounded_line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          527
+        ]
+      ],
+      "complete": true,
+      "line_count": 527,
+      "nonempty_block_count": 264
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+      "bounded_line_ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          527
+        ]
+      ],
+      "complete": true,
+      "line_count": 527,
+      "nonempty_block_count": 264,
+      "heading_count": 1,
+      "prose_paragraphs_including_dialogue": 253,
+      "wordless_beat_count": 9,
+      "wordless_beat_lines": [
+        7,
+        47,
+        169,
+        229,
+        245,
+        309,
+        397,
+        461,
+        499
+      ],
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        517
+      ]
+    },
+    "output_structure": {
+      "line_count": 527,
+      "nonempty_block_count": 264,
+      "heading_count": 1,
+      "prose_paragraphs_including_dialogue": 253,
+      "wordless_beat_count": 9,
+      "wordless_beat_lines": [
+        7,
+        47,
+        169,
+        229,
+        245,
+        309,
+        397,
+        461,
+        499
+      ],
+      "wordless_dash_count_each": 4,
+      "scene_divider_count": 1,
+      "scene_divider_lines": [
+        517
+      ]
+    },
+    "checks_performed": [
+      "Every source paragraph compared for meaning, omission/addition, agency and speaker, uncertainty and withholding, register and literary devices.",
+      "Paragraph correspondence, scene break, and isolated wordless-beat placement and dash counts compared.",
+      "Earlier-chapter knowledge horizon retained; no later-reference identities or explanations imported."
+    ],
+    "changed_passage_recheck": {
+      "source_lines": [
+        [
+          243,
+          251
+        ]
+      ],
+      "output_lines": [
+        [
+          247,
+          247
+        ]
+      ],
+      "complete": true
+    },
+    "prior_repair_findings_read": false,
+    "repairer_proposals_inspected_after_independent_comparison": true
+  },
+  "findings": [
+    {
+      "id": "Q031-V001",
+      "category": "translation-caused-English-confusion",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch031-repair/reviewed.md",
+        "lines": [
+          247,
+          247
+        ]
+      },
+      "before": "At Al’s critical words, Subaru caught his breath once again.",
+      "after": "Al’s words struck home, and Subaru caught his breath once again.",
+      "source_excerpt": "クリティカルなアルの言葉に、スバルはまたしても息を呑む。",
+      "reason": "クリティカル describes Al’s words landing like a critical hit emotionally. English “critical words” can instead suggest criticism or importance and obscures the impact that makes Subaru catch his breath. “Struck home” restores that contextual sense without adding a new event.",
+      "resolution": "corrected_and_rechecked_against_source"
+    }
+  ],
+  "reference_proposals": [],
+  "repairer_reference_proposal_dispositions": [],
+  "repairer_reference_proposals_note": "Only the authorized reference_proposals field was inspected after independent comparison; it was an empty array.",
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch031-repair --normalize",
+    "exit_code": 0,
+    "candidate": "reviewed.md",
+    "blocking_errors": 0,
+    "checks": [],
+    "semantic_accuracy": "not measured by this command",
+    "final_output_sha256": "22861474eb12169b07339163c335f71346d47a2bae237e012b31053ec7001d3b"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "This is a complete bilingual source review, not an independent new translation. Mechanical checks do not measure semantic accuracy.",
+    "Runtime model/effort telemetry unavailable; configuration is reported separately and unavailable values remain null."
+  ],
+  "provenance_note": "No writer or original-reviewer provenance is asserted. No writer.json or reviewer.json attestation was created; no acceptance or commit was performed."
+}

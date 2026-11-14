@@ -1,0 +1,483 @@
+{
+  "schema": 1,
+  "worker": "q031_repairer",
+  "actual_worker_identity": "/root/q031_repairer_resumed",
+  "role": "source_repairer",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "actual_model_telemetry": null,
+    "actual_effort_telemetry": null,
+    "token_usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+    "sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+    "sha256": "24eb1490f6302e9d2ce256caa6650f62839671c9e25439942a50da8c7e4ad6f4"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+    "sha256": "46eb652875d34bf73dc9c428ab1c9beca205208f73f26735a9bcd127ad4b5db2"
+  },
+  "frozen": {
+    "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
+    "reference_sha256": "53ce09602b915d8cd1fdcac748114282b2474c123f3713a6cb2a9126bd8658c0",
+    "profile_sha256": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "actual_hashes_verified": {
+      "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
+      "reference_sha256": "53ce09602b915d8cd1fdcac748114282b2474c123f3713a6cb2a9126bd8658c0",
+      "profile_sha256": {
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "translating_profile_hash_status": "Recorded from frozen run.json; writer profile prose was not read."
+  },
+  "coverage": {
+    "order": "Complete English input first, then complete Japanese comparison, then changed-passage recheck against Japanese.",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          380
+        ],
+        [
+          381,
+          527
+        ]
+      ],
+      "total_lines": 527,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+      "ranges": [
+        [
+          1,
+          180
+        ],
+        [
+          181,
+          360
+        ],
+        [
+          361,
+          527
+        ]
+      ],
+      "total_lines": 527,
+      "complete": true
+    },
+    "source_body_paragraphs": 262,
+    "output_body_paragraphs": 262,
+    "paragraph_count_includes_wordless_beats": true,
+    "nonwordless_body_paragraphs": 253,
+    "scene_dividers": {
+      "source_total": 1,
+      "output_total": 1,
+      "source_lines": [
+        517
+      ],
+      "output_lines": [
+        517
+      ]
+    },
+    "wordless_beats": {
+      "source_total": 9,
+      "output_total": 9,
+      "source_lines": [
+        7,
+        47,
+        169,
+        229,
+        245,
+        309,
+        397,
+        461,
+        499
+      ],
+      "output_lines": [
+        7,
+        47,
+        169,
+        229,
+        245,
+        309,
+        397,
+        461,
+        499
+      ],
+      "dash_count_each": 4
+    },
+    "headers": {
+      "source_total": 1,
+      "output_total": 1
+    },
+    "changed_passages_rechecked": [
+      35,
+      37,
+      173,
+      213,
+      217,
+      221,
+      281,
+      315,
+      365,
+      515,
+      519
+    ]
+  },
+  "findings": [
+    {
+      "id": "Q031-R001",
+      "kind": "glottal_choke",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 35
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 35
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 35
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 35,
+          "input_line": 35,
+          "output_line": 35,
+          "before": "“——Kh.”",
+          "after": "“——Hk.”"
+        }
+      ],
+      "reason": "The source has a voiced glottal choke, not a wordless beat. The frozen arc-7 reference pins Hk for this form; Kh reverses that spelling.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R002",
+      "kind": "concessive_meaning",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 37
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 37
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 37
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 37,
+          "input_line": 37,
+          "output_line": 37,
+          "before": "“Whoa, scary! Don’t look at me with eyes like that. Dressed the way you are, it gives me the chills.”",
+          "after": "“Whoa, scary! Don’t look at me with eyes like that. Even dressed the way you are, you give me the chills.”"
+        }
+      ],
+      "reason": "格好がアレだってのに means Al shivers despite Subaru’s current outfit. The input made the outfit sound like a cause of the chills; even restores the concession.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R003",
+      "kind": "degree_overstatement",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 173
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 173
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 173
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 173,
+          "input_line": 173,
+          "output_line": 173,
+          "before": "Knowing that the Authority granted to him was almighty, and yet unable to take that decisive step.",
+          "after": "Knowing that the Authority granted to him was immensely powerful, and yet unable to take that decisive step."
+        }
+      ],
+      "reason": "強大 describes tremendous power, not omnipotence. Almighty overstated the Authority’s scope; immensely powerful preserves Subaru’s appraisal without making it absolute.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R004",
+      "kind": "repeated_concept_and_reference",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 213
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 217
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 221
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 365
+        },
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 519
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 213
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 217
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 221
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 365
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 519
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 213
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 217
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 221
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 365
+        },
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 519
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 213,
+          "input_line": 213,
+          "output_line": 213,
+          "before": "“Back then, I told you straight up, didn’t I? That broadcasting yourself across the city like that meant you were gonna be carrying a ‘heroic illusion’ on your back from here on out.”",
+          "after": "“Back then, I told you straight up, didn’t I? That broadcasting yourself across the city like that meant you were gonna be carrying a *hero-fantasy* on your back from here on out.”"
+        },
+        {
+          "source_line": 217,
+          "input_line": 217,
+          "output_line": 217,
+          "before": "Amidst that crisis, when a role had been demanded of him and Subaru had been hesitating to take that final step forward, the words Al had spoken to him had been “heroic illusion,” as Subaru recalled.",
+          "after": "Amidst that crisis, when a role had been demanded of him and Subaru had been hesitating to take that final step forward, the words Al had spoken to him had been *hero-fantasy*, as Subaru recalled."
+        },
+        {
+          "source_line": 221,
+          "input_line": 221,
+          "output_line": 221,
+          "before": "Carrying upon his back the “illusion” named “hero” that everyone wished him to be.",
+          "after": "Carrying upon his back the *fantasy* named *hero* that everyone wished him to be."
+        },
+        {
+          "source_line": 365,
+          "input_line": 365,
+          "output_line": 365,
+          "before": "This arrogant Authority possessed by Natsuki Subaru was indispensable for making the “heroic illusion” he had to carry upon his back into the genuine article.",
+          "after": "This arrogant Authority possessed by Natsuki Subaru was indispensable for making the *hero-fantasy* he had to carry upon his back into the genuine article."
+        },
+        {
+          "source_line": 519,
+          "input_line": 519,
+          "output_line": 519,
+          "before": "“—‘Heroic illusion,’ huh.”",
+          "after": "“—*Hero-fantasy*, huh.”"
+        }
+      ],
+      "reason": "The repeated 英雄幻想 uses the frozen glossary’s hero-fantasy wording. The split 英雄 / 幻想 at L221 retains those same roots. Italics preserve the output profile’s treatment of conceptual brackets.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R005",
+      "kind": "difficulty_overstatement",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 281
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 281
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 281
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 281,
+          "input_line": 281,
+          "output_line": 281,
+          "before": "They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling before the sleeping Rem, driven him to take on the impossible trials of the closed-off Sanctuary and the mansion, played a vital part in his desperate struggle to save the Watergate City after it fell into enemy hands, and shaken the very soul of an amnesiac Natsuki Subaru to conquer the Pleiades Watchtower.",
+          "after": "They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling before the sleeping Rem, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a vital part in his desperate struggle to save the Watergate City after it fell into enemy hands, and shaken the very soul of an amnesiac Natsuki Subaru to conquer the Pleiades Watchtower."
+        }
+      ],
+      "reason": "難題 means difficult challenges. Impossible trials added impossibility absent from the source; the correction leaves the long cumulative sentence and its other clauses intact.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R006",
+      "kind": "idiom_and_uncertainty",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 315
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 315
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 315
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 315,
+          "input_line": 315,
+          "output_line": 315,
+          "before": "Yet without even noticing that their foreheads were pressing together, Al appealed to Subaru with fierce, unwavering sincerity. The impact that fact had on Subaru was immense. Above all, Al’s words rang true once, twice, and ten times over.",
+          "after": "Yet without even noticing that their foreheads were pressing together, Al appealed to Subaru with fierce, unwavering sincerity. The impact that fact had on Subaru was immense. Above all, Al’s words seemed to make a good deal of sense."
+        }
+      ],
+      "reason": "一理も二理もあるように思えた conveys that Al’s words seemed to make considerable sense. The input invented a tenfold escalation and omitted the explicit seemed qualification. The corrected clause restores both the idiom’s meaning and Subaru’s viewpoint.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q031-R007",
+      "kind": "unsupported_temporal_absolute",
+      "source_locations": [
+        {
+          "path": "raws_jp/arc_7/arc07_ch031_jp.md",
+          "line": 515
+        }
+      ],
+      "input_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/draft.md",
+          "line": 515
+        }
+      ],
+      "output_locations": [
+        {
+          "path": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+          "line": 515
+        }
+      ],
+      "changes": [
+        {
+          "source_line": 515,
+          "input_line": 515,
+          "output_line": 515,
+          "before": "—because otherwise, the one anchor allowing him to affirm himself as her hero would be lost forever.",
+          "after": "—because otherwise, the one anchor allowing him to affirm himself as her hero would be lost."
+        }
+      ],
+      "reason": "失われてしまう states that Subaru would lose his anchor. Forever supplied an irreversible temporal claim not stated here; removing it retains the source’s conditional threat and the interrupted hero declaration.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch031-repair --normalize",
+    "temporary_candidate": "reviewed.md",
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "normalization_changed_bytes": false,
+    "normalized_bytes_synchronized_to": "translations/work/Q20261113-arc07_ch031-repair/repair-stage1.md",
+    "temporary_reviewed_removed": true,
+    "draft_original_hash_preserved": true
+  },
+  "verification_scope": {
+    "full_source_comparison": true,
+    "all_11_edited_lines_rechecked_in_source_context": true,
+    "paragraph_divider_and_wordless_beat_structure_preserved": true,
+    "frozen_source_reference_reviewer_and_output_profile_hashes_verified": true,
+    "acceptance_performed": false,
+    "commits_performed": false,
+    "independent_fresh_review_performed": false,
+    "limitations": [
+      "This is the repairer’s source comparison, not an independent review of the resulting candidate.",
+      "Mechanical checking measures no semantic accuracy.",
+      "Runtime model/effort and usage telemetry are unavailable."
+    ]
+  },
+  "summary": "Seven localized finding groups across eleven body lines; the remaining sound English is retained. No chapter reconstruction was required."
+}

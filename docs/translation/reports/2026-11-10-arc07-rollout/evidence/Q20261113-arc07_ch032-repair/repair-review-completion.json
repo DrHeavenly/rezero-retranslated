@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "worker": "q032_review",
+  "actual_worker_identity": "/root/q032_review",
+  "role": "independent-full-source-reviewer",
+  "configuration": {
+    "configured_model": "gpt-6.1-sol",
+    "configured_reasoning_effort": "high",
+    "configuration_basis": "Inherited configuration supplied by coordinator.",
+    "actual_model_telemetry": null,
+    "actual_reasoning_effort_telemetry": null,
+    "telemetry": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch032_jp.md",
+    "sha256": "67684edf33008124de40ec26ef057dc57e7c45afb69303be1c6bab6172dd35e9"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch032-repair/repair-stage1.md",
+    "sha256": "6640032485a65a18f8c4c02e86352dcd5f66c53ceadb200f6a2dc1a567d6343f"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch032-repair/reviewed.md",
+    "sha256": "a2eff0d8534d3753e1af8ee20755d53b7f3a14a8e54b8de692fac426848a989c"
+  },
+  "frozen_references": {
+    "path": "translations/work/Q20261113-arc07_ch032-repair/references.md",
+    "sha256": "5e1268720f5c34e3c294409180ff7c0e0ed0d593563cd853429502b7e4e6acfe"
+  },
+  "frozen_profiles": {
+    "hashes": {
+      "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+      "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+      "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+    },
+    "verification": "02_revising.md and output.md hashes independently verified; 01_translating.md hash recorded from frozen run.json without consulting writer instructions."
+  },
+  "coverage": {
+    "order": "Complete English-first read, then complete Japanese comparison; repairer reference_proposals inspected only afterward.",
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch032-repair/repair-stage1.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          480
+        ],
+        [
+          481,
+          623
+        ]
+      ],
+      "total_lines": 623,
+      "complete": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch032_jp.md",
+      "bounded_read_ranges": [
+        [
+          1,
+          160
+        ],
+        [
+          161,
+          320
+        ],
+        [
+          321,
+          480
+        ],
+        [
+          481,
+          623
+        ]
+      ],
+      "total_lines": 623,
+      "complete": true
+    },
+    "totals": {
+      "source_lines": 623,
+      "input_lines": 623,
+      "final_lines": 623,
+      "source_nonempty_blocks": 312,
+      "input_nonempty_blocks": 312,
+      "final_nonempty_blocks": 312,
+      "heading_blocks": 1,
+      "body_prose_paragraphs": 307,
+      "scene_dividers": 1,
+      "isolated_wordless_beats": 3
+    },
+    "scene_divider_lines": [
+      347
+    ],
+    "wordless_beats": [
+      {
+        "source_line": 111,
+        "output_line": 111,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 449,
+        "output_line": 449,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      },
+      {
+        "source_line": 595,
+        "output_line": 595,
+        "source_dash_count": 4,
+        "output_dash_count": 4
+      }
+    ],
+    "voiced_chokes": "Source L561 is an isolated voiced choke, retained as Hk; it is included among prose paragraphs, not counted as a wordless beat. Source L263 has a voiced choke followed by speech.",
+    "review_scope": [
+      "omissions/additions",
+      "mistranslation",
+      "speaker/agency",
+      "withheld identity/ambiguity",
+      "knowledge horizon and temporal viewpoint",
+      "voice/literary devices",
+      "paragraph/divider/wordless-beat structure"
+    ],
+    "changed_passage_recheck": {
+      "source_ranges": [
+        [
+          529,
+          537
+        ]
+      ],
+      "output_ranges": [
+        [
+          529,
+          537
+        ]
+      ],
+      "complete": true
+    }
+  },
+  "findings": [
+    {
+      "id": "Q032-V001",
+      "category": "unsupported addition / English confusion",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch032_jp.md",
+        "line": 535
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch032-repair/repair-stage1.md",
+        "line": 535
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch032-repair/reviewed.md",
+        "line": 535
+      },
+      "before": "Flop’s innate goodness, which Subaru had never had the chance to hear out in full during this loop—that very goodness was the reason Subaru trusted him and had made it to today alongside him.",
+      "after": "Flop’s innate goodness, which Subaru had never had the chance to hear about during this loop—that very goodness was the reason Subaru trusted him and had made it to today alongside him.",
+      "reason": "聞くことのできなかった says he could not hear it in this world; it does not qualify this as a partial hearing. Remove “in full” and use idiomatic “hear about” for the abstract object while retaining the source’s temporal contrast.",
+      "resolution": "corrected and rechecked against Japanese"
+    }
+  ],
+  "reference_proposals": [
+    {
+      "id": "Q032-VP001",
+      "proposal": "Extend the Arc 7 seat-label cross-reference with 『弐』 → the Two and 『漆』 → the Seven; preserve 一将 → First General separately.",
+      "source_locations": [
+        187,
+        193,
+        321,
+        401
+      ],
+      "repairer_proposal_id": "Q032-P001",
+      "disposition": "supported",
+      "reason": "The source names both seat labels and states Yorna’s seat separately from her rank at L321. The existing frozen IF convention already supplies One … Nine."
+    },
+    {
+      "id": "Q032-VP002",
+      "proposal": "Cross-reference カオスフレーム → Chaos Flame in Arc 7 place-name records.",
+      "source_locations": [
+        303,
+        381,
+        389,
+        393,
+        433,
+        469,
+        525,
+        545
+      ],
+      "repairer_proposal_id": "Q032-P002",
+      "disposition": "supported",
+      "reason": "This chapter supplies the place-name without an identity explanation; the frozen shared imperial terminology already supplies the project spelling Chaos Flame."
+    }
+  ],
+  "unresolved_count": 0,
+  "mechanical": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch032-repair --normalize",
+    "exit_code": 0,
+    "result": {
+      "candidate": "reviewed.md",
+      "blocking_errors": 0,
+      "checks": [],
+      "semantic_accuracy": "not measured by this command"
+    },
+    "final_bytes": "output SHA256 was computed after normalization; no later candidate edits"
+  },
+  "disposition": "repair_sufficient_retranslation_not_required",
+  "limitations": [
+    "No semantic confidence score or hidden runtime telemetry is available. The mechanical checker does not measure source accuracy.",
+    "No original draft, prior repair findings, other chapter prose, archive prose, evaluations or benchmarks were consulted. Only repairer reference_proposals were consulted after independent comparison.",
+    "No acceptance, glossary edits, commits or writer/reviewer provenance attestations were performed."
+  ]
+}

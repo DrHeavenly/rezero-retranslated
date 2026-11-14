@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "kind": "saved-repair",
+  "applied_utc": "2026-11-14T01:05:14.934060+00:00",
+  "production_acceptance": false,
+  "source_path": "raws_jp/arc_7/arc07_ch031_jp.md",
+  "final_path": "final_chapters/arc_7/arc07_ch031_final.md",
+  "baseline_sha256": "24eb1490f6302e9d2ce256caa6650f62839671c9e25439942a50da8c7e4ad6f4",
+  "output_sha256": "22861474eb12169b07339163c335f71346d47a2bae237e012b31053ec7001d3b",
+  "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
+  "backup_path": "archive/superseded/Q20261113-arc07_ch031-repair",
+  "evidence": {
+    "schema": 1,
+    "scope": "requested-saved-repairs",
+    "agent": "/root/q031_repairer_resumed",
+    "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
+    "finding_ids": [
+      "Q031-R001",
+      "Q031-R002",
+      "Q031-R003",
+      "Q031-R004",
+      "Q031-R005",
+      "Q031-R006",
+      "Q031-R007",
+      "Q031-V001"
+    ],
+    "finding_evidence": [
+      "repairer-completion.json",
+      "repair-review-completion.json",
+      "reference-decisions.json"
+    ],
+    "source_sha256": "6a00d051ada93ae3659506f6453486151d917e4274b535a7dc626ac2625354c2",
+    "reference_sha256": "53ce09602b915d8cd1fdcac748114282b2474c123f3713a6cb2a9126bd8658c0",
+    "baseline_sha256": "24eb1490f6302e9d2ce256caa6650f62839671c9e25439942a50da8c7e4ad6f4",
+    "output_sha256": "22861474eb12169b07339163c335f71346d47a2bae237e012b31053ec7001d3b",
+    "unresolved_material_issues": 0,
+    "actual_review_scope": "Complete-source repair followed by a separate fresh complete bilingual review of exact stage1 and corrected final bytes; no original authorship invented.",
+    "independent_reviewer": "/root/q031_review",
+    "dispatch_identity_basis": "Separate native fresh agent IDs; inherit parent gpt-6.1-sol high.",
+    "configured_model": "gpt-6.1-sol",
+    "configured_effort": "high",
+    "prepared_utc": "2026-11-14T01:05:14.923381+00:00"
+  }
+}

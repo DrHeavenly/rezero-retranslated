@@ -14,7 +14,7 @@ Since his original errand had been to bring Subaru back to the conference, getti
 
 “Hmph. More than likely, you were clutching some trifling anguish to your chest while two jesters consoled one another. Is your forehead red because you bashed it against a wall?”
 
-“Do you have Clairvoyance or something? You’re so dead-on it’s terrifying.”
+“Do you have *Clairvoyance* or something? You’re so dead-on it’s terrifying.”
 
 When Subaru stepped in to defend Al, Priscilla struck him down with a single line that sounded as though she had watched the whole thing happen.
 
@@ -42,7 +42,7 @@ As a result, they had been unable to wrap up the conference with Subaru absent.
 
 Grimacing at Abel’s brazen reply, Subaru let out a deep sigh.
 
-Then, looking around once more at the faces in the conference hall—Abel and Priscilla, along with Zikr and Taritta, who had just inherited the mantle of Chieftain—he closed one eye.
+Then, looking around once more at the faces in the conference hall—Abel and Priscilla, along with Zikr and Taritta, who had just been made to inherit the mantle of Chieftain—he closed one eye.
 
 As for the discussion that had apparently been unable to reach a conclusion without Subaru and Al present—
 
@@ -50,7 +50,7 @@ As for the discussion that had apparently been unable to reach a conclusion with
 
 “It seems you possess at least enough brains to keep up with the conversation. Needless to say, it concerns that very matter. —Whichever side carves away more of the Nine Divine Generals shall claim victory; you remember that much, do you not?”
 
-“Yeah. Right up to the part where the First is a massive nuisance despite being useless to us.”
+“Yeah. Right up to the part where the One is a massive nuisance despite being useless to us.”
 
 They had been talking about someone who would be impossible to handle if left uncollected and turned into an assassin, yet who would not contribute much to the overall balance of power even if recruited. If this were a strategy simulation game, he would be a royal pain of a unit.
 
@@ -68,7 +68,7 @@ Even though Subaru did not feel he had done anything special.
 
 “What is it?”
 
-“Nay, just when I thought you had walked out wearing a wilted face in that getup of yours, you have returned with both your expression and the look in your eyes changed. When the circulation of your blood has improved somewhat on top of that, how you appear to the eye changes a little as well.”
+“Nay, just when I thought you had walked out wearing a wilted face in that getup of yours, you have returned with both your expression and the look in your eyes changed. When the blood is reaching your brain a little better on top of that, how you appear to the eye changes a little as well.”
 
 “…Am I being praised right now?”
 
@@ -96,7 +96,7 @@ Between Priscilla’s words and Al’s, Subaru could not tell which of the two w
 
 To Subaru, Al was his sole hometown compatriot, as well as the guy who had clapped him on the back and pushed him out of a dead-end corner when he was surrounded on all sides. True, there were other times when Al had said harsh things to him or treated every crisis like someone else’s problem, so he was not entirely without a cold-blooded streak in Subaru’s mind.
 
-“Even that is forgivable if I chalk it up to the aftereffects of spending brutal years surviving in another world.”
+“Even that is forgivable if I chalk it up to the aftereffects of spending a brutal stretch of time in another world.”
 
 “Wait, didn’t I just get hit with a pretty rude assessment right there? Is it just my imagination?”
 
@@ -128,7 +128,7 @@ Hearing the condition laid down before them, Subaru murmured, “The Nine Divine
 
 It was by no means an unreasonable condition.
 
-To begin with, if they intended to wage a war to reclaim the imperial throne, securing a majority of the Nine Divine Generals was the baseline prerequisite. And Priscilla was demanding that very first step as proof.
+To begin with, if they intended to wage a war to reclaim the imperial throne, securing many of the Nine Divine Generals was the baseline prerequisite. And Priscilla was demanding that very first step as proof.
 
 If anything, being able to bring Priscilla onto their side simply by fulfilling a prerequisite they already needed for victory sounded like a remarkably sweet deal—
 
@@ -184,13 +184,13 @@ Told that so matter-of-factly, Subaru’s brain took several seconds to catch up
 
 At the sheer absurdity of what he had just said, even Priscilla furrowed her brow in distaste.
 
-From what Subaru had heard earlier, the First was Cecilus and the Second was Arakiya—
+From what Subaru had heard earlier, the One was Cecilus and the Two was Arakiya—
 
 “Wait, does that mean this Cecilus guy and Arakiya are lovers or something?”
 
 If so, the impression Subaru’s group had left after driving off Arakiya would be way past rock bottom.
 
-Subaru and the others would have managed to turn both the First and the Second into mortal enemies in one stroke.
+Subaru and the others would have managed to turn both the One and the Two into enemies in one stroke.
 
 To Subaru’s question, however, Abel shook his head with a “No.”
 
@@ -210,7 +210,7 @@ In the first place—
 
 “How the heck can anyone live under the same roof as somebody who’s trying to kill them…?”
 
-Right after saying that out loud, a strange nagging feeling sprouted inside him that he had just said something weirdly ironic, yet unable to put his finger on the answer to that incongruity, Subaru quickly forgot the question.
+Right after saying that out loud, a strange nagging feeling sprouted inside him that he had just said something weird, yet unable to put his finger on the answer to that incongruity, Subaru quickly forgot the question.
 
 At any rate, he now knew the fact that Cecilus ordinarily lived in the imperial capital.
 
@@ -244,7 +244,7 @@ As Subaru’s head snapped up as though spring-loaded, Abel turned his face towa
 
 “Cease wearing that threadbare, wretched expression I have grown tired of seeing. There is a way.”
 
-“Sorry to disappoint you, but with the free, non-premium character creator, this face was the best I could roll. Never mind the wealth gap between our faces—what do you mean, there’s a way?”
+“Sorry to disappoint you, but with the free character creator, this face was the best I could make. Never mind the wealth gap between our faces—what do you mean, there’s a way?”
 
 “Zikr’s proposal. I shall adopt a portion of it.”
 
@@ -252,7 +252,7 @@ As Subaru’s head snapped up as though spring-loaded, Abel turned his face towa
 
 Furrowing his thick brows, Zikr looked bewildered to hear that his suggestion was being adopted.
 
-Subaru felt the exact same bewilderment as Zikr. To begin with, Zikr’s proposal had been to recruit the First, Cecilus.
+Subaru felt the exact same bewilderment as Zikr. To begin with, Zikr’s proposal had been to recruit the One, Cecilus.
 
 Since they could not head to the imperial capital, that proposal was supposed to have been ruled out, and there did not seem to be any other part of it left to salvage.
 
@@ -260,7 +260,7 @@ Toward the puzzled Subaru, however, Abel gave a “Hmph” through his nose,
 
 “There is no opportunity to speak with that fellow Cecilus. However, Zikr also said this: —that if we seek someone who does not possess a sound and sensible mind, there is a chance.”
 
-“——Kh! Surely not… Your Excellency, that is far too dangerous! Please reconsider!!”
+“——Hk! Surely not… Your Excellency, that is far too dangerous! Please reconsider!!”
 
 “Eh? Eh? Eh?”
 
@@ -300,7 +300,7 @@ Though of course, sitting back and doing nothing when someone badmouthed Emilia 
 
 Responding to Subaru’s prodding with a sullen look, Abel continued,
 
-“To answer in accordance with your phrasing, it is Yorna Mishigure, whose stronghold is the Demon City of Chaosflame.”
+“To answer in accordance with your phrasing, it is Yorna Mishigure, whose stronghold is the Demon City of Chaos Flame.”
 
 “Yorna Mishigure…”
 
@@ -318,7 +318,7 @@ Trailing off as he glanced over at Zikr, Subaru was left at a loss for words.
 
 Because Zikr had gone pale as a sheet and buried his face in his hands.
 
-“The Seventh of the Nine Divine Generals, First General Yorna Mishigure…”
+“The Seven of the Nine Divine Generals, First General Yorna Mishigure…”
 
 “Is she really that bad news? Judging from the name, I figured she was a woman, buuut…”
 
@@ -326,7 +326,7 @@ If that impression was right, she was a woman feared even by Zikr—a man known 
 
 Subaru could not begin to imagine what sort of outrageous eccentric was waiting in the wings, and yet—
 
-“She is a peerless beauty. On that point, not only I, but anyone who lays eyes upon her would surely agree. However, with First General Yorna, there is a slight… no, a problem far beyond slight.”
+“She is beautiful. On that point, not only I, but anyone who lays eyes upon her would surely agree. However, with First General Yorna, there is a slight… no, a problem far beyond slight.”
 
 “And what’s this problem supposed to be?”
 
@@ -370,7 +370,7 @@ Hearing that exchange, however, Abel snorted in displeasure,
 
 “I see. Then what would happen if Zikr were to die?”
 
-“I’ll beat you to death even for bringing that up as a thought experiment!”
+“I’ll kill you even for bringing that up as a thought experiment!”
 
 Subaru showered abuse on Abel for casually tossing out such a morbid hypothetical.
 
@@ -378,7 +378,7 @@ Given the depth of Zikr’s loyalty, if Abel ordered him to take his own life, t
 
 In any case—
 
-“Leaving stupid hypotheticals aside, about this Chaosflame place… was it? Where is it located? Is it far from Guaral?”
+“Leaving stupid hypotheticals aside, about this Chaos Flame place… was it? Where is it located? Is it far from Guaral?”
 
 “In terms of location, it is not particularly far. That point as well is one of the reasons it is suitable as our next destination. It lies to the southeast of here… to the south of the Buddheim Jungle.”
 
@@ -386,19 +386,19 @@ In any case—
 
 Shown the location on the map spread across the table, Subaru nodded in agreement with Abel’s explanation.
 
-Chaosflame was situated south of the forest where the People of Shudraq had lived—farther away than the distance between the jungle and Guaral, yet far more realistic to reach than the imperial capital or the lands further west.
+Chaos Flame was situated south of the forest where the People of Shudraq had lived—farther away than the distance between the jungle and Guaral, yet far more realistic to reach than the imperial capital or the lands further west.
 
 “The only question left is why the heck it’s called the ‘Demon City.’”
 
-“Rest assured, common fool. It is not for any reason that would crush your puny liver. Since antiquity, that land has been a city where countless races dwell together in chaos. While Vollachia is home to a far greater diversity of races than Lugunica to begin with, Chaosflame is an especially miscellaneous melting pot.”
+“Rest assured, common fool. It is not for any reason that would make you lose your nerve. Since antiquity, that land has been a city where countless races dwell together in chaos. While Vollachia is home to a far greater diversity of races than Lugunica to begin with, Chaos Flame is an especially miscellaneous melting pot.”
 
 “Chaos… so that’s why it’s called the Demon City, huh.”
 
-Now that she mentioned it, having “Chaos” right there in the name of a city described as “chaos” felt loaded with meaning too.
+Now that she mentioned it, having *Chaos* right there in the name of a city described as *chaos* felt loaded with meaning too.
 
 Though since this was another world, it was probably just a coincidence.
 
-“—In the Demon City, we shall bring Yorna Mishigure, the Seventh of the Nine Divine Generals, under our banner. Should that be accomplished, you too will open your chest and lend us your aid… There is no mistake on that score, is there, Priscilla?”
+“—In the Demon City, we shall bring Yorna Mishigure, the Seven of the Nine Divine Generals, under our banner. Should that be accomplished, you too will deal openly with us… There is no mistake on that score, is there, Priscilla?”
 
 “I have no objection to that. Why, I am magnanimous. I shall not tack on additional conditions after the fact.”
 
@@ -430,7 +430,7 @@ Inside her empty hands, what she was clenching tight was likely the exact same t
 
 “I need it… a catalyst that will allow me to carry the mantle of Chieftain on my back with pride.”
 
-“——. And you mean to seek that upon the road to Chaosflame?”
+“——. And you mean to seek that upon the road to Chaos Flame?”
 
 “Yes, I do. …Is that… out of the question?”
 
@@ -458,7 +458,7 @@ Seeing Subaru take her side like that, Taritta wore a deeply moved expression. H
 
 “If you leave, what becomes of the Shudraq?”
 
-“For the time being, I will entrust the role of acting Chieftain to my Sister. Kuna and Holly will surely support her well. And in order to defend Guaral, we cannot move our main force in large numbers anyway.”
+“For the time being, I will entrust the role of acting Chieftain to my Sister. Kuna and Holly will surely support her well. And in order to defend Guaral, we cannot move many people anyway.”
 
 “During your long silence, you thought through at least that much, did you?”
 
@@ -466,7 +466,7 @@ Hearing Taritta’s unhesitating reply, Abel gave a nod of appraisal toward her 
 
 Then, lightly tapping his own temple with a finger, Abel continued,
 
-“Those heading to Chaosflame shall be a small party. Naturally, since we are going to meet Yorna Mishigure, my presence is indispensable. However, we are not marching there to wage war.”
+“Those heading to Chaos Flame shall be a small party. Naturally, since we are going to meet Yorna Mishigure, my presence is indispensable. However, we are not marching there to wage war.”
 
 “So the most we can bring along is an escort…”
 
@@ -522,7 +522,7 @@ Though the scary thing about these two siblings was that he could easily picture
 
 Resting his hands on his hips, Flop let out a booming “Hahaha!” of a laugh.
 
-No doubt he had already pieced it together from the flow of the talk and Abel’s demeanor. —That for this journey, Flop himself was not included among the members accompanying them to Chaosflame.
+Judging from the way he spoke and from Abel’s demeanor, he probably already realized it. —That for this journey, Flop himself was not included among the members accompanying them to Chaos Flame.
 
 “…This goes for Medium-san too, but you guys don’t actually have any obligation to go this far for us, y’know.”
 
@@ -532,7 +532,7 @@ No doubt he had already pieced it together from the flow of the talk and Abel’
 
 A grim word spilled from Flop’s lips, yet Subaru knew it stemmed not from any bloodthirsty ideology, but from an outrage directed at an injustice and absurdity that even the sunny, cheerful Flop could never forgive.
 
-Flop’s innate goodness, which Subaru had never had the chance to hear out in full during this loop—that very goodness was the reason Subaru trusted him and had made it to today alongside him.
+Flop’s innate goodness, which Subaru had never had the chance to hear about during this loop—that very goodness was the reason Subaru trusted him and had made it to today alongside him.
 
 “And it is the exact same for my sister. My sister and I share the same purpose, and we walk the very same road. Were we to abandon you, your wife, and village-chief-kun here, we would never be able to hold our heads high again.”
 
@@ -542,7 +542,7 @@ Flop’s innate goodness, which Subaru had never had the chance to hear out in f
 
 Even the way he turned Subaru down was so effortlessly dashing that Subaru could only marvel in admiration.
 
-More than likely, Medium would gladly go along with Flop’s words. Which meant that one of the members accompanying them to Chaosflame was officially locked in as Medium.
+More than likely, Medium would gladly go along with Flop’s words. Which meant that one of the members accompanying them to Chaos Flame was officially locked in as Medium.
 
 “Miss Taritta, please get along well with my sister. Why, since you have already become such good friends with me, I am certain you will get along splendidly with my sister too!”
 
@@ -558,7 +558,7 @@ Watching that heartwarming exchange out of the corner of his eye, Subaru cleared
 
 “You shall be left behind.”
 
-“——Kh.”
+“——Hk.”
 
 “Is that what you thought I would say?”
 
@@ -570,7 +570,7 @@ Giving a derisive snort at Subaru’s reaction, Abel prefaced his next words wit
 
 “You are already one of our bargaining chips. Given that bringing Yorna Mishigure over to our side is essential, conducting negotiations while leaving that card behind is out of the question.”
 
-“Once this is all over, I am definitely punching you square across the jaw… Wait, I’m a bargaining chip?”
+“Once this is all over, I am definitely punching you square in the face… Wait, I’m a bargaining chip?”
 
 “The fall of Guaral was brought about by your stratagem. Before long, the truth of that matter will become widely known. To begin with, I am arranging for it to spread.”
 
@@ -590,7 +590,7 @@ Hearing her words, understanding slowly sank into Subaru’s mind as well.
 
 “Needless to say, it is not the common fool alone. The People of Shudraq of the Buddheim Jungle, the garrison of the fortified city of Guaral, and Second General Zikr Osman shall all serve as bargaining chips as well. Yet foremost among them…”
 
-“The military advisor who contributed to the bloodless fall of the city… I told you before, did I not? In the Empire, the strong are revered. And that holds true not only for martial might, but for resourcefulness and strategy as well.”
+“The military advisor who contributed to the fall of the city… I told you before, did I not? In the Empire, the strong are revered. And that holds true not only for martial might, but for resourcefulness and strategy as well.”
 
 “————”
 

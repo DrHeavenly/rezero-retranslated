@@ -1,0 +1,814 @@
+{
+  "schema": 1,
+  "worker": "q033_repairer",
+  "actual_identity": "/root/q033_repairer_resumed",
+  "disposition": "localized_repairs",
+  "configuration": {
+    "model": "gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "basis": "Coordinator assignment; inherited configuration. Runtime telemetry is unavailable."
+  },
+  "telemetry": {
+    "actual_model": null,
+    "actual_reasoning_effort": null,
+    "tokens": null,
+    "usage": null
+  },
+  "source": {
+    "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+    "sha256": "9b2624ca2a5173465c373aa21ecdf68c236085482581138329a17dbb20b22c88"
+  },
+  "input": {
+    "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+    "sha256": "2a928a07871f1adcacdbab9b4e30634b806c27b595b977797bfc782ef1e8f035"
+  },
+  "output": {
+    "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+    "sha256": "cd7bc7edc25ef0515826302ecc0f7910557bf8ea7bb5f551bc68e3deb2b7c236"
+  },
+  "frozen_inputs": {
+    "references": {
+      "path": "translations/work/Q20261113-arc07_ch033-repair/references.md",
+      "sha256": "1a854fe08e218304e73e8b19ea75cb1cfc83cd09cde7bc352ba8fd1d2ba80cd0"
+    },
+    "profiles": {
+      "01_translating.md": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/profiles/01_translating.md",
+        "sha256": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3"
+      },
+      "02_revising.md": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/profiles/02_revising.md",
+        "sha256": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9"
+      },
+      "output.md": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/profiles/output.md",
+        "sha256": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "run": {
+      "path": "translations/work/Q20261113-arc07_ch033-repair/run.json",
+      "sha256": "3936f4159bcf33ed72f7789d6f0e251f00a6db5ab789f04895229e65a6c49862"
+    },
+    "hashes_match_run": true
+  },
+  "coverage": {
+    "english_first": {
+      "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          757
+        ]
+      ],
+      "actual_lines_read": 757,
+      "complete_before_japanese_comparison": true
+    },
+    "japanese_comparison": {
+      "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+      "ranges": [
+        [
+          1,
+          200
+        ],
+        [
+          201,
+          400
+        ],
+        [
+          401,
+          600
+        ],
+        [
+          601,
+          757
+        ]
+      ],
+      "actual_lines_compared": 757,
+      "body_paragraphs": 376,
+      "body_paragraph_definition": "Every nonblank body block excluding the title and scene dividers, including the 12 isolated wordless beats. All paragraphs occupy one source line.",
+      "lexical_body_paragraphs": 364,
+      "scene_dividers": {
+        "total": 2,
+        "lines": [
+          163,
+          539
+        ]
+      },
+      "isolated_wordless_beats": {
+        "total": 12,
+        "lines": [
+          135,
+          181,
+          199,
+          211,
+          261,
+          277,
+          329,
+          447,
+          541,
+          585,
+          613,
+          667
+        ],
+        "dash_counts": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    "candidate_structure": {
+      "actual_lines": 757,
+      "body_paragraphs": 376,
+      "scene_dividers": 2,
+      "isolated_wordless_beats": 12,
+      "blank_line_positions_match_source": true,
+      "wordless_dash_counts_preserved": true,
+      "additional_silent_prompt": {
+        "line": 509,
+        "dash_count": 2,
+        "punctuation": "?"
+      },
+      "increasing_inline_pause": {
+        "line": 405,
+        "dash_counts": [
+          2,
+          4,
+          8
+        ]
+      }
+    },
+    "changed_lines_rechecked_against_source": [
+      137,
+      139,
+      151,
+      179,
+      185,
+      189,
+      269,
+      271,
+      287,
+      325,
+      387,
+      397,
+      449,
+      505,
+      549,
+      619,
+      647,
+      687,
+      719,
+      721
+    ],
+    "recheck_basis": "All changed candidate passages compared again with their Japanese source after final byte edits; first 17 findings in one bounded paired read, final four in the completion read."
+  },
+  "findings": [
+    {
+      "id": "Q033-R001",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          137,
+          137
+        ]
+      },
+      "before": "—An unpredictable strategist has attached himself to the Emperor driven from his throne.",
+      "after": "—A formidable strategist has attached himself to the Emperor driven from his throne.",
+      "reason": "侮れない means formidable or not to be underestimated, rather than unpredictable.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R002",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          139,
+          139
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          139,
+          139
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          139,
+          139
+        ]
+      },
+      "before": "And to build it, Abel was saying he had no qualms about handing over the credit or exaggerating Subaru’s exploits to suit the part.",
+      "after": "And to build it, Abel was presumably saying he had no qualms about handing over the credit or exaggerating Subaru’s exploits to suit the part.",
+      "reason": "だろう makes the explanation an inference about Abel’s intent.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R003",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          151,
+          151
+        ]
+      },
+      "before": "That divide felt rooted not merely in the difference between the Kingdom and the Empire they stood upon, but in something far more fundamental.",
+      "after": "The reason for that divide seemed to lie not in the different soil of the Kingdom and the Empire they stood upon, but in something much larger.",
+      "reason": "ではなく excludes the national difference as the cause; not merely incorrectly retains it as a partial cause.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R004",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "before": "and failing right at the finish line was Subaru’s actual track record.",
+      "after": "and failing outright was Subaru’s actual track record.",
+      "reason": "まんまと失敗した states outright failure without specifying a last-moment failure.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R005",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          269,
+          269
+        ]
+      },
+      "before": "“Except I still don’t really have a good handle on how Cor Leonis works…”",
+      "after": "“Except I still don’t really have a good handle on how *Cor Leonis* works…”",
+      "reason": "Apply the output profile’s italics for the source-bracketed conceptual ability name.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R006",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          271,
+          271
+        ]
+      },
+      "before": "Cor Leonis—it was a power",
+      "after": "*Cor Leonis*—it was a power",
+      "reason": "Apply the same source-bracketed ability-name treatment in narration.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R007",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          287,
+          287
+        ]
+      },
+      "before": "He had caught himself thinking that Rem not being whole had been a stroke of luck for him.",
+      "after": "He had caught himself thinking that Rem not being at full strength had been a stroke of luck for him.",
+      "reason": "万全でない describes her impaired condition; not being whole can imply a missing body part or incomplete personhood.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R008",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          325,
+          325
+        ]
+      },
+      "before": "“…Yes. I have high hopes for Abel-san, Medium-san, and Taritta-san.”",
+      "after": "“…Yes. I have high hopes for Abel-san, Medium-san, and Taritta-san, you know.”",
+      "reason": "Restore a single carrier for Rem’s sentence-final ね per the frozen voice reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R009",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          387,
+          387
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          387,
+          387
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          387,
+          387
+        ]
+      },
+      "before": "pulling a stunt that dragged her down by the ankles",
+      "after": "pulling a stunt that held her back",
+      "reason": "足を引く is an obstruction idiom here; the ankle image is a false literalization.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R010",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          397,
+          397
+        ]
+      },
+      "before": "Back at the Roswaal Mansion, as party entertainment—or rather, out of pressing necessity—there had been an occasion where he dressed as a woman,",
+      "after": "Back at the Roswaal Mansion, out of pressing necessity—rather than for party entertainment—there had been an occasion where he dressed as a woman,",
+      "reason": "余興というわけではない explicitly rejects the party-entertainment explanation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R011",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          449,
+          449
+        ]
+      },
+      "before": "“It is rather late to be bringing that up now.”",
+      "after": "“It is rather late to be bringing that up now, you know.”",
+      "reason": "Restore a single carrier for Rem’s sentence-final よ per the frozen voice reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R012",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          505,
+          505
+        ]
+      },
+      "before": "“Um, Al-san is calling for you.”",
+      "after": "“Um, Al-san is calling for you, you know.”",
+      "reason": "Restore a single carrier for Rem’s sentence-final よ per the frozen voice reference.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R013",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          549,
+          549
+        ]
+      },
+      "before": "“…Though I am sure anyone would acknowledge how desperately he tries.”",
+      "after": "“…Though anyone would acknowledge how desperately he tries, would they not?”",
+      "reason": "Render Rem’s source でしょう with the prescribed sentence-final tag while retaining the concessive sentence.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R014",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          647,
+          647
+        ]
+      },
+      "before": "the “name” she had been called by",
+      "after": "the *name* she had been called by",
+      "reason": "Apply conceptual-term italics to source 『名前』 rather than adding quotation marks.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R015",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          687,
+          687
+        ]
+      },
+      "before": "“I-I understand. I will have one prepared for you right away.”",
+      "after": "“I-I understand. I will prepare one for you right away.”",
+      "reason": "用意させてもらいます is Rem’s humble offer to prepare it herself, not a statement that she will delegate preparation.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R016",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          719,
+          719
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          719,
+          719
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          719,
+          719
+        ]
+      },
+      "before": "Cursing the world with tearful complaints and dragging everyone else down by the ankles",
+      "after": "Cursing the world with tearful complaints and holding everyone else back",
+      "reason": "足を引っ張る is the obstruction idiom, not physical ankle-dragging.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R017",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          721,
+          721
+        ]
+      },
+      "before": "So let us protect the place Taritta-san will return to together, Utakata-chan.",
+      "after": "So let us—you, me, and the others—protect the place Taritta-san will return to, Utakata-chan.",
+      "reason": "私やウタカタちゃんたち includes Rem, Utakata, and the others; the original reduces the explicit group to the addressed pair.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R018",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          179,
+          179
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          179,
+          179
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          179,
+          179
+        ]
+      },
+      "before": "compared to a ‘bloodless surrender,’",
+      "after": "compared to a *bloodless surrender*,",
+      "reason": "Render the source-bracketed conceptual tactic 『無血開城』 in italics under the output profile.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R019",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          185,
+          185
+        ]
+      },
+      "before": "Holding up the banner of a “bloodless surrender,”",
+      "after": "Holding up the banner of a *bloodless surrender*,",
+      "reason": "Render the source-bracketed conceptual tactic 『無血開城』 in italics under the output profile.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R020",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          189,
+          189
+        ]
+      },
+      "before": "the stratagem for a ‘bloodless surrender,’",
+      "after": "the stratagem for a *bloodless surrender*,",
+      "reason": "Render the source-bracketed conceptual tactic 『無血開城』 in italics under the output profile.",
+      "resolution": "corrected"
+    },
+    {
+      "id": "Q033-R021",
+      "source_location": {
+        "path": "raws_jp/arc_7/arc07_ch033_jp.md",
+        "lines": [
+          619,
+          619
+        ]
+      },
+      "input_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/draft.md",
+        "lines": [
+          619,
+          619
+        ]
+      },
+      "output_location": {
+        "path": "translations/work/Q20261113-arc07_ch033-repair/repair-stage1.md",
+        "lines": [
+          619,
+          619
+        ]
+      },
+      "before": "Enduring that thick, suffocating stench—which at one point had been so overwhelming she could barely bear to look at him—whenever she glimpsed his face, he was always simply desperate.",
+      "after": "Whenever she glimpsed his face while enduring that thick, suffocating stench—which at one point had made it difficult even to make out his figure—he was always simply desperate.",
+      "reason": "姿さえ確認しづらく describes difficulty perceiving his figure through the stench; barely bear to look changes this to an emotional reluctance to look.",
+      "resolution": "corrected"
+    }
+  ],
+  "reference_proposals": [],
+  "unresolved_count": 0,
+  "mechanical_check": {
+    "command": "python3 tools/translation.py check translations/work/Q20261113-arc07_ch033-repair --normalize",
+    "executions": [
+      {
+        "candidate": "reviewed.md",
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command",
+        "scope": "Initial 17-correction candidate."
+      },
+      {
+        "candidate": "reviewed.md",
+        "exit_code": 0,
+        "blocking_errors": 0,
+        "checks": [],
+        "semantic_accuracy": "not measured by this command",
+        "scope": "Final 21-finding candidate."
+      }
+    ],
+    "temporary_candidate_procedure": "Copied stage1 to reviewed.md, checked with --normalize, synchronized checked bytes back to stage1, and removed temporary reviewed.md after each check.",
+    "normalization_changed_bytes": false,
+    "final_candidate_matches_final_checked_bytes": true
+  },
+  "verification": {
+    "draft_sha256_matches_initial_read": true,
+    "source_and_frozen_reference_profile_hashes_match_run": true,
+    "temporary_reviewed_removed": true,
+    "findings_count": 21,
+    "changed_body_lines": 20,
+    "scope": "Repair-stage1 candidate only. No acceptance, shared reference edits, raw edits, commits, or prose from other chapters."
+  },
+  "limitations": [
+    "This source repair is not the independent fresh review or acceptance stage. Mechanical check reports no semantic measurement.",
+    "Runtime model, effort and token telemetry are unavailable; configured values are recorded from the assignment."
+  ]
+}

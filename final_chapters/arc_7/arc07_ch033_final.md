@@ -134,9 +134,9 @@ Leaving it at that, however, violated the terms of his employment, leaving Subar
 
 “————”
 
-—An unpredictable strategist has attached himself to the Emperor driven from his throne.
+—A formidable strategist has attached himself to the Emperor driven from his throne.
 
-What Abel wanted was a Subaru carrying that exact reputation. And to build it, Abel was saying he had no qualms about handing over the credit or exaggerating Subaru’s exploits to suit the part.
+What Abel wanted was a Subaru carrying that exact reputation. And to build it, Abel was presumably saying he had no qualms about handing over the credit or exaggerating Subaru’s exploits to suit the part.
 
 Yet doing it that way would be no different from piling up a mountain of fiction.
 
@@ -148,7 +148,7 @@ Yet doing it that way would be no different from piling up a mountain of fiction
 
 Clenching his back teeth hard, Subaru stared straight into Abel’s cold black eyes and answered.
 
-Even if they were facing in the same direction, theirs was not a relationship where they could let their guard down with each other. That divide felt rooted not merely in the difference between the Kingdom and the Empire they stood upon, but in something far more fundamental.
+Even if they were facing in the same direction, theirs was not a relationship where they could let their guard down with each other. The reason for that divide seemed to lie not in the different soil of the Kingdom and the Empire they stood upon, but in something much larger.
 
 So long as that divide remained, there might well come a decisive moment where he and Abel parted ways in their convictions.
 
@@ -176,17 +176,17 @@ Unifying their resolve and binding them together into a single army would requir
 
 “Zikr-san, I know this is gonna be a tall order for you…”
 
-“Not at all; this is the very duty I ought to fulfill as a General. Why, compared to a ‘bloodless surrender,’ it is a trifling matter indeed.”
+“Not at all; this is the very duty I ought to fulfill as a General. Why, compared to a *bloodless surrender*, it is a trifling matter indeed.”
 
 “————”
 
 As Zikr puffed out his chest and gave a hearty laugh, Subaru lowered his eyes.
 
-Holding up the banner of a “bloodless surrender,” boasting that he could pull it off, and failing right at the finish line was Subaru’s actual track record. And as a result, he had betrayed Rem’s expectations and invited her disappointment.
+Holding up the banner of a *bloodless surrender*, boasting that he could pull it off, and failing outright was Subaru’s actual track record. And as a result, he had betrayed Rem’s expectations and invited her disappointment.
 
 Seeing Subaru’s downcast demeanor, however, Zikr narrowed his eyes,
 
-“Do not be so disheartened. You proposed the stratagem for a ‘bloodless surrender,’ and His Excellency sanctioned its execution. And in point of fact, my staff officers and I joined your banner without shedding a drop of blood.”
+“Do not be so disheartened. You proposed the stratagem for a *bloodless surrender*, and His Excellency sanctioned its execution. And in point of fact, my staff officers and I joined your banner without shedding a drop of blood.”
 
 “Without shedding a drop of blood… what about that…”
 
@@ -266,9 +266,9 @@ Needless to say, he had known she would shoot the idea down the moment he voiced
 
 Depending on the situation, he would not have hesitated to use the power that had awakened in him at the Pleiades Watchtower, either—
 
-“Except I still don’t really have a good handle on how Cor Leonis works…”
+“Except I still don’t really have a good handle on how *Cor Leonis* works…”
 
-Subaru’s newfound Authority that had manifested at the Pleiades Watchtower, Cor Leonis—it was a power that allowed him, with himself at the center, to faintly sense the positions and conditions of his allies. On top of that, it also had an aspect that let Subaru shoulder the physical burdens of his companions so they could fight at peak condition.
+Subaru’s newfound Authority that had manifested at the Pleiades Watchtower, *Cor Leonis*—it was a power that allowed him, with himself at the center, to faintly sense the positions and conditions of his allies. On top of that, it also had an aspect that let Subaru shoulder the physical burdens of his companions so they could fight at peak condition.
 
 Perhaps if he used that power, he could take on the burden of Rem’s unresponsive legs and let her run freely across the hills and fields again.
 
@@ -284,7 +284,7 @@ Called out by Rem, Subaru pressed a hand over his wilted face and let out a sigh
 
 The thought had crossed his mind unbidden. That thanks to Rem’s legs refusing to obey her, she had stayed somewhere she could not get away from Subaru. That her inability to run away completely had been one of the factors keeping the bond between Subaru and Rem from being severed for good.
 
-He had caught himself thinking that Rem not being whole had been a stroke of luck for him.
+He had caught himself thinking that Rem not being at full strength had been a stroke of luck for him.
 
 “Thinking stuff like this is the exact reason Rem can’t bring herself to trust me.”
 
@@ -322,7 +322,7 @@ Though coming from the Subaru who had disappointed her, nothing he said carried 
 
 “I’ll do my best and come right back. I plan on bringing home good news.”
 
-“…Yes. I have high hopes for Abel-san, Medium-san, and Taritta-san.”
+“…Yes. I have high hopes for Abel-san, Medium-san, and Taritta-san, you know.”
 
 “Leaving Al aside, what about me?”
 
@@ -384,7 +384,7 @@ Natsuki Subaru was already the knight of Emilia, a figure of major importance in
 
 Either way, the crucial point was that the responsibility for the outcome of Subaru’s actions would not stop with Subaru alone. —Put simply, it might bring trouble down on Emilia’s head.
 
-As her knight, who had sworn to aid her on her path to becoming ruler of the Kingdom, pulling a stunt that dragged her down by the ankles was something Subaru could never permit himself to do.
+As her knight, who had sworn to aid her on her path to becoming ruler of the Kingdom, pulling a stunt that held her back was something Subaru could never permit himself to do.
 
 “And that’s where Natsumi Schwarz comes in. With Natsumi’s name, it doesn’t matter how famous she gets. If it’s Natsumi, the whole thing gets written off as a mysterious black-haired beauty who suddenly popped up in the Vollachian Empire.”
 
@@ -394,7 +394,7 @@ As her knight, who had sworn to aid her on her path to becoming ruler of the Kin
 
 In fact, that was the single biggest reason for restricting his alias specifically to “Natsumi Schwarz.”
 
-Dressing up as a woman and going by the name Natsumi Schwarz was not something Subaru was doing for the first time here in the Vollachian Empire. Back at the Roswaal Mansion, as party entertainment—or rather, out of pressing necessity—there had been an occasion where he dressed as a woman, and everyone in their camp aside from Emilia knew her true identity.
+Dressing up as a woman and going by the name Natsumi Schwarz was not something Subaru was doing for the first time here in the Vollachian Empire. Back at the Roswaal Mansion, out of pressing necessity—rather than for party entertainment—there had been an occasion where he dressed as a woman, and everyone in their camp aside from Emilia knew her true identity.
 
 And the alias he had gone by back then was the exact same name. In other words, going forward, if Subaru’s presence gained notoriety across the Empire just as Abel intended, so long as the name spreading far and wide was “Natsumi Schwarz,” it might give Emilia and the others a chance to learn that Subaru and Rem had been flung into the Empire.
 
@@ -446,7 +446,7 @@ Even so—
 
 “————”
 
-“It is rather late to be bringing that up now.”
+“It is rather late to be bringing that up now, you know.”
 
 Told that by Rem, Subaru had no words to counter with.
 
@@ -502,7 +502,7 @@ Just like this, for better or worse, Rem reacted to every little thing Subaru sa
 
 “Heeeey, bro?”
 
-“Um, Al-san is calling for you.”
+“Um, Al-san is calling for you, you know.”
 
 “Yeah, I know. I know he is, buuut…”
 
@@ -546,7 +546,7 @@ The carriage was bound southeast from the city, toward the Demon City of Chaosfl
 
 Frankly, if the goal was to recruit someone, the choice to bring Subaru along left lingering doubts in her mind.
 
-“…Though I am sure anyone would acknowledge how desperately he tries.”
+“…Though anyone would acknowledge how desperately he tries, would they not?”
 
 Leaning on her cane, Rem narrowed her eyes at the tracks left behind by the carriage now out of sight.
 
@@ -616,7 +616,7 @@ If only everything of Rem had vanished completely, allowing her to simply resign
 
 Needless to say, Subaru himself surely had no intention of making her feel that way.
 
-Enduring that thick, suffocating stench—which at one point had been so overwhelming she could barely bear to look at him—whenever she glimpsed his face, he was always simply desperate.
+Whenever she glimpsed his face while enduring that thick, suffocating stench—which at one point had made it difficult even to make out his figure—he was always simply desperate.
 
 And all of that desperation was directed toward the vanished self that no longer remained inside Rem.
 
@@ -644,7 +644,7 @@ And therefore—
 
 Before Priscilla could deliberately speak the wrong name out loud, Rem gave her name herself.
 
-Even if her memories were lost with no sign of returning, and even if she was now separated from the one person here who knew her past self, at the very least the “name” she had been called by and identified with over these past two weeks belonged to her for real.
+Even if her memories were lost with no sign of returning, and even if she was now separated from the one person here who knew her past self, at the very least the *name* she had been called by and identified with over these past two weeks belonged to her for real.
 
 “Amusing.”
 
@@ -672,7 +672,7 @@ Still, if it meant making better use of the sole skill the current Rem possessed
 
 After all, she had only just been made to feel, with bitter regret, how desperately she wished she had more strength.
 
-“However, Priscilla-san, are you not returning to your own estate?”
+“However, Priscilla-san, are you not returning to your own base?”
 
 “I have called that off. In part because I attached that fellow Al to Abel. Whether they can fulfill the condition I imposed upon them will be decided before long anyway. I shall wait right here. There may be inconveniences… yet I shall resolve that by summoning Schult here.”
 
@@ -684,7 +684,7 @@ There were still many people in this city who needed even Rem’s clumsy healing
 
 “Now that that is settled, prepare a room for me. While I shall have Schult handle the finer details later, a place to spend today and tomorrow is required.”
 
-“I-I understand. I will have one prepared for you right away.”
+“I-I understand. I will prepare one for you right away.”
 
 Ordered around as though Priscilla owned the place, Rem nonetheless found herself obeying without any urge to resist.
 
@@ -716,9 +716,9 @@ Even to young Utakata’s eyes, the sight of Taritta nearly being crushed under 
 
 While one crouched in place whining that one had nothing left, the world around would simply leave Rem behind and keep marching forward.
 
-Cursing the world with tearful complaints and dragging everyone else down by the ankles was the last thing she ever wanted to do.
+Cursing the world with tearful complaints and holding everyone else back was the last thing she ever wanted to do.
 
-“Taritta-san will surely be alright. So let us protect the place Taritta-san will return to together, Utakata-chan.”
+“Taritta-san will surely be alright. So let us—you, me, and the others—protect the place Taritta-san will return to, Utakata-chan.”
 
 “Mhm, got it! Re is super dependable!”
 
