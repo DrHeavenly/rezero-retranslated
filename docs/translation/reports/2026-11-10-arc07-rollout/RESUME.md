@@ -4,11 +4,13 @@ Read **state.json first** for exact phases, paths and worker identities. User au
 
 ## Current checkpoint
 
-**99 of 116 main identities improved (85.3%); 17 remain.** 6 fresh production translations and 93 saved repairs. Every applied candidate has a separate complete-source bilingual review, exact-byte mechanical checks and an original backup. Saved repairs preserve existing publication exceptions without invented original writer provenance.
+**101 of 116 main identities improved (87.1%); 15 remain.** Six fresh production translations and 95 saved repairs. Latest completed sources **040/041** have separate fresh complete-source reviews, settled proposals, exact-byte passing mechanical checks and original backups. Repairer findings: 46/89; further independent-review corrections: 4/2. Zero unresolved material issues.
 
-Latest completed wave: **037/038/039**, saved repairs. 037: 36 repairer findings, 2 further independent-review findings; 038: 27 repairer findings, 0 further independent-review findings; 039: 27 repairer findings, 11 further independent-review findings. Zero unresolved material issues. Shared proposals are settled in each run's reference-decisions.json; actual reports and acceptance evidence are archived under evidence/. All 116 immutable Japanese hashes, current completed final/backup hashes, mechanics and publication predicates, and remaining baseline final hashes have been verified.
+User explicitly resumed after a session-usage warning, then extended the authorized scope **through main chapter 045**. Next wave is 043/044/045; 042 already has an accepted fresh translation. Stop after 045, expected 104/116 improved. Do not dispatch later sources. Extras and dialogue maps remain excluded.
 
-User resumed November 13 with “Read handoff and resume plan.” Continue remaining main identities in three-source waves; **next 040/041/043**. No active workers at this checkpoint. The superseded 70% target is not a stopping rule. Extras and dialogue maps remain excluded. User manages allowance and warns near session limits; never redeem resets automatically.
+The earlier 043 repairer was interrupted by the two-chapter stop request before any candidate or completion report. Its prepared baseline, frozen files and honest coordinator-interruption-note.json are preserved under translations/work/Q20261113-arc07_ch043-repair and archived evidence/. Start a fresh repair run/worker from the unchanged baseline, not a purported completed partial repair.
+
+Q040-P001/Q040-VP001 settled the source-scoped Wicked Elder epithet and repeated wicked root, matching the existing shared imperial record. Reviewed bytes already matched adopted decisions; no frozen packet or candidate changed during reconciliation. All 116 immutable raw hashes, 101 completed final/backup hashes, mechanics/publication predicates, and 15 remaining baseline hashes verified. Full actual reports and acceptance evidence are archived under evidence/; generated working prose stays local under translations/work/.
 
 ## Historical session notes
 
@@ -77,3 +79,7 @@ Wave 031/032/033 (November 13 resume): 031: 7 repairer findings, 1 further indep
 Wave 034/035/036 (November 13 resume): 034: 37 repairer findings, 3 further independent-review findings; 035: 17 repairer findings, 1 further independent-review findings; 036: 40 repairer findings, 1 further independent-review findings. All three saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 037/038/039.
 
 Wave 037/038/039 (November 13 resume): 037: 36 repairer findings, 2 further independent-review findings; 038: 27 repairer findings, 0 further independent-review findings; 039: 27 repairer findings, 11 further independent-review findings. All three saved repairs accepted after fresh complete-source reviews and proposal reconciliation, with zero unresolved material issues, exact-byte checks and original backups. Next 040/041/043.
+
+Stopping checkpoint (November 13): 040 saved repair accepted after 46 repairer and 4 independent-review findings; 041 completed repair saved pending fresh review after session-usage warning; 043 interrupted before candidate/report. Stop at 100/116 until explicit resume. No active workers.
+
+November 14 resume: 041 completed fresh independent review with two corrections and no proposals/unresolved issues; accepted exact bytes with original backup. Total 101/116. User extended scope through chapter 045; next 043/044/045.

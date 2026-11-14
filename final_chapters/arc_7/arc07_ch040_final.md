@@ -28,7 +28,7 @@ It was unmistakable proof that his very soul was rejecting the abnormal reality 
 
 A spectacle truly worthy of being called a waking nightmare.
 
-If one summed this phenomenon up in a word as “rejuvenation,” there might well be plenty of people in the world who dreamed of experiencing it—yet unfortunately, as a youth in the prime of his late teens, Subaru had zero desire for anything of the sort.
+If one summed this phenomenon up in a word as *rejuvenation*, there might well be plenty of people in the world who dreamed of experiencing it—yet unfortunately, as a youth in the prime of his late teens, Subaru had zero desire for anything of the sort.
 
 Besides, even someone who desperately wished to be young again would surely tack on the condition that it happen at a sensible time and place.
 
@@ -36,9 +36,9 @@ To that degree, this was an absurd, catastrophic emergency.
 
 “I-I can’t just sit around in here… kh!”
 
-Taking several long seconds to snap back to his senses, Subaru scrambled frantically for the bedroom door.
+After taking a long time to snap back to his senses, Subaru scrambled frantically for the bedroom door.
 
-There was zero chance that “complimentary rejuvenation” was a perk included with a night’s stay at this inn. The only logical conclusion was that this was an attack of some kind by a hostile party.
+There was no way *rejuvenation* was a perk included with a night’s stay at this inn. The natural conclusion was that this was an attack of some kind by a hostile party.
 
 He had to hurry out, share the situation with the companions staying under the same roof, and figure out a way to fix this—
 
@@ -68,7 +68,7 @@ In any case—
 
 “Uuh—!”
 
-Right as Subaru tried to digest that second shock, an impact from the side bowled his small body clean off its feet, and someone landed squarely atop his chest as he hit the floor on his back.
+Right as Subaru tried to digest the initial shock, an impact from the side bowled his small body clean off its feet, and someone landed squarely atop his chest as he hit the floor on his back.
 
 Having the wind knocked out of him by the weight, Subaru let out a “Gweeh!” like a squashed frog.
 
@@ -126,7 +126,7 @@ The abnormal phenomenon that had struck Subaru and Medium appeared to have left 
 
 “—Oh, glad to hear you’re thinking of me, bro. Was starting to worry you’d forgotten I existed.”
 
-“——Kh.”
+“—Hk.”
 
 The exact instant Subaru voiced his concern for the last member of their party staying at the inn, the answer walked right into the room.
 
@@ -144,7 +144,7 @@ With his face wrapped up in cloth, the boy-sized Al gave Subaru a casual wave of
 
 Because the cloth wrappings did not cover nearly as much as the iron helmet he ordinarily wore, the tied-back black hair usually hidden beneath the metal was left exposed. While it reminded Subaru of how Abel had hidden his face behind a strip of cloth back before putting on the *oni mask*, Al’s wrapping job was way sloppier.
 
-He looked like a low-budget slasher villain straight out of a B-movie.
+He looked like a shoddy movie killer.
 
 “…I get that your helmet doesn’t fit right now, but do you really need to go out of your way to hide your face?”
 
@@ -180,7 +180,7 @@ Right now, for Subaru the biggest inconvenience was having none of his clothes f
 
 “Bingo. Not a chance in hell I can swing a heavy hunk of iron like that around with this cute little noodle arm.”
 
-“Swinging both of mine at once might be too much for me now, too. If I use both hands on just one blade, I can manage… Auh!”
+“Swinging both of mine at once might be too much for me now, too. I can manage one somehow… Auh!”
 
 “Watch out!”
 
@@ -192,7 +192,7 @@ Though the tip only grazed past his leg before burying itself deep in the floorb
 
 “I-It missed me, so we’re okay… Still, this is really, really bad.”
 
-Hanging her head apologetically, Medium tugged the machete free of the floorboards with both hands and carefully slid it back into its sheath.
+Hanging her head apologetically, Medium tugged the machete free of the floorboards and carefully slid it back into its sheath.
 
 Weapons she had wielded effortlessly like extensions of her own limbs right up until yesterday were now practically unusable. For Medium, who had been brought along specifically for her combat prowess, this was an emergency that knocked the very foundation out from under her feet.
 
@@ -206,7 +206,7 @@ And leaving raw strength aside, the exact same held true for Al.
 
 Admirable as Medium’s refusal to give up was, they had to look at their situation realistically.
 
-With both Al and Medium reduced to this state, the only person capable of fighting at full strength was Taritta. —And reliable as her skill with a bow was, having a single fighter left while deep in enemy territory was nerve-wracking beyond words.
+With both Al and Medium reduced to this state, the only person capable of fighting at full strength was Taritta. —And reliable as her skill was, having a single fighter left while deep in enemy territory was nerve-wracking beyond words.
 
 “Only… me, is it…”
 
@@ -216,7 +216,7 @@ Because a burden that was supposed to be shared among three fighters now rested 
 
 While Subaru felt terrible for dumping that weight on Taritta—
 
-“It’s gonna put a massive load on your shoulders, Taritta-san. Still, what’s our move from here? There are bound to be eyes watching the streets, but do we make a break for it and flee Chaosflame?”
+“It’s gonna put a massive load on your shoulders, Taritta-san. Still, what’s our move from here? There are bound to be eyes watching the streets, but do we make a break for it and flee Chaos Flame?”
 
 “…Wait, are you figuring the one who did this to us is that sexy lady of the castle, bro?”
 
@@ -228,15 +228,15 @@ What Subaru, Al, and Medium all had in common went without saying: the three of 
 
 “It would appear you lot are less panicked than I anticipated.”
 
-Cutting into the exchange between Subaru and Al was Abel, who had been watching them in silence from the sofa.
+Cutting into the exchange between Subaru and Al was Abel, who had been silently pondering.
 
 True enough, while Subaru had nearly lost his head right after waking up, running into Al and Medium in the exact same boat out here had calmed his nerves considerably.
 
-In that sense, Medium’s cheerful cry of *Buddies, buddies!* really had hit upon a psychological truth.
+In that sense, there might really be truth in having the *buddies* Medium had spoken of.
 
 Even so—
 
-“Maybe we just missed the window to run around screaming in panic. Once we start running into all the practical ways being stuck in these bodies screws us over, the weight of the height and muscle we lost is probably gonna hit us like a ton of bricks.”
+“Maybe we just missed the window to run around screaming in panic. Once we start running into all the practical ways being stuck in these bodies screws us over, we’re probably gonna realize how much our lost height and body weight mattered.”
 
 “Even shrunk to a child, your mouth never runs dry of retorts.”
 
@@ -276,9 +276,9 @@ Ranked third from the very top among the First Generals hailed as the strongest 
 
 “…Unfortunately, we can pretty much rule out this being a simple illusion or hallucination.”
 
-Before coming out of his bedroom, Subaru had already pinched his own cheeks raw and tried every standard trick in the book for waking up from a dream.
+Subaru had already pinched his own cheeks and tried every standard trick in the book for waking up from a dream.
 
-The odds that magic or some drug was scrambling their senses to make them hallucinate were virtually nil. The fact that his limbs were physically shorter and that Louis had easily pinned him to the floor with her weight was proof enough of that.
+The odds that magic or some drug was scrambling their senses to make them hallucinate were virtually nil. The fact that his limbs were physically shorter and that Louis had easily pinned him to the floor with her strength and weight was proof enough of that.
 
 Nor could the physical mismatch with Subaru’s clothes and Al’s iron helmet be explained away as an optical illusion.
 
@@ -286,7 +286,7 @@ Presumably Abel had already figured that angle was a dead end too, as he made no
 
 “Well, not having to tuck our tails between our legs and bolt from the city right this second is a relief, sure… buuut this is a real pain in the neck. Even as the former Emperor, you don’t know the ins and outs of how that old geezer fights either, right, Abel-chan? Just what the heck is that guy?”
 
-“That fellow is the chieftain of a clan that masters specialized arts and techniques known as *shinobi*.”
+“That fellow is the chieftain of a clan known as the *shinobi*, who master specialized arts and techniques.”
 
 “*Shinobi*… Wait, you mean ninjas?!”
 
@@ -296,15 +296,15 @@ When Subaru blurted out the familiar term on reflex, Abel narrowed his eyes behi
 
 Hearing the word *shinobi*, any Japanese person would immediately connect it to its synonym, *ninja*. To Abel’s ears, however, the word *ninja* apparently sounded completely foreign and bizarre.
 
-Even so, just like when he had first heard of the Kararagi dialect and *wafuu* architecture, the existence of *shinobi* gave Subaru a faint, unmistakable whiff of cultural residue left behind by someone from his own world in the distant past.
+Even so, just like when he had first heard of the Kararagi dialect and *wafuu* architecture, the existence of *shinobi* gave Subaru a faint sense of residual knowledge from the world he knew.
 
 “Do these *shinobi* use ninjutsu, slip through the pitch-black night to gather intelligence, and carry out assassinations and stuff?”
 
-“While the word ‘ninjutsu’ rings no bells, the primary duties of the *shinobi* match your description without discrepancy. …Yet that, too, ought to be knowledge not easily come by on the surface of the Empire?”
+“While the word ‘ninjutsu’ rings no bells, the primary duties of the *shinobi* match your description without discrepancy. …Yet that, too, ought to be knowledge not easily made public?”
 
 “Back in my hometown, operatives who do that exact kind of work are called ninjas, that’s all. Right, Al?”
 
-“Hm? Oh, yeah, totally. Four wisecracking turtles who love pizza and crack jokes nonstop.”
+“Hm? Oh, yeah, totally. Four wisecracking turtles.”
 
 Perhaps caught up in his own thoughts over the same cultural overlap, Al’s chime-in veered off into a very specific reference. Though since it was a classic cartoon franchise, Subaru certainly didn’t hate the reference.
 
@@ -312,21 +312,21 @@ In any event, explaining the joke would be completely lost on Abel, and Abel him
 
 In his stead, Medium widened her big blue eyes with a loud “Ah!”
 
-“Wait, if this is the work of that grandpa from yesterday, I bet I know when he did it! Remember when we were jumping out of the castle…?”
+“Wait, if this is the work of that grandpa from yesterday, I bet I know when he did it! Remember when we were escaping from the castle…?”
 
-“Jumping out of the castle? …Ah!”
+“Escaping from the castle? …Ah!”
 
 “Right before we jumped, that grandpa poked both me and Subaru-chin square in the chest!”
 
-Rough around the edges as Medium’s phrasing was, the memory clicked instantly in Subaru’s head.
+Misleading as Medium’s phrasing was, the memory clicked instantly in Subaru’s head.
 
 It had happened yesterday right at the climax of their escape from the Crimson Lapis Castle—in the heat of their desperate dash to clear Yorna’s spiteful condition.
 
-Having broken past the thorny vines of the fake Emperor’s guard Cufman and smashed open the outer wall of the keep, right as Subaru and Medium moved to leap outside, Olbart had dropped into their path and struck both of them squarely in the chest.
+Having escaped the thorny vines of the fake Emperor’s guard Cufman and broken through the wall of the keep to flee outside, Subaru and Medium had each been struck by the pursuing Olbart.
 
 And yet, at the time, that direct hit from one of the Nine Divine Generals had seemingly dealt zero damage to either of them.
 
-—In the heat of the escape, they had counted their blessings and moved on. Yet there was no way a blow from the Third of the Nine Divine Generals had actually done nothing at all.
+—At the time, they had decided that was good enough. Yet there was no way it had actually done nothing at all.
 
 “Even knowing when he hit us, what normal person could ever predict an effect like this…?! Wait, even if that explains me and Medium-san, what about you, Al? Why did you shrink too?”
 
@@ -342,7 +342,7 @@ Since he could not contribute in raw combat strength, keeping his eyes peeled fo
 
 And the result of failing to notice until the next morning was the exact “unsightly spectacle” Abel had just mocked him for.
 
-“There’s no way I can let Rem see me looking like this… Shrunk down to right around Beako’s height, even Emilia-tan is gonna start treating me like a little kid for real.”
+“There’s no way I can let Rem see me looking like this… Shrunk down to right around Beako’s size, Emilia-tan is gonna treat me even more like someone younger than her.”
 
 “Even if I’ve shrunk into a cute little kid, I seriously doubt the Princess is gonna dote on me the way she does on Schult-chan, so who the heck is this plot twist even supposed to be for?”
 
@@ -352,7 +352,7 @@ As Subaru and Al traded complaints over their shrunken bodies, a pale-faced Tari
 
 Still holding the squirming Louis under one arm, Taritta looked deeply rattled at suddenly finding herself the party’s sole intact adult fighter. She almost looked as though she felt guilty for having been spared the affliction herself.
 
-Needless to say, Taritta’s reaction was the only normal one in the room.
+Needless to say, Taritta was the normal one in the room, both physically and mentally.
 
 “Honestly, on my end, if I don’t keep cracking dumb jokes right now, I feel like I’m gonna start screaming.”
 
@@ -360,9 +360,9 @@ Needless to say, Taritta’s reaction was the only normal one in the room.
 
 “Yeah. …That’s how deeply unsettling this feels.”
 
-Not because his young body itself was ugly or painful.
+It was not his young body itself that felt so unsettling.
 
-Having his own flesh and blood reshaped into another form without his consent—having the very definition of his physical self tampered with from the outside—made his skin crawl on a visceral level.
+Having his own flesh and blood reshaped without his consent—that collapse of his very definition of himself made his skin crawl.
 
 “————”
 
@@ -372,11 +372,11 @@ Dying time and time again topped the list, of course, yet the sheer density, fla
 
 Even stacked up against all of those horrific experiences, however, the indescribable revulsion of having his own body remodeled into another shape stood out in a league of its own.
 
-“So this is a fraction of what the victims of Lust have been going through…”
+“So this is what the victims of *Lust* have been going through…”
 
 Wrapping his arms around his own small, narrow shoulders and clenching his back teeth, the buzzing of wings echoed inside Subaru’s skull.
 
-It was the buzzing of the people who had fallen victim to the Authority of the Sin Archbishop of Lust back in the Watergate City—the memory of those innocent citizens whose bodies had been twisted into giant flies or stitched-together chimeras, waiting even now for someone to restore them.
+It was the buzzing of the people who had fallen victim to the Authority of the Sin Archbishop of Lust back in the Watergate City—the memory of those victims whose bodies had been turned into flies, waiting even now for salvation.
 
 If merely being turned back into his own childhood self felt this deeply wrong, then the horror suffered by people reshaped into entirely different creatures altogether easily surpassed Subaru’s shallow imagination.
 
@@ -388,9 +388,9 @@ Hitting the exact word inside Subaru’s head and making his breath catch was Ab
 
 Meeting the unsteady gaze Subaru turned upon him, Abel continued,
 
-“The epithet borne by that fellow Olbart is ‘the Wicked Elder’… True to that name, he wields the arts of the *shinobi* to carry out every manner of wicked deed and covert mission imaginable.”
+“The epithet borne by that fellow Olbart is the Wicked Elder… True to that name, he wields the arts of the *shinobi* to carry out every manner of wicked deed and covert mission imaginable.”
 
-“Covert missions, huh. Does his job description usually include crazy orders like turning his targets into little kids?”
+“Covert missions, huh. Does his job description usually include crazy orders like turning his targets into babies?”
 
 “What ruler would issue so absurd an order? —Though looking upon this pathetic spectacle before me, perhaps even turning someone into a babe in arms is not beyond his reach.”
 
@@ -408,37 +408,37 @@ And once that reality sank in, the single biggest question gnawing at Subaru’s
 
 “W-What’s your basis for thinking so?”
 
-“The sole reason one administers a poison that does not kill immediately is to use the antidote as leverage at the negotiating table.”
+“The sole reason one administers a poison that does not kill immediately is to negotiate with the victim.”
 
 Hearing the logic behind Abel’s deduction, Subaru gave a slow, quiet nod.
 
-Likening this phenomenon—which for convenience’s sake Subaru dubbed “infantilization”—to a slow-acting poison explained why Olbart had hit them with this instead of simply killing them at the window.
+He likened this phenomenon—which for convenience’s sake he dubbed *infantilization*—to administering poison, and considered why the other side had chosen not to kill them outright.
 
 And if this really was a bargaining chip meant to extort some concession out of their side—
 
-“Then does that mean the other party will make contact with us soon…?”
+“Then does that mean the other party will make contact with us…?”
 
-“I shall not repeat myself: nothing can be stated with certainty. However—”
+“I shall say it again: nothing can be stated with certainty. However—”
 
-Looking back at the tense Taritta, Abel cautioned her against banking on optimistic assumptions. And right as Abel opened his mouth to continue that thought—
+Looking back at the tense Taritta, Abel warned her that hoping for too much was poison. And right as Abel opened his mouth to continue that thought—
 
 —a polite knock sounded on the outer door of their suite.
 
-“——Kh.”
+“—Hk.”
 
 Coming right on the heels of that conversation, every pair of eyes in the room snapped toward the front door in instant tension.
 
-Subaru, too, tensed his small frame, wondering if this was a messenger sent by Olbart to open negotiations over their infantilization. However—
+Subaru, too, tensed his small frame, wondering if this was a messenger sent by Olbart to open negotiations over their *infantilization*. However—
 
 “—Pardon the early-morning intrusion. I have come as a messenger from Lady Yorna Mishigure.”
 
 The voice filtering through the wooden door was, for this specific split second, an anticlimactic announcement.
 
-Between relief and letdown, the tautness in the room slackened noticeably. At the same time, hearing that it was a messenger from Yorna made Subaru a beat slow to register that the official reply to yesterday’s letter had arrived.
+Between disappointment and anticlimax, the tautness in the room slackened noticeably. At the same time, hearing that it was a messenger from Yorna made Subaru a beat slow to register that the official reply to yesterday’s letter had arrived.
 
 And another beat slow to recognize who was standing on the other side of the door.
 
-“Hey, that voice is the deerkin girl from yesterday! Look, it’s Tanza-chan!”
+“Hey, that voice is the deerkin girl from yesterday! You know, Tanza-chan!”
 
 “Sounds like her, yeah. Got it. In that case, we should let her in… right, Abel?”
 
@@ -458,9 +458,9 @@ And in his current shrunken body, Subaru answering the door himself was the exac
 
 Giving a neat, formal bow as she stepped across the threshold was indeed the young deerkin girl, Tanza.
 
-Dressed in the exact same style of kimono as yesterday, the young girl took two steps into the sitting room, met the gazes of the people waiting inside, and paused in her tracks.
+Dressed in the exact same style of kimono as yesterday, the young girl stepped into the sitting room, met the gazes of the people waiting inside, and paused in her tracks.
 
-What the largely expressionless girl made of a room suddenly packed with children was impossible to read. Though it was worth noting that the person her gray eyes lingered on longest of all was the shady grown man sitting on the sofa in an *oni mask*.
+What the largely expressionless girl made of a room suddenly packed with children was impossible to read. Though it was worth noting that the person her eyes lingered on longest of all was the shady grown man sitting on the sofa in an *oni mask*.
 
 At any rate, sweeping her gaze once around the sitting room, the girl asked,
 
@@ -472,7 +472,7 @@ At any rate, sweeping her gaze once around the sitting room, the girl asked,
 
 Even as she replied, Tanza’s attention kept drifting noticeably toward Abel at the back of the room.
 
-Yesterday Subaru had thought of her as an almost creepily composed attendant for her age, yet seeing her unable to keep from staring at a guy in a weird mask was actually kind of cute.
+Yesterday Subaru had thought of her as almost too accomplished an attendant for her age, yet seeing her unable to keep from staring at a guy in a weird mask was actually kind of cute.
 
 Be that as it may, the message she had brought with her would decide the entire course of their mission from here on out.
 
@@ -480,15 +480,15 @@ With quiet tension hanging in the air, everyone waited for Tanza’s next words.
 
 And then—
 
-“Having read your missive, Lady Yorna will deliver her formal reply in person. Accordingly, she requests that your party present yourselves at the Crimson Lapis Castle today.”
+“Having read your missive, Lady Yorna will deliver her formal reply. Accordingly, she requests that your party present yourselves at the Crimson Lapis Castle.”
 
 “…So she really did read it.”
 
 At Tanza’s bowed announcement, an involuntary sigh of relief escaped Subaru’s chest.
 
-Rude as it might be to think so, even after everything they had gone through yesterday, part of Subaru had genuinely worried that Yorna might just toss the letter into the brazier unread on a whim.
+Rude as it might be to think so, even after everything they had gone through yesterday, part of Subaru had genuinely worried that Yorna might just tear up and throw away the letter on a whim.
 
-Dealing with her carried the exact same lack of predictability as dealing with a haughty stray cat—or with Priscilla. Until you actually saw the result with your own eyes, you could never be sure what hook would land.
+Dealing with her carried the exact same lack of predictability as dealing with a haughty cat—or with Priscilla. It left the impression that there was no sure way to win her over.
 
 “Can’t argue with you about my Princess being a handful to deal with, bro, buuut even she knows how to read the room when it counts… Wait, nah, can’t say I’m all that confident about that either.”
 
@@ -496,7 +496,7 @@ Reading Subaru’s inner comparison from his face, Al started to defend Priscill
 
 Regardless, knowing that one half of their two pressing crises was moving forward smoothly was a massive relief.
 
-Which meant the only giant headache left on their plate was their infantilization—
+Which meant the only giant headache left on their plate was their *infantilization*—
 
 “Lady Yorna asks that the master who penned the letter, together with the three envoys from yesterday, ascend to the keep together.”
 
@@ -506,7 +506,7 @@ Which meant the only giant headache left on their plate was their infantilizatio
 
 Hearing the strangled croak that slipped from Subaru’s throat, Tanza lowered the corners of her rounded brows and tilted her head.
 
-Desperate not to let her catch on to their predicament, Subaru plastered an ingratiating grin across his boyish face and waved both hands with a “Nothing, nothing at all!”, forcibly brushing off her curiosity.
+Desperate not to let her catch on to their agitation, Subaru plastered an ingratiating grin across his boyish face and shook his head with a “Nothing, nothing!”, forcibly brushing off her curiosity.
 
 Whether she bought the excuse or simply did not care enough to pry, Tanza straightened her tilted head,
 
@@ -532,7 +532,7 @@ Having delivered the summons for their audience with Yorna, Tanza bowed once mor
 
 Spoken in a flat, even voice, Tanza’s parting reminder carried an iron, unyielding weight.
 
-Leaving those words behind, the young messenger girl stepped out of the suite, and the door clicked shut behind her. Letting out a long, deep breath, Subaru slowly turned back to face the room.
+Leaving those words behind, the young messenger girl stepped out of the suite. After seeing her off and closing the door, Subaru let out a long, deep breath and turned back to face the room.
 
 And then—
 

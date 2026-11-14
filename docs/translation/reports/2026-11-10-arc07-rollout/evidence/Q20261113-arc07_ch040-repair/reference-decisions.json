@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch040",
+  "decided_utc": "2026-11-14T01:28:25.482955+00:00",
+  "decisions": [
+    {
+      "proposal_ids": [
+        "Q040-P001",
+        "Q040-VP001"
+      ],
+      "decision": "adopt_source_scoped_Wicked_Elder_and_repeated_wicked_root",
+      "candidate_already_matches": true
+    }
+  ],
+  "basis": "Repairer and independent complete-source reviewer agree; existing shared imperial epithet matches.",
+  "durable_reference": "glossary/arc_7.md",
+  "pending_proposals": 0,
+  "reviewed_sha256": "09fb85a50ce9b75453a41bef6f986b925bde4ea07a3b9cb66e8d0ffbf7093861",
+  "frozen_reference_packet_unchanged": true,
+  "candidate_changed_during_reconciliation": false
+}

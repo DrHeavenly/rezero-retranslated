@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "identity": "arc07_ch043",
+  "interrupted_utc": "2026-11-14T01:23:36.344736+00:00",
+  "agent": "/root/q043_repairer",
+  "reason": "User requested stopping after about two more chapters; only 040/041 will finish.",
+  "known_progress_from_worker_messages": "Worker reported full English-first read and full Japanese pass, local corrections in preparation. No completion report or complete candidate inferred.",
+  "preserved_file_sha256": {
+    "references.json": "f6c92cb60d13f4827f58f2f5c0a58f06e9c929d632ee0bfe500178b7fcc90394",
+    "repair-dispatch.json": "ce8c1e23f55cb83bee42db0fb8fdbf05d84b010ffad1e9f6f2e8c8dfecbc18d0",
+    "draft.md": "d159d4b41d9e985b17b592dfb824b044226622567e98913cfbb4a506076cb308",
+    "repair-task.txt": "b927645dcb2081cd3e367cc504e9ad50a9aea8f91a04e2f1970f7d80ec6e6dbb",
+    "references.md": "f31046d12a44692b53dd7267d1ebd809e68db3fbd03b56ae0fd4f82a194a8f44",
+    "run.json": "9faad4862663cd63d1cf3898e48058719ba2ea0f78dadf3052aaecce2e61ee17"
+  },
+  "resume_protocol": "Preserve partial artifacts. If no honest repairer completion exists, prepare a fresh run/worker from immutable baseline; do not treat partial prose as a completed repair."
+}

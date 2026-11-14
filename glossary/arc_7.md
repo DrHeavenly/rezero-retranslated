@@ -270,3 +270,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 - **虫籠族 → insect-cage folk** also applies to the identical people designation in ch. 38 (Q038-P001 / Q038-VP001). Preserve only the explanation supplied by that chapter.
 - **青龍刀 → broadsword** also applies to Al’s generic weapon type in ch. 38 (Q038-P002 / Q038-VP002), extending the settled ch. 102 scope. Keep ordinary roman lowercase, without turning it into a proper weapon name.
+
+## Quality rollout: ch 040 (settled 2026-11-13)
+
+- **悪辣翁 → the Wicked Elder** — Olbart’s explicit epithet in ch. 40 (Q040-P001 / Q040-VP001), matching the existing shared imperial-name record. Preserve the repeated **wicked** root with **悪辣** and **悪辣百般** at L385/L391; do not introduce the epithet where the assigned source withholds it. No external canonical English naming is claimed.
