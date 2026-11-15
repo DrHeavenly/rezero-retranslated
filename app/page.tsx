@@ -4,16 +4,10 @@ import Genko from "@/components/Genko";
 import { ContinueLink } from "@/components/ReadingProgress";
 import { formatAbout } from "@/lib/readingStats";
 
-const NUMBER_WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-const say = (n: number) => NUMBER_WORDS[n] ?? String(n);
-
 export default function LibraryPage() {
   const arcs = getArcs();
   const open = arcs.filter((arc) => arc.chapterCount > 0);
   const sealed = arcs.filter((arc) => arc.chapterCount === 0);
-  const done = open.filter((arc) => arc.complete);
-  const chapters = open.reduce((total, arc) => total + arc.chapterCount, 0);
-  const words = open.reduce((total, arc) => total + arc.entries.reduce((sum, e) => sum + e.wordCount, 0), 0);
   const first = open[0]?.entries[0];
 
   return (
@@ -32,46 +26,50 @@ export default function LibraryPage() {
       </section>
 
       <div className="shell">
-        <p className="so-far">
-          {done.length === open.length && open.length > 0
-            ? <>{open.map((a) => `Arc ${a.arc}`).join(" and ")} {open.length === 1 ? "is" : "are"} complete: <strong>{chapters} chapters</strong>, {formatAbout(words)} of reading.</>
-            : <>So far: <strong>{chapters} {chapters === 1 ? "chapter" : "chapters"}</strong> of {open.map((a) => `Arc ${a.arc}`).join(" and ")}, {formatAbout(words)} of reading.</>}
-          {sealed.length > 0 && ` Arcs ${sealed[0].arc} to ${sealed[sealed.length - 1].arc} come after.`}
-        </p>
+        <p className="library-news">Arc 7 is finished, Arc 8 is in progress.</p>
       </div>
 
       <section className="shell arcs" aria-labelledby="arcs-title">
         <h2 id="arcs-title">The arcs</h2>
 
-        {open.map((arc) => {
-          const arcWords = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
-          return (
-            <Link key={arc.arc} href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className="arc-block" data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
-              {arc.nameJa && <Genko text={arc.nameJa} rows={Math.min(6, Array.from(arc.nameJa).length)} cell={32} />}
-              <div className="arc-head">
-                <h3 id={`arc-${arc.arc}-title`}>
-                  <span className="arc-num">Arc {arc.arc}</span>
-                  {arc.name ?? arc.title}
-                </h3>
-                <p id={`arc-${arc.arc}-meta`}>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</p>
-              </div>
-            </Link>
-          );
-        })}
+        <ul className="arc-grid">
+          {open.map((arc) => {
+            const arcWords = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
+            return (
+              <li key={arc.arc} data-arc={arc.arc}>
+                <Link href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className="arc-card" aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
+                  <div className="arc-card-kicker">
+                    <span className="arc-num">Arc {arc.arc}</span>
+                    <span className="arc-status">{arc.complete ? "Complete" : "In progress"}</span>
+                  </div>
+                  <h3 id={`arc-${arc.arc}-title`}>{arc.name ?? arc.title}</h3>
+                  {arc.nameJa && <p className="arc-original" lang="ja">{arc.nameJa}</p>}
+                  <div className="arc-card-bottom">
+                    <p id={`arc-${arc.arc}-meta`}>{arc.chapterCount} {arc.chapterCount === 1 ? "chapter" : "chapters"} · {formatAbout(arcWords)}</p>
+                    <span className="arc-card-arrow" aria-hidden="true">→</span>
+                  </div>
+                </Link>
+              </li>
+            );
+          })}
+        </ul>
 
         {sealed.length > 0 && (
-          <ul className="sealed" aria-label="Arcs not translated yet">
-            {sealed.map((arc) => (
-              <li key={arc.arc} className="sealed-arc" data-arc={arc.arc}>
-                {arc.nameJa && <Genko text={arc.nameJa} rows={6} cell={30} />}
-                <div>
-                  <p className="arc-num">Arc {arc.arc}</p>
-                  <h3><Link href={`/arc/${arc.arcSlug}`}>{arc.name ?? arc.title}</Link></h3>
-                  <p>Not translated yet.</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <div className="upcoming-arcs">
+            <h3>Still to come</h3>
+            <ul className="sealed" aria-label="Arcs not translated yet">
+              {sealed.map((arc) => (
+                <li key={arc.arc} className="sealed-arc" data-arc={arc.arc}>
+                  <Link href={`/arc/${arc.arcSlug}`}>
+                    <span className="arc-num">Arc {arc.arc}</span>
+                    <h4>{arc.name ?? arc.title}</h4>
+                    {arc.nameJa && <p className="arc-original" lang="ja">{arc.nameJa}</p>}
+                    <p className="arc-status">Not translated yet.</p>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         )}
       </section>
     </main>
