@@ -1,0 +1,221 @@
+{
+  "chapter": "Arc 8 Chapter 69",
+  "source_characters": 7374,
+  "judge_models": {
+    "slot-1": "GPT 6.1 Sol high",
+    "slot-2": "Opus 5.5 medium",
+    "slot-3": "Fable 5.2 medium"
+  },
+  "weights": {
+    "fidelity": 0.6,
+    "english": 0.2,
+    "voice": 0.1,
+    "completeness": 0.1
+  },
+  "rows": [
+    {
+      "label": "C",
+      "model": "sol-high",
+      "mean_score": 8.83,
+      "mean_rank": 2.6666666666666665,
+      "judges": {
+        "slot-1": {
+          "rank": 1,
+          "fidelity": 9.4,
+          "english": 9.0,
+          "voice": 8.7,
+          "completeness": 10.0,
+          "overall": 9.31,
+          "summary": "Best combination of fidelity and natural English; handles subject resolution, emotional refusal, metaphor, and ending very well. Minor compression of repetition and some flattening of Balleroy’s register."
+        },
+        "slot-2": {
+          "rank": 4,
+          "fidelity": 8.4,
+          "english": 8.9,
+          "voice": 8.2,
+          "completeness": 9.8,
+          "overall": 8.62,
+          "summary": "Most polished English, with many precise choices ('reunion as undead and living', 'metia'). Drops 良人 ('husband'); renders the final 許す as 'allow', which cuts the forgive motif shared with the title and Moguro; 悔しかった softened to 'hurt'; one line of dialogue reordered."
+        },
+        "slot-3": {
+          "rank": 3,
+          "fidelity": 8.5,
+          "english": 8.9,
+          "voice": 7.3,
+          "completeness": 9.5,
+          "overall": 8.56,
+          "summary": "Best English prose and no major error. Losses: 良人→想い人 self-correction flattened ('beloved—the man she loved'), 大将たち reduced to 'the Boss', 振り回す echo dropped, final 許す rendered 'allow' (defensible, loses title link), Balleroy's distinctive register neutralised, one narration/dialogue pair reordered in the Moguro exchange."
+        }
+      },
+      "aggregate_rank": 1
+    },
+    {
+      "label": "D",
+      "model": "gemini-hydrogen-high",
+      "mean_score": 8.81,
+      "mean_rank": 2.3333333333333335,
+      "judges": {
+        "slot-1": {
+          "rank": 3,
+          "fidelity": 9.1,
+          "english": 8.7,
+          "voice": 8.4,
+          "completeness": 10.0,
+          "overall": 9.04,
+          "summary": "Strong and fluent throughout, with a few small additions, a changed wing-contact location, and a loosened eternal-wound metaphor. Loses the weighted-score tie with A on fidelity."
+        },
+        "slot-2": {
+          "rank": 3,
+          "fidelity": 8.5,
+          "english": 8.7,
+          "voice": 8.4,
+          "completeness": 10.0,
+          "overall": 8.68,
+          "summary": "Fluent and vivid, with correct 'metia'; 'Dragon' as a name is a defensible self-reference. Small embellishments ('slapped its flanks by the wings', 'strong bastard', 'supposed to know', 'fully upright'); 'reunited as undead' implies both were undead."
+        },
+        "slot-3": {
+          "rank": 1,
+          "fidelity": 8.6,
+          "english": 8.6,
+          "voice": 8.3,
+          "completeness": 10.0,
+          "overall": 8.71,
+          "summary": "No verified semantic error of consequence; polished prose; distinct voices (Moguro's clipped syntax kept, 'Dragon' self-name for Madelyn, it→her shift in final scene). Precise details such as 拵え→'mountings'. Faults are a pattern of small intensifying additions ('most precious', 'forever', 'without anchor', 'woven', 'flanks'), '—Tch.' for a wordless grunt, and an ambiguous 'reunited as undead'."
+        }
+      },
+      "aggregate_rank": 2
+    },
+    {
+      "label": "E",
+      "model": "gemini-argon-high",
+      "mean_score": 8.803333333333333,
+      "mean_rank": 2.3333333333333335,
+      "judges": {
+        "slot-1": {
+          "rank": 4,
+          "fidelity": 9.0,
+          "english": 8.6,
+          "voice": 8.6,
+          "completeness": 10.0,
+          "overall": 8.98,
+          "summary": "Accurate, expressive confession and forgiveness motif; locally reframes propagation technique as greater force and overstates ignition as burning to ash. Some conspicuous phrasing and awkward syntax."
+        },
+        "slot-2": {
+          "rank": 1,
+          "fidelity": 8.8,
+          "english": 8.6,
+          "voice": 8.7,
+          "completeness": 10.0,
+          "overall": 8.87,
+          "summary": "Accurate across all scenes with natural, emotionally pitched English; best handling of the title and motif ('I... shall forgive you'); keeps 良人 ('husband—her beloved'). Minor issues: 考えすぎ reframed as 'giving him too much credit', some over-literal phrasing ('barbarian blade', 'upon whom he had become an eternal scar'), 'Meteor' for ミーティア."
+        },
+        "slot-3": {
+          "rank": 2,
+          "fidelity": 8.5,
+          "english": 8.3,
+          "voice": 8.0,
+          "completeness": 10.0,
+          "overall": 8.56,
+          "summary": "Accurate and fluent; keeps the 許す echo across Madelyn's speech, the title and the final scene, the 良人 self-correction, the 振り回す echo, and distinguishes 龍/竜 by capitalisation. Defects: させてくれた→'made this dragon do that' (benefactive lost), additive 'corpse soldier' for 屍人, Moguro's clipped speech smoothed with ellipses, small intensifications ('caved in', 'burned to ash'), its/she mix in the final scene."
+        }
+      },
+      "aggregate_rank": 3
+    },
+    {
+      "label": "A",
+      "model": "opus-medium",
+      "mean_score": 8.713333333333333,
+      "mean_rank": 2.6666666666666665,
+      "judges": {
+        "slot-1": {
+          "rank": 2,
+          "fidelity": 9.3,
+          "english": 8.0,
+          "voice": 8.6,
+          "completeness": 10.0,
+          "overall": 9.04,
+          "summary": "Very faithful emotional repetitions, subject resolution, and imagery; a wing-action agent change and literal English. Wins the weighted-score tie with D on fidelity."
+        },
+        "slot-2": {
+          "rank": 2,
+          "fidelity": 8.9,
+          "english": 7.6,
+          "voice": 8.6,
+          "completeness": 10.0,
+          "overall": 8.72,
+          "summary": "Most literal and complete; keeps the 勝手→'selfishly' chain, 良人, and Moguro's syntax. Romanized 'ccha' particle and Japanese-style punctuation hurt the English; minor agent error 翼を叩いた→'its wings beat'; some stilted lines."
+        },
+        "slot-3": {
+          "rank": 4,
+          "fidelity": 8.9,
+          "english": 6.6,
+          "voice": 7.2,
+          "completeness": 10.0,
+          "overall": 8.38,
+          "summary": "Most literal and clause-for-clause most accurate (良人→'husband — the one she loved', させてくれた→'let', 屍人として再会 handled correctly, 振り回す and 勝手 echoes kept). One uncertain reading (翼を叩いた→'its wings beat'). Held back by stiff calqued English: 'ccha' appended to every Madelyn line, 'Bal-bro', 'That was—,', 'do selfishly on his own'."
+        }
+      },
+      "aggregate_rank": 4
+    },
+    {
+      "label": "B",
+      "model": "haiku-xhigh",
+      "mean_score": 7.47,
+      "mean_rank": 5.0,
+      "judges": {
+        "slot-1": {
+          "rank": 5,
+          "fidelity": 8.0,
+          "english": 7.3,
+          "voice": 7.4,
+          "completeness": 10.0,
+          "overall": 8.0,
+          "summary": "Complete and often accurate, but reverses the subject of the enduring emotional legacy, pluralizes the undead reunion incorrectly, shifts the sword action, and has recurring awkward English."
+        },
+        "slot-2": {
+          "rank": 5,
+          "fidelity": 7.4,
+          "english": 7.3,
+          "voice": 7.2,
+          "completeness": 9.6,
+          "overall": 7.58,
+          "summary": "Complete but has verified errors: it reverses who left something behind ('she has left behind'), gives Chisha the wrong gender ('she'), says they 'reunited as corpses', and turns セリーナ into 'Selene'. Narration repeatedly drifts into the present tense; it drops 良人 and flattens Garfiel's voice."
+        },
+        "slot-3": {
+          "rank": 5,
+          "fidelity": 6.8,
+          "english": 6.0,
+          "voice": 6.0,
+          "completeness": 9.5,
+          "overall": 6.83,
+          "summary": "Complete but with several verified errors: subject reversal in それぐらいのものを残したのだと ('she has left behind'), 手にした→'about to grasp', 違う→'different', 'reunited as corpses', セリーナ→'Selene', benefactive loss in させてくれた. Narration tense switches between past and present; Garfiel's and partly Moguro's voices flattened; one paragraph merged."
+        }
+      },
+      "aggregate_rank": 5
+    }
+  ],
+  "judge_rankings": {
+    "slot-1": [
+      "C",
+      "A",
+      "D",
+      "E",
+      "B"
+    ],
+    "slot-2": [
+      "E",
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "slot-3": [
+      "D",
+      "E",
+      "C",
+      "A",
+      "B"
+    ]
+  },
+  "validation": "All score ranges, ranks, arithmetic, frozen hashes and byte-identical packet copies passed."
+}

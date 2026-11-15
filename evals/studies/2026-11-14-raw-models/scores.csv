@@ -1,0 +1,6 @@
+aggregate_rank,model,blind_label,Sol_score,Sol_rank,Opus_score,Opus_rank,Fable_score,Fable_rank,mean_score,mean_rank
+1,sol-high,C,9.31,1,8.62,4,8.56,3,8.83,2.666667
+2,gemini-hydrogen-high,D,9.04,3,8.68,3,8.71,1,8.81,2.333333
+3,gemini-argon-high,E,8.98,4,8.87,1,8.56,2,8.803333,2.333333
+4,opus-medium,A,9.04,2,8.72,2,8.38,4,8.713333,2.666667
+5,haiku-xhigh,B,8.0,5,7.58,5,6.83,5,7.47,5.0

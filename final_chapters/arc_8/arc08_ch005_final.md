@@ -1,815 +1,815 @@
-# Chapter 5 — “Forgiveness”
+# Chapter 5 — Forgiveness
 
-“—Those guys haven’t been zombies for very long. There are even ones mixed in who were alive just a few hours ago. That everybody who died in this battle is rising from end to end… well, maybe we can’t say that for sure yet.”
+“—They haven’t been zombies for long. There are even guys mixed in who were alive just a few hours ago. Everyone who dies in this battle is rising back up one after another… though I suppose we can’t say that for certain yet.”
 
-“Still, I get what you mean about them being freshly turned zombies. Feels like none of ’em really know what their own weak points are. We aren’t the only ones who don’t know the ins and outs of zombies…”
+“Still, the part about them being freshly turned makes sense. None of them seem to know what their own weaknesses are. We’re not the only ones in the dark about how zombies work…”
 
-“They don’t know themselves either. Still, if they’ve got heads that can talk, they’ve probably got heads that can think too. The more time we give ’em, the more they’ll fill in those blanks, and any weak points they might have now will disappear.”
+“They’re in the same boat. Even so, if they’ve got heads that can talk, they’ve probably got heads that can think, too. The more time we give them, the more they’ll fill in those blanks, and whatever weaknesses they might have will disappear.”
 
-“Which is why we’ve gotta strike before our opponent figures it all out and—ah.”
+“Which is exactly why we have to strike before they’re at full strength—ah.”
 
-“What is it? What’d you notice?”
+“What is it? What did you notice?”
 
-“————”
+“――――”
 
-“Don’t hold out on me, spill it.”
+“Don’t drag it out. Speak.”
 
-“I’m not holding out on you. It’s just… the zombies don’t really understand their own bodies yet, right? If so, what if we went ahead and taught him instead—”
+“I’m not dragging it out. It’s just—zombies don’t really understand their own bodies either, right? In that case, what if we went ahead and taught them—”
 
 ***
 
-Keeping Louis clinging to his back, he hugged Beatrice tight against his chest.
+With Louis clinging to his back, Subaru held Beatrice tightly against his chest.
 
-It was the exact same basic posture as when they had been riding on the windhorse’s back, except the situation they were placed in was pushed to the absolute limit, leaving him zero room to fuss over the girls.
+It was the same basic posture as when he had ridden on the back of a windhorse, except the situation they were in was fairly extreme, leaving him no room to fuss over the girls.
 
-The scenery around them switched over in an instant, and immediately afterward, Subaru and the others materialized in midair beside a house being pulverized by a ferocious blow, claiming the enemy zombie’s back.
+The scenery around them shifted in an instant, and immediately afterward, Subaru and the girls materialized in midair beside a house being pulverized by a ferocious blow—right behind the enemy zombie.
 
-A wave attack of Tanza hurling houses and Idra hurling rubble—it was a tactic that sounded downright absurd on paper, yet it wasn’t just on paper that it was absurd; the visual was every bit as ridiculous.
+A wave assault of Tanza hurling houses and Idra hurling rubble—it was a tactic that sounded absurd enough on paper, yet the visual reality of it was every bit as ridiculous.
 
-Not just the question of why the little kid rather than the grown adult was throwing the bigger projectiles, either. In the first place, a tactic of throwing houses was absurd in and of itself.
+It wasn’t even a question of why a child was throwing the bigger projectiles instead of an adult. Throwing houses as a battle tactic was inherently absurd to begin with.
 
 Even so—
 
-“For one blessed with Lady Yorna’s favor, a feat of this degree is nothing.”
+“As one who has received Lady Yorna’s favor, something of this sort is nothing at all.”
 
-When she took the job on that dependably, the visual impact could be shelved for the moment.
+When she took on the job with such dependable poise, the sheer visual shock of it had to be shelved for the moment.
 
-In fact, while the mysterious reinforcement applied across the entire Pleiades Battalion included Idra as well, compared to Tanza stacking Yorna’s blessing on top of it, he came up short. It was a matter of putting the right person in the right job.
+In fact, the mysterious enhancement boosting the entire Pleiades Battalion applied to Idra as well, but he stood no chance against Tanza, whose strength had Yorna’s blessing layered on top of it. It was simply a matter of putting the right person in the right role.
 
-From that standpoint, a wave attack of large and small thrown projectiles—using that to draw the opponent’s attention, making him focus on Todd once, and then launching Subaru’s surprise teleportation attack.
+From that standpoint, they had launched a staggered barrage of large and small projectiles—drawing the enemy’s attention with that, getting him to focus on Todd for a beat, and then executing Subaru’s group’s surprise teleportation.
 
-“————”
+“――――”
 
-Twisting its body in midair, the zombie—an enemy defined by the single eye in the center of its face—had the sclera of its large central eye dyed pitch-black, its golden pupil blazing bright.
+Twisting his body in midair, the zombie—an enemy distinguished by the single eye set in the center of his face—had the sclera of that large eye turned pitch-black, his golden pupil blazing with fierce light.
 
-Carved into its mouth was a terribly cruel, blood-scented sneer that sent a shiver down his spine.
+Carved across his mouth was a horribly cruel, blood-scented grin of malice that sent a shiver down Subaru’s spine.
 
-Had he originally been the type of person to wear a bloodthirsty sneer in the middle of battle? Or had becoming a zombie changed him from how he had been in life? There was no telling which.
+Whether he had always been the type to grin viciously in the middle of combat, or whether becoming a zombie had twisted him from how he was in life, there was no way to know.
 
 Only—
 
 “El—”
 
-Swiftly, Subaru and Beatrice simultaneously raised their hands and pointed them straight at the enemy before them.
+Swiftly, Subaru and Beatrice raised their hands in unison, aiming straight at the enemy before them.
 
-If the opponent threw pride to the wind here and moved with everything he had to dodge Subaru’s attack, the plan they had drawn up would end in failure.
+If their opponent threw pride to the wind right here and dodged their attack with everything he had, then the plan they had laid out would fail.
 
-In all likelihood, even if they gave it everything they had, they would be no match for this enemy.
+Even giving it everything they had, they probably wouldn’t come close to matching this foe.
 
-Yet Subaru—no, Subaru and his group—had calculated that it would not play out that way.
+Yet that wouldn’t happen—so Subaru, no, Subaru and the others had calculated.
 
-“—Hk.”
+“—Tch!”
 
-Sure enough, turning around with astonishing agility, the zombie caught Subaru and the others in its large single eye and, rather than taking evasive action, readied the battleaxe gripped in its hand to swing.
+Sure enough, spinning around with astonishing agility, the zombie locked his huge single eye onto Subaru and the girls—and instead of evading, readied the battleaxe in his grip to swing.
 
-A tactic of taking Subaru’s attack head-on and finishing them off with a counterattack—the traditional martial strategy of letting one’s flesh be cut to sever the opponent’s bone, except the desperation behind it was different.
+Taking their attack head-on in order to cut them down with a counterblow—it was the classic tactic of letting the enemy slice your flesh so you could sever their bone, yet the desperation behind it was entirely different.
 
-A zombie’s body regenerated wounds it suffered in almost no time at all.
+A zombie’s body regenerated whatever wounds it took in next to no time.
 
-And for that very reason, the enemy figured he could eat Subaru’s attack at zero risk and chain it straight into his own counterattack.
+That was why their enemy figured he could soak up Subaru and Beatrice’s attack at zero risk and chain straight into his own counterstrike.
 
-Without realizing—
+Never realizing—
 
 “Minya—!!”
 
-—Without realizing that that was the exact path to defeat Subaru and the others had carved out for him.
+—that this very choice was the path to defeat Subaru and his allies had carved out for him.
 
-With his battleaxe wound back for a counterattack, the enemy took the violet arrows loosed from Subaru’s and Beatrice’s raised hands squarely head-on.
+Still poised with his battleaxe raised for a counterattack, the enemy took the violet arrows loosed from Subaru and Beatrice’s outstretched hands square on.
 
-Three vividly gleaming violet-indigo crystal arrows plunged deep into the Cyclops warrior’s left side.
+Three brilliantly gleaming arrows of dark-violet crystal drove deep into the left side of the One-Eyed warrior’s body.
 
-“Splendid tactics, however—”
+“A fine tactic, however—”
 
-Paying the embedded violet arrows no heed, the enemy bared his teeth and roared at his prey, Subaru and the others.
+Paying no heed whatsoever to the violet arrows jutting from his flesh, the enemy bared his teeth and roared at Subaru and the girls as his prey.
 
-Strangely enough, while a zombie’s body maintained a certain degree of toughness, when shattered it broke apart with the brittle fracture of cracking porcelain.
+Strangely enough, while a zombie’s body retained a fair degree of durability, whenever it was shattered, it broke with the brittle snap of smashing pottery.
 
-That broken flesh would repair itself like a video playing in reverse, allowing the zombie to press its attack as if nothing had happened—
+Then that broken flesh would mend itself like a video played in reverse, and the zombie would carry on attacking as though nothing had happened—
 
-“Wha…?”
+“Wh-what…?”
 
-—He could not.
+—He couldn’t.
 
-Rather than shattering the zombie’s flesh from the point of impact, the violet-indigo arrows embedded in his body transformed his flesh itself into violet-indigo crystal identical to the arrows. Cracks spiderwebbed across the crystallized section, and this time the zombie’s body shattered for good—and that section did not regenerate.
+Rather than shattering the zombie’s flesh from the point of impact, the dark-violet arrows embedded in him transmuted the flesh itself into that same dark-violet crystal. Cracks then spread across the crystallized area, and when the zombie’s body shattered this time, the lost section did not regenerate.
 
-Yin magic’s special effectiveness against zombies—that was the enemy weakness they had confirmed during their fighting retreat thus far.
+Yin magic’s super-effective edge against zombies—that was the enemy weakness they had confirmed during their fighting retreat up to this point.
 
-—While they had hardly had an abundance of chances or time to test things at length, several shared traits had been identified among the zombies.
+—They hadn’t had an abundance of time or opportunities to test things thoroughly, yet several shared traits had been observed among the zombies.
 
-For instance, a fatal wound for a zombie lay closer to the heart than the head.
+For instance, a zombie’s vital spot lay closer to the heart than the head.
 
-Then again, since getting their chest pierced through did not kill them, “fatal wound” might not be the right phrase. Even so, it was a fact that among zombies who regenerated physical wounds with abnormal recuperative power, wounds closer to the heart regenerated more slowly.
+Granted, since piercing their chest didn’t actually kill them, calling it a “fatal wound” might not have been accurate. Even so, it was a fact that while zombies regenerated bodily injuries at an abnormal rate, the closer a wound was to the heart, the slower it healed.
 
-Since no blood flowed even when they lost an arm or a leg, the heart was presumably no longer fulfilling the role of pumping blood through the body, yet it seemed it had not lost its function as a vital spot of the human frame.
+Not a drop of blood flowed even when they lost an arm or a leg, so the heart presumably wasn’t pumping blood through their bodies anymore, yet it still seemed to retain its role as a human body’s critical core.
 
-Amid the gradual revelation of such zombie traits that still fell short of putting them down for good, what had been confirmed as genuinely capable of finishing zombies off completely was Beatrice’s Yin magic.
+Amid uncovering those non-lethal quirks of zombie physiology, the one thing proven to reliably finish a zombie off for good was Beatrice’s Yin magic.
 
-According to Beatrice’s explanation, the Yin spell “Minya” carried an instant-death-like effect that froze the target’s own time, which apparently acted as a direct counter to zombies whose fighting style was premised on regeneration.
+According to Beatrice’s explanation, the Yin spell Minya carried an instant-death-like effect that froze its target’s time, which made it uniquely lethal against creatures whose survival depended on regeneration.
 
-Going by what Todd said, burning a zombie’s body all the way to ash halted the enemy’s regeneration just like hitting them with Minya, yet wishing for firepower they didn’t have on hand wouldn’t do any good.
+According to Todd, burning a zombie’s body completely to ash could halt its regeneration just like landing Minya would, though there was no point wishing for tools they didn’t have.
 
-“This is the strongest way to play the cards we’ve got in our hand!”
+“This is the strongest way to play the hand we’ve got!”
 
-Regardless of how strong or weak an enemy zombie was, if they landed Beatrice’s Minya, they could bring it down.
+No matter how strong or weak an enemy zombie might be, landing Beatrice’s Minya would take it down.
 
-And the result of working out a way to make sure it landed was deliberately teaching an enemy who still wielded the strength he had possessed in life the merits of having become a zombie.
+So when they thought through how to land that hit, the answer they reached was to deliberately make an enemy who still wielded all his living skill appreciate the perks of having become a zombie.
 
-“Once someone realizes that getting hit does not hurt them and any wound heals right away, anyone would start counting on that power, I suppose.”
+“Once you realize you will not be hurt when attacked, and that even if you are struck down you will heal right away, anyone would start relying on that power, I suppose.”
 
-“Before you turned into a zombie, I bet you would’ve dodged that without breaking a sweat.”
+“Before you became a zombie, you probably would’ve dodged that effortlessly.”
 
 “Ah-uh!”
 
-Rather than a declaration of victory from Subaru, Beatrice, and Louis, those words were a mix of both admiration and pity toward their enemy.
+It was a declaration of victory from Subaru, Beatrice, and Louis—or rather, equal parts praise and pity for their adversary.
 
-Resurrected as a zombie, this warrior had unmistakably been a formidable powerhouse in life. Even after becoming a zombie, his combat prowess had not dimmed, yet a distortion had crept into the mindset with which he approached battle.
+This warrior raised as a zombie had undoubtedly been a formidable fighter in life. Becoming a zombie hadn’t dimmed his martial prowess in the slightest, yet it had warped the mindset he brought into battle.
 
-Had he not harbored the arrogance of thinking that taking an attack meant nothing:
+If only he hadn’t harbored the arrogance that taking a hit meant nothing to him—
 
-“There’s no way you ever would’ve eaten this shot head-on.”
+“There’s no way you ever would’ve taken that shot head-on.”
 
-“————”
+“――――”
 
-Spinning through the air from the impact of the magic he had taken, the zombie’s eye opened wide.
+Spinning through the air from the force of the spell he had taken, the zombie’s eye went wide.
 
-At the complex whirl of emotion mixing astonishment across that iris with the dawning comprehension of his own defeat, Subaru bit his lower lip and cursed the unreasonable fate that had befallen this warrior.
+Seeing the complex swirl of shock and dawning comprehension of his own defeat flicker across that pupil, Subaru bit his lower lip and cursed the senseless fate that had befallen this warrior.
 
-Even if someone cursed him right back, asking what nerve he had feeling sorry for an opponent whose left half he had crystallized to make him taste a second death—
+Even if the man were to curse him—asking what gall he had, freezing the left half of his body in crystal and forcing a second death upon him—
 
 “—Schwartz-sama!”
 
-It happened a split second after that flash of sentimentality crossed his chest.
+It was the very instant after that flash of sentiment crossed his chest.
 
-Called by name in a desperate voice by Tanza, Subaru snapped back to reality and noticed it: as the enemy zombie spun in midair, turned his back, and faced them once again, the color in his eye had changed.
+Called by Tanza in a strained, urgent voice, Subaru snapped back to reality and noticed it: as the enemy zombie spun in midair, turned his back, and faced them once more, the light in his eye had changed.
 
-Not that the golden eye peculiar to the dead had changed color itself.
+Not that the golden hue peculiar to the dead had shifted.
 
-Rather, the astonishment and comprehension floating within it had faded, painted over by fierce hostility.
+Rather, the shock and realization that had lingered there had faded, painted over by fierce hostility.
 
-For a moment, the enemy had nearly accepted his own defeat alongside the shock.
+An enemy who, for a moment, had been on the verge of accepting his defeat in shock.
 
-Yet the look in his eye had changed. —In all likelihood, triggered by Subaru’s final words.
+Now the look in his eye had transformed—no doubt sparked by Subaru’s final words.
 
 “Not yet—”
 
 “—I am not dead yet!”
 
-Before Subaru as he caught his breath at that glare, the enemy—crystallization spreading across the left side of his body—kicked something floating in midair.
+Before Subaru, who caught his breath at that fierce glare, the enemy—crystallization still spreading down his left side—kicked off something in midair.
 
-It was a chunk of debris from the pulverized house-cannonball. Though just a fragment, it was the size of a human head, and from the impact of kicking it flying, the zombie’s left arm shattered from the shoulder down and blew apart.
+It was a fragment of the shattered house-cannonball. Calling it a “fragment” was generous—it was the size of a human head—and the recoil of kicking it shattered the zombie’s left arm clean off at the shoulder.
 
 In exchange, the kicked chunk of debris hurtled straight toward Subaru’s face—
 
 “Uah-uh!”
 
-A hair’s breadth before impact, Subaru saw a flash of his own skull being split open by the debris.
+A fraction of a second before impact, Subaru saw a phantom vision of his own skull splitting open against the stone.
 
-What would likely have been a lethal blow, however, never reached Subaru. Because a shadow wedging itself in front of him before it could hit—Louis—took the blow in his stead.
+That blow—one that might well have killed him—never reached Subaru. A small figure had thrown herself into its path before it could strike him: Louis had taken the hit in his place.
 
-“Louis—hk!”
+“Louis—!”
 
-Clinging to his back, Louis forcibly shoved Subaru’s body down, pushing him out of the trajectory of the flying debris and putting herself directly into the line of fire instead.
+Clinging to his back, Louis had forcibly shoved Subaru’s body down, knocking him clear of the debris’s trajectory while putting herself squarely in the line of fire.
 
-As a result, Louis took the chunk of debris completely unguarded, torn loose from Subaru’s body and sent flying.
+As a result, Louis took the chunk of rubble defenselessly, torn off Subaru’s back and sent flying.
 
-“Subaru! Do not take your eyes off him, in fact!”
+“Subaru! Do not look away, in fact!”
 
-As Louis was blown away and Subaru’s awareness started to fly after her, Beatrice called out to him. Still resting her weight against Subaru, she stretched out her hand and launched a follow-up shot at the enemy.
+As Louis was blown away and Subaru’s focus nearly snapped toward her, Beatrice shouted his name. Still trusting her weight to Subaru’s arms, she stretched out a hand to launch a follow-up attack at the enemy.
 
-However, their opponent was no easy mark who would eat a lethal attack twice.
+Yet their opponent was no easy mark who would take a lethal blow twice.
 
-“—Hk.”
+“—Tch!”
 
-Scattering fragments of his arm through the air, the enemy cleanly read the trajectory of Beatrice’s follow-up Minya and used the small remaining stub of his left shoulder to take the hit.
+Scattering crystal shards of his arm through the air, the enemy deftly read Beatrice’s follow-up Minya and caught it on the small remnant of his left shoulder.
 
-By absorbing the damage with a section that was already crystallized, he kept the spread of the cracking to an absolute minimum.
+By absorbing the impact with a section already turned to crystal, he kept the spread of fractures to an absolute minimum.
 
-It was unmistakably the technique of a master warrior—
+It was nothing less than the technique of a master warrior—
 
-“Uwah!”
+“Uah!”
 
-The instant his eyes widened at that display of skill, an outstretched arm seized Subaru by the scruff of his collar.
+The instant Subaru’s eyes widened at that skill, an outstretched arm seized him by the front of his shirt.
 
-Having let go of the battleaxe he held—no, having lost the strength to swing his battleaxe, it was the manifestation of the enemy’s sheer tenacity to keep Subaru from escaping.
+It was the manifestation of the enemy’s sheer tenacity—having let go of his battleaxe, or rather having lost the strength to swing it, determined not to let Subaru escape.
 
-“Ooooooh!!”
+“Oooooh!!”
 
 “Gah!”
 
-Yanked in by brute arm strength, Subaru’s body cradling Beatrice was slammed forcibly into the ground. Choking on the pain of his back hitting the hard street surface, Subaru saw the enemy’s fierce visage looming right over him and instantly tried to point his hand at him.
+Yanked forward by brute strength, Subaru—still cradling Beatrice—was slammed down onto the ground. Choking on the pain of his back hitting the hard street, he saw the enemy’s fierce visage looming right over him and instinctively tried to raise his hand.
 
-Yet as his gaze collided with the opponent’s death-defying expression, his movement froze.
+Yet the moment his gaze collided with the man’s do-or-die expression, Subaru froze.
 
-—Before a figure brimming with such overwhelming spirit and fighting will that it was impossible to believe his body was already dead.
+—Before a figure brimming with such fighting spirit and willpower that it seemed impossible his body was already dead.
 
-“—Hk.”
+“—Ngh!”
 
 “Subaru!”
 
 “Schwartz-sama!!”
 
-As his throat was squeezed tight, desperate voices struck the gasping Subaru’s eardrums.
+Frantic voices hammered against Subaru’s eardrums as he wheezed with his throat crushed in a vicelike grip.
 
-Hearing those frantic voices and the fatal creaking of the bones in his neck, Subaru’s arm still would not rise. Not because his strength had been stolen, but because his heart failed to muster the will.
+Even as he heard those desperate cries and the ominous creak of the bones in his neck, Subaru’s arm refused to rise. His strength hadn’t been sapped—his heart simply couldn’t steel itself.
 
-Even knowing full well that if he did not do it, he would be done in.
+Even knowing that if he didn’t strike, he would be struck down.
 
-Even knowing full well that if he did not kill, he would be killed.
+Even knowing that if he didn’t kill, he would be killed.
 
 “Minya!”
 
-In place of the immobilized Subaru, Beatrice shifted in his arms and fired magic straight into the enemy.
+In place of the frozen Subaru, Beatrice twisted in his grasp and fired her spell straight into the enemy.
 
-Looming over Subaru meant looming over Beatrice in his arms at the exact same time. Naturally, the spell struck home from point-blank range.
+Looming over Subaru meant looming directly over Beatrice in his arms as well. Naturally, the spell struck at point-blank range.
 
-Yet the enemy endured it. —No, guarding his right arm squeezing Subaru’s neck with everything he had, even as his torso crystallized, he sought to drag Subaru down with him at the very least.
+Still, the enemy endured it—no, he defended his right arm choking Subaru’s throat at all costs, determined to drag Subaru down with him even as his torso turned to crystal.
 
-“That’s what you get for showing weird mercy.”
+“That’s what happens when you go showing misplaced pity.”
 
-Immediately after those matter-of-fact words were spun out, the head of the enemy trying to destroy Subaru with blazing eyes was severed cleanly at the neck.
+The instant those flat, matter-of-fact words were spoken, the head of the enemy who had been glaring down with blazing eyes to destroy Subaru was severed clean at the neck.
 
-And appearing beyond the vanished head of the enemy was a cold-faced Todd.
+In its place, standing beyond where the enemy’s head had vanished, was Todd with a cold, detached expression.
 
-“————”
+“――――”
 
-Having followed through on the swing of the axe in his hand, Todd had lopped off the zombie’s head.
+Todd had followed through with a swing of the axe in his hands, decapitating the zombie.
 
-Decapitated by Todd, the severed head tried to turn its hatred upon him, however:
+Severed by Todd’s blade, the detached head tried to turn its hatred toward him, only—
 
 “How dare you!”
 
-Bounding in, Tanza’s kick mercilessly blasted that head flying. With the momentum of a kicked soccer ball, the one-eyed head bounced away down the street.
+—Tanza came flying in with a kick that sent the head rocketing away without mercy. The one-eyed head went bouncing down the street with the momentum of a soccer ball.
 
-And left behind by the blown-away head, the torso remaining on the spot slowly turned to violet-indigo crystal in its entirety and crumbled apart.
+Left behind by its severed head, the torso remaining on the spot slowly transformed entirely into dark-violet crystal and crumbled apart.
 
 “Are you unharmed, Schwartz-sama?!”
 
-“…Cough, hack—I-I’m fine. Sorry, you saved me.”
+“…Koff, koff—I-I’m fine. Sorry. You saved me.”
 
-Brushing off the violet-indigo shards of the enemy’s crumbled torso as he pushed himself up, Subaru raised a hand to Tanza as she came running over, letting her know he was alright.
+Brushing the dark-violet shards of the crumbled enemy torso off himself as he pushed himself upright, Subaru raised a hand to the rushing Tanza to show he was all right.
 
-As Tanza let out a breath of relief at Subaru’s reply, realization struck Subaru’s face.
+Relief washed over Tanza at Subaru’s answer, and then Subaru’s face went rigid with sudden realization.
 
-“Louis! How’s Louis?! She shielded me…”
+“Louis! Where’s Louis?! She took the hit for me—”
 
-“She ought to be out of danger. Though it seems the debris struck her and gave her a concussion.”
+“Nothing life-threatening, I believe. She took a blow from the debris and seems to have a concussion, though.”
 
-Answering the frantic Subaru was Idra, crouching a short distance away.
+The one who answered the frantic Subaru was Idra, crouching a short distance away.
 
-Collapsed at his feet was Louis; held upright in his arms, she was bleeding from the forehead, her head swaying unsteadily.
+Louis lay collapsed at his feet; with her upper body propped up in his arms, blood trickled from her forehead as her head swayed unsteadily.
 
-“A head injury is bad…! Beatrice, please!”
+“A head injury’s bad…! Beatrice, please!”
 
 “—Of course, I know that, I suppose.”
 
 “Please…!”
 
-Taking in Louis’s state, Subaru scrambled to his feet and tugged on Beatrice’s arm. For a split second, there was a flicker of hesitation in her demeanor, yet Subaru did not notice it.
+Seeing Louis’s condition, Subaru scrambled to his feet and tugged Beatrice’s arm. For a split second, hesitation showed in her manner, though Subaru didn’t notice.
 
-On this spot, Beatrice was the only one who could use healing magic.
+Beatrice was the only one here who could use healing magic.
 
-To allow them to fight an all-out battle against a formidable enemy without worry, they had had the other healer, Rem, take the non-combatants on a detour around the combat zone toward the outer edge of the city.
+Their other healer, Rem, was heading toward the outskirts of the city with the noncombatants by circling around the combat zone, so they wouldn’t have to worry about them during an all-out fight against a powerful enemy.
 
-Because they had drawn the formidable enemy away from the vicinity of the city wall, her group stood a high chance of getting outside the city safely, yet the downside was a shortage of healing hands right here.
+Drawing the formidable enemy away from the city walls meant Rem’s group stood a good chance of escaping the city safely, yet it left them dangerously short on healers right here.
 
 “Louis, you’re gonna be okay…!”
 
-Crouching beside Louis together with Beatrice, Subaru held Louis’s hand beside Beatrice as the spirit held a hand over the wound on the girl’s forehead and activated healing magic.
+Crouching beside Louis along with Beatrice, Subaru held Louis’s hand while Beatrice held her palm over the wound on the girl’s forehead and activated her healing magic.
 
-Given a weak squeeze back, Subaru repeated “I’m sorry…” in apology.
+When her fingers gave his a weak little squeeze back, Subaru murmured, “I’m sorry…” once more.
 
-Apologizing like that was all he could do. What had just happened had been entirely Subaru’s blunder.
+Apologizing was all he could do. What had just happened was completely his blunder.
 
-“That kid can use healing magic too, huh. You’ve got a lot of rare magic users around you, pal.”
+“That kid can use healing magic too? You sure surround yourself with rare specialists.”
 
-As Subaru watched over Louis’s treatment, Todd called out to him.
+As Subaru watched over Louis’s treatment, it was Todd who spoke up.
 
-Shouldering the axe that had lopped off the enemy’s head, he stared down at Subaru’s faintly tense profile.
+Resting the axe that had decapitated their foe over his shoulder, he fixed his gaze on Subaru’s faintly tensed profile.
 
-“And yet, with you acting like that, pal, it’s pearls before swine. You’re aware of it yourself, right?”
+“Even so, with you acting like that, they’re wasted on you. You realize that much, don’t you?”
 
 “Todd…”
 
-“Anybody who places their conviction that they won’t die in something outside their own strength is brittle.”
+“Anyone who stakes their certainty that they won’t die on anything other than their own strength is fragile.”
 
-“————”
+“――――”
 
-“That logic applies not just to the Cyclops fellow we just killed, but to you too, pal.”
+“That logic doesn’t just apply to the One-Eyed warrior I just killed—it applies to you too.”
 
-The reason he could not talk back to Todd’s matter-of-fact words was that Todd had unmistakably hit the bull’s-eye.
+The reason Subaru couldn’t argue back against Todd’s matter-of-fact words was simple: he had hit the nail squarely on the head.
 
-The instant he had laid eyes upon that enemy shaking off impending defeat to cling to victory, faintheartedness had flashed across Subaru’s mind. Just as Todd said, that had been the result of being outmatched in sheer hunger to live.
+The instant he had seen that enemy brush aside impending defeat and cling desperately to victory, a flicker of timidity had crossed Subaru’s mind. Just as Todd said, he had been overpowered by the sheer hunger to survive.
 
-Nor was Subaru thick-skinned enough to brush that off as something that couldn’t be helped, however—
+Subaru wasn’t callous enough to brush that off as unavoidable, yet—
 
-“Is speaking in such a manner not deeply rude?”
+“Is that way of speaking not entirely out of line?”
 
-“————”
+“――――”
 
-“Schwartz-sama is the one who contributed most to this battle. To speak to him in that way—”
+“Schwartz-sama is the one who made that victory possible. To speak to him like that after what he just accomplished—”
 
-“Don’t go snapping at me. I acknowledge his contribution, sure. It’s just that it fell short at the end. Besides, the biggest contributor here was either you or that girl lying over there, pal.”
+“Don’t snap at me. I give him credit for what he did. I’m just saying it wasn’t enough. Besides, the real MVP here was either you or that girl lying over there.”
 
-As Todd jerked his chin and stated that, Tanza stiffened her cheeks.
+Tanza’s cheeks stiffened as Todd jerked his chin toward Louis and spoke.
 
-Having borne a major role against a formidable enemy, the girl paid no heed to the praise directed at herself, worrying instead over Subaru having heartless words thrown at him.
+The girl who had carried out a crucial role against a formidable enemy paid no mind to the praise directed at her, concerned only for Subaru after those heartless words were thrown at him.
 
-Though her expression rarely changed, the affection she held inside was deeper than most.
+Her facial expressions rarely changed, yet the warmth she kept hidden inside was deeper than most.
 
-Seeing Subaru—with whom she had deepened her bond considerably since the Gladiator Island—insulted, it was easy to understand why she showed a readiness to get angry on Subaru’s behalf.
+Having deepened her bond with Subaru considerably since their time on the Gladiator Island, it made complete sense that she would bristle with anger on his behalf when he was insulted.
 
-The fact that Todd’s fiancée Katya was not present here added extra heat to her tone as well.
+The fact that Todd’s fiancée, Kachua, wasn’t present only emboldened the sharpness in her tone.
 
-“Do you believe that you yourself are right about everything? If so—”
+“Do you believe you are always right about everything? If so—”
 
-“Like I said, quit snapping at me. All I stated was plain fact. Both that there are monsters out there whose overwhelming strength lets ’em be certain they won’t die, and that there are people who think they won’t die for reasons other than strength. —And neither I nor you is either of those, pal.”
+“Like I said, don’t snap at me. All I stated was a plain fact. There are monsters out there who know they won’t die because of their overwhelming strength, and there are fools who think they won’t die for some other reason. —Neither you nor I belong to either group.”
 
 “That is…”
 
-“When the former’s on your side, things go smoothly enough, sure, but I don’t want the latter on my side. If they’re the enemy, it creates an opening to exploit just like right now. Your comrade’s plan was spot-on, pal.”
+“Having the first kind as an ally makes things go smoothly, while the second is the last thing you want on your side. If they’re your enemy, though, they give you an opening just like back there. That plan your people came up with was spot-on.”
 
-“—Hk, do not speak of Schwartz-sama as though—”
+“—Tch! Who do you think you are, speaking of Schwartz-sama—”
 
-Had she been about to snap *as though you understand him*?
+Had she been about to snap at him not to talk about Subaru like that?
 
-Her face flushing faintly with anger, Tanza moved to lay into Todd. Yet faster than Subaru could step in to stop her, Idra intervened.
+Flushing faintly with anger, Tanza started to lash back at Todd—but before Subaru could stop her, Idra stepped in first.
 
-Still supporting Louis’s body, he called her name—“Tanza.”
+Still supporting Louis’s body, he called her name—“Tanza”—and said,
 
-“Leave it at that. This is unlike you. Staying calm at all times is your strong suit, is it not?”
+“That’s enough. That isn’t like you. Staying calm at all times is your greatest strength, isn’t it?”
 
-“…I am simply poor at expressing emotional ups and downs. Besides, surely you understand as well, Idra-sama.”
+“…I am simply poor at showing my emotions. Besides, Idra-sama, surely you understand as well.”
 
-“What do you mean, understand…?”
+“Understand what…?”
 
-“Because I and Idra-sama are connected to Schwartz-sama. How Schwartz-sama is feeling right now must be coming through to you in no small part.”
+“You and I are connected to Schwartz-sama. Surely you can feel, at least in part, what Schwartz-sama is feeling right now.”
 
-“————”
+“――――”
 
-At Tanza’s appeal with her back still turned, Idra knitted his brows and fell silent. Seeing Idra’s expression squarely from the front, Subaru involuntarily caught his breath.
+At the plea from Tanza, who still had her back turned, Idra knitted his brows and fell silent. Seeing Idra’s expression head-on, Subaru couldn’t help catching his breath.
 
-While it was a boon that the Pleiades Battalion received extraordinary reinforcement through the effect of Subaru’s “Cor Leonis,” to members with a deep bond—such as Idra and the others from the same “unit,” and Tanza, who had known him longer than the rest—shortcomings like that were transmitted as well.
+While the extraordinary boost the Pleiades Battalion received from Subaru’s Cor Leonis was a blessing, those closest to him—Idra and the others from the same “Group,” as well as Tanza, who had spent even more time with him than the rest—could sense his shortcomings through that bond too.
 
-Part of him felt saved by Tanza and the others not viewing that as a blunder or lack of virtue on Subaru’s part.
+Part of Subaru felt saved by the fact that Tanza and the others didn’t treat that as a disgrace or a moral failing on his part.
 
-On the other hand, he also felt apologetic, and felt that he still was not doing enough.
+At the same time, he felt both apologetic and acutely aware that he still wasn’t enough.
 
-Just as Subaru thought that:
+It was right as Subaru thought that.
 
 “Aah, uh.”
 
-Suddenly squeezing Subaru’s hand back where he held hers, Louis let out a weak voice.
+All at once, Louis squeezed Subaru’s hand back and let out a faint sound.
 
-As ever, he could not make out the exact details of what her wordless vocalization meant. Yet he could tell she was worrying about Subaru—even when she was the one who had been injured.
+As usual, he couldn’t make out the exact meaning behind her wordless syllables. Even so, he could tell she was worried about him—despite being the one who had gotten hurt.
 
-“If she can make her voice heard, there is no need to worry, in fact. Once her first aid is finished, we can take her outside and have Rem examine her, I suppose.”
+“If she can speak, there is no need to worry, in fact. Once I finish treating her, we should take her outside and have Rem examine her, I suppose.”
 
-“Yeah… you’re right. Now that we’ve finally cleared the road, if we dawdle around here…”
+“Yeah… right. We finally opened a path forward. If we stand around dragging our feet—”
 
-Just as he braced himself against the self-defeating prospect of other zombies gathering around them:
+Other zombies might swarm in and ruin everything they had fought for—just as he braced himself against that possibility—
 
-—*Hyun*, a strange sound of something slicing through the air echoed out.
+—A strange whish sliced through the air.
 
-“————”
+“――――”
 
-It was the sort of sound made by swinging a cord with something light tied to the end, yet what happened immediately after that whistling sound reached their ears was anything but light.
+It sounded like someone whipping a cord with something light tied to the end, yet what happened the split second after that whistling sound was anything but light.
 
 “Kah—”
 
-Letting slip a short groan, Tanza’s body trembled.
+Letting out a short, choked gasp, Tanza shuddered.
 
-Trembling like that, she looked down at her own body and widened her round eyes. —Piercing straight through her back and abdomen, something like a sharp-tipped tentacle protruded out.
+Trembling, she looked down at her own torso, her round eyes going wide. —Piercing straight through her back and out her abdomen was something like a sharp-tipped tentacle.
 
-The tentacle skewering Tanza’s small frame stretched all the way from a spot far removed from Subaru and the others, from the direction of the street that had collapsed in the aftermath of their battle.
+The tentacle impaling Tanza’s small frame stretched all the way from far down the street, where buildings had collapsed in the aftermath of their battle.
 
-Writhing like a snake, the starting point from which that tentacle stretched was—
+Writhing across the distance like a slithering serpent, that tentacle originated from—
 
 “…Huh?”
 
-Sprouting a grotesque torso from the head that had been kicked away, there stood the figure of the zombie extending its tentacle from afar.
+The zombie at its far end, who had sprouted a grotesque, misshapen torso directly from the head they had kicked away.
 
 ***
 
-“————”
+“――――”
 
-A split-second freeze—before a sight that trampled all imagination and comprehension underfoot, Subaru’s thoughts turned blank white.
+A single second of paralysis—his mind went blank at a sight that trampled all imagination and comprehension.
 
-Yet to keep that single moment from proving fatal, a voice rang out.
+Yet before that hesitation could turn fatal, a voice rang out.
 
 “Subaru!”
 
-Beside him, Beatrice shouted, white-faced, yanking Subaru’s consciousness back to reality.
+Beatrice shouted beside him, pale with alarm, yanking Subaru’s consciousness back to reality.
 
-Hearing a sound like blood rushing back into his brain, Subaru took in the scene before his eyes anew—the one-eyed zombie standing in the ruined street, their enemy mutated into a grotesque monstrosity.
+With blood rushing loud in his ears, Subaru took in the sight before him once more—the one-eyed zombie standing in the ruined street, twisted into an unrecognizable monstrosity.
 
-From the neck up, it had the exact same black eye with a golden iris floating inside as moments ago.
+From the neck up, it was the same black sclera and golden pupil as before.
 
-Beneath the neck, however, was not the burly body of a warrior, but a monster that could only be called an abomination, its paired left and right arms and legs differing wildly in both thickness and length.
+Below the neck, however, the brawny warrior’s physique was gone, replaced by an abomination whose paired arms and legs differed wildly from left to right in both thickness and length.
 
-From its right arm, the monster extended a tentacle—no, that was wrong. It was not a tentacle, but a finger. One of the fingers pointed by the monster had stretched out to an abnormal length, skewering Tanza’s body.
+Extending from the monster’s right arm was a tentacle—no, that wasn’t it. It wasn’t a tentacle; it was a finger. One of the fingers on the hand the monster aimed at them had elongated grotesquely to impale Tanza.
 
-“—Uh.”
+“—Ngh.”
 
-The instant he registered that, the monster yanked its long finger back in, and Tanza’s body trembled once more.
+The instant Subaru saw what it was, the monster retracted that elongated finger, and Tanza’s body shuddered once more.
 
-With her torso pierced through, her body spurted blood and crumpled limply to its knees on the spot.
+Blood sprayed from her pierced torso, and she collapsed to her knees on the spot, drained of strength.
 
 “Tanza—!!”
 
-“—Hk! Look out, Schwartz!”
+“—Tch! Look out! Schwartz!”
 
-Immediately after Subaru shouted that and started to reach out and run toward her, Idra’s palm thrust out from right beside him and shoved him with all his might.
+The instant Subaru cried out and started to run forward with an outstretched hand, Idra’s palm shot in from the side and shoved him with all his might.
 
-From the force of the reinforced Idra’s shove, Subaru’s light body went flying through the air. Yet his tumbling field of vision immediately registered that Idra’s shove had been the right call.
+Sent flying effortlessly through the air by Idra’s enhanced shove, Subaru’s spinning field of vision immediately confirmed that Idra had made the right call.
 
-Right where Subaru had been standing a split second earlier, the monster’s whipping finger lashed down.
+The monster’s whipping finger lashed into the exact spot where Subaru had been standing a heartbeat earlier.
 
-Slicing vertically through both the street and the buildings along its path, its terrifying sharpness tore up the city; had Idra not shoved him out of the way, Subaru’s body might have beenbisected too.
+Streets and buildings in its path were sliced vertically in two with terrifying sharpness; if Idra hadn’t shoved him clear, Subaru’s body might have been bisected right along with them.
 
-And catching Subaru’s body as he went flying through the air—
+As Subaru hurtled through the air—
 
-“Tch! Don’t tell me it regenerated from the severed head?!”
+“Tch! Don’t tell me it regenerated from the severed head.”
 
-Yanking him forcibly down with an arm reaching up from directly below, Todd caught Subaru in a hold.
+Arms shot up from directly beneath him, yanking Subaru down into a tight hold as Todd caught him.
 
-Tensing at Todd’s voice raining down from overhead, Subaru registered the meaning of his words—regeneration from the severed head—and murmured, “You’ve gotta be kidding me.”
+Tensing at Todd’s voice dropping from above, Subaru grasped what he meant—regeneration from the severed head—and muttered, “You’ve gotta be kidding me.”
 
-“We crystallized its torso and smashed it to pieces, and it’s still moving?! How is that fair?!”
+“We crystallized its torso and shattered it, and it’s still moving?! How is that even possible?!”
 
-“Even if we wish it weren’t, it’s right there in front of us, so we’ve got no choice but to accept it. And that creepy look of its…”
+“Whether we want it to be possible or not, it’s right there, so we have no choice but to accept it. That grotesque appearance…”
 
-“The spell formula regenerating its body has bugged out, in fact!”
+“The spell formula regenerating its body is glitching out, in fact!”
 
-To the question raised by Todd as he held Subaru, the one who supplied the answer was Beatrice.
+It was Beatrice who supplied the answer to the question hanging between Todd and the boy in his arms.
 
-With impatience dwelling on her cute face, she glared at the grotesque monster.
+Her delicate face tight with urgency, she glared at the deformed monster.
 
-“That must be the result of refusing death after taking damage that ought to have killed it for good, I suppose!”
+“It must be the result of refusing death after taking damage that should have killed it, I suppose!”
 
-“—So it’s clinging to life harder than the other zombies… No, since they’re already dead, clinging to death is probably more accurate.”
+“—Meaning it clings to life even worse than the other zombies… no, since they’re already dead, clinging to undeath is probably more accurate.”
 
-“Guh…! Beatrice! Idra! Hurry and help Tanza…!”
+“Guh…! Beatrice! Idra! Hurry and help Tanza—!”
 
-“I know! I know, however…”
+“I know! I know, but—”
 
-At Subaru’s frantic plea, Idra gritted his teeth as he raised his voice.
+Idra gritted his teeth and shouted back at Subaru’s desperate plea.
 
-He was every bit as worried about the injured Tanza. Yet moving carelessly would draw the abomination’s attention straight to her. As they had just seen, the abomination’s attacks were strong enough to punch through even the Pleiades Battalion’s reinforcement.
+He was every bit as worried about the wounded Tanza. Yet a careless move would draw the abomination’s attention, and they had already seen that its attacks could punch straight through the Pleiades Battalion’s defenses.
 
-If Idra went down too, their chances of winning would vanish.
+If Idra went down too, any chance of winning would vanish.
 
 And that meant—
 
-“No, in the first place…”
+“No, hold on…”
 
-Louis had taken flying debris and been injured, and Tanza had suffered a visibly mortal wound at a glance.
+Louis had been injured by the debris, and Tanza had just suffered what looked at a glance like a mortal wound.
 
-The zombie they thought they had defeated had not been finished off, and worse yet, had mutated into an abomination standing in their way. Had this loop already wandered into a dead end?
+The zombie they thought they’d defeated wasn’t dead at all—worse, it had mutated into a monstrosity blocking their path. Had he wandered into a dead-end loop?
 
-“—Cut the crap.”
+“—Shut up with that nonsense.”
 
-Subaru severed the foolish thought that had briefly flashed across his mind.
+Subaru slashed away the foolish thought that had briefly surfaced in his mind.
 
-Dead ends of fate—situations that simply could not be broken through within a given loop—did happen. Indeed, Todd holding Subaru right now had handed him such situations before.
+Dead ends of fate existed—situations impossible to break through on a given loop. In fact, Todd, the very man holding him right now, had forced him into plenty of those.
 
-Yet Subaru was still here. —More than that, Subaru had just been saved by them.
+Yet Subaru was still here. —More than that, Subaru had been saved.
 
 Even if he could give up on himself, he could never give up on everyone else.
 
-“—That’s a creepy look in your eyes.”
+“—Those are some sickening eyes.”
 
-“Eh?”
+“Huh?”
 
-“The eyes of a guy who treats his own life and other people’s lives differently.”
+“The eyes of someone who values his own life differently from everyone else’s.”
 
-Inside his chest, Subaru had audibly shifted gears. Looking at Subaru’s expression from up close, what lay inside Todd’s chest as he murmured that was beyond Subaru’s knowing.
+Having audibly shifted gears inside his own head, Subaru had no idea what was going through Todd’s mind as the man looked closely at his face and muttered those words.
 
-Even though revulsion had unmistakably seeped into his voice.
+Yet unmistakable disgust had seeped into Todd’s tone.
 
-“Let’s go.”
+“Let’s move.”
 
-Immediately after saying that briefly, Todd kicked hard off the ground while still carrying Subaru under his arm.
+Right after that curt command, Todd kicked off the ground hard with Subaru still tucked under his arm.
 
-And of all things, turning his back on Tanza and on Beatrice and the others alike, he bolted headlong from the scene.
+And unbelievably, turning his back on Tanza, Beatrice, and everyone else, he bolted straight away from the scene.
 
-“Wha—?! What’re you doing?! If we get separated from everyone…”
+“Wha—?! What are you doing?! If we split up from everyone—”
 
-“Open your eyes and look, pal. What that thing’s after is the two of us—me and you.”
+“Take a good look yourself. That thing’s after the two of us—you and me.”
 
-As he spoke, Todd leaned his body low and dived into a side street.
+As he spoke, Todd banked sharply and dived into a side alley.
 
-In that split second, grazing Todd’s afterimage, a finger lashed out to gouge the street, and the smell of scorched air tickled Subaru’s nostrils.
+A split second later, a finger shot past Todd’s afterimage and gouged into the street, the sharp smell of scorched air stinging Subaru’s nostrils.
 
-For a fraction of a second, he caught a glimpse of it.
+For a brief instant, Subaru caught a glimpse.
 
-That abomination making its single eye gleam ominously as it came chasing after Subaru and Todd.
+The abomination was chasing after them, its single eye gleaming with baleful light.
 
-“Looks like its targets are me, who killed it the first time, and you, pal, who killed it the second time.”
+“Looks like its targets are me, for killing it the first time, and you, for killing it the second.”
 
-“…Hk! So you drew it away to pull it off everyone else?!”
+“…! So you drew its attention to pull it away from everyone else?”
 
-“When other people get dragged into it, your head slows down, pal.”
+“When other people get dragged in, your head slows down.”
 
-Saying that, Todd looked down at Subaru with those green eyes of his.
+Saying that, Todd looked down at Subaru with his green eyes.
 
-Jostled under his arm as he ran, Subaru was stared down by those ice-cold eyes, feeling a chill down his spine equal to—or worse than—the abomination chasing them.
+Jostled in Todd’s grip, Subaru felt a chill run down his spine under that ice-cold gaze—a dread equal to, or worse than, the monster pursuing them.
 
-Even in this situation, the look Todd turned on Subaru was nothing more than an appraisal.
+Even in this situation, the look Todd turned on Subaru was nothing more than a cold appraisal.
 
-“Without your partner here, can you come up with a way to finish that thing off?”
+“Can you think of a way to put that thing down without your partner?”
 
 “And if I can’t?”
 
-“Then much as I hate it, we’ll have to leave our luck to heaven.”
+“Then, much as I hate it, we’ll just have to leave our luck to heaven.”
 
-Subaru sensed that he did not mean those words literally at all.
+Subaru could tell those words didn’t mean what they sounded like on the surface.
 
-So long as the condition making both him and Subaru the targets remained the same, if things turned against them, Todd would surely play a move to use Subaru as bait and escape with his own life.
+Since both of them were being hunted under the exact same conditions, the moment things went south, Todd would use Subaru as bait to make his own getaway.
 
-The only reason he did not do so right this second was that the odds of getting away clean even if he used Subaru as bait were low.
+The only reason he hadn’t done it already was that the odds of escaping even with Subaru as a decoy were too slim.
 
-Put the other way around—
+Which meant, conversely—
 
-“—If I’ve got a move, you’ll lend a hand, right?”
+“—If I’ve got a plan, you’ll lend a hand, right?”
 
-“————”
+“――――”
 
-At Subaru’s question, Todd’s expression firmed up once again.
+At Subaru’s question, Todd’s expression tightened once more.
 
-Skillfully using obstacles for cover, Todd kept ducking out of the monster’s line of sight to dodge its attacks. Carried under his arm, Subaru swept his gaze around, searching the imperial capital for a specific building.
+Deftly using obstacles to stay out of the monster’s line of sight and dodge its strikes, Todd kept moving while Subaru scanned the imperial capital from his arms, searching for a specific building.
 
-A building that had come up in conversation from Idra’s mouth while they were fleeing earlier.
+It was a building Idra had mentioned in passing while they were retreating.
 
-A plan he had thought of separately from the strategy of landing Minya, yet had crossed off his list of options because they had lacked a way to lure the enemy all the way into that building—
+A plan Subaru had thought up separately from the Minya ambush, only to cross it off his list because he had no way to lure the enemy all the way there—
 
 “Can you pull it off?”
 
-“—I’ll do it.”
+“—I’ll pull it off.”
 
-“————”
+“――――”
 
-When Subaru answered his question without a beat of hesitation, Todd widened his eyes slightly, then twisted the corner of his mouth into a thin, callous grin.
+Todd’s eyes widened slightly at Subaru’s instant reply, and then the corner of his mouth twisted into a callous smirk.
 
 And then—
 
-“Alright then. —I’ll ride along on your plan, pal.”
+“All right. —I’ll go along with your plan.”
 
 ***
 
-—Chasing after its fleeing targets, “Giant-Eye” Izmail’s thoughts were scattered to shreds.
+—Chasing after his fleeing targets, “Giant Eye” Ismael’s thoughts were scattered into a thousand fragments.
 
-“————”
+“――――”
 
-Its vision flickered in and out, its thoughts were fragmented, and its movements were clumsy things far removed from refinement.
+His vision flickered, his thoughts were disjointed, and his movements were clumsy, far removed from anything refined.
 
-Dragging limbs of mismatched lengths across the ground with the instability of a newborn beast, crashing into walls and the dirt alike, it stretched out its hands—its fingers—toward the receding backs ahead.
+Scraping mismatched limbs across the ground with the unsteady gait of a newborn beast, crashing into walls and pavement alike, he stretched his hands, his fingers, toward the receding backs.
 
-Izmail could no longer remember why he was fixated on the two fleeing enemies.
+Ismael could no longer remember why he was so fixated on the two fleeing enemies.
 
-On the verge of forgetting that it had ever been Izmail at all, every time the grotesque monster tumbled and cracked its flesh, it sprouted new limbs from the fractures, growing more hideous by the second.
+On the verge of forgetting he had ever been Ismael at all, the grotesque monster sprouted fresh limbs from the cracks that split open every time he tumbled, growing more hideous with each fall.
 
-—It was unmistakably the runaway regeneration Beatrice had pointed out.
+—It was, quite literally, the runaway regeneration Beatrice had pointed out.
 
-Yet having been resurrected by another’s will and exceptionally kept far from death, the mutation occurring within Izmail’s body was something not even the caster could control anymore.
+Yet raised by another’s will and having abnormally rejected death, the mutation overtaking Ismael’s flesh was beyond the control of even the caster himself.
 
-Once it slaughtered the two targets it was fixated upon, what would become of the monster?
+What would become of the monster once it slaughtered the two targets it obsessed over?
 
-“Oooooooooh…”
+“Ooooooh…”
 
-To the monster raising an eerie, hollow roar, none of that mattered in the slightest.
+To the monster letting out that eerie, hollow bellow, none of it mattered in the slightest.
 
-“————”
+“――――”
 
-Of the two targets, the larger one was carrying the smaller one as they fled; every time their backs looked about to be caught, they ducked out of sight, forcing it to repeat attacks that failed to land.
+The two targets fled with the larger one carrying the smaller, ducking out of sight the moment their backs came within reach, forcing him to waste strike after strike on empty air.
 
-Yet the enemy could not keep running forever. Through its clumsy sprint, new limbs had sprouted all over its body from where it had tumbled, and now Izmail no longer fell.
+Still, they couldn’t keep running forever. After lurching onward in that ungainly sprint, new limbs had sprouted all over his bruised body from every fall, and now Ismael no longer stumbled.
 
-Because it no longer fell, it stood to reason that the one with more limbs ran faster.
+Since he no longer fell, having more limbs meant running faster—pure and simple.
 
-Therefore, Izmail closed the distance to the targets trying to escape—gradually, gradually, gradually, gradually, gradually, gradually closing in, closing in, closing in, closing in—
+Thus Ismael closed the gap between himself and his fleeing quarry bit by bit, bit by bit by bit, closing, closing, closing—
 
 “Aoh!”
 
-Barking out a short roar, Izmail’s finger gouged the fleeing target’s back and shoulder.
+With a sharp bark, Ismael’s fingers gouged into the fleeing target’s back and shoulder.
 
-Blood spurted, the enemy’s cry rang out, and a ferocious sneer floated onto Izmail’s face. It felt good. So fun, so fun, it wanted to see more blood, hear more screams.
+Blood spurted, a cry of pain rang out, and a vicious grin spread across Ismael’s face. It felt good. So thrilling, so delightful—he wanted more blood, more screams, more and more.
 
-Taking wild, erratic turns down street after street, the opponent felt noticeably more frantic than before.
+Veering wildly down street after street, his quarry radiated a newfound desperation unlike before.
 
-Chased by Izmail, overtaken by the monster, hating the prospect of being torn to ribbons, the target fled in desperation. Aiming for his limbs—and especially his upper body—it wounded him again and again.
+Hunted by Ismael, overtaken by a monster, terrified of being torn to shreds, the prey fled for its life. He aimed for its limbs—especially the upper body—carving fresh wounds.
 
-If it aimed for his legs, the target would no longer be able to run. And if that happened, this would end.
+If he went for the legs, the prey wouldn’t be able to run anymore. And if that happened, this would end.
 
-If it ended, it would be lonely. If it ended, it would be a shame.
+If it ended, he would be lonely. If it ended, what a shame that would be.
 
-So that it would never, ever end—
+So let it go on forever and ever, never ending—
 
-“Oooooooooohn!”
+“Ooooohn!”
 
-Raising a low roar that shook the air, Izmail smashed buildings and cracked the pavement underfoot, kicking off the waterlogged ground as it pursued its targets.
+Letting out a low roar that vibrated through the air, Ismael smashed through buildings, cracked open the paving stones, and kicked off the flooded ground in hot pursuit.
 
-Closing the distance in a single rush, the fleeing enemy—his stamina finally exhausted—bled and clicked his tongue as he dived into a nearby building.
+The distance vanished in an instant, and at last the fleeing enemy—his stamina seemingly spent—clicked his tongue, bleeding, and dived into a nearby building.
 
-He had made the foolish choice of diving into a dead end with nowhere left to run.
+A foolish choice, bolting straight into a dead end with no escape.
 
-Intuiting that hunting time was coming to an end, Izmail—no, the monster that was no longer Izmail—smashed down the closed door and slid inside.
+Sensing that the hunt had reached its finale, Ismael—no, the monster that was no longer Ismael—smashed down the shut door and slithered inside.
 
-With its multiplied limbs and bloated, overgrown bulk incomparable to its original frame, it could no longer simply open a door and step inside a building smoothly.
+Swollen with extra limbs and bloated far beyond its original frame, its massive bulk could no longer slip cleanly through an ordinary doorway.
 
-Entering the dimly lit building into which its target had fled, the monster looked around inside.
+Once inside the dimly lit building where its prey had fled, the monster looked around.
 
-Light was scarce, yet the special eye that alone had remained unchanged even after mutating this far switched how it saw the world with a blink, searching for the figure of its hiding prey.
+There was scant light, yet even after all this mutation, that one special eye remained unchanged—blinking once to shift how it perceived the world as it searched for its hiding quarry.
 
-Searching, the monster noticed.
+Searching, the monster realized.
 
-“————”
+“――――”
 
-—Inside the building it had plunged into, powder was swirling thick enough to dye the monster’s entire body white.
+—Inside the building it had burst into, fine powder hung thick in the air, coating the monster’s entire body white.
 
-The reason visibility was so poor was not the darkness alone, but because powder filled every inch of the building’s interior. Looking around, rows of shelves stood inside the building, and lined up across every shelf were sacks stuffed full to bursting.
+Its vision wasn’t murky from the gloom alone—clouds of flour filled every inch of the interior. Rows of shelves lined the room, each stacked with sacks stuffed to bursting.
 
-Those sacks had been torn open, sending massive clouds of powder swirling through the building.
+Those sacks had been slashed open, sending massive clouds of dust billowing through the room.
 
 “What’s gonna take you down isn’t magic or some special move.”
 
-The powder-covered monster noticed the state of the building’s interior at the exact same instant that voice rang out from behind it. In the field of vision of the monster as it turned around stood a small shadow glowing bright red.
+The flour-coated monster grasped the state of the room at the exact moment that voice sounded from behind it. Whipping around, it caught sight of a small silhouette glowing bright red.
 
-One of the fleeing targets—no, before it knew it, the fleeing target had become just one. Separated from the larger one, the smaller one who had dropped out of sight earlier was standing right there.
+It was one of the two fleeing targets—no, at some point, there had only been one target running. The smaller one, who had separated from the larger and vanished from sight, was standing right there.
 
 And then—
 
-“Eat the essence of science—a dust explosion!!”
+“Eat the pinnacle of science—a dust explosion!!”
 
-Immediately after that shout, the space around the small shadow was dyed bright red all at once—
+The instant that shout rang out, the air around the small figure flared blinding crimson—
 
-—And a tremendous explosion blew the flour mill sky-high, swallowing the monster whole in crimson flames.
+—A thunderous blast blew the flour mill to smithereens, swallowing the monster in roaring scarlet flames.
 
 ***
 
-“—Look, Schwartz, let us use that flour mill as a landmark. The building with the waterwheel beside it.”
+“—Look, Schwartz, let’s use that flour mill as a landmark. The building with the waterwheel beside it.”
 
-Leading the non-combatants and keeping watch over the surroundings as he rode the windhorse, Idra had mentioned that before being sent to the Gladiator Island, he had been a miller’s son.
+Before being sent to the Gladiator Island, Idra—who had been keeping watch while leading the noncombatants on a windhorse—had apparently been a miller’s son.
 
-While Subaru had not known the exact ins and outs of what a miller’s job entailed, he had received the explanation that it used the power of a waterwheel to grind wheat into flour and the like.
+Subaru hadn’t known the exact details of what a miller’s trade entailed either, though it had been explained to him that they used the power of a waterwheel to grind wheat into flour and the like.
 
 Which meant—
 
-“If we use the ingredients inside the mill, we can set off a dust explosion.”
+“Using the materials inside the mill, we can trigger a dust explosion.”
 
-A dust explosion was a phenomenon where, with flammable powder suspended thickly through the air, tossing a spark into the mix set off a chain reaction that ignited the particles all at once in an instantaneous, explosive blast.
+A dust explosion occurs when flammable fine particles suspended in the air encounter an ignition source, igniting in a chain reaction that detonates all at once.
 
-Given the enclosed space of a flour mill, a massive amount of wheat flour swirling through the air, and a live spark tossed squarely into it—
+Combine an enclosed space like a flour mill with dense clouds of airborne wheat flour, then toss in a live spark with enough momentum—
 
-“…Never thought it’d pack this much punch, though.”
+“…Never thought it’d pack this much of a punch.”
 
-Resting his back against the wall he had been slammed into, Subaru murmured that through a fit of coughing.
+Leaning his back against the wall he’d been blasted into, Subaru coughed and muttered under his breath.
 
-Right before Subaru’s eyes lay the flour mill blown to smithereens by the successful dust explosion, and the remains of the monster burning to ash after being caught directly in the blast.
+Right before his eyes lay the flour mill, blown to splinters by the successful dust explosion, and the charred remains of the monster caught in the blast.
 
-When he and Todd had been forced to draw the monster away and take it down with just the two of them, the plan that had flashed across Subaru’s mind was a dust explosion using this flour mill.
+The moment it became clear that he and Todd had to draw the monster away and finish it off themselves, the strategy that flashed across Subaru’s mind was using this flour mill to trigger a dust explosion.
 
-Of course, a dust explosion was no easy thing to pull off, and in the first place he had had no guarantee they could lure the opponent inside smoothly.
+Of course, pulling off a dust explosion was no easy feat, and he hadn’t even been sure they could lure the monster inside properly.
 
-So the fact that it had worked out this well owed not to Subaru’s strength alone:
+So the fact that it had worked this well wasn’t thanks to Subaru alone.
 
 “…You alive, Todd?”
 
-Blown back by the shockwave of the explosion, Subaru shook his swimming head and got to his feet.
+Shaking his head to clear the spots dancing in front of his eyes from the shockwave, Subaru pushed himself to his feet.
 
-After dividing up their roles, Todd had taken on the job of drawing the monster’s attention and running around until preparations inside the flour mill were complete, while Subaru had slipped into the mill to fill the building with flour dust.
+Dividing up the roles, Todd had taken on the job of keeping the monster’s attention and running decoy until the mill was ready, while Subaru slipped inside unnoticed and filled the building with flour dust.
 
-Then, once Todd gauged the timing, dived into the mill, and lured the monster inside, they had tossed in the spark. And the one who had prepared that spark was Todd as well.
+Then, judging the timing, Todd had dashed into the mill and lured the monster inside, right where Subaru tossed in the ignition source—and even that ignition source had been supplied by Todd.
 
 “Todd, Todd…!”
 
-“…Don’t need to call out in such a tragic voice—I’m alive and kicking.”
+“…You don’t need to call out like you’re at my funeral. I’m alive and kicking.”
 
-“—Hk.”
+“—!”
 
-Calling out around the perimeter of ground zero where burning embers asserted their presence, Subaru heard a faintly raspy voice and turned his steps that way.
+Calling out around the blast site where smoldering embers still flickered, Subaru heard a faintly raspy voice and hurried toward it.
 
-Looking over, dropping to one knee in the street where the blown-out wall of the mill had collapsed flat was Todd. Seeing Subaru walk over, he spat out a mouthful of saliva.
+There, amid the street where a blown-out wall of the mill had collapsed flat, Todd was down on one knee. Spotting Subaru approaching, he spat a mouthful of saliva onto the stones.
 
-“Nearly killed me right along with it, pal.”
+“You nearly took me out along with it, you know.”
 
-“…Don’t make it sound so bad. That’s why I explained ahead of time that it packs a crazy punch, didn’t I?”
+“…Make me sound like a murderer, why don’t you. I told you beforehand it was gonna be a massive blast!”
 
-“Accidents like this happen every now and then, sure, and hearing the principle behind it makes sense to me now.”
+“You hear about accidents like that happening every once in a while, and after hearing how it works, I get why.”
 
-Breathing raggedly even for him, Todd plopped down squarely onto his backside in the street. Gazing over toward the blown-apart mill:
+Breathing noticeably hard, Todd plopped down heavily onto his rear in the street. Remaining seated, he looked back toward the obliterated mill.
 
-“And the other guy?”
+“What about our friend?”
 
-“Blown to bits. For good this time… Look.”
+“Blown to pieces. For good—look.”
 
-Saying that, Subaru pointed at a piece of the blown-apart monster visible from where they were. Roasted by lingering embers, the body part crumbled like sand and lost its shape entirely.
+Saying that, Subaru pointed at a severed chunk of the monster visible from where they were. As they watched, the piece roasting in the embers crumbled away like sand and lost its form.
 
-Just like how the other zombies had perished, it was the result of completely crushing its regenerative ability.
+Just like the other zombies when they fell, its regeneration had been completely extinguished.
 
-“How’re… your wounds?”
+“What about… your wounds?”
 
-Having confirmed that they had defeated that formidable zombie for good this time, Subaru asked Todd.
+Having confirmed that the formidable zombie was truly dead this time, Subaru asked Todd.
 
-In dividing up their roles, since getting caught by the enemy was out of the question, having Todd—who could keep running for a while—serve as the decoy had been their only option. Even so, he had volunteered for the role himself.
+In splitting up the work, since neither of them could afford to get caught, having Todd—the one who could keep outrunning it—act as decoy had been the only viable option. Still, he had volunteered for the role himself.
 
-Betraying Subaru’s expectation that he would avoid any plan that put his own life in danger at all costs.
+Going completely against Subaru’s assumption that Todd would never touch a plan that put his own life at risk.
 
-“Begrudging a few scratches only to let your life slip through your fingers wouldn’t even be a joke, right? We both just did the jobs that needed doing. Still…”
+“Wouldn’t make much sense to lose my life just to spare myself a few scrapes. We both simply did the jobs that needed doing. All the same…”
 
 “Ugh…”
 
-“Got gouged up pretty good in a bunch of places. Feels like I’m running pretty low on blood.”
+“I got gouged up pretty bad all over. Feels like I’m running dangerously low on blood.”
 
-Raising one hand as he spoke, Todd’s injuries were substantial.
+Raising one hand as he spoke, Todd looked badly injured.
 
-While none of the wounds were gouged deeply enough to look immediately fatal, blood was seeping steadily from his shoulder and thigh, and from the sheer volume of blood loss, his face had drained of color.
+While none of the gouges looked deep enough to be immediately fatal, blood seeped steadily from his shoulders and thighs, and his face was drained of color from the heavy blood loss.
 
-Left untreated, it would unmistakably put his life in danger.
+Left untreated, it would undoubtedly put his life in danger.
 
 “Right away—”
 
-Starting to move to say he would go fetch Beatrice, Subaru stopped.
+He would bring Beatrice back—Subaru started to move.
 
-Because Subaru and Todd had broken away from the scene earlier, Beatrice was surely frantic right now. Even so, she would surely prioritize tending to Tanza first.
+Beatrice was surely beside herself after Subaru and Todd vanished from the scene, yet she would still prioritize treating Tanza first.
 
-He was worried about the safety of both Louis and Tanza too, so they needed to hurry and link back up with Beatrice and the others.
+Worried about both Louis and Tanza, he needed to hurry back and regroup with Beatrice and the others.
 
-And when he started to say so—
+And right then—
 
-“—After pulling off this much, even Katya won’t be able to complain, right?”
+“—After doing this much, even Kachua won’t be able to complain, right?”
 
-“Eh?”
+“Huh?”
 
-“We talked about it at the mansion, didn’t we? Seems like she thinks I’m a total slacker, after all. Helped us escape, properly took down a tough enemy, and even took some honorable wounds in the process. Don’t tell me you’re planning to hog all the credit for yourself, pal?”
+“Didn’t I tell you back at the mansion? She seems to think I’m a lazy slacker. I got everyone out safely, took down a tough enemy properly, and even earned myself some honorable wounds. You better not hog all the credit for yourself, either.”
 
-As Todd shrugged his shoulders and tossed that out with a bloodless face, Subaru was taken aback for a split second before letting out a slack breath with a “Hah.”
+Shrugging his shoulders as he delivered that line with a bloodless face, Todd left Subaru blinking in blank surprise for a second before letting out a soft, deflated breath.
 
-Even beaten up this badly, what was on his mind was still Katya. Or perhaps it was meant to loosen Subaru’s tension—either way:
+Battered as he was, his thoughts were still on Kachua. Perhaps he was also trying to ease Subaru’s tension—either way—
 
-“You really do treasure Katya-san, huh.”
+“You really do care a whole lot about Kachua-san, huh.”
 
-“Obviously. She’s my fiancé. Katya is my very life itself.”
+“Of course I do. She’s my fiancée. Kachua is my life itself.”
 
-Without a shred of embarrassment, Todd declared it flatly.
+Todd stated it without a trace of embarrassment.
 
-At that answer, Subaru took a deep breath, held it halfway through, and psyched himself up with a “Right.”
+Hearing that answer, Subaru drew a deep breath, held it halfway, and steeled himself with a quiet, “All right.”
 
-Even now, he was still scared of Todd. What the man had done in past loops still left scars on his heart.
+Even now, Todd terrified him. What the man had done still left raw scars on his heart.
 
-Even so, the fact that they had worked together right here to bring down that monster did not change either. Even getting beaten up this badly, Todd had given everything he had for the survival of everyone—for Subaru and the others.
+Even so, the fact that they had worked together right here to defeat that monster was equally real. Todd had pushed himself to the brink, battered and bleeding, so that everyone—so that Subaru and his friends—could survive.
 
-If so, this time it was Subaru’s turn.
+In that case, now it was Subaru’s turn.
 
-“Wait right here… No, if you stay right here, somebody who heard the explosion might show up. For now, come partway back with me. Once we find a good spot, wait for me there.”
+“Here… no, someone who heard the explosion might come investigating here. Let’s head back part of the way together first. Once we find a decent spot to hide, wait there for me.”
 
-“Yeah, got it. Just do me a favor and don’t leave me hanging and never come back, okay?”
+“Yeah, got it. Just do me a favor and don’t ditch me out here.”
 
 “I wouldn’t do that!”
 
-Todd himself had made Subaru feel that he wouldn’t need to do anything of the sort.
+Todd himself had made Subaru believe he wouldn’t have to.
 
-Then again, even if they had remained on hostile terms, whether Subaru actually could have abandoned a dying Todd was questionable anyway.
+Though honestly, even if they had remained on hostile terms, it was doubtful Subaru could have left a dying man behind.
 
-“No, overthinking things will just bog me down. Anyway—”
+“No, if I overthink it I’ll just spiral. Anyway—”
 
-Even if he lent Todd a shoulder, the difference in their heights was too big for it to work well. Hoping to find something Todd could at least use as a cane, Subaru turned his eyes around the perimeter of the blown-apart mill.
+Trying to lend Todd a shoulder wouldn’t work well with the height difference between them. Hoping to find at least something he could use as a crutch, Subaru glanced around the ruins of the blown-up mill.
 
-And spotting a blown-away shelf post among the embers—
+Spotting a snapped shelf post among the smoldering embers—
 
-“————”
+“――――”
 
-—In that instant, a hard, solid sound echoed out.
+—In that instant, a hard, metallic ring echoed out.
 
-“…Why.”
+“…Why?”
 
-The instant that hard sound echoed out, Subaru looked down and clenched his fists tight. His lips trembling, his shoulders shaking, his black eyes wavering, he murmured:
+The moment that hard sound rang out, Subaru bowed his head and clenched his fists tight. His lips trembled, his shoulders shook violently, and his dark eyes quivered as he whispered.
 
-“Why.”
+“Why?”
 
-“————”
+“――――”
 
-There was no answer to his question, and exhaling, Subaru turned around.
+Receiving no answer to his question, Subaru exhaled shakily and turned around.
 
-Right before Subaru’s eyes as he turned, the blade of a swung-down axe had ground to a halt a hair’s breadth away from splitting Subaru’s skull open.
+Right before Subaru’s eyes as he turned, the blade of a swung axe hung frozen in midair, mere hairbreadths away from splitting his skull open.
 
-—Held fast by the restraint of the “Unseen Hand,” invisible to anyone save Subaru.
+—Held fast by the grip of the Unseen Hand, invisible to anyone but Subaru.
 
-“Tch, missed, missed.”
+“Tch. Missed, missed.”
 
-Clicking his tongue lightly, Todd let go of the axe and leapt backward. In that nimble movement, not a trace of blood loss or injury could be felt, and Subaru gritted his teeth.
+Clicking his tongue softly, Todd let go of the axe and sprang backward. Not a trace of blood loss or injury slowed his agile leap, and Subaru gritted his teeth.
 
-Even that had been an act. The pain of his wounds, asking Subaru for help, talking about his feelings for Katya to soften Subaru’s heart—all of it.
+Even that had been an act. The agony from his wounds, pleading with Subaru to save him, even talking about his love for Kachua to lower Subaru’s guard.
 
-“Why are you doing this…?!”
+“Why…?!”
 
-Asking the exact same question a third time, Subaru glared at Todd with a face on the verge of tears.
+Asking the same question a third time, Subaru glared at Todd, his face on the verge of tears.
 
-Glaring at him, feeling tears welling up from sheer frustration:
+Glaring at him, feeling hot tears well up out of sheer bitterness and frustration—
 
-“Right now, you haven’t done anything yet! You haven’t killed anyone yet! I could have forgiven you!!”
+“Right now, you still haven’t done anything! You haven’t killed anyone yet! I could’ve forgiven you!!”
 
-“Slowly and quietly, pal, you went and lost my trust.”
+“Slowly and quietly, you ruined my trust in you.”
 
-Listening to Subaru’s cry, Todd drew a knife in place of the axe he had let go and readied his stance.
+Listening to Subaru’s cry, Todd drew a knife to replace his abandoned axe and dropped into a combat stance.
 
 That was the declaration of an unbridgeable parting between Natsuki Subaru and Todd Fang.

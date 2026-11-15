@@ -1,0 +1,15 @@
+{
+  "ranking": ["E", "A", "D", "C", "B"],
+  "candidates": {
+    "E": {"rank": 1, "fidelity": 8.8, "english": 8.6, "voice": 8.7, "completeness": 10.0, "overall": 8.87, "summary": "Accurate across all scenes with natural, emotionally pitched English; best handling of the title and motif ('I... shall forgive you'); keeps 良人 ('husband—her beloved'). Minor issues: 考えすぎ reframed as 'giving him too much credit', some over-literal phrasing ('barbarian blade', 'upon whom he had become an eternal scar'), 'Meteor' for ミーティア."},
+    "A": {"rank": 2, "fidelity": 8.9, "english": 7.6, "voice": 8.6, "completeness": 10.0, "overall": 8.72, "summary": "Most literal and complete; keeps the 勝手→'selfishly' chain, 良人, and Moguro's syntax. Romanized 'ccha' particle and Japanese-style punctuation hurt the English; minor agent error 翼を叩いた→'its wings beat'; some stilted lines."},
+    "D": {"rank": 3, "fidelity": 8.5, "english": 8.7, "voice": 8.4, "completeness": 10.0, "overall": 8.68, "summary": "Fluent and vivid, with correct 'metia'; 'Dragon' as a name is a defensible self-reference. Small embellishments ('slapped its flanks by the wings', 'strong bastard', 'supposed to know', 'fully upright'); 'reunited as undead' implies both were undead."},
+    "C": {"rank": 4, "fidelity": 8.4, "english": 8.9, "voice": 8.2, "completeness": 9.8, "overall": 8.62, "summary": "Most polished English, with many precise choices ('reunion as undead and living', 'metia'). Drops 良人 ('husband'); renders the final 許す as 'allow', which cuts the forgive motif shared with the title and Moguro; 悔しかった softened to 'hurt'; one line of dialogue reordered."},
+    "B": {"rank": 5, "fidelity": 7.4, "english": 7.3, "voice": 7.2, "completeness": 9.6, "overall": 7.58, "summary": "Complete but has verified errors: it reverses who left something behind ('she has left behind'), gives Chisha the wrong gender ('she'), says they 'reunited as corpses', and turns セリーナ into 'Selene'. Narration repeatedly drifts into the present tense; it drops 良人 and flattens Garfiel's voice."}
+  },
+  "limitations": [
+    "Judged from the packet alone; series terms such as ミーティア and the referent of 妹分 rest on general knowledge and were given low weight.",
+    "Voice markers (っちゃ, 俺様, あっし/やす) have no single correct English rendering, so the voice scores are partly a matter of judgment.",
+    "E, A, D and C are within about 0.25 overall of each other, so their relative order could reasonably differ between judges."
+  ]
+}

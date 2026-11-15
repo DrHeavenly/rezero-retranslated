@@ -1,0 +1,57 @@
+{
+  "ranking": ["D", "E", "C", "A", "B"],
+  "candidates": {
+    "A": {
+      "rank": 4,
+      "fidelity": 8.9,
+      "english": 6.6,
+      "voice": 7.2,
+      "completeness": 10.0,
+      "overall": 8.38,
+      "summary": "Most literal and clause-for-clause most accurate (良人→'husband — the one she loved', させてくれた→'let', 屍人として再会 handled correctly, 振り回す and 勝手 echoes kept). One uncertain reading (翼を叩いた→'its wings beat'). Held back by stiff calqued English: 'ccha' appended to every Madelyn line, 'Bal-bro', 'That was—,', 'do selfishly on his own'."
+    },
+    "B": {
+      "rank": 5,
+      "fidelity": 6.8,
+      "english": 6.0,
+      "voice": 6.0,
+      "completeness": 9.5,
+      "overall": 6.83,
+      "summary": "Complete but with several verified errors: subject reversal in それぐらいのものを残したのだと ('she has left behind'), 手にした→'about to grasp', 違う→'different', 'reunited as corpses', セリーナ→'Selene', benefactive loss in させてくれた. Narration tense switches between past and present; Garfiel's and partly Moguro's voices flattened; one paragraph merged."
+    },
+    "C": {
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 8.9,
+      "voice": 7.3,
+      "completeness": 9.5,
+      "overall": 8.56,
+      "summary": "Best English prose and no major error. Losses: 良人→想い人 self-correction flattened ('beloved—the man she loved'), 大将たち reduced to 'the Boss', 振り回す echo dropped, final 許す rendered 'allow' (defensible, loses title link), Balleroy's distinctive register neutralised, one narration/dialogue pair reordered in the Moguro exchange."
+    },
+    "D": {
+      "rank": 1,
+      "fidelity": 8.6,
+      "english": 8.6,
+      "voice": 8.3,
+      "completeness": 10.0,
+      "overall": 8.71,
+      "summary": "No verified semantic error of consequence; polished prose; distinct voices (Moguro's clipped syntax kept, 'Dragon' self-name for Madelyn, it→her shift in final scene). Precise details such as 拵え→'mountings'. Faults are a pattern of small intensifying additions ('most precious', 'forever', 'without anchor', 'woven', 'flanks'), '—Tch.' for a wordless grunt, and an ambiguous 'reunited as undead'."
+    },
+    "E": {
+      "rank": 2,
+      "fidelity": 8.5,
+      "english": 8.3,
+      "voice": 8.0,
+      "completeness": 10.0,
+      "overall": 8.56,
+      "summary": "Accurate and fluent; keeps the 許す echo across Madelyn's speech, the title and the final scene, the 良人 self-correction, the 振り回す echo, and distinguishes 龍/竜 by capitalisation. Defects: させてくれた→'made this dragon do that' (benefactive lost), additive 'corpse soldier' for 屍人, Moguro's clipped speech smoothed with ellipses, small intensifications ('caved in', 'burned to ash'), its/she mix in the final scene."
+    }
+  },
+  "limitations": [
+    "Ranks 1-3 are separated by 0.15 overall and are sensitive to how minor embellishments (D), one benefactive error plus an additive term (E), and nuance/structure losses (C) are weighted.",
+    "E and C tie at 8.56 with equal fidelity scores; E is ranked higher for preserving more of the source's deliberate repetition, the 良人→想い人 self-correction and the original paragraph order.",
+    "翼を叩いた, 許す (allow/forgive) and 考えすぎ admit more than one reading; alternative renderings were not scored as errors.",
+    "Character genders (Chisha, Sphinx, Carillon) and established series terminology (e.g. ミーティア as 'Meteor' vs 'metia') cannot be determined from the packet and were not scored as semantic defects.",
+    "Assessment is based solely on the packet; no reference translation or external source was consulted."
+  ]
+}

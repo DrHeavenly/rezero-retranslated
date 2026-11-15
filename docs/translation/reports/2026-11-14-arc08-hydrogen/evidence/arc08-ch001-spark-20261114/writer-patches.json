@@ -1,0 +1,108 @@
+{
+  "replacements": [
+    {
+      "index": 18,
+      "old": "“You! That report was mine to make! Your Excellency! Present there were not only Lady Lamia, but other members of the imperial family who perished in the Imperial Selection Ceremony as well!”",
+      "new": [
+        "“You! That report was mine to make! Your Excellency! Present there were not only Lady Lamia, but other members of the imperial family who perished in the Rite of Imperial Selection as well!”"
+      ]
+    },
+    {
+      "index": 70,
+      "old": "Through the capital swirling with chaos and confusion, a party races astride a red wind-steed.",
+      "new": [
+        "Through the capital swirling with chaos and confusion, a party races astride a red windhorse."
+      ]
+    },
+    {
+      "index": 71,
+      "old": "At their head is the one and only Natsuki Subaru; flanking him are the escort cavalryman Idra Misanga and the sole girl—and powerhouse—Tanza, keeping the Pleiades Battalion’s breakthrough power alive and well.",
+      "new": [
+        "At their head is the one and only Natsuki Subaru; flanking him are the escort cavalryman Idra Missanga and the sole girl—and powerhouse—Tanza, keeping the Pleiades Battalion’s breakthrough power alive and well."
+      ]
+    },
+    {
+      "index": 80,
+      "old": "If they can defeat that false emperor there, the impostor calling himself Vincent Vollachia, they can bring an end to the great civil war of the Vollachia Empire that Subaru was dragged into against his will.",
+      "new": [
+        "The false Emperor inside that castle—the impostor calling himself Vincent Vollachia.",
+        "If they can defeat him, they can bring an end to the great civil war of the Vollachia Empire that Subaru was dragged into against his will."
+      ]
+    },
+    {
+      "index": 82,
+      "old": "“Schwarz! No matter where we break through, they keep swarming out! What on earth are these things!?”",
+      "new": [
+        "“Schwartz! No matter where we break through, they keep swarming out! What on earth are these things!?”"
+      ]
+    },
+    {
+      "index": 84,
+      "old": "Perhaps sensing the agitation of the man holding the reins, even the wind-steed’s stride falters, though telling him to endure it or forget it would be cruel.",
+      "new": [
+        "Perhaps sensing the agitation of the man holding the reins, even the windhorse’s stride falters, though telling him to endure it or forget it would be cruel."
+      ]
+    },
+    {
+      "index": 91,
+      "old": "“Schwarz-sama, those people are attacking the imperial soldiers as well.”",
+      "new": [
+        "“Schwartz-sama, those people are attacking the imperial soldiers as well.”"
+      ]
+    },
+    {
+      "index": 141,
+      "old": "Answering Beatrice’s merciful verdict, Subaru taps Idra’s shoulder and has him bring the wind-steed to a halt there for a moment.",
+      "new": [
+        "Answering Beatrice’s merciful verdict, Subaru taps Idra’s shoulder and has him bring the windhorse to a halt there for a moment."
+      ]
+    },
+    {
+      "index": 143,
+      "old": "“Schwarz-sama, if you are finished fooling around, what shall we do?”",
+      "new": [
+        "“Schwartz-sama, if you are finished fooling around, what shall we do?”"
+      ]
+    },
+    {
+      "index": 165,
+      "old": "“What will we do, Schwarz? We will follow your orders.”",
+      "new": [
+        "“What will we do, Schwartz? We will follow your orders.”"
+      ]
+    },
+    {
+      "index": 172,
+      "old": "“Subaru?!” “Schwarz-sama?!”",
+      "new": [
+        "“Subaru?!” “Schwartz-sama?!”"
+      ]
+    },
+    {
+      "index": 193,
+      "old": "Summing up what needs to be done, Subaru calls out to the members gathered around the wind-steed.",
+      "new": [
+        "Summing up what needs to be done, Subaru calls out to the members gathered around the windhorse."
+      ]
+    }
+  ],
+  "insertions": [
+    {
+      "before_index": 70,
+      "blocks": [
+        "***"
+      ]
+    }
+  ],
+  "completion": {
+    "full_source_read": true,
+    "full_draft_read": true,
+    "full_source_self_comparison": true,
+    "english_read": true,
+    "changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-4-hydrogen (requested; actual model identifier not exposed in tool metadata)",
+    "effort": "high requested; Spark Task UI effort not exposed"
+  }
+}

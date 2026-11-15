@@ -1,549 +1,549 @@
-# Chapter 3 — “Three Reasons”
+# Chapter 3 — Three Reasons
 
-Darting outside from the entrance of the detached building, Subaru froze in his tracks before the faintly smiling man.
+Bursting out through the entrance of the annex, Subaru froze in front of a faintly smiling man.
 
-Perhaps freezing up like that could be called the most foolish choice imaginable in front of this man. Yet even for Natsuki Subaru, who had been through every kind of hardship and experienced “death” itself time and again, the man’s unspeakable eeriness turned his thoughts blank white.
+Perhaps going rigid like that was the single most foolish choice he could have made in the face of this man. Yet even for Natsuki Subaru—who had lived through every kind of ordeal and experienced *death* itself more times than he could count—the man’s uncanny, indescribable creepiness made his mind go completely blank.
 
-A dread he did not feel even toward Sin Archbishops—the sensation of having his heart ensnared by it.
+A terror he did not feel even toward a Sin Archbishop, the sensation of his heart being snared and bound tight by it.
 
-Todd Fang forced Subaru to feel that dread.
+Todd Fang forced that feeling upon Subaru.
 
 “————”
 
-Responding reflexively to the voice he had heard, bewilderment arose beside the rooted Subaru.
+Answering the voice he heard purely on reflex, Subaru halted, and confusion rippled beside him.
 
-It was Beatrice, still holding his hand and brought face-to-face with the exact same person as Subaru. Besides her, Tanza and Idra were also looking dubiously at the frozen Subaru.
+It was Beatrice, still holding his hand, forced to confront the same opponent as Subaru. Aside from her, Tanza and Idra were also looking quizzically at Subaru standing rooted to the spot.
 
-His heart raced, telling him he needed to call out a warning to them at once, however—
+His heart raced with the urgency to shout a warning to them right away—
 
-“—Katya-san!”
+“—Kachua-san!”
 
-Faster than Subaru could move his trembling lips, Rem cried out in a high voice.
+Faster than Subaru could move his trembling lips, Rem cried out in a high, sharp voice.
 
-Looking over, the pale-blue eyes of Rem as she turned by the doorway were directed at Todd—no, not at him, but directly behind him.
+Looking over, Rem—who had turned around beside the doorway—had her pale blue eyes fixed not on Todd, no, not on him, but on the spot right behind him.
 
-Though it took everything Subaru had to tear his gaze away from Todd and turn his awareness there, once he managed it, he saw whom Rem was calling out to.
+Subaru struggled to tear his gaze away from Todd and shift his attention there, and once he managed it, he saw whom Rem was calling out to.
 
-There, half-hidden behind Todd’s back, was a woman in a wheelchair.
+There, trying to hide behind Todd’s back, was a woman in a wheelchair.
 
-Pinching the hem of Todd’s clothes and peeking out at them, the woman had dark-brown curly hair and eyes that glared out at the world with deep suspicion, matching the traits Rem had described.
+Clutching the hem of Todd’s clothes as she peeked out at them, the woman had curly dark brown hair and eyes that glared suspiciously at the world—matching the exact description Rem had given.
 
-That in itself was welcome news—no, being right beside Todd meant:
+That in itself was cause for joy—no, the fact that she was right beside Todd meant—
 
-“Please step away from her…!”
+“Please get away from her…!”
 
 “Uuh!”
 
-Having evidently reached the exact same conclusion as Subaru, Rem sharpened her voice and glared at Todd. Spurred on by Rem’s fighting spirit, Louis clinging tightly to her side growled as she stared at Todd as well.
+Having reached the same conclusion as Subaru, Rem sharpened her voice and glared at Todd. Spurred on by Rem’s fighting spirit, Louis—clinging tightly to her—growled while staring at Todd as well.
 
-Having lost his trademark bandana and let down the orange hair he usually wore swept up, Todd was hardly going to lose his brutality or dangerous resourcefulness over that.
+Todd had lost his trademark bandana and let his normally swept-up orange hair fall down, yet none of his cruelty or dangerous cunning would have vanished with it.
 
-Even in this situation, it was easy to imagine him using the woman—Katya—as a shield to manipulate Subaru and the others at will.
+Even in a situation like this, it was all too easy to imagine him using the woman—Kachua—as a shield to bend Subaru and the others to his will.
 
-And naturally, that the outcome waiting at the end of doing as he told them was “death” was painfully clear from Subaru’s past combat experience against Todd.
+And of course, based on Subaru’s past clashes with Todd, the outcome waiting at the end of doing as he said was *death*.
 
-“…From here…”
+“…From here, I dunno.”
 
-If he died now, he had not verified how far back time would rewind.
+If he died, he had not verified how far back time would rewind.
 
-For better or worse, throughout the sequence of intervening in this siege of the imperial capital, breaching the city wall, and charging into the city, Subaru had not lost his life a single time.
+Call it lucky or call it a pain, but throughout the whole sequence of intervening in this battle for the imperial capital, breaching the city walls, and charging inside, Subaru had not lost his life once.
 
-Thanks to that—or because of that—he did not know the starting point of “Return by Death.”
+Thanks to that—or because of it—he had no idea where his *Return by Death* checkpoint was set.
 
-He had met up with Louis and Beatrice, and linked up with Rem and Flop as well.
+He had reunited with Louis and Beatrice, and met back up with Rem and Flop as well.
 
-Honestly, he could not calculate how many retries it would take to put back together a situation that had gone almost too well to be true.
+Honestly, things were going so well it was almost too good to be true; he could not even calculate how many retries it would take to put this setup back together.
 
-Then again—
+Even so—
 
-“—If I have to, I’ll do it.”
+“—If I have to, I will.”
 
-Once he had decided whom he was going to save, keep alive, and carry forward into the future, Subaru was firmly resolved in his heart to seize that outcome without fail.
+Once he decided whom he was going to save, keep alive, and carry forward into the future, Subaru was fiercely resolved to seize that outcome no matter what.
 
-That was precisely why, on the “Gladiator Island,” he had rescued every last gladiator he had gotten involved with and fought all the way through to today alongside them as comrades of the Pleiades Battalion. —He would not give up, never.
+That was the very reason he had rescued every single gladiator he crossed paths with on Gladiator Island and fought alongside them to this very day as comrades of the Pleiades Battalion. —Never give up, never.
 
-Even if the obstacle he had to overcome for that sake was the very symbol of heart-freezing terror.
+Even if the obstacle he had to overcome to do it was the living embodiment of mind-numbing terror.
 
-Wetting his drying lips with his tongue to take decisive action—
+Yes—wetting his drying lips with his tongue, Subaru prepared to take decisive action—
 
-“W-wait! You’ve got it all wrong! I wasn’t captured or anything, Rem!”
+“W-wait a second! You’ve got it wrong! He didn’t capture me, Rem!”
 
-“Katya-san?”
+“Kachua-san?”
 
-“It’s a misunderstanding… yes, a misunderstanding! Todd isn’t your enemy!”
+“It’s a misunderstanding… yeah, a misunderstanding! Todd isn’t your enemy!”
 
-Raising her voice loud, Katya spun the wheels of her wheelchair and tried to roll forward. However, resting a hand on Katya’s slender shoulder, Todd held her back.
+Raising her voice, Kachua turned the wheels of her wheelchair to roll forward. Before she could, Todd pressed a hand onto her slender shoulder, stopping her advance.
 
-Carried forward by her momentum, Katya glared up at Todd with teary eyes.
+Carried forward by her own momentum, Kachua pitched slightly ahead and glared up at Todd with tear-rimmed eyes.
 
-“H-hey, what’re you doing?! That’s dangerous!”
+“H-hey, what are you doing?! That’s dangerous!”
 
-“You’re the one being dangerous. Don’t go rolling out in front on your own.”
+“You’re the one being dangerous. Don’t go charging out on your own.”
 
-“F-for whose sake do you think I’m telling them this…!”
+“W-who do you think I’m sticking my neck out for here…!”
 
-“For mine, obviously. Still, that doesn’t mean I can just stand by and watch the woman I’m head over heels for do something dangerous.”
+“For me, obviously. Still, how am I supposed to stand by and watch the woman I love pull a stunt that’ll get her hurt?”
 
 “Ugh…”
 
-Turning bright red after snapping at him in the heat of the moment, Katya was silenced by those words.
+Flushing bright red, Kachua—who had snapped at him in the heat of the moment—was silenced by those words.
 
-That owed less to embarrassment or awkwardness than to the fact that his way of putting it clearly conveyed genuine care for her.
+It was not out of embarrassment or awkwardness so much as the fact that his tone plainly conveyed genuine concern for her.
 
-A straightforward statement devoid of deception—and that was what Subaru found so hard to believe.
+A straightforward remark without a trace of deceit—to Subaru, it was almost impossible to believe.
 
-“Katya-san, could it be that this person is…”
+“Kachua-san, could that person possibly be…”
 
-Drawing a small breath, Rem timidly asked Katya that question. Though she did not state the contents of her question outright, the focus of what she wanted to ask was obvious.
+Catching her breath softly, Rem asked Kachua in a hesitant, tentative voice. She did not spell out the question directly, yet the focus of what she wanted to ask was unmistakable.
 
-Perhaps as a sign of her bewilderment and unease, Rem’s hand resting on the shoulder of Louis beside her looked faint and weak. At Rem’s question, Katya nodded while biting her lip.
+Perhaps betraying her bewilderment and unease, the hand Rem rested on Louis’s shoulder beside her looked frail. At Rem’s question, Kachua bit her lip and gave a small nod.
 
-“I told you over and over, didn’t I? …He’s my, um, you know.”
+“I told you about him plenty of times, didn’t I? …He’s, well, you know.”
 
 “Her fiancé.”
 
-“That’s it… hk.”
+“That…”
 
-Prompted past her hesitation by his definitive statement, Katya clearly answered Rem’s question.
+Given that blunt confirmation on her behalf, Kachua answered Rem’s question unmistakably.
 
-Upon hearing that, Rem’s pupils wavered, visibly shaken. Struck by a shock every bit as heavy as Rem’s, Subaru too was violently shaken.
+Hearing that, Rem’s eyes wavered, visibly shaken. Struck by the exact same shock as Rem, Subaru was badly rattled too.
 
-“Her fiancé…”
+“Fiancé…”
 
-From their very first meeting to everything that had happened since, he had zero fond memories of Todd, yet apart from his madness-tinged caution and ruthlessness, what had left a strong impression was talk of his “fiancée.”
+From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his borderline-mad caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a “fiancée.”
 
-Dispatched as an Imperial soldier and encamped near the forest housing the settlement of the “People of Shudraq,” Todd had spoken time and again of wanting to return to his fiancée’s side.
+Deployed as an Imperial soldier and encamped beside the forest housing the village of the People of Shudraq, Todd had repeatedly talked about wanting to go back to that fiancée of his.
 
-Through the bloody exchanges with Todd that followed, as any expectation of a human side to him faded away, that had become a memory tucked away in the back of his head, and yet—
+After one bloody encounter with Todd after another, any expectation of a human side to him had faded, relegating that memory to the back corner of Subaru’s mind—
 
-“She actually… existed…?”
+“She actually existed…”
 
-Enough to make that slip out, Todd and a beloved fiancée were words that simply did not match.
+The words slipped right out of him, so wildly mismatched did “Todd” and “beloved fiancée” sound together.
 
-Though she probably had not heard Subaru’s murmur, Rem fixed Todd with a stern gaze housing deep suspicion.
+He doubted his muttered aside had reached her, yet Rem fixed a stern, suspicious gaze on Todd.
 
-“Are you truly Katya-san’s fiancé?”
+“Are you truly Kachua-san’s fiancé?”
 
-“Yeah, it’s true. Like I said a second ago, funny how fate works out, huh. Never thought Katya and you would be kept together on such friendly terms in the Chancellor’s mansion, pal.”
+“Yeah, I am. Like I said earlier, small world, isn’t it? Never thought I’d find Kachua and you holed up together in the Prime Minister’s mansion.”
 
 “————”
 
-“Don’t give me that look. Sure, even I’m not gonna claim we had a great first meeting or a great relationship, but look at the situation we’re in. We oughta both toss our lingering grudges aside, right?”
+“Don’t look at me like that. Sure, I won’t claim we had a great first meeting or a friendly history, but look at the mess we’re in. Both sides ought to let bygones be bygones, right?”
 
-Shrugging his shoulders at the silent Rem’s stare, Todd brazenly tossed those words out. Then his gaze shifted away from Rem—straight toward Subaru.
+Shrugging at Rem’s silent stare, Todd spoke with shameless ease. Then his gaze shifted away from Rem—turning straight toward Subaru.
 
-Holding his breath, Subaru met Todd’s gaze. Cold sweat trickled down his back.
+Holding his breath, Subaru met Todd’s eyes. Cold sweat trickled down his back.
 
-However—
+Yet—
 
-“Just like the kid here said, right, pal?”
+“Just like the kid here says, right?”
 
 “—Ah.”
 
-Closing one eye in a wink, Todd’s demeanor held not a trace of hostility.
+Closing one eye in a casual wink, Todd showed not a shred of hostility in his demeanor.
 
-True to his words, as if it were the obligation of the one proposing they cooperate to get out of this situation, he had let go of hostility and wariness alike, extending a hand toward them.
+True to his words, he dropped all hostility and guard and held out a hand, as if doing his duty as the one proposing they cooperate to make it out of this mess alive.
 
-“Husband-kun, missus, how do you know this soldier-kun?”
+“Husband-kun, Wife, who is this Soldier-kun to the two of you?”
 
-At the sight of the silent Subaru and Rem, seriousness settled into Flop’s gentle features.
+Seeing Subaru and Rem fall silent, Flop let a serious note settle onto his gentle features.
 
-In response to his question, partly because of his current outward appearance, Subaru could not say anything careless. In his stead, Rem picked up with “With him…”
+Given his current appearance, Subaru could not afford to say anything careless in answer to that question. Instead, Rem picked up the thread with, “As for him—”
 
-“We crossed paths several times before. And each time, our lives were placed in danger.”
+“We crossed paths several times before. Each time, he put my life in danger.”
 
-“Eh…?”
+“What…”
 
-Looking toward Katya, Rem conveyed the facts even while making an effort to choose her words carefully. Hearing that, Katya widened her eyes and looked at Todd right beside her.
+Glancing toward Kachua, Rem chose her words carefully while still stating the plain truth. Hearing it, Kachua’s eyes went wide as she turned to look at Todd right beside her.
 
-Her lips trembling, she questioned her fiancé in profile:
+Her lips trembling, she questioned her fiancé’s profile.
 
 “I-is that true?! Todd, did you really do that to Rem…?”
 
-“What the young lady says is true. I told you there were lingering grudges, didn’t I? I’m a soldier. Sometimes I point a weapon at people. It was just one of those unwanted situations.”
+“If she’s talking about what happened, yeah, it’s true. Told you, didn’t I? We’ve got bad blood. I’m a soldier. Sometimes I have to point a weapon at people. Just one of those unfortunate situations.”
 
-“Calling it unwanted, how selfish can you be… hk.”
+“Unfortunate? How dare you talk about it so lightly…!”
 
-“If you mean what happened in the fortified city, that was the result of viewing your companions as dangerous, pal. And as for before that, I was just following orders like any other soldier. I don’t hold any personal grudge against you, pal.”
+“If you mean the fortress city, that was because I judged your traveling companion to be dangerous. Before that, I was just following orders like any other soldier. I don’t hold any personal grudge against you.”
 
-As he spoke, Todd drew the axe thrust into his belt. For a split second, tension shot through the bodies of Subaru and the others, yet keeping one arm extended, he casually tossed it away.
+As he spoke, Todd reached for the handaxe tucked at his waist. For a split second, tension shot through Subaru and the others, but Todd simply extended one arm and tossed the weapon aside without a hint of strain.
 
-Tracing an arc through the air, the axe slid across the ground and rolled to a stop at the feet of Subaru and his group.
+Arcing through the air, the axe skidded across the ground and rolled up to Subaru’s feet.
 
 “Aah-uh.”
 
-Picking up that axe, Louis looked back and forth between Subaru’s and Rem’s faces.
+Louis picked up the axe and looked back and forth between Subaru and Rem.
 
-Evidently, it was not a bomb shaped like an axe, but a genuine act of disarming himself.
+Evidently, it was not some axe-shaped bomb, just a genuine act of disarmament.
 
-To Subaru and the others as they recognized that, Todd lightly waved both raised hands.
+Seeing Subaru and the others recognize as much, Todd raised both hands and gave a light, airy wave.
 
-“As you can see, I’ve got no hostility. Still, neither of us can afford to waste time glaring at each other, right?”
+“See? No hostility. Besides, neither of us has time to waste glaring each other down, right?”
 
-“…Missus, I too believe we ought to have a constructive discussion—what do you say?”
+“…Wife, I think we ought to have a constructive conversation here too, what do you say?”
 
 “————”
 
-Hugging her own arms tight, Rem cast a fleeting sidelong glance toward Subaru.
+Hugging her own arms tightly, Rem stole a sidelong glance toward Subaru.
 
-Only the two of them—Subaru and Rem—shared an awareness of the wariness required around Todd and the true scale of his threat. While Louis had known him for as long as Subaru and Rem, and Flop too had been attacked by Todd in the fortified city, the loops in which his full deadliness had been unleashed did not exist inside either of them.
+Only the two of them—Subaru and Rem—shared an understanding of just how dangerous Todd was and how much vigilance he warranted. Louis had known him from the same point as Subaru, and Flop had been attacked by Todd in the fortress city, yet neither of them retained any memory of the loops where Todd’s true lethality had been unleashed.
 
 Therefore—
 
 “Betty will follow Subaru’s decision, in fact.”
 
-Holding Subaru’s hand, regardless of whether they advanced or retreated, Beatrice gave him simply the courage to choose.
+Still holding Subaru’s hand, Beatrice offered him nothing that would push him one way or the other—only the courage to make the choice himself.
 
-Nor was she the only one. Tanza and Idra, too, were entrusting their future to Subaru’s choice. —Simply having those two in the exact same place as Todd felt enough to freeze his heart solid.
+Nor was she the only one. Tanza and Idra alike were entrusting their futures to Subaru’s choice. —Just having those two in the same place as Todd was enough to make Subaru’s heart freeze over.
 
-If possible, he wanted to put distance between Todd and themselves even a single second sooner, however—
+If he could, he wanted to put distance between Todd and their group the very next second—
 
-“…Katya-san is Rem’s friend, right. I want to get out of here with as many people as possible, completely unharmed. I don’t think we have time to be at each other’s throats here.”
+“…Kachua-san is Rem’s friend, right? I want as many of us as possible to make it out of here unhurt. I don’t think we have time to be at each other’s throats right now.”
 
-“—I understand, however…”
+“—. I understand, however.”
 
-As Subaru looked down and bit his lip, Rem too stiffened her cheeks in frustration.
+Looking down and biting his lip, Subaru saw Rem’s cheeks stiffen with frustration as well.
 
-Yet there was no telling what Todd might do if they clumsily rejected him here. That was an anxiety Rem could share as well. Now that they had crossed paths here, they could not let him out of their sight.
+Still, there was no telling what Todd might do if they flatly refused him. That was a fear Rem shared too. Now that they had run into him, they could not afford to let him out of their sight.
 
-For the exact same reason one could not leave a bomb lying around when there was no telling when it might go off.
+For the exact same reason you could not walk away from a bomb that might detonate at any moment.
 
-“Y-you don’t need to worry! This guy—this guy is ridiculously tenacious! I’m sure he’ll be useful for helping both me and all of you escape!”
+“D-don’t worry, it’ll be fine! This guy—this guy is ridiculously hard to kill! I’m sure he’ll be useful for getting both me and all of you out of here!”
 
-“Whoa, whoa, don’t go comparing your fiancé to a Zodda bug or something.”
+“Hey, hey, don’t go comparing your fiancé to a zodda bug or something.”
 
-Seeing the uneasy look on Subaru and Rem, Katya clumsily backed Todd up. Giving a wry smile at Katya’s defense, Todd brushed his hair back with a hand.
+Sensing Subaru and Rem’s unease, Kachua clumsily tried to vouch for Todd. Giving a wry smile at Kachua’s defense, Todd ran a hand up through his hair.
 
-“Well, since you’re willing to take me in, I’ve gotta repay that favor. Looks like I’ll have to prove myself to Katya too, seeing how lightly she treats me.”
+“Well, since you’re letting me tag along, I’ll have to pay back the favor. Looks like I’ve got to prove Kachua wrong too, seeing how lightly she treats me.”
 
-Spouting lines worthy of a dependable, upstanding young man while ignoring Subaru’s throat clicking from unrelenting tension, Todd joined their party.
+Saying that with all the air of a dependable, good-natured young man, Todd stepped over to join their group—completely oblivious to Subaru swallowing hard against a tightness in his throat that refused to fade.
 
 ***
 
-—In this situation, there were three reasons why Subaru could not reject Todd Fang’s presence.
+—In this situation, there were three reasons Subaru could not refuse Todd Fang’s presence.
 
-The first was the presence of Todd’s fiancée, Katya.
+The first was the existence of Todd’s fiancée, Kachua.
 
-Having built a friendly relationship with Rem during their life in this mansion, behind her sharp tongue she was clearly a good-natured person who bore zero malice toward Subaru and the others. From the look of things, she did not seem to grasp the true rot at the root of Todd’s humanity, yet no matter what Subaru and his group appealed to her about here, betting on whether she would believe her fiancé or Subaru’s group was a losing proposition.
+Having apparently built a friendship with Rem during their time at the mansion, she was a genuinely decent person beneath her sharp tongue, clearly harboring no ill will toward Subaru and the others. From the look of things, she did not seem to understand the rot at the core of Todd’s nature, and no matter what Subaru and Rem tried to tell her right now, betting on her believing them over her own fiancé was a losing gamble.
 
-If so, could they choose to travel separately from Katya out of revulsion toward Todd?
+In that case, were they supposed to leave Kachua behind simply because they couldn’t stand Todd?
 
-Even compared to the wheelchair Subaru had built for Rem, the sight of her resting her weight in that high-performance wheelchair was pitiful enough that abandoning her was out of the question.
+Seeing her lean her weight into a high-performance wheelchair every bit the equal of the one Subaru had built for Rem tugged too hard at the heart; abandoning her was out of the question.
 
-So long as Katya and Todd came as a two-for-one package, it stood to reason that he could not reject Todd.
+As long as Kachua and Todd were a package deal, rejecting Todd simply wasn’t an option.
 
-The second was the fact that through repeated uses of “Return by Death,” all of Todd’s atrocities remained unattempted in this world.
+The second reason was that, thanks to *Return by Death*, every single one of Todd’s atrocities remained unattempted in this timeline.
 
-Possessing a ruthless nature and cold, calculating judgment, Todd had cornered Subaru time and again across different situations and robbed Subaru—no, at times robbed Subaru’s precious comrades—of their lives.
+Ruthless in character and ice-cold in judgment, Todd had cornered Subaru in different situations time and again, taking Subaru’s life—no, at times, taking the lives of Subaru’s precious comrades as well.
 
-Flop, who was traveling with them right now, and even Tanza and Idra had been killed by Todd before.
+Even Flop, Tanza, and Idra, walking alongside him right now, had all been killed by Todd before.
 
-The reason Subaru harbored such intense revulsion and terror toward Todd was probably that among everyone Subaru had ever met in this world, Todd had taken the lives of his comrades right before Subaru’s eyes more times than anyone else.
+The reason Subaru felt such intense revulsion and terror toward Todd was probably because, out of everyone Subaru had met in this world, Todd had killed Subaru’s friends right in front of his eyes more times than anyone else.
 
-Yet as a result of undoing all of those events via “Return by Death,” while Todd had pointed his lethal blade at Subaru and the others, he currently stood in a state where he had inflicted no further harm upon them.
+Yet because *Return by Death* had undone all of those events before they could happen, Todd had pointed his deadly blade at Subaru and the others, yes, but had not actually inflicted any lasting harm beyond that.
 
-Neither the great forest fire in the Shudraq woods, nor the relentless assault in the fortified city, nor the wholesale slaughter of gladiators on the Gladiator Island had taken place. —It was simply that he was fully capable of carrying them out.
+Neither the great fire in the Shudraq Forest, nor the relentless assaults in the fortress city, nor the slaughter of the gladiators on Gladiator Island had ever occurred. —It was merely that he was entirely capable of carrying them out.
 
 And as for the third and final reason—
 
-“—Aim from the chest up! Hitting their feet only buys time!”
+“—Aim from the chest up! Going for the legs only buys time!”
 
 “Tch—Beatrice!”
 
-“I know, in fact! Minya!”
+“I know that, in fact! Minya!”
 
-Following the sharp-voiced instruction, Subaru and Beatrice simultaneously raised their hands straight ahead.
+Answering the sharp-voiced order, Subaru and Beatrice thrust their hands forward in unison.
 
-Where their palms pointed, several pale-faced enemies—zombies—had been knocked to the ground; violet arrows spawned and loosed straight at them crystallized the enemies amid swirling clouds of dust.
+Toward the pale, sickly-complexioned enemies knocked down on the ground ahead of their outstretched palms—several zombies—violet arrows materialized and shot forth, crystallizing the foes amid billowing clouds of dust.
 
-A few escaped a direct hit to their vital spots, however—
+A few managed to escape a direct hit to their vitals, yet—
 
-“Unfortunately for them, once their torsos end up in that state…”
+“Too bad for you, once your torso’s in that state…”
 
-“Even if the head remains intact, it need only be shattered.”
+“Even with your head intact, all that awaits is to be shattered.”
 
-Upon the zombie that had not been immediately incapacitated, Tanza’s descending heel landed squarely; its crystallized torso shattered, leaving the zombie with its limbs blown away helpless to do a thing.
+Tanza’s descending heel slammed into a zombie that had not been incapacitated outright, smashing its crystallized torso to pieces; stripped of its limbs, the zombie was left utterly helpless.
 
-No regeneration began from the zombie’s head where it had rolled away, and before long the intact head too lost its color like sand, crumbling into nothingness.
+Its severed head rolled away, no regeneration began from it, and before long even the undamaged head lost its color like sand and crumbled into nothing.
 
-It was not as though watching that sight left his chest entirely free of ache, however:
+Watching that sight did bring a pang of ache to Subaru’s chest, though.
 
-“That should clear out the obstacles along the back alley. Your magic working like a charm on these guys is a huge help, you pals. How much have you got left in the tank?”
+“That ought to clear the obstacles out of this back alley. Your magic works like a charm on these guys—that’s a huge help. How much have you got left in the tank?”
 
-“…We can keep going plenty more, in fact. Ten thousand or a hundred thousand would be a breeze, I suppose.”
+“…I can keep going for plenty longer, in fact. Ten thousand or a hundred thousand would be no trouble at all, I suppose.”
 
-“Glad to hear it. Still, don’t step out too far in front. You pals are our lifeline, after all.”
+“That’s reassuring. Still, don’t push yourselves too far out front. You two are our lifeline.”
 
-Having succeeded in clearing out the crowd of zombies blocking the road, being praised for their clean work left Subaru and Beatrice with complicated feelings.
+Having cleared out the group of zombies blocking the street, Subaru and Beatrice were left with complicated feelings as they were praised for their crisp handiwork.
 
-Defeating the zombies one-sidedly was the right choice mentally as well. On the other hand, having the person praising them be Todd was thoroughly bitter.
+Cutting down the zombies one-sidedly was the right choice even for their own peace of mind. On the other hand, having the person praising them for it be Todd left a thoroughly bitter taste in Subaru’s mouth.
 
-Paying no mind to how Subaru and Beatrice felt:
+Completely unbothered by what Subaru and Beatrice were feeling, Todd went on.
 
-“On my way to link up with Katya at the mansion, I ran into that pale-faced crowd plenty of times. Doesn’t look like they’re on the side of either the regular army or the rebels—they’re a crowd that can’t be reasoned with.”
+“Before I met up with Kachua at the mansion, I ran into those pale bastards plenty of times. Doesn’t look like they’re on the regular army’s side or the rebels’—they’re completely beyond reasoning with.”
 
-“Is that so? Yet the ones at the mansion whom husband-kun and the others defeated for us seemed to understand human speech.”
+“Is that so? Yet the ones Husband-kun and his companions defeated back at the mansion seemed capable of speech.”
 
-“Understanding human speech and being able to be reasoned with sound similar, sure, but they’re completely different things, right? Not only do those guys refuse to listen, smashing their heads or chopping off their necks doesn’t kill ’em. They’re the exact kind of nuisance you never want as an enemy.”
+“Being able to speak and being able to listen are two very different things, right? Not only do they refuse to listen, they don’t die if you crush their heads or take their necks off. They’re the worst kind of nuisance to have as enemies.”
 
-“Soldiers who do not die… Just as Schwartz-sama’s young companion was saying.”
+“Soldiers that do not die… just as the child with Schwartz-sama said.”
 
-Told of the zombies’ formidable traits, Flop and Tanza fell into thought.
+Hearing about the zombies’ formidable traits, Flop and Tanza mulled them over.
 
-What they were using as material for consideration, however, was Todd’s opinion—and it was a high-precision analysis that even Subaru could not ignore.
+However, what they were weighing was Todd’s assessment—and it happened to be an analysis far too accurate for Subaru to ignore.
 
-“In short, those guys can’t be put down by straightforward means. Swords, spears, weapons like that are strictly stopgaps. The real trump card is…”
+“Long story short, you can’t put them down with straightforward methods. Swords, spears—ordinary weapons are just for peace of mind. The real answer is…”
 
-“Husband-kun and his partner’s—”
+“Husband-kun and his partner’s…”
 
-“Magic, is it not.”
+“Magic.”
 
-“The ones I burned to charcoal using a borrowed spirit didn’t get back up either. Though I haven’t tested enough to say whether ordinary fire works too or if it’s limited to magic.”
+“The ones I burned to charcoal with a spirit I had on me didn’t get back up either. Though I haven’t tested whether regular fire works just as well as magic.”
 
 “————”
 
-“Well, for the record, the ones you smash from the neck up take longer to revive than the ones who get other body parts broken. Their legs regenerate surprisingly fast, so don’t count on stripping away their mobility.”
+“Well, for what it’s worth, smashing them from the neck up slows down their recovery longer than breaking any other part. Their legs regenerate surprisingly fast, so don’t count on crippling their mobility.”
 
-Hearing Todd offer even advice like that, even Subaru, who knew his true nature, could not help being impressed.
+Even Subaru, who knew Todd’s true nature, found himself impressed by Todd offering practical warnings like that.
 
-Once the agreement to accept him into the party was settled, Todd had unsparingly shared and spilled every bit of information he had on the zombies like this.
+Once it was agreed that he would join their party, Todd wasted no time sharing everything he had learned about the zombies, laying it all out without holding back.
 
-Naturally, just like Subaru and the others, he too had moved through an imperial capital crawling with zombies and managed to link up with Katya. Having pulled that off, Todd might well have effective tactics against the zombies and useful knowledge for breaking out of the city ready at hand.
+Naturally, he too had navigated an imperial capital teeming with zombies to reach Kachua, just as Subaru and his group had. If Todd had pulled that off, he might well have effective tactics against the zombies and useful intel for escaping the city.
 
-That expectation had been Subaru’s third reason for taking Todd in.
+That expectation was the third reason Subaru had accepted Todd into their ranks.
 
-“Still, to think he’s figured out this much already…”
+“Still, I didn’t think he’d have figured out this much…”
 
-The zombies had broken out right after Subaru and the others vaulted over the city wall.
+The zombies had appeared right after Subaru and his group scaled the city walls.
 
-For a split second, Subaru had wondered if they themselves might have pulled the trigger for the zombie outbreak, yet deciding that was an anxiety with no answer no matter how much he dwelled on it, he had resolved to stomp it flat and move forward.
+For a brief moment, Subaru had wondered whether their own arrival had somehow triggered the outbreak, but deciding that dwelling on unanswerable anxieties would get him nowhere, he chose to trample the thought underfoot and keep moving.
 
-In any case, from the moment the zombies broke out until now, the time available for observation ought to have been the exact same for Subaru’s group and for Todd, yet the depth to which Todd had dug up information necessary for survival was leagues ahead.
+Either way, from the moment the zombies appeared until now, Subaru and Todd had had the exact same amount of time to observe them—yet Todd had already dug astonishingly deep into the information needed to survive.
 
-Not only toward zombies, but toward anything, anyone, and anywhere, never dropping that posture was what backed up Todd’s abnormal decisiveness and execution.
+Never dropping that mindset—toward anything, anyone, anywhere—was what fueled Todd’s abnormal decisiveness and ruthlessness in execution.
 
-“Katya-san, are you alright?”
+“Kachua-san, are you all right?”
 
-“Y-yeah, apart from shivering over these creepy, unknown creeps, anyway. …What about you, are you okay?”
+“Y-yeah, aside from shaking in my boots over those creepy things. …What about you? How are you holding up?”
 
-“Opponents against whom there is zero chance of winning, such as Lady Priscilla or Madelline-san, are far more terrifying, after all.”
+“Opponents against whom there is no chance of winning, like Priscilla-sama or Madelyn-san, are far more frightening.”
 
-“What an awful way to have nerves of steel…”
+“That’s a creepy kind of nerve you’ve got…”
 
-Trailing slightly behind Subaru’s combat team as they forged ahead to clear the path, Rem and Katya followed slowly in the rear. Rem pushed Katya’s wheelchair while Louis restlessly scanned the surroundings to guard the defenseless pair.
+Trailing slowly behind Subaru’s vanguard combat team—who were pushing slightly ahead to clear the path—Rem and Kachua brought up the rear. Rem pushed Kachua’s wheelchair while Louis kept watch around them restlessly, guarding the two of them while they were vulnerable.
 
-Because they were choosing routes that skirted rough footing and crowds of zombies, combined with the pace of the fake crown princes led by Idra on the windhorse, their travel speed could hardly be called fast.
+Because they were choosing routes that bypassed rough footing and groups of zombies, and matching pace with the fake crown prince’s party led by Idra on his windhorse, their overall speed could hardly be called fast.
 
-Even so, they were steadily drawing closer to the city wall of the imperial capital.
+Even so, they were steadily drawing closer to the outer walls of the imperial capital.
 
-“Husband-kun, you are wearing a gloomy face. Is soldier-kun weighing on your mind after all?”
+“Husband-kun, you’re looking mighty glum. Is Soldier-kun still weighing on your mind?”
 
 “Flop-san…”
 
-Observant of his surroundings as ever, Flop saw right through Subaru’s complicated expression as things to be happy about and bitter pills to swallow arrived at the exact same time.
+Always keeping a keen eye on everyone around him, Flop saw right through the conflicted expression on Subaru’s face—a mix of relief and bitterness hitting him all at once.
 
-Sharp-eyed as he was, Flop could surely see right through the fact that Subaru was on guard against Todd more than necessary—or at least, more than necessary given the amount of information available at present.
+Sharp as Flop was, he could surely tell that Subaru was being far more guarded toward Todd than necessary—or at least far more than the facts currently on the table warranted.
 
-Of course, because it would run afoul of “Return by Death,” disclosing to the man himself the fact that Flop had been killed by Todd was out of the question.
+Of course, because it would run afoul of *Return by Death*, Subaru could hardly blurt out to Flop’s face that Todd had murdered him before.
 
 “Flop-san, like I told you earlier…”
 
-“Pay close attention to soldier-kun’s movements, yes? I understand completely. The reason Miss Tanza is staying as close to soldier-kun as possible like that is also because she heeded your request.”
+“Keep a close eye on Soldier-kun’s every move, right? I understand completely. Miss Tanza sticking as close to Soldier-kun’s side as she can is her honoring your request too.”
 
 “————”
 
-“Even though you have shrunk and your face has grown younger, your way of thinking has matured—or rather, you have become quite the cautious type, husband-kun. Being able to agonize with everything you have at all times is one of your virtues as well. Even so, the you who proposed dressing as women to capture the fortified city—I am fond of that you as well.”
+“You’ve shrunk down and your face looks younger, yet your way of thinking has grown more mature—more cautious, I suppose—Husband-kun. Giving your all to agonize over things has always been one of your virtues. Still, I also liked the version of you who suggested cross-dressing to take a fortress city.”
 
-As Flop showed a gentle, serene smile, Subaru blinked in surprise, then gave a wry smile.
+At the gentle, serene smile Flop flashed him, Subaru blinked in surprise before letting out a wry laugh.
 
-Despite how he currently looked, he felt reminded anew of the older-brother presence of Flop, who was older even than Subaru’s original body. It felt completely natural that Medium respected and adored Flop so endlessly.
+Looking the way he did right now, it felt a little funny to say, yet he was reminded all over again of the big-brother energy Flop had even compared to Subaru’s original body. No wonder Medium looked up to Flop so much.
 
-“—Hk, Subaru, look at your feet, I suppose.”
+“—Subaru, look at your feet, I suppose.”
 
-“My feet… Wait, whoa.”
+“My feet…? Whoa.”
 
-Right as that conversation came to a pause, Beatrice tugged on Subaru’s hand, and he looked down at his feet—seeing water flowing down the sloped ground and soaking the soles of his shoes.
+As that conversation wrapped up, Beatrice tugged Subaru’s hand, and he looked down at his feet—water was flowing across the sloped ground, soaking the soles of his shoes.
 
-Beyond the Crystal Palace, the reservoir holding back a massive volume of water had been destroyed, and the water level pouring into the city was beginning to rise in earnest. Their enemies were not only Imperial soldiers and zombies, but the water itself.
+Beyond the Crystal Palace, the reservoir holding an immense volume of water had been breached, and the floodwaters pouring into the city were beginning to rise in earnest. Imperial soldiers and zombies weren’t their only enemies—the water was one too.
 
-If they took too long retreating, sooner or later they would be swallowed up by the surging torrent—
+If they took too long retreating, sooner or later they would be swallowed whole by the surging current—
 
-“If we don’t reach an exit before that happens, it’s curtains for the whole lot of us.”
+“If we don’t reach an exit before that happens, every last one of us is finished.”
 
-Coming back over toward them, Todd put the exact sense of crisis Subaru had just felt into plain words.
+Walking back over to them, Todd put Subaru’s exact sense of crisis into blunt words.
 
-As Subaru tensed slightly, whether Todd noticed that wariness or not, he pointed the tip of his returned axe toward the Crystal Palace.
+Subaru tensed slightly; whether Todd noticed that wariness or not, he pointed the tip of his returned handaxe toward the Crystal Palace.
 
-“Looks like First General Moguro’s got bad odds against the ‘Cloud Dragon’ too. Probably only a matter of time before he loses. One-on-one would be one thing, but two-on-one is fatal… Once the First General falls, how will the enemy move?”
+“First General Moguro doesn’t look like he’s got good odds against that Cloud Dragon. It’s only a matter of time before he goes down. One-on-one would be bad enough, but two-on-one is fatal… Once the First General falls, what’s the enemy gonna do next?”
 
-“How… Can you tell?”
+“What do you mean, ‘what’? You know?”
 
-“Setting aside the ‘Cloud Dragon,’ the dragon rider coordinating with it looks like a corpse from here. Up to now, the second these corpses spot us, they launch an attack. Which means…”
+“Leaving the Cloud Dragon aside, the wyvern rider coordinating with it looks like a corpse from here. So far, those corpses have attacked us the second they lay eyes on us. Which means…”
 
-“The zombies are trying to kill living humans.”
+“The zombies are trying to kill every living person.”
 
-“Pisses me off, sure, but that’s the size of it.”
+“Annoying as it is, yeah, that’s the gist of it.”
 
-Tilting his head, Todd said that, and Subaru understood what he was getting at.
+Tilting his head, Todd laid out a point Subaru understood all too well.
 
-The objective of the zombies lay in killing off every living person they came across from end to end. If there was a means to kill a huge number of people at once for that sake, it would be no wonder if they chose it.
+The zombies’ goal was to slaughter every living soul they ran into, one after another. If there was a way to wipe out huge numbers of people at once, there was no reason they wouldn’t take it.
 
-Once that stone giant clashing with the white dragon right in front of the castle lost, the zombies would completely demolish the reservoir wall and send the water overflowing all at once.
+If that stone giant clashing with the white dragon right in front of the palace went down, the zombies would finish destroying the reservoir wall and unleash all that water in a single rush.
 
-If that happened, Subaru’s group, the people of the imperial capital, and even the regular army and rebel forces clashing outside would all be swept away root and branch together.
+If that happened, Subaru’s group, the citizens of the capital, and even the regular army and rebel forces clashing outside the walls would all be swept away without a trace.
 
-“Pisses me off. Still, that ‘zombie’ name you used has a nice ring to it. We need some kind of name for ’em. From here on out, I’ll call ’em zombies too.”
+“Pisses me off, though I like that word ‘zombie’ of yours. We needed something to call ’em. Mind if I call ’em zombies from here on out?”
 
-“Regarding those zombies, what do you think of them, in fact?”
+“What do you think of these zombies, in fact?”
 
-Out of nowhere, Beatrice, who had been silent until now, tossed that question at Todd.
+Out of nowhere, Beatrice—who had kept silent until now—fired that question straight at Todd.
 
-Having murmured “zombie” a few times to test how it rolled off the tongue, Todd gave Beatrice a dubious look at her question.
+Having muttered “zombies” under his breath a couple of times to try the word out, Todd looked puzzled at Beatrice’s question.
 
-“What do I think of ’em?”
+“What do I think?”
 
-“Most of the zombies we have come across so far were Imperial soldiers just like you, I suppose. One can tell just from looking at their attire, in fact. Do you not feel anything about cutting down your own allies…?”
+“Most of the zombies we have run into so far were Imperial soldiers just like you, I suppose. One can tell by their uniforms, in fact. What do you feel about striking down your own allies…”
 
-“First off, they aren’t allies. They’re just wearing the same uniform—once you’re dead, you’re neither a soldier nor anything else. Don’t need any perception of ’em beyond a troublesome obstacle, right?”
+“First off, they’re not allies. Wearing the same uniform doesn’t make you a soldier once you’re dead. No need to see ’em as anything more than a troublesome obstacle.”
 
 “————”
 
-“Talk about whose pawns they are or what their goal is doesn’t strike me as important for surviving right now. That’s the kind of thing for the brass at the top to think over and figure out.”
+“Who’s pulling their strings or what they’re after isn’t gonna help us survive right now. That’s the kind of thing the bigwigs can sit around figuring out.”
 
-Answered so matter-of-factly, Beatrice wordlessly agreed to drop the conversation.
+Given that matter-of-fact reply, Beatrice silently agreed to drop the conversation.
 
-Shrugging his shoulders at her attitude, Todd looked back toward Subaru anew.
+Todd gave a shrug at her reaction, then turned his eyes back toward Subaru.
 
-“She’s a dependable partner, pal, but if she’s having a rough time of it mentally, you oughta talk things through with her. Spit out what’s in your gut and you’d be surprised how much better you feel.”
+“You’ve got a reliable partner there, though if it’s wearing on your head, you ought to talk it out. You’d be surprised how much better it feels just getting stuff off your chest.”
 
 “…I’ll keep that in mind.”
 
-At Subaru’s heavy reply, Todd left him with a “Do that” and moved ahead.
+At Subaru’s heavy reply, Todd left him with a curt “Do that,” and moved out ahead again.
 
-Serving as scout along the road ahead, working out the zombies’ positions and how to repel them, while Subaru and the others reviewed and executed the plan to secure their escape route—at present, it was a strategy that was working well.
+Scouting the streets ahead, mapping out zombie positions and ways to take them down, while Subaru and the others reviewed the plan, carried it out, and secured an escape route—for now, the system was working.
 
 However—
 
-“Subaru, if you are having a rough time of it, you can tell Betty anything, I suppose.”
+“Subaru, if it is wearing on you, tell Betty anything, I suppose.”
 
-Just as Beatrice peered up into his face and said that, the one having a rough time of it mentally was Subaru himself.
+Just as Beatrice said, peering up into his face, Subaru was indeed the one struggling mentally.
 
-Part of that came from continuing to devote intense wariness toward Todd, and part of it came from having the mana inside him used for Beatrice’s magic.
+Part of it was keeping his guard raised to the max against Todd, and part of it was having the mana inside him drawn on to fuel Beatrice’s magic.
 
-Yet the single heaviest psychological burden was putting down the zombies.
+Yet the heaviest psychological burden of all was cutting down the zombies.
 
-Shattering zombies that spoke and retained something close to the will they had held in life was painful.
+Shattering things that spoke and still carried echoes of the wills they held in life hurt.
 
-How much easier would it be if, like Todd, he could simply write them off as scarecrows blocking the road?
+How much easier it would have been if he could write them off as mere scarecrows blocking the road, the way Todd did.
 
-“Though I consider that to be one of husband-kun’s virtues as well.”
+“I think that’s one of your virtues too, though, Husband-kun.”
 
-“…Who knows. Feels like Rem’s gonna kick me in the rear and tell me I’m moping around again.”
+“…I dunno. Feels like Rem’s gonna kick my butt for moping around again.”
 
-“The missus would not do such a thing.”
-
-“————”
-
-“Indeed she would not.”
-
-Strangely enough, the words Flop repeated carried real conviction.
-
-Possessing neither martial might nor magic, Flop had survived this cruel Empire through words alone. Was it his single greatest weapon—his natural virtue—that made it sound so convincing?
-
-“Thanks to you, Flop-san, I’m feeling a little perkier now.”
-
-“That is wonderful to hear! Because I am of no use in a fight, if husband-kun were to lose heart, we would have no way left to be saved, after all! Whoops, however—”
-
-“However?”
-
-“Saying ‘thanks to me’ may have soured dress-chan’s mood a tiny bit.”
-
-At Flop’s observation, Subaru turned with an “Eh?” to find Beatrice still holding his hand, glaring up at him with her round, cute eyes narrowed into a flat stare.
-
-When Subaru’s cheeks stiffened at her reaction, Beatrice blushed.
-
-“Leaving Betty behind after she showed concern for you—must be nice being you, in fact. There you go again, Subaru, cozying right up to a handsome man and neglecting Betty, I suppose.”
-
-“Talk about a terrible hit to my reputation! No, I’m definitely not neglecting you, okay?! In the first place, Flop-san and Ceci are just exceptions—Idra and Weitz have plenty of character, sure, but they aren’t exactly pretty boys… though Hiain’s got charm of his own.”
-
-“Save your excuses, in fact!”
-
-When she huffily turned her face away, Subaru groaned at a pain that felt like having his chest gouged out.
-
-Beatrice had been worrying about him all the same. Even if Flop had been smoother with words, he felt from the bottom of his heart that he had done her wrong.
-
-No matter what it took, once they escaped this place he would have to make it up to her with total sincerity.
-
-“For now, all I can do is keep petting your head and massaging your palm…”
-
-“…Just what are you doing in a situation like this?”
-
-“Waugh!”
-
-Called out to from behind, Subaru jumped. Turning a dubious gaze on Subaru while keeping the restlessly scanning Louis clinging to her waist, Rem said:
-
-“Even after taking on a form like that, who you are does not change, does it.”
-
-“Oh? Does the fact that you can tell what’s like me mean you’ve come to understand me pretty well?”
-
-“Allow me to correct myself. Now that you have taken on a smaller form, you have less restraint than before.”
-
-“That’s where I’d really like you to chalk it up to childlike free-spiritedness and let it slide with a smile.”
-
-Even Rem’s harsh opinion was a welcome stimulus for Subaru after being separated from her for so long.
-
-Consciously firming up an expression where the corners of his eyes threatened to droop on their own, he needed to take care not to make Rem uneasy.
-
-And on top of that, speaking of someone else he did not want to make uneasy:
-
-“Hey, is that Todd causing you guys any trouble? Is he actually pulling his weight?”
+“Wife would never do something like that.”
 
 “————”
 
-Sitting in the wheelchair Rem was pushing, Katya timidly asked that question.
+“She wouldn’t.”
 
-Even compared to the fake crown princes who had been freed from confinement and were keeping up with Subaru’s retreat under their own power, Katya was acutely feeling the helplessness of being unable to move on her own.
+Strangely enough, the conviction in Flop’s repeated reassurance carried real weight.
 
-Because it was clear she harbored a prickly, unhonest affection toward her fiancé Todd, she looked terribly worried not only about herself, but about Todd as well.
+Possessing neither martial might nor magic, Flop had survived this ruthless empire on words alone. Maybe it was that single greatest weapon of his—his sheer decency—that made Subaru believe him.
 
-At Katya’s pure concern, Subaru glanced toward the end of the alley where Todd had headed.
+“Thanks to Flop-san, I’m feeling a bit better.”
 
-“Yeah, he’s pulling his weight. He’s got a sharp nose and good eyes. His instructions are spot-on, and he’s been a big help.”
+“Glad to hear it! Since I can’t be of any practical help, if Husband-kun gets down in the dumps, we’ll be fresh out of ways to survive! Oh, though…”
 
-“I-I see. Well, if that’s the case, good…”
+“Though?”
 
-Lowering her eyes, Katya let out a breath of relief.
+“Saying ‘thanks to me’ might have put little Miss Dress in a bit of a foul mood.”
 
-Galling though it was, what he had just said was no empty fib meant to reassure Katya, but a fair assessment of Todd’s work thus far.
+At Flop’s remark, Subaru let out a “Huh?” and turned around—only to find Beatrice still holding his hand while glaring up at him with her round, adorable eyes narrowed into a half-lidded stare.
 
-In practice, Todd’s performance as an individual soldier was beyond reproach, and in a situation where they had to flee while bringing along a large number of non-combatants, his scouting and route selection were contributing immensely to their survival.
+When Subaru’s cheeks stiffened at her reaction, Beatrice’s own cheeks flushed red.
 
-While he lacked a decisive blow against the zombies himself, his setup for bringing Subaru and Beatrice—who possessed the effective means—to bear against them was peerless. —Apart from Subaru’s own greater-than-necessary mental wear and tear, the downsides of having Todd along were next to zero.
+“Leaving Betty behind after she worried over you—you have quite some nerve, in fact. Subaru always does this, getting chummy with the first good-looking man he sees and neglecting Betty, I suppose.”
+
+“Talk about total slander! No, I’m definitely not neglecting you, okay? Besides, Flop-san and Cecy are the exceptions—Idra and Weitz have plenty of character, sure, but I wouldn’t call ’em pretty boys… Hiain’s got his charm, though.”
+
+“Betty wants none of your excuses, in fact!”
+
+She turned her face away with a sharp huff, and Subaru let out a groan as if taking a solid gouge straight to the chest.
+
+Beatrice had been worrying about him just as much. Even if Flop had a smoother way with words, Subaru genuinely felt bad for overlooking her.
+
+Once they made it out of here alive, he was going to have to pull out all the stops to make it up to her.
+
+“For now, all I can really do is keep patting her head and rubbing her palm…”
+
+“…What are you doing in a situation like this?”
+
+“Wauh—”
+
+Startled by the voice calling out from behind him, Subaru jumped. Rem was looking at him with suspicious eyes, Louis clinging to her waist while glancing nervously around their surroundings.
+
+“Even in a form like that, the way you act does not change, you know.”
+
+“Oh? Does that mean you know me well enough now to recognize when I’m acting like myself?”
+
+“I retract that. Becoming smaller has made you even less restrained than before.”
+
+“Come on, chalk that up to kid-sized spontaneity and let it slide with a laugh.”
+
+Even Rem’s blunt critique felt like a welcome jolt after they had been separated for so long.
+
+Catching the corners of his eyes starting to droop fondly, Subaru consciously tightened his expression, making sure not to give Rem any reason to worry.
+
+And speaking of people he didn’t want to worry—
+
+“Hey, Todd hasn’t been causing any trouble, has he? He’s actually pulling his weight, right?”
 
 “————”
 
-—No, looking conflicted at that exchange with Katya, Rem too was being forced to bear a mental burden over Todd’s presence just like Subaru.
+Pushed along in her wheelchair by Rem, Kachua asked the question timidly.
+
+Even compared to the fake crown prince’s group—who had been freed from confinement and were keeping up with the retreat on their own two feet—Kachua was keenly feeling the helplessness of not being able to move under her own power.
+
+And because it was clear she harbored genuine, if prickly, affection for her fiancé Todd, she seemed terribly worried not just about herself, but about him as well.
+
+Hearing the honest concern in Kachua’s voice, Subaru looked back toward the alley up ahead where Todd had gone.
+
+“Yeah, he’s been a big help. Good nose, sharp eyes. His calls are right on the money, so he’s really saving our skins.”
+
+“I-is that so. Well, as long as he’s helping…”
+
+Lowering her eyes, Kachua let out a breath of relief.
+
+It galled him to admit it, yet what he had just said wasn’t empty lip service meant to soothe Kachua—it was an accurate assessment of Todd’s performance so far.
+
+In truth, Todd’s work as a soldier was unimpeachable; in a situation where they had to escape while dragging along a large group of noncombatants, his scouting and route selection were contributing massively to their survival.
+
+He had no way to finish off zombies himself, yet he was remarkably skilled at setting things up so Subaru and Beatrice—who did—could take them out cleanly. —Aside from the unnecessary mental toll it inflicted on Subaru, having Todd around had virtually zero downsides.
+
+“————”
+
+—No, watching Rem’s complicated expression during that exchange with Kachua, Subaru realized she was bearing the exact same mental strain from Todd’s presence as he was.
 
 “At this rate…”
 
-Would they really manage to escape outside the imperial capital with this exact lineup without incident?
+Could they really escape the imperial capital with this exact group, without a single thing going wrong?
 
-Just as Subaru was agonizing over a question where even he did not know what answer he hoped for—
+As Subaru agonized over a question to which he didn’t even know what answer he wanted—
 
-“—Katya, I told you to stay further back, didn’t I? Don’t catch up to us here.”
+“—Kachua, I told you to stay further back. Don’t catch up to us.”
 
-Returning from scouting ahead and spotting Katya with Subaru’s group, Todd tossed those words of caution to his fiancée.
+Returning from scouting ahead, Todd spotted Kachua with Subaru’s group and shot a sharp warning at his fiancée.
 
-At Todd’s words, Katya started to let relief at his safety show on her face, immediately switched to an expression bristling at what he had told her, and then changed her expression once more.
+At Todd’s words, relief that he had made it back safely flickered briefly across Kachua’s face, instantly gave way to bristling defiance at the scolding tone, and then shifted once more.
 
-As though faintly worried by Todd’s demeanor.
+Faintly, a look of concern for Todd crept into her expression.
 
 “Todd, did something happen?”
 
-“…Good grief, a woman whose intuition is sharp only at times like this, huh.”
+“…Good grief, you only get sharp at times like this, don’t you.”
 
-Saying that, Todd brushed back his bandana-less hair with a hand, looked toward Subaru and the others, and disclosed what he had just laid eyes upon.
+Saying that, Todd ran a hand through his bandana-less hair and looked toward Subaru and the others as he revealed what he had just seen.
 
-And that was—
+Namely—
 
-“—Up ahead, a pretty tough-looking zombie has planted itself right in the road. That Cyclops Tribe fellow—pretty sure he was a guy who stood out quite a bit in today’s siege.”
+“—Up ahead, there’s a pretty tough-looking zombie parked in the way. That Cyclops—if I’m not mistaken, he’s the one who stood out quite a bit in today’s battle.”

@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "high",
+    "summary": "Verified all 261 body blocks and the H1 heading against the full Japanese source and scoped references. Paragraph alignment, character registers (including Amnesiac Rem's polite non-contracted voice, Beatrice's Betty self-reference and particles, and Louis's closed-table vocalizations), glossary terminology, dash counts, and output profile typography are all accurate with zero material discrepancies."
+  }
+}

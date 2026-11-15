@@ -1,0 +1,23 @@
+{
+  "replacements": [
+    {
+      "index": 340,
+      "old": "Then, judging the timing, Todd had dashed into the mill, baited the monster after him, and tossed in the ignition source—which Todd himself had supplied.",
+      "new": [
+        "Then, judging the timing, Todd had dashed into the mill and lured the monster inside, right where Subaru tossed in the ignition source—and even that ignition source had been supplied by Todd."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "high",
+    "summary": "Full 407-block comparison completed. Fixed a single actor-attribution error in block 340 where tossing the ignition source inside the mill was attributed to Todd rather than Subaru; all other blocks, glossary terms, character registers, and formatting rules are accurate."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "reviewer_agent": "gemini-chat-arc08-ch001-reviewer-20261114",
+  "fresh_session": true,
+  "temporary_chat": true,
+  "model_ui_before_and_at_submission": "Hydrogen High",
+  "prompt_file": "chat-reviewer-prompt.txt",
+  "prompt_sha256": "b7e6e0124783a9ce839ad88ba68ad951cfa0a856076b5b6ef0366cddb7063d61",
+  "input_exact_match_confirmed_by_ui": true,
+  "input_characters": 57228,
+  "writer_session_distinct": "Gemini Spark c_1009cd0846091847",
+  "draft_sha256_at_dispatch": "16eead480ad3f4c0e61e1da2629e9a6c252b77d391e3c47c35b99100516feafc"
+}

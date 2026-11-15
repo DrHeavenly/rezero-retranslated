@@ -1,0 +1,1022 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, targeted canonical lookup, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 204 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 204 body blocks; insertion before_index 205 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/false_friends.md:14 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 邪魔 | dead | in the way; a nuisance; interference | evil; demonic |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<TARGETED_EXISTING_CANONICAL_RECORDS>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## glossary/arc_7.md:172 — Quality rollout: ch 057 (settled 2026-11-10)
+- **タンザ → Tanza** — project romanization, checked in the complete-source production review.
+
+## glossary/arc_7.md:192 — Quality rollout: ch 059B (settled 2026-11-11)
+- **バルロイ → Balleroy**; full project form **Balleroy Temeglyph** — Arc 7 uses Balleroy (as distinguished from Bartroy above); retain the Temeglyph surname also recorded with legacy Balroy in glossary/arc_6.md. Preserve source naming scope.
+
+</TARGETED_EXISTING_CANONICAL_RECORDS>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 1 — Victory Conditions Changed
+
+—The battle between the Imperial Army and the Rebel Army, which had begun with Lupugana, the imperial capital of the Vollachia Empire, as its battlefield, had entered its final phase while scattering seeds of chaos across every quarter.
+
+The falling of “Vincent Vollachia” to a murderous bolt of light before the throne of the Crystal Palace in the deepest reaches of the capital was one such seed. The dereliction of duty by the Nine Divine Generals ordered to guard the capital’s walls, the sudden arrival on the field of the Empire’s main force long thought missing, and a mysterious group coming from the west tearing a massive hole in the battle lines—none of these could be anything other than seeds of chaos sown across the field.
+
+Yet at present, where the largest of those seeds had sprouted in this battle—
+
+“—Follow me! The situation has already gone beyond an armed clash between the regular army and the rebels! With the intervention of a third faction, the victory conditions have changed!”
+
+Standing atop a mountain of rubble, a man raises his voice on an improvised stage.
+
+He is a striking figure of a man, heated reason dwelling in his sharp black eyes, dried blood plastered to his black hair, projecting a voice that carries clearly even across a battlefield echoing with thunderous roars.
+
+On a battlefield ruled by violence—no, in the Vollachia Empire ruled by violence—what on earth could there be to draw anyone to that man’s frail standing figure?
+
+Even if one wanted to sneer at him, no one does. They simply turn their attention to him and listen intently.
+
+The blood of imperial citizens flowing within them, and the very bearing that the man himself has defined for his own existence, will not let them turn their ears away from the voice raised atop that unsightly pedestal.
+
+—From Vincent Vollachia himself, shouting his claim to the throne from atop the rubble.
+
+“————”
+
+Vincent’s loudly issued declaration is heard at close range by an illustrious lineup.
+
+Gathered there are Goz Ralphon and Olbart Dunkelken of the Nine Divine Generals, the Imperial Chancellor Berstetz Fondalfon, and even the Stargazer Ubilluk, who held a special post granting him entry to the Imperial Palace.
+
+Considering which side each of them had backed in the battle just moments before, it is a gathering that could only be called suicidal to stand face-to-face at this distance without guard.
+
+However—
+
+“Moguro Hagane is holding him back, but the one facing him in the sky above is Balleroy Temeglyph, who ought to be dead. By whatever means, he has been revived along with his beloved dragon.”
+
+“Regarding that matter, there is something this servant wishes to report to Your Excellency. —In the audience chamber, I encountered Lady Lamia Godwin. She appeared to be her very self, just as she was in those days.”
+
+“You! That report was mine to make! Your Excellency! Present there were not only Lady Lamia, but other members of the imperial family who perished in the Rite of Imperial Selection as well!”
+
+Responding to Vincent’s words were Berstetz and Goz.
+
+Setting aside Goz, who had continued to offer unchanging loyalty to Vincent even after vanishing from sight, Berstetz’s abrupt pivot carried a certain galling quality.
+
+Even so, because Berstetz’s concern had always lain in the prosperity of the Vollachia Empire, when the situation came down to the Empire’s survival, the old man’s stance could be called entirely natural.
+
+Dismissing such lingering friction as trivial, the focus of Vincent’s concern narrows.
+
+“Ubilluk, you knew beforehand of the coming of the Great Disaster. Then is the revival of Balleroy Temeglyph, Lamia, and the other members of the imperial family the Great Disaster?”
+
+“As to that, one could say ‘yes,’ and one could also say ‘no,’ Your Excellency. I was told in whispers that the trigger for the Great Disaster lay in the death of Vincent Vollachia, and so I wove all sooorts of schemes to prevent the Empire’s ruin, but…”
+
+“You do not know the particulars?”
+
+At the question, Ubilluk nods with a goofy grin, saying, “Yes-siree.”
+
+In a sense, it was the answer expected, yet the certainty gained is a harvest for Vincent. As was already clear from the fact that he had saved the fallen Vincent, Ubilluk and the Stargazers who follow him stand in opposition to the Great Disaster.
+
+“If that is the case, your existence is outside my considerations for now. Just conduct yourself so that you do not die.”
+
+“Your Excellency! Please leave this place to me and prioritize your own safety! I, Goz Ralphon, shall work myself to the bone to clear the disgrace of my absence—”
+
+“—Silence.”
+
+“—!”
+
+Casting a single glance at the hot-blooded Goz, Vincent crushes his momentum with one word.
+
+Goz’s loyalty to the Emperor and his tardiness at the crucial moment made him eager for a chance to redeem himself, yet his service was already sufficient the moment he got Vincent away from Chisha’s rebellion.
+
+Without Goz’s desperate struggle, Vincent would likely have been captured by Chisha, and even this situation in the capital could not have been created. —Yes, the situation is being created.
+
+“————”
+
+Bringing a hand to his chin, Vincent draws a map of the imperial capital in his mind and pieces the situation together.
+
+The blood he has lost and his depleted stamina weigh on his thinking, yet fortunately, the pain in his collarbone where Chisha struck him in the throne room spurs his mind to wakefulness. His spirit, too, was full.
+
+Not that he would ever think even this pain was going according to Chisha’s design, yet—
+
+“Uuum? I’m terribly sorry to interrupt while you’re all chattering away about this and that, but I have my own role of captivating the world to attend to, so may I excuse myself?”
+
+“Wha—!? First General Cecilus!? What are you saying!?”
+
+“No, I do catch bits and pieces of talk about this First General now and then, but since I’ve got so little interest in it, none of it sticks in my head at all—must be a case of mistaken identity, don’t you think? Though if so, that poor First General person being compared to me has my deepest sympathies!”
+
+In that situation, what races furiously is not only the inside of Vincent’s head.
+
+Even now, within a few dozen meters—a single stride’s distance for Moguro’s massive frame—the battle against the pair of Cloud Dragon Mezoreia and Balleroy continues.
+
+It is only a matter of time before the water from the reservoir they saw shattered in the distance pours out and sends a surge crashing across the entire capital. On top of that, the one making a racket is the shrunken Cecilus.
+
+Even though Goz, Berstetz, and even Olbart show themselves waiting for Vincent’s decision, this childish bolt of lightning alone will not fit inside his calculations.
+
+Cecilus, whose mind as well as his appearance seems to have tilted toward childishness, does not look inclined to entrust his heart to Vincent’s declaration either.
+
+“That speech just now was quite splendid! No doubt it’s true that you’re the Emperor of Vollachia as well, but unfortunately I don’t fawn over others just on the single point of their being Emperor. If you want to change the path I walk, you’ll have to lay out a flower-lined stage for me!”
+
+“—Just as Natsuki Subaru did?”
+
+“—? Unfortunately, I haven’t the faintest idea who that is. Though the name does feel a bit like someone I know—wait, I feel like I just had this exact conversation with a beautiful lady earlier…”
+
+Tilting his head, Cecilus answers while kicking his short legs about.
+
+While Vincent does not know who this “beautiful lady” weighing on Cecilus’s mind might be, the moment Cecilus in his childlike form entered the battle for the capital, Vincent became certain.
+
+The unexpected group that tore up the battlefield from the west—the one leading them is Natsuki Subaru, and he must also be the one who brought Cecilus here.
+
+And—
+
+“Not just in the present situation—your refusal to obey my orders is nothing new. Run around as you please.”
+
+“Oh, someone who understands! Though, to be honest, I had no intention of obediently following whatever you told me anyway, so I’ll be taking my leave right about here.”
+
+“Cecilus.”
+
+Waving at Vincent after his decision to turn him loose, Cecilus’s small frame starts to dart away. Called by name from behind, the young flash of lightning turns back with a “Yes?”
+
+Into those eyes, harboring the same unmanageable nature as the day they met—
+
+“In accordance with our old arrangement, I shall prepare your grand stage.”
+
+“—Aha.”
+
+Leaving behind a single small laugh at Vincent’s brief declaration, Cecilus vanishes.
+
+With lightning speed that does not even let one grasp an afterimage—to think that he is still incomplete means the title of Vollachia’s strongest will never budge from that man.
+
+At any rate—
+
+“Your Excellency, was that wise? First General Cecilus…”
+
+“Just like how to deal with you and Ubilluk, there is no time to fuss over trifles. More importantly—”
+
+More than the handling of the vanished Cecilus, the problem right in front of them demands action.
+
+Vincent faces Berstetz’s narrow eyes and speaks in a voice loud enough for Goz, Olbart, and the others behind him to hear.
+
+And that is—
+
+“—We abandon the imperial capital. Keeping as much of our fighting strength intact as possible, we withdraw.”
+
+***
+
+Through the capital swirling with chaos and confusion, a party races astride a red windhorse.
+
+At their head is the one and only Natsuki Subaru; flanking him are the escort cavalryman Idra Missanga and the sole girl—and powerhouse—Tanza, keeping the Pleiades Battalion’s breakthrough power alive and well.
+
+“And on top of that, we’ve got the twin headliners Beatrice and Louis riding with us right now, so we’re on a roll!”
+
+In front, sandwiched with Idra’s back as he holds the reins, Beatrice is cradled in Subaru’s short arms while Louis clings ticklishly to Subaru’s back.
+
+Unintentionally, it has turned into the adult Idra leading a group of four kids, yet—
+
+“—Minya!”
+
+“Uah-uh!”
+
+“Excuse me.”
+
+The violet-blue arrows loosed by Beatrice’s outstretched hand, the untamed strikes of Louis warping freely through space, and Tanza’s mighty fists sweeping aside anyone in the way by sheer force carve a path forward.
+
+Having cleared the destroyed outer wall and plunged into the streets of the capital, Subaru and the others are aiming for the Crystal Palace visible in the distance—the ridiculously sparkly castle where the fake Emperor sits.
+
+The false Emperor inside that castle—the impostor calling himself Vincent Vollachia.
+
+If they can defeat him, they can bring an end to the great civil war of the Vollachia Empire that Subaru was dragged into against his will.
+
+Believing that, they charged in ready to raise absolute hell, and yet.
+
+“Schwartz! No matter where we break through, they keep swarming out! What on earth are these things!?”
+
+Not quite a shriek, Idra’s voice tightens in his throat with primal dread.
+
+Perhaps sensing the agitation of the man holding the reins, even the windhorse’s stride falters, though telling him to endure it or forget it would be cruel.
+
+Because—
+
+“Seriously, what’s the deal with these pale-faced creeps?!”
+
+Subaru had known full well that once they charged into the capital, they would naturally run into fierce interference from imperial soldiers.
+
+Yet it was only at the very beginning that imperial soldiers actually met them inside the city. From then on, every figure standing in their way has been these bizarrely pale-complexioned beings.
+
+With deathly pale faces and golden eyes, their entire bodies covered in glass-like cracks, they obstruct Subaru and his group with cold, heatless detachment.
+
+—No, it is not only Subaru and his group whom they stand against.
+
+“Schwartz-sama, those people are attacking the imperial soldiers as well.”
+
+Kicking a group of the pale-faced figures away and slamming them into a wall, Tanza tosses out that report.
+
+Just as she says, unfolding at the edge of his vision is the sight of those “enemies” ignoring Subaru’s group and assaulting the imperial soldiers who had been guarding the city.
+
+Naturally, those “enemies” do not show consideration for Subaru’s feelings the way the Pleiades Battalion does. With raised weapons, they go straight to taking the imperial soldiers’ lives without mercy.
+
+Therefore—
+
+“—Tanza! Please!”
+
+“I understand.”
+
+Hearing Subaru’s unreasonable request, Tanza kicks off the ground and accelerates.
+
+Bounding like a bouncing ball, she catches up to the enemy squad—the group attacking the imperial soldiers and about to claim their lives—and sweeps their backs out from under them with her platform shoes.
+
+“—!”
+
+A short groan of pain rises as the kicked “enemies” crash into the buildings on either side.
+
+Shattered buildings, billowing clouds of dust and smoke, and beyond them the imperial soldiers who narrowly escaped with their lives—Tanza glances at them and tells them, “Please go,” letting them flee the scene.
+
+Fortunately, the rescued soldiers do not aim at Tanza’s back and instead choose to withdraw from the spot.
+
+“That part helps… but these guys…”
+
+Thanks to Tanza’s work, unwanted deaths were avoided, yet in exchange Subaru catches his breath at the gruesome state of the “enemies” shattered against the buildings by her blow.
+
+That the “enemies” are not getting back up is partly because Tanza’s kick was far too powerful, but even more because they are in no condition to stand.
+
+The “enemies’” bodies have shattered into pieces, scattered apart. Not into grotesque corpses, though, but breaking the way a ceramic cup does when dropped on the floor.
+
+There is no blood flowing there either. As if no blood flowed inside their bodies at all.
+
+“How does that work? Like dolls, or robots…?”
+
+“—Could it be the Sacrament of the Immortal King, I suppose?”
+
+“—! Do you have an idea what this is, Beatrice?!”
+
+Pressed against Subaru’s chest, entrusting herself to him completely, Beatrice speaks with her cute, cherry-like lips, and Subaru does not miss a word.
+
+At Subaru’s reaction, Beatrice gives a small nod.
+
+“Magic that calls a soul back into a body it has already departed in death… a kind of forbidden art, I suppose. It was originally something Mother was researching, though it ought to have ended incomplete.”
+
+“A forbidden art for reviving the dead means necromancer magic, huh. She had some airheaded parts too, sure, but your Mother really was a piece of work!”
+
+“Subaru speaking ill of Mother is nothing new, I suppose. Still, if you say it too many times, Betty will get angry, so be careful, in fact.”
+
+Told off by Beatrice with her brows raised, Subaru sticks out his tongue and winks one eye in apology.
+
+Still, cute Beatrice’s opinion is definitely not something to brush off. If a necromancy called the Sacrament of the Immortal King is what produced those “enemies”—
+
+“Does that mean there’s some kind of necromancer among the Empire’s Nine Divine Generals or something?”
+
+“…If so, then Abel is out of his mind for not mentioning something like that beforehand, I suppose. Besides, that would mean they cannot even tell friend from foe, in fact.”
+
+“With how bugged out the Empire’s morals are, I feel like even that wouldn’t be impossible… wait, hold on! You know Abel?!”
+
+“…I know him, I suppose.”
+
+At the unexpected name popping out of Beatrice’s mouth, Subaru’s eyes go wide. In response to his surprise, Beatrice confirms it with a sour face.
+
+That the connection between Beatrice and Abel isn’t just some stranger with the same name comes through loud and clear from her grimace.
+
+Basically, Abel doesn’t get along with anyone, so naturally he must have displayed that same incompatibility with Beatrice as well.
+
+Just thinking about what kind of arrogant attitude Abel must have used to trouble Beatrice makes Subaru’s stomach churn, yet—
+
+“—Obviously he’s here, huh.”
+
+In a showdown this big, it was unthinkable that Abel wouldn’t be in the middle of the battle, yet without knowing the exact makeup of the rebel army, hearing it confirmed outright stirs a different kind of feeling.
+
+If Abel is here, then Subaru will need a little extra ingenuity in how he raises hell.
+
+“Then should I leave dealing with the zombies to him instead of me? Or would it be better if I ran around handling them together with cute Beatrice, who knows all about zombies… Ow-ow-ow-ow! What?!”
+
+“Hmph, I suppose. Subaru’s face just annoyed me a little, in fact.”
+
+“Why?! I was born with these eyes halfway between charming and cheeky, you know?!”
+
+“Hearing Abel’s name made you look strangely relieved, and that irritated me, in fact.”
+
+Pinched on the thigh by Beatrice over such an unreasonable complaint, Subaru twists his mouth into an inverted V.
+
+Maybe—though he can’t quite say how much—has Beatrice’s gaze toward him gotten stricter while they were apart?
+
+True, he acknowledges Abel’s competence in terms of ability, but in the middle of a massive war like this, he isn’t going to feel relieved just at the mention of Abel’s name.
+
+No matter how you look at it, reuniting with Beatrice was a far happier event than Abel.
+
+“You’re number one for me, Beatrice. Don’t get the wrong idea.”
+
+“Then prove that going forward as well, I suppose.”
+
+“Yeah, you bet!”
+
+Answering Beatrice’s merciful verdict, Subaru taps Idra’s shoulder and has him bring the windhorse to a halt there for a moment.
+
+Around them, neither enemies nor civilians are in sight, and he wants to decide their course from here.
+
+“Schwartz-sama, if you are finished fooling around, what shall we do?”
+
+“That’s got a barb in it! I wasn’t fooling around… Anyway, Beatrice! With that zombie magic, does it stop if you take out the caster?”
+
+Pierced in profile by Tanza’s expressionless stare, Subaru asks Beatrice for her detailed opinion. Asked that, Beatrice twirls one of her drills around a finger.
+
+“Magic of the sort that interferes with another’s body is mainly Yin magic or Yang magic, in fact. Regardless of which affinity, in general, when the caster falls, the effect of the magic breaks, I suppose. So I would like to think this is the same, in fact.”
+
+“That sounds like wishful thinking. You are not certain?”
+
+“Even Betty is seeing the Sacrament of the Immortal King realized for the very first time, you know! Making reckless assertions on guesswork is childish irresponsibility, in fact!”
+
+“Calm down, calm down! So you can’t tell its effective range or where the magic is being cast from either?”
+
+“…It is frustrating, but it depends on the user, I suppose.”
+
+Perhaps thinking Tanza might make another snide remark, Beatrice glances toward her in frustration as she answers. Yet Tanza does not blame Beatrice for admitting her lack of knowledge.
+
+In that respect, even with someone she doesn’t mesh with, Tanza isn’t the type to belittle them.
+
+“This isn’t the time to bicker anyway, so that helps. Thanks to you too, Beatrice.”
+
+“It is not an answer worth praising, in fact.”
+
+When he pats her head while thanking her, Beatrice puffs out her cheeks. He feels the urge to poke those puffed cheeks with a finger, yet he also feels they have been placed in a difficult spot.
+
+Judging by the situation, this zombie attack is clearly an anomalous turn of events.
+
+Since imperial soldiers were being attacked, it’s possible the rebel army has a necromancer and Abel—whose ethics and warm humanity are dead—launched an inhumane tactic that doesn’t treat people like people, yet the way they’re deployed feels slightly off, and the way the zombies are cropping up is weird.
+
+These zombies clearly aren’t marching into the city from outside; they feel like things spawned inside the city running wild.
+
+If it were Abel’s scheme, it feels like it would have been smarter to wage a war of attrition from the start. Though maybe some military-deployment technique Subaru doesn’t know is being used.
+
+“If he actually started using zombies, I’d seriously have to rethink how I associate with him.”
+
+Besides, though it’s only a hunch, he felt that even if Abel might use death politically, he wouldn’t use the dead as military assets.
+
+That Abel’s view of life and death, which couldn’t escape the Vollachian mold no matter what, wouldn’t allow it.
+
+Hence—
+
+“This zombie-master’s presence has to be an irregular factor. If we punch out the fake Emperor in the castle and the war still doesn’t end…”
+
+“What will we do, Schwartz? We will follow your orders.”
+
+“Idra…”
+
+Turning only his head toward Subaru as Subaru rests a hand on his chin, Idra voices his trust.
+
+This isn’t him dumping responsibility onto Subaru; it is proof that even in a situation where he himself might be walking into certain death, he agrees to stake his life alongside Subaru.
+
+Of his own free will, Subaru earned that standing.
+
+He has to fulfill that responsibility. And thanks to Idra and everyone in the Pleiades Battalion, the reach of Subaru’s outstretched hand is wider than before.
+
+“We’re short on a decisive move, so right here I still think… oww-ow-ow-ow! Ow-ow!”
+
+“Subaru?!” “Schwartz-sama?!”
+
+Nodding in awareness of his responsibility, Subaru cries out in a different kind of pain from Beatrice pinching his thigh, making both Beatrice and Tanza widen their eyes.
+
+This time, the pain Subaru felt came from having his hair pulled.
+
+And the one who did it was neither Beatrice nor Tanza, much less Idra—
+
+“What is it, Louis?! Don’t pull my hair! Not slacking on hair care from a young age is my defense strategy against suffering from thinning hair when I get older…”
+
+“Uah-uh! Uh! Ah-uh! Aah-uh!”
+
+“What?”
+
+As Subaru shields his tugged scalp, Louis desperately tries to tell him something.
+
+She slaps Subaru’s back, then points toward the north side of the capital—the direction of the Crystal Palace, yet slightly off from it—urging him insistently.
+
+He can tell she’s saying to head that way, at least.
+
+“What’s over there?”
+
+“Ah-uh!”
+
+At Subaru’s question, Louis cries out again in a high voice.
+
+Strange as it may be to say, since reuniting with Subaru, she had seemed quite stable mentally. Complicated though their relationship is, Subaru is honestly relieved that she’s safe.
+
+And on top of that, if there is something Louis is calling out for this desperately—
+
+“—Beatrice, let me ask you just one thing. Has everyone been able to stay together?”
+
+“…Not everyone, I suppose.”
+
+At Subaru’s quiet question, Beatrice’s answer avoided stating it outright.
+
+Yet he can tell she wasn’t trying to be coy; she was trying to spare Subaru the shock. And knowing that, he also understands why she hedged.
+
+Therefore—
+
+“Tanza, Idra! And Beatrice and Louis too—change of plans!”
+
+Summing up what needs to be done, Subaru calls out to the members gathered around the windhorse.
+
+In all likelihood, the battle centered on the capital will not quiet down, but escalate. As long as the zombies and their master remain unknown quantities, they need to be prepared.
+
+He could certainly line up plausible-sounding reasons like that, yet—
+
+“First, we’re going the way Louis is pointing! Let me make an important pickup there!”
+
+“If it’s Louis… then she must be up ahead, I suppose.”
+
+From Subaru’s decision, Beatrice also catches on to what lies where Louis is pointing.
+
+Nodding at Beatrice’s words, Subaru turns toward Tanza and Idra, who are watching him closely, and continues.
+
+And that is—
+
+“—We’re picking up Rem, taking as many people with us as we can, and getting out of the capital! It’s a race against time!”
+
+—Coincidentally, a decision in the exact same direction as a man not present at this scene.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章１　　『勝利条件変更』
+
+――ヴォラキア帝国の帝都、ルプガナを戦場として始まった帝国軍と反乱軍との攻防戦は、その各所に混沌の種をばら撒きながら最終局面へ突入した。
+
+　帝都最奥にある水晶宮の玉座の前で、『ヴィンセント・ヴォラキア』が光の凶弾に倒れたこともそう。帝都を守る城壁の守護を命じられた『九神将』の職務放棄に、行方不明とされていた帝国の主戦力の突然の戦地合流、西から来たる謎の一団が戦線に巨大な穴を開けたことも、ばら撒かれた混沌の種子に違いなかった。
+
+　だが、目下、この戦況で最も大きく芽吹くこととなった種子の在処は――、
+
+「――俺に従え！　状況はすでに、正規軍と反乱軍との武力衝突の域にはない！　第三者陣営の介入により、勝利条件が変わったのだ！」
+
+　山となった瓦礫の上に立って、即席の舞台で男が声を張り上げる。
+
+　鋭い黒瞳に熱を帯びた理性を宿し、乾いた血を己の黒髪に張り付けて、轟音の響き渡る戦場においてもよく通る声を発する美丈夫だ。
+
+　暴力の支配する戦場において――否、暴力の支配するヴォラキア帝国において、その男の非力な立ち姿に、いったい何を惹かれるものがあろうというのか。
+
+　そう嘲笑いたくとも、誰も男を嘲笑わない。ただ、意識を向けて傾聴してしまう。
+
+　彼らの内に流れる帝国民としての血が、他ならぬ男自身が自らに定義した在り方が、不格好な台座の上で張られる声に耳を背けさせない。
+
+　――瓦礫の上で皇位を叫ぶ、ヴィンセント・ヴォラキアその人から。
+
+「――――」
+
+　声高に発されたヴィンセントの宣言、それを間近で聞くのは錚々たる顔ぶれだ。
+
+　居並ぶのは『九神将』の一員であるゴズ・ラルフォンとオルバルト・ダンクルケン、帝国宰相たるベルステツ・フォンダルフォンと、特別な役職として皇宮への出入りを許された『星詠み』のウビルクまでもが顔を揃えている。
+
+　直前の攻防戦で、互いがどちらの陣営に与していたかを考えれば、無防備にこの距離で顔を突き合わせるなど命取りとしか言えない面子だ。
+
+　しかし――、
+
+「モグロ・ハガネが押さえているが、上空で相対しているのは死んだはずのバルロイ・テメグリフだ。如何なる方法でか、自身の愛竜と共に蘇っている」
+
+「その件につきまして、私奴から閣下へお伝えしたきことが。――謁見の間にて、ラミア・ゴドウィン閣下と遭遇いたしました。当時のままの、ご本人そのものかと」
+
+「貴公！　その報告は私が上げるべきものだ！　閣下！　居合わせたのはラミア閣下だけでなく、『選帝の儀』で没された他の皇族の方々も！」
+
+　ヴィンセントの言葉に対し、そう応じたのはベルステツとゴズだ。
+
+　行方知れずとなりながらも、変わらぬ忠誠をヴィンセントに捧げ続けていたゴズはまだしも、ベルステツの切り替えには忌々しさもある。
+
+　とはいえ、元よりベルステツの関心はヴォラキア帝国の繁栄にあるため、帝国の存亡をかけた状況となれば、この老人の態度は自然体と言える。
+
+　そうしたわだかまりを些事と割り切れば、ヴィンセントの憂慮すべき焦点は絞られる。
+
+「ウビルク、貴様は『大災』の起こりを前もって知っていたな。ならば、バルロイ・テメグリフを始め、ラミアや他の皇族が蘇ったことが『大災』か？」
+
+「それについては『はい』であり、『いいえ』と言えますよ、閣下。ぼくは『大災』の切っ掛けがヴィンセント・ヴォラキアの死にあると囁かれ、帝国の滅亡を防ぐためにあーれこれ策謀を巡らせましたが……」
+
+「詳細については知らぬと？」
+
+　問いかけに、ウビルクが「でーすです」とへらへらした顔で頷く。
+
+　ある種、予想された答えではあったが、得られた確信はヴィンセントにとって収穫だ。転落したヴィンセントを救った事実からも明らかだが、ウビルクと彼に従う『星詠み』は『大災』とは対立する立場にある。
+
+「であるなら、現状は貴様の存在は思慮の外だ。死なぬようにだけ立ち回れ」
+
+「閣下！　この場はどうか、私に任せてご自身の安全を優先されてください！　このゴズ・ラルフォン、不在の間の汚名を返上すべく粉骨砕身し――」
+
+「――黙れ」
+
+「――っ」
+
+　血気に逸るゴズを一瞥し、ヴィンセントはその勢いを一声で挫く。
+
+　皇帝への忠誠心と、肝心な場面に出遅れた事実に挽回の機会を欲するゴズだが、そもそも彼の働きとしては、チシャの謀反からヴィンセントを逃がした時点で十分だ。
+
+　ゴズの奮戦がなければ、ヴィンセントはチシャに囚われ、帝都においてはこの状況さえ作れなかった可能性が高い。――そう、状況は作られているのだ。
+
+「――――」
+
+　顎に手をやり、ヴィンセントは頭の中で帝都の地図を描き、状況を組み立てる。
+
+　流した血と消耗した体力が思考力に影響するが、幸い、玉座の間でチシャに打たれた鎖骨の痛みが意識に覚醒を促す。気力も、充実していた。
+
+　よもや、この痛みさえもチシャの思惑通りだなどとは思わないが――、
+
+「あのー？　色々わちゃわちゃ皆さんがお話ししているところ恐縮なんですが僕は僕で世界を魅了する役目があるのでお暇してもいいですか？」
+
+「な！？　セシルス一将！？　何を言い出している！？」
+
+「いえその一将がどうとかいうお話は時たまちらっと耳に入るんですが、関心が薄いせいでちっとも頭に残らないんですよね人違いとかだと思いますよ？　だとしたら僕と比べられる一将さんという方はそれはそれは可哀想な方ですが！」
+
+　その状況下、めまぐるしく動き回るのはヴィンセントの頭の中だけではない。
+
+　なおも、数十メートル圏内――モグロの巨体からすれば一歩の範囲内で、『雲龍』メゾレイアとバルロイの組み合わせとの戦いは続いている。
+
+　遠目に砕かれるのが見えた貯水池の水が流れ出し、帝都全体へと波濤が押し寄せるのも時間の問題。その上、騒ぎ立てているのが小さくなったセシルスだ。
+
+　ゴズやベルステツ、オルバルトまでもがヴィンセントの決断を待つ姿勢を見せても、この幼い稲妻だけはこちらの思惑に収まらない。
+
+　その外見だけでなく、頭の中身までも幼さに偏ったらしいセシルスは、ヴィンセントの宣言に対しても心を大きく委ねる目にはならず、
+
+「先ほどの演説はなかなか立派なものでした！　きっとあなたがヴォラキア皇帝であることも事実なのでしょうが生憎と僕は皇帝であるという一点で他者にはおもねりません。僕のゆく道を変えたければ花道を用意していただかなくては！」
+
+「――。ナツキ・スバルがそうしたように、か」
+
+「――？　残念ながらどなたかわかりませんね。僕の知っている人と名前が似てはいる感じがしますがってこの話さっきも美人さんとした気がするなぁ」
+
+　首をひねり、短い足をジタバタさせながら答えるセシルス。
+
+　彼の気掛かりになっている『美人』というのが誰のことなのかまではわからないが、幼い姿のセシルスが帝都の攻防戦に入り込んだ時点で、ヴィンセントは確信している。
+
+　西から戦場を荒らした想定外の集団、それを率いているのがナツキ・スバルであり、セシルスを連れてきたのも彼であろうと。
+
+　そして――、
+
+「現状に限らず、貴様が俺の指示に従わぬのは今に始まったことではない。好きに駆け回るがいい」
+
+「おや、話のわかる。もっとも、何を言われても大人しく従うつもりはありませんでしたので僕としてはここいらであしからず」
+
+「セシルス」
+
+　野放しを決断したヴィンセントに手を振り、セシルスの矮躯が飛び出そうとする。その背中に名前を呼びかけられ、「はい？」と幼い雷光が振り向いた。
+
+　その、出会った頃と変わらない扱いづらさを宿した瞳へと、
+
+「かつての取り決め通り、貴様の晴れ舞台は用意してやる」
+
+「――あはっ」
+
+　短いヴィンセントの宣言に、小さな笑い声を一つ残し、セシルスが消える。
+
+　残影すら掴ませない疾風迅雷の速度、あれがまだまだ未完成というのだから、ヴォラキア最強の称号はあの男から揺るがないのだ。
+
+　ともあれ――、
+
+「閣下、よろしかったので？　セシルス一将は……」
+
+「貴様やウビルクの処遇と同じく、些事にかまけている暇はない。それよりも――」
+
+　消えたセシルスの扱いよりも、手前の問題の対処が求められる。
+
+　ヴィンセントはベルステツの細目と向き合い、その向こうにいるゴズやオルバルトらにも聞こえる声で、告げる。
+
+　それは――、
+
+「――帝都を放棄する。可能な限りの戦力を維持したまま、退くぞ」
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　混乱と混迷の渦巻く帝都の中を、赤い疾風馬に跨って駆け抜ける一行。
+
+　旗頭はご存知ナツキ・スバル、脇を固めるのは随伴騎兵のイドラ・ミサンガと、紅一点かつパワフルガールのタンザで、プレアデス戦団の突破力は健在だ。
+
+「しかも、今はそこにベアトリスとルイの二枚看板を乗せて、勢いに乗る俺たち！」
+
+　正面、手綱を握るイドラの背中と挟むように、スバルの短い腕にはベアトリスが抱かれ、スバルの背中にはルイがこそばゆくくっついている。
+
+　図らずも、年少組四人を大人のイドラが引率する形になっているが――、
+
+「――ミーニャ！」
+
+「うあう！」
+
+「ご無礼を」
+
+　手をかざしたベアトリスの放った紫紺の矢が、自在に空間を転移するルイの縦横無尽の攻撃が、力任せに邪魔者を薙ぎ払うタンザの剛拳が、道を切り開く。
+
+　破壊した城壁を乗り越えて帝都の市内に飛び込んだスバルたちが目指すのは、遠くに見える水晶宮――偽の皇帝が鎮座する、やたらキラキラした城だ。
+
+　あの城にいる偽皇帝、ヴィンセント・ヴォラキアを騙る存在。
+
+　それを打ち倒すことができれば、スバルが否応なしに巻き込まれたヴォラキア帝国の大内乱にも終止符を打つことができる。
+
+　そう信じて、ハチャメチャに暴れ回る覚悟で突っ込んだのだが。
+
+「シュバルツ！　どこへ抜けても湧いて出てくる輩だ！　いったい、なんだ！？」
+
+　悲鳴とまでは言わないものの、根源的な恐怖に喉を引きつらせたイドラの声。
+
+　手綱を握る彼の動揺が伝わったのか、疾風馬の足取りにも迷いが生まれているが、それを堪えろ忘れろというのも酷な話。
+
+　なにせ――、
+
+「本当になんなんだよ、この顔色悪い連中は！」
+
+　帝都の中に乗り込めば、当然ながら帝国兵の果敢な妨害が入るのはわかっていた。
+
+　が、実際に帝都でスバルたちを帝国兵が出迎えたのは最初の間だけ。以降、スバルたちの前に立ちはだかってくるのは、いずれも顔色の悪い奇妙な風体の存在たち。
+
+　青白い顔に金色の瞳をしたものたちは、その全身に硝子みたいなひび割れを作った状態で、熱のない冷め切った態度でスバルたちを妨害する。
+
+　――否、彼らが立ちはだかるのはスバルたちに限った話ではない。
+
+「シュバルツ様、あの方たちですが、帝国兵にも危害を加えています」
+
+　青白い顔の集団を蹴り飛ばし、壁に叩き付けるタンザがそう報告を投げてくる。
+
+　彼女の言う通り、視界の端で繰り広げられているのは、スバルたちに向かわず、市内の警備をしていた帝国兵へと襲いかかる『敵』の存在だ。
+
+　当たり前だが、その『敵』たちはプレアデス戦団のように、スバルの心情に配慮をしてくれない。振りかざした武器で、容赦なく帝国兵の命を奪いにいく。
+
+　だから――、
+
+「――タンザ！　頼む！」
+
+「わかって、います」
+
+　スバルの無茶な頼みを聞いて、地面を蹴ったタンザが加速する。
+
+　彼女は毬が跳ねるみたいな速度で敵陣――帝国兵へ襲いかかり、その命を奪わんとする一団へと追いつくと、その厚底の靴でそれらの背中を薙ぎ払った。
+
+「――ッ！」
+
+　短い苦鳴が上がり、蹴り飛ばされた『敵』が左右の建物に激突する。
+
+　壊される建物、噴煙が濛々と立ち込める向こうには命拾いした帝国兵、それらをタンザは一瞥すると、「いってください」と告げてその場から逃がす。
+
+　幸い、助けられた兵たちはタンザの背中を狙わず、その場からの離脱を選んでくれた。
+
+「そこは助かる……けど、こいつらは」
+
+　タンザの活躍で望まぬ死者は避けられたが、代わりにスバルは彼女の一撃を浴び、建物に激突して砕かれた『敵』の惨状に息を呑む。
+
+『敵』が立ち上がってこないのは、タンザの蹴りがあまりに強力というのもあるが、それ以上に立ち上がれる状態にないというのが大きい。
+
+『敵』の体は砕け散り、バラバラの状態になっていた。ただし、グロテスクな死体になったわけじゃなく、陶器のコップを床に落としたみたいな壊れ方で。
+
+　そこには血も流れていない。体の中に、血が流れていないみたいに。
+
+「どういう仕組みだ？　人形とか、ロボットみたいな……」
+
+「――まさか、『不死王の秘蹟』なのよ？」
+
+「――！　心当たりがあるのか、ベアトリス！」
+
+　スバルの胸に体を預け、全幅の信頼を委ねてくれているベアトリス。そのさくらんぼのように可愛らしい唇が紡いだ言葉をスバルは聞き逃さない。
+
+　そのスバルの反応に、ベアトリスが小さく顎を引いて、
+
+「ひとたび、死して魂の離れた肉体にそれを呼び戻す魔法……禁術の類かしら。元はお母様が研究していたもので、でも不完全に終わったはずの」
+
+「死者蘇生の禁術ってことは、ネクロマンサー系の魔法か。頭の中フワフワしてる部分があってあれだが、お前のお母様碌でもねぇな！」
+
+「スバルがお母様を悪く言うのは今に始まったことじゃないのよ。でも、何度も言われたらベティーも怒るから気を付けるかしら」
+
+　眉を立てたベアトリスに言われ、スバルは舌を出して片目をつむって反省。
+
+　ただし、キュートなベアトリスの意見は決して聞き流せない。『不死王の秘蹟』なんて名前の死霊術、それがあの『敵』を生み出しているのだとしたら。
+
+「帝国の『九神将』とかに死霊術師みたいな奴がいるってことか？」
+
+「……だとしたら、事前にそういう話をしなかったアベルがどうかしてるのよ。それに、敵味方の区別がついてないことにもなるかしら」
+
+「それも倫理観バグってる帝国ならありえる話な気がするが……って、待った！　お前、アベルのこと知ってるのか！？」
+
+「……知ってるのよ」
+
+　ベアトリスの口から思いがけない名前が飛び出して、スバルが目を丸くする。と、そのスバルの驚きに対し、ベアトリスは渋い顔でそれを肯定した。
+
+　ベアトリスとアベルとの接点、それが単なる同名の別人ではないということは、彼女の渋い顔を見ればはっきり伝わってくる。
+
+　基本、誰とでも相性が悪いのがアベルなので、当然のようにベアトリスとも相性の悪さを発揮したという話だろう。
+
+　いったい、アベルがどんな不遜な態度でベアトリスを苦しめたのか、考えただけでもスバルの胃がムカムカしてくるが――、
+
+「――当たり前だが、あいつがきてるのか」
+
+　この大一番で、アベルが攻防戦の最中にいないとは考えられなかったが、具体的な反乱軍の編成がわからない以上、はっきりそうと聞かされると別の感慨が湧いた。
+
+　アベルがいるのであれば、スバルの暴れ方にも一工夫が必要になると。
+
+「なら、ゾンビ対策は俺よりもあっちに任せた方がいいか？　それとも、ゾンビに詳しくて可愛いベアトリスと一緒に、俺が対処に走った方が……痛い痛い痛い！　なに！？」
+
+「むう、かしら。ちょっとスバルの顔がムカついたのよ」
+
+「なんで！？　この愛嬌と生意気の間の目つきなら生まれつきだよ！？」
+
+「アベルの名前を聞いて、妙に安心した顔をしたのが腹立ったかしら」
+
+　理不尽な申し立てをするベアトリスに腿をつねられ、スバルは口をへの字に曲げる。
+
+　ちょっと、イマイチどのぐらいかはっきり言えないところはあるものの、ちょっと離れている間にベアトリスのスバルを見る目が厳しくなっているのではないか。
+
+　確かに、能力的にアベルが優秀であることを認めてはいるが、この大規模な戦乱の状況下でアベルの名前に安堵を覚えるようなことはしない。
+
+　どう考えても、アベルよりもベアトリスとの対面の方が嬉しい出来事だった。
+
+「俺にはお前が一番だよ、ベアトリス、誤解すんなって」
+
+「なら、それをこの先も証明してもらうのよ」
+
+「ああ、もちのろんだ！」
+
+　ベアトリスの恩情判定にそう応じて、スバルはイドラの肩を叩くと、疾風馬を一度、その場に止めさせる。
+
+　周囲、敵影も民間人も見当たらないが、この先の方針を決めておきたい。
+
+「シュバルツ様、お戯れが済んだのでしたら、どうされますか？」
+
+「棘があるなぁ！　お戯れてたわけじゃねぇし……でも、ベアトリス！　そのゾンビ魔法ってのは、術者を倒せば止まるもんなのか？」
+
+　タンザの無表情に横顔を刺されながら、スバルはベアトリスの詳しい意見を求める。ベアトリスはそう問われ、自分の縦ロールを指でいじりながら、
+
+「他者の肉体に干渉する類の魔法は、主に陰魔法と陽魔法かしら。どちらの属性でも、基本的には術者が倒れると、その魔法の効果は途切れるのが一般的なのよ。だから、これもそうだと、思いたいかしら」
+
+「願望が混ざった物言いですね。確かではないんですか？」
+
+「ベティーだって、『不死王の秘蹟』の実現なんて初めて見たのよ！　憶測で適当なことを断定なんて、子どもじみた無責任はできないかしら！」
+
+「落ち着け落ち着け！　じゃあ、効果範囲とか、どこで魔法が使われてるかとかも見当はつかなそうか？」
+
+「……悔しいけど、使い手次第なのよ」
+
+　またもタンザに嫌味を言われかねないと思ったのか、そう答えるベアトリスは悔しげに彼女の方を見た。が、力不足を認めたベアトリスをタンザは責めない。
+
+　そのあたり、馬の合わない相手であっても貶めないのがタンザだ。
+
+「揉めてる場合じゃないし、それが助かるよ。ベアトリスも、ありがとな」
+
+「褒められていい答えじゃないかしら」
+
+　礼を言いながら頭を撫でると、ベアトリスが頬を膨らませる。その膨れた頬を指でつついてやりたい衝動はあるが、難しい局面に立たされたとも感じた。
+
+　状況からすれば、このゾンビアタックは明らかに異質な事態だ。
+
+　帝国兵が襲われていたことから、反乱軍に死霊術師がいて、倫理観や温かい人間性の死んでいるアベルが仕掛けた人を人とも思わない戦法の可能性はあるが、投入の仕方がやや引っかかるし、ゾンビの湧き方が変だ。
+
+　このゾンビたちは明らかに、都市の外から市内に乗り込んでいるのではなく、都市の中で発生したものが暴れ回っている雰囲気がある。
+
+　もしもアベルの策なら、最初から消耗戦を仕掛けた方が得策に感じる。もしかしたら、スバルの知らない用兵テクニックが用いられているのかもしれないが。
+
+「さすがに、ゾンビ使い出したら付き合い方を考えさせてもらうぞ」
+
+　それに、あくまで何となくでしかないが、アベルは『死』を政治的に利用することはあっても、『死者』を戦力的に使うことはしないのではないかと感じられた。
+
+　どうあってもヴォラキア型を免れないアベルの死生観が、それを許さないのではと。
+
+　故に――、
+
+「このゾンビマイスターの存在はイレギュラーのはず。このまま、城の偽皇帝をぶん殴っても戦争が終わらなかったら……」
+
+「どうする、シュバルツ？　私たちは、お前の指示に従う」
+
+「イドラ……」
+
+　顎に手を当てるスバルに首だけで振り向き、イドラが信頼を口にしてくれる。
+
+　これは彼が責任をスバルに放り投げているのではなく、自分もまた死地に赴くかもしれない状況で、スバルと共に命を懸けることに賛同してくれている証だ。
+
+　自ら望んで、スバルはその立ち位置を獲得した。
+
+　その責任を果たさなくてはならない。そして、イドラやプレアデス戦団のみんなのおかげで、スバルの伸ばせる手の範囲は前より広いのだから。
+
+「決め手に欠けるが、この場はやっぱり……いたたたた！　いたた！」
+
+「スバル！？」「シュバルツ様！？」
+
+　責任の自覚に頷いたスバルだが、ベアトリスに腿をつねられたのと別の痛みに悲鳴を上げ、それにベアトリスとタンザが目を見張る。
+
+　今度、スバルが痛みを覚えたのは髪を引っ張られたからだ。
+
+　そしてそれをしたのは、ベアトリスでもタンザでも、ましてやイドラでもなく――、
+
+「なんだ、ルイ！　髪の毛引っ張るな！　小さい頃からケアを怠らないのが、年食ってから薄毛に苦しめられない防衛策……」
+
+「うあう！　う！　あう！　あーう！」
+
+「なんだ？」
+
+　引っ張られた頭皮を庇いながらのスバルに、ルイが必死に何かを訴える。
+
+　彼女はスバルの背中を叩いて、それから帝都の北側――水晶宮のある方角だが、そこから少し外れた方を指差し、しきりに訴えかけている。
+
+　そこへ向かえと、そう言っているのはわかるが。
+
+「そこに、何がある？」
+
+「あう！」
+
+　スバルの問いかけに、ルイが重ねて高い声で言い放つ。
+
+　こう言ってはなんだが、スバルとの合流を果たした彼女は精神的にかなり安定している様子だった。スバルも複雑な間柄なれど、彼女の無事に正直安堵している。
+
+　その上で、ルイがこうも必死に呼びかける何かがあるとすれば――、
+
+「――ベアトリス、一個だけ聞かせてくれ。みんな、一緒にいられてるのか？」
+
+「……みんな、ではないのよ」
+
+　静かなスバルの問いかけに、ベアトリスの答えは明言を避けたものだった。
+
+　が、彼女がもったいぶったわけではなく、スバルがショックを受けるのを避けるためのものだったことはわかる。わかった上で、どうして濁したのかもわかった。
+
+　だから――、
+
+「タンザ、イドラ！　それにベアトリスもルイも、方針転換だ！」
+
+　やるべきことをまとめ、スバルが疾風馬を中心にしたメンバーに声をかける。
+
+　おそらく、帝都を中心とした戦いは沈静化ではなく、激化の方向へ進む。ゾンビとそのマイスターが得体の知れない存在である以上、備えがいる。
+
+　そうした、それらしい理屈を並べることはもちろんできるが――、
+
+「まず、ルイが指差してる方にいく！　そこで大事な拾い物をさせてくれ！」
+
+「ルイの……なら、あの先にいるのかしら」
+
+　スバルの決断から、ベアトリスにもルイの示す先にあるものが伝わった。
+
+　そのベアトリスの言葉に頷いて、スバルは自分を注視しているタンザとイドラの方にも振り向くと、続ける。
+
+　それは――、
+
+「――レムを拾って、出来るだけ大勢連れて帝都から逃げる！　時間との勝負だぞ！」
+
+　と、この場に居合わせない男と、奇しくも同じ方向の決断であった。
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_REVIEW_PACKET>

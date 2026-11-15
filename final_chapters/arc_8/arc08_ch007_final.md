@@ -1,15 +1,15 @@
-# Chapter 7 — “Todd Fang”
+# Chapter 7 — Todd Fang
 
-—Todd Fang was a soldier of the Vollachia Empire holding the rank of superior private.
+—Todd Fang is a soldier of the Vollachian Empire, holding the rank of Private First Class.
 
-Betrothed to Katya Aurelie, the younger sister of his comrade Jamal Aurelie, starting with his deployment to the Buddheim Jungle in the eastern part of the Empire and following his clashes with the rebel army in the fortified city of Guaral, he currently served as an attendant soldier to First General Arakiya, the “Spirit Eater.”
+He is the fiancé of Kachua Aurelie, younger sister of his fellow soldier Jamal Aurelie, and at present, following his deployment to the Buddheim Jungle in the east of the Empire and an engagement with rebel forces in the walled city of Guaral, he has taken up the post of attendant to First General Arakiya, the “Spirit Eater.”
 
-The siege of the imperial capital Lupugana, touched off by rebels rising up in unison across the land.
+The siege battle of the imperial capital of Lupugana, sparked by rebels who rose up all at once.
 
-Joining that siege as a mere foot soldier as well, he fought fiercely to protect the people of the imperial capital—and above all, his fiancée Katya—wielding his weapon to battle bravely against the rebels.
+He took part in that siege battle as a common soldier as well, fighting hard to protect the people of the imperial capital—above all, his fiancée, Kachua—and wielding his own weapon to battle the rebels bravely.
 
-His true identity was a “werewolf,” treated across the Vollachia Empire as a loathsome existence to be despised; exposed to age-old discrimination and persecution, he was an existence incompatible with others who had forged his own way of life.
+His true nature is that of a “werewolf,” treated as a detestable being in the Vollachian Empire—a being exposed to age-old discrimination and persecution, having defined its own way of living, incompatible with others.
 
-That was the werewolf of the Empire known as Todd Fang.
+That very being is the imperial werewolf known as Todd Fang.
 
-—And I have no intention of telling you anything more than that, pal.
+—Beyond that, I’ve got no intention of telling you.

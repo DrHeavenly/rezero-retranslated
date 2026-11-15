@@ -1,0 +1,4 @@
+# Preserve the original study artifacts, including CSV CRLF and packet EOFs.
+** -text
+judges/**/packet.txt -whitespace
+scores.csv -whitespace

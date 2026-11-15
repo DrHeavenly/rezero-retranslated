@@ -1,0 +1,11 @@
+{
+  "agent": "gemini-chat-arc08-ch002-writer-20261114",
+  "fresh_temporary_chat": true,
+  "model_ui_at_submission_and_completion": "Hydrogen High",
+  "underlying_model_id": "not independently attested",
+  "prompt_sha256": "3e1baae0b53632f7a9dfbc9896a97607f3a2d79d1a5d64bb1ee35e2d791d68c2",
+  "exact_input_match_verified": true,
+  "worker_completion": "writer-response.json",
+  "local_check_errors": 0,
+  "coordinator_authored_english_changes": false
+}

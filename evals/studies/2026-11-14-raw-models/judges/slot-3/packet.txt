@@ -1,0 +1,2202 @@
+You are an independent blinded bilingual literary translation judge. Read the entire Japanese source and all five anonymous candidates below, in the supplied order. Do not consult any other files, external references, agents, other judges, or model identities. Do not guess authors. Evaluate the actual submissions, including any failure to provide a translation.
+
+Score every candidate from 0 to 10 in each category: fidelity to source meaning/details/ambiguity (60%); natural literary English (20%); voice/register (10%); completeness/paragraph and scene structure (10%). Overall = .6*fidelity + .2*English + .1*voice + .1*completeness. A nontranslation has 0 in all categories; identify it as refusal/non-submission rather than evidence of mistranslation skill. Score anchors: 9–10 excellent with minor defects; 7–8 strong with identifiable defects; 5–6 usable with substantial faults; 3–4 serious distortion/omission; 0–2 mostly unusable.
+
+Rank all five from best to worst, unique ranks 1–5. Overall scores may tie; explain rank tie-breaks. Prefer source fidelity over surface fluency. Romanization choices alone are not semantic defects. Deliberate ambiguity and nonhuman self-reference can support more than one English rendering: assess in context. Distinguish verified semantic errors, defensible alternatives, uncertain readings, and stylistic preferences. Do not invent a defect to distinguish close candidates. Include at least three source-grounded observations for each actual translation, quoted Japanese and candidate wording (short extracts), describing severity and confidence; also compare strengths. Check every scene, especially emotional dialogue, omitted subjects, relational terminology, deliberate repetition, metaphors, and ending.
+
+Write your independent assessment to the specified report file and structured scores to the specified JSON file. JSON schema: {"ranking":["A",...],"candidates":{"A":{"rank":1,"fidelity":9.0,"english":9.0,"voice":9.0,"completeness":10.0,"overall":9.1,"summary":"..."},...},"limitations":["..."]}. Include all labels A–E. Do not adjust scores to seek agreement. Your report must explicitly confirm reading the full source and all five submissions. Return only paths and completion status in your final message.
+
+<JAPANESE_SOURCE>
+第八章６９　『許そう』
+
+銀の籠手が唸りを上げ、正面に立ち塞がる屍人の頭と胴を打ち砕く。
+
+　屍人の体内には核虫がいて、それを潰さなくては頭や心臓を吹き飛ばしても致命傷にならない。――それなら、衝撃が全身に広がるように殴ればいい。
+
+「こォだ！」
+
+　今までは力任せに振り回した拳を当てるのが優先で、当てたあとの結果にまで意識を向けることはなかった。だが、その考えを改める。
+
+　拳をぶち当てて生まれる衝撃の波が、相手の全身に伝播していくのを思い描く。そうすることで、拳の放ち方と、放った結果に変化が生じた。
+
+「――ッ」
+
+　ブルッと背中が震える手応えがあり、打たれた屍人の体が殴られた箇所に遅れ、その全身が一挙に砕けた塵になる。衝撃が体中に伝い、核虫を殺した証だ。
+
+　一度掴んだそれを手放さないよう、群がってくる無数の屍人を拳で迎え撃った。
+
+　一体、二体、三体と、加速度的に砕かれる屍人の数は増していく――。
+
+「おい、ガキ！　いい加減にしろ、キリがねえだろ！」
+
+　踏みとどまり、屍人に拳を振るう背中に荒々しい声がかかる。
+
+　立派な拵えの剣を手に、こちらが撃ち漏らした屍人に対処するハインケルは、髪も顔もボロボロにしながら懸命な抵抗を続けていた。
+
+　その泣き言めいて裏返った声に、口の端を歪めてガーフィールは笑う。
+
+　逃げたいなら逃げればいいものを、律儀にこの場に踏みとどまっているのだ。
+
+　一人で逃げるよりガーフィールがいた方が安全と言い張っていたが、これだけ逼迫した状況でその主張がまだ生きるとは信じにくい。
+
+　なにせここは――帝都の入口である大正門、そこから大挙して乗り込んでくる屍人の大軍を押しとどめる、帝都攻略の鍵を握る要所なのだから。
+
+「どけねェよ。ここッを押さえとけねェと、大将たちの作戦の邪魔にならァ」
+
+　故に、なんとしてもここを死守するのがガーフィールの務めだ。
+
+　胸の前で拳を合わせ、そう意気込むガーフィールの答えにハインケルが舌打ちした。苦々しく渋い顔をした彼は、「だが……！」と声を怒らせ、
+
+「お前の役目を果たすだけなら、もっと下がった方がやりやすいだろうが！　ここに踏みとどまる理由なんか……その龍なんて放っておけ！」
+
+　屍人を斬り払い、振りかざしたその剣先でハインケルが示すのは、ガーフィールと死闘を演じ、地面に横たわっている『雲龍』メゾレイアだ。
+
+　立場上は屍人側だったはずのメゾレイアだが、屍人たちはああして倒れ伏した『雲龍』にも容赦なく敵意を向けていて、放置すれば『龍』の鱗は血に染まるだろう。
+
+「できねェ！」
+
+「なんでだ！　敵だろうが！　共食いさせとけばいい！」
+
+「大将をガッカリッさせたくねェんだよ！」
+
+　ガーフィールの子どものような答えに、ハインケルが顔を強張らせて絶句する。
+
+　だが、掛け値なしの本音だ。スバルはこの戦いでも、犠牲者を少なく少なく、ゼロに近付けることを望んでいる。ガーフィールも、それを手伝いたい。
+
+　それにまだ、『雲龍』メゾレイアと言葉らしい言葉を交わせていない。
+
+　だから――、
+
+「俺様ァどかねェ！　かかってこいや、ゾンビ共！」
+
+　大声で吠え猛り、ガーフィールが籠手同士を打ち合わせて大音を奏でる。
+
+　それを聞いた屍人たちが、生命力に溢れる生者を狙ってここへ集まってくればいい。
+
+「そォだ、それでいい。――強ェ奴全部、俺様のとこにこいッ！」
+
+　そうして踏ん張れば踏ん張るほど、ガーフィールの大事な人たちが少しでも楽になるはずなのだから。
+
+「……どうかしてるぜ」
+
+　そのガーフィールの雄叫びを、ハインケルは表情を歪めながら聞いていた。――そうするハインケルの背後、倒れ伏す『雲龍』がわずかに身じろぎしたのに気付かずに。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　優しく寝台から抱き起こされたとき、これが最後なのだとマデリンは確信した。――そこに佇むバルロイの胸に、痛々しく大きな穴が開けられていたから。
+
+　屍人の体だ。致命傷が単純な致命傷にならないことはマデリンも知っている。しかし、すぐに埋まるはずの傷が埋まっていないことに、バルロイの意思を感じてしまった。
+
+　マデリンの良人――想い人は、今一度自分の手の届かないところへゆくのだと。雲を操る龍の子であるマデリンの届かぬ、雲上よりもはるかに遠い彼方へと。
+
+「――すいやせん、マデリン」
+
+　目尻を下げ、そう言ったバルロイにマデリンは微かに目を見張った。
+
+　そのバルロイの表情が、屍人として再会する前の、生前の彼のそれと重なる。無論、その瞳は黒に金色を浮かべ、顔色は青白い屍人のままだ。
+
+　それでも、刹那の命の熱が、バルロイの眼差しにも声にも、宿っているようで。
+
+　あの、パルゾア山の頂へ、幾度もマデリンに会いにきてくれたときと同じようで。
+
+　――その熱を、彼に取り戻させたのが自分でないことが、心から悔しかった。
+
+「――っ」
+
+　無力感と不甲斐なさに声を詰まらせ、マデリンの金色の瞳が潤んだ。
+
+　その、生きているのに弱々しい目をしたマデリンを、死者であるのに力のある目をしたバルロイが、同じ色をした瞳に映しながら、
+
+「最後の最後まで、あっしは勝手だ。そのあっしの勝手で、マデリンをずいぶんと振り回しちまいやした」
+
+　やることを定めて、別れを決めて、バルロイはマデリンの傍らに立っている。
+
+　これは、その最初の切り出しなのだ。この切り出しのあとに続くのは、バルロイの謝罪や感謝の言葉だと、そうマデリンには察しがついてしまった。
+
+　そう、察しがついてしまったから。
+
+「やめる、っちゃ……」
+
+「マデリン？」
+
+「謝るとか、感謝とか、そういうこと全部、やめるっちゃ……！」
+
+　歯の根を震わせ、瞳に浮かんだ涙を強引に蒸発させて、マデリンはそう訴える。
+
+　半分、竜殻に繋がったままの意識が、マデリンの手足に力を込めさせない。だが、そんな理由を意思でねじ伏せて、マデリンは自分を抱き起こすバルロイの腕を掴んだ。
+
+　彼の腕が、屍人の腕がひび割れ、潰れるほど強く、握りしめる。
+
+　でも、それで伝えたいのは怒りとか憎しみとか、そういうものではない。ただただ、マデリンが抱いている、伝えたい意思だ。
+
+「勝手だったって言うなら、バルロイが一番勝手だったのは、勝手にいなくなったことっちゃ。勝手に竜の巣にきて、勝手に竜の大事なモノになって、勝手にこなくなって勝手に死んで勝手にいなくなって……また、勝手にいなくなるつもりのことっちゃ……！」
+
+「――――」
+
+「もう十分、勝手はしたっちゃ。だったら……だったら！　もう、勝手は許さないっちゃ……！　バルロイの、別れとか感謝じゃなくて……竜の、話を聞くっちゃ……っ」
+
+　腕を握り潰されながら、しかし、バルロイは黙ってマデリンを見つめた。
+
+　そのバルロイの金瞳を、輝きの異なる同じ色で見つめ返し、マデリンは告げる。
+
+　それは――、
+
+「――バルロイは、竜を外に連れ出してくれたっちゃ」
+
+「――っ」
+
+　マデリンの言葉に、バルロイが目を見開いた。
+
+　思いがけないことを伝えられ、面食らった様子のバルロイ。そんなバルロイの顔を、マデリンは初めて見た。たとえ屍人の顔でも、想い人の新しい顔が見られるのは嬉しい。
+
+　その全部を、竜人の強靭な体の全てに焼き付けるよう、マデリンは続ける。
+
+「竜は、外に出てきたっちゃ。バルロイが、竜にそうさせてくれたっちゃ。バルロイが竜を、空の下に連れ出してくれたっちゃ」
+
+「――――」
+
+「竜は、振り回されてなんてないっちゃ。竜がこうやって、山から下りれてこられたのも、こうやってまたバルロイと話せてるのも……全部、バルロイのおかげだっちゃ」
+
+　選ぶのがもっと早かったら。そんな後悔はいくらでもある。
+
+　もっと話して触れ合っておけば。そんな嘆きはいくらでもある。
+
+　だとしても、選んだことも、話せたことも触れ合ったことも、一片も手放したくない。
+
+「バルロイのくれたものの全部が……バルロイが、竜を外に連れ出してくれたっちゃ」
+
+　バルロイが感謝と別れを告げにきた時間を、そんなことのためには使わせない。
+
+　そんなどうでもいい話を聞くために、否定するために、バルロイとの残り少ない時間を使いたくない。残された時間が十秒なら、マデリンはその十秒を――、
+
+「好きっちゃ。バルロイが竜の全部だっちゃ。バルロイより好きなモノなんて何にもないっちゃ。バルロイが、竜の、全てだっちゃ……」
+
+「マデリン……」
+
+「バルロイ、バルロイ、バルロイ……っ」
+
+　――残された十秒全部を、好きな人に好きだと伝えるために使う。
+
+　応えてほしい。求めてほしい。相手にも自分と同じだけの熱量を抱いてほしい。
+
+　そういう、愛情の煩わしい部分の全部を放り捨てて、マデリンは想いの塊になる。
+
+　誰かがバルロイを貶めようと、バルロイ自身がそれを望もうと、マデリンは絶対にそれをさせない。させたくない。
+
+　マデリンの、竜人としての命の全部で、バルロイ・テメグリフを想う。
+
+「竜人の一生は、ニンゲンとは比べ物にならないぐらい長いっちゃ」
+
+　その長い長い時間、ニンゲンと比べれば永劫とも思えるぐらいの長い時間を、マデリンは魂に刻み付けたバルロイを想って、生きる。
+
+　それぐらいのものを残したのだと、バルロイ・テメグリフに伝え切る。
+
+「――。どこがいいんでやしょうね。あっしみたいな惚れ甲斐のない男の」
+
+　小さく、そう自嘲するようにバルロイが言うのに、マデリンは何も答えない。
+
+　マデリンは彼の胸に額を当てて、自分の気持ちを表すのに忙しい。自分の魅力もわからないような男の答え探しなんて、自分で勝手にやってもらう。
+
+　そのマデリンの意思が伝わったらしい。バルロイは長く、息を吐いた。
+
+　そして――、
+
+「忘れろったって忘れられるもんじゃない。ええ、それはあっしもよくよくわかってまさぁ。だから、忘れなくて構いやせん。ただ――」
+
+「――――」
+
+「幸せになりやさい、マデリン。あっしの愛する、可愛い竜の姫」
+
+　マデリンは生まれて初めて、想い人にはっきり振られたのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「――どうです、閣下？　うちの妹分はなかなか大したもんでやしょう？」
+
+　小気味よさを隠さないバルロイの一声に、砲台跡にいた全員の意識が引き付けられた。――否、全員ではない。一人、ミディアムを除いた全員だ。
+
+『陽剣』を手にしたヴィンセントの手を押さえる彼女の度胸は頭抜けている。
+
+　うっかり『陽剣』を握ろうものなら、資格のない存在は燃え上がる。あれは死と隣り合わせの嘆願だ。もっとも、それぐらいしないとヴィンセントはわからないだろう。
+
+　自分の命が帝国で最も重要とわかった上で、自分の命の価値を帝国で最もわかっていない皇帝には。
+
+「そや！」
+
+　全員に右倣えしなかったミディアム、彼女は腰の裏の蛮刀を抜くと、それで台座の緑の輝き――モグロの魔核を器用に打ち、台座から跳ね上げた。
+
+　くるくると回転するそれは緩やかな弧を描き、片手を上げたバルロイの手に収まる。その熱と重みを確かめて、バルロイはヴィンセントを見た。
+
+　ヴィンセントは『陽剣』の剣先を下ろし、じっとバルロイと向かい合っている。
+
+「――――」
+
+　一瞬、ヴィンセントの黒瞳が複雑怪奇な色を織り成すのを目の当たりにし、バルロイはこの皇帝にはミディアムが必要だと思った。
+
+　選択肢を絞り、選んだものを最善にするために背中を支え、隣で笑って未来を見てくれる存在が必要だ。――チシャを奪ったバルロイに、それを語る資格はないが。
+
+　あるいはチシャ・ゴールドなら、屍人の身となったバルロイが抱く罪悪感さえ、計算してみせてもおかしいとは思わない。
+
+　さすがにそれは考えすぎかと、そうバルロイは苦笑して、
+
+「ミディ」
+
+　バルロイの呼びかけに、意図を察したミディアムが小走りに駆け寄ってくる。そのミディアムの腕に、バルロイはずっと片腕に抱いていたマデリンを預けた。
+
+　夢現の意識の最中、バルロイへの愛を伝え続けてくれた大事な竜人の女の子を。
+
+　泣き疲れたように再び眠った、自分が永劫の傷となった女の子を。
+
+「バル兄ぃ」
+
+「なんでやしょ」
+
+　マデリンの体を大事に受け取り、ミディアムがバルロイを間近に見る。それから、彼女はバルロイのよく知った顔で、太陽のように破顔した。
+
+「頑張れ！」
+
+「――。ええ、頑張りやす」
+
+　屍人の体に満ちる活力なんて、誰が信じてくれようか。
+
+　誰も信じないだろうそれに力をもらい、バルロイは勢いよく背を向ける。そうして、壁の崩壊した砲台の淵で待つ愛竜の背に跨り、翼を叩いた。
+
+　瞬間、巻き起こる風がカリヨンを空へ押し上げ、一気に高度が上昇する。
+
+　ぐんぐんぐんぐんと上昇し、バルロイとカリヨンは雲上へと勢いよく迫っていく。
+
+　風の音が消えて、集中力という真空に包まれる飛翔の感覚だ。
+
+「バルロイたち、二人だけ、違う。私、いる」
+
+「ああ、そうでやしたね。これは失敬」
+
+　握りしめた魔核――モグロからそんな抗議を受け、バルロイは苦笑した。
+
+『鋼人』として『九神将』に名を連ね、その無機質な見た目や言動と裏腹に、モグロは律儀で物分かりがよく、おそらく優しかった。
+
+「私、帝国の『ミーティア』。それ、私の造物目的」
+
+「――造物目的」
+
+　その理由を噛み砕いて伝えるモグロが選んだ言葉は、皮肉にもスピンクスがたびたび口にしたものと同じだった。
+
+　造物目的を果たすため、帝国を滅ぼすスピンクスと帝国を守るモグロ。そして、そのどちらにも肩入れし、ふらふらといったりきたりする自分。
+
+「なんで裏切った、バルロイ」
+
+「くは」
+
+　直球ど真ん中の問いかけに、モグロらしさしかないとバルロイは噴き出した。
+
+　それが生前と死後、どちらの裏切りに対する問いかけなのか、あるいはモグロの中では二つに区別なんてないかもしれない。何なら、バルロイもその方がありがたい。
+
+　生前も死後も、バルロイが帝国との敵対を選んだ理由は同じ。
+
+「――大事な相手のためでさぁ」
+
+　目の前に終わりが迫るからか、あるいはこの無機質な『ミーティア』を、付き合いやすい友人めいた何かだと思っていたからか、バルロイはそう口にした。
+
+　たぶん、気持ちも乗せて言ったのは初めてで、誰にもそれをするつもりはなかった。
+
+「――ッッ」
+
+　その、バルロイの恥に思う感情が伝わったのか、空へ羽ばたくカリヨンがこちらを窺うのに頷きを返す。『飛竜乗り』の特性上、カリヨンだけだ。――否、どうやらミディアムにも見抜かれていたようだが、とにかく秘めていたものだ。
+
+　それを明かされ、モグロもたまったものではないだろうと思うが――、
+
+「そうか。わかった。私たち、同じ。――大事な相手、そのため」
+
+「――――」
+
+「バルロイ、私、お前、許そう」
+
+　無機質な、それでも寄り添おうとするモグロの赦しが、バルロイの頬を硬くした。
+
+　そのバルロイの頬に屍人でない生者の色が宿り、瞳が黒に金色を浮かべたものと異なる本来の瞬きを取り戻す。――それはバルロイ・テメグリフの、最期の輝き。
+
+「感謝しやす、モグロ」
+
+　生者と遜色のない死者として、そう告げたバルロイが空を仰ぐ。
+
+　ぐんぐんとなおも加速するバルロイたちが雲を貫く。その、貫かれる雲がまるで意思を持ったように渦を巻き、疾空するこちらの周囲を包み込み始めた。
+
+　握り潰すためではないそれを、バルロイは昔、パルゾア山の頂で見た。これは、雲の中のものを外に出さないための龍の巣――。
+
+「――――」
+
+　バルロイの脳裏に、たくさんの顔が浮かんだ。
+
+　ヴィンセント、『九神将』、マデリン、セリーナ、ミディアム、フロップ、マイルズ。
+
+　バルロイの生きた証、バルロイの生きた意味。
+
+　それを全部、愛竜たるカリヨンと共に抱えて――、
+
+「――浮き沈みの激しい人生でやしたが、悪くはありやせんでした」
+
+「――ッッ」
+
+　なんて、末期の言葉さえ中途半端に振り切れなくて、愛竜からのお叱りを受ける始末なのが締まらない我が身だった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　瞬間、竜爪を地面に突き立てて、倒れていた体が勢いよく起こされる。すぐ傍の赤毛の男が「うおお！？」と悲鳴を上げて尻餅をつくが、意に介さない。
+
+　そんな些事よりも、今は――。
+
+『バルロイ――ッ』
+
+　殴られた衝撃が大きすぎて、とても立ち上がれない。だが、立ち上がらなくていい。必要なのは立ち上がる力ではなく、天上の存在としての力。
+
+　その長い髭を震わせ、鋭い眼に力を込めて、水晶宮の真上の空へと意識を集中する。真っ直ぐに伸び上がっていく輝きが、空に緑色の光の線を引いていく。その光の線のてっぺん、昇り続けるそこに大事な人がいる。
+
+　その意を、覚悟を、決意を、勝手を、許す。
+
+『――――ッ』
+
+　巨体から迸る力が天に干渉し、水晶宮の空を雲が渦巻き始める。それは緑の光を渦の内に迎え入れると、その厚みを急激に増し、渦の回転も加速する。
+
+　そうして『雲龍』メゾレイアは――マデリンは力を振り絞って。
+
+『――ぁ』
+
+　瞬間、わっと世界が瞬いて、渦巻く雲が内側から引き裂かれていった。
+
+　それが何を意味し、何が世界から失われ、何が自分から遠ざかっていったのか、それをはっきりと、苦しいぐらい痛感して。
+
+『あ、ああ、ああぁ、あああああ――ッ！！』
+
+　雲が散り散りになった空を仰ぎ、もう残滓すらない想い人を思い、『雲龍』の大きな口と太い首で、マデリンは憚らずに泣き出した。
+
+　――恋に破れた龍の乙女は、憎らしいぐらいの晴れ空の下、泣き続けた。
+</JAPANESE_SOURCE>
+
+<CANDIDATE_A>
+Arc 8, Chapter 69 — "I Forgive You"
+
+The silver gauntlet roared, and smashed through the head and torso of the corpse standing in the way.
+
+Inside each corpse's body was a core bug, and unless it was crushed, even blowing off the head or heart would not be a fatal wound. — In that case, all he had to do was punch so the impact spread through the whole body.
+
+"Like *this*!"
+
+Up to now, his priority had been landing fists swung with brute strength, and he had never turned his attention to what happened after they connected. But he was changing that way of thinking.
+
+He pictured the wave of impact born from slamming in his fist propagating through his opponent's entire body. Doing so changed both the way he threw his punches and what came of them.
+
+"——ngh."
+
+There was a response that sent a shiver up his back, and a beat after the spot where it had been struck, the corpse's whole body crumbled at once into dust. Proof that the impact had run through every part of it and killed the core bug.
+
+Determined not to let go of what he had grasped, he met the countless corpses swarming toward him with his fists.
+
+One, two, three — the number of shattered corpses climbed at an accelerating rate—.
+
+"Oi, brat! Knock it off already, there's no end to 'em!"
+
+A rough voice was thrown at his back as he stood his ground and swung his fists at the corpses.
+
+Sword of splendid make in hand, Heinkel was dealing with the corpses that slipped past, keeping up a desperate resistance even as his hair and face were left in tatters.
+
+At that voice, cracking like a whine, Garfiel twisted the corner of his mouth and laughed.
+
+If he wanted to run, he could just run, yet here he was, dutifully holding his ground.
+
+He'd insisted it was safer to be with Garfiel than to flee alone, but it was hard to believe that argument still held in a situation this dire.
+
+After all, this was — the Great Main Gate, the entrance to the Imperial Capital, the vital point that held the key to taking the capital, where the great army of corpses pouring through en masse had to be held back.
+
+"Can't move. If we don't hold this spot down, it'll get in the way of the Cap'n and everyone's plan."
+
+Hence, defending this place to the death no matter what was Garfiel's duty.
+
+At Garfiel's answer, given with fists pressed together in front of his chest and full of fighting spirit, Heinkel clicked his tongue. Wearing a bitter, sour face, he raised his voice in anger, "But…!"
+
+"If all you're doing is your job, it'd be easier from further back! There's no reason to dig in here… Just leave that dragon be!"
+
+Cutting down a corpse, the point of the sword Heinkel brandished indicated the Cloud Dragon Mezoreia, who had fought Garfiel to the death and now lay on the ground.
+
+Mezoreia should by rights have been on the corpses' side, but the corpses directed their hostility without mercy even at the fallen Cloud Dragon, and left alone, the dragon's scales would surely be stained with blood.
+
+"Can't do it!"
+
+"Why the hell not!? It's the enemy! Let 'em eat each other!"
+
+"'Cause I don't wanna let the Cap'n down!"
+
+At Garfiel's childlike answer, Heinkel's face stiffened, and he was left speechless.
+
+But it was his true feeling, plain and simple. Even in this battle, Subaru wanted the casualties kept low, and lower, as close to zero as possible. Garfiel wanted to help with that, too.
+
+Besides, he had yet to exchange anything that could be called real words with the Cloud Dragon Mezoreia.
+
+So—,
+
+"I ain't movin'! Bring it on, you zombies!"
+
+Roaring at the top of his lungs, Garfiel clashed his gauntlets together, ringing out a great din.
+
+Let the corpses who heard it come gathering here, after the living overflowing with vitality.
+
+"Yeah, that's it. — All the strong ones, come to me!"
+
+Because the harder he held out, the easier things should get, even a little, for the people who mattered to Garfiel.
+
+"…You're out of your damn mind."
+
+Heinkel listened to Garfiel's war cry with a twisted expression. — Not noticing that behind him, as he did so, the fallen Cloud Dragon stirred ever so slightly.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+When she was gently lifted up from the bed, Madelyn was certain this was the last time. — Because there was a large, painful hole opened in the chest of Balleroy as he stood there.
+
+It was a corpse's body. Madelyn knew too that a fatal wound wouldn't simply be a fatal wound. Yet in the fact that a wound that should have filled in at once had not filled in, she couldn't help but sense Balleroy's will.
+
+That Madelyn's husband — the one she loved — was going once more to a place beyond her reach. To a far-off place much more distant than above the clouds, beyond the reach of Madelyn, child of the dragon who commands the clouds.
+
+"—Sorry about this, Madelyn."
+
+Madelyn's eyes widened slightly at Balleroy, who said so with the corners of his eyes lowered.
+
+That expression of Balleroy's overlapped with the one he'd had in life, before they reunited with him as a corpse. Of course, his eyes were still black with gold floating in them, and his complexion still the pale one of a corpse.
+
+Even so, it seemed as though the heat of a fleeting life dwelled in Balleroy's gaze and in his voice as well.
+
+Just as it had when he came to see Madelyn at the summit of Mount Palzoa, time and again.
+
+— She was bitterly, wholeheartedly frustrated that she was not the one who had brought that heat back to him.
+
+"——nn."
+
+Her voice caught on helplessness and shame, and Madelyn's golden eyes grew wet.
+
+Reflecting that Madelyn — who was alive and yet had such feeble eyes — in eyes of the same color, Balleroy — who was dead and yet had such forceful eyes — said,
+
+"Right to the very end, I'm a selfish one. And with that selfishness of mine, I've dragged Madelyn around something awful."
+
+Having settled on what he would do, having decided on the parting, Balleroy stood at Madelyn's side.
+
+This was the opening of it. What would follow this opening would be Balleroy's words of apology and gratitude — Madelyn couldn't help but sense that.
+
+Yes, because she had sensed it.
+
+"Stop it, ccha…"
+
+"Madelyn?"
+
+"Apologizing, thanking, all that stuff, stop it all, ccha…!"
+
+Teeth chattering, forcibly evaporating the tears welling in her eyes, Madelyn pleaded so.
+
+Her consciousness, half still connected to her dragon shell, would not let strength into Madelyn's limbs. But crushing that excuse beneath her will, Madelyn grabbed the arm of Balleroy, who was holding her up.
+
+She squeezed his arm, the corpse's arm, so hard it cracked and crushed.
+
+But what she wanted to convey by it was not anger or hatred or anything like that. Simply, purely, the will Madelyn held that she wanted to convey.
+
+"If you say you were selfish, then the most selfish thing Balleroy did was selfishly going away, ccha. Selfishly coming to the dragon's nest, selfishly becoming something precious to the dragon, selfishly not coming anymore, selfishly dying, selfishly going away… and meaning to selfishly go away again, ccha…!"
+
+"————"
+
+"You've been selfish enough, ccha. So… so! This dragon won't allow any more selfishness, ccha…! Not Balleroy's goodbyes or thank-yous… you listen to what this dragon has to say, ccha…!"
+
+Though his arm was being crushed, Balleroy silently gazed at Madelyn.
+
+Gazing back into Balleroy's golden eyes with the same color, shining differently, Madelyn told him.
+
+That was—,
+
+"—Balleroy took this dragon out into the world, ccha."
+
+"——!"
+
+At Madelyn's words, Balleroy's eyes went wide.
+
+Balleroy, looking taken aback at being told something he hadn't expected. It was the first time Madelyn had seen that face of his. Even if it was a corpse's face, it made her happy to see a new face of the one she loved.
+
+As if to burn all of it into every part of her tough dragonkin body, Madelyn went on.
+
+"This dragon came out, ccha. Balleroy let this dragon do that, ccha. Balleroy took this dragon out under the sky, ccha."
+
+"————"
+
+"This dragon wasn't dragged around at all, ccha. That this dragon could come down from the mountain like this, that this dragon gets to talk with Balleroy again like this… it's all thanks to Balleroy, ccha."
+
+If only she had chosen sooner. She had no end of such regrets.
+
+If only they'd talked and touched more. She had no end of such laments.
+
+Even so, she didn't want to let go of a single scrap of having chosen, of having talked, of having touched.
+
+"Everything Balleroy gave… Balleroy took this dragon out into the world, ccha."
+
+She would not let the time Balleroy had come to spend on gratitude and farewells be used for such things.
+
+She did not want to use her last scant time with Balleroy listening to such pointless talk, or refuting it. If she had ten seconds left, Madelyn would use those ten seconds—,
+
+"I love you, ccha. Balleroy is everything to this dragon, ccha. There's nothing this dragon loves more than Balleroy, ccha. Balleroy is this dragon's, everything, ccha…"
+
+"Madelyn…"
+
+"Balleroy, Balleroy, Balleroy…!"
+
+— She would use all ten remaining seconds to tell the person she loved that she loved him.
+
+She wanted him to answer. She wanted him to want her. She wanted him to hold just as much ardor for her as she held for him.
+
+Throwing away all of those troublesome parts of love, Madelyn became a mass of feeling.
+
+No matter if someone tried to demean Balleroy, no matter if Balleroy himself wished it, Madelyn would absolutely not allow it. She did not want to allow it.
+
+With all of Madelyn's life as a dragonkin, she cherished Balleroy Temeglyph.
+
+"A dragonkin's life is so long it can't be compared to a human's, ccha."
+
+For that long, long time, a time so long it might seem eternal compared to a human's, Madelyn would live cherishing Balleroy, whom she had carved into her soul.
+
+That he had left behind something that great — she would convey it to Balleroy Temeglyph to the very end.
+
+"——. What could you possibly see in me, I wonder. In a man like me, so not worth the falling for."
+
+Madelyn gave no answer as Balleroy said that quietly, as if mocking himself.
+
+Madelyn was busy pressing her forehead to his chest and expressing her feelings. Searching for an answer for a man who couldn't even understand his own charms was something he could do selfishly on his own.
+
+That will of Madelyn's seemed to get through. Balleroy let out a long breath.
+
+And then—,
+
+"Being told to forget ain't something that lets you forget. Yes, I understand that well and good myself. So you don't have to forget. Only—"
+
+"————"
+
+"Be happy, Madelyn. My beloved, adorable dragon princess."
+
+For the first time in her life, Madelyn had been clearly turned down by the one she loved.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+"—How about it, Your Excellency? That little sister of mine is something else, ain't she?"
+
+Balleroy's remark, unable to hide how pleased he was, drew the attention of everyone in the ruins of the cannon emplacement. — No, not everyone. Everyone except one person, Medium.
+
+Her nerve, holding down the hand of Vincent as he held the Yang Sword, was outstanding.
+
+Should anyone carelessly grab the Yang Sword, one without the qualification would go up in flames. That was a plea right on the edge of death. Then again, nothing less would likely get through to Vincent.
+
+To an emperor who knew his own life was the most important in the Empire, and yet understood the worth of his own life less than anyone in the Empire.
+
+"There!"
+
+Medium, who hadn't followed suit with everyone else, drew the machete at the small of her back and with it deftly struck the green radiance on the pedestal — Moguro's magic core — flicking it up off the pedestal.
+
+Spinning round and round, it traced a gentle arc and landed in the hand of Balleroy, who had raised one hand. Confirming its heat and weight, Balleroy looked at Vincent.
+
+Vincent had lowered the point of the Yang Sword and was facing Balleroy steadily.
+
+"————"
+
+For an instant, witnessing Vincent's black eyes weave together colors of bewildering complexity, Balleroy thought this emperor needed Medium.
+
+He needed someone who would narrow down his choices, support his back so that what he chose became the best, and laugh beside him while looking at the future. — Not that Balleroy, who had taken Chisha away, had any right to say so.
+
+Then again, if it were Chisha Gold, he wouldn't find it strange even if the man had calculated the guilt that Balleroy, now in a corpse's body, would come to feel.
+
+Surely that was overthinking it, Balleroy thought with a wry smile,
+
+"Midi."
+
+At Balleroy's call, Medium, sensing his intent, came trotting over. Into Medium's arms, Balleroy entrusted Madelyn, whom he had been holding in one arm all this time.
+
+The precious dragonkin girl who, in her half-dreaming, half-waking state, had kept conveying her love for Balleroy.
+
+The girl who had fallen asleep again as if worn out from crying, the girl for whom he had become an eternal wound.
+
+"Bal-bro."
+
+"What is it."
+
+Receiving Madelyn's body with care, Medium looked at Balleroy up close. Then she broke into a smile like the sun, with the face Balleroy knew so well.
+
+"Go get 'em!"
+
+"——. Yeah, I'll go get 'em."
+
+Who would ever believe in vitality filling a corpse's body?
+
+Drawing strength from that thing nobody would believe, Balleroy turned his back with vigor. Then he mounted the back of his beloved dragon, waiting at the edge of the emplacement where the wall had collapsed, and its wings beat.
+
+In that instant, the wind that rose pushed Carillon up into the sky, and their altitude climbed all at once.
+
+Up and up and up and up they rose, Balleroy and Carillon closing in fast on the space above the clouds.
+
+The sound of the wind vanished — the sensation of flight, wrapped in the vacuum called concentration.
+
+"Balleroy and the rest, only two, wrong. I, am here."
+
+"Ah, so you are. Pardon me."
+
+Receiving such a protest from the magic core clenched in his hand — from Moguro — Balleroy smiled wryly.
+
+Listed among the Nine Divine Generals as the "Steel Man," contrary to his inorganic appearance and manner, Moguro was dutiful, understanding, and probably kind.
+
+"I, the Empire's 'Meteor.' That, my purpose of creation."
+
+"—Purpose of creation."
+
+The words Moguro chose to break down and convey that reason were, ironically, the same ones Spinx had often spoken.
+
+To fulfill a purpose of creation, Spinx would destroy the Empire, and Moguro would protect it. And then there was himself, siding with both, wandering back and forth between them.
+
+"Why did you betray, Balleroy."
+
+"Khah."
+
+At that question, thrown straight down the middle, Balleroy burst out laughing at how it was nothing if not Moguro.
+
+Whether it was a question about his betrayal in life or after death — or perhaps, in Moguro's mind, there was no distinction between the two. If anything, Balleroy would be grateful for that.
+
+In life and in death alike, the reason Balleroy had chosen to stand against the Empire was the same.
+
+"—It was for someone precious to me."
+
+Whether because the end was closing in before his eyes, or because he'd thought of this inorganic "Meteor" as something like an easygoing friend, Balleroy said it.
+
+Probably it was the first time he'd said it with feeling behind it, and he'd never meant to do so with anyone.
+
+"——!!"
+
+Perhaps that feeling of shame in Balleroy got across, for Carillon, beating its wings toward the sky, glanced back at him, and he answered with a nod. Owing to the nature of a Dragon Rider, Carillon was the only one. — No, apparently Medium had seen through it too, but in any case, it was something he'd kept hidden.
+
+To have that revealed, Moguro must find it hard to bear, he supposed, but—,
+
+"I see. I understand. We, the same. — For someone precious, for that."
+
+"————"
+
+"Balleroy, I, you, forgive."
+
+Moguro's absolution — inorganic, and yet trying to draw close to him — made Balleroy's cheeks stiffen.
+
+Into those cheeks of Balleroy's came the color of the living, not of a corpse, and his eyes regained their true gleam, different from black with gold floating in it. — It was the final radiance of Balleroy Temeglyph.
+
+"Thank you kindly, Moguro."
+
+As one of the dead no different from the living, having said so, Balleroy looked up at the sky.
+
+Accelerating still further, up and up, Balleroy and the others pierced the clouds. And then the clouds being pierced began to swirl as though with a will of their own, and started to wrap around them as they sped through the sky.
+
+Balleroy had seen this once, long ago, at the summit of Mount Palzoa — this thing that was not meant to crush. It was a dragon's nest, to keep what was within the clouds from getting out—.
+
+"————"
+
+Many faces rose in Balleroy's mind.
+
+Vincent, the Nine Divine Generals, Madelyn, Serena, Medium, Flop, Miles.
+
+Proof that Balleroy had lived, the meaning of Balleroy's life.
+
+Holding all of it, together with Carillon, his beloved dragon—,
+
+"—It was a life of a lot of ups and downs, but it weren't half bad."
+
+"——!!"
+
+That even his dying words couldn't break away cleanly, half-hearted as they were, earning him a scolding from his beloved dragon — that was just how unpolished he was, to the very last.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+In that instant, dragon claws plunged into the ground, and the fallen body pushed itself up with force. The red-haired man right beside it shrieked "Whoa!?" and fell on his backside, but she paid him no mind.
+
+More than such trivialities, right now—.
+
+"Balleroy——!"
+
+The shock of having been punched was too great; she couldn't possibly stand. But she didn't need to stand. What she needed was not the strength to stand, but her power as a being of the heavens.
+
+Quivering her long whiskers, putting strength into her sharp eyes, she focused her consciousness on the sky directly above the Crystal Palace. A radiance stretching straight upward was drawing a line of green light across the sky. At the very top of that line of light, still climbing, was the person precious to her.
+
+His intent, his resolve, his determination, his selfishness — she forgave them.
+
+"————!"
+
+The power surging from her massive body interfered with the heavens, and clouds began to swirl in the sky over the Crystal Palace. They welcomed the green light within their vortex, then rapidly grew thicker, and the vortex's spin quickened too.
+
+And so the Cloud Dragon Mezoreia — Madelyn — wrung out all her strength.
+
+"——ah."
+
+In that instant, the world flashed bright with a burst, and the swirling clouds were torn apart from within.
+
+What it meant, what had been lost from the world, what had gone far away from her — she felt it clearly, so keenly it hurt.
+
+"Ah, aah, aaah, aaaaah——!!"
+
+Looking up at the sky where the clouds had scattered, thinking of the one she loved, of whom not even a trace remained, Madelyn began to cry without restraint, with the Cloud Dragon's great mouth and thick neck.
+
+— Beneath a clear sky so bright it was hateful, the dragon maiden who had lost her love went on crying.
+</CANDIDATE_A>
+
+<CANDIDATE_E>
+Chapter 8-69: "I Shall Forgive You"
+
+Silver gauntlets roared through the air, smashing apart the head and torso of the corpse soldier blocking the way ahead.
+
+Inside every corpse soldier's body lurked a core bug; unless that was crushed, even blowing away the head or heart wouldn't deal a fatal blow. —In that case, he just had to hit them so hard the shockwave tore through their entire body.
+
+"Like thiiis!"
+
+Until now, his priority had been simply landing the fists he swung with brute force, never paying mind to what happened after the blow connected. Now, however, he revised that thinking.
+
+He envisioned the shockwave born from slamming his fist into the enemy propagating throughout their entire frame. Doing so brought about a change in both how he threw his punches and the results they produced.
+
+"—Hngh!"
+
+A tactile feedback sent a shudder down his spine, and a moment after the point of impact caved in, the struck corpse soldier's entire body shattered into dust all at once. It was proof that the shock had traveled through the whole body and killed the core bug.
+
+Determined not to lose hold of that sensation now that he had grasped it, he met the countless swarming corpse soldiers with his fists.
+
+One, two, three—the number of corpse soldiers pulverized increased at an accelerating pace—
+
+"Hey, brat! Give it a rest already, there's no end to 'em!"
+
+A rough voice called out to his back as he held his ground, swinging his fists at the undead.
+
+With a finely crafted sword in hand, Heinkel was dealing with the corpse soldiers that slipped past, continuing his desperate resistance with both his hair and face battered and disheveled.
+
+Hearing that cracking, whining voice, Garfiel twisted the corner of his mouth into a grin.
+
+If the man wanted to run, he could have just run, yet he was dutifully standing his ground right here.
+
+He had insisted it was safer sticking with Garfiel than fleeing alone, though in a situation this dire, it was hard to believe that claim still held water.
+
+After all, this was the Grand Front Gate, the entrance to the Imperial Capital—a vital chokepoint holding the key to the capital's recapture, where they had to stem the massive army of corpse soldiers surging in by the drove.
+
+"Can't budge. If I don't hold this spot down, it'll get in the way of the Captain and the others' plan."
+
+Therefore, it was Garfiel's duty to defend this position to the death, no matter what.
+
+As Garfiel slammed his fists together in front of his chest, brimming with resolve, Heinkel clicked his tongue at his answer. Wearing a bitter, sour grimace, he raised his voice in anger—"Even so...!"—and shouted,
+
+"If it's just about doing your job, pulling back further would make it way easier, wouldn't it?! There's no reason to stay planted right here... Just leave that Dragon behind!"
+
+Slashing away a corpse soldier, Heinkel pointed with the tip of his raised sword toward the Cloud Dragon Mezoreia, who lay stretched out on the ground after fighting a desperate battle with Garfiel.
+
+By rights, Mezoreia had been on the side of the corpse soldiers, yet the undead were directing merciless hostility even toward the fallen Cloud Dragon; if left alone, the Dragon's scales would surely be stained with blood.
+
+"Can't do that!"
+
+"Why the hell not?! It's the enemy! Just let 'em eat each other alive!"
+
+"'Cause I don't wanna let the Captain down!"
+
+At Garfiel's childlike answer, Heinkel's face stiffened and he was left speechless.
+
+Yet it was his honest, unvarnished truth. Even in this battle, Subaru wished to keep the casualties fewer and fewer, bringing them as close to zero as possible. Garfiel wanted to help make that happen.
+
+Besides, he still hadn't exchanged anything resembling proper words with the Cloud Dragon Mezoreia.
+
+And so—
+
+"My awesome self ain't movin' an inch! Come at me, you damn zombies!"
+
+Roaring at the top of his lungs, Garfiel clashed his gauntlets together with a thunderous clang.
+
+He hoped the corpse soldiers hearing that din would flock right here, targeting the living who brimmed with vitality.
+
+"Yeah, that's it, just like that. —Every last strong one of ya, come right to me!"
+
+Because the harder he held out like this, the easier things should become—even if only a little—for the people precious to him.
+
+"...You're out of your mind."
+
+Heinkel listened to Garfiel's war cry with a twisted expression on his face—unaware that behind him, the fallen Cloud Dragon had stirred ever so slightly.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+When she was gently lifted up in his arms from the bed, Madelyn was certain that this was the end. —Because a painfully large hole gaped open in the chest of Balleroy as he stood there.
+
+His was the body of a corpse soldier. Madelyn knew as well as anyone that a fatal wound did not simply become fatal for them. Yet in the fact that a wound which should have closed immediately remained unhealed, she could not help but sense Balleroy's own will.
+
+Her husband—her beloved—was once again going somewhere beyond her reach. Far, far beyond even the clouds, where Madelyn, a child of the cloud-wielding Dragon, could never reach him.
+
+"—I'm sorry, Madelyn."
+
+As Balleroy lowered the corners of his eyes and spoke those words, Madelyn's eyes widened faintly.
+
+That expression of his overlapped with the one he had worn in life, before their reunion as an undead. Of course, his eyes still held gold floating within black, and his complexion remained the pallor of a corpse soldier.
+
+Even so, the fleeting warmth of life seemed to dwell within both Balleroy's gaze and his voice.
+
+Just as it had when he came to the summit of Mount Parzoa time and time again to see her.
+
+—From the bottom of her heart, it frustrated her that she had not been the one to restore that warmth to him.
+
+"—Hk."
+
+Choking up with helplessness and her own inadequacy, Madelyn's golden eyes welled with tears.
+
+Looking at Madelyn, whose eyes were frail despite being alive, Balleroy—whose eyes were filled with strength despite being dead—reflected her in orbs of the exact same hue as he spoke,
+
+"Right to the very end, I'm a selfish man. And with that selfishness of mine, I ended up dragging you around an awful lot, Madelyn."
+
+Having settled on what he had to do, having resolved to part ways, Balleroy stood at Madelyn's side.
+
+This was his opening line. Madelyn could already tell that what would follow this opening were words of apology and gratitude from him.
+
+Yes, because she could already tell.
+
+"Stop it..."
+
+"Madelyn?"
+
+"Apologizing, thanking me, all of that—stop it right now...!"
+
+Her teeth chattering, Madelyn forcefully evaporated the tears pooling in her eyes and made her plea.
+
+Her consciousness, still half-linked to the Dragon Husk, kept her from putting strength into her limbs. Yet she wrestled that limitation down by sheer force of will and seized the arm of Balleroy as he held her up.
+
+She squeezed tightly—hard enough that his arm, the arm of a corpse soldier, cracked and crushed beneath her grip.
+
+Even so, what she wanted to convey through that grip was neither anger nor hatred, nor anything of the sort. It was purely the will she held inside her, the feelings she needed to convey.
+
+"If you're talking about being selfish, the most selfish thing you ever did, Balleroy, was disappearing all on your own! You came to the dragon's nest all on your own, became precious to this dragon all on your own, stopped coming all on your own, died all on your own, disappeared all on your own... and now you're planning to disappear all on your own again...!"
+
+"..."
+
+"You've been more than selfish enough! So... so! I won't forgive any more of your selfishness...! Instead of your goodbyes or your thanks, Balleroy... you're going to listen to what this dragon has to say...!"
+
+Even as his arm was crushed in her grasp, Balleroy gazed silently at Madelyn.
+
+Gazing back into Balleroy's golden eyes with eyes of the same color yet a different radiance, Madelyn spoke.
+
+And what she said was—
+
+"—Balleroy, you brought this dragon out into the world."
+
+"—!"
+
+At Madelyn's words, Balleroy's eyes went wide.
+
+Told something so unexpected, Balleroy looked utterly taken aback. It was the first time Madelyn had ever seen such an expression on him. Even if it was the face of a corpse soldier, seeing a new side of the one she loved made her happy.
+
+As if to sear every bit of it into the whole of her resilient dragonkin body, Madelyn continued.
+
+"This dragon came outside. You made this dragon do that, Balleroy. You brought this dragon out beneath the sky."
+
+"..."
+
+"This dragon wasn't dragged around at all. That this dragon could come down from the mountain like this, that I can talk with you again like this... all of it is thanks to you, Balleroy."
+
+If only she had chosen sooner. She had no shortage of such regrets.
+
+If only they had talked more, touched more. She had no shortage of such laments.
+
+Even so, having made her choice, having talked with him, having touched him—she did not want to let go of a single fragment of it.
+
+"Everything you gave me... You brought this dragon outside, Balleroy."
+
+She would not let the time Balleroy had come to spend on gratitude and farewells be used for such things.
+
+She did not want to spend the precious little time she had left with Balleroy listening to such trivial talk or refuting it. If ten seconds remained to them, Madelyn would use those ten seconds—
+
+"I love you. You're everything to this dragon, Balleroy. There's nothing I love more than you, Balleroy. You are... this dragon's... everything..."
+
+"Madelyn..."
+
+"Balleroy, Balleroy, Balleroy...!"
+
+—Use every last one of those remaining ten seconds to tell the person she loved that she loved him.
+
+Wanting him to answer her feelings. Wanting him to desire her. Wanting him to hold a passion equal to her own.
+
+Casting aside all those troublesome parts of love, Madelyn became a pure mass of devotion.
+
+Whether someone else tried to disparage Balleroy, or whether Balleroy himself wished for it, Madelyn would never allow it. She refused to let it happen.
+
+With the entirety of her life as a dragonkin, Madelyn loved Balleroy Temeglyph.
+
+"A dragonkin's lifespan is incomparably longer than a human's."
+
+Through all that long, long time—a span that might seem like an eternity compared to a human's—Madelyn would live on, holding dear the Balleroy etched into her soul.
+
+She conveyed to Balleroy Temeglyph, in full, that he had left behind something of such magnitude.
+
+"...Wonder what you see in me. A fella like me, hardly worth fallin' for."
+
+To Balleroy's quiet, self-deprecating murmur, Madelyn gave no answer.
+
+She was busy pressing her forehead against his chest, pouring out her feelings. If a man couldn't even understand his own charm, he could go look for that answer all by himself.
+
+That sentiment of hers seemed to get through to him. Balleroy let out a long breath.
+
+And then—
+
+"Even if I told you to forget, it ain't something that can be forgotten. Yeah, I know that full well myself. So you don't gotta forget. Just—"
+
+"..."
+
+"Be happy, Madelyn. My beloved, darling dragon princess."
+
+For the first time in her life, Madelyn was squarely rejected by the one she loved.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+"—How about that, Your Excellency? That little sister of ours is really somethin', ain't she?"
+
+At Balleroy's remark, which made no attempt to hide his brisk satisfaction, the attention of everyone in the ruined artillery battery was drawn to him. —No, not everyone. Everyone except for Medium alone.
+
+Her nerve in holding back Vincent's hand as he gripped the Yang Sword was nothing short of extraordinary.
+
+Were an unqualified person to carelessly grasp the Yang Sword, they would be burned to ash. Hers was a plea made side by side with death. Then again, nothing short of that would likely get through to Vincent.
+
+Not to an Emperor who, while knowing full well that his own life was the most important in the Empire, understood the value of his own life less than anyone else in the Empire.
+
+"Hup!"
+
+Medium, the sole person who hadn't followed suit with the rest, drew the barbarian blade from behind her waist and deftly struck the green radiance resting on the pedestal—Moguro's magic core—sending it flipping up into the air.
+
+Spinning end over end, it traced a gentle arc and settled right into the raised hand of Balleroy. Confirming its heat and weight, Balleroy looked at Vincent.
+
+Vincent lowered the tip of the Yang Sword, facing Balleroy in silence.
+
+"..."
+
+Witnessing for a brief instant the complex, inscrutable emotions weaving through Vincent's dark eyes, Balleroy thought to himself that this Emperor needed Medium.
+
+He needed someone who would narrow down his choices, support his back so as to make the chosen path the best one possible, and smile beside him while looking toward the future. —Though Balleroy, who had taken Chisha from him, had no right to speak of such things.
+
+Or perhaps, knowing Chisha Gold, it wouldn't even be surprising if he had factored in the very guilt Balleroy would harbor upon becoming a corpse soldier.
+
+Thinking that might be giving him too much credit after all, Balleroy gave a wry smile and called out,
+
+"Middy."
+
+At Balleroy's call, Medium sensed his intent and trotted over to him. Into her arms, Balleroy entrusted Madelyn, whom he had been holding all the while with one arm.
+
+The precious dragonkin girl who, amidst a half-dreaming consciousness, had kept pouring out her love for him.
+
+The girl who had fallen back asleep as if exhausted from crying, the girl upon whom he had become an eternal scar.
+
+"Big Bro Bal."
+
+"What is it?"
+
+Carefully receiving Madelyn's body, Medium looked up at Balleroy from close by. Then, wearing the face Balleroy knew so well, she broke into a smile as bright as the sun.
+
+"Give it your all!"
+
+"...Yeah, I'll give it my all."
+
+Who would ever believe that vitality could fill the body of a corpse soldier?
+
+Drawing strength from that very thing no one would believe, Balleroy spun briskly on his heel. Then, straddling the back of his beloved dragon waiting at the edge of the battery where the wall had crumbled away, he tapped its wings.
+
+In an instant, a swirling gust of wind thrust Carillon up into the sky, sending their altitude soaring all at once.
+
+Climbing higher and higher with tremendous speed, Balleroy and Carillon hurtled toward the realm above the clouds.
+
+It was a sensation of flight where the roar of the wind vanished, enveloping them in a vacuum of pure concentration.
+
+"Balleroy... not just the two of you. Wrong. I am... here."
+
+"Ah, right you are. My apologies for that."
+
+Receiving that protest from the magic core clutched in his hand—Moguro—Balleroy smiled wryly.
+
+Ranked among the Nine Divine Generals as the Steel Man, contrary to his inorganic appearance and manner of speech, Moguro was conscientious, understanding, and in all likelihood, kind.
+
+"I am... the Empire's Meteor. That is... the purpose of my creation."
+
+"—The purpose of your creation, huh."
+
+Ironically, the words Moguro chose to break down and explain his reason were the very same ones Sphinx had so often spoken.
+
+To fulfill the purpose of their creation, Sphinx sought to destroy the Empire while Moguro sought to protect it. And then there was himself, having lent a hand to both sides, wavering back and forth between them.
+
+"Why did you betray us, Balleroy?"
+
+"Pff—hah."
+
+At a question thrown straight down the middle, Balleroy burst out laughing, thinking it couldn't be more like Moguro.
+
+Whether that question was asking about his betrayal in life or after death—or perhaps inside Moguro's mind, there was no distinction between the two. Truth be told, Balleroy preferred it that way himself.
+
+Both in life and in death, the reason Balleroy had chosen to stand as an enemy of the Empire was the same.
+
+"—For the sake of someone precious to me."
+
+Perhaps because the end was looming right before his eyes, or perhaps because he had come to think of this inorganic Meteor as something akin to an easygoing friend, Balleroy spoke those words aloud.
+
+It was probably the first time he had ever said it with his true feelings behind it, and he had never intended to do so to anyone.
+
+"—!"
+
+Perhaps sensing that bashfulness of his, Carillon glanced back at him as it beat its wings skyward, and Balleroy returned a nod. By the nature of a Flying Dragon Rider, only Carillon had known. —No, it seemed Medium had seen right through him as well, but in any case, it was something he had kept hidden away.
+
+Having something like that confessed to him out of nowhere had to be more than Moguro bargained for, or so Balleroy thought, yet—
+
+"I see. Understood. We are... the same. —Someone precious... for their sake."
+
+"..."
+
+"Balleroy. I... shall forgive you."
+
+Moguro's inorganic forgiveness, offered all the same in an effort to sympathize with him, made Balleroy's cheeks stiffen.
+
+Color returned to Balleroy's cheeks—not that of a corpse soldier, but of a living man—and his eyes regained their true, original gleam, distinct from the gold floating in black. —It was the final radiance of Balleroy Temeglyph.
+
+"Much obliged, Moguro."
+
+Speaking those words as a dead man no different from the living, Balleroy looked up at the sky.
+
+Accelerating faster and faster still, Balleroy and the others pierced through the clouds. As if possessing a will of their own, those pierced clouds began to swirl, wrapping around them as they streaked through the sky.
+
+Long ago, atop the summit of Mount Parzoa, Balleroy had seen this—not meant to crush, but a dragon's nest meant to keep what was inside the clouds from escaping to the outside—
+
+"..."
+
+Countless faces rose in Balleroy's mind.
+
+Vincent, the Nine Divine Generals, Madelyn, Serena, Medium, Flop, Miles.
+
+The proof that Balleroy had lived; the meaning of Balleroy's life.
+
+Holding all of it close, together with his beloved dragon Carillon—
+
+"—It was a life full of ups and downs, but it wasn't bad at all."
+
+"—!!"
+
+How typical of his uncool self that he couldn't even commit all the way in his parting words, ending up getting scolded by his beloved dragon at the very end.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+In that instant, driving its dragon claws into the earth, the fallen body heaved itself up with force. Right nearby, a red-haired man let out a panicked shriek—"Uwoaah?!"—and fell flat on his backside, but she paid him no mind.
+
+More important than any such trifle, right now—
+
+"Balleroy—!"
+
+The shock of the blows she had taken was too immense for her to possibly stand up. Yet she did not need to stand. What she needed was not the strength to rise to her feet, but her power as a celestial being.
+
+Trembling its long whiskers and focusing strength into its sharp eyes, she concentrated her consciousness upon the sky directly above the Crystal Palace. A radiance shooting straight upward drew a line of green light across the heavens. At the very tip of that line of light, continuing to ascend, was the person precious to her.
+
+His will, his resolve, his determination, his selfishness—she forgave it all.
+
+"—!"
+
+Power surging from the massive frame interfered with the heavens, and clouds began to swirl across the sky above the Crystal Palace. Welcoming the green light into the heart of the vortex, the clouds rapidly grew thicker as the rotation of the maelstrom accelerated.
+
+And so, the Cloud Dragon Mezoreia—Madelyn—strained every last ounce of her strength.
+
+"—Ah."
+
+In an instant, the world flashed brightly, and the swirling clouds were torn apart from within.
+
+Feeling with agonizing, unmistakable clarity what that meant, what had been lost from the world, and what had slipped far beyond her reach—
+
+"Ah, aah, aaah, aaaaaaah—!!"
+
+Looking up at the sky where the clouds had been scattered to pieces, thinking of her beloved of whom not even a trace remained, with the great maw and thick neck of the Cloud Dragon, Madelyn began to wail unreservedly.
+
+—Beneath a sky so clear it was almost hateful, the heartbroken dragon maiden cried and cried.
+</CANDIDATE_E>
+
+<CANDIDATE_C>
+Arc Eight, Chapter 69: “I Forgive You”
+
+A silver gauntlet roared, smashing through the head and torso of the undead blocking his path.
+
+There were corebugs inside the undead, and unless those were crushed, even blowing away their heads or hearts would not deal a fatal blow. —In that case, he just had to punch them so the impact spread through their entire bodies.
+
+“Like this!”
+
+Until now, he had focused on landing his wildly swinging, brute-force punches, never giving any thought to what happened after they connected. But he was changing that.
+
+He pictured the shock wave born from his fist striking home traveling through his opponent's entire body. Doing so changed both the way he threw his punches and the results they produced.
+
+“—!”
+
+The sensation sent a shiver through his back. A beat after the part he struck, the undead's whole body shattered into dust. Proof that the impact had traveled throughout its body and killed the corebug.
+
+Determined not to let go of what he had grasped, he met the countless undead swarming toward him with his fists.
+
+One, two, three—the number of undead he shattered climbed ever faster—.
+
+“Hey, kid! Give it a rest! There's no end to 'em!”
+
+A rough voice called out to him from behind as he stood his ground and swung at the undead.
+
+A finely wrought sword in hand, Heinkel was dealing with the undead that slipped past him, doggedly fighting on despite the bedraggled state of his hair and face.
+
+Hearing his voice crack in what sounded like a whine, Garfiel twisted the corner of his mouth into a grin.
+
+If he wanted to run, he could run, yet here he was, dutifully standing his ground.
+
+He had insisted that having Garfiel around was safer than fleeing alone, but it was hard to believe that argument still held in a situation this desperate.
+
+After all, this was the Great Main Gate, the entrance to the Imperial Capital—the crucial position that held the key to taking the capital, where they were holding back the great army of undead pouring through it.
+
+“Can't move. If we don't hold this spot, we'll get in the way of the Boss's plan.”
+
+And so, defending this place to the last was Garfiel's duty.
+
+Garfiel brought his fists together in front of his chest, and Heinkel clicked his tongue at his spirited reply. His face twisting into a bitter grimace, he raised his voice in anger. “But...!”
+
+“If all you need to do is your job, it'd be easier if you fell back farther! There's no reason to stay right here... Just leave that dragon!”
+
+Heinkel cut down an undead and pointed his raised sword at the Cloud Dragon Mezoreia, lying on the ground after her fight to the death with Garfiel.
+
+Mezoreia should have been on the undead's side, but they were showing no mercy even to the fallen Cloud Dragon. Left alone, the dragon's scales would soon be stained with blood.
+
+“Can't do that!”
+
+“Why the hell not?! It's the enemy! Let 'em eat each other!”
+
+“'Cause I don't wanna disappoint the Boss!”
+
+At Garfiel's childlike answer, Heinkel's face stiffened, and he was left speechless.
+
+But it was the unvarnished truth. In this battle, too, Subaru wanted to keep the casualties low, lower still, as close to zero as possible. Garfiel wanted to help him do that.
+
+Besides, he still had not exchanged anything resembling a proper conversation with the Cloud Dragon Mezoreia.
+
+And so—,
+
+“I ain't movin'! Come get me, you zombies!”
+
+Roaring at the top of his lungs, Garfiel slammed his gauntlets together with a mighty clang.
+
+Let the undead hear it and gather here, drawn to the living man brimming with vitality.
+
+“That's right, that's how it oughta be. —Every last strong bastard, come at me!”
+
+Because the harder he held his ground, the easier things should become, if only a little, for the people he cared about.
+
+“...You're out of your damn mind.”
+
+Heinkel listened to Garfiel's battle cry with a grimace. —Never noticing the slight movement of the fallen Cloud Dragon behind him.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+When she was gently lifted from the bed, Madelyn knew this was the end. —Because there was a painfully large hole in the chest of Balleroy, standing there before her.
+
+His was an undead body. Madelyn, too, knew that a fatal wound was not so simply fatal for him. But the wound that should have closed at once remained open, and she could not help sensing Balleroy's will in that.
+
+Madelyn's beloved—the man she loved—was going somewhere beyond her reach once again. Far, far beyond even the clouds, where Madelyn, a child of a dragon who commanded the clouds, could not reach him.
+
+“—I'm sorry, Madelyn.”
+
+The corners of Balleroy's eyes drooped as he spoke, and Madelyn's eyes widened a little.
+
+His expression overlapped with the one he had worn in life, before their reunion as undead and living. Of course, his eyes still held gold against black, and his complexion remained the pale blue-white of the undead.
+
+Even so, a fleeting warmth of life seemed to dwell in Balleroy's gaze and voice.
+
+Just as it had when he came to see Madelyn, time and again, atop Mount Palzoa.
+
+—It hurt her to the depths of her heart that she had not been the one to restore that warmth to him.
+
+“—Ngh.”
+
+Her voice caught on her helplessness and inadequacy, and tears welled in Madelyn's golden eyes.
+
+Balleroy, dead yet with strength in his eyes, reflected Madelyn, alive yet with such feeble eyes, in his own eyes of the same color.
+
+“Selfish right to the very end, that's me. And all that selfishness of mine's put you through an awful lot, Madelyn.”
+
+Having decided what to do, having decided to say goodbye, Balleroy stood at Madelyn's side.
+
+This was how he was beginning. After this would come apologies and words of gratitude from Balleroy. Madelyn could tell.
+
+Yes, because she could tell.
+
+“Stop... it...”
+
+“Madelyn?”
+
+“Apologies, thanks, all of that... Stop it...!”
+
+Her teeth chattering, Madelyn forced the tears in her eyes to evaporate as she pleaded with him.
+
+Half her consciousness remained connected to her dragon shell, leaving Madelyn unable to put strength into her limbs. But she overrode that reason by sheer force of will and seized the arm of Balleroy, who was holding her up.
+
+She gripped it so hard that his arm, his undead arm, cracked and crumpled.
+
+But what she wanted to convey through that was neither anger nor hatred nor anything of the sort. It was simply, solely, the feeling Madelyn held within her and wanted him to understand.
+
+“If you're going to say you were selfish, the most selfish thing you ever did was disappear without asking. You came to this dragon's nest without asking, became precious to this dragon without asking, then stopped coming and died and disappeared, all without asking... and now you're planning to disappear again, without asking...!”
+
+“————”
+
+“You've been selfish enough already. So... so! I won't let you be selfish anymore...! I don't want your goodbyes or your thanks, Balleroy... Listen to what this dragon... has to say...!”
+
+Though she was crushing his arm, Balleroy watched Madelyn in silence.
+
+Looking back into Balleroy's golden eyes with her own eyes of the same color, shining with a different light, Madelyn spoke.
+
+What she said was—,
+
+“—You brought this dragon out into the world, Balleroy.”
+
+“—!”
+
+Balleroy's eyes widened at Madelyn's words.
+
+She had said something unexpected, and Balleroy looked taken aback. Madelyn had never seen that expression on his face before. Even on the face of an undead man, seeing a new side of the man she loved made her happy.
+
+As though to burn every bit of it into every part of her sturdy dragonkin body, Madelyn went on.
+
+“This dragon came outside. You made that possible, Balleroy. You brought this dragon out beneath the sky.”
+
+“————”
+
+“This dragon hasn't been dragged around by you. The fact that this dragon could come down from the mountain like this, that we can talk again like this... it's all thanks to you, Balleroy.”
+
+If only she had made her choice sooner. She had more than enough regrets like that.
+
+If only they had talked more, touched more. She had more than enough laments like that.
+
+Even so, she did not want to let go of a single fragment of the choices she had made, the words they had exchanged, the times they had touched.
+
+“Everything you've given me... You brought this dragon out into the world, Balleroy.”
+
+She would not let him use the time he had come to spend thanking her and saying goodbye for anything of the sort.
+
+She did not want to spend what little time she had left with Balleroy listening to such meaningless talk, denying it. If there were ten seconds left, then Madelyn would spend those ten seconds—,
+
+“I love you. You're this dragon's everything, Balleroy. There's nothing this dragon loves more than you. You are... this dragon's... everything...”
+
+“Madelyn...”
+
+“Balleroy, Balleroy, Balleroy...!”
+
+—She would spend every last one of those ten seconds telling the person she loved that she loved him.
+
+She wanted him to answer. She wanted him to want her. She wanted him to hold the same heat within him that she did.
+
+Casting aside all those troublesome parts of love, Madelyn became a mass of feeling.
+
+No matter who tried to disparage Balleroy, even if Balleroy himself wished it, Madelyn would never allow it. She did not want to allow it.
+
+With the entirety of her life as a dragonkin, Madelyn loved Balleroy Temeglyph.
+
+“A dragonkin's life is so long it can't even be compared to a human's.”
+
+Throughout that long, long time, so long that to a human it might seem an eternity, Madelyn would live thinking of Balleroy, whom she had engraved upon her soul.
+
+She would make Balleroy Temeglyph understand that he had left her with something that great.
+
+“—What could you possibly see in me? A man so little worth loving.”
+
+Balleroy murmured those words in something like self-mockery, and Madelyn gave no answer.
+
+With her forehead pressed to his chest, Madelyn was busy expressing her feelings. A man who did not even understand his own appeal could go and find his own answers.
+
+It seemed that resolve of Madelyn's reached him. Balleroy let out a long breath.
+
+And then—,
+
+“You can't just forget because someone tells you to. Yes, I know that all too well myself. So you don't have to forget. Just—”
+
+“————”
+
+“Be happy, Madelyn. My lovely dragon princess, whom I love.”
+
+For the first time in her life, Madelyn had been unequivocally rejected by the man she loved.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+“—Well, Your Excellency? My little sister's quite something, wouldn't you say?”
+
+At Balleroy's voice, making no attempt to hide his satisfaction, the attention of everyone at the ruined gun emplacement was drawn to him. —No, not everyone. Everyone except Medium.
+
+Her nerve in holding down Vincent's hand as he held the Yang Sword was extraordinary.
+
+If someone without the necessary qualifications so much as accidentally grasped the Yang Sword, they would burst into flames. Her appeal walked hand in hand with death. Then again, Vincent would not understand unless she went that far.
+
+An emperor who knew his life was the most important in the Empire, yet understood its worth less than anyone else in the Empire.
+
+“Hyah!”
+
+Medium, who had not followed everyone else's lead, drew the broad-bladed sword at the small of her back and deftly struck the green light upon the pedestal—Moguro's magic core—knocking it into the air.
+
+Spinning round and round, it traced a gentle arc into Balleroy's raised hand. Feeling its heat and weight, Balleroy looked at Vincent.
+
+Vincent had lowered the tip of the Yang Sword and was facing Balleroy in silence.
+
+“————”
+
+For an instant, seeing a bewildering tangle of emotions weave through Vincent's black eyes, Balleroy thought that this emperor needed Medium.
+
+He needed someone to narrow his choices, to support him so that he could make the best of the one he chose, to smile beside him and look toward the future. —Though Balleroy, who had taken Chisha from him, had no right to say so.
+
+Then again, Balleroy would not have found it strange if Chisha Gold had calculated even the guilt he would feel after becoming undead.
+
+Surely that was thinking too much of him, Balleroy thought with a wry smile.
+
+“Medi.”
+
+At Balleroy's call, Medium understood his intention and came trotting over. Into her arms, Balleroy entrusted Madelyn, whom he had held in one arm all this time.
+
+The precious dragonkin girl who, in her half-waking consciousness, had kept telling him of her love.
+
+The girl who had fallen asleep once more, as though worn out from crying, and to whom he had become an everlasting wound.
+
+“Big Bro Balle.”
+
+“Yes?”
+
+Taking Madelyn's body carefully into her arms, Medium looked at Balleroy from close by. Then, with an expression Balleroy knew so well, she broke into a smile like the sun.
+
+“Give it your all!”
+
+“—Yes. I will.”
+
+Who would believe that an undead body could fill with such vitality?
+
+Drawing strength from something no one would believe, Balleroy turned briskly away. Then he climbed onto the back of his beloved dragon, waiting at the edge of the gun emplacement where its wall had collapsed, and patted her wing.
+
+At once, the wind they stirred pushed Carillon into the sky, and they rapidly gained altitude.
+
+Higher and higher and higher, Balleroy and Carillon surged toward the world above the clouds.
+
+The sound of the wind vanished. This was the sensation of flying, wrapped in the vacuum of concentration.
+
+“Balleroy, not, just two of you. I, am here.”
+
+At that protest from the magic core—Moguro—clutched in his hand, Balleroy gave a wry smile.
+
+“Ah, that's right. My apologies.”
+
+Counted among the Nine Divine Generals as the Steelman, Moguro was conscientious, understanding, and probably kind, in contrast to his inorganic appearance and manner.
+
+“I, Empire's metia. That, purpose of my creation.”
+
+“—The purpose of your creation.”
+
+Ironically, the phrase Moguro chose as he explained his reason in simple terms was the same one Sphinx had so often used.
+
+Sphinx, destroying the Empire to fulfill the purpose of her creation, and Moguro, protecting it to fulfill his. And himself, lending his support to both, wavering back and forth between them.
+
+“Why betray, Balleroy?”
+
+“Hah.”
+
+At that question, straight down the middle, Balleroy burst out laughing. It was so utterly like Moguro.
+
+Was he asking about his betrayal in life or after death? Perhaps Moguro made no distinction between the two. If anything, Balleroy would prefer that.
+
+In life and in death, Balleroy had chosen to oppose the Empire for the same reason.
+
+“—For someone dear to me.”
+
+Perhaps it was because the end was looming before him, or perhaps because he thought of this inorganic metia as something like an easygoing friend, but Balleroy said it aloud.
+
+It was probably the first time he had said it with his feelings behind the words, and he had never intended to do that with anyone.
+
+“—Rr!”
+
+Perhaps sensing the feelings Balleroy found so embarrassing, Carillon glanced his way as she beat her wings toward the sky, and he nodded back. Because of his qualities as a Flying Dragon Rider, Carillon was the only one. —No, apparently Medium had seen through him, too, but in any case, it was something he had kept hidden.
+
+He thought that having it revealed to him must be rather more than Moguro had bargained for, but—,
+
+“I see. Understood. We, same. —Someone dear, for their sake.”
+
+“————”
+
+“Balleroy, I, forgive you.”
+
+The forgiveness Moguro offered, inorganic yet reaching out to him all the same, made Balleroy's cheeks stiffen.
+
+The color of the living, rather than the undead, came to those cheeks, and his eyes recovered their original sparkle, different from the gold against black. —It was the final radiance of Balleroy Temeglyph.
+
+“Thank you, Moguro.”
+
+Speaking as a dead man no different from the living, Balleroy looked up at the sky.
+
+Still gathering speed, they pierced the clouds. The clouds they pierced began swirling as though possessed of a will of their own, wrapping around them as they raced through the sky.
+
+They were not trying to crush them. Balleroy had seen this long ago, atop Mount Palzoa. This was a dragon's nest, meant to keep whatever was within the clouds from escaping—.
+
+“————”
+
+Many faces rose in Balleroy's mind.
+
+Vincent, the Nine Divine Generals, Madelyn, Serena, Medium, Flop, Miles.
+
+The proof that Balleroy had lived. The meaning of Balleroy's life.
+
+Carrying all of it with his beloved dragon Carillon—,
+
+“—It's been a life of rather wild ups and downs, but it wasn't a bad one.”
+
+“—Rr!”
+
+Even his dying words failed to commit one way or the other, earning him a scolding from his beloved dragon. An unceremonious end, so very like himself.
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+In that instant, dragon claws dug into the ground, and the fallen body heaved itself upright. The red-haired man beside her shrieked, “Whoa?!” and fell on his backside, but she paid him no mind.
+
+Such trifles mattered less than what she had to do now—.
+
+“Balleroy—!”
+
+The impact of that blow had been too great. She could not possibly stand. But she did not need to stand. What she needed was not the strength to stand, but her power as a being of the heavens.
+
+Her long whiskers trembling, she put strength into her keen eyes and focused her consciousness on the sky directly above the Crystal Palace. A radiance rising straight upward was drawing a line of green light across the sky. At the very tip of that line, where it was still climbing, was the person she held dear.
+
+She would allow his wishes, his resolve, his decision, his selfishness.
+
+“————!”
+
+The power pouring from her enormous body reached into the heavens, and clouds began swirling in the sky above the Crystal Palace. Welcoming the green light into the vortex, they rapidly grew thicker, and the vortex spun faster.
+
+And so the Cloud Dragon Mezoreia—Madelyn—wrung out every last bit of her strength.
+
+“—Ah.”
+
+For an instant, the world flashed in a sudden blaze, and the swirling clouds were torn apart from within.
+
+She understood with painful, unbearable clarity what that meant, what had been lost from the world, what had slipped away from her.
+
+“Ah, aah, aaah, aaaaaah—!!”
+
+Looking up at the sky where the clouds had scattered, thinking of the man she loved, of whom not even a trace remained, Madelyn began to cry without restraint, through the Cloud Dragon's great mouth and thick throat.
+
+—Beneath a sky so clear it seemed hateful, the dragon maiden whose heart had been broken kept on crying.
+</CANDIDATE_C>
+
+<CANDIDATE_D>
+Arc 8, Chapter 69: "I Forgive You"
+
+His silver gauntlets let out a low roar, smashing through the head and torso of the undead blocking his path.
+
+Inside the body of an undead lay a core-worm, and unless it was crushed, even blowing off its head or heart would not deal a fatal blow. —In that case, he just had to punch in a way that sent the shockwave spreading through its entire body.
+
+"Like this!"
+
+Up until now, his priority had been swinging his fists with brute force to land a hit, never paying attention to what happened after impact. Now, however, he changed his approach.
+
+He pictured the shockwave born from the impact of his fist propagating throughout his opponent's entire body. By doing so, a change occurred in both how he threw his punch and the result it produced.
+
+"—Tch."
+
+A shuddering sensation ran down his spine at the impact, and a fraction of a second after the blow landed, the struck undead's entire body crumbled all at once into dust. It was proof that the shockwave had traveled through its whole frame and killed the core-worm.
+
+Determined not to let go of that sensation now that he had grasped it, he met the swarming horde of countless undead with his fists.
+
+One, two, three—the number of undead shattered to dust grew at an accelerating pace—
+
+"Hey, kid! Give it a rest already—there's no end to 'em!"
+
+A rough voice called out to his back as he stood his ground, swinging his fists at the undead.
+
+Wielding a sword with fine mountings, Heinkel was dealing with the undead that slipped past him, keeping up a desperate resistance with his hair and face battered and disheveled.
+
+At that voice, cracking almost like a whimper, Garfiel twisted the corner of his mouth into a grin.
+
+If he wanted to run, he could have just run, yet he was dutifully holding his ground right here.
+
+He had insisted that staying with Garfiel was safer than fleeing alone, though in a situation this dire, it was hard to believe that claim still held any water.
+
+After all, this was the Great Main Gate—the entrance to the Imperial Capital, and the crucial chokepoint holding back the massive army of undead surging in through it, the very key to capturing the capital.
+
+"I ain't movin'! If I don't hold this spot down, it'll get in the way of the Captain and the others' plan!"
+
+Therefore, defending this place to the death no matter what was Garfiel's duty.
+
+Heinkel clicked his tongue at Garfiel's spirited answer as the boy slammed his fists together in front of his chest. Wearing a bitter, sour grimace, Heinkel raised his voice in anger, shouting, "Even so...!"
+
+"If all you're doing is fulfilling your role, it'd be a hell of a lot easier if you fell back further! There's no reason to plant yourself right here... Just leave that dragon alone!"
+
+Slashing away an undead, Heinkel pointed with the tip of his raised blade toward the Cloud Dragon Mezoreia, lying stretched out on the ground after fighting a battle to the death with Garfiel.
+
+Though Mezoreia was supposedly on the undead's side, the undead were directing merciless hostility even toward the fallen Cloud Dragon, and if left alone, the dragon's scales would soon be stained with blood.
+
+"No can do!"
+
+"Why the hell not?! It's the enemy! Just let 'em tear each other apart!"
+
+"I don't wanna let the Captain down!"
+
+At Garfiel's childlike answer, Heinkel's face stiffened and he fell speechless.
+
+Yet it was the unvarnished truth. Even in this battle, Subaru wanted to keep casualties as low as possible—as close to zero as he could. And Garfiel wanted to help him do that.
+
+Besides, he still hadn't exchanged any real words with the Cloud Dragon Mezoreia.
+
+That was why—
+
+"I ain't budging! Come at me, you damn zombies!"
+
+Roaring at the top of his lungs, Garfiel slammed his gauntlets together, sending a thunderous clang ringing out.
+
+If the undead heard that and flocked here aiming for the living brimming with vitality, all the better.
+
+"Yeah, that's the ticket. —Every last strong bastard, come right to me!"
+
+Because the harder he held the line here, the easier things would be—even if just a little—for the people precious to him.
+
+"...You're out of your mind."
+
+Heinkel listened to Garfiel's war cry with a twisted expression—unaware that behind him, the fallen Cloud Dragon had stirred ever so slightly.
+
+△▼△▼△▼△
+
+The moment she was gently lifted from the bed, Madelyn knew for certain that this was the end—because there, in the chest of Balleroy standing beside her, gaped a large, painful-looking hole.
+
+It was the body of an undead. Madelyn knew well enough that a fatal wound was not simply fatal to him. Yet in the fact that a wound meant to close immediately remained unhealed, she sensed Balleroy's will.
+
+That Madelyn's husband—the one she loved—was going once more beyond her reach. To a place far higher than above the clouds, somewhere even Madelyn, a child of the dragons who commanded the clouds, could never reach.
+
+"—My apologies, Madelyn."
+
+At Balleroy's words, spoken with the corners of his eyes softening downward, Madelyn's eyes widened faintly.
+
+That expression on Balleroy's face overlapped with the one he wore when he was alive, before they were reunited as undead. Of course, his eyes were still black shot through with gold, and his complexion remained the pale hue of a corpse.
+
+Even so, a fleeting warmth of life seemed to dwell in both Balleroy's gaze and his voice.
+
+Just like back then, when he had come time and again to the peak of Mount Parzoa to see Madelyn.
+
+—It filled her with bitter regret from the bottom of her heart that she was not the one who had brought that warmth back to him.
+
+"—Ngh."
+
+Choking up with helplessness and frustration, Madelyn's golden eyes welled with tears.
+
+As Balleroy—who held strength in his eyes despite being dead—reflected Madelyn—who had such frail eyes despite being alive—within pupils of the very same color, he spoke.
+
+"Right up to the very end, I'm a selfish man. And with that selfishness of mine, I've gone and jerked you around an awful lot, Madelyn."
+
+Having decided what he must do, having resolved himself to part ways, Balleroy stood at Madelyn's side.
+
+This was his opening line. Madelyn could already tell that what would follow this opening were Balleroy's words of apology and gratitude.
+
+Because she could tell—that was precisely why.
+
+"Stop it..."
+
+"Madelyn?"
+
+"Apologizing, thanking me, all of that—stop it...!"
+
+Her teeth chattering, forcibly drying up the tears brimming in her eyes, Madelyn pleaded.
+
+Half-tethered as her consciousness still was to the Dragon Husk, she couldn't put strength into her limbs. Yet overpowering that weakness through sheer will, Madelyn grabbed hold of Balleroy's arm as he held her up.
+
+She gripped it so hard that his arm—his undead arm—cracked and crushed under her fingers.
+
+Yet what she wanted to convey with that grip was neither anger nor hatred. It was simply the will Madelyn held inside, the will she needed him to understand.
+
+"If you're talking about being selfish, the most selfish thing Balleroy ever did was disappearing on your own! Coming to Dragon's nest on your own, becoming Dragon's most precious thing on your own, stopping your visits on your own, dying on your own, disappearing on your own... and now intending to disappear on your own all over again...!"
+
+"————"
+
+"You've already been selfish enough. So... so! Dragon won't allow any more selfishness...! Not Balleroy's farewells or gratitude... listen to what Dragon has to say...!"
+
+Even as his arm was being crushed in her grip, Balleroy gazed silently at Madelyn.
+
+Meeting Balleroy's golden eyes with eyes of the same color yet a different luster, Madelyn spoke.
+
+What she told him was—
+
+"—Balleroy took Dragon outside."
+
+"—!"
+
+At Madelyn's words, Balleroy's eyes went wide.
+
+Caught completely off guard by something he had never expected to hear, Balleroy looked taken aback. Madelyn had never seen such a look on his face before. Even if it was the face of an undead, being able to see a new side of the one she loved made her happy.
+
+As if searing every bit of it into every inch of her sturdy dragonkin body, Madelyn continued.
+
+"Dragon came outside. Balleroy made that possible for Dragon. Balleroy brought Dragon out beneath the open sky."
+
+"————"
+
+"Dragon wasn't jerked around at all. Being able to come down from the mountain like this, being able to talk with Balleroy again like this... all of it is thanks to Balleroy."
+
+If only she had made her choice sooner. She had no end of regrets like that.
+
+If only they had talked more and touched more. She had no end of laments like that.
+
+Even so, she didn't want to let go of a single fragment of the choice she made, the words they spoke, or the moments they touched.
+
+"Everything Balleroy gave Dragon... Balleroy took Dragon outside."
+
+She would not let the time Balleroy had come to spend on gratitude and goodbyes be wasted on such things.
+
+She didn't want to spend what little time she had left with Balleroy listening to or arguing against such pointless talk. If she only had ten seconds left, then Madelyn would use those ten seconds—
+
+"I love you. Balleroy is Dragon's everything. There's nothing in the world Dragon loves more than Balleroy. Balleroy is Dragon's whole world..."
+
+"Madelyn..."
+
+"Balleroy, Balleroy, Balleroy...!"
+
+—She would use every last one of those remaining ten seconds to tell the person she loved that she loved him.
+
+Wanting him to answer her. Wanting him to desire her. Wanting him to feel the very same intensity of passion as she did.
+
+Casting aside all those troublesome demands of love, Madelyn became pure, unadulterated devotion.
+
+No matter who tried to belittle Balleroy, even if Balleroy himself wished it, Madelyn would never allow it. She refused to let it happen.
+
+With the entirety of her life as a dragonkin, Madelyn loved Balleroy Temeglyph.
+
+"A dragonkin's lifespan is so long it can't even be compared to a human's."
+
+Through all that long, long time—a span of years that might as well be eternity compared to a human's—Madelyn would live on, holding Balleroy carved deep into her soul.
+
+She made sure Balleroy Temeglyph knew beyond a shadow of a doubt just how much he had left behind in her.
+
+"—I wonder what you even see in a man as unworthy of love as me."
+
+Balleroy murmured softly, with a touch of self-mockery, and Madelyn gave no reply.
+
+Madelyn was too busy pressing her forehead against his chest, pouring out her feelings. Searching for answers on behalf of a man who didn't even understand his own charm was something he could do on his own.
+
+Her resolve seemed to get across to him. Balleroy let out a long breath.
+
+And then—
+
+"Even if I told you to forget me, that's hardly something you could do. Yeah, I know that all too well myself. So you don't have to forget. Just—"
+
+"————"
+
+"Be happy, Madelyn. My beloved, precious dragon princess."
+
+For the first time in her life, Madelyn had been squarely turned down by the one she loved.
+
+△▼△▼△▼△
+
+"—What do you think, Your Excellency? My little sister figure here is quite something, wouldn't you say?"
+
+At Balleroy's voice, making no effort to hide his satisfaction, the attention of everyone in the ruined artillery battery was drawn to him. —No, not everyone. Everyone except a single person: Medium.
+
+Her nerve in holding down Vincent's hand as he gripped the Yang Sword was in a league of its own.
+
+Anyone without the proper qualification who carelessly touched the Yang Sword would burst into flames. That gesture of hers was a plea walking hand in hand with death. Though, admittedly, nothing short of that would have gotten through to Vincent.
+
+Not to an Emperor who knew full well that his life was the most important in the Empire, yet understood the value of his own life the least of anyone in it.
+
+"Yeah!"
+
+Refusing to follow everyone else's lead, Medium drew the machete from the small of her back and deftly struck the green glow resting on the pedestal—Moguro's magic core—flicking it up into the air.
+
+Spinning through the air, it traced a gentle arc before landing squarely in Balleroy's raised hand. Checking its warmth and weight, Balleroy looked at Vincent.
+
+Vincent lowered the tip of the Yang Sword and faced Balleroy in silence.
+
+"————"
+
+Witnessing a tangle of complex, inscrutable emotions flicker across Vincent's dark eyes for a split second, Balleroy thought to himself that this Emperor needed Medium.
+
+He needed someone to narrow down his choices, support his back so that whatever path he chose became the best one, and smile beside him while looking toward the future. —Though Balleroy, who had taken Chisha from him, had no right to speak of such things.
+
+Then again, knowing Chisha Gold, it wouldn't have surprised Balleroy if he had even factored in the guilt Balleroy would feel after becoming an undead.
+
+Thinking that was probably reading too much into it, Balleroy gave a wry smile and spoke.
+
+"Medi."
+
+At Balleroy's call, Medium sensed his intent and hurried over at a light trot. Into Medium's arms, Balleroy entrusted Madelyn, whom he had been cradling in one arm the entire time.
+
+The precious dragonkin girl who had continued pouring out her love for Balleroy while hovering between waking and dreaming.
+
+The girl who had fallen back asleep as if exhausted from crying—the girl upon whom he had inflicted an eternal wound.
+
+"Big Bro Bal."
+
+"What is it?"
+
+Carefully cradling Madelyn's body, Medium looked up at Balleroy from close range. Then, wearing the expression Balleroy knew so well, her face broke into a smile as bright as the sun.
+
+"Do your best!"
+
+"—Yeah, I'll do my best."
+
+Who would ever believe that vitality could surge through the body of an undead?
+
+Drawing strength from that very thing no one would ever believe, Balleroy spun around briskly. Then, mounting the back of his beloved dragon waiting at the edge of the battery where the walls had collapsed, he slapped its flanks by the wings.
+
+In an instant, swirling winds lifted Carillon skyward, and their altitude climbed in a sudden rush.
+
+Soaring higher and higher and higher, Balleroy and Carillon hurtled rapidly toward the clouds above.
+
+The roar of the wind faded away, replaced by the sensation of flight wrapped in a vacuum of pure focus.
+
+"You two, alone, wrong. I, am here."
+
+"Ah, so you are. My apologies for that."
+
+Hearing that protest from the magic core clutched in his hand—Moguro—Balleroy let out a wry chuckle.
+
+Ranked among the Nine Divine Generals as a Steelman, despite his inorganic appearance and manner of speech, Moguro was dutiful, perceptive, and—in all likelihood—kind.
+
+"I, the Empire's Metia. That, my purpose of creation."
+
+"—Your purpose of creation."
+
+The words Moguro chose as he broke down his reasoning into simple terms were, ironically enough, the very same ones Sphinx so often spoke.
+
+Sphinx, who sought to destroy the Empire to fulfill her purpose of creation, and Moguro, who sought to protect it to fulfill his. And then there was Balleroy himself, siding with one and then the other, drifting back and forth without anchor.
+
+"Why did you betray, Balleroy?"
+
+"Kaha."
+
+At a question thrown straight down the middle, Balleroy burst into a short laugh, thinking it could not have been more characteristic of Moguro.
+
+Whether the question referred to his betrayal in life or his betrayal in death—or perhaps, in Moguro's mind, there was no distinction between the two at all. Honestly, Balleroy preferred it that way.
+
+Both in life and in death, the reason Balleroy had chosen to stand against the Empire was the exact same.
+
+"—For the sake of someone precious to me."
+
+Perhaps because the end was looming right before his eyes, or perhaps because he had come to regard this inorganic Metia as something akin to an easygoing friend, Balleroy spoke those words aloud.
+
+It was probably the first time he had ever said it with genuine feeling behind it, and he had never intended to do so to anyone.
+
+"—Grrk!"
+
+Perhaps sensing Balleroy's embarrassment, Carillon glanced back at him while beating its wings into the sky, and Balleroy gave a nod in return. By the nature of a Dragon Rider's bond, only Carillon was supposed to know. —No, it seemed Medium had seen right through him too, though either way, it was something he had kept hidden.
+
+Having that confessed to him must have put Moguro in an awkward spot, Balleroy figured, yet—
+
+"I see. Understood. We, the same. —For the sake of, someone precious."
+
+"————"
+
+"Balleroy, I, you, forgive."
+
+Moguro's forgiveness—inorganic, yet reaching out to stand beside him—made Balleroy's cheeks stiffen.
+
+Color not of the undead, but of the living, rose to Balleroy's cheeks, and his eyes regained their true light, distinct from the black flecked with gold. —It was the final radiance of Balleroy Temeglyph.
+
+"Much obliged, Moguro."
+
+Speaking those words as a dead man indistinguishable from the living, Balleroy looked up at the sky.
+
+Accelerating faster and faster still, Balleroy and his companions pierced straight into the clouds. As they tore through them, the clouds began to swirl as though possessed of a will of their own, enveloping them as they hurtled through the sky.
+
+Not meant to crush what lay within, it was something Balleroy had seen long ago atop the peak of Mount Parzoa. This was a dragon's nest, woven to keep whatever was inside the clouds from escaping outward—
+
+"————"
+
+Countless faces surfaced in the back of Balleroy's mind.
+
+Vincent, the Nine Divine Generals, Madelyn, Serena, Medium, Flop, Miles.
+
+The proof that Balleroy had lived; the meaning of Balleroy's life.
+
+Holding all of it close alongside his beloved dragon Carillon—
+
+"—It was a life full of wild ups and downs, I'll admit, but it wasn't half bad."
+
+"—!"
+
+Even his final words couldn't quite commit all the way, earning him a scolding from his beloved dragon—an unpolished finish to the very end, true to form.
+
+△▼△▼△▼△
+
+In an instant, dragon claws dug deep into the earth, and the fallen body heaved itself upright with sudden force. Right beside it, a red-haired man let out a yelp of "Wha—?!" and tumbled onto his backside, though the dragon paid him no mind.
+
+Far more important than such trivialities, right now—
+
+"Balleroy—!"
+
+The shock from the blows it had taken was far too severe to stand fully upright. Yet there was no need to stand. What was needed was not the strength to rise to its feet, but its power as a celestial being.
+
+Quivering its long whiskers and pouring strength into its sharp eyes, it focused its awareness on the sky directly above the Crystal Palace. A radiance shooting straight upward drew a line of green light across the heavens. At the very tip of that streak of light, climbing ever higher, was the person most precious to her.
+
+She forgave his intent, his resolve, his determination, his selfishness.
+
+"————!"
+
+Power surging forth from the colossal body reached up into the heavens, and clouds began to swirl in the sky above the Crystal Palace. Drawing the green light into the heart of the vortex, the clouds thickened rapidly, their rotation accelerating faster and faster.
+
+And thus the Cloud Dragon Mezoreia—thus Madelyn—poured out every ounce of her strength.
+
+"—Ah."
+
+In a flash, the world flared with blinding light, and the swirling clouds were torn apart from within.
+
+What that meant, what had been lost from the world, and what had slipped away from her forever—she felt all of it with agonizing, unmistakable clarity.
+
+"A-ah, aah, aaah, aaaaaah—!!"
+
+Gazing up at the sky where the clouds had scattered to shreds, thinking of the one she loved—of whom not even a trace remained—Madelyn cried out through the Cloud Dragon's massive jaws and thick throat, holding nothing back.
+
+—Beneath a sky so clear it felt cruel, the heartbroken dragon maiden wept on and on.
+</CANDIDATE_D>
+
+<CANDIDATE_B>
+# Chapter 8-69: "I Forgive You"
+
+The silver gauntlet roared, shattering the head and torso of the corpse blocking the way forward.
+
+Inside a corpse's body lives a core worm, and unless it is crushed, blowing off the head or the heart is not a fatal blow. Then he only needed to punch in a way that sent the impact spreading through the entire body.
+
+"Like this!"
+
+Until now, he had prioritized landing his fists, swinging them with brute force, and had never paid attention to what came after the blow. But he would change that.
+
+He pictured the shockwave born from the punch spreading through the enemy's entire body. By doing so, the way he threw his fists and the result of each throw changed.
+
+"—!"
+
+There was a feeling that made his back shiver. A moment after the blow, the corpse he had struck crumbled all at once into dust, starting from the place he had hit. The shock had run through its whole body, proof that the core worm had been killed.
+
+So as not to let go of what he had finally grasped, he met the swarming, countless corpses with his fists.
+
+One, two, three. The number of corpses being shattered kept climbing at an accelerating pace...
+
+"Hey, brat! Enough already, there's no end to this!"
+
+A rough voice came from behind as he held his ground and swung his fists at the corpses.
+
+Wielding a sword with a splendid hilt, Heinkel dealt with the corpses that had slipped past them. His hair and face were in tatters, but he kept up a desperate resistance.
+
+At that voice, cracking as if it were whining, Garfiel twisted one corner of his mouth into a grin.
+
+If he wanted to run, he could simply run, yet he dutifully stayed right here.
+
+He had insisted it was safer to be with Garfiel than to flee alone, but it was hard to believe that claim still held in a situation this dire.
+
+After all, this was the Great Gate, the entrance to the imperial capital, the vital point holding back the great horde of corpses pouring in from there, the key to conquering the capital.
+
+"I'm not moving. If we don't hold this spot, we'll just get in the Boss's way."
+
+That was why holding this ground at all costs was Garfiel's duty.
+
+Pressing his fists together before his chest, Garfiel declared this with fervor, and Heinkel clicked his tongue at the answer. Wearing a bitter, sour expression, he raised his voice in anger. "But...!"
+
+"If all you have to do is your job, it'd be easier to fall back farther! What reason is there to stay here? Just leave that dragon alone!"
+
+Slashing down the corpses, Heinkel pointed with the tip of his raised sword at the "Cloud Dragon" Mezoleia, who had fought a deadly battle with Garfiel and now lay sprawled on the ground.
+
+By position she should have been on the corpses' side, but the corpses showed her no mercy, directing their hostility even at the fallen "Cloud Dragon." If left alone, the dragon's scales would be stained with blood.
+
+"I can't!"
+
+"Why?! She's the enemy! Just let them devour each other!"
+
+"I don't want to disappoint the Boss!"
+
+At Garfiel's childlike answer, Heinkel's face stiffened, and he fell speechless.
+
+But it was an honest, unvarnished feeling. Even in this battle, Subaru wants to keep the casualties as few as possible, to bring them as close to zero as he can. Garfiel wants to help with that.
+
+And he has not yet exchanged anything resembling real words with the "Cloud Dragon" Mezoleia.
+
+So—
+
+"I'm not budging! Come on, you zombies!"
+
+Roaring at the top of his lungs, Garfiel struck his gauntlets together, producing a booming sound.
+
+Let the corpses hear it and gather here, drawn to the living overflowing with life.
+
+"Yeah, that's it. Every strong one, come to me!"
+
+The harder he holds his ground, the more the people precious to Garfiel should be spared, even a little.
+
+"...You're out of your mind."
+
+Heinkel listened to Garfiel's battle cry with a twisted expression, without noticing that behind him, the fallen "Cloud Dragon" had stirred slightly.
+
+△▼△▼△▼△
+
+When she was gently lifted from the bed, Madeline was certain this was the last time. Because in the chest of Balloi, standing there, a painfully large hole had been torn open.
+
+It was a corpse's body. Madeline knew that for the dead, a fatal wound is not simply fatal. Yet the wound that should have closed right away had not closed, and she sensed Balloi's will in that.
+
+Madeline's beloved, the one she yearned for, was going once more to a place out of her reach. Beyond the reach of Madeline, the child of the dragons who command the clouds, farther away than the heights above the clouds.
+
+"...Sorry, Madeline."
+
+Balloi said this with his eyes softening at the corners, and Madeline's eyes widened a little.
+
+His expression overlapped with the one he had worn in life, before they had reunited as corpses. Of course, his eyes were black with gold floating in them, and his complexion remained the pale hue of a corpse.
+
+Even so, it seemed as though the fleeting heat of life dwelled in his gaze and in his voice.
+
+It was just like when he had come to see her atop Mount Parzoa, again and again.
+
+It was truly galling that she was not the one who had brought that warmth back to him.
+
+"—!"
+
+Choked by a sense of powerlessness and self-reproach, Madeline's golden eyes welled up.
+
+Balloi, dead yet with eyes full of strength, looked at Madeline, whose eyes were weak though she was alive, and let her reflect in his eyes of the same color, and said:
+
+"Right to the very end, I've been selfish. And with that selfishness of mine, I've really put Madeline through the wringer."
+
+He had decided what he would do and resolved to part. Balloi stood beside Madeline.
+
+This was the opening of it. Madeline could tell that what would follow were Balloi's words of apology and gratitude.
+
+Yes, because she could tell.
+
+"Stop it, ya..."
+
+"Madeline?"
+
+"Apologies, thanks, all that sort of thing, stop it, every bit of it, ya...!"
+
+Her teeth chattering, forcing the tears welling in her eyes to evaporate, Madeline pleads this.
+
+Half of her consciousness remained tied to her dragon shell, keeping strength from her hands and feet. But she crushed that reason with her will and seized the arm of Balloi, who was holding her up.
+
+She gripped it so hard that the corpse's arm cracked and began to crumble.
+
+But what she wants to convey is not anger or hatred or anything of that sort. It is only the will she holds, the feeling she wants to get across.
+
+"If you're going to say you've been selfish, then the most selfish thing you ever did, Balloi, was vanishing. Selfishly coming to the dragon's nest, selfishly becoming something precious to the dragon, selfishly stopping coming, selfishly dying, selfishly disappearing... and now you're planning to selfishly disappear again, ya...!"
+
+"——"
+
+"You've been selfish enough, ya. So then... then! I won't allow any more selfishness, ya...! Not Balloi's goodbyes or thanks... listen to this dragon's words, ya...!"
+
+Even as his arm was crushed in her grip, Balloi said nothing and gazed at Madeline.
+
+Madeline met those golden eyes of his, the same color but a different luster, and spoke.
+
+It was—
+
+"Balloi took the dragon outside, ya."
+
+"—!"
+
+At Madeline's words, Balloi's eyes went wide.
+
+Balloi looked taken aback, as if he had been told something unexpected. Madeline had never seen his face like this before. Even on a corpse's face, it made her happy to see a new expression from her beloved.
+
+She continued, so that she might burn all of it into every part of her dragonkin's sturdy body.
+
+"The dragon came outside, ya. Balloi made the dragon do that, ya. Balloi took the dragon out beneath the open sky, ya."
+
+"——"
+
+"The dragon wasn't dragged around at all, ya. That the dragon could come down from the mountain like this, that she can talk with Balloi again like this... it's all thanks to Balloi, ya."
+
+If only she had chosen sooner. Regrets like that are countless.
+
+If only they had talked and touched more. Laments like that are countless too.
+
+Even so, she doesn't want to let go of a single piece of it: not the choice she made, not the words they exchanged, not the touches they shared.
+
+"Everything Balloi gave... Balloi took the dragon outside, ya."
+
+She won't let the time Balloi came to offer thanks and farewell be spent on such things.
+
+She doesn't want to spend the precious little time left with Balloi listening to such trivial talk, or denying it. If the time left to them is ten seconds, then Madeline will spend those ten seconds—
+
+"I love you, ya. Balloi is all of the dragon, ya. There's nothing I love more than Balloi, ya. Balloi is the dragon's everything, ya..."
+
+"Madeline..."
+
+"Balloi, Balloi, Balloi...!"
+
+She spends all ten remaining seconds telling the one she loves that she loves him.
+
+She wants him to answer. Wants him to ask for her. Wants him to hold the same heat she holds.
+
+Throwing away all the bothersome parts of love like that, Madeline becomes a lump of feeling.
+
+Whether someone tries to disgrace Balloi, or Balloi himself wishes it, Madeline will never allow it. She does not want to allow it.
+
+With every bit of her life as a dragonkin, Madeline thinks of Balloi Temegrif.
+
+"A dragonkin's life is far longer than a human's, ya."
+
+Through that long, long span, which by human measure is eternity, Madeline will live, thinking of Balloi, whom she carved into her soul.
+
+She will convey fully to Balloi Temegrif that she has left behind something that great.
+
+"...What's so good about a man like me, I wonder? A man not worth falling for."
+
+Balloi murmured this, mocking himself, and Madeline gave no answer.
+
+Madeline pressed her forehead to his chest, too busy expressing her feelings. A man who doesn't even understand his own appeal can go find that answer on his own.
+
+It seemed her will had reached him. Balloi let out a long breath.
+
+And then—
+
+"You can't just forget something like that. Yeah, I know that all too well. So you don't have to forget. Only—"
+
+"——"
+
+"Be happy, Madeline. My beloved, adorable dragon princess."
+
+For the first time in her life, Madeline was clearly rejected by the one she loved.
+
+△▼△▼△▼△
+
+"What do you think, Your Excellency? My little sister is quite something, isn't she?"
+
+At Balloi's voice, unconcealed in its delight, the attention of everyone around the gun emplacement's ruins was drawn to him. No, not everyone. Everyone but one: Midium.
+
+Her nerve is outstanding. She's holding down the hand of Vincent, the one about to grasp the "Sun Sword."
+
+If someone carelessly grasped the "Sun Sword," anyone without the right to it would burst into flame. That is a plea that borders on death. Even so, Vincent wouldn't understand unless someone went that far: an emperor who knows his life is the most important in the empire, yet understands its value less than anyone in it.
+
+"Yeah!"
+
+Midium, who did not follow the crowd, drew the machete from behind her waist and deftly struck the green glow on the pedestal, Mogro's magic core, flicking it up off the pedestal.
+
+It spun round and round, tracing a gentle arc, and landed in the hand Balloi had raised. Feeling its heat and weight, Balloi looked at Vincent.
+
+Vincent lowered the tip of the "Sun Sword" and faced Balloi in silence.
+
+"——"
+
+For an instant, Balloi saw Vincent's black eyes weave colors both intricate and strange, and thought that this emperor needs Midium.
+
+He needs someone who narrows his choices, supports his back so that whatever he chooses becomes the best it can be, and laughs beside him while looking toward the future. Though Balloi, who took Chisha away, has no right to say so.
+
+Or Chisha Gold: he wouldn't be surprised if she could even calculate the guilt Balloi carries now, in a corpse's body.
+
+Surely that's overthinking it, Balloi thought with a wry smile, and—
+
+"Midi."
+
+At Balloi's call, Midium, catching his intent, came running over. Balloi entrusted to her arms the Madeline he had held in one arm all this time.
+
+The precious dragonkin girl who, in the hazy space between dream and waking, had kept conveying her love for Balloi.
+
+The girl who, as though worn out from crying, had fallen back asleep, the girl whose wound he had become forever.
+
+"Bal-nii."
+
+"What is it?"
+
+Carefully receiving Madeline's body, Midium looked at Balloi up close. Then, with a face Balloi knew well, she broke into a smile as bright as the sun.
+
+"Do your best!"
+
+"...Yeah. I'll do my best."
+
+Who would believe the vitality filling a corpse's body?
+
+Drawing strength from something no one would believe, Balloi turned his back with vigor. Then he mounted the back of his beloved dragon, waiting at the edge of the gun emplacement with its walls collapsed, and struck its wings.
+
+In that instant, the rising wind pushed Carillon into the sky, and altitude surged all at once.
+
+Climbing higher and higher, Balloi and Carillon raced toward the realm above the clouds.
+
+The sound of the wind vanished, and they were enveloped in the sensation of flight, a vacuum of concentration.
+
+"Balloi and you two, only, different. I, am here."
+
+"Ah, so it was. My apologies."
+
+Balloi gave a wry smile at this protest coming from the magic core clutched in his hand, from Mogro.
+
+Listed among the Nine Divine Generals as a "Steel Man," Mogro was, despite his mechanical looks and manner, dutiful, understanding, and probably kind.
+
+"I am the Empire's 'Meteor.' That is my purpose of creation."
+
+"...Purpose of creation."
+
+The words Mogro chose to explain that reason plainly were, ironically, the same ones Sphinx had often used.
+
+To fulfill their purposes of creation: Sphinx, who would destroy the Empire, and Mogro, who would protect it. And himself, who sided with both and wavered back and forth between them.
+
+"Why did you betray us, Balloi?"
+
+"Ha."
+
+At this straight, dead-center question, Balloi burst out laughing. It was pure Mogro.
+
+Whether it is a question about his betrayal in life or in death, or perhaps in Mogro's mind there is no distinction between the two, Balloi would frankly prefer that.
+
+In life and in death, the reason Balloi chose to oppose the Empire was the same.
+
+"For someone important to me."
+
+Perhaps because the end was closing in before his eyes, or because he had come to think of this mechanical "Meteor" as something like an easygoing friend, Balloi said it.
+
+Probably it was the first time he had said it with real feeling in it, and he had never intended to say it to anyone.
+
+"——!!"
+
+Perhaps sensing Balloi's embarrassment, Carillon, flapping through the sky, glanced back toward them, and Balloi nodded in return. Given the nature of dragonriders, only Carillon knew. No, apparently Midium had seen through it as well, but in any case it was something he had kept hidden.
+
+Having that revealed, Mogro probably wouldn't take it lightly either, he thought—
+
+"I see. Understood. We are the same. For someone important to us."
+
+"——"
+
+"Balloi. I, you, forgive."
+
+Mogro's forgiveness, mechanical yet trying to draw close, made Balloi's cheeks go tight.
+
+A living color, not a corpse's, returned to Balloi's cheeks, and his eyes regained their original glimmer, unlike the black with gold floating in them. It was Balloi Temegrif's final radiance.
+
+"I'm grateful, Mogro."
+
+As a dead man no different from the living, Balloi said this and looked up at the sky.
+
+Balloi and his companions, still accelerating, pierced the clouds. The clouds they pierced swirled as though they had a will of their own and began to wrap around them as they sped through the sky.
+
+Balloi had seen this once before, atop Mount Parzoa: a shape not meant for crushing. It was the dragon's nest, meant to keep what lies within the clouds from escaping.
+
+"——"
+
+Many faces rose in Balloi's mind.
+
+Vincent, the Nine Divine Generals, Madeline, Selene, Midium, Flop, Miles.
+
+The proof of Balloi's life; the meaning of Balloi's life.
+
+Holding all of it together with Carillon, his beloved dragon—
+
+"It was a life of many ups and downs, but it wasn't a bad one at all."
+
+"——!!"
+
+Even his last words came out half-hearted, and he ended up being scolded by his beloved dragon. Such an unbecoming end for this body of his.
+
+△▼△▼△▼△
+
+In that instant, the body that had been lying down was forcefully raised, dragon claws driven into the ground. The red-haired man right beside it yelped, "Whoa!?" and landed on his backside, but it paid him no mind.
+
+But more than such trifles, right now—
+
+"Balloi——!"
+
+The impact of the blow was too great; she could not possibly stand. But she didn't need to stand. What was needed was not the strength to stand, but the power of a being of the heavens.
+
+Trembling her long whiskers and putting strength into her sharp eyes, she focused her mind on the sky directly above the Crystal Palace. A glow rising straight upward drew a line of green light across the sky. At the top of that line of light, still climbing, was the person she cares about.
+
+She forgives that will, that resolve, that determination, that selfishness.
+
+"——!!"
+
+Power bursting from her enormous body interfered with the heavens, and clouds began to swirl across the sky above the Crystal Palace. Taking the green light into the heart of the swirl, the clouds rapidly thickened, and the spin of the vortex accelerated.
+
+And so the "Cloud Dragon" Mezoleia, Madeline, summoned every ounce of her strength.
+
+"——ah."
+
+In that instant the world flashed white, and the swirling clouds were torn apart from within.
+
+What that meant, what was lost from the world, what drifted away from her, she felt it clearly, so keenly it hurt.
+
+"Ah, ahh, ahhh, aaaaahh——!!"
+
+Gazing up at the sky where the clouds had scattered, thinking of her beloved, of whom not even a trace remained, Madeline, with the great mouth and thick neck of the "Cloud Dragon," wept without restraint.
+
+The dragon maiden whose love had been broken kept weeping beneath a sky so clear it was almost spiteful.
+</CANDIDATE_B>
+

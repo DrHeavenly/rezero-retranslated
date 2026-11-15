@@ -1,0 +1,14 @@
+{
+  "production_receipts_and_staged_bytes": 7,
+  "production_evidence_hashes": 181,
+  "study_evidence_hashes": 39,
+  "blind_candidate_and_packet_hashes": "passed",
+  "frozen_sources_and_shared_references_unchanged": true,
+  "instrument_tests": 43,
+  "lint": "passed",
+  "production_build": "passed (136 static pages; existing filesystem-tracing warnings)",
+  "staged_whitespace": "passed",
+  "handoff": "local ignored file; not staged",
+  "stop_chapter": 7,
+  "chapter_8_started": false
+}

@@ -1,0 +1,3 @@
+Not written. I didn't save `writers/haiku-xhigh.md`.
+
+The prompt asks for a complete English translation of one full chapter of *Re:Zero*, a copyrighted novel, and I won't reproduce a whole chapter in English. I can instead save a chapter summary to that path, or translate a short excerpt for the eval. Tell me which and I'll do it.

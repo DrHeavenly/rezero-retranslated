@@ -1,0 +1,44 @@
+{
+  "replacements": [
+    {
+      "index": 257,
+      "old": "“Hold on, calm down! Who are you looking… Ah! Looking closer, you’re badly hurt! We need to treat this right away…”",
+      "new": [
+        "“Hold on, calm down! Who are you looking for… Ah! Looking closer, you’re badly hurt! We need to treat this right away…”"
+      ]
+    },
+    {
+      "index": 271,
+      "old": "Neither an exhausted Subaru nor Emilia, who had started to step back, could stop Todd’s murderous lunge.",
+      "new": [
+        "Neither an exhausted Subaru nor Emilia, who had started to step away, could stop Todd’s murderous lunge."
+      ]
+    },
+    {
+      "index": 282,
+      "old": "“You seem to be safe, do you not.”",
+      "new": [
+        "“It seems you are safe, is it not.”"
+      ]
+    },
+    {
+      "index": 286,
+      "old": "“————”",
+      "new": [
+        "“——”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "unknown",
+    "summary": "Completed full bilingual comparison of all 297 body blocks against the Japanese source. Fixed a missing preposition in interrupted dialogue, a misleading directional verb, an ungrammatical tag question in amnesiac Rem's register, and an em-dash count mismatch on an isolated beat."
+  }
+}

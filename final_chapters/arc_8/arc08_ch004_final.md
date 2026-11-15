@@ -1,433 +1,433 @@
-# Chapter 4 — “Instinct of a Warrior”
+# Chapter 4 — A Warrior’s Instinct
 
-—“Giant-Eye” Izmail was a valiant warrior of the Cyclops Tribe, and the hope of his clan.
+—“Giant Eye” Ismail was a brave warrior of the Cyclops tribe and the hope of his clan.
 
-Set in the center of his gallant face, his large blue eye was crystal clear, gazing unwaveringly toward the future. —No, it had been gazing there.
+Set in the center of his gallant face, his large blue eye was clear and bright, gazing unhesitatingly toward the future.—No, it had been.
 
-Now, Izmail’s single eye was the manifestation of an ill omen, like a golden moon floating in a dark night.
-
-“————”
-
-In the siege of the imperial capital that he had boldly challenged to raise his clan’s name, Izmail had joined the battlefield as a rebel aiming for the head of Emperor Vincent Vollachia; living up to his reputation, he had smashed through the regular army’s defenses and been among the very first to scale the city wall.
-
-However, Izmail’s triumphant advance had ended there.
-
-Unleashed hellfire had burned “Giant-Eye” Izmail and every last warrior of the Cyclops Tribe who followed him to ash, and though he had barely clung to life half-dead, a merciless follow-up strike from a lethal blade had taken his life.
-
-Yes, taken his life. —Or so it ought to have been.
+Now, Ismail’s single eye was a harbinger of ill omen, like a golden moon hanging in the dark of night.
 
 “————”
 
-Blown away by bombardment, his flesh torn to shreds, he ought to have died without question.
+In the battle for the imperial capital, which he had boldly joined to bring renown to his clan, Ismail had entered the fray as a rebel aiming for the head of Emperor Vincent Vollachia, living up to every bit of his reputation as he broke through the regular army’s defenses and became the first to scale the city walls.
 
-Despite that, Izmail had sprouted limbs upon his charred, blown-apart body, risen to his feet, and, shouldering his favored battleaxe, was walking through the war-ravaged imperial capital.
+However, Ismail’s triumphant advance ended there.
 
-Driving that cold, chilled body onward was nothing save a fiercely swirling emotion of hatred—
+Unleashed hellfire burned “Giant Eye” Ismail and every Cyclops warrior following behind him to ash, and though he barely clung to life half-dead, a merciless follow-up strike from a deadly blade claimed his life.
 
-“—Where are you, you loathsome beast.”
+Yes, he had lost his life.—Or so it should have been.
+
+“————”
+
+Blown apart by artillery fire, his body torn to shreds, he should have been dead beyond any doubt.
+
+And yet, Ismail had risen to his feet, sprouting new limbs from his scorched, blasted flesh, and was now walking through the war-ravaged imperial capital with his signature battle-axe slung over his shoulder.
+
+The only thing driving that stone-cold body was a fiercely swirling surge of hatred—
+
+“—Where are you, you loathsome beast?”
 
 ***
 
-“Up to now we’ve only run into rank-and-file grunts without crossing paths with anybody who was a ‘General’ while alive, pal, but the guy up ahead is easily on that level. Which makes him a real pain.”
+“Up to now it’s all been small fry, so we’ve managed to avoid running into anyone who was a ‘General’ while they were alive, but the guy waiting up ahead easily measures up to that. Which makes him trouble.”
 
-“When you say a ‘General’…”
+“When you say ‘General’…”
 
-“There are exceptions rated for troop command or tactical eye, sure, but in most cases the person’s own martial skill is top-notch. This guy’s that type… No match for a First General, maybe, but he had plenty of shot at climbing to Second General.”
+“There are exceptions valued for troop command or tactical sense, sure, but most of the time it means they’re beasts in a personal fight. This guy’s that type… He wouldn’t measure up to a First General, but he’s got plenty of potential to climb as high as Second General.”
 
 “————”
 
-“Compare raw fighting strength alone, and he could probably slaughter every last one of us by himself.”
+“In a straight comparison of combat strength, he could probably slaughter every single one of us all by himself.”
 
-Speaking in a matter-of-fact tone, Todd concluded his grim report with their total annihilation.
+Todd capped off his bleak report with the prospect of their total annihilation, his tone completely matter-of-fact.
 
-A formidable zombie lying in wait—it was his way of telling them just how lethal an opponent it was for their party, and that the devil’s own luck protecting Subaru and the others thus far had finally run out.
+A powerhouse zombie lying in wait—it was his way of telling them just how lethal this opponent was for their group, and that the dumb luck keeping Subaru and the others safe so far had finally run out.
 
-“B-but you’re full of dirty tricks, so you can figure something out, right? Up to now, you’ve been using these little kids’ power to get us through just fine, haven’t you?”
+“B-But you’re crafty, aren’t you? You can figure something out, right? You’ve gotten us this far just fine by using these little kids’ strength, haven’t you?”
 
-Turning clinging eyes on Todd as her voice pitched high was Katya.
+It was Kachua, her voice cracking high as she turned clinging, desperate eyes toward Todd.
 
-What she meant by “little kids” were Subaru and Beatrice crystallizing the zombies with magic, and Tanza wiping out any enemies they might miss.
+The “little kids” she meant were Subaru and Beatrice—who had been crystallizing zombies with magic—and Tanza, who mopped up any stragglers that might slip past.
 
-Fortunately, Louis guarding Rem and the rear group had not needed to step in thus far, and up to now they had carved open their path through a combination of those twin headliners and Todd’s judgment.
+Fortunately, Louis—who was guarding Rem and the rest of the rear group—hadn’t needed to step in yet, so up to this point they had carved their path forward through a combination of those two star players and Todd’s judgment.
 
 However—
 
-“Brute-forcing things only works up to a certain degree of parity in strength. When you’re up against somebody where the gap in power goes past a certain point, that’s out of the question. Just like how no matter how hard the wind blows, it can’t knock down a castle.”
+“Brute force only works when the two sides are at least somewhat matched. Once the gap in strength passes a certain point, it’s completely useless. No matter how hard it blows, the wind can’t knock down a castle—same idea.”
 
 “Ugh…”
 
-“In other words, soldier-kun judges that going down this road is too steep a climb, is that it?”
+“In other words, you’re judging that taking this road is going to be rough, Mister Soldier?”
 
-“Yeah. —Is what I’d like to say, except we can’t just casually switch roads either.”
+“That’s right.—Or at least, that’s what I’d like to say, except we can’t just casually switch routes either.”
 
-Nodding halfway through Flop’s words, Todd shook his head there. With that same motion, he turned his face back down the road they had come from—and toward the Crystal Palace.
+Todd nodded partway through Flop’s words, then shook his head. Keeping his head turned, he gestured with his chin back toward the road they had come down and toward the Crystal Palace.
 
-“Looks like things over that way have finally been settled too. The water’s coming soon.”
+“Looks like things over there have finally been settled, too. The water’s coming soon.”
 
-True to Todd’s unemotional observation, a thunderous roar dominated the distant sky.
+Just as Todd’s emotionless remark pointed out, a thunderous roar dominated the distant sky.
 
-Looking in the same direction he was, the colossal humanoid entity that had been clashing with the “Dragon” beside the Crystal Palace had had both knees destroyed, its crumbling frame demolishing the castle surroundings as it toppled to the ground.
+Looking in the same direction, Subaru saw the colossal humanoid figure that had been clashing with the “Dragon” beside the Crystal Palace collapse with both knees shattered, its crumbling body smashing through the castle grounds as it toppled.
 
-Beyond the billowing clouds of dust and smoke, the white dragon that had felled the colossus raised a mighty roar.
+Beyond the billowing plumes of dust and smoke, the white dragon that had felled the colossus let out a triumphant roar.
 
-Combined with that spectacle, there was surely not a single creature—zombies included—that could fail to understand that the piercing cry echoing across the sky was a roar of victory.
+Paired with that sight, there wasn’t a single living creature—or zombie, for that matter—that could fail to recognize that deafening cry as a roar of victory.
 
-“If our guess from earlier is on the mark…”
+“If our guess from earlier was right…”
 
-“Even if we double back the way we came to look for another road, there’s no telling if we’ll make it in time.”
+“Even if we head back the way we came and look for another route, I dunno if we’ll make it in time.”
 
 “I suppose.”
 
-Though it was a conclusion that threatened to corner them even further, when he put the unavoidable flow of events into words, Beatrice holding his hand affirmed Subaru’s thought as well.
+It was a conclusion that only threatened to corner them further, yet when Subaru voiced the only logical reading of how things were unfolding, Beatrice—holding his hand—seconded his assessment.
 
-When Todd tucked his chin in at that, Tanza modestly raised a hand with an “Um.”
+Todd gave a tight nod in response, and then Tanza modestly raised a hand. “Um,” she said.
 
-“If that is the case, are we not at an impasse? Ahead of us stands a formidable enemy, yet turning back is not permitted by time.”
+“In that case, aren’t we at a stalemate? There’s a formidable enemy ahead of us, yet turning back doesn’t leave us enough time either.”
 
-“Hahaha, Miss Tanza, that is a terribly frightening conclusion. Certainly, if one picks up only the pieces mentioned, it feels like a dead end that leaves the heart unsettled, yet surely there is still a move left to play!”
+“Hahaha, Miss Tanza, that’s a mighty frightening conclusion! Certainly, if you only pick up the pieces laid out so far, it feels like a stalemate and makes the heart uneasy, but surely there’s still a move left to play!”
 
-“Such as what, for example?”
+“Such as?”
 
-“That I do not know! However, there is someone here who might know, is there not?”
+“That I couldn’t say! Still, there’s someone here who just might know, wouldn’t you say?”
 
-Knitting her round brows even though her emotions rarely showed, Tanza turned her gaze toward Subaru at Flop’s remark.
+Tanza, whose emotions rarely showed on her face, knitted her round eyebrows and turned her gaze toward Subaru at Flop’s remark.
 
-In a spot like this, having people think of Subaru whenever talk turned to someone dependable made him happy, and he was grateful for it. There was pressure, sure, yet it also made him feel he had to live up to it.
+In a situation like this, having people look to Subaru when the subject of someone reliable came up was both flattering and deeply appreciated. There was pressure, sure, but it also fired him up to live up to those expectations.
 
-What was more—
+And what’s more—
 
 “—Do you think you can manage something?”
 
-Turning expectant eyes on Subaru like that was not Tanza alone.
+Yes—Tanza wasn’t the only one looking to Subaru with expectant eyes.
 
 “————”
 
-Gripping the handles of Katya’s wheelchair from behind tightly enough to turn her knuckles white, Rem asked him that with her pale-blue eyes wavering.
+Gripping the handles of Kachua’s wheelchair from behind until her knuckles turned white, Rem asked the question with her pale-blue eyes wavering.
 
-Unlike the total, clinging trust Katya beside her directed at Todd, what Rem held out was surely something far more fragile, like thin ice or a castle of sand.
+Unlike the total, clinging trust Kachua placed in Todd beside her, what Rem offered was something far more fragile—like treading on thin ice or building a castle out of sand.
 
-Even so, Subaru’s heart surged hot.
+Even so, Subaru’s heart surged with heat.
 
-Enough to pull back the awareness he had been devoting to keeping watch on Todd and set his head working at full capacity.
+Enough that he could pull back the attention he had been dedicating to keeping a constant guard on Todd beside him, bring his focus squarely back to the problem at hand, and put his brain into full gear.
 
-“Whether we push through or turn back, if we don’t decide right now we won’t make it in time.”
+“Advance or fall back—if we don’t decide right now, we won’t make it in time.”
 
-As Subaru switched gears in his head, Todd added that condition as a pointed reminder.
+As Subaru shifted mental gears, Todd pressed the conditions home as if driving the point in.
 
-If they pushed through, what they needed was fighting power. If they turned back, what they needed was luck and time. —On the premise of using “Return by Death,” the latter might offer better odds of winning.
+If they pushed forward, what they needed was fighting strength. If they turned back, what they needed was luck and time.—Assuming he used *Return by Death*, the latter might have higher odds of success.
 
-“No, can’t necessarily say that either.”
+“Nah, you can’t say that for sure.”
 
-By repeating “Return by Death” and crossing off wrong routes, he might eventually reach another exit by the shortest path, yet that line of thinking assumed a goal existed in the first place.
+If he looped with *Return by Death* over and over and crossed off every dead-end route, he might eventually find the shortest path to another exit—but that assumed a viable goal existed in the first place.
 
-If no route could get them out in time no matter which way they went, the latter option was off the table.
+If no route could possibly beat the clock, then the second option was off the table.
 
-On the other hand, if they took the option of fighting—
+On the other hand, if they chose to fight—
 
-“The ones who can fight against a tough enemy are…”
+“The ones who can actually fight a heavy hitter like that are…”
 
-Among Subaru’s fleeing party, those who could properly be counted as fighting strength were Subaru and Beatrice, Louis and Tanza, plus Todd, with Idra as reserve strength.
+Among their fleeing group, the ones who could actually count as combat personnel were Subaru and Beatrice, Louis and Tanza, plus Todd—with Idra in reserve.
 
-Of those, Subaru was basically an accessory to Beatrice, and he wanted to leave Idra in charge of guarding the non-combatants—Rem, Katya, Flop, and the fake crown princes.
+Of those, Subaru was basically a package deal tacked onto Beatrice, and he wanted to leave Idra on guard duty for the noncombatants—Rem, Kachua, Flop, and the fake crown prince.
 
-In practice, that left four who could serve as combatants: Beatrice, Louis, Tanza, and Todd—leaving him zero room to laugh off the fact that every single dependable ally he had was a little girl.
+Practically speaking, that left four real fighters: Beatrice, Louis, Tanza, and Todd—and Subaru didn’t even have the luxury of laughing off the fact that every single trustworthy fighter on that list was a little girl.
 
-Just as Subaru reached that point in his thoughts:
+That was how far Subaru had gotten in his thinking.
 
 “————”
 
-Resting a hand on his chin in thought, Subaru raised his face—and his gaze collided with Todd’s, who had looked toward Subaru at the exact same moment.
+Resting a hand on his chin in thought, Subaru looked up—just as Todd glanced over at him at the exact same moment, their eyes locking.
 
-In that instant, a flash of lightning raced through Subaru’s head, and that electric sensation felt at once terribly dependable and bitter.
+In that instant, a bolt of lightning flashed through Subaru’s head—an electric jolt that felt both remarkably reassuring and deeply bitter.
 
 Because—
 
-““—Let’s take the zombie down.””
+““—Let’s take down the zombie.””
 
-—Both of them had intuited at the exact same moment their shared conclusion, and the fact that accomplishing it would require joining their strength and wits together, driving it home to the very depths of his soul.
+—Both of them felt it down to their bones at the exact same instant: that this was their shared conclusion, and that pulling it off meant combining strength and wits.
 
 ***
 
-—The instant a thunderous sound of a different quality altogether reached his ears, Izmail spun his body around.
+—The instant a loud crash of a completely different caliber rang out, Ismail spun around.
 
 “————”
 
-Having replaced his burned-away flesh with a brand-new, crack-riddled body, Izmail—the hero of the Cyclops Tribe—planted his feet wide, lowered his stance, and caught the approach of a massive shadow in his single eye.
+His burned body replaced with a brand-new, cracked vessel, Ismail—hero of the Cyclops tribe—planted his feet wide, dropped into a low stance, and caught sight of a massive shadow hurtling toward him with his single eye.
 
-Tracing a parabola directly overhead toward Izmail where he stood in the street was, by some absurd joke, an entire residential building of the imperial capital ripped straight out of the thoroughfare.
+Arcing down from above toward Ismail as he stood in the street—as if part of some sick joke—was an entire house of the imperial capital, uprooted whole from the avenue.
 
-Torn forcibly from the ground and shedding bits of floor and wall as it flew, it scattered debris like crumbs from a half-eaten loaf of bread, yet the reality of it was nothing so cute—most humans would be crushed flat and killed beneath it.
+Wrenched violently from the earth and hurled through the air, it shed chunks of flooring and wall like crumbs from a half-eaten loaf of bread—though there was nothing cute about the reality of it, which would crush most men flat on impact.
 
-Then again—
+Of course—
 
-“—Half-hearted!”
+“—Too soft!”
 
-“Giant-Eye” Izmail belonged to the side that did not fit within the bounds of most humans.
+“Giant Eye” Ismail was hardly one to fit inside the mold of “most men.”
 
-The flying house traced a trajectory meant to land squarely in the middle of the street, and with left and right completely blocked off, the only avenues of escape lay forward or back.
+The incoming house was tracing an arc straight toward the middle of the street, and with both sides hemmed in tightly by buildings, the only escape routes were forward or back.
 
-Yet deliberately taking a prepared avenue of escape meant playing right into the enemy’s hands.
+Yet taking an escape route the enemy had deliberately left open meant playing right into their hands.
 
-Therefore, fleeing neither forward nor back, Izmail swung his battleaxe overhead.
+Therefore, Ismail retreated neither forward nor back, and instead raised his battle-axe high.
 
-Wielding with effortless one-handed ease a colossal axe that two burly warriors together would struggle even to lift, Izmail smashed apart any obstacle in his path.
+A colossal axe that two brawny warriors together would struggle just to lift, Ismail wielded effortlessly with one hand, cleaving through any obstacle in his path.
 
-This time too, the hurled house met that exact fate.
+And now, the hurled house met that exact same fate.
 
-At the moment of contact, the axe blade sweeping straight up from directly below slid into the leading edge of the house, and a slash like splitting a giant from the groin up clove the entire house vertically in two.
+At the moment of contact, the axe’s blade swept upward from directly beneath, slipping into the leading edge of the house and splitting the entire building cleanly down the middle, like gutting a giant from the groin up.
 
-Spilling furniture, tableware, and clothing left behind by its residents across the street, the bisected house ended its service as a home without inflicting a scratch upon Izmail’s body.
-
-However—
-
-“—Hk.”
-
-Immediately after Izmail unleashed that mighty technique, a hurled stone came flying straight at his face.
-
-Naturally, against the Cyclops Tribe, who possessed overwhelming visual acuity compared to other races, such a trick would not work. Tilting his head to dodge the incoming stone, Izmail squinted through the swirling cloud of dust from the shattered house.
-
-In the direction from which both the house and the stone had been thrown stood the “enemy.”
-
-—Through the ocular art of the Cyclops Tribe, the world visible to Izmail switched over.
-
-In Izmail’s eye, which perceived the emotions of its targets as colors, multiple flashes of red flickered in the direction from which the attacks had been thrown. —The color of fighting spirit.
-
-That in itself pleased him, filling Izmail’s entire body with surging strength.
-
-Whether in this siege of the imperial capital, or in battles against bandits or other tribes, nothing dampened the spirit more than fighting those who housed no warrior’s color within them.
-
-Martial artist against martial artist, warrior against warrior—only in such a battle was there worth in contesting skill.
-
-The wellspring of hatred driving Izmail’s body, which ought to have died, stemmed largely from having that universal honor of arms defiled.
-
-“Now then—”
-
-Stepping hard onto the packed-earth street, Izmail’s body advanced toward the enemy.
-
-As if to meet his charge, another volley of stones like the one before was hurled in, and using that barrage as a feint, the next mass projectile—another house—traced a parabola through the air, yet he viewed it neither as cowardly nor as a tactic of the weak.
-
-It was a splendid tactic. With due respect, he need only crush it utterly.
-
-“A warrior’s death is something brought about by a warrior’s hand.”
-
-Advancing, he met the high speed and precision of the stones hurtling in from the front with minimal dodges and deflections of his raised battleaxe, though taking one squarely would inevitably shatter bone.
-
-And needless to say, the mass projectiles of hurled houses carried enough destructive force to render a fighter instantly unable to battle.
+Spilling the furniture, dishes, and clothing left behind by its residents out onto the street, the bisected house ended its service as a home without inflicting a single scratch on Ismail’s body.
 
 However—
 
-“Do not think sending things flying is your exclusive privilege!”
+“—!”
 
-Bellowing, Izmail swung his battleaxe, blasting the second house-cannonball aside, and with that same momentum drove his blade straight into the street, ripping up the ground of the imperial capital.
+The instant after Ismail unleashed that massive swing, a hurled stone came streaking straight toward his face.
 
-Into that upheaved slab of ground, Izmail swung his long leg and slammed a kick, blasting it forward like grapeshot. Naturally, he did not expect this to serve as a decisive blow against the enemy down the street.
+Naturally, such a trick wouldn’t work on a member of the Cyclops tribe, whose eyesight far surpassed that of other races. Tilting his head to evade the incoming stone, Ismail narrowed his gaze through the swirling cloud of dust kicked up by the house.
 
-“Nothing more than a smokescreen, yet…”
+The “enemy” was in the direction from which both the house and the stone had been thrown.
 
-Unlike the Cyclops Tribe, other races without special eyes could not see through a curtain of swirling dust.
+—Through the ocular art of the Cyclops tribe, the world Ismail saw shifted.
 
-With Izmail’s body concealed behind dust clouds and shattered fragments of pavement, the accuracy of the stones hurled at him visibly dropped, buying Izmail further leeway to advance.
+To Ismail’s eye, which perceived the emotions of his targets as colors, multiple flickers of red shimmered in the direction the attacks had come from.—The color of fighting spirit.
+
+That alone pleased him, sending strength surging through every inch of Ismail’s frame.
+
+Whether in this battle for the imperial capital or in clashes with bandits and rival tribes, nothing damped a warrior’s heart more than fighting foes who did not carry a warrior’s color.
+
+Martial artist against martial artist, warrior against warrior—only in such a battle was there true worth in pitting one’s skill against another’s.
+
+The wellspring of hatred driving Ismail’s supposedly dead body stemmed largely from that universal honor of arms—and the outrage of having it defiled.
+
+“Come—”
+
+Digging his feet into the packed-earth avenue, Ismail surged forward toward his foes.
+
+To intercept him, another volley of stones came flying in, and using those stones as cover fire, the next kinetic projectile—another house—arced through the air. Yet Ismail saw this neither as cowardice nor as the tactic of weaklings.
+
+It was a worthy tactic. He would simply honor it with respect—and smash it to pieces.
+
+“A warrior’s death is meant to be delivered by a warrior’s hand.”
+
+Pressing ahead, he met the incoming stones with minimal dodges and deft deflections off his raised battle-axe; their speed and accuracy were considerable, and taking one head-on would inevitably shatter bone.
+
+And it went without saying that a direct hit from one of those hurled-house projectiles carried enough force to take him out of the fight instantly.
+
+Still—
+
+“Do not think hurling projectiles is your privilege alone!”
+
+Roaring, Ismail swung his battle-axe to blast apart the second house-shell, then carried that momentum straight down, plunging the blade into the street and tearing up the ground of the imperial capital.
+
+Swinging one long leg, Ismail kicked the upturned earth forward like a blast of buckshot. Naturally, he didn’t expect it to land a decisive blow on the enemies across the street.
+
+“Merely a smokescreen, though…”
+
+Unlike the Cyclops tribe, other races lacked special eyes capable of seeing through the billowing curtain of dust.
+
+Shrouded in dirt and shattered fragments of the road, Ismail saw the accuracy of the stones thrown at him drop markedly, buying him room to advance even further.
 
 “A grown man, and a young girl—”
 
-Squinting through the curtain of dust to peer at the other side, Izmail saw the figures of his opponents all the more clearly for the distance he had closed, recognizing them as a man and a young girl.
+Peering intently through the veil of dust, Ismail made out their figures more clearly with every stride he closed, recognizing them as a man and a young girl.
 
-The man bore the role of keeping Izmail in check with hurled stones, while the petite girl beside him ripped whole houses free from the ground on all four sides and hurled them in as mass projectiles.
+The man took on the role of keeping Ismail in check with thrown stones, while the petite girl beside him ripped houses loose from the ground on all four sides and hurled them as kinetic projectiles.
 
-It was tightly coordinated teamwork, yet what felt incongruous at the same time was the greenness of their bearing.
+Their coordination was seamless, yet what struck him as odd at the same time was the rawness in how they carried themselves.
 
-To Izmail, who had honed his skill upon the battlefield, it was clear.
+To Ismail, who had honed his craft on the battlefield, it was plain to see.
 
-Neither of these two who had gone on the offensive was a bred-in-the-bone warrior. That a warrior’s bearing had nonetheless taken root in them struck even their target, Izmail, as truly admirable.
+Neither of these two who had gone on the offensive was a seasoned warrior by trade. And yet, the fact that a warrior’s resolve had taken root within them struck even Ismail, their target, as wonderfully spirited.
 
-At times, a battlefield reborn non-warriors into warriors in the span of a single moment.
+At times, the battlefield could transform those who were not warriors into warriors in the span of a single moment.
 
-That exact same transformation was happening to the man and the girl.
+The very same thing was happening to this man and this girl.
 
-“Splendid.”
+“Magnificent.”
 
-He had to praise them, pay them respect, and kill them by any means necessary.
+He had to praise them, pay them respect—and kill them at all costs.
 
-Flawlessly, without a shred of hesitation, without the slightest error, he had to slaughter them to the last. He had to sever every bit of their lives and stop their breath for good.
+Flawlessly, without a shred of hesitation or the slightest misstep, he had to slaughter them completely. He had to sever every last thread of their lives and snuff out their breath.
 
-He had to tear off their limbs, wrench off their heads, and sip the blood of their ripped-out hearts—
+He had to tear off their limbs, wrench off their heads, and lap up the blood from their ripped-out hearts—
 
 “————”
 
-Inside his own head, he felt a ferocious craving for death, blood, and life blaze up.
+Inside his head, he felt a ferocious hunger for death, blood, and life flare into a blaze.
 
-At the exact same time, amid the third house-cannonball he smashed apart, Izmail caught sight of his own reflection in a windowpane shattering with a high-pitched crash.
+At that very same moment, amid the third house-shell he was smashing apart, Ismail caught sight of his own reflection in a windowpane shattering with a high-pitched chime.
 
-Izmail was grinning.
+Ismail was grinning.
 
-Maniacal heat coursed through a cold body where no blood flowed, twisting the corners of his mouth as if in applause. It was a ferocious, bloodthirsty sneer he had never once worn in life, smelling solely of blood.
+A crazed heat coursed through his cold, bloodless body, twisting the corners of his mouth upward as if in applause. It was a fiendish sneer reeking solely of blood—an expression he had never once worn while alive.
 
 “Haha, hahaha, hahahahaha!”
 
-Far from feeling revulsion at that grin, a fierce exhilaration boiled up inside him, and laughter burst from his throat.
+Far from feeling revulsion at that grin, a fierce exhilaration bubbled up inside him, bursting out as laughter.
 
-Grinning, grinning as he went, he swatted down a lucky stone flying in at him, leapt straight into the next house-cannonball of his own accord, and charged straight through while smashing it apart with his battleaxe.
+Laughing and laughing, he batted aside a stray stone that slipped through and threw himself straight into the next house-shell, charging forward as he punched clean through it with his battle-axe.
 
-Lunging at the two warriors—no, the prey—throwing projectiles as they fled backward.
+He lunged at the two warriors—no, the two prey—who kept hurling missiles while retreating backward.
 
-Slamming his battleaxe into the fifth house, which looked like a final desperate act of resistance, to bless the boiling applause of blood in his head with real blood, Izmail—
+Slamming his battle-axe into the fifth house, which felt like their final act of resistance, Ismail prepared to christen the boiling applause in his veins with real blood—
 
-“—Guess having only one eyeball really does narrow your field of view, huh?”
+“—Turns out having just one eyeball narrows your field of vision, huh?”
 
 “————”
 
-Smashing the front door visible squarely in the center of the flying house with his axe and sending destructive force rippling through the entire frame, he made the warping building materials burst like a bubble.
+Shattering the front door dead center of the arcing house with his axe, he let the destructive force ripple outward until the buckling timber and stone exploded like a bubble.
 
-A split second before that happened, someone’s jeering voice struck Izmail’s eardrums.
+A split second before that happened, someone’s mocking voice struck Ismail’s eardrums.
 
-—No, no, no, no, no, decidedly no.
+—No, no-no-no-no-no, absolutely not.
 
-That was not just “someone’s” jeer.
+That was not the mockery of “someone.”
 
-To Izmail, it was the most detestable voice of all, the very symbol of evil, the object of his hatred.
+It was the voice of the very object of his hatred—the embodiment of evil most detestable to Ismail.
 
 “You bastard—!!”
 
-The exhilaration of moments ago vanished without a trace, and ice-cold killing intent took command of Izmail’s entire body.
+The euphoria of a moment ago vanished instantly, and icy murderous intent seized Ismail’s entire body.
 
-Widening, Izmail’s black-dyed golden eye caught sight of a single orange-haired Imperial soldier clinging flat to the floor inside the demolished house—
+Ismail’s wide-open golden eye, steeped in blackness, locked onto a single imperial soldier with orange hair pressed flat against the floor inside the shattered house—
 
-—None other than the hated enemy who had brought about Izmail’s “death.”
+—It was none other than the mortal enemy who had brought about Ismail’s “death.”
 
-“—Ooooooooh—!!”
+“—Ooooooh!”
 
-In that instant, twisting his body with the fury erupting inside him, Izmail altered the trajectory of his battleaxe.
+In an instant, twisting his body on a surge of erupting fury, Ismail altered the trajectory of his battle-axe.
 
-From a vertical blow meant to cleave the house cleanly in two, the axe strike swerved diagonally at an impromptu angle to lunge straight at the prone Imperial soldier—
+Shifting from the vertical strike meant to cleave the house in two, the axe angled sharply into a diagonal slash bearing down on the prone imperial soldier—
 
-“—Oh.”
+“—oh—”
 
-A fraction of a second before he could slam his full might into his hated enemy, right before the eyes of the roaring Izmail, that Imperial soldier suddenly vanished from his field of vision.
+A hair’s breadth before Ismail could bring all his might crashing down onto his hated foe, the imperial soldier abruptly vanished from the sight of Ismail, who had poured his battle cry into the blow.
 
-It was not on the level of having moved at blinding speed.
+This was nothing on the level of moving at blinding speed.
 
 He had literally vanished.
 
 “————”
 
-For a split second, Izmail’s thoughts were painted over completely in stark black and white.
+For a fraction of a second, Ismail’s thoughts were bleached entirely into stark black and white.
 
-Robbed of its target, the hatred erupting toward his sworn enemy lost its way, and the blank void triggered by that bizarre phenomenon dominated his head. Yet a fraction of a second before that, Izmail’s “Giant-Eye” had caught something out of place.
+His erupting hatred toward his mortal enemy lost its target, leaving his mind overtaken by the blank void caused by the bizarre phenomenon. Yet just before that instant, Ismail’s “Giant Eye” had caught a strange detail.
 
-Beside the hateful figure of the prone enemy—a girl with long golden hair gripping his waist belt.
-
-“————”
-
-Both her intent and the reason behind it were unknown, yet he did not think it was an unrelated detail scattered before him either.
-
-Brief though their previous contact had been, a negative certainty that that Imperial soldier would never needlessly bring in an unnecessary element stole Izmail’s thoughts.
-
-And right into that opening—
-
-“—Gah?!”
-
-A piercing impact punched through Izmail’s left shoulder, tearing a groan from his throat.
-
-Inside the half-demolished house, smashing through the wall to strike Izmail—whether by a lucky shot or deliberate aim—was a stone hurled at high speed.
-
-Packing the exact bone-crushing power he had recognized earlier, the blow exploded against Izmail’s left shoulder, and as a result, Izmail’s flesh started to scream—and did not.
-
-Drained of blood and spiderwebbed with cracks in places, Izmail’s body shattered apart at the stone’s direct hit with a terribly anticlimactic sound.
-
-Just like the windowpane of the house Izmail himself had smashed moments earlier.
+The detestable figure of his prone foe—and a young girl with long golden hair gripping the leather belt at his waist.
 
 “————”
 
-For an instant, Izmail’s thoughts froze at the sight of his own shattered left arm.
+Both intent and method were unknown, yet he did not think it was a detail tossed in by coincidence.
 
-Yet even amid his surprise, the absence of the pain that ought to have been there kept his consciousness from being torn to pieces. Consequently, he did not miss the next change that followed.
+Brief as their encounter had been, Ismail knew that imperial soldier would never drag in a useless piece without purpose—a grim sort of trust that hijacked his thoughts.
+
+And into that opening—
+
+“—Gah!?”
+
+A piercing impact punched through Ismail’s left shoulder, wringing a groan from his throat.
+
+Inside the half-wrecked house, punching straight through the wall to strike Ismail, was a high-speed stone—whether a lucky shot or carefully aimed, he couldn’t tell.
+
+Just as he had known it would, the strike detonated against Ismail’s left shoulder with enough force to pulverize bone—yet his body didn’t scream out in agony.
+
+Drained of warmth and riddled with cracks, Ismail’s flesh shattered at the stone’s impact with a startlingly brittle sound.
+
+Just like the window glass of the house Ismail himself had smashed.
+
+“————”
+
+For a brief moment, Ismail’s thoughts froze at the sight of his shattered left arm.
+
+Yet even through the shock, the absence of the pain that ought to have been there kept his consciousness from tearing apart—and thus allowed him not to miss what happened next.
 
 “My arm…”
 
-Having shattered at the shoulder and begun falling toward the tilted floor of the house, his arm regenerated through an uncanny motion like time rewinding—cracks filling in, shattered fragments flying back into place, repairing itself whole.
+Shattered at the shoulder and already slipping toward the tilted floor of the house, his arm regenerated in an uncanny motion like time running backward—cracks sealing shut, scattered fragments snapping back into place, knitting themselves whole.
 
-As though erasing the fact that it had ever been shattered at all, in less than two seconds.
+In less than two seconds, as though the shattering itself had never occurred.
 
 “Hah—!”
 
-Instantly switching the battleaxe from his right hand to his newly repaired left hand as if to test the feel of it, Izmail unleashed an axe blow that blasted the half-ruined house-cannonball to smithereens for good.
+Instinctively switching the battle-axe from his right hand to his newly restored left, Ismail swung it to test the feel, blasting the half-ruined house-shell to smithereens this time.
 
-Bursting out into the open while showered by flying debris from the shattered stone-and-timber structure, Izmail stretched his right hand straight toward the approaching presence of hostility.
+Bursting out through the showering debris of the demolished stone-and-timber structure, Ismail extended his right hand straight toward an incoming rush of hostility.
 
-Catching a fist-sized hurtling stone head-on with his open right hand.
+He caught a fist-sized stone head-on in his open right palm.
 
-Without deflecting the impact, the bones of his right hand were naturally broken in gruesome fashion. Yet deviating from how a human body broke, Izmail’s flesh demonstrated the breakage of an inorganic object.
+If he did not roll with the impact, the bones of his right hand would naturally break—yet Ismail’s body defied the way human flesh broke, shattering instead like inanimate stone.
 
-And on top of that, with recuperative power surpassing how a human body healed, it repaired itself back to its original state.
+And then, with regenerative speed far beyond mortal healing, it restored itself back to its original state.
 
-“So this is the true worth of this body… hk!”
+“So this is the true nature of this body…!”
 
-Having unconsciously averted his eyes from the unnatural state in which he had been placed and moved solely on burning hatred, Izmail understood.
+Unconsciously averting his eyes from the unnatural state he had been placed in, Ismail surged forward on burning hatred.
 
-This loathsome flesh brought about by an inexplicable resurrection kept blood, pain, and even the “death” inherent to life far removed from Izmail.
+This grotesque vessel bestowed by an inexplicable resurrection kept blood, pain, and even “death”—the inseparable companion of all living things—far from Ismail’s reach.
 
-If so—
+In that case—
 
 “—Hah.”
 
-Exhaling, Izmail looked down below and saw the exact sight he desired.
+Exhaling sharply, Ismail looked down—and saw the exact sight he had wished for.
 
-Standing directly behind the man and the young girl who had been boldly pressing attacks against Izmail since earlier was the cowardly enemy who had vanished far away a hair’s breadth before his blade could reach him.
+Standing right behind the man and girl who had been boldly attacking him was the cowardly mortal enemy who had vanished an instant before his axe could reach him.
 
-Though the method remained unknown, the instant the bastard disappeared from right before Izmail’s eyes, he had materialized behind those two—meaning the warriors had joined hands with a coward.
+By whatever unknown trick, the moment the wretch disappeared before Ismail’s eyes, he had reappeared behind those two—meaning the warriors had joined hands with a coward.
 
-In that instant, the admiration he had felt toward the warriors moments earlier inverted, turning into thick, viscous hatred.
+In that instant, the admiration he had felt for those warriors moments earlier inverted into thick, sludge-like hatred.
 
-“Every last one of you, atone for making a mockery of battle with your lives—!!”
+“Every last one of you—pay for making a mockery of battle with your lives—!”
 
-Kicking off a flying chunk of house debris, Izmail’s body shot forward like an arrow.
+Kicking off a flying slab of house wreckage, Ismail shot forward like an arrow.
 
-Toward his frame hurtling straight at the insolent fools, the young girl—judging she would not make it in time with another house—began hurling stones alongside the bearded man standing next to her.
+As he hurtled straight toward the insolent wretches, the girl—judging there wasn’t time to uproot another house—began hurling stones just like the bearded man beside her.
 
-However—
+Yet—
 
 “—Useless, useless, useless, useless!”
 
-Without even needing to swing his battleaxe to bat them aside, the stones catching Izmail at high speed could neither halt Izmail’s advance nor break his spirit.
+He didn’t even need to swing his battle-axe to bat them away; though the high-speed stones struck Ismail squarely, they could neither halt his advance nor break his spirit.
 
-Even when the body parts struck by the stones shattered, they repaired themselves in the blink of an eye, leaving zero damage.
+Even when the spots pelted by stones shattered, they mended in the blink of an eye, leaving no lasting damage.
 
-With a new body that had let go of the sensation of being alive, seeking to claim the feeling of life from elsewhere by bathing in blood, Izmail reached out toward the tense faces of his enemies—
+Having surrendered the sensation of being alive in this new body, Ismail sought to borrow that feeling by bathing in the blood of others as he reached toward his enemies’ stiffened faces—
 
 “————”
 
-Starting to stretch out his hand, he noticed.
+Just as he reached out, he realized it.
 
-Neither the bearded man, nor the kimono-clad girl, nor the Imperial soldier he had marked as his hated nemesis wore the expression of someone staring down death.
+Neither the bearded man, nor the girl in the kimono, nor the detested imperial soldier he had marked as his arch-enemy had the look of the dead on their faces.
 
-The bearded man and the girl glowing red, and his hated enemy glowing blue once again—the instant he locked onto those colors:
+The bearded man and the girl glowed red; his mortal enemy, once again, glowed blue. The moment Ismail registered those colors—
 
-—Izmail sensed a presence materialize directly behind his own back as he lunged at the enemy.
+—Ismail sensed a presence materialize directly behind his back as he hurtled toward his foes.
 
-“—Hk.”
+“—!”
 
-Izmail’s warrior instinct sounded an alarm, making him twist his body in midair to look up toward the presence behind him.
+Ismail’s warrior instinct blared an alarm, and he twisted midair to look back toward the presence.
 
-Reflected in the golden iris of his wide-open “Giant-Eye” was a figure who had somehow circled behind his back in this split second—no, not a lone figure. Three shadows.
+Reflected in the golden pupil of his wide-open “Giant Eye” was someone who had somehow slipped behind him in a single instant—no, not just one. Three silhouettes.
 
 A black-haired boy, and a girl in a dress cradled in his arms.
 
-And clinging to the boy’s back was the blond-haired girl who ought to have been beside his hated enemy moments earlier.
+And clinging to the boy’s back was the golden-haired girl who had been beside his mortal enemy only moments before.
 
-Every one of them small, yet burning with bright-red fighting spirit, the three raised their hands.
+All three of them small, yet blazing crimson with fighting spirit, they thrust out their hands.
 
 “El—”
 
-A murmured incantation; instantly, Izmail’s warrior instinct reacted to kick off a floating piece of debris.
+As the incantation was murmured, Ismail’s warrior instinct reacted instantly, urging him to kick off a piece of airborne debris to evade.
 
-Yet holding that instinct back, Izmail extended his arm to swing his battleaxe instead. Neither dodging nor stopping the enemy’s attack, he would take it head-on and strike back in the same breath.
+Yet holding that instinct back, Ismail extended his arm to swing his battle-axe instead. He would neither dodge nor block their attack—he would take it head-on and counter through it.
 
-An attack impossible in his former body—with a slash made possible now, he would slaughter the enemy—
+He would slaughter them with a strike impossible in his old body, a slash made possible only now—
 
 “Minya—!!”
 
-Violet-indigo radiance was loosed, and as it flew straight at him, Izmail deliberately took it head-on.
+A violet-blue radiance shot forth, and Ismail deliberately took the incoming blast full-on.
 
-Seeking to launch a counterattack from there, he failed to realize.
+Banking on the counterattack to follow, he failed to realize it.
 
-—That the hero of the Cyclops Tribe, “Giant-Eye” Izmail, never would have made such a foolish choice.
+—That “Giant Eye” Ismail, hero of the Cyclops tribe, would never have made such a foolish choice.

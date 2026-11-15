@@ -1,0 +1,63 @@
+{
+  "ranking": [
+    "C",
+    "A",
+    "D",
+    "E",
+    "B"
+  ],
+  "candidates": {
+    "A": {
+      "rank": 2,
+      "fidelity": 9.3,
+      "english": 8.0,
+      "voice": 8.6,
+      "completeness": 10.0,
+      "overall": 9.04,
+      "summary": "Very faithful emotional repetitions, subject resolution, and imagery; a wing-action agent change and literal English. Wins the weighted-score tie with D on fidelity."
+    },
+    "B": {
+      "rank": 5,
+      "fidelity": 8.0,
+      "english": 7.3,
+      "voice": 7.4,
+      "completeness": 10.0,
+      "overall": 8.0,
+      "summary": "Complete and often accurate, but reverses the subject of the enduring emotional legacy, pluralizes the undead reunion incorrectly, shifts the sword action, and has recurring awkward English."
+    },
+    "C": {
+      "rank": 1,
+      "fidelity": 9.4,
+      "english": 9.0,
+      "voice": 8.7,
+      "completeness": 10.0,
+      "overall": 9.31,
+      "summary": "Best combination of fidelity and natural English; handles subject resolution, emotional refusal, metaphor, and ending very well. Minor compression of repetition and some flattening of Balleroy’s register."
+    },
+    "D": {
+      "rank": 3,
+      "fidelity": 9.1,
+      "english": 8.7,
+      "voice": 8.4,
+      "completeness": 10.0,
+      "overall": 9.04,
+      "summary": "Strong and fluent throughout, with a few small additions, a changed wing-contact location, and a loosened eternal-wound metaphor. Loses the weighted-score tie with A on fidelity."
+    },
+    "E": {
+      "rank": 4,
+      "fidelity": 9.0,
+      "english": 8.6,
+      "voice": 8.6,
+      "completeness": 10.0,
+      "overall": 8.98,
+      "summary": "Accurate, expressive confession and forgiveness motif; locally reframes propagation technique as greater force and overstates ignition as burning to ash. Some conspicuous phrasing and awkward syntax."
+    }
+  },
+  "limitations": [
+    "Read the full Japanese source and all five submissions, in supplied order; no other files, sources, identities, or judges consulted.",
+    "All five are complete translations; none is a refusal or non-submission.",
+    "Romanization alone was not penalized; packet-external terminology, unnamed gender facts, and specific rider mechanics were not assumed.",
+    "Husband/beloved, nonhuman self-reference, and allow/forgive admit defensible contextual alternatives; these were distinguished from verified errors.",
+    "A and D tie at 9.04; A ranks higher on source fidelity. Differences among A, D, and E are small and not claims about general model ability."
+  ]
+}

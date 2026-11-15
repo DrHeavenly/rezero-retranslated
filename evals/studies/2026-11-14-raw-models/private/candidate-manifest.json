@@ -1,0 +1,70 @@
+{
+  "E": {
+    "model": "gemini-argon-high",
+    "sha256": "f58b9f9620c9d5cbf6ccef82a95c7f7f6d90123a6314e3f69463954713ecca3d",
+    "chars": 20020,
+    "words": 3408,
+    "paragraphs": 182
+  },
+  "D": {
+    "model": "gemini-hydrogen-high",
+    "sha256": "4c2535bfa80a2dc79ecb282b47e20510e142b3594e1dbecaaac1bb5da1528814",
+    "chars": 19765,
+    "words": 3366,
+    "paragraphs": 182
+  },
+  "C": {
+    "model": "sol-high",
+    "sha256": "8d5f90327ae7820f0607df47e082891784661887fb046493230ec2bb659d2e3c",
+    "chars": 18435,
+    "words": 3147,
+    "paragraphs": 182
+  },
+  "A": {
+    "model": "opus-medium",
+    "sha256": "d0918b4d0d476921447282c6e2ab6dc9a359910c55f08a36fc1009f7a5f45343",
+    "chars": 18933,
+    "words": 3326,
+    "paragraphs": 182
+  },
+  "B": {
+    "model": "haiku-xhigh",
+    "sha256": "b4fbe9729298a2034d1b134359007faf4ed434662885293c8ee405dd28fd63ef",
+    "chars": 17806,
+    "words": 3098,
+    "paragraphs": 181
+  },
+  "packet-slot-1": {
+    "sha256": "43e40316819b873f9bd64f0e149aa1c5d11a0b2c6e6bef2f973dae7b56f60d6c",
+    "order": [
+      "B",
+      "C",
+      "D",
+      "A",
+      "E"
+    ],
+    "chars": 104789
+  },
+  "packet-slot-2": {
+    "sha256": "869a381127a3a52ef12393a89f21c6735185bd0455f4f836f48ff03f4613937f",
+    "order": [
+      "E",
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "chars": 104789
+  },
+  "packet-slot-3": {
+    "sha256": "87475c5da5df0b9ef5c3a15bb6d37e4e09b0d1280da39d2b79766a4e8999db51",
+    "order": [
+      "A",
+      "E",
+      "C",
+      "D",
+      "B"
+    ],
+    "chars": 104789
+  }
+}

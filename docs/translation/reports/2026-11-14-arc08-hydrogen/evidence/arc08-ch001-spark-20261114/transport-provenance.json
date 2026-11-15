@@ -1,0 +1,14 @@
+{
+  "writer_task": "c_1009cd0846091847",
+  "writer_model_ui": "4 Hydrogen",
+  "chat_thinking_setting_before_task": "High",
+  "task_effort_control": "not exposed",
+  "raw_response_capture_sha256": "14ee8a0c08f552858077bab6357a11613e69522dedd762bf88534a198fdb6a9d",
+  "plain_paste_matches_normal_paste": true,
+  "coordinator_changes_so_far": [
+    "added Markdown # prefix to the first title line"
+  ],
+  "chapter_prose_rewritten_by_coordinator": false,
+  "writer_report": "spark-writer-save-failure.md",
+  "writer_patch_pending": true
+}

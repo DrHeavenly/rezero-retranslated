@@ -1,0 +1,1297 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 274 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 274 body blocks; insertion before_index 275 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:28 — Other Royal Selection Camps
+- **Priscilla Barielle** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:60 — Terms & Concepts
+- **Return by Death (死に戻り)** (canonical spelling)
+
+## glossary/false_friends.md:15 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 迷惑 | dead | trouble; an imposition | confusion; perplexity |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/idiom_register.md:7 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 胸を撫で下ろす | dead | let out a breath of relief | stroked her chest in relief; ran a hand down her breast; smoothed her chest downward |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 3 — Three Reasons
+
+Bursting out through the entrance of the annex, Subaru froze in front of a faintly smiling man.
+
+Perhaps going rigid like that was the single most foolish choice he could have made in the face of this man. Yet even for Natsuki Subaru—who had lived through every kind of ordeal and experienced *death* itself more times than he could count—the man’s uncanny, indescribable creepiness made his mind go completely blank.
+
+A terror he did not feel even toward a Sin Archbishop, the sensation of his heart being snared and bound tight by it.
+
+Todd Fang forced that feeling upon Subaru.
+
+“————”
+
+Answering the voice he heard purely on reflex, Subaru halted, and confusion rippled beside him.
+
+It was Beatrice, still holding his hand, forced to confront the same opponent as Subaru. Aside from her, Tanza and Idra were also looking quizzically at Subaru standing rooted to the spot.
+
+His heart raced with the urgency to shout a warning to them right away—
+
+“—Kachua-san!”
+
+Faster than Subaru could move his trembling lips, Rem cried out in a high, sharp voice.
+
+Looking over, Rem—who had turned around beside the doorway—had her pale blue eyes fixed not on Todd, no, not on him, but on the spot right behind him.
+
+Subaru struggled to tear his gaze away from Todd and shift his attention there, and once he managed it, he saw whom Rem was calling out to.
+
+There, trying to hide behind Todd’s back, was a woman in a wheelchair.
+
+Clutching the hem of Todd’s clothes as she peeked out at them, the woman had curly dark brown hair and eyes that glared suspiciously at the world—matching the exact description Rem had given.
+
+That in itself was cause for joy—no, the fact that she was right beside Todd meant—
+
+“Please get away from her…!”
+
+“Uuh!”
+
+Having reached the same conclusion as Subaru, Rem sharpened her voice and glared at Todd. Spurred on by Rem’s fighting spirit, Louis—clinging tightly to her—growled while staring at Todd as well.
+
+Todd had lost his trademark bandana and let his normally swept-up orange hair fall down, yet none of his cruelty or dangerous cunning would have vanished with it.
+
+Even in a situation like this, it was all too easy to imagine him using the woman—Kachua—as a shield to bend Subaru and the others to his will.
+
+And of course, based on Subaru’s past clashes with Todd, the outcome waiting at the end of doing as he said was *death*.
+
+“…From here, I dunno.”
+
+If he died, he had not verified how far back time would rewind.
+
+Call it lucky or call it a pain, but throughout the whole sequence of intervening in this battle for the imperial capital, breaching the city walls, and charging inside, Subaru had not lost his life once.
+
+Thanks to that—or because of it—he had no idea where his *Return by Death* checkpoint was set.
+
+He had reunited with Louis and Beatrice, and met back up with Rem and Flop as well.
+
+Honestly, things were going so well it was almost too good to be true; he could not even calculate how many retries it would take to put this setup back together.
+
+Even so—
+
+“—If I have to, I will.”
+
+Once he decided whom he was going to save, keep alive, and carry forward into the future, Subaru was fiercely resolved to seize that outcome no matter what.
+
+That was the very reason he had rescued every single gladiator he crossed paths with on Gladiator Island and fought alongside them to this very day as comrades of the Pleiades Battalion. —Never give up, never.
+
+Even if the obstacle he had to overcome to do it was the living embodiment of mind-numbing terror.
+
+Yes—wetting his drying lips with his tongue, Subaru prepared to take decisive action—
+
+“W-wait a second! You’ve got it wrong! He didn’t capture me, Rem!”
+
+“Kachua-san?”
+
+“It’s a misunderstanding… yeah, a misunderstanding! Todd isn’t your enemy!”
+
+Raising her voice, Kachua turned the wheels of her wheelchair to roll forward. Before she could, Todd pressed a hand onto her slender shoulder, stopping her advance.
+
+Carried forward by her own momentum, Kachua pitched slightly ahead and glared up at Todd with tear-rimmed eyes.
+
+“H-hey, what are you doing?! That’s dangerous!”
+
+“You’re the one being dangerous. Don’t go charging out on your own.”
+
+“W-who do you think I’m sticking my neck out for here…!”
+
+“For me, obviously. Still, how am I supposed to stand by and watch the woman I love pull a stunt that’ll get her hurt?”
+
+“Ugh…”
+
+Flushing bright red, Kachua—who had snapped at him in the heat of the moment—was silenced by those words.
+
+It was not out of embarrassment or awkwardness so much as the fact that his tone plainly conveyed genuine concern for her.
+
+A straightforward remark without a trace of deceit—to Subaru, it was almost impossible to believe.
+
+“Kachua-san, could that person possibly be…”
+
+Catching her breath softly, Rem asked Kachua in a hesitant, tentative voice. She did not spell out the question directly, yet the focus of what she wanted to ask was unmistakable.
+
+Perhaps betraying her bewilderment and unease, the hand Rem rested on Louis’s shoulder beside her looked frail. At Rem’s question, Kachua bit her lip and gave a small nod.
+
+“I told you about him plenty of times, didn’t I? …He’s, well, you know.”
+
+“Her fiancé.”
+
+“That…”
+
+Given that blunt confirmation on her behalf, Kachua answered Rem’s question unmistakably.
+
+Hearing that, Rem’s eyes wavered, visibly shaken. Struck by the exact same shock as Rem, Subaru was badly rattled too.
+
+“Fiancé…”
+
+From their first meeting through everything that followed, Subaru had nothing remotely resembling fond memories of Todd, yet aside from his borderline-mad caution and utter ruthlessness, one thing had stuck in Subaru’s mind: all his talk about a “fiancée.”
+
+Deployed as an Imperial soldier and encamped beside the forest housing the village of the People of Shudraq, Todd had repeatedly talked about wanting to go back to that fiancée of his.
+
+After one bloody encounter with Todd after another, any expectation of a human side to him had faded, relegating that memory to the back corner of Subaru’s mind—
+
+“She actually existed…”
+
+The words slipped right out of him, so wildly mismatched did “Todd” and “beloved fiancée” sound together.
+
+He doubted his muttered aside had reached her, yet Rem fixed a stern, suspicious gaze on Todd.
+
+“Are you truly Kachua-san’s fiancé?”
+
+“Yeah, I am. Like I said earlier, small world, isn’t it? Never thought I’d find Kachua and you holed up together in the Prime Minister’s mansion.”
+
+“————”
+
+“Don’t look at me like that. Sure, I won’t claim we had a great first meeting or a friendly history, but look at the mess we’re in. Both sides ought to let bygones be bygones, right?”
+
+Shrugging at Rem’s silent stare, Todd spoke with shameless ease. Then his gaze shifted away from Rem—turning straight toward Subaru.
+
+Holding his breath, Subaru met Todd’s eyes. Cold sweat trickled down his back.
+
+Yet—
+
+“Just like the kid here says, right?”
+
+“—Ah.”
+
+Closing one eye in a casual wink, Todd showed not a shred of hostility in his demeanor.
+
+True to his words, he dropped all hostility and guard and held out a hand, as if doing his duty as the one proposing they cooperate to make it out of this mess alive.
+
+“Husband-kun, Wife, who is this Soldier-kun to the two of you?”
+
+Seeing Subaru and Rem fall silent, Flop let a serious note settle onto his gentle features.
+
+Given his current appearance, Subaru could not afford to say anything careless in answer to that question. Instead, Rem picked up the thread with, “As for him—”
+
+“We crossed paths several times before. Each time, he put my life in danger.”
+
+“What…”
+
+Glancing toward Kachua, Rem chose her words carefully while still stating the plain truth. Hearing it, Kachua’s eyes went wide as she turned to look at Todd right beside her.
+
+Her lips trembling, she questioned her fiancé’s profile.
+
+“I-is that true?! Todd, did you really do that to Rem…?”
+
+“If she’s talking about what happened, yeah, it’s true. Told you, didn’t I? We’ve got bad blood. I’m a soldier. Sometimes I have to point a weapon at people. Just one of those unfortunate situations.”
+
+“Unfortunate? How dare you talk about it so lightly…!”
+
+“If you mean the fortress city, that was because I judged your traveling companion to be dangerous. Before that, I was just following orders like any other soldier. I don’t hold any personal grudge against you.”
+
+As he spoke, Todd reached for the handaxe tucked at his waist. For a split second, tension shot through Subaru and the others, but Todd simply extended one arm and tossed the weapon aside without a hint of strain.
+
+Arcing through the air, the axe skidded across the ground and rolled up to Subaru’s feet.
+
+“Aah-uh.”
+
+Louis picked up the axe and looked back and forth between Subaru and Rem.
+
+Evidently, it was not some axe-shaped bomb, just a genuine act of disarmament.
+
+Seeing Subaru and the others recognize as much, Todd raised both hands and gave a light, airy wave.
+
+“See? No hostility. Besides, neither of us has time to waste glaring each other down, right?”
+
+“…Wife, I think we ought to have a constructive conversation here too, what do you say?”
+
+“————”
+
+Hugging her own arms tightly, Rem stole a sidelong glance toward Subaru.
+
+Only the two of them—Subaru and Rem—shared an understanding of just how dangerous Todd was and how much vigilance he warranted. Louis had known him from the same point as Subaru, and Flop had been attacked by Todd in the fortress city, yet neither of them retained any memory of the loops where Todd’s true lethality had been unleashed.
+
+Therefore—
+
+“Betty will follow Subaru’s decision, in fact.”
+
+Still holding Subaru’s hand, Beatrice offered him nothing that would push him one way or the other—only the courage to make the choice himself.
+
+Nor was she the only one. Tanza and Idra alike were entrusting their futures to Subaru’s choice. —Just having those two in the same place as Todd was enough to make Subaru’s heart freeze over.
+
+If he could, he wanted to put distance between Todd and their group the very next second—
+
+“…Kachua-san is Rem’s friend, right? I want as many of us as possible to make it out of here unhurt. I don’t think we have time to be at each other’s throats right now.”
+
+“—. I understand, however.”
+
+Looking down and biting his lip, Subaru saw Rem’s cheeks stiffen with frustration as well.
+
+Still, there was no telling what Todd might do if they flatly refused him. That was a fear Rem shared too. Now that they had run into him, they could not afford to let him out of their sight.
+
+For the exact same reason you could not walk away from a bomb that might detonate at any moment.
+
+“D-don’t worry, it’ll be fine! This guy—this guy is ridiculously hard to kill! I’m sure he’ll be useful for getting both me and all of you out of here!”
+
+“Hey, hey, don’t go comparing your fiancé to a zodda bug or something.”
+
+Sensing Subaru and Rem’s unease, Kachua clumsily tried to vouch for Todd. Giving a wry smile at Kachua’s defense, Todd ran a hand up through his hair.
+
+“Well, since you’re letting me tag along, I’ll have to pay back the favor. Looks like I’ve got to prove Kachua wrong too, seeing how lightly she treats me.”
+
+Saying that with all the air of a dependable, good-natured young man, Todd stepped over to join their group—completely oblivious to Subaru swallowing hard against a tightness in his throat that refused to fade.
+
+***
+
+—In this situation, there were three reasons Subaru could not refuse Todd Fang’s presence.
+
+The first was the existence of Todd’s fiancée, Kachua.
+
+Having apparently built a friendship with Rem during their time at the mansion, she was a genuinely decent person beneath her sharp tongue, clearly harboring no ill will toward Subaru and the others. From the look of things, she did not seem to understand the rot at the core of Todd’s nature, and no matter what Subaru and Rem tried to tell her right now, betting on her believing them over her own fiancé was a losing gamble.
+
+In that case, were they supposed to leave Kachua behind simply because they couldn’t stand Todd?
+
+Seeing her lean her weight into a high-performance wheelchair every bit the equal of the one Subaru had built for Rem tugged too hard at the heart; abandoning her was out of the question.
+
+As long as Kachua and Todd were a package deal, rejecting Todd simply wasn’t an option.
+
+The second reason was that, thanks to *Return by Death*, every single one of Todd’s atrocities remained unattempted in this timeline.
+
+Ruthless in character and ice-cold in judgment, Todd had cornered Subaru in different situations time and again, taking Subaru’s life—no, at times, taking the lives of Subaru’s precious comrades as well.
+
+Even Flop, Tanza, and Idra, walking alongside him right now, had all been killed by Todd before.
+
+The reason Subaru felt such intense revulsion and terror toward Todd was probably because, out of everyone Subaru had met in this world, Todd had killed Subaru’s friends right in front of his eyes more times than anyone else.
+
+Yet because *Return by Death* had undone all of those events before they could happen, Todd had pointed his deadly blade at Subaru and the others, yes, but had not actually inflicted any lasting harm beyond that.
+
+Neither the great fire in the Shudraq Forest, nor the relentless assaults in the fortress city, nor the slaughter of the gladiators on Gladiator Island had ever occurred. —It was merely that he was entirely capable of carrying them out.
+
+And as for the third and final reason—
+
+“—Aim from the chest up! Going for the legs only buys time!”
+
+“Tch—Beatrice!”
+
+“I know that, in fact! Minya!”
+
+Answering the sharp-voiced order, Subaru and Beatrice thrust their hands forward in unison.
+
+Toward the pale, sickly-complexioned enemies knocked down on the ground ahead of their outstretched palms—several zombies—violet arrows materialized and shot forth, crystallizing the foes amid billowing clouds of dust.
+
+A few managed to escape a direct hit to their vitals, yet—
+
+“Too bad for you, once your torso’s in that state…”
+
+“Even with your head intact, all that awaits is to be shattered.”
+
+Tanza’s descending heel slammed into a zombie that had not been incapacitated outright, smashing its crystallized torso to pieces; stripped of its limbs, the zombie was left utterly helpless.
+
+Its severed head rolled away, no regeneration began from it, and before long even the undamaged head lost its color like sand and crumbled into nothing.
+
+Watching that sight did bring a pang of ache to Subaru’s chest, though.
+
+“That ought to clear the obstacles out of this back alley. Your magic works like a charm on these guys—that’s a huge help. How much have you got left in the tank?”
+
+“…I can keep going for plenty longer, in fact. Ten thousand or a hundred thousand would be no trouble at all, I suppose.”
+
+“That’s reassuring. Still, don’t push yourselves too far out front. You two are our lifeline.”
+
+Having cleared out the group of zombies blocking the street, Subaru and Beatrice were left with complicated feelings as they were praised for their crisp handiwork.
+
+Cutting down the zombies one-sidedly was the right choice even for their own peace of mind. On the other hand, having the person praising them for it be Todd left a thoroughly bitter taste in Subaru’s mouth.
+
+Completely unbothered by what Subaru and Beatrice were feeling, Todd went on.
+
+“Before I met up with Kachua at the mansion, I ran into those pale bastards plenty of times. Doesn’t look like they’re on the regular army’s side or the rebels’—they’re completely beyond reasoning with.”
+
+“Is that so? Yet the ones Husband-kun and his companions defeated back at the mansion seemed capable of speech.”
+
+“Being able to speak and being able to listen are two very different things, right? Not only do they refuse to listen, they don’t die if you crush their heads or take their necks off. They’re the worst kind of nuisance to have as enemies.”
+
+“Soldiers that do not die… just as the child with Schwartz-sama said.”
+
+Hearing about the zombies’ formidable traits, Flop and Tanza mulled them over.
+
+However, what they were weighing was Todd’s assessment—and it happened to be an analysis far too accurate for Subaru to ignore.
+
+“Long story short, you can’t put them down with straightforward methods. Swords, spears—ordinary weapons are just for peace of mind. The real answer is…”
+
+“Husband-kun and his partner’s…”
+
+“Magic.”
+
+“The ones I burned to charcoal with a spirit I had on me didn’t get back up either. Though I haven’t tested whether regular fire works just as well as magic.”
+
+“————”
+
+“Well, for what it’s worth, smashing them from the neck up slows down their recovery longer than breaking any other part. Their legs regenerate surprisingly fast, so don’t count on crippling their mobility.”
+
+Even Subaru, who knew Todd’s true nature, found himself impressed by Todd offering practical warnings like that.
+
+Once it was agreed that he would join their party, Todd wasted no time sharing everything he had learned about the zombies, laying it all out without holding back.
+
+Naturally, he too had navigated an imperial capital teeming with zombies to reach Kachua, just as Subaru and his group had. If Todd had pulled that off, he might well have effective tactics against the zombies and useful intel for escaping the city.
+
+That expectation was the third reason Subaru had accepted Todd into their ranks.
+
+“Still, I didn’t think he’d have figured out this much…”
+
+The zombies had appeared right after Subaru and his group scaled the city walls.
+
+For a brief moment, Subaru had wondered whether their own arrival had somehow triggered the outbreak, but deciding that dwelling on unanswerable anxieties would get him nowhere, he chose to trample the thought underfoot and keep moving.
+
+Either way, from the moment the zombies appeared until now, Subaru and Todd had had the exact same amount of time to observe them—yet Todd had already dug astonishingly deep into the information needed to survive.
+
+Never dropping that mindset—toward anything, anyone, anywhere—was what fueled Todd’s abnormal decisiveness and ruthlessness in execution.
+
+“Kachua-san, are you all right?”
+
+“Y-yeah, aside from shaking in my boots over those creepy things. …What about you? How are you holding up?”
+
+“Opponents against whom there is no chance of winning, like Priscilla-sama or Madelyn-san, are far more frightening.”
+
+“That’s a creepy kind of nerve you’ve got…”
+
+Trailing slowly behind Subaru’s vanguard combat team—who were pushing slightly ahead to clear the path—Rem and Kachua brought up the rear. Rem pushed Kachua’s wheelchair while Louis kept watch around them restlessly, guarding the two of them while they were vulnerable.
+
+Because they were choosing routes that bypassed rough footing and groups of zombies, and matching pace with the fake crown prince’s party led by Idra on his windhorse, their overall speed could hardly be called fast.
+
+Even so, they were steadily drawing closer to the outer walls of the imperial capital.
+
+“Husband-kun, you’re looking mighty glum. Is Soldier-kun still weighing on your mind?”
+
+“Flop-san…”
+
+Always keeping a keen eye on everyone around him, Flop saw right through the conflicted expression on Subaru’s face—a mix of relief and bitterness hitting him all at once.
+
+Sharp as Flop was, he could surely tell that Subaru was being far more guarded toward Todd than necessary—or at least far more than the facts currently on the table warranted.
+
+Of course, because it would run afoul of *Return by Death*, Subaru could hardly blurt out to Flop’s face that Todd had murdered him before.
+
+“Flop-san, like I told you earlier…”
+
+“Keep a close eye on Soldier-kun’s every move, right? I understand completely. Miss Tanza sticking as close to Soldier-kun’s side as she can is her honoring your request too.”
+
+“————”
+
+“You’ve shrunk down and your face looks younger, yet your way of thinking has grown more mature—more cautious, I suppose—Husband-kun. Giving your all to agonize over things has always been one of your virtues. Still, I also liked the version of you who suggested cross-dressing to take a fortress city.”
+
+At the gentle, serene smile Flop flashed him, Subaru blinked in surprise before letting out a wry laugh.
+
+Looking the way he did right now, it felt a little funny to say, yet he was reminded all over again of the big-brother energy Flop had even compared to Subaru’s original body. No wonder Medium looked up to Flop so much.
+
+“—Subaru, look at your feet, I suppose.”
+
+“My feet…? Whoa.”
+
+As that conversation wrapped up, Beatrice tugged Subaru’s hand, and he looked down at his feet—water was flowing across the sloped ground, soaking the soles of his shoes.
+
+Beyond the Crystal Palace, the reservoir holding an immense volume of water had been breached, and the floodwaters pouring into the city were beginning to rise in earnest. Imperial soldiers and zombies weren’t their only enemies—the water was one too.
+
+If they took too long retreating, sooner or later they would be swallowed whole by the surging current—
+
+“If we don’t reach an exit before that happens, every last one of us is finished.”
+
+Walking back over to them, Todd put Subaru’s exact sense of crisis into blunt words.
+
+Subaru tensed slightly; whether Todd noticed that wariness or not, he pointed the tip of his returned handaxe toward the Crystal Palace.
+
+“First-Class General Moguro doesn’t look like he’s got good odds against that Cloud Dragon. It’s only a matter of time before he goes down. One-on-one would be bad enough, but two-on-one is fatal… Once the First-Class General falls, what’s the enemy gonna do next?”
+
+“What do you mean, ‘what’? You know?”
+
+“Leaving the Cloud Dragon aside, the wyvern rider coordinating with it looks like a corpse from here. So far, those corpses have attacked us the second they lay eyes on us. Which means…”
+
+“The zombies are trying to kill every living person.”
+
+“Annoying as it is, yeah, that’s the gist of it.”
+
+Tilting his head, Todd laid out a point Subaru understood all too well.
+
+The zombies’ goal was to slaughter every living soul they ran into, one after another. If there was a way to wipe out huge numbers of people at once, there was no reason they wouldn’t take it.
+
+If that stone giant clashing with the white dragon right in front of the palace went down, the zombies would finish destroying the reservoir wall and unleash all that water in a single rush.
+
+If that happened, Subaru’s group, the citizens of the capital, and even the regular army and rebel forces clashing outside the walls would all be swept away without a trace.
+
+“Pisses me off, though I like that word ‘zombie’ of yours. We needed something to call ’em. Mind if I call ’em zombies from here on out?”
+
+“What do you think of these zombies, in fact?”
+
+Out of nowhere, Beatrice—who had kept silent until now—fired that question straight at Todd.
+
+Having muttered “zombies” under his breath a couple of times to try the word out, Todd looked puzzled at Beatrice’s question.
+
+“What do I think?”
+
+“Most of the zombies we have run into so far were Imperial soldiers just like you, I suppose. One can tell by their uniforms, in fact. What do you feel about striking down your own allies…”
+
+“First off, they’re not allies. Wearing the same uniform doesn’t make you a soldier once you’re dead. No need to see ’em as anything more than a troublesome obstacle.”
+
+“————”
+
+“Who’s pulling their strings or what they’re after isn’t gonna help us survive right now. That’s the kind of thing the bigwigs can sit around figuring out.”
+
+Given that matter-of-fact reply, Beatrice silently agreed to drop the conversation.
+
+Todd gave a shrug at her reaction, then turned his eyes back toward Subaru.
+
+“You’ve got a reliable partner there, though if it’s wearing on your head, you ought to talk it out. You’d be surprised how much better it feels just getting stuff off your chest.”
+
+“…I’ll keep that in mind.”
+
+At Subaru’s heavy reply, Todd left him with a curt “Do that,” and moved out ahead again.
+
+Scouting the streets ahead, mapping out zombie positions and ways to take them down, while Subaru and the others reviewed the plan, carried it out, and secured an escape route—for now, the system was working.
+
+However—
+
+“Subaru, if it is wearing on you, tell Betty anything, I suppose.”
+
+Just as Beatrice said, peering up into his face, Subaru was indeed the one struggling mentally.
+
+Part of it was keeping his guard raised to the max against Todd, and part of it was having the mana inside him drawn on to fuel Beatrice’s magic.
+
+Yet the heaviest psychological burden of all was cutting down the zombies.
+
+Shattering things that spoke and still carried echoes of the wills they held in life hurt.
+
+How much easier it would have been if he could write them off as mere scarecrows blocking the road, the way Todd did.
+
+“I think that’s one of your virtues too, though, Husband-kun.”
+
+“…I dunno. Feels like Rem’s gonna kick my butt for moping around again.”
+
+“Wife would never do something like that.”
+
+“————”
+
+“She wouldn’t.”
+
+Strangely enough, the conviction in Flop’s repeated reassurance carried real weight.
+
+Possessing neither martial might nor magic, Flop had survived this ruthless empire on words alone. Maybe it was that single greatest weapon of his—his sheer decency—that made Subaru believe him.
+
+“Thanks to Flop-san, I’m feeling a bit better.”
+
+“Glad to hear it! Since I can’t be of any practical help, if Husband-kun gets down in the dumps, we’ll be fresh out of ways to survive! Oh, though…”
+
+“Though?”
+
+“Saying ‘thanks to me’ might have put little Miss Dress in a bit of a foul mood.”
+
+At Flop’s remark, Subaru let out a “Huh?” and turned around—only to find Beatrice still holding his hand while glaring up at him with her round, adorable eyes narrowed into a half-lidded stare.
+
+When Subaru’s cheeks stiffened at her reaction, Beatrice’s own cheeks flushed red.
+
+“Leaving Betty behind after she worried over you—you have quite some nerve, in fact. Subaru always does this, getting chummy with the first good-looking man he sees and neglecting Betty, I suppose.”
+
+“Talk about total slander! No, I’m definitely not neglecting you, okay? Besides, Flop-san and Cecy are the exceptions—Idra and Weitz have plenty of character, sure, but I wouldn’t call ’em pretty boys… Hiain’s got his charm, though.”
+
+“Betty wants none of your excuses, in fact!”
+
+She turned her face away with a sharp huff, and Subaru let out a groan as if taking a solid gouge straight to the chest.
+
+Beatrice had been worrying about him just as much. Even if Flop had a smoother way with words, Subaru genuinely felt bad for overlooking her.
+
+Once they made it out of here alive, he was going to have to pull out all the stops to make it up to her.
+
+“For now, all I can really do is keep patting her head and rubbing her palm…”
+
+“…What are you doing in a situation like this?”
+
+“Wauh—”
+
+Startled by the voice calling out from behind him, Subaru jumped. Rem was looking at him with suspicious eyes, Louis clinging to her waist while glancing nervously around their surroundings.
+
+“Even in a form like that, the way you act does not change, you know.”
+
+“Oh? Does that mean you know me well enough now to recognize when I’m acting like myself?”
+
+“I retract that. Becoming smaller has made you even less restrained than before.”
+
+“Come on, chalk that up to kid-sized spontaneity and let it slide with a laugh.”
+
+Even Rem’s blunt critique felt like a welcome jolt after they had been separated for so long.
+
+Catching the corners of his eyes starting to droop fondly, Subaru consciously tightened his expression, making sure not to give Rem any reason to worry.
+
+And speaking of people he didn’t want to worry—
+
+“Hey, Todd hasn’t been causing any trouble, has he? He’s actually pulling his weight, right?”
+
+“————”
+
+Pushed along in her wheelchair by Rem, Kachua asked the question timidly.
+
+Even compared to the fake crown prince’s group—who had been freed from confinement and were keeping up with the retreat on their own two feet—Kachua was keenly feeling the helplessness of not being able to move under her own power.
+
+And because it was clear she harbored genuine, if prickly, affection for her fiancé Todd, she seemed terribly worried not just about herself, but about him as well.
+
+Hearing the honest concern in Kachua’s voice, Subaru looked back toward the alley up ahead where Todd had gone.
+
+“Yeah, he’s been a big help. Good nose, sharp eyes. His calls are right on the money, so he’s really saving our skins.”
+
+“I-is that so. Well, as long as he’s helping…”
+
+Lowering her eyes, Kachua let out a breath of relief.
+
+It galled him to admit it, yet what he had just said wasn’t empty lip service meant to soothe Kachua—it was an accurate assessment of Todd’s performance so far.
+
+In truth, Todd’s work as a soldier was unimpeachable; in a situation where they had to escape while dragging along a large group of noncombatants, his scouting and route selection were contributing massively to their survival.
+
+He had no way to finish off zombies himself, yet he was remarkably skilled at setting things up so Subaru and Beatrice—who did—could take them out cleanly. —Aside from the unnecessary mental toll it inflicted on Subaru, having Todd around had virtually zero downsides.
+
+“————”
+
+—No, watching Rem’s complicated expression during that exchange with Kachua, Subaru realized she was bearing the exact same mental strain from Todd’s presence as he was.
+
+“At this rate…”
+
+Could they really escape the imperial capital with this exact group, without a single thing going wrong?
+
+As Subaru agonized over a question to which he didn’t even know what answer he wanted—
+
+“—Kachua, I told you to stay further back. Don’t catch up to us.”
+
+Returning from scouting ahead, Todd spotted Kachua with Subaru’s group and shot a sharp warning at his fiancée.
+
+At Todd’s words, relief that he had made it back safely flickered briefly across Kachua’s face, instantly gave way to bristling defiance at the scolding tone, and then shifted once more.
+
+Faintly, a look of concern for Todd crept into her expression.
+
+“Todd, did something happen?”
+
+“…Good grief, you only get sharp at times like this, don’t you.”
+
+Saying that, Todd ran a hand through his bandana-less hair and looked toward Subaru and the others as he revealed what he had just seen.
+
+Namely—
+
+“—Up ahead, there’s a pretty tough-looking zombie parked in the way. That Cyclops—if I’m not mistaken, he’s the one who stood out quite a bit in today’s battle.”
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３　　『三つの理由』
+
+離れの入口から外に飛び出し、薄く微笑んでいる男の前でスバルは立ち尽くす。
+
+　あるいはその硬直は、この男を前にして最も愚かな選択だったと言えるかもしれない。しかし、あらゆる苦境を体験し、『死』すらも何度となく経験したナツキ・スバルにとってすら、その男の言い知れぬ不気味さには思考が白くなる。
+
+　大罪司教にすら抱かない恐怖心、それに心を搦め捕られる感覚。
+
+　トッド・ファングに、スバルはそれを抱かされてしまう。
+
+「――――」
+
+　聞こえた声に反射的に応じながら、立ち止まるスバルの傍らで困惑が生まれる。
+
+　手を繋いだまま、スバルと同じ相手と対面させられたベアトリスだ。彼女以外の、タンザやイドラも立ち尽くすスバルを怪訝に見ている。
+
+　その彼女たちに、とっさに警戒を呼びかけるべきと心は逸るが――、
+
+「――カチュアさん！」
+
+　と、スバルが震える唇を動かすより早く、高い声でレムがそう叫んだ。
+
+　見れば、扉脇で振り返ったレムの薄青の瞳がトッドを――否、彼ではなく、そのすぐ背後へと向けられていた。
+
+　トッドから視線を引き剥がし、そちらに意識を向けるのにスバルは苦労するが、それをやり遂げると、レムの呼びかけの対象がわかる。
+
+　そこにいたのは、トッドの背中に隠れるようにした車椅子の女性だ。
+
+　トッドの服の裾を摘まんでこちらを覗いている女性は、焦げ茶色の癖毛に疑り深く世界を睥睨する眼と、レムが口にした特徴と一致している。
+
+　それ自体は喜ばしい――否、トッドの傍にいるということは。
+
+「彼女から離れてください……！」
+
+「うー！」
+
+　スバルと同じ発想に至ったらしく、レムが声を尖らせ、トッドを睨みつける。そのレムの戦意に触発され、彼女にべったりのルイもトッドを見ながら唸った。
+
+　トレードマークのバンダナを失い、持ち上げていた橙色の髪を下ろした状態のトッドだが、それで彼の残虐性や危険な発想力が失われることはないだろう。
+
+　この状況においても、女性――カチュアを盾に、スバルたちを自分の意のままに操ろうと考えるのは容易に想像がついた。
+
+　もちろん、そうして言いなりになった先に待ち受ける顛末が『死』であることは、スバルのこれまでのトッドとの交戦経験から明らかで。
+
+「……ここからだと」
+
+　仮に死んだ場合、どこまで巻き戻るのかを確かめていない。
+
+　幸いとも厄介とも言えるが、この帝都攻防戦へ介入し、城壁を打ち破って都市の中へ乗り込む一連の中で、スバルは一度も命を落とすことがなかった。
+
+　そのおかげというべきかせいというべきか、『死に戻り』の起点がわからない。
+
+　ルイやベアトリスと会えて、レムやフロップとも合流できた。
+
+　正直、うまくいきすぎなぐらいうまくいっているこの状況、整えるのにどのぐらいのリトライを必要とするか、計算ができない。
+
+　もっとも――、
+
+「――必要ならやる」
+
+　誰を助け、生き残らせ、未来へ進むのかを決めたのであれば、スバルはそれを確実に掴み取ると固く心に決めている。
+
+　だからこそ、『剣奴孤島』では関わった剣奴の全員を救い出し、プレアデス戦団の仲間として今日まで戦い抜いてこられた。――諦めない、絶対に。
+
+　そのために乗り越える障害が、心を凍らせる恐怖の象徴だとしても。
+
+　そう、スバルは乾きかけた唇を舌で湿らせ、断固たる行動を――、
+
+「ま、待ちなさい！　違うから！　私は捕まったわけじゃないわよ、レム！」
+
+「カチュアさん？」
+
+「誤解……そう、誤解なの！　トッドは、あんたたちの敵じゃないわ！」
+
+　そう声を大にして、車椅子の車輪を回しながらカチュアが前に出ようとする。が、そのカチュアの細い肩を押さえ、トッドがその前進を阻んだ。
+
+　カチュアは勢いで前のめりになりながら、涙目でトッドを睨み、
+
+「ちょ、何すんのよ！　危ないじゃない！」
+
+「危ないのはお前の方だ。勝手に前に出るんじゃない」
+
+「だ、誰のために私が言ってやってると思ってるのよ……！」
+
+「もちろん、俺のためだ。だからって、惚れた女が危ない真似するのを見過ごせるか」
+
+「う……」
+
+　顔を赤くし、勢いで噛みついたカチュアがその言葉に黙らされる。
+
+　それは羞恥心やバツの悪さが理由ではなく、相手が自分を思いやっているというのが伝わってくる物言いだったことが大きい。
+
+　欺瞞を覚えない真っ正直な発言、それがスバルには信じ難かった。
+
+「カチュアさん、もしかしてその方が……」
+
+　小さく息を呑んで、恐る恐るといった体でレムがカチュアにそう尋ねる。はっきりと問いの内容を明言しなかったが、聞きたいことの焦点は明白だ。
+
+　その戸惑いと不安の表れか、傍らのルイの肩に置かれたレムの手は弱々しい。そんなレムの問いかけに、カチュアは唇を噛んだまま頷いた。
+
+「あんたに、何度も言ったでしょ。……私の、その、あれよ」
+
+「婚約者だ」
+
+「それよ……っ」
+
+　躊躇った断定をされて、カチュアがはっきりとレムの問いにそう答える。
+
+　そう聞かされたレムの瞳が揺らぎ、彼女ははっきりと動揺する。そのレムと同じだけの衝撃を受け、スバルもまた激しく動揺した。
+
+「婚約者……」
+
+　出会いからその後の出来事まで、あまりにもトッドとはいい思い出がないが、彼の狂気的な用心深さと容赦のなさとは別に印象的だったのが、『婚約者』の話だ。
+
+　帝国兵として派兵され、『シュドラクの民』の集落がある森の傍に陣を張っていたトッドは、その婚約者の下へ戻りたいとしきりに口にしていた。
+
+　それも、その後のトッドとの血腥いやり取りを重ねたことで、彼の人間性めいた部分への期待が薄れたことで、頭の片隅に置かれるだけの記憶となっていたが――。
+
+「実在、したのか……」
+
+　と、そうこぼしてしまうぐらい、トッドと愛しい婚約者とは釣り合わない単語だ。
+
+　そのスバルの独白が聞こえたわけではないだろうが、レムが厳しい目に疑念を宿してトッドを見据え、
+
+「本当に、あなたがカチュアさんの婚約者なんですか？」
+
+「ああ、本当だよ。さっきも言ったが奇縁だな。まさか、カチュアとお前さんが宰相の屋敷で仲良く囲われてるとは」
+
+「――――」
+
+「そんな目をしないでくれ。そりゃ、俺だっていい出会いだったともいい関係だったとも言わないが、こんな状況だ。お互い、遺恨は捨て去るべきだろ？」
+
+　押し黙るレムの眼差しに肩をすくめ、いけしゃあしゃあとトッドが言い放つ。それから彼の視線が、レムではなくこちらへ、スバルの方へと向いた。
+
+　息を詰め、スバルはトッドの視線を受け止める。冷たい汗が、背中を流れた。
+
+　しかし――、
+
+「その坊主の言う通り、な？」
+
+「――ぁ」
+
+　片目をつむり、ウィンクするトッドの態度に、敵意はまるで感じられなかった。
+
+　言葉通り、この状況から抜け出すために協力し合おうと、そう提案する側の義務とでも言うかのように、敵意や警戒を手放し、手を差し伸べてきている。
+
+「旦那くん、奥さん、この兵士くんとは？」
+
+　押し黙ったスバルとレムの様子に、フロップが柔和な顔立ちに真剣味を宿した。
+
+　その彼の問いかけに、スバルは自分の今の外見のこともあり、迂闊なことを言えない。その代わりに、レムが「彼とは」と言葉を継いで、
+
+「以前、何度か接点が。そのたびに、命を危うくされましたが」
+
+「え……」
+
+　カチュアの方を見ながら、レムが言葉を選ぶ努力をしながらも事実を伝える。それを聞かされ、カチュアは目を見開いて、すぐ傍らのトッドを見た。
+
+　わなわなと唇を震わせて、彼女は婚約者の横顔に問いかける。
+
+「ほ、本当なの？　トッド、あんた、レムのことを……」
+
+「そのお嬢さんの話なら本当だ。言っただろ、遺恨があるって。軍人なんだ。誰かに武器を向けることもある。そういう、望まぬ事態の一個だな」
+
+「望まぬだなんて、勝手なことを……っ」
+
+「城郭都市でのことなら、お前さんの連れを危険視した結果だ。その前のことなら、俺も他の兵士と同じで命令を受けただけ。お前さんに個人的な恨みはないさ」
+
+　言いながら、トッドが腰に差した斧を取る。一瞬、スバルたちの全身に緊張が走ったが、彼は片手を伸ばしたまま、それを気負わず放り投げた。
+
+　放物線を描いた斧が地面を滑り、スバルたちの足下に転がり込んでくる。
+
+「あーう」
+
+　その斧をルイが拾い、スバルとレムの顔を交互に見てくる。
+
+　どうやら、斧の形をした爆弾というわけではなく、純粋な武装解除であるらしい。
+
+　それを認めたスバルたちに、トッドはひらひらと上げた両手を振った。
+
+「この通り、敵意はない。ただ、お互い睨み合いに費やす時間も惜しいのは同じだろ？」
+
+「……奥さん、僕も建設的な話をすべきだと思うが、どうだろう」
+
+「――――」
+
+　ぎゅっと自分の腕を抱いて、レムがスバルの方をちらっと横目にする。
+
+　トッドに対する警戒、その脅威度を共有できているのはスバルとレムの二人だけだ。面識自体はルイもスバルたちと同じタイミングから、フロップも城郭都市でトッドから襲撃を受けた立場だが、その危険さが発揮された周回はどれも二人の中にはない。
+
+　故に――、
+
+「ベティーは、スバルの決定に従うのよ」
+
+　スバルと手を繋ぎながら、ベアトリスが進退に拘らず、選択する勇気だけをくれる。
+
+　彼女だけではない。タンザもイドラも、スバルの選択に未来を委ねている。――この二人と、トッドが同じ場に居合わせているだけでも心臓が凍りそうだ。
+
+　できれば、一秒でも早く、トッドの存在を自分たちから遠ざけたいが――、
+
+「……カチュアさんはレムの友達だろ。できるだけ大勢で、無傷で脱出したいんだ。ここで俺たちがいがみ合ってる暇なんてない、と思う」
+
+「――。わかり、ますが」
+
+　俯いて唇を噛んだスバルに、レムも悔しげに頬を硬くする。
+
+　だが、下手に拒んでトッドがどんな行動に出るかもわからない。それはレムも共通で抱ける不安だ。居合わせた以上は、手元から離せない。
+
+　いつ起爆するかわからない爆弾を放置できないのと同じ理由だ。
+
+「し、心配しなくても大丈夫よ！　こいつ、こいつとんでもなくしぶといんだから！　きっと、私もあんたたちも、みんな逃げるのに役立つから」
+
+「おいおい、婚約者をゾッダ虫か何かみたいなたとえ方をするもんじゃないぞ」
+
+　そのスバルとレムの不安な様子に、カチュアが拙くもトッドをフォローする。そのカチュアの擁護に苦笑し、それからトッドは手で自分の髪をかき上げながら、
+
+「まぁ、受け入れてもらえたんならその恩は返さないとだ。どうも、俺の扱いが軽いカチュアも見返してやらなきゃならんからな」
+
+　などと、頼もしい好青年めいたことを口にして、抜けない緊張感に喉を鳴らすスバルの気持ちを余所に、こちらへ合流してくるのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――この状況において、スバルがトッド・ファングの存在を拒めなかった理由は三つ。
+
+　一つ目は、トッドの婚約者であるカチュアの存在だ。
+
+　この屋敷での生活で、レムと友好的な関係を築いたらしい彼女は、その口の悪さと裏腹に善良な人間で、正しくスバルたちに悪意のない手合いだとわかる。見たところ、彼女はトッドの人間性の根っこの部分を理解しているとは思えないが、ここでスバルたちが何を訴えたところで、婚約者とスバルたちのどちらを信じるか、分の悪い賭けになる。
+
+　ならば、トッドへの嫌悪感を理由に、カチュアとは別行動を選ぶのか？
+
+　スバルがレムのために製作した車椅子――あれと比べても見劣りしない、高性能な車椅子に体重を預ける姿はいじらしく、放置なんてとてもできない。
+
+　カチュアとトッドがニコイチである以上、トッドを拒めないのは道理だ。
+
+　二つ目は、『死に戻り』を重ねたことにより、トッドの行為がいずれも未遂な点だ。
+
+　冷酷な性格で冷徹な判断力を持ったトッドは、これまでに幾度も、異なる局面でスバルを追い詰め、スバルの命を――否、時にはスバルの大事な仲間の命を奪った。
+
+　今、同行するフロップも、タンザやイドラまでも、トッドに殺されたことがある。
+
+　スバルがトッドに対して嫌悪と恐怖を強く抱くのは、おそらく、彼がスバルがこの世界で出会った相手の中で、一番スバルの目の前で仲間の命を奪ったからだ。
+
+　だが、『死に戻り』でそれらの事態を未遂にした結果、トッドはスバルたちにその凶刃を向けはしても、それ以上の危害を加えていない状態になった。
+
+　シュドラクの森の大火災も、城郭都市での執拗な襲撃も、剣奴孤島での剣奴の大虐殺もいずれも起きていないのだ。――ただ、彼にはそれが実行可能というだけで。
+
+　そして、最後の三つ目だが――、
+
+「――胸から上を狙え！　足下は時間稼ぎにしかならん！」
+
+「ちっ、ベアトリス！」
+
+「わかってるのよ！　ミーニャ！」
+
+　鋭い声の指示を受け、スバルとベアトリスが同時に正面へ手をかざす。
+
+　その掌の向けた先、地面に打ち倒された顔色の悪い敵――ゾンビの姿が複数、そこへ目掛けて生み出された紫矢が放たれ、巻き上がる粉塵と共に敵が結晶化する。
+
+　いくらか、急所の命中を免れたものもいたが――、
+
+「生憎と、胴体がその状態になったんなら……」
+
+「頭部が無事でも、砕かれるのみです」
+
+　その、即時の戦闘不能に陥らなかったゾンビに、落ちてくるタンザの踵が命中、結晶化した胴体が砕かれ、四肢の吹き飛んだゾンビには為す術がなくなった。
+
+　転がっていったゾンビの頭部、そこからの再生は始まらず、やがて無事だった頭部も砂のように色を失い、崩れて消える。
+
+　その光景には、胸の痛くなる思いを感じなくもなかったが。
+
+「これで、裏通りの障害は排除できたはずだ。お前さんたちの魔法、連中に効果覿面で助かるよ。余力は？」
+
+「……まだまだいけるのよ。一万でも十万でも余裕かしら」
+
+「そいつは頼もしい。でも、あまり前に出すぎるな。お前さんたちが生命線だからな」
+
+　道を塞ぐ障害になるゾンビ集団、それの排除に成功したところで、鮮やかな手並みだと称賛され、スバルとベアトリスは複雑な心境になる。
+
+　ゾンビたちを一方的に倒していることは、精神的にも正解と言える選択だ。一方で、それを称賛してきた相手がトッドというのが、何とも苦々しい。
+
+　と、そんなスバルたちの心情を余所に、
+
+「屋敷でカチュアと合流するまで、あの顔色の悪い連中とは何度も行き合った。どうも正規軍と叛徒、どっちの味方でもないようで、話の通じない奴らだ」
+
+「そうなのかい？　だが、屋敷で旦那くんたちが倒してくれた彼らは、言葉が通じていたようだったけれど」
+
+「言葉が通じると話が通じるは、似てるようで全然違うだろ？　連中は聞く耳を持たない上に、頭を潰しても首を刎ねても死なない。とことん敵に回したくない厄介さだ」
+
+「死なない兵隊……シュバルツ様のお連れの子が話していたように」
+
+　ゾンビの手強い特性を聞かされ、フロップとタンザが思案する。
+
+　ただし、彼女らが検討材料としているのはトッドの意見であり、そしてそれはスバルも無視のできない精度の高い分析なのであった。
+
+「要するに、あいつらは馬鹿正直な手段じゃ倒せない。剣だの鎗だの、武器はあくまで気休めだ。本命は……」
+
+「旦那くんたちの」
+
+「魔法ですね」
+
+「俺も、預かった精霊で炭になるまで焼いた連中は起き上がってこなかった。効果的なのが魔法に限らず、普通の火でもいけるのかは検証不足だがな」
+
+「――――」
+
+「まぁ、一応、首から上を叩いた奴の復活は他の部位を壊された奴より長くかかる。足は意外と早く再生するから、移動力を奪うのは期待しないようにな」
+
+　そうした忠告までするトッドには、彼の本性を知るスバルですら感心させられる。
+
+　一団へ受け入れる話がまとまると、トッドはこうして惜しみなくゾンビの情報を共有し、吐き出して寄越した。
+
+　当然、彼もスバルたちと同じように、多数のゾンビがうろついている帝都を移動し、カチュアとの合流を果たしたのだ。それを成し遂げたトッドならば、ゾンビに対しても有効的な作戦や、抜け出すのに役立つ知識を用意しているかもしれない。
+
+　その期待こそが、スバルがトッドを迎えた三つ目の理由だった。
+
+「とはいえ、ここまでとは……」
+
+　ゾンビが発生したのは、スバルたちが城壁を乗り越えてからすぐのことだ。
+
+　一瞬、スバルは自分たちがゾンビ発生の引き金を引いたのではとも思わされたが、そこは考えても答えの出ない不安だと、踏み潰して進むことを決めた。
+
+　ともかく、ゾンビ発生から現在まで、スバルたちとトッドとで考察に使えた時間は同じはずなのに、生存のために必要な情報の取得の深掘りが進みすぎている。
+
+　ゾンビに限らず、何に対しても、誰に対しても、どこであろうともそうした姿勢を崩さないことが、トッドのあの異常な決断力と実行力を後押ししているのだ。
+
+「カチュアさん、大丈夫ですか？」
+
+「え、ええ、得体の知れない連中に震えてる以外はね。……あんたこそ、平気なの？」
+
+「プリシラ様やマデリンさんのような、勝ち目のない相手の方がよほど怖いですから」
+
+「嫌な肝の据わり方だわ……」
+
+　道を作るため、少し先を進んでいるスバルたち戦闘班に遅れ、レムとカチュアはゆっくり後ろをついてくる。カチュアの車椅子をレムが押し、無防備な彼女たちをルイが落ち着きなく周りを見回しながら護衛している形だ。
+
+　足場の悪い道や、ゾンビの集団を迂回する順路を選んでいるため、疾風馬のイドラが先導する偽皇太子たちの速度も合わせると、移動速度は速いとは言えない。
+
+　それでも着実に、帝都の城壁には近付けている。
+
+「旦那くん、浮かない顔をしているね。やはり、兵士くんが気になるかい？」
+
+「フロップさん……」
+
+　嬉しいことと苦いことと、同時にやってくるそれに複雑なスバルの表情を、相変わらず周りをよく見ているフロップが見抜いてくる。
+
+　目敏い彼のことだから、スバルがトッドを必要以上に――少なくとも、現時点の情報量では必要以上に警戒しているのがフロップにはお見通しだろう。
+
+　もちろん、『死に戻り』に抵触するため、フロップが殺された事実を当人に打ち明けるなんて真似はできないが。
+
+「フロップさん、さっきも言ったけど……」
+
+「兵士くんの動向に十分注意を、だろう？　ちゃんとわかっているよ。タンザ嬢が、ああしてできるだけ兵士くんの傍にいるのも、君の頼みを聞いてのことだ」
+
+「――――」
+
+「小さくなって、顔は幼くなったのに考え方が大人びたというか、慎重派になったものだね、旦那くん。君はいつでも全力で悩めるのが美徳でもある。でもね、城郭都市を攻略するために女装を提案する、そんな君も僕は好きだよ」
+
+　柔和で穏やかな笑みを覗かせるフロップに、スバルは鼻白み、それから苦笑した。
+
+　こんな見た目でなんだが、元の体と比べても年上のフロップの兄力を思い知った気分だ。ミディアムがフロップを尊敬してやまないのも、当然と思える。
+
+「――っ、スバル、足下を見るかしら」
+
+「足下……って、うわ」
+
+　その話が一段落したところで、スバルはベアトリスに手を引かれ、自分の足下――傾斜のついた地面を水が流れ、靴裏を浸しているのを見る。
+
+　水晶宮の向こう、大量の水を溜め込んだ貯水池が破壊され、都市へ流れ込む水嵩が本格的に上がり始めている。敵は帝国兵やゾンビだけでなく、水もそうなのだ。
+
+　撤退にも長く時間をかけすぎれば、いずれは勢いを増した水に呑まれる――。
+
+「そうなる前に出口に辿り着かないと、全員揃っておしまいだ」
+
+　そのスバルが抱いた危機意識を、こちらへやってきたトッドがはっきり言語化する。
+
+　わずかに身を硬くするスバル、その警戒に気付いているのかいないのか、トッドは返却された斧の先を水晶宮の方へと向けて、
+
+「モグロ一将も、『雲龍』相手じゃ分が悪そうだ。負けるのも時間の問題だろう。一対一ならまだしも、二対一ってのが致命的……一将が倒れたあと、敵はどう動く？」
+
+「どうって、わかるのか？」
+
+「『雲龍』の方はともかく、連携してる飛竜乗りは見たとこ死体だ。ここまで、死体共は俺たちを見かけるなり、攻撃を仕掛けてくる。つまり……」
+
+「ゾンビたちは、生きてる人間を殺そうとしてる」
+
+「腹立たしいが、そういうことだ」
+
+　首をひねるトッド、彼の言いたいことがスバルにもわかる。
+
+　ゾンビたちの目的は、出くわした生者を片端から亡き者にすることにある。そのために大勢を殺せる手段があるなら、それを選んだとしても不思議はない。
+
+　あの、城の目前で白い龍と激突している石造りの巨人、あれが負けた場合、ゾンビたちは貯水池の壁を完全に破壊し、水を一気に溢れさせる。
+
+　そうなれば、スバルたちも帝都の人間も、あるいは外で激突している正規軍と反乱軍の人々もまとめて、根こそぎ押し流される。
+
+「腹は立つ。が、そのゾンビって呼び方はいいな。何かしら呼び名は必要だ。この先はゾンビって呼ばせてもらおう」
+
+「そのゾンビについて、お前はどう思っているのよ」
+
+　ふと、沈黙していたベアトリスがトッドに向かってそんな質問を飛ばした。
+
+　ゾンビ、と何度か呟いて口に馴染ませていたトッドは、ベアトリスの問いかけに怪訝そうな顔をして、
+
+「どう思うって？」
+
+「ここまで、出くわしたゾンビの大半はお前と同じ帝国兵かしら。格好を見ればわかるのよ。その、味方を手にかけて思うところは……」
+
+「まず、味方じゃない。服装が同じだけで、死んだら軍人でも何でもない。厄介な障害って以上の認識はいらんだろう」
+
+「――――」
+
+「奴らが誰の手先で何が目的かなんて話、今生き残るのに大事なこととは思わないぞ。そういうのはお偉方が考えて答えを出すことだ」
+
+　平然とそう返され、ベアトリスが無言で会話の打ち切りに同意する。
+
+　その態度にトッドは肩をすくめると、改めてスバルの方を見やり、
+
+「頼もしい相方だが、精神的にしんどそうならよく話した方がいい。存外、腹の中身を吐き出すだけでもマシになるぞ」
+
+「……覚えとく」
+
+　重たいスバルの答えに、トッドは「そうしろ」と言葉を残して前進。
+
+　先々の道の斥候役を務め、ゾンビの配置と撃退法を練り、スバルたちがそれを検討して実行し、逃走路を確保する。現状、うまくいっている策だ。
+
+　ただし――、
+
+「スバル、しんどそうならベティーに何でも話すかしら」
+
+　そうベアトリスが顔を覗き込んでくるように、精神的にしんどいのはスバルの方だ。
+
+　それはトッドに強い警戒心を割き続けているというのもあるし、ベアトリスの魔法に自分の内のマナを使われているというのもある。
+
+　だが、最も大きい心理的な負担は、ゾンビを倒すこと。
+
+　喋り、生前の意思に近いものを有するゾンビを打ち壊すのは、辛い。
+
+　トッドのように、ただ道を阻むカカシだと割り切れればどれほどいいか。
+
+「僕は、それも旦那くんの美徳だと思うけれどね」
+
+「……どうかな。またうじうじしてるって、レムに尻蹴飛ばされそう」
+
+「奥さんは、そんなことしないよ」
+
+「――――」
+
+「しないとも」
+
+　不思議と、フロップの重ねてくれた言葉には説得力があった。
+
+　武力も魔法も持たず、言葉だけでこの残酷な帝国を生き抜いてきたフロップ。彼の有する唯一最大の武器、人徳こそがそう思わせるのだろうか。
+
+「フロップさんのおかげで、ちょっと元気出たよ」
+
+「それはよかった！　僕は何にも役立てない分、旦那くんに凹まれてしまったら助かる手段が見つからないからね！　おっと、でも」
+
+「でも？」
+
+「僕のおかげで、というのはちょっとドレスちゃんの機嫌を損ねたかもしれないね」
+
+　そのフロップの指摘に、スバルが「え？」と振り向くと、そこにはスバルと手を繋いだまま、そのまん丸な可愛い瞳をじと目にして睨んでくるベアトリスがいた。
+
+　彼女の反応にスバルが頬を強張らせると、ベアトリスは頬を赤くして、
+
+「気遣ったベティーを放置して、いいご身分なのよ。スバルはまたそうやって、すぐに顔のいい男と仲良くしてベティーを蔑ろにするかしら」
+
+「すげぇ風評被害！　いや、決してお前を蔑ろにしてるわけじゃなくてね？　そもそも、フロップさんとかセッシーが例外なだけで、イドラとかヴァイツは味わい深いけど美形ってわけじゃ……ヒアインは愛嬌があるけども」
+
+「言い訳は結構なのよ！」
+
+　ふいっと顔を背けられ、スバルは強めに胸を抉られたような痛みに呻く。
+
+　心配してくれていたのはベアトリスも同じ。フロップの方が言葉がうまかったとはいえ、申し訳ないことをしてしまったと心から思う。
+
+　何としても、この場を逃れたあとで誠心誠意のご機嫌取りをしなくては。
+
+「とりあえず、今はひたすら撫でたり、掌を揉んだりしておくしかできねぇが……」
+
+「……こんな状況で何をしてるんですか、あなたは」
+
+「わうっ」
+
+　後ろから、そう声をかけられて驚くスバル。そのスバルに訝しむ目を向けるレムは、きょろきょろと周りを警戒するルイを腰にしがみつかせたまま、
+
+「そんな姿になっても、あなたらしさは変わらないんですね」
+
+「お？　俺らしさがわかるぐらいには、俺のことわかってくれてるってこと？」
+
+「訂正します。小さい姿になった方が、前よりも遠慮がなくなっています」
+
+「そこは子どもの奔放さが出てると思って、笑って見逃してほしいところだな」
+
+　手厳しいレムの意見も、しばらく離れ離れだったスバル的には嬉しい刺激だ。
+
+　知らず、目尻の下がりそうになる表情を意識的に引き締め、レムを不安がらせないように注意しなくてはならない。
+
+　それに加えて、不安がらせたくない相手といえば、
+
+「ねえ、トッドの奴は迷惑かけてない？　あいつ、ちゃんと役に立ってる？」
+
+「――――」
+
+　そう、レムの押している車椅子で、おどおどと尋ねてくるカチュアがそうだ。
+
+　監禁状態から解放され、自力でスバルたちの撤退についてくる偽皇太子たちと比べても、自力で移動できないことの無力感はカチュアも相当味わっている。
+
+　婚約者であるトッドに対し、素直ではない好意を抱いているのもわかるので、自分だけでなくトッドのことも、ひどく心配している様子だ。
+
+　その純粋なカチュアの憂慮に、スバルはトッドの向かった路地の先を振り向き、
+
+「ああ、役立ってくれてる。鼻も利くし、目もいい。指示も的確で、助かってるよ」
+
+「そ、そう。それならいいんだけど……」
+
+　目を伏せ、そう安堵に胸を撫で下ろすカチュア。
+
+　癪な話だが、今のはカチュアを安心させるための出任せではなく、ここまでのトッドの働きを正当に評価したものだった。
+
+　実際、一兵士としてのトッドの働きは申し分なく、現状の足手まといを大勢連れて逃げなくてはならない状況において、彼の索敵と順路選びは生存に大きく貢献している。
+
+　ゾンビ相手に有効打を持たないが、有効手段を持ったスバルとベアトリスの二人を当てるための用意が抜群にうまい。――スバルの、必要以上の精神的な損耗以外は、トッドがいることのデメリットはないに等しかった。
+
+「――――」
+
+　――否、そのカチュアとのやり取りに複雑な様子のレムも、スバルと同じようにトッドの存在に対して精神的な負担を強いられている。
+
+「このまま……」
+
+　本当に何事もなく、自分たちはこの面子のまま、帝都の外へ逃げられるのか。
+
+　自分でもどうあってほしいのか、答えのわからない疑問にスバルが悩んでいると――、
+
+「――カチュア、もっと下がってろって言ったろ。こっちに追いつくな」
+
+　と、そこへ斥候として出ていたトッドが戻り、スバルたちといるカチュアを見つけて、そう婚約者に注意の言葉を飛ばす。
+
+　カチュアはそのトッドの言葉に、彼が無事なことへの安堵を表情に浮かべかけ、すぐにかけられた言葉に反発する表情になり、それからまた表情を変えた。
+
+　わずかに、トッドの様子を憂えるように。
+
+「トッド、何かあった？」
+
+「……やれやれ、こういうときだけ勘が鋭い女だな」
+
+　そう言って、トッドはバンダナのない髪を手でかき上げると、スバルたちの方を見ながら、自分が目にしたもののことを明かした。
+
+　それは――、
+
+「――この先、ちょっと手強そうなゾンビが居座ってた。あの単眼族、たぶん、今日の攻防戦でそこそこ目立ってた奴だったはずだ」と。
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_REVIEW_PACKET>
