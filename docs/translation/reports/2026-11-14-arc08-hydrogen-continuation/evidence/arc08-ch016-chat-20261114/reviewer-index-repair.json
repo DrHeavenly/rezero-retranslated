@@ -1,0 +1,113 @@
+{
+  "original_failure": "Exact old-block precondition failed at body unit 11; all 26 initial patches had miscounted indexes",
+  "candidate_unchanged_on_failure": true,
+  "each_old_paragraph_unique": true,
+  "worker_confirmed_index_mapping": [
+    {
+      "from": 11,
+      "to": 15
+    },
+    {
+      "from": 12,
+      "to": 16
+    },
+    {
+      "from": 21,
+      "to": 27
+    },
+    {
+      "from": 23,
+      "to": 29
+    },
+    {
+      "from": 29,
+      "to": 35
+    },
+    {
+      "from": 30,
+      "to": 36
+    },
+    {
+      "from": 32,
+      "to": 38
+    },
+    {
+      "from": 33,
+      "to": 39
+    },
+    {
+      "from": 37,
+      "to": 43
+    },
+    {
+      "from": 38,
+      "to": 44
+    },
+    {
+      "from": 39,
+      "to": 45
+    },
+    {
+      "from": 56,
+      "to": 69
+    },
+    {
+      "from": 73,
+      "to": 87
+    },
+    {
+      "from": 74,
+      "to": 88
+    },
+    {
+      "from": 76,
+      "to": 90
+    },
+    {
+      "from": 86,
+      "to": 100
+    },
+    {
+      "from": 115,
+      "to": 126
+    },
+    {
+      "from": 124,
+      "to": 137
+    },
+    {
+      "from": 126,
+      "to": 139
+    },
+    {
+      "from": 182,
+      "to": 208
+    },
+    {
+      "from": 212,
+      "to": 241
+    },
+    {
+      "from": 232,
+      "to": 263
+    },
+    {
+      "from": 234,
+      "to": 265
+    },
+    {
+      "from": 235,
+      "to": 266
+    },
+    {
+      "from": 244,
+      "to": 276
+    },
+    {
+      "from": 267,
+      "to": 309
+    }
+  ],
+  "all_corrected_exact_old_preconditions_matched": true,
+  "coordinator_authored_english_changes": false
+}

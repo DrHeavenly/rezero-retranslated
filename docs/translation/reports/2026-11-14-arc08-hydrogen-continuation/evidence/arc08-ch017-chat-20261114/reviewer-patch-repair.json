@@ -1,0 +1,19 @@
+{
+  "original_patch_gate_failed": true,
+  "candidate_unchanged_on_failure": true,
+  "same_reviewer_returned_exact_needed_correction": true,
+  "already_desired_noops": [
+    {
+      "initial_claimed_index": 115,
+      "actual_index": 98,
+      "already_exact_desired_text": true
+    },
+    {
+      "initial_claimed_index": 244,
+      "actual_index": 247,
+      "already_exact_desired_text": true
+    }
+  ],
+  "final_exact_preconditions_match": true,
+  "coordinator_authored_english_changes": false
+}

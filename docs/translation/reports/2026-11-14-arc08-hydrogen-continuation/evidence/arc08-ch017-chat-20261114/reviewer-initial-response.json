@@ -1,0 +1,37 @@
+{
+  "replacements": [
+    {
+      "index": 115,
+      "old": "“That very line of thought is what one calls ‘a step short of Giltilau.’”",
+      "new": [
+        "“—That very line of thought is what one calls ‘a step short of Giltilau.’”"
+      ]
+    },
+    {
+      "index": 157,
+      "old": "One corpse burst into flames; another froze solid in ice. One had its limbs severed by blades of wind, and one was impaled from below by a jutting spire of rock.",
+      "new": [
+        "One corpse burst into flames; another froze solid in ice. One had its limbs severed by blades of wind, and one was impaled from between the legs by a jutting spire of rock."
+      ]
+    },
+    {
+      "index": 244,
+      "old": "“Though undesirable, the practical test has succeeded… It seems this world has recognized me as a single life.”",
+      "new": [
+        "“Though undesirable, the practical test has succeeded… It seems this world has recognized me as a single life.”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "claude-opus-4-6",
+    "effort": "low",
+    "summary": "Reviewed all 252 body blocks against the Japanese source. Restored Roswaal's leading em dash in block 115 and accurately rendered 股下から (from between the legs) in block 157."
+  }
+}

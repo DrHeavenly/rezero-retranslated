@@ -1,0 +1,21 @@
+{
+  "replacements": [
+    {
+      "index": 71,
+      "old": "‘————’",
+      "new": [
+        "“————”"
+      ]
+    }
+  ],
+  "completion": {
+    "full_source_read": true,
+    "full_references_read": true,
+    "complete_translation": true,
+    "full_source_self_comparison": true,
+    "english_read": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "correction_checked": true
+  }
+}

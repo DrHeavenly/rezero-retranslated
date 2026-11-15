@@ -1,0 +1,30 @@
+{
+  "replacements": [
+    {
+      "index": 27,
+      "old": "“Listen, Subaru, it isn’t all bad news. …No, what I mean is, even in the bad news, there’s still hope.”",
+      "new": [
+        "“Um, Subaru, it isn’t all bad news. …No, what I mean is, even in the bad news, there’s still hope.”"
+      ]
+    },
+    {
+      "index": 311,
+      "old": "“…Listen, Abel. I really want to help you, too. But I reaaally don’t know the first thing about this Royal Selection candidate business.”",
+      "new": [
+        "“…Um, Abel. I really want to help you, too. But I reaaally don’t know the first thing about this Royal Selection candidate business.”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "high",
+    "summary": "All 390 body blocks align 1-to-1 with the source in meaning, speaker attribution, terminology, and output formatting. Replaced two instances of Emilia's pinned Japanese opener device with the required English marker per her voice notes."
+  }
+}

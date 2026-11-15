@@ -1,0 +1,1859 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 402 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 402 body blocks; insertion before_index 403 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:21 — Terminology
+- **Cross-section calls:** 『薄紅』 / 薄紅 → **pale pink**; 魔境 → **demon realm**; 『一の騎士』 → **First Knight**.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:74 — Voice notes
+- **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve "Su-san" and "Ce-san" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:11 — Emilia Camp
+- **Ram** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:13 — Emilia Camp
+- **Frederica Baumann** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:14 — Emilia Camp
+- **Petra Leyte** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:15 — Emilia Camp
+- **Garfiel Tinsel** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:28 — Other Royal Selection Camps
+- **Priscilla Barielle** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:51 — Other Figures
+- **Meili Portroute** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:12 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 微妙 | dead | subtle; delicate; slight — or "iffy/not great" in casual register | exquisite |
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:7 — Names
+- **Petra-chan** (Pride IF) — a dead friend Meili names; collides with Arc 6's Petra Leyte. Left unglossed, untouched.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:22 — Names
+- **Wrath IF:** global 薄紅 → **pale pink** is a fixed wording choice; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
+
+## glossary/if_routes.md:23 — Names
+- **メィリィ嬢 / 嬢 → "Lady Meili"** (Gluttony IF), distinct from the settled 女史 → Lady.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 10 — No One Can Be Alone
+
+—Fainting and sleeping are both interruptions of consciousness, so why are the two so different?
+
+Subaru was probably one of the foremost veterans of fainting and blacking out in the entire world, yet he had no clue why those two things felt so different.
+
+What he could say for sure was that if both fainting and sleeping had the effect of resting the body, fainting felt like it had only about half as much.
+
+It might strictly be a matter of mood, yet that was how it felt.
+
+That was surely because, unlike sleeping, fainting made the feelings of the people around you far too different.
+
+If you had no ties to anyone and never made anyone worry, perhaps there would be no difference between fainting and sleeping at all.
+
+Though—
+
+“——Ah.”
+
+His eyelids trembled, and a feeble sigh slipped from his throat.
+
+Drawing his consciousness back toward reality with that frail, unsteady gesture, Natsuki Subaru slowly completed his awakening from the darkness.
+
+“————”
+
+Lifting his face from the shore of reality he had pulled himself onto, Subaru forgot to draw breath for a beat.
+
+Entering his field of vision was an unfamiliar ceiling—just how many times had he woken up in an unknown place like this and racked his brain to figure out where he was?
+
+However, what would normally be a solitary task was not so this time.
+
+“…You are finally awake, I suppose. Subaru is a hopeless sleepyhead, in fact.”
+
+“Beatrice…”
+
+A familiar, lovely face moved in to block Subaru’s view of that unfamiliar ceiling.
+
+Gazing down at Subaru with downturned brows and pale-tinted eyes was Beatrice, the girl who likely shared the most awakenings with him.
+
+Then, as Beatrice’s figure came into view, Subaru noticed the sensation of his hand—lying on what seemed to be a bed—being held, and his lips relaxed.
+
+“Wait, were you holding my hand the whole time?”
+
+“Naturally, I suppose. Betty is Subaru’s partner, in fact. First of all, Subaru wanders off wherever he pleases far too much, I suppose. If you dislike being bound by chains, holding hands is the most effective method, in fact.”
+
+“Just like you to understand me so well…”
+
+Unable to argue back against Beatrice as she said that with a sulky face, Subaru gave a wry smile.
+
+If there was something he had to do, Subaru would find a way even if he were bound in chains, yet unclasping a held hand always made his heart ache.
+
+Subaru had a low tolerance for pain, so that was the most effective way to keep him in place.
+
+“Uh, so where are we? What are we doing right now…”
+
+“Calm down, I suppose, Subaru. I understand wanting to worry about all sorts of things, but… before anything else, look around you, in fact.”
+
+“Around me?”
+
+Pressing a finger to her lips, Beatrice put on airs toward Subaru, who was eager to learn what was going on.
+
+With his impatience and eagerness put on pause, Subaru blinked and, just as she had told him, turned his eyes toward things other than the ceiling and Beatrice.
+
+And then, he caught his breath.
+
+—At the sight of a crowd of people breathing softly in sleep all around the bed where he lay.
+
+“————”
+
+It was by no means a large room. The single bed Subaru was lying on alone took up half the floor space. Inside such a room, more than a dozen people were packed together like sardines.
+
+Moreover, it was an impossible combination of people.
+
+“Tanza and Garfiel? And Hiain and the others, and Louis, and even Utakata…”
+
+“That is not all, I suppose. Betty won one of your hands, but the other…”
+
+Prompted by her words, Subaru realized that it wasn’t only his right hand in Beatrice’s grasp, but his left hand as well, and turned his head. Fast asleep there, holding Subaru’s hand tightly with her upper body sprawled across the bed, was—
+
+“——Petra.”
+
+Wearing a large ribbon on her head, the girl—adorable even in her sleep—was right there.
+
+Just how many hardships and perils had she overcome to take hold of this hand? Dressed in unfamiliar traveling clothes smudged with dirt here and there, Petra looked completely unlike her usual fashion-conscious self.
+
+It was also proof that she had pushed through until she reached him, even if it meant ending up looking like that.
+
+“However, what Petra struggled with most was seizing the chance to hold Subaru’s hand like that, in fact. Everyone fought a fierce battle over it, I suppose.”
+
+“Hey, hey, are you telling me everyone wanted to hold my hand while I was asleep? Come on, there’s no way something that ridiculous…”
+
+“It is not a silly story, in fact.”
+
+Beatrice’s quiet voice stopped Subaru just as he was about to laugh it off as a joke.
+
+To Subaru, whose eyes widened in surprise, Beatrice lifted the hand she still held tightly and showed it to him.
+
+“Everyone was genuinely worried about Subaru, I suppose. If holding your hand would give Subaru strength, they wanted to do even that small thing—anything at all, in fact.”
+
+“————”
+
+“Subaru ought to realize a little more just how large his presence is, I suppose. Betty has been telling you this over and over again for ages now, in fact.”
+
+Though her tone was quiet and even carried a faint hint of exasperation, Beatrice’s way of speaking was filled with an immense affection.
+
+Spoken to with eyes and a voice like that, there was no way he could brush it aside.
+
+Subaru didn’t think for a second that he had no impact on everyone around him or that they didn’t care about him, yet—
+
+“…Just because I’ve shrunk doesn’t mean everyone has to be this overprotective.”
+
+“I wonder about that. Personally, before worrying about everyone being overprotective, I would like Natsuki-san to reflect on the fact that he has shrunk in the first place.”
+
+“——!”
+
+At the unexpected voice, Subaru’s shoulders jumped.
+
+The voice that had chimed in out of nowhere came from the entrance of the cramped room, where a sliding door had been pulled open to reveal the infuriatingly gentle features of a certain bastard.
+
+“Otto?!”
+
+“Yes, it is me… Please keep your voice down. Spare a thought for Petra-chan and Garfiel’s feelings.”
+
+“Petra and the others’ feelings…?”
+
+“They have been waiting right beside you like this for Natsuki-san to wake up, you know? Obviously it is because they want to be the very first to speak with Natsuki-san when he opens his eyes. Imagine how much they would resent me if they found out I poked my head in and stole that privilege.”
+
+“Ooh, what a guy with terrible timing.”
+
+“And I am glad to see that even after shrinking, Natsuki-san’s mouth runs just as fast as ever.”
+
+Pressing a finger to his lips and lowering his voice, the young man who had appeared—Otto—looked around the room.
+
+Though he had gone out of his way to show his face, the room was so densely packed there was barely space to set a foot down. Looking troubled, Otto nonetheless found stepping room and walked up to the bed.
+
+“Thank you for your hard work nursing Natsuki-san as well, Beatrice-chan.”
+
+“It was not particularly tiring, I suppose. …More importantly, is it all right for you to be talking, in fact?”
+
+“Of course, I ought to inform everyone that Natsuki-san has awakened, however…”
+
+Under Beatrice’s half-lidded stare, Otto broke off with a wry smile. Drawing out whatever came after that pause with deliberate dramatic flair, he looked down at Subaru in the bed.
+
+“Since I happened to witness Natsuki-san’s awakening with such unfortunate timing, I figured I might as well get my personal complaints off my chest before things get noisy.”
+
+“Y-you’ve got one hell of a personality…”
+
+“Yes, I am a merchant, after all.”
+
+Raising a hand to his hatless head, Otto smiled without a trace of malice.
+
+Feeling a chill from that smile equal to being glared at by an enemy—or earning Tanza’s displeasure—Subaru took a deep breath.
+
+Honestly, Subaru felt that neither getting flung into the Vollachia Empire nor the mess that followed had been much of his fault, yet it was a fact that he had made everyone worry endlessly.
+
+Whatever grievances they threw at him, he would accept them willingly.
+
+“All right, bring it on. Just so you know, my mental toughness got forged pretty hard over here. Don’t think any half-baked words are gonna shatter me.”
+
+“What kind of boast is that? Well, I have no intention of giving a long-winded lecture. I am not the only one with things to say, so I will keep it brief. ——Natsuki-san.”
+
+“Yeah.”
+
+“——I am glad we could reunite safely. Please, do not make us worry so much.”
+
+“————”
+
+An outstretched hand came to rest gently on Subaru’s small shoulder.
+
+Feeling Otto’s fingers—sturdier than his gentle features suggested—trembling slightly upon his shoulder, Subaru felt his throat tighten.
+
+Spoken as Otto knit his brows tightly and crinkled the bridge of his nose, those words were an unguarded fray of emotion from a man who always kept an objective bird’s-eye view of himself.
+
+“Guh…!”
+
+His forged mental toughness, his resolve to take whatever came—all of it was useless.
+
+The lethal single line Otto unleashed mercilessly shattered Natsuki Subaru’s defenses, driving a fatal blow straight into the naked soul behind them.
+
+Put simply, it was a foul.
+
+“This is what works best on Natsuki-san anyway, is it not?”
+
+“You… little… bastard…!”
+
+Before Subaru, whose whole body was shaking, Otto composed the face that had nearly crumpled a moment ago and wore a bold, knowing smile full of composure.
+
+Having been played completely in the palm of Otto’s hand, Subaru could only blush in defeat. —No, there was another move left. As payback against Otto for outmaneuvering him, it was far from a victory, yet at least it would stop him from getting away scot-free.
+
+That was—
+
+“Aaaah! You got me, you got me, total defeat, you bastard, Otto!!”
+
+“Gah?!”
+
+Still red-faced, Subaru flashed a wicked grin and declared defeat at the top of his lungs. The instant he heard it, Otto went pale and let out a shriek.
+
+As that exchange between Subaru and Otto echoed through the room, naturally, the sleeping comrades—no, the sleeping lions—began waking up one after another at the sound.
+
+And so, amid joy, reproaches, and a jumble of every emotion imaginable, an uproar exploded.
+
+Inside the increasingly noisy room, beside Subaru and Otto holding their heads, Beatrice—who had watched the whole thing from start to finish—rested her chin in her hand.
+
+“Good grief… every last one of them is making a fuss like a bunch of children, I suppose.”
+
+Saying so, she watched the scene warmly, the only one acting the part of a detached bystander.
+
+***
+
+—The mass evacuation of the imperial citizens from the Imperial Capital, Lupugana.
+
+That was the monumental undertaking carried out while Subaru was unconscious, and Subaru had awakened inside a passenger cabin of a mobile dragon carriage assigned to VIPs within that convoy.
+
+Drawn by numerous ground dragons, it served as a mobile sleeping quarters—an impressive vehicle suited for both evacuation and convalescence. Apparently, Subaru had been brought out of the Imperial Capital under such undeservedly grand treatment.
+
+“Bro! Glad you’re safe! When the strength suddenly drained outta your body midway, I was really, really worried, havin’ no idea what was gonna happen!”
+
+“I wouldn’t care if the beard-bastard died, but if you’re gone, the battalion’s finished… If you’re gonna come close to dying, use me or anyone else as a shield…”
+
+“Weitz’s phrasing rubs me the wrong way, yet I share the sentiment. Schwartz, I am truly glad you came back to us. Both for the battalion and for me personally.”
+
+Those were the reactions of the three members of the “Union”—Hiain, Weitz, and Idra—his companions from Ginunhive, the Gladiator Island, who had been right there among the group waiting for Subaru to wake.
+
+Setting aside Idra, who had acted alongside him during the battle, he must have caused Hiain and Weitz—who had been operating separately—a great deal of worry.
+
+Nor was that the only thing he needed to apologize to the three of them for.
+
+“My bad. Because I blacked out, everyone’s buff came undone too…”
+
+“Don’t beat yourself up… Luckily for us, that happened right when we’d already started pulling back…”
+
+“That’s right! The only one who nearly died when it wore off was this skull-bastard right here, who happened to be holdin’ up a collapsed pillar at the time. If the Governor hadn’t been there, he’d have been crushed flat…”
+
+“Didn’t I tell you not to talk about that…?!”
+
+As usual, Hiain’s unnecessary remark ruined Weitz’s considerate effort to spare Subaru’s feelings. With the two bickering in the background, Idra shrugged his shoulders.
+
+Having had Cor Leonis undone right in the middle of the Imperial Capital, he must have been exposed to grave danger himself, yet he said:
+
+“As Weitz said, do not fret over it, Schwartz. From the moment we chose to follow you, whatever happened afterward became our own responsibility.”
+
+“Still…”
+
+“Even if I say that, I know you are the sort to fret anyway. ——Any further talk on this we will leave to those ladies, who seem to go back much further with you than we do.”
+
+As ever, Idra had a knack for wrapping things up rationally.
+
+Left with only emotional counterarguments, Subaru was silenced, and with a sidelong glance, Idra hauled off the grappling Hiain and Weitz and left the room.
+
+Then, as a small silhouette started to follow behind the departing trio—
+
+“Tanza.”
+
+“…I apologize for failing to be of use when it mattered most. I am truly glad that Schwartz-sama has returned to us.”
+
+Hanging her head dejectedly, Tanza answered in a formal tone.
+
+Thinking back to how they had parted in the Imperial Capital, Subaru could understand why Tanza regretted her own lack of strength. However, it seemed that was not the sole reason for her gloomy expression.
+
+“What’s wrong? If something happened…”
+
+“——. No, it is not something I should trouble Schwartz-sama with right now. Please rest your body well and spend time with everyone.”
+
+Leaving behind a split second of hesitation, Tanza said no more and exited the room as well.
+
+He started to reach a hand out toward her frail-looking back, only to find both of his hands were occupied. Even so, Subaru’s heart cried out that he couldn’t leave Tanza alone with a look like that on her face.
+
+He firmly resolved in his heart that he would definitely ask her the reason for that expression later.
+
+And then—
+
+“——Subaru.”
+
+After seeing off those who had stepped out first, what was spun forth next was a voice like a silver bell—buoyant as though she had been longing for this very moment to call his name, striking his eardrums gently.
+
+“————”
+
+For a beat, both reacting to that voice and turning toward it required time.
+
+It wasn’t out of awkwardness over having caused worry, or embarrassment at being unable to face her, or any petty pride like that.
+
+Purely and simply, Subaru’s very existence needed a moment to brace his heart.
+
+Because—
+
+“Emilia.”
+
+Just calling her name like that filled Subaru’s heart with a sweet, numbing sensation.
+
+At Subaru’s tense, breathless call, the girl herself—Emilia—smiled softly.
+
+“Mm, I’m glad we could meet properly. …Even so, honestly, Subaru, making so many friends even somewhere this far away. I’m reaaally relieved.”
+
+“Friends…”
+
+“Yes. Everyone was reaaally worried about you, Subaru, and stayed right by your side the whole time.”
+
+At Emilia’s words, Subaru remembered the state of the room moments ago and lowered his gaze.
+
+Somehow, the feeling of having caused trouble always loomed larger in his mind—something he reflected on every time people called it a bad habit of his.
+
+“I’m a lucky guy, aren’t I.”
+
+“I’m sure you are. But I want you to become happier and happier, Subaru, so a tiny bit like this isn’t nearly enough.”
+
+“Even when everyone’s already treating me this well?”
+
+“Well then, Subaru, when you do something for me, do you ever feel satisfied and think, ‘That’s probably enough’?”
+
+As Emilia tilted her head and beautiful silver hair cascaded over her slender shoulders, Subaru found himself neatly cornered and at a loss for words.
+
+She was right. When you wanted to do something for the people you loved, you didn’t think “that’s probably enough”—you wondered if there wasn’t more and more you could do.
+
+Seeing Subaru’s reaction, Emilia gave a soft “fufu” laugh.
+
+“Well? What I’m saying isn’t wrong, right? My knight.”
+
+“…Yeah, you’re right. While we were apart, you grew so remarkably much that it makes me proud, yet a little lonely too, Emilia.”
+
+“Emilia?”
+
+“…I mean, Emilia-tan.”
+
+Prompted by her questioning echo, Subaru reeled back in the form of address that had slipped away from him.
+
+Yes—that was what he called the girl who was so precious, so dear, so beloved to him that just thinking of her turned his heart upside down.
+
+The instant he called Emilia that single word, a sense of everything clicking into place washed right over him.
+
+As Subaru savored that feeling—
+
+“Emilia-neesama! We want to talk to Subaru soon too!”
+
+Cut right into the gentle atmosphere flowing between Subaru and Emilia—having bided her time—was Petra, raising a small hand to assert her presence.
+
+Having woken up during the earlier commotion and missed the chance to celebrate their reunion calmly amid the ensuing chaos, Petra puffed out her round eyes in indignation, starved for a proper reunion.
+
+“None of us have even gotten to talk to Subaru properly yet! ——Except Otto-san, who snuck ahead!”
+
+“Urk. No, well, it is not as though I intended to sneak ahead…”
+
+“Oh? Oh? Makin’ excuses, huh, Otto-bro? Ain’t I kinda lookin’ forward to hearin’ what excuse ya got. Even for my awesome self, cuttin’ ahead here hurt…”
+
+“Even Garfiel is jumping down my throat?!”
+
+Slumping his shoulders dramatically, Garfiel gestured as if the whole thing were a tragedy. Hit by that tag-team assault with Petra, Otto’s eyes went wide as he cried out.
+
+Piling on even further, Beatrice added, “That is right, in fact,” and continued:
+
+“Betty overheard him, I suppose. That Otto said himself that he snuck in to talk to Subaru so Petra and the others wouldn’t find out, in fact.”
+
+“Eh, is that true? Otto-kun, I understand how you feel, but everyone was worried about Subaru just the same, so it’s not fair to sneak ahead.”
+
+“I have not a single ally! This hurts far worse than suffering a bad business loss!”
+
+Scolded by a traitorous Beatrice and an Emilia who took her words at face value, Otto clutched his chest, reaping the reward of his actions in grand fashion.
+
+Laughing softly at the lively, clamorous group—
+
+“Otto-sama’s bad habits aside, it is truly wonderful that we were able to reunite. Emilia-sama, Beatrice-sama, and of course Petra were all beside themselves with worry.”
+
+It was Frederica who spoke those gentle words.
+
+Like Petra, she too was dressed not in her maid uniform but in traveling clothes—an unusual sight. Yet a moment later, Subaru was startled by something rarer still.
+
+Tears welled in the corners of Frederica’s smiling eyes, nearly spilling down her cheeks.
+
+“F-Frederica-neesama, you’re crying!”
+
+“Eh? Ah, p-please pardon me. I was just so genuinely relieved that… how unsightly of me.”
+
+“…No, it’s not unsightly at all. It just shows how much you were worrying about me.”
+
+Surprised to see Frederica shed tears, Subaru felt an even deeper wave of gratitude well up inside him.
+
+Just as Frederica had said, having hurried to search for Subaru and the others after they vanished, there was no measuring how many hardships they had overcome to reach him.
+
+A national border that wasn’t supposed to be crossed easily, and an empire plunged into civil war.
+
+They must have surmounted countless obstacles impossible to pass by ordinary means in order to reach Subaru’s side.
+
+“Really, thank you, everyone.”
+
+“Heh, of course my awesome self and the rest came, right? Without the Cap’n around, things ain’t gonna hold together no matter what.”
+
+“Mm, it’s just like Garf-san says. …Though I was surprised when I saw you’d turned all tiny.”
+
+As Garfiel rubbed beneath his nose, Petra smiled and nodded before adding a little jab at the end.
+
+True enough, Subaru’s current state kept this reunion from being a complete happy ending just yet. He certainly had no intention of returning to the Kingdom of Lugunica with Emilia and the others while still shrunk.
+
+Unless he returned to his original eighteen-year-old Natsuki Subaru self, he wouldn’t be able to stand beside Emilia.
+
+“Well, standing next to Beatrice… ahem! Standing next to Beako, I guess it doesn’t really matter?”
+
+“Having the same eye level does not feel bad, I suppose. However, Betty is starting to miss being held by Subaru, in fact. Therefore, big Subaru is better after all, I suppose.”
+
+“Me too! I think big Subaru is better too! Even though the Subaru right now is cute and nice in his own way…”
+
+“Ah, he really is cute, isn’t he. I’m glad I wasn’t the only one thinking that.”
+
+At Emilia’s slightly off-topic agreement, a relaxed, buoyant atmosphere floated across the room.
+
+In that indescribably easygoing warmth, Subaru savored the nostalgic familiarity of the Emilia Camp from which he had been separated for so long, feeling his very soul fill with contentment.
+
+After being hurled into the Vollachia Empire, he had spent time with the People of Shudraq, with Flop and Medium, and later with the members from Ginunhive after forming the Pleiades Battalion—yet the atmosphere of being together with everyone here was distinct from all of them.
+
+Every one of those bonds was precious, yet he slowly took in just how precious this place was—the place he had been kept away from for so long.
+
+“Still, I guess Roswaal and Ram couldn’t make it, huh. Well, even having Emilia-tan here is probably pretty risky as it is.”
+
+Mentioning the faces missing from the room, Subaru gave a wry smile.
+
+Speaking of absent faces, Meili wasn’t here either, though given her position, accompanying Emilia and the others all the way across the border would be difficult. She had probably stayed behind at the mansion along with Ram—
+
+“Eh? No, that’s not true at all. Ram and Roswaal are right here with us too. Both of them were reaaally worried about you, Subaru.”
+
+“——Eh?”
+
+Subaru’s assumption was shattered by the reply of Emilia, who looked puzzled.
+
+Widening his eyes in shock, Subaru heard Emilia’s lovely voice echo inside his head. Both Ram and Roswaal had come along too.
+
+Roswaal being here was a massive shock in its own right, yet he set that aside for the moment.
+
+The problem wasn’t Roswaal, though—
+
+“Ram’s here too?”
+
+“She is! Ram-neesama was worried about you too… Ah! Don’t you dare tell her I said that, okay?”
+
+“I won’t. I won’t, I won’t, that’s not what I mean…”
+
+Shaking his head rapidly from side to side, Subaru felt his brain go numb at Petra’s words.
+
+That wasn’t the issue—if Ram was here, that meant—
+
+“D-did you already let her meet Rem?”
+
+“Ah…”
+
+The instant he timidly voiced that question, the expressions of everyone in the room except Subaru stiffened.
+
+That reaction was the very thing Subaru had feared most.
+
+Emilia and the others’ reaction was the unmistakable “we forgot to tell Subaru” kind—which meant it had already happened while Subaru was asleep.
+
+—The reunion of Ram and Rem, the sisters who had been torn apart.
+
+“Uwaaaah——!! I wanted to be there for that so baaaaad!!”
+
+“S-sorry, Subaru! B-but I wanted to let them see each other as soon as possible…!”
+
+“I know, I know, you damn idiot me——!”
+
+Covering his face with both hands, Subaru screamed at his own stupidity for missing such a historic moment.
+
+Emilia and the others called out desperately to comfort him, yet since nobody was actually to blame, Subaru’s wound refused to heal.
+
+If anyone was at fault, it was Subaru himself for sleeping through the most critical moment.
+
+Even so—
+
+“H-how was it? How did the two of them react…”
+
+“Um, it was still a little awkward, of course… but it felt reaaally special! Even I ended up crying along a little…”
+
+“Uoooon!”
+
+“Emilia! Show a little mercy, in fact! Subaru is pathetic, I suppose!”
+
+“Eeeh! Sorry, sorry!”
+
+Even so, his frustration didn’t abate in the slightest, so Subaru lamented with everything he had.
+
+Not being able to hold back tears when he genuinely felt like crying was the worst part about this child-sized body, Subaru realized all over again as tears of frustration spilled down his face.
+
+***
+
+“————”
+
+Right before her eyes, from beyond the door toward which she had started to reach a hand, a loud, booming wail rang out.
+
+Stopped in her tracks by that bawling voice and what it was shouting, Rem knit her shapely brows, her heart tormented by hesitation over what she ought to do.
+
+“Uuh, ah-uh?”
+
+“…Um, I am sorry. Even though Louis-chan wants to see that person.”
+
+Right beside her, clinging to her waist, Louis looked up at Rem curiously.
+
+When the unconscious Subaru had awakened, Louis—though she surely wanted to speak with Subaru herself—had held back and hurried straight to Rem’s side.
+
+And so, led along by the girl tugging her hand, she had come all the way to the door of Subaru’s bedroom, yet—
+
+“————”
+
+The voices carrying from inside the room belonged to Subaru and his companions.
+
+Putting it that way made it sound as though it had nothing to do with her, yet apparently those companions were people deeply connected to Rem as well. —Just like with Subaru, however, she lacked any real sense of it.
+
+“I understand that they are not bad people at all, however…”
+
+Starting with Emilia, whom she had met first among them, the group that had come searching for Rem and Subaru cared deeply for their friends, were full of drive, and above all were clearly good-hearted people.
+
+From what she had heard, they had rushed over from the neighboring kingdom despite travel between the two nations being forbidden, and had even joined a civil war to which they had no ties whatsoever.
+
+All of it to save Subaru—no, to save both Subaru and Rem, who had been caught up in the Empire’s civil strife.
+
+It was the very same reason Rem herself could not run away from this Empire’s conflict—
+
+“——I hear Barusu’s pitiful howling.”
+
+Addressed unexpectedly from behind while lost in thought, Rem caught her breath faintly.
+
+In Rem’s stead, it was Louis, still clinging to her waist, who turned toward the speaker. The owner of that voice looked back at Louis gazing at her and let out a small sigh.
+
+“Stop glaring at me so reproachfully. That was a whip of love for Barusu… no, there is no love involved, so simply a whip. Yes, a pure, unadulterated whip.”
+
+“…Does that mean you dislike that person?”
+
+“I do not dislike him. I merely have frequent occasion to hold him in contempt.”
+
+As the speaker said so and approached slowly with soft footsteps, Rem turned around as well.
+
+Taking a beat before turning toward her was because Rem needed to summon her courage to look straight at that person’s face.
+
+After all, the face approaching her was one familiar even to Rem, who had no memories.
+
+It was—
+
+“…Ram-san.”
+
+“What a distant way to address me. Ram, for her part, is already mentally prepared to be called older sister.”
+
+“For my part, everything was so sudden, so…”
+
+Standing before her and puffing out her chest while clasping her own elbows, the woman who introduced herself—and was called by everyone—as Ram bore a face remarkably similar to Rem’s own.
+
+The differences were the color of her hair and eyes, and perhaps the overwhelming pressure of sheer self-assurance brimming from within her.
+
+This woman was apparently the older sister of the memoryless Rem.
+
+Honestly, comparing their features, there was nothing about it she could deny. The name of her sister that the incorrigible Subaru had repeatedly told her about in the past had also been “Ram.”
+
+Above all else, what undeniably dominated Rem’s heart was—
+
+“No matter how you try to think about it, Rem’s heart feels it, does it not? Ram and Rem are sisters… synesthesia does not lie, after all.”
+
+“Synesthesia…”
+
+“A soul-link of sorts between twins who share the same blood. Ram continued to sense Rem’s existence the entire time. …Is it different for Rem?”
+
+“————”
+
+Narrowing her pale pink eyes, Ram asked the question straight on, and Rem pressed her lips shut.
+
+If asked whether it was different for Rem, that was not the case at all. She did not know the exact workings of this synesthesia, yet inside Rem there truly was a strong, overwhelming sense of incongruity.
+
+It was an overpowering sense of security toward Ram, whom she ought to have been seeing for the very first time.
+
+“…Still, I am frightened.”
+
+“Frightened?”
+
+“It frightens me to feel something like this toward you, when we have only spoken for such a brief time.”
+
+For Rem, who had lost her memories, the only two people present at the moment her current self began were Subaru and Louis. It had begun with her pushing Subaru away for reasons of her own and keeping Louis at her side.
+
+Since then, she had come to know the people of Shudraq, Flop and Medium, Priscilla and Kachua, building various relationships in her own way.
+
+And yet Ram’s presence was overtaking all of them in a single bound, trying to stand at the very top.
+
+“That is what frightens me…”
+
+This sense of security she couldn’t clearly put into words was the sound of the past’s footsteps drawing closer.
+
+It wasn’t that she didn’t wish to recover her lost memories. She was sure that many of the problems weighing on her would find their answers once her memories returned.
+
+At the same time, however, she was terrified that when those footsteps caught up to her, everything would change.
+
+What if the way she saw things, the way she felt, the way she thought—what if everything changed completely?
+
+Thinking so, Rem squeezed her eyes tightly shut and pressed a hand to her chest.
+
+Then—
+
+“I see. ——I am glad.”
+
+“Eh?”
+
+Hearing an unexpected remark, Rem opened her closed eyelids and raised her face.
+
+Before Rem, who stared in stunned disbelief at what she had just heard, Ram—arms still folded over her elbows—let the corners of her eyes soften ever so slightly.
+
+“Ram feels the same way as Rem. Ram was frightened too.”
+
+“Frightened…?”
+
+“What if Rem accepted this synesthesia naturally and threw herself into Ram’s arms as if it were the most ordinary thing in the world? ——That is what Ram was afraid of.”
+
+“————”
+
+Keeping her expression gentle even as she spoke of fear, Ram left Rem unable to understand her feelings. —No, that wasn’t it.
+
+She had realized what she hadn’t understood before, and that was what left her bewildered.
+
+“Uh!”
+
+In place of Rem, whose eyes darted about in confusion, Louis—clinging to her waist—let out a low grunt.
+
+Glaring up at Ram from below, Louis had sensitively picked up on the trembling in Rem’s heart and sharpened her gaze as if scolding Ram, the cause of it.
+
+Meeting Louis’s glare, Ram narrowed her eyes slightly.
+
+“You intend to stand between Ram and Rem? You, of all people?”
+
+“Aah-uh!”
+
+“I see—you have no intention of backing down. My feelings are complicated, yet I do not find it unpleasant.”
+
+Whatever history lay between them, Ram spoke as though she knew Louis well, and then looked straight into Rem’s eyes once more. Once their eyes met, Rem couldn’t tear her gaze away.
+
+Even as she felt the intensity of that gaze scorch her heart, her very soul was being drawn in.
+
+Her fear grew stronger and stronger.
+
+And growing just as strong alongside it was the pull she felt toward Ram.
+
+Feeling that deeply, Rem bit down hard on her lip.
+
+“You must surely be my older sister. I can believe that without a shadow of a doubt. It is just…”
+
+“Even if your heart accepts it, your head cannot?”
+
+“…Yes.”
+
+“I see. Then for now, that is good enough.”
+
+As Rem gave a faint nod, Ram closed the distance between them by another step.
+
+When Rem’s shoulders tensed at her approach, Louis started to step forward to shield her. However, Rem gently steadied Louis’s shoulder and held the kind girl back, saying, “I am all right.”
+
+Then, of her own free will, she looked Ram squarely in the face.
+
+Accepting Rem’s gaze, Ram uncrossed her arms and held out a hand—offered by the person Rem’s heart had already acknowledged as her sister.
+
+“I am Ram. Your older sister, born surely to love you.”
+
+“————”
+
+“Though I am an independent older sister who also has someone else just as precious to her.”
+
+At those words, spoken calmly and with brimming confidence, Rem’s eyes went round.
+
+Then, as the meaning sank properly into her head, a soft breath escaped her lips despite herself. Rem let out a quiet laugh, and still smiling, said:
+
+“You really are a frightening person. When I speak with you, I feel as though I might surrender myself to this sense of security and become completely captivated.”
+
+“It cannot be helped. Ram is the sort of older sister to whom one naturally wishes to entrust all one’s trust and affection.”
+
+“Yes, Ram-neesan.”
+
+Timidly taking the hand of Ram, who stood with her chest puffed out proudly, Rem finally addressed her that way. Upon hearing it, however, Ram furrowed her brows slightly.
+
+Since Rem had mustered all her courage to call her that, the reaction caught her off guard.
+
+“Um?”
+
+“…It galls me to agree with Barusu, yet that certainly does not sit right.”
+
+“Er?”
+
+“——Neesama.”
+
+“Eh?”
+
+At the single word Ram added after wearing a sour expression for a split second, Rem’s eyes widened. Seeing Rem’s reaction, Ram repeated herself once more.
+
+“Call me neesama. That is what fits best.”
+
+“…Ram, neesama?”
+
+“The name is unnecessary.”
+
+“——Neesama.”
+
+When Rem complied and adjusted the title to match her wish, Ram squeezed her eyes shut. Then she pulled on the hand she held. As Rem let out an involuntary “Wah” and stumbled forward, Ram caught her gently and wrapped her in a warm embrace from the front.
+
+Just like that, Ram brought her lips close to Rem’s ear.
+
+“Just now, I felt it clearly. ——That Ram is Rem’s neesama.”
+
+“——I felt it as well.”
+
+The instant she was held in those arms, everything she had feared came overflowing out.
+
+What she had been calling a sense of security was affection for Ram, drawing her in from the depths of her soul. Unyielding and warm, it enveloped even Rem, who was supposed to have no memories.
+
+“…It irks me, yet—are you ready, Rem?”
+
+“Ready, do you mean?”
+
+“Ready to go inside. Not only Emilia-sama and the others, we must show off to Barusu as well. Both to boast of our sisterly love and to put their worries to rest.”
+
+At Ram’s way of putting it, Rem closed her eyes.
+
+Inside Rem, she still had no answer for how she ought to face Emilia and the others—or Subaru, for that matter.
+
+Still, at the very least, there was no doubt about this sister’s feelings—Ram’s feelings, and her own feelings toward Ram.
+
+“Yes, neesama.”
+
+“On second thought, perhaps I should put going inside off until you call me that a hundred times.”
+
+“Neesama…”
+
+“I am joking.”
+
+To Rem’s nod, Ram delivered a joke that didn’t sound like a joke at all.
+
+At her older sister’s playful manner, even amid her own pressing anxieties and all the other grave crises unfolding around them, Rem’s heart filled with relief, if only for a moment.
+
+“Uah-uh, ah-uh-aah-uh?”
+
+“Yes, I am all right. Thank you for worrying about me too, Louis-chan.”
+
+“Uh!”
+
+Caught in the middle of the conversation between Rem and Ram, Louis had stayed right by Rem’s side the whole time. Easing the girl’s worry with a smile, Rem gently stroked her head.
+
+Then, with Louis beside her, she mustered her courage and stepped up next to her sister, who had turned half toward the door.
+
+Exchanging a glance and a nod with Ram, the two of them reached out for the door before them—
+
+“——Excuse me. We could hear you all making a racket even out in the hall, you know.”
+
+“A screech fitting for Barusu, like some small animal in heat.”
+
+And so, side by side, the two sisters stepped into the room where their companions waited.
+
+***
+
+“Haa… That’s a massive weight off my shoulders…”
+
+Deeply moved by the sensation of a huge lump vanishing from his chest, Subaru murmured those words.
+
+That huge lump in his chest had been the responsibility he’d had to shoulder alone—protecting Rem when there was no one else to guard her, and reuniting her with Ram, Emilia, and the others.
+
+Honestly, when he first learned he had missed the initial moment of Ram and Rem’s sisterly reunion, he had been struck by enough regret to feel like the world was ending, yet—
+
+“Seeing the two of them standing side by side like that, though…”
+
+When the two of them entered Subaru’s cabin together, even without knowing what words had passed between them, their demeanor made him certain things hadn’t gone badly at all.
+
+Once he saw that, the frustration he’d felt moments before evaporated like mist, and relief took over.
+
+At last—at long last, he had reunited Rem with Ram.
+
+He had reunited Rem with Emilia, Beatrice, and the rest.
+
+He couldn’t say how much of it had actually been due to his own efforts, yet he had seen it through.
+
+And with Subaru himself reunited with Emilia and the others as well, it was an all-around triumph.
+
+“I’m still small, and Rem’s memories still aren’t back yet, though…”
+
+Even so, he could feel hope genuinely sprouting.
+
+As for the size of Subaru’s body, there was a clear path toward sorting that out in the near future, and they would surely find a way to restore Rem’s memories as well.
+
+So all that remained was—
+
+“…Are you truly sure Betty does not need to stay with you, in fact?”
+
+“No, I’m not fine at all, actually, but the guy probably won’t show his face if Beako’s around, so humor me just a little.”
+
+“If anything happens, call right away, I suppose. I will come rushing over in a flash, in fact.”
+
+“I’m counting on you.”
+
+Beatrice had been reluctant to let go of Subaru’s hand until the very last moment.
+
+Gently unclasping her caring hand, once Emilia and the others reluctantly stepped out of the room for the time being, Subaru was left alone in the silence-filled cabin.
+
+The moment every last source of the earlier commotion left the room, a wave of unanswered questions immediately came crashing down on Subaru.
+
+On what scale was the withdrawal from the Imperial Capital being carried out? Had they uncovered the true nature of that horde of zombies? Had relations between the Imperial Army and the rebels improved? Why had Emilia and the others deliberately kept the conversation to bright topics? What was the answer behind Tanza’s melancholic expression?
+
+And how had the events right before Subaru lost consciousness been resolved?
+
+“Even if you won’t answer all of them, will you at least answer about half?”
+
+“——That depends entirely on how much resolve you show to meet me halfway.”
+
+Inside the empty bedroom, answering the words of Subaru—who had propped his upper body up on the bed—was a figure who had clearly been waiting for the room to be cleared.
+
+Slow and measured, the footsteps treading across the floor were imposing, colored by a bearing that made no attempt to hide his presence from those around him.
+
+Neither his carriage nor the piercing sharpness of his gaze differed in the slightest from Subaru’s memories. Even so, Subaru fixed his eyes on the handsome, black-haired man who somehow looked decisively different.
+
+And then—
+
+“How eloquently will you speak, Natsuki Subaru? ——O ‘Stargazer’ of the Dragon Kingdom.”
+
+With dark eyes harboring hostility, Vincent Vollachia pressed Natsuki Subaru for an answer.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章１０　『誰も独りにはなれない』
+
+――気絶と眠り、どちらも同じ意識の途絶であるのに、両者はどうして違うのか。
+
+　きっと、世界でも有数の気絶と失神の経験者であろうスバルだが、その二つがどうして違っているのかちっともわからない。
+
+　はっきり言えるのは、気絶も眠りも体を休める効果があるとしたら、気絶の方にはその効果が半分くらいしかない気がする。
+
+　あくまで気分の問題かもしれないが、そう感じるのだ。
+
+　それはきっと、眠りと違って気絶では、周りの人たちの心持ちが違いすぎるから。
+
+　誰とも繋がりがなくて、誰も心配させることがないのなら、もしかしたら気絶と眠りに違いなんてないのかもしれない。
+
+　もっとも――、
+
+「――ぁ」
+
+　瞼が震えて、弱々しい吐息が喉から漏れる。
+
+　か細く頼りない、そんな仕草で現実に意識を引き寄せながら、ナツキ・スバルはゆっくりと暗闇からの覚醒を果たした。
+
+「――――」
+
+　引き寄せた現実の岸辺から顔を上げ、スバルは一拍、息継ぎを忘れる。
+
+　視界に入り込んでくるのは見知らぬ天井――いったい、幾度こうして知らない場所で目覚めて、自分の在処を探そうと頭を働かせただろうか。
+
+　ただし、いつもなら孤独の作業になるそれが、今回はそうではなくなっていて。
+
+「……やっとお目覚めかしら。スバルはお寝坊で困ったさんなのよ」
+
+「ベアトリス……」
+
+　その、知らない天井を眺めるスバルの視界を、見知った愛らしい顔が塞いでくる。
+
+　下がり眉と淡い色合いの瞳でスバルを見つめているのは、スバルと目覚めを共にする機会が一番多いだろう少女、ベアトリスだった。
+
+　と、そのベアトリスの姿が視界に入ると、スバルはベッドに寝ているらしい自分の手が握られている感触に気付いて、唇を緩める。
+
+「もしかして、ずっと手、握っててくれたのか？」
+
+「当然かしら。ベティーはスバルのパートナーなのよ。第一、スバルは好き勝手にあちこちいきすぎかしら。鎖で繋がれるのが嫌なら、手を繋ぐのが一番効果的なのよ」
+
+「さすが、俺のことがよくわかってる……」
+
+　むくれ顔でそんな風に言うベアトリスに、スバルは言い返せなくて苦笑する。
+
+　やらなければいけないことがあったら、たとえ鎖で繋がれていてもやり方を探してしまうのがスバルだが、繋いだ手をほどくのはいつだって心が痛む。
+
+　スバルは痛みに弱いので、それが一番効果的な引き止め方だ。
+
+「ええと、それでここはどこだ？　今、俺たちは何して……」
+
+「落ち着くかしら、スバル。色々、気にしたくなる気持ちはわかるけど……それよりもまず最初に、周りを見るのよ」
+
+「周り？」
+
+　事情を知りたがるスバルに、唇に指を当てたベアトリスがそうもったいぶる。
+
+　焦燥と逸る気持ちにストップをかけられ、目を瞬かせたスバルは彼女に言われた通り、天井とベアトリス以外のものに目を向けた。
+
+　そして、息を呑む。
+
+　――自分の寝ているベッドの周りで、寝息を立てる大勢の姿を目の当たりにして。
+
+「――――」
+
+　決して広くない部屋だ。スバルが寝ている寝台一個で、部屋のスペースの半分は使ってしまっている。そんな部屋の中、十人以上の顔ぶれがすし詰めになっている。
+
+　それも、ありえない組み合わせだった。
+
+「タンザと、ガーフィール？　それに、ヒアインたちとルイと、ウタカタまで……」
+
+「それだけじゃないかしら。片手はベティーが勝ち取ったけど、もう片方は……」
+
+　言われ、スバルは握られているのがベアトリスとの右手だけでなく、左手の方もそうであると気付いて振り向く。そこでスバルの手をしっかりと握って、ベッドに上体を投げ出す形で寝入っているのは――、
+
+「――ペトラ」
+
+　頭に大きなリボンを付けて、寝顔さえも愛らしい少女がそこにいた。
+
+　いったい、どれだけの苦労と難所を乗り越えてこの手を握ってくれたのか。見慣れない旅装姿のペトラはあちこち汚れ、オシャレに気遣う彼女らしくなさが満載だ。
+
+　そんな姿になってまで、ここへ辿り着いてくれたという証でもある。
+
+「でも、ペトラが一番苦労したのは、そうやってスバルの手を握るチャンスをものにすることだったと思うのよ。みんなで争奪戦だったかしら」
+
+「おいおい、みんなで寝てる俺の手を握りたがってたってのか？　いくら何でも、そんな馬鹿な話が……」
+
+「馬鹿な話じゃないのよ」
+
+　冗談に笑いかけたスバルを、静かなベアトリスの声が止めた。
+
+　目を見張ったスバルに、ベアトリスはきゅっと握ったままの手を持ち上げて見せ、
+
+「みんな、スバルのことが本気で心配だったかしら。手を握るのがスバルの力になるんなら、それだけのことでも何でもしたがるのよ」
+
+「――――」
+
+「もう少し、スバルは自分の存在の大きさを自覚すべきかしら。もうずっと、何度も何度もベティーが言ってることなのよ」
+
+　静かで、どことなく呆れさえも孕んでいそうな口調ながら、しかしベアトリスの物言いには大きすぎる慈愛が込められていた。
+
+　そんな目と声で言われたら、とてもそれを無下にするなんてできない。
+
+　スバルも、自分が周りのみんなに影響を与えていないとか、大事にされていないなんてちっとも思っていないが――、
+
+「……俺が縮んでるからって、過保護すぎるだろ、みんな」
+
+「どうでしょうかね。僕としては、周りの過保護よりもまず自分が縮んでいることをナツキさんに反省してもらいたいんですが」
+
+「――！」
+
+　不意に、聞こえた声にスバルが肩を跳ねさせた。
+
+　思わぬ形で飛び込んだ声、それが聞こえたのは狭い部屋の入口、横にスライドする扉を開いて顔を覗かせたのは、柔らかい顔立ちが憎たらしいあんちくしょう。
+
+「オットーか！」
+
+「ええ、僕ですが……お静かにお願いします。ペトラちゃんやガーフィールの気持ちを汲んでください」
+
+「ペトラたちの気持ちって……」
+
+「こうして、ナツキさんが起きるのを一番傍で待ってるんですよ？　目覚めたナツキさんと何より最初に言葉を交わしたいからに決まってるじゃないですか。なのに、こうやって顔を出した僕がその権利を取り上げたなんて知られたら、どれだけ恨まれるか」
+
+「おお、そりゃ間の悪い野郎だ」
+
+「ナツキさんの方こそ、縮んでも口数は減らないようで何よりですよ」
+
+　唇に指を当てて声の調子を落とし、姿を見せた青年――オットーが部屋を見回す。
+
+　せっかく顔を見せたものの、部屋の中は足の踏み場もないくらいの密集率だ。オットーは困り顔をしつつも、何とか足場を見つけてベッドに歩み寄り、
+
+「ベアトリスちゃんも、ナツキさんの看病お疲れ様でした」
+
+「別に疲れることなんてないかしら。……それより、話してていいのよ？」
+
+「もちろん、ナツキさんが目覚めたことを皆さんにお知らせすべきなんですが……」
+
+　ベアトリスにじと目で見られ、オットーが苦笑しながら言葉を区切る。その区切った言葉の先をもったいぶりながら、彼は寝台のスバルを眺めやり、
+
+「せっかく、間が悪くナツキさんの目覚めに立ち会ったわけですから、騒がしくなる前に個人的な文句は言わせてもらいたいなと」
+
+「い、いい性格してやがる……」
+
+「ええ、商人ですので」
+
+　帽子を被っていない自分の頭に手をやって、オットーが嫌味のない顔で笑う。
+
+　その笑みに、敵に睨まれたのと同じぐらいの寒気、あるいはタンザの不興を買ったときと同じぐらいの寒気を覚えながら、スバルは深呼吸。
+
+　正直、ヴォラキア帝国に飛ばされたことも、その後のいざこざもスバルの落ち度はほぼないと思っているのだが、心配をかけまくったのは事実だ。
+
+　どんな恨み言をぶつけられようと、甘んじて受け止めてやろう。
+
+「よし、どんとこい。けどな、俺のメンタルも相当こっちで鍛えられたぜ。生半可な言葉で打ち砕けるとは思わないこった」
+
+「どういう自慢ですか。まぁ、長々としたお説教をするつもりはありませんよ。言いたいのは僕だけじゃありませんから、手短にします。――ナツキさん」
+
+「おう」
+
+「――無事に合流できてよかった。あまり、心配させないでください」
+
+「――――」
+
+　伸びてきた手が、スバルの小さい肩にポンと乗せられる。
+
+　その、顔立ちの印象よりもたくましいオットーの手指、それが肩の上でわずかに震えているのを感じ取って、スバルは喉を詰まらせた。
+
+　ぎゅっと、オットーが眉を顰め、鼻面に皺を寄せながら言い放ったそれは、いつだって自分を俯瞰している彼が抑え切れなかった感情のほつれだ。
+
+「ぐ……っ」
+
+　鍛えられたメンタルも、受け止めるという覚悟も、全ては無駄だった。
+
+　オットーの繰り出した必殺の一言は、容赦なくナツキ・スバルの防壁を打ち砕いて、その向こう側にある剥き出しの魂へと致命的な衝撃を叩き込む。
+
+　早い話、それは反則だった。
+
+「どうせ、ナツキさんにはこれが一番効くでしょう？」
+
+「てめ、この、野郎……っ」
+
+　全身を震わせるスバルの前で、直前のくしゃくしゃになりかけた表情を引き締め、オットーが不敵で余裕と含みのある微笑みを浮かべる。
+
+　完全に彼の手玉に取られたと、スバルは敗北感に顔を赤くするしかなかった。――否、それ以外にも手立てはある。してやられたオットーへの仕返しとして、勝利とは程遠いものだが、せめて勝ち逃げはさせない方法が。
+
+　それは――、
+
+「ああーっ！　やられたやられた、完敗だ、オットーこの野郎！！」
+
+「げえ！？」
+
+　顔を赤くしたまま、悪い笑みを浮かべたスバルが大きな声で敗北宣言。それを聞いた瞬間にオットーが青い顔をして悲鳴を上げた。
+
+　その、スバルとオットーのやり取りが部屋の中に響き渡ると、当然ながら、それを聞いて次々と眠れる仲間たち――否、眠れる獅子たちが目覚め始める。
+
+　そうして、喜びと非難と、とにかく悲喜こもごもで騒がしさが爆発する。
+
+　そのやかましくなる部屋の中、スバルとオットーが頭を抱える傍らで、一部始終を眺めていたベアトリスは頬杖をつくと、
+
+「やれやれ……どいつもこいつも子どもみたいにはしゃぎすぎかしら」
+
+　なんて、一人だけ傍観者ぶった態度でその光景を微笑ましく見守ったのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――帝都ルプガナからの、帝都民の一斉避難。
+
+　それがスバルが意識のない間に行われた一大事であり、スバルが目覚めたのはそうした一団の中、要人のために割り振られた移動用の竜車の客室だった。
+
+　多数の地竜に引かせるそれは、移動する寝所というわけで、避難にも療養にも使える優れものだ。そんな畏れ多い待遇で、スバルは帝都から連れ出されたらしい。
+
+「兄弟！　無事でよかったぜ！　途中で体の力が抜けたときは、本当に本当にどうなるかわからなくて心配でよぉ！」
+
+「髭野郎が死んでも何とも思わんが、お前がいなくなれば戦団は終わりだ……。死にかけるぐらいなら、オレでも誰でも盾にしろ……」
+
+「ヴァイツの言い方は引っかかるが、私も同意見だ。シュバルツ、お前が戻ってくれて本当によかった。戦団としても、私個人としてもだ」
+
+　それはスバルの目覚めを待っていた一団、その中にしっかり入っていた剣奴孤島からの連れ合いである『合』の三人、ヒアインとヴァイツ、イドラの反応だ。
+
+　攻防戦の最中、一緒に行動していたイドラはともかく、別行動していたヒアインやヴァイツにはかなりの心配をかけてしまっただろう。
+
+　三人に謝らなければならないのはそれだけではない。
+
+「悪い。俺が気絶したせいで、みんなの強化もほどけちまって……」
+
+「気に病むな……運のいいことに、そうなったのはオレたちも撤退し始めていたときのことだった……」
+
+「そうだぜ！　あれが切れて死にかけたのは、ちょうど崩れた柱支えてる最中だったこのドクロ野郎だけだ。総督がいなきゃ潰れて死んでた……」
+
+「それは話すなと言っただろうが……！」
+
+　スバルに配慮したヴァイツの気遣いを、いつも通りヒアインの余計な一言が台無しにする。そうして揉める二人を背景に、イドラは肩をすくめた。
+
+　帝都の只中で『コル・レオニス』を解かれて、危うい目に晒されたはずの彼は、
+
+「ヴァイツも言ったが、気に病むな、シュバルツ。お前についていくと決めた時点から、その先で何が起ころうとそれは私たち自身の責任だ」
+
+「けど……」
+
+「と、そう言っても気に病むのがお前だとはわかっている。――これ以上の話は、私たちよりも古い付き合いらしい彼女らに任せよう」
+
+　相変わらず、イドラは理性的に話をまとめるのがうまい。
+
+　おかげで感情的な反論しかできないスバルは黙らされ、それを尻目にイドラは掴み合うヒアインとヴァイツを連れ、部屋を出ていってしまった。
+
+　そうして、出ていく三人の背中に小柄な影も続こうとして、
+
+「タンザ」
+
+「……肝心なときにお役に立てず、申し訳ありません。シュバルツ様がお戻りになってくださって、本当によかったです」
+
+　しゅんと項垂れ、かしこまった口調で答えるタンザ。
+
+　帝都での別れ際のことを思えば、タンザが自分の力不足を悔いる気持ちはわかる。しかし、彼女の暗い顔の理由はそれだけではないように思われた。
+
+「どうした？　何かあったんなら……」
+
+「――。いえ、今のシュバルツ様にお話しするようなことでは。ゆっくりとお体を休めるのと、皆様とお過ごしください」
+
+　一瞬の躊躇いを残し、それ以上を語らずにタンザも部屋を出ていく。
+
+　その弱々しい背中に手を伸ばしかけ、だが、スバルの両手は塞がっていた。それでも、あんな顔をしたタンザを放っておきたくないと、スバルの心は訴える。
+
+　あとで必ず、あの顔の理由を聞かなくてはと、そう心に固く決めた。
+
+　そして――、
+
+「――スバル」
+
+　先に退室した面々を見送って、それから紡がれたのはこの瞬間の呼びかけを待ち望んでいたみたいに弾んだ、優しく鼓膜を叩く銀鈴の声音だった。
+
+「――――」
+
+　一拍、その声に反応するのも、そちらを向くのも時間を必要とする。
+
+　それは心配をかけた気まずさだとか、顔向けできないという恥ずかしさであるとか、そういうちっぽけなプライドが理由のものではなかった。
+
+　ただ純粋に、スバルの存在が心の準備を必要としていただけだ。
+
+　だって――、
+
+「エミリア」
+
+　と、そう相手の名前を呼ぶだけで、スバルの心は甘く痺れる感覚を味わうのだから。
+
+　その緊張感たっぷりなスバルの呼びかけに、当の本人――エミリアは柔らかく微笑み、
+
+「ん、ちゃんと会えてよかった。……それにしても、スバルったらこんな遠くでもたくさん友達を作ってるのね。すごーく、ホッとしちゃった」
+
+「友達……」
+
+「ええ。みんな、スバルのことすごーく心配して、ずっと離れないでいたんだから」
+
+　そのエミリアの言葉に、スバルはさっきまでの部屋の状態を思い出して俯く。
+
+　どうにも、心配をかけたという方の気持ちばかりが大きくて、これはスバルの悪い癖だと言われるたびに反省するのだが。
+
+「俺は、幸せ者だね」
+
+「きっとそうね。でも、私はもっともっと、スバルには幸せになってもらいたいって思ってるから、これっぽっちじゃ全然足りないわ」
+
+「こんなによくしてもらってんのに？」
+
+「じゃあ、スバルは私に何かしてくれるとき、もうこのぐらいでいいかなって満足しちゃうことってあるの？」
+
+　首を傾げたエミリア、その細い肩の上を美しい銀髪が流れ落ちるのを感じながら、まんまとやり込められてスバルは言葉に詰まった。
+
+　彼女の言う通りだ。好きな人たちに何かしてあげたいとき、思うのはこのぐらいでいいかではなく、もっともっとできることはないかだ。
+
+　そのスバルの反応を見て、エミリアは「ふふっ」と笑うと、
+
+「どう？　私の言うこと、間違ってないでしょ？　私の騎士様」
+
+「……だね。俺と離れ離れの間に、めちゃめちゃ成長著しくて、誇らしいけど寂しいよ、エミリア」
+
+「エミリア？」
+
+「……じゃなくて、エミリアたん、だ」
+
+　聞き返されて、スバルは遠ざかっていた呼びかけ、それを手繰り寄せた。
+
+　そう、それがスバルにとってとても大事で、大切で、愛おしくて、とにかく心がハチャメチャになるぐらい想っている子の、呼び方。
+
+　一言、そうエミリアのことを呼んだ途端に、しっくりがたちまち押し寄せてくる。
+
+　そんな風にスバルが実感を噛みしめていると、
+
+「エミリア姉様！　そろそろ、わたしたちもスバルとお話ししたいですっ」
+
+　スバルとエミリアの間に流れる柔らかな空気、そこに満を持して割り込んだのは、小さな手を挙げて自分の存在を主張する少女、ペトラだった。
+
+　先の騒ぎで目を覚まして、その後のドタバタで落ち着いて再会を祝えなかったペトラは、その丸い瞳を怒らせながらものすごく再会に飢えている。
+
+「わたしたち、まだちゃんとスバルと話せてないんですから。――抜け駆けしたオットーさん以外はっ」
+
+「うぐっ。いえその、僕は別に抜け駆けしようとしたわけでは……」
+
+「お？　お？　言い訳ッかよ、オットー兄ィ。どんな言い訳が聞けんのか、ちょっと楽しみじゃァねェか。いくら俺様でも、ここで抜け駆けッは傷付いたぜェ……」
+
+「ガーフィールまで噛みついてきますかねえ！？」
+
+　がっくりと肩を落とし、嘆かわしいとばかりにジェスチャーするガーフィール。そのペトラとの波状攻撃を仕掛けられ、オットーは目を見開いて叫ぶ。
+
+　そこへ、さらに追い打ちをかけるように「そうなのよ」とベアトリスが続け、
+
+「ベティーは聞いちゃったかしら。オットーの奴、ペトラたちにバレないようにこっそりとスバルと話にきたって自分で言ってたのよ」
+
+「え、そうなの？　オットーくん、気持ちはわかるけど、スバルを心配してたのはみんなおんなじなんだから、ズルしちゃダメじゃない」
+
+「味方がいない！　下手な不利益を被るよりずっと胸が痛む！」
+
+　裏切りのベアトリスと、それを素直に受け止めるエミリアに注意され、胸を押さえたオットーが自分の行いの報いを盛大に受けている。
+
+　そんな、わあわあと賑々しくしている一団の様子に笑いながら、
+
+「オットー様の悪癖はともかく、本当に合流できて何よりですわ。エミリア様もベアトリス様も、もちろんペトラも気が気ではありませんでしたもの」
+
+　そう、柔らかく言ったのはフレデリカだ。
+
+　彼女もまた、ペトラと同じようにメイド服ではなく旅装姿で、珍しい格好だ。が、直後にそれ以上に珍しいものを見せられ、スバルはぎょっとする。
+
+　微笑んだフレデリカの眦に涙が浮かび、それが危うく頬を伝いかけたのだ。
+
+「ふ、フレデリカ姉様っ、涙が！」
+
+「え？　あ、し、失礼いたしました。つい、その、本当にホッとしてしまって……お見苦しいところを」
+
+「……いや、全然見苦しいとかないよ。それだけ心配してくれてたんだもんな」
+
+　涙を見せたフレデリカに驚かされ、それ以上に感謝の念が湧いてくる。
+
+　フレデリカも言った通り、いなくなったスバルたちを探すために急いだ彼女たちは、どれだけの苦労を乗り越えて辿り着いてくれたのかとても計り知れない。
+
+　簡単には越えられないはずの国境に、内乱状態に陥っている帝国だ。
+
+　真っ当な手段ではとても越えられない障害をいくつも乗り越え、彼女たちはスバルのところへ辿り着いてくれたのだろう。
+
+「本当に、ありがとな、みんな」
+
+「へへッ、俺様ッたちがくんのァ当然だろォが。大将がいなくっちゃ、どォにもこォにもまとまりゃァしねェんだッからよ」
+
+「うん、ガーフさんの言う通り。……ちっちゃくなっちゃったのは、驚いたけど」
+
+　鼻の下を擦ったガーフィールに、微笑んで頷いたペトラが最後にちくっと付け加える。
+
+　確かに、これで全員が合流して大団円――とはいかないのが、現状のスバルの状態だ。さすがに縮んだ状態で、エミリアたちとルグニカ王国に戻るつもりはない。
+
+　元の、ナツキ・スバル十八歳に戻らなければ、エミリアの隣に並べないだろう。
+
+「まぁ、ベアトリス……おほん！　ベア子の隣に並ぶ分には気にならないか？」
+
+「目線の高さが同じなのは悪い気はせんかしら。でも、ベティーはそろそろスバルの抱っこが恋しいのよ。だから、やっぱり大きいスバルがいいかしら」
+
+「わたしもっ！　わたしも、スバルは大きい方がいいと思いますっ。今のスバルも、可愛くていいと思うけど……」
+
+「あ、やっぱり可愛いわよね。そう思ってたの私だけじゃなくてよかった」
+
+　微妙に本筋と外れたエミリアの相槌に、室内に弛緩した空気がフワフワと広がる。
+
+　その、何とも言い難い緩やかな空気感に、スバルは長らく離れ離れにされていたエミリア陣営の懐かしさを味わい、魂に充足を得ていくのがわかった。
+
+　ヴォラキア帝国に飛ばされ、『シュドラクの民』やフロップとミディアム、その後は剣奴孤島からのメンバーでプレアデス戦団を結成して過ごしたが、そのいずれとも、このみんなでいる空気感は違ったものだ。
+
+　どれも大切だが、ずっと遠ざけられていたこの場所の大切さを、じっくり感じる。
+
+「でも、さすがにロズワールとかラムはこられなかったか。いや、エミリアたんがいるだけでもかなりヤバいんだろうけど」
+
+　と、室内に見当たらない顔ぶれのことを口にして、スバルは苦笑する。
+
+　いないと言えばメィリィもいないが、立場的に彼女が国境越えしてまでエミリアたちと同行するのは難しいだろう。おそらく、ラム共々屋敷で居残りを――。
+
+「え？　ううん、そんなことないわよ。ちゃんとラムとロズワールも私たちと一緒。二人もスバルのこと、すごーく心配してたんだから」
+
+「――え？」
+
+　そんなスバルの考えが、不思議そうな顔をしたエミリアの答えに打ち砕かれる。
+
+　愕然と目を見開いたスバル、その頭の中でエミリアの麗しい声が反響する。ラムも、ロズワールも一緒にきていると。
+
+　ロズワールがいるのは、ものすごい驚きだが、いったん、置いておく。
+
+　ただ、問題はロズワールではなく、
+
+「ラムも、いるの？」
+
+「いるよ？　ラム姉様もスバルのこと心配して……あ！　絶対、本人に言わないでね？」
+
+「言わない。言わないけど、言わないけどそうじゃなくて……」
+
+　ふるふると首を横に振って、スバルはペトラの言葉に脳を痺れさせる。
+
+　そうではなくて、ラムがいるということは――、
+
+「れ、レムともう、会わせちゃった？」
+
+「あ……」
+
+　恐る恐る、そう問いを口にした途端、スバル以外の全員の表情が強張った。
+
+　その反応こそ、最もスバルが恐れていたものだった。
+
+　エミリアたちの反応、それは「スバルに言い忘れていた」という類のもので、それはつまり、スバルの寝ている間に起こってしまったということだ。
+
+　――ラムとレムの、離れ離れになった姉妹の再会が。
+
+「うわあああ――！！　絶対、その場にいたかったのにぃぃぃ！！」
+
+「ご、ごめんね、スバル！　でも、一刻も早く会わせてあげたかったから……！」
+
+「わかってるけど、わかってるけど、俺のクソ馬鹿野郎――っ！」
+
+　両手で顔を覆い、歴史的瞬間を見逃したスバルが自分の愚かしさに絶叫する。
+
+　そのスバルを慰めようと、エミリアたちが必死で声をかけてくれるが、これは誰が悪いわけでもないので、決してスバルの傷は癒えなかった。
+
+　しいて言うならば、肝心なときに寝ていたスバルが一番悪いのである。
+
+　だとしても――、
+
+「ど、どうだった？　二人の反応……」
+
+「えっと、やっぱりちょっとたどたどしかったけど……でも、すごーく特別な感じがしたの！　私も、ちょっともらい泣きしちゃって……」
+
+「うおおおん！」
+
+「エミリア！　もっと手心を加えるのよ！　スバルが哀れかしら！」
+
+「えええ！　ごめんね、ごめんね！」
+
+　だとしても、悔しさは一向に衰えないので、スバルは全力で悔しがった。
+
+　本気で泣きそうなとき、涙を堪えられないのが、この幼くなった体の嫌なところだと、スバルは悔し涙を流しながら改めて実感するのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「――――」
+
+　眼前、手を伸ばしかけた扉の向こうから、大きな大きな喚き声が聞こえてくる。
+
+　その喚き散らす声と、その内容に動きを止められ、レムは形のいい眉を寄せながら、どうすべきかと躊躇に心を苦しめられていた。
+
+「うー、あう？」
+
+「……その、ごめんなさい。ルイちゃんは、あの人に会いたがっているのに」
+
+　すぐ傍ら、腰に抱き着いているルイがレムを不思議そうに見上げてくる。
+
+　意識のなかったスバルが目覚めたとき、ルイは自分もスバルと話したいだろうに、それをぐっと堪えてレムのところへと駆け付けてくれた。
+
+　そして、手を引く彼女に連れられ、スバルの寝室の前までやってきたのだが――、
+
+「――――」
+
+　部屋の中から聞こえる声は、スバルとその仲間たちのものだ。
+
+　そう言うととても他人事のようだが、どうやらその仲間たちはレムにとっても関係の深い面々であるらしい。――スバルと同じで、やはり実感に欠けるが。
+
+「悪い人たちでは全くないと、わかっていますが」
+
+　あの中で最初に出会ったエミリアを筆頭に、レムとスバルを探しにきたという一行は仲間思いで、行動力に溢れ、何よりも善良であるとはっきりわかっている。
+
+　聞いた話では、彼女たちは帝国と隣り合う王国から、行き来を禁止されているにも拘らず駆け付け、縁も所縁もない内乱にまで参戦したというのだ。
+
+　それも全ては、帝国の内乱に巻き込まれたスバルを――否、スバルとレムを救うため。
+
+　それはレムが、この帝国の争いから逃げられないのと同じことで――。
+
+「――バルスのひもじい声が聞こえるわね」
+
+　不意に考え込む背中に声をかけられ、レムは微かに息を呑んだ。
+
+　そのレムに代わり、相手の方を振り向いたのは腰に抱き着いているルイだ。その声の相手は自分を見るルイを見返し、小さく吐息すると、
+
+「そんな非難がましく睨むのはやめなさい。今のはバルスへの愛の鞭……いえ、愛はないから鞭ね。そう、純然たる鞭よ」
+
+「……それは、あの人を嫌っているということですか？」
+
+「嫌ってはいないわ。ただ、軽蔑する機会が多いだけね」
+
+　そう言って、靴音を立てながらゆっくりとやってくる相手にレムも振り向く。
+
+　一拍、そちらへ振り向くのに時間をかけたのは、その相手の顔を真っ直ぐ見るのに勇気を振り絞る必要があるから。
+
+　なにせ、やってくる顔は、記憶のないレムにとっても見慣れた顔であったから。
+
+　それは――、
+
+「……ラムさん」
+
+「余所余所しい呼び方ね。ラムの方は、姉と呼ばれる心の準備はできているのだけど」
+
+「私の方は、何もかも唐突でしたので……」
+
+　目の前に立って、自分の肘を抱くようにして胸を張る女性――ラムと、そう名乗り、周りからもそう呼ばれる彼女の顔は、レム自身とよく似ている。
+
+　違うのは髪と瞳の色と、その内側に満ち溢れた圧倒的な自信の圧力だろうか。
+
+　そんな彼女が、記憶のないレムの姉であるらしい。
+
+　正直、顔立ちを見比べればそれについて否定の要素は何もない。以前から、懲りないスバルに何度も聞かされた姉の名も、やはり『ラム』だったはずだ。
+
+　何よりも、否定し難くレムの心中を支配するのは――、
+
+「どんな風に思おうと、レムの心が感じているでしょう。ラムとレムは姉妹……共感覚は嘘をつかないはずだもの」
+
+「共感覚……」
+
+「血を分けた双子同士の、魂の繋がりのようなもののことね。ずっと、レムの存在をラムは感じ続けていた。……レムは違うの？」
+
+「――――」
+
+　薄紅の瞳を細めて、真っ直ぐに問うてくるラムにレムは唇を閉ざした。
+
+　レムは違うのかと言われれば、そんなことは全くない。その共感覚というものの詳しいところはわからないが、レムの中には確かに強い、強い違和感があった。
+
+　それは、初めて目にするはずのラムに対する、圧倒的な安心感だ。
+
+「……でも、怖いんです」
+
+「怖い？」
+
+「ほんの、短い時間しか言葉を交わしていないあなたに、こんな感覚を抱くことが」
+
+　記憶の失われたレムにとって、今の自分が始まった瞬間に居合わせたのは、スバルとルイの二人だけ。理由あってスバルを遠ざけ、ルイを傍らに置いた始まりだ。
+
+　その後、シュドラクの人たちと、フロップやミディアムと、プリシラともカチュアとも知り合って、レムなりに色んな関係を築いてきた。
+
+　それなのに、ラムの存在はそれらを一気に追い抜いて、一番上に立とうとする。
+
+「それが、私は怖いんです……」
+
+　この、はっきりと言葉で表せない安心感は、歩み寄ってくる過去の足音だ。
+
+　失われた記憶を取り戻したいと、そう願わないことはない。きっと、レムが抱える問題の多くが、記憶が蘇ることで戻ってくるだろうとそうも思える。
+
+　だが同時に、その足音に追いつかれたとき、何もかもが変わるのが恐ろしい。
+
+　見え方も感じ方も、思い方も何もかも変わってしまったら。
+
+　そう、強く強くレムが目をつむり、胸を押さえる。
+
+　そこへ――、
+
+「そう。――よかった」
+
+「え？」
+
+　思いがけない声が聞かれ、閉じた瞼を開いてレムは顔を上げた。
+
+　今、何と言われたのかと、そう凝然と目を見張ったレムの前で、己の肘を抱いたラムはわずかに目尻を下げながら、
+
+「ラムも、レムと同じよ。怖いと、そう思っていたわ」
+
+「怖いって……」
+
+「もしも、レムがこの共感覚を自然と受け入れて、当たり前のようにラムの胸に飛び込んできたらどうしよう。――そう、怖がっていたの」
+
+「――――」
+
+　表情を柔らかにしたまま、しかし、語る内容は恐怖のことで、レムは目の前にいるラムの気持ちがわからなくなる。――否、そうではない。
+
+　わかっていなかったことをわかって、それで混乱しているのだ。
+
+「う！」
+
+　ふと、困惑に目を泳がせたレムに代わり、腰に抱き着くルイがそう唸った。
+
+　下からラムを睨みつけるルイは、レムの心の震えを敏感に察して、その原因となったラムを叱るように視線を鋭くしている。
+
+　そのルイの視線を受け止め、ラムはわずかに目を細めると、
+
+「ラムとレムの間に立とうというの？　よりにもよって、あなたが？」
+
+「あーう！」
+
+「そう、引く気はないのね。複雑だけど、不愉快ではないわ」
+
+　どんな因縁があるのか、ラムはルイのことも知っている様子でそう言って、それから改めてレムの目を見つめた。彼女の目と目が合うと、そこから視線を引き剥がせない。
+
+　視線の強さに心を焼かれる感覚を味わいながらも、魂が引き付けられている。
+
+　恐れは、どんどん強くなる。
+
+　そしてそれと同じぐらい、強くなるのがラムへの惹かれる気持ちだった。
+
+　それを強く感じながら、レムはぎゅっと唇を噛みしめて、
+
+「あなたは、きっと私の姉なんでしょう。それは疑いようもなく信じられます。ただ……」
+
+「心が納得しても、頭で納得できない？」
+
+「……はい」
+
+「そう。だったら、ひとまずそれでいいわ」
+
+　弱々しく頷いたレムに、また一歩、ラムが距離を詰めた。
+
+　近付く彼女の姿にレムの肩に力が入ると、ルイがレムを庇おうと前に出かける。が、レムはそのルイの肩をそっと支えて、「大丈夫です」と優しい少女を引き止めた。
+
+　そして、自分自身の意思でラムを正面に見据える。
+
+　そのレムの視線を受けながら、ラムは組んでいた腕を解くと、手を差し出した。その、姉と心が認めてしまっている相手から、差し出された手に。
+
+「ラムよ。あなたの姉で、きっとあなたのことを愛するために生まれたわ」
+
+「――――」
+
+「もっとも、それと同じぐらい大切な方もいる自立した姉だけれどね」
+
+　平然と、自信満々に言われた言葉にレムは目を丸くした。
+
+　それから意味がしっかりと頭に浸透してくると、思わず「ふ」と息が漏れた。そのままレムは小さく笑い、笑ったまま、
+
+「やっぱり、あなたは怖い人です。あなたと話していると、この安心感に身を任せて、すっかり虜になってしまいそうで」
+
+「仕方ないわね。ラムは全幅の信頼と愛情を預けたくなる姉だもの」
+
+「はい、ラム姉さん」
+
+　自慢げに胸を張ったラム、その手をおずおずと握り、レムはようやく彼女をそう呼んだ。すると、それを聞いたラムはわずかに眉を寄せる。
+
+　レムとしては勇気を出した呼び方だったので、その反応は心外なのだが。
+
+「あの？」
+
+「……バルスの言いなりなのは癪だけど、確かにしっくりこないわね」
+
+「ええと？」
+
+「――姉様よ」
+
+「え？」
+
+　一瞬、渋い顔をしたラムが続けた一言に、レムは目を丸くする。そのレムの反応に、ラムは重ねて今一度、同じことを言った。
+
+「姉様と、そう呼んで。それが一番、しっくりくるから」
+
+「……ラム、姉様？」
+
+「名前は不要よ」
+
+「――姉様」
+
+　言いなりに、呼び方を希望通りに近付けると、ラムはきゅっと目をつむった。そして、握ったレムの手を引き寄せる。「わ」とレムが思わず踏鞴を踏むと、そのレムの体をそっと抱き留めて、ラムに正面から抱きしめられた。
+
+　そのまま、ラムはレムの耳元に唇を寄せて、
+
+「今、はっきり感じたわ。――ラムは、レムの姉様だって」
+
+「――私も、感じました」
+
+　こうして、腕に抱かれた途端に、恐れていたものが溢れ出した。
+
+　安心感と呼んでいたそれは、魂からして引き付けられていた、ラムへの愛情だ。それは強固に、記憶がないはずのレムさえも柔らかに呑み込んで。
+
+「……癪だけど、準備はいい、レム？」
+
+「準備、ですか？」
+
+「中に入る準備よ。エミリア様たちはもちろん、バルスにも見せつける必要があるわ。姉妹愛の自慢と、あとは心配の解消ね」
+
+　そのラムの物言いに、レムは目をつむった。
+
+　いまだ、レムの中ではエミリアたちにも、そしてスバルに対しても、どんな風に顔向けすればいいのか、どんな風に向き合えばいいのか答えは出ていない。
+
+　でも、少なくともこの姉の、ラムの気持ちと、ラムへの気持ちは疑いはなくて。
+
+「はい、姉様」
+
+「やっぱり、そう百回呼ばれるまで先延ばしにしようかしら」
+
+「姉様……」
+
+「冗談よ」
+
+　頷いたレムに、ラムが冗談に聞こえない冗談を言った。
+
+　そんな茶目っ気のある姉の態度に、自分自身の切迫感と、それ以外の一大事もある状況でありながら、レムの心はひと時でも安堵に満たされる。
+
+「うあう、あうあーう？」
+
+「はい、大丈夫です。ルイちゃんも、心配してくれてありがとうございます」
+
+「う！」
+
+　レムとラムとの対話に挟まれ、ずっとレムの側に立ってくれていたルイ。その彼女の不安を微笑みで解いて、レムは優しい少女の頭をそっと撫でた。
+
+　それから、そのルイを伴い、半身で振り向く姉の隣に勇気を出して並ぶ。
+
+　そのままラムと視線を合わせて頷くと、二人は目の前の扉に手を伸ばして――、
+
+「――失礼します。外まで、うるさくしているのが聞こえていましたよ」
+
+「バルスらしい、盛った小動物めいた喚き声だったわね」
+
+　と、姉妹揃って、仲間たちのいる部屋へと足を踏み入れたのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「はぁ……でっかい肩の荷が下りた……」
+
+　しみじみと、胸の大きなつかえが消えた感覚に、スバルはそう呟いた。
+
+　胸の大きなつかえ、それはスバルが抱え込んでいなくてはならなかった責任――他に守れるものがいない中で、レムを守り切り、ラムやエミリアたちを会わせることだ。
+
+　正直、ラムとレムの姉妹の再会、その最初の状況に居合わせられなかったと知ったときは、この世の終わりかと思うほどの後悔に見舞われたが。
+
+「ああやって、二人が並んでる姿を見せられたらな」
+
+　揃ってスバルの客室を訪れた二人は、どんなやり取りを交わしたのかはわからないまでも、少なくとも悪い方向へはいかなかったのだと信じられる態度だった。
+
+　それがわかったら、直前まであった悔しさは霧散し、安堵感がスバルを支配した。
+
+　ようやく、ようやくレムをラムと会わせてやれた。
+
+　レムを、エミリアやベアトリスたちと会わせてやれた。
+
+　その、どのぐらいにスバルの貢献があったと言えるかわからないが、やり遂げたのだ。
+
+　スバル自身もエミリアたちと合流できて、万々歳とも言える。
+
+「まだ、俺は小さいし、レムの記憶も戻ってねぇけども……」
+
+　しかし、希望はちゃんと芽吹いていると感じられた。
+
+　スバルの体の大きさに関しても、近い将来、どうにかなる道は見えていると言えるし、レムの記憶を取り戻す方法だってきっと見つけられる。
+
+　だから、あとは――、
+
+「……本当に、ベティーが一緒じゃなくていいのよ？」
+
+「いや、全然俺はへっちゃらじゃないんだけど、たぶん、ベア子がいると顔を出そうとしない奴だから、ちょっとだけワガママ聞いてくれ」
+
+「何かあったら、すぐに呼ぶかしら。ビュンって駆け付けるのよ」
+
+「頼りにしてる」
+
+　そう、最後までスバルと手を離したがらなかったベアトリス。
+
+　思いやり深い彼女の手を優しくほどいて、エミリアたちが名残惜しくも一度部屋を離れると、無音に満たされる客室でスバルは一人だった。
+
+　それまで賑やかだった要因、それが全部残らず部屋からいなくなると、途端にスバルへと押し寄せてくるのは様々な疑念だ。
+
+　帝都からの撤退、それがどれだけの規模で行われているものなのか。あのゾンビの群れの正体はわかったのか。帝国軍と叛徒の関係は改善しているのか。エミリアたちがあえて明るい話題だけを広げてくれた理由は。タンザの物憂げな表情の答えは。
+
+　そして、スバルが意識を失う直前の出来事は、どう決着を見たのか。
+
+「その全部とはいかなくても、半分くらいは答えてくれるのか？」
+
+「――それは、それこそ貴様がどれだけ歩み寄る気概を見せるかによろうよ」
+
+　誰もいなくなった寝室、寝台に上体を起こしたスバルの言葉に応じたのは、そうして人払いが済むのを待っていただろう人影だ。
+
+　ゆっくりと、床を踏みしめる靴音は堂々としていて、自らの存在を周囲に知らしめることを憚りもしない姿勢に彩られている。
+
+　その立ち振る舞いにも、鋭すぎる眼光にも一切の記憶との変わりはない。それでも、決定的にどこか違って見える相手――黒髪の美丈夫を、スバルは見据える。
+
+　そして――、
+
+「貴様はどこまで雄弁に語る、ナツキ・スバル？　――親竜王国の『星詠み』よ」
+
+　そう、敵意を宿した黒瞳で、ヴィンセント・ヴォラキアはナツキ・スバルに問い質した。
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_REVIEW_PACKET>

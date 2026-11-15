@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "high",
+    "summary": "Completed full 1-to-1 comparison of the H1 and all 321 body blocks against the Japanese source; confirmed accurate semantics, speaker attribution, register contrast, glossary/reference compliance, and output-profile formatting with no material errors requiring edits."
+  }
+}

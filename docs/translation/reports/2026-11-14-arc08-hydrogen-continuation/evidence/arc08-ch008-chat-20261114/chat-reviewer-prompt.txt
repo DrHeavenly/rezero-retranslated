@@ -1,0 +1,1122 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 228 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 228 body blocks; insertion before_index 229 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:11 — Emilia Camp
+- **Ram** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:14 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 邪魔 | dead | in the way; a nuisance; interference | evil; demonic |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/false_friends.md:18 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 一生懸命 | dead | with everything she had; as hard as she could | for dear life; risking her life |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 8 — Prospects for the Future
+
+—When the Cloud Dragon left Madelline behind and flew straight into the imperial capital, Emilia fell a step behind Cecilus in giving chase, deciding instead to slip into the city herself.
+
+“You there! Take this girl and fall back! I’ve frozen her arms and legs so she won’t thrash around, so carry her gently!”
+
+Before going, she made sure to entrust Madelline, half-encased in white frost, to one of the rebels who had been watching how things unfolded.
+
+Frozen solid as she was, Madelline showed no sign of waking, and since Emilia had made sure to freeze her limbs extra thoroughly just in case, there ought to be minimal worry of her running wild back at headquarters.
+
+“…Something about the air feels reaaally bad.”
+
+After handing Madelline off, Emilia formed a staircase of ice to scale the ramparts, feeling an ominous premonition in the air hanging heavy over the imperial capital.
+
+The air itself shouldn’t have been any different inside the walls than outside, yet there was unmistakably a sharp, prickling sensation against her skin that threatened to make her heart shrink back.
+
+Even so, she couldn’t let that prickling unease in her chest get the better of her and turn back.
+
+“Both Mezoreia and Cecilus went off toward the castle, after all.”
+
+Her clash with Mezoreia the Cloud Dragon would have ended in Emilia’s utter defeat if Cecilus hadn’t stepped in between them. Thanks to Cecilus, Emilia still had plenty of strength left, though she couldn’t stop kicking herself over how close she had come to losing.
+
+“Even though I asked everyone to stretch themselves just to let me come all the way to Vollachia…”
+
+Of course, everyone had been just as worried about Subaru and Rem after they were blown away here. If she said something like that out loud, nobody would claim it was all Emilia’s fault.
+
+Still, Emilia bore the responsibility of being the person at the very top of her camp.
+
+She had to be mindful of a different kind of greatness from that of Roswaal, her backer—the kind where everyone worked their hardest to make Emilia’s wish come true.
+
+And that was precisely why—
+
+“I have to try really, really hard at everything I said I could do.”
+
+Once she climbed over the towering, towering ramparts and entered the city, the streets of the imperial capital finally came into view.
+
+The atmosphere was quite different from the royal capital of the Kingdom of Lugunica, yet befitting the capital of a great power, even Emilia could tell from a glance how neatly and cleanly the buildings were lined up, and how thoughtfully the city had been laid out for practicality.
+
+Surely the Empire’s emperor had held a clear blueprint for the future in mind and worked as hard as he could to make this city and nation better.
+
+“Even when someone tries that hard, things can still turn out like this…”
+
+Yet the impression given by the capital’s streets clashed all too sharply with reality.
+
+Whatever intentions the emperor may have held in ruling the Empire, the answer a portion of his subjects had arrived at was this rebellion—and Emilia had thrown her support behind their side.
+
+One could call it drifting along with the current of events, perhaps, yet Emilia hadn’t joined them without thinking; she had listened, talked things over with her companions, and made her decision.
+
+Of course, she still thought it would be best not to take the emperor’s life as many of the rebels wished, but rather to take him into custody and have him enter negotiations with Abel and the others.
+
+However, those hopes and wishes of Emilia’s were betrayed in a way she could never have imagined—by the calamity breaking out across the imperial capital.
+
+“…What is that?”
+
+Far in the distance, beside the glittering castle at the very heart of the imperial capital—the edifice known as the Crystal Palace—she could see an unbelievably colossal human silhouette clashing with the Cloud Dragon that had flown off from the battlefield.
+
+The collision of giant against giant drove the danger of the battle for the capital up by one or two levels at once, yet what startled her even more was something else entirely.
+
+—At the foot of the Crystal Palace where that fierce battle raged, pale-faced figures were swarming out across the streets of the imperial capital, lunging at fleeing citizens.
+
+“No…”
+
+The instant she laid eyes on those beings, a chill shot up Emilia’s spine.
+
+It wasn’t born of mere physical revulsion; rather, it was almost certainly Emilia’s nature as a spirit arts user reacting in outright rejection to them.
+
+Spirits were natural beings, brought forth because the world itself wished for them to exist.
+
+By contrast, the things causing that chill were unnatural—impurities whose very existence the world refused to recognize. Emilia sensed that instinctively.
+
+At the same time, she knew that the Empire’s civil war—painful and tragic though it had been until now as a struggle of people against people—had transformed at that very moment into a desperate struggle for survival between humanity and things inhuman.
+
+“————”
+
+The moment she grasped that truth, the meaning of the battlefield changed inside Emilia.
+
+To save as many lives as possible, Emilia raised both arms to do what needed to be done, raising staircases of ice one after another all along the star-shaped ramparts surrounding the capital, as far as her reach extended.
+
+By turning a city that could only be entered or exited through its gates into one people could escape over anywhere, she multiplied their avenues of flight.
+
+“Everyone! Run toward the walls! You don’t have to make it all the way to the gates—you can escape from there!”
+
+Calling out at the top of her lungs, Emilia dropped down from the ramparts into the city streets.
+
+At once, one of those pallid figures surged upward as if rising straight out of the ground, reaching for Emilia. Without hesitation, she cut it down with a slash of an ice sword.
+
+“I’m sure you have your own reasons, too, but…”
+
+Against beings that attacked others without a word of reason, not even Emilia could persuade them to sit down quietly and talk.
+
+Every figure barring her path wore the uniform of an imperial soldier, and when struck by Emilia’s blows as she dashed past, their bodies shattered like porcelain and collapsed. Yet the broken pieces immediately began knitting back together, returning to their original form so she couldn’t put them down for good.
+
+“In that case—”
+
+Refusing to back down just because the odds were against her was where Emilia’s boldness shone.
+
+Against foes that kept getting back up even when shattered, Emilia shifted tactics—instead of smashing them apart with her sword strikes, she froze the targets of her blows solid in ice.
+
+“Hyah! Tah! Urya-urya-uryaaa!”
+
+As the *enemies* welled up one, two, three, four at a time, Emilia kicked off walls and bounded off the pavement, darting freely through the capital’s streets as her footing while unleashing strike after strike.
+
+Just as she hoped, the *enemies* whose shattered limbs were encased in ice by her attacks couldn’t mend those wounds back to normal. However, some of the *enemies* began deliberately breaking off their own frozen parts and overwriting them with regeneration.
+
+“Then I’ll just have to make you give up on that trick!”
+
+If her opponents adapted, Emilia would simply outpace their adaptation.
+
+If freezing part of their bodies wasn’t enough, she would attack the *enemies* by freezing them whole. Naturally, that took far more power per *enemy*, but it couldn’t be helped.
+
+Making up for any shortfall in strength with sheer grit and determination, Emilia cleared the surrounding avenue.
+
+“Go, hurry! Nothing will get in your way right now, so run, run!”
+
+Coating the secured street unmistakably in ice so it could serve as a guide, Emilia led the straggling citizens toward an escape route—while she herself ran in the opposite direction of everyone fleeing toward the ramparts, sprinting straight deeper into the city.
+
+“Somebody is behind this awful mess…!”
+
+The *enemies* appearing one after another were being brought into being in defiance of natural phenomena.
+
+In other words, someone’s will was driving this, just like magic or a curse. If there was a caster behind it, nothing would truly be solved until that person was stopped.
+
+There was a limit to how wide an area Emilia could freeze.
+
+Fortunately, with her extraordinary reserves of mana, Emilia could still keep moving, yet between the fight with Madelline, Mezoreia joining in, building staircases inside and outside the ramparts, and now battling these endlessly appearing *enemies*, even she was beginning to feel the fatigue.
+
+“Having a tiny bit more stamina than most people is supposed to be my strong point…”
+
+Feeling a pang of frustration at her own limitations, Emilia raced up through the streets of the imperial capital.
+
+She could have moved much faster had she headed straight for the Crystal Palace, but along the way she had to protect people being attacked by *enemies*. Stopping to help them meant this was as fast as she could go.
+
+Even as those thoughts crossed her mind, she spotted yet another group struggling desperately to keep out of sight of the *enemies* on the street—
+
+“I’ll clear a path right now!”
+
+Four *enemies* stood in the way of the group stepping out onto the street; the instant they turned their backs, Emilia leapt from a rooftop, and before they could spin around after noticing her landing, a single flash of her ice blade—
+
+“————”
+
+Gleaming pale blue, her sword of ice cleaved through the air, turning the four *enemies* caught in its arc into statues of ice.
+
+Once she made sure the *enemies*, frozen with expressions of shock still on their faces, were thoroughly encased, Emilia dispersed the ice blade in her hand back into mana and turned toward the shadows of the alley.
+
+“It’s all safe now! Just follow the ice markers from here and you’ll make it outside!”
+
+“Th-thank you very much. You saved us.”
+
+When Emilia called out, an answer came back from within the shadows.
+
+Emilia raised a hand in acknowledgment of the thanks, intending to resume heading toward the center once the people emerging from cover had safely crossed the street.
+
+At least, that was what she had planned, until—
+
+“Whoa, there are so many children…”
+
+Emilia’s eyes went wide as a group of nearly twenty people stepped out from the shadows of the alley. What was more, most of them were children around ten years old, and every single one had black hair.
+
+Black hair was uncommon enough on its own, so Emilia blinked in surprise at such an unusual group.
+
+Many of the children didn’t look alike enough for them all to be one family, which made her think they weren’t related.
+
+Just then, one of the few adults in the group waved a hand at Emilia.
+
+“Well, well, you really saved our skins! Truth be told, we had our hands full just staying hidden. We were right in the middle of trying to decide whether I ought to act as a decoy somehow!”
+
+“Really? Then I’m glad it didn’t come to that. You should be fine from here on out too, so don’t panic and work together, okay?”
+
+“You’ve got it. You have my heartfelt thanks, miss! Now then, ma’am! Miss Katya!”
+
+“D-don’t yell so loud… What are we gonna do if those things come back…!”
+
+The one who answered the cheerfully laughing blond young man’s call was a woman at the very back of the group. Seeing the low-slung wheelchair she was seated in, Emilia was slightly taken aback.
+
+“That’s the first one I’ve ever seen besides the one Subaru built.”
+
+Wheelchairs were convenient for moving people who couldn’t walk, yet contraptions of that sort were rarely seen. The only reason Emilia knew of them was because she had seen the real thing Subaru had specially designed and built for a girl who had never woken from her sleep.
+
+That wheelchair, too, was sitting unused back at Roswaal Manor now that Subaru and Rem had been blown away here—
+
+“Katya-san, please do not get so angry. …I understand how anxious you feel being separated from your fiancé, but…”
+
+“D-don’t say things nobody asked you to! You’ve been fretting over those runts the whole time too, haven’t you…! Stop singling me out!”
+
+“That was not my intention, though.”
+
+Having had her attention fixed on the woman in the wheelchair, Emilia was a beat slow in noticing the person standing behind her and pushing it.
+
+Gripping the handles at the back of the wheelchair and pushing it forward was a girl with blue hair—
+
+“—Rem?”
+
+“————”
+
+The moment that sound slipped unbidden from Emilia’s lips, the girl’s head snapped up and their eyes met.
+
+Emilia stared intently at the girl gazing back at her with wide, round eyes. Though this was the first time Emilia had ever seen her with her eyelids open, the girl had the exact same face as someone Emilia knew very well.
+
+Which was only natural, since she had heard the two of them were twins—from none other than Emilia’s own dependable knight.
+
+“Do you know me?”
+
+Knitting her brows, the girl—Rem—looked at Emilia with suspicion.
+
+At the question from the girl holding one hand to her chest, Emilia caught her breath. Caught between the two of them, the woman in the wheelchair glanced back and forth between Emilia’s face and Rem’s.
+
+And then—
+
+“A-another acquaintance of yours? Just how many people are out looking for—wabh!”
+
+“Rem!”
+
+Vaulting right over the head of the scowling, muttering woman, Emilia closed the distance in long strides and took hold of Rem’s hands.
+
+Rem’s eyes went wide at the sudden movement, yet Emilia had no room to spare for her surprise; still clasping Rem’s hands, she felt tears well in her eyes at the sight of Rem standing right in front of her.
+
+“You’re awake… Rem is awake! Amazing! Oh, goodness! I have to hurry and tell Ram and Subaru!”
+
+“P-please wait, who on earth are you…”
+
+“Um, Ram sent word that we’d meet up outside, so I wonder if she’s already out there? Honestly! Of all times for Subaru to go and get lost… um, um…”
+
+“Please listen to me!”
+
+Emilia’s head was spinning in circles from the sheer shock of it all, and it was Rem herself who put a stop to her runaway thoughts.
+
+With her hands still held fast by Emilia, she fixed Emilia with a rather indignant glare.
+
+“Are you also someone who calls me Rem… someone who knew me from before?”
+
+“Ah, no, that part is a little tricky. I don’t remember what you were like when you were awake either. So it’s kind of funny, but it really is like we’re meeting for the first time.”
+
+“I-I do not understand what you mean…”
+
+“Um, I’m not very good at explaining things either, so I’m worried I won’t tell it properly, but…”
+
+Seeing the bewildered look on Rem’s face, Emilia felt apologetic as she tried to figure out what to say.
+
+Talking with an awake Rem like this filled her with joy, yet to Emilia, Rem was Ram’s younger sister—a girl who had slept without waking for over a year, and whose *memories* of the time before she fell asleep had been stolen by the power of the Sin Archbishop of Gluttony.
+
+Emilia herself had no direct sense of having lost her *memories* of Rem; she simply believed it must be true based on what Subaru had told her and how identical Rem looked to Ram.
+
+Even so, there were things she could tell from Rem’s reaction, and things Emilia knew for certain herself.
+
+Namely—
+
+“Rem, could it be you don’t remember anything from before you woke up?”
+
+“…Well, phrasing it as before and after waking up does not feel very real to me, but that is correct.”
+
+“…I see. So that really is how it is.”
+
+Part of Emilia had hoped that if Rem woke up, she might still have her *memories* of the time they had spent together, and could tell them from her own lips what their relationship used to be.
+
+That hope had sadly been dashed, yet—
+
+“Still, you don’t have to worry about a thing. You might feel reaaally uneasy with so much you don’t know, but I’ll be right there to help you, and you’ve got Ram and Subaru too!”
+
+“—. What are you to me?”
+
+“If we only go by what we were on paper, I suppose it would be a guest and a maid. But I don’t think of my relationship with Ram as just that, so I want to be more than just that with you too, Rem.”
+
+“————”
+
+“Lending a hand when you’re in trouble, thinking things through together when you’re worried, facing hard problems side by side… Would explaining our relationship like that be good enough?”
+
+If asked what she was to Rem, Emilia didn’t really know either.
+
+Their relationship had been reduced to zero and had to be built all over again from scratch. So instead, she told Rem her vision for how she wanted to rebuild it.
+
+“I want to be good friends with you, Rem. Together, like, let’s give it everything we’ve got!”
+
+That was Emilia’s honest, unvarnished thought—her prospects for the future.
+
+“————”
+
+Hearing Emilia’s answer, Rem’s eyes stayed round as she opened and closed her lips several times.
+
+Yet her thoughts wouldn’t quite form into words, her lips merely parting and closing again. Just as an awkward silence threatened to stretch on—
+
+“Ma’am, I’d say she’s on your side.”
+
+“Flop-san…”
+
+“I’ve met all sorts of people in my line of work as a merchant, and someone who can speak as straightforwardly as that is rare indeed. I’m sure you can trust her.”
+
+The one who spoke to the hesitating Rem was the blond young man she had called Flop.
+
+At his bright, cheerful reassurance, Rem drew her brows together, then looked squarely at Emilia once more. Determined not to shrink from her gaze, Emilia puffed out her chest and met it head-on.
+
+Seeing Emilia’s earnest stance, Rem let out a small sigh.
+
+“…I feel as though I can tell both that you know me and that you bear me no ill will.”
+
+Hearing her say that, hesitant though she was, made Emilia’s chest tighten with emotion. As Emilia’s eyes widened, Rem narrowed her pale-blue eyes slightly.
+
+“Um, a moment ago you mentioned the name Subaru…”
+
+“Huh? Yes, I did. Subaru is a boy who’s been reaaally worried about you, and who’s always cared about you so…”
+
+“—. If that is true…”
+
+Lowering her eyes at Emilia’s answer, Rem glanced briefly deeper into the alley—back in the direction from which her group had just emerged. Strictly speaking, it didn’t look so much like peering down the alley as tracing back the path they had come along.
+
+Realizing what that glance meant, Emilia leaned forward with a sudden “Could it be—”
+
+“Were you with Subaru? Is Subaru okay? He isn’t doing anything reckless, is he?”
+
+“So you view him that way as well, do you not. As someone who often acts recklessly.”
+
+“Mm, I do. He’s such a handful… Oh! Speaking of which!”
+
+“What is it?”
+
+“My name is Emilia, just Emilia. Since you forgot, I really ought to introduce myself properly first.”
+
+Even if Emilia remembered Rem’s name, Rem didn’t know Emilia’s, so unless she told her, Rem would never be able to call her by name.
+
+Hearing Emilia introduce herself, Rem’s eyes widened faintly before she spoke.
+
+“Emilia-san…”
+
+“Yes, that’s right. Now then, Rem—about Subaru, is he back that way?”
+
+“There is no mistake that he is back that way, however…”
+
+Seeing Rem trail off and her expression cloud slightly, Emilia raised her brows in sudden unease.
+
+Given the state of the imperial capital and the fact that Rem, Flop, the girl in the wheelchair, and the children were traveling on their own, splitting up from them here didn’t sound much like Subaru.
+
+Which meant that if Subaru had separated from Rem and the others anyway—
+
+“I bet he’s being reckless again… I have to hurry and go help him!”
+
+“The fact that you caught on right away means he truly is that sort of person, is it not…”
+
+“He is. Subaru has a habit of trying to show off right away, so I’m always worried about him.”
+
+“He truly is that sort of person, is it not…”
+
+At every single remark Emilia made about Subaru, Rem nodded as though thoroughly convinced.
+
+Exchanging words with Rem like this made Emilia happy too, yet the urgency of their situation wouldn’t allow a leisurely chat.
+
+And what spurred that urgency on even further was—
+
+“—! Wh-what?! What was that?!”
+
+Out of nowhere, a massive explosion boomed in the distance, making the woman in the wheelchair jump and look frantically around.
+
+It was hard to see from her low angle, but from where Emilia stood, she could see a crimson pillar of fire shoot up deeper inside the capital, followed moments later by billowing black smoke.
+
+It was an enormous explosion.
+
+The atmosphere hadn’t stirred, so it didn’t feel like a blast caused by magic. Perhaps a cache of fire magic stones or something similar had ignited.
+
+“Over there is…”
+
+“Could that be where Subaru is?”
+
+“—. Yes.”
+
+Staring in the direction of the blast, Rem choked back her voice and nodded at Emilia’s words.
+
+Immediately, Emilia couldn’t shake the feeling that Subaru was somehow mixed up in that explosion. She wanted to race over there this very second and join up with him.
+
+At the same time, leaving Rem behind here felt nearly impossible when she thought of how Ram and Subaru would feel, and Emilia nearly tied herself in knots trying to do everything at once.
+
+“…H-hey, you’re heading toward that explosion, aren’t you? Then—then take this girl with you! She’ll be useful!”
+
+“Huh?”
+
+“Katya-san?”
+
+Putting a decisive end to Emilia’s confusion was the woman in the wheelchair—Katya—who had just been frightened half to death by the explosion.
+
+Timidly, her eyes darting toward Emilia and away again, she spoke.
+
+“Look, you can use healing magic, can’t you? With that, even if things over there get a little reckless, you’ll probably manage fine. Besides… you’ve been glancing back that way nonstop.”
+
+“…I believe the one who has been glancing back nonstop is you, Katya-san.”
+
+“Don’t worry about me! T-Todd—you know how stubbornly that guy clings to life. No matter what happens, he’s bound to stroll back looking like nothing happened anyway. That kid you know might not be built as tough as Todd, though!”
+
+“Even so…”
+
+Katya’s halting words, brusque though she tried to make them sound, were full of consideration for Rem’s feelings. That kindness had clearly gotten through to her.
+
+Rem still hesitated to simply nod along to Katya’s urging, so at her indecisive look, Katya raised her voice with a sharp “Just go!”
+
+“From here on out, this person already… well, took care of things, didn’t she? This… what’s with you anyway—silver hair and long ears, talk about bad luck.”
+
+“Ah, talking about that might upset you, so don’t look right now.”
+
+Realizing that recognizing her as a half-elf might frighten people even in the Empire, Emilia covered both ears with her hands so Katya would put it out of mind.
+
+Eyeballing Emilia’s reaction warily, Katya turned her gaze back to Rem.
+
+“If it’s me you’re fussing over, you worry way too much. I’ll have that battered pretty-boy over there push me. You go do what you actually want to do…”
+
+“————”
+
+“A-and while you’re at it, keep an eye out so Todd doesn’t screw anything up. That’s all from me! Come on, quit dragging your feet…”
+
+As she spoke, Katya gripped the wheels of her wheelchair herself and rolled away from Rem. At Katya’s decisive move to leave her hands, Rem let out a soft “Ah” and lowered her gaze.
+
+After squeezing her eyes shut for a brief moment, however, she looked back up.
+
+“Flop-san, may I leave Katya-san in your care?”
+
+“Of course—consider her in good hands! After all, for one last push like this, I’ll see it through together with these fake crown princes who’ve worked so hard alongside me!”
+
+“Yes. —Katya-san, thank you very much.”
+
+Rem bowed deeply to Flop as he thumped his chest in assurance. Then, given one last word of thanks, Katya flushed red in the cheeks and turned away with a huff.
+
+Watching the heartwarming exchange between Rem and Katya, Emilia’s eyes softened in a smile too.
+
+“Once we make it out of here, tell me everything about how you’ve been doing up until today, okay? Me, Ram, Subaru, everyone—we’re all reaaally eager to hear it.”
+
+“I do not think it will make for a very interesting story… but very well.”
+
+When Emilia held out her hand, Rem hesitated for a fraction of a second before taking it.
+
+Smiling at the warmth of her hand, Emilia gently tugged her forward. Caught off guard, Rem stumbled with wide eyes straight against Emilia’s chest.
+
+Without missing a beat, Emilia scooped Rem up into her arms with a “Hup!”
+
+“Sorry! We don’t have time to take it slow, so let me carry you in a hurry!”
+
+“Y-you are quite strong, are you not.”
+
+“Yes, I am. —Everyone else, stay safe! Let’s meet up again later!”
+
+Cradling Rem in a bridal carry, Emilia called out to Katya, Flop, and the rest, then sprang upward with a sharp “Yah!” onto the roof of a nearby building.
+
+“Ma’am! Miss Emilia! You two stay safe out there!”
+
+“M-make sure you come back in one piece…!”
+
+Hearing their calls behind her, Emilia looked down at Rem in her arms.
+
+“Hold on tight, okay? I’m going to run a little fast!”
+
+“—. What sort of relationship did you and I have before, I wonder.”
+
+Clinging tightly to her, Rem murmured the question as if squeezing the words out. Emilia didn’t have a clear-cut answer to give her, yet—
+
+“That’s something I want to find out myself!”
+
+She declared firmly, and with Rem still held tight in her arms, broke into a sprint deeper into the imperial capital once more.
+
+Holding tight to the feel of Rem’s arms clinging around her, Emilia ran, and ran, and kept on running, until—
+
+“—That’s far enough.”
+
+—She arrived at that very moment, and their reunion was fulfilled.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章８　　『未来の展望』
+
+――『雲龍』がマデリンを置いて帝都へ飛び込んでいったとき、エミリアはそれを追いかけていったセシルスに遅れ、自分も都市の中に隠れることを決めた。
+
+「そこの人！　この子を連れて後ろに下がって！　暴れないように手足は凍らせておいたから、丁寧に運んであげて！」
+
+　その際、半分白く凍っていたマデリンを、様子を窺っていた叛徒に託すのを忘れない。
+
+　氷漬けのマデリンは目覚める様子がなかったし、一応、手足を強めに凍らせておいたので、本陣で暴れられる心配も最小限で済むはずだ。
+
+「……なんだか、すごーく嫌な空気」
+
+　マデリンを預けたあと、氷の階段を作って城壁を乗り越えるエミリアは、帝都の中に蔓延する空気に嫌な予感を覚える。
+
+　空気自体が城壁の中と外で変わるわけではないはずだが、確かにピリッとした感覚が肌にあって、エミリアの心を竦ませようとしてくる。
+
+　しかし、その心のピリピリに負けて引き下がるわけにはいかなかった。
+
+「メゾレイアもセシルスも、お城の方にいっちゃったもの」
+
+『雲龍』メゾレイアとの戦いは、間にセシルスが入ってくれなかったらエミリアの完敗で終わっていた。セシルスのおかげでエミリアは元気を残したままでいるが、やられかけたことに関しては反省しきりである。
+
+「みんなに無理言って、ヴォラキアまでこさせてもらったのに」
+
+　もちろん、飛ばされたスバルとレムを心配していたのはみんな同じだ。今みたいなことを言ったら、誰もエミリアだけのせいだなんて言わないだろう。
+
+　それでも、エミリアには陣営の一番偉い人としての責任があった。
+
+　後ろ盾であるロズワールの偉さと、質の違う偉さのことをエミリアは自覚しなくてはいけない。エミリアの望みを叶えるため、みんなが頑張ってくれる偉さを。
+
+　だからこそ――、
+
+「私は、自分がやれるって言ったことをうんと頑張らなくちゃ」
+
+　高い高い城壁を乗り越えて都市に入ると、ようやく帝都の街並みが目に入る。
+
+　ルグニカ王国の王都とずいぶんと雰囲気が違うが、それでも大国の首都であるだけあって、整然と綺麗な建物の並びや、機能的な部分がしっかりと考えられた街づくりの形がエミリアの目からも感じ取れた。
+
+　きっと、帝国の皇帝はしっかりした未来図を思い描いて、この街や国をよりよくするために一生懸命頑張ってきたのだろう。
+
+「そんなに頑張っても、こんな風になっちゃうのね……」
+
+　帝都の街並みから受ける印象と、しかし実情はあまりにも食い違っている。
+
+　皇帝が帝国の運営にどんな思いを抱いていたとしても、帝国民の一部が出した答えはこの反乱であり、エミリアもそれを後押しする側についている。
+
+　それをなし崩しや成り行きと言うこともできるが、エミリアも考えなしにこちらに与したわけではなく、話を聞いて、仲間と話し合って、決めたことだ。
+
+　もちろん、叛徒の多くが望むように皇帝の命を奪う形ではなく、皇帝の身柄を押さえてアベルとの交渉などに臨んでもらえるのが一番いいとは思っていたが。
+
+　しかし、そんなエミリアの望みと願いは、エミリアが想像もしていなかった形で裏切られることになった。――その、帝都に起こる異変によって。
+
+「……なに？」
+
+　遠く、帝都の最奥にある煌びやかな城――水晶宮と呼ばれる建物の傍で、信じられないほど大きな人影と、戦場を飛び立った『雲龍』がぶつかるのが見える。
+
+　大きなものと大きなものとのぶつかり合いは、帝都の攻防戦の危なさを一段階も二段階も引き上げていたが、それ以上に驚かされたのは別のものだ。
+
+　――激戦が繰り広げられる水晶宮の足下、帝都の街並みのあちこちに、逃げる人々を襲い出している顔色の悪いものたちが乱出している。
+
+「やだ……っ」
+
+　その存在を目にした瞬間、エミリアの背筋を悪寒が駆け上がった。
+
+　それは単なる生理的な嫌悪感がもたらすものではなく、おそらくは精霊術師としてのエミリアの性質が、それらに対する拒否反応を発したと考えられる。
+
+　精霊とは自然的なモノであり、世界に望まれて発生した存在だ。
+
+　対して、悪寒の原因となったそれらは不自然なモノであり、世界が存在を認めない不純的なモノであると、そうエミリアは直感した。
+
+　同時に、これまで辛くとも悲しくとも、人と人との戦いであった帝国の内乱が、その時点で人と人非ざるモノとの、熾烈な生存競争へと姿を変えたのだとも。
+
+「――――」
+
+　それを直感した瞬間、エミリアの中で戦場の意味が変わる。
+
+　より多くを生かすため、エミリアは必要なことをするべく両腕を持ち上げると、帝都を取り囲む星型の城壁の届く範囲、手当たり次第に氷の階段を作り上げた。
+
+　城門を通らなくては出入りできない状況を、城門以外から出入りすることが可能な状況へ変えることで逃げ場を増やす。
+
+「みんな！　壁に向かって走って！　門までいかなくても、そこから逃げられるから！」
+
+　大きな声でそう呼びかけながら、エミリアは城壁から市街へ降り立つ。
+
+　途端、地面から伸び上がるように顔色の悪い存在が出現し、エミリアへと手を伸ばしてくる。それを、エミリアは容赦なく、氷の剣撃で打ち払った。
+
+「あなたたちにも、目的があると思うけど……」
+
+　問答無用で他者に襲いかかる姿には、エミリアも大人しく対話の席に着くよう説得することはできない。
+
+　立ちはだかるのはいずれも帝国兵の軍装をしたものたちで、それらは駆け抜けるエミリアの攻撃を浴びると、まるで陶器のように体が砕け、倒れる。しかし、その壊れた体はすぐにくっつき始め、また元の状態に戻ってしまい、倒し切れない。
+
+「だったら――」
+
+　分が悪い、とここで引き下がらないのがエミリアの果敢さだ。
+
+　砕いても起き上がってくる相手に対して、エミリアは剣撃を浴びせて相手を叩き割るのではなく、剣撃を浴びせた相手を氷漬けにする方向へ舵を切った。
+
+「てや！　たあ！　うりゃうりゃうりゃぁ！」
+
+　一人、二人、三人四人と湧き上がってくる『敵』に対して、エミリアは壁を蹴り、地面を蹴り、帝都の街並みを縦横無尽に足場にしながら飛び回り、攻撃を加える。
+
+　エミリアに攻撃され、砕かれる部位を氷漬けにされた『敵』は、期待通り、その傷を元通りに直すことができない。ただし、『敵』の中には氷漬けにされた部位を自分から壊してしまい、再生で上書きするものも出てくる。
+
+「それなら、そのやり方を引っ込めさせるわ！」
+
+　相手が対応してくるなら、エミリアはさらにその対応を上回る。
+
+　体の一部を凍らせてもダメなら、体の全部を凍らせる方法で『敵』を攻撃する。もちろん、『敵』一人に対して使う力は大きくなるが、そこは仕方ない。
+
+　足りない頑張りは気力とやる気で埋めて、エミリアが一帯の通りを攻略する。
+
+「いって、早く！　今だったら邪魔されないから、逃げて逃げて！」
+
+　制圧した通りをわかりやすく氷漬けにして、エミリアが逃げ遅れる帝都の人々の逃げ道を先導する。一方で、エミリアは城壁に向かって走る人々と逆走して、都市の奥へと向かう道をひた走った。
+
+「誰かが、こんな風に悪さを働いてる……！」
+
+　次々と現れる『敵』は、自然的な現象に逆らう形で引き起こされている。
+
+　つまり、魔法や呪術のように誰かしらの意思が関わって起こっていることだ。そこに術者がいるなら、その人を止めなくては根本的な解決にならない。
+
+　エミリアが凍らせられる範囲にも限度がある。
+
+　幸い、人並み外れてマナの貯蔵量が多いエミリアはまだ動けているが、マデリンとの戦いにメゾレイアの参戦、そして先ほどの城壁の内外への階段づくりと、こうして次々と現れる『敵』と戦うので、さすがに疲労感を感じつつあった。
+
+「人よりちょっぴり元気なのが私の取り柄なのに……っ」
+
+　自分の力不足に情けなさを感じながら、エミリアは帝都の街並みを駆け上がる。
+
+　真っ直ぐに水晶宮を目指せばもっと早く移動できるが、途中途中で『敵』に襲われる人たちを守らなくてはいけない。その手助けをしながらだと、これが速度の限界だ。
+
+　そうこう考えている間にも、また別の一団が通りの『敵』に見つからないよう、四苦八苦している姿が目に入って――、
+
+「今、道を作る！」
+
+　一団が通りに出る邪魔者になりそうな『敵』が四人、それが背を向けた瞬間に建物の屋根から跳んで、降り立ったエミリアに気付いた彼らが振り返る前に、氷刃一閃――。
+
+「――――」
+
+　青白く光り輝く氷の剣が大気を薙いで、斬撃を浴びた四人の『敵』を氷像へ変える。
+
+　驚きの表情のまま凍り付く『敵』、それがしっかりと冷凍できたのを見届けると、エミリアは手の中の氷剣をマナに戻して、通りの陰へと振り向く。
+
+「もう大丈夫！　この先も、氷を目印にしてくれたら外に出られるから！」
+
+「あ、ありがとうございます。助かりました」
+
+　エミリアが声をかけると、陰の向こうから返事があった。
+
+　感謝の言葉にエミリアは手を上げ、そこから抜け出してくる人たちが無理なく通りを渡れたら、また中央行きを再開しようと考える。
+
+　と、そんな風に思っていたのだが――、
+
+「わ、子どもがたくさん……」
+
+　目を丸くしたエミリアの視界、通りの陰から抜け出したのは二十人近い集団だった。しかも、その大半がまだ十歳くらいの子どもで、みんな黒い髪をしていた。
+
+　黒髪自体が珍しいので、とても珍しい集団だとエミリアは目をぱちくりさせる。
+
+　全員が家族にしては顔立ちが似ていない子も多いので、そうではないのではないかと思わされた。
+
+　すると、その一団の数少ない大人の一人がエミリアに手を振って、
+
+「やあやあ、とても助かったよ！　なにせ、僕たちは逃げ隠れするのに手一杯でね。どうにかこうにか、いっそ僕が囮役をするか決めかねていたところだったんだ」
+
+「そうなの？　だったら、そうならなくてよかった。ここからも大丈夫なはずだから、焦らないでみんなで力を合わせてね」
+
+「わかったとも。心から感謝するよ、お嬢さん！　じゃあ、奥さん！　カチュア嬢！」
+
+「お、大きい声で呼ばないでよ……またあいつらがきたら困るでしょ……っ」
+
+　朗らかに笑った金髪の青年、彼の呼びかけにそう答えたのは最後尾にいた女性だ。目線の低い彼女が乗る車椅子を見て、エミリアはわずかに驚いた。
+
+「スバルが作ったの以外で、初めて見た」
+
+　足の不自由な人を運ぶのに便利な車椅子だが、あの手の道具はあまり見かけることがない。エミリアが知っているのも、眠り続ける少女のためにスバルがわざわざ設計して組み立てた実物を目にしたからだ。
+
+　その車椅子も、スバルとレムが飛ばされてしまった今、ロズワール邸で置かれている状態になっているが――、
+
+「カチュアさん、そう怒らないでください。……婚約者の方と離れ離れで、不安な気持ちはわかりますが」
+
+「よ、余計なこと言わない！　あんただって、ずっとあのチビたちを気にしてるじゃない……っ。私にばっかり言わないでよ」
+
+「そんなつもりはないのですが」
+
+　と、その車椅子の女性に目を奪われていたエミリアは、女性の後ろに立って車椅子を押している相手の姿を視界に捉えるのが遅れた。
+
+　車椅子の後部の取っ手を持って、椅子を押しているのは青い髪をした少女で――、
+
+「――レム？」
+
+「――――」
+
+　思わず、エミリアの唇がその音を紡ぐと、ハッと顔を上げる少女と目が合った。
+
+　目を丸くしてこちらを見返してくるその少女の顔を、エミリアはまじまじと確認。瞼を開けているところを初めて目にする少女は、しかし、エミリアのよく知る少女とそっくりな顔立ちをしていた。
+
+　それもそのはずで、彼女とその少女とは双子と聞いているから。――他ならぬ、エミリアの頼もしい騎士様から。
+
+「あなたは、私を知って？」
+
+　眉を顰めて、少女――レムがエミリアを訝しげに見ている。
+
+　片手を自分の胸に当てた少女の問いかけに、エミリアは息を呑んだ。その二人のやり取りに挟まれ、車椅子の女性が交互にエミリアとレム、二人の顔を眺める。
+
+　そして、
+
+「ま、またあんたの知り合い？　あんた、どんだけ探されて……わぶっ！」
+
+「レム！」
+
+　渋い顔をして、ぼそぼそと何か言っていた女性の頭を飛び越して、エミリアは大股で距離を詰めると、そのままレムの手を取った。
+
+　そのエミリアの動きにレムが目を丸くするも、その驚きに配慮する余裕がなく、エミリアは彼女の手を掴んだまま、すぐ前にいるレムの姿に瞳を潤ませた。
+
+「起きてる……レムが起きてる！　すごい！　大変だわ！　早く、ラムとスバルに知らせてあげなくちゃ！」
+
+「ま、待ってください、あなたはいったい……」
+
+「ええと、ラムからは外で合流するって連絡がきてたから、もう外にいるかしら？　もう！　こんなときにスバルは迷子なんだから……えっと、えっと……」
+
+「話を聞いてください！」
+
+　あんまり驚きの出来事に頭がしっちゃかめっちゃかになるエミリア、そのエミリアの思考に待ったをかけたのは件のレムだった。
+
+　彼女はエミリアに手を掴まれたまま、じっと怒り気味にエミリアを睨み、
+
+「あなたも、私をレムと……以前の、私を知っている人なんですか？」
+
+「あ、ううん、それはちょっと難しくて。私も、あなたが起きてたときのことは覚えてないの。だからへんてこだけど、初めましてみたいな感じね」
+
+「い、意味がわかりません……」
+
+「ええと、私もあんまり説明がうまくないからちゃんと話せるか不安なんだけど……」
+
+　困惑顔になるレムに、エミリアは申し訳ない気持ちで何を言えばいいか考える。
+
+　こうやって起きているレムと話せているのはとても嬉しいことだが、エミリアにとって彼女はラムの妹で、一年以上もずっと眠り続けていた子。しかも、『暴食』の大罪司教の力で、その起きていた頃の『記憶』を奪われてしまった子でもあった。
+
+　エミリア自身、レムとの『記憶』が奪われたことは、スバルの話やラムとそっくりなことから、きっと本当なのだと信じている以外に実感はない。
+
+　ただ、レムの話からわかることと、エミリア自身がわかっていることがある。
+
+　それは――、
+
+「レムは、もしかして起きる前のことを覚えてないの？」
+
+「……その、起きる前と後という表現にあまり実感がありませんが、そうです」
+
+「……そう。やっぱりそうなんだ」
+
+　もしかしたら、目覚めたレムはちゃんとエミリアたちと過ごした『記憶』があって、彼女の口から前の自分たちの関係がわかるかもしれないという期待があった。
+
+　その期待は残念ながら、叶わぬものとされてしまったが、
+
+「でも、何にも心配いらないわ。色々わからなくてすごーく不安かもしれないけど、私も力になるし、ラムとスバルがいてくれるもの！」
+
+「――。あなたは、私のなんなんですか？」
+
+「私たちの関係だけ言ったら、お客さんとメイドさんってことになると思う。でも、私はラムとそれだけの関係じゃないと思ってるから、レムともそれだけじゃない関係になりたいと思ってるのね」
+
+「――――」
+
+「困ったときは力を貸したり、悩んだときは一緒に考えたり、難しいことには隣でぶつかったり……そういう関係って説明は、ダメかしら」
+
+　レムにとって自分が何者なのかと言われたら、エミリアにもよくわからない。
+
+　彼女との関係性はゼロに崩されて、またそこから組み立て直さなくてはならないから。だから、どんな風に組み立て直したいのか、その展望だけ伝える。
+
+「私、レムと仲良くしたい。一緒に、うんと頑張るぞーって」
+
+　それが、エミリアの嘘偽りのない考えで、未来の展望だった。
+
+「――――」
+
+　そのエミリアの答えを聞いて、レムは目を丸くしたまま、何度か唇を開閉させる。
+
+　でも、なかなか彼女の考えは言葉にならず、唇は開いたり閉じたりを繰り返した。そのままもどかしい時間が過ぎようとするが――、
+
+「奥さん、彼女は君の味方だと僕は思うな」
+
+「フロップさん……」
+
+「僕もなかなか、商人として色んな人と出会ってきたが、このぐらい真っ直ぐにものを言える相手というのは貴重だ。きっと、彼女は信じて大丈夫だよ」
+
+　口ごもるレムにそう言ったのは、フロップと呼ばれた金髪の青年だった。
+
+　明るく朗らかな彼の肯定に、レムは眉を寄せ、それから改めてエミリアを見つめた。その視線に負けぬよう、エミリアは胸を張って受け止める。
+
+　そのエミリアの態度に、レムは小さく吐息して、
+
+「……あなたが私を知っている人ということも、悪意がないことも、わかる気がします」
+
+　そう、躊躇いながらも言ってくれたことで、エミリアも胸の詰まる思いになる。そうして目を見張るエミリアに、レムは薄青の瞳をわずかに細めると、
+
+「あの、先ほどスバルという名前を口にしていましたが……」
+
+「え？　ええ、言ったわ。スバルっていうのは、あなたのことをすごーく心配してる子で、あなたのことをずっと大切に……」
+
+「――。それが本当なら」
+
+　エミリアの答えに目を伏せて、レムの視線がちらっと路地の奥――今しがた、レムたちの一団が出てきた方へ向いた。それは厳密には路地を覗いたというより、自分たちが通ってきた道を遡るような目線に思える。
+
+　と、それが意味するところを考えて、エミリアは「もしかして」と前のめりになり、
+
+「スバルと一緒だったの？　スバルは平気？　無茶してない？」
+
+「あなたもそういう認識なんですね。よく無茶をする人だと」
+
+「ん、そうなの。困った子で……あ！　そう言えば」
+
+「なんです？」
+
+「私の名前はエミリア、ただのエミリアよ。忘れちゃってたんなら、その自己紹介からちゃんとしなくちゃダメよね」
+
+　エミリアの方はレムの名前を覚えていても、レムはエミリアのことを知らないのだから、それを教えてあげないといつまで経っても名前を呼べない。
+
+　そのエミリアの名乗りを聞いて、レムは軽く目を見張ったあとで、
+
+「エミリアさん……」
+
+「ええ、そう。それでレム、スバルなんだけど、向こうにいるの？」
+
+「向こうにいる、で間違いないんですが……」
+
+　そこでレムが言葉尻を濁し、わずかに表情を曇らせたのを見て、エミリアは嫌な予感に眉を立てた。
+
+　この帝都の状態と、レムやフロップ、車椅子の女の子と子どもたちだけで移動しているところを見ると、ここから別行動するスバルはあまりスバルらしくない。
+
+　それでもスバルがレムたちと別行動するということは――、
+
+「さては、また無茶してる……早くいってあげなくちゃ！」
+
+「すぐにピンときてるということは、やっぱりそういう人なんですね……」
+
+「そうなの。スバルはすぐカッコつけちゃう癖があるから、いつも心配で」
+
+「やっぱりそういう人なんですね……」
+
+　エミリアのスバル評に、いちいちレムが納得した風に頷く。
+
+　こんな風にレムと言葉を交わせるのはエミリアにとっても嬉しいことだが、状況の切迫さが長々としたお喋りを許してくれない。
+
+　その気持ちをさらに急がせるのが――、
+
+「――っ！　な、なに！？　なんなの！？」
+
+　不意に、遠くでかなり大きな爆発音が響き渡って、その音に肩を跳ねさせた車椅子の女性がきょろきょろとあたりを見回す。
+
+　彼女の角度からは見えづらいが、エミリアの位置からは帝都のもっと奥、そちらの方で赤い火柱が上がったのと、遅れて黒煙がたなびくのが見えた。
+
+　とても大きな爆発だ。
+
+　大気が騒がしくないので、魔法で起こした爆発ではないように感じる。火の魔石などが引火したのかもしれない。
+
+「あっちは……」
+
+「もしかして、スバルがいる方？」
+
+「――。はい」
+
+　その爆発の方向を見て、声を詰まらせたレムがエミリアの言葉に頷く。
+
+　途端、エミリアにはあの爆発が、スバルの関わったものに思えてならなくなった。今すぐにでもあちらへ駆け付け、スバルと合流したい。
+
+　でも、ここにいるレムを放っていくのも、ラムやスバルの気持ちを考えるととても難しくて、エミリアはあれもしたいこれもしたいでてんやわんやになりかけた。
+
+「……あ、あんた、あの爆発の方にいくの？　だったら、だったら、この子も一緒に連れていきなさいよ。役に立つから」
+
+「え？」
+
+「カチュアさん？」
+
+　その、エミリアの混乱に終止符を打ったのは、爆発音にものすごく驚いていた車椅子の女性――カチュアだった。
+
+　彼女はおどおどと、エミリアと視線を合わせたり逸らしたりを繰り返しながら、
+
+「ほら、あんたは傷を治す魔法が使えるじゃない。それがあったら、あっちが多少無茶しても大丈夫そうでしょ。それに……ずっと、ちらちら気にしてるし」
+
+「……ちらちら気にしてるのは、カチュアさんの方だと思います」
+
+「私の方はいいの！　と、トッドは、あいつはほら、生き汚いから。どうせ、何があっても平然とした顔で戻ってくるに決まってるもの。でも、あんたの知り合いの子どもは、トッドみたいに頑丈とは限らないから」
+
+「ですが……」
+
+　カチュアのたどたどしい物言いは、つっけんどんにしながらもレムの気持ちを思いやったものだった。その思いやりがちゃんと伝わってしまうからだろう。
+
+　レムはカチュアの言葉に素直に頷けないでいたが、そんな煮え切らないレムの様子に「いいから！」とカチュアは声を高くして、
+
+「ここから先は、もうこの人が……ほら、何とかしてくれたんでしょ。この……なに、あんた、銀髪で耳長って、縁起悪いわね」
+
+「あ、その話をすると困らせちゃうかもしれないから、今は見ないで」
+
+　エミリアがハーフエルフだとわかると、帝国でも相手を怖がらせてしまうかもしれないので、それを忘れてもらえるように手で両耳を隠しておく。
+
+　そのエミリアの反応を訝しみながら、カチュアは改めてレムを見やり、
+
+「私のことなら、心配しすぎだから。そこの、ボロボロの優男に連れてってもらう。あんたは、ちゃんとあんたのしたいことしなさいよ……」
+
+「――――」
+
+「つ、ついででいいから、トッドの奴がヘマしてないか見といて。私からはそんだけ！　ほら、もたもたしてないで……」
+
+　言いながら、カチュアは自分で車椅子の車輪を回すとレムから離れる。自分の手を離れるカチュアの決断に、レムは「あ」と小さく声を漏らし、目を伏せた。
+
+　しかし、一度ぎゅっと目をつむると、
+
+「フロップさん、カチュアさんのことをお任せしていいですか？」
+
+「ああ、しっかり任されたよ！　なに、この最後のひと踏ん張りくらい、ここまで一緒に頑張ってきた偽皇太子くんたちと乗り越えようじゃないか」
+
+「はい。――カチュアさん、ありがとうございます」
+
+　胸を叩いて請け負ったフロップに、レムが深々と頭を下げる。そして、最後にもう一言お礼を言われ、カチュアは頬を赤くしながら「ふん」とそっぽを向いた。
+
+　その、レムとカチュアとの間の微笑ましいやり取りに、エミリアも目尻を下げる。
+
+「ここから抜け出したら、レムが今日までどうしてたのか教えてね。私も、ラムもスバルもみんなも、それをすごーく聞きたがってるから」
+
+「面白い話になるとも思いませんが……わかりました」
+
+　エミリアが手を差し出すと、レムはわずかに躊躇ってから、その手を握り返す。
+
+　その手の感触にエミリアが微笑み、それから握った手をそっと引き寄せた。思わず、目を丸くしたレムがつんのめり、エミリアの胸に飛び込んでくる。
+
+　そのまま、エミリアは「よしょっ」とレムの体を抱き上げて、
+
+「ごめんね。ゆっくりしてられないから、ちょっと急いで運ばせて！」
+
+「ち、力持ちなんですね」
+
+「ええ、そうなの。――みんなも気を付けて！　あとでまた会いましょう！」
+
+　レムをお姫様抱っこした状態で、エミリアは周りのカチュアやフロップたちに声をかけると、そのまま「や！」とその場から跳んで、建物の屋上へ上がった。
+
+「奥さん！　エミリア嬢！　そちらこそ気を付けて！」
+
+「ち、ちゃんと戻ってきなさいよ……っ」
+
+　その声援を受けながら、エミリアは腕の中のレムを見下ろし、
+
+「しっかり掴まっててね。私、ちょっと急いで走るから！」
+
+「――。以前、私とあなたはどういう関係だったんでしょう」
+
+　ぎゅっとしがみつきながら、絞り出すように呟いたレム。その言葉にエミリアは返せる明確な答えを持っていなかったが、
+
+「それは、私もおんなじことを知りたいと思ってるの！」
+
+　と、そう強く言い切って、レムを抱いたまま帝都の奥へと再び走り出した。
+
+　そのまま、しがみつくレムの腕の感触を強く掻き抱いたまま、エミリアは走り、走り、走り続けて、そして――。
+
+「――そこまでよ」
+
+　――その瞬間へ辿り着いて、再会は果たされたのだった。
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_REVIEW_PACKET>

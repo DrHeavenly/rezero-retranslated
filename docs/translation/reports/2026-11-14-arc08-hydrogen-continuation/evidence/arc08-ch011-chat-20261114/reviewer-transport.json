@@ -1,0 +1,19 @@
+{
+  "agent": "gemini-chat-arc08-ch011-reviewer-20261114",
+  "interface": "fresh temporary Gemini Chat, separate from writer",
+  "model_attribution": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+  "effort_attribution": "high (app selector)",
+  "worker_completion": "reviewer-response.json",
+  "model_self_identification_is_not_a_server_receipt": true,
+  "local_checks_and_attestation_executed_by": "coordinator on behalf of reported worker scope",
+  "applied_changes": {
+    "before_sha256": "16d2b333a94be1868771dec72fbcf9f837e3804c452de146905403b37601420a",
+    "after_sha256": "089174e16cce09393045e87eec75481d35849789c23280012accad52da222852",
+    "all_exact_old_preconditions_matched": true,
+    "all_applied_old_preconditions_matched": true,
+    "already_desired_noop_indices": [],
+    "replacements": 3,
+    "insertions": 0,
+    "coordinator_authored_english_changes": false
+  }
+}

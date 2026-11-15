@@ -1,0 +1,12 @@
+{
+  "original_proposals": [
+    "GLOSSARY.md:74 — Add Halibel's address form for Anastasia: アナ坊 → \"Ana-bo\" (or confirm whether \"Little Ana\" is an approved variant, as Anastasia explicitly objects to the boyish suffix 「そのアナ坊って呼び方はやめや？ ウチ、もう子どもやないし」).",
+    "REZERO_KNOWLEDGE_BASE.md / GLOSSARY.md — Confirm canonical romanization for グルービー・ガムレット (Groovy Gumlet vs. Groovy Gamlet in glossary/if_routes.md:10)."
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "No shared address-form rule is added. Retain the reviewer-authored Ana-bo corrections as source-based local rendering. Confirm supplied Groovy Gamlet spelling from frozen glossary/if_routes.md:10; the same reviewer source-checked and supplied the two additional exact canonical-name corrections in reviewer-correction-response.json, included in the composed patch transport. No further change beyond captured reviewer patches is required.",
+  "resolved_by": "coordinator",
+  "resolved_utc": "2026-11-15T06:36:32.670299+00:00"
+}

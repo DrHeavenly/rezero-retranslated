@@ -1,0 +1,201 @@
+{
+  "replacements": [
+    {
+      "index": 11,
+      "old": "At the barked command of one of the Generals, the surrounding soldiers shouted back as if seized by fever.",
+      "new": [
+        "At the barked command of one of the “Generals,” the surrounding soldiers shouted back as if seized by fever."
+      ]
+    },
+    {
+      "index": 12,
+      "old": "Following the sudden appearance of the undead army, the rampage of the Cloud Dragon, and the destruction of the retaining wall of the reservoir in the capital’s northern district, His Excellency the Emperor had made the decision to abandon the Imperial Capital and order a full retreat.",
+      "new": [
+        "Following the sudden appearance of the undead army, the rampage of the “Cloud Dragon,” and the destruction of the retaining wall of the reservoir in the capital’s northern district, His Excellency the Emperor had made the decision to abandon the Imperial Capital and order a full retreat."
+      ]
+    },
+    {
+      "index": 21,
+      "old": "The General’s renewed shout was aimed at the ferocious onslaught of an unusually massive undead.",
+      "new": [
+        "The “General’s” renewed shout was aimed at the ferocious onslaught of an unusually massive undead."
+      ]
+    },
+    {
+      "index": 23,
+      "old": "To stop it, the soldiers heeded the General’s command and lunged at the giant all at once.",
+      "new": [
+        "To stop it, the soldiers heeded the “General’s” command and lunged at the giant all at once."
+      ]
+    },
+    {
+      "index": 29,
+      "old": "Run straight through the chest, spitting bloody foam as he shouted, was the General.",
+      "new": [
+        "Run straight through the chest, spitting bloody foam as he shouted, was the “General.”"
+      ]
+    },
+    {
+      "index": 30,
+      "old": "Shielded by the General, the imperial soldier caught his breath, darted out from behind his back at once, and swung his sword with every ounce of strength he possessed, smashing in the hulking undead’s skull.",
+      "new": [
+        "Shielded by the “General,” the imperial soldier caught his breath, darted out from behind his back at once, and swung his sword with every ounce of strength he possessed, smashing in the hulking undead’s skull."
+      ]
+    },
+    {
+      "index": 32,
+      "old": "With a heavy thud, the General collapsed onto his back, having traded his life for the massive undead’s.",
+      "new": [
+        "With a heavy thud, the “General” collapsed onto his back, having traded his life for the massive undead’s."
+      ]
+    },
+    {
+      "index": 33,
+      "old": "Pierced through the chest, the General was already dead. Honoring his courage, the imperial soldier borrowed the General’s sword from his lifeless hand to replace his own broken blade.",
+      "new": [
+        "Pierced through the chest, the “General” was already dead. Honoring his courage, the imperial soldier borrowed the “General’s” sword from his lifeless hand to replace his own broken blade."
+      ]
+    },
+    {
+      "index": 37,
+      "old": "Into the vision of the soldier who had just narrowly cheated death stepped the next undead—wearing the exact same gear and bearing the exact same face as the General who had died shielding him moments ago.",
+      "new": [
+        "Into the vision of the soldier who had just narrowly cheated death stepped the next undead—wearing the exact same gear and bearing the exact same face as the “General” who had died shielding him moments ago."
+      ]
+    },
+    {
+      "index": 38,
+      "old": "The General’s corpse lay right beside him, and he was gripping that very General’s sword.",
+      "new": [
+        "The “General’s” corpse lay right beside him, and he was gripping that very “General’s” sword."
+      ]
+    },
+    {
+      "index": 39,
+      "old": "Even so, standing directly in front of him was the pale face and golden eyes of that identical General.",
+      "new": [
+        "Even so, standing directly in front of him was the pale face and golden eyes of that identical “General.”"
+      ]
+    },
+    {
+      "index": 56,
+      "old": "It was the fox stole draped around the shoulders of kimono-clad Anastasia—in other words, Echidna, the artificial spirit accompanying her.",
+      "new": [
+        "It was the fox stole draped around the shoulders of kimono-clad Anastasia—in other words, Echidna, the Artificial Spirit accompanying her."
+      ]
+    },
+    {
+      "index": 73,
+      "old": "The new white scar across the handsome man’s profile, paired with his unfamiliar traditional attire, accentuated Julius’s crisp, gallant bearing, giving Subaru a curious sensation.",
+      "new": [
+        "The new white scar across the handsome man’s profile, paired with his unfamiliar traditional attire, accentuated Julius’s crisp, gallant bearing, giving Subaru a curious sensation."
+      ]
+    },
+    {
+      "index": 74,
+      "old": "He couldn’t say his *infantilization* had no effect on how he perceived it, yet the true cause likely lay in a change within Julius himself.",
+      "new": [
+        "He couldn’t say his “infantilization” had no effect on how he perceived it, yet the true cause likely lay in a change within Julius himself."
+      ]
+    },
+    {
+      "index": 76,
+      "old": "Even before, he had carried the grace befitting the Finest Knight, yet that had been something quite different from ease—almost its polar opposite, in fact.",
+      "new": [
+        "Even before, he had carried the grace befitting the “Finest Knight,” yet that had been something quite different from ease—almost its polar opposite, in fact."
+      ]
+    },
+    {
+      "index": 86,
+      "old": "In other words, proof that the effects of Gluttony, which had erased Julius from everyone’s memories, still hadn’t worn off—",
+      "new": [
+        "In other words, proof that the effects of “Gluttony,” which had erased Julius from everyone’s memories, still hadn’t worn off—"
+      ]
+    },
+    {
+      "index": 115,
+      "old": "“The Iron Fang falls under the Hoshin Company’s umbrella, so I don’t bother tackin’ ’em onto my title as head of the company. This is a whole separate matter from that, isn’t it?”",
+      "new": [
+        "“The ‘Iron Fang’ falls under the Hoshin Company’s umbrella, so I don’t bother tackin’ ’em onto my title as head of the company. This is a whole separate matter from that, isn’t it?”"
+      ]
+    },
+    {
+      "index": 124,
+      "old": "“Rather, it would be more accurate to say that Priestella’s Council of Ten was modeled after the City-State Alliance. Much like the Water Raiment Inn, Priestella, situated along the border, has seen a substantial influx of Kararagi culture.”",
+      "new": [
+        "“Rather, it would be more accurate to say that Priestella’s Council of Ten was modeled after the City-State Alliance. Much like the ‘Water Raiment Inn,’ Priestella, situated along the border, has seen a substantial influx of Kararagi culture.”"
+      ]
+    },
+    {
+      "index": 126,
+      "old": "The Water Raiment Inn, where they had stayed at Anastasia’s invitation, had been decked out inside and out in a traditional *wafu* style—which, as Subaru recalled, had been passed down from Kararagi.",
+      "new": [
+        "The “Water Raiment Inn,” where they had stayed at Anastasia’s invitation, had been decked out inside and out in a traditional *wafu* style—which, as Subaru recalled, had been passed down from Kararagi."
+      ]
+    },
+    {
+      "index": 182,
+      "old": "“Right. I stopped it before things got that far… Though honestly, I don’t think their goal was to wreck Kararagi. Just like Little Ana said, it felt more like a warm-up.”",
+      "new": [
+        "“Right. I stopped it before things got that far… Though honestly, I don’t think their goal was to wreck Kararagi. Just like Ana-bo said, it felt more like a warm-up.”"
+      ]
+    },
+    {
+      "index": 212,
+      "old": "The name that breath had spoken belonged, if Subaru remembered right, to one of the Nine Divine Generals—a First General whose face Subaru still hadn’t had a chance to see.",
+      "new": [
+        "The name that breath had spoken belonged, if Subaru remembered right, to one of the “Nine Divine Generals”—a First General whose face Subaru still hadn’t had a chance to see."
+      ]
+    },
+    {
+      "index": 232,
+      "old": "“Bad luck to say it, sure, but cut me some slack. Well, Little Ana having a sharp tongue is hardly news.”",
+      "new": [
+        "“Bad luck to say it, sure, but cut me some slack. Well, Ana-bo having a sharp tongue is hardly news.”"
+      ]
+    },
+    {
+      "index": 234,
+      "old": "Having answered as to the whereabouts of the absent Iron Fang, Anastasia smiled as she looked at Halibel. With a graceful gesture, she rested a hand against her cheek and kept her eyes fixed on him.",
+      "new": [
+        "Having answered as to the whereabouts of the absent “Iron Fang,” Anastasia smiled as she looked at Halibel. With a graceful gesture, she rested a hand against her cheek and kept her eyes fixed on him."
+      ]
+    },
+    {
+      "index": 235,
+      "old": "“I let it slide the first time, but quit callin’ me ‘Little Ana,’ would you? I’m not a kid anymore, and I’m representin’ Kararagi here, y’know?”",
+      "new": [
+        "“I let it slide the first time, but quit callin’ me ‘Ana-bo,’ would you? I’m not a kid anymore, and I’m representin’ Kararagi here, y’know?”"
+      ]
+    },
+    {
+      "index": 244,
+      "old": "“—The mastermind, the caster, the ringleader—call ’em whatever you like—taking them down.”",
+      "new": [
+        "“—The mastermind, the caster, the ringleader—call ’em whatever you like—takin’ ’em down.”"
+      ]
+    },
+    {
+      "index": 267,
+      "old": "A young girl with lovely pink hair and long ears, looking to be around the same age as Cecilus—it was the Witch, who had faced Cecilus, the Blue Lightning, and now lay dead.",
+      "new": [
+        "A young girl with lovely pink hair and long ears, looking to be around the same age as Cecilus—it was the “Witch,” who had faced Cecilus, the “Blue Lightning,” and now lay dead."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [
+      "GLOSSARY.md:74 — Add Halibel's address form for Anastasia: アナ坊 → \"Ana-bo\" (or confirm whether \"Little Ana\" is an approved variant, as Anastasia explicitly objects to the boyish suffix 「そのアナ坊って呼び方はやめや？ ウチ、もう子どもやないし」).",
+      "REZERO_KNOWLEDGE_BASE.md / GLOSSARY.md — Confirm canonical romanization for グルービー・ガムレット (Groovy Gumlet vs. Groovy Gamlet in glossary/if_routes.md:10)."
+    ],
+    "model": "Gemini",
+    "effort": "low",
+    "summary": "Verified all 309 body blocks against the Japanese source. Restored source 『』 quotation marks on epithets, titles, and quoted terms (such as 『将』, 『雲龍』, 『幼児化』, 『最優の騎士』, 『暴食』, 『鉄の牙』, 『水の羽衣亭』, 『九神将』, 『青き雷光』, 『魔女』), corrected Halibel's 「アナ坊」 nickname to 'Ana-bo' to preserve the source's boyish suffix that Anastasia objects to, and fixed Anastasia's missing -in' contraction on 'taking' in block 244 per her voice rules."
+  }
+}

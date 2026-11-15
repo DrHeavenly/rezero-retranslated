@@ -55,13 +55,30 @@ def update_batch(status, current=None):
     save_json(BATCH, batch)
 
 
-def require_complete(completion, fields):
+def resolved_proposals(run, role, completion):
+    proposals = completion.get('reference_proposals', [])
+    if not proposals:
+        return []
+    path = run / f'{role}-reference-proposal-resolution.json'
+    if not path.exists():
+        return []
+    record = json.loads(path.read_text())
+    if (record.get('original_proposals') != proposals or
+            record.get('status') != 'resolved' or
+            record.get('frozen_packet_changed') is not False or
+            record.get('candidate_changes_required') is not False or
+            not record.get('decision')):
+        raise ValueError('Proposal resolution is incomplete or requires a fresh run/worker repair')
+    return proposals
+
+
+def require_complete(completion, fields, settled=()):
     for field in fields:
         if completion.get(field) is not True:
             raise ValueError(f'Worker did not attest {field}')
     if completion.get('unresolved_material_issues') != 0:
         raise ValueError('Material issues remain; preserve and resolve the worker report')
-    if completion.get('reference_proposals'):
+    if completion.get('reference_proposals') and completion['reference_proposals'] != settled:
         raise ValueError('Reconcile worker reference proposals before continuing')
 
 
@@ -69,7 +86,8 @@ def writer_complete(chapter):
     identity, run, data, source = run_for(chapter)
     response = json.loads((run / 'writer-response.json').read_text())
     require_complete(response['completion'], ['full_source_read', 'full_references_read',
-                     'complete_translation', 'full_source_self_comparison', 'english_read'])
+                     'complete_translation', 'full_source_self_comparison', 'english_read'],
+                     resolved_proposals(run, 'writer', response['completion']))
     expected = response['draft_markdown'].rstrip() + '\n'
     if (run / 'draft.md').read_text() != expected:
         raise ValueError('Draft differs from captured writer output; inspect before attesting')
@@ -82,12 +100,19 @@ def writer_complete(chapter):
         raise ValueError('Reviewer handoff already exists; use review-complete or inspect status')
     shutil.copyfile(run / 'draft.md', run / 'reviewed.md')
     count = len(translation.source_units(source.read_text()))
-    first = (ROOT / 'translations/work/arc08-ch001-spark-20261114/chat-reviewer-prompt.txt').read_text()
+    first = BATCH.with_name('reviewer-intro.txt').read_text()
     intro = first.split('<REVIEWER_PROFILE>', 1)[0].replace('204', str(count)).replace('205', str(count + 1))
     intro = intro.replace('scoped references, targeted canonical lookup,', 'scoped references,')
     clarification = BATCH.with_name('scope-clarification.txt')
     if chapter >= 4 and clarification.exists():
         intro += '\n' + clarification.read_text() + '\n'
+    disposition = run / 'writer-reference-proposal-resolution.json'
+    if disposition.exists():
+        decision = json.loads(disposition.read_text())['decision']
+        intro += ('\n<WRITER_REFERENCE_PROPOSAL_DISPOSITION>\n' + decision +
+                  '\nVerify the candidate under the unchanged frozen references and source; '
+                  'repair any departure from those existing rules.\n'
+                  '</WRITER_REFERENCE_PROPOSAL_DISPOSITION>\n')
     parts = [intro]
     for tag, path in [('REVIEWER_PROFILE', run / 'profiles/02_revising.md'),
                       ('OUTPUT_PROFILE', run / 'profiles/output.md'),
@@ -95,6 +120,15 @@ def writer_complete(chapter):
                       ('COMPLETE_ENGLISH_DRAFT', run / 'draft.md'),
                       ('COMPLETE_JAPANESE_SOURCE', source)]:
         parts.append(f'<{tag}>\n' + path.read_text() + f'</{tag}>\n')
+    # Transport cues only: the complete draft above remains byte-for-byte intact.
+    # Count every body block, including standalone dialogue beats and dividers.
+    cues = [[index, block[:12]]
+            for index, block in enumerate(translation.english_units((run / 'draft.md').read_text()), 1)]
+    parts.append('<ENGLISH_BODY_INDEX_CUES>\n'
+                 'These are counting aids, not prose additions. Index every blank-line-delimited '
+                 'body block, including wordless dialogue and scene markers; exclude the heading. '
+                 'Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.\n' +
+                 json.dumps(cues, ensure_ascii=False) + '\n</ENGLISH_BODY_INDEX_CUES>\n')
     parts.append('<END_OF_REVIEW_PACKET>\n')
     prompt = '\n'.join(parts)
     (run / 'chat-reviewer-prompt.txt').write_text(prompt)
@@ -175,7 +209,8 @@ def review_complete(chapter):
         return
     response = json.loads((run / 'reviewer-response.json').read_text())
     require_complete(response['completion'], ['full_english_read', 'full_source_read',
-                     'complete_source_comparison', 'all_changed_paragraphs_source_checked'])
+                     'complete_source_comparison', 'all_changed_paragraphs_source_checked'],
+                     resolved_proposals(run, 'reviewer', response['completion']))
     changes = apply_review(run, response)
     cli('check', run)
     agent = f'gemini-chat-arc08-ch{chapter:03}-reviewer-20261114'
@@ -188,7 +223,8 @@ def review_complete(chapter):
         'applied_changes': changes})
     (run / 'proposal-resolution.md').write_text(
         'No remaining writer/reviewer proposals or material unresolved issues. '
-        'Existing frozen canonical records govern.\n')
+        'Existing frozen canonical records govern. Any original proposals and '
+        'their decisions remain in the role-specific reference-proposal-resolution.json records.\n')
     cli('attest', run, 'reviewer', '--agent', agent, '--model', MODEL,
         '--effort', EFFORT, '--complete')
     arguments = ['accept', run]

@@ -1,0 +1,14 @@
+{
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74",
+      "proposal": "Add closed Devices list for Halibel: (1) '-in'' for '-ing' on participles/gerunds; (2) clipped conversational reductions ('o'' for 'of', 'ya' for 'you'); (3) relaxed Kansai-inflected phrasing ('real good boy', 'didn't have any candy on me after all') without fixed regional eye-dialect; (4) preserve 'Su-san' and 'Ce-san' where present."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Reject adoption of this shared Devices list. Proposed clipped -in participles and o/ya reductions conflict with the existing frozen Halibel note prohibiting added eye dialect or a fixed English regional accent. The existing note remains binding: laconic, dry, worldly and relaxed; preserve Su-san and Ce-san. No new voice rule or glossary addition is adopted. The fresh reviewer must check all Halibel speech against the full source and that existing guidance, and repair any eye-dialect departures found. No coordinator-authored prose change is imposed; repairs remain with the reviewer.",
+  "resolved_by": "coordinator",
+  "resolved_utc": "2026-11-15T06:55:34.352817+00:00"
+}

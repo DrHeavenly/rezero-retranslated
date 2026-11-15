@@ -1,0 +1,16 @@
+{
+  "validated_utc": "2026-11-15T07:03:47.630632+00:00",
+  "instrument_tests_passed": 43,
+  "chat_controls_node_syntax": "passed",
+  "python_helpers_compile": "passed",
+  "tracked_reviewer_intro_identical_to_original": true,
+  "runtime_dependencies_persisted": [
+    "chat-controls.mjs",
+    "apply-writer-correction.py",
+    "checkpoint.py",
+    "reviewer-intro.txt",
+    "writer-intro-template.txt"
+  ],
+  "production_run_coordinator_preserved_as": "coordinate-production-run.py",
+  "scope": "Persist runtime controls and documentation; no accepted English, raw source, receipt or frozen packet changed."
+}

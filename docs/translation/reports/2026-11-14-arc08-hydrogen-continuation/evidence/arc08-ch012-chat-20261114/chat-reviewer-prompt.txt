@@ -1,0 +1,1504 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 321 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 321 body blocks; insertion before_index 322 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:60 — Terms & Concepts
+- **Return by Death (死に戻り)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/idiom_register.md:87 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 関の山 | dead | at best; the most he could manage | the mountain of Seki; the peak of the barrier; Seki's summit |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:31 — Withheld names — never resolve early
+- **Mimagau IF:** 「ルナ」 is a false name; its meaning lands at P1 1081, the narration calls him **the false Luna** exactly **14** times (P1 1477–1623), and "Emilio" appears only from P1 1713.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 12 — Natsuki Subaru and Vincent Abellux
+
+The instant he swung that fist all the way through was the instant he most regretted having shrunk.
+
+More than during the tragedy on the Gladiator Island that they’d all banded together as one to overcome, more than during the *Sparka* to win Gustav over to their side, more than during that moonlit exchange with Cecilus—in this instant, he wished with bitter regret that he had his bigger body instead of this small one, so he could have punched even a little bit harder.
+
+“You wretch…!”
+
+Having taken child-sized Subaru’s fist square across his left cheek, the Emperor—his face smeared with blood—widened his eyes.
+
+His gaze dropped to his feet, looking down at Subaru, who had botched his landing and sprawled across the floor. Yet while surprise registered on the Emperor’s face, there was no anger. Astonishment outweighed humiliation.
+
+Pressing a hand to the cheek struck by a fist that had delivered more shock than pain, the Emperor said,
+
+“Do you not value your life?! If you raise a hand against me, the flames of the Yang Sword will incinerate you—”
+
+“Yeah, I don’t! Compared to letting you walk out of here right now without slugging you, burning to death doesn’t scare me one bit!”
+
+“Wha…”
+
+Right in front of the glaring Emperor, Subaru sprang back up to his feet and threw the defiance straight in his face.
+
+At once, his still-exhausted body wobbled and his back bumped against the door, which suited him just fine. Leaning his back against it, Subaru spread both arms wide and stood in the Emperor’s way.
+
+Not valuing his life was a total lie.
+
+Still, tit for tat—he wasn’t about to show even a shred of weakness here.
+
+After everything this Emperor had freely spouted at him, Subaru wouldn’t be satisfied until he hit back with both words and fists.
+
+“You guys are right. I really don’t make any sense. Even I don’t properly understand what standards I’m operating by.”
+
+“…‘You guys,’ you say?”
+
+The Emperor knitted his brows at Subaru, who was biting his lip and glaring up at him.
+
+Lowering the hand from his cheek, his face stained with blood dripping from Subaru’s knuckles, the Emperor pondered who else besides himself was the target of Subaru’s plural remark.
+
+No matter how hard he thought about it, though, he could never have guessed. The man standing before him was an emperor, while the other man was nothing more than a rank-and-file soldier with no title to his name.
+
+Yet the wound both of them had dealt Subaru—the scar they had pointed out—was the exact same thing.
+
+“I wanna prioritize protecting the people I like, the people who matter to me. That’s how I honestly feel. Even so, if someone I dislike or a total stranger is in danger right in front of me, I…”
+
+Todd had said Subaru chose whom to save based on subjective likes and dislikes.
+
+Abel had said Subaru didn’t even use likes and dislikes—he chose whom to save completely at random.
+
+Both of them were right, and precisely because both were right, both were wrong.
+
+Because—
+
+“Still, is that really so bad…?”
+
+“What?”
+
+“Is it bad?! Is it wrong to save the person right in front of you on impulse, without the resolve to shoulder their whole life and without some grand, lofty purpose?!”
+
+As Subaru raised his voice and stamped his foot, the Emperor widened his black eyes.
+
+The barrage of uncharacteristic attitudes and expressions was still going strong, and Subaru pressed his attack without letting up.
+
+“It’s just like you said! I’ve thought things through within the range I can see, reached out as far as my hands can stretch, and made it all the way to today. What’s wrong with that?!”
+
+“You dare turn defiant?! You ask what is wrong with it? Is it not obvious! Why do you fail to look at the broader picture and instead act whimsically on emotion? Why do you not make use of the Authority bestowed upon you!”
+
+“I’m using every bit of it! I’m standing right here *because* I put it to use! Don’t get emotional?! Don’t give me that crap! How I use my own emotions is nobody’s business but mine!”
+
+“Then at the very least, obey those emotions! If you decide life and death by your likes and dislikes, do not try to bend that method. Your way of being is riddled with distortions.”
+
+“If living straight and narrow leads to *your* conclusions, I’ll gladly take being crooked to the core!”
+
+As the Emperor continued to fault his attitude, Subaru talked back while kicking him. He kicked the Emperor’s shins over and over, unleashing his pent-up rage at full blast.
+
+Wincing as his cheek twisted at Subaru’s tantrum-fueled kicks, the Emperor said,
+
+“There is no reasoning with you.”
+
+Just like that, he tried to cut the conversation off unilaterally. Once again, unilaterally.
+
+Intending to leave that gulf in values behind just as it was, the Emperor seized Subaru’s shoulder. He tried to brush him aside, and between an adult’s strength and a child’s, there was no overpowering him.
+
+So Subaru sank his teeth into that hand with everything he had.
+
+“—Tch, you wretch!”
+
+“Htop hpoutin’ wha’ever you wan’!”
+
+Biting down without holding back, he carved teeth marks and bleeding wounds into the Emperor’s right hand. Blood welled from that hand as well once it was forcibly yanked free, meaning that between this and the knife cut, the Emperor was now bleeding from both hands.
+
+Having drawn blood from the supreme sovereign of the Empire, Subaru’s execution was now all but guaranteed.
+
+“And that’s only if there’s still a country left, you jackass!”
+
+“What—guoh!”
+
+The instant his grip was shaken off, Subaru lunged head-on with his small body, buried his head into the Emperor’s stomach, and swept both knees out from under him. It was a street-brawling takedown he’d learned from Weitz.
+
+Taking Weitz’s lessons a step further, he mounted him—the undisputed king of positions under street rules.
+
+Pinning his weight onto the chest of the flat-on-his-back Emperor, Subaru grabbed his collar with both hands and slammed his head against the floor. Bounce the back of anyone’s skull off the floor enough times, and they’d be knocked out cold in no time.
+
+However—
+
+“Do not get carried away!”
+
+Surprise had carried him through the first slam, and confusion the second, but on the third he was stopped by sheer disparity in strength, then hauled off by his hair and dragged forcibly off the Emperor’s body.
+
+Letting out a yelp of “Gyah!”, Subaru was sent rolling across the floor; glancing sideways at him, the Emperor got back to his feet and once again made for the door.
+
+“Like hell I’ll let you!”
+
+Subaru leapt at the Emperor’s knees from behind, trying to yank his departing frame back by force. He put too much momentum into it, though, and ended up toppling his opponent straight forward.
+
+As a result—
+
+“Buh.”
+
+With that dull thud, the Emperor plowed face-first straight into the room’s door.
+
+“————”
+
+There came the heavy slap of palms bracing against the door where his face had been pressed, and the Emperor, who had crashed forward into it, pushed himself upright. Spinning around, he seized Subaru by the collar with both hands and hoisted him into the air.
+
+Letting out a pained grunt of “Uah!”, Subaru was spun around, his back slammed against the door and pinned there.
+
+Right in front of him, nose and forehead flushed red, the Emperor glared point-blank at Subaru, whose feet dangled off the floor.
+
+“What is it you want to do? What is your objective? What do you desire!”
+
+“I wanna punch you! Punching you is my objective! Punching you is what I desire!”
+
+“You wretch…!”
+
+“What about *you*?! What do you wanna do? What’s your objective? What the hell is it you actually desire?!”
+
+“————”
+
+Digging his fingernails into both of the Emperor’s hands gripping his collar, Subaru shouted right back, spraying spit.
+
+Twisting his neck, he opened his mouth to take another bite out of the Emperor’s hand, but no matter how hard he strained, he couldn’t reach. Settling for the next best thing, he gathered saliva in his mouth and spat right onto the Emperor’s hand.
+
+Even as his hand was soiled by Subaru’s spit, the Emperor stiffened his cheeks for a reason altogether separate from that humiliation and murmured,
+
+“My… desire…?”
+
+“That’s right. Strip away all the grand speeches, and there was something you wanted to do, wasn’t there? Otherwise you wouldn’t go out of your way to come see me at a crazy busy time like this.”
+
+“————”
+
+“You’re the one who understands himself the least! Out of everything you talked about just now, whichever topic had the most force behind it, whichever one had the most feeling behind it—that’s the one that matters most!”
+
+The evacuation situation in the Imperial Capital, his suspicion that Subaru was a *Stargazer*, how Emilia and the others from the Kingdom were to be treated, and the irreconcilable gulf of not understanding Subaru’s way of being.
+
+Come to think of it, this bastard hadn’t offered a single word of concern after Subaru woke up from unconsciousness, nor even a single remark about reuniting for the first time since the demon city.
+
+Yet setting all of those aside, which subject had carried the greatest heat was obvious.
+
+“—Chisha.”
+
+“…Why, Natsuki Subaru?”
+
+The heat whipped up moments ago by their shoving and grappling vanished, replaced by a question burning with a cold fire instead.
+
+If the violence that had just unfolded was a red flame, this question was a blue flame.
+
+Scorching Subaru right in front of him with eyes harboring that blue fire, the Emperor asked,
+
+“It was I who trained him. He was capable of performing the exact same duties as I without the slightest deviation. Depending on how one looks at it, one might even say he surpassed me in martial might.”
+
+“————”
+
+“There was no difference in ability between myself and Chisha. Whichever of us survived would have taken over the battle to resist the Great Disaster and done everything that could be done. —Why?”
+
+As he fixed his black eyes on Subaru, the Emperor’s—no, Abel’s black eyes wavered.
+
+The mask of the Emperor, which he had donned with what must have been resolve never to remove it again, was stripped away not long after that decision, revealing the face of Abel beneath.
+
+And not as the Emperor of this nation, but as a single human being who had lost someone precious to him, Abel could not help asking Subaru:
+
+“Why did you let me—whom you detested—live, and let Chisha die, Natsuki Subaru?”
+
+Having recognized within himself what he had truly come to ask Subaru, Abel posed the very same question he had asked before their brawl began.
+
+The grief and fragility woven into his voice bore no comparison to anything from moments earlier.
+
+The Emperor known as Vincent Vollachia had devoted everything he possessed to the Empire.
+
+As the sovereign ruling the largest territory among the world’s Four Great Nations, an existence who saw through all things everywhere, Vincent Vollachia had reigned supreme.
+
+For that same Emperor Vincent Vollachia to voice a question not for the sake of the Empire, but solely as one individual human being, was proof that this single question carried a weight equal to the Empire itself.
+
+Feeling that in his skin, his blood, his mind, and his soul, Subaru’s heart trembled.
+
+At the same time, in stark contrast to Abel’s swelling emotion, Subaru’s own feelings were quiet.
+
+“————”
+
+Why had a man named Chisha had to die?
+
+Unbeknownst to Subaru, Abel and Chisha had been placed on opposite pans of a scale, trapped in a situation where only one of them could be saved.
+
+And Abel had intended for himself to be the one to share the fate of the crumbling scale.
+
+That had been overwritten—in all likelihood, by the late Chisha himself.
+
+—Just how long had Abel been prepared for his own death?
+
+The simple fact that every life born into this world must one day end—the thing everyone knew yet unconsciously ignored—was nothing like this.
+
+Bracing oneself for a foretold death was no different from Subaru confronting whatever had caused him to Return by Death.
+
+Abel had spent all this time staring down his own approaching death.
+
+With the exact same resolve Subaru summoned to fight on, believing that approaching *death* could be changed and had to be changed, Abel had kept fighting.
+
+If Subaru didn’t die, Emilia, Rem, and Beatrice would die.
+
+Otto and the others, Tanza and the others, everyone in Shudraq, Flop and the others—countless people would die. What if trading his own life meant letting everyone else live?
+
+What if Abel had poured every ounce of his resolve toward that very end?
+
+“I had finished every preparation for my end. And yet—”
+
+Emilia, Rem, and Beatrice had been kept alive in Subaru’s place.
+
+Otto and the others, Tanza and the others, everyone in Shudraq, Flop and the others—someone among all those people had been sacrificed so that Subaru could live on.
+
+Even if nobody else in the world understood that despair, Natsuki Subaru, at the very least, had to imagine it.
+
+Subaru, who had overturned those outcomes and painted over reality with his Authority, must never dismiss out of hand the despair Abel was tasting now.
+
+He had to understand it, swallow it down, and speak only after doing so.
+
+“—I’m not a *Stargazer*, Abel.”
+
+“————”
+
+To Abel, those words must have felt like a betrayal at this late hour.
+
+As though even now, Subaru were withholding the answer he wanted and keeping it secret. Yet no matter how Abel doubted Subaru, the truth could not be budged.
+
+Perhaps Subaru could do the same things a *Stargazer* could.
+
+Perhaps Subaru even possessed ways to intervene in fate beyond those of a *Stargazer*.
+
+Even so, he wasn’t omnipotent. He could never be omnipotent.
+
+It would have been nice if he were omnipotent, yet even omnipotence wouldn’t be enough.
+
+“So I can’t save this Chisha person you’re talking about. I don’t even know how to save him. Still, there’s one thing I can tell you.”
+
+“…What is it?”
+
+“…If I really did have the kind of power you’re talking about, I’d still choose to save you—someone I hate—over saving a stranger. Not because I’m looking at the big picture or anything like that; I just would. I wouldn’t be able to help myself.”
+
+He truly was a hopeless case by nature, even by his own estimation.
+
+Yet that was the honest, unvarnished conclusion Natsuki Subaru had reached after consulting the abilities he possessed within the limits of the vessel he understood himself to be.
+
+“————”
+
+Slowly, the strength drained from Abel’s hands gripping his collar, freeing Subaru’s body.
+
+Scraping his back down the door, Subaru slid to the floor. Abel’s hands still rested against Subaru’s collar, though the grip that had turned his knuckles white had gone slack.
+
+Subaru could easily have pried those hands away if he’d wanted to, yet he didn’t.
+
+Leaving them unpried, he simply called his name—“Abel”—
+
+“If you claim you are not a *Stargazer*…”
+
+Faintly, Abel’s lips formed the sounds.
+
+Yet Abel himself seemed unconvinced by the words he had spoken, and nothing followed. His black eyes began to wander, searching for the words he truly wanted to say.
+
+Putting his own feelings into words.
+
+Something even a toddler might have been able to do, yet something the Emperor of the Empire had never once done until now.
+
+“If you would go so far to save me, no matter what…”
+
+“————”
+
+“In a crisis where the very survival of the Empire hangs in the balance, fussing over trivialities…”
+
+“————”
+
+“I… I! From the very first moment I laid eyes on the way you conduct yourself…”
+
+“————”
+
+Every attempt snagged and stalled partway through.
+
+None of the words, none of the sentiments, sufficed to express Abel’s true heart. Subaru did not rush Abel as he stumbled over and over, correcting himself and trying to rephrase.
+
+“You detest me, treat me as an enemy…”
+
+Haltingly, realizing with his own sharp intellect that the answer he sought did not lie at the end of the words he had uttered, Abel started over again and again, searching for what he ought to say.
+
+The man hailed as the Wise Emperor, the greatest since the founding of the Vollachian Empire, revered by all for his wisdom.
+
+And after repeating himself over and over, at long last, he arrived at it.
+
+“I…”
+
+“————”
+
+“I prepared myself to die. …I never prepared myself to lose someone.”
+
+He had honed only the mindset of the one who leaves others behind, never cultivating the mindset of the one left behind.
+
+Perhaps he had even thought through his final parting words. If someone went looking, they might even find his last will and testament tucked away in various places.
+
+All of it had been meant to entrust everything to those who came after—a resolve forged without ever once imagining he would be placed on the side left behind to inherit the rest.
+
+“Why?”
+
+A trembling voice spoke the word.
+
+As he spoke in that trembling voice, Abel released his hold on Subaru’s collar. He raised those hands—his own blood-stained hands—to his face and covered it.
+
+The Emperor, who never so much as closed both eyes in front of other people, covered his face with both hands.
+
+“Why did you die and leave me behind, Chisha…”
+
+With both hands still covering his face, his voice shaking, perhaps even tears welling in those black eyes, Vincent Vollachia sank to his knees.
+
+The man who had lost someone precious—someone deeply precious—and hadn’t even been afforded the time to grieve, sank to his knees in front of an insolent, irreverent opponent whom he disliked, before whom he had no need to wear the Emperor’s mask.
+
+Watching him, Subaru let out a long, long, deep, deep breath—
+
+“—I’m sorry.”
+
+To a comrade who kept fighting against an unreasonable fate, to a comrade battered and wounded from fighting with everything he had, Subaru offered words that could never serve as comfort.
+
+***
+
+When he had swung at Abel as he was walking away, what had surfaced in Subaru’s mind was the memory of Otto, who had once sent him flying with a punch in much the same way.
+
+“You’re amazing, man. I can’t pull it off as smoothly as you do. …Though I’m never gonna say that to your face.”
+
+Between wounded pride and sheer embarrassment, there was no way he’d ever tell him directly.
+
+At best, he’d consider telling him at his bedside when Otto eventually died of old age: *“Actually, I always thought you were amazing.”* Subaru trusted that if he ever really pulled that stunt, Otto would fire back even on his deathbed, *“Why on earth did you keep quiet about that until now?!”*
+
+In any case—
+
+“————”
+
+Plopped heavily onto the floor, Abel leaned his back against the wall, hugging one knee as he gazed across the dimly lit room.
+
+Sitting cross-legged right beside him, Subaru quietly savored the stillness in a daze.
+
+That opening mix of gratitude and teasing toward Otto was, without a doubt, how Subaru truly felt.
+
+Once, when Subaru had tried to shoulder everything alone and was on the verge of being crushed, Otto had decked him across the jaw and thrown the exact words he needed at him.
+
+Telling him not to put on pathetic airs in front of a friend. —That experience was what had given Subaru the courage to bounce right off the bedsprings.
+
+Though—
+
+“Not that you and I are friends or anything.”
+
+“—Naturally. Do not speak such repulsive things. Friends with the likes of you… No, I have no need of friends. I must not desire them.”
+
+“Pulling the whole ‘I don’t *make* friends, not that I *can’t*’ routine? Hate to break it to you, I used to pull that exact act back when I was pretending to be a lone wolf, and everyone around me saw right through it.”
+
+“Your insolence knows no bounds.”
+
+Seated side by side on the floor without turning to look at each other, Subaru and Abel traded words.
+
+The heat to grapple and wrestle was gone now, yet neither could manage the polite pretense of cutting things off midway and walking out.
+
+Subaru’s face, his clothes, his hands—he was smeared with blood all over.
+
+Naturally, Abel was spattered with blood across his face, hair, and clothes as well.
+
+Inside the room, the bedsheets were soaked red and a knife lay abandoned on the floor. Splattered blood dotted surfaces here and there, leaving signs of a struggle and crimson stains throughout.
+
+There wasn’t quite enough blood to call it a murder scene, though it certainly looked the part of a crime scene.
+
+“Still, even when we go wild, we can’t break a single piece of the room. That’s the limit of what you and I can do as individuals.”
+
+Even if Subaru and Abel cut loose and rampaged without holding back, breaking a few pieces of furniture was the most they could manage.
+
+If the real monsters of this world went on a rampage, a room like this would be obliterated without a trace in seconds. How long would it take Emilia, with her cute face and cute hands, to cutely smash this room to smithereens?
+
+“When you and I go at it, there’s nothing cute about it at all.”
+
+“…Just what is the point you are trying to make?”
+
+“What’s the point *you’re* trying to make?! Just so you know, your topics were scattered all over the place, so I honestly couldn’t tell what you actually wanted to talk about.”
+
+“————”
+
+Abel fell silent, sinking into thought.
+
+The reason he closed his mouth was likely that he recognized how scattered his own arguments had been. Plugging his ears against the plea of his true feelings and choosing only pleasant-sounding, palatable topics had left his mind elsewhere, reducing everything to empty talk with no substance.
+
+That was the essence of everything Abel had said earlier, and a shortcoming he had now come to recognize himself.
+
+As Subaru waited to see how he would recover from that—
+
+“Natsuki Subaru, is it true that you are not a *Stargazer*?”
+
+“…It’s true. I’m no *Stargazer*. Predicting the future and all that—that sounds way more like the Witch Cult than me. And those guys and I don’t exactly get along.”
+
+“Word has reached me that two Sin Archbishops were brought down in Lugunica.”
+
+“It’s not public knowledge, but it’s three. *Gluttony*, too—no, whether we actually beat *Gluttony* or not is a tricky call, so forget I said that. And as for Louis—ah!”
+
+“What?”
+
+“You haven’t done anything to Louis, have you?! Because I still haven’t forgiven you for saying you were gonna kill her!”
+
+Back in the demon city of Chaos Flame, what had triggered Subaru’s decision to split off from Abel and the others was Abel’s uncompromising stance toward Louis.
+
+Once the truth came out that she was a Sin Archbishop, Abel had declared he would not spare her.
+
+That was why Subaru had parted ways with Abel’s group and headed toward Yorna’s castle alone with Louis, utterly isolated and without backup—
+
+“A whole bunch of stuff happened between then and now, sure, but I still haven’t forgiven you!”
+
+“Spouting nonsense. You yourself loathed that girl thoroughly enough, did you not?”
+
+“That was then, this is now! Besides, if you held onto first impressions forever, you’d question my sanity the second you met the crew I hang out with now!”
+
+“I have doubted your sanity ever since the Shudraqian village. —There is no need for concern.”
+
+“Huh?”
+
+“No harm has been done to that girl. In the first place, even back then, I had no intention of ordering the immediate execution of someone merely suspected of being a Sin Archbishop.”
+
+“Wha…!”
+
+“You jumped to conclusions. Reflect on that thoroughly.”
+
+Told that his wariness had been unnecessary, Subaru was left speechless. Yet even if that were true, the reason Subaru had jumped to that conclusion lay in Abel’s detached, ruthless demeanor.
+
+It was the accumulation of Abel’s attitude up to that point that had bred such distrust in that moment.
+
+“That was a problem with *your* attitude—”
+
+“It was necessary. So that not even by the remotest chance would you ever think to keep me alive.”
+
+“————”
+
+“That, too, was entirely predicated on the assumption that you were a *Stargazer*. Seeing you achieve unprecedented results in the Kingdom, I believed you were accomplishing feats impossible for an ordinary man.”
+
+“That’s…”
+
+“Though, admittedly, there was no need to go out of my way to worsen your impression of me. Even without putting on an act, you are the type of person I despise most. Both my loathing and my contempt flowed straight from the heart.”
+
+“You—lit—tle—bastard…!”
+
+Lies or truth, good or evil, Abel’s words made a vein throb on Subaru’s forehead.
+
+Still, just as Subaru had been probing his relationship with Abel while walking on thin ice, Abel had been dealing with Subaru in a state of mind akin to walking a tightrope.
+
+With Subaru on thin ice and Abel on a tightrope, there was no way a partnership like that could ever work out.
+
+Both of them had only been staring down at their own feet, never once looking at the other’s face.
+
+“…I don’t know anything about this Chisha guy. All I know is he drove you off the throne, disguised himself as you to play Emperor, and I ran into him as the Emperor in Chaos Flame.”
+
+“————”
+
+“I don’t know what he was thinking or what he was scheming when he kicked you out of the castle. Still, seeing you beat yourself up like that over his death, and knowing he died in place of you when you were supposed to be the one to die—that much I get. So…”
+
+Haltingly, Subaru spoke his thoughts just as they came to him.
+
+Because an unspoken agreement had formed between them not to turn and face each other, Subaru couldn’t see Abel’s expression as he spoke. That scared him a little, too.
+
+This was someone whose loss had shaken even Abel to the point he couldn’t keep his composure.
+
+For Subaru, who knew nothing about the man, to speak up like this might have been trespassing far too deeply into Abel’s heart.
+
+Even so, he couldn’t help thinking it.
+
+Even if it hadn’t been for all that long a time, having been jerked around endlessly by this man calling himself Abel and dragged into a crisis involving the survival of an entire nation, Subaru couldn’t help thinking it.
+
+“That Chisha guy… he was awesome.”
+
+Raising his head, Subaru let out a bright voice—maybe out of place, yet completely genuine.
+
+He wasn’t forcing himself to sound cheerful; it was heartfelt admiration spilling straight out of him.
+
+Truthfully, how many people in the world could pull that off? How many could defy the schemes of the man hailed as the Wise Emperor—the greatest since the founding of the Vollachian Empire, a man who shaped everything inside his own head and insisted on making reality march to his script—and pull off their own objective without a hitch?
+
+That alone felt more than worthy of praise.
+
+On top of that, whether leaving Abel behind to mope around in a funk was also part of his plan or not, Subaru had no way of knowing.
+
+“You said earlier there wouldn’t have been much difference whichever one of you survived. If that’s true, then there’s only one reason he set things up this way.”
+
+“…You.”
+
+At Subaru’s off-the-cuff remark, Abel let out a low voice without turning his way.
+
+That tone—impossible to pin down as angry or not—wasn’t meant to condemn Subaru for talking as if he knew everything; rather,
+
+“Are you saying you understand? Why Chisha deceived me?”
+
+It was a prompt, urging Subaru to voice the conclusion he had hit upon.
+
+“————”
+
+Abel wanted an answer.
+
+An answer that even Abel’s own brilliant mind couldn’t calculate. Even without expecting it, he couldn’t help hoping that answer might come from the mouth of Subaru, who didn’t even know Chisha.
+
+While Subaru did feel a bit of pressure from that expectation,
+
+“At this point, it doesn’t really matter what you think of me anyway.”
+
+Once he resigned himself to that, there was no reason to hesitate in saying whatever crossed his mind.
+
+Subaru’s take on why Chisha had left Abel alive instead of himself.
+
+It was—
+
+“He was pissed off at fate for trying to kill you, and pissed off at you for giving up against fate.”
+
+“—Hah?”
+
+“Sure, there’s also the angle where he wanted you to live even if it meant his own death. But I don’t think it was that. ’Cause let’s be real, you haven’t lived the kind of life where people care about you *that* much.”
+
+Subaru could understand wanting someone to live even at the cost of one’s own life.
+
+Yet to harbor feelings like that, you had to care deeply for the other person, and there had to be a reason compelling you to care that much.
+
+It was hard to believe that Abel—who had resigned himself to his own approaching death and focused frantically on packing down the ground for those who would follow—had been cherished in quite that way.
+
+Which was why Subaru’s answer stood.
+
+“Chisha was pissed off at you. So he proved it.”
+
+“Proved, you say? Proved what… that I can be outmaneuvered, or that I am a fool?”
+
+“Flop-san and Mizelda-san have probably already figured out that you’re a smart idiot. That’s not it… It’s how far fate’s reach goes.”
+
+“Fate…”
+
+As if speaking the word for the very first time, Abel murmured it the way one rolls an unfamiliar taste across the tongue.
+
+Indeed, for Abel—who had confronted every obstacle head-on and fought back with his own stratagems—every hindrance had been something he could put into words, and he may never have realized he was up against something as formless and unfathomable as *fate*.
+
+Yet without a doubt, the enemy to whom Abel had unconsciously conceded defeat was fate.
+
+And at that very same time, by using his own life to keep Abel alive, Chisha had proven it:
+
+“You can fight fate. —There isn’t a single reason to give up.”
+
+“————”
+
+Drawing in a faint breath, Abel fell silent, as if struck straight in the heart by the words spoken to him.
+
+If he had never thought of *fate* as his enemy, he would never have imagined he could fight it or resist it. The thought would never even have crossed his mind.
+
+Yet what if he clearly understood who that *enemy* truly was?
+
+What would the Wise Emperor, hailed as the greatest since the founding of the Vollachian Empire, do once he knew the true identity of his *enemy*?
+
+“—Abel, I’m not a *Stargazer*.”
+
+“————”
+
+“But—”
+
+Seated beside the silent Abel, Subaru rested his hands on his cross-legged knees and spoke.
+
+Asked, denying it, and asked again. Denying it, asked, and denying it once more.
+
+Even without being able to explain or prove his Authority—his Return by Death—Subaru had made up his mind about something through this exchange as well.
+
+In a way, it was also his answer to Todd Fang, the man from whom he had parted after being repeatedly cornered and unable to mount a clear counterattack.
+
+“Within the reach of my own hands, I’ll save as many people as I possibly can. And if, even after all that, there are still lives I genuinely can’t scoop up, then that’s…”
+
+“…Is that not defeat at the hands of fate?”
+
+“—I can’t win every single time. Because I’m not the only one fighting fate.”
+
+He hadn’t been able to save everyone.
+
+Nor could Subaru swear that he would save everyone from here on out.
+
+Blustering *Bring it on, O Great Fate*, vowing to keep fighting against fate, and yet for every life still lost despite it all, Natsuki Subaru would grieve, and mourn, and keep saying it.
+
+And in order to cut down on the times he’d have to feel that regret, the times he’d have to shed those tears—
+
+“Lend me your strength, Abel. Do that, and I’ll lend you mine.”
+
+“————”
+
+“From here on out, I’m giving you my full cooperation! …Well, I can’t just promise that on my own without talking it over with Emilia and the others, so call it my intention for now. Anyway—”
+
+Saying that, Subaru slapped his knees firmly and stood up.
+
+Still without looking at Abel’s face, he walked slowly across the room toward the bed. Glancing past the bloodstained, rumpled sheets, Subaru reached into the fruit basket.
+
+Inside lay the ringa Abel had split in two and left behind. Its white cut surfaces were already beginning to brown from exposure to the air, but he picked it up all the same.
+
+And then—
+
+“I’ll help you finish off that ringa you split in half.”
+
+Tossing one half of the split ringa to Abel, Subaru bit into the remaining half.
+
+With a crisp, satisfying crunch and sweet juice spreading across his tongue, Subaru looked at Abel’s face as he sat on the floor.
+
+Catching the tossed ringa, Abel looked down at it and, after a brief hesitation, took a bite.
+
+The same crisp, satisfying crunch must have sounded, and the same sweet-tart flavor must have spread across his tongue as well.
+
+Likes and dislikes, hatred and affection—none of those had anything to do with how it tasted.
+
+Between two living people sharing a ringa, there was no difference in its flavor.
+
+“Natsuki Subaru.”
+
+“What is it?”
+
+“I do not like you.”
+
+“Ngh.”
+
+“—Yet I have need of your strength.”
+
+Saying so, Abel slowly rose to his feet. Still holding the half-eaten ringa in his hand, he fixed his black eyes on Subaru.
+
+Tucking away every trace of the uncharacteristic emotion he had shown inside this room back behind his self-awareness as Emperor, yet letting a faint hint of it seep through in his eyes and voice,
+
+“I apologize for my many discourtesies, Knight of the Kingdom.”
+
+Seeing the Emperor of the Sacred Vollachia Empire bow his head like that, Subaru laughed.
+
+Laughing, he bit into the rest of his ringa and said,
+
+“Well, I’m not apologizing for any of my insolence, Emperor of the Empire.”
+
+And so, they took their first step toward buttoning right a relationship that had been mismatched from the very start.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章１２　『ナツキ・スバルとヴィンセント・アベルクス』
+
+その拳を振り抜いた瞬間が、小さくなったことを一番悔しがった瞬間だった。
+
+　全員で、一丸となって乗り越えることのできた剣奴孤島の惨劇よりも、グスタフを味方に付けるための『スパルカ』よりも、セシルスとの月下の問答のときよりも、この瞬間、小さい体よりも大きい体の方が、少しでも強く殴れただろうと悔しかった。
+
+「貴様……っ」
+
+　幼いスバルの拳を左の頬に浴びて、血で顔を汚した皇帝が目を見張る。
+
+　視線は足下、着地に失敗して床に転がったスバルを見ていた。しかし、その表情には驚きはあっても怒りはない。屈辱よりも、驚愕が強かった。
+
+　皇帝は、痛みより驚きを与えたスバルの拳、それが当たった頬を手で押さえ、
+
+「命が惜しくないのか！？　余に手を上げれば、『陽剣』の焔が己を焼くと……」
+
+「ああ、惜しくないね！　今ここで、お前をぶん殴らずに見送るのに比べたら、焼け死ぬのなんて怖くも何ともない！」
+
+「な……」
+
+　睨みつけてくる皇帝、その目の前で体を跳ね起こし、啖呵を切る。
+
+　途端、疲れの残った体がぐらついて扉に背中がぶつかったが、ちょうどいい。そのまま扉に背を預け、スバルは両手を広げて皇帝に立ちはだかった。
+
+　命が惜しくないなんて嘘っぱちだ。
+
+　でも、売り言葉に買い言葉、ここで弱い気持ちなんて一個も見せたくない。
+
+　この言いたい放題言ってくれた皇帝に、言葉でも拳でも、やり返してやらなくちゃ気が済まなかった。
+
+「お前らの言う通りだよ。俺は、わけわかんないんだと思う。俺自身だって、自分で自分がどんな基準で動いてるのかちゃんとわかってない」
+
+「……お前ら、だと？」
+
+　唇を噛みしめて、自分を睨むスバルに皇帝が眉を顰めた。
+
+　頬に当てた手を下ろし、スバルの手から滴る血で顔を汚した皇帝は、スバルの複数を対象とした発言の矛先が、自分以外の誰に向けられたものなのか思い悩む。
+
+　だが、いくら考えてもわかるはずがない。目の前の男は皇帝で、もう一人の男は役職のない一兵卒に過ぎなかった。
+
+　でも、その両者がスバルに与えた傷は、指摘した傷跡は、同じモノだった。
+
+「好きな人を、大事な人を優先して守りたい。正直な俺の気持ちだ。でも、嫌いな人とか知らない人でも、目の前で危なかったら、俺は……」
+
+　トッドはスバルが、主観的な好き嫌いで助ける相手を選んでいると言った。
+
+　アベルはスバルが、好き嫌いですらなく、無軌道に救う相手を選んでいると言った。
+
+　それはどちらも正しくて、どちらも正しいから間違っている。
+
+　だって――、
+
+「でも、それ、そんなにダメか……？」
+
+「なに？」
+
+「ダメなのか？　一生を背負うような覚悟もなく、大層な意義もなしに、目の前の人間を衝動的に助けたらダメか！？」
+
+　声を大きくして地団太を踏むスバルに、皇帝がその黒瞳を見開く。
+
+　らしくない態度と表情の連発は継続中だが、スバルはなおも畳みかける。
+
+「お前の言った通りだよ！　俺は、自分の見える範囲で物事を考えて、自分の届く範囲で手を伸ばして、今日までやってきた。それの何が悪い！」
+
+「貴様、居直るか！？　何が悪いだと？　明瞭だろう！　何故、貴様は大局を見据えず、自儘に感情のまま動く。与えられた権能を、何ゆえに活かさぬ！」
+
+「俺は全部使ってんだよ！　活かしてここに立ってんだ！　感情的になるな！？　馬鹿言ってんじゃねぇ！　俺の感情を、俺がどう使おうと俺の勝手だ！」
+
+「ならばせめて、その感情に従え！　好悪で人の生死を決めるなら、そのやり方を曲げようなどとするな。貴様の在り方は、歪みだらけだ」
+
+「真っ直ぐ生きてててめぇの結論なら、根性がひん曲がってて大歓迎だ！」
+
+　なおもスバルの姿勢を詰る皇帝を、言い返しながらスバルは蹴飛ばす。皇帝の脛を何度も何度も蹴飛ばし、堪え切れない怒りをフルで爆発させた。
+
+　そのスバルの癇癪を込めた蹴りに、皇帝は頬を歪め、
+
+「話にならん」
+
+　そう、一方的に話を断ち切ろうとした。また、一方的に。
+
+　そうして、価値観の断絶を置き去りにしようとする皇帝がスバルの肩を掴む。そのままどけようとしてくる皇帝、大人と子どもの腕力では逆らえない。
+
+　だから、スバルはその手に思い切り噛みついた。
+
+「――ッ、貴様！」
+
+「はっへなほほ、いっへんらねぇ！」
+
+　手加減なしに噛みついて、皇帝の右手に歯形と傷を刻んでやった。無理やり振りほどかれた右手からも出血、これでナイフの傷と合わせて皇帝は両手から流血だ。
+
+　いと貴かれし帝国の頂に血を流させ、スバルの処刑は免れまい。
+
+「それも、国が残ってればの話だ、馬鹿野郎！」
+
+「何を……ぐおっ！」
+
+　振りほどかれた瞬間、スバルは小さい体で正面から皇帝に掴みかかり、その腹に頭を押し付けて両膝を刈った。ヴァイツから教わったケンカ殺法だ。
+
+　さらに、ヴァイツの教えの応用へ進み、路上ルールで最強のマウントを取る。
+
+　仰向けに倒れた皇帝の胸に圧し掛かり、その胸倉を両手で掴んで、床に叩き付ける。後頭部を何度も打ち付けられれば、どんな相手でもたちまちノックアウトだ。
+
+　しかし――、
+
+「調子に、乗るな！」
+
+　一度目は驚きで、二度目は混乱で、後頭部落としに成功したが、三度目は純粋な力の差で止められ、さらに髪を掴まれて無理やり体の上から引きずり下ろされる。
+
+「ぎゃんっ」と悲鳴を上げて床に転がされ、そのスバルを横目に皇帝は立ち上がり、再び扉に向かおうとした。
+
+「させるかぁ！」
+
+　その皇帝の膝に後ろから飛びついて、扉に向かった体を強引に引き止めにかかる。が、勢いがつきすぎて、そのまま相手を前に押し倒すことになった。
+
+　結果――、
+
+「ぶ」
+
+　と、鈍い音がして、皇帝が顔面から部屋の扉に突っ込んだ。
+
+「――――」
+
+　強く、顔を押し当てた扉に手を突く音がして、前のめりに扉にぶつかった皇帝が体を起こす。そして振り向いた皇帝は、その両手でスバルの胸倉を掴み、持ち上げた。
+
+「うあっ」と苦鳴を漏らすスバルの体が反転、背中が扉にぶつけられ、押し付けられる。
+
+　眼前、皇帝が鼻と額を赤くして、足を浮かせたスバルを間近から睨みつけた。
+
+「貴様は、何がしたい。何が目的だ。何を望んでいる！」
+
+「お前を殴りたい！　お前を殴るのが目的だ！　お前を殴るのが望みだ！」
+
+「貴様……ッ」
+
+「お前の方こそ、何がしたい。何が目的だ。望みはなんなんだよ！」
+
+「――――」
+
+　掴まれた胸倉、その皇帝の両手に爪を立てて、スバルも唾を飛ばして怒鳴り返す。
+
+　そのまま首をひねり、皇帝の手にもう一度噛みついてやろうと口を開けるが、どんなに頑張っても届かない。せめてと、皇帝の手に涎を溜めて唾を吐いた。
+
+　そうやって、スバルの唾に手を汚されながら、皇帝はその屈辱とは別の理由で頬を硬くし、呟く。
+
+「余の、望み……？」
+
+「そうだよ。大層なお題目とか抜きで、何かしたいことがあったんだろ。じゃなきゃ、こんな忙しいときにわざわざ俺のところになんかこない」
+
+「――――」
+
+「お前が一番、自分で自分がわかってねぇじゃねぇか。さっき、お前がした話の中で、お前が一番力の入ったやつが、一番気持ちの入ったやつが、一番大事なんだよ」
+
+　帝都からの避難状況の話や、スバルが『星詠み』だと疑った話。王国からきたエミリアたちの処遇の話に、スバルの在り方が理解できないという断絶の話。
+
+　そう言えば、意識不明から復活したスバルに見舞いの言葉もなかったし、そもそも魔都以来の再会についての一言もなかったこの野郎。
+
+　でも、そういう諸々を抜きにしたら、一番熱を持っていた話は明白だ。
+
+「――チシャ」
+
+「……何故だ、ナツキ・スバル」
+
+　寸前の、押し合いへし合い、掴み合いで高まった熱が失われ、しかし、代わりの冷たい熱を灯した問いかけが、再び発される。
+
+　暴力を伴ったそれらが赤い炎なら、その問いかけは青い炎だった。
+
+　その青い炎を宿した眼光で、すぐ目の前のスバルを焼きながら皇帝が問う。
+
+「あれを仕込んだのは余だ。あれであれば、寸分の狂いなく余と同じ働きができよう。事によれば、あれの方が武威の面で優れていたとも言える」
+
+「――――」
+
+「余と、チシャめに能力で差はなかった。どちらが残ったとしても、『大災』へ抗うための戦いを引き継ぎ、十全を尽くした。――何故だ」
+
+　その、スバルの黒瞳を見据える皇帝の――否、アベルの黒瞳が揺れた。
+
+　二度と外すまいと、おそらくは覚悟と共に被った皇帝の仮面が、決意から間もなく剥がされて、そのアベルの顔が見える。
+
+　そして、この国の皇帝としてではなく、大事な誰かを失った一人の人間として、アベルはスバルに問わずにはおれなかった。
+
+「何故、忌み嫌った俺を生かし、チシャを死なせた、ナツキ・スバル」
+
+　自分自身で、スバルに何を問いたかったのかを自覚した上で、アベルは取っ組み合いを始める前と同じ問いかけをスバルに投げかけた。
+
+　その声に込められた悲痛さと繊細さは、直前までのそれと比較にならない。
+
+　ヴィンセント・ヴォラキアという皇帝は、己の持てる全部を帝国のために使っていた。
+
+　この世界で四大国と呼ばれ、その中でも最も広い国土を持つ大国を統べる皇帝、遍く全てを見通す存在として、ヴィンセント・ヴォラキアは君臨してきた。
+
+　そのヴィンセント・ヴォラキアという皇帝が帝国のためではなく、ただ一人の人間として問いを発するということは、その問いの一つに帝国と匹敵する重みがある証だ。
+
+　それを肌で、血で、脳で、魂で感じ取り、スバルの心は震える。
+
+　それと同時に、感情を肥大化させるアベルと対照的に、スバルの感情は静かだった。
+
+「――――」
+
+　どうして、チシャという人物は死ななくてはならなかったのか。
+
+　スバルの知らないところで、アベルとチシャは天秤のそれぞれの皿に載せられ、どちらか一方しか救われない状況に陥っていた。
+
+　そして、アベルは自分の方こそが、朽ちる天秤と運命を共にするつもりだった。
+
+　それを、塗り替えられたのだ。――おそらく、死したチシャ本人によって。
+
+　――アベルは、自らの死をいつから覚悟していたのだろうか。
+
+　生まれた以上、命はいつか必ず終わる。なんて、そんな誰もが知っていて、誰もが無意識に無視している事実とはまるで事情が異なる。
+
+　予言された死への覚悟は、スバルが『死に戻り』した原因と向き合うのと変わらない。
+
+　アベルはいずれ来たる自分の死と、ずっと対峙してきた。
+
+　スバルが、訪れるその『死』を変えられるものと、変えなければならないものと信じて戦い抜くのと同じ覚悟で、アベルは戦い続けてきた。
+
+　スバルが死ななければ、エミリアやレムが、ベアトリスが死んでしまう。
+
+　オットーたちが、タンザたちが、シュドラクのみんなが、フロップたちが、大勢の人間が死んでしまう。自分の命と引き換えに、みんなを生かせるとしたら。
+
+　そのために、自分の覚悟の全部を費やしてきたとしたら、アベルは。
+
+「俺は、終わるための用意を全て終えた。だというのに――」
+
+　エミリアが、レムが、ベアトリスが、スバルの身代わりになって生かされた。
+
+　オットーたちが、タンザたちが、シュドラクのみんなが、フロップたちが、大勢の人間の誰かがスバルを生かすため、犠牲になって生き延びてしまった。
+
+　その絶望を、他の誰がわからなくても、ナツキ・スバルだけは思わなくてはならない。
+
+　そうなる可能性を覆し、権能で以て現実を塗り替えてきたスバルだけは、アベルが味わっている絶望を頭ごなしに否定してはならない。
+
+　理解して、飲み下して、その上で言わなくてはならない。
+
+「――俺は、『星詠み』じゃないよ、アベル」
+
+「――――」
+
+　伝えた言葉は、アベルにとってはこの期に及んでという裏切りに思えただろう。
+
+　この期に及んでスバルは、彼が欲しがる答えを返さずに秘したのだと。だが、アベルがスバルをどう疑っても、事実は動かせない。
+
+　あるいはスバルは、『星詠み』と同じことができるのかもしれない。
+
+　あるいはスバルは、『星詠み』よりももっと運命へ介入する術を持つのかもしれない。
+
+　それでも、万能ではない。万能ではありえない。
+
+　万能であれたらいいけれど、万能では足り得ない。
+
+「だから、お前の話してるチシャって人を助けられない。助け方も、わからない。でも、一個だけ、言える」
+
+「……なんだ」
+
+「……もし、俺に本当にお前の言うみたいな力があったとしたら、それでも俺は、知らない人を助けるより、嫌ってるお前を助ける方を選ぶ。先を見据えてとか、そういう理由じゃなくて、そうする。そう、しちまう」
+
+　本当に、どうしようもない性分だと自分でも思う。
+
+　でも、それがナツキ・スバルが、自分で理解している器の中で、自分の持てる能力と相談した嘘偽りのない結果、その結果なのだ。
+
+「――――」
+
+　ゆっくりと、胸倉を掴んだアベルの手から力が抜け、スバルの体が解放される。
+
+　背中で扉を擦りながら、その場にスバルの体がずり落ちた。なおも、アベルの両手はスバルの胸倉にかかったままだが、指が白くなるほど込められていた力が抜けている。
+
+　ほどこうと思えば簡単にほどける手を、しかし、スバルはほどかなかった。
+
+　ほどかないまま、ただ、「アベル」と彼の名前を呼んで――。
+
+「貴様が、『星詠み』でないと言うなら……」
+
+　弱々しく、アベルの唇がそう音を発する。
+
+　だが、アベル本人も、その発した音に得心がいかなかったのか、その先が続かない。アベルの黒瞳が、本当に欲する言葉を探して彷徨い始める。
+
+　自分の心情を言葉にする。
+
+　もしかしたら、幼児でもできることを、今までやってこなかった帝国の皇帝が。
+
+「貴様が、俺をどうあろうと救おうと……」
+
+「――――」
+
+「帝国の存亡と争う事態で、つまらぬ些事にかまけて……」
+
+「――――」
+
+「余は……俺は！　貴様の在り様を、初めて目にしたときから……」
+
+「――――」
+
+　どれも、途中で言葉に詰まってしまう。
+
+　どの言葉も、感情も、アベルの本心を言い表すには足りていない。何度もつっかえ、自分自身で修正し、言い直そうとするアベルをスバルは急かさない。
+
+「貴様は、俺を嫌い、敵視して……」
+
+　たどたどしく、発した言葉の先に求める答えがないと聡明な己で気付いて、アベルは何度も何度も、言うべき言葉をやり直す。
+
+　ヴォラキア帝国始まって以来の賢帝と呼ばれ、その叡智を誰しもに尊ばれた男が。
+
+　そして、繰り返して繰り返して、ようよう、辿り着く。
+
+「俺は……」
+
+「――――」
+
+「俺は、自分が死ぬ覚悟をしてきた。……喪う覚悟など、していない」
+
+　取り残す側としての心構えばかりを鍛えて、取り残される側の心構えを磨かなかった。
+
+　もしかしたら、最期に遺す言葉まで考えていたのかもしれない。探せば、彼の遺書がそこかしこから見つかる可能性さえあった。
+
+　それは全部、あとに続くものたちへ託すためのものであり、自分が託される側に回るだなんてまるで思っていなかった覚悟で。
+
+「何故だ」
+
+　震える声が、そう言った。
+
+　震える声で言いながら、アベルがその手を、スバルの胸倉から外した。その手を、血で汚れた自分の手を、己の顔へと持っていって、顔を覆う。
+
+　決して、人前で両目を閉じることさえしない皇帝が、両手で顔を覆った。
+
+「何故、俺を残して死んだ、チシャ……っ」
+
+　両手で顔を覆ったまま、声を震わせて、その黒瞳にもしかしたら涙さえ浮かべて、ヴィンセント・ヴォラキアが膝をついた。
+
+　大事な、とても大事な人間を失って、嘆き悲しむ時間さえなかっただろう男が、皇帝の仮面を被らなくていい無礼で不敬な嫌っている相手の前で、膝をついた。
+
+　それを見ながら、スバルも長く、長く、深く深く、息を吐いて――、
+
+「――ごめん」
+
+　そう、理不尽な運命と戦い続ける同志として、懸命に戦い続けて傷付いた同志に対して、決して慰めにならない言葉を、伝えた。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　去っていこうとするアベルに殴りかかったとき、スバルの頭の中に浮かんでいたのは、かつて同じように自分を殴り飛ばしてくれたオットーの記憶だった。
+
+「お前はすげぇよ。お前ほどスマートに俺はできねぇ。……絶対、本人に言わないけど」
+
+　癪な気持ちと恥ずかしさがあるので、本人に直接言うのは絶対に嫌だ。
+
+　いつか、オットーが寿命で死ぬときに、枕元で「実はすげぇと思ってたんだ」と伝えるのを検討するぐらいだ。本当に実行したら、たとえ今際の際でも「なんでこれまで黙ってたんですかねえ！」と突っ込んでくれる信頼が彼にはある。
+
+　ともあれ――、
+
+「――――」
+
+　どっかりと、地べたに座ったアベルは部屋の壁に背を預け、片膝を抱きながら薄暗い室内に視線をやっている。
+
+　スバルも、その隣で胡坐を掻きながら、ぼんやりと静けさを噛みしめていた。
+
+　冒頭の、オットーへの感謝と弄りは紛うことなくスバルの本心だ。
+
+　いつだったか、スバルが何もかも一人で抱え込んで潰れそうになったとき、オットーはスバルの横っ面を殴り飛ばし、必要な言葉を投げかけてくれた。
+
+　友達相手に、つまらない格好をつけてるんじゃないと、そう言ってくれて。――あの経験が、スバルにベッドのスプリングを弾ませる勇気を与えてくれたのだ。
+
+　もっとも――、
+
+「俺とお前は友達なんかじゃないけど」
+
+「――。当然だ。おぞましいことを口にするな。貴様と友になど……いいや、俺に友など必要ない。欲してはならない」
+
+「友達ができないんじゃなく、作らないだけって論法か？　それ、俺も孤高を気取ってたときにやってたけど、周りからはバレバレだぞ」
+
+「貴様の不敬は留まるところを知らんな」
+
+　隣に座り込んだまま、互いの方を向かないまま、スバルとアベルが言葉を交わす。
+
+　もみ合い、取っ組み合うような熱量はもはやないが、かといって話を中途で打ち切って立ち去るほど、お行儀のいい取り繕いもできない。
+
+　スバルの顔も服も、手もあちこちも血塗れだ。
+
+　もちろん、アベルも顔や髪、服のあちこちも血塗れだった。
+
+　部屋の中はシーツが血に染まり、ナイフは床に転がっている。飛び散った血があちこちに点々と汚れを作り、荒らされた形跡と血痕が各所にあった。
+
+　殺害現場というには血の量が足りないが、犯罪現場には十分な見栄えだ。
+
+「でも、暴れても部屋の一個も壊せない。それが、俺とお前って個人の限界だよ」
+
+　スバルとアベルが手加減なしに暴れ回っても、せいぜい備品を壊すのが関の山。
+
+　この世界の本当にヤバい奴らが暴れ回ったら、この部屋なんて瞬く間に跡形もなく壊れてしまうだろう。エミリアが可愛い顔と可愛い手で、この部屋を可愛く叩き壊すのにどのぐらいの時間がかかるものか。
+
+「俺とお前がやり合っても、可愛くも何ともない」
+
+「……貴様はいったい、何を問題にしている」
+
+「お前の方こそ、何を問題にしてるんだよ。言っとくが、お前の話が取っ散らかりすぎてるせいで、どの話がしたいのか感覚的にわからねぇ」
+
+「――――」
+
+　アベルが押し黙り、黙考する。
+
+　彼がそうして口を噤んだ理由は、話題の散らばり方に自覚があったからだろう。本心の訴えに耳を塞いで、耳心地のいい、通りのいい話題ばかりを選んだ結果、気もそぞろになって何一つ実のある話にならなかった。
+
+　それがさっきまでのアベルの話の本質であり、彼も自覚した己の落ち度だ。
+
+　そこから、彼がどのような挽回を見せるのかとスバルが待っていると――、
+
+「ナツキ・スバル、貴様が『星詠み』でないというのは事実か？」
+
+「……本当だよ。俺は『星詠み』なんかじゃない。未来の予知がどうとかって、それは俺より魔女教っぽいだろ。あいつらと俺、仲悪いんだぜ」
+
+「ルグニカで、大罪司教が二人落とされたという話は耳にしている」
+
+「非公開だけど、三人だよ。『暴食』も……いや、『暴食』を倒したか倒してないかは難しいところだから忘れてくれ。ルイのことも……あ！」
+
+「なんだ」
+
+「お前、ルイに何もしてねぇだろうな。お前がルイを殺すって言ったときのこと、俺は許してねぇからな」
+
+　魔都カオスフレームで、スバルがアベルたちと別行動する切っ掛けになったのが、アベルの断固たるルイに対する態度が理由だった。
+
+　大罪司教であると事実を明かしたとき、アベルは彼女を許さないと言った。
+
+　それが理由で、スバルはアベルたちと別行動になり、ルイと二人で孤立無援の状態でヨルナの城に向かい――、
+
+「なんやかんやあって今だが、許してねぇぞ」
+
+「たわけたことを。貴様の方こそ、あの娘を散々嫌っていたろうが」
+
+「前は前、今は今だ。そもそも、初対面の印象を引きずってたら、俺が仲良くしてるメンバーのこと知って正気疑うぞ、お前」
+
+「貴様の正気など、シュドラクの集落の時点で疑っている。――憂慮は不要だ」
+
+「ああ？」
+
+「あの娘に危害は加えておらぬ。そも、あの場でも俺が言おうとしたのは、大罪司教と思しき相手を即座に処刑せよという話ではなかった」
+
+「な……っ」
+
+「貴様の早合点だ。努々、省みよ」
+
+　不必要な警戒だったと言われ、スバルは絶句する。が、もしもそれが事実でも、スバルがそう早合点した理由は、アベルの態度の淡白さと冷酷さにある。
+
+　それまでのアベルの態度の積み重ねが、あの場の不信感に繋がったのだ。
+
+「あれは、お前の態度に問題が……」
+
+「必要だった。万一にも、貴様に俺を生かしたいなどと思われぬようにな」
+
+「――――」
+
+「それも、全ては貴様が『星詠み』であるという推測に基づくものだ。王国で前例のない成果を挙げ続ける貴様が、只人ではなし得ぬことを為し得ていると」
+
+「それは……」
+
+「もっとも、わざわざ貴様の印象を悪くする必要はなかった。演じずとも、貴様は俺の最も嫌いとする類の人種だ。嫌悪も侮蔑も、本心から溢れた」
+
+「こ・の・や・ろ・う……！」
+
+　嘘か真か善か悪か、アベルの言葉にスバルは額に青筋を浮かべる。
+
+　だが、スバルが薄氷の上を歩きながらアベルとの関係性を探っていたように、アベルもアベルで綱渡りのような心境でスバルと接していたわけだ。
+
+　スバルが氷の上を、アベルが綱渡りをしながら、そんな付き合いはうまくいかない。
+
+　お互い、自分の足下しか見えておらず、相手の顔を見てもいないのだから。
+
+「……俺は、チシャって人のことを知らない。お前を玉座から追い出して、お前に化けて皇帝のふりをしてた。カオスフレームで、皇帝として出くわしただけだ」
+
+「――――」
+
+「その人が何を考えてて、何を企んでお前を城から追い出したのかわからない。けど、お前がその人が死んだのをそんな風に悔しがってて、その人が本当なら死んでたはずのお前の代わりに死んだって、それはわかる。だから……」
+
+　たどたどしく、思ったことを思ったままに口にするスバル。
+
+　お互い、顔を向け合わないのが暗黙の了解となっていたから、それを話しながらもアベルの表情がスバルには見えない。それが、怖くもあった。
+
+　あのアベルが心の平衡を保てないぐらい、失ったことを悔やむ相手だ。
+
+　その人のことを何も知らないスバルが語るには、あまりにも心に踏み込みすぎた発言かもしれないとも思う。
+
+　でも、思うのだ。
+
+　大して長い時間じゃないかもしれなくても、このアベルと名乗った男に散々振り回されて、一国の存亡がどうとかいう事態にまで巻き込まれたスバルは、思うのだ。
+
+「そのチシャって人、すげぇな」
+
+　顔を上げて、もしかしたら場違いかもしれないけど、明るい声が出た。
+
+　無理に明るくしようとしたんじゃなく、それはスバルから溢れた心からの称賛だった。
+
+　実際、どのぐらいいるだろうか。この、ヴォラキア帝国始まって以来の賢帝と呼ばれ、あらゆる物事を自分の頭の中で形作り、その思った通りに運ばせることを良しとする男の思惑を裏切り、自分の狙いを見事に成し遂げることができる人間が。
+
+　ただそれだけで、十分以上に称賛に値すると思ってしまう。
+
+　その上で、残されたアベルがうじうじと凹んでいることまで、思惑通りか知れないが。
+
+「お前は、自分とその人と、どっちが残ってても大差なかったって言った。それが本当なら、その人がこの状況を作った理由は一個だ」
+
+「……貴様」
+
+　思いつくままに喋るスバルに、こちらを向かないままアベルが低い声を出す。
+
+　怒りとも、怒りでないとも言い切れないその声音は、知ったような口を利くスバルを糾弾するのではなく、
+
+「貴様は、わかるというのか？　チシャが、何ゆえに俺を謀ったかが」
+
+　そう、スバルの思いついた結論を話せと、促すためのものだった。
+
+「――――」
+
+　アベルは答えを欲している。
+
+　自分の、アベルの賢い頭でも弾き出せない答えを。それが、チシャという人物を知らないスバルの口から出るなど、期待していなくても期待してしまっている。
+
+　その期待をプレッシャーに思わなくもないが、
+
+「もう、お前にどう思われても、今さらだ」
+
+　そう開き直ってしまえば、ここで思うがままに喋るのを躊躇う理由はなかった。
+
+　スバルの思う、チシャが自分ではなく、アベルを残した理由。
+
+　それは――、
+
+「お前を殺そうとする運命と、運命相手に諦めてるお前がムカついたんだよ」
+
+「――は」
+
+「自分が死んでも、お前に生きててほしかったってパターンもある。けど、俺はそうじゃないと思った。だってお前、そこまで人に想われる生き方してねぇもん」
+
+　たとえ自分が死んでも、その人に生きていてほしいと思う気持ちは理解できる。
+
+　でも、そういう気持ちを抱くには、よほどその相手のことを大切に想い、そう想わされるだけの理由がいると思うのだ。
+
+　いずれ訪れる自分の死を覚悟して、あとに続くもののために地面を踏み固めるのに必死だったアベルが、そんな想われ方をするとは信じ難い。
+
+　だから、スバルの答えはそうだ。
+
+「チシャは、お前にムカついたんだよ。だから、証明したんだ」
+
+「証明、だと？　何を……俺を謀れると、俺を愚かだとでも？」
+
+「お前が頭のいい馬鹿なのは、たぶんフロップさんとかミゼルダさんも気付いてるよ。違くて……運命ってもんの、手の長さだよ」
+
+「運命……」
+
+　初めて、その単語を口にするとでも言うように、アベルが馴染みのないものを舌で転がす風にそう呟いた。
+
+　実際、あらゆる物事と真正面から対峙し、自分の思惑で抗いを続けてきたアベルにとってすれば、全ての障害は言語化できるものであって、『運命』なんて形のない、途方もないものを相手にしている自覚はなかったのかもしれない。
+
+　だが、紛れもなく、アベルが無自覚に敗北を認めていた敵は運命だ。
+
+　それと同時に、チシャは自らの命を用い、アベルを生かすことで証明した。
+
+「運命とは戦える。――諦める理由なんか、一個もねぇってな」
+
+「――――」
+
+　微かに息を呑み、アベルは告げられた言葉に心の臓を打たれた風に押し黙った。
+
+　自分の敵が『運命』だと思っていなかったなら、それと戦えるとも、抗えるとも考えたこともないだろう。考慮したこともないはずだ。
+
+　しかし、もしも、その『敵』が何者なのかがはっきりわかったら、どうか。
+
+　ヴォラキア帝国始まって以来の賢帝は、『敵』の正体がわかったら、どうするのか。
+
+「――アベル、俺は『星詠み』じゃない」
+
+「――――」
+
+「でも――」
+
+　押し黙ったアベルの隣で、スバルは胡坐を掻いた膝に手を置きながら告げる。
+
+　問われ、否定し、また問われ。否定し、問われ、また否定して。
+
+　自分の権能のことを、『死に戻り』のことを説明も証明もできないまでも、スバルもこの問答で心に決めたことがあった。
+
+　それはあるいは、やり込められるばかりで、はっきりとした反撃をすることができなかった別離の相手、トッド・ファングに対する答えでもあって。
+
+「俺の手が届く範囲なら、できる限り多くを救ってみせる。それでも、本当に、それでも掬い上げられない命があったら、それは……」
+
+「……それは、運命への敗北ではないのか？」
+
+「――。全勝はできない。運命と戦ってるのは、俺だけじゃないから」
+
+　全てを救ってはこられなかった。
+
+　そしてこれからも、全てを救っていくとスバルが断言することはできない。
+
+　運命様上等と嘯きながら、運命と戦い続けることを誓いながら、それでも失われる命に対して、ナツキ・スバルは悔やんで悲しんで、言い続ける。
+
+　そうして、悔しがる機会も、涙する機会も減らすために――。
+
+「お前の力を貸せよ、アベル。そしたら、俺の力も貸してやる」
+
+「――――」
+
+「こっから先、全面的に俺が協力する！　……とは、エミリアたちに相談なしで勝手なことは言えねぇけど、意気込みはそうだ。だから」
+
+　言いながら、スバルは強く膝を叩くと、その場に立ち上がった。
+
+　そしてアベルの顔を見ないまま、ゆっくりと部屋の中を進み、寝台の傍らへ。血に塗れて乱れたシーツを横目に、スバルは果物籠に手を伸ばした。
+
+　そこに、アベルが二つに割って放置したリンガがある。白い断面は、空気に触れて茶色く変色しつつあったが、構わず手に取った。
+
+　そして――、
+
+「お前が二つに割ったリンガ、食い切るのを手伝ってやる」
+
+　割ったリンガの片割れをアベルに投げ、残った方のリンガに齧りつく。
+
+　気持ちのいい音と、じわっと甘い果汁が口の中に広がって、スバルは床に座り込んでいるアベルの顔を見た。
+
+　投げられたリンガを受け取ったアベルは、そのリンガを見下ろすと、わずかな躊躇いのあとで、それを齧った。
+
+　同じように気持ちのいい音がして、甘酸っぱい味わいが彼の口にも広がったはずだ。
+
+　好きも嫌いも、憎いも愛しいも、その味には関係ない。
+
+　生きているもの同士、分かち合ったリンガの味に違いはなかった。
+
+「ナツキ・スバル」
+
+「なんだよ」
+
+「俺は、貴様を好かぬ」
+
+「ぬが」
+
+「――だが、貴様の力が必要だ」
+
+　そう告げて、ゆっくりとその場にアベルが立ち上がる。齧った、食べかけのリンガを手にしたまま、アベルはスバルをその黒瞳で見据えた。
+
+　この部屋の中で見せた、らしくない感情的な色の全部を再び皇帝としての自意識の裏側に隠して、しかし、ほんのりと瞳と声音にそれを滲ませながら、
+
+「数々の非礼を詫びる。王国の騎士よ」
+
+　そう、神聖ヴォラキア帝国の皇帝が頭を下げるのを目にして、スバルは笑った。
+
+　笑って、リンガの残りを齧りながら、
+
+「数々の不敬は謝らないぜ、帝国の皇帝」
+
+　そうして、最初から間違い続けた関係性の、掛け違いを正す一歩を踏んだのだった。
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_REVIEW_PACKET>

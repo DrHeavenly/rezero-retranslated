@@ -1,0 +1,3 @@
+Mechanical check found one wordless-beat mismatch at body paragraph 88. Correct only this paragraph using the frozen output profile: quoted wordless beats, including Japanese 『』, must use curly American DOUBLE quotes and preserve the exact source dash count. Do not regenerate the chapter. Return JSON only {replacements:[{index:88,old:exact_original_English,new:[correct_complete_paragraph]}],insertions:[],completion:{full_source_read:true,full_references_read:true,complete_translation:true,full_source_self_comparison:true,english_read:true,unresolved_material_issues:0,reference_proposals:[]}}. Reaffirm original full-chapter scope only if it remains accurate after this correction.
+{"index":88,"japanese":"「――？」","old":"“—?”"}
+<END_OF_WRITER_CORRECTION>

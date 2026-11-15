@@ -1,0 +1,332 @@
+{
+  "basis": "Existing docs/translation/output.md American double quote and wordless beat requirements; Chapter 9 writer used single quotes at one isolated beat.",
+  "policy_or_frozen_packet_changes": false,
+  "reminder": "Mechanical output reminder from the existing output profile: every quoted wordless beat, including one in Japanese 『』, uses curly American double quotes “…” around the unchanged number of em dashes. Do not use single quotation marks for isolated quoted wordless beats.\n\n",
+  "prompt_changes": [
+    {
+      "chapter": 10,
+      "before_sha256": "d9e6b993acb21fa4f9f2996f28ab4955550753e5431ad534bbc19df0d301e95e",
+      "after_sha256": "aa7bee2eecc1842353f0c21705956788cffc6b8826d6713545acc0df2edc4a81"
+    },
+    {
+      "chapter": 11,
+      "before_sha256": "a34b5b7fe9409fb2b01512830fe8a81a7ac7cc3a7ed25e4ae057ca9743b6041b",
+      "after_sha256": "dd91aaad2460c2f176d8fa0ff028e31cf6368d701975530fa53e26daa13e6b7e"
+    },
+    {
+      "chapter": 12,
+      "before_sha256": "12b71397ed8ed9f9ca4a63e4a50d9d5dcf73664421aff6392c5169b97299282a",
+      "after_sha256": "f13671f06dbd2cf98496169bafbd259a834c478b7b5b10af1ac199dea70792bf"
+    },
+    {
+      "chapter": 13,
+      "before_sha256": "cc2f1980236c7f7af87ccdb39decd24cfe617727f12c7663b6a967c1ea860f52",
+      "after_sha256": "9d0696fb205e51ce1c46bca189ce84055ec0fb9ae967dab7edeb4e0f9b835497"
+    },
+    {
+      "chapter": 14,
+      "before_sha256": "c403883224a07a45a9fa77a6c34889edc925dbf32aed571b735509c28024f6d2",
+      "after_sha256": "244092c30fd601b52baeb9ed7d234288f20e54f805564770f4ff22adc1503476"
+    },
+    {
+      "chapter": 15,
+      "before_sha256": "a64e1c0499380d1d39f205eeea7a960659100aac59ad73ac1df185525e18984d",
+      "after_sha256": "30da3038d3997c153a451afa886f5d654b2a0473016df549719089c78e8c33de"
+    },
+    {
+      "chapter": 16,
+      "before_sha256": "64cd9dd17c17cb3b5379eb28652045112d2174faa7dabf99b51f8607e2ac6802",
+      "after_sha256": "f55d73fbdac2d6c81c8901604768177ccd86c0bef6041f18e226c8d1b30c009e"
+    },
+    {
+      "chapter": 17,
+      "before_sha256": "456baf3725a49254357d4f912612103aca92126f83f196764044ced7a1cec7e5",
+      "after_sha256": "d435657a295b2bdb21f4b47877402cb8d523f5a0f39caeaaf6fec15fa77eebd0"
+    },
+    {
+      "chapter": 18,
+      "before_sha256": "630d639321bc0a8db86ae4d76a1f59e35394bf20e754cfe7ea2c4d54aee7e4f3",
+      "after_sha256": "0626591b4b76e0acdc353ccbba8b79573d137454177dc3dcd3b179df6e45d8f2"
+    },
+    {
+      "chapter": 19,
+      "before_sha256": "fe13d04982e4120ac7090682a6830e90c988a570ddf3f68c6ab2894a9cbf420d",
+      "after_sha256": "d831b722fcafbd5e592f35080fc1536f024b57b5e03b1534c377cb0086dec9ca"
+    },
+    {
+      "chapter": 20,
+      "before_sha256": "3f52e660205372108fff7c745b17fea1df9dee78fcbd7374e58df8c1bf6ab983",
+      "after_sha256": "db15a0214cce47ed22eb427c9b58da314e4f324ee28c9405ea9d80772110f883"
+    },
+    {
+      "chapter": 21,
+      "before_sha256": "96fc8dbc0f807e4b56a0c4111828cab8edf4fedb98372abe53d955fbd268ba04",
+      "after_sha256": "df4d03fff0901b2516af5acaea66b62cd80695d0c96664efc214cf09dbe82050"
+    },
+    {
+      "chapter": 22,
+      "before_sha256": "7e186b26b1b5035d79244691cafc89e2da1afaf3dfe1df9f158b7937ff112ee9",
+      "after_sha256": "24eb020c886fff2c7723df72065398e4e8156f7570d4dcca282ae1b1eede181c"
+    },
+    {
+      "chapter": 23,
+      "before_sha256": "c0b229a1181f07b7e488402655021643a55a7358fe4936ed1d88961bfeaff890",
+      "after_sha256": "8815829a6e79a4f4f2bd6bda2c93888f00fa83962716b783b58798897493446f"
+    },
+    {
+      "chapter": 24,
+      "before_sha256": "62a1305f6e561c945ff1aa202cda57620d4c3a08dad5b119eccbd17c1bd7895a",
+      "after_sha256": "653ff29e52354bd682e8f585c594f818a4c8097da6f6cfec1b090f5689a7f49e"
+    },
+    {
+      "chapter": 25,
+      "before_sha256": "c8b894529fe16ddf153d5a95a62a16f791ccaed5e1856244503ac441d385cc91",
+      "after_sha256": "33127f949bb0c442dbdbeb4d5c872d79230940c118413ce7ae44469d8a93a120"
+    },
+    {
+      "chapter": 26,
+      "before_sha256": "03dbd97155d65ac420bc77d05fdd52a897e3e3c7d4f9d570ee5d4f6434280a22",
+      "after_sha256": "e4d2054f6787c7b7707afa52dbe7968e89f958debd9d6f5844d1dfdb9d231b5f"
+    },
+    {
+      "chapter": 27,
+      "before_sha256": "0ffea4db538705033467d71337adbb19e643ab0189a2d7de867d320bc5500403",
+      "after_sha256": "21793f7ba71e69a9af7d935c2509ace6348a193bbca26274193d7c31051f8d70"
+    },
+    {
+      "chapter": 28,
+      "before_sha256": "5eb2778d710cab2a5062527c3575852fb8eeec7d8f1b35063cc692cf8d166ff2",
+      "after_sha256": "c748028e00cfb5997bef95b37d5a8141c4d50881d559e0e4080e86c56cc91f17"
+    },
+    {
+      "chapter": 29,
+      "before_sha256": "856a7881133482fd7f8d388984af5effb8c26abe0b7648a8ff7c5ddc9fd976ae",
+      "after_sha256": "1d3b0d788001931a25f664c9cf12a50cc86812ffa4d76e340a456cb2055817ea"
+    },
+    {
+      "chapter": 30,
+      "before_sha256": "b630011d5eaf7907603b832e5159308c8ba3875ff719c20ab03b0ade0e7271ad",
+      "after_sha256": "1db2d3d3a2b5815d5fe0c98ede45b97876f788e9b1858c64c3cb95a69f38c0eb"
+    },
+    {
+      "chapter": 31,
+      "before_sha256": "8c825623d675c6d01e78240e5c3d1284c95802383f55855087ab5703123599d0",
+      "after_sha256": "478516a04a9810462a736b65d259978ed5788c5f7a63348b57e59d9535db5989"
+    },
+    {
+      "chapter": 32,
+      "before_sha256": "c56482fb08a81632d3fe1f28e769b91681a13f6d3d49b525cf3899cf48f88ec3",
+      "after_sha256": "dc4741b7362642416051651039dd8d749e8b84d3278b41a9e98b5ac240f6dacb"
+    },
+    {
+      "chapter": 33,
+      "before_sha256": "0ef99aa71d3e2fbb877b2c4c2f12b72b8d5254da55742e1ef2d9b350f2913735",
+      "after_sha256": "63c89b97fc306fbcf5a617704bcb441d19bbc93f3daaf8af2173a9d9a2bd5c92"
+    },
+    {
+      "chapter": 34,
+      "before_sha256": "6554bdd1dd6deb799b228ad4b02842b5deabfcf0b3d09c39b0a0e34078ee3722",
+      "after_sha256": "f32c767dc51e62f38a04283c89a31ffd1ad25db0dbff361f7e0236ec9c4de979"
+    },
+    {
+      "chapter": 35,
+      "before_sha256": "e659499e4e165ffe62d9c97fa820c7fb158dd0d674a5679784d3e6e1270361fa",
+      "after_sha256": "f46d4315e5bbcdfc5cd357345b3bd4b751b69970352be5d3098fa859019a660f"
+    },
+    {
+      "chapter": 36,
+      "before_sha256": "fc06f89775dccd5e4df46f2f793054877207884b07bbc7aa88ecdfc27f1fed3b",
+      "after_sha256": "3743f53d2cf0826bec8be5e7bb909b587e536d35a32cfafe7220aa269ec4419d"
+    },
+    {
+      "chapter": 37,
+      "before_sha256": "2dcaac9ecca5c76365fac1d2e64b374c484eb3f99390b5a2ff8dbe0845998b73",
+      "after_sha256": "be8edc8d30bf059693ea9a0f1e79a527a014a6f6f5bf4a83ac103d2d03e10633"
+    },
+    {
+      "chapter": 38,
+      "before_sha256": "e356263751cfa3fa9939132916f38adda9356c283bfc1df4f68229f9bb41eab2",
+      "after_sha256": "4dae98baae9fd9d5bf0130a3b7f7b7f6e8c6915f4b45cb1edb3078cf9b1854f4"
+    },
+    {
+      "chapter": 39,
+      "before_sha256": "7e1ebc445670b04d711e7acbfa05e48839595d7de355473a549681d28e675504",
+      "after_sha256": "5ed81ba85edb1497d4b37d725931b22ef1d9dad83f41eb1bf68efccb32b16d48"
+    },
+    {
+      "chapter": 40,
+      "before_sha256": "c49559dc998302a9f98b145f270f2764c88dbd6e57e8fd69fd7c02e412e788a0",
+      "after_sha256": "7e10ad5677ccd4754c637a34637f4149e199a0dd9bb4db9c7bb7dcddfbf45174"
+    },
+    {
+      "chapter": 41,
+      "before_sha256": "51db97351f8539aa2a33d6fff0ada96484983b1575974f8be0b23708b25ed927",
+      "after_sha256": "40917c02fc5752e5db519b53ee0c126414bede821b389de803030774333a74ef"
+    },
+    {
+      "chapter": 42,
+      "before_sha256": "fa4a34b70388b3ecedaedc17f73d6973302b76b809830b5aa9b6e46db20dc72e",
+      "after_sha256": "741e6ecf366b8a17bfd7dabe400680ba3bea289e96608d42c1cf20f6ef262c0a"
+    },
+    {
+      "chapter": 43,
+      "before_sha256": "25a4e8fe1e03ad253d940ab51f38ee6f58ccd6348dbe90af0a3e6230ea52e1dc",
+      "after_sha256": "2987662a553c2eeed2f2bec001a823690b3507968bf0b4546ed7a5a6eea1c25b"
+    },
+    {
+      "chapter": 44,
+      "before_sha256": "969bb921e1c39d574450252ba6e35bf9602aa759589a37c2ec10ed0b4f642f34",
+      "after_sha256": "8dd880f948642e1db8959e4e6df38b682fdd3ad0480e5e7412e6430aec4aad17"
+    },
+    {
+      "chapter": 45,
+      "before_sha256": "a5fbe01ca3c467681bf684d47900344e3eafd3e3e8dd160cae0181a649a47bd7",
+      "after_sha256": "6e2c21fd29bfe8d381cfb2de69715ce14bfe2bb8599ec9a9f98fd9433abae572"
+    },
+    {
+      "chapter": 46,
+      "before_sha256": "9129a44ab798d88992001b8d8ed4b02029b0e0e92e0b42b2f49d733a8bb447bf",
+      "after_sha256": "a7366eed07163084904266b0d2e0d53d4eddad921e47e3cdbf0b7d6f7593ca73"
+    },
+    {
+      "chapter": 47,
+      "before_sha256": "81305d49a749f9c0ca5e6207037d4313c2689eaf80f1c8571bd6c06d6362b1a1",
+      "after_sha256": "a448fd0be2e679c80d0818a3533d7ed219c553dbbfcd07c2993507d3d6b1b975"
+    },
+    {
+      "chapter": 48,
+      "before_sha256": "78c3e13a1bb0c858f4bfd11eafc6e50e19876446049fc7245242f3d6fc7ea355",
+      "after_sha256": "e44c0439d39d587afe51734700aa3c5f14cfa0c9897f062d279f78bb5e8dc8fb"
+    },
+    {
+      "chapter": 49,
+      "before_sha256": "7fcdec9efaad7cd26c5f8d925f517bc9052528dfe4a1e21517b8869d179c152d",
+      "after_sha256": "984fba74ec02a54ce5cd34cd78f7beda87b529e121e90e74fc758b22827d1800"
+    },
+    {
+      "chapter": 50,
+      "before_sha256": "af012f1d5ed780054e255b9b39af7e3359121f7bbd6fea9d50c4229ff3a447a5",
+      "after_sha256": "fc7612d63246f169a154853f8e06e160cba4f54de5bcebf6344c459fe8e3ec8f"
+    },
+    {
+      "chapter": 51,
+      "before_sha256": "a0163876205c3afdfd2da6167324c9583ce8444e8544f7240e5ef90eec63245e",
+      "after_sha256": "67279dd5f9ea6fa0e4e87c7856983ef01d57fcc7299815546a1e9ba90b8b4746"
+    },
+    {
+      "chapter": 52,
+      "before_sha256": "1d8c60a5b9f2751e46fc482067bad5913ccf949ea571102061528fe85dff4571",
+      "after_sha256": "2e31d5e5a8d2444b0c9cefc27195071554f7d7de2af22c72cbbc75c9b69862b1"
+    },
+    {
+      "chapter": 53,
+      "before_sha256": "57eb0bdc41e7ca0958eb496146109fc6ba8ec0949cd9a6aeba4360f9dab85e0b",
+      "after_sha256": "f411834f682cb21571e9409c7cd173f7eb1c5e41d7cd2291db4a4d8319f3fcc6"
+    },
+    {
+      "chapter": 54,
+      "before_sha256": "2f881224051cacc51ac22b7c2c5ecd66cbe696e0a7bf3720c68bd12cb7191814",
+      "after_sha256": "ddff85c696512a124e9ece48b7c257c8bba4c55bc2cf7e8c0fde1446814433cb"
+    },
+    {
+      "chapter": 55,
+      "before_sha256": "e94a8a12c9e2922467020214c1be9a190ce4d508d0f0fdf7bfa65b41645a1c85",
+      "after_sha256": "a42454c74b7f82df44da60f873b3e9f72f4c0b577926fee2d2cc5d599ff55c3b"
+    },
+    {
+      "chapter": 56,
+      "before_sha256": "e2faff76fd16d9ebec73d3ab5625d309ff613e8a3dc7d3adb9d963ec3e71f298",
+      "after_sha256": "1b97466b00a53f72ef4528649dbe4e45c47569c3cdbee0a5c6ef6ce136361e81"
+    },
+    {
+      "chapter": 57,
+      "before_sha256": "4a8409288638c07a64ecbc99d7332c3017e4fead278344698274a712d192b918",
+      "after_sha256": "7d51c481eab19d6ab9cc90016ea6609eaa2d4a9202d2af1e0d8d9484c572e276"
+    },
+    {
+      "chapter": 58,
+      "before_sha256": "fd968a56f6d5aa9edf604a3bd5f672c59ffccdac88a2b33200576ccddf1e2536",
+      "after_sha256": "12dd836d544ab5f8646b73c8b694e46f1d917ed37d5b7fecd331fcce0d58f111"
+    },
+    {
+      "chapter": 59,
+      "before_sha256": "fd7b75266e3385a15300c0753a5549acf025d357d5b509f4655332f2339088ee",
+      "after_sha256": "211dd2a020ca8c224243c4913c90880a5a3135022da6aabf80ed3df4fc20b75a"
+    },
+    {
+      "chapter": 60,
+      "before_sha256": "20a5459dd049fed3e95eff88f9ae50e35ecb5305ba91c051b731e1cd6c84e6d3",
+      "after_sha256": "1ace164e225aa6fce4cfd3fcd0772dd29b13db2ed44e2ddaff3705f2c5779c9e"
+    },
+    {
+      "chapter": 61,
+      "before_sha256": "be1ccff6838b5db6153067ab6d7e7b3f7beb8d3be8c992cedc6b3116716b5ad8",
+      "after_sha256": "a66e1b553df1b60c00e85533e69cedce1760a6ee3ea30e9a88d1a0b96eab3368"
+    },
+    {
+      "chapter": 62,
+      "before_sha256": "4ed94622d5230652979ab699f264c4d889058fe4c3896d8af8cebfbc0578b4e6",
+      "after_sha256": "6e079b4bc8654afa7a71e01fda260cc45d91f2581ba5b6e516692dd6e6c45e3a"
+    },
+    {
+      "chapter": 63,
+      "before_sha256": "863e53236708a0c79d141594134b52dffc4b3d1fae68f3dcd4c9e1dbec8e80d7",
+      "after_sha256": "f4d634e0980ce9f88809b6e71f9930c10f4dcc4e98d23e6554117e952c175a9c"
+    },
+    {
+      "chapter": 64,
+      "before_sha256": "1111195f23c386e59ce2d4fb5f555bab4841c54e7612bbc45a68bd45d4547376",
+      "after_sha256": "ffaa6ad43db2be1305c37c89953624cf754a8bc6db002981ff296c9f695d6639"
+    },
+    {
+      "chapter": 65,
+      "before_sha256": "d9462729bd79385c53057cf61cb4147d4babc41cad70e2758c9633910f161370",
+      "after_sha256": "a6e969780e90cd4782e2bfb147c4a861d35b6396bdca2f8d41922f3370ca2076"
+    },
+    {
+      "chapter": 66,
+      "before_sha256": "daf58e05335e025f3bf56d046da1d0e7ad8acfb1c6d743df2aa1e0564f5cbd59",
+      "after_sha256": "9d9787cbeddb12896423ab78965c4693d24a5d1ee9eb435e07325cd42ff9610b"
+    },
+    {
+      "chapter": 67,
+      "before_sha256": "77fc5f8748f6f48731af5a3a3c746e824111a04438039a6616870888e2fa7fd8",
+      "after_sha256": "ba0e42c720dafb77fa9ee213ba063081cf018d7b82a008fbe599f346890af950"
+    },
+    {
+      "chapter": 68,
+      "before_sha256": "85e3e328d671499d3221c3f46a4c8aff3c58b49f9f8ee0f0918f997a43409dea",
+      "after_sha256": "441380389b67082c41dddf6f8810cf71698414339f32710db639cbf1e568eb44"
+    },
+    {
+      "chapter": 69,
+      "before_sha256": "120ab3198eb6fbd5cd1feee8987cdf2b5872f90cd14f803ab28f662f700c9351",
+      "after_sha256": "0581a2eff730a16e40c6291264bb8503f8ee1e8dc9cd462e09b4b1a3b028d8d1"
+    },
+    {
+      "chapter": 70,
+      "before_sha256": "4e75750327c6148486fe644bc9f3decb6bddcef4e7b4fab1ab13c64da628d464",
+      "after_sha256": "5d71d75fadbefaff4902c28ed76c21e3ddb8425a94da7b23c33228c3cdda5d06"
+    },
+    {
+      "chapter": 71,
+      "before_sha256": "4cb797df8cf5ec6d040c5f1ec5b73f4a40be3549755c49e850e5a1f383adb598",
+      "after_sha256": "25867146b2cf75cf8563301ce38c78e69c97bf8f7146b258b843d1b13d56b4b6"
+    },
+    {
+      "chapter": 72,
+      "before_sha256": "04b21d8ddb5953f10b34bccaac105fb46a7432bc0b543a02ecf33242893803a4",
+      "after_sha256": "9171d7d281adf5ea1612b62a43532898ecab4516f952fa4db8b69b5c290925f4"
+    },
+    {
+      "chapter": 73,
+      "before_sha256": "09a8b2bdd3e11c9e99978e670510125633c0f216ac898223246a3d1c9a184201",
+      "after_sha256": "d616ae1b769f9371b8932c327a88bc9464e761af00304f2101f7ef55b8abbd51"
+    },
+    {
+      "chapter": 74,
+      "before_sha256": "9c08688accb9b0c8719ead4a9e9c28775fbe52c05afc0201fe858ed951a1916e",
+      "after_sha256": "64cfb334239e3c597d0d869a313e58569cc6ec9d048842b158622f74428eae0e"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "replacements": [
+    {
+      "index": 86,
+      "old": "Volachian values had startled her time and again, yet Beatrice revised her estimation of their severity—she had still been far too naive.",
+      "new": [
+        "Vollachian values had startled her time and again, yet Beatrice revised her estimation of their severity—she had still been far too naive."
+      ]
+    },
+    {
+      "index": 118,
+      "old": "“—I love you.”",
+      "new": [
+        "‘—I love you.’"
+      ]
+    },
+    {
+      "index": 129,
+      "old": "“Schwartz-sama’s eyes were rolling around wildly, and, um, it was eerie.”",
+      "new": [
+        "‘Schwartz-sama’s eyes were rolling around wildly, and, um, it was eerie.’"
+      ]
+    },
+    {
+      "index": 321,
+      "old": "“—Good boy callin’ me over, real good boy.”",
+      "new": [
+        "“—Good boy calling me over, real good boy.”"
+      ]
+    },
+    {
+      "index": 334,
+      "old": "“All thanks to the blue oni kid callin’ me over. Still, the three of ya held out real well. Want a piece o’ candy?”",
+      "new": [
+        "“All thanks to the blue oni kid calling me over. Still, the three of you held out real well. Want a piece of candy?”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "low",
+    "summary": "Verified all 338 body blocks against the Japanese source and scoped references. Fixed spelling of Vollachian (block 86), converted internal thought/memory quotes from double to single quotes matching Japanese 『』 (blocks 118, 129), and removed prohibited eye-dialect reductions/clipped participles in Halibel's dialogue (blocks 321, 334)."
+  }
+}

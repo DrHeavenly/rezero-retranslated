@@ -1,0 +1,11 @@
+{
+  "before_sha256": "e6594feb6e8c69dfd6307a98969e337b75078721f53ced1b10a54e2b57561473",
+  "after_sha256": "113b7f2d6d0d87a0c36a14e3724eff67f085cc74f0f763f8413a4a57a144451e",
+  "all_exact_old_preconditions_matched": true,
+  "replacements": 2,
+  "indexes": [
+    149,
+    192
+  ],
+  "coordinator_authored_english_changes": false
+}

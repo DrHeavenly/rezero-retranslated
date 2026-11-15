@@ -1,0 +1,17 @@
+{
+  "replacements": [
+    {
+      "index": 146,
+      "old": "One corpse burst into flames; another froze solid in ice. One had its limbs severed by blades of wind, and one was impaled from below by a jutting spire of rock.",
+      "new": [
+        "One corpse burst into flames; another froze solid in ice. One had its limbs severed by blades of wind, and one was impaled from between the legs by a jutting spire of rock."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": []
+  }
+}

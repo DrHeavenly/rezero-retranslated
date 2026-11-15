@@ -1,0 +1,17 @@
+{
+  "kind": "external-model-usage-limit",
+  "observed_utc": "2026-11-15T06:58:04.868627+00:00",
+  "interface": "native Gemini Chat",
+  "requested_selector": "Hydrogen High",
+  "new_chat_selector": "Flash-Lite",
+  "disabled_menu_labels": [
+    "Everyday help",
+    "Detailed research",
+    "Code & analysis"
+  ],
+  "reset_displayed_by_app": "November 15 at 2:59 AM",
+  "reset_timezone": "not independently confirmed",
+  "chapter_20_packet_submitted": false,
+  "workers_running": 0,
+  "action_required": "Requested Hydrogen High must become selectable again; no model substitution authorized."
+}
