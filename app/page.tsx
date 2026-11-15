@@ -47,7 +47,7 @@ export default function LibraryPage() {
           const arcWords = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
           return (
             <Link key={arc.arc} href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className="arc-block" data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
-              {arc.nameJa && <Genko text={arc.nameJa} cell={52} />}
+              {arc.nameJa && <Genko text={arc.nameJa} rows={Math.min(6, Array.from(arc.nameJa).length)} cell={32} />}
               <div className="arc-head">
                 <h3 id={`arc-${arc.arc}-title`}>
                   <span className="arc-num">Arc {arc.arc}</span>

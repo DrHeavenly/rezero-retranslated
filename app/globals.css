@@ -158,8 +158,8 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 
 .arcs { padding-top: 88px; }
 .arcs > h2 { font-size: 40px; letter-spacing: -.02em; }
-.arc-block { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 56px; margin-top: 48px; padding-top: 48px; border-top: 1px solid var(--rule); }
-.arc-block .genko { --line: color-mix(in srgb, var(--arc) 45%, transparent); --genko-ink: var(--arc); align-self: start; }
+.arc-block { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 40px; margin-top: 48px; padding-top: 48px; border-top: 1px solid var(--rule); }
+.arc-block .genko { --line: color-mix(in srgb, var(--arc) 45%, transparent); --genko-ink: var(--arc); align-self: start; justify-self: start; }
 .arc-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
 .arc-head h3 { font-size: 40px; line-height: 1.1; letter-spacing: -.02em; }
 .arc-block:hover h3, .arc-block:focus-visible h3 { color: var(--arc); }
