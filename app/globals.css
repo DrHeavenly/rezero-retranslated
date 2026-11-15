@@ -13,7 +13,7 @@
  * is the one bold thing: it appears only where it holds real source text — the
  * novel's title, an arc's title. Everything around it stays quiet.
  *
- * Washi paper and sumi ink by day; an indigo night by night. Manuscript red is
+ * An indigo ground with pale ink. Manuscript red is
  * reserved for the grid and for "you are here". English is set in Literata, a
  * face drawn for reading books on screens; Japanese in Shippori Mincho.
  */
@@ -39,25 +39,6 @@
 }
 
 :root {
-  color-scheme: light;
-  --paper: #e9ece5;
-  --sheet: #f4f6f1;
-  --well: #dfe3da;
-  --ink: #1e2333;
-  --body: #2c3141;
-  --soft: #4f5566;
-  --faint: #626879;
-  --shu: #a93a2f;
-  --shu-wash: rgba(169, 58, 47, .08);
-  --grid: rgba(169, 58, 47, .45);
-  --ai: #2f4a8a;
-  --rule: rgba(30, 35, 51, .13);
-  --rule-strong: rgba(30, 35, 51, .26);
-  --on-ink: #f4f6f1;
-  --text-zoom: 1;
-  --header-h: 68px;
-}
-:root[data-theme="dark"] {
   color-scheme: dark;
   --paper: #141826;
   --sheet: #1a1f30;
@@ -73,17 +54,15 @@
   --rule: rgba(232, 234, 240, .11);
   --rule-strong: rgba(232, 234, 240, .22);
   --on-ink: #141826;
+  --text-zoom: 1;
+  --header-h: 68px;
 }
 
 /* Arc colours, for text set on the page ground. */
-[data-arc="7"] { --arc: #3d6a4a; }
-[data-arc="8"] { --arc: #933c32; }
-[data-arc="9"] { --arc: #3d5599; }
-[data-arc="10"] { --arc: #7d5a1e; }
-[data-theme="dark"] [data-arc="7"] { --arc: #9fcaa9; }
-[data-theme="dark"] [data-arc="8"] { --arc: #eca592; }
-[data-theme="dark"] [data-arc="9"] { --arc: #b0c2f5; }
-[data-theme="dark"] [data-arc="10"] { --arc: #e2c283; }
+[data-arc="7"] { --arc: #9fcaa9; }
+[data-arc="8"] { --arc: #eca592; }
+[data-arc="9"] { --arc: #b0c2f5; }
+[data-arc="10"] { --arc: #e2c283; }
 
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
