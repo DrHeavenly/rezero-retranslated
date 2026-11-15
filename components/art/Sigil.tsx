@@ -310,8 +310,7 @@ function InnerFigure({ variant, r }: { variant: number; r: number }) {
  * The four-pointed star device, drawn large enough to carry a page on its own.
  *
  * The star belongs to the edition rather than to the series, and reads at any
- * size, so it carries the library page, the header wordmark and the tab icon
- * alike.
+ * size, so it can carry the library page.
  */
 export function Crest({
   size = 160,
