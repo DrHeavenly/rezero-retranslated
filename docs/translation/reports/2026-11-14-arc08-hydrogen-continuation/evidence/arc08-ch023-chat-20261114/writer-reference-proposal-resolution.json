@@ -1,0 +1,12 @@
+{
+  "original_proposals": [
+    {
+      "record": "GLOSSARY.md / REZERO_KNOWLEDGE_BASE.md",
+      "proposal": "Add Spica (スピカ) — the new name Subaru bestows upon Louis Arneb in Arc 8 ch. 23."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Do not add the proposed story fact to shared GLOSSARY.md or REZERO_KNOWLEDGE_BASE.md during this batch. Preserve the writer proposal for targeted future reference maintenance. The existing Rigel / Spica record is explicitly scoped to the Sloth/Rem IF and must not supply main-story identity facts. Treat the main-source naming and its placement as source content, using the writer’s Spica romanization provisionally under the unchanged frozen packet. No new binding reference record or candidate change is required by this disposition. The independent reviewer must verify the spelling, identity, source naming order and any withholding directly against the complete Japanese, without importing the IF relationship."
+}

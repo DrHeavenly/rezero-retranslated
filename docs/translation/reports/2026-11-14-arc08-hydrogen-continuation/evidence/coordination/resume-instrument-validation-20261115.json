@@ -1,0 +1,8 @@
+{
+  "checked_utc": "2026-11-15T19:59:18.905444+00:00",
+  "command": "python3 tools/test_instruments.py",
+  "exit_code": 0,
+  "tests_passed": 43,
+  "reason": "checkpoint.py now derives next chapter and app reset from current batch instead of hard-coding Chapter 20 and the old reset",
+  "py_compile_passed": true
+}

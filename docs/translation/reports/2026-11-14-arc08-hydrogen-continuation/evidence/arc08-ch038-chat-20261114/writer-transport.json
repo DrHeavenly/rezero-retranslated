@@ -1,0 +1,10 @@
+{
+  "agent": "gemini-chat-arc08-ch038-writer-20261114",
+  "interface": "fresh temporary Gemini Chat",
+  "model_attribution": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+  "effort_attribution": "high (app selector)",
+  "worker_completion": "writer-response.json",
+  "coordinator_authored_english_changes": false,
+  "local_checks_and_attestation_executed_by": "coordinator on behalf of reported worker scope",
+  "draft_sha256": "285194e16b1452f294957523e4b690c170d29d8a3964c3c20e57f5550f79ee9b"
+}

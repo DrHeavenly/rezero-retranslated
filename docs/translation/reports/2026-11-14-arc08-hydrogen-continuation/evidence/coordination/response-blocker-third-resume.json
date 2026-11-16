@@ -1,0 +1,25 @@
+{
+  "kind": "external-model-response-error",
+  "requested_selector": "Hydrogen High",
+  "modelHighAtTerminalState": true,
+  "running": false,
+  "invalid_response_files": [
+    "writer-invalid-response-1794806201417.txt",
+    "writer-invalid-response-1794806425086.txt"
+  ],
+  "response_lengths": [
+    140,
+    140
+  ],
+  "same_chat_retry_attempted": true,
+  "packet_exactly_verified_before_submission": true,
+  "valid_draft_captured": false,
+  "pending_identity": "arc08_ch046",
+  "pending_role": "writer",
+  "observed_utc": "2026-11-16T05:20:50.412Z",
+  "writer_submitted": true,
+  "writer_packet_submitted": true,
+  "workers_running": 0,
+  "description": "Chapter 46 writer returned the same 140-character access-error response twice, including one Regenerate > Try again attempt in the same fresh temporary chat. Both responses say it does not seem to have access to the content. The full packet was verified byte-for-byte before submission; Hydrogen High remained selected. No valid JSON or draft was returned.",
+  "action_required": "Resume Chapter 46 writer when the external Gemini response error can be cleared; preserve the failed writer chat evidence and use the complete frozen writer packet. No substitution authorized."
+}

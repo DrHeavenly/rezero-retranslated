@@ -1,0 +1,23 @@
+{
+  "replacements": [
+    {
+      "index": 103,
+      "old": "Above all, the current Sword Saint, Reinhard van Astrea, was said to stand in a league of its own even among all the generations of House Astrea that had come before.",
+      "new": [
+        "Above all, the current Sword Saint, Reinhard van Astrea, was said to stand in a league of his own even among all the generations of House Astrea that had come before."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "unknown",
+    "summary": "Verified H1 and all 221 body blocks against the Japanese source and scoped references; fixed one broken idiom/pronoun error in block 103 ('its own' to 'his own' referring to Reinhard)."
+  }
+}

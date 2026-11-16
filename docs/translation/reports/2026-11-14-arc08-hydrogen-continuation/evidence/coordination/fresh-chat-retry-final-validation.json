@@ -1,0 +1,27 @@
+{
+  "validated_utc": "2026-11-16T05:37:42.328643+00:00",
+  "frozen_runs_validated": 74,
+  "accepted": 45,
+  "profiles_and_reference_records_current": true,
+  "reviewed_final_byte_equality": true,
+  "independent_identities": true,
+  "prior_retry_evidence_preserved": [
+    "before-fresh-chat-retry-writer-ui-dispatch.json",
+    "before-fresh-chat-retry-writer-response-blocker.json",
+    "before-fresh-chat-retry-writer-terminal-ui-state.txt",
+    "before-fresh-chat-retry-writer-retry-evidence.json"
+  ],
+  "no_workers_remaining": true,
+  "pending_role": "writer",
+  "pending_chapter": 46,
+  "pending_writer_submitted_but_no_valid_draft": true,
+  "fresh_temporary_chat_retry_failed_with_identical_response": true,
+  "all_three_response_capture_hashes_identical": true,
+  "underlying_server_model_id": "unverified",
+  "tools_changed_this_attempt": false,
+  "response_capture_sha256": {
+    "writer-invalid-response-1794806201417.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2",
+    "writer-invalid-response-1794806425086.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2",
+    "writer-invalid-response-1794807408976.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2"
+  }
+}

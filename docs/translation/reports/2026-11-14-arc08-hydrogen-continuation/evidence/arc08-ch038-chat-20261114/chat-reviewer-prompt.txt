@@ -1,0 +1,1043 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 221 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 221 body blocks; insertion before_index 222 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+Decline the proposed additions to shared names and terminology during this production batch; preserve the original proposals for future reference maintenance. Existing frozen records retain their stated scopes and the complete main-story Japanese governs identity, attribution and withholding. Treat source-grounded name romanizations absent from the frozen packet as provisional choices in this candidate, not new canonical records. Existing frozen sword terminology can inform lexical spelling where the Japanese actually matches, without importing IF story facts. Rejecting shared additions requires no frozen-packet or candidate change. The independent reviewer must verify all proposed names and epithets directly against the full source, preserving scope and repairing any actual mistranslation or unsupported mapping under unchanged guidance.
+Verify the candidate under the unchanged frozen references and source; repair any departure from those existing rules.
+</WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:64 — Voice notes
+- **Reid** — abrasive contractions and repeated terminal “you”; blunt, jeering, and contemptuous without added sophistication.
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:72 — Voice notes
+- **Reinhard** — measured, uncontracted, courteous even to a mass murderer; flat declaratives as death sentences. When his composure cracks it shows in *what* he says, never in looser diction.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## REZERO_KNOWLEDGE_BASE.md:21 — Other Royal Selection Camps
+- **Reinhard van Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:52 — Other Figures
+- **Reid Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/idiom_register.md:30 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 胡坐をかく／掻く | dead | coast on; rest on the fact that; \"I can hardly go on sitting idle\" (NB ch006:705 uses it literally = sitting cross-legged) | lounge forever on being an otherworlder; sit cross-legged on being an otherworlder; squat comfortably on it; sit cross-legged forever; sit with my legs folded; squat on my heels |
+
+## glossary/idiom_register.md:83 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 当たって砕けろ | dead | nothing to lose by trying; go for broke (文字通り here intensifies the set phrase, it does not license a literal reading) | hit and shatter; strike and be smashed; collide and crumble; dash yourself to pieces |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:20 — Names
+- **犬人 → dogkin**; **超越者 → transcendent(s)** (Azamuku IF).
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 38 — Rowan Segmunt
+
+——Rowan Segmunt is a Stargazer.
+
+Not in the sense of the Vollachian Imperial post—the one Vincent Vollachia created when he first took Ubilluk, one of their kind, into high service—but a Stargazer in the original meaning of the word.
+
+One bestowed with a heavenly mandate that takes precedence over all else in their life, casting aside every other thing in order to fulfill that supreme imperative—that is what a Stargazer is.
+
+One might surmise that Vincent deliberately granted Ubilluk the title of Stargazer as an official post in order to tie the name to a bureaucratic office, scheming to hollow out the very existence of Stargazers over time—though the Wise Emperor’s true intentions may safely be set aside here.
+
+What matters is that Rowan Segmunt, too, is one of those bestowed with a heavenly mandate.
+
+Once someone becomes a Stargazer and receives a heavenly mandate, its compulsion is absolute.
+
+It possessed enough power to intrude upon a life to make a mere male courtesan gain access to the castle and speak his mind to the Emperor, to make someone forget the love for a daughter a frail mother had risked her life to bear, and to make another effortlessly abandon a goal to which an entire lifetime had been devoted.
+
+Most Stargazers have the lives they lived up to that point twisted out of shape by their heavenly mandate, forced into a wholesale change of direction. Yet they do not even consider it a tragedy.
+
+On the contrary, given a grand ambition they must see through even at the cost of their entire lives, and able to believe without a shred of doubt that fulfilling it is the very reason they were born, they even felt it to be happiness.
+
+No matter how abnormal or pitiful it might appear to those around them, that was simply how it was.
+
+However, when it came to that tragedy shared among Stargazers, Rowan’s position was an exception even compared to his fellow Stargazers.
+
+After all, the heavenly mandate bestowed upon Rowan Segmunt was to reach the Heavenly Sword.
+
+——It was none other than the very ambition Rowan himself had harbored even before receiving his heavenly mandate.
+
+***
+
+“To master the way of the swordsman, bearing steel through countless years——”
+
+Swaying his head lazily from side to side, his face flushed with drink, Rowan sang in high spirits.
+
+There was no particular melody to it, yet his mood was splendid and he simply could not help singing. Even his drunken stagger rolled and pitched in fine rhythm, looking for all the world like the footwork of a dance.
+
+A little while back, just before the commotion over the Black-Haired Crown Prince had begun, a nostalgic and fragrant scent of blood had started drifting across the entire Empire.
+
+It was an omen of war and turmoil, and precisely because Vincent’s reign had been absurdly quiet, Rowan had a hunch that the backlash would bring about an upheaval of truly grand proportions.
+
+That hunch had hit the mark, and now the Empire was in the grip of a calamity where even the boundary between the living and the dead had blurred.
+
+“Aah, what a world after this one’s own heart, I daresay.”
+
+The further the world strayed from peace, and the more chaotic the times grew, the sharper the essence of steel was honed.
+
+Not that one needed friendly rivalry—merely foes worth cutting down. Yet on the whole, truly eye-opening warriors seldom drew their first breath in times of peace.
+
+Wherever it was that souls came from, it seemed their resolve was already tempered before they ever settled into vessels of flesh.
+
+Those born into a turbulent age came crying into the world endowed with the talent to survive it.
+
+Consequently, whether that same caliber of soul would inhabit someone born outside an age of chaos was a wager with poor odds. Rowan himself had failed time and again, only being blessed with Cecilus after putting eight of his own children to the sword.
+
+Only Cecilus had looked upon a naked blade in his newborn bathwater and laughed as though beholding the one thing he would love his whole life long.
+
+“And if even that Cecilus has hit a ceiling, then the Heavenly Sword must still be far off indeed. Aah, aah, truly, truly… we were born into the wrong era.”
+
+Pressing a dry, rough palm to his forehead, Rowan let spill a lament he had voiced countless times before.
+
+The more the world fell into disorder, the more peace was torn to shreds, the more the age demanded the overwhelming might of the strong. Given how distant and steep the path to the Heavenly Sword remained now, how wonderful must that era four hundred years ago have been, when every living thing feared the Witch.
+
+Had he been born in that era, there would have been no fear of the path to the Heavenly Sword ever being cut short.
+
+Even more so, for Rowan to leave it to Cecilus——
+
+“——Hey, are you actually planning to go through with it?”
+
+“Hmm?”
+
+Called out to from behind as he wandered unsteadily along, Rowan looked back with a blearily suspicious air.
+
+Planting both feet firmly on the cobblestones and glaring down at him from a towering height was the red-haired swordsman——Heinkel, as the man was named.
+
+In stark contrast to Rowan, the man who had been soaking in booze right alongside him until just a short while ago now wore a completely sober expression. Strange to say, even though he was far more presentable than when they had first picked him up out in the open fields, looking like this made him seem even more haggard.
+
+“What a gloomy mug you’re wearing, Redhead. Here now, drink up. Parts of the city may be knocked to pieces, but fortunately, the corpse folk haven’t touched a drop of the booze or a bite of the food.”
+
+“Fortunately…!”
+
+“Oho, struck a nerve, did I?”
+
+At Rowan holding up his gourd of liquor, Heinkel ground his teeth, his jaw tightening.
+
+Taking that reaction as a clear refusal, Rowan shrugged inwardly and poured the unwanted liquor down his own throat instead.
+
+Just as he had told Heinkel, every shop and private house in sight was deserted, and for all that the corpses roamed about hunting the living, they were after blood, not food or drink.
+
+Which meant one was free to sate hunger and thirst to one’s heart’s content, easy as you please—yet.
+
+“What’s there to dislike about that, pray tell? If leaving it alone only lets it spoil, having this one and yourself partake is the most sensible thing in the world.”
+
+“Food, drink—who gives a damn about any of that! I don’t expect a shred of decency from you… from either you or your son. Never mind that, answer me: are you actually planning to go through with it?”
+
+“————”
+
+At Heinkel’s raised voice, Rowan closed one eye and fell silent.
+
+The red-haired swordsman looked too impatient to wait even those few seconds, yet try as Rowan might to guess what issue the man was harping on, the answer refused to click.
+
+Fathoming other people’s thoughts and feelings was something Rowan was remarkably bad at.
+
+The same defect seemed to have been passed down to Cecilus, though the boy bulldozed past the problem from an entirely different angle. Rowan could not pull off the same trick.
+
+At any rate——
+
+“What’s got Redhead fretting is whether this one means to go along with that helmed gentleman’s plan, is it?”
+
+“That’s right. I ended up back here by force of circumstance, but just like Aldebaran said, it’s a chance to redeem myself. I can’t afford to botch this.”
+
+Nodding, Heinkel pointed down the street——no, far beyond that, toward the massive outer walls that kept anyone inside the Imperial Capital from glimpsing the world outside.
+
+They were the star-shaped walls that had served to shield the citizens from the rebel army during the decisive battle for the Imperial Capital, and——
+
+“One of the five points we have to bring down.”
+
+In a heavy, strained voice, Heinkel named their operational objective.
+
+It was the *path* to be left open that the man in the iron helm, the one called Al, had spoken of——foreshadowing laid down for the Hero who would follow after Rowan and the others now inside the Imperial Capital.
+
+At present, Rowan and Heinkel were the only living souls on this street, and fortunately, not a single dead one was in sight. They were acting separately from Cecilus, Groovy, and Al.
+
+All of them were moving to punch holes through the stout ramparts guarding the Imperial Capital.
+
+The way Rowan, Heinkel, and Groovy had forced their entry into the Imperial Capital had been quite an unorthodox stunt, one others would be hard-pressed to imitate. That being the case, opening up a passage for them was a perfectly reasonable proposal.
+
+Thus, having parted ways even with his shrunk-down yet still noisy son, a carefree journey for two middle-aged men——was hardly in the cards, given the feverish intensity radiating from Heinkel before him. Scratching his cheek, Rowan wondered what to do.
+
+Oblivious to Rowan’s inner thoughts, Heinkel clicked his tongue.
+
+“Honestly, I don’t get what your son meant by ‘foreshadowing,’ but…”
+
+“Well, best not pay too much mind to the way that boy talks. Be that as it may, there’s no mistaking that if those walls stay intact, nobody will be able to follow after us.”
+
+“If you understand that, then…!”
+
+“——Why does this one choose the ‘nay’ in ‘yea or nay,’ you ask?”
+
+Cutting off Heinkel just as he bared his teeth to shout, Rowan gave a shrug.
+
+The man’s crestfallen face was a masterpiece—one he would have loved to use as a relish to make his liquor go down sweeter, though drinking too much was no good either. Scavenging more booze around here would be a hassle, and there was no telling whether the man in front of him might carelessly draw his blade.
+
+“No, against this one, Redhead couldn’t draw his sword anyway, could he?”
+
+“——!”
+
+“Now, now, no need to feel ashamed of it. For one thing, this one isn’t the sort to call someone brave just because they can draw a blade on anyone and everyone… though what’s scary and what isn’t is a bit beyond me.”
+
+Tap-tap, he touched a finger to his temple, indicating a defect that had nothing to do with drink.
+
+Watching Heinkel’s eyes go wide at that, Rowan looked off toward the city walls.
+
+“The reason this one cannot go along with the helmed gentleman’s plan is exceedingly simple… His aim is to retake the Imperial Capital from the dead, is it not? This one has no particular wish for that.”
+
+Therefore, he had no reason to cooperate with a plan to breach the capital’s defenses.
+
+Such were Rowan’s honest feelings, yet Heinkel was still blinking in bewilderment. Thinking he had given a fairly straightforward answer, Rowan tilted his head.
+
+“So, what, you’re saying you’re siding with the corpse folk?”
+
+“How do you figure that? That’s an entirely different matter. It simply suits this one fine that the corpses are running wild and tearing the country apart—I’m hardly taking the corpses’ side.”
+
+“…It’s no use, I can’t make heads or tails of what’s going through your head. In the first place—”
+
+“Hm?”
+
+“Even if you’re not up for it, your son… the Blue Lightning is all in. You’re telling me you’re just going to stand by and let him do it?”
+
+Bringing a hand to his mouth, Heinkel tried to chew through the information being crammed down his throat. Yet the point he raised next also missed the mark as far as Rowan was concerned.
+
+It was certainly true that Cecilus was eager to go along with Al’s plan.
+
+“This one is this one, and my son is my son—that’s all there is to it. Besides—”
+
+“Besides?”
+
+“As Cecilus is now, the summit of the Heavenly Sword is far out of reach once more. Shrink down, and your swordsmanship dulls along with it. Like that, he couldn’t even keep the promise he made when he cut this one down.”
+
+“————”
+
+Lightly stroking his own chest, Rowan recalled the sword scar carved there.
+
+Bitterly, he thought back to the incident Groovy had spoken of—the Attempted Assassination of the Emperor. Since Rowan had been the one trying to put Cecilus up to it, instigation of assassination was perhaps the right term. Either way, the attempt had failed, and the single slash dealt to him as punishment still kept the searing heat of that instant alive in his memory.
+
+Having followed his thoughts that far, Rowan suddenly cocked his head.
+
+“Still, Redhead, you certainly seem hooked on the subject of this one and his son. Come to think of it, you had the strongest reaction of anyone. ——Is there something to it?”
+
+Upon learning that the shrunken Cecilus was indeed Cecilus, and that Rowan was the father of both the big and small versions alike, Heinkel’s reaction had been heavy and sluggish.
+
+When Rowan pressed him on what lay behind it, an unexpected answer came back.
+
+It was——
+
+“…I am Heinkel Astrea.”
+
+“Astrea… Astrea, Astrea, Astrea… Ooh, ooooh!”
+
+At Heinkel giving his name with more than enough portentous gravity, Rowan’s eyes went wide.
+
+At first, certainty did not sink into his brain until he had rolled the sound across his tongue and mulled it over several times. Once its meaning clearly sank in, however, his blood instantly boiled with excitement.
+
+“Which means, Redhead! You’re of the Sword Saint’s bloodline, are you?!”
+
+House Astrea of the Kingdom of Lugunica—it held the title of strongest in the Dragon-Kin Kingdom of Lugunica, and was rumored to be the strongest not merely within the kingdom, but across all Four Great Nations.
+
+Above all, the current Sword Saint, Reinhard van Astrea, was said to stand in a league of his own even among all the generations of House Astrea that had come before.
+
+“Don’t tell me, Redhead—you’re not the current Sword Saint going under the false name Heinkel, are you? Which makes you a kinsman… no, a father! Your son is Reinhard! The father of the Sword Saint! Well, well, what a bolt from the blue! What a bizarre twist of fate is this!”
+
+Reinhard was said to be of an age with Cecilus——of an age with the original Cecilus.
+
+That being so, given that Heinkel was roughly Rowan’s own age, his relationship to Reinhard was easy enough to deduce. At the very same time, Heinkel’s expression—as though he had just bitten into a bitter bug—made complete sense.
+
+Rowan and Heinkel were the fathers of the Blue Lightning and the Sword Saint——
+
+“More importantly, that means you’re a descendant of the clan that reached the Heavenly Sword, doesn’t it?”
+
+“…Huh?”
+
+“The illustrious name of the first Sword Saint, Reid Astrea, is one neither my memory nor my ears could mistake! In that case, as a fellow swordsman, I owe due reverence to the one who reached the very summit I strive for.”
+
+The title of Sword Saint, proof of House Astrea’s singular nature—and its very first holder, said to be the first ever to attain the concept of the Heavenly Sword, the pinnacle and transcendent above all swordsmen.
+
+The moment that dawned on him, Rowan felt compelled to apologize for his disrespectful manner toward Heinkel up until now. What rudeness he had shown to a descendant of the man who attained the Heavenly Sword!
+
+“Forgive me, Redhead. I apologize for my discourtesy thus far. Never in my wildest dreams did I imagine a kinsman of Reid Astrea, who reached the Heavenly Sword, could have fallen so low.”
+
+“————”
+
+“Redhead?”
+
+Resting a hand on the sword at his hip, Rowan bowed deeply, yet Heinkel offered no reply.
+
+Glancing up quizzically, Rowan saw Heinkel cover his face with one palm and shake his head. Then the man let out a long, defeated sigh.
+
+“…I get it. I get it now. You and I—even with you, we’re different down to the very root.”
+
+“I haven’t the foggiest what you mean, but don’t let it get you down. This one is this one, and my son is my son. And Redhead is Redhead. Come what may, there’s no cutting deep into another soul except through steel.”
+
+“——Back there, I only avoided dying because of you. For that much, at least, you have my thanks.”
+
+As if refusing any further exchange, Heinkel turned his back on Rowan.
+
+For a brief moment, the urge to slash into that conscientious back reared its head, yet Heinkel was not the sort who could draw his weapon even in mortal peril, so Rowan refrained from a pointless killing.
+
+Slaughter that yielded nothing only dulled one’s steel.
+
+Heinkel would likely head straight for his assigned point and throw himself into the sabotage effort.
+
+Whether the man had factored in the possibility of being incapacitated if a skilled fighter turned up there was unclear, though if he had been counting on Rowan for backup, well, sorry about that.
+
+Rowan, however, had his own objective, and his connection to Heinkel did not take precedence over it in the slightest.
+
+So, while it was a shame to part ways with a drinking buddy, he figured this was goodbye for now——
+
+“Leaving your own son behind like this—what are you even trying to do?”
+
+Just as he was about to break into a run, Rowan gave a wry smile at the voice coming from Heinkel, whose back remained turned.
+
+Just like his face and the look in his eyes, the man lived up all too well to the impression of someone dragging around a load of maudlin sentiment. Be that as it may, at the question, Rowan tapped the sword scar on his chest without hesitation.
+
+“For my own cherished wish, of course. ——Just the same as you, Redhead.”
+
+If leaving one’s son behind was the issue, then they were no different on that score either.
+
+Moreover, without a shred of interest in how Heinkel reacted, Rowan set off briskly toward his own goal through the Imperial Capital utterly devoid of the living.
+
+***
+
+——Now then, Rowan Segmunt is a Stargazer.
+
+In all fairness to his honor, before becoming a Stargazer—before throwing himself heart and soul into fulfilling his bestowed heavenly mandate—Rowan too had a personality, hopes, and a life of his own.
+
+Of course, just like the vast majority of Stargazers, the moment Rowan was given his heavenly mandate and became one of them, he was forced onto a different path from the one he had walked before. To those around him, however, that change in Rowan was scarcely noticeable.
+
+Because even before receiving his heavenly mandate, Rowan Segmunt’s cherished ambition had been to reach the Heavenly Sword, and he had already been pouring his lifeblood into everything he could do toward that end.
+
+Mighty warriors seeking to master their craft just like Rowan, fearsome witchbeasts that raided villages, the villagers nearly wiped out by those witchbeasts, villains who oppressed the weak, saints who gave charity to others—he cut them all down indiscriminately if he thought it might temper his steel, yet yielded little result.
+
+He studied under numerous schools, slaying each school’s master once he had absorbed their techniques, and even tried to synthesize the many styles he had taken in—only to abandon that too upon realizing it merely ruined the balance of his own swordsmanship.
+
+Literally walking a blood-soaked path, walking and walking and walking and walking, yet still unable to reach the path to the Heavenly Sword, yearning for it from the depths of his heart until he even contemplated taking his own life——that was when it happened.
+
+That was the moment Rowan received his heavenly mandate and became a Stargazer.
+
+Destined to reach the Heavenly Sword no matter what it took, Rowan found himself consumed by trial and error—not to attain the Heavenly Sword himself, but to create a being who would.
+
+Yet he had no idea what the right answer was. Fundamentally, Rowan’s approach was always the same.
+
+For the time being, there was nothing for it but to try everything he could, one after another. He quickly gave up on finding talented individuals and raising them to reach that height.
+
+He could do better himself. And if someone could not even surpass him, the Heavenly Sword was a pipe dream within a pipe dream—better to cut down such fragile hopes and cast them aside.
+
+Before long, he realized something.
+
+If he had been singled out to bring about the Heavenly Sword, there had to be a reason it was him specifically.
+
+Thinking so, he tried aiming for the Heavenly Sword himself once again, only to abandon it after blindly slaughtering people and finding it a path blind effort could never reach.
+
+That was not it. Not Rowan himself. ——Rowan’s seed would be the one to reach it.
+
+Thus, through Rowan Segmunt’s tireless efforts, a vessel capable of reaching the Heavenly Sword—Cecilus Segmunt—was born into the world, and Rowan fulfilled his role.
+
+Gazing at his newborn child, who crowed with laughter in his first bath while staring at the naked blade pressed against his throat, Rowan was freed from the shackles that had bound him hand and foot for so long, so very long.
+
+A Stargazer is released from their appointed role the moment they witness the fulfillment of their heavenly mandate.
+
+What takes hold of the mind afterward is a state in which the very values that had effortlessly bent one’s beliefs and principles to their will without rhyme or reason until a moment prior suddenly become utterly incomprehensible.
+
+Naturally, the exact same thing happened to Rowan.
+
+Having worked himself to the bone to fulfill his mandate and sire a child with the talent to reach the Heavenly Sword, the instant he looked upon the infant born at the end of it all and felt it was done, none of it mattered to him anymore.
+
+What remained in the aftermath was a son recognized for his potential to reach the Heavenly Sword, and a man who had lost sight of his own goal of reaching the Heavenly Sword, having squandered his prime for the sake of someone else.
+
+Confronted with that all too unbearable truth, Rowan nearly turned once more toward the decision to end his own life—the very act he had failed to carry out once before.
+
+Yet——
+
+“Aah.”
+
+The moment his son—who had laughed at a life-threatening blade and was destined from birth to walk the path to the Heavenly Sword—wrapped his tiny fingers around the despairing Rowan’s finger, that thought vanished without a trace.
+
+The jolt that frail little life sent through Rowan was immeasurable, even to a man who had cut down countless lives and bathed in enough blood to fill a lake.
+
+He realized it.
+
+This fragile creature, too weak now to hold even a single chopstick, would one day acquire the swordsmanship worthy of reaching the Heavenly Sword. That being so, what reason was there to write off his own future as nothing more than a steady decline past his prime?
+
+If a newborn babe could reach the Heavenly Sword, then a path still remained for an aging swordsman too.
+
+Thus, Rowan cast aside the despair of a closed road and vowed anew to press forward toward his own desire.
+
+Rowan Segmunt—bestowed with a heavenly mandate, having fulfilled that mandate by bringing into the world a child who would reach the Heavenly Sword, and freed at last from his duty as a Stargazer.
+
+——Even now, without giving up on the path to reach the Heavenly Sword himself, he keeps pressing forward.
+
+***
+
+Having parted ways with Heinkel, Rowan ran briskly toward the northern side of the Imperial Capital.
+
+Dead ahead lay the Crystal Palace, the most prominent structure in the Imperial Capital, and there was no room for doubt that it had now become the stronghold of the corpse folk.
+
+In all likelihood, the ringleader raising the dead—whom Groovy and Al were so worked up over—was inside the castle too, yet that gave Rowan no reason to slow his stride.
+
+Let it be stated plainly: he was not heading for the Crystal Palace to storm the castle and take the enemy ringleader’s head before anyone else——or to bring the situation under control in any such way.
+
+Everything he had told Heinkel was the complete truth; Rowan could not care less whether the Empire was saved or not. As far as he was concerned, the bigger the chaos and calamity, the better.
+
+There was a specific reason Rowan was hurrying single-mindedly toward the Crystal Palace.
+
+It was, of course, because of his own flesh-and-blood son, Cecilus Segmunt. Though when it came to Cecilus, it had nothing to do with parental love or affection.
+
+“That blockhead, letting the Dream Sword and the Fiend Sword out of his hands—what an absurd blunder.”
+
+Grinding his teeth, Rowan pictured in his mind’s eye two swords harboring terrifying power——while magic swords and holy swords of various kinds existed in the world, only ten blades possessed true power.
+
+Two of those ten were Cecilus’s beloved blades, Dream Sword Masayume and Fiend Sword Murasame, which he had left behind after shrinking.
+
+Under no circumstances could he afford to let those two swords go missing.
+
+To reach the Heavenly Sword, a swordsman’s innate talent and razor-sharp technique went without saying, yet the steel used to prove their authenticity to the world had to be equally worthy—there could be no compromise on that.
+
+Masayume and Murasame were precisely the two blades worthy of that role.
+
+“There’s no telling when the boy will return to normal, but going without his swords simply won’t do at all.”
+
+When the shrunken Cecilus returned to his normal size, having no swords would be out of the question.
+
+Perhaps in the midst of this grand, sweeping calamity, Cecilus would even reach the Heavenly Sword. Should that happen, it would be disastrous if Cecilus had no blades in hand.
+
+——Even if Cecilus were to reach the Heavenly Sword, cutting down a Cecilus who lacked his proper blades would never prove that Rowan had reached the Heavenly Sword.
+
+For the sake of that proof, Cecilus had to get his swords back.
+
+“That rascal—shrinking down and forgetting his promise to his own father, what an audacious brat.”
+
+A promise once exchanged between father and son, Rowan and Cecilus.
+
+When Rowan had tried to make the entire Empire Cecilus’s enemy as a shortcut to push him toward the Heavenly Sword, Cecilus had unbelievably refused on the grounds that it felt “like a sloppy villain,” siding with Vincent to cut Rowan down instead.
+
+At that time, to get Cecilus to let him go, Rowan had made a promise.
+
+That one day, when Cecilus reached the Heavenly Sword, Rowan would without fail come to cut him down.
+
+Cecilus had agreed to those terms and let the grievously wounded Rowan escape by dropping him into a river. Though he had come within a hair’s breadth of death, Rowan survived, honing his technique while awaiting that moment.
+
+And now, that moment was drawing right before his eyes.
+
+“If the place hasn’t changed——”
+
+Even while holding the seat of the One, Cecilus had spent nearly all of his stipend on swords.
+
+Because of that, he owned no mansion befitting a First General, instead building a shack in the open fields north of the Crystal Palace and living there. If that had not changed, there was a strong chance the two blades, the Dream Sword and the Fiend Sword, were stored inside that shack.
+
+To retrieve them and deliver them to Cecilus, Rowan headed toward the inner grounds of the Crystal Palace——
+
+“——!”
+
+Slipping past the eyes of the corpse folk and bypassing the Crystal Palace to make for the foot of the destroyed floodwall, Rowan leaped sharply to the side at a sudden presence.
+
+And that proved to be the right call.
+
+——A tremendous impact plummeted straight from above, its ferocious destructive force caving in the main avenue into a circular crater.
+
+The outer wall enclosing the Crystal Palace grounds along the avenue buckled and collapsed, and a billowing cloud of dust and smoke spread like an explosion to blot out his vision; clicking his tongue, Rowan drew his sword.
+
+Severing the smoke with the same technique as a cloud-splitting flying slash, he caught sight of the source of the impact beyond it.
+
+It was a slender, tall woman.
+
+With long white hair and clad in a blue dress, she cut a graceful figure as she stood there. Though utterly indifferent to conventional standards of beauty and ugliness, even by Rowan’s own measure her supple frame could only be called beautiful.
+
+Her long, narrow blue eyes harbored a look of grief, which Rowan regarded with puzzlement.
+
+Unlike the corpse folk, she did not have black sclerae with golden pupils floating within them. Warm blood coursed beneath her pale skin; the woman fixing her gaze on him was in all likelihood among the living.
+
+Yet this was a castle of the dead, a capital of corpses, and her actions marked her as an enemy of the living.
+
+“And who might you be——”
+
+“——Iris.”
+
+“…Didn’t expect you to give your name right out of the gate.”
+
+Holding his sword poised low at his hip, Rowan moistened his lips with his tongue and narrowed his eyes.
+
+She was a woman, yet that was no reason to take her lightly. Above all, the aura she wore was that of an unimaginably formidable fighter. Her expression was not that of someone eager to wield such strength, though to Rowan that too was a trifling detail.
+
+With a look that seemed extraordinarily hung up on that very trifle, the woman who had called herself Iris gave a tremor of the fox ears nestled within her white hair.
+
+“Pray turn back. So long as you remain within my sight, there is no need for anyone to die.”
+
+“Well, well, forgive this one, then.”
+
+Closing one eye before the woman making her earnest plea——Iris——Rowan adjusted his grip on his sword.
+
+Whatever her intentions might be, if she stood in his way, it could not be helped. Above all, retreating before a warrior of this caliber was unthinkable for a swordsman.
+
+Which meant——
+
+“——The path to the Heavenly Sword remains steep indeed. This one shall cut you down and press on ahead.”
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３８　『ロウアン・セグムント』
+
+――ロウアン・セグムントは『星詠み』である。
+
+　それはヴォラキア帝国の役職として、ヴィンセント・ヴォラキアが初めて彼らの一人であるウビルクを重用したこととは別の、本来の意味での『星詠み』だ。
+
+　自分の人生において、何よりも優先すべき天命を授かり、その至上の命題を成し遂げるためにあらゆる物事をなげうつ存在、それが『星詠み』。
+
+　あえて、ヴィンセントがウビルクに役職として『星詠み』の冠を持たせたのは、呼び名に役職を意味付けし、やがて『星詠み』という存在自体が形骸化していくことを目論んでのことと推察されるが、賢帝の真意はこの場は無視していい。
+
+　重要なのは、ロウアン・セグムントも天命を授かった一人であるという点だ。
+
+『星詠み』となり、天命を授かったものへの強制力は強い。
+
+　それは一介の男娼に皇帝へ意見するために城へ出入りする発言力を持たせ、体の弱い母が命懸けで産んだ娘への愛情を忘れさせ、生涯を費やした目的をあっさりと手放させるほどの、人生への介入力を有した。
+
+『星詠み』の多くは、天命にそれまでの人生を捻じ曲げられ、生き方の方針転換を余儀なくされる。そして、それを悲劇だとも思わない。
+
+　むしろ、生涯をかけてでもやり遂げなくてはならない大望を与えられ、それを果たすことが己の生まれた意味と疑いなく信じられるのだから、幸福とさえ感じられた。
+
+　それがたとえ、周囲から見てどれだけ異常や不憫に思えても、そうなのだ。
+
+　ただ、そうした『星詠み』共通の悲劇に関して言えば、ロウアンの置かれた立場は同じ『星詠み』たちと比べても例外であった。
+
+　なにせ、ロウアン・セグムントが授かった天命は、『天剣』へ至ること。
+
+　――他ならぬ、ロウアン自身が天命を授かる以前から抱いていた大望であったのだ。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「剣士の道を究めんと、鋼を携え幾年月――」
+
+　ゆらゆらと左右に頭を揺らし、酒気に顔を赤くしたロウアンは上機嫌に歌う。
+
+　特にこれといった調子があるわけでもないが、気分は上々、歌わずにゃおれぬ。千鳥足もいい具合に揺れに揺れ、まるで舞踊の足運びの様相だった。
+
+　しばらく前、『黒髪の皇太子』の騒ぎが起こり始めるちょいと前から、帝国全体に懐かしくもかぐわしい血の香りが漂いつつあった。
+
+　それが戦乱の前兆であり、ヴィンセントの治世が馬鹿に大人しかった分、反動でそれはそれは大きな世の乱れが起きるだろう予感はしていた。
+
+　その予感が的中し、今や帝国は生者と死者の境さえ曖昧の災いの時を迎えている。
+
+「あぁ、何ともまぁ、某好みの世にござんす」
+
+　世が太平から遠ざかり、世情が乱れれば乱れるほどに鋼の在り方は磨かれる。
+
+　切磋琢磨がいるとは言わぬ、ただ斬るに値する敵がいればいい。だが総じて、目を見張る強者というものは平安の中では産声を上げづらい。
+
+　魂の来たる場所が何処かは知らねども、肉の器に収まる前に心構えは整うらしい。
+
+　乱世に生まれるものは乱世を生きる才を与えられて産声を上げる。
+
+　それ故に、乱世以外で生まれたものに、それと同じ魂が宿るかは分の悪い賭け事。ロウアンも幾度も失敗し、セシルスを授かったのは八人の我が子を手にかけたあとだ。
+
+　産湯の中で白刃を見て、それが生涯愛せるものと笑ったのはセシルスのみ。
+
+「そのセシルスも頭打ちとは、『天剣』は未だ遠かりしでござんしょう。ああ、ああ、つくづく、つくづく……生まれる時代を間違えた」
+
+　額にかさつく掌を当てて、ロウアンは幾度も抱いた嘆きをこぼす。
+
+　世が乱れれば乱れるほど、平安が荒れれば荒れるほど、時代は強者の圧倒を求める。斯くも『天剣』への道がはるか遠く険しいとなれば、四百年前の生きとし生ける全てのものが『魔女』を恐れた時代はどれほどよかったことか。
+
+　その時代に生まれていれば、『天剣』へ至る道が途切れる恐れなどなかった。
+
+　ましてや、ロウアンがセシルスに――、
+
+「――おい、本気でやるつもりなのか、お前」
+
+「ううん？」
+
+　背後、ふらふらと歩く背中に声をかけられ、ロウアンが胡乱げに振り返る。
+
+　両の足を石畳に突っ張り、長身で上から睨みつけてくるような眼光をぶつけてくるのは赤毛の剣士――ハインケルと、そういう名前の人物だ。
+
+　ちょっと前まで、ロウアンと一緒に酒浸りだったはずの男は、こちらとは対照的にすっかりと酔いの覚めた顔つきでいる。そんな様子だと、最初に野っ原で拾ったときよりは身綺麗なはずなのに、もっと憔悴しているように見えるから不思議だ。
+
+「なんて景気の悪い面してござんすかい。ほうれ、赤毛の、呑みなんせ。街はあちこち欠けちゃぁいるが、幸い、屍人連中は飯も酒も手付かずときたもんだ」
+
+「幸い……っ」
+
+「おおう、気に障ったみてえでござんすなぁ」
+
+　酒の入った瓢箪を掲げたロウアンに、ハインケルが歯を軋らせて頬を硬くする。
+
+　その反応は拒絶の表れと、ロウアンは仕方なしに行き場のない酒を自分の喉に通した。
+
+　ハインケルに告げた通り、目につく店も民家も人気はなく、屍人たちは生者を探して彷徨い歩くわりに、目的は血であって飯でも酒でもないときた。
+
+　すなわち、空腹も酔いも満たしたいだけ満たせると、そういう自由な気風だが。
+
+「それの何が気に入らねえんでござんしょう。放っておいても腐らすだけなら、某たちがいただくのが一番合理ってもんでしょうに」
+
+「飯だの酒だの、そんなもんはどうでもいい！　お前の……お前ら親子の倫理観も期待しちゃいない。それより答えろ、本気でやるつもりなのか？」
+
+「――――」
+
+　声を荒らげたハインケル、その言葉にロウアンは片目をつむり、沈黙する。
+
+　その数秒も待てぬとばかりに焦れた様子の赤毛の剣士、彼が何を問題にしているのか推察するも、イマイチその答えはわからなかった。
+
+　他人の考えや気持ちを推し量ること、それがロウアンはとみに苦手だ。
+
+　同じ欠陥はセシルスにも遺伝しているようだが、あれはまた別の角度からの視点で問題を強引に乗り越えている。ロウアンには同じことはできない。
+
+　いずれにせよ――、
+
+「赤毛のが気にしてるのは、あの兜の御仁の計画に乗るや否やって話かい？」
+
+「そうだ。成り行きで戻ってきたが、アルデバランの言う通り、挽回の機会だ。俺はこれをしくじれない」
+
+　頷いて、ハインケルがその指を通りの彼方――否、そのもっとはるか先、帝都の内からその外を覗かせない堅固な城壁へと向ける。
+
+　それは帝都決戦においても、反乱軍から市民を守るために機能した星型の城壁であり、そして――、
+
+「俺たちが落とさなきゃならない五つの頂点、その内の一個だ」
+
+　重く強張った声で、ハインケルが作戦目標を口にする。
+
+　あの鉄兜の男、アルと呼ばれた人物が語った付けておくべき『道』――今、帝都にいるロウアンたちのあとに続く、『英雄』のための伏線だった。
+
+　現状、この通りには生者はロウアンとハインケルの二人しかおらず、幸いにして死者は一人も見当たらない。セシルスとグルービー、それにアルとは別行動中だ。
+
+　彼らはいずれも、帝都を守護する堅固な防壁に穴を開けるために動いている。
+
+　ロウアンとハインケル、それにグルービーの三人が帝都へ乗り込んだ方法はかなり横紙破りな手段だったので、他のものが真似をするのは難しかろう。となれば、通り道を作らなければならないというのは理に適った提案だった。
+
+　それで、縮んでもやかましい息子とも別れ、中年二人の気楽な旅路――とはいかないのが目の前のハインケルの熱のこもりよう。どうしたものかとロウアンは頬を掻く。
+
+　そのロウアンの心情を余所に、ハインケルは舌打ちすると、
+
+「正直言って、お前の息子が言ってた伏線って意味はわからないが……」
+
+「まぁ、あれの言いよう喋りように関しちゃあまり気にせんことでござんす。ともあれ、あの城壁が活きてちゃあとが続かんでしょうよってのは間違いねえでござんしょう」
+
+「それがわかってるなら……！」
+
+「――なんでまた、某は乗るや否やで否やの方を選ぶのか」
+
+　歯を剥いて怒鳴ろうとしたハインケル、その言葉を遮ってロウアンが肩をすくめる。
+
+　鼻白んだ彼の顔は傑作で、それを肴に酒が旨いと言いたいところだが、あまり酒が進みすぎるのもよろしくない。またそこらで酒を都合するのは手間だし、目の前の男が迂闊に剣を抜かないとも限らない。
+
+「いや、某相手じゃ赤毛のは剣は抜けねえか」
+
+「――っ」
+
+「ああ、ああ、別に恥に思う必要はねえでござんす。少なくとも、某は誰彼構わず刀が抜けりゃぁ勇敢だとは思わん性質……怖い怖くないのはちとわからんでござんすが」
+
+　とんとんと自分のこめかみを指で叩いて、酩酊とは無関係の失陥に触れる。
+
+　それを聞いたハインケルが目を丸くするのを見ながら、ロウアンは城壁の方を見て、
+
+「某が兜の御仁の話に乗れねえのは至極単純……兜の御仁の目的は、帝都を死人共から取り返すことでござんしょう？　某はそれ、別に望んじゃいねえんで」
+
+　だから、帝都の防備を抜くという計画にも協力する理由がない。
+
+　それがロウアンの正直な心情だが、なおもハインケルは目を白黒させている。わりと明快に答えは告げたつもりだがと、ロウアンは首を傾げた。
+
+「それは、つまり、お前は屍人連中に味方するってのか？」
+
+「なんでそうなる？　そりゃまた話が違ぇでござんしょう。某は、屍人が暴れて国が荒れてる。そんな状況が都合がいいってだけで、屍人の味方なんざしねえでがしょ」
+
+「……ダメだ、お前が何を考えてるのかちっともわからねえ。そもそも」
+
+「うん？」
+
+「お前がその気じゃなくても、お前の息子は……『青き雷光』はやる気だ。それをみすみす見過ごすってのかよ」
+
+　口元に手をやり、無理やり口に詰め込まれる情報を噛み砕こうとしているハインケル。彼が次いで出してきた話は、しかしそれもロウアン的には見当違い。
+
+　セシルスが、アルの計画に乗り気なのは確かにそうだが。
+
+「某は某、息子は息子、それだけの話でござんす。それに」
+
+「それに？」
+
+「今のセシルスじゃぁ、『天剣』の頂はまたはるか遠くでござんしょう。縮むと剣の腕も鈍くなる。あれじゃ某を斬ったときの約束も果たせねえ」
+
+「――――」
+
+　軽く自分の胸元を撫でて、ロウアンはそこに刻まれた刀傷を回想する。
+
+　苦々しく、グルービーの語っていた『皇帝暗殺未遂』の一件。ロウアンの立場はセシルスにやらせようとした側なので、暗殺教唆といったところか。いずれにせよ未遂に終わった一件、その咎として浴びせられた一太刀は、今も刹那の灼熱を忘れさせない。
+
+　と、そこまで考えたところで、ふとロウアンは首をひねった。
+
+「しかし、赤毛の、ずいぶんと某と息子の話に食いつくもんでござんすなぁ。考えてみると、赤毛のが一番反応が深かった。――何かあると？」
+
+　縮んだセシルスがセシルスであることと、ロウアンがその大小どちらのセシルスの父親でもあることに、ハインケルの反応は重たく鈍いものだった。
+
+　その真意をロウアンが問い返すと、思いがけない答えが返ってきた。
+
+　それは――、
+
+「……俺は、ハインケル・アストレアだ」
+
+「アストレア……アストレア、アストレア、アストレア……おお、おおおお！」
+
+　十二分にもったいぶって、名乗ったハインケルにロウアンが瞠目する。
+
+　最初、聞こえた響きを舌に乗せ、何度か反芻するまで確信が脳に沁みなかった。だがしかし、それがはっきりと浸透すると、途端にその意味に血が沸き立つ。
+
+「ということは、赤毛の！　お前さん、『剣聖』の家系でござんすか！」
+
+　ルグニカ王国のアストレア家、それは親竜王国ルグニカで最強の称号であり、あるいは王国のみならず、四大国全土を見渡して最強とさえ噂される存在。
+
+　特筆して、今代の『剣聖』であるラインハルト・ヴァン・アストレアの存在は、これまで代を重ねてきたアストレア家の中でも別格であると聞く。
+
+「まさかまさか、赤毛の！　名をハインケルと偽った今代の『剣聖』じゃありますまい？　ということは、親類縁者……いいや、息子か！　息子がラインハルト！　『剣聖』の父！　これはこれは意表を突かれた！　なんと奇々怪々な縁にござんしょうか！」
+
+　ラインハルトはセシルスと同年代――元のセシルスと同年代と聞く。
+
+　そうなると、ロウアンと似た年代のハインケルも、ラインハルトとの関係性はおおよそ察しがついた。と同時に、ハインケルの苦虫を噛み潰した表情も理解に及ぶ。
+
+　ロウアンとハインケルは、『青き雷光』と『剣聖』の父親同士――。
+
+「そんなことより、『天剣』へ至った一族の末裔ということでござんしょう？」
+
+「……ぁ？」
+
+「初代『剣聖』、レイド・アストレアの芳名は記憶と耳に違わず！　とならば、同じ剣士として、目指すべき頂の到達者への敬意はござんす」
+
+　アストレア家の特別性の証明である『剣聖』の称号、その初代にして、『天剣』という概念へ初めて到達したとされる全ての剣士の頂点にして超越者。
+
+　そう思った途端、ハインケルへのこれまでの態度が無礼なそれに思えて詫びたくなる。『天剣』の到達者の末裔に、なんと無礼な真似をしたものか。
+
+「すまなんだ、赤毛の。これまでの非礼をお詫びする。よもや、『天剣』へ至ったレイド・アストレアの係累が、ここまで落ちぶれたとは思いもよらず」
+
+「――――」
+
+「赤毛の？」
+
+　腰の刀に手を当てて、深くお辞儀したロウアンにハインケルの返事はない。
+
+　それを訝しんで上目に見れば、ハインケルは自分の顔を掌で覆い、首を横に振った。それから彼は長く、やり切れない風な息をこぼし、
+
+「……わかった。もうわかったよ。お前とは、お前とも、根っこのところで違うんだ」
+
+「何が何やらでござんすが、あまり気を落とさねえこった。某は某、息子は息子。でもって赤毛のは赤毛のだ。どうあろうと、鋼を通す以外じゃ深くは斬り込めねえ」
+
+「――あそこで、俺が死なずに済んだのはお前のおかげだ。それだけは、感謝しとく」
+
+　それ以上のやり取りを拒むように、ハインケルがロウアンに背を向けた。
+
+　少し、その律儀な背中に斬り込みたい欲求が首をもたげたが、ハインケルは命の危機なら武器が抜けるという手合いでもないので、無為な殺生はやめておいた。
+
+　得るもののない殺生は、ただ鋼を曇らせるだけだ。
+
+　ハインケルはそのまま、指示された頂点へ向かい、妨害工作に勤しむのだろう。
+
+　そこにもしも手練れがいれば、自分が動けなくなることが算段に入っているのか不明だが、それでロウアンを当てにしていたのだとしたら申し訳なかった。
+
+　だが、ロウアンにはロウアンの目的があり、それはハインケルとの関係性が優先するものでは微塵もない。
+
+　なので、酒飲み仲間と別れるのは寂しいが、ここでいったんお別れよと――、
+
+「息子もほったらかして、何がしたいんだ、お前」
+
+　駆け出そうとする手前、背を向けたままのハインケルの声に苦笑する。
+
+　顔や目つきもそうだが、女々しさを引きずる御仁という印象を裏切らなすぎる。ともあれ、その問いかけにロウアンは迷いなく、胸の刀傷を叩くと、
+
+「もちろん、某自身の悲願のために。――赤毛の、お前さんと同じでござんす」
+
+　息子をほったらかしてというのなら、そこの部分も同じだろう。
+
+　それに、ハインケルがどんな反応をしたのか、一切合切に興味なく、ロウアンは自分の目的に向かい、生者皆無の帝都を軽快に走り出した。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――さて、ロウアン・セグムントは『星詠み』である。
+
+　その彼の名誉に誓っていうが、ロウアンにも『星詠み』となる以前の、授けられた天命の成就に無我夢中になる前の人格が、望みが、人生があった。
+
+　無論、『星詠み』の大半がそうであるように、ロウアンも天命を授けられ、『星詠み』の一人となった時点でそれまでと違う生き方を強制された。だが、周りにはそのロウアンの変化は目立って感じられなかった。
+
+　何故なら、天命を授かる以前から、ロウアン・セグムントの悲願は『天剣』への到達であり、そのためにできることには血道を上げて取り組んでいたからだ。
+
+　ロウアンと同じく、技を究めんとした強者を、村を襲った恐るべき魔獣を、魔獣に滅ぼされかけた村の人間を、他者を虐げる悪漢を、他者に施す聖人を、とにかく片っ端から鋼を鍛える足しになればと斬りまくったが、あまり成果は上がらなかった。
+
+　様々な流派に学び、技術を習得しては流派の長を斬り、自分の中で吸収した多くの技法を統合しようともしたが、己の技の均衡が崩れるだけとわかってそれも捨てた。
+
+　文字通り、血道を歩いて歩いて歩いて歩いて、それでも至れぬ『天剣』への道と、そう心から渇望し、いっそ自らの命を絶とうとさえ考えた――そのときだ。
+
+　ロウアンが天命を授かり、『星詠み』となったのはそのときだった。
+
+　何をしようとも『天剣』へ至るべしと、そう宿命づけられたロウアンは、自らが『天剣』へ至るのではなく、『天剣』へ到達する存在を作り出すための試行錯誤に追われた。
+
+　だが、正解はわからない。基本的に、ロウアンのやり方はいつも同じだ。
+
+　とりあえず、片っ端からやれることをやってみるしかない。才あるものを見出し、それを育てて到達させる道はすぐに断念した。
+
+　自分でやった方が上手くやれる。その自分より上手くやれなければ『天剣』なんて夢のまた夢なのだから、そんな儚い希望は斬って捨てた方がいい。
+
+　そうしているうちに気付いた。
+
+　自分が『天剣』へ至るべく見込まれたのは、自分であることの意味があるはずだと。
+
+　そう考え、改めて自分で『天剣』を目指そうとしてみたが、闇雲に励んでも至れぬ道と闇雲に人を斬ってから手放した。
+
+　そうではない。ロウアン自身が、ではない。――ロウアンの種が、至ればいい。
+
+　かくして、ロウアン・セグムントのたゆまぬ努力により、セシルス・セグムントという『天剣』へ至る器が誕生し、ロウアンは役目を全うした。
+
+　産湯に浸かり、自分の首に押し当てられた白刃を見ながらキャッキャと笑った我が子を見て、ロウアンは長く長く、自分を雁字搦めにした縛めから解き放たれた。
+
+『星詠み』は、その天命の成就を見届けたとき、与えられた役割から解放される。
+
+　そうしたあとに精神を支配するのは、直前まで何の理由もなく、信念や信条さえも捻じ曲げて平然と従えていた価値観が、まるで理解できなくなるそれだ。
+
+　当然、ロウアンにも同じことが起こった。
+
+　天命を果たすために、『天剣』へ至る才能を持った我が子を作ろうと必死になって、そうした果てに生まれた子どもを見て、やり遂げたと思った瞬間、どうでもよくなった。
+
+　結果、残されたのは『天剣』へ至る可能性を認められた息子と、自分が『天剣』へ至るという目的を見失い、他者のために全盛期を費やした己だった。
+
+　その、あまりにも耐え難い事実の前に、ロウアンは今度こそ、かつて実行できなかった自ら命を絶つ決断へと向かいかけた。
+
+　だが――、
+
+「あー」
+
+　命を脅かす白刃を笑い、『天剣』へ至る道を歩むと生まれながらに約束された息子が、絶望するロウアンの指を握ったとき、その考えは跡形もなく消し飛んだ。
+
+　その弱々しい命がロウアンにもたらした衝撃は、これまでに数多の命を斬り捨て、湖ができるほどの血を浴びてきた彼にも計り知れないものだった。
+
+　気付いたのだ。
+
+　今は、箸の一本も持てないような弱々しい存在が、いずれは『天剣』へ辿り着くために相応しい剣力を得ることになる。ならば、全盛期を過ぎて衰えていく一方と己の先行きを決め付ける理由がどこにあろうか。
+
+　赤子が『天剣』へ至るなら、老いた剣士にも道は残されている。
+
+　故に、ロウアンは道を閉ざす悲嘆を忘れ、自らの望みに邁進すると改めて誓った。
+
+　天命を授かり、天命を成し遂げ、『天剣』へ至る我が子を世に誕生させ、『星詠み』である役目から解放されたロウアン・セグムント。
+
+　――彼は今も、自分が『天剣』へ至るための道を諦めず、進み続けている。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　ハインケルと別れ、軽快に走るロウアンの足は帝都の北側へ向かう。
+
+　進路の先にあるのは帝都で最も目立つ建物である水晶宮であり、そこが現在、屍人たちの拠点と化していることは疑う余地もない。
+
+　おそらくは、グルービーやアルが問題としている死者を蘇らせる首魁、それも城にいるのだろうが、それはロウアンの足を止める理由にはならなかった。
+
+　城へ突入し、誰よりも早く敵の首魁の首を落とす――などと、事態を収拾するために水晶宮を目指しているわけではないことは明言しよう。
+
+　ハインケルへ告げた言葉は一切嘘偽りなく、ロウアンは帝国が救われようと救われまいと至極どうでもいい。混乱と災いは大きい方が良い、ぐらいの認識だ。
+
+　そのロウアンが一心不乱に、水晶宮へと急ぐのにはわけがある。
+
+　それはもちろん、実の子であるセシルス・セグムントが理由だった。ただし、セシルスが理由と言っても、親子の愛や情の話ではない。
+
+「あのすっとこどっこいめ、『夢剣』と『邪剣』を手放すなんてとんでもねえこった」
+
+　歯を噛むロウアンの脳裏、思い描くのは凄まじい力を秘めた二振りの刀――世に魔剣や聖剣の類は数あれど、真に力のある刀剣はたったの十本。
+
+　その内の二本がセシルスの愛刀であり、縮んだ挙句に手放している『夢剣』マサユメと『邪剣』ムラサメだった。
+
+　まかり間違っても、あの二本の刀はなくされては困る。
+
+『天剣』へ至るには、当人の剣才と剣技の冴えは言わずもがなだが、それらを本物と世界に証明するための鋼もまた相応しいものを譲れない。
+
+　マサユメとムラサメは、まさしくそれに相応しい二振りなのだ。
+
+「あれがいつ元に戻るか知れねえが、刀なしじゃ格好がつかぬでござんしょうに」
+
+　縮んだセシルスが元の大きさに戻ったとき、刀がなくてはお話にならない。
+
+　あるいはこの大きな大きな災いのひと時に、セシルスは『天剣』へ至るかもしれない。そうなったとき、セシルスに刀がなかったらとんでもないことだ。
+
+　――たとえ『天剣』へ至ろうと、万全の刀を持たないセシルスを斬ったところで、ロウアンが『天剣』へ至ったという証明にはならない。
+
+　その証明のためにも、セシルスには刀を取り戻してもらわなくては。
+
+「あの野郎、縮んで父親との約束も忘れちまうたぁふてえ野郎でござんす」
+
+　かつて、ロウアンとセシルスの親子の間で交わされた約束。
+
+　ロウアンがセシルスを『天剣』へ至らせるため、手っ取り早く帝国全土を敵に回させようとしたとき、あろうことかセシルスは「雑な悪役っぽい」という理由でそれを拒否し、ヴィンセントについてロウアンを斬り捨てようとした。
+
+　そのとき、ロウアンはセシルスに見逃させるため、約束をしたのだ。
+
+　いずれ、セシルスが『天剣』へ至ったとき、必ずロウアンが斬りにいくと。
+
+　セシルスはそれを了承し、重傷のロウアンを川に落として逃がした。死にかけはしたが生き延びて、ロウアンは技を磨きながらそのときを待った。
+
+　そして、それが目前へと迫ろうとしている。
+
+「場所が変わってねえのなら――」
+
+　セシルスは『壱』の座にありながら、その報酬のほとんどを刀剣に費やしていた。
+
+　そのため、一将に相応しい屋敷などは持たず、水晶宮の北の野っ原に小屋を建て、そこで過ごすという生活を送っていた。それが変わっていないなら、『夢剣』と『邪剣』の二振りはその小屋に仕舞われている可能性が高い。
+
+　それを回収し、セシルスへ届けるためにロウアンは水晶宮の奥地へ――、
+
+「――ッ」
+
+　屍人の目を掻い潜り、水晶宮を素通りして、破壊された止水壁の足下まで向かおうとしたところで、不意の気配にロウアンは大きく横へ飛んだ。
+
+　そして、それで正解だった。
+
+　――凄まじい衝撃が真上から墜落し、猛烈な破壊力が大通りを丸く陥没させる。
+
+　通りに面した水晶宮の周辺を囲った壁が歪んで崩壊し、爆発のように広がった噴煙が視界を埋め尽くして、ロウアンは舌打ちと共に刀を鞘走らせた。
+
+　彼方へ斬撃を飛ばす雲切の要領で噴煙を断てば、その向こうに衝撃の主が見える。
+
+　それは細身の、長身の一人の女だった。
+
+　白い髪を長く伸ばし、青いドレスに身を包んだ流麗な立ち姿の女。美醜の観点にはとんと疎いが、ロウアンの価値観で美しいと評せるしなやかな体躯。
+
+　その切れ長な青い瞳は悲嘆の色を宿しており、ロウアンはそれを訝しむ。
+
+　屍人たちと違い、黒い眼に金色の瞳を浮かべたものではない。白い肌には血が通い、こちらを見据える女はおそらく生者のそれだ。
+
+　しかし、ここは死者の城、屍人の都であり、その振る舞いは生者の敵のはず。
+
+「そちらさんは――」
+
+「――アイリス」
+
+「……いきなり名乗られるとは思わなんだ」
+
+　刀を腰溜めに構えたまま、ロウアンは唇を舌で湿らせ、目を細めた。
+
+　女だが、それは侮る理由にはならない。何より、纏った空気が信じ難い強者のそれ。その力を前向きに振るう表情ではないが、それもロウアンとしては些事。
+
+　その些事に殊の外拘るような表情で、アイリスと名乗った女が、その白髪の中に埋もれた狐の耳を震わせて、
+
+「お帰りなんし。わっちの目の届くうちは、誰も死ぬ必要はありんせん」
+
+「それはそれは、ごめんなすって」
+
+　切実に訴えてくる女――アイリスの前で片目をつむり、ロウアンは刀を握り直す。
+
+　相手の思惑がどうあろうと、それがこちらの道を阻むものなら致し方なし。何より、これほどの強者を前に退くなど、一剣士としてありえぬこと。
+
+　すなわち――、
+
+「――『天剣』への道、未だ険しけり。そちらさんを斬って、先へ進ませてもらうでござんす」
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "——Rowan Segm"], [2, "Not in the s"], [3, "One bestowed"], [4, "One might su"], [5, "What matters"], [6, "Once someone"], [7, "It possessed"], [8, "Most Stargaz"], [9, "On the contr"], [10, "No matter ho"], [11, "However, whe"], [12, "After all, t"], [13, "——It was non"], [14, "***"], [15, "“To master t"], [16, "Swaying his "], [17, "There was no"], [18, "A little whi"], [19, "It was an om"], [20, "That hunch h"], [21, "“Aah, what a"], [22, "The further "], [23, "Not that one"], [24, "Wherever it "], [25, "Those born i"], [26, "Consequently"], [27, "Only Cecilus"], [28, "“And if even"], [29, "Pressing a d"], [30, "The more the"], [31, "Had he been "], [32, "Even more so"], [33, "“——Hey, are "], [34, "“Hmm?”"], [35, "Called out t"], [36, "Planting bot"], [37, "In stark con"], [38, "“What a gloo"], [39, "“Fortunately"], [40, "“Oho, struck"], [41, "At Rowan hol"], [42, "Taking that "], [43, "Just as he h"], [44, "Which meant "], [45, "“What’s ther"], [46, "“Food, drink"], [47, "“————”"], [48, "At Heinkel’s"], [49, "The red-hair"], [50, "Fathoming ot"], [51, "The same def"], [52, "At any rate—"], [53, "“What’s got "], [54, "“That’s righ"], [55, "Nodding, Hei"], [56, "They were th"], [57, "“One of the "], [58, "In a heavy, "], [59, "It was the *"], [60, "At present, "], [61, "All of them "], [62, "The way Rowa"], [63, "Thus, having"], [64, "Oblivious to"], [65, "“Honestly, I"], [66, "“Well, best "], [67, "“If you unde"], [68, "“——Why does "], [69, "Cutting off "], [70, "The man’s cr"], [71, "“No, against"], [72, "“——!”"], [73, "“Now, now, n"], [74, "Tap-tap, he "], [75, "Watching Hei"], [76, "“The reason "], [77, "Therefore, h"], [78, "Such were Ro"], [79, "“So, what, y"], [80, "“How do you "], [81, "“…It’s no us"], [82, "“Hm?”"], [83, "“Even if you"], [84, "Bringing a h"], [85, "It was certa"], [86, "“This one is"], [87, "“Besides?”"], [88, "“As Cecilus "], [89, "“————”"], [90, "Lightly stro"], [91, "Bitterly, he"], [92, "Having follo"], [93, "“Still, Redh"], [94, "Upon learnin"], [95, "When Rowan p"], [96, "It was——"], [97, "“…I am Heink"], [98, "“Astrea… Ast"], [99, "At Heinkel g"], [100, "At first, ce"], [101, "“Which means"], [102, "House Astrea"], [103, "Above all, t"], [104, "“Don’t tell "], [105, "Reinhard was"], [106, "That being s"], [107, "Rowan and He"], [108, "“More import"], [109, "“…Huh?”"], [110, "“The illustr"], [111, "The title of"], [112, "The moment t"], [113, "“Forgive me,"], [114, "“————”"], [115, "“Redhead?”"], [116, "Resting a ha"], [117, "Glancing up "], [118, "“…I get it. "], [119, "“I haven’t t"], [120, "“——Back ther"], [121, "As if refusi"], [122, "For a brief "], [123, "Slaughter th"], [124, "Heinkel woul"], [125, "Whether the "], [126, "Rowan, howev"], [127, "So, while it"], [128, "“Leaving you"], [129, "Just as he w"], [130, "Just like hi"], [131, "“For my own "], [132, "If leaving o"], [133, "Moreover, wi"], [134, "***"], [135, "——Now then, "], [136, "In all fairn"], [137, "Of course, j"], [138, "Because even"], [139, "Mighty warri"], [140, "He studied u"], [141, "Literally wa"], [142, "That was the"], [143, "Destined to "], [144, "Yet he had n"], [145, "For the time"], [146, "He could do "], [147, "Before long,"], [148, "If he had be"], [149, "Thinking so,"], [150, "That was not"], [151, "Thus, throug"], [152, "Gazing at hi"], [153, "A Stargazer "], [154, "What takes h"], [155, "Naturally, t"], [156, "Having worke"], [157, "What remaine"], [158, "Confronted w"], [159, "Yet——"], [160, "“Aah.”"], [161, "The moment h"], [162, "The jolt tha"], [163, "He realized "], [164, "This fragile"], [165, "If a newborn"], [166, "Thus, Rowan "], [167, "Rowan Segmun"], [168, "——Even now, "], [169, "***"], [170, "Having parte"], [171, "Dead ahead l"], [172, "In all likel"], [173, "Let it be st"], [174, "Everything h"], [175, "There was a "], [176, "It was, of c"], [177, "“That blockh"], [178, "Grinding his"], [179, "Two of those"], [180, "Under no cir"], [181, "To reach the"], [182, "Masayume and"], [183, "“There’s no "], [184, "When the shr"], [185, "Perhaps in t"], [186, "——Even if Ce"], [187, "For the sake"], [188, "“That rascal"], [189, "A promise on"], [190, "When Rowan h"], [191, "At that time"], [192, "That one day"], [193, "Cecilus had "], [194, "And now, tha"], [195, "“If the plac"], [196, "Even while h"], [197, "Because of t"], [198, "To retrieve "], [199, "“——!”"], [200, "Slipping pas"], [201, "And that pro"], [202, "——A tremendo"], [203, "The outer wa"], [204, "Severing the"], [205, "It was a sle"], [206, "With long wh"], [207, "Her long, na"], [208, "Unlike the c"], [209, "Yet this was"], [210, "“And who mig"], [211, "“——Iris.”"], [212, "“…Didn’t exp"], [213, "Holding his "], [214, "She was a wo"], [215, "With a look "], [216, "“Pray turn b"], [217, "“Well, well,"], [218, "Closing one "], [219, "Whatever her"], [220, "Which meant—"], [221, "“——The path "]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

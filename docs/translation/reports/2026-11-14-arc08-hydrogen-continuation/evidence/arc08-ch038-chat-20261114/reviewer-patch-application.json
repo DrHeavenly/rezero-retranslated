@@ -1,0 +1,12 @@
+{
+  "before_sha256": "285194e16b1452f294957523e4b690c170d29d8a3964c3c20e57f5550f79ee9b",
+  "after_sha256": "285194e16b1452f294957523e4b690c170d29d8a3964c3c20e57f5550f79ee9b",
+  "all_exact_old_preconditions_matched": false,
+  "all_applied_old_preconditions_matched": true,
+  "already_desired_noop_indices": [
+    103
+  ],
+  "replacements": 0,
+  "insertions": 0,
+  "coordinator_authored_english_changes": false
+}

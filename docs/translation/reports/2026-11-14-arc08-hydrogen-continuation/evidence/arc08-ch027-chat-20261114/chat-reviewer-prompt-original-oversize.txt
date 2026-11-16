@@ -1,0 +1,2040 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 446 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 446 body blocks; insertion before_index 447 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:53 — Voice notes
+- **Kuna** (クーナ) — Shudraq; Holly's deadpan straight man, けだるげ and put-upon, never actually leaving. **Markers:** 「アタイ」 (the arc's only アタイ speaker); rough ee-stem elision ねー／てー／せー; sentence-final シ／だシ; the tribal katakana finals (ダ/ゾ/ヨ/ナ/ロ/テ) she shares with every Shudraq. **Devices:** (1) elided colloquial contractions — *gotta, wanna, gonna, -in'*; (2) bare rough imperative headed by *Quit…* / *Don't you go…* / *Shut up*; (3) direct insult as address ("you little weirdo"); (4) sardonic quote-back of the other speaker ("'Meat,' she says"); (5) leading "…" for the けだるげ drag; (6) a grumbled trailing tag for final シ — one of *jeez* / *…is all* / *would you*, one per site; (7) the raw's own ・-spacing carried as period-spaced words ("Whose. Fault. Is. That?!"). **Excluded:** literary inversion or fronted parentheticals; evidential or formal diction. **アタイ has no English carrier** — render "I/we" plainly and land the register elsewhere in the same line.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:74 — Voice notes
+- **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve "Su-san" and "Ce-san" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:14 — Emilia Camp
+- **Petra Leyte** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:15 — Emilia Camp
+- **Garfiel Tinsel** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:26 — Other Royal Selection Camps
+- **Anastasia Hoshin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:27 — Other Royal Selection Camps
+- **Julius Juukulius** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:62 — Terms & Concepts
+- **Divine Protection (加護)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:80 — Web Novel Arcs
+| Arc | Canonical English | Japanese | *(var.)* |
+| 7 | **The Land of Wolves** | 狼の国 | *The Land of the Wolves* |
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:7 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 激情 | dead | violent emotion; fury; raging feeling; churning emotion | passion; ardour |
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:7 — Names
+- **Petra-chan** (Pride IF) — a dead friend Meili names; collides with Arc 6's Petra Leyte. Left unglossed, untouched.
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 27 — Berstetz Fondalfon
+
+“I leave this place to yooou, Berstetz. Hold the line, even if it kills you.”
+
+“Yes. Please keep yourself safe as well, Your Excellency.”
+
+—That was the last conversation they ever exchanged.
+
+Theirs was a businesslike relationship of master and retainer; if asked whether they shared what one might call a deep bond, he would have answered no.
+
+Sensing the makings of greatness in her brilliance and bearing, he had put to use the insight he had acquired with age to smooth her path and guide her toward the throne upon which an Emperor ought to sit.
+
+It was a master-servant bond that held together even without loyalty or passion directed toward her person.
+
+Without needing to be instructed from one to ten, she was someone who, upon learning one, grasped a hundred and brought forth a hundred and one.
+
+A role fitting one’s ability, a duty fitting one’s station—she was someone capable of enforcing that discipline upon herself and others alike.
+
+Unblessed with martial might, occupying a station that yearned to be a sword wolf of the Empire yet could never reach it.
+
+The simple fact that she had judged him useful—a man who had never been revered by others and had known only a life of scorn—must have been worthy of gratitude.
+
+Therefore, in the final words they exchanged, there had not been a speck of falsehood.
+
+Strictly ordered to hold the line at the cost of his life during the Rite of Imperial Selection, he had possessed the resolve to do so.
+
+The final service of a man who could never boast of being a sword wolf, a man who had merely grown old and decrepit.
+
+Even in a bond devoid of passion, he had been resolved to die for his duty.
+
+And yet, despite everything, Berstetz survived.
+
+While the master whose safety he had prayed for lost her life.
+
+Even now, Berstetz Fondalfon continues to live on in disgrace.
+
+Having failed in his duty, having pursued the throne of an Emperor who would lead the Empire to ruin, having failed to notice the covert schemes of the Great Disaster advancing behind his own plots—a disgraceful wretch presumptuous even to call himself a sword wolf.
+
+Failing to fulfill even a single scrap of the command given to him, he continues to live on in shame.
+
+***
+
+“First General Ralphon, what is the maaatter?”
+
+“That is not very like you, considering how fond you are of the Vollachian imperial family, is iiit?”
+
+“Or could it beee that a me who lost the Rite of Imperial Selection is not to your taaaste?”
+
+The same voice issued from different mouths, and he found himself fixed in the gaze of countless pairs of golden eyes.
+
+Clad in golden armor of that very same hue, Goz Ralphon twisted the scars covering his face and ground his back teeth at the sheer monstrosity of the reality reflected in his eyes.
+
+Putting every ounce of strength into his arms, he slammed down a blow with his mace.
+
+Enduring the shriek of the imperial sword wolf blood coursing through his veins, Goz struck down Lamia—a member of the imperial family he ought to revere—as an enemy to be defeated.
+
+Tasting a pain as though his very soul were being torn apart, Goz understood in the truest sense from that result.
+
+—That the Great Disaster was unmistakably a threat seeking to bring the Vollachia Empire to ruin.
+
+“Why…!”
+
+Before Goz, grinding his teeth, Lamia—no, the Lamias tilted their heads.
+
+Watching silky orange hair spill over slender shoulders, Goz’s insides burned.
+
+“Why do you permit such an act!! There is no blasphemy! No blasphemy greater than this! It makes a mockery of Her Excellency Lamia’s life!!”
+
+Pouring his surging rage into his voice while burning away his welling tears with hot blood, Goz cried out to the endlessly duplicated bodies of Lamia.
+
+Yet in response to that plea from the depths of Goz’s gut, the Lamias pressed the backs of their hands to their lips in unison, their voices lilting with delight.
+
+“Do not get the wrong idea, First General Ralphon. Nobody is making me do this—it is something I did myself, you seee.”
+
+“…What are you,”
+
+“That Witch is so rigid in her thinking. If she can revive someone the moment they shatter, there is no reason she cannot revive them before they shatter too. You can make as many vessels as you want, so all you have to do is dilute the source and fill them up. Once you grasp that intuitively—you can pull off something dreamy like this, wouldn’t you saaay?”
+
+Smiling bewitchingly with a flush of color on her pale face, Lamia Godwin retained all the devilish brilliance she had possessed in life as she spread both arms to flaunt her multiplied existence.
+
+“————”
+
+When Lamia called it dreamy, Goz could not help agreeing in his heart.
+
+A Lamia multiplying without limit, blaspheming against her own existence of her own free will—and every single one of those Lamias held the Yang Sword, the symbol of the Empire, in her hand.
+
+If this was not a dream—a nightmare—just as Lamia said, what else could it be?
+
+“Say, First General Ralphon, in reality you cannot shatter a dream. Why not accept that… and come over to our side tooo?”
+
+“——. What on earth do you mean by that?”
+
+“It is nothing complicated. Once you die as well, your position will be the exact same as mine and the other children’s. If it comes to that anyway, why not join the winning side earlieeer?”
+
+Clasping her sword-bearing hands before her chest and tilting her head slightly, Lamia extended that invitation to Goz.
+
+Anyone who lost their life in battle would join the ranks of Lamia’s army as a corpse soldier. It was already happening across the battlefield, yet imagining it firsthand carried an immeasurable mental toll.
+
+Even Goz, who clung fiercely to the loyalty of an imperial soldier, and the officers and men who had surely shared his devotion would, once struck down, side with those destroying the Empire—and never even question it.
+
+Just as Lamia Godwin, who had once laid her fingers upon the throne of Empress of this Empire, was doing now.
+
+What would be completed then was an empire of corpse soldiers—without a trace left of the nation of sword wolves.
+
+“I am unworthy of such words, Your Excellency!”
+
+After squeezing his eyes shut for a moment, Goz lifted his face and turned squarely back toward Lamia.
+
+Confronted with Goz’s fierce resolve, Lamia knitted her shapely brows.
+
+“It feels like I am about to be turned doown.”
+
+“Magnanimous though Your Excellency’s mercy may be! I, Goz Ralphon! Must respectfully decline!!”
+
+“Turned down, just as I thought.”
+
+As Lamia narrowed her golden eyes, Goz thought of the phantom vision he had seen behind his closed eyelids a moment ago.
+
+The image of a dead Goz turned into a corpse soldier like Lamia and the rest, golden eyes glowing in a pale face as he swung his mace to destroy this Empire—he smashed that phantom to smithereens.
+
+Shattering it, shaking off the clinging illusion, he roared.
+
+“I retract my earlier statement! I said that none of the Nine Divine Generals bend to His Excellency the Emperor’s will! Yet I am His Excellency’s loyal pawn! No matter what the others may be! I alone! Wish to remain so!!”
+
+Refusing to die and become a vanguard of ruin, he wished to remain His Excellency the Emperor’s living piece.
+
+That was Goz Ralphon’s way of being as an imperial sword wolf, the path he had chosen.
+
+Profound deliberation and the creation of ideals—all of that he would leave to Vincent, the ruler, while Goz fulfilled the role asked of him.
+
+Namely—
+
+“I am the Five of the Nine Divine Generals chosen by His Excellency Emperor Vincent Vollachia! Goz Ralphon!!”
+
+Raising his golden mace aloft, he declared that he would not yield a single step against the countless Lamias.
+
+The very next instant, the Lamias brandished their Yang Swords and lunged at Goz, who had bellowed that boast with mouth wide open. A single graze of those blades carried the crimson flames of Vollachia, capable of burning even a soul to ashes.
+
+Before they could reach his body, Goz’s muscles surged, and his mace swept across.
+
+“——!”
+
+With all hesitation gone, Goz’s single sweep struck the leaping Lamias broadside, batting five of them together in midair and reducing their porcelain-fragile bodies to fine dust.
+
+Witnessing that single blow, the remaining Lamias widened their eyes slightly and their expressions shifted.
+
+Staring at the astoundingly single-minded sword wolf, they smiled cruelly.
+
+“No matter how bravely you roar and rage, once you die you become my slave, you knooow?”
+
+“If that be an inescapable fate! Then I shall turn to stone before my life expires! By refusing to die, I shall offer my final loyalty and valor to His Excellency the Emperor!!”
+
+Whirling his mace in a wide arc overhead, he took a stance to let not a single one of the Lamias gathered in the lead car escape.
+
+If Lamias wielding the Yang Sword scattered throughout the linked dragon carriage, that sunlight might scorch Vincent’s eyes. He would prevent it.
+
+For that very purpose did the massive frame of the Lion Knight exist—so raged Goz Ralphon with all his might.
+
+***
+
+“—Well, it looks like he’s made a very brave resolution, but what a shaaame.”
+
+In the lead car of the linked dragon carriage, Goz Ralphon roared furiously, staking his very reason for existing to keep the carriage’s legs from being crippled on the way to its destination.
+
+His spirit was admirable enough, yet his essential wish would not be fulfilled.
+
+Unfortunately for Goz, who was fighting to the death to prevent the corpse-soldier Lamias from going elsewhere, Lamia had already reached the other cars of the linked dragon carriage.
+
+Naturally. Even if she multiplied, there was no need to multiply in the exact same spot. No such restriction existed. Goz’s valiant struggle was not meaningless, yet its contribution was low.
+
+And on a dragon carriage carrying only those among the Empire’s living who bore vital roles, the importance of keeping a powerhouse like Goz Ralphon occupied needed no explanation.
+
+“It is a shame, though—you are not holding me back, First General Ralphon. I am the one holding you baaack.”
+
+Dampening the enthusiasm of Goz, who fought a lonely battle against the Yang Swords, Lamia walked toward the middle cars while gazing off into the distance.
+
+In the distant sky, the figure of a wolfman clashed violently with a wicked dragon as immense as a black storm cloud.
+
+“Not being able to use Bargren was outside my calculations, though tying that thing up is good enough for meee.”
+
+Even to Lamia’s narrowed golden eyes, the wolfman who looked like Bargren was in a class of his own.
+
+Goz, one of the Empire’s nine First Generals, was unquestionably among the strongest fighters in the world. Yet that figure, surpassing even Goz, was trading blows on equal footing with the strongest living creature in the world.
+
+—No, rather, the wicked dragon was the one being pushed back.
+
+The only reason it had not been overwhelmed completely was that the wicked dragon’s regenerative power outpaced the onslaught it endured. Shattered over and over, the wicked dragon kept restoring itself faster than the shinobi could kill it.
+
+Even merely not being killed was a sight more than bizarre enough.
+
+“Still, even if that wolfman dies he won’t be of any use, so that’s a shaaame.”
+
+“—Now that ain’t somethin’ I can let slide.”
+
+At the sound of light footsteps and that rough voice, Lamia slowly turned around.
+
+Looking in the same direction as Lamia, eyeing the battle between the wicked dragon and the wolfman askance, stood a blond man—no, a boy.
+
+Lamia gave a soft scoff through her nose and smiled at the boy.
+
+“I thought I smelled beast—you’re a demi-human, aren’t yooou?”
+
+“…Don’t wanna hear that from some dirt-smellin’ woman. Nah, that ain’t all.”
+
+“——?”
+
+“Havin’ a bunch of women with the exact same face lined up—Granny’s already enough of that, huh?!”
+
+Thud—the demi-human boy slammed his fists together in front of his chest, and at his defiant declaration, Lamia and the other Lamias narrowed their eyes.
+
+She had no idea what the boy’s complaint meant—only that, much like Lamia right now, the boy had experienced facing a swarm of beings sharing the exact same form before.
+
+And furthermore—
+
+“I ain’t best buddies with that shiny gold geezer or anythin’, but his voice is loud as hell… so I already know you’re the toughest damn one out of everyone comin’ at us, huh?!”
+
+“————”
+
+The instant the boy bared his fangs and roared those words, Lamia sensed a shift in the air.
+
+It was across the cars of the linked dragon carriage—if one divided the entire train into five sections, the car where Lamia faced the boy was the third car. Separate from the first car where Goz was resisting, the changes occurred in the second and fourth cars.
+
+The roof of the second car was engulfed in flames, while the fourth car, conversely, froze solid in a biting gale.
+
+Both were cars boarded by other Lamias and the Pruning Corps.
+
+Sensing that fact on her skin, Lamia pressed the back of her hand to her mouth and laughed.
+
+“Oh-hooo. You people from the Kingdom sure don’t know when to give uuup.”
+
+“…How the hell do ya know we came from Lugunica?”
+
+“I just found ouuut. You didn’t seem like Imperials, so I just tested the waters. How cuuute.”
+
+“Nah, that ain’t it. You ain’t just messin’ with me here.”
+
+Looking at Lamia’s mocking smile, the boy shook his head.
+
+It was not sore losing. Nor was it keen deduction. If anything, it was the boy’s intuition—the gift of an instinctive nose for sniffing out truth from falsehood.
+
+In his head, the boy linked that instinct of his with Lamia’s earlier words.
+
+“That talk about ‘the Admirer’ bein’ no use, plus lookin’ disappointed over where I’m from, put together—”
+
+“—That is quite enough chatter.”
+
+A boy who clearly had no talent for using his head, yet insisted on using it anyway.
+
+Watching someone strain at something they were unsuited for put her in a very, very foul mood.
+
+When Lamia gave a slight shrug of her slender shoulders, another Lamia lunged at the boy with her blade in response.
+
+Ducking low to evade the crimson point, the boy drove a backfist into that Lamia’s midsection. Yet as she went flying back, another Lamia slashed right through her—the Lamia cleaved in two burst into flames, and from behind that curtain of burning fire, a lethal thrust aimed straight for the boy.
+
+Letting out a sharp bark, the boy kicked off the roof and leapt into the air.
+
+Gliding down toward him came a corpse flying dragon, clamping its dead jaws onto the boy who had fled skyward. Carrying the boy in its maw, the corpse flying dragon ascended, and a flock of other corpse flying dragons swarmed around it.
+
+“Just like First General Ralphon, children who have to get in close are a poor match for the Yang Swoood.”
+
+Tightening her grip on the Yang Sword she had not yet swung, Lamia murmured toward the boy swarmed by corpse flying dragons.
+
+With a single blow, the flames of the Yang Sword burned until they consumed the very soul. Moreover, the physical enhancement granted by wielding the magic sword could turn even a pampered member of the Vollachian imperial family into a first-rate fighter.
+
+For someone who had actually devoted time to swordsmanship, its blessing went without saying.
+
+“Nooow then, the beast-smelling boy is out of the way. All that’s left is to find Brother’s whereabouts…”
+
+Just as Lamia started forward at a leisurely stroll, an abrupt roar thundered overhead.
+
+Looking up, more than a dozen corpse flying dragons from the swarm—which had packed together so tightly they formed a round sphere in midair—had been blown to smithereens all at once. Emerging from the center of that blast was a mighty great tiger, bearing no resemblance whatsoever to the lithe, slender boy from moments before.
+
+Swinging massive forelimbs like several tree trunks twisted together to scatter the swarm of corpse flying dragons, the great tiger plummeted straight down. Its weight made the roof of the linked dragon carriage groan as it bore down on Lamia in an instant.
+
+“————”
+
+Spinning around, Lamia slashed upward from a low stance with the Yang Sword.
+
+There was a flash of surprise. Yet transforming into a beast only made him a larger target. Against a wielder of the Yang Sword, who needed only a grazing cut to claim victory, that was a bad move.
+
+From beneath the chest of the great tiger lunging headlong at her, the Yang Sword ripped upward in a single sweep—
+
+“——!!”
+
+“—Oh myyy.”
+
+At the sound of the Yang Sword’s tip scraping across steel, Lamia’s golden eyes went wide.
+
+Rather than slamming its thick foreleg down at Lamia, the charging great tiger had driven its claws into the roof half a step ahead of her, ripped the plating up by brute force, and used it as a shield.
+
+Lamia’s slash skidded across the metal, and the pivoting great tiger’s opposite foreleg struck her squarely.
+
+The impact tore away Lamia’s upper body, hurling her shattering form off the carriage.
+
+The great tiger had surpassed Lamia’s expectations. Yet just like Goz, it was pointless.
+
+“Even if this me dies, you knooow,”
+
+Coming apart piece by piece, turning to dust before even hitting the ground, Lamia’s lips formed the words.
+
+Even if this body died, she would simply be restored just like all her other selves. What was more, the advantage of this restoration was not merely that death was not the end.
+
+The next Lamia to revive would carry over every single experience this Lamia had.
+
+In other words—
+
+“————”
+
+As Lamia fell, sensing the other Lamias and the Pruning Corps leaping upon the great tiger, her shattering field of vision glimpsed the interior of the linked dragon carriage leaving her behind.
+
+Inside that car, her eyes met those of the person staring out the window. Having confirmed which car the target of her search was in, she could pass that knowledge on to the next Lamia.
+
+“—Fouuund you, Brother Vincent.”
+
+***
+
+“—Your Excellency.”
+
+At the sight visible through the carriage window, Berstetz opened his usual thread-thin eyes a fraction and let out a breathy murmur.
+
+What had just been knocked from the roof to shatter against the earth below was unmistakably Lamia Godwin, resurrected as a corpse soldier.
+
+Berstetz had already confirmed that fact with his own eyes.
+
+From the moment he saw that the Pruning Corps—a unit he himself knew all too well—was taking part in this fierce assault on the linked dragon carriage, he had fully understood that Lamia was the one leading them.
+
+Even so, watching Lamia’s form shatter and turn to dust shook Berstetz to his core.
+
+“I had hoped to meet her once, though not quite like this.”
+
+“High Countess Dracroy…”
+
+“Do not make that face, Prime Minister. You saw the same thing I did, didn’t you? Now that Her Excellency Lamia has been shattered like that, her private soldiers in the Pruning Corps might just stop. Though,”
+
+“————”
+
+“I wouldn’t hold my breath.”
+
+Smiling at the corpse-soldier Lamia who had met her end outside the window, Serina gave a shrug.
+
+Just as her pessimistic remark predicted, even with the Lamia to whom they pledged loyalty struck down, the Pruning Corps’s ferocious assault did not falter by a fraction.
+
+Judging from the exchange during the earlier war council, death was not the end for corpse soldiers.
+
+Sphinx, presumably the mastermind behind the Great Disaster, was exploiting death itself to bring about the Empire’s ruin. If a Witch could accomplish such a feat, why would the Poison Princess not be able to do the same?
+
+One did not even need to look at the undiminished fighting spirit of the Pruning Corps to be certain that Lamia’s end was still far off.
+
+“Anastasia-sama, please step back!”
+
+Raising a crisp, resonant voice, the young man dressed in Waso wielded his sword with fluid grace.
+
+A slash tracing a rainbow arc carved effortlessly through the sturdy black armor worn by the Pruning Corps, slicing it apart as easily as heated steel cutting through ice.
+
+Even to Berstetz’s eyes, unblessed with martial prowess, it was plain that the young man—Julius—possessed skill equal to that of the Empire’s finest warriors.
+
+“Even my Julius can’t fight forever, though. We’ve gotta get things movin’.”
+
+Protected by Julius’s valiant efforts, Anastasia murmured while stroking the scarf wrapped around her neck.
+
+Julius was holding off the enemies forcing their way inside the car while Garfiel fought those on the roof, and combined with Lamia plummeting past a moment ago, fierce combat raged both inside and out.
+
+Indeed, every person capable of fighting, including the escort soldiers, was currently locked in battle.
+
+“Eeeven so, does it not feel like we are being targeted a bit excessively?”
+
+“I’d say it’s probably ’cause you’re here, don’t you think? Right there on your chest where you were hurtin’, there’s a big ol’ mark showin’.”
+
+“A mark…? Whoooa there, it really is!”
+
+Brought out from his confinement room, Ubilluk peered down into his loose collar and let out a cry.
+
+Just as Anastasia said, a red welt-like trace was visible on the pale skin glimpsed at his chest, and if it had appeared at the same time as the ambush—
+
+“A magic eye that tracks its target’s location… Could it be His Excellency Palladio Manesque?”
+
+“Well, well, are all the participants of the Rite of Imperial Selection gathering together? In that case, I should love to reminisce with His Excellency Bartroy, who so kindly sent flowers when I wrested the headship of my house from my father.”
+
+The magic eye of Palladio Manesque, a Vollachian prince carrying the blood of the Magic Eye Tribe, had locked onto its targets—was that why the Pruning Corps was concentrating its attacks here without letup?
+
+Beside Berstetz as he reached that deduction, Serina licked her lips while keeping enemies at bay with her own sword.
+
+“Whether we move from here or not, I have no desire to pick the wrong choice between front and back and get myself killed. If we are struck down, the Empire won’t just lose its head—it’ll lose everything from the waist up. Though I am rather curious whether a creature in that state has any path left besides dying…”
+
+“…I must ask you not to say such imprudent things. Leaving aside an aged frame like this servant’s, neither His Excellency nor you can be replaced.”
+
+“No human being is irreplaceable, Prime Minister. Much like how you presumptuously arranged a stand-in for His Excellency the Emperor himself. At any rate—”
+
+No matter the situation, Serina never lost her caustic composure, and just as she delivered that pointed jab at Berstetz’s deeds in the imperial capital, the situation shifted.
+
+Out of the two options—moving forward or backward—the choice came to them first.
+
+“Awesome, you’re here! You guys held the line for us!”
+
+“Natsuki-kun!”
+
+Stepping over the door connecting to the rear car—already battered down by the Pruning Corps’s offensive—small figures poured into the passenger car where Berstetz and the others stood.
+
+At the sight of the black-haired boy at their head, Anastasia raised her voice to welcome their arrival.
+
+Hurrying in with a clatter of footsteps were the boy named Natsuki Subaru and a girl in a dress holding his hand. Following behind them were a deerfolk girl, a blonde girl, and two girls with identical faces, one with pink hair and the other with blue—.
+
+“Subaru! What became of Emilia-sama?”
+
+“Emilia-tan’s fighting hard in the rearmost car! She’s freezing the carriage to reinforce it so enemies can’t get inside, and if we’d stayed behind, we’d have been frozen solid right along with it!”
+
+“That’s pretty forceful. …Still, it’s the best move we’ve got.”
+
+Shoving back a corpse soldier bursting through a carriage window head-on, Julius asked the question and Subaru answered. At the grimacing boy’s reply, Anastasia closed one eye and murmured before turning her pale-blue gaze behind the boy—toward the blonde girl.
+
+“Aaauh…”
+
+“Judgin’ by that, your talk got cut short?”
+
+“—Nah, I reached my conclusion. What got cut short was my chance to tell everyone. Where’s that bastard Abel?! Doesn’t he have the same mark as me?!”
+
+Standing beside the blonde girl, Subaru pulled open his collar to show his chest. Sure enough, the same welt had risen on his skin as on Ubilluk the Stargazer.
+
+The moment Ubilluk laid eyes on it, he shouted “Aaaah!” at the top of his lungs.
+
+“Seeee, I knew it! A mark appeared on you too! Doesn’t that mean we’re fellow Stargazers after aaall?!”
+
+“I’m tellin’ you, that’s not it! It’s not just me—poor cute little Beako got the same thing too! What’s the common denominator?!”
+
+“—That would most likely be obstacles that the Great Disaster must eliminate.”
+
+This time, that voice burst into the passenger car from the opposite door—the passageway leading toward the forward cars.
+
+Appearing side by side were Otto, the Kingdom’s strategist who had made his presence felt during the war council, and a young girl who had actively aided in healing the soldiers.
+
+Turning around at the arrival of the two, Subaru’s eyes went round.
+
+“Otto! Petra! You’re safe! Sorry about earlier!”
+
+“Let us save that exchange for later. Right now, we need to share crucial information.”
+
+“That mark you said appeared on Subaru and Beatrice-chan—it appeared on Master Roswaal too! Right now, Master Roswaal is drawing the zombies’ attention in the carriage up ahead, though…”
+
+“Roswaal-sama has a mark too…”
+
+At the report from the girl called Petra, the pink-haired girl—likely a blood relative of Rem—lowered her eyes.
+
+Yet if the mark had appeared not only on Ubilluk, Subaru, and the girl named Beatrice, but also on the Kingdom’s court mage, the criteria for the brand began to come faintly into view.
+
+Namely—
+
+“—Margrave Mathers and Beatrice-chan, who met Sphinx face-to-face out on the plains. Plus Natsuki-kun and Mr. Stargazer here, who stopped the ambush on the dragon carriage, wasn’t it?”
+
+“We have no way to verify it from here, but there is a strong possibility that Halibel-san, who is fighting the black dragon outside, has the same mark carved onto him as well.”
+
+“Along with our Emperor, His Excellency. Quite plausible indeed. Every single person named is irreplaceable in the role they play.”
+
+With a sideways glance, Serina poked fun at Berstetz’s earlier remark while agreeing with the theorists’ discussion.
+
+Berstetz shared the same opinion regarding the conclusion Anastasia and the others had reached. Furthermore, so long as the effect of Palladio’s magic eye persisted, assassins would be sent endlessly after those marked as targets.
+
+However—
+
+“Please wait. If that conjecture is correct, I do not understand why the same mark has not appeared on this child… on Spica-chan.”
+
+Raising her voice was Rem, holding a small girl by the shoulders from behind.
+
+Berstetz had not been told the details of why the girl she called Spica was so important, though he had heard she was one of the people named in Ubilluk’s prophecy.
+
+In that respect, she was undeniably a vital asset for the Vollachia Empire, yet—
+
+“Spica, you say.”
+
+At Rem’s plea, Otto murmured with an undertone of emotion quite different from what Berstetz and the others felt.
+
+Catching his murmur, Subaru fixed his gaze on Otto, his expression turning dead serious.
+
+“I’ve decided where I stand. I’ll prove it by how I live from here on out.”
+
+“——. What a coincidence. As it happens, I have just decided where I stand as well.”
+
+How many complex emotions passed between them in that quiet exchange, an outsider had no way of fathoming. Moreover, in the middle of this ambush, it was a matter that had to be set aside for later.
+
+What took top priority right now was—
+
+“We ought to move before Garf, roaring above our heads, turns into a roasted tiger.”
+
+“Don’t phrase it like she’s makin’ yakitori…. Still, what Rem said a second ago makes a good point.”
+
+Nodding at the pink-haired girl’s words, Subaru turned around, and everyone’s gaze converged on the girl named Spica. Under the weight of all those stares, the girl let out a low sound in her throat and looked around in bewilderment.
+
+“If we are to believe the tale of this so-called Stargazer, that girl… Spica is the natural enemy of the Great Disaster, in fact. Even so, I wonder why she is being overlooked, I suppose?”
+
+“—? Is that really so strange? I mean, we wouldn’t have known about it either if that man hadn’t told us, right? So wouldn’t that just mean the enemy doesn’t know either?”
+
+“…Wait, so does that mean there’s no Stargazer on the zombie side?”
+
+Listening to the girls trade questions, Subaru muttered with a sudden realization.
+
+Turned upon by that remark, however, Ubilluk slowly shook his head back and forth with a helpless look on his face.
+
+“Weeell, sorry about that. Anything unrelated to the Heavenly Mandate is beyond what I know either.”
+
+“Could you at least tell us what it is about Spica-chan that makes her the ray of light you spoke of? Simply pointing her out and leaving it at that is far too irresponsible, is it not?”
+
+“Sorry for being so irresponsiiible!”
+
+At Ubilluk’s shameless shrug, Rem’s expression darkened with hostility. Yet while Ubilluk’s answer was unhelpful, the topic Rem had raised might well be worth examining.
+
+“With the cards we currently hold, our only option is to protect those bearing the mark and barrel straight into the fortified city aboard this linked dragon carriage before it falls apart midair. Though that city should still be undergoing repairs.”
+
+“I don’t think we’ve got the luxury of that much time left.”
+
+Even as they spoke, the dragon carriage exposed to the Pruning Corps’s onslaught continued to lose its original shape bit by bit. As they had already concluded, if its means of locomotion stopped, annihilation was certain.
+
+To put an end to this battle, they had to deal with the commander leading the enemy forces—Lamia.
+
+“————”
+
+At a moment calling for more than mere stopgap measures, Berstetz noticed through his narrow, slit-like field of vision that Subaru wore an expression of intense inner conflict. The anguish filling his face came from having realized something—and hesitating to speak it aloud.
+
+A statement the boy hesitated to utter in a situation like this. Unlike Serina, who spoke without filtering her words, the substance of his struggle was—
+
+“—Barusu.”
+
+“Natsuki-san.”
+
+At the exact same instant, two people called out to Subaru.
+
+Like Berstetz, the two of them had surely noticed the shift in the boy’s expression. And knowing the boy far better than Berstetz did, they seemed to have grasped the very root of his dilemma.
+
+Closing his eyes to the meaning behind their gazes, Subaru drew a deep breath, set his jaw, and spoke.
+
+“—Spica’s Authority might be able to break us out of this.”
+
+***
+
+“Horyaaaah~!!”
+
+Swinging the machetes gripped in both hands, Medium forcefully hacked aside a corpse soldier lunging straight at her.
+
+That wide swing left her back completely wide open, and another corpse soldier’s giant shears came slamming toward it—only for a slender longsword to cut right into their path.
+
+“Don’t go layin’ a finger on her like it’s nothin’, you oversized bastards!!”
+
+Roaring fiercely, unleashing slashes just as wild as his voice, was the one-eyed imperial soldier who had introduced himself as Jamal.
+
+Teaming up with Jamal, Medium fought tooth and nail against the endless wave of corpse soldiers to protect her brother Flop, Jamal’s little sister Katya, and the willful Abel.
+
+Just now, Medium stopped an enemy’s advance with a front kick and swept off its head with her machete, turning the corpse soldier to dust. Jamal, too, severed an enemy’s knees with his twin swords and ran it through the chest to finish it off.
+
+“Lady Empress! Leave this to me and fall back!”
+
+“I—keep—tellin’—ya~! I haven’t said yes yet!”
+
+“Lady Empress-Candidate! Please fall back!”
+
+“Geeez!!”
+
+Treated with such reverence—a kind of treatment she was totally unused to—Medium could not hide her fluster.
+
+It had been like that ever since Flop and Abel’s conversation earlier. Abel had scolded her for it, since Medium had gone along with her brother without hearing a word of what Flop was actually thinking.
+
+Looking back on it now, Abel was right—she really should have listened to the explanation first.
+
+“If I had, I wouldn’t have gotten such a huge shock…!”
+
+“My sister! Brooding and fretting does not suit you at aaall!”
+
+“Whose fault do you think that is, Big Bro?!”
+
+Pouring her frustration into her machetes, she locked blades against a thrusting pair of giant shears and planted her feet hard. Medium dug in so she would not lose in brute strength and shoved back. Just then, a blade darted out from beneath Medium’s arm—Jamal had circled behind and pierced the enemy straight through the chest.
+
+Having done so, Jamal scraped his twin swords together in midair.
+
+“Katya! Don’t go stickin’ your neck out! I ain’t lettin’ nobody get near you!”
+
+“S-Stop it… It doesn’t even matter anymore…. After all, even if I keep living, nothing good’s ever gonna happen anyway…”
+
+“Don’t talk stupid! If you died, how’s Todd supposed to rest in peace?!”
+
+“—Y-You idiot, Brother…! Who says that?! N-Nobody normally says that! Die! Just g-go die, Brother…!”
+
+Seated in her wheelchair, Katya burst into big, rolling tears at the mention of a name Medium did not recognize. To Medium right now, Katya looked pitiful beyond words. If they were not in the middle of a crisis like this, as one little sister pushed around by her big brother to another, she would have loved to sit down and hear her out.
+
+But there was zero room to spare for anything like that.
+
+Because—
+
+“—Empress? Now that is something I cannot let pass.”
+
+“——!”
+
+“Do you really believe you possess the qualifications to walk beside the sword wolf among sword wolves?”
+
+Tilting her head as she spoke was a corpse soldier who stood completely apart from the black-armored hordes pressing in—a corpse soldier who looked stunningly beautiful even to Medium’s eyes.
+
+If not for her pale, bloodless skin and eerie golden eyes, she would surely have been a beauty breathtaking enough to stare at.
+
+Whether that overwhelming presence came from after her death or from when she was alive, Medium could not tell, but the sheer pressure in her words was far beyond anything Medium could talk back to.
+
+“Regardless of whatever answer that girl gives, it is a matter of no use to one already dead such as yourself.”
+
+That was why the one who answered back was not Medium, but Abel.
+
+At the front and the very back of the passenger car, with Medium’s group and the corpse-soldier troops wedged between them, Abel and that beautiful corpse soldier glared at each other—no, locked eyes.
+
+“Hiii, Brother Vincent. You look just as dignified as ever, I seee. …Though have you lost a tiny bit of weight?”
+
+“No sooner did I think myself rid of troublesome brothers and sisters than you and Palladio had to come wandering back out. It is only natural that my cheeks should grow somewhat hollow.”
+
+“Heehee, anyone would want to wander back out. —You saved Priska, didn’t youuu, Brother?”
+
+“————”
+
+“Having broken the very premise of the Rite of Imperial Selection, do you really have the right to punish me or Brother Palladio? If the truth gets out, nobody will recognize you as Emperor, will theyyy?”
+
+Giggling softly behind a hand raised to her lips, the corpse-soldier princess sneered.
+
+At that single remark, Abel’s dark eyes wavered ever so slightly. Keeping his eyes fixed on her, Abel started to retort—
+
+“Nobody won’t! ’Cause I think Abel-chin’s the Emperor!”
+
+“Same here, Your Excellency! There ain’t no reason to listen to a word some dead person says!”
+
+Unable to hold back any longer, Medium’s shout and Jamal’s chiming in shook the passenger car.
+
+At their outbursts, Abel’s eyes went even rounder than before, while the princess narrowed hers. Turning her corpse-soldier golden eyes toward Medium and Jamal, she looked them over.
+
+“Bold words. Does that soldier over there even know who I am?”
+
+“Huh?! From the looks of ya, you’re Vollachian royalty, sure, but what’s that matter when you’re already dead?! Dead folks are losers, and the ones still breathin’ are sword wolves! Ain’t that! The way of the Empire?!”
+
+Shouting out the simplest logic in the world, Jamal plunged back into the melee with the enemy troops.
+
+At that sheer momentum, Medium blinked in surprise before breaking into a grin. Laughing, Medium followed Jamal’s lead and jumped right back into the fight.
+
+“You’re cooler than Abel-chin, Jamal-chin!”
+
+“You do me too much honor, Lady Empress!”
+
+Flashing a wild grin at Medium’s praise, Jamal let his twin swords tear through the fray.
+
+With that battle raging between them, the standoff between Abel and the princess continued. Seeing the princess look just a touch displeased, Abel narrowed his dark eyes.
+
+“—I sense the presence of the Yang Sword many times over. There is more than one of you, Lamia.”
+
+“And if there isss? Are you happy to have more adorable little sisters? Or is Brother Vincent uninterested because I am not Priska?”
+
+“If you are exploiting the mechanism of corpse soldiers to bring about a phenomenon outside natural law, why do you not deploy your numbers before me?”
+
+Against the mocking attitude of the princess—Lamia—Abel gave her nothing to latch onto. Instead, out of Lamia’s silence as she declined to answer, Abel went right ahead and deduced a clue on his own.
+
+Gazing through narrowed dark eyes at his sister, changed beyond recognition, Abel spoke.
+
+“Your numbers are limited. Moreover, the vast majority of them are being held at bay. —Goz, is it?”
+
+“How calmly you say that, Brother. If that is true, First General Ralphon’s efforts deserve a medal, wouldn’t you saaay? Poor thing, saying he is content to be a mere pawn—”
+
+“—Which is precisely why I chose him.”
+
+In a quiet voice, Abel cut Lamia off.
+
+Naturally folding his arms right where he stood, Abel met Lamia’s gaze and words head-on.
+
+“He is one of the Generals I chose. A performance of that caliber is only to be expected.”
+
+Having declared that with calm authority, Abel next called her name: “Lamia.”
+
+And to Lamia, whose eyes widened slightly, he said:
+
+“I have never once thought of you as someone insignificant.”
+
+“————”
+
+At the words cast at her, Lamia’s expression underwent a dramatic change.
+
+Until that moment, her face had worn nothing but bewitching, sadistic, or faintly petulant expressions—yet at Abel’s words, an entirely different look appeared.
+
+Her golden eyes flew wide open, and she bit her lip.
+
+“—Vincent Vollachiaaa!!”
+
+The very next instant, the expression Medium had seen vanished as if it had been a lie, replaced by another face altogether.
+
+With unmistakable fury filling her bloodless face and her golden eyes blazing wildly, she thrust a hand into the empty air and drew forth a brightly glowing treasured sword.
+
+Clutching that dazzlingly radiant blade, Lamia lunged forward herself, kicking off the floor, kicking off the wall, threading through the gaps between corpse soldiers to leap straight at Abel.
+
+A blinding brilliance, as if she were swinging down flame or light itself, illuminated the corpse-packed interior of the car and sought to obliterate Abel from the head down.
+
+Facing it squarely, Abel stood as the treasured sword came crashing down right before his nose.
+
+“Abel-chin!!”
+
+Kicking off a corpse soldier to vault back, Medium intercepted the treasured sword with her machete. A split second of resistance—Medium’s machete melted away, and the treasured sword’s arc kept right on sweeping down.
+
+“Your Excellency!!”
+
+A fraction of a beat behind, Jamal’s twin swords came in just like Medium’s to knock the treasured sword aside. They, too, were swallowed by the sword’s light, their blades vanishing into nothing in an instant.
+
+Breaking right past Medium and Jamal’s interference, Lamia’s strike reached Abel.
+
+As all of Abel was engulfed in crimson light, Medium started to let out a scream.
+
+It was at that exact moment.
+
+“————”
+
+Nobody knew what had happened.
+
+Not Flop and Katya behind Abel, who had both grabbed onto Abel’s coat together and yanked him down onto his rear; not Medium, whose chest had tightened with a horrible ache at the thought that Abel was going to die; and not Jamal, whose face had twisted in despair thinking it was all over.
+
+—Right there on the spot, as though struck by a sudden gust of wind, Lamia’s stance had collapsed.
+
+***
+
+“Still alive after all this time—how stubborn you aaare, Berstetz. —Say, who won the Rite of Imperial Selection, hmmm? Was it Brother Vincent? Or Priska, I wonder?”
+
+—Those were the very first words thrown at him upon their reunion.
+
+A reunion with his master, now altered beyond recognition.
+
+Even after nine years had passed, her living image came back behind his eyelids as clearly as if it had been yesterday. When a person grows old, memories of a decade past often stand out far more vividly than those of the day before.
+
+That was why he recognized the change in his master at a single glance.
+
+Her cracked, pallid skin and golden eyes that no longer sought the light were those of the dead, who had forgotten life.
+
+He could tell from her very first question as well. Her time had stopped. And rightly so. Was that not how it ought to be? The living and the dead must remain separated.
+
+Therefore—
+
+“—Pruning, haaalt!!”
+
+Straining his parched throat until it nearly tore, he barked out that command.
+
+Thanks to the blessing of the Divine Protection of Wind Evasion, there was neither the fierce gale that ought to have been howling past nor the violent lurching the dragon carriage should have suffered, allowing his voice to carry far, high, and clear.
+
+And the instant that command reached them, the corpse soldiers wielding giant shears froze in their tracks.
+
+Seeing the Pruning Corps halt instinctively at his order, he did not know what to make of that fact—whether to lament it or take pride in it.
+
+He was the one who had entrusted their hearts to the Poison Princess and reshaped them into cold-blooded symbols of terror. They had fulfilled that purpose and lived up to every expectation.
+
+And even after death, their bodies had reacted automatically to Berstetz Fondalfon’s command.
+
+“Time stands still for corpse soldiers. To them, then, that battle during the Rite of Imperial Selection was only yesterday… What has been ingrained into the body cannot fade.”
+
+Even in death, they had proved with their own bodies what it meant to follow their master.
+
+“—And so? You can only freeze my beasts for a brief moment, can’t yooou?”
+
+“…Yes. However, that was enough to bring you here.”
+
+Turning around at the voice reaching him from behind, Berstetz stood alone to welcome her.
+
+A dragon carriage whose roof and walls had been smashed away, leaving no trace of its former grandeur. Yet aboard one car of this linked dragon carriage still hurtling forward with the Empire’s hope aboard, Berstetz and Lamia stood face-to-face.
+
+Confirming his own reflection inside Lamia’s golden eyes, Berstetz let out a breath.
+
+“I have been awaiting you, Your Excellency.”
+
+“Yes, so it seeems. Still, why are you staying behind all alone, I wooonder?”
+
+Tilting her head slightly, Lamia spread both arms and swept her gaze across the empty car.
+
+Besides Berstetz, neither Serina nor anyone from the Kingdom was here. Claiming he had a secret plan to hold off Lamia and the Pruning Corps, Berstetz had remained behind alone.
+
+In truth, he had succeeded in halting the Pruning Corps for an instant.
+
+Never again would Berstetz’s command take effect, yet those riding aboard this dragon carriage would surely have made good use of the few seconds’ opening he had created.
+
+With that, Berstetz had kept his promise to those who had gone on ahead.
+
+“I am no longer at an age where I can afford to make declarations I cannot keep.”
+
+“There is no need to put yourself down like thaaat. Nine years have gone by since then, yet you haven’t changed a bit. You are the exact same as when I dieeed.”
+
+“—It is just as Your Excellency says.”
+
+To Lamia’s teasing remark, Berstetz replied in a low, raspy voice.
+
+Hearing that, Lamia knitted her brows. Before her, Berstetz clenched his bony fist and clamped down hard with teeth that, miraculously, were all still intact.
+
+Unchanged even after nine years—Lamia was right.
+
+“Since that moment, this servant’s time has stood still as well, Your Excellency.”
+
+Murmuring those words, Berstetz took one step forward.
+
+One large step, filled with resolve. Once he planted that foot, he took the next step. Moving his aged body, Berstetz stepped forward, and forward again.
+
+“————”
+
+As if exasperated, Lamia narrowed her golden eyes.
+
+Slowly—the flow of time felt slow, sluggish. Nor was it merely a feeling; he truly was slow. Compared to Julius and Garfiel, who had been fighting to protect Berstetz and the others until moments before, his movements were so feeble it was presumptuous even to compare them.
+
+Among a pack of wolves, he had been a sheep who painted his own fleece black—and then became a cunning old billy goat, making a desperate show of puffing out his horns to prove he still had a role to play even among a pack of wolves.
+
+“—Yang Sword.”
+
+Into the hand Lamia extended into the empty air, the hilt of that crimson treasured sword materialized.
+
+Slender fingers gripped it tightly and drew forth the treasured sword that was the symbol of Vollachia. Glowing crimson and radiant, the blade housing searing scarlet flames scorched Berstetz’s eyes.
+
+It was a blessing that he kept his eyes narrowed to slits. Thanks to that, even if his eyelids were burned, his eyeballs would be spared.
+
+Harboring such trivial, useless thoughts, Berstetz raised his fist. Upon that fist sat a ring—the emblem of the Prime Minister of the Vollachia Empire.
+
+It was a Meteor imbued with the power of fire mana.
+
+“I have already seen thaaat.”
+
+Having already witnessed it once before in the imperial capital, in the Crystal Palace, in the throne room itself, Lamia’s cool gaze did not waver.
+
+Berstetz’s advance was far too slow; his trump card had already been broken once; and his opponent wielded one of the ten magic swords possessing the pinnacle of power in the world—
+
+“—Your Excellency.”
+
+He knew he would be cut down and reduced to ashes in less than a single second.
+
+Even so, Berstetz used every last fraction of the longest second in his nearly seventy years of life.
+
+And once more, he voiced the counsel he had once offered his master.
+
+“We have been defeated…!”
+
+As he spoke, Berstetz swung his raised fist down, aiming the ring at the floor.
+
+Triggering the Meteor at point-blank range, a swelling burst of flame detonated beneath Berstetz’s feet, adding explosive momentum to the old man’s far-too-slow advance.
+
+Ferociously, Berstetz hurled his entire body straight at Lamia.
+
+Confronted with the old man’s frame hurtling toward her, Lamia’s golden eyes opened wide—and within those widened golden eyes was reflected Berstetz Fondalfon.
+
+Looking at the face reflected there, Lamia froze with the Yang Sword still raised aloft.
+
+“—So you were capable of making a face that bitter after aaall.”
+
+Master and servant, having served long without growing close, never once sharing what lay inside their hearts.
+
+At the first genuine expression ever shown on that wrinkled face, behind those narrow slit eyes that never revealed his pupils—at the sight of an old man looking as though he were about to weep—Lamia’s hand stopped.
+
+—Head-on, Berstetz and Lamia’s bodies collided.
+
+Unable to absorb the shock of the blast, the two grappling bodies hurtled toward the wall of the passenger car—straight through the wall breached by the Pruning Corps’s assault, and out into open air.
+
+Tightly, the old man’s withered, branch-like fingers clutched the beautiful girl’s dress and refused to let go.
+
+Still locked together, both their bodies were flung far outside the linked dragon carriage—
+
+***
+
+—At that exact instant, a shockwave struck every single one of the countless Lamia Godwins who had appeared aboard the linked dragon carriage.
+
+“————”
+
+The Lamias fighting Goz Ralphon, the Lamias fighting Garfiel Tinsel, the Lamias fighting Roswaal L. Mathers, the Lamias fighting Emilia—every Lamia anywhere on the dragon carriage staggered simultaneously under the sudden jolt.
+
+A Divine Protection was a blessing sometimes bestowed upon a life born into this world, and its full nature had never yet been unraveled, remaining shrouded in mystery.
+
+Yet there was one conviction regarding Divine Protections that many people held intuitively.
+
+Namely, that a Divine Protection affected the soul of the one who received it—and of those it encompassed.
+
+Whether that was fact or not had never been proven. Still, this much could be said:
+
+—That it occurred at the exact moment Berstetz Fondalfon was hurled out of the dragon carriage together with one of the Lamia Godwins, removing both of them from the reach of the Divine Protection of Wind Evasion.
+
+And it was also the exact moment when one of the Lamia Godwins slashed down at Vincent Vollachia, when Medium O’Connell and Jamal Aurelie failed to block her in time, and when tragedy was about to strike right before Flop O’Connell and Katya Aurelie.
+
+“——!”
+
+As if struck by a gust of wind, the body of Lamia, holding the Yang Sword aloft, was yanked backward.
+
+In that moment, neither Lamia nor Medium and the others understood what had happened. The simple truth was that Vincent, having been pulled down onto the floor, had shot out a leg and kicked Lamia backward.
+
+And right behind the Lamia who had been kicked back, the door connecting to the adjacent car burst open—
+
+“————”
+
+A rainbow radiance danced across the threshold, cutting down the Pruning Corps soldiers standing before the door.
+
+Slipping right past that rainbow flash, three small figures tumbled into the car.
+
+When one of them raised a hand, a pale light enveloped all three figures, accelerating their rush as they rolled inside. Holding hands with the one who had cast that light, the figure in the middle of the three raised his voice.
+
+“—Lamia Godwin!”
+
+A ringing shout—the cry of a black-haired boy clasping hands with the girls on either side of him.
+
+The girl in the dress conjured the light, the black-haired boy called out the name, and the last of the three to dive in stretched out the hand not linked with the boy’s—
+
+“——Ih-ah-ah-ih-ah-uh”
+
+—She swept aside the hand touching her flying back and stripped away the name of the Poison Princess.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章２７　『ベルステツ・フォンダルフォン』
+
+「ベルステツ、この場は任せたわぁ。死んでも、踏みとどまりなさい」
+
+「は。閣下も、どうかご無事で」
+
+　――それが、交わした最後の会話だった。
+
+　事務的な主従関係で、いわゆる強い結び付きだったかと問われれば否と答える。
+
+　その才気と姿勢に大器を感じ、老いるに従って身に着けた見識を役立て、彼女の道を均し、皇帝が座るべき玉座へと導かんとした。
+
+　そこに、彼女自身に向けた忠誠心や情熱がなくとも、成立する主従だった。
+
+　一から十まで指示されなくとも、一を知れば百を知り、百一を生み出す人物だった。
+
+　能力相応の役目、立場相応の義務、それを自他に律することのできる人物だった。
+
+　武威に恵まれず、帝国の剣狼に焦がれながらも届かない立場。
+
+　他者から尊ばれることなく、蔑まれるばかりの生き方しかできなかった自分を、彼女が有用だと評した事実は、感謝に値するものだったのだろう。
+
+　だから、最後に交わした言葉にも、嘘偽りは微塵もなかった。
+
+『選帝の儀』の最中、命を賭しても踏みとどまれと厳命され、その覚悟があった。
+
+　己を剣狼などと嘯くこともできず、ただただ老いさらばえていた男の最後の奉公。
+
+　情熱のない主従にあっても、その役目に殉じる決意があったのだ。
+
+　にも拘らず、ベルステツは生き残った。
+
+　そして、無事を祈った主は命を落とした。
+
+　今もなお、ベルステツ・フォンダルフォンは生き恥を晒し続けている。
+
+　務めを果たさず、帝国を衰退へ導かんとする皇帝の地位を追い、その己の画策の裏で進行した『大災』の暗躍に気付けず、剣狼を名乗るのもおこがましい恥晒しとして。
+
+　与えられた命令の履行も、何一つ果たせぬまにまにに、生き恥を晒し続けている。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「ラルフォン一将、どうしたのぉ？」
+
+「ヴォラキア皇族好きのあなたらしくないんじゃなぁい？」
+
+「それともぉ、『選帝の儀』に敗退した私なんて好みじゃなかったかしらぁ？」
+
+　同じ声が違う口から発されて、数え切れないほどの金色の双眸に見据えられる。
+
+　その瞳と同じ色の、黄金の鎧を纏ったゴズ・ラルフォンは、自分の眼が映している現実のおぞましさに、顔中の傷を歪ませて、奥歯を軋らせた。
+
+　渾身の力を込めて、鎚矛の一撃を叩き込んだ。
+
+　ゴズの内を流れる、帝国の剣狼の血。それが悲鳴を上げるのに耐え、ゴズは敬うべき皇族の一人であるラミアを、打ち倒すべき敵として討ったのだ。
+
+　魂の引き裂かれるような痛みを味わい、その結果にゴズは真の意味で理解する。
+
+　――『大災』が紛れもなく、ヴォラキア帝国を滅亡させんとする脅威なのだと。
+
+「何ゆえに……！」
+
+　歯軋りするゴズ、その眼前でラミア――否、ラミアたちが首を傾げる。
+
+　さらさらと、細い肩の上を橙色の髪が流れ落ちるのを見て、ゴズの腹の内が燃える。
+
+「何ゆえに、かような真似を御許しになられますか！！　このような！　このような冒涜はない！　ラミア閣下の御命を愚弄している！！」
+
+　込み上げてくる怒りを声に乗せ、同時に込み上げてくる涙を熱い血潮で焼き尽くし、ゴズはその体を無数に複製されたラミアへと訴えかける。
+
+　しかし、そのゴズの腹の底からの訴えに、ラミアたちは揃って手の甲を唇に当てた。そうして楽しげに声を弾ませ、
+
+「勘違いしないでねぇ、ラルフォン一将。これは誰かにやらされてるんじゃなくて、私が自分でやったことだからぁ」
+
+「……なに、を」
+
+「あの魔女は頭が固いのよぉ。砕けた端から蘇れるなら、別に砕ける前にだって蘇らせることはできる。容れ物はいくらでも作れるんだから、あとは源を薄めて満たせばいい。それが感覚的にわかればぁ――こういう、夢みたいなこともできるでしょぉ？」
+
+　嫣然と、青白い顔に血色の笑みを浮かべ、ラミア・ゴドウィンが悪魔的な聡明さは生前のままに、増えた自分の存在を広げた両手で誇示する。
+
+「――――」
+
+　夢みたいと、そう語ったラミアにゴズも心中で同意せざるを得ない。
+
+　限りなく数を増やし、自らの意思で自らの存在を冒涜するラミア。そのラミア全員が、帝国の象徴である『陽剣』を手にしている。
+
+　これがラミアの言う通り、夢――悪夢でなくて、なんだというのか。
+
+「ねぇ、ラルフォン一将、現実じゃ夢は打ち壊せないわぁ。それを認めて……あなたも、私たちの側へきたらどうかしらぁ？」
+
+「――。いったい、どういう意味でしょうか」
+
+「難しい話じゃないわぁ。あなたも死んでしまえば、私や他の子たちと立場は同じだものぉ。どうせなら、早いうちに勝つ側についておいたらぁ？」
+
+　剣を握る手を胸の前で合わせ、小首を傾げるラミアがゴズをそう誘う。
+
+　戦いの中で命を落とせば、そのものは屍人としてラミアたちの軍勢に仲間入りする。戦場ではすでに起こっている事態だが、実際に想像すると精神の負荷は計り知れない。
+
+　強く強く、帝国兵の忠誠心を抱き続けるゴズも、同じ思いでいたはずの将兵たちも、倒れれば帝国を滅ぼす側へ与し、それを疑問にも思わなくなる。
+
+　この帝国の女帝の座に指をかけていた、ラミア・ゴドウィンがそうであるように。
+
+　そこで完成するのは、屍人の帝国だ。――剣狼の国の、見る影もなく。
+
+「身に余る御言葉ですが、ラミア閣下！」
+
+　ぎゅっと目をつむったあと、ゴズは己の顔を上げ、ラミアへと向き直った。
+
+　そのゴズの気迫を前に、ラミアは形のいい眉を顰めると、
+
+「断られそうな雰囲気ねぇ」
+
+「ラミア閣下の寛大な御慈悲ですが！　このゴズ・ラルフォン！　御断りさせていただく所存に御座います！！」
+
+「案の定、断られたわねぇ」
+
+　黄金の瞳を細めるラミアに、ゴズは先ほどの瞑目の中に見た幻影を思う。
+
+　命潰えたゴズが、ラミアたちと同じ屍人となり、青白い顔に黄金の瞳を宿して、この帝国を滅ぼすために鎚矛を振るう姿――その幻影を、粉々にぶち壊した。
+
+　ぶち壊し、まとわりつく幻影を振り切りながら、吠える。
+
+「先ほどの発言を訂正いたします！　『九神将』はいずれも皇帝閣下の思い通りにならぬものと言いましたが！　私は閣下の忠実なる手駒！　他のものがどうあろうと！　私だけは！　そうでありたいと望むのです！！」
+
+　死して滅亡の尖兵となり果てることを拒み、皇帝閣下の生きた駒であることを望む。
+
+　それがゴズ・ラルフォンの、帝国の剣狼としての在り方であり、望んだ道。
+
+　深遠な思考も理想の創造も、あらゆることは統治者であるヴィンセントに任せ、ゴズは望まれた役目を果たそう。
+
+　すなわち――、
+
+「私はヴィンセント・ヴォラキア皇帝閣下が選びし『九神将』の『伍』！　ゴズ・ラルフォンである！！」
+
+　黄金の鎚矛を振り上げ、無数のラミア相手に一歩も引かぬことを宣言する。
+
+　次の瞬間、そう大口を開けて豪語したゴズに、ラミアたちが『陽剣』を振りかざして踊りかかった。一太刀触れれば、その魂まで焼き尽くされるヴォラキアの赫炎。
+
+　それが己の身に届く前に、ゴズの筋肉が躍動し、鎚矛が薙ぎ払われる。
+
+「――ッ」
+
+　迷いの消えたゴズの一振りが、飛びかかったラミアを横殴りに、空中で一緒くたに五人もまとめて打ち据え、陶器の如く柔い体を粉々の塵に変える。
+
+　その一発を目の当たりにして、残ったラミアたちは軽く目を見張り、表情を変えた。
+
+　呆れるほど愚直な剣狼を見据え、残酷に微笑んだのだ。
+
+「どんなに勇ましく吠え猛っても、死んでしまえば私の奴隷よぉ？」
+
+「それが抗い難きことならば！　我が命尽きるその前に石にでもなりましょうぞ！　死なぬことで、皇帝閣下への最期の忠勇とさせていただくのみ！！」
+
+　鎚矛を頭上で大きく回し、先頭車両に集まったラミアたちを逃がさぬ構え。
+
+『陽剣』を手にしたラミアが連環竜車の各所に散れば、その陽光がヴィンセントの目を焼くことがあるかもしれない。それを阻止する。
+
+　そのために、『獅子騎士』の巨体はあるのだと、ゴズ・ラルフォンは猛りに猛った。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「――なんて、ずいぶん勇ましい覚悟を決めてるみたいだけどぉ、残念ねぇ」
+
+　連環竜車の先頭車両、目的地へと向かうその竜車の足を奪われまいと、自らの存在意義をかけて吠え猛るゴズ・ラルフォン。
+
+　その意気込みは大したものだが、肝心の望みは果たされない。
+
+　屍人と化したラミアを余所へゆかせまいと決死のゴズには残念なことに、すでにラミアの姿は連環竜車の他の車両に到達していた。
+
+　当然だろう。増えるにしても、同じ場所で増える必要などないのだ。そういった制限も設けられてはいない。ゴズの奮戦は無意味とは言わないが、貢献度は低い。
+
+　そして、帝国の生者の中で重要な役割を担うものばかりが乗っている竜車で、ゴズ・ラルフォンという強者の手を塞ぐ重要性は語るまでもなかった。
+
+「残念だけど、あなたが私を押さえてるんじゃないわぁ、ラルフォン一将。私が、あなたを押さえているのよぉ」
+
+『陽剣』を相手に孤軍奮闘するゴズ、その意気込みに水を差しながら、中央の車両を目指して歩くラミアは遠くを見やる。
+
+　遠方の空、そこで黒雲の如く強大な邪龍と激突する、狼人の姿がある。
+
+「バルグレンが使えないのは計算外だけどぉ、あれの手を塞いだのは上出来ねぇ」
+
+　黄金の双眸を細めるラミアの目にも、バルグレンと見える狼人は別格だ。
+
+　帝国の九人の一将の一人であるゴズも、間違いなく世界有数の強者。そのゴズすらも超越したそれは、世界最強の生命体とすら渡り合っている。
+
+　――否、むしろ、邪龍の方が押されていた。
+
+　押し切られていないのは、攻撃を浴びる邪龍の回復力がそれを上回るから。砕かれても砕かれても、復元する邪龍をシノビは殺し切れない。
+
+　殺されないだけで、十分以上におかしな光景だったが。
+
+「でも、あの狼人が死んでも使い物にならないから残念だわぁ」
+
+「――そいつァ、聞き捨てッならねェなァ」
+
+　小さな靴音が聞こえて、その荒々しい声にラミアはゆっくりと振り返る。
+
+　ラミアと同じ方角、邪龍と狼人の戦いを横目にしながら、そこに立つのは金髪の男――否、少年だった。
+
+　ラミアは小さく鼻を鳴らし、その少年に微笑みかける。
+
+「ケダモノ臭いと思ったら、あなた、半獣でしょぉ？」
+
+「……土臭ェ女に言われッたくねェなァ。んや、それッだけじゃァねェ」
+
+「――？」
+
+「おんなじ面ァいくつも並べた女ってなァ、婆ちゃんだけで十分なんだよォ！」
+
+　ガン、と強く胸の前で拳を合わせた半獣の少年、その啖呵にラミアと、それから他のラミアたちは目を細める。
+
+　少年の訴えの意味はわからない。ただ、今のラミアと同じように、同じ姿かたちの存在が群れるところを、少年は以前にも体験しているということだけ。
+
+　それと――、
+
+「俺様ァ、あの金ぴかのオッサンと仲良しこよしってんじゃァねェが、あのオッサンの声はでッけェんでな……きてる奴の中でてめェが一番手強ェのはわかってんだよォ！」
+
+「――――」
+
+　そう、少年が牙を見せて吠えた直後、ラミアは空気の変化を感じ取った。
+
+　それは連環竜車の各車両――車列の全体を五分割したとしたら、ラミアが少年と対峙しているのは三両目。一両目で抗うゴズとは別の、二両目と四両目での変化だ。
+
+　二両目の屋根が炎に包まれ、四両目は逆に凍てつく風に氷結する。
+
+　いずれも、このラミアとは別のラミアと、『剪定部隊』が乗り込んでいる車両だった。
+
+　その事実を肌で感じ取り、ラミアが手の甲を口元に当てて笑う。
+
+「そーぉ。王国人って往生際が悪いのねぇ」
+
+「……なんで、俺様ッたちがルグニカからきたって知ってッやがる」
+
+「今知ったわぁ。帝国人らしくないから、聞いてみただけよぉ。可愛いわねぇ」
+
+「いいやァ、違ェなァ。俺様をおちょくるッためだけじゃァねェ」
+
+　嘲弄するラミアの笑みを見ながら、少年が首を横に振った。
+
+　負け惜しみ、とは違う。かといって、洞察力でもない。強いて言うなら、少年の直感。本能的な、真偽を嗅ぎ分ける嗅覚の賜物。
+
+　その自分の嗅覚と、先のラミアの言葉とを少年は頭で結び付ける。
+
+「『礼賛者』は使えねェって話と、俺様がどこの奴かってガッカリと噛ませッと……」
+
+「――お喋りは十分だわぁ」
+
+　見るからに、頭を使うのが得意でないくせに頭を使う少年。
+
+　不向きなことに懸命な人間を見るのは、とてもとても気分が悪い。
+
+　ラミアが細い肩をすくめると、それに呼応して別のラミアが少年に斬りかかる。
+
+　少年は身を低くして赤い切っ先を躱すと、そのラミアの腹部を裏拳で打った。が、吹き飛ばしたラミアの体を別のラミアが斬撃、二つに割られるラミアの体が発火し、燃える炎の幕の向こうから致命の刺突が少年を狙った。
+
+　短く吠えて、少年が屋根を蹴り、宙へ跳び上がる。
+
+　そこに滑空しながら屍飛竜が迫り、空中に逃れた少年が死した竜の口に噛みつかれた。そのまま少年をくわえた屍飛竜が空へ上がり、そこに他の屍飛竜の群がっていく。
+
+「ラルフォン一将もだけど、近付かなきゃいけない子は『陽剣』と相性が悪いわよぉ」
+
+　振るわなかった『陽剣』を握り直し、屍飛竜に群がられる少年にラミアがこぼす。
+
+　一太刀浴びれば、魂を焼き尽くすまで燃え上がる『陽剣』の焔。手にしたことで身体能力の向上する魔剣の効果は、環境に甘えたヴォラキア皇族さえ一流へ変える。
+
+　ましてや、剣技に時間を費やしたものであれば、その恩恵は言うまでもない。
+
+「さぁて、ケダモノ臭い子はどけた。あとは兄様の居場所を……」
+
+　ゆっくりと、散策するように踏み出そうとしたラミアの頭上、不意の轟音が響く。
+
+　見れば、群がりすぎて丸い球体のようになっていた屍飛竜の群れが、空中で十数体がまとめて粉々に爆散していた。その爆散の中央から姿を見せたのは、先ほどの細くしなやかな少年と似ても似つかない、強大な大虎。
+
+　何本もの丸太をより合わせたような巨腕を振るい、屍飛竜の群れを吹き飛ばした大虎が一気に急降下。連環竜車の屋根をその重量で軋ませ、刹那、ラミアへ迫る。
+
+「――――」
+
+　振り向くラミアが『陽剣』を下段から斬り上げる。
+
+　一瞬の驚きはあった。しかし、獣化したことで的は大きくなった。掠めるだけでも勝利を得られる『陽剣』の使い手を相手に、それは悪手だった。
+
+　前のめりに飛び込んでくる大虎、その胸下から『陽剣』が一気に掻っ捌く――、
+
+「――ッッ！！」
+
+「――あらぁ」
+
+『陽剣』の切っ先が鋼を擦れる音がして、ラミアは金色の目を見開いた。
+
+　突っ込んでくる大虎、それが太い腕をラミアへ叩き付けるのではなく、ラミアの半歩前の屋根に爪を突き立て、強引にそれを引き剥がし、盾にした。
+
+　ラミアの剣撃はその上を滑り、そして旋回する大虎の反対の腕が彼女を打ち据える。
+
+　衝撃がラミアの上半身をもぎ取り、砕かれる体が車外へ叩き落とされた。
+
+　大虎はラミアの予想を上回った。だが、ゴズと同じで、無駄なことだ。
+
+「この私が死んじゃってもぉ」
+
+　バラバラと、地面に激突する前に塵になっていくラミアの唇がそれを紡ぐ。
+
+　たとえこの体が死んだとしても、他の自分と同じように復元されるだけ。しかも、この復元の利点は、死んでも終わりにならないだけではない。
+
+　次に蘇るラミアは、このラミアの体験を全て持ち越せるのだ。
+
+　すなわち――、
+
+「――――」
+
+　落ちるラミア、他のラミアや『剪定部隊』が大虎へ飛びかかる気配を感じながら、砕けていく視界が、自分を置き去りにする連環竜車の車内を見た。
+
+　その車内で、窓の外を凝視する相手と目が合った。その探し人がどの車両にいたのか、それを確認した上で、次のラミアへ持ち越せる。
+
+「――ヴィンセント兄様、みぃつけた」
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「――閣下」
+
+　車窓から見えた光景に、常の糸目をわずかに開いてベルステツは声をこぼした。
+
+　今しがた、屋根の上から振り落とされて大地に砕かれたのは、紛れもなく、屍人として蘇ったラミア・ゴドウィンだった。
+
+　すでに、その事実を他ならぬ自分の目でベルステツは確かめていた。
+
+　この連環竜車への熾烈な襲撃に参加しているのが、自分もよく知る『剪定部隊』であった時点で、それを率いるのがラミアであることも十分承知だった。
+
+　それでも、ラミアの姿が砕かれ、塵と化す光景はベルステツを揺るがした。
+
+「一度目にかかりたいと思ってはいたが、こんな形とはな」
+
+「ドラクロイ上級伯……」
+
+「そんな顔をするな、宰相殿。私と同じものを見ただろう？　ラミア閣下がああして砕かれたなら、あの方の私兵である『剪定部隊』が止まるかもしれんぞ？　もっとも」
+
+「――――」
+
+「期待はできそうにないがな」
+
+　車窓の外で最期を迎えた屍人のラミアに、笑みを浮かべたセリーナが肩をすくめる。
+
+　期待薄とした彼女の発言通り、忠誠を捧げたラミアが討たれようと、『剪定部隊』の猛攻には一欠片の陰りもなかった。
+
+　先の軍議でのやり取りを踏まえれば、屍人にとって死とは終わりではない。
+
+『大災』の主犯格であろうスピンクスは、死さえ利用して帝国の滅亡を狙った。魔女にできたことならば、『毒姫』にできないことがあろうか。
+
+　戦意の衰えない『剪定部隊』を見ずとも、ラミアの終わりが先なのは確実だ。
+
+「アナスタシア様、お下がりください！」
+
+　凛とした声を上げ、ワソーの青年が流麗な剣を扱う。
+
+　虹色の軌跡を描いた斬撃は、『剪定部隊』が纏った強固な黒の甲冑を、まるで熱した鋼で氷を斬るかの如く容易く切り刻んでいく。
+
+　武威に恵まれなかったベルステツの目にも、青年――ユリウスの力量が、帝国の勇士に劣らぬものであると理解できた。
+
+「でも、うちのユリウスでも永遠には戦えん。状況を動かさんとやけど」
+
+　ユリウスの奮戦に守られながら、首に巻いた襟巻きを撫でるアナスタシアの呟き。
+
+　車両内に押し寄せる敵はユリウスが、屋根の上はガーフィールがそれぞれ応戦しているが、先の転落するラミアと合わせ、内外はいずれも激戦となっている。
+
+　それこそ、戦える人員は警護の兵も含めて全員が戦っている状況だ。
+
+「そーれにしても、ちょっと過剰に狙われてる気がしませんか？」
+
+「たぶんやけど、あんたさんがいるからやと違う？　その痛がってた胸のところ、がっつり印が付けられて見えるわ」
+
+「印……？　あーれれ、本当だ！」
+
+　監禁部屋から連れ出されたウビルクが、自分の緩い胸元を覗き込んで声を上げる。
+
+　アナスタシアの言う通り、ちらと見えた彼の白い肌には赤いミミズ腫れの痕跡があり、襲撃と同時に生じたのであれば――、
+
+「標的の居所を掴む魔眼……まさか、パラディオ・マネスク閣下が？」
+
+「これはこれは、『選帝の儀』の参加者が勢揃いとなるか？　それなら、私が父から家督を奪った際、花を贈っていただいたバルトロイ閣下と思い出話がしたいところだ」
+
+　魔眼族の血を継ぐヴォラキア皇子、パラディオ・マネスクの魔眼が標的を捉え、それがひっきりなしに『剪定部隊』がここに攻撃を集める理由か。
+
+　そう推察するベルステツの傍ら、自身も剣で敵を牽制するセリーナが唇を舐め、
+
+「この場から動くにせよ、前と後ろの二択を選び間違えて死ぬのは御免被りたいところだ。我々が討たれれば、帝国は頭どころか腰から上を失うも同然だからな。そうなった生き物に死ぬ以外の道があるのか、興味深くはあるが……」
+
+「……不謹慎なことを仰られては困ります。私奴のような老躯はいざ知らず、閣下やあなたに替えなど利かないのですから」
+
+「誰であれ、替わりの利かない人間などいないよ、宰相殿。畏れ多くも、あなたが皇帝閣下の代理を用立てたように。ともあれ――」
+
+　どんな状況でも辛辣な余裕を失わないセリーナ、彼女が帝都でのベルステツの所業をチクリと刺したところで、事態が動いた。
+
+　前後、どちらへ動くべきかという選択肢の、選択肢の方から現れたのだ。
+
+「よしいた！　ここで踏ん張っててくれたか！」
+
+「ナツキくん！」
+
+　後部車両と通じている扉、すでに『剪定部隊』の攻勢で破られてしまったそれを踏み越えて、ベルステツたちのいる客車に小さな影が雪崩れ込んでくる。
+
+　その先頭の黒髪の少年の姿に、アナスタシアが声を高くして合流を歓迎した。
+
+　どたどたと慌ただしくやってきたのは、ナツキ・スバルという少年と、彼と手を繋いでいるドレスの少女。付き従うのは鹿人の少女と金髪の少女に、桃髪と青髪をした瓜二つの顔立ちをした娘たち――。
+
+「スバル！　エミリア様はどうされた？」
+
+「エミリアたんは最後尾で奮闘中！　敵が入ってこられないように車両を凍らせて強化してるけど、残ってたら俺たちまで氷漬けになっちまう！」
+
+「強引やなぁ。……でも、最善手やなぁ」
+
+　車窓を突き破る屍人を正面から突き倒し、そう問うたユリウスにスバルが答える。顔をしかめた少年の答えに、アナスタシアが片目をつむって呟いたあと、その浅葱色の視線を少年の背後――金髪の少女に向けた。
+
+「ああう……」
+
+「その分やと、話し合いは中断？」
+
+「――いいや、俺の結論は出した。それをみんなに伝えるチャンスが中断だ。アベルの野郎は！？　あいつにも、俺と同じ印が出てねぇか？」
+
+　金髪の少女の隣に並び、そう言ったスバルが自分の服の胸元を見せる。すると、そこには『星詠み』のウビルクと同じミミズ腫れが浮かび上がっていた。
+
+　途端、それを目にしたウビルクが「あーっ！」と大声を出し、
+
+「ほーら、やっぱり！　あなたにも印が浮かんでる！　僕たちは『星詠み』のお仲間ってことじゃーないですか！」
+
+「違うって言ってんだろ！　俺だけじゃなく、可愛いベア子にも同じのが出てて可哀想だよ！　共通点は！？」
+
+「――それはおそらく、『大災』にとっての排除すべき障害でしょう」
+
+　その声は、今度はスバルたちが乗り込んできたのとは反対の扉、前方車両へと続く通路の方から客車に飛び込んできた。
+
+　並んで姿を見せたのは、軍議でも存在感の高かった王国の軍師であるオットーと、将兵の治癒に積極的に参加していた少女だった。
+
+　その二人の登場に、振り向いたスバルが目を丸くして、
+
+「オットー！　ペトラ！　無事だったか！　さっきはごめん！」
+
+「そのやり取りは後回しにしましょう。今は大事な情報の共有を」
+
+「スバルとベアトリスちゃんに出てるって話してた印、旦那様にも出てたのっ！　今、旦那様は前の竜車でゾンビを引き付けてるけど……」
+
+「ロズワール様にも印が……」
+
+　ペトラと呼ばれた少女の報告に、レムの血縁者だろう桃髪の娘が目を伏せる。
+
+　しかし、ウビルクとスバル、ベアトリスという少女に加えて、王国の宮廷魔導師にも印が浮かび上がったとすれば、刻印の条件もおぼろげながら見えてくる。
+
+　それは――、
+
+「――平野で直接、スピンクスと顔を合わせたメイザース辺境伯と、ベアトリスちゃん。それに竜車への奇襲を止めたナツキくんと、『星詠み』さんやったっけ」
+
+「ここでは確かめようがありませんが、外で黒い龍と戦っているハリベルさんにも、同じように印が刻まれている可能性がありますね」
+
+「それと、我らが皇帝閣下か。十分に可能性はあるな。名前の挙がったものはいずれも、その働きでは替えの利かないものたちだ」
+
+　ちらと、セリーナが先のベルステツの発言を揶揄しつつ、識者たちの会話に同意する。
+
+　アナスタシアたちの始めた話に、ベルステツも同じ意見だ。そして、パラディオの魔眼の効果が続く限り、標的とされたものの下には延々と刺客が送り込まれる。
+
+　しかし――、
+
+「待ってください。もしも、その想像が正しいとしたら、この子に……スピカちゃんに、同じ印が浮かび上がっていない理由がわかりません」
+
+　そう声を上げたのは、小さな少女の肩を後ろから抱いたレムだった。
+
+　彼女がスピカと呼んだ少女、その重要性の詳細は聞かされていないが、彼女がウビルクの予言に名前の挙がった一人であることは聞いている。
+
+　その点で、ヴォラキア帝国のために重要な人材には間違いないが――、
+
+「スピカ、ですか」
+
+　そのレムの訴えに、ベルステツたちとは違う感慨がありげにオットーが呟く。
+
+　彼の呟きを聞きつけたスバルが、オットーを見据え、真剣な顔になり、
+
+「俺の立つ瀬は決めた。証明は、ここからの生き方でやる」
+
+「――。奇遇ですね。ちょうど僕も、同じく立つ瀬を決めたんですよ」
+
+　静かなやり取り、そこにどれほど複雑な感情が交えられているのか、外野には察しようがない。加えて、この襲撃の最中にあってはそれは後回しすべき事情だ。
+
+　今、最優先すべきなのは――、
+
+「頭の上で吠えてるガーフが、焼き虎になる前に動くべきね」
+
+「焼き鳥みたいな言い方するなよ……。でも、さっきのレムの話にも一理ある」
+
+　桃髪の娘の言葉に頷いたスバルが振り向くと、皆の視線がスピカという少女に集まる。その視線の集中に少女が喉を唸らせ、困惑した顔で周りを見た。
+
+「『星詠み』とやらの話を信じるなら、その娘……スピカは『大災』の天敵なのよ。それなのに、どうして見逃されているかしら？」
+
+「――？　それ、そんなに変なこと？　だって、わたしたちもその男の人がそう話してくれなかったら知らないことでしょ？　だったら、相手もそうってだけなんじゃない？」
+
+「……それはつまり、屍人側には『星詠み』はいないってことか？」
+
+　少女たちの疑問の交換に、スバルがハッとした顔で呟いた。
+
+　その発言に振り向かれたウビルクは、しかし頼りない顔でゆるゆる首を横に振り、
+
+「いーやぁ、すみません。天命と関わりないことは僕も知らなくて」
+
+「でしたら、せめてスピカちゃんの何があなたの言う光明なのか、そのぐらいは教えてくれませんか？　指名だけして、いくら何でも無責任でしょう」
+
+「無責任ですみませーん」
+
+　開き直ったようなウビルクに、レムの表情が険悪な色に染まる。が、ウビルクの答えは望ましくないが、レムの傾けた話題は検討に値するかもしれない。
+
+「現時点の材料では、印を付けられたものを守りながら、空中分解を起こしかねない連環竜車で城塞都市へ雪崩れ込むしかない。あの都市もまだ修復中のはずだがな」
+
+「そないに悠長な時間が残されてるとは思えんねえ」
+
+　こうして語らう間にも、『剪定部隊』の攻撃に晒される竜車はじりじりとその原型を失い続けている。移動の足が止まれば壊滅が必至なのは、すでに検討した通り。
+
+　この戦闘を止めるには、敵勢を率いているだろう指揮官――ラミアに対処しなければならないのだ。
+
+「――――」
+
+　目下、対処療法以上の手段が求められる中、ベルステツはその細い糸目の視界に、ひどく葛藤する表情のスバルがいることに気付く。その表情を占めている懊悩は、何かに気付き、そしてその何かを口にすることを躊躇っているが故のものだ。
+
+　この状況において、少年が口に出すことを躊躇する発言。発言に吟味の足りないセリーナとは違う彼の葛藤、その内容は――、
+
+「――バルス」
+
+「ナツキさん」
+
+　同時に、二人の人物がスバルの方に呼びかけた。
+
+　ベルステツと同じで、少年の表情変化に気付いたのだろう二人だ。そして、ベルステツよりも少年について詳しい二人は、その悩みの中身までわかったらしい。
+
+　二人の視線の意図に目をつむり、スバルは大きく深呼吸し、表情を引き締めると、
+
+「――スピカの権能が、状況を打破する可能性がある」
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「おりゃあああ～！！」
+
+　両手に握った蛮刀を振るい、ミディアムは正面に迫る屍人を強引に切り払う。
+
+　その大振りが理由で背中側ががら空きになり、そこに別の屍人の大鋏が叩き付けられそうになった。しかし、その軌道に細身の長剣が割って入る。
+
+「気軽に手ぇ出してくれてんじゃねえぞ、デカブツ共がぁ！！」
+
+　そう荒々しく吠えて、声だけでなく斬撃さえも荒ぶらせるのはジャマルと名乗った隻眼の帝国兵だ。
+
+　このジャマルと協力し、ミディアムはひっきりなしに攻撃を仕掛けてくる屍人から、兄のフロップとジャマルの妹のカチュア、そして勝手なアベルを守るべく奮闘している。
+
+　今も、ミディアムはその前蹴りで敵の足を止め、蛮刀で首を薙ぎ払い、屍人を塵に変えた。ジャマルもその双剣で敵の膝を断ち、胸を串刺しにして撃破する。
+
+「皇妃様！　ここはオレに任せて下がっててくれ！」
+
+「だ～か～ら～！　あたしはまだうんって言ってないの！」
+
+「皇妃候補様！　下がっててくれ！」
+
+「も～っ！！」
+
+　恭しく扱われ、そうした待遇に慣れていないミディアムは困惑を隠せない。
+
+　それ以前の、フロップとアベルの話し合いのときからそうだ。アベルに注意されたが、ミディアムはフロップの考えを何も聞かずに兄に協力した。
+
+　今思えばアベルの言う通り、ちょっとは先に話を聞いておけばよかった。
+
+「そしたら、あんなに驚かないで済んだのに……！」
+
+「妹よ！　くよくよ悩むのはお前には似合わないぞう！」
+
+「誰のせいだと思ってるの、あんちゃん！」
+
+　怒りを蛮刀に込めて、突き出される大鋏と鍔迫り合いをしながら足に力を込める。力負けしないよう踏ん張って押し返すミディアム。そのミディアムの脇下から刃が突き込まれて、後ろに回ったジャマルが敵の胸を貫いてやっつける。
+
+　それをしたジャマルは双剣を宙でこすり合わせながら、
+
+「カチュア！　首伸ばすんじゃねえぞ！　お前には誰も近付けさせねえ！」
+
+「や、やめてよ……別に、もう、どうでもいいから……。どうせ、どうせ生きてたって、いいことなんて、何にもないんだから……っ」
+
+「馬鹿言ってんじゃねえ！　お前が死んだらトッドが浮かばれねえだろ！」
+
+「――っ、に、兄さんの馬鹿……！　言う？　い、言わないでしょ、普通。死ね！　兄さんなんか、し、死ね……！」
+
+　車椅子に座ったカチュアが、ミディアムの知らない名前を出されてポロポロ泣き始める。今のミディアムには、そのカチュアがとても不憫に見える。こんな状況でなければ、同じ、兄に振り回される妹同士として、話を聞いてあげたい気分だ。
+
+　だけど、そんな余裕はどこにもない。
+
+　何故なら――、
+
+「――皇妃なんて、聞き捨てならないわねぇ」
+
+「――っ」
+
+「あなたに、剣狼の中の剣狼と共に往ける資格があるのかしらぁ？」
+
+　そう首を傾けるのは、押し寄せる黒い甲冑の屍人たちと一線を画した、ミディアムの目から見てもとても綺麗な屍人だった。
+
+　青白い肌と不気味な金色の目でなければ、きっと見惚れるくらいの美人だったろう。
+
+　その迫力が死んでからのものなのか、生きていた頃からのものなのかわからないが、彼女の言葉はとても、ミディアムが言い返せる威圧感ではなかった。
+
+「その娘が如何なる答えを返そうと、すでに死した貴様には無用の代物であろう」
+
+　だから、そう言い返したのはミディアムではなく、アベルだった。
+
+　客車の手前と一番奥、間にミディアムたちと屍人の兵たちを挟んで、アベルとその綺麗な屍人とが睨み合う。――違う、見つめ合った。
+
+「はぁい、ヴィンセント兄様。相変わらず、凛々しくいらっしゃるのねぇ。……でも、ちょっとだけ痩せたかしらぁ？」
+
+「兄弟姉妹に煩わされなくなったと思えば、貴様やパラディオが迷って出る始末だ。俺の頬が多少なりこけようと必然であろうが」
+
+「ふふっ、迷って出たくもなるわよぉ。――プリスカは助けたんでしょぉ、お兄様」
+
+「――――」
+
+「『選帝の儀』の前提を崩したお兄様に、私やパラディオ兄様を罰する資格があるかしらぁ？　事実を知ったら、誰も皇帝なんて認めてくれないんじゃなぁい？」
+
+　くすくすと、口元に手を当てて屍人のお姫様が嗤う。
+
+　その一言に、アベルの黒瞳がわずかに揺れた。その瞳のまま、アベルは彼女に何かを言い返そうとして――、
+
+「誰もなんてことないよ！　あたしは、アベルちんが皇帝だって思ってるから！」
+
+「オレもです、皇帝閣下！　死人の言うことに耳を貸す必要なんざねえ！」
+
+　我慢できなくなったミディアムと、それに便乗したジャマルの声が客車を揺さぶった。
+
+　その二人の発言にアベルがさっきよりも大きく目を丸くし、お姫様が目を細める。彼女は屍人特有の黄金の瞳で、ミディアムとジャマルを見ると、
+
+「言ってくれるわねぇ。そっちの兵士は、私が誰なのかわかってるのかしらぁ？」
+
+「あぁ？　見たとこヴォラキアの皇族だろうが、死んでる時点で関係あるか！　死んだ奴は負け犬で、生きてる奴が剣狼だ！　それが！　帝国流だろうが！」
+
+　世界一わかりやすい理屈で叫んで、ジャマルが敵兵との乱戦を再開する。
+
+　その勢いの良さに、ミディアムは目をぱちくりとさせたあとで笑った。笑い、ミディアムもジャマルと同じで、戦いを再開する。
+
+「アベルちんよりカッコいいよ、ジャマルちん！」
+
+「畏れ多いぜ、皇妃様！」
+
+　ミディアムの称賛に野性味のある笑みを浮かべ、ジャマルの双剣が荒れ狂った。
+
+　その戦いを間に挟みながら、アベルとお姫様の対峙は続く。その、少しだけ不愉快そうになったお姫様の様子に、アベルは黒瞳を細め、
+
+「――『陽剣』の気配を多く感じる。一人ではないな、ラミア」
+
+「だとしたらぁ？　可愛い妹が増えて嬉しいかしらぁ？　それとも、プリスカじゃないからヴィンセント兄様は興味がない？」
+
+「もしも、貴様が屍人の仕組みを利用して理外の事象を引き起こしているなら、何ゆえに俺の前に数を出さない」
+
+　嘲弄するようなお姫様――ラミアの態度に、アベルは取りつく島もなかった。ただ、何も答えないラミアの無言の中に、アベルは勝手に手掛かりを見つけてしまう。
+
+　アベルは細めた黒瞳の中、変わり果ててしまっただろう妹を見ながら、
+
+「数に限りがあるな。加えて、その大半を足止めされている。――ゴズか」
+
+「平然と仰るのねぇ、お兄様。それが本当なら、ラルフォン一将の働きは勲章ものでしょぉ？　可哀想に、自分は手駒でいいなんて言って――」
+
+「――故に、選んだ」
+
+　静かな声音で、アベルがラミアの言葉を遮った。
+
+　アベルは自然とその場で腕を組み、真っ向からラミアの視線と言葉を受け止め、
+
+「あれは、俺が選んだ『将』の一人だ。その程度の働き、当然であろう」
+
+　そう堂々と述べた上で、続けてアベルは「ラミア」と彼女の名前を呼んだ。
+
+　そして、わずかに目を見張るラミアに、言った。
+
+「俺は貴様を、取るに足らぬ存在などと思ったことはない」
+
+「――――」
+
+　投げかけられた一言に、ラミアの表情が大きく変化した。
+
+　それまでは蠱惑的で、とても嗜虐的で、そうでなければ不満げで、そんな表情ばかりを浮かべていた彼女が、そのアベルの一言に違う顔をした。
+
+　黄金の瞳を見開いて、唇を噛んだのだ。
+
+「――ヴィンセント・ヴォラキアぁぁぁッ！！」
+
+　次の瞬間、ミディアムの見た表情は嘘のように掻き消え、違う顔が表出した。
+
+　彼女はその血の通わない顔に確かな激情を宿し、黄金の瞳を激発させながら、空中に伸ばした手で赤々と輝く宝剣を抜き放つ。
+
+　煌々と光り輝いた宝剣を手に、ラミアが自ら踏み込み、床を蹴り、壁を蹴り、屍人たちの隙間を抜けて、アベルへと飛びかかった。
+
+　まるで炎か光そのものを振り下ろすような眩さが、屍人に覆い尽くされた車内を明るく照らし出し、アベルを頭から消滅させようとする。
+
+　それを真っ向から見据えるアベル、その鼻先に宝剣が振り下ろされる。
+
+「アベルちん！！」
+
+　屍人を蹴って飛びずさり、ミディアムが蛮刀で宝剣を受け止める。一瞬の停滞、ミディアムの蛮刀が溶けて、宝剣の軌道がそのまま流れた。
+
+「皇帝閣下ぁ！」
+
+　刹那遅れ、ミディアムと同じようにジャマルの双剣が宝剣を打ち払いにいく。これも、宝剣の光に呑まれ、一瞬で刀身が消えてなくなった。
+
+　ミディアムとジャマルの妨害を突破し、ラミアの剣撃がアベルへ届く。
+
+　そのまま、アベルの全部が赤い光に呑まれると、ミディアムが悲鳴を上げかけた。
+
+　そのときだ。
+
+「――――」
+
+　何が起きたのか、誰にもわからない。
+
+　仁王立ちするアベルの後ろにいたフロップとカチュアが、二人がかりでアベルの上着を引っ張ってその場に尻餅をつかせたことも、アベルが死ぬと思ったらとんでもなく胸が痛くなったミディアムも、もうダメだと絶望した顔のジャマルも、違う。
+
+　――ただその場で、まるで風に打たれたように、ラミアの体勢が崩れていた。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「まだ生きてたなんてしぶといわぁ、ベルステツ。――ねぇ、『選帝の儀』はどっちが勝ったのぉ？　ヴィンセント兄様？　それともプリスカかしら？」
+
+　――それが、再会をして最初に投げかけられた言葉だった。
+
+　変わり果てた姿になった主との再会。
+
+　九年の時を経ても、瞼の裏には昨日のことのように生前の姿が思い出される。人間は老いると、えてして昨日のことよりもひと昔前のことの方が鮮明になるものだ。
+
+　だから、一目で主の異変はわかった。
+
+　ひび割れた青白い肌と、光を望まなくなった黄金の瞳は、命を忘れた死者のそれだ。
+
+　最初の問いかけからもわかる。彼女の時は、止まっていた。それが正しい。そうあるべきではないか。生者と死者とは、隔たれなくてはならないのだ。
+
+　故に――、
+
+「――剪定、やめええ！！」
+
+　渇いた喉が張り裂けんばかりに声を張り、そう号令を飛ばした。
+
+『風除けの加護』の恩恵に与り、吹き付けるはずの強い風も、本来凄絶なはずの竜車の揺れもなく、その声は遠く遠く高く、響き渡った。
+
+　そしてその号令が聞こえた途端、大鋏を手にした屍人たちの動きが止まった。
+
+　とっさに動かなくなる『剪定部隊』、その事実をどう思えばいいのかわからない。嘆くべきなのか、誇らしく思うべきなのか。
+
+　心を『毒姫』に預け、冷たい血の流れる恐怖の象徴と、そう彼らを作り変えてしまったのは自分だ。彼らはその目的に沿い、期待に応えた。
+
+　そして、死後もベルステツ・フォンダルフォンの号令に、体が反応してしまった。
+
+「屍人の時は止まっている。ならば、彼らにとってあの『選帝の儀』の戦いは、ほんの昨日の出来事……体に染みついたものは薄れ得ない」
+
+　たとえ、死しても主に付き従う在り方を、彼らは身を以て証明したのだ。
+
+「――それでぇ？　私のケダモノたちを封じれるのは一瞬でしょぉ？」
+
+「……ええ。ですが、これであなたはこちらへいらした」
+
+　背後から届いた声に振り返り、ベルステツは一人、彼女のことを出迎えた。
+
+　屋根が、壁が壊され、元の荘厳さの見る影もなくなった竜車。それでもなお、帝国の希望を乗せて走る連環の竜車の一台で、ベルステツとラミアは対峙した。
+
+　ラミアの黄金の瞳、そこに自分が映っているのを確かめ、ベルステツは息を吐く。
+
+「お待ちしておりました、ラミア閣下」
+
+「ええ、そうみたいねぇ。でも、なんで一人で残ってるのかしらぁ？」
+
+　小首を傾げたラミアが、その両手を広げて誰もいない竜車に視線を巡らせる。
+
+　ベルステツ以外の、セリーナや王国の面々はここにはいない。ラミアと『剪定部隊』の足止めをする秘策があると、ベルステツが一人で残ったのだ。
+
+　事実、『剪定部隊』の一瞬の足止めは果たした。
+
+　もう二度と、ベルステツの号令が効果を発揮することはないだろうが、作られた数秒の隙をこの竜車に乗り合わせたものたちならうまく使っただろう。
+
+　それで、ベルステツは先へいったものたちとの約束を守った。
+
+「もう、守れない宣言をする歳ではありませんので」
+
+「そう卑下することもないわよぉ。あれから九年も経ってるのに、あなたはちっとも変わらないわぁ。私が死んでしまったときとおんなじ」
+
+「――閣下の、仰る通りでしょう」
+
+　からかうようなラミアの言葉に、ベルステツは低い、しゃがれた声で答えた。
+
+　それを聞いて、眉根を寄せたラミア。彼女の前でベルステツは骨の浮いた拳を握り、奇跡的に全部揃っている歯を強く噛みしめた。
+
+　九年過ぎても変わっていない。ラミアの言うことは正しい。
+
+「あのとき以来、私奴の時間もまた、止まっているのですよ、ラミア閣下」
+
+　そう呟いて、ベルステツが一歩、前に踏み出した。
+
+　大きく、決意を込めて一歩。それを踏み出したら、次の一歩。老いた体を動かして、ベルステツは前に、前に、踏み出した。
+
+「――――」
+
+　呆れたように、ラミアの黄金の瞳が細められる。
+
+　ゆっくり、時間の流れがゆっくり、緩慢に感じる。感じるだけではなく、実際に遅い。直前まで、ベルステツたちを守るために戦っていたユリウスやガーフィールと比べたら、比べることさえおこがましいほど、弱々しかった。
+
+　狼の群れで、自分の体を黒く塗った羊だった。老獪な山羊となった。角を大きく見せることで、狼の群れの中にも役割はあるのだと必死で誇示して。
+
+「――『陽剣』」
+
+　空に手を伸ばしたラミアの手の中に、その赤い宝剣の柄が生まれる。
+
+　ぎゅっと細い指がそれをしっかり掴み、引き出されるヴォラキアの象徴たる宝剣。その赤々と、煌々と、赫炎を閉じ込めた剣がベルステツの目を焼いた。
+
+　目を、細めていてよかった。おかげで、瞼を焼かれても眼球を守れる。
+
+　そんなつまらない、益体のない思いを抱きながら、ベルステツは拳を振り上げた。その拳には指輪が嵌まっている。ヴォラキア帝国の、宰相の証。
+
+　火のマナの力が込められた、『ミーティア』だ。
+
+「それ、見たわよぉ」
+
+　すでに帝都、すでに水晶宮、すでに玉座の間で一度目にしたものであると、ラミアの冷めた眼差しの色が変わらない。
+
+　遅速に過ぎるベルステツの進み、すでに一度破られた切り札、相手が所有するのは世界最高峰の力を持った十の魔剣の一振り――、
+
+「――閣下」
+
+　ほんの一秒とかからず、斬り捨てられ、灰燼と帰すとわかっていた。
+
+　それでも、七十年近い人生で最も長い一秒を、ベルステツは目一杯使った。
+
+　そして、一度主にした進言を、今一度、告げる。
+
+「我々は、敗れました……！」
+
+　言いながら、ベルステツは上げた拳を振り下ろし、指輪を床へ向けた。
+
+　そこで『ミーティア』を出力、膨れ上がる炎がベルステツの足下で炸裂し、遅すぎる老人の前進に炎の勢いを足した。
+
+　猛然と、体ごとベルステツがラミアへと突っ込んでいく。
+
+　その飛び込んでくる老躯を目の前に、ラミアはその黄金の瞳を見開いていた。見開いた黄金の瞳に、ベルステツ・フォンダルフォンが映り込んでいた。
+
+　映り込んだその顔を見ながら、ラミアは『陽剣』を振り上げたまま、
+
+「――あなた、そんな悔しそうな顔ができたのねぇ」
+
+　長く仕え、深くは付き合わず、お互いの内心を語り合ったこともない主従。
+
+　その皺だらけの顔で、瞳を見せない細い糸目で、何を考えているのかわからない従者の初めて見せる表情に、泣きそうな老人の姿に、ラミアの手が止まった。
+
+　――正面から、ベルステツとラミアの体がぶつかる。
+
+　爆発の衝撃を和らげられないまま、揉み合う二人の体が客車の壁へ。『剪定部隊』の突入で破られた壁へ向かい、そのまま外へ投げ出される。
+
+　ぎゅっと、枯れ木のような老人の指が、美しい少女のドレスを掴んで離さない。
+
+　離れないまま、両者の体は連環竜車の外へと大きく弾き出され――、
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――その瞬間、連環竜車へと現れた無数のラミア・ゴドウィン全員を衝撃が襲った。
+
+「――――」
+
+　ゴズ・ラルフォンと戦うラミアたちが、ガーフィール・ティンゼルと戦うラミアたちが、ロズワール・Ｌ・メイザースと戦うラミアたちが、エミリアと戦うラミアたちが、竜車のいずれの場所にいたラミアたちが、一斉に衝撃に揉まれた。
+
+『加護』とは、この世界に生まれ落ちた命が授かることのある祝福であり、その全貌はいまだに解明されたことがなく、多くが謎に包まれている。
+
+　ただ一点、多くのものが加護に対して感覚的に持っている確信が一つある。
+
+　それは、加護とは授かったものの、対象としたものの、魂に影響するというものだ。
+
+　それが事実か否か、証明されたことはない。ただ、これだけは言える。
+
+　――ベルステツ・フォンダルフォンが、ラミア・ゴドウィンの一人と竜車の外へ投げ出され、二人が『風除けの加護』の対象外になったのと、それは同時だったと。
+
+　そしてそれは、ヴィンセント・ヴォラキアへとラミア・ゴドウィンの一人が斬りかかり、ミディアム・オコーネルとジャマル・オーレリーが防ぎ切れず、フロップ・オコーネルとカチュア・オーレリーの前で、悲劇が起こる瞬間でもあった。
+
+「――っ」
+
+　風に打たれたように、『陽剣』を構えていたラミアの体が後ろへと引かれる。
+
+　このとき、何が起こったのかラミアにも、ミディアムたちにもわからなかった。ただ、引き倒されたヴィンセントが足を伸ばし、ラミアを後ろへ蹴り出したのが事実。
+
+　そうして、蹴り出されたラミアの背後、隣の車両と通じる扉が破られ――、
+
+「――――」
+
+　虹色の輝きが躍り、扉の前に立っていた『剪定部隊』が斬り倒される。
+
+　その虹の光を掻い潜り、小さな影が三つ、車内に転がり込んできた。
+
+　その内の一つが手をかざすと、淡い光が三つの影を取り巻いて、その転がり込む速度が上がった。それをした影と手を繋ぐ、三つの影の真ん中が声を上げる。
+
+「――ラミア・ゴドウィン！」
+
+　張り上げた声、両手を左右の少女と繋いだ黒髪の少年の叫び。
+
+　ドレスの少女が光を生み出し、黒髪の少年が名前を呼んで、そして飛び込んできた最後の一人が、少年と繋いだのと反対の手を伸ばし――、
+
+「――いああいあう」
+
+　――飛んでくる背中に触れた手を振り切り、『毒姫』の名前を剥ぎ取った。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "“I leave thi"], [2, "“Yes. Please"], [3, "—That was th"], [4, "Theirs was a"], [5, "Sensing the "], [6, "It was a mas"], [7, "Without need"], [8, "A role fitti"], [9, "Unblessed wi"], [10, "The simple f"], [11, "Therefore, i"], [12, "Strictly ord"], [13, "The final se"], [14, "Even in a bo"], [15, "And yet, des"], [16, "While the ma"], [17, "Even now, Be"], [18, "Having faile"], [19, "Failing to f"], [20, "***"], [21, "“First Gener"], [22, "“That is not"], [23, "“Or could it"], [24, "The same voi"], [25, "Clad in gold"], [26, "Putting ever"], [27, "Enduring the"], [28, "Tasting a pa"], [29, "—That the Gr"], [30, "“Why…!”"], [31, "Before Goz, "], [32, "Watching sil"], [33, "“Why do you "], [34, "Pouring his "], [35, "Yet in respo"], [36, "“Do not get "], [37, "“…What are y"], [38, "“That Witch "], [39, "Smiling bewi"], [40, "“————”"], [41, "When Lamia c"], [42, "A Lamia mult"], [43, "If this was "], [44, "“Say, First "], [45, "“——. What on"], [46, "“It is nothi"], [47, "Clasping her"], [48, "Anyone who l"], [49, "Even Goz, wh"], [50, "Just as Lami"], [51, "What would b"], [52, "“I am unwort"], [53, "After squeez"], [54, "Confronted w"], [55, "“It feels li"], [56, "“Magnanimous"], [57, "“Turned down"], [58, "As Lamia nar"], [59, "The image of"], [60, "Shattering i"], [61, "“I retract m"], [62, "Refusing to "], [63, "That was Goz"], [64, "Profound del"], [65, "Namely—"], [66, "“I am the Fi"], [67, "Raising his "], [68, "The very nex"], [69, "Before they "], [70, "“——!”"], [71, "With all hes"], [72, "Witnessing t"], [73, "Staring at t"], [74, "“No matter h"], [75, "“If that be "], [76, "Whirling his"], [77, "If Lamias wi"], [78, "For that ver"], [79, "***"], [80, "“—Well, it l"], [81, "In the lead "], [82, "His spirit w"], [83, "Unfortunatel"], [84, "Naturally. E"], [85, "And on a dra"], [86, "“It is a sha"], [87, "Dampening th"], [88, "In the dista"], [89, "“Not being a"], [90, "Even to Lami"], [91, "Goz, one of "], [92, "—No, rather,"], [93, "The only rea"], [94, "Even merely "], [95, "“Still, even"], [96, "“—Now that a"], [97, "At the sound"], [98, "Looking in t"], [99, "Lamia gave a"], [100, "“I thought I"], [101, "“…Don’t wann"], [102, "“——?”"], [103, "“Havin’ a bu"], [104, "Thud—the dem"], [105, "She had no i"], [106, "And furtherm"], [107, "“I ain’t bes"], [108, "“————”"], [109, "The instant "], [110, "It was acros"], [111, "The roof of "], [112, "Both were ca"], [113, "Sensing that"], [114, "“Oh-hooo. Yo"], [115, "“…How the he"], [116, "“I just foun"], [117, "“Nah, that a"], [118, "Looking at L"], [119, "It was not s"], [120, "In his head,"], [121, "“That talk a"], [122, "“—That is qu"], [123, "A boy who cl"], [124, "Watching som"], [125, "When Lamia g"], [126, "Ducking low "], [127, "Letting out "], [128, "Gliding down"], [129, "“Just like F"], [130, "Tightening h"], [131, "With a singl"], [132, "For someone "], [133, "“Nooow then,"], [134, "Just as Lami"], [135, "Looking up, "], [136, "Swinging mas"], [137, "“————”"], [138, "Spinning aro"], [139, "There was a "], [140, "From beneath"], [141, "“——!!”"], [142, "“—Oh myyy.”"], [143, "At the sound"], [144, "Rather than "], [145, "Lamia’s slas"], [146, "The impact t"], [147, "The great ti"], [148, "“Even if thi"], [149, "Coming apart"], [150, "Even if this"], [151, "The next Lam"], [152, "In other wor"], [153, "“————”"], [154, "As Lamia fel"], [155, "Inside that "], [156, "“—Fouuund yo"], [157, "***"], [158, "“—Your Excel"], [159, "At the sight"], [160, "What had jus"], [161, "Berstetz had"], [162, "From the mom"], [163, "Even so, wat"], [164, "“I had hoped"], [165, "“High Counte"], [166, "“Do not make"], [167, "“————”"], [168, "“I wouldn’t "], [169, "Smiling at t"], [170, "Just as her "], [171, "Judging from"], [172, "Sphinx, pres"], [173, "One did not "], [174, "“Anastasia-s"], [175, "Raising a cr"], [176, "A slash trac"], [177, "Even to Bers"], [178, "“Even my Jul"], [179, "Protected by"], [180, "Julius was h"], [181, "Indeed, ever"], [182, "“Eeeven so, "], [183, "“I’d say it’"], [184, "“A mark…? Wh"], [185, "Brought out "], [186, "Just as Anas"], [187, "“A magic eye"], [188, "“Well, well,"], [189, "The magic ey"], [190, "Beside Berst"], [191, "“Whether we "], [192, "“…I must ask"], [193, "“No human be"], [194, "No matter th"], [195, "Out of the t"], [196, "“Awesome, yo"], [197, "“Natsuki-kun"], [198, "Stepping ove"], [199, "At the sight"], [200, "Hurrying in "], [201, "“Subaru! Wha"], [202, "“Emilia-tan’"], [203, "“That’s pret"], [204, "Shoving back"], [205, "“Aaauh…”"], [206, "“Judgin’ by "], [207, "“—Nah, I rea"], [208, "Standing bes"], [209, "The moment U"], [210, "“Seeee, I kn"], [211, "“I’m tellin’"], [212, "“—That would"], [213, "This time, t"], [214, "Appearing si"], [215, "Turning arou"], [216, "“Otto! Petra"], [217, "“Let us save"], [218, "“That mark y"], [219, "“Roswaal-sam"], [220, "At the repor"], [221, "Yet if the m"], [222, "Namely—"], [223, "“—Margrave M"], [224, "“We have no "], [225, "“Along with "], [226, "With a sidew"], [227, "Berstetz sha"], [228, "However—"], [229, "“Please wait"], [230, "Raising her "], [231, "Berstetz had"], [232, "In that resp"], [233, "“Spica, you "], [234, "At Rem’s ple"], [235, "Catching his"], [236, "“I’ve decide"], [237, "“——. What a "], [238, "How many com"], [239, "What took to"], [240, "“We ought to"], [241, "“Don’t phras"], [242, "Nodding at t"], [243, "“If we are t"], [244, "“—? Is that "], [245, "“…Wait, so d"], [246, "Listening to"], [247, "Turned upon "], [248, "“Weeell, sor"], [249, "“Could you a"], [250, "“Sorry for b"], [251, "At Ubilluk’s"], [252, "“With the ca"], [253, "“I don’t thi"], [254, "Even as they"], [255, "To put an en"], [256, "“————”"], [257, "At a moment "], [258, "A statement "], [259, "“—Barusu.”"], [260, "“Natsuki-san"], [261, "At the exact"], [262, "Like Berstet"], [263, "Closing his "], [264, "“—Spica’s Au"], [265, "***"], [266, "“Horyaaaah~!"], [267, "Swinging the"], [268, "That wide sw"], [269, "“Don’t go la"], [270, "Roaring fier"], [271, "Teaming up w"], [272, "Just now, Me"], [273, "“Lady Empres"], [274, "“I—keep—tell"], [275, "“Lady Empres"], [276, "“Geeez!!”"], [277, "Treated with"], [278, "It had been "], [279, "Looking back"], [280, "“If I had, I"], [281, "“My sister! "], [282, "“Whose fault"], [283, "Pouring her "], [284, "Having done "], [285, "“Katya! Don’"], [286, "“S-Stop it… "], [287, "“Don’t talk "], [288, "“—Y-You idio"], [289, "Seated in he"], [290, "But there wa"], [291, "Because—"], [292, "“—Empress? N"], [293, "“——!”"], [294, "“Do you real"], [295, "Tilting her "], [296, "If not for h"], [297, "Whether that"], [298, "“Regardless "], [299, "That was why"], [300, "At the front"], [301, "“Hiii, Broth"], [302, "“No sooner d"], [303, "“Heehee, any"], [304, "“————”"], [305, "“Having brok"], [306, "Giggling sof"], [307, "At that sing"], [308, "“Nobody won’"], [309, "“Same here, "], [310, "Unable to ho"], [311, "At their out"], [312, "“Bold words."], [313, "“Huh?! From "], [314, "Shouting out"], [315, "At that shee"], [316, "“You’re cool"], [317, "“You do me t"], [318, "Flashing a w"], [319, "With that ba"], [320, "“—I sense th"], [321, "“And if ther"], [322, "“If you are "], [323, "Against the "], [324, "Gazing throu"], [325, "“Your number"], [326, "“How calmly "], [327, "“—Which is p"], [328, "In a quiet v"], [329, "Naturally fo"], [330, "“He is one o"], [331, "Having decla"], [332, "And to Lamia"], [333, "“I have neve"], [334, "“————”"], [335, "At the words"], [336, "Until that m"], [337, "Her golden e"], [338, "“—Vincent Vo"], [339, "The very nex"], [340, "With unmista"], [341, "Clutching th"], [342, "A blinding b"], [343, "Facing it sq"], [344, "“Abel-chin!!"], [345, "Kicking off "], [346, "“Your Excell"], [347, "A fraction o"], [348, "Breaking rig"], [349, "As all of Ab"], [350, "It was at th"], [351, "“————”"], [352, "Nobody knew "], [353, "Not Flop and"], [354, "—Right there"], [355, "***"], [356, "“Still alive"], [357, "—Those were "], [358, "A reunion wi"], [359, "Even after n"], [360, "That was why"], [361, "Her cracked,"], [362, "He could tel"], [363, "Therefore—"], [364, "“—Pruning, h"], [365, "Straining hi"], [366, "Thanks to th"], [367, "And the inst"], [368, "Seeing the P"], [369, "He was the o"], [370, "And even aft"], [371, "“Time stands"], [372, "Even in deat"], [373, "“—And so? Yo"], [374, "“…Yes. Howev"], [375, "Turning arou"], [376, "A dragon car"], [377, "Confirming h"], [378, "“I have been"], [379, "“Yes, so it "], [380, "Tilting her "], [381, "Besides Bers"], [382, "In truth, he"], [383, "Never again "], [384, "With that, B"], [385, "“I am no lon"], [386, "“There is no"], [387, "“—It is just"], [388, "To Lamia’s t"], [389, "Hearing that"], [390, "Unchanged ev"], [391, "“Since that "], [392, "Murmuring th"], [393, "One large st"], [394, "“————”"], [395, "As if exaspe"], [396, "Slowly—the f"], [397, "Among a pack"], [398, "“—Yang Sword"], [399, "Into the han"], [400, "Slender fing"], [401, "It was a ble"], [402, "Harboring su"], [403, "It was a Met"], [404, "“I have alre"], [405, "Having alrea"], [406, "Berstetz’s a"], [407, "“—Your Excel"], [408, "He knew he w"], [409, "Even so, Ber"], [410, "And once mor"], [411, "“We have bee"], [412, "As he spoke,"], [413, "Triggering t"], [414, "Ferociously,"], [415, "Confronted w"], [416, "Looking at t"], [417, "“—So you wer"], [418, "Master and s"], [419, "At the first"], [420, "—Head-on, Be"], [421, "Unable to ab"], [422, "Tightly, the"], [423, "Still locked"], [424, "***"], [425, "—At that exa"], [426, "“————”"], [427, "The Lamias f"], [428, "A Divine Pro"], [429, "Yet there wa"], [430, "Namely, that"], [431, "Whether that"], [432, "—That it occ"], [433, "And it was a"], [434, "“——!”"], [435, "As if struck"], [436, "In that mome"], [437, "And right be"], [438, "“————”"], [439, "A rainbow ra"], [440, "Slipping rig"], [441, "When one of "], [442, "“—Lamia Godw"], [443, "A ringing sh"], [444, "The girl in "], [445, "“——Ih-ah-ah-"], [446, "—She swept a"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

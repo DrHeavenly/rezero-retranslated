@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro-preview",
+    "effort": "low",
+    "summary": "All 202 body blocks match the Japanese source accurately, preserving speaker identities, registers, glossary terms, formatting, and scene breaks with no source-supported errors or output-profile violations."
+  }
+}

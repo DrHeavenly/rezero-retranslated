@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-2.5-pro",
+    "effort": "high",
+    "summary": "Verified all 241 body blocks and the H1 heading against the Japanese source and scoped references; paragraph alignment, character voices, honorifics, terminology, withholding, and typography are accurate with no corrections required."
+  }
+}

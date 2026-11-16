@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "Gemini",
+    "effort": "high",
+    "summary": "Completed full independent comparison of all 222 body blocks against the Japanese source. Paragraph alignment, speaker attribution, character registers, idioms, terminology (including First General, dogkin, Gladiator Island, Nine Divine Generals, and Heavenly Sword), and output-profile formatting (curly quotes, single ellipses, closed-up em dashes, wordless beat dash counts, and scene break) are all accurate and compliant; no edits required."
+  }
+}

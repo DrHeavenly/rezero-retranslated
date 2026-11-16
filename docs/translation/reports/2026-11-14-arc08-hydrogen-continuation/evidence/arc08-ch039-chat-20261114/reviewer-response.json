@@ -1,0 +1,72 @@
+{
+  "replacements": [
+    {
+      "index": 13,
+      "old": "With the hems of his hakama fluttering in the howling wind, Cecilus shaded his brow with one hand and gazed out at the distant scenery.",
+      "new": [
+        "With the hems of his *hakama* fluttering in the howling wind, Cecilus shaded his brow with one hand and gazed out at the distant scenery."
+      ]
+    },
+    {
+      "index": 133,
+      "old": "“…No idea what you’re talking about, but fine. Yeah, I’m different from my bro.”",
+      "new": [
+        "“…No idea what you’re talking about, but fine. Yeah, I’m different from bro.”"
+      ]
+    },
+    {
+      "index": 203,
+      "old": "“Nah, this thing’s just werewolf hide.”",
+      "new": [
+        "“Nah, this thing’s just *werewolf* hide.”"
+      ]
+    },
+    {
+      "index": 205,
+      "old": "“A werewolf—how rare. I know they exist, of course, though I’ve never once had the pleasure of laying eyes on one.”",
+      "new": [
+        "“A *werewolf*—how rare. I know they exist, of course, though I’ve never once had the pleasure of laying eyes on one.”"
+      ]
+    },
+    {
+      "index": 208,
+      "old": "“Hah? That’s a damn archaic name to know. ‘The Divine Protection of Ambush’ is the more common term… not that talkin’ about damn werewolves is common to begin with.”",
+      "new": [
+        "“Hah? That’s a damn archaic name to know. ‘The Divine Protection of Ambush’ is the more common term… not that talkin’ about damn *werewolves* is common to begin with.”"
+      ]
+    },
+    {
+      "index": 210,
+      "old": "At any rate, werewolves were detested in the Empire, a hatred rooted in a very, very old tale—though since the tale was based on historical fact, it remained deeply tied to reality.",
+      "new": [
+        "At any rate, *werewolves* were detested in the Empire, a hatred rooted in a very, very old tale—though since the tale was based on historical fact, it remained deeply tied to reality."
+      ]
+    },
+    {
+      "index": 211,
+      "old": "Cecilus himself harbored no particular animosity toward werewolves or wolfkin, yet—",
+      "new": [
+        "Cecilus himself harbored no particular animosity toward *werewolves* or wolfkin, yet—"
+      ]
+    },
+    {
+      "index": 212,
+      "old": "“Considering how werewolves are treated in the Empire, being saved by a werewolf-hide cloak is quite the irony, wouldn’t you say? Though given what it’s made of, perhaps ‘hide-rony’ is closer to the mark!”",
+      "new": [
+        "“Considering how *werewolves* are treated in the Empire, being saved by a *werewolf*-hide cloak is quite the irony, wouldn’t you say? Though given what it’s made of, perhaps ‘hide-rony’ is closer to the mark!”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3-flash-preview",
+    "effort": "low",
+    "summary": "Verified all 233 paragraphs against the Japanese source. Standardized Al's characteristic address for Subaru (兄弟) to 'bro' rather than 'my bro' in block 133, and italicized 'hakama' and 'werewolf/werewolves' to align with output profile rules for foreign/conceptual terms."
+  }
+}

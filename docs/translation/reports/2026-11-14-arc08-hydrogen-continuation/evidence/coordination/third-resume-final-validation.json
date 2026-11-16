@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-11-16T05:22:25.131666+00:00",
+  "validated_runs": 74,
+  "accepted_count": 45,
+  "newly_accepted_this_resume": [
+    43,
+    44,
+    45
+  ],
+  "pending_count": 29,
+  "pending_identity": "arc08_ch046",
+  "pending_role": "writer",
+  "pending_writer_submitted_but_no_valid_draft": true,
+  "same_chat_retry_exhausted_with_identical_access_error": true,
+  "all_current_reference_records_match": true,
+  "all_current_profiles_match": true,
+  "reviewed_final_byte_equality": true,
+  "independent_identities": true,
+  "requested_ui_selector_at_all_new_submissions_and_captures": "Hydrogen High",
+  "underlying_server_model_id": "unverified; worker self-identifications preserved",
+  "no_workers_remaining": true
+}

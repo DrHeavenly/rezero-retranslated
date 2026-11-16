@@ -1,0 +1,12 @@
+{
+  "original_proposals": [
+    {
+      "term": "アイリス (Yorna Mishigure's alias in Arc 8)",
+      "note": "Raw uses アイリス (Iris) in this chapter while the supplied scoped glossary lists Yorna Mishigure (the Polychrome) and no Iris entry; rendered as Yae in the draft due to an internal slip—should be Iris (or confirmed against Arc 8 character alias list)."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "The writer-reported naming error was resolved by actual exact writer-authored paragraph repairs, preserved in writer-correction-response.json and writer-patch-application.json; the original response and draft are retained. No shared reference entry is adopted and the frozen packet remains unchanged. No additional candidate change is required by declining the suggested reference addition after those repairs. The fresh reviewer must independently verify every affected identity/name and its source wording across the complete repaired draft, preserving any source withholding and making minimal exact corrections for actual departures."
+}

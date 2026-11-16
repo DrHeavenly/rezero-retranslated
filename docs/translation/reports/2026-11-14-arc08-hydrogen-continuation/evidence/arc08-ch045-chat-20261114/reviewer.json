@@ -1,0 +1,13 @@
+{
+  "role": "reviewer",
+  "agent": "gemini-chat-arc08-ch045-reviewer-20261114",
+  "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+  "effort": "high (app selector)",
+  "scope": "complete-source-review",
+  "completed_utc": "2026-11-16T05:13:23.207953+00:00",
+  "source_sha256": "3a9918bdfad64dd1b7d758900da22aec5ef79845ae71728b0f29260754160682",
+  "reference_sha256": "6db78198840af7a65114b16e7ccd722461cce630dc83f5962ae91a98331520ac",
+  "output_sha256": "ed4f2664f102f0c7faab1d85d834aac0bd08b8069cd12e3414947f4e048012c8",
+  "unresolved_material_issues": 0,
+  "draft_sha256": "844b4a4654f6799eeaea4665da4d6070c9aaf3418f360b270988a9e19c21d9e1"
+}

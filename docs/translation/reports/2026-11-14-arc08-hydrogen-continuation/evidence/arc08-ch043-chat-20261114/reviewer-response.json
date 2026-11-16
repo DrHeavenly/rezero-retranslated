@@ -1,0 +1,37 @@
+{
+  "replacements": [
+    {
+      "index": 4,
+      "old": "She was not someone who could be summed up in words as simple as liked or hated.",
+      "new": [
+        "That was not someone who could be summed up in words as simple as liked or hated."
+      ]
+    },
+    {
+      "index": 5,
+      "old": "If pressed on whether he was grateful to her or not, he supposed he was grateful. Yet he harbored a grudge just as deep as that gratitude over things they could never reconcile. That was the sort of person she was.",
+      "new": [
+        "If pressed on whether he was grateful or not, he supposed he was grateful. Yet he harbored a grudge just as deep as that gratitude over things they could never reconcile. That was the sort of person they were."
+      ]
+    },
+    {
+      "index": 215,
+      "old": "It was the presence of the swordsman, Rowan, rising to his feet—though the blow just moments ago ought to have knocked him unconscious. She had thought she had snuffed out his awareness, and reproached herself for holding back too much. Yet had she put any more force behind it, he might have crushed his skull. And she had no intention of taking his life.",
+      "new": [
+        "It was the presence of the swordsman, Rowan, rising to his feet—though the blow just moments ago ought to have knocked him unconscious. She had thought she had snuffed out his awareness, and reproached herself for holding back too much. Yet had she put any more force behind it, she might have crushed his skull. And she had no intention of taking his life."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "Gemini",
+    "effort": "high",
+    "summary": "Verified all 268 body blocks against the Japanese source and scoped references. Removed unstated feminine pronouns in blocks 4 and 5 where the source withholds the teacher's identity and gender behind 相手, and fixed a wrong-actor pronoun error in block 215 where Iris's action ('she might have crushed his skull') was written as 'he'."
+  }
+}

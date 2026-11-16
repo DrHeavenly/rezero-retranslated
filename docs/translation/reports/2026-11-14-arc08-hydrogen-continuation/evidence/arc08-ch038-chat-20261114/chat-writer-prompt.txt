@@ -1,0 +1,593 @@
+Mechanical output reminder from the existing output profile: every quoted wordless beat, including one in Japanese 『』, uses curly American double quotes “…” around the unchanged number of em dashes. Do not use single quotation marks for isolated quoted wordless beats.
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+You are the fresh writer for a complete user-supplied Japanese-to-English chapter translation. Read the supplied frozen writer profile, output profile, scoped reference records and complete Japanese source below. Follow those profiles and relevant reference choices. Do not read any reviewer instructions, browse, use external translations or facts, or call tools or other agents. The source governs meaning and deliberate withholding. Translate the whole source, compare every paragraph against it, then read the English for coherence before answering. Preserve all paragraph/divider positions, isolated wordless beats and their dash counts. Report material uncertainty rather than guessing confidently.
+
+Transport requirement: this is Chat, and the coordinator will save your generated text to the assigned draft.md. Return ONE fenced JSON code block containing the complete English Markdown chapter as a JSON string, plus an honest completion record. The JSON/code wrapper is transport only; it is not part of the chapter. Schema: {"draft_markdown":"# Chapter 38 — Translated Title\n\nComplete English paragraph…\n\n***\n\nNext paragraph…\n","completion":{"full_source_read":true,"full_references_read":true,"complete_translation":true,"full_source_self_comparison":true,"english_read":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known, otherwise unknown","effort":"actual setting if known, otherwise unknown"}}. Use valid JSON escaping (\n for newlines inside the string), curly English quotes/apostrophes required by the output profile, and literal Markdown within draft_markdown. Do not omit any source paragraph or put commentary in the chapter string. Fill completion fields truthfully after doing the work. No CLI checks or file writes are being requested. No preface or extra response outside the single JSON block.
+
+
+Assigned run: translations/work/arc08-ch038-chat-20261114
+Complete Japanese body units after title: 221. Scene-divider body positions: [14, 134, 169].
+
+<WRITER_PROFILE>
+# Translate
+
+Translate the complete Japanese chapter into natural literary English. The source governs meaning-bearing detail, relationships, certainty, register, authorial oddity and deliberate difficulty. Do not summarize, embellish or import outside story facts.
+
+Read the whole source and supplied relevant references. Resolve omitted subjects, number and tense only as English requires and the scene supports. Preserve deliberate ambiguity, withheld identities, staged naming, meaningful person/tense shifts, self-reference and address changes. Minimal speaker support may restore what the Japanese reader can recover; never reveal an identity early or invent action or tone.
+
+Preserve paragraph/divider/beat structure, interruptions and purposeful repetition. Ordinary recurring words can vary when their senses differ. Translate idioms in context; retain imagery the author activates and unusual diction.
+
+Apply supplied names, terms and voices within their stated scope. The source wins conflicts. Use targeted reference lookup if a necessary fact is missing. Private planning is yours; no block notes or semantic inventory is required.
+
+Write natural English, compare it against the entire source, then read it for coherent speakers, references and grammar. Follow the supplied output profile. Write only draft.md in your assigned run. Report material uncertainties and new reference proposals; do not guess confidently. Complete the writer handoff only after this work is done.
+</WRITER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:64 — Voice notes
+- **Reid** — abrasive contractions and repeated terminal “you”; blunt, jeering, and contemptuous without added sophistication.
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:72 — Voice notes
+- **Reinhard** — measured, uncontracted, courteous even to a mass murderer; flat declaratives as death sentences. When his composure cracks it shows in *what* he says, never in looser diction.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## REZERO_KNOWLEDGE_BASE.md:21 — Other Royal Selection Camps
+- **Reinhard van Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:52 — Other Figures
+- **Reid Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/idiom_register.md:30 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 胡坐をかく／掻く | dead | coast on; rest on the fact that; \"I can hardly go on sitting idle\" (NB ch006:705 uses it literally = sitting cross-legged) | lounge forever on being an otherworlder; sit cross-legged on being an otherworlder; squat comfortably on it; sit cross-legged forever; sit with my legs folded; squat on my heels |
+
+## glossary/idiom_register.md:83 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 当たって砕けろ | dead | nothing to lose by trying; go for broke (文字通り here intensifies the set phrase, it does not license a literal reading) | hit and shatter; strike and be smashed; collide and crumble; dash yourself to pieces |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:20 — Names
+- **犬人 → dogkin**; **超越者 → transcendent(s)** (Azamuku IF).
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３８　『ロウアン・セグムント』
+
+――ロウアン・セグムントは『星詠み』である。
+
+　それはヴォラキア帝国の役職として、ヴィンセント・ヴォラキアが初めて彼らの一人であるウビルクを重用したこととは別の、本来の意味での『星詠み』だ。
+
+　自分の人生において、何よりも優先すべき天命を授かり、その至上の命題を成し遂げるためにあらゆる物事をなげうつ存在、それが『星詠み』。
+
+　あえて、ヴィンセントがウビルクに役職として『星詠み』の冠を持たせたのは、呼び名に役職を意味付けし、やがて『星詠み』という存在自体が形骸化していくことを目論んでのことと推察されるが、賢帝の真意はこの場は無視していい。
+
+　重要なのは、ロウアン・セグムントも天命を授かった一人であるという点だ。
+
+『星詠み』となり、天命を授かったものへの強制力は強い。
+
+　それは一介の男娼に皇帝へ意見するために城へ出入りする発言力を持たせ、体の弱い母が命懸けで産んだ娘への愛情を忘れさせ、生涯を費やした目的をあっさりと手放させるほどの、人生への介入力を有した。
+
+『星詠み』の多くは、天命にそれまでの人生を捻じ曲げられ、生き方の方針転換を余儀なくされる。そして、それを悲劇だとも思わない。
+
+　むしろ、生涯をかけてでもやり遂げなくてはならない大望を与えられ、それを果たすことが己の生まれた意味と疑いなく信じられるのだから、幸福とさえ感じられた。
+
+　それがたとえ、周囲から見てどれだけ異常や不憫に思えても、そうなのだ。
+
+　ただ、そうした『星詠み』共通の悲劇に関して言えば、ロウアンの置かれた立場は同じ『星詠み』たちと比べても例外であった。
+
+　なにせ、ロウアン・セグムントが授かった天命は、『天剣』へ至ること。
+
+　――他ならぬ、ロウアン自身が天命を授かる以前から抱いていた大望であったのだ。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「剣士の道を究めんと、鋼を携え幾年月――」
+
+　ゆらゆらと左右に頭を揺らし、酒気に顔を赤くしたロウアンは上機嫌に歌う。
+
+　特にこれといった調子があるわけでもないが、気分は上々、歌わずにゃおれぬ。千鳥足もいい具合に揺れに揺れ、まるで舞踊の足運びの様相だった。
+
+　しばらく前、『黒髪の皇太子』の騒ぎが起こり始めるちょいと前から、帝国全体に懐かしくもかぐわしい血の香りが漂いつつあった。
+
+　それが戦乱の前兆であり、ヴィンセントの治世が馬鹿に大人しかった分、反動でそれはそれは大きな世の乱れが起きるだろう予感はしていた。
+
+　その予感が的中し、今や帝国は生者と死者の境さえ曖昧の災いの時を迎えている。
+
+「あぁ、何ともまぁ、某好みの世にござんす」
+
+　世が太平から遠ざかり、世情が乱れれば乱れるほどに鋼の在り方は磨かれる。
+
+　切磋琢磨がいるとは言わぬ、ただ斬るに値する敵がいればいい。だが総じて、目を見張る強者というものは平安の中では産声を上げづらい。
+
+　魂の来たる場所が何処かは知らねども、肉の器に収まる前に心構えは整うらしい。
+
+　乱世に生まれるものは乱世を生きる才を与えられて産声を上げる。
+
+　それ故に、乱世以外で生まれたものに、それと同じ魂が宿るかは分の悪い賭け事。ロウアンも幾度も失敗し、セシルスを授かったのは八人の我が子を手にかけたあとだ。
+
+　産湯の中で白刃を見て、それが生涯愛せるものと笑ったのはセシルスのみ。
+
+「そのセシルスも頭打ちとは、『天剣』は未だ遠かりしでござんしょう。ああ、ああ、つくづく、つくづく……生まれる時代を間違えた」
+
+　額にかさつく掌を当てて、ロウアンは幾度も抱いた嘆きをこぼす。
+
+　世が乱れれば乱れるほど、平安が荒れれば荒れるほど、時代は強者の圧倒を求める。斯くも『天剣』への道がはるか遠く険しいとなれば、四百年前の生きとし生ける全てのものが『魔女』を恐れた時代はどれほどよかったことか。
+
+　その時代に生まれていれば、『天剣』へ至る道が途切れる恐れなどなかった。
+
+　ましてや、ロウアンがセシルスに――、
+
+「――おい、本気でやるつもりなのか、お前」
+
+「ううん？」
+
+　背後、ふらふらと歩く背中に声をかけられ、ロウアンが胡乱げに振り返る。
+
+　両の足を石畳に突っ張り、長身で上から睨みつけてくるような眼光をぶつけてくるのは赤毛の剣士――ハインケルと、そういう名前の人物だ。
+
+　ちょっと前まで、ロウアンと一緒に酒浸りだったはずの男は、こちらとは対照的にすっかりと酔いの覚めた顔つきでいる。そんな様子だと、最初に野っ原で拾ったときよりは身綺麗なはずなのに、もっと憔悴しているように見えるから不思議だ。
+
+「なんて景気の悪い面してござんすかい。ほうれ、赤毛の、呑みなんせ。街はあちこち欠けちゃぁいるが、幸い、屍人連中は飯も酒も手付かずときたもんだ」
+
+「幸い……っ」
+
+「おおう、気に障ったみてえでござんすなぁ」
+
+　酒の入った瓢箪を掲げたロウアンに、ハインケルが歯を軋らせて頬を硬くする。
+
+　その反応は拒絶の表れと、ロウアンは仕方なしに行き場のない酒を自分の喉に通した。
+
+　ハインケルに告げた通り、目につく店も民家も人気はなく、屍人たちは生者を探して彷徨い歩くわりに、目的は血であって飯でも酒でもないときた。
+
+　すなわち、空腹も酔いも満たしたいだけ満たせると、そういう自由な気風だが。
+
+「それの何が気に入らねえんでござんしょう。放っておいても腐らすだけなら、某たちがいただくのが一番合理ってもんでしょうに」
+
+「飯だの酒だの、そんなもんはどうでもいい！　お前の……お前ら親子の倫理観も期待しちゃいない。それより答えろ、本気でやるつもりなのか？」
+
+「――――」
+
+　声を荒らげたハインケル、その言葉にロウアンは片目をつむり、沈黙する。
+
+　その数秒も待てぬとばかりに焦れた様子の赤毛の剣士、彼が何を問題にしているのか推察するも、イマイチその答えはわからなかった。
+
+　他人の考えや気持ちを推し量ること、それがロウアンはとみに苦手だ。
+
+　同じ欠陥はセシルスにも遺伝しているようだが、あれはまた別の角度からの視点で問題を強引に乗り越えている。ロウアンには同じことはできない。
+
+　いずれにせよ――、
+
+「赤毛のが気にしてるのは、あの兜の御仁の計画に乗るや否やって話かい？」
+
+「そうだ。成り行きで戻ってきたが、アルデバランの言う通り、挽回の機会だ。俺はこれをしくじれない」
+
+　頷いて、ハインケルがその指を通りの彼方――否、そのもっとはるか先、帝都の内からその外を覗かせない堅固な城壁へと向ける。
+
+　それは帝都決戦においても、反乱軍から市民を守るために機能した星型の城壁であり、そして――、
+
+「俺たちが落とさなきゃならない五つの頂点、その内の一個だ」
+
+　重く強張った声で、ハインケルが作戦目標を口にする。
+
+　あの鉄兜の男、アルと呼ばれた人物が語った付けておくべき『道』――今、帝都にいるロウアンたちのあとに続く、『英雄』のための伏線だった。
+
+　現状、この通りには生者はロウアンとハインケルの二人しかおらず、幸いにして死者は一人も見当たらない。セシルスとグルービー、それにアルとは別行動中だ。
+
+　彼らはいずれも、帝都を守護する堅固な防壁に穴を開けるために動いている。
+
+　ロウアンとハインケル、それにグルービーの三人が帝都へ乗り込んだ方法はかなり横紙破りな手段だったので、他のものが真似をするのは難しかろう。となれば、通り道を作らなければならないというのは理に適った提案だった。
+
+　それで、縮んでもやかましい息子とも別れ、中年二人の気楽な旅路――とはいかないのが目の前のハインケルの熱のこもりよう。どうしたものかとロウアンは頬を掻く。
+
+　そのロウアンの心情を余所に、ハインケルは舌打ちすると、
+
+「正直言って、お前の息子が言ってた伏線って意味はわからないが……」
+
+「まぁ、あれの言いよう喋りように関しちゃあまり気にせんことでござんす。ともあれ、あの城壁が活きてちゃあとが続かんでしょうよってのは間違いねえでござんしょう」
+
+「それがわかってるなら……！」
+
+「――なんでまた、某は乗るや否やで否やの方を選ぶのか」
+
+　歯を剥いて怒鳴ろうとしたハインケル、その言葉を遮ってロウアンが肩をすくめる。
+
+　鼻白んだ彼の顔は傑作で、それを肴に酒が旨いと言いたいところだが、あまり酒が進みすぎるのもよろしくない。またそこらで酒を都合するのは手間だし、目の前の男が迂闊に剣を抜かないとも限らない。
+
+「いや、某相手じゃ赤毛のは剣は抜けねえか」
+
+「――っ」
+
+「ああ、ああ、別に恥に思う必要はねえでござんす。少なくとも、某は誰彼構わず刀が抜けりゃぁ勇敢だとは思わん性質……怖い怖くないのはちとわからんでござんすが」
+
+　とんとんと自分のこめかみを指で叩いて、酩酊とは無関係の失陥に触れる。
+
+　それを聞いたハインケルが目を丸くするのを見ながら、ロウアンは城壁の方を見て、
+
+「某が兜の御仁の話に乗れねえのは至極単純……兜の御仁の目的は、帝都を死人共から取り返すことでござんしょう？　某はそれ、別に望んじゃいねえんで」
+
+　だから、帝都の防備を抜くという計画にも協力する理由がない。
+
+　それがロウアンの正直な心情だが、なおもハインケルは目を白黒させている。わりと明快に答えは告げたつもりだがと、ロウアンは首を傾げた。
+
+「それは、つまり、お前は屍人連中に味方するってのか？」
+
+「なんでそうなる？　そりゃまた話が違ぇでござんしょう。某は、屍人が暴れて国が荒れてる。そんな状況が都合がいいってだけで、屍人の味方なんざしねえでがしょ」
+
+「……ダメだ、お前が何を考えてるのかちっともわからねえ。そもそも」
+
+「うん？」
+
+「お前がその気じゃなくても、お前の息子は……『青き雷光』はやる気だ。それをみすみす見過ごすってのかよ」
+
+　口元に手をやり、無理やり口に詰め込まれる情報を噛み砕こうとしているハインケル。彼が次いで出してきた話は、しかしそれもロウアン的には見当違い。
+
+　セシルスが、アルの計画に乗り気なのは確かにそうだが。
+
+「某は某、息子は息子、それだけの話でござんす。それに」
+
+「それに？」
+
+「今のセシルスじゃぁ、『天剣』の頂はまたはるか遠くでござんしょう。縮むと剣の腕も鈍くなる。あれじゃ某を斬ったときの約束も果たせねえ」
+
+「――――」
+
+　軽く自分の胸元を撫でて、ロウアンはそこに刻まれた刀傷を回想する。
+
+　苦々しく、グルービーの語っていた『皇帝暗殺未遂』の一件。ロウアンの立場はセシルスにやらせようとした側なので、暗殺教唆といったところか。いずれにせよ未遂に終わった一件、その咎として浴びせられた一太刀は、今も刹那の灼熱を忘れさせない。
+
+　と、そこまで考えたところで、ふとロウアンは首をひねった。
+
+「しかし、赤毛の、ずいぶんと某と息子の話に食いつくもんでござんすなぁ。考えてみると、赤毛のが一番反応が深かった。――何かあると？」
+
+　縮んだセシルスがセシルスであることと、ロウアンがその大小どちらのセシルスの父親でもあることに、ハインケルの反応は重たく鈍いものだった。
+
+　その真意をロウアンが問い返すと、思いがけない答えが返ってきた。
+
+　それは――、
+
+「……俺は、ハインケル・アストレアだ」
+
+「アストレア……アストレア、アストレア、アストレア……おお、おおおお！」
+
+　十二分にもったいぶって、名乗ったハインケルにロウアンが瞠目する。
+
+　最初、聞こえた響きを舌に乗せ、何度か反芻するまで確信が脳に沁みなかった。だがしかし、それがはっきりと浸透すると、途端にその意味に血が沸き立つ。
+
+「ということは、赤毛の！　お前さん、『剣聖』の家系でござんすか！」
+
+　ルグニカ王国のアストレア家、それは親竜王国ルグニカで最強の称号であり、あるいは王国のみならず、四大国全土を見渡して最強とさえ噂される存在。
+
+　特筆して、今代の『剣聖』であるラインハルト・ヴァン・アストレアの存在は、これまで代を重ねてきたアストレア家の中でも別格であると聞く。
+
+「まさかまさか、赤毛の！　名をハインケルと偽った今代の『剣聖』じゃありますまい？　ということは、親類縁者……いいや、息子か！　息子がラインハルト！　『剣聖』の父！　これはこれは意表を突かれた！　なんと奇々怪々な縁にござんしょうか！」
+
+　ラインハルトはセシルスと同年代――元のセシルスと同年代と聞く。
+
+　そうなると、ロウアンと似た年代のハインケルも、ラインハルトとの関係性はおおよそ察しがついた。と同時に、ハインケルの苦虫を噛み潰した表情も理解に及ぶ。
+
+　ロウアンとハインケルは、『青き雷光』と『剣聖』の父親同士――。
+
+「そんなことより、『天剣』へ至った一族の末裔ということでござんしょう？」
+
+「……ぁ？」
+
+「初代『剣聖』、レイド・アストレアの芳名は記憶と耳に違わず！　とならば、同じ剣士として、目指すべき頂の到達者への敬意はござんす」
+
+　アストレア家の特別性の証明である『剣聖』の称号、その初代にして、『天剣』という概念へ初めて到達したとされる全ての剣士の頂点にして超越者。
+
+　そう思った途端、ハインケルへのこれまでの態度が無礼なそれに思えて詫びたくなる。『天剣』の到達者の末裔に、なんと無礼な真似をしたものか。
+
+「すまなんだ、赤毛の。これまでの非礼をお詫びする。よもや、『天剣』へ至ったレイド・アストレアの係累が、ここまで落ちぶれたとは思いもよらず」
+
+「――――」
+
+「赤毛の？」
+
+　腰の刀に手を当てて、深くお辞儀したロウアンにハインケルの返事はない。
+
+　それを訝しんで上目に見れば、ハインケルは自分の顔を掌で覆い、首を横に振った。それから彼は長く、やり切れない風な息をこぼし、
+
+「……わかった。もうわかったよ。お前とは、お前とも、根っこのところで違うんだ」
+
+「何が何やらでござんすが、あまり気を落とさねえこった。某は某、息子は息子。でもって赤毛のは赤毛のだ。どうあろうと、鋼を通す以外じゃ深くは斬り込めねえ」
+
+「――あそこで、俺が死なずに済んだのはお前のおかげだ。それだけは、感謝しとく」
+
+　それ以上のやり取りを拒むように、ハインケルがロウアンに背を向けた。
+
+　少し、その律儀な背中に斬り込みたい欲求が首をもたげたが、ハインケルは命の危機なら武器が抜けるという手合いでもないので、無為な殺生はやめておいた。
+
+　得るもののない殺生は、ただ鋼を曇らせるだけだ。
+
+　ハインケルはそのまま、指示された頂点へ向かい、妨害工作に勤しむのだろう。
+
+　そこにもしも手練れがいれば、自分が動けなくなることが算段に入っているのか不明だが、それでロウアンを当てにしていたのだとしたら申し訳なかった。
+
+　だが、ロウアンにはロウアンの目的があり、それはハインケルとの関係性が優先するものでは微塵もない。
+
+　なので、酒飲み仲間と別れるのは寂しいが、ここでいったんお別れよと――、
+
+「息子もほったらかして、何がしたいんだ、お前」
+
+　駆け出そうとする手前、背を向けたままのハインケルの声に苦笑する。
+
+　顔や目つきもそうだが、女々しさを引きずる御仁という印象を裏切らなすぎる。ともあれ、その問いかけにロウアンは迷いなく、胸の刀傷を叩くと、
+
+「もちろん、某自身の悲願のために。――赤毛の、お前さんと同じでござんす」
+
+　息子をほったらかしてというのなら、そこの部分も同じだろう。
+
+　それに、ハインケルがどんな反応をしたのか、一切合切に興味なく、ロウアンは自分の目的に向かい、生者皆無の帝都を軽快に走り出した。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――さて、ロウアン・セグムントは『星詠み』である。
+
+　その彼の名誉に誓っていうが、ロウアンにも『星詠み』となる以前の、授けられた天命の成就に無我夢中になる前の人格が、望みが、人生があった。
+
+　無論、『星詠み』の大半がそうであるように、ロウアンも天命を授けられ、『星詠み』の一人となった時点でそれまでと違う生き方を強制された。だが、周りにはそのロウアンの変化は目立って感じられなかった。
+
+　何故なら、天命を授かる以前から、ロウアン・セグムントの悲願は『天剣』への到達であり、そのためにできることには血道を上げて取り組んでいたからだ。
+
+　ロウアンと同じく、技を究めんとした強者を、村を襲った恐るべき魔獣を、魔獣に滅ぼされかけた村の人間を、他者を虐げる悪漢を、他者に施す聖人を、とにかく片っ端から鋼を鍛える足しになればと斬りまくったが、あまり成果は上がらなかった。
+
+　様々な流派に学び、技術を習得しては流派の長を斬り、自分の中で吸収した多くの技法を統合しようともしたが、己の技の均衡が崩れるだけとわかってそれも捨てた。
+
+　文字通り、血道を歩いて歩いて歩いて歩いて、それでも至れぬ『天剣』への道と、そう心から渇望し、いっそ自らの命を絶とうとさえ考えた――そのときだ。
+
+　ロウアンが天命を授かり、『星詠み』となったのはそのときだった。
+
+　何をしようとも『天剣』へ至るべしと、そう宿命づけられたロウアンは、自らが『天剣』へ至るのではなく、『天剣』へ到達する存在を作り出すための試行錯誤に追われた。
+
+　だが、正解はわからない。基本的に、ロウアンのやり方はいつも同じだ。
+
+　とりあえず、片っ端からやれることをやってみるしかない。才あるものを見出し、それを育てて到達させる道はすぐに断念した。
+
+　自分でやった方が上手くやれる。その自分より上手くやれなければ『天剣』なんて夢のまた夢なのだから、そんな儚い希望は斬って捨てた方がいい。
+
+　そうしているうちに気付いた。
+
+　自分が『天剣』へ至るべく見込まれたのは、自分であることの意味があるはずだと。
+
+　そう考え、改めて自分で『天剣』を目指そうとしてみたが、闇雲に励んでも至れぬ道と闇雲に人を斬ってから手放した。
+
+　そうではない。ロウアン自身が、ではない。――ロウアンの種が、至ればいい。
+
+　かくして、ロウアン・セグムントのたゆまぬ努力により、セシルス・セグムントという『天剣』へ至る器が誕生し、ロウアンは役目を全うした。
+
+　産湯に浸かり、自分の首に押し当てられた白刃を見ながらキャッキャと笑った我が子を見て、ロウアンは長く長く、自分を雁字搦めにした縛めから解き放たれた。
+
+『星詠み』は、その天命の成就を見届けたとき、与えられた役割から解放される。
+
+　そうしたあとに精神を支配するのは、直前まで何の理由もなく、信念や信条さえも捻じ曲げて平然と従えていた価値観が、まるで理解できなくなるそれだ。
+
+　当然、ロウアンにも同じことが起こった。
+
+　天命を果たすために、『天剣』へ至る才能を持った我が子を作ろうと必死になって、そうした果てに生まれた子どもを見て、やり遂げたと思った瞬間、どうでもよくなった。
+
+　結果、残されたのは『天剣』へ至る可能性を認められた息子と、自分が『天剣』へ至るという目的を見失い、他者のために全盛期を費やした己だった。
+
+　その、あまりにも耐え難い事実の前に、ロウアンは今度こそ、かつて実行できなかった自ら命を絶つ決断へと向かいかけた。
+
+　だが――、
+
+「あー」
+
+　命を脅かす白刃を笑い、『天剣』へ至る道を歩むと生まれながらに約束された息子が、絶望するロウアンの指を握ったとき、その考えは跡形もなく消し飛んだ。
+
+　その弱々しい命がロウアンにもたらした衝撃は、これまでに数多の命を斬り捨て、湖ができるほどの血を浴びてきた彼にも計り知れないものだった。
+
+　気付いたのだ。
+
+　今は、箸の一本も持てないような弱々しい存在が、いずれは『天剣』へ辿り着くために相応しい剣力を得ることになる。ならば、全盛期を過ぎて衰えていく一方と己の先行きを決め付ける理由がどこにあろうか。
+
+　赤子が『天剣』へ至るなら、老いた剣士にも道は残されている。
+
+　故に、ロウアンは道を閉ざす悲嘆を忘れ、自らの望みに邁進すると改めて誓った。
+
+　天命を授かり、天命を成し遂げ、『天剣』へ至る我が子を世に誕生させ、『星詠み』である役目から解放されたロウアン・セグムント。
+
+　――彼は今も、自分が『天剣』へ至るための道を諦めず、進み続けている。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　ハインケルと別れ、軽快に走るロウアンの足は帝都の北側へ向かう。
+
+　進路の先にあるのは帝都で最も目立つ建物である水晶宮であり、そこが現在、屍人たちの拠点と化していることは疑う余地もない。
+
+　おそらくは、グルービーやアルが問題としている死者を蘇らせる首魁、それも城にいるのだろうが、それはロウアンの足を止める理由にはならなかった。
+
+　城へ突入し、誰よりも早く敵の首魁の首を落とす――などと、事態を収拾するために水晶宮を目指しているわけではないことは明言しよう。
+
+　ハインケルへ告げた言葉は一切嘘偽りなく、ロウアンは帝国が救われようと救われまいと至極どうでもいい。混乱と災いは大きい方が良い、ぐらいの認識だ。
+
+　そのロウアンが一心不乱に、水晶宮へと急ぐのにはわけがある。
+
+　それはもちろん、実の子であるセシルス・セグムントが理由だった。ただし、セシルスが理由と言っても、親子の愛や情の話ではない。
+
+「あのすっとこどっこいめ、『夢剣』と『邪剣』を手放すなんてとんでもねえこった」
+
+　歯を噛むロウアンの脳裏、思い描くのは凄まじい力を秘めた二振りの刀――世に魔剣や聖剣の類は数あれど、真に力のある刀剣はたったの十本。
+
+　その内の二本がセシルスの愛刀であり、縮んだ挙句に手放している『夢剣』マサユメと『邪剣』ムラサメだった。
+
+　まかり間違っても、あの二本の刀はなくされては困る。
+
+『天剣』へ至るには、当人の剣才と剣技の冴えは言わずもがなだが、それらを本物と世界に証明するための鋼もまた相応しいものを譲れない。
+
+　マサユメとムラサメは、まさしくそれに相応しい二振りなのだ。
+
+「あれがいつ元に戻るか知れねえが、刀なしじゃ格好がつかぬでござんしょうに」
+
+　縮んだセシルスが元の大きさに戻ったとき、刀がなくてはお話にならない。
+
+　あるいはこの大きな大きな災いのひと時に、セシルスは『天剣』へ至るかもしれない。そうなったとき、セシルスに刀がなかったらとんでもないことだ。
+
+　――たとえ『天剣』へ至ろうと、万全の刀を持たないセシルスを斬ったところで、ロウアンが『天剣』へ至ったという証明にはならない。
+
+　その証明のためにも、セシルスには刀を取り戻してもらわなくては。
+
+「あの野郎、縮んで父親との約束も忘れちまうたぁふてえ野郎でござんす」
+
+　かつて、ロウアンとセシルスの親子の間で交わされた約束。
+
+　ロウアンがセシルスを『天剣』へ至らせるため、手っ取り早く帝国全土を敵に回させようとしたとき、あろうことかセシルスは「雑な悪役っぽい」という理由でそれを拒否し、ヴィンセントについてロウアンを斬り捨てようとした。
+
+　そのとき、ロウアンはセシルスに見逃させるため、約束をしたのだ。
+
+　いずれ、セシルスが『天剣』へ至ったとき、必ずロウアンが斬りにいくと。
+
+　セシルスはそれを了承し、重傷のロウアンを川に落として逃がした。死にかけはしたが生き延びて、ロウアンは技を磨きながらそのときを待った。
+
+　そして、それが目前へと迫ろうとしている。
+
+「場所が変わってねえのなら――」
+
+　セシルスは『壱』の座にありながら、その報酬のほとんどを刀剣に費やしていた。
+
+　そのため、一将に相応しい屋敷などは持たず、水晶宮の北の野っ原に小屋を建て、そこで過ごすという生活を送っていた。それが変わっていないなら、『夢剣』と『邪剣』の二振りはその小屋に仕舞われている可能性が高い。
+
+　それを回収し、セシルスへ届けるためにロウアンは水晶宮の奥地へ――、
+
+「――ッ」
+
+　屍人の目を掻い潜り、水晶宮を素通りして、破壊された止水壁の足下まで向かおうとしたところで、不意の気配にロウアンは大きく横へ飛んだ。
+
+　そして、それで正解だった。
+
+　――凄まじい衝撃が真上から墜落し、猛烈な破壊力が大通りを丸く陥没させる。
+
+　通りに面した水晶宮の周辺を囲った壁が歪んで崩壊し、爆発のように広がった噴煙が視界を埋め尽くして、ロウアンは舌打ちと共に刀を鞘走らせた。
+
+　彼方へ斬撃を飛ばす雲切の要領で噴煙を断てば、その向こうに衝撃の主が見える。
+
+　それは細身の、長身の一人の女だった。
+
+　白い髪を長く伸ばし、青いドレスに身を包んだ流麗な立ち姿の女。美醜の観点にはとんと疎いが、ロウアンの価値観で美しいと評せるしなやかな体躯。
+
+　その切れ長な青い瞳は悲嘆の色を宿しており、ロウアンはそれを訝しむ。
+
+　屍人たちと違い、黒い眼に金色の瞳を浮かべたものではない。白い肌には血が通い、こちらを見据える女はおそらく生者のそれだ。
+
+　しかし、ここは死者の城、屍人の都であり、その振る舞いは生者の敵のはず。
+
+「そちらさんは――」
+
+「――アイリス」
+
+「……いきなり名乗られるとは思わなんだ」
+
+　刀を腰溜めに構えたまま、ロウアンは唇を舌で湿らせ、目を細めた。
+
+　女だが、それは侮る理由にはならない。何より、纏った空気が信じ難い強者のそれ。その力を前向きに振るう表情ではないが、それもロウアンとしては些事。
+
+　その些事に殊の外拘るような表情で、アイリスと名乗った女が、その白髪の中に埋もれた狐の耳を震わせて、
+
+「お帰りなんし。わっちの目の届くうちは、誰も死ぬ必要はありんせん」
+
+「それはそれは、ごめんなすって」
+
+　切実に訴えてくる女――アイリスの前で片目をつむり、ロウアンは刀を握り直す。
+
+　相手の思惑がどうあろうと、それがこちらの道を阻むものなら致し方なし。何より、これほどの強者を前に退くなど、一剣士としてありえぬこと。
+
+　すなわち――、
+
+「――『天剣』への道、未だ険しけり。そちらさんを斬って、先へ進ませてもらうでござんす」
+</COMPLETE_JAPANESE_SOURCE>
+
+<END_OF_WRITER_PACKET>

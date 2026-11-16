@@ -1,0 +1,23 @@
+{
+  "replacements": [
+    {
+      "index": 46,
+      "old": "“Incidentally, that’s the nickname Countess Dracroy forced Medium to use so she wouldn’t be treated like a stranger—or, heaven forbid, mistaken for a woman older than her actual age. Funny, isn’t it?”",
+      "new": [
+        "“Incidentally, that’s the nickname Countess Dracroy insisted on so Medium wouldn’t treat her like a stranger—or, heaven forbid, treat her like a woman older than her actual age. Funny, isn’t it?”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "high",
+    "summary": "Completed full English read and 1:1 comparison across all 321 body blocks against the Japanese source; fixed one pronoun/actor ambiguity in block 46 where the referent of who was being treated stiffly or as older than her actual age shifted from Countess Dracroy to Medium."
+  }
+}

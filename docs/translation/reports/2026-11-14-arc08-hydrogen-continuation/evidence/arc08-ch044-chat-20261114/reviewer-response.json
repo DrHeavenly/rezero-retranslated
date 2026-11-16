@@ -1,0 +1,30 @@
+{
+  "replacements": [
+    {
+      "index": 80,
+      "old": "“I’m sayin’ if standin’ here and square-up-ready against a Dragon is somethin’ only an idiot would do, then you’re in the exact same boat, old man!”",
+      "new": [
+        "“I’m sayin’ if standin’ here and squarin’ up against a Dragon is somethin’ only an idiot would do, then you’re in the exact same boat, old man!”"
+      ]
+    },
+    {
+      "index": 132,
+      "old": "“I-I’m all V-good, Emilia-tan. Just loosin’ up my cheek muscles a little. You know, ’cause I always wanna show you my very best smile.”",
+      "new": [
+        "“I-I’m all V-good, Emilia-tan. Just loosenin’ up my cheek muscles a little. You know, ’cause I always wanna show you my very best smile.”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro-preview",
+    "effort": "high",
+    "summary": "Verified all 251 body blocks and the H1 heading against the complete Japanese source and scoped references. Confirmed 1:1 paragraph alignment, scene break placement, typography, and character voice devices across Garfiel, Emilia, Beatrice, Roswaal, Tanza, Mezoreia, and Halibel (preserving source Ana-bou without new shared rules). Repaired two minor lexical/phrasing defects in blocks 80 and 132."
+  }
+}

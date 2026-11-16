@@ -1,0 +1,12 @@
+{
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74",
+      "proposal": "Add closed Devices list for Halibel: (1) unhurried conversational openers ('Well now', 'Now then', 'See here'); (2) dry understatement and wry rhetorical tags ('..., don't we', '..., wouldn't you say'); (3) selective colloquial contractions ('ain't', 'got ourselves') paired with unhurried, unexcited sentence pacing; (4) preserve '-san' / 'Su-san' / 'Ce-san' address forms; (5) exclude regional eye-dialect respellings ('aye', 'lass', 'reckon', 'nowt', 'innit', '-in'' drops)."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Reject this proposed Halibel closed Devices list as a shared canonical addition; retain it unadopted. Existing GLOSSARY.md:74 governs laconic, dry, worldly and relaxed speech without a fixed English regional accent or added eye dialect, preserving source Su-san and Ce-san. Proposed colloquialisms, including ain’t, receive no new authorization from the proposal; actual choices must satisfy the unchanged rule and actual source. Rejecting the addition requires no frozen-packet or candidate change. The fresh independent reviewer must examine every actual Halibel line and source address form and repair any actual departure from the existing guidance."
+}

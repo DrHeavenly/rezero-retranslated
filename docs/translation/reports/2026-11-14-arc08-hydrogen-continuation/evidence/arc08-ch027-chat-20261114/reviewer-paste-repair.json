@@ -1,0 +1,7 @@
+{
+  "full_packet_not_submitted_before_repair": true,
+  "failure": "107155-character packet paste exposed only the final 446 characters; sequential 70000-character and 37155-character pastes still failed exact equality.",
+  "repair": "Use sparse optional index cues every fifth block plus first and last; retain all English, Japanese, profiles and references unchanged.",
+  "new_prompt_chars": 98662,
+  "original_prompt_sha256": "e50c114635593911b44444c23b55b2f40314590a4a670a9b8ded8a46503a7c51"
+}

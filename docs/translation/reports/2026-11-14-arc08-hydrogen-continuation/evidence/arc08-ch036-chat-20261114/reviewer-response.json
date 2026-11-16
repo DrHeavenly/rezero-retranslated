@@ -1,0 +1,15 @@
+{
+  "replacements": [],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "unknown",
+    "summary": "Completed full independent bilingual comparison of all 248 body blocks and the chapter heading against the Japanese source. All paragraph boundaries, scene breaks, wordless beat dash counts, character registers, terminology, and output-profile formatting rules match the source accurately with no material issues requiring edits."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74 — Halibel",
+      "proposal": "Add Devices list for Halibel: (1) relaxed, dry Kansai-flavored colloquial contractions (sayin', turnin', cookin', oughta) without fixed regional eye-dialect; (2) preserve casual nicknames/diminutives (Su-san, Ce-san, Ana-bo for アナ坊); (3) dry self-understatement and unhurried conversational pauses."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Reject the proposed Halibel device list as a shared canonical change. Preserve it unadopted. Existing GLOSSARY.md:74 continues to require laconic, dry, worldly and relaxed speech without a fixed English regional accent or added eye dialect; preserve source Su-san and Ce-san. The proposed -in apostrophes do not gain authorization by being labeled colloquial, and proposed nickname mappings must be checked against actual source rather than imported as new binding rules. No frozen-packet or candidate change is required merely to reject the proposal. The independent reviewer must examine all Halibel dialogue and make exact minimal repairs for any actual added eye dialect or unsupported source mapping under the unchanged rules."
+}

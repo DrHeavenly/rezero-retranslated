@@ -1,0 +1,938 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 202 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 202 body blocks; insertion before_index 203 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:6 — Names — project decisions (KB governs plain spelling)
+- **Tom, Dick, and Harry** — the alley thugs. The raw dubs the trio 「トンチンカン」 and calls them トン/チン/カン; the English stock phrase reproduces the device.
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:23 — Terminology
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## REZERO_KNOWLEDGE_BASE.md:28 — Other Royal Selection Camps
+- **Priscilla Barielle** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:31 — Withheld names — never resolve early
+- **Mimagau IF:** 「ルナ」 is a false name; its meaning lands at P1 1081, the narration calls him **the false Luna** exactly **14** times (P1 1477–1623), and "Emilio" appears only from P1 1713.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 42 — The Great Slave
+
+—Priscilla Barielle did not despise Stargazers.
+
+Pitiful creatures afflicted with a sickness of the mind, appearing nowhere save the Vollachian Empire.
+
+Such was the common perception among those familiar with Stargazers, and in the first place, one did not often cross paths with someone who had contracted that dialogue with the world.
+
+Even so, there existed positions that lent themselves readily to entanglement with those afflicted as Stargazers.
+
+Namely, those close to the Vollachian imperial family.
+
+Either members of the imperial family themselves, or those who tended to their personal affairs—stewards, bodyguards, and anyone placed in such a station—stood a chance of encountering someone seized by the condition of a Stargazer.
+
+For it seemed those Stargazers could not bear to stay out of the Empire’s history; whenever some great event worthy of being recorded in imperial annals was at hand, they would flock forward to tattle of it.
+
+Granted, there had never been a single instance in which the utterances of a Stargazer, scorned as little better than a madman, were accorded any weight.
+
+Of course, among the eccentric few there may well have been those who lent an ear to a Stargazer’s words, yet at the very least, not a single history book on public record noted that such tattling had ever proven useful.
+
+Until the reigning Emperor, Vincent Vollachia, granted Ubilluk an official post and leave to enter and exit the castle, that had been the accepted wisdom governing relations between the Empire and Stargazers.
+
+Were Stargazers not much like suitors nursing an unrequited ardor for the Empire?
+
+Suitors bestowed with a heavenly mandate, blindly casting everything aside for its fulfillment. Most citizens of the Empire who knew of them looked down upon them, yet Priscilla neither despised nor pitied them.
+
+Stargazers were nothing so special as to warrant either scorn or pity.
+
+From the beginning, most living things were slaves to something greater than themselves.
+
+The only difference lay in whether that master was a king, a family, or a spouse; love, hatred, or fate.
+
+And in that respect—
+
+“—Not even I am an exception.”
+
+With a clink of the shackles bound around her wrists, she murmured those words into the gloom.
+
+When spinning her words, she cared little whether an audience was present, yet at the very least, that murmur had not been spoken to herself—she had uttered it to be heard.
+
+Granted, the other party appeared not to have wished for it, for no answer came.
+
+Still, if they meant to conceal their presence, that petty wish would go unfulfilled.
+
+“Hold your breath all you like, there is no hiding the presence of a creature such as yourself. Or must I come to you in person before you will even show your face?”
+
+“—. So long as those shackles remain upon you, that would be an impossible feat.”
+
+“Indeed. Then you have no choice but to step forward yourself. I have no intention of trading words with one whose face I cannot even see.”
+
+“————”
+
+For a beat—not quite enough hesitation to be called faltering—thought intervened before the sound of footsteps. Soon, however, accompanied by the slow tap of shoes against the cold floor, a small silhouette emerged from the shadows.
+
+Sources of light in the dungeon were scarce, allowing her to make out the other’s figure only dimly.
+
+There was a limit to how far one’s eyes could adjust to the dark—and she certainly had not bothered keeping her eyelids shut merely to accustom her sight to the gloom.
+
+“I will not stoop to anything so unsightly as blending into unlit darkness. When I step forth, I step proudly into the light.”
+
+“A suitably arrogant remark for you. Caution: required.”
+
+Immediately after that emotionless voice sounded, a hardness unlike a shoe’s heel struck sharply against the stone floor. A high ringing note sliced through the cold air, and then a pale blue light forcefully pushed back the subterranean dark.
+
+“————”
+
+At once, emerging within that light was a fair, lovely countenance—a beauty with orange hair and crimson eyes, clad in a dress as red as blood: Priscilla Barielle.
+
+Standing before the chained Priscilla and holding a pale-blue glowing staff was a girl with long pink hair—and true to the hallmarks of cracked skin and hideous eyes, a corpse soldier.
+
+If there was any difference, it was that this corpse soldier in the form of a young child, whom Priscilla was laying eyes upon for the very first time, was—
+
+“—The orchestrator of this Great Disaster, then.”
+
+“I will not deny it, yet where did you hear that term? You ought not to have had an opportunity to do so.”
+
+“It was one of your underlings who brought my meals. Had you left him so starved for conversation? Even without my asking, he chattered on about this and that to pass the time.”
+
+“To First General Temeglyph—warning: required. However—”
+
+There the young corpse soldier broke off and took a single step closer to Priscilla.
+
+Even so, she remained out of reach. No matter how slender and artistically long Priscilla’s legs might be, even if she raised a foot, she could not so much as straighten the other’s bangs.
+
+“Did it help you pass the time? Your boredom.”
+
+“————”
+
+Keeping that distance from Priscilla, the young corpse soldier completed the thought she had left hanging.
+
+Hearing the question, Priscilla narrowed her eyes slightly. In the child’s words, spoken almost as though peering up into her face, there was a strange closeness.
+
+Not a matter of physical distance, but of psychological proximity.
+
+“You speak almost as though you have known me from before.”
+
+“I wonder. Do you remember me? Does anything come to mind?”
+
+“Unfortunately, I am not eccentric enough to clutter my memory with trivialities. Either you are someone unworthy of the effort, or this is the first time you have ever shown me that face.”
+
+“Correct. This is indeed the first time you have seen my face.”
+
+The child’s nodding reply, however, was no complete answer to Priscilla’s suspicion.
+
+Yet precisely because her remark once again left a deliberate hook behind, her true intent was plain.—She was testing Priscilla. Watching to see whether the chained beast would snap at the bait.
+
+Sensing that design, Priscilla gave a small snort.
+
+“Such fearless insolence before me.”
+
+“It is true that I do not know the emotion called fear. Fear is not the only thing I do not know, though as a substitute for Mother, who was a servant to her thirst for knowledge, that is a grave—”
+
+“So you know me by sight, though the acquaintance is one-sided.—The specter behind that village, Kaffleton, was you.”
+
+“—. Explanation: required.”
+
+Cut off mid-way through her flat, matter-of-fact self-account, the child caught her breath when Priscilla named what had come to mind.
+
+The murmur that followed proved Priscilla’s guess did indeed connect to the child, though the girl seemed unable to fathom how Priscilla had linked the two.
+
+“Hmph, is it really so difficult a deduction? Not long ago, in my own domain back in the Kingdom, an incident closely resembling what now engulfs the Imperial Capital… no, the entire Empire, took place. When two such rarities occur within my orbit, one naturally connects them.”
+
+That incident in the Barielle domain of the Kingdom of Lugunica had centered on a village called Kaffleton, where the inhabitants had become corpse soldiers.
+
+Granted, back then it could scarcely have been called raising the dead; it had been closer to manipulating corpses at will. The queen who stood as the culprit had been slain, and with no similar anomalies reported thereafter, the matter had been assumed settled.
+
+“It seems you merely shifted your nest and continued your ‘tests.’ Your revolting puppetry of slipping insects into dead husks appears to have improved somewhat.”
+
+“Under the previous approach, there were too many obstacles to achieving the objective. Revision: required.”
+
+“So you do not deny your involvement with Kaffleton.”
+
+“I see no point in doing so. Would that not be a meaningless exchange?”
+
+The child’s emotionless reply conveyed less a dislike of inefficiency than an outright distaste for it.
+
+Setting aside her complete lack of remorse, her refusal to deny anything was useful enough for extracting information. On the other hand, however, conversing with such a partner was—
+
+“You are intolerably dull.”
+
+“Is that an important matter?”
+
+“Setting aside profit or loss, that is the sole point in which conversation holds any value.”
+
+“Then would it not suffice simply not to set aside profit or loss?”
+
+“That is precisely why I say speaking with you is tedious. It is like conversing with a corpse. Talking to a gravestone feels preferable, if only because it spares me tedious replies.”
+
+“————”
+
+Narrowing her dark eyes at Priscilla’s words, the child took another step closer. Resting the hand that did not hold the staff against her chest, she said,
+
+“Not ‘like’—this is literally a dialogue with the dead. Looking at my appearance, surely even you do not take me for one of the living.”
+
+“Applying ‘life’ and ‘death’ to something that can scarcely be said to have lived properly in the first place would be boorish. Still, I will admit that your being a corpse soldier came as a mild surprise.”
+
+“—. And why is that?”
+
+“For you, the orchestrator of the rite, to become a corpse soldier yourself can only be called a careless gamble. For all you knew, the instant you died, the spellwork you had woven might have snapped, reducing every scheme you laid to nothing.”
+
+Of course, it was possible that information or grounds unknown to Priscilla rendered that worry unfounded. Even so, considering this child’s nature, there remained ample room for doubt.
+
+This girl loathed inefficiency and would never reach for anything whose certainty she rated low.
+
+And yet she had treated even her own life as just another card played to bring about the Great Disaster.
+
+“Either you were confronted with an unavoidable ‘death’ and reluctantly entrusted your hopes to what lay beyond it; or you were already a corpse soldier before setting this calamity in motion; or else—”
+
+“Or else?”
+
+“—You accepted that if nothing continued once your life ran out, ending right there was acceptable.”
+
+Deducing the incomprehensible intent of the child who had become a corpse soldier, Priscilla voiced three possibilities.
+
+In order—leaving for last the possibility furthest removed from the child’s nature as she had analyzed it thus far.
+
+And yet—
+
+“Praise: required.”
+
+The moment the child responded thus to Priscilla’s deduction was when Priscilla spoke the very possibility that should have been least likely.
+
+Which meant that even if the schemes the child had set in motion around the time of the Kaffleton incident had collapsed the moment her own life ended, she had been resigned to it.
+
+That fact alone was enough to make Priscilla’s lovely brows knit, yet what made them furrow deeper still was the child’s reaction to having her true intent guessed.
+
+Across that pale face drained of life, the child smiled in quiet satisfaction.
+
+Witnessing that smile in the light cast by the staff, Priscilla frowned unmistakably as she spoke.
+
+“At last you show enough worth to merit speaking with regardless of utility.”
+
+“—. Has something changed?”
+
+“If you cannot notice it yourself, I shall congratulate you. For life to sprout after death is a touch too heavy-handed in its irony, yet…”
+
+There Priscilla broke off and closed one of her crimson eyes. A single beat of lovely, noble contemplation passed before she opened her eyelid again.
+
+And, fixing the child’s face—now stripped of its smile—firmly within her crimson gaze, she continued.
+
+“No, that is not it. It did not sprout after death. You cast away your own life in order to prove it.”
+
+“I did not take my own life. The opportunity simply presented itself of its own accord. Therefore, your deduction that I faced an unavoidable ‘death’ was not incorrect either. Correction: required.”
+
+As she replied, the child’s lips curved once more into the very same smile as before.
+
+In that reaction, Priscilla unmistakably sensed the pulse of life within the child—the presence of emotion. Something the child had almost certainly never possessed before.
+
+And without it, the dead could not rise again as corpse soldiers.
+
+Thus the child had proved it with her own life:
+
+That she possessed the qualification to become a corpse soldier—a reason to pour a soul back into a vessel of clay and cling to this mortal world.
+
+It had been a course with low certainty, one that could scarcely be called efficient.
+
+“Yet is emotion not precisely what drives one to make such choices?”
+
+“Indeed it is.”
+
+With her hand still pressed to her chest, the child radiated something bordering on boldness.
+
+The hollowness of speaking to an empty doll had vanished, replaced by the tension of confronting a being fundamentally removed from anything inorganic.
+
+“My previous self failed in her plans in the Kingdom because she made light of this. However, though I failed to become a ‘Witch’ of the Kingdom… it seems I was chosen as the Empire’s ‘Great Disaster.’”
+
+“Chosen, you say. Is that supposed to be your reason for summoning calamity?”
+
+“Correction: required. That is not my motive. It is my proof.”
+
+An unhesitating answer to Priscilla’s question.
+
+Listening to the child’s reply, Priscilla gave shape to the vague suspicions she had harbored.
+
+Sunk in shadows darker even than the dungeon’s gloom, they were gradually growing distinct through the child’s words and expression, much as the staff’s light had pierced the dark below.
+
+And then—
+
+“—My name is Sphinx. In the Kingdom of Lugunica, I was also called a ‘Witch.’”
+
+“————”
+
+Gazing straight at Priscilla and stating her name, the child—Sphinx—finally made the meaning behind her words and demeanor clear to Priscilla.
+
+She had gone out of her way to specify that she had been called a “Witch” in the Kingdom of Lugunica, no doubt to distinguish herself clearly from those known as Witches in other lands.
+
+Though the six Witches aside from the Witch of Envy had nearly faded from history, they were nonetheless known across the entire world as Witches.
+
+Yet if one narrowed the term specifically to a “Witch” of the Kingdom of Lugunica, only one figure fit.
+
+A cursory glance through history would easily reveal that she had taken part in the Demi-Human War.
+
+However, what this self-proclaimed “Witch,” Sphinx, wanted to convey to Priscilla was no trivial detail such as her identity.
+
+What the “Witch” wished to tell Priscilla was—
+
+“—The reason you overcame a meaningless death and gained the spark of life to become a corpse soldier is me.”
+
+It was a declaration of war: that Priscilla herself was the reason Sphinx had become the Great Disaster.
+
+***
+
+In truth, the situation was far too obvious to require much thought.
+
+In the decisive battle at the Imperial Capital, where the Imperial Army and the rebel forces had clashed head-on, Sphinx had led her corpse soldiers into the fray as the Great Disaster, throwing the outcome of the civil war into chaos.
+
+Amid that battle, Priscilla and Yorna—focused entirely on their clash with Arakiya—had been slower than the other fronts to grasp how the situation was shifting, and as a result had fallen behind the corpse soldiers’ designs.
+
+Now Priscilla was chained in a dungeon, with no way of knowing whether Arakiya and Yorna were safe.
+
+Because the effects of the Soul Marriage Technique Yorna had bestowed upon Priscilla during the fight with Arakiya still lingered, there could be no doubt that Yorna was alive. Even aside from that, Priscilla had submitted to captivity in exchange for the safety of the unconscious Arakiya and of Yorna, who had been shaken by the corpse soldiers’ sudden appearance.
+
+That bargain could never have been struck unless the enemy intended to capture Priscilla.
+
+Which meant that from the very moment Priscilla was kept alive and chained in this cell, it was obvious the other side had some use for her.
+
+“I had assumed it was Lamia alone who insisted on sparing my life.”
+
+“Imperial Princess Lamia Godwin was indeed in favor of keeping you alive. She harbored a strong fixation upon you. Her final moments—”
+
+“—I have no intention of sharing what passed between Lamia and myself with anyone.”
+
+Vulgar curiosity—Priscilla cut her off cleanly.
+
+At Priscilla’s flat refusal, Sphinx withdrew with a simple “Is that so.” Though she had brought it up, she clearly held no real interest in the matter.
+
+That much was plain from the fact that Priscilla was still being kept alive even after Lamia’s second death.
+
+“Fixation is a mysterious thing. It is swayed far too heavily by factors contrary to rationality. And yet, there were times when irrationality yielded results surpassing reason—something I struggled to comprehend.”
+
+“And conversing with me like this—is that the result of prioritizing rationality, or irrationality?”
+
+“Which, indeed. Deliberation: required… though the very act of deliberating feels quite novel.”
+
+Did Sphinx realize it as she gave that answer?
+
+Whether she was aware of it or not, as Sphinx spoke with Priscilla here, her words were rapidly growing more human.
+
+Watered by this dialogue with Priscilla, her nascent humanity was undergoing remarkable growth.
+
+“————”
+
+Sphinx had not denied the true motive Priscilla had discerned and spoken aloud.
+
+Even from her lack of any inclination to probe further, it was as good as confirmed that this lay at the very core of Sphinx’s motivation.
+
+The sole point on which Priscilla frustratingly lagged behind Sphinx was that Priscilla had no recollection whatsoever that could explain Sphinx’s intense fixation.
+
+Naturally, someone of Priscilla’s standing was no stranger to having total strangers or people who knew only her name nurse one-sided obsessions toward her.
+
+Yet Sphinx’s fixation clearly went far beyond mere self-indulgence.
+
+There was a reason. A reason that had sparked the Great Disaster.
+
+“Earlier, you said something quite intriguing.”
+
+“————”
+
+“That all living things are slaves to something greater than themselves. Previously I could not comprehend it, yet now I sense the beginnings of understanding.”
+
+Priscilla answered Sphinx’s words—begun with “intriguing”—with silence.
+
+It was neither dismissal nor disdain, but what might be called a dangerous curiosity. Sphinx’s remark, opening with that very word, was itself intriguing to Priscilla.
+
+What sort of tale would this “Witch”—who now claimed to understand what she once had not, and even voiced agreement with Priscilla’s words—proceed to tell?
+
+Sure enough, before Priscilla, whose silence urged her on, Sphinx continued.
+
+“And precisely for that reason, one can discover a new rationality within the irrational. Attention: required.”
+
+So saying, Sphinx once again struck the tip of her glowing staff firmly against the floor. The gleam of the orb set into the staff flared brighter, and in the next instant, a change came over its surface.
+
+—Within the pale, translucent orb appeared a vision of the Imperial Capital beyond the dungeon walls.
+
+Was it the same sort of principle by which a communication mirror reflected what lay beyond its glass? Sensing the overly elaborate spellwork required merely for farsight, Priscilla narrowed her eyes against the glow.
+
+Sphinx had told her to pay attention, yet—
+
+“What do you wish to show me?”
+
+“The correctness of your words, and the result of my new equation.”
+
+If the correctness of Priscilla’s words was tied to what Sphinx had spoken just moments before, Priscilla pondered what could possibly appear—and realized.
+
+And Priscilla’s realization came at the exact instant the image within the orb sharpened into clarity.
+
+The scene reflected there was—
+
+“Emotion and fixation—only upon understanding them did I grasp how they might be put to use. She is quite admirable. For your sake, she does not spare herself in the slightest.—Deliberation: required.”
+
+***
+
+—At that same moment, at the actual site of the scene reflected within the orb.
+
+“Dear me, I have done Groovy-san a rather terrible disservice. I prided myself on the reputation that my intuition never misses when it truly counts… yet it missed completely.”
+
+Despite the jaunty tone, his breezy delivery recounted a blunder wholly at odds with his lively cadence.
+
+Yet not a trace of hesitation could be felt in either his voice or his expression. That was because his blunder did not bother him in the slightest, his remorse was scarcely genuine—and because he had concluded his intuition had been half right and half wrong.
+
+Leaving the flashy decoy work to his allies, he had dashed through the corpse-ridden Imperial Capital to reach the summit of the city wall, a spot designated as “Second,” where what he sought was supposed to be waiting.
+
+Of course, he had settled on that spot by pure intuition, and calling it certainty would surely earn him a scolding from many quarters.
+
+Still, at the very least, he himself had been certain—that here lay the highlight of the stage.
+
+If he came here, the dazzling performance of this world’s star actor, Cecilus Segmunt, could be displayed for all the noisy, clamorous spectators watching from afar.
+
+And yet—
+
+“…So, you got any excuse?”
+
+“Well now, let me see—how about this? My intuition was not mistaken at all. Why? Because right here lies the very thing I truly desire! How does that sound?”
+
+Beside him, holding the charred remnants of a leather cloak that could no longer serve as camouflage, Al spoke reproachfully, only for Cecilus to answer in high spirits.
+
+In truth, whether that was accurate or not lay in a realm beyond Cecilus’s knowing, yet believing in oneself was far, far more positive than doubting oneself, was it not?
+
+“Do you not agree, half-naked miss? A gloomy face invites a gloomy turn of events. Which goes without saying what sort of expression a star actor basking in the spotlight ought to wear.”
+
+“————”
+
+High overhead, above the city wall they had reached, a silhouette floated in the open sky; though Cecilus raised his voice toward it, no reply came.
+
+There had, however, been an initial greeting—one that had turned the entire area into a sea of fire, nearly burning Cecilus and Al to ash beneath their concealing cloak.
+
+And despite doing all that, not a trace of hostility or murderous intent toward Cecilus or Al could be felt from the figure.
+
+All that was there was the sobbing plea of a girl who had taken something far too vast—on the verge of bursting—into a slender frame baring much of her brown skin.
+
+How it had entered inside her, he could not say, yet—
+
+“From the look of things, did you swallow something bad?—You really are a handful.”
+
+“————”
+
+“Hm? What is this strange sensation just now…?”
+
+Before he could pin down what it might be, movement erupted overhead.
+
+Light flashed, and an immense force came plummeting down from above to annihilate Cecilus and Al. Facing it, Cecilus licked his lips, while Al beside him tossed aside the ruined cloak—
+
+“Ah, dammit!—Re-deploy Territory!!”
+
+That desperate roar was swallowed whole by the impact, and the greatest clash in the Corpse Capital began.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章４２　『大いなる奴隷』
+
+――プリシラ・バーリエルは『星詠み』を蔑まない。
+
+　ヴォラキア帝国にしか現れない、心の病を抱えた哀れな存在。
+
+　それが『星詠み』を身近にしたものの一般的な認識であり、そもそもそうして世界との対話を発症したものと頻繁に出くわすものでもない。
+
+　それでも、『星詠み』を発症したものと関わり合いになりやすい立場はある。
+
+　それがヴォラキア皇族と近しい人間だ。
+
+　皇族自身か、あるいは皇族の身の回りの世話をするもの。家令や護衛役、そうした立場に置かれたものは、『星詠み』の発症者と遭遇する可能性がある。
+
+　なにせ、『星詠み』という連中は帝国の歴史に関わりたくて仕方がないらしく、帝国史に記録されるような大きな事柄があると、こぞってそれを告げ口しに現れるのだ。
+
+　もっとも、気狂いの類と蔑まれる『星詠み』の発言が重要視された例はない。
+
+　無論、中には『星詠み』の言葉に耳を貸した物好きもいないではないだろうが、少なくとも公に、その告げ口が役に立ったと記録された歴史書は皆無。
+
+　今代の皇帝であるヴィンセント・ヴォラキアが、ウビルクに役職と城へ出入りする許可を与えるまで、それこそが帝国と『星詠み』の関係の常識だった。
+
+　まるで、『星詠み』は帝国に報われぬ熱を上げ続ける求愛者のようではないか。
+
+　天命を授けられ、その成就のために盲目的に全てをなげうつ求愛者。彼らを知る帝国民の多くはそれを蔑むが、しかしプリシラは彼らを蔑まない。憐れみもしない。
+
+『星詠み』など、蔑みや憐れみの対象になるほど特別なものではない。
+
+　元より、生きとし生けるものの多くは自分より大きな何かの奴隷だ。
+
+　その対象が王か家族か伴侶なのか、愛か憎しみか運命なのか、その違いがあるだけで。
+
+　そしてそれは――、
+
+「――妾ですら例外ではない」
+
+　ジャラと、嵌められた手枷の鎖を鳴らし、暗がりの中でそう呟く。
+
+　言の葉を紡ぐとき、聴衆の有無はさして気にかけないが、少なくともその呟きは独り言ちたわけではなく、相手に聞かせるために発したものだ。
+
+　もっとも、相手はそれを望んでいなかったらしく、応答はなかった。
+
+　ただ、自分の存在を隠そうとしているのなら、その卑小な望みは叶わない。
+
+「息を潜めようと、貴様の如き存在の気配は隠しようがないぞ。それとも、妾の方から直々に足を運んでやらねば顔も見せられぬか？」
+
+「――。その手枷がある以上、それは不可能な行いです」
+
+「で、あろうな。ならば、やはり貴様の方からこちらへ足を進める他ないぞ。妾は顔も見せぬものと言葉を交わすつもりはない」
+
+「――――」
+
+　一拍、逡巡というほどの戸惑いはないが、靴音の前に思案が挟まれた。が、やがてゆっくりと冷たい床を叩く靴音と共に、暗がりに小さな人影がやってくる。
+
+　地下牢の光源は乏しく、その相手の姿かたちをぼんやりとしか把握できない。
+
+　暗がりに夜目を慣らすにも限度はある。ましてや、夜闇に目を慣らすために瞼を閉じておくような真似などしていない。
+
+「無灯の闇に紛れるような無様はせぬ。出るときは光の中、堂々と出てゆく」
+
+「実にあなたらしい傲慢な物言い。要・注意です」
+
+　と、無感情な声が聞こえた直後、踵とは異なる硬さが鋭く石材の床を打った。冷たい空気を切り裂く高い音が響き、次いで青白い光が地下の暗闇を淡く強引に押しのける。
+
+「――――」
+
+　途端、その光の中に浮かび上がるのは白く美しい顔《かんばせ》――橙色の髪に紅の瞳、血のように赤いドレスを纏った美貌の持ち主、プリシラ・バーリエルだ。
+
+　地下に繋がれたプリシラ、その眼前で青白く光る杖を手にするのは、桃色の髪を長く伸ばした少女――ひび割れた肌とおぞましい双眸の特徴通り、屍人だ。
+
+　違いがあるとすれば、初めてプリシラの目にするこの幼子の姿をした屍人こそが――、
+
+「――此度の『大災』の仕掛け人か」
+
+「否定はしませんが、どこでその言葉を？　耳にする機会はなかったのでは？」
+
+「妾に食事を差し入れたのは貴様の手の者であろう。よほど会話に飢えさせたか？　妾が聞かずともあれこれと退屈しのぎに話していったぞ」
+
+「テメグリフ一将には、要・警告です。ですが――」
+
+　そこで幼い屍人は言葉を区切り、一歩、プリシラとの距離を詰めた。
+
+　それでもまだ遠い。如何にプリシラの足がすらりと芸術的に長かろうと、足を上げても相手の前髪を直してやることもできまい。
+
+「しのげましたか？　退屈は」
+
+「――――」
+
+　そうしてプリシラとの距離を保ったまま、幼い屍人は区切った言葉の先を続けた。
+
+　問いかけであったそれを受け、プリシラはわずかに目を細める。こちらの顔を覗き込んでくるような幼子の発言、そこには奇妙な距離の近さがあった。
+
+　物理的な距離ではなく、精神的な距離の話だ。
+
+「まるで、妾を以前から知っていたかのような物言いじゃな」
+
+「どうでしょうか。あなたは私を覚えておいでですか？　心当たりがおありだと？」
+
+「生憎、つまらぬものを覚えておくほど妾は酔狂ではない。貴様がそれに値せぬ輩か、妾にその顔を見せるのは初めてかのどちらかであろう」
+
+「正解です。あなたが私の顔を見るのはこれが初めてです」
+
+　頷く幼子の答えは、しかしプリシラの疑念の完全な回答ではない。
+
+　だが、またしても引っかかる部分を残した発言だけに、相手の真意は明確だ。――彼女はプリシラを試している。繋いだ獣が餌に食いつくかどうか、観察するように。
+
+　その思惑を察し、プリシラは小さく鼻を鳴らした。
+
+「この妾に対し、恐れを知らぬ不敬さと言えような」
+
+「確かに、恐怖という感情を私は知りません。知らないのは恐怖に限りませんが、知識欲の僕たる母の代用品としては由々しき――」
+
+「一方的に妾を見知っているか。――あの村落、カッフルトンの魍魎は貴様じゃな」
+
+「――。要・解説、です」
+
+　淡々と始まりかけた自分語りを遮り、心当たりを告げたプリシラに幼子が息を詰めた。
+
+　その後ろの呟きは、プリシラの心当たりが幼子と関係していた証だが、それをプリシラがどう結び付けたのかがわからないらしい。
+
+「ふん、さして難しい話でもあるまい？　以前、王国の妾の領地で、今の帝都……いや、帝国全土じゃな。それと似通った事変が起こった。かような珍事が身辺で二度もあれば、おのずと両者を結び付けよう」
+
+　その、ルグニカ王国のバーリエル領で発生した事変、その中心地となったのがカッフルトンという村であり、その内容が村の住民が屍人となるというものだった。
+
+　もっとも、そのときは死者を蘇らせるなどととても言えたものではなく、死体を意のままに動かしていたという方が適切な有様だ。元凶というべき女王は討伐され、以降、同様の異変の報告はなく、沈静化したものと見られていたが。
+
+「巣の場所を変えて、『てすと』を続けておったようじゃな。骸に虫を忍ばせるおぞましい人形遊びも、少しは上達したと見える」
+
+「以前の方針では目標達成のための障害が多すぎました。要・改良です」
+
+「カッフルトンとの関与を否定はせぬか」
+
+「意味を感じません。無意味な問答では？」
+
+　感情を窺わせない幼子の応答は、非効率的な行いを嫌うというより、厭う態度だ。
+
+　悪びれもしない点はともかく、否定がないのは得たい情報を得る上では有益ではある。だが一方で、そうした相手との問答は――、
+
+「退屈極まりないな、貴様」
+
+「それは重要なことですか？」
+
+「益のあるなしを度外視すれば、会話に価値を見出せる唯一の点はそこであろう」
+
+「では、益のあるなしを度外視しなければよいのでは？」
+
+「だから貴様との会話は退屈じゃと言っておる。まるで死者との会話よ。墓標と話している方が、煩わしい応答がない分マシとすら感じるな」
+
+「――――」
+
+　プリシラの話に黒い眼を細め、幼子がまた一歩、こちらとの距離を詰めた。そのまま彼女は杖を持たぬ方の手を胸に当て、
+
+「まるでではなく、まさしく死者との対話です。私の姿を目にして、これが生者とはあなたも思われないでしょう」
+
+「生きたとも満足に言えぬものを生と死に当て嵌めるのも無粋であろうよ。ただ、確かに貴様が屍人であった点はいささか意外ではあった」
+
+「――。それは何故？」
+
+「儀の仕掛け人たる貴様自身が屍人と化すなど、不用意な賭けであるとしか言えぬ。あるいは死した瞬間、紡いだ術式が途切れ、全ての目論見が無に帰す恐れすらある」
+
+　無論、プリシラの知らない情報や根拠を理由に、それが杞憂とされる可能性はあろう。しかし、この幼子の性質を考えれば、甚だ疑問の余地があった。
+
+　この娘は非効率を厭い、確証を低く見積もったものには手を伸ばさない性質だ。
+
+　にも拘らず、自身の命さえも『大災』を引き起こす手札の一枚と扱った。
+
+「避け難い『死』と直面し、それ故に仕方なく死後に望みを委ねたか。あるいはこの事変を引き起こす以前から屍人であったか。そうでなければ――」
+
+「そうでなければ？」
+
+「――命の尽きた先が続かなければ、そこで終わるのを良しと受け入れたか」
+
+　屍人と化した幼子、その不可解な真意を推測し、プリシラは三つの可能性を口にした。
+
+　順番に、ここまで分析してきた幼子の性質からして、真意として遠いだろう可能性を後回しにする形で。
+
+　しかし――、
+
+「要・称賛です」
+
+　プリシラの推測に対し、幼子がそう反応したのは、本来なら最も低いはずの可能性を口にしたときだった。
+
+　それはすなわち、カッフルトンでの事変の前後から端を発した幼子の目論見、それが自らの生の終幕と同時に潰えても、諦められたということに他ならない。
+
+　その事実も、プリシラの美しい眉を顰めさせるには十分だったが、それを十二分にさせた理由は、その真意を言い当てられた幼子の反応だ。
+
+　幼子は、その生の抜け落ちた青白い顔で、我が意を得たりと微笑んだのだ。
+
+　杖の放つ光の中、その微笑を目の当たりにし、プリシラは確かに眉を顰めながら、
+
+「ようやく、益を度外視して話すだけの価値を示したか」
+
+「――。何か変わりましたか？」
+
+「己で気付けぬならば、妾が言祝いでやろう。死後に生の芽生えとはいささか皮肉が利きすぎているが……」
+
+　と、そこでプリシラは言葉を止めて、紅の双眸の片方を閉じた。そうして一拍、美しく尊い思案の時間があり、プリシラは閉じた瞼を開ける。
+
+　そして、その紅の双眸に、微笑を消してしまった幼子の顔をしかと映し、
+
+「そうではないな。死後に芽生えたわけではない。貴様は、それを明かすために自らの命をなげうったか」
+
+「自裁はしていませんよ。機会は自ずから巡ってきました。ですから、避け難い『死』と直面したという推測も誤りではありません。要・訂正です」
+
+　そう応じながら、幼子の唇がまたしても先ほどと同じように微笑を描いた。
+
+　その反応にはっきりと、プリシラは幼子の生の律動――情動の存在を感じ取る。それはおそらく、以前までの幼子には備わっていなかったものなのだ。
+
+　そして、それなくして死者は屍人として蘇ることができない。
+
+　故に幼子は、自分の命を以て証明した。
+
+　自分に屍人となる資格が、土の器に魂を入れ直し、今生に縋り付く理由があるのだと。
+
+　それは確証が低く、およそ効率的などとは言えない方策だった。
+
+「ですが、そうした選択を取らせるのが感情というものでは？」
+
+「然りじゃな」
+
+　胸に手を当てたままの幼子には、どこか不敵さのようなものさえ感じる。
+
+　それまでの、中身の入っていない人形と対話していたような手応えのなさが失われ、代わりにあるのは無機質と決定的に在り様を違えた存在と対峙する緊迫だ。
+
+「以前の私は、これを軽視したことが理由で王国での計画を挫かれました。しかし、私は王国の『魔女』にはなり損ねましたが……帝国の『大災』には選ばれたようです」
+
+「選ばれた、とはな。それが貴様が災いを呼ぶ理由とでも？」
+
+「要・訂正です。それは動機ではありません。根拠です」
+
+　プリシラの問いに、迷いのない答え。
+
+　幼子の返答を聞きながら、プリシラは曖昧模糊としてあった疑念に形を付けていく。
+
+　地下牢の闇よりなお暗い影に沈み込んでいたそれは、幼子が地下に杖の光を持ち込んだように、その言葉と表情によって徐々に明確となっていた。
+
+　そして――、
+
+「――私の名前はスピンクス、ルグニカ王国では『魔女』とも呼ばれていました」
+
+「――――」
+
+　そう、プリシラを真っ直ぐに見据え、自らの名前を名乗った幼子――スピンクスの発言と態度、その意味するところがようやくプリシラに伝わった。
+
+　わざわざ、ルグニカ王国で『魔女』と呼ばれていたとそう注釈を入れたのは、他の国でも『魔女』と呼ばれているものたちとはっきり区別するためだろう。
+
+　かつて存在した、『嫉妬の魔女』以外の六人の『魔女』たちは歴史からもほとんど消えかけているが、それでも世界中で共通して『魔女』と知られたものたちだ。
+
+　だが、あえてルグニカ王国の『魔女』と限定するなら、該当するのは一人だけ。
+
+　それが『亜人戦争』へと加担した存在であることは、歴史を紐解けば容易に知れる。
+
+　しかし、この『魔女』を自称したスピンクスがプリシラに伝えたかったのは、自分の正体なんてつまらない情報ではない。
+
+『魔女』がプリシラに伝えたかったこと、それは――、
+
+「――貴様が無為の死を超克し、屍人となる生の芽生えを得たのは、妾が理由じゃな」
+
+　それは、スピンクスが『大災』となった理由がプリシラにあるという宣戦布告だった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　そもそも、考えるまでもなくあからさますぎる状況であったのだ。
+
+　帝国軍と反乱軍とが正面からぶつかり合った帝都決戦、スピンクスは屍人を引き連れ、そこへ『大災』として介入し、内乱の決着を有耶無耶にした。
+
+　その戦いの最中、アラキアとの衝突に集中するプリシラとヨルナの二人は、他の戦場よりも事態の推移の把握が遅れ、結果、屍人たちの思惑に後れを取った。
+
+　今、プリシラは地下牢に繋がれ、アラキアとヨルナの安否もわからぬ状況だ。
+
+　アラキアとの戦いの中で、ヨルナがプリシラに宿した『魂婚術』の影響は残っているため、ヨルナの生存は間違いあるまい。そうでなくとも、プリシラが虜囚の身に甘んじたのは意識のないアラキアと、現れた屍人に動揺したヨルナの無事と引き換えだ。
+
+　その取引は、相手にプリシラを捕らえる意図がなければ成立しない。
+
+　すなわち、プリシラがこうして生きて牢に繋がれている時点で、相手方がプリシラに用があったのは当然のことなのだ。
+
+「てっきり、妾の命に拘ったのはラミアとばかり思っておったが」
+
+「ラミア・ゴドウィン皇女も、あなたの助命には賛成でしたね。彼女はあなたに強く執着していました。最期のひと時は――」
+
+「――妾とラミアの間の時を、誰ぞと分かち合うつもりはない」
+
+　それは下世話な好奇だと、プリシラははっきりとそう切り捨てる。
+
+　そのプリシラの断言に、スピンクスは「そうですか」とあっさりと手を引いた。話題にこそしたが、そこに彼女の興味はないのだろう。
+
+　それは二度目のラミアの死後も、プリシラが生かされていることからも明らかだ。
+
+「執着とは不可思議なものですね。合理性とは相反する要素に左右されすぎる。にも拘らず、時に非合理が合理を上回る結果は理解に苦しみました」
+
+「こうして妾と話すのは、合理と非合理のどちらを重視した結果じゃ？」
+
+「どちらでしょうね。要・熟考……と、そうすること自体が新鮮ではあります」
+
+　そう答えるスピンクスには自覚があるだろうか。
+
+　自覚と無自覚の是非に拘らず、スピンクスはこの場でプリシラと話しながら、その発言に急速に人間味を増している。
+
+　芽生えた人間性にプリシラとの対話という水が注がれ、著しい成長があるのだ。
+
+「――――」
+
+　プリシラの気付いたスピンクスの真意、口にしたそれは否定されなかった。
+
+　あえて掘り下げようともしてこない姿勢からも、それがスピンクスの動機の中核にあることははっきり肯定されたも同然と言える。
+
+　唯一、プリシラがスピンクスに口惜しくも後れを取っている点――それは、そのスピンクスの強烈な執着の心当たりが、プリシラに一切ないことだ。
+
+　無論、プリシラほどの立場になれば、面識のない相手やこちらの名前を知るだけのものに一方的な執着を抱かれることはある。
+
+　だが、スピンクスの執着は明らかに独りよがりの度を越している。
+
+　理由がある。『大災』の発端となった、理由が。
+
+「先ほど、興味深いことを仰っていましたね」
+
+「――――」
+
+「生きとし生ける全ては、何らかの大きなものの奴隷であると。以前は理解できませんでしたが、今の私はそれを理解できる兆しを感じます」
+
+　興味深い、と話し始めたスピンクス、彼女の言葉にプリシラは沈黙で応じる。
+
+　無視でも軽蔑でもなく、言うなればそれは危険な好奇だ。興味深いと切り出したスピンクスの発言、それこそがプリシラにとっても興味深かった。
+
+　かつては理解しなかったものに理解を示し、その上でプリシラの言に賛意さえ見せたこの『魔女』が、如何なる話を始めるのかと。
+
+　果たして、沈黙を以て促すプリシラの前で、スピンクスは続けた。
+
+「であるからこそ、非合理の中に新たな合理を見出せる。要・注目です」
+
+　そう言って、スピンクスが今一度、光る杖の先で床を強く打った。ひと際、宝珠の嵌まったその杖の瞬きが大きくなり、刹那、その宝珠の表面に変化が生じる。
+
+　――淡く透明な宝珠に、地下牢の外、帝都の光景が映し出されたのだ。
+
+　対話鏡が、鏡面越しに向こう側を写し取るのと同じような原理か。遠見のためだけには大仰な術式の気配を感じながら、プリシラはその光に目を細める。
+
+　注目しろと、そうスピンクスは語ったが。
+
+「妾に何を見せたい？」
+
+「あなたの言の正しさと、私の新しい方程式の結果です」
+
+　プリシラの言の正しさ、それが直前にスピンクスが口にしたことと関連付けられているなら、いったい何が映し出されるものかと思案し、気付く。
+
+　そして、プリシラのその気付きと、宝珠の映像が明瞭になったのは同時だった。
+
+　そこに映し出された光景、それは――、
+
+「感情と執着、理解して初めてその利用の仕方がわかりました。彼女は健気ですね。あなたのためならと、自分を惜しみません。――要・熟考です」
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――同刻、宝珠に映し出された光景の、そのリアルな現場にて。
+
+「やれやれグルービーさんに悪いことしてしまいましたね。ここぞというところで僕の勘は外れないという定評が僕の中であったんですが……まんまと外してしまいました」
+
+　軽妙な語り口が語るのは、その威勢のいい言葉の調子とは裏腹な自分の失態。
+
+　しかし、それを物語る声色にも表情にも一切の気後れは感じられない。それは自分の失態をまるで意に介していないからであり、謝罪の念も大して本気でないからであり――自分の直感は半分当たりで、半分間違いだったという結論のためだ。
+
+　派手な陽動役を味方に任せ、屍人だらけの帝都を駆け抜けて向かった先は城壁の頂点、二番と順番付けられて呼ばれたその地点には、目当てのモノがあるはずだった。
+
+　無論、そう当てを付けたのは直感であり、それを確信と呼べば多くのものから叱咤されることは間違いない。
+
+　だが、少なくとも、自分には確信があった。――ここが見せ場だと。
+
+　ここにくれば、この世界の花形役者たるセシルス・セグムントの華々しい活躍が、うるさくやかましく見守る観衆の方々にもご覧に入れられると。
+
+　それが――、
+
+「……で、何か言い訳あるかよ」
+
+「いやはやそうですねえ、こういうのはどうです？　僕の直感は間違ってはいない。何故ならここにこそ僕の真に欲するモノがあるからだ！　と」
+
+　傍らで、もはや隠れ蓑の意味を為さなくなった皮衣の燃えカスを手に、恨めし気なアルの言葉にセシルスは意気揚々とそう答えた。
+
+　実際、それが事実か否かはセシルスにはわからぬ次元のことではあったが、自分を疑うよりも、自分を信じる方がずっとずっとポジティブではないか。
+
+「あなたもそう思いませんか、半裸のお姉さん。暗い顔には暗い展開が付きまとう。となれば光を浴びる花形役者がするべき顔は言わずもがな」
+
+「――――」
+
+　頭上、辿り着いた城壁の、そのさらに上の空に浮かんでいる人影に向け、セシルスが声を大にするも、相手からの返事はない。
+
+　ただし、相手からの最初のご挨拶はあった。それが辺り一帯を火の海にして、皮衣で身を隠したセシルスとアルの二人を焼き尽くそうとしたものだ。
+
+　そしてそれだけのことをしながら、相手にはセシルスやアルへの敵意や殺意のようなものが微塵も感じられない。
+
+　あるのはただただ、その褐色の肌を多く晒した細い体に、はち切れそうなほどの大いなるモノを取り込んでしまった少女の、泣きじゃくるような訴えだけ。
+
+　それが、如何なる経緯で彼女の内へと入り込んだかはわからないが――、
+
+「察するに何か悪いモノを口にしましたか。――本当にあなたは手のかかる」
+
+「――――」
+
+「あれ？　今の妙な感覚は……」
+
+　なんだろうか、とそれを手繰り寄せるより早く、頭上で動きがあった。
+
+　光が瞬き、セシルスとアルを滅ぼさんと、凄まじい力が頭上から降ってくる。それを前にセシルスは舌なめずりし、傍らのアルは皮衣を捨てて、
+
+「ああ、チクショウ！　――領域再展開！！」
+
+　そのヤケクソな叫び声が衝撃の中に呑まれ、屍都最大の激突が始まった。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "—Priscilla B"], [2, "Pitiful crea"], [3, "Such was the"], [4, "Even so, the"], [5, "Namely, thos"], [6, "Either membe"], [7, "For it seeme"], [8, "Granted, the"], [9, "Of course, a"], [10, "Until the re"], [11, "Were Stargaz"], [12, "Suitors best"], [13, "Stargazers w"], [14, "From the beg"], [15, "The only dif"], [16, "And in that "], [17, "“—Not even I"], [18, "With a clink"], [19, "When spinnin"], [20, "Granted, the"], [21, "Still, if th"], [22, "“Hold your b"], [23, "“—. So long "], [24, "“Indeed. The"], [25, "“————”"], [26, "For a beat—n"], [27, "Sources of l"], [28, "There was a "], [29, "“I will not "], [30, "“A suitably "], [31, "Immediately "], [32, "“————”"], [33, "At once, eme"], [34, "Standing bef"], [35, "If there was"], [36, "“—The orches"], [37, "“I will not "], [38, "“It was one "], [39, "“To First Ge"], [40, "There the yo"], [41, "Even so, she"], [42, "“Did it help"], [43, "“————”"], [44, "Keeping that"], [45, "Hearing the "], [46, "Not a matter"], [47, "“You speak a"], [48, "“I wonder. D"], [49, "“Unfortunate"], [50, "“Correct. Th"], [51, "The child’s "], [52, "Yet precisel"], [53, "Sensing that"], [54, "“Such fearle"], [55, "“It is true "], [56, "“So you know"], [57, "“—. Explanat"], [58, "Cut off mid-"], [59, "The murmur t"], [60, "“Hmph, is it"], [61, "That inciden"], [62, "Granted, bac"], [63, "“It seems yo"], [64, "“Under the p"], [65, "“So you do n"], [66, "“I see no po"], [67, "The child’s "], [68, "Setting asid"], [69, "“You are int"], [70, "“Is that an "], [71, "“Setting asi"], [72, "“Then would "], [73, "“That is pre"], [74, "“————”"], [75, "Narrowing he"], [76, "“Not ‘like’—"], [77, "“Applying ‘l"], [78, "“—. And why "], [79, "“For you, th"], [80, "Of course, i"], [81, "This girl lo"], [82, "And yet she "], [83, "“Either you "], [84, "“Or else?”"], [85, "“—You accept"], [86, "Deducing the"], [87, "In order—lea"], [88, "And yet—"], [89, "“Praise: req"], [90, "The moment t"], [91, "Which meant "], [92, "That fact al"], [93, "Across that "], [94, "Witnessing t"], [95, "“At last you"], [96, "“—. Has some"], [97, "“If you cann"], [98, "There Prisci"], [99, "And, fixing "], [100, "“No, that is"], [101, "“I did not t"], [102, "As she repli"], [103, "In that reac"], [104, "And without "], [105, "Thus the chi"], [106, "That she pos"], [107, "It had been "], [108, "“Yet is emot"], [109, "“Indeed it i"], [110, "With her han"], [111, "The hollowne"], [112, "“My previous"], [113, "“Chosen, you"], [114, "“Correction:"], [115, "An unhesitat"], [116, "Listening to"], [117, "Sunk in shad"], [118, "And then—"], [119, "“—My name is"], [120, "“————”"], [121, "Gazing strai"], [122, "She had gone"], [123, "Though the s"], [124, "Yet if one n"], [125, "A cursory gl"], [126, "However, wha"], [127, "What the “Wi"], [128, "“—The reason"], [129, "It was a dec"], [130, "***"], [131, "In truth, th"], [132, "In the decis"], [133, "Amid that ba"], [134, "Now Priscill"], [135, "Because the "], [136, "That bargain"], [137, "Which meant "], [138, "“I had assum"], [139, "“Imperial Pr"], [140, "“—I have no "], [141, "Vulgar curio"], [142, "At Priscilla"], [143, "That much wa"], [144, "“Fixation is"], [145, "“And convers"], [146, "“Which, inde"], [147, "Did Sphinx r"], [148, "Whether she "], [149, "Watered by t"], [150, "“————”"], [151, "Sphinx had n"], [152, "Even from he"], [153, "The sole poi"], [154, "Naturally, s"], [155, "Yet Sphinx’s"], [156, "There was a "], [157, "“Earlier, yo"], [158, "“————”"], [159, "“That all li"], [160, "Priscilla an"], [161, "It was neith"], [162, "What sort of"], [163, "Sure enough,"], [164, "“And precise"], [165, "So saying, S"], [166, "—Within the "], [167, "Was it the s"], [168, "Sphinx had t"], [169, "“What do you"], [170, "“The correct"], [171, "If the corre"], [172, "And Priscill"], [173, "The scene re"], [174, "“Emotion and"], [175, "***"], [176, "—At that sam"], [177, "“Dear me, I "], [178, "Despite the "], [179, "Yet not a tr"], [180, "Leaving the "], [181, "Of course, h"], [182, "Still, at th"], [183, "If he came h"], [184, "And yet—"], [185, "“…So, you go"], [186, "“Well now, l"], [187, "Beside him, "], [188, "In truth, wh"], [189, "“Do you not "], [190, "“————”"], [191, "High overhea"], [192, "There had, h"], [193, "And despite "], [194, "All that was"], [195, "How it had e"], [196, "“From the lo"], [197, "“————”"], [198, "“Hm? What is"], [199, "Before he co"], [200, "Light flashe"], [201, "“Ah, dammit!"], [202, "That despera"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

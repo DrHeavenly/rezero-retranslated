@@ -1,0 +1,20 @@
+{
+  "errors": [],
+  "source_body_units": 357,
+  "english_body_units": 357,
+  "source_dividers": 5,
+  "english_dividers": 5,
+  "schema": 1,
+  "checked_utc": "2026-11-15T19:41:08.501468+00:00",
+  "candidate": "reviewed.md",
+  "output_sha256": "b5085addc9eb97311b70e4bce75777bee891d8154f93594eeb5d6c9df7ab2546",
+  "source_sha256": "85df5763b6ddf8d5297317ef2f352572207bda092256d71bdd05a61e69a280db",
+  "reference_sha256": "7d4d2b8f7299fbd8ebadda20cd1493443a59b5b3802faff45688cc2022c749f9",
+  "profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "pins_sha256": null,
+  "semantic_accuracy": "not measured by this command"
+}

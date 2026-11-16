@@ -1,0 +1,30 @@
+{
+  "replacements": [
+    {
+      "index": 149,
+      "old": "“No, she doesn’t. —I’m sure everyone here except you thinks the exact same way, Natsuki-kun.”",
+      "new": [
+        "“No, they aren’t. —I’m sure everyone here except you thinks the exact same way, Natsuki-kun.”"
+      ]
+    },
+    {
+      "index": 313,
+      "old": "“I would not say she had nothing to do…”",
+      "new": [
+        "“I would not say I had nothing to do…”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro-preview",
+    "effort": "high",
+    "summary": "Reviewed all 418 body blocks against the Japanese source and reference packet. Corrected two source-aligned issues: fixed a singular-verb mismatch in Anastasia's reply at block 149 to match Subaru's plural subject, and corrected Tanza's self-referential pronoun from 'she' to 'I' in her response to Ram at block 313."
+  }
+}

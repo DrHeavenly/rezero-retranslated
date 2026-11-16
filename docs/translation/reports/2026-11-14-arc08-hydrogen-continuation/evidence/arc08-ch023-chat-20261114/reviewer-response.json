@@ -1,0 +1,23 @@
+{
+  "replacements": [
+    {
+      "index": 230,
+      "old": "She took Louis’s hand tightly once more—yet this time without leaning on her. Feeling a tiny pang of jealousy toward Louis for moving Rem’s heart like that, Subaru moved forward.",
+      "new": [
+        "She took Louis’s hand tightly once more—yet this time without leaning on her. He felt a tiny pang of jealousy toward Louis for moving Rem’s heart like that."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "high",
+    "summary": "Verified all 347 body blocks against the Japanese source and scoped references. Confirmed 1:1 paragraph alignment, Amnesiac Rem's uncontracted polite register, Louis's vocalization rules, Ram and Tanza's speech and naming registers, and source-timed introduction of Spica. Removed one minor ungrounded physical action added in block 230."
+  }
+}

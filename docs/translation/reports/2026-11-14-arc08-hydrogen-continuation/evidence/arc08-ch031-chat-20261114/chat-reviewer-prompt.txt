@@ -1,0 +1,1204 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 241 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 241 body blocks; insertion before_index 242 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:52 — Voice notes
+- **Holly** (ホーリィ) — Shudraq, loud and sunny; addressed **"Ho"** (ホー) by Utakata, **"Miss Holly"** (ホーリィ嬢) by Flop. **Marker: sentence-final の written katakana ノ plus a length mark, on nearly every sentence.** Two spellings, both load-bearing, never normalized into each other: **ノ～** and **ノー**. Carry **one device per raw token, 1:1**, including tokens inside quoted fragments embedded in narration. **Devices:** (a) **ノ～** → stretch the vowel of that sentence's **last** stretchable word to three repeated vowel letters and append **"~"** immediately before the terminal punctuation ("got iiit~!"); (b) **ノー** → the same three-letter stretch on the sentence's **last** stretchable word, **no "~"**, ordinary terminal stop ("wait for meee!", "It's griiilled!"); (c) if that last word has no stretchable vowel, move the stretch to the nearest preceding stretchable word **in the same sentence** and change nothing else. **Excluded:** any added sentence-final lexical tag — "y'know", "ya know", "see", "right", "huh"; stretches landing on a non-final word when a final one is available; more than one stretch per raw token.
+
+## GLOSSARY.md:53 — Voice notes
+- **Kuna** (クーナ) — Shudraq; Holly's deadpan straight man, けだるげ and put-upon, never actually leaving. **Markers:** 「アタイ」 (the arc's only アタイ speaker); rough ee-stem elision ねー／てー／せー; sentence-final シ／だシ; the tribal katakana finals (ダ/ゾ/ヨ/ナ/ロ/テ) she shares with every Shudraq. **Devices:** (1) elided colloquial contractions — *gotta, wanna, gonna, -in'*; (2) bare rough imperative headed by *Quit…* / *Don't you go…* / *Shut up*; (3) direct insult as address ("you little weirdo"); (4) sardonic quote-back of the other speaker ("'Meat,' she says"); (5) leading "…" for the けだるげ drag; (6) a grumbled trailing tag for final シ — one of *jeez* / *…is all* / *would you*, one per site; (7) the raw's own ・-spacing carried as period-spaced words ("Whose. Fault. Is. That?!"). **Excluded:** literary inversion or fronted parentheticals; evidential or formal diction. **アタイ has no English carrier** — render "I/we" plainly and land the register elsewhere in the same line.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:8 — Emilia Camp
+- **Puck** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:26 — Other Royal Selection Camps
+- **Anastasia Hoshin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:27 — Other Royal Selection Camps
+- **Julius Juukulius** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:57 — Other Figures
+- **Vincent Vollachia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:60 — Terms & Concepts
+- **Return by Death (死に戻り)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:8 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| ふざけるな | dead | don't be ridiculous; don't screw with me; don't give me that | don't insult me; how dare you |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/false_friends.md:18 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 一生懸命 | dead | with everything she had; as hard as she could | for dear life; risking her life |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/idiom_register.md:83 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 当たって砕けろ | dead | nothing to lose by trying; go for broke (文字通り here intensifies the set phrase, it does not license a literal reading) | hit and shatter; strike and be smashed; collide and crumble; dash yourself to pieces |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:15 — Names
+- **Puck** is the only permitted romanization of パック. The Wrath IF drifted to "Pack" across two renders undetected — `tools/check_render.py` now greps for KB-spelling drift, but the entry is the rule.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:21 — Names
+- **二将 → Second General**, beside the settled 一将 → **First General** — which holds **in vocative address too** ("First General Chisha Gold"), not bare "General".
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 31 — The Boulder
+
+—“The Boulder,” Muspel.
+
+Ranked among the Four Great Spirits, an ancient Great Spirit rooted in the soil of the Vollachia Empire.
+
+Unlike the other nations’ Spirit Beast, Slasher, and Mediator, it was a presence that left no voluntary deeds or assertions in history. Even though it was known to reside in Vollachia, no further information or sightings ever surfaced—a being that could perhaps be called the most spirit-like of all spirits.
+
+Such was the nature of Muspel, the Boulder, who was regarded simply as a sacred ground existing right there.
+
+“—Is how Beako cutely explained it to me, except that doesn’t line up with the story at all, does it?”
+
+For Subaru, who lacked knowledge of the Four Great Spirits, Beatrice had shared the lore surrounding Muspel. He had listened to it with great interest, yet its contents diverged wildly from the reality.
+
+A Great Spirit whose whereabouts—or even its true nature—were supposedly unknown, that was what Muspel was said to be, yet—
+
+“The fact that you’re so sure the enemy stole it is proof you already had a handle on where it was. Which means, conversely, Muspel was right here in this fortress city. —Am I wrong?”
+
+Saying so, Subaru jabbed both his index finger and his question straight at Abel’s sullen face.
+
+At Subaru’s pressing, Abel narrowed his dark eyes. Yet before he could open his mouth—
+
+“Hey, what kind of way is that to talk to His Excellency the Emperor?”
+
+A sudden, rough voice cut in between Subaru and Abel, and a gust of wind blew past. An instant later, the white tip of the fingernail on Subaru’s pointed finger was abruptly shaved off.
+
+With a sharp *shing* of the wind and the drawn blade that had clipped his nail, Subaru involuntarily let out a shriek: “Duowaaah!”
+
+And then—
+
+“You brat! Know your place, damn it!”
+
+“That’s my line! Don’t go giving a kid’s fingertip a sudden close trim with a sword!”
+
+Clutching his hand at the sudden outrage, Subaru spat those words at the culprit behind the atrocity—Jamal.
+
+For whatever reason, Jamal had been permitted to accompany Abel ever since arriving in Garkla, and he had just drawn his bare blade to abruptly pare Subaru’s nail down to the quick.
+
+At that utterly reckless act, Subaru turned a look on him as though staring at something unbelievable.
+
+“I thought you’d gotten a little better, but nope, I still hate your guts!”
+
+“Huh? Ain’t like I give a damn whether some brat likes me either. …Whoa.”
+
+Thinking they had managed a rational conversation when breaking the news of Todd’s death to Kachua had been naive.
+
+Protesting Jamal’s unchanged crudeness, Subaru glared back as Jamal prepared to stare him down without a care for the gap in their ages, only for a raised hand to halt that childish display.
+
+It was none other than Abel, seated at the round table, who commanded, “Stop.”
+
+“Do not provoke needless friction. Bear in mind that the value I recognize in you lies in being a comparatively easy pawn to handle. Now is not the time to quarrel with the Kingdom.”
+
+“Quarrel with the Kingdom… Ah.”
+
+Frowning at Abel’s phrasing, Subaru caught his meaning and looked back over his shoulder.
+
+There, having witnessed the exchange between Subaru and the others, the Kingdom side—naturally including Emilia, Beatrice, and Spica—had their eyes fixed on Jamal in reproach.
+
+If this glare-off continued, there was no doubt they would jump into the fray at any moment.
+
+Still, seemingly oblivious to the gravity of the situation, Jamal scowled and reluctantly sheathed the blade of his outburst.
+
+“If His Excellency the Emperor says so. …Tch. You just saved your own skin, brat.”
+
+“It’s amazing you still have the guts to say that in this situation… Felt like our alliance was a hair’s breadth from collapsing and the Empire from going under, y’know.”
+
+Sighing at Jamal’s unrepentant attitude even after receiving the Emperor’s rebuke and the glares of Subaru’s companions, Subaru looked back to Abel.
+
+He had called Jamal easy to handle, though Subaru could hardly see it.
+
+“You’re not gonna get accidentally assassinated at this stage in the game, right?”
+
+“In truth, anyone who surrenders carrying my head would likely not be treated poorly. His conduct is entirely ordinary for a soldier of the Empire… A trifle too rash, perhaps, yet not on Cecilus’s level.”
+
+“Using Ceci as your yardstick is totally cheating…!”
+
+Subaru bristled at Abel’s unfunny joke and irrefutable example. Paying him no mind, Abel waved Jamal back with a gesture and turned his gaze once more to Subaru.
+
+He was poised to answer the pointed finger and question Subaru had leveled at him earlier—in other words, to disclose information on the Boulder, which had nearly been sidetracked.
+
+“To the question over which you were huffing and puffing just now, the answer is yes. The Boulder was indeed in this fortress city. By employing a means to anchor it, we had made this city a sacred ground.”
+
+“…I can scarcely believe it, I suppose.”
+
+Tapping the round table once more with a hard clack of his finger, Abel stated the fact. At his answer, it was Beatrice who involuntarily swallowed hard.
+
+Her cute profile tight as she pressed her lips together, she spoke.
+
+“That is outrageous, in fact. Among the Four Great Spirits, the Boulder is the hardest to communicate with—that is what Mother told me, I suppose.”
+
+“The hardest among the Four Great Spirits…”
+
+“Incidentally, among the Four Great Spirits, the Spirit Beast is the worst at listening properly, and the Slasher is the most impossible to reason with. And the Mediator is apparently the most pointless to talk to at all, in fact.”
+
+“Every single one of them is a handful! Puck, come back already!”
+
+Faced with a lineup that made him miss Puck all the more, Subaru could not hide his utter astonishment.
+
+Compared to sinister-sounding names like Slasher or Mediator, it was absurd that Boulder or Spirit Beast sounded gentler in impression.
+
+“If you can’t talk to the Boulder at all, the Spirit Beast still sounds like the better deal, though…”
+
+“Mother said the Spirit Beast is a monster of goodwill, I suppose.”
+
+“Hey now, I’d love to see every landmark in this world, sure, but there’s not a single famous figure I actually want to meet… Isn’t that kind of amazing in reverse?”
+
+Having spent over a year in this world, Subaru occasionally heard the names of famous figures, yet nearly all of them carried ominous titles that left him thoroughly fed up.
+
+The fact that he was already acquainted with positive celebrities like the Royal Selection candidates and the Sword Saint probably played a big part in that, too.
+
+At any rate—
+
+“This is the first I have heard of anchoring the Boulder, and of the term *sacred ground*. I imagine it is a turn of phrase unique to Vollachia, but what does it mean?”
+
+“Put simply, the Boulder is the Great Spirit governing the earth attribute. Consequently, whatever land it makes its bed naturally receives the blessing of that trait. In addition to yielding richly fertile soil, it also aids in the convalescence of those who live upon that land.”
+
+“…I see. That is a far more vital role than I thought.”
+
+Having interjected with his question, Otto brought a hand to his mouth in admiration at Abel’s reply.
+
+In short, within the reach of Muspel’s influence, agriculture flourished and the sick and injured recovered faster—apparently boasting all the perks of a miracle hot spring.
+
+If they had truly been able to position Muspel freely, then that meant—
+
+“That’s definitely somethin’ they’d have to hide way harder than some lie about the fortress city bein’ rebuilt, isn’t it? It means one of the pillars proppin’ up the Empire’s high national strength was the Boulder, after all.”
+
+“And yet he disclosed it to us, people of another nation. —I take it as a measure of His Excellency Emperor Vincent’s resolve.”
+
+“Openin’ up too much can feel risky in its own way, though… I’m right there with you on hatin’ internal squabbles, too.”
+
+Anastasia and Julius’s attitudes were natural enough for foreign powers.
+
+Of course, as Anastasia had tacked on at the end, there was no ruling out the possibility that he was revealing too much information detrimental to the Empire.
+
+“If that was something he really wanted to keep hidden, Abel could’ve talked his way around it in all sorts of ways, right? The fact that he didn’t means that’s not what he’s doing, I think.”
+
+“Just like Emilia-tan says. This guy’s got a nasty personality and plenty of scheming smarts. He could’ve fooled Roswaal or Anastasia-san if he’d wanted to. Even if it doesn’t look like him, this is Abel’s utmost sincerity.”
+
+“That the half-elf girl comes across as less insolent than you is astonishing. You—such praise is scarcely bestowed in this day and age.”
+
+Having gone out of his way to back him up, Subaru pursed his lips at the thankless reply.
+
+Putting a cap on that little exchange from Subaru and the others was Flop, clapping his hands to draw attention. Nodding, “Just as Boss-kun and the rest of you say,” he went on.
+
+“His Excellency the Emperor-kun revealed the truth. That shows just how urgent matters are, and it was also a subject he couldn’t avoid in order to explain the worst-case scenario.”
+
+“The worst-case scenario… Would that be the end of the Empire’s lands that His Excellency the Emperor spoke oooof?”
+
+“That would be it!”
+
+Nodding briskly, Flop affirmed Roswaal’s confirmation.
+
+The end of the Empire’s lands—that was the worst-case scenario of the Great Disaster set to strike the Vollachia Empire through the use of Muspel, the Boulder.
+
+And before that scenario had been revealed to Subaru and the others, the reason Abel had brought along Flop, who ought to have been a mere civilian, was—
+
+“It was the Fake Emperor-kun who entrusted me with passing along information about the sacred ground to His Excellency the Emperor-kun, though… It seems his true intention wasn’t to cooperate with the Great Spirit, the Boulder, but to warn of the possibility that the Boulder was being used in the enemy’s plan.”
+
+“I see. So Flop-san met with Abel’s double in person.”
+
+“Yeah. As to why he acted the way he did, I have neither the answer nor any right to pass judgment on that… It’s just my nature to see through whatever’s entrusted to me.”
+
+Flop still looked pale from the blood he had lost. His answer reflected his usual steadfast sense of duty, and, saved by it, Subaru silently thought of the Fake Emperor.
+
+The Fake Emperor who had driven Abel from the throne and laid down his life in his stead—just as when they had clashed with Abel, his true motives could only be surmised, and his answers could never be heard.
+
+Even so, entrusting that message to Flop had surely been one of the Fake Emperor’s finest moves.
+
+“Let’s see, from what you just said, does that mean the Empire and Muspel were in a contract?”
+
+“If by contract you mean the sort forged between a spirit and a spirit arts user, then no. The Boulder possesses no such self-awareness. There is no way to propose a contract to it, whether on favorable or equal terms.”
+
+“Leave it to Vollachia to bring up favorable or unfavorable terms in a spirit contract. Look at me and Beako—a pure, wholesome, heartwarming relationship.”
+
+“Just like this, in fact.”
+
+“It looks like nothing more than children at play.”
+
+That was Abel’s assessment when Subaru took Beatrice’s hand and did a little two-step together with her. Ignoring Subaru and Beatrice puffing out their cheeks in unison, Abel pressed on.
+
+“There is no pact with the Boulder. However, it remained within the Empire’s territory. Thus our relationship was one of utilizing it—yet at the same time, it continued shifting beneath the Empire’s soil, putting down roots.”
+
+“Roots?”
+
+“Think of them like the roots of a tree. Earth bound by a tree’s thick, far-reaching roots is sturdy, yet conversely, once that tree is uprooted, what becomes of that soil?”
+
+“…It’d end up full of holes and brittle, crumblin’ at the slightest poke, wouldn’t it?”
+
+Anastasia summed up Abel’s question succinctly.
+
+In exchange for continually enriching Vollachia’s land, Muspel had bound its own fate to the Empire itself.
+
+And—
+
+“That means if Muspel dies, it’s game over for Vollachia—literally the end of the whole country?! That’s beyond insane!”
+
+In effect, he had just revealed the existence of a bomb capable of blowing the Empire itself to smithereens.
+
+Not only now, but for all eternity hereafter, it was a state secret Vollachia had to live with and keep hidden at all costs. At that truth, Subaru’s shock finally caught up with the more informed minds in the room.
+
+However—
+
+“Fool, do not panic.”
+
+“How am I supposed to NOT panic?! Gah! Don’t tell me once this is all over, you’re planning to silence all of us who know the secret…”
+
+“Do not underestimate me. Had I intended that, would I ever have let you harbor such a suspicion in the first place? Schemes and covert slaughter are not the sole prerogative of the Holy Kingdom.”
+
+“Shouldn’t both an Empire that brags about that and a Holy Kingdom famous for it just go ahead and perish?”
+
+Because the stakes were so massive, nation-scale talk was flying around left and right, and needless to say the Empire was bad news, while the Holy Kingdom sounded no better. Subaru had certainly been through the wringer himself, yet this reminded him all over again how much more livable the Kingdom of Lugunica was.
+
+“Well, the moment I met Emilia-tan and everyone else, even if this world were hell on earth, the Kingdom of Lugunica was guaranteed to be the closest thing to heaven.”
+
+“Sorry, I don’t really get what you’re talking about.”
+
+“Don’t worry about it, just talking to myself. —Now, the real point of what you said earlier is this.”
+
+Smiling at Emilia as she tilted her head, Subaru turned the flow of the conversation back toward Abel. Accepting it, Abel quietly closed one eye and crossed his arms.
+
+“No ruler in his right mind would leave untouched something so blatantly akin to entrusting one’s own heart to another. Naturally, we were advancing efforts to sever the Boulder’s roots. Your concern is the prattling of one ignorant of how difficult it is even to locate that thing, let alone take its life—no different from challenging a dragon with a writing brush.”
+
+“Aha! So we’re totally safe! …Except if that were true, it wouldn’t line up with what you said earlier about being out of time. You might’ve actually been working on severing it, sure, but you didn’t make it in time, which is why we’re in this mess… Isn’t that how it goes?”
+
+“————”
+
+“Don’t go quiet just ’cause the odds turned against you!”
+
+Abel’s reaction, falling silent after having the bull’s-eye hit, was proof that Subaru’s suspicion had struck home.
+
+Someday, Vollachia might be able to sever its shared fate with Muspel. Yet that day was not today, nor could it serve as a foothold for breaking through their immediate crisis.
+
+“In short, the fates of our Empire’s people and the Boulder remain intertwined. If that horde of corpses hounds us and we keep frantically cutting them down, the Boulder’s mana will eventually run dry, and the ruin of our land will be inescapable. I hear soldiers who fall in battle rise again immediately as well. Which means—”
+
+“It is a situation where defeating too many of the enemy and taking casualties of our own are both undesiraaaable, yes?”
+
+“So it would. An utterly gruesome, heart-stirringly absurd scheme, in other words.”
+
+On top of being forced onto the back foot, even the terms of their defensive battle had been rigged with malicious constraints.
+
+Subaru had no idea why Serena sounded so entertained, yet in the enemy’s relentless stratagem—going well beyond a mere brute-force push with corpses—glimpses of a deliberate design to ensure the Empire’s destruction showed through—
+
+“—Still, why is Sphinx doing something like this, I wonder?”
+
+“Huh?”
+
+At the question Emilia voiced as it suddenly occurred to her, Subaru blinked.
+
+Raising the countless dead sleeping in the Empire’s soil and orchestrating a scheme of annihilation deemed the Great Disaster—the true identity and plan of their fearsome enemy, the Witch Sphinx, had become fairly concrete.
+
+Yet the Witch’s motive, which Emilia had questioned, was—
+
+“Well, ’cause she wants to destroy the Empire, right… Not that I don’t get the feeling.”
+
+“Putting Natsuki-san’s true feelings aside, that is not a sufficient answer to Emilia-sama’s question. If the enemy ringleader’s true identity—confirmed by the Margrave and Beatrice-chan—is indeed the Witch who once ran rampant in the Kingdom of Lugunica, then the spearhead of her grudge ought to be directed at the Kingdom.”
+
+“Even so, the Witch incited the dead to rise within the Empire. It certainly does not sit right. However, there is the possibility that it was simply the Empire that met her conditions.”
+
+“Conditions, you say?”
+
+Starting from the question Emilia had raised, Otto and Julius exchanged glances.
+
+As Otto pressed for the next step in his deduction, Julius touched his fingers to his slender chin.
+
+“An army of zombies blending the Sacrament of the Immortal King with restoration magic… To bring that about, the existence of one of the Four Great Spirits, possessing an extraordinary reserve of mana, was indispensable. Therefore, the Witch realized her formula within the Empire, and—”
+
+There, Julius paused for a beat, scanning the faces of everyone in the conference room.
+
+“After destroying the Empire, she may well intend to invade the Kingdom next.”
+
+“Wha—”
+
+“—Don’t be ridiculous!!”
+
+As Subaru went speechless at the possibility Julius feared, Goz let out a roar forceful enough to drown it out. Clenching fists each the size of a child’s head tightly, tightly shut, Goz ground his teeth while retaining just enough restraint not to smash the round table.
+
+“If your theory is right! Are you saying our Vollachia is to be destroyed as a mere afterthought!!”
+
+“To be exact, it’d be the first stage of a plan for strikin’ the real target, wouldn’t it? No, with trackin’ down the Boulder’s whereabouts and settin’ up the zombies, the stages must’ve been movin’ along way, waaay earlier than that, though.”
+
+“G-Gnnnngh…!!”
+
+Anastasia had surely not meant to do so, yet her addendum did nothing to soothe Goz’s wrath. Instead, Goz groaned in mortification, and Jamal looked just as incensed beside him—unsurprisingly, since no one could accept having a crisis threatening their homeland brushed off as a mere afterthought.
+
+Sympathizing with their feelings, Subaru nonetheless noticed the expression on Beatrice’s face beside him.
+
+“Beako?”
+
+“—I see where Julius is coming from, I suppose. However… Roswaal.”
+
+“Ah, I understand your concern well enough. —Whether that Sphinx possesses any human emotion like vengeance against the Kingdom is another matter entirely. Indeed, I cannot shake the feeling that only half of Sir Julius’s theory is correct.”
+
+“Only half of Julius’s theory…?”
+
+“The conditions aligned in the Empire. So she acted. That is all there is to it.”
+
+Leaving only his yellow eye open while closing the other, Roswaal spoke words that made Subaru catch his breath. Beside him, Beatrice’s grim expression remained silent because she shared his exact view.
+
+If Julius was right, then what was happening in the Empire was hardly someone else’s problem for the Kingdom either.
+
+Yet if Beatrice and Roswaal were correct, that possibility was far more devoid of salvation.
+
+And—
+
+“In either case, the Witch has already drawn her bow against the Empire. Now that even the life of a member of the imperial family has been defiled, there is no longer any choice save to destroy the enemy. Would you not agree?”
+
+“Those are remarkably hot-blooded words from you, Lord Prime Minister. So Her Excellency Lamia’s fate really did stick in your craw, did it?”
+
+“—Yes, and is there some problem with that?”
+
+She may have intended to needle him, yet if so, Serena’s aim missed the mark.
+
+In Berstetz’s expressionless, slit-eyed face dwelt an unmistakably palpable anger toward their enemy, even as his outward demeanor remained composed.
+
+At Berstetz’s words, Serena traced the sword scar on her face.
+
+“Not at all? The Lord Prime Minister standing here now is far more my type of man.”
+
+“What a terrifying thing to say.”
+
+“Hahaha! As long as you turn a blind eye to the scar, I like to think I’m quite a looker.”
+
+So remarking on Berstetz’s change of heart, Serena laughed heartily.
+
+Their banter aside, the reality was exactly as Berstetz had stated. There was no choice other than to settle things once and for all with Sphinx, who commanded the army of corpses.
+
+Regardless of what her objective might be.
+
+“So, you doing okay, Emilia-tan?”
+
+“—Mm. Even if I think as hard as I can, it’s just not something I can figure out right now, is it? It’d be nice if we got a chance to ask Sphinx directly, though…”
+
+“We only ran into her for a second, but she didn’t really seem the talking type.”
+
+“Betty is of the same mind as Subaru, in fact. Holding a conversation with that thing would be difficult, I suppose.”
+
+Sphinx, who had targeted the linked dragon carriages with a *Death Flight* using her own life.
+
+Quite apart from that tactic of throwing her life away like a disposable tool, there had been not a shred of warmth in their brief exchange. An opponent whose emotions did not stir would not rise to provocation either—the exact kind of foe Subaru was worst at dealing with.
+
+For that reason, even with Return by Death, she was a formidable enemy—
+
+“Even while we’re standing here, she’s steadily ramping up the zombie count and chipping away bit by bit at that Great Spirit Muspel’s reserves. A war of attrition only puts us deeper in the hole.”
+
+“On the other hand, gatherin’ forces from all across the Empire to launch another assault on the imperial capital… that won’t work either. Clashin’ giant armies together would be a straight-up war of attrition with lives. The damage’d only get worse.”
+
+“Restrictive conditions where we can afford casualties on neither our side nor the enemy’s… In other words, the strategy to save the Empire from the impending Great Disaster is practically down to a single choice.”
+
+As Subaru, Anastasia, and then Otto spoke in turn, gazes naturally converged upon Abel seated at the round table. Every subject of the Empire was a party to this crisis, and the man standing at the pinnacle of them all accepted those gazes as a matter of course.
+
+“—We shall strike into the imperial capital with a small, elite force and secure the person of the ringleader, the Witch. In doing so, we shall dismantle the path to the Great Disaster she has so meticulously laid.”
+
+—Thus did he clearly proclaim the strategy to halt the Great Disaster in the final phase of this war that had begun in the Vollachia Empire.
+
+***
+
+With a conclusion reached in the conference around the round table, matters came to a pause.
+
+In accordance with the course they had set, they would next select personnel for the lightning strike and formulate a plan to assault the imperial capital.
+
+However, before those discussions could begin in earnest—
+
+“—It never occurred to me that the Boulder had been stationed in Garkla.”
+
+So began Berstetz in the conference room where only the Emperor and the Prime Minister remained.
+
+It was a brief interval after not only the allied Kingdom party, but also Imperial figures such as Serena and Goz, had stepped out. With even his guard Jamal waiting outside the room, it was truly a meeting of the Empire’s top leadership alone—though by rights, one more person ought to have been present here.
+
+“In short, you too danced squarely in the palm of Chisha’s designs.”
+
+“So it seems. Had things gone according to plan, the sacred ground at this time of year was meant to be near the Cloud Sea City in the southwest… Mezoreia. At what point did he slip past this servant’s eyes?”
+
+“With eyes that look closed, slipping past them was likely easy enough.”
+
+“They look closed, yet they are not. That is precisely why they serve as a deterrent… though saying so after actually being outmaneuvered amounts to nothing more than sore losing.”
+
+Shaking his head slowly from side to side, Berstetz murmured as if lamenting his own blunder. Yet Vincent did not view it as a failing on Berstetz’s part.
+
+As had happened time and again, Chisha had simply outthought both Vincent and Berstetz.
+
+Not only had Chisha deceived both Emperor and Prime Minister, he had also prepared a means of discerning what the coming Great Disaster would actually unleash.
+
+“Had the Boulder not been exploited, we would merely fortify the fortress city as our stronghold. If the Boulder had been stolen, then—”
+
+“Then it was being used in the Great Disaster’s schemes. That utter fool evidently devised numerous methods to destroy the Empire and played them out inside his head. Hence his accuracy.”
+
+“Measures against one plotting usurpation are one thing, but an adversary whose sole aim is destruction lay outside my calculations. Henceforth, I shall apply myself with strict vigilance.”
+
+“—Do so.”
+
+At Berstetz’s mention of “henceforth,” looking toward the future, Vincent was caught slightly off guard.
+
+He had considered the possibility that once this affair was settled, Berstetz might resign his post as Prime Minister and follow Lamia in death.
+
+“Her Excellency Lamia forbade me from doing so.”
+
+Sensing the question in that momentary silence, Berstetz answered of his own accord.
+
+Hearing that, Vincent said nothing, merely letting out a faint huff through his nose. Receiving Vincent’s reaction, Berstetz continued, “Be that as it may,”
+
+“I was surprised that Your Excellency spoke of the Boulder and the sacred ground. Even regarding the severance of the Boulder from the Empire’s land, it can hardly be said that a clear prospect is in sight.”
+
+“As soon as this affair is resolved, I shall resume the suspended national policy. If we fail to produce results within the two years remaining before the non-aggression pact with the Kingdom expires, there will be no tomorrow even if we survive today.”
+
+“Indeed. By the way—”
+
+With that, Berstetz paused a beat and opened his slit eyes just a fraction.
+
+“I trust Your Excellency understands, but please do not reveal the method by which the Boulder is anchored. Not only is it a state secret of the Empire, there is also the impression it would leave upon our allies.”
+
+“Natsuki Subaru and the half-elf spirit arts user are doubtless fastidious. —Were they to learn that we bind condemned criminals as contractors to the Boulder and expend them until death, it would prove troublesome.”
+
+“Your Excellency.”
+
+At Berstetz’s pointed warning not to speak carelessly, Vincent shrugged.
+
+During the conference, when Emilia had asked whether the Empire and the Boulder were in a contract, Vincent had answered that no contract of the sort she envisioned existed.
+
+That had not been a lie—merely a disingenuous framing of the truth.
+
+To anchor the Boulder, a contract forged between spirit and human was the most expedient method.
+
+However, the Boulder possessed no self-awareness, leaving neither room nor avenue for negotiation in a contract. Consequently, the price of contracting with the Boulder was, without exception, a crushing burden of emptiness pouring straight into the contractor.
+
+The sensation of sharing one’s body at every waking and sleeping hour with an unimaginably vast presence beyond all communication easily shattered the human mind, reducing it beyond recognition.
+
+In exchange for the inevitable ruination of the mind, the Boulder possessed the trait of remaining wherever its contractor stood.
+
+Thus, the Empire stationed a condemned criminal forcibly contracted to the Boulder in whatever territory required a sacred ground, distributing the blessings of that sacred ground across the land. Because losing track of the Boulder’s whereabouts once made finding it nigh impossible, replenishing condemned criminals was a matter of paramount priority.
+
+And before the decisive battle at the imperial capital had begun, Chisha—disguised as the Emperor—had moved the Boulder to the Fortress City of Garkla to prepare for the Great Disaster.
+
+Yet in the city, there had been no sign of the condemned criminal contracted to the Boulder.
+
+“If it has been moved, locating it without a clue will be impossible. That being the case, speaking of the particulars would earn us nothing save the distrust of our allies.”
+
+“Even without speaking it aloud, there were likely those among them who pieced it together.”
+
+Recalling the faces at the conference and picturing several likely individuals, Vincent closed one eye.
+
+Just as Berstetz said, fostering internal discord in their current predicament was to be avoided. Those who had pieced it together and kept silent surely shared the same calculation.
+
+In any event, the moment it was stolen from the fortress city, the Boulder ceased to be a usable piece and became a ticking ruin of unknown whereabouts.
+
+If no solution existed beyond apprehending the Witch known as Sphinx, then dwelling unduly on its existence served no purpose—
+
+“————”
+
+“Your Excellency?”
+
+Puzzled when Vincent abruptly fell silent, Berstetz called out to the Emperor.
+
+At that call, Vincent shook his head, saying, “No.”
+
+For an instant, a certain thought had crossed his mind, yet the odds were far too slim to factor into their coming plans.
+
+All the more so when it concerned the second most unruly existence in the Empire, second only to the single entity most impossible to rein in—
+
+“—If there is any chance at all of sniffing out the Boulder’s whereabouts, it would be with a hound whose nose can track quarry beyond reason—though that would be asking too much.”
+
+***
+
+—At that same hour, somewhere in the imperial capital of Lupugana.
+
+In the gloom, sprawled flat against the hard, damp ground, it lay unable to move.
+
+Its wounds were severe. Its exhaustion, both in body and mind, was also great. Yet the foremost reason it could not move was an injury borne by something higher even than the mind, in the most vital part of itself—damage to its soul.
+
+That which it had believed in and prayed to for so, so long had been denied and cast down to the earth.
+
+From the day it was born until today, there had been nothing it held dearer—and yet it had been rejected by that very thing it held so dear.
+
+It had lost sight of its meaning, its reason to live.
+
+It had let go of its own worth, its purpose for existing, everything it could do.
+
+Simply lying there on the damp ground, its chest rising and falling with each breath, it murmured.
+
+“Princess…”
+
+Toward the one who had denied its very meaning, in a voice thin and frail, clinging and prayerful, it murmured.
+
+Feebly, it could only keep on murmuring.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３１　『石塊』
+
+――『石塊』ムスペル。
+
+　四大精霊の一角に名を連ね、ヴォラキア帝国の大地に根付いた古き大精霊。
+
+　他国の『霊獣』や『通り魔』、『調停者』と異なり、自発的な行動や主張を歴史に残すことのない存在。ヴォラキアにいるとは知られていても、それ以上の情報も目撃例も浮上してこない、最も精霊らしい精霊と言えるかもしれないモノ。
+
+　それが、ただそこにある神域とされる『石塊』ムスペルの在り方であった。
+
+「って、ベア子が可愛く説明してくれたわけだが、話が違うんじゃねぇか？」
+
+　四大精霊の知識に乏しいスバルのため、ベアトリスが語ってくれたムスペルの逸話。それを非常に興味深く拝聴したわけだが、その内容は実状と大きく食い違う。
+
+　その居所も、何なら正体も不明な大精霊、それがムスペルという話だが――、
+
+「それが相手に奪われたって確信があるのは、お前が居所を掴んでたって裏返しだ。ってことは逆に、ムスペルはこの城塞都市にいた。――違うか？」
+
+　そう言って、スバルはアベルの仏頂面に人差し指と問いをビシッと突き付ける。
+
+　そのスバルの追及に黒瞳を細めるアベル。が、彼が口を開くより先に――、
+
+「オイ、皇帝閣下になんて口の利き方してやがる」
+
+　不意の荒々しい口調、それがスバルとアベルの間に割り込み、風が吹いた。直後、スバルの突き付けた指の爪先、その白い部分がいきなり削られた。
+
+　ヒュンと、風と爪を切った白刃、その結果に思わずスバルは「どぅおわぁ！」と悲鳴を上げる。
+
+　そして――、
+
+「ガキが！　立場弁えろ、立場をよ！」
+
+「そりゃこっちの台詞だ！　いきなり子どもの指先を剣で深爪させんな！」
+
+　突然の暴挙に手を抱え、スバルはその凶行の下手人――ジャマルにそう唾を飛ばした。
+
+　何故か、ガークラについてからアベルに同行を許されているジャマル、彼が抜いた白刃でいきなりスバルの爪を深爪させてきたのだ。
+
+　そのあまりにも短慮な行いに、スバルは信じられないものを見る目を彼に向け、
+
+「ちょっとマシになったと思ったけど、やっぱり、お前嫌いだ！」
+
+「ああん？　オレもガキに好かれてえとは思わねえよ。……と」
+
+　トッドの訃報をカチュアに伝えたとき、理性的な会話ができたと思ったのが甘かった。
+
+　変わらぬ粗野さを発揮するジャマルの態度に抗議するスバルに、彼は年齢差を意に介さず睨み合おうとしたが、その大人げない態度を挙手が止める。
+
+　誰であろう、円卓に腰掛けるアベルが「やめよ」とそう命じたのだ。
+
+「余計な諍いを起こすな。比較的使いやすい駒であることが、俺の認めた貴様の価値であると自覚せよ。今、王国と争う時はない」
+
+「王国と争うって……あ」
+
+　アベルの言いように眉を寄せたスバルは、その意図を察して後ろを振り向いた。
+
+　すると、今のスバルたちのやり取りを目にした王国サイド――当たり前だが、エミリアやベアトリス、スピカといった面々の非難の目がジャマルへ向けられている。
+
+　この睨み合いが続けば、すぐに彼女たちの参戦は免れないだろうとも。
+
+　しかし、事の重大さがわかっていない風なジャマルは顔をしかめ、渋々といった様子で暴挙の矛を鞘に納める。
+
+「皇帝閣下がそう仰るんでしたら。……ち、命拾いしたな、ガキ」
+
+「この状況でまだそれが言える根性がすげぇよ……。今、同盟が破談して帝国が滅びかける瀬戸際だった気がするぜ」
+
+　皇帝のストップとスバルの仲間たちの視線、それを浴びてもなお悪びれないジャマルの態度に嘆息し、スバルはアベルを見た。
+
+　彼はジャマルを扱いやすいと評したが、とてもそうは思えない。
+
+「お前、この期に及んでうっかり暗殺とかされないよね？」
+
+「実際、俺の首を抱いて降れば、悪いようにはされぬだろうがな。これの姿勢は帝国の兵として極々平常……やや短慮に過ぎるが、セシルスほどではない」
+
+「比較対象にセッシー出すのはズルいだろ……！」
+
+　笑えない冗談と、有無を言わせない事例を出したアベルにスバルが憤慨する。それを余所にアベルは手振りでジャマルを下がらせ、改めてスバルを見た。
+
+　先の、スバルに突き付けられた指と問いに答える構え、すなわち横道に逸れかけた『石塊』についての情報開示だ。
+
+「先ほど貴様が鼻息を荒くした疑問だが、肯定だ。『石塊』はこの城塞都市にいた。留め置くための手段を用い、この都市を神域としていたのだ」
+
+「……信じられないかしら」
+
+　再び円卓を指で叩き、硬い音を立てながらアベルが事実を語る。と、そのアベルの答えに、思わず喉を鳴らしたのはベアトリスだった。
+
+　彼女はその可愛い横顔で、唇をきゅっと結びながら、
+
+「とんでもない話なのよ。四大で一番、意思疎通が難しいのが『石塊』、母様からはそんな風に聞かされていたかしら」
+
+「四大精霊で、一番……」
+
+「ちなみに、四大で一番ちゃんと話を聞いてくれないのが『霊獣』で、一番お話にならないのが『通り魔』。一番話しても無駄なのが『調停者』らしいのよ」
+
+「どれも大概じゃねぇか！　パック、帰ってきてくれ！」
+
+　ますます、パックが恋しくなるラインナップに驚天動地の心境が隠せない。
+
+『通り魔』やら『調停者』やら物騒そうな名前と比べて、『石塊』やら『霊獣』やらの方が印象的には柔らかく聞こえるのもどうかしている。
+
+「『石塊』が話せないなら、まだ『霊獣』の方がマシに聞こえるけども……」
+
+「母様は、『霊獣』は善意のお化けって言ってたかしら」
+
+「おいおい、この世界のランドマークは全部見てみたい気持ちはあるけど、会いたい著名人は一人もいないぜ……逆にすごくねぇか？」
+
+　スバルもこの世界で一年以上過ごしているので、時々有名人の名前が耳に入ることもあるのだが、いずれも物騒な肩書きのものが多くて食傷気味だ。
+
+　王選候補者や『剣聖』など、ポジティブな著名人とはすでに知り合っているという事実も大きいかもしれないが。
+
+　ともあれ――、
+
+「『石塊』を留め置くことと、神域という表現は初耳ですね。おそらく、ヴォラキア独自の言い回しかと思いますが、どういう意味があるんです？」
+
+「端的に述べれば、『石塊』は地の属性を司る大精霊だ。故にあれが寝床とした地は、自然とその特性の庇護を受ける。実りの豊かな土が作られるのに加え、その土地で暮らすものの養生にも効果を発する」
+
+「……なるほど。思ったよりもずっと重大な役目ですね」
+
+　疑問を差し挟んだオットーが、アベルの回答に口元に手を当てて感嘆する。
+
+　つまるところ、ムスペルの影響が届く範囲では農業も盛んになるし、病人や怪我人も治りが早くなると、いいこと尽くめの温泉みたいな効能があるらしい。
+
+　もしも、そのムスペルの配置を自由にできたのだとしたらそれは――、
+
+「確かにそんなん、城塞都市が再建中なんて嘘よりもよっぽど隠さなならん話やね。帝国の高い国力、それを支える柱の一本が『石塊』やったって話やもん」
+
+「それを他国の人間である我々に開示した。――ヴィンセント皇帝閣下の、覚悟のほどが窺えると私は受け止めます」
+
+「あんまり胸襟を開かれすぎると、かえってそれが危うく感じんでもないけど……内輪揉めが嫌やって話は、ウチも同感やしね」
+
+　アナスタシアとユリウス、二人の態度は国外勢力としての自然なものだ。
+
+　無論、アナスタシアが最後に付け加えたように、帝国にとって不利な情報を明かしすぎという見込みもないではないが。
+
+「それが本当に隠しておきたいことなら、アベルはもっと色んな言い方で誤魔化せたはずでしょう？　それをしなかったってことは、そうじゃないってことだと思う」
+
+「エミリアたんの言う通りだ。こいつは性格が悪いし悪知恵も働く。ロズワールとかアナスタシアさんだって騙そうと思えば騙せたさ。らしくなく見えても、これがアベルの精一杯の誠意ってやつなんだよ」
+
+「まだハーフエルフの娘の方が無礼さを感じさせぬとは驚きだ。貴様、今の世でこのような評価は滅多にされるものではないぞ」
+
+　わざわざフォローしたのに、フォローし甲斐のない返事にスバルは唇を尖らせた。
+
+　そんなスバルたちの一幕にひと段落をつけたのは、手を叩いて注目を集めるフロップだ。彼は「旦那くんたちの言う通りだ」と頷いて、
+
+「皇帝閣下くんは事実を明かした。それだけ、事は急を要するということの表れなのと、最悪の事態を説明するのに避けては通れない話題だったからだね」
+
+「最悪の事態……それが、皇帝閣下の仰った帝国の大地の終焉と思ってーぇも？」
+
+「そうなるね！」
+
+　勢いよく頷いて、フロップがロズワールの確認を肯定する。
+
+　帝国の大地の終焉――それが、『石塊』ムスペルが用いられ、このヴォラキア帝国を襲うことになる『大災』の最悪のシナリオ。
+
+　そして、そのシナリオがスバルたちに明かされる前に、アベルが民間人に過ぎないはずのフロップを連れていたのは――、
+
+「神域についての情報を皇帝閣下くんに伝えるよう、そう僕に託したのは偽皇帝くんだったんだが……彼の真意は大精霊である『石塊』と協力することではなく、相手の計画に『石塊』が用いられている可能性の警告だったようだ」
+
+「そうか。フロップさんは、アベルの偽物と直接会ってたんだな」
+
+「うん。彼が何故そうした振る舞いをしていたのか、それに関して僕は答えも意見する資格も持たないが……託されたことは果たしたい性分でね」
+
+　失った血の気の分、まだ青白い顔色に見えるフロップ。彼の答えは相変わらずの彼の義理堅さを表していて、それに救われたスバルは内心で偽皇帝を思う。
+
+　アベルを玉座から追いやり、代わりに命を落とした偽皇帝――彼の真意はアベルとやり合ったときと同じで推察するしかなく、答えを聞くことは永遠にできない。
+
+　それでも、伝言を託した相手がフロップだったことは、偽皇帝にとっての最善手の一つだっただろう。
+
+「ええと、今の話だと、帝国とムスペルは契約関係にあったってことでいいのかしら」
+
+「貴様の考える契約が、精霊と術師との間に結ばれるものを指すなら否定だ。『石塊』にそうした自意識はない。こちら優位、あるいは対等な契約など持ちかけようもない」
+
+「精霊との契約で有利不利の話を持ち出すのがヴォラキアだよな。見ろよ、俺とベア子の清く正しく微笑ましい関係を」
+
+「この通りなのよ」
+
+「童子が戯れているようにしか見えん」
+
+　ベアトリスと手を繋ぎ、二人で軽くステップを踏んでみせたところへアベルの感想。それにベアトリスと揃って頬を膨らませるスバルを無視し、アベルは話を進める。
+
+「『石塊』との間に約束事はない。だが、あれは帝国の領土内に留まり続けた。それ故に利用する間柄だったが……同時にあれは、帝国の地底を移動し続け、根を張った」
+
+「根を？」
+
+「木の根と同じと思え。樹木の太く長い枝が張った大地は強固だが、翻ってその樹木が引き抜かれたあと、その土はどうなる？」
+
+「……穴ぼこだらけで脆くなって、つついただけで崩れてまうやろね」
+
+　アベルの問いかけを、アナスタシアが端的にまとめた。
+
+　ヴォラキアの大地を豊かにし続けたムスペルは、それと引き換えに自分の命運と帝国そのものを紐づけてしまった。
+
+　そして――、
+
+「ってことは、ムスペルが死んだらヴォラキアは一巻の終わりって、文字通りの意味で終わりなのかよ！　とんでもなくヤバい話じゃねぇか！」
+
+　言うなれば、帝国自体を粉々に吹き飛ばす爆弾の存在を明かしたようなものだ。
+
+　今回のみならず、今後も永遠にヴォラキアが付き合わなければならない、隠し通さなければならない国家機密。その事実に、ようやくスバルの驚きが識者に追いつく。
+
+　しかし――、
+
+「たわけ、慌てふためくな」
+
+「慌てふためかずにいられるか！　は！　まさか、お前、これが全部片付いたら、秘密を知る俺たち全員を口封じするつもりで……」
+
+「それこそみくびるな。そのつもりがあれば、貴様らにそのような疑いさえ持たせるものか。謀略と暗闘は聖王国だけの特権ではない」
+
+「それを自慢げに語る帝国も、それで有名な聖王国も滅んだ方がいいんじゃない？」
+
+　事が大きいせいで、景気よく国家規模の話が飛び出すが、帝国は言わずもがな、聖王国も碌なものではなさそうだ。スバルもかなりひどい目に遭っているつもりだが、それでもルグニカ王国がはるかに過ごしやすい国だと思い知らされる。
+
+「まぁ、エミリアたんたちと出会えた時点でこの世の地獄でも、ルグニカ王国が一番天国なのは間違いないんだけどね」
+
+「ごめん、ちょっと何言ってるのかわかんない」
+
+「いいよいいよ、こっちの話。――で、さっきの話の真意はそっちの話だ」
+
+　首を傾げたエミリアに笑いかけ、スバルは再び話の水をアベルへ向けた。それを受け、彼は静かに片目をつむって腕を組むと、
+
+「こうまで見え透いた、心の臓を他者へ委ねるような真似を放置しておく統治者など正気ではない。当然、『石塊』の根との切り離しは進めていた。貴様の懸念も、あれを探し出した上、命を奪うことの困難さを知らぬ戯言よ。筆で龍に挑むも同然のな」
+
+「なるほど！　それなら安心！　ってなるなら、さっきの時間がないって話を繋がらねぇだろ。実際に切り離しは進めてたかもだが、間に合ってないから今回の状況……そこはそうなんじゃないのか？」
+
+「――――」
+
+「分が悪くなったからって黙るなよ！」
+
+　図星を突かれて沈黙したアベルの反応は、スバルの疑念が的中した証だ。
+
+　いずれヴォラキアはムスペルと一蓮托生の運命を断ち切れるのかもしれない。だが、それは今ではないし、差し迫った状況を打破する手掛かりとは言えないのだと。
+
+「すなわち、我ら帝国民と『石塊』との命運は紐づいたまま。あの屍人の群れが我々を追い、それを躍起になって蹴散らし続ければ、いずれは『石塊』のマナが尽き、国土の滅びは免れないわけだ。戦って殉死した兵もすぐに蘇ると聞く。つまり――」
+
+「相手を倒しすぎるのも、こちらの死者が出るのも望ましくない状況だーぁね」
+
+「そうなるな。どこまでも惨たらしく、心躍る不条理な趣向というわけだ」
+
+　強制的な後手を強いられている上、防衛戦の条件さえ悪辣なものが設定された。
+
+　何故セリーナが楽しげなのかわからないが、ただの屍人の力押しに留まらない敵の執拗な計略は、帝国を確実に滅ぼすための作為が見え隠れして――、
+
+「――でも、スピンクスはどうしてこんなことするのかしら」
+
+「え？」
+
+　ふと、思いついた疑問を口にしたエミリアの言葉に、スバルは目を瞬かせた。
+
+　帝国の大地に眠る多くの死者を蘇らせ、『大災』とされる滅亡のための策を講じる恐るべき敵――『魔女』スピンクスの正体と計画、それはかなり具体的に明らかになった。
+
+　しかし、エミリアが疑問に思った『魔女』の動機、それは――、
+
+「そりゃ、帝国を滅ぼしたいからじゃ……俺も気持ちはわからないじゃないし」
+
+「ナツキさんの本心はともかく、それはエミリア様の疑問の答えとしては不十分ですよ。辺境伯とベアトリスちゃんが確認した、敵の首魁の正体がかつてルグニカ王国で暴れた『魔女』だというんなら、その恨みの矛先は王国に向くべきです」
+
+「だというのに、『魔女』は帝国で死者を蜂起させた。確かに腑に落ちない。ただ、条件に合うのが帝国だったという可能性はあるだろう」
+
+「条件、ですか？」
+
+　エミリアの抱いた疑問を起点に、オットーとユリウスが視線を交錯させる。
+
+　推論の先を求めたオットーに、ユリウスは自分の細い顎に指を添えながら、
+
+「『不死王の秘蹟』と復元魔法を混合した、ゾンビの軍勢……この実現に、規格外のマナを保有する四大の存在は不可欠だった。故に、『魔女』は帝国で術式を実現し――」
+
+　そこで一拍、ユリウスは間を置くと、会議室にいる全員の顔を見渡して、
+
+「帝国を滅ぼした上で、次いで王国へ攻め入る目論見であるのかもしれない」
+
+「な……っ」
+
+「――ふざけるな！！」
+
+　ユリウスの危惧する可能性、それを聞いてスバルが絶句すると、それを塗り潰す勢いでゴズが怒号を上げた。ゴズはその子どもの頭ほどもある拳を強く強く握りしめ、円卓を壊さない最低限の理性を保ちながら、歯軋りする。
+
+「もしも貴公の考えが正しいならば！　我らがヴォラキアはもののついでに滅ぼされようとしているというのか！！」
+
+「正確には、本命の標的を叩く計画の第一段階ってところやろけどね。ううん、『石塊』の居所やらゾンビの仕込みやら、段階はもっともぉっと前から動いとったやろけど」
+
+「ぐ、ぬううう……っ！！」
+
+　アナスタシアもそのつもりはなかっただろうが、彼女の補足はゴズの怒りを宥める役割を果たさなかった。かえって悔しそうに唸るゴズ、彼と同じでジャマルも激昂している様子だが、誰でも自分の故郷の危機を、ついでと言われて納得などできない。
+
+　その胸中を慮るスバルは、しかし、傍らのベアトリスの表情に気付く。
+
+「ベア子？」
+
+「――。ユリウスの考えはわかるかしら。ただ……ロズワール」
+
+「ああ、君の懸念はわかるとも。――はたして、あのスピンクスに王国への報復なんて人間らしい感情があるかどうか。それこそ、騎士ユリウスの考えの半分だけが正しいような気がしてならない」
+
+「ユリウスの考えの半分って……」
+
+「帝国では条件が合った。だからやった。そういうことさ」
+
+　黄色い方の目を残し、片目をつむったロズワールの言葉にスバルは息を呑んだ。隣で険しい表情のベアトリスが何も言わないのは、彼女も彼と同じ意見だからだ。
+
+　ユリウスの考えが正しければ、帝国の出来事は王国にとっても他人事ではない。
+
+　だが、ベアトリスとロズワールの考えが正解なら、そちらの方がより救いがない。
+
+　そして――、
+
+「いずれであれ、すでに『魔女』は帝国へ弓を引きました。皇族の方の命さえ辱められた以上、もはや敵を滅ぼす以外の選択肢はありません。違いますかな？」
+
+「ずいぶんと血の熱を感じさせる発言だな、宰相殿。やはり、ラミア閣下のことは宰相殿の腹に据えかねたか」
+
+「――ええ、それが何か問題でも？」
+
+　揶揄する目論みがあったのかもしれないが、だとしたらセリーナの思惑は外れた。
+
+　ベルステツはその感情の見えない糸目の顔に、それでもはっきりと感じられる敵への怒りを宿し、表面上の態度だけは静けさを保つ。
+
+　そのベルステツの言葉に、セリーナは己の顔の刀傷をなぞり、
+
+「いいや？　今の宰相殿の方がよほど私の好みの男だ」
+
+「恐ろしいことを仰る」
+
+「ははは！　傷にさえ目をつむれば器量はいいつもりだがな」
+
+　心境の変化があったベルステツをそう評し、セリーナが豪快に笑う。
+
+　その二人のやり取りはともかく、内実はベルステツの語った通りだ。屍人の軍勢を率いるスピンクスとは雌雄を決する以外の選択肢がない。
+
+　たとえ、その目的がなんであろうと、だ。
+
+「で、エミリアたんは大丈夫そう？」
+
+「――ん。一生懸命考えても、今はわからないってことだものね。直接、スピンクスから聞ける機会があればいいんだけど……」
+
+「出くわしたのは一瞬だけど、あまり話せそうな感じはしなかったね」
+
+「ベティーもスバルと同意見なのよ。あれとの対話は難しいと思うかしら」
+
+　自らの命を使った『死に逃げ』で連環竜車を狙ったスピンクス。
+
+　その命を使い捨てる戦法もさながら、多くない対話の中に一切の熱を感じなかった。感情の動かない相手は挑発にも乗ってこない。スバルの苦手な相手だ。
+
+　それ故に、たとえ『死に戻り』があったとしても難敵――。
+
+「こうしてる間にも、相手は着々とゾンビの数を増やして、ムスペルって大精霊の余力をちょっとずつ削ってる。持久戦は、ただただこっちの不利になるだけ」
+
+「かといって、帝国中の戦力を集めて帝都に再攻撃……ってのもあかんね。大軍同士のぶつかり合いやなんて、それこそ命の消耗戦やもん。ますます被害が大きなるわ」
+
+「こちらにも相手方にも被害を出せない縛られた条件……つまり、目前に迫った『大災』から帝国を救うための作戦は、ほとんど一択です」
+
+　スバルとアナスタシア、そしてオットーが言葉を続け、自然と視線は円卓に座っているアベルへと集まった。帝国の人民の全てが当事者であり、その当事者の頂に立つ男はその視線を当然のものとして受け止めると、
+
+「――少数精鋭で帝都へ攻め込み、首魁である『魔女』の身柄を押さえる。そうして、彼奴が綿密に敷いた『大災』の道を解体する」
+
+　――この、ヴォラキア帝国で始まった戦いの最終局面、『大災』を止めるための作戦をはっきりと、そう宣言したのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　円卓を囲んだ会議の結論が出され、一段落がついた。
+
+　打ち立てた方針に従い、ここから先は電撃戦に向けた人員の選定と、帝都攻撃のための策が練られることになる。
+
+　しかし、本格的にその話し合いが始まる前に――、
+
+「――『石塊』がガークラへ配置されていたとは思い至りませんでした」
+
+　と、皇帝と宰相だけが残った会議室で、そう切り出したのはベルステツだった。
+
+　同盟を結んだ王国の面々だけでなく、セリーナやゴズといった帝国側の人間も席を外したひと時だ。護衛のジャマルも部屋の外で待たせ、まさしく帝国の首脳陣だけでの話し合い――本当なら、ここにもう一人いたはずだが。
+
+「つまるところ、貴様もまんまとチシャの思惑に乗せられたということか」
+
+「そのようです。予定通りであれば、今時期の神域は西南の雲海都市……メゾレイア付近のはずでした。いったい、どの時点で私奴の目を盗んでいたのか」
+
+「閉じているような目つきだ。盗むのは容易であったのだろうよ」
+
+「閉じているようで閉じていない。故にこそ予防の効果がある……とは、実際に謀られてから言っても負け惜しみでしかありませんな」
+
+　ゆるゆると首を横に振り、ベルステツが己の失策を嘆くように呟く。が、ヴィンセントはそれをベルステツの落ち度とは思わない。
+
+　たびたびのことだが、チシャがヴィンセントとベルステツの思惑を上回っただけだ。
+
+　皇帝と宰相の二人を欺いただけでなく、チシャは来たる『大災』がいったい何を仕掛けてくるものか、それを見極める術も用意していた。
+
+「『石塊』が利用されていなければ、城塞都市を拠点として防備を固めればいい。『石塊』が奪われていたならそれは――」
+
+「すなわち、『大災』の目論見に利用される。あの大たわけ、帝国を滅ぼす方法をいくつも考え、頭の中で実行したらしい。それ故の的中だ」
+
+「簒奪を目論むものへの対策ならいざ知らず、滅ぼすことが目的の相手は慮外でした。以降、厳しく努めます」
+
+「――。そうせよ」
+
+　以降、と先々の展望を口にしたベルステツに、ヴィンセントはわずかに虚を突かれた。
+
+　この一件が片付いたあと、ベルステツは宰相の座を辞し、ラミアに殉じようとする可能性もなくはないと考えていたためだ。
+
+「ラミア閣下には、それを拒まれましたので」
+
+　その一瞬の空白に疑問を見つけ、ベルステツが自らそう答えた。
+
+　それを聞いて、ヴィンセントは何も語らない。ただ、小さく鼻を鳴らすのみだ。ヴィンセントのその反応を受け、ベルステツは「それにしても」と言葉を続け、
+
+「閣下が『石塊』と神域について語ったのには驚かされました。『石塊』と国土の切り離しについても、目処が立っているとは言い難い」
+
+「此度のことが決着し次第、止めていた国策に着手する。王国との不可侵条約が切れる二年後までに成果を出せねば、今日を越えようと明日がない」
+
+「左様かと。時に」
+
+　と、そこでベルステツが一拍を置いて、その糸目をわずかに開いた。
+
+「おわかりかと思いますが、『石塊』の留め方は明かされませんよう。それが帝国の機密というだけでなく、同盟者らの心証がございます」
+
+「ナツキ・スバルと、精霊術師のハーフエルフは潔癖であろうからな。――死罪の咎人を『石塊』の契約者とし、死するまで使い捨てていると知れば面倒があろうよ」
+
+「閣下」
+
+　迂闊に口にするな、と釘を刺すベルステツにヴィンセントは肩をすくめた。
+
+　会議中、エミリアから『石塊』と帝国が契約関係にあるかと問われ、ヴィンセントは彼女の認識する契約関係はないと答えた。
+
+　あれは嘘ではなく、事実をそう嘯いただけのことだ。
+
+『石塊』を留め置くには、精霊と人間との間で結ばれる契約が最も手っ取り早い。
+
+　ただし、『石塊』に自意識はなく、契約において交渉の余地も窓口もない。故に、『石塊』と契約した場合の代償は一律、契約者へと流れ込む膨大な虚無の負荷だ。
+
+　意思疎通不可能な、途方もなく大きな存在と四六時中体を共有するような感覚は、容易に人間の精神を壊し、原形をとどめない状態へ追いやる。
+
+　免れない廃人化と引き換えに、『石塊』は契約者の現在地に留まる性質だ。
+
+　故に帝国では神域の必要な土地に、『石塊』と強引に契約させた死罪人を留まらせ、その神域の恩恵を各地へ分配する。一度、『石塊』の居所を見失えば探し出すのは至難の業なため、死罪人の補充は最重要事項の一つだ。
+
+　そして、帝都決戦が始まる以前に、皇帝に扮したチシャは『石塊』を城塞都市ガークラへと移し、『大災』へ備えさせていた。
+
+　だが、都市にはその『石塊』と契約した死罪人の姿はなかった。
+
+「移されたなら、手掛かりなしに探し出すのは不可能でしょう。であれば、仔細まで語って得られるのは同盟者からの不信のみ」
+
+「わざわざ口に出さずとも、察しのついたものもいたろうがな」
+
+　会議の顔ぶれを思い出し、数名の該当者を浮かべてヴィンセントは片目をつむる。
+
+　ベルステツの言う通り、この状況で内部に不和が生まれるのは避けたい。それこそ、察して口にしなかった面々も同じ腹積もりだろう。
+
+　いずれにせよ、城塞都市から奪われた時点で『石塊』は使える手駒ではなく、もはや行方のわからぬ時限の滅びと化したのだ。
+
+　スピンクスなる『魔女』の身柄を押さえる以上の解決法がないなら、殊更にその存在を気にかけていても意味は――。
+
+「――――」
+
+「閣下？」
+
+　ふと、押し黙ったヴィンセントの反応を訝しみ、ベルステツが皇帝を呼んだ。
+
+　その呼びかけに、ヴィンセントは「いや」と首を横に振った。
+
+　一瞬、ある考えが頭を過ったが、この先の策に含むには可能性の薄すぎる線だ。
+
+　ましてや、それは帝国で最も手綱を引けない存在、その次に扱いにくいモノで――。
+
+「――『石塊』の居所を掴める可能性があるとすれば、理外の獲物に鼻が利く猟犬ぐらいのものであろうが、それは高望みだろうよ」
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　――同刻、帝都ルプガナの何処かで。
+
+　暗がりの中、硬く湿った地べたにべったりと横たわり、それは動けずにいた。
+
+　傷の重さはある。心身共に消耗したことも大きい。しかし、動けない最大の理由は心よりももっと高く、己の大事な部分にあるものの負った傷――魂の損傷が理由だ。
+
+　ずっとずっと、信じて祈り続けてきたものが否定され、地へ落とされた。
+
+　生まれてから今日まで、それよりも大事にしたものなど何もなかったのに、他ならぬ大事に思っていたそれそのものから拒絶されて。
+
+　それは、生きる意味を、理由を、見失っていた。
+
+　己の価値を、存在意義を、できることを、手放してしまっていた。
+
+　ただただ、湿った地べたに転がったまま、それは呼吸する胸を上下させ、呟く。
+
+「ひめさま……」
+
+　己の意味を否定された相手へと、縋るような、祈るような、か細い声で、呟く。
+
+　それは弱々しく、呟き続けるだけだった。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "—“The Boulde"], [2, "Ranked among"], [3, "Unlike the o"], [4, "Such was the"], [5, "“—Is how Bea"], [6, "For Subaru, "], [7, "A Great Spir"], [8, "“The fact th"], [9, "Saying so, S"], [10, "At Subaru’s "], [11, "“Hey, what k"], [12, "A sudden, ro"], [13, "With a sharp"], [14, "And then—"], [15, "“You brat! K"], [16, "“That’s my l"], [17, "Clutching hi"], [18, "For whatever"], [19, "At that utte"], [20, "“I thought y"], [21, "“Huh? Ain’t "], [22, "Thinking the"], [23, "Protesting J"], [24, "It was none "], [25, "“Do not prov"], [26, "“Quarrel wit"], [27, "Frowning at "], [28, "There, havin"], [29, "If this glar"], [30, "Still, seemi"], [31, "“If His Exce"], [32, "“It’s amazin"], [33, "Sighing at J"], [34, "He had calle"], [35, "“You’re not "], [36, "“In truth, a"], [37, "“Using Ceci "], [38, "Subaru brist"], [39, "He was poise"], [40, "“To the ques"], [41, "“…I can scar"], [42, "Tapping the "], [43, "Her cute pro"], [44, "“That is out"], [45, "“The hardest"], [46, "“Incidentall"], [47, "“Every singl"], [48, "Faced with a"], [49, "Compared to "], [50, "“If you can’"], [51, "“Mother said"], [52, "“Hey now, I’"], [53, "Having spent"], [54, "The fact tha"], [55, "At any rate—"], [56, "“This is the"], [57, "“Put simply,"], [58, "“…I see. Tha"], [59, "Having inter"], [60, "In short, wi"], [61, "If they had "], [62, "“That’s defi"], [63, "“And yet he "], [64, "“Openin’ up "], [65, "Anastasia an"], [66, "Of course, a"], [67, "“If that was"], [68, "“Just like E"], [69, "“That the ha"], [70, "Having gone "], [71, "Putting a ca"], [72, "“His Excelle"], [73, "“The worst-c"], [74, "“That would "], [75, "Nodding bris"], [76, "The end of t"], [77, "And before t"], [78, "“It was the "], [79, "“I see. So F"], [80, "“Yeah. As to"], [81, "Flop still l"], [82, "The Fake Emp"], [83, "Even so, ent"], [84, "“Let’s see, "], [85, "“If by contr"], [86, "“Leave it to"], [87, "“Just like t"], [88, "“It looks li"], [89, "That was Abe"], [90, "“There is no"], [91, "“Roots?”"], [92, "“Think of th"], [93, "“…It’d end u"], [94, "Anastasia su"], [95, "In exchange "], [96, "And—"], [97, "“That means "], [98, "In effect, h"], [99, "Not only now"], [100, "However—"], [101, "“Fool, do no"], [102, "“How am I su"], [103, "“Do not unde"], [104, "“Shouldn’t b"], [105, "Because the "], [106, "“Well, the m"], [107, "“Sorry, I do"], [108, "“Don’t worry"], [109, "Smiling at E"], [110, "“No ruler in"], [111, "“Aha! So we’"], [112, "“————”"], [113, "“Don’t go qu"], [114, "Abel’s react"], [115, "Someday, Vol"], [116, "“In short, t"], [117, "“It is a sit"], [118, "“So it would"], [119, "On top of be"], [120, "Subaru had n"], [121, "“—Still, why"], [122, "“Huh?”"], [123, "At the quest"], [124, "Raising the "], [125, "Yet the Witc"], [126, "“Well, ’caus"], [127, "“Putting Nat"], [128, "“Even so, th"], [129, "“Conditions,"], [130, "Starting fro"], [131, "As Otto pres"], [132, "“An army of "], [133, "There, Juliu"], [134, "“After destr"], [135, "“Wha—”"], [136, "“—Don’t be r"], [137, "As Subaru we"], [138, "“If your the"], [139, "“To be exact"], [140, "“G-Gnnnngh…!"], [141, "Anastasia ha"], [142, "Sympathizing"], [143, "“Beako?”"], [144, "“—I see wher"], [145, "“Ah, I under"], [146, "“Only half o"], [147, "“The conditi"], [148, "Leaving only"], [149, "If Julius wa"], [150, "Yet if Beatr"], [151, "And—"], [152, "“In either c"], [153, "“Those are r"], [154, "“—Yes, and i"], [155, "She may have"], [156, "In Berstetz’"], [157, "At Berstetz’"], [158, "“Not at all?"], [159, "“What a terr"], [160, "“Hahaha! As "], [161, "So remarking"], [162, "Their banter"], [163, "Regardless o"], [164, "“So, you doi"], [165, "“—Mm. Even i"], [166, "“We only ran"], [167, "“Betty is of"], [168, "Sphinx, who "], [169, "Quite apart "], [170, "For that rea"], [171, "“Even while "], [172, "“On the othe"], [173, "“Restrictive"], [174, "As Subaru, A"], [175, "“—We shall s"], [176, "—Thus did he"], [177, "***"], [178, "With a concl"], [179, "In accordanc"], [180, "However, bef"], [181, "“—It never o"], [182, "So began Ber"], [183, "It was a bri"], [184, "“In short, y"], [185, "“So it seems"], [186, "“With eyes t"], [187, "“They look c"], [188, "Shaking his "], [189, "As had happe"], [190, "Not only had"], [191, "“Had the Bou"], [192, "“Then it was"], [193, "“Measures ag"], [194, "“—Do so.”"], [195, "At Berstetz’"], [196, "He had consi"], [197, "“Her Excelle"], [198, "Sensing the "], [199, "Hearing that"], [200, "“I was surpr"], [201, "“As soon as "], [202, "“Indeed. By "], [203, "With that, B"], [204, "“I trust You"], [205, "“Natsuki Sub"], [206, "“Your Excell"], [207, "At Berstetz’"], [208, "During the c"], [209, "That had not"], [210, "To anchor th"], [211, "However, the"], [212, "The sensatio"], [213, "In exchange "], [214, "Thus, the Em"], [215, "And before t"], [216, "Yet in the c"], [217, "“If it has b"], [218, "“Even withou"], [219, "Recalling th"], [220, "Just as Bers"], [221, "In any event"], [222, "If no soluti"], [223, "“————”"], [224, "“Your Excell"], [225, "Puzzled when"], [226, "At that call"], [227, "For an insta"], [228, "All the more"], [229, "“—If there i"], [230, "***"], [231, "—At that sam"], [232, "In the gloom"], [233, "Its wounds w"], [234, "That which i"], [235, "From the day"], [236, "It had lost "], [237, "It had let g"], [238, "Simply lying"], [239, "“Princess…”"], [240, "Toward the o"], [241, "Feebly, it c"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

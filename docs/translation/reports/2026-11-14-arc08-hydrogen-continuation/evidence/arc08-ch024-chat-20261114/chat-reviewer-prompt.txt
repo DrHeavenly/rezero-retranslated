@@ -1,0 +1,1806 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 386 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 386 body blocks; insertion before_index 387 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:6 — Names — project decisions (KB governs plain spelling)
+- **Tom, Dick, and Harry** — the alley thugs. The raw dubs the trio 「トンチンカン」 and calls them トン/チン/カン; the English stock phrase reproduces the device.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:21 — Terminology
+- **Cross-section calls:** 『薄紅』 / 薄紅 → **pale pink**; 魔境 → **demon realm**; 『一の騎士』 → **First Knight**.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:74 — Voice notes
+- **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve "Su-san" and "Ce-san" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:11 — Emilia Camp
+- **Ram** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:13 — Emilia Camp
+- **Frederica Baumann** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:14 — Emilia Camp
+- **Petra Leyte** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:15 — Emilia Camp
+- **Garfiel Tinsel** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:26 — Other Royal Selection Camps
+- **Anastasia Hoshin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:27 — Other Royal Selection Camps
+- **Julius Juukulius** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:62 — Terms & Concepts
+- **Divine Protection (加護)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/false_friends.md:14 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 邪魔 | dead | in the way; a nuisance; interference | evil; demonic |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:7 — Names
+- **Petra-chan** (Pride IF) — a dead friend Meili names; collides with Arc 6's Petra Leyte. Left unglossed, untouched.
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:22 — Names
+- **Wrath IF:** global 薄紅 → **pale pink** is a fixed wording choice; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:31 — Withheld names — never resolve early
+- **Mimagau IF:** 「ルナ」 is a false name; its meaning lands at P1 1081, the narration calls him **the false Luna** exactly **14** times (P1 1477–1623), and "Emilio" appears only from P1 1713.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 24 — How to Walk in the Light
+
+“—Spica, is it.”
+
+A voice murmured those words while looking at the two weeping figures—Rem, and the girl who until moments ago had been Louis.
+
+Wiping his teary eyes with the back of his hand, Subaru turned around to look at the speaker, Ram. With her usual composed expression, she had her chin propped in her hand on the table and her long legs crossed.
+
+Tilting her head slightly, she narrowed her pale-pink eyes at Subaru.
+
+“Where does it come from?”
+
+“…It’s the name of a star. Back where I’m from, anyway.”
+
+“I see. Uncharacteristically poetic of you, Barusu. Still, do you understand?”
+
+With her eyes still narrowed, Ram’s gaze shifted toward the two holding each other.
+
+That alone was enough to convey to Subaru what Ram was getting at.
+
+Naturally, it was the very argument they had been having over and over again even on the way to this cabin.
+
+“Even if it is for a grand objective, do you properly understand what it means to make use of a Sin Archbishop?”
+
+“—Of course I thought about it. Not that I can act all high and mighty and say I understand, though…”
+
+“Then stop.”
+
+“—Ngh.”
+
+Hit with those cold, hard words, a small groan escaped Subaru’s throat.
+
+Yet with eyes that made no allowance for the pain Subaru felt, Ram pressed the point once more.
+
+“If you do not properly understand, then stop. —The meaning of looking these eyes in the face.”
+
+As she spoke, Ram extended the hand she had been resting her chin on and touched the slender shoulder beside her.
+
+It belonged to Tanza, who had been sitting beside Ram and watching the exchange between Subaru and the others. Tanza, who was present here because she had been asked to serve as a witness.
+
+Her dark-irised eyes wavered under Subaru’s gaze.
+
+“I understand your feelings deeply, Schwartz-sama. Both in Ginunhive and on the journey since, you have forced through many impossible things. However…”
+
+“Tanza.”
+
+“However, even for you, Schwartz-sama—who even brought Cecilus-sama along—I cannot help but think that bringing a Sin Archbishop with you is something you should not do.”
+
+Steadying the light in her eyes that had wavered partway through, Tanza looked straight at Subaru and spoke resolutely.
+
+Without flattering him by choosing pleasant-sounding words, she stated her honest thoughts. Young yet forthright, Tanza’s opinion sank deep into Subaru’s chest precisely because of that.
+
+“…Yeah, I was an idiot.”
+
+Taking in Tanza’s words, the truth of Ram’s words hit him all over again.
+
+And that was the wrongful weight of what Natsuki Subaru had decided to choose.
+
+“I get it. I’ve been told enough times already, so I’ll carry all of it.”
+
+“So it is. Let me make this clear, though: no matter what Barusu or Rem says, Ram will not forgive her.”
+
+“…Nee-sama.”
+
+“No, Rem. As your older sister, I am proud of your kindness, but this and that are two separate matters.”
+
+Still holding Spica tight, Rem looked at Ram with tear-filled eyes. Yet Ram shook her head at her younger sister’s gaze, firmly declaring where she stood.
+
+Of course she would. Ram, too, was a victim of “Gluttony,” having had her other half, Rem, stolen from her.
+
+Subaru could not bring himself to be presumptuous enough to say his position was the same as hers.
+
+And so—
+
+“She has not even reached the threshold of wishing for forgiveness. The only reason Ram has not torn that girl… Spica limb from limb right now is the matter of ‘memories’—nothing more.”
+
+“…Right now, when we do not know how to restore ‘memories,’ if something were to happen to Spica…”
+
+“Under no circumstances can Rem’s ‘memories’ fail to return. Rem said they do not need to come back, but Ram refuses to accept that. Ram will have Rem remember Ram herself—and how deeply Ram loved Rem.”
+
+Declaring briskly that she would take back their love, Ram’s conclusion was the same as it had been before.
+
+When the battle at the Pleiades Watchtower had been settled, Lye Batenkaitos had died, and they had succeeded in taking Roy Alphard into custody, Roy’s life had been spared as a potential means of saving the victims of Gluttony’s Authority.
+
+However—
+
+“The only difference is that she is cooperative compared to that Sin Archbishop.”
+
+“Ram…”
+
+“Stop making that face. Listen to me. If she wishes to be forgiven, atonement comes first. That is only natural, is it not? Though I suppose you have already been told this as well.”
+
+“—Yeah.”
+
+Nodding at Ram’s words, Subaru pressed his small fist against his chest.
+
+Just as she said, all Spica was being granted right now was a lenient stay of execution. The people around her were extending that reprieve on the basis of her deeds and usefulness.
+
+All Subaru could give her was a name to serve as the catalyst for her resolve to live anew, and his help in persuading more people to agree to extend that reprieve.
+
+“For starters, Spica… can’t you use your Authority’s power to just snap Rem’s ‘memories’ and ‘name’ right back into place?”
+
+“Uuh, auh…”
+
+“Yeah, I guess that’s asking too much…”
+
+Over the shoulder of Rem, who was still embracing her, Spica shook her head apologetically.
+
+She tried opening and closing both of her hands, yet freely manipulating her Authority to return what the “Gluttonies” had collected did not seem to be an easy feat.
+
+“…Can Louis-chan… no, Spica-chan truly do it? Restore the vanished ‘memories’ of myself and the others?”
+
+“At the very least, Spica has the best shot at it, and being able to do that is the bare minimum requirement. That part’s already separate from the ‘Stargazer’ business.”
+
+Rem was anxious too, yet Spica had to become capable of doing it.
+
+That was the necessary premise for Spica to shoulder the cross of “Louis” and walk forward.
+
+To that end, Spica would have to master the Authority of “Gluttony”—
+
+“————”
+
+“—? Um?”
+
+A momentary, fleeting unease choked off his words, making Rem’s eyes waver.
+
+Even knowing it was the condition required to accept the leniency Ram had offered, the means she had to clear to achieve it, the existence of that Authority was terrifying.
+
+In order to cease being an unforgivable Sin Archbishop, she had to keep using the Authority wielded by a Sin Archbishop—and with it came the terror that Spica’s way of living would draw close to “Louis Arneb” once more.
+
+Keeping Spica alive meant continuing to fight that fear.
+
+Having steeled himself for that—
+
+“—I’m gonna have you do it. I’m counting on you, Spica.”
+
+“Uh! Auh-auh!”
+
+With unmistakable determination dwelling in her blue eyes, Spica nodded vigorously at Subaru’s words.
+
+Even though her outward appearance was the same, this Spica did not overlap at the core of her heart with the vicious “Louis Arneb.” That was a hope he could genuinely believe in.
+
+“Tanza, sorry I couldn’t listen to your advice.”
+
+“—Do you think I will laugh and forgive it as business as usual?”
+
+Taking his eyes off Rem and Spica, Subaru turned back to Tanza. To Subaru, who had lowered his voice, Tanza replied in a tone stiff with emotion.
+
+At that response, Subaru shrugged with a “Nah,” and said,
+
+“I don’t. Because you hardly ever laugh for me anyway.”
+
+“That is not what I meant…”
+
+“I get it. Still, give me some time.”
+
+“…If that is what you wish to make me do, there must be any number of methods you could use. Could you not simply say that her power is for the sake of the Vollachia Empire, and ultimately to save Yorna-sama?”
+
+Pressing her lips tightly together, Tanza pressed Subaru hard on the point.
+
+Setting aside the credibility of the “Stargazer’s” prophecy, if it were pushed on her that Spica’s existence was indispensable to this battle, Tanza—with Yorna’s life hanging in the balance—could not say no.
+
+Yet that was the very method Subaru hated.
+
+“I might be able to make you do what I want with a dirty trick like that, Tanza, but I hate it. I don’t wanna use dirty tricks on anyone. And you’re one of the people I feel that way about most.”
+
+“—Then it is impossible for you, Schwartz-sama.”
+
+Wrapping her arms around her own slender shoulders, Tanza finally averted her eyes from Subaru.
+
+Called a coward to his face by both her gesture and her words, Subaru let out a long breath.
+
+Because the path Subaru wanted to walk was always one that hurt the people around him—the very people who cared about him.
+
+“And? How smoothly did the sly, cowardly Barusu handle things outside?”
+
+At Ram’s way of putting it, Subaru gave a wry smile.
+
+Ram was kind for keeping Subaru’s self-mockery from turning self-indulgent like that. Though he truly wished he could have handled things smoothly, just as Ram said.
+
+“I didn’t do it all that well. I could’ve redone things until I got it right, though…”
+
+On the Gladiator Island, for example, Subaru had been able to do that without hesitation.
+
+Whenever he started heading down the wrong path or toward an unwanted relationship, he had the drive to repeat trial and error—retrying whatever method it took to recover.
+
+“Still, now that I’m back together with everyone, I don’t wanna do that.”
+
+As he spoke, Subaru slid his tongue inside his mouth, confirming the absence of the medicine packet that had been planted behind his back teeth for so long—the packet of poison—and closed his eyes.
+
+Even if he ever had to rely on that method again, it must never be used to look away from mistakes in his relationships with people.
+
+Precisely because he had firmly resolved that in his heart—
+
+“—Besides, Otto punched me that hard for it.”
+
+He must never repeat what his chosen path forced others to sacrifice.
+
+***
+
+“Otto-bro, I’m gonna heal it up for ya, so show me your hand.”
+
+Told that, Otto looked back at the face of Garfiel standing directly in front of him.
+
+Contrary to his rough appearance, this boy was remarkably delicate on the inside. Thoughtful on top of being kind-hearted, he truly had the makings of a member of the Emilia camp.
+
+To Garfiel’s offer, Otto shook his head with a “No,” and said,
+
+“You don’t need to worry about it, I’m fine. It’s really not worth making such a fuss over…”
+
+“Otto-bro, that ain’t like ya.”
+
+“————”
+
+“Look, it ain’t like I don’t think or feel stuff either. So I kinda get how you’re feelin’, Otto-bro.”
+
+Scratching vigorously at his own head, Garfiel squeezed one eye shut. Then, with a jerk of his chin, he indicated Otto’s hand where his gaze was fixed.
+
+It was his right hand, its fist painfully swollen a bruised black-and-blue.
+
+For a split second, Otto tried turning his body to hide the hand from view, but pulling that off against his sharp-eyed younger sworn brother was reckless—and above all—
+
+“You really wanna go into an important fight draggin’ around an unhealed hand, Bro, or what?”
+
+“…When you put it like that, I haven’t got a leg to stand on.”
+
+Giving a wry smile at the reasonable persuasion, Otto relented and held out his right hand.
+
+The black-and-blue swollen fist was throbbing with a dull ache, and from over twenty years of living, Otto could tell the bones in his fist were probably broken.
+
+Or rather, thinking that only made it hurt worse. Even if it wasn’t broken, it was broken.
+
+“Feels like ‘a timid domus is the first to fall in battle.’”
+
+“Does that mean someone who is normally timid gets overeager on the battlefield and dies a pointless death?”
+
+“Well, bein’ timid’s got nothing to do with you, Otto-bro.”
+
+As he spoke, Garfiel gently took Otto’s hand and cast healing magic on it.
+
+A faint light carried a sensation like being slowly warmed in hot water, and in barely a dozen seconds, the pain in Otto’s fist subsided.
+
+“It just finished knittin’ back together so it’s still soft—next time you punch somebody, use your left.”
+
+“I have no desire to break both of my hands. Next time, I’ll leave it to you, Garfiel.”
+
+“If I did it, I’d punch a huge hole right through! It only left a mark like that because it was your strength, Otto-bro.”
+
+Clicking his fangs together, Garfiel turned his neck and cast his gaze toward the wall of the passenger car.
+
+Just as Garfiel said, there was a faint dent and a spiderweb of cracks left in the wall. Otto’s fist had done that, and the height of that fist was—
+
+“—Right at the height of the shrunken Cap’n’s head.”
+
+“Natsuki-san was lucky he’d shrunk. If I’d punched Natsuki-san while he was like that, no matter what excuse I gave, I’d look like the villain.”
+
+“Ain’t no doubt about that. If Cap’n were full-sized, I might’ve landed one on him right after you, Bro.”
+
+Laughing with a rumble in his throat, Garfiel played along with Otto’s banter.
+
+The corner of Otto’s mouth relaxed at Garfiel’s words, and muttering “Oh, honestly,” he ruffled his own hair with the right hand that had just been healed.
+
+Freshly healed as it was, his right hand still hurt when moved roughly. Still, the pain helped.
+
+“Even if it’s simplistic, pain can be good medicine. …Honestly, maybe I should have punched Natsuki-san after all, small or not.”
+
+“Then wanna go punch him together right now?”
+
+“No thank you. If I went in there now, I’d only end up seeing things I don’t want to see.”
+
+Garfiel, who had been trying his best to offer some comfort, let out a “Grr…” at Otto’s answer and fell silent.
+
+Even though he hadn’t meant to, it had come out like taking his frustration out on him, and Otto inwardly reproached himself. —No, had he truly not meant to?
+
+Could he honestly say there hadn’t been any calculation in hurling sharp words at Garfiel, knowing full well the boy would never bite back and was only trying to look out for him?
+
+“…I hate myself for this.”
+
+Murmuring that, Otto smacked his own forehead a little too hard with his right hand once again.
+
+Both the forehead that was struck and the right hand that struck it protested with an ache in the bone.
+
+—Right now, Subaru must have gone to the cabin where Ram and Rem were waiting, confronting “Louis” there and talking things through.
+
+The conversation taking place inside was something Otto opposed from the bottom of his heart—a scene he could declare at the top of his lungs he never wanted to be present for.
+
+Emilia and Beatrice had followed Subaru out of worry not so much for the direction of the talk itself as for Subaru, who had to have it. Whether they had gone inside the cabin or not, he could easily picture them waiting anxiously on pins and needles for the outcome.
+
+Still, considering the circumstances—
+
+“————”
+
+Garfiel, standing there in awkward silence, must have stayed behind because he was worried about Otto.
+
+Both Emilia and the others, and Garfiel, left Otto with a sour ache in his chest.
+
+—Otto’s stance toward Louis Arneb, the Sin Archbishop of “Gluttony,” had remained consistent from start to finish: she had to be eliminated by any means necessary.
+
+Precisely because he believed that was what had to be done and had steeled his resolve, there was one fact Otto had deliberately kept from Emilia and the others.
+
+It was the fact that ever since joining up with them in the walled city of Guaral, across the many times he had come into contact with “Louis”—the girl who could not speak words—he had never once heard any malice from her.
+
+“————”
+
+Otto’s Divine Protection of Soul Language was a simple ability that merely enabled communication with any living creature. Exchanging words with ground dragons and insects to gather information was his most frequent use for it, yet if Otto put his mind to it, he could even converse with a baby.
+
+Back when his life as a traveling merchant was rough, he had even taken jobs looking after the infants of local notables to earn travel money.
+
+Even if a baby’s voice didn’t form words, the intent carried within it could be read.
+
+In the exact same way, he had been able to read the intent behind the wordless sounds “Louis” made. And there was no malice toward others in them—mostly just affection for Subaru and Rem.
+
+That was why Otto had put a lid on that fact and made sure never to tell Emilia and the others.
+
+As long as suspicion remained, Emilia and the others could be kept from closing the distance with “Louis” too much.
+
+If that suspicion were cleared away, it went without saying what kind of attitude gentle people like Emilia and the others would show toward “Louis,” or how close they would try to get to her.
+
+And that—
+
+“—Otto-kun and Garf-kun, got a moment?”
+
+“————”
+
+Giving a light knock on the cabin door and peeking her face inside was Anastasia, dressed in a kimono.
+
+At her appearance, accompanied by Julius standing beside her in matching *waso*, Otto tightened his expression before nodding with a “Yes.”
+
+“Looked like things over there were gonna take a bit longer, so I figured havin’ too many of us waitin’ around wouldn’t help and came on back. Plus, I was worried about your hand, Otto-kun…”
+
+“You don’t gotta worry about it—I already healed Bro’s hand. More importantly,”
+
+“Hm?”
+
+“Havin’ you call me Garf-kun just doesn’t sit right.”
+
+Anastasia’s eyes went round at Garfiel’s protest, delivered with a wrinkle across the bridge of his nose. Then she smiled and said, “Sorry, sorry.”
+
+“Well, Mimi’s always talkin’ about you and callin’ you ‘Garf, Garf,’ so ‘Garf-kun’ just kinda stuck in my head without me meanin’ to. Garf-kun no good?”
+
+“I ain’t sayin’ you can’t, but…”
+
+“Garfiel, you don’t need to concern yourself with it.”
+
+Clapping a hand on the shoulder of Garfiel, who was still digging in his heels reluctantly against Anastasia, Otto shook his head.
+
+Once Anastasia and Julius stepped inside, Garfiel shifted his stance as if to put Otto behind him. —To be precise, Anastasia was not the reason.
+
+“————”
+
+The reason was Julius, standing right beside Anastasia.
+
+Garfiel, too, had sensed the change in Otto’s demeanor the moment Julius appeared in the cabin. Otto nodded in acknowledgment of Garfiel’s thoughtfulness.
+
+Then, stepping up to stand shoulder to shoulder with his younger sworn brother, he showed his right hand to Anastasia and Julius.
+
+“Just as Garfiel said, he already finished healing my hand.”
+
+“Right, right. Glad to hear it. I was thinkin’ of havin’ Julius heal it if you still needed it, though looks like I was stickin’ my nose in where it wasn’t needed.”
+
+Sticking her tongue out with a little *bleh*, Anastasia spoke with brazen nonchalance—and it was infuriating. If she thought he couldn’t refuse an offer coming from her, she was sorely mistaken.
+
+During the journey across the Augria Sand Dunes while Otto and Garfiel were absent, the two of them might have deepened their friendship with Subaru, Emilia, and the others, yet—
+
+“Unlike them, I remember very well that the two of you are our enemies.”
+
+“—I really do like you, Otto-kun. Not that I dislike Emilia-san and the others, of course… it’s just that if you didn’t react like that, there’d be no thrill in it for me.”
+
+To Otto, whose gaze had sharpened, Anastasia replied with a graceful, gentle smile. Both her expression and tone were soft, yet the light dwelling in her pale-blue eyes was resolute, and Otto accepted it.
+
+Even though she had gone out of her way to cross the border into the Vollachia Empire, Anastasia still drew a crisp line between their camps. Precisely because she stood in a position that had heavily involved the Kararagi City-States, she had joined up with this linked dragon carriage.
+
+In that respect, the problem was not Anastasia, but—
+
+“Knight Julius.”
+
+“Earlier, I spoke out of turn. Allow me to offer my apology for that.”
+
+“An apology, you say?”
+
+A sigh escaped Otto at the reply from Julius, whom he had addressed in a voice stiff even to his own ears.
+
+Speaking out of turn doubtless referred to the remark Julius had made during their earlier exchange here regarding the handling of the Sin Archbishop of “Gluttony.”
+
+In the sense of stating his own opinion, Julius had merely exercised that right.
+
+At least, that was what Julius himself had said to a furious Otto back then.
+
+“Are you saying you reconsidered? That you were an outsider after all?”
+
+“No. In the sense that I suffered harm through the Authority of the Sin Archbishop of Gluttony… I am an involved party. I myself have a younger brother whose memories I cannot look back upon. Even considering that point, I do not regard myself as an outsider.”
+
+“…Then on what grounds are you saying you spoke out of turn?”
+
+Lowering his voice, Otto asked with a furrowed brow.
+
+For all that he had come forward to offer an apology, Julius was saying he had no intention of changing his mind on the very point that had stuck in Otto’s craw.
+
+Otto could not imagine what other reason Julius could possibly have for offering an apology.
+
+To Otto, who looked at him dubiously, Julius spoke.
+
+With sincere contrition—and a certain kind of trust toward him—dwelling in his yellow eyes, he said,
+
+“Otto-dono, I apologize for having usurped your role.”
+
+“————”
+
+“I understood from your reaction. Even had I not spoken up in that moment, the very same words would surely have been spoken from your own lips. Nevertheless, on the sole grounds that I am a party directly harmed by Gluttony, I usurped your role as the discerning counselor of your camp. Therefore—”
+
+Breaking off there, Julius bowed deeply.
+
+Then, with the crown of his pale-purple hair turned toward Otto, he continued,
+
+“I apologize from the bottom of my heart. I am truly sorry.”
+
+Confronted with such a flawless display of contrition, Otto bit down hard on the inside of his cheek.
+
+Had that defensive reflex been a fraction slower, he would have come perilously close to biting his lip right in front of them. Even if Julius, with his head bowed, wouldn’t see it, Anastasia would.
+
+That was something he had to avoid at all costs.
+
+“Julius kept sayin’ he just had to apologize to you for that, see? So I figured if your hand still hadn’t been treated yet, it’d give him an easy openin’ to bring it up.”
+
+“…Is that right. Well, my bad then.”
+
+“It’s fine. Even without an excuse, my knight’s always been a good boy who knows how to apologize properly.”
+
+Leaving the two principals, Otto and Julius, aside, Anastasia and Garfiel exchanged those words. All the while, Julius kept his head bowed, and a beat late, Otto realized they were waiting for him to speak.
+
+This apology would not end until Otto gave some sort of answer.
+
+“…Please, raise your head.”
+
+Taking his time slowly, Otto finally managed to offer those words to him.
+
+Hearing them, Julius slowly raised his lowered head as well. Looking at the visage of the knight in *waso*, the scar beneath his left eye accentuating his gallant features, Otto let out a sigh.
+
+And then—
+
+“I do not doubt that there was no malice in what you said earlier, and that you acted out of a desire to cooperate with Natsuki-san. However, you are still my enemy. That remains unchanged.”
+
+“Otto-dono.”
+
+“I am no knight, so we have no occasion to cross swords. You are neither a merchant nor a civil official, so we have no occasion to cross words. —Even so, as men who cross something other than swords or words, you are my enemy, and I am yours.”
+
+Clenching his fist tightly—tightly enough that it ached—Otto made that declaration to Julius.
+
+Taking Otto’s words head-on, Julius widened his eyes. The fact that it was not the blank astonishment of someone who had never thought of him as an enemy salvaged Otto’s pride, at least in this moment.
+
+“Anastasia-sama, I will state this up front… whatever Natsuki-san’s or Emilia-sama’s wishes may be, the reason for making use of a Sin Archbishop lies with the Empire. If we are condemned for a Sin Archbishop’s presence, the Empire must bear that responsibility.”
+
+“—Mm, I’ve got no objection to that either. Even without you sayin’ it, I wasn’t thinkin’ of playin’ a hand like this as one of my own cards. After all, isn’t that just common sense?”
+
+Turning around, Anastasia closed one eye at Otto as he presented his armored logic.
+
+Stroking her white fox scarf, she turned her gaze in another direction—likely toward the passenger car where Subaru and the others were.
+
+“No matter what kind of plan it is, the second you sign off on involvin’ a Sin Archbishop, folks are gonna look askance at you regardless of how deep or shallow your ties are. That’s not just true for the Empire, or just for Emilia-san and her people—it’s a secret we can’t afford to let out either.”
+
+“—If you understand that, then fine.”
+
+Nodding at Anastasia’s answer, Otto let a fraction of the tension leave his shoulders.
+
+Whenever a Sin Archbishop was involved, there was zero chance of it being received favorably under any circumstances. That was the framework of this world, an immovable truth.
+
+No matter what Julius, a victim, might say, no matter what path toward forgiveness gentle-hearted Emilia might show, and no matter what straightforward, lofty hopes Subaru might wish for, that remained true.
+
+That was why they had to hold blades to each other’s throats.
+
+To remind each other that they each held a fatal wound at the other’s neck.
+
+“—Excuse me, there is something I need to take care of. I will take my leave here.”
+
+Having confirmed that shared understanding, Otto spoke abruptly.
+
+Hearing that, Anastasia tilted her head with an “Oh?” Beside her, Julius was chewing over Otto’s earlier declaration, tightening his surprised expression—but unable to bear looking at him any longer, Otto swiftly turned his back.
+
+“Bro! I’m comin’…”
+
+“Garfiel.”
+
+“Huh?”
+
+“I’ll be fine on my own.”
+
+Walking briskly, Otto started to leave the cabin. Raising a hand to stop Garfiel from following behind him, he spoke with deliberate, measured emphasis.
+
+It wasn’t that he was fine on his own—it was a plea to be left alone. And his thoughtful younger sworn brother obediently accepted it, nodding as he saw him off.
+
+“————”
+
+Quietly shutting the cabin door behind him, Otto strode away with long steps.
+
+He had left Garfiel behind in the same room as Anastasia and Julius. He worried about what sort of conversation Garfiel would end up having, yet he had no emotional room left to stay and cover for him.
+
+He didn’t run, though his heart was turbulent enough that he felt like breaking into a sprint.
+
+“Usurped my role…?”
+
+Julius’s words as he bowed his head in apology echoed inside Otto’s skull, making him clench his back teeth.
+
+How admirable that Julius could apologize—truly an upright, sincere character befitting Anastasia’s knight. No such lighthearted thought crossed Otto’s mind.
+
+All he felt toward Julius’s misreading was a deeply bitter taste.
+
+Julius had made a massive mistake.
+
+Had Julius not spoken up back there, Otto would never have said anything to pry open an escape route from Subaru’s dead end.
+
+True, as Julius said, it would be a lie to claim the same thought hadn’t crossed Otto’s mind—yet even so, he could state with absolute certainty that he would have died before uttering it aloud.
+
+He hadn’t flown into a rage because his role had been usurped.
+
+He had flown into a rage at Julius back there because Julius had said what shouldn’t be said—no, what Otto didn’t want said. Julius didn’t understand that.
+
+And yet, the reason he could make such a misreading was—
+
+“No wonder they’re two of a kind.”
+
+Proof that at his core, Julius was an idealist just like Subaru.
+
+He believed that the root of human nature was good. Not because he was naive. Not because he was ignorant of reality. Even knowing reality, he could still make such bold claims.
+
+It was the same way of walking in the light as Natsuki Subaru and Emilia.
+
+“—Ngh.”
+
+“—Otto-kun, you must not do that.”
+
+Suddenly, the sensation of someone grabbing his arm pulled Otto back to reality.
+
+Looking to see what was happening, Otto realized he had raised his arm without noticing, only to be stopped by someone reaching out from behind him.
+
+In a surge of emotion, Otto had probably been about to slam his arm into the wall—that very right arm Garfiel had just healed.
+
+“This is the handiwork of Garfiel’s healing magic, is it not? If you go and break it again right after he healed it, even you would feel awkward about that.”
+
+“…I admit it was foolish, so would you please let go?”
+
+A low voice slipped out involuntarily, surprising even himself a little. Yet the other man didn’t remark on it, as if used to hearing it, and released Otto’s arm.
+
+Standing there was Roswaal—someone he really didn’t want to see. Granted, he never particularly wanted to see him, but right now especially.
+
+“By that look on your face, you do not even wish to speak with me, wooould you?”
+
+“Coming over to talk to me when you can tell that much just proves how hardened you are, Margrave.”
+
+“How unlike you—your sarcasm lacks its usual edge. It seems this has taken a heavier toll on you than I thooought.”
+
+“————”
+
+Naturally, Roswaal had also taken part in the discussion in that cabin earlier.
+
+He knew how furious Otto had been there, and he knew the hardline stance Otto had taken regarding how to treat the Sin Archbishop.
+
+Knowing all that and still adopting this attitude, his goal was blatantly obvious: to provoke Otto’s anger.
+
+If that wasn’t it, he was simply atrocious at dealing with people.
+
+“As I’m sure you can tell, Margrave, I have no patience to spare right now. Unless you want your entire body gnawed on by rats I’ve bribed, please don’t rub me the wrong way.”
+
+“Should I ever find myself gnawed on by rats in the future, then, the culprit will be you. That is useful information to have… though I truly am concerned about you.”
+
+“…About me?”
+
+When Otto asked back suspiciously, Roswaal nodded.
+
+At that reaction, Otto understood that Roswaal was harassing him from a brand-new angle. Having that pulled on him when he had no emotional margin left genuinely turned his stomach, making the man all the more detestable.
+
+“And what are your thoughts on the matter, Margrave?”
+
+“Me? Why, of course, I hold the exact same stance as you, Otto-kun—that I would not mind in the slightest if the Empire were to peeeerish.”
+
+“————”
+
+“Oh, was I mistaken? A Sin Archbishop is nothing more than poison that can never become medicine. Rather than racking our brains over how to put one to use, the Empire might as well vanish. Just as you proposed to Subaru-kun, we ought to abandon it and bring back only the members whose loss would weigh on our consciences.”
+
+At Roswaal’s attitude, shrugging his shoulders as if to say *What a splendid idea*, Otto had his own opinion shoved starkly in his face, leaving a foul taste in his mouth.
+
+Feigning sympathy with such brazen insincerity only to bounce Otto’s own approach right back at him—Roswaal’s rotten personality was in top form.
+
+At the same time, Otto felt sick of himself for still believing that option was the best one, even knowing how pragmatic it was.
+
+Peering down at Otto, who was wallowing in a fair share of self-loathing, Roswaal said,
+
+“I will say this much, at least: I think you are doing more than enough, Otto-kun.”
+
+“…Without your makeup, Margrave, even your tongue seems to lose its sharpness. You almost sound as if you’re genuinely trying to side with me.”
+
+“I have no talent for siding with others, so I would never try. Regardless, you truly are doing more than enough. Yet at the same time, it is also a question of what happens no matter how hard you struggle.”
+
+“—No matter how hard I struggle?”
+
+Caught by the oddly pointed phrasing, Otto gave a slight twitch of his brow.
+
+At Otto’s repetition, Roswaal nodded deeply. Resting a hand against his slender chin, he closed his eyes—leaving only a sliver of blue showing in his makeup-free face—and said,
+
+“Take this current situation as a prime example. More often than not, whatever Subaru-kun and Emilia-sama wish for ends up coming to pass. Everyone swarms around to pave the way, and things arrange themselves so that their wishes go through.”
+
+“…What are you talking about?”
+
+Because Roswaal had come out with such a claim out of nowhere, Otto furrowed his brow.
+
+The idea that whatever Subaru and Emilia wished for came true was absurd beyond belief. If that were true, Emilia would already be ruler of the kingdom, and she would already be Natsuki Emilia.
+
+The fact that neither had happened proved it wasn’t true.
+
+“Are you mocking me? Or are you mocking Natsuki-san and Emilia-sama?”
+
+“Neither. I simply pity you. Your family’s resources contributed to bringing us all the way from Lugunica to Vollachia like this. I am grateful to you for that much, which is why I went out of my way to offer this word of advice.”
+
+“————”
+
+“Investing yourself too deeply and clashing with Subaru-kun and Emilia-sama is poison for you. I worry that this poison will eat away at you and eventually kill you. After all, you are an irreplaceable asset.”
+
+Quietly steadying the tone of his voice, Roswaal addressed him head-on.
+
+Before he knew it, the clownish cadence had vanished from his tone, and with earnestness dwelling in his mismatched eyes, he was appealing directly to Otto Suwen.
+
+Confronted with that demeanor and those words, Otto fell silent for a long, long moment—and then he realized.
+
+He realized what a man like Roswaal L. Mathers was aiming for.
+
+“Margrave, I understand what you’re saying. And on top of that, I cannot accept your advice.”
+
+“Hmm…”
+
+Narrowing his eyes, Roswaal let out a sigh laced with apparent concern.
+
+To the man waiting to hear his true reason for rejecting that advice, Otto spoke.
+
+“I know. —I’m in your way, aren’t I? Because I still haven’t forgiven what you orchestrated, Margrave, and I still suspect you’re plotting something.”
+
+“…Oh?”
+
+“So you waited until a massive wave of frustration had built up inside me and came to talk to me. Maybe you thought this was the golden opportunity to feed me a convenient excuse and get rid of me, but you’re dead wrong.”
+
+To be sure, Roswaal’s assessment was accurate.
+
+That earlier exchange had arguably been the single angriest moment Otto had experienced since joining the Emilia camp. Counting before he joined the camp, the incident that had driven him to send Subaru flying with a punch would enter the picture—and this anger rivaled even that.
+
+“Even so, if you think that’s going to make me throw everything away, you couldn’t be more mistaken.”
+
+“Otto-kun…”
+
+“To begin with, what was that nonsense you were spouting earlier? Whatever Natsuki-san and Emilia-sama wish for automatically goes through? Don’t be ridiculous. It’s precisely because things don’t go that way at all that I, Garfiel, Beatrice-chan, Ram-san, Petra-chan, Frederica-san, and Patrasche-chan have all fought desperately just to make it this far!”
+
+As off the mark as you could possibly get—Otto felt a genuine surge of anger toward Roswaal.
+
+Roswaal’s argument moments ago amounted to this:
+
+Since everyone around Subaru and Emilia would somehow manage to make whatever they wished for come true anyway, there was no need to fret unnecessarily and wear himself down. No matter how much he opposed them, his opinion would just be steamrolled, leaving no meaning to his existence.
+
+However—
+
+“That is the exact opposite of the truth.”
+
+“————”
+
+“I don’t know how wide a circle you meant by ‘everyone swarming around’… but at the very least, suppose I were to side with every single opinion Natsuki-san had, affirm every single one of them, and pave the way so that every last one went through. —I certainly don’t think myself competent enough to pull off a feat like that.”
+
+He couldn’t lend immense combat strength like Beatrice or Garfiel.
+
+Nor could he provide indispensable day-to-day support like Ram, Frederica, or Petra.
+
+Unable to be a power that granted every wish, what was the meaning of Otto’s presence?
+
+“I can’t do that. I can’t accept that. I can’t allow that. Whenever Natsuki-san or Emilia-sama wishes for something—the day I stop speaking out against it is the day my reason for existing disappears.”
+
+“————”
+
+“Unfortunately for you, Margrave, things will not go the way you want.”
+
+Fixing Roswaal with a sharp, unwavering gaze, Otto declared it clearly.
+
+Never before had he laid into Roswaal so relentlessly in a single breath.
+
+Of course, even if it had gone unspoken, a prickly tension like this had always stretched taut between Otto and Roswaal.
+
+That was precisely why Roswaal, whenever he spotted an opening, would press Otto in hopes of removing an obstacle and arranging the board to suit his own ends.
+
+Yet Otto would not yield. At least, not to absurd sophistry like today’s.
+
+“My footing is already decided. I cannot walk in the light, and that is fine.”
+
+“————”
+
+“That was a bad move, Margrave. You would have been better off not speaking to me at all.”
+
+Even so, he wanted to say the conclusion wouldn’t have changed.
+
+At the very least, though, it would have taken him far more time to reach that conclusion, and he would have wavered along the way. Instead, by rushing for the outcome he wanted, Roswaal had brought about the exact opposite.
+
+Just as Otto steadied his breathing in front of Roswaal, who wore a remarkably sour grimace—
+
+“Oh, Otto-san! Found you!”
+
+Light, pattering footsteps sounded, and Otto turned around at the high-pitched voice calling him.
+
+His eyes met Petra’s as she came running up, waving her hand.
+
+“Miss Petra… no, Petra-chan.”
+
+Nearly slipping into the habit from their undercover disguise out of reflex, Otto touched a hand to his mouth and corrected himself. Running up in front of him, Petra said, slightly out of breath,
+
+“Otto-san, is your hand okay? I heard you punched the wall as hard as you could…”
+
+“Everyone keeps bringing that up. Fortunately, Garfiel healed it for me, so it’s fine. Sorry to make you worry.”
+
+“No, as long as it’s okay, that’s all that matters. …What is Master doing here?”
+
+With a wry smile, Otto showed his unharmed hand to Petra, who had been worried about him. Looking relieved at that, Petra immediately switched her expression and glared at Roswaal.
+
+Under her glare, Roswaal shook his head weakly with a “Well,” and said,
+
+“I was just chewing over my everyday conduct.”
+
+“Master…? You never reflect on anything anyway, so wouldn’t it be completely tasteless?”
+
+“Ooh.”
+
+Otto thought he had cornered Roswaal pretty hard himself, yet the sheer potency of Petra’s single remark was in a league of its own.
+
+In fact, Roswaal’s shoulders actually slumped—and then Petra, who had been giving Roswaal a half-lidded stare, suddenly let out an “Oh!” as if remembering something.
+
+Turning back toward Otto, the ribbon atop her head bobbing, she said,
+
+“That reminds me—not just your hand, I heard about it. How you were all arguing about Louis-chan a little while ago, and…”
+
+“Ah, yes, well. In that case, I made you worry about that too—”
+
+“So I went and gave Subaru a good smack in your place, Otto-san!”
+
+“————”
+
+Thrusting out her small hand balled tightly into a fist, Petra declared it with total conviction.
+
+Looking back and forth between that thrust-out fist and Petra’s fired-up face, Otto blinked in astonishment.
+
+At Otto’s reaction, Petra puffed slightly through her nose and continued,
+
+“I heard you held yourself back, Otto-san. Because you figured it’d be pitiful if you hit Subaru while he’s all small like this. So I went ahead and did it for you.”
+
+Opening her clenched fist, Petra showed him her palm. Looking at her peeking up at him from behind that outstretched palm, Otto fell silent for a moment.
+
+It was no use, though.
+
+“Ha, hahaha, ahahaha!”
+
+He had endured the discomfort when Julius apologized to him.
+
+He had endured the helplessness of being battered by Roswaal’s offensive.
+
+Yet against Petra’s wonderfully refreshing words just now, he couldn’t hold out.
+
+Laughing didn’t solve anything.
+
+The problem remained untouched, and Otto was still firmly opposed to Subaru’s idea.
+
+Even so, remaining opposed—continuing to tell Subaru that the compromise he had found wouldn’t do—was his very reason for existing, so he would keep saying it.
+
+Like hell he was going to yield.
+
+“Petra-chan.”
+
+“Yes?”
+
+“Thank you.”
+
+Saying that, Otto pressed his own palm against the small palm the girl was holding out.
+
+When a light *smack* rang out, Petra smiled and said, “You’re welcome.”
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章２４　『光の歩き方』
+
+「――スピカ、ね」
+
+　泣きじゃくる二人、レムと、それまでルイだった少女を眺め、呟かれる声。
+
+　涙目を手の甲で拭い、振り向いたスバルは声を発した相手、ラムを見る。彼女は常の落ち着いた面持ちでテーブルに頬杖をつき、長い足を組んでいた。
+
+　彼女は小首を傾げると、薄紅の瞳を細めてスバルを見やり、
+
+「由来は？」
+
+「……星の名前だ。俺の地元での、だけど」
+
+「そう。バルスらしくもなく詩人ね。でも、わかっているの？」
+
+　瞳を細めたまま、ラムの視線が抱き合う二人の方に向く。
+
+　それだけで、ラムが何を言っているのかはスバルにも伝わった。
+
+　それは当然ながら、この客室にやってくるまでの間にも散々交わされた議論。
+
+「大きな目的のためとはいえ、大罪司教を利用するということがどんなことなのか、ちゃんとわかっているの？」
+
+「――。もちろん、考えた。わかってるなんて偉そうに言えないけど……」
+
+「なら、やめなさい」
+
+「――っ」
+
+　冷たく、硬い言葉をぶつけられ、スバルの喉が小さく呻いた。
+
+　しかし、スバルの感じた痛みに忖度しない目で、ラムは今一度重ねる。
+
+「ちゃんと、わかっていないならやめなさい。――この目と、向き合うことの意味を」
+
+　そう言いながら、ラムは頬杖をついていた手を伸ばし、傍らの細い肩に触れた。
+
+　それはラムの隣で、スバルたちのやり取りを一緒に見ていたタンザだ。立会人となることを求められ、この場に居合わせたタンザ。
+
+　彼女はスバルの視線に黒目がちの瞳を揺らし、
+
+「シュバルツ様のお気持ちは、重々承知しています。ギヌンハイブでも、その後の道程でも多くの無理を通してこられましたから。ですが……」
+
+「タンザ」
+
+「ですが、セシルス様ですらお連れしたシュバルツ様でも、大罪司教をお連れになることはすべきではないと、私は思ってしまいます」
+
+　毅然と、途中まで揺れていた瞳の光を正し、タンザはスバルを見つめて言った。
+
+　耳心地のいい言葉を選ぶような媚び方をせず、正直な自分の考えを主張する。幼くも実直なタンザの意見は、だからこそスバルの胸にも染み渡った。
+
+「……そうだな、俺が馬鹿だった」
+
+　タンザの言葉を受け、改めてラムの言葉の真理を痛感する。
+
+　そしてそれが、ナツキ・スバルが選ぼうと決めたことの、間違った重みなのだ。
+
+「ちゃんとわかってる。散々言われたことだから、全部背負う」
+
+「そう。言っておくけれど、バルスやレムがなんと言おうと、ラムは許さないわ」
+
+「……っ、姉様」
+
+「ダメよ、レム。あなたの優しさは姉として誇りに思うけど、それとこれとは別」
+
+　ぎゅっとスピカを抱いたまま、涙ぐんだ目でレムがラムを見る。が、その妹の眼差しに首を横に振り、ラムは自分の立ち位置をしかと表明する。
+
+　当然だろう。ラムもまた、自分の半身であるレムを奪われた『暴食』の被害者だ。
+
+　その立場はスバルと同じなんて、おこがましいことは言おうとも思えない。
+
+　だから――、
+
+「許されたいなんて、そんな願いの入口にもまだ立っていないわ。ラムが今もその娘……スピカを八つ裂きにしていないのは、『記憶』の問題、それだけよ」
+
+「……『記憶』の戻し方がわからない今、スピカに何かあったら」
+
+「万一にも、レムの『記憶』が戻らないなんてあってはいけない。レムは戻らなくてもいいと言ったけれど、ラムは御免よ。レム自身にもラムのことを、そしてラムもレムをどれだけ愛していたのかを思い出させてもらうわ」
+
+　ぴしゃりと愛を取り戻すと宣言するラム、その結論は以前のそれと同じだ。
+
+　プレアデス監視塔の戦いが決着し、ライ・バテンカイトスが死亡して、ロイ・アルファルドの身柄の確保に成功したとき、ロイは『暴食』の権能の被害者を救済する手段の可能性として、その命を奪われずに済んだ。
+
+　ただし――、
+
+「違っているのは、あの大罪司教と比べれば協力的という点ぐらいね」
+
+「ラム……」
+
+「その顔をやめなさい。いい？　許されたいなら、償いが先よ。それが道理というものでしょう。どうせ、これも言われたあとでしょうけど」
+
+「――。だな」
+
+　ラムの言葉に頷いて、スバルは小さな拳を自分の胸に押し当てた。
+
+　まさしく彼女の言う通り、今、スピカに許されているのは寛大な保留だ。彼女に関わった人間がその行いと有用性を理由に、その刑罰の保留期間を延長している。
+
+　スバルは生き直す決意の切っ掛けとしての名前と、より多くの人が保留期間の延長に同意してくれるよう手伝うという、それを与えてやるしかできない。
+
+「差し当たってはスピカ……お前、権能の力でレムの『記憶』と『名前』をスパッと戻してやれたりできない？」
+
+「うう、あう……」
+
+「さすがに、それは虫がいいか……」
+
+　抱き合ったレムの肩口で、スピカが申し訳なさそうに首を横に振る。
+
+　彼女は自分の両手を開いたり閉じたりしてみるが、権能を自在に操り、『暴食』たちが集めたそれを自在に返還する、は容易くはないようだった。
+
+「……本当に、ルイちゃん……いえ、スピカちゃんにできるんですか？　私や、他の人たちの消えてしまった『記憶』を戻すことが」
+
+「少なくとも、一番可能性の高いのがスピカで、それができることが最低条件だ。それ自体はもう、『星詠み』の話とは別個」
+
+　レムも不安がっているが、やれるようにならなくてはならない。
+
+　それがスピカが『ルイ』の十字架を背負い、歩いていくために必要な前提なのだ。
+
+　そのために、スピカには『暴食』の権能を使いこなして――、
+
+「――――」
+
+「――？　あの？」
+
+　一瞬の、刹那の不安が言葉を閉ざし、レムの瞳を揺らがせた。
+
+　ラムが提示してくれた寛大さ、それを引き取るために必要な条件、そのためにクリアしなければならない手段とわかっていて、権能の存在は恐ろしい。
+
+　許されざる大罪司教でなくなるために、大罪司教の用いる権能を使い続けることで、スピカという生き方が再び、『ルイ・アルネブ』に近付くことの恐ろしさだ。
+
+　スピカを生かすということは、その恐怖と戦い続けることなのだ。
+
+　それを、覚悟した上で――、
+
+「――それをやってもらう。頼んだぞ、スピカ」
+
+「う！　あうあう！」
+
+　青い瞳に確かな決意を宿し、スピカがスバルの言葉に勢いよく頷いた。
+
+　そのスピカの姿と、悪辣な『ルイ・アルネブ』の姿とは、見た目は同じでも心根の部分で重ならない。それが、確かに信じられる希望だった。
+
+「タンザ、お前の忠告を聞いてやれなくてごめん」
+
+「――。いつものことですと、私が笑って許すとお思いですか？」
+
+　レムとスピカから目を離し、それからスバルはタンザに振り返る。声の調子を落としたスバルに、タンザが感情の硬い声でそう応じた。
+
+　その返答に、「いや」とスバルは肩をすくめて、
+
+「思わないよ。だって、お前は滅多に笑ってくれないから」
+
+「そういうことでは……」
+
+「ちゃんとわかってる。でも、猶予をくれ」
+
+「……そうさせたいのでしたら、取るべき手法はいくらでもおありのはずです。彼女の力がヴォラキア帝国のためで、ひいてはヨルナ様をお救いするためだと、そう言えばいいではありませんか」
+
+　きゅっと唇を結んで、タンザがスバルにそう言い募る。
+
+『星詠み』の予言の信憑性はともかく、この戦いにスピカの存在は欠かせないと、それを押し出されれば、ヨルナの命が懸かっているタンザは嫌とは言えない。
+
+　でも、その方法はスバルが嫌だったのだ。
+
+「そのズルいやり方でタンザを言いなりにはできるかもだけど、それは嫌なんだ。誰にもズルい方法なんて使いたくない。お前は特にそう思う一人だ」
+
+「――。でしたら、シュバルツ様には無理ですね」
+
+　タンザは自分の細い腕を抱きながら、ついにはスバルから目を逸らした。
+
+　その仕草にも言葉にも、卑怯者と面と向かって罵られて、スバルは長く息を吐く。
+
+　スバルのやりたいことはいつも、周りの、スバルを大切に思ってくれている人たちを傷付けてばかりの道だから。
+
+「それで？　ズルくて卑怯なバルスは外ではどううまく立ち回ったの？」
+
+　そのラムの言いようにスバルは苦笑した。
+
+　スバルの自嘲を、こうやって独りよがりにしないでくれるからラムは優しい。本当にラムの言う通り、うまく立ち回れたらよかったが。
+
+「そんなちゃんとやれてないよ。ちゃんとやれるまで、やり直す手もあったけど……」
+
+　例えば、剣奴孤島では躊躇なくスバルはそれができた。
+
+　誤った道へ、望まぬ関係性へ進みかけたとき、それを挽回するための方法に再挑戦するという、トライ＆エラーを繰り返すだけの積極性が。
+
+「でも、みんなと再会した今はやりたくないんだ」
+
+　言いながら、スバルは口の中で舌を滑らせ、ずいぶん長いこと仕込んであった、奥歯の裏の薬包――毒の包みの感触がないのを確かめ、目をつむる。
+
+　またあの方法に頼ることがあったとしても、それは人間関係の過ちから目を逸らすために用いるのであってはならない。
+
+　そう強く、心に決めているからこそ――、
+
+「――オットーにも、あんだけ強くぶん殴られたんだから」
+
+　自分の往く道が何に犠牲を強いるのか、それを繰り返してはならないのだと。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「オットー兄ィ、治してッやっから手ェ見せろや」
+
+　そう言われ、オットーは自分の正面に立ったガーフィールの顔を見返した。
+
+　この荒っぽい見た目の少年は、外見と裏腹にとても中身が繊細だ。気遣い屋な上に心根が優しく、実にエミリア陣営の一員という風情である。
+
+　そんなガーフィールの申し出に、オットーは「いえ」と首を横に振り、
+
+「そう気遣わなくて大丈夫ですよ。そこまで大げさにすることじゃ……」
+
+「オットー兄ィ、らしくッねェぞ」
+
+「――――」
+
+「あれだ、俺様も考えッたり思ったりってしねェわけじゃァねェ。だから、オットー兄ィの気持ちもちったァわかるけどよォ」
+
+　ガリガリと自分の頭を掻きながら、ガーフィールが片目をつむった。そして、顎をしゃくって彼が示してくるのが、その視線の向いているオットーの手だ。
+
+　その拳が痛々しく、青黒く腫れている右手である。
+
+　一瞬、体の向きを変えて視線から手を隠そうとしたが、腕利きの武官である弟分にそれをするのは無謀というものだったし、何より――、
+
+「治してもねェ手ェぶら下げて、大事な戦いすんのが兄ィの望みッかよォ」
+
+「……それを言われると、立つ瀬がありませんね」
+
+　もっともな説得に苦笑して、オットーは諦めて右手を差し出した。
+
+　青黒く腫れた拳はじくじくと痛みを発しており、オットーも二十年以上生きてきた感覚から、たぶん拳の骨が折れていると実感している。
+
+　というより、そう思ったら余計に痛みが増してきた。折れてなくても折れている。
+
+「『弱気なドムスの一番討ち死に』って感じだぜ」
+
+「普段から弱気な人が戦場で張り切って、つまらない死に方をするって意味でしたか」
+
+「まァ、オットー兄ィは弱気ってのと完全に無縁ッだけどなァ」
+
+　言いながら、ガーフィールが優しく取った手に治癒魔法をかける。
+
+　じんわりとお湯で温められるような感覚が淡い光にあり、ほんの十数秒でオットーの拳の痛みは和らいだ。
+
+「繋がったばっかじゃッやわらッけェから、次殴んなら左手で頼まァ」
+
+「両手骨折するなんて嫌ですよ。次はガーフィールにお願いします」
+
+「俺様がッやったら大穴開いちまうじゃァねェか。オットー兄ィの力だから、あんなッもんで済んでんだぜ？」
+
+　牙を噛み鳴らし、ガーフィールが首を巡らせ、客車の壁へと視線を送る。
+
+　そこにはガーフィールの言う通り、わずかに凹み、亀裂の入った壁の跡があった。あれをしたのがオットーの拳であり、その拳の高さが――、
+
+「――ちっこくなった大将の、頭の位置な」
+
+「ナツキさんは小さくなっていて運がよかったですよ。あの状態のナツキさんをぶん殴ったら、どんな言い訳をしても僕が悪者っぽいですからね」
+
+「そいつァ違ェねェ。大将がでかけりゃァ、兄ィの次に俺様も一発やってたかもなァ」
+
+　喉を鳴らして笑い、ガーフィールがオットーの軽口に乗っかる。
+
+　そのガーフィールの言動に口の端が緩み、オットーは「ああもう」と治してもらったばかりの右手で、自分の頭を掻き毟った。
+
+　治りたての右手は、乱暴にするとまだまだ痛む。でも、痛みは助かる。
+
+「それが安直でも、痛みは薬になりますから。……なんだ、やっぱり小さかろうとナツキさんを殴っておいたらよかったですかね」
+
+「したら、今からッでも一緒に殴りにいくかァ？」
+
+「嫌ですよ。今いったら、見たくないものを見ることになりますから」
+
+　なるべく気休めになるようにしてくれているガーフィールが、そのオットーの答えに「がお……」と呻き、言葉に詰まった。
+
+　そのつもりはなかったのに、八つ当たりのような形になったとオットーは自分の言動を反省する。――否、本当にそのつもりはなかったのだろうか。
+
+　ガーフィールが、自分には決して噛みつかないと確信していて、気遣ってくれる彼に尖った言葉をぶつける打算がなかったと、言い切れるのだろうか。
+
+「……嫌だな」
+
+　そう呟いて、オットーはまたしても右手で、少し強めに自分の額を叩いた。
+
+　叩かれた額も、叩いた右手も、どちらも骨が痛みを訴えた。
+
+　――現在、スバルはラムやレムが待機している客室に向かい、そこで『ルイ』と対峙して、話をしているはずだ。
+
+　そこで交わされるだろう話は、オットーにとって心の底から不本意で、絶対に現場に居合わせたくないと声を大にして言える場面である。
+
+　エミリアやベアトリスは話の流れそのものよりも、その話をするスバル自身が心配で彼についていった。客室の中に入るかどうかはわからないが、ハラハラと結論を待っている姿が目に浮かぶ。
+
+　ただ、その条件のことを考えるなら――、
+
+「――――」
+
+　気まずげな顔で押し黙っているガーフィールは、オットーのことが心配だからこの場に残ったということになるだろう。
+
+　エミリアたちとガーフィール、どちらもオットーの心を酸っぱくさせてくれる。
+
+　――『暴食』の大罪司教、ルイ・アルネブに対するオットーの意見は一貫して、なんとしても排除するべきの一言だ。
+
+　そうするべきと考え、強い決心を固めているからこそ、オットーにはエミリアたちにあえて伝えていない事実があった。
+
+　それは、城郭都市グァラルで合流して以来、幾度も接触する機会のあった『ルイ』という言葉を話せない少女――彼女から、一度も悪意を聞いたことがないという事実だ。
+
+「――――」
+
+　オットーの有する『言霊の加護』は、どんな生き物とでも意思疎通を可能とするというそれだけの単純な性能だ。地竜や虫と言葉を交わし、情報を得るのが最も多用する使い方だが、オットーはその気になれば赤子とでも話せる。
+
+　行商人生活が苦しい時代、路銀を稼ぐのに土地の有力者の赤ん坊を世話する仕事をしていたこともあったほどだ。
+
+　赤ん坊の声は言葉にならなくても、込められた意図は読み取れる。
+
+　それと同じように、『ルイ』の発する言葉にならない声も、意図は読み取れていた。そしてそこには他者への悪意はなく、スバルやレムへの情が多分を占めていた。
+
+　だからオットーは、その事実に蓋をして、絶対にエミリアたちに教えなかった。
+
+　疑いがある間は、エミリアたちが過剰に『ルイ』と距離を詰めることを避けられる。
+
+　その疑いが晴れれば、優しいエミリアたちが『ルイ』にどんな態度を示すか、どんな距離感で接しようとするか、語るまでもないことだった。
+
+　それを――、
+
+「――オットーくんとガーフくん、ちょっとええかな？」
+
+「――――」
+
+　コンコンと、軽く客室の扉を叩いて顔を覗かせたのは、キモノ姿のアナスタシアだ。
+
+　その隣に同じくワソー姿のユリウスを帯同した彼女の出現に、オットーは頬を引き締めてから、「ええ」と頷いた。
+
+「あっちの方はもうちょっとかかりそうやったから、あんまり大勢で待ってるのもなんかなぁて思うて戻ってきたわ。オットーくんの、手ぇも心配やったし……」
+
+「あんたらに心配ッされなくても、兄ィの手ェなら俺様が治したぜ。それッより」
+
+「うん？」
+
+「あんたにガーフくんなんて呼ばれんのァ、落ち着かねェよ」
+
+　鼻面に皺を寄せて、そう訴えたガーフィールにアナスタシアが目を丸くする。それから彼女は「ごめんごめん」と微笑み、
+
+「ほら、ミミがガーフガーフてそないに呼んで話してばっかりおるから、ついついウチもガーフくんで頭に馴染んでしもたんよ。ガーフくんじゃ、あかん？」
+
+「いけねェたァ言わねェが……」
+
+「ガーフィール、気を使わなくても大丈夫ですよ」
+
+　渋るような態度でアナスタシアに食い下がるガーフィール、その肩を叩いてオットーは首を横に振った。
+
+　アナスタシアたちが入ってきて、ガーフィールはオットーを背後に回すように立ち位置を変えた。――正確には、アナスタシアが理由ではない。
+
+「――――」
+
+　アナスタシアのすぐ脇に控える、ユリウスの存在が理由だった。
+
+　彼が客室に姿を見せて、オットーの空気が変わったのをガーフィールも察したのだ。だからこそのガーフィールの配慮に、オットーは頷いた。
+
+　そして、弟分と肩を並べる位置に立つと、右手をアナスタシアたちに見せた。
+
+「ガーフィールの言う通り、手ならもう治してもらったところです」
+
+「そかそか。それならよかったわ。もしあれやったら、ユリウスに治させよて思うてたんやけど、お節介やったね」
+
+　ペロッと舌を出し、いけしゃあしゃあとそう述べるアナスタシアが小憎たらしい。それをアナスタシアから提案されたら、こちらが断れないと思っているならお生憎だ。
+
+　オットーとガーフィールが不在のアウグリア砂丘、その道行きで二人はスバルやエミリアたちと交友を深めたかもしれないが――、
+
+「あの方たちと違って、僕はお二人が敵であることをちゃんと覚えています」
+
+「――。やっぱりええね、オットーくん。もちろん、エミリアさんらのことは嫌いやないけど……そういう反応やないと、ウチも張り合いなくなってまうから」
+
+　視線を鋭くしたオットーに、アナスタシアもはんなりと微笑みながら答える。その表情も声色も柔らかだが、浅葱色の瞳に宿った光は強固で、オットーも納得する。
+
+　たとえ、わざわざ国境を跨いでまでヴォラキア帝国へ乗り込んできても、アナスタシアはきっちりと陣営の一線を引いている。だからこそ、カララギ都市国家を大きく巻き込んだ立場として、この連環竜車に合流したのだ。
+
+　その点で言えば、問題なのはアナスタシアではなく、
+
+「騎士ユリウス」
+
+「先ほどは出過ぎた発言をした。その謝罪をさせてもらう」
+
+「謝罪、ですか」
+
+　我ながら硬い声で呼びかけた相手、ユリウスの返答に吐息が漏れる。
+
+　出過ぎた発言というのは、先のこの場でのやり取りで、『暴食』の大罪司教の処遇を巡る中で彼が口にした一言だろう。
+
+　自らの考えを述べるという意味で、ユリウスはその権利を行使したに過ぎない。
+
+　それはあの場で、激昂したオットーにユリウス自身が発した言葉のはずだったが。
+
+「考え直したと仰るんですか？　やはり、自分は部外者だったと」
+
+「いいや、『暴食』の大罪司教の権能……それにより、被害を被ったという意味では私は関係者だ。私自身も、その思い出を振り返れない弟がいる。その点から考えても、私は自分を部外者とは思わない」
+
+「……それなら、何を以て出過ぎたと？」
+
+　声を低くして、オットーは眉を顰めながら聞いた。
+
+　謝罪を言い出してきたわりに、ユリウスはオットーの引っかかった部分に関しては意見を変えるつもりがないと言ってきた。
+
+　他の部分で、ユリウスが謝罪したいと申し出る理由が思いつかないが。
+
+　そう怪訝に思うオットーに、ユリウスは言った。
+
+　その黄色い瞳に真摯な謝意と、ある種のこちらへの信頼を宿しながら、
+
+「オットー殿、あなたの役目を奪ってしまったことを謝罪する」
+
+「――――」
+
+「あなたの反応でわかった。あの場で私が言い出さずとも、同じことはあなたの口からも語られたはずだ。にも拘わらず、私は自分が『暴食』の被害に遭った当事者である一点を理由に、陣営の識者であるあなたの役目を奪った。故に」
+
+　そこで言葉を切り、ユリウスは深々と頭を下げた。
+
+　そして、薄紫の髪の頭頂部をこちらに向けながら、
+
+「心からお詫びする。申し訳なかった」
+
+　そう、一分の隙もない謝意の表明を見せられ、オットーは頬の内側を強く噛んだ。
+
+　その防衛反応が遅かったら、危うく相手の前で唇を噛んでしまうところだった。頭を下げたユリウスには見えなくても、アナスタシアには見られる。
+
+　それは、絶対に避けなくてはならなかった。
+
+「ユリウスが、どうしてもそのことで謝りたい言うてな？　せやから、オットーくんの手ぇの治療がまだやったら、切り出しやすいなぁって思うてたんよ」
+
+「……そォかよ。そりゃ、悪ィことしたな」
+
+「ええよ。切っ掛けがなくても、ウチの騎士様はちゃんと謝れる子ぉやったから」
+
+　当事者であるオットーとユリウスを余所に、アナスタシアとガーフィールがそんな言葉を交わしている。その間もユリウスは頭を下げたままで、オットーは遅れて、自分の言葉が待たれているのだと気付いた。
+
+　オットーが何かを答えなくては、この謝罪は終わらないのだと。
+
+「……顔を、上げてください」
+
+　ゆっくりと時間をかけて、オットーはようようその言葉を相手にかける。
+
+　それを受け、ユリウスもまたゆっくりと下げていた頭を上げた。ワソー姿の騎士、左目の下の傷が精悍さを際立てる面構えを見て、オットーは嘆息する。
+
+　そして――、
+
+「あなたの、あの発言に悪意がなく、ナツキさんへの協力する姿勢があったことは疑いません。ですが、あなたは敵だ。依然、変わりなく」
+
+「オットー殿」
+
+「僕は騎士ではありませんから、剣を交える機会はない。あなたは商人でも文官でもありませんから、言葉を交える機会はない。――それでも、剣でも言葉でもないものを交える立場として、あなたは僕の敵であり、僕はあなたの敵です」
+
+　ぎゅっと、強く握れば痛む拳を強く握り、オットーはユリウスにそう宣言する。
+
+　そのオットーの言葉を真っ向から受け、ユリウスは目を見張った。それは唖然や呆然といった、敵だと思っていない相手に対する驚きでなかったことが、少なくともこの状況でのオットーの矜持を救った。
+
+「アナスタシア様、先にお伝えしておきますが……ナツキさんやエミリア様の意思がどうあれ、大罪司教を役立てる理由は帝国にある。大罪司教の存在を理由に誹られるなら、その責を負うべきは帝国です」
+
+「――。ん、ウチもそれには異存なしや。そうやなくても、こないなことウチかて自分の手札にしよなんて思うてへんよ。やって、そうやろ？」
+
+　振り向き、そう武装した理論を提示するオットーにアナスタシアが片目をつむる。
+
+　彼女は自分の白い狐の襟巻きを撫でながら、視線を別の方角――おそらく、スバルたちがいるだろう客車の方に向けて、
+
+「それがどないな計画でも、大罪司教が関わることを良しとした時点で、関係の深さ浅さに関係なく、周りに嫌な顔されるんは当然やもん。これは帝国だけやなくて、エミリアさんらだけでもなくて、ウチたちにとっても表に出せん話」
+
+「――わかっていらっしゃるなら、結構です」
+
+　アナスタシアの答えに頷いて、オットーはわずかに肩から力を抜いた。
+
+　事に大罪司教が絡めば、それがどのような場面であっても肯定的に受け取られることはありえない。それがこの世界の枠組みであり、動かし難い真理だ。
+
+　被害者であるユリウスが何を言い、心根の優しいエミリアが許すための道を示し、そして愚直で望みが高いスバルが何を願っても、そうなのだ。
+
+　だから、突き付け合わなくてはならない。
+
+　お互いの首筋にナイフを向け合い、互いにとっての致命傷を押さえているのだと。
+
+「――。すみません、少しやらなくてはいけないことが。ここで失礼します」
+
+　その共通認識を確認したところで、オットーは唐突にそう言った。
+
+　それを聞いて、アナスタシアは「そう？」と首を傾げる。彼女の傍らではユリウスが、先のオットーからの宣言を咀嚼し、驚きの表情を引き締めていたが、そちらを長く見るのが耐え難く、素早く背を向けた。
+
+「兄ィ！　俺様も……」
+
+「ガーフィール」
+
+「あァん？」
+
+「一人で、大丈夫ですから」
+
+　早足に、客室を離れようとしたオットー。その背に続こうとしたガーフィールを手で制して、オットーは噛み含めるようにそう伝えた。
+
+　それは一人で大丈夫ではなく、一人にしてほしいという懇願だ。そして、気遣い屋の弟分は素直にそれを聞き入れ、頷いて見送ってくれる。
+
+「――――」
+
+　静かに客室の扉を閉めると、オットーは大股で歩き出し、そこを離れる。
+
+　ガーフィールを、アナスタシアやユリウスと同じ部屋に取り残してしまった。残った彼がどんな話をするのか心配だが、その擁護に回る心の余裕がない。
+
+　走りはしなかったが、走り出したいくらい、心中は穏やかではなかった。
+
+「僕の役目を、奪った……？」
+
+　謝罪したいと、そう頭を下げたユリウスの言葉が頭に反響し、奥歯を噛みしめる。
+
+　謝ることができるなんて、ユリウスはさすが、アナスタシアの騎士らしく、誠実で真摯な人柄だ。なんて、そんなお気楽な感想は出てこない。
+
+　ただただ、ユリウスの考え違いに対し、とても苦い感情があるだけだ。
+
+　ユリウスは大きな勘違いをしている。
+
+　オットーは、あの場でユリウスが言わなければ、スバルの袋小路に穴を開けるようなことは絶対に言わなかった。
+
+　確かにユリウスの言う通り、彼と同じ考えが頭になかったと言えば嘘になるが、その上で断言できるのは、オットーはそれを死んでも口に出さなかったことだ。
+
+　役割を奪われたから、ああして激昂したのではない。
+
+　言うべきではないこと――否、言ってほしくないことを言われたから、オットーはあの場でユリウスに激昂した。それを、ユリウスはわかっていない。
+
+　なのに、あんな勘違いをしているのは――、
+
+「道理で、似た者同士なわけだ」
+
+　根っこのところで、ユリウスもスバルと同じような理想主義者である証だ。
+
+　人間の根幹が善なるものと信じている。でも、それはお気楽だからではない。現実を知らないからではない。現実を知っていてなお、ああ嘯ける。
+
+　それはナツキ・スバルやエミリアと同じ、光の歩き方だった。
+
+「――っ」
+
+「――オットーくん、それはいけない」
+
+　不意に、自分の腕を掴まれる感覚があり、オットーが現実に呼び戻される。
+
+　何事かと見れば、オットーは気付かないうちに腕を振り上げていて、それを背後から伸びた誰かに引き止められていた。
+
+　たぶん、オットーは感情的に腕を壁にぶつけようとしていたのだ。ガーフィールに治してもらったばかりの、その右腕を。
+
+「この治り方はガーフィールの治癒魔法だろう？　治したばかりだろうに、またすぐに壊してしまっては君でも気まずくなるだろうに」
+
+「……馬鹿なことをしたのは認めますので、離してくれませんか」
+
+　無意識に低い声が出て、自分で少し驚いてしまう。が、相手は聞き慣れているとばかりに言及せず、オットーの手を離して解放した。
+
+　そこに立っていたのは、あまり会いたくないロズワールだった。もっとも、いつでもあまり会いたくないが、今は特にそうだった。
+
+「その顔、私と口も利きたくないという様子だーぁね？」
+
+「それが見て取れて話しかけてくるんですから、辺境伯も筋金入りですね」
+
+「君らしくもなく、嫌味に切れ味がない。思ったよりも堪えているようじゃーぁないか」
+
+「――――」
+
+　当然だが、ロズワールも先ほどの客室での話し合いには参加していたのだ。
+
+　オットーがあの場で怒り心頭だったことも、大罪司教の扱いに対して強硬的な意見を持っていたのも知っている。
+
+　知っていてこの態度なのだから、その目的は明々白々、オットーを怒らせることだ。
+
+　そうでなかったとしたら、他人との付き合い方が下手すぎる。
+
+「辺境伯もおわかりかと思いますが、今の僕には余裕がありません。全身を僕が買収した鼠に齧られたくなければ、あまり逆撫でしないでください」
+
+「もし今後、鼠に齧られるようなことがあれば下手人は君というわけだ。それは有益なことを聞かせてもらったが……君を案じているんだよ」
+
+「……僕を？」
+
+　怪訝に聞き返すと、ロズワールが頷いた。
+
+　その反応に、オットーは彼が新たな角度から嫌がらせをしてきたと理解する。余裕がない状況でそれをされると、本当に胸が悪くなるのでますます憎たらしい。
+
+「辺境伯は、どうお考えなんですか？」
+
+「私かい？　私はもちろん、オットーくんと同じで帝国なんて滅んでも一向に構わないというスタンスでいるとーぉも」
+
+「――――」
+
+「おや、違ったかな？　大罪司教なんて薬になり得ない毒でしかないものだ。その活用法を考えるくらいなら、帝国なんて消えてしまってもいいだろう。君がスバルくんに提案した通り、見捨てて気が咎めるメンバーだけ連れ帰ればいい」
+
+　名案だ、と言わんばかりに肩をすくめるロズワールの態度に、オットーはまざまざと自分の意見を見せつけられ、嫌な気分になる。
+
+　寄り添うなどと白々しいことを言って、わざわざオットーに自分のやり方を跳ね返すのだから、ロズワールの性格の悪さは極まっていた。
+
+　同時に、現実的とわかっていても、それを一番の案だと思う自分にも辟易とする。
+
+　そんな、自己嫌悪もそこそこなオットーをロズワールは覗き込み、
+
+「これだけは伝えておくけどね、君は十分にやっていると思うよ、オットーくん」
+
+「……やっぱり化粧がないと、辺境伯の舌鋒も鈍るんですね。まるでちゃんと僕に寄り添おうとしているみたいに聞こえますよ」
+
+「寄り添う才能はないので、そうしようとは思わないさ。いずれにせよ、君は十分にやっているとも。だが、どう足掻いてもという話でもある」
+
+「――。どう、足掻いても？」
+
+　妙に引っかかる物言いをされて、オットーはピクリと眉を震わせた。
+
+　そのオットーの反芻に、ロズワールは深々と頷く。彼は自分の細い顎に手を添えて、化粧のない顔の中で青い瞳を残して目をつむると、
+
+「今回のことがいい例だろう。大抵の場合、スバルくんやエミリア様が望んだことは通るんだよ。寄ってたかって筋道を整え、それが通るようになっている」
+
+「……何を言ってるんですか？」
+
+　唐突に、ロズワールがそんなことを言い出したものだから、オットーは眉を顰めた。
+
+　スバルやエミリアの望んだことが叶うだなんて、馬鹿馬鹿しいにもほどがある。それが本当なら、エミリアはとっくに王様だし、ナツキ・エミリアになっている。
+
+　そうなっていないということは、そうではないということだ。
+
+「僕を馬鹿にしてるんですか？　それとも、ナツキさんやエミリア様を馬鹿に？」
+
+「どちらでもない。ただ、君を不憫に思っている。こうしてルグニカからヴォラキアへやってくるのに、君の生家の貢献もあった。その点、私は君に感謝もしているから、あえてこうした忠言をすることにしたんだ」
+
+「――――」
+
+「過度に入れ込み、スバルくんやエミリア様と意見を違えるのは君にとって毒だ。その毒が君を蝕み、やがて殺しはしないかと心配なんだよ。君は、得難い人材だからね」
+
+　静かに、その声の調子を落ち着かせ、ロズワールが真っ向からそう語りかけてくる。
+
+　いつしか、その口調からは道化めいたものが抜け、左右色違いの瞳に真摯なものを宿してオットー・スーウェンへと訴えかけていた。
+
+　その態度と言葉に、オットーはしばらく、しばらく黙って、気付く。
+
+　ロズワール・Ｌ・メイザースという人物の、狙いに。
+
+「辺境伯、お話はわかりました。その上で、忠告は聞けません」
+
+「ふむ……」
+
+　目を細め、ロズワールが憂慮を秘めた風に吐息をこぼす。
+
+　その先の、忠告を受け入れないという真意を聞こうとする彼に、オットーは言う。
+
+「わかっています。――僕が邪魔なんでしょう。僕は辺境伯が仕組んだことを許していませんし、まだ何か企みがあると疑っていますから」
+
+「……おや？」
+
+「だから、僕に大きな不満が溜まったのを見計らって声をかけてきた。適当な理由をつけて、僕を取り除く絶好の機と思ったのかもしれませんが、大きな間違いです」
+
+　確かに、ロズワールの見立ては正しい。
+
+　先ほどのやり取りは、オットーがエミリア陣営に加わって以来、最も大きな怒りを覚えた瞬間と言っていい。陣営に加わる前なら、スバルを殴り飛ばすまで至った出来事があるのでそれが入ってくるが、それと並ぶほどの怒りだった。
+
+「だけど、それで僕が何もかも投げ出すと思われるのは大間違いですよ」
+
+「オットーくん……」
+
+「大体、先ほどの世迷言はなんなんですか？　ナツキさんとエミリア様が望んだことはまかり通る？　馬鹿なことを言わないでください。ちっともそうじゃないから、僕もガーフィールも、ベアトリスちゃんもラムさんもペトラちゃんもフレデリカさんもパトラッシュちゃんも、みんな必死にここまでやってきたんでしょうが」
+
+　見当違いもいいところだと、オットーはロズワールに心から腹が立つ。
+
+　先ほどのロズワールの言い分はこうだ。
+
+　スバルとエミリアが望んだことは、周りが何とかして叶えてしまうのだから、余計な気を回してすり減る必要はない。いくら反対したところで意見を封殺され、存在する意味なんてなくなってしまうだろうと。
+
+　しかし――、
+
+「そんなの、真逆ですよ」
+
+「――――」
+
+「辺境伯の仰った、寄ってたかってという周囲がどれだけの範囲を示しているのかわかりませんが……少なくとも、仮に僕がナツキさんの意見の全部に味方をして、全部を肯定して、そうして全部が通るように筋道を整える。――そんな真似ができるほど、僕は自分で自分が有能だなんて思っていませんよ」
+
+　ベアトリスやガーフィールのように、強い力が貸せるわけでもない。
+
+　ラムやフレデリカ、ペトラのように、なくてはならない支えを遂げられるのでもない。
+
+　望んだ万事を叶える力にもなれない、オットーがいる意味とは何なのか。
+
+「それはできない。それは認められない。それは許せない。ナツキさんやエミリア様が何かを望んだとき、それを言わなくなったそのときが、僕の存在理由がなくなるときです」
+
+「――――」
+
+「生憎ですが、辺境伯、あなたの望んだ通りにはなりません」
+
+　はっきりと、そう強くロズワールを見据えて、オットーは宣言した。
+
+　こうも一息に、ロズワールに一方的に畳みかけたことは今までになかったことだろう。
+
+　もちろん、口には出してこなかっただけで、オットーとロズワールの間には常にこうしたピリピリした緊張感が張り詰めていた。
+
+　それ故にロズワールも、好機と見れば障害の排除のためにオットーに迫り、自分のやりやすいように盤面を整えようともしてくる。
+
+　だが、オットーは屈さない。少なくとも、今日のようなふざけた理屈では。
+
+「僕の立つ瀬は決めてある。僕は光の歩き方はできませんが、それでいい」
+
+「――――」
+
+「悪手でしたね、辺境伯。あなたは、僕に声をかけない方がよかった」
+
+　それでも結論は変わらなかったと、そう言いたいところではある。
+
+　しかし、少なくとも結論へ至るまでにはもっと時間をかけ、揺らいだはずだ。だが、ロズワールが望む結果を急いだことで、逆に彼の望まぬ結果になったのだ。
+
+　と、味のある渋い顔をしているロズワールの前で、オットーが息を整えたときだ。
+
+「あ、オットーさん！　見つけた！」
+
+　パタパタと小さな足音がして、高い声に呼ばれたオットーが振り返る。
+
+　すると、手を振りながら走ってくるペトラと目が合った。
+
+「ペトラお嬢様……じゃなく、ペトラちゃん」
+
+　とっさに潜入中の癖で呼びそうになり、オットーは口に手を当てて呼び直す。そのオットーの前に駆けてきたペトラは少し息を弾ませながら、
+
+「オットーさん、手は大丈夫？　思いっきり壁を叩いたって聞いたけど……」
+
+「それ、みんなに言われますね。幸い、ガーフィールが治してくれたので大丈夫ですよ。心配かけてすみません」
+
+「ううん、大丈夫ならいいんです。……旦那様は何してるんですか」
+
+　苦笑し、オットーは心配してくれたペトラに無事な手を見せる。それで安心した風なペトラは、すぐに表情を切り替えてロズワールを睨んだ。
+
+　その視線にロズワールは「いや」と弱々しく首を横に振り、
+
+「日頃の行いを噛みしめていたところだよ」
+
+「旦那様が……？　反省なんてしないんだから、何の味もしないんじゃないですか？」
+
+「うわぁ」
+
+　オットーもかなり強くロズワールを追い詰めたつもりだったが、ペトラの一言の強烈さはその比ではなかった。
+
+　事実、ロズワールも肩を落としているが、そんなロズワールをじと目で見ていたペトラが突然、「あっ」と思い出したように声を上げた。
+
+　それから彼女はオットーに振り向くと、頭の上のリボンを揺らしながら、
+
+「そう言えば、手だけじゃなくて、聞きました。少し前に、ルイちゃんのことで話し合ってたって、それで……」
+
+「あ、ああ、そうですね。でしたら、それも心配をかけて――」
+
+「それでわたし、オットーさんの代わりにスバルを引っ叩いておきましたからっ」
+
+「――――」
+
+　きゅっと、握り拳にした小さい手を突き出して、ペトラがそう言い切った。
+
+　その突き出された拳と、意気込んだペトラの顔を交互に見て、オットーは目をぱちくりとさせる。
+
+　そんなオットーの反応に、ペトラは少し鼻息を荒くすると、
+
+「オットーさん、我慢したって聞きました。今のちっちゃいスバルをオットーさんが叩いたら可哀想だからって。だから、わたしがやっておきました」
+
+　閉じていた拳を開いて、ペトラが掌を見せつける。その掌の裏側からこちらを覗き込んでくる彼女に、オットーはしばらく押し黙った。
+
+　でも、無理だった。
+
+「は、ははは、あっははは！」
+
+　ユリウスに謝罪されたときの、居心地の悪さには耐えられた。
+
+　ロズワールに攻勢を受けたときの、滅多打ちにされるやるせなさにも耐えられた。
+
+　でも、今のペトラの小気味のいい言葉には、耐えられなかった。
+
+　笑って、何かが済むわけじゃない。
+
+　問題は残ったままで、オットーは相変わらず、スバルの考えに反対の立場だ。
+
+　それでも、反対したまま、スバルが見つけた落とし所に対して、それではいけないと言い続けるのが自分の存在理由であるから、言い続ける。
+
+　屈してなんて、たまるものか。
+
+「ペトラちゃん」
+
+「はい？」
+
+「ありがとうございます」
+
+　そう言って、オットーは少女が差し出している掌に、自分の掌を合わせた。
+
+　パチンと軽い音が鳴ると、「どういたしまして」とペトラが笑った。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "“—Spica, is "], [2, "A voice murm"], [3, "Wiping his t"], [4, "Tilting her "], [5, "“Where does "], [6, "“…It’s the n"], [7, "“I see. Unch"], [8, "With her eye"], [9, "That alone w"], [10, "Naturally, i"], [11, "“Even if it "], [12, "“—Of course "], [13, "“Then stop.”"], [14, "“—Ngh.”"], [15, "Hit with tho"], [16, "Yet with eye"], [17, "“If you do n"], [18, "As she spoke"], [19, "It belonged "], [20, "Her dark-iri"], [21, "“I understan"], [22, "“Tanza.”"], [23, "“However, ev"], [24, "Steadying th"], [25, "Without flat"], [26, "“…Yeah, I wa"], [27, "Taking in Ta"], [28, "And that was"], [29, "“I get it. I"], [30, "“So it is. L"], [31, "“…Nee-sama.”"], [32, "“No, Rem. As"], [33, "Still holdin"], [34, "Of course sh"], [35, "Subaru could"], [36, "And so—"], [37, "“She has not"], [38, "“…Right now,"], [39, "“Under no ci"], [40, "Declaring br"], [41, "When the bat"], [42, "However—"], [43, "“The only di"], [44, "“Ram…”"], [45, "“Stop making"], [46, "“—Yeah.”"], [47, "Nodding at R"], [48, "Just as she "], [49, "All Subaru c"], [50, "“For starter"], [51, "“Uuh, auh…”"], [52, "“Yeah, I gue"], [53, "Over the sho"], [54, "She tried op"], [55, "“…Can Louis-"], [56, "“At the very"], [57, "Rem was anxi"], [58, "That was the"], [59, "To that end,"], [60, "“————”"], [61, "“—? Um?”"], [62, "A momentary,"], [63, "Even knowing"], [64, "In order to "], [65, "Keeping Spic"], [66, "Having steel"], [67, "“—I’m gonna "], [68, "“Uh! Auh-auh"], [69, "With unmista"], [70, "Even though "], [71, "“Tanza, sorr"], [72, "“—Do you thi"], [73, "Taking his e"], [74, "At that resp"], [75, "“I don’t. Be"], [76, "“That is not"], [77, "“I get it. S"], [78, "“…If that is"], [79, "Pressing her"], [80, "Setting asid"], [81, "Yet that was"], [82, "“I might be "], [83, "“—Then it is"], [84, "Wrapping her"], [85, "Called a cow"], [86, "Because the "], [87, "“And? How sm"], [88, "At Ram’s way"], [89, "Ram was kind"], [90, "“I didn’t do"], [91, "On the Gladi"], [92, "Whenever he "], [93, "“Still, now "], [94, "As he spoke,"], [95, "Even if he e"], [96, "Precisely be"], [97, "“—Besides, O"], [98, "He must neve"], [99, "***"], [100, "“Otto-bro, I"], [101, "Told that, O"], [102, "Contrary to "], [103, "To Garfiel’s"], [104, "“You don’t n"], [105, "“Otto-bro, t"], [106, "“————”"], [107, "“Look, it ai"], [108, "Scratching v"], [109, "It was his r"], [110, "For a split "], [111, "“You really "], [112, "“…When you p"], [113, "Giving a wry"], [114, "The black-an"], [115, "Or rather, t"], [116, "“Feels like "], [117, "“Does that m"], [118, "“Well, bein’"], [119, "As he spoke,"], [120, "A faint ligh"], [121, "“It just fin"], [122, "“I have no d"], [123, "“If I did it"], [124, "Clicking his"], [125, "Just as Garf"], [126, "“—Right at t"], [127, "“Natsuki-san"], [128, "“Ain’t no do"], [129, "Laughing wit"], [130, "The corner o"], [131, "Freshly heal"], [132, "“Even if it’"], [133, "“Then wanna "], [134, "“No thank yo"], [135, "Garfiel, who"], [136, "Even though "], [137, "Could he hon"], [138, "“…I hate mys"], [139, "Murmuring th"], [140, "Both the for"], [141, "—Right now, "], [142, "The conversa"], [143, "Emilia and B"], [144, "Still, consi"], [145, "“————”"], [146, "Garfiel, sta"], [147, "Both Emilia "], [148, "—Otto’s stan"], [149, "Precisely be"], [150, "It was the f"], [151, "“————”"], [152, "Otto’s Divin"], [153, "Back when hi"], [154, "Even if a ba"], [155, "In the exact"], [156, "That was why"], [157, "As long as s"], [158, "If that susp"], [159, "And that—"], [160, "“—Otto-kun a"], [161, "“————”"], [162, "Giving a lig"], [163, "At her appea"], [164, "“Looked like"], [165, "“You don’t g"], [166, "“Hm?”"], [167, "“Havin’ you "], [168, "Anastasia’s "], [169, "“Well, Mimi’"], [170, "“I ain’t say"], [171, "“Garfiel, yo"], [172, "Clapping a h"], [173, "Once Anastas"], [174, "“————”"], [175, "The reason w"], [176, "Garfiel, too"], [177, "Then, steppi"], [178, "“Just as Gar"], [179, "“Right, righ"], [180, "Sticking her"], [181, "During the j"], [182, "“Unlike them"], [183, "“—I really d"], [184, "To Otto, who"], [185, "Even though "], [186, "In that resp"], [187, "“Knight Juli"], [188, "“Earlier, I "], [189, "“An apology,"], [190, "A sigh escap"], [191, "Speaking out"], [192, "In the sense"], [193, "At least, th"], [194, "“Are you say"], [195, "“No. In the "], [196, "“…Then on wh"], [197, "Lowering his"], [198, "For all that"], [199, "Otto could n"], [200, "To Otto, who"], [201, "With sincere"], [202, "“Otto-dono, "], [203, "“————”"], [204, "“I understoo"], [205, "Breaking off"], [206, "Then, with t"], [207, "“I apologize"], [208, "Confronted w"], [209, "Had that def"], [210, "That was som"], [211, "“Julius kept"], [212, "“…Is that ri"], [213, "“It’s fine. "], [214, "Leaving the "], [215, "This apology"], [216, "“…Please, ra"], [217, "Taking his t"], [218, "Hearing them"], [219, "And then—"], [220, "“I do not do"], [221, "“Otto-dono.”"], [222, "“I am no kni"], [223, "Clenching hi"], [224, "Taking Otto’"], [225, "“Anastasia-s"], [226, "“—Mm, I’ve g"], [227, "Turning arou"], [228, "Stroking her"], [229, "“No matter w"], [230, "“—If you und"], [231, "Nodding at A"], [232, "Whenever a S"], [233, "No matter wh"], [234, "That was why"], [235, "To remind ea"], [236, "“—Excuse me,"], [237, "Having confi"], [238, "Hearing that"], [239, "“Bro! I’m co"], [240, "“Garfiel.”"], [241, "“Huh?”"], [242, "“I’ll be fin"], [243, "Walking bris"], [244, "It wasn’t th"], [245, "“————”"], [246, "Quietly shut"], [247, "He had left "], [248, "He didn’t ru"], [249, "“Usurped my "], [250, "Julius’s wor"], [251, "How admirabl"], [252, "All he felt "], [253, "Julius had m"], [254, "Had Julius n"], [255, "True, as Jul"], [256, "He hadn’t fl"], [257, "He had flown"], [258, "And yet, the"], [259, "“No wonder t"], [260, "Proof that a"], [261, "He believed "], [262, "It was the s"], [263, "“—Ngh.”"], [264, "“—Otto-kun, "], [265, "Suddenly, th"], [266, "Looking to s"], [267, "In a surge o"], [268, "“This is the"], [269, "“…I admit it"], [270, "A low voice "], [271, "Standing the"], [272, "“By that loo"], [273, "“Coming over"], [274, "“How unlike "], [275, "“————”"], [276, "Naturally, R"], [277, "He knew how "], [278, "Knowing all "], [279, "If that wasn"], [280, "“As I’m sure"], [281, "“Should I ev"], [282, "“…About me?”"], [283, "When Otto as"], [284, "At that reac"], [285, "“And what ar"], [286, "“Me? Why, of"], [287, "“————”"], [288, "“Oh, was I m"], [289, "At Roswaal’s"], [290, "Feigning sym"], [291, "At the same "], [292, "Peering down"], [293, "“I will say "], [294, "“…Without yo"], [295, "“I have no t"], [296, "“—No matter "], [297, "Caught by th"], [298, "At Otto’s re"], [299, "“Take this c"], [300, "“…What are y"], [301, "Because Rosw"], [302, "The idea tha"], [303, "The fact tha"], [304, "“Are you moc"], [305, "“Neither. I "], [306, "“————”"], [307, "“Investing y"], [308, "Quietly stea"], [309, "Before he kn"], [310, "Confronted w"], [311, "He realized "], [312, "“Margrave, I"], [313, "“Hmm…”"], [314, "Narrowing hi"], [315, "To the man w"], [316, "“I know. —I’"], [317, "“…Oh?”"], [318, "“So you wait"], [319, "To be sure, "], [320, "That earlier"], [321, "“Even so, if"], [322, "“Otto-kun…”"], [323, "“To begin wi"], [324, "As off the m"], [325, "Roswaal’s ar"], [326, "Since everyo"], [327, "However—"], [328, "“That is the"], [329, "“————”"], [330, "“I don’t kno"], [331, "He couldn’t "], [332, "Nor could he"], [333, "Unable to be"], [334, "“I can’t do "], [335, "“————”"], [336, "“Unfortunate"], [337, "Fixing Roswa"], [338, "Never before"], [339, "Of course, e"], [340, "That was pre"], [341, "Yet Otto wou"], [342, "“My footing "], [343, "“————”"], [344, "“That was a "], [345, "Even so, he "], [346, "At the very "], [347, "Just as Otto"], [348, "“Oh, Otto-sa"], [349, "Light, patte"], [350, "His eyes met"], [351, "“Miss Petra…"], [352, "Nearly slipp"], [353, "“Otto-san, i"], [354, "“Everyone ke"], [355, "“No, as long"], [356, "With a wry s"], [357, "Under her gl"], [358, "“I was just "], [359, "“Master…? Yo"], [360, "“Ooh.”"], [361, "Otto thought"], [362, "In fact, Ros"], [363, "Turning back"], [364, "“That remind"], [365, "“Ah, yes, we"], [366, "“So I went a"], [367, "“————”"], [368, "Thrusting ou"], [369, "Looking back"], [370, "At Otto’s re"], [371, "“I heard you"], [372, "Opening her "], [373, "It was no us"], [374, "“Ha, hahaha,"], [375, "He had endur"], [376, "He had endur"], [377, "Yet against "], [378, "Laughing did"], [379, "The problem "], [380, "Even so, rem"], [381, "Like hell he"], [382, "“Petra-chan."], [383, "“Yes?”"], [384, "“Thank you.”"], [385, "Saying that,"], [386, "When a light"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

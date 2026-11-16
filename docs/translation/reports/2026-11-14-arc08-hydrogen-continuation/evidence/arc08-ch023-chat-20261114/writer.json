@@ -1,0 +1,12 @@
+{
+  "role": "writer",
+  "agent": "gemini-chat-arc08-ch023-writer-20261114",
+  "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+  "effort": "high (app selector)",
+  "scope": "complete-translation-and-self-check",
+  "completed_utc": "2026-11-15T19:21:37.086864+00:00",
+  "source_sha256": "1917ed02df22c490787f6aaa64322863935d0f87c1d3f2642f57a685b2e55713",
+  "reference_sha256": "659e599a9c4dc6d7a0a35c4e00adb2feeb4329e778c633265400626f35df2305",
+  "output_sha256": "e5b7458130045446564b24bf94cdeb78abba6790c83448e84d333a82a0f178ce",
+  "unresolved_material_issues": 0
+}

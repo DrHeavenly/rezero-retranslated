@@ -1,0 +1,10 @@
+{
+  "original_proposals": [
+    "GLOSSARY.md (Arc 8 Names): Add Rowan Segmunt (ロウアン・セグムント), Heinkel Astrea (ハインケル・アストレア), and Iris (アイリス).",
+    "GLOSSARY.md (Arc 8 Terminology): Record Stargazer (『星詠み』), the Heavenly Sword (『天剣』), the Blue Lightning (『青き雷光』), the Sword Saint (『剣聖』), Dream Sword Masayume (『夢剣』マサユメ), and Fiend Sword Murasame (『邪剣』ムラサメ) in main-story terminology alongside IF routes."
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Decline the proposed additions to shared names and terminology during this production batch; preserve the original proposals for future reference maintenance. Existing frozen records retain their stated scopes and the complete main-story Japanese governs identity, attribution and withholding. Treat source-grounded name romanizations absent from the frozen packet as provisional choices in this candidate, not new canonical records. Existing frozen sword terminology can inform lexical spelling where the Japanese actually matches, without importing IF story facts. Rejecting shared additions requires no frozen-packet or candidate change. The independent reviewer must verify all proposed names and epithets directly against the full source, preserving scope and repairing any actual mistranslation or unsupported mapping under unchanged guidance."
+}

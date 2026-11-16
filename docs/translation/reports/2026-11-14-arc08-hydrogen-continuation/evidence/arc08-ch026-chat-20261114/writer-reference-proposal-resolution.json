@@ -1,0 +1,13 @@
+{
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74",
+      "type": "voice_devices",
+      "proposal": "Add closed Devices/Excluded lists for Halibel: Markers — Kansai-inflected ease (やねえ/やん/せなならん/手ぇ/子ぉ/やのうて), self-reference 僕 / 中年のオッサン, laugh 「かか」; Devices — (1) relaxed colloquial contractions and clipped auxiliaries (gotta, d'you, 'em, -in' on casual participles); (2) understated, wry declaratives and trailing conversational tags (eh, huh, isn't there, after all); (3) preserve Su-san, Ce-san, Ana-bo, and the soft 'kaka' laugh verbatim; Excluded — fixed regional dialect or eye dialect (ye, ain't, reckon, nowt, innit), theatrical/boastful swagger."
+    }
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Reject the proposed closed Halibel Devices/Excluded list as a shared change; preserve it as an unadopted proposal only. The unchanged GLOSSARY.md:74 governs: laconic, dry, worldly, relaxed dialectal ease, no fixed English regional accent and no added eye dialect; preserve Su-san and Ce-san where the source uses them. In particular the proposed clipped spellings and -in apostrophes do not gain authorization from this proposal, and proposed new nickname/laugh mappings must not override actual source content. No frozen-packet change or candidate alteration follows merely from rejecting the proposal. The fresh reviewer must independently examine every Halibel line against the source and existing rule, making exact minimal repairs for any actual added eye dialect, unsupported mapping or other departure."
+}

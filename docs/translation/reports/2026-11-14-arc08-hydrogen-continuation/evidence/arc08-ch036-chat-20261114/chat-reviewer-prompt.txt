@@ -1,0 +1,1167 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 248 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 248 body blocks; insertion before_index 249 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:28 — Other Royal Selection Camps
+- **Priscilla Barielle** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## glossary/false_friends.md:14 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 邪魔 | dead | in the way; a nuisance; interference | evil; demonic |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/idiom_register.md:83 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 当たって砕けろ | dead | nothing to lose by trying; go for broke (文字通り here intensifies the set phrase, it does not license a literal reading) | hit and shatter; strike and be smashed; collide and crumble; dash yourself to pieces |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 36 — Corpse City Lupugana
+
+—Imperial Capital Lupugana, occupied by corpse soldiers.
+
+In Lupugana, a place now better called a corpse city than an imperial capital, Al had been fighting a lone battle in search of Priscilla, whose whereabouts had become unknown.
+
+Even so, the search for his master could hardly be called going smoothly.
+
+After all, the basics of looking for a missing person meant canvassing for eyewitness accounts, yet here there was no one to squeeze even a useless tall tale out of, let alone decisive testimony.
+
+Everyone around was either a corpse soldier closing in with dangerous intent the moment they spotted the living, or a survivor who had stayed alive by clutching their head, holding their breath, and doing absolutely nothing.
+
+Either way, none of them were of any use to Al’s objective.
+
+Though, that said—
+
+“Just because you manage to meet someone alive doesn’t mean your objective will move forward in a positive direction, either—such is the absurdity of this world, you know.”
+
+Thus spoke Cecilus, the very embodiment of this world’s absurdity, without an ounce of shame.
+
+He agreed completely with that sentiment, yet right now Al had no room to debate the finer points of his phrasing—not while Al was dangling from the edge of a five-story building’s roof.
+
+“—Damn it.”
+
+Muttering a curse inside his iron helm, Al tore his gaze away from Cecilus’s grinning face.
+
+Saying anything to Cecilus in this situation was pointless. In the first place, the entire reason Al had ended up dangling like this was that none other than Cecilus had kicked him off the roof. Worse, he had gone out of his way to call Al over to the roof’s edge, made him think there was something off in the distance, and kicked him from behind.
+
+If that wasn’t a display of malice, what was?
+
+“A test, a check—either way, the purpose was to size you up. Seeing as you didn’t plummet headfirst, your reactions do look a bit better than the Boss’s.”
+
+“Is that right. Makes zero sense.”
+
+“You needn’t understand! After all, I’m the one who has a grasp on my own thoughts and wishes. Also, just to let you know, I won’t be helping pull you up, Al-san.”
+
+Returning an unwanted answer to Al’s question, a breezy Cecilus clapped his hands together.
+
+Al hadn’t understood the reason for this outrageous act until he asked, and even after hearing the answer, he still didn’t understand. To begin with, if they were talking about hostility or murderous intent, Al had barely even spoken with Cecilus.
+
+He had been rescued from a formidable corpse soldier, exchanged brief introductions, explained his movements so far and his goal going forward—and then he had been kicked off the roof.
+
+Truly, running into him was nothing short of the end of one’s luck, yet Al wasn’t particularly disheartened by his answer.
+
+Because—
+
+“—I’ve heard it plenty of times, so I wasn’t counting on it.”
+
+Answering thus, Al let go of the ledge of his own accord and surrendered himself to free fall.
+
+“Oho.”
+
+Cecilus’s surprised-sounding voice receded above him, and amid the sensation of weightlessness, Al raced through his thoughts.
+
+The distance to the ground was roughly fifteen meters—a height superhumans could land from without breaking a sweat, except Al was an ordinary guy, so he would plain die. Instant squashed tomato.
+
+The rushing ground below was wet cobblestone—not enough water to soften the impact of the fall, and no muddy earth to act as a cushion either. Way too unforgiving.
+
+Therefore, to survive, he needed to take some action here other than simply falling.
+
+“Ooaaah!”
+
+Letting out a shout from deep in his throat, Al extended his tucked knees and kicked off the wall with everything he had.
+
+Al’s body, which should have dropped straight down, gained diagonal momentum, closing the gap toward a building of the same height across from the one he had been clinging to. The timing for the kick had to fall between one and two seconds after starting to drop; any earlier or any later and he would slam into the wall, wreck his neck, and end up a squashed tomato anyway.
+
+With this timing, however—in an instant, Al’s body smashed straight through the building’s window.
+
+“Guoooh!”
+
+Taking shattered window glass along with him, Al tumbled backward into a wrecked room. Cuts across his shoulders and back from the glass, plus the slam against the floor, dealt massive damage.
+
+“Still… I survived…!”
+
+Rolling backward across the room he had slid into, Al sprang to his feet and confirmed he was alive. Next, he checked for fatal wounds or broken limbs, and only after passing that inspection could he officially declare himself a survivor.
+
+If he had sustained any irreversible injury at this stage, he would have had to undo it.
+
+“Whoa, my left arm’s gone?! Wait, that’s been true for nearly twenty years…”
+
+After tossing in his obligatory little gag and pausing a beat, Al immediately ducked beside the door facing the hallway and swiftly drew the broadsword from the small of his back.
+
+He had avoided falling to his death. Because of that, though, he had crashed into the building with a racket loud enough to wake the dead.
+
+Naturally, the noise drew attention from the surroundings—
+
+“In here?!”
+
+“Yeah, right there!!”
+
+Accompanied by hurried footsteps, corpse soldiers burst through the door and charged into the room.
+
+It was a charge packed with momentum, yet the moment that pale profile passed in front of him, Al swung his broadsword through and sent the attacker’s head flying.
+
+Killing the vanguard instantly, he used the headless body as a shield while checking the number of enemies rushing in. Two beyond the broken door and one set of footsteps coming up the stairs, making three in total—beyond the first one’s corpse, the second attacker recovered from his shock and thrust forward with a short spear.
+
+Fast recovery. Makes you sick.
+
+Thinking that, Al interposed the headless corpse into the path of the incoming spear—
+
+“Screwed up.”
+
+A corpse soldier’s body that took a fatal blow promptly shattered like pottery that had lost the will to hold together.
+
+Right—his tried-and-true tactic of using a corpse as a shield didn’t work on them. Al remembered that only after savoring the feel of the enemy’s short spear burying itself fatally into his chest.
+
+***
+
+“In here?!”
+
+“Yeah, right there!!”
+
+Accompanied by hurried footsteps, he took off the head of the corpse soldier that kicked open the door.
+
+Without breaking stride, he kicked the obstructive headless corpse aside and leaped backward toward the back of the room. Chasing after him, the second attacker lunged in with his short spear thrust forward.
+
+“Dona!”
+
+The tip of that short spear was swallowed up by an earthen wall jutting abruptly from the floor, forcibly trapping it.
+
+Seeing that it had drawn the enemy’s attention, Al planted the sole of his foot against that earthen wall.
+
+“Dona! Dona! Dona!”
+
+From the earthen wall where his foot was braced, a pillar of earth shot out sideways, striking the corpse soldier on the far side dead-on and blowing him backward.
+
+The earthen pillar shoved back both the second enemy and the third who had been trying to follow behind him; from the tip of that pillar shot another earthen pillar, and from the tip of that one yet another, launching with the force of a multistage rocket to stamp both corpse soldiers flat and crush them against the hallway wall.
+
+“One left…!”
+
+Hearing the sound of sizable pottery shattering between the pillar and the wall, Al kept his foot braced against the earthen wall and stayed on guard for the remaining enemy’s move, having disposed of the first three in a single breath.
+
+He had taken out the vanguard by surprise, and the second and third with a neat trick. Now, if the vice-captain or captain or whatever decided the odds looked bad and turned back, Al would be home free, but—
+
+“Well, things never go that smoothly, do they!!”
+
+The earthen pillar blocking the entrance was pulverized along with the surrounding wall as the final corpse soldier forced its way into the room.
+
+It was a corpse soldier of the Cyclops tribe, wielding a massive battle-axe and bearing a giant golden eye in the center of its face. Judging at a glance that this one was on a whole other, deadlier level from the previous three, Al turned his back and bolted frantically toward the room’s window—
+
+“Like I’m gonna make it!!”
+
+Even if he had made it in time, it wouldn’t have mattered; taking the full destructive force of a horizontal battle-axe swing right across his screaming back, Al ended up grotesquely redecorating the building’s interior with his spilled guts.
+
+***
+
+“In here?!”
+
+“Yeah, right there!!”
+
+Accompanied by hurried footsteps, he took off the head of the vanguard corpse soldier that kicked open the door.
+
+Next, he already knew there were two in the hallway and one worst-case enemy coming up the stairs. With that in mind, Al leaped far backward—
+
+“Dona!”
+
+He had to deal with the second and third enemies right in front of him and carve out a way to beat that final monster.
+
+***
+
+“Whoa, amazing, amazing! That gentleman of the Cyclops tribe who charged in last looked like someone you could never possibly beat, Al-san, yet you really pulled it off!”
+
+“Total piece of shit…”
+
+“Oh, my, my—he was certainly a formidable foe, yes, but bad-mouthing an opponent after a fierce battle isn’t exactly an admirable attitude. Of course, foul language and insults tend to leave an impression, yet I’m not fond of the notion that infamy beats obscurity!”
+
+“I was talking about you…”
+
+Covered in countless wounds from head to toe and breathing heavily as he stepped out of the building to be greeted like that, Al slid down against the wall and slumped onto the ground.
+
+At that, Cecilus, who had been berated the instant he welcomed him out, widened his eyes in surprise.
+
+“I seriously don’t get how you can make a face like you’re shocked to be called that. You nearly got me killed in two different ways. Even a psychopath has at least some inkling of why people hold a grudge against him…”
+
+“Ho, I haven’t managed to learn all of the Boss’s words in such a short time, naturally, so there are still terms I don’t know. Incidentally, what is this ‘psychopath’?”
+
+“Pretty much means a lunatic. Someone who doesn’t bat an eye even after nearly killing somebody.”
+
+“Huh. In that case, though, I don’t think I qualify as one of those psychopaths—because for whatever reason, Al-san, you don’t die, do you?”
+
+Chuckling breezily, Cecilus offered up a twisted excuse for himself.
+
+At Cecilus’s answer, Al stayed crouched where he was, focusing on catching his breath. While Al remained silent, Cecilus held up a single finger and went on.
+
+“That gentleman of the Cyclops tribe earlier was quite skilled, you know. Nowhere near my level, regrettably, but if you fought him a hundred times, Al-san, you’d lose a hundred times. That is the truth as seen by my own eyes!”
+
+“…Yet I’m alive, aren’t I? Or are you saying I’m dead?”
+
+“No, no, you’re alive, I’m sure. I did briefly suspect you might be a corpse soldier pretending to be alive, though it seems that’s not the case either. Which leaves only one possibility—you drew the hundred-and-first try, Al-san.”
+
+Raising one finger on that hand and one finger on his other hand, Cecilus held up two fingers to show him.
+
+Adding those two together only made two, and even interpreted charitably it only made eleven, yet more than the gesture failing to match his meaning, it was Cecilus’s words and demeanor that made Al catch his breath.
+
+“I’m not attached to the number one hundred and one. One hundred and two, one hundred and three, two hundred—any of those is fine! If you fought that Cyclops a hundred times, Al-san, you’d lose a hundred times. But what if you did it a thousand times, ten thousand times, a hundred thousand times? You might pull off a literal one-in-ten-thousand shot. And you drew that on your very first try. Am I wrong?”
+
+“—Tch.”
+
+Pretending to just stay quiet and focus on catching his breath had reached its limit.
+
+Inside his iron helm, Al twisted his unseen face into a grimace, feeling a deep, genuine fear of Cecilus. That perception, those words and actions—even Al couldn’t fathom what this boy actually was.
+
+What Cecilus had just said practically hit the nail on the head regarding the Authority Al possessed. And not through logic, either—through what could only be called a blind guess.
+
+The boy who called himself Cecilus Segmunt not only bore the same name as the “Blue Lightning,” the strongest in this Vollachian Empire, he was clearly an anomaly in this world.
+
+“His height might be for the same reason as mine and bro’s, though…”
+
+Just as Al himself and Subaru had been subjected to *infantilization* at Olbart’s hands, it was entirely plausible that Cecilus had been shrunk by Olbart too.
+
+He himself did not identify as “One” of the Nine Divine Generals, yet when *infantilization* grew severe, there was a sensation of even one’s mind being pulled along by one’s outward appearance. The odds were high that the same had happened to Cecilus.
+
+In Al’s case, he had forcibly optimized his psyche, a drastic remedy only Al and Subaru could pull off. Consequently, Cecilus had likely had no way to resist, and his mind had shrunk right along with his body.
+
+If that was what had turned Cecilus into a childlike monster, then the fallout from Olbart’s handiwork was grave indeed.
+
+“No answer because you can’t answer, or because you don’t want to… which is it?”
+
+At Cecilus’s quiet question, Al leaned against the wall at his back and pushed himself to his feet.
+
+The perilous edge lingering inside Cecilus’s quiet tone was proof that a pendulum inside him was swinging wide from side to side—a pendulum deciding whether he would stand as Al’s enemy or his ally.
+
+It was an obsession over a trivial whim, utterly indifferent to the fact that they were in a corpse city struck by an unprecedented calamity.
+
+“I wonder. I do wonder, you know. Suppose you possess something that lets you draw that one-in-ten-thousand chance on the very first try, Al-san… could you draw it against me, too?”
+
+In that case, forget one in ten thousand—the odds looked plenty likely to be one in a hundred million, or one in a trillion.
+
+Still, so long as they weren’t zero.
+
+“Just so you know… stop digging into my charms right there. Otherwise, you’re gonna end up glared at by someone you don’t want on your back, and you’ll regret it big-time.”
+
+“Well, well! Talking like that to me, of all people. I don’t dislike it—in fact, I like it.”
+
+Al let out a sigh at Cecilus’s reaction, which made him look all the more intrigued.
+
+He wanted to find some words to dampen Cecilus’s interest if he could, yet by the looks of things, there wasn’t time. He had only just survived the fall-and-corpse-soldier rush.
+
+The strain was heavy, but he needed to advance the stage.
+
+“—Territory release, followed by redeployment; thought experiment, restart.”
+
+Before Cecilus could make any unnecessary moves, Al redefined the matrix he had once set.
+
+The backlash was far too severe due to the frequency and scale, yet Al had resolved to keep ignoring the price at least until he got out of the Vollachian Empire—getting Priscilla back was his top priority.
+
+“For that, I’ll do it as many times as—duwah?!”
+
+That was the exact instant he started to speak those resolute words.
+
+Before he could even finish speaking, Cecilus’s figure blurred in front of him, and an instant later Al took the sole of a zori sandal to his side and was sent flipping straight sideways.
+
+Skidding across the ground from such an outrageous stunt, Al yelled at the top of his lungs.
+
+“Are you out of your mind?! After all that talk about stage presence, you attack somebody right in the middle of talking?!”
+
+“No, no, no, you’ve got it wrong! Me doing something so uncouth? Perish the thought! That would practically be a disembowelment-worthy offense. It’s not that—look.”
+
+“Look at what…”
+
+Pushing himself up once he finished skidding, Al followed the hand Cecilus gestured toward the wall in explanation. Looking over, right where Al had been standing a moment ago at roughly chest height, a fist-sized hole had been punched into the wall.
+
+It hadn’t been there a second ago. Yet it had appeared out of nowhere.
+
+Which meant—
+
+“Sniper fire… gyaah!”
+
+“Pardon my rudeness!”
+
+The instant Al’s eyes went wide, Cecilus’s figure blurred once more, and immediately afterward Al felt the G-force of sudden acceleration slam through his whole body as he was propelled straight backward.
+
+Charging furiously, Cecilus had hooked an arm around Al’s waist and launched into a sprint with him in tow. And clinging right on the heels of the two who had become the wind—
+
+“Whoa, whoa, whoa, whoa, whoa, what is this, what is this, what the hell is this?!”
+
+Amid the illusion of being hurled backward, Al watched the streets and building walls get pierced one after another as something monstrous danced wildly in pursuit.
+
+If his first impression was right, it was sniper fire. Sniper fire was chasing Al and Cecilus down.
+
+“If it’s sniping, the iron rule is that a sniper stays put!”
+
+Lie in wait motionless, and the moment the target enters your sights, deliver a single fatal shot.
+
+That was supposed to be the ABCs and iron rule of sniping. Despite that, this sniper fire accurately pursued the fleeing pair, even anticipating their moves to shoot ahead of them whenever they tried to duck behind cover.
+
+Either they were surrounded by a hundred snipers, or they were being targeted by a sniper who could move freely at high speed.
+
+“Whoa! Whoa-whoa! Whoa-whoa-whoa!”
+
+“Bwah! Ogh! I bit my tongue!”
+
+Targeted by sniper fire of terrifying precision and freedom, Cecilus fled with Al in tow, weaving right and left, up and down, continuously evading the incoming shots.
+
+Yet he wasn’t looking around at all. Al realized it—pure guesswork. Cecilus was dodging transcendent sniper fire on pure guesswork.
+
+“Come now, it’s not quite that bad. Still, don’t you get a little tingle on your skin the moment your opponent thinks, ‘Now’s my shot’? It’s that.”
+
+“Forget my question! Just concentrate!”
+
+“All right. This opponent is quite the marksman, though—I’ve run into them several times before, and I haven’t been able to reach them once, you know.”
+
+The ground erupted with explosions that seemed impossible to produce merely by kicking off in zori, propelling Cecilus forward as he accelerated. Experiencing the unseen shooter and the pursuing sniper fire up close, Al was hit by a double shock at Cecilus’s remark.
+
+First, that Cecilus had already encountered this enemy multiple times and kept surviving.
+
+Second, that this enemy was an abnormal powerhouse whom not even Cecilus could strike down.
+
+“I think they’re flying through the sky, though I can’t see them for reasons other than sheer speed.”
+
+“An invisible… enemy…!”
+
+From Cecilus’s dangerously carefree words, Al extracted a key clue: an invisible enemy.
+
+If he could uncover the trick behind it—or even if he couldn’t, if he could find some countermeasure—
+
+“Oh, my, look at this.”
+
+At Cecilus’s once-again carefree voice, accompanied by a tremendous shattering roar from behind Al—that is, straight ahead in their direction of travel—Al whipped his head around.
+
+Three buildings toppling directly into their path filled Al’s field of vision.
+
+Closing in from three sides—straight ahead, left, and right—all three structures had had the ground beneath their foundations gouged out by sniper fire, tilting diagonally as they collapsed inward.
+
+If they got crushed beneath them, being flattened to death was guaranteed. The instant he took in the sight, Al clenched his back teeth.
+
+“Territory, redefine—!”
+
+“We’re charging straight ahead!”
+
+Right after Al got his Territory reset in time, Cecilus kicked off the ground with Al still tucked under his arm, smashed through a window of the toppling building straight ahead, and plunged inside.
+
+Listening to the brisk chain reaction of windowpanes shattering as the walls buckled under the slant, Cecilus kicked off the floor of the toppling building, smashed straight through the ceiling, and forcibly carved a direct route from the lower floors to the upper ones as he sprinted upward.
+
+“Hup-hup-hup-hup-hup-hup-hup-hup!”
+
+Since the building was falling over, it was true that the crushing collapse against the street would start from the lower floors.
+
+Even so, escaping being crushed to death by pulling a stunt like this could hardly be called sane. It must not be called sane.
+
+Yet thanks to that deranged judgment, Al and Cecilus managed to smash through the top floor’s ceiling and escape outside before the building finished collapsing—
+
+“—No, this won’t work.”
+
+Bursting through the ceiling, Al and Cecilus shot straight up into the open air.
+
+Below them, the three collapsing buildings slammed into one another, their colossal mass triggering a tremendous tremor as they crumbled. One of the fallen buildings must have had flammable liquor or magic ore stored inside, because roaring flames could be seen spreading across the street as well.
+
+However—
+
+“Now this is a tough customer!”
+
+Cecilus’s delighted cheer and the shock that rattled Al’s body came at the exact same instant.
+
+Yet Al wasn’t the one who had taken that impact. It was the shock of Cecilus—who had leaped into the sky with Al—taking a sniper round and having one of his legs blown clean off.
+
+His small left leg was blown away below the knee, spraying blood through the air as the boy clenched his back teeth. Al knew from experience: the pain would hit right away, and a scream would tear from his throat—
+
+“—Over there!”
+
+Shouting that instead of screaming, Cecilus spotted the enemy somewhere far off in the sky.
+
+Without hesitation, he planted his remaining foot against Al’s body—which he was still gripping—and launched himself off Al as a springboard toward whatever he had found.
+
+Even with the propulsion of just a single leg, his momentum was ferocious; he would probably catch up to the enemy.
+
+In that state, missing a leg—
+
+“—That won’t do.”
+
+Even missing a leg, Cecilus was probably a hundred times stronger than Al.
+
+Still, it wouldn’t do. Al needed him to be in peak condition. Therefore, Al drew his broadsword and pressed the blade against his own neck.
+
+And without hesitation, he violently swung the edge—
+
+***
+
+“Straight—”
+
+“Wrong, the building on the right!!”
+
+The instant Cecilus was about to kick off toward the building collapsing straight ahead of the three toppling structures, Al bellowed loud enough to drown out the roar of crumbling masonry, forcing a change of course.
+
+The moment Al’s shout reached his ears, Cecilus grinned and licked his lips.
+
+In a flash, Cecilus forcibly switched the direction of his launch and, still clutching Al, crashed straight into the collapsing building on the right.
+
+Listening to the chain of shattering windowpanes, Al pointed toward the back of the room they had burst into.
+
+“That room over there! Grab the box inside!”
+
+“Aye-aye, sir!”
+
+Cecilus didn’t interject a single question at Al’s confident order.
+
+Smashing straight through the wall into the adjacent room, they found an iron box sitting there—part of the valuables the building’s owner had kept ready to carry out in an emergency.
+
+Regrettably, the owner’s preparations had been in vain and they had failed to make off with it, which allowed Al and Cecilus to secure it instead.
+
+“Up!”
+
+The instant the box was secured, their escape from the tilting building reverted to the plan relying on Cecilus’s absurd leg strength and equally absurd thinking.
+
+Carrying Al, who in turn clutched the box, Cecilus sprinted upward, punching straight through lower ceilings and upper floors one after another until they rocketed to the top story.
+
+And the moment they smashed through the top floor’s ceiling and burst outside, facing a sight he had already lost count of seeing, Al dropped the box in his hands on the spot.
+
+Then, an instant before sniper fire from afar could blow off one of Cecilus’s limbs—
+
+“—Goa.”
+
+Inside the dropped box, the crude magic Al had triggered served as a spark, igniting the high-purity magic stones that had been some imperial citizen’s fortune, and an explosive burst of flame ballooned upward from directly beneath them, engulfing the pair.
+
+“————”
+
+Feeling the searing heat scorch their skin, the curtain of fire they had created nevertheless concealed Al and Cecilus from their surroundings. That said, even if the flames hid them for this single instant, a sniper of this caliber wouldn’t lose sight of them—no, of Cecilus—and would still shoot them down.
+
+That was why the goal wasn’t to throw off the sniper’s aim.
+
+“—Over there.”
+
+Muttering that, Cecilus bared his teeth in a grin.
+
+Blood sprayed from Cecilus’s cheek, grazed by a shot that shattered his hair ornament and sent his long blue hair streaming loose. Yet every single one of Cecilus’s limbs remained intact.
+
+The curtain of fire hadn’t been meant to hide Cecilus from the enemy; it had been meant to let Cecilus visually spot the incoming bullet before it reached him.
+
+Before reaching Cecilus, the bullet had to tear through the curtain of flame.
+
+It was a ridiculous gamble, betting on the belief that Cecilus wouldn’t miss the shift in the flames the split second the round came at him. And the bet had paid off.
+
+—Thus, across the curtain of fire, Cecilus’s gaze and the sniper’s met.
+
+“————”
+
+In an instant, Cecilus’s pupils narrowed to slits, and he pressed the sole of a zori sandal against Al’s waist.
+
+Just like before, Cecilus intended to launch himself toward the shooter whose location he had pinpointed. The difference from before was that all of Cecilus’s arms and legs were still attached to his small torso.
+
+From here, the rest—
+
+“—I’m not letting my guard down.”
+
+Muttering that, Al steeled himself to prepare the next redeployment of his Territory.
+
+Each time, he felt a sensation of loss like something tearing inside his head, yet it was just as Cecilus had said. A one-in-ten-thousand shot meant an opportunity that came around only once in ten thousand times.
+
+If he wanted it to happen twice, it couldn’t be the result of a half-measure.
+
+So Al moved to reset the next matrix—
+
+“—Cloud Cutter.”
+
+A hair’s breadth before he could, a strange shift struck Al’s vision.
+
+Beyond the curtain of fire—in the very direction where Cecilus had judged the sniper to be, in the sky where the enemy remained invisible to Al—something abnormal had happened to the view.
+
+Put simply, the clouds had been severed.
+
+The thick black clouds blanketing the skies of Corpse City Lupugana had suddenly been sliced apart. Not just a single gash across the cumulus clouds, either, but two, then three in rapid succession.
+
+Almost as if chasing an invisible enemy through the sky—no, there was no “almost” about it.
+
+Slashes were chasing the enemy, and their shockwaves were cleaving the black clouds open.
+
+“Aaah!! They’re getting away, getting away! They’re gonna escape!!”
+
+That shriek-like cry came from Cecilus, still resting his foot against Al’s back.
+
+The reason for his wide-eyed outcry was the sniper fleeing from the cloud-cleaving slashes—abandoning the battle and breaking off to withdraw.
+
+From Al’s perspective, it was nothing short of a lucky break, though Cecilus felt otherwise. Eyes brimming with frustration, he glared down at the scenery below.
+
+Down there—
+
+“Ha-ha-ha-ha! Run, run, quailing before this one’s swordsmanship!”
+
+Some distance away from the three collapsing buildings Al and Cecilus had leaped out of, a lone figure stood visible atop a building’s roof.
+
+It was a person holding a katana, watching the retreating enemy vanish into the distance while laughing in high spirits with the cloud-cleaving blade pointed toward the heavens.
+
+An unknown party—Al furrowed his brow, wondering who this could be.
+
+Behind Al, watching the sudden intruder, Cecilus let out a “Huh,” and added,
+
+“You sure got old while I wasn’t looking, Father.”
+
+“Your old man?”
+
+At Cecilus’s deadpan remark, Al was left dumbfounded.
+
+The man visible in the distance whom Cecilus had just called his father—linking up with him was fine and all, except the real problem was—
+
+“…You’re seriously not gonna let us die after this, right?”
+
+With the formidable sniper gone and the three buildings still violently collapsing directly beneath them, Al—savoring the sensation of midair weightlessness—muttered that while leaving the rest in Cecilus’s hands.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３６　『屍都ルプガナ』
+
+――屍人に占拠された帝都ルプガナ。
+
+　今や帝都と呼ぶよりも屍都と呼んだ方が適切な地となったルプガナで、アルは行方の分からなくなったプリシラを探し、孤軍奮闘を続けていた。
+
+　とはいえ、主人の捜索は順調だったとは言い難い。
+
+　なにせ、人探しの基本と言えば目撃証言の聞き込みだが、決定的な証言どころか、役に立たないホラ話の類すらも、ここでは聞き出せる相手がいない。
+
+　いるのはいずれも、生者と見れば物騒な目的で迫ってくる屍人か、あるいは頭を抱えて息を潜め、何のアクションも起こさないことで生き延びた生存者のみ。
+
+　どちらであっても、アルの目的に役立たない相手だった。
+
+　もっとも――、
+
+「生きた相手に会えたからといってそれでアルさんの目的が前向きに進むかと言えばそういうわけでもないのが世の中の不条理ですよねえ」
+
+　などと、世の中の不条理そのものであるセシルスがそういけしゃあしゃあとのたまう。
+
+　その意見には全くの同感だが、彼の言いようにあれこれと議論を重ねる余地は今のアルにはない。――五階建ての建物、その屋上の縁にぶら下がっているアルには。
+
+「――クソ」
+
+　鉄兜の中、悪態をこぼすアルはセシルスのにやけ面から視線を外した。
+
+　この状況でセシルスに何を言おうと無駄だ。そもそも、こうしてアルがぶら下がることになった原因は、他ならぬ彼に屋上から蹴り出されたからだ。しかも、わざわざ屋上の端に呼び寄せ、遠くに何かあると思わせて後ろからの蹴りである。
+
+　それが害意の表れでなくてなんだというのか。
+
+「テストというかチェックというかいずれにしても目的は見極めです。真っ逆さまに落ちなかったあたり反応はボスよりよさげではありますね」
+
+「そう、かい。意味がわからねぇ」
+
+「わからずとも結構！　僕の考えと願いは僕が把握していますからね。それとお伝えしておきますが僕がアルさんの引き上げを手伝うことはないです」
+
+　こちらの疑問に望まぬ答えを返し、あっけらかんとしたセシルスが手を叩く。
+
+　聞くまでわからなかった凶行の原因だが、答えを聞いてもわからない理由だった。そもそも敵意や殺意の話をするなら、アルはセシルスと大した話をしていない。
+
+　屍人の強敵から助けられ、軽くお互いの自己紹介を交わし、ここまでの動きと今後の目的をアルが語って、そしたら屋上から蹴り落とされたのである。
+
+　まさしく、出くわしたのが運の尽きとしか言いようのない存在だが、しかし彼の答えにアルが殊更に落胆することはない。
+
+　だって――、
+
+「――何べんも聞いたから期待してねぇよ」
+
+　そう応じて、アルは自分から縁に掴まる手を放し、自由落下に身を委ねた。
+
+「およ」
+
+　と意外そうなセシルスの声が遠くなり、浮遊感の中でアルは思考を走らせる。
+
+　地上までの距離は約十五メートル、超人たちなら難なく着地できる高さだが、なんとアルは凡人なので普通に死ねる。潰れたトメトの完成だ。
+
+　迫ってくる地面は濡れた石畳、落下の衝撃が和らぐほど水の量はないし、ぬかるんだ土がクッションにもなってくれないシビアすぎる仕様。
+
+　故に助かるには、落ちる以外のアクションがここで必要だった。
+
+「おおあぁ！」
+
+　喉の奥から声を出し、アルは畳んだ膝を伸ばして思い切り壁を蹴る。
+
+　真下に落ちるはずのアルの体が斜めの推進力を得て、掴まっていた建物の向かい、同じ高さの建物への距離を縮めた。蹴るタイミングは落ち始めてから一秒と二秒の間、早くても遅くても壁にぶつかり、首を痛めて潰れたトメトは避けられない。
+
+　だが、このタイミングならば――刹那、アルの体が建物の窓をぶち破った。
+
+「ぐおお！」
+
+　割れた窓ガラスを巻き添えに、アルの体が背中から荒れた室内に転がり込む。肩や背中をガラスで切って、床で打って甚大なダメージ。
+
+「けど、生き残ったぜ……ッ」
+
+　滑り込んだ室内で後方回転し、跳ね起きたアルは自分の生存を確認。次いで致命的な傷や手足の骨折がないかを確かめ、それをパスして初めて生き残った宣言を認められる。
+
+　この時点で取り返しのつかない負傷があれば、取り返さなくてはならない。
+
+「うおわ、左手がねぇ！？　って、そりゃ二十年近く前からだが……」
+
+　お約束の小ボケを挟んで一拍置くと、アルはすぐさま廊下に面した扉の脇に隠れ、腰の裏の青龍刀を素早く抜いた。
+
+　転落死は免れた。だが、そのために派手な音を立てて建物に飛び込んでしまった。
+
+　当然、その音は周囲の注意を引いて――、
+
+「ここか！」
+
+「そうだよ！！」
+
+　慌ただしい駆け足と共に、扉を破って屍人が部屋に突入してくる。
+
+　勢いのある屍人の吶喊だが、その青白い横顔が目の前を通過するのに合わせ、アルは青龍刀を振り抜き、相手の首を刎ね飛ばした。
+
+　先鋒を即死させ、その首なしの体を盾に駆け付けた敵の数を確認。破られた扉の向こうに二人と、階段を上がってくる足音が一つで合計三人――最初の一人の死体の向こうで、驚き顔から立ち直る二番手が手にした短槍を突き込んでくる。
+
+　立ち直りが早い。嫌になる。
+
+　そう思いながら、相手の槍の軌道に首なし死体を割り込ませ――、
+
+「やらかした」
+
+　致命傷を喰らった屍人の体は、すぐにやる気のなくなった陶器みたいに砕け散る。
+
+　だから、使い慣れた死体を盾にする戦法は通じないのだったと、アルは自分の胸に敵の短槍が致命的に食い込むのを味わってから思い出した。
+
+　　　　　　　　　　　　　　　　×　　×　　×
+
+「ここか！」
+
+「そうだよ！！」
+
+　慌ただしい駆け足と共に、扉を蹴破った屍人の首を刎ね飛ばす。
+
+　そのまま邪魔な首なし死体を横へ蹴飛ばし、アルは飛びずさって部屋の奥へ。それを追いかけ、次鋒が手にした短槍を突き出しながら乗り込んでくる。
+
+「ドーナ！」
+
+　その短槍が、床から突き上がる土壁に先端を呑まれ、無理やり捕獲される。
+
+　それが相手の注意を引いたと見るや、アルはその土壁に足裏を付けて、
+
+「ドーナ！　ドーナ！　ドーナ！」
+
+　足を当てた土壁、そこから横向きに土の柱が飛び出し、向こう側にいた屍人を正面から打ち据え、背後に吹っ飛ばした。
+
+　次鋒と、その後ろに続こうとしていた中堅をまとめて土の柱が押し戻し、その柱の先端から次の土の柱が、さらにその先端から次の土柱が発射され、多段式のロケットのような勢いで二人の屍人をまとめてスタンプ、通路の壁と圧殺する。
+
+「あと一人……！」
+
+　柱と壁の間で大きめの陶器の割れる音が聞こえ、三人までを一息で片付けたと、土壁に足を付けたまま敵の動向をアルは警戒。
+
+　先鋒を奇襲で、次鋒と中堅を小技で倒した。あとは副将だか大将だかが、形勢悪しと引き返えしてくれればアルとしては安泰だが――、
+
+「まぁ、そううまくはいかねぇわな！！」
+
+　入口を塞いだ土の柱が壁ごと粉砕され、最後の屍人が強引な手段で部屋に侵入する。
+
+　それは巨大な戦斧を手にし、顔の中央に金色の巨眼を宿した単眼族の屍人だった。一目でそれが、それまでの三人と実力が違いすぎるヤバさと判断、アルは背を向けて無我夢中で部屋の窓に向かい――、
+
+「間に合うかぁ！！」
+
+　間に合ったところでな勢いで、叫ぶ背中ごと、横薙ぎにされた戦斧の破壊力をまともに喰らい、アルはぶちまけた内臓で建物の内装をグロテスクに模様替えする羽目になった。
+
+　　　　　　　　　　　　　　　　×　　×　　×
+
+「ここか！」
+
+「そうだよ！！」
+
+　慌ただしい駆け足と共に、扉を蹴破った屍人の先鋒の首を刎ね飛ばす。
+
+　次いで、通路に二人と、階段を上がってくる最悪の敵が一人いるとわかっている。その上でアルは大きく後ろに飛びずさり――、
+
+「ドーナ！」
+
+　目の前の次鋒と中堅に対処し、最後の化け物の攻略法の血路を開かなくてはならないのだった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+「わあ、すごいすごい！　最後に飛び込んでった単眼族の方はアルさんじゃ絶対に勝てない相手だと思ったのにやるもんですねえ」
+
+「超クソ野郎……」
+
+「おやおや、大変な難敵だったのはそうでしょうが激戦を繰り広げた相手をそう腐すのは好まれる態度とは言えませんよ。もちろん汚い言葉や罵詈雑言は印象的にはなりがちですが悪名も無名に勝るなんて考え方は僕は好みませんね！」
+
+「オレはお前に言ったんだよ……」
+
+　おびただしい傷を全身に負い、肩で息をしながら建物を出たところを迎えられ、アルはずるずると壁に体を預けてその場にへたり込む。
+
+　すると、出迎えと同時にアルに詰られたセシルスは目を丸くしていた。
+
+「なんで、そんな風に言われるなんてビックリ的な顔ができるのか本気でわからねぇ。二重の意味で殺しかけた相手だぞ。サイコパス野郎でも恨まれることの身に覚えぐらいはあるもんだろ……」
+
+「ほう、さすがに短期間でボスの言葉の全部を学べたわけではありませんから僕の知らない単語もあるものですね。ちなみにその『サイコパス』というのは？」
+
+「異常者って意味とほぼ一緒だよ。他人を殺しかけても平然としてやがる」
+
+「へえ。でもだとしたら僕はそのサイコパスには当たらないと思いますよ。――だって、アルさんはどういうわけか死なないじゃありませんか」
+
+　へらへらと笑い、方向性のねじ曲がった自己弁護を口にするセシルス。
+
+　そのセシルスの答えに、その場にしゃがみ込んだままアルは呼吸を整えるのに集中。その間黙っているアルに、セシルスは指を一本立てて続ける。
+
+「先ほどの単眼族の彼はなかなかの腕前でしたよ。生憎と僕には遠く及びませんがアルさんであれば百回やって百回負けます。これは僕の目で見た真実です！」
+
+「……でも、オレが生きてるぜ？　それとも死んでるってか？」
+
+「いえいえ生きているんでしょう。もしかしたら屍人が生者を装っているのかななんて疑いもあったんですがそういうわけでもないご様子。となると考えられるのは一個。――アルさんは百一回目を引いたんですよ」
+
+　指を立てた手と、反対の手の指を一本立てて、二本の指を見せてくるセシルス。
+
+　その二本を足しても二にしかならないし、好意的に見ても十一でしかないが、その意図を反映しない仕草よりも、アルはその言動に息を呑んだ。
+
+「百一という数字には拘りません。百二でも百三でも二百でも結構！　アルさんは百回やって百回あの単眼族に負けます。ですが千回万回十万回やったら？　文字通りの万一を引き起こせるかも。それを最初に引いた。違いますか？」
+
+「――っ」
+
+　黙って息を整えるのに集中、と誤魔化すのは限界だった。
+
+　アルは鉄兜の中、相手には見えない表情を歪めて、心の底からセシルスに恐れを抱く。その眼力と言動、いったい何なのかアルにすら理解できない。
+
+　今のセシルスの言いようは、アルが持っている権能をほとんど言い当てている。それも理屈ではない、言うなれば当てずっぽうな捉え方でだ。
+
+　セシルス・セグムントと名乗った少年は、このヴォラキア帝国最強の『青き雷光』と同じ名を持つだけでなく、明らかに世界の異物だった。
+
+「背丈は、オレや兄弟と同じ理由かもしれねぇが……」
+
+　自分やスバルがオルバルトの手で『幼児化』させられたように、セシルスがオルバルトに縮められた可能性は十分考えられる。
+
+　当人は『九神将』の『壱』と自分を同一視していないが、『幼児化』が深刻になると意識まで外見に引っ張られる感覚はあった。セシルスも同じ可能性が高い。
+
+　アルの場合は強引に精神を最適化させたが、その荒療治はアルとスバルしかできない。そのため、セシルスは為す術なく精神が縮んだと考えられる。
+
+　それが、セシルスを幼い怪物にしたのなら、オルバルトのしでかしの影響は深刻だ。
+
+「答えがないのは答えられないからか答えたくないからか……どちらです？」
+
+　静かなセシルスの問いかけに、アルはもたれていた壁を頼りに腰を上げた。
+
+　静けさの中に剣呑な色を宿したセシルスのそれは、彼の中で振り子が大きく左右に振れている証だ。それは、自分がアルの敵と味方のどちらに立つか決める振り子。
+
+　この、未曽有の災いに見舞われた屍都であっても関係のない、些事への拘りだ。
+
+「思うのです。思うのですよ僕は。仮にアルさんが万一の一を最初に引き当てるような何かをお持ちなら……僕を相手にもそれを引き当てられるのだろうかと」
+
+　その場合は万一どころか、億一や兆一なんて可能性も十分にありえそうだ。
+
+　しかし、ゼロでないなら。
+
+「言っとくが……オレの魅力を掘り下げるのはそこまでにしときな。さもねぇと、いらない相手に睨まれてめちゃくちゃ後悔することになるぜ」
+
+「なんと！　僕を相手にその言いよう。嫌いじゃないです、むしろ好き」
+
+　ますます、面白いとでも思われたようなセシルスの反応にアルは嘆息する。
+
+　何とかセシルスの興を削ぐ言葉を探したいところだが、見た感じ、時間がない。ようやく、転落死からの屍人ラッシュをしのいだのだ。
+
+　負担は大きいが、ステージを進める必要がある。
+
+「――領域解除、然るのちの再展開、思考実験再動」
+
+　セシルスが余計な動きをする前に、アルは一度設定したマトリクスの再定義を行う。
+
+　頻度と規模が理由で反動が大きすぎるが、少なくともヴォラキア帝国を出るまでアルは代償を無視し続けると決めている。――プリシラを取り戻すのが、最優先だ。
+
+「そのためなら、オレは何度でも――どぅわぁ！？」
+
+　そう、決意を込めた言葉を発そうとした瞬間だった。
+
+　言い切るよりも早く、正面のセシルスの姿が霞み、直後にアルはゾーリの靴裏を脇に受けて、真横にひっくり返されたのだ。
+
+　そのあまりの暴挙に、地べたを滑りながらアルは絶叫する。
+
+「お、かしいだろ！　あれだけ舞台映えがどうとか言っといて、人が話してる途中で攻撃仕掛けてくんのかよ！」
+
+「いやいやいや違いますって！　僕がそんな無粋をするなんてとんでもない！　それはもはや割腹ものの行いですよ。そうではなくて、ほら」
+
+「ほらって何が……」
+
+　滑り終えたアルが体を起こすと、弁明するセシルスが壁を手で示した。見れば、アルが直前まで立っていた位置、その胸のあたりの高さに拳大の穴が開いている。
+
+　さっきまではなかった。しかし、唐突に生じた穴だ。
+
+　それはつまり――、
+
+「狙撃……ぎょうっ！」
+
+「ちょっとご無礼！」
+
+　目を見開いた刹那、再びセシルスの姿がブレ、直後にアルは全身に加速のＧを味わい、真後ろへと体が突き進むのを感じた。
+
+　猛然と走るセシルス、彼がアルの腰に手を引っかけ、そのまま一緒に疾走を開始したのだ。そして、風になった二人に追い縋るように――、
+
+「おいおいおいおいおい、なんだなんだなんなんだ！？」
+
+　後ろに飛ばされる錯覚の中、アルの視界で次々と街路や建物の壁が穿たれ、凄まじい何かが乱舞しながら追いかけてくる。
+
+　最初の印象通りならそれは狙撃だ。狙撃が、アルとセシルスを追いかけてくる。
+
+「狙撃なら、スナイパーは動けねぇのが鉄則だろうが！」
+
+　じっと待ち構え、相手を照準が捉えたら一撃必殺を叩き込む。
+
+　それが狙撃の基本であり、鉄則のはずだ。それなのにこの狙撃は、逃げるアルたちを的確に追いかけ、遮蔽物に隠れようと先回りして狙ってきさえする。
+
+　百人の狙撃手に囲まれたか、自由自在に高速移動できる狙撃手に狙われたとしか。
+
+「おっと！　おっとと！　おっとっとぉ！」
+
+「ぶわっ！　おぐっ！　舌噛んだぁ！」
+
+　その恐ろしい精度と自由度の狙撃に狙われながら、アルを連れて逃げるセシルスは右へ左へ、上へ下へと身を動かし、その攻撃を回避し続ける。
+
+　しかし、彼は一切周りを見ていない。アルは気付く。――山勘だ。セシルスは山勘で、超級の狙撃をよけ続けているのだ。
+
+「さすがにそこまでじゃありませんよ。ただ相手がここぞと思う瞬間はこっちもピリッとくる感じがしませんか？　それですよ」
+
+「オレの疑問は放っておいていい！　それよりも集中してくれ！」
+
+「いいですよ。でもこのお相手は凄腕でして。――これまで何度か出くわしてるんですが一回も届かせてもらえてないんですよねえ」
+
+　ゾーリで蹴られたとは思えない爆発音を立てる地面、それで推進力を得ながら加速するセシルス。彼に追い縋る見えない射手と狙撃を間近に味わいながら、アルはセシルスの発言に二重の衝撃を受ける。
+
+　一つはセシルスがすでにこの敵と何度か出くわし、生き延び続けていること。
+
+　もう一つはこの敵がセシルスにすら討たれない、異常な難敵であること。
+
+「空を飛んでるんだと思うんですけど速い以外の理由で見えないんですよ」
+
+「見えねぇ、敵……っ」
+
+　危機感の足りないセシルスの言葉に、アルは不可視の敵というキーワードを得る。
+
+　そのカラクリを暴くか、あるいは暴けないまでも何かしらの対策が見つかれば。
+
+「おっとこれは」
+
+　再びの危機感のないセシルスの声、それと合わせてとんでもない破砕音がアルの背後――すなわち、進行方向から聞こえてきて首を巡らせる。
+
+　するとアルの視界に、二人の進路に倒れ込んでくる三棟の建物が飛び込んできた。
+
+　通りの正面と左右、三方から押し寄せてくる建造物は、いずれも建物を支える土台となる地面を狙撃に抉られ、斜めに傾いて倒れ込んでくる。
+
+　叩き潰されれば圧殺は免れない。見て取った瞬間、アルは奥歯を噛みしめ、
+
+「領域、再定義――っ！」
+
+「正面に突っ込みますよ！」
+
+　領域の再設定を間に合わせた直後、地面を蹴ったセシルスがアルを抱えたまま、倒れ込んでくる正面の建物の窓をぶち破り、中へ突入。
+
+　斜めになり、壁のたわみに合わせて壊れていく窓ガラスの軽やかな連鎖を聞きながら、セシルスは倒れるビルの床を蹴り、天井を蹴り砕くと、そのまま下階から上階までの直通ルートを強引に作り、駆け上がっていく。
+
+「ていていていていていていていてい！」
+
+　ビルが倒れていくのだから、街路と接触する圧壊が下階から始まるのは事実だ。
+
+　かといって、こんな形で押し潰されるのから逃れるなんて荒業、とてもではないが正気の沙汰とは言えない。言ってはならない。
+
+　しかし、その常軌を逸した判断により、アルとセシルスの二人はビルが倒れ切るよりも早く、最上階の天井を蹴り砕いて外へ逃れることに――、
+
+「――いや、これじゃダメだ」
+
+　天井を突き破り、そのまま上空へと飛び出すアルとセシルス。
+
+　眼下、見れば倒れる三棟のビルが互いにぶつかり合い、巨大な質量が凄まじい地震を起こしながら崩壊へ向かう。倒れたビルのいずれかには燃えやすい酒か、魔鉱石でも貯蔵したものがあったのか、爆炎が街路に広がっていくのも見えた。
+
+　しかし――、
+
+「これこれ難敵ですねえ！」
+
+　楽しげなセシルスの快哉と、アルの体が衝撃で震えたのは同時だった。
+
+　だが、その衝撃の当事者はアルではない。アルと一緒に空へ飛び出したセシルス――彼が狙撃を浴びて、その片足が吹っ飛んでいった衝撃だ。
+
+　小さな左足が膝下から吹っ飛び、血を空中にばら撒きながら少年が奥歯を噛む。アルも経験があるからわかる。痛みはすぐにやってきて、喉が絶叫を――、
+
+「――そっちだ！」
+
+　絶叫の代わりにそう叫んで、セシルスが空の彼方におそらく敵を捉える。
+
+　そのまま、彼は掴んでいたアルの体に残った方の足を当てると、その体を足場に自分が見つけた何かの方へ迫ろうと飛んだ。
+
+　片足だけの推進力、その勢いは猛然としたもので、彼ならば敵に追いつくだろう。
+
+　その、片足をなくした状態で――。
+
+「――そりゃダメだ」
+
+　片足をなくしても、おそらくセシルスはアルの百倍強かろう。
+
+　だがダメだ。彼には万全の状態でいてもらう必要がある。故に、アルは青龍刀を引き抜いて、それを自分の首に当てた。
+
+　そして躊躇なく、その刃を強引に振るって――。
+
+　　　　　　　　　　　　　　　　×　　×　　×
+
+「正面に――」
+
+「違う、右のビルだ！！」
+
+　三方から倒れ込んでくるビル、その正面へセシルスが踏み切ろうとした瞬間、アルは建物の倒壊音に負けない声量で怒鳴り、進路を変更させた。
+
+　そのアルの訴えを耳にした途端、セシルスが笑い、唇を舐めたのがわかる。
+
+　刹那、セシルスは踏み切る方角を強引に切り替え、アルを掴んだまま、倒れてくる右のビルへと突入した。
+
+　窓ガラスの砕けていく連鎖音を聞きながら、アルは飛び込んだ部屋の奥を指差し、
+
+「そっちの部屋！　中の箱確保！」
+
+「アイアイサー！」
+
+　確信めいたアルの指示に、セシルスは一切の疑問を差し挟まない。
+
+　隣の部屋への壁を強引に蹴り砕いて通過すると、置かれていた鉄製の箱――この建物の所有者が保管していた、いざというとき持ち出すための財産の一部だ。
+
+　生憎と、所有者は準備も空しくこれを持ち出すことができなかったようだが、おかげでアルとセシルスがこれを確保することができた。
+
+「上だ！」
+
+　箱を確保した直後、斜めになったビルからの脱出はセシルスの常軌を逸した脚力と発想を採用したものへと路線を戻す。
+
+　箱を抱えたアルをさらに抱え、セシルスの疾走が下階の天井を、上階の床を貫通し、次々にそれを繰り返して、一気に最上階へと駆け上がっていく。
+
+　そして、最上階の天井を蹴り砕いて外へ飛び出した瞬間、アルはもはや何度目か数えることも忘れた景色を前に、手元の箱をその場に落とした。
+
+　そのまま、彼方からの狙撃がセシルスの四肢のどれかを吹き飛ばす直前に――、
+
+「――ゴーア」
+
+　落とした箱の中、アルの発動した拙い魔法を火種に、帝国の誰かの財産だった高純度の魔石が引火、一挙に膨れ上がる爆炎が真下から二人を包み込んだ。
+
+「――――」
+
+　灼熱に肌を焙られる感覚を味わいながら、しかし、生まれた炎の幕がアルとセシルスを周囲から押し隠す。もっとも、この瞬間だけ二人の身を炎が隠しても、この狙撃手であればアルたちを――否、セシルスを見失わずに撃ち抜いてくる。
+
+　だから、狙いは狙撃手の目を撹乱することではない。
+
+「――そっちだ」
+
+　そう呟いたセシルスが歯を剥いて笑う。
+
+　そのセシルスの頬が血を噴き、狙撃に掠められて髪留めの爆ぜた青い長髪が広がる。しかし、セシルスの四肢はどれも健在だった。
+
+　炎の幕は敵からセシルスの姿を隠すのではなく、セシルスへ迫る弾丸を、届く前に彼に視認させるためのものだった。
+
+　セシルスへ届く前に、弾丸は炎の幕を破って到達する。
+
+　馬鹿げた話だが、セシルスであればその銃弾が自分に届く刹那の、炎の変化を見逃すまいと信じて賭けた。賭けには勝った。
+
+　――故に、炎の幕を挟んで、セシルスと狙撃手との視線は交錯する。
+
+「――――」
+
+　刹那、セシルスの瞳の瞳孔が細くなり、アルの腰へとゾーリの足裏が当てられる。
+
+　これまで同様に、セシルスが居所を突き止めた射手の下へと飛んでいくつもりだ。これまでと違うのは、セシルスの手足の全部が小さい胴体にくっついていること。
+
+　ここからなら、あとは――、
+
+「――油断はしねぇ」
+
+　そうこぼし、アルは次なる領域の再展開の用意を固める。
+
+　そのたびに頭の中で、何かが千切れるような喪失感を味わうが、セシルスの言う通りだ。万一というのは、万に一回しか訪れない機会のことを言う。
+
+　それを二度欲するなら、妥協の末であってはならない。
+
+　だから、アルは次のマトリクスの再設定を――。
+
+「――雲切」
+
+　その寸前、アルの視界を奇妙な変化が襲った。
+
+　それは炎の幕の向こう、すなわちセシルスが狙撃手がいると判断した方角、アルには変わらず敵の姿の見えない空で、視界に異変があったのだ。
+
+　端的に言えば、雲が断たれていた。
+
+　屍都ルプガナの空を覆う、分厚い黒雲が不意に切り裂かれたのだ。それも、積雲が受ける切り傷は一ヶ所ではなく、二ヶ所三ヶ所と連続する。
+
+　まるで、空にいる不可視の敵を追いかけるように――否、まるでではない。
+
+　斬撃が敵を追いかけ、その余波が黒雲を切り裂いているのだ。
+
+「ああーっ！！　いっちゃういっちゃう！　逃げられる！！」
+
+　悲鳴のような声は、アルの背中に足を乗せたままのセシルスのものだ。
+
+　目を見開いた彼の悲鳴の理由は、雲を切り裂く斬撃から逃げていく狙撃手――それが戦闘を放棄し、離脱していくことに対するものだろう。
+
+　アルからすれば儲けものとしか言えない出来事だが、セシルスには違う。彼は悔しさを滲ませた目で、眼下の景色を睨みつけた。
+
+　そこに――、
+
+「はっはっはっは！　逃げろ逃げろ、某の剣技に恐れを為して！」
+
+　アルとセシルスが飛び出した、倒壊する三棟のビルから離れた場所で、建物の屋上に見えるのは一人の人影だ。
+
+　それは刀を手にした人物で、遠のいていく敵を見送り、雲を切り裂いた刀を天に向けながら上機嫌に笑っている。
+
+　見知らぬ相手、何者かとアルは眉を顰めた。
+
+　そのアルの背後で、突然の闖入者を見ながらセシルスが「あれ」と声を上げ、
+
+「なんかしばらく見ない間に老けましたね、父さん」
+
+「親父さん？」
+
+　とぼけたセシルスの一声に、アルは唖然となってしまう。
+
+　遠目に見える、セシルスが父親と呼んだ人物、彼と合流するだろうことは良しとして問題は――、
+
+「……さすがに、このあと死んだりしねぇよな？」
+
+　手強い狙撃手がいなくなったあと、なおも激しい倒壊の続いている三棟のビルを真下に見ながら、浮遊感を味わうアルはその先をセシルス任せで呟いた。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "—Imperial Ca"], [2, "In Lupugana,"], [3, "Even so, the"], [4, "After all, t"], [5, "Everyone aro"], [6, "Either way, "], [7, "Though, that"], [8, "“Just becaus"], [9, "Thus spoke C"], [10, "He agreed co"], [11, "“—Damn it.”"], [12, "Muttering a "], [13, "Saying anyth"], [14, "If that wasn"], [15, "“A test, a c"], [16, "“Is that rig"], [17, "“You needn’t"], [18, "Returning an"], [19, "Al hadn’t un"], [20, "He had been "], [21, "Truly, runni"], [22, "Because—"], [23, "“—I’ve heard"], [24, "Answering th"], [25, "“Oho.”"], [26, "Cecilus’s su"], [27, "The distance"], [28, "The rushing "], [29, "Therefore, t"], [30, "“Ooaaah!”"], [31, "Letting out "], [32, "Al’s body, w"], [33, "With this ti"], [34, "“Guoooh!”"], [35, "Taking shatt"], [36, "“Still… I su"], [37, "Rolling back"], [38, "If he had su"], [39, "“Whoa, my le"], [40, "After tossin"], [41, "He had avoid"], [42, "Naturally, t"], [43, "“In here?!”"], [44, "“Yeah, right"], [45, "Accompanied "], [46, "It was a cha"], [47, "Killing the "], [48, "Fast recover"], [49, "Thinking tha"], [50, "“Screwed up."], [51, "A corpse sol"], [52, "Right—his tr"], [53, "***"], [54, "“In here?!”"], [55, "“Yeah, right"], [56, "Accompanied "], [57, "Without brea"], [58, "“Dona!”"], [59, "The tip of t"], [60, "Seeing that "], [61, "“Dona! Dona!"], [62, "From the ear"], [63, "The earthen "], [64, "“One left…!”"], [65, "Hearing the "], [66, "He had taken"], [67, "“Well, thing"], [68, "The earthen "], [69, "It was a cor"], [70, "“Like I’m go"], [71, "Even if he h"], [72, "***"], [73, "“In here?!”"], [74, "“Yeah, right"], [75, "Accompanied "], [76, "Next, he alr"], [77, "“Dona!”"], [78, "He had to de"], [79, "***"], [80, "“Whoa, amazi"], [81, "“Total piece"], [82, "“Oh, my, my—"], [83, "“I was talki"], [84, "Covered in c"], [85, "At that, Cec"], [86, "“I seriously"], [87, "“Ho, I haven"], [88, "“Pretty much"], [89, "“Huh. In tha"], [90, "Chuckling br"], [91, "At Cecilus’s"], [92, "“That gentle"], [93, "“…Yet I’m al"], [94, "“No, no, you"], [95, "Raising one "], [96, "Adding those"], [97, "“I’m not att"], [98, "“—Tch.”"], [99, "Pretending t"], [100, "Inside his i"], [101, "What Cecilus"], [102, "The boy who "], [103, "“His height "], [104, "Just as Al h"], [105, "He himself d"], [106, "In Al’s case"], [107, "If that was "], [108, "“No answer b"], [109, "At Cecilus’s"], [110, "The perilous"], [111, "It was an ob"], [112, "“I wonder. I"], [113, "In that case"], [114, "Still, so lo"], [115, "“Just so you"], [116, "“Well, well!"], [117, "Al let out a"], [118, "He wanted to"], [119, "The strain w"], [120, "“—Territory "], [121, "Before Cecil"], [122, "The backlash"], [123, "“For that, I"], [124, "That was the"], [125, "Before he co"], [126, "Skidding acr"], [127, "“Are you out"], [128, "“No, no, no,"], [129, "“Look at wha"], [130, "Pushing hims"], [131, "It hadn’t be"], [132, "Which meant—"], [133, "“Sniper fire"], [134, "“Pardon my r"], [135, "The instant "], [136, "Charging fur"], [137, "“Whoa, whoa,"], [138, "Amid the ill"], [139, "If his first"], [140, "“If it’s sni"], [141, "Lie in wait "], [142, "That was sup"], [143, "Either they "], [144, "“Whoa! Whoa-"], [145, "“Bwah! Ogh! "], [146, "Targeted by "], [147, "Yet he wasn’"], [148, "“Come now, i"], [149, "“Forget my q"], [150, "“All right. "], [151, "The ground e"], [152, "First, that "], [153, "Second, that"], [154, "“I think the"], [155, "“An invisibl"], [156, "From Cecilus"], [157, "If he could "], [158, "“Oh, my, loo"], [159, "At Cecilus’s"], [160, "Three buildi"], [161, "Closing in f"], [162, "If they got "], [163, "“Territory, "], [164, "“We’re charg"], [165, "Right after "], [166, "Listening to"], [167, "“Hup-hup-hup"], [168, "Since the bu"], [169, "Even so, esc"], [170, "Yet thanks t"], [171, "“—No, this w"], [172, "Bursting thr"], [173, "Below them, "], [174, "However—"], [175, "“Now this is"], [176, "Cecilus’s de"], [177, "Yet Al wasn’"], [178, "His small le"], [179, "“—Over there"], [180, "Shouting tha"], [181, "Without hesi"], [182, "Even with th"], [183, "In that stat"], [184, "“—That won’t"], [185, "Even missing"], [186, "Still, it wo"], [187, "And without "], [188, "***"], [189, "“Straight—”"], [190, "“Wrong, the "], [191, "The instant "], [192, "The moment A"], [193, "In a flash, "], [194, "Listening to"], [195, "“That room o"], [196, "“Aye-aye, si"], [197, "Cecilus didn"], [198, "Smashing str"], [199, "Regrettably,"], [200, "“Up!”"], [201, "The instant "], [202, "Carrying Al,"], [203, "And the mome"], [204, "Then, an ins"], [205, "“—Goa.”"], [206, "Inside the d"], [207, "“————”"], [208, "Feeling the "], [209, "That was why"], [210, "“—Over there"], [211, "Muttering th"], [212, "Blood spraye"], [213, "The curtain "], [214, "Before reach"], [215, "It was a rid"], [216, "—Thus, acros"], [217, "“————”"], [218, "In an instan"], [219, "Just like be"], [220, "From here, t"], [221, "“—I’m not le"], [222, "Muttering th"], [223, "Each time, h"], [224, "If he wanted"], [225, "So Al moved "], [226, "“—Cloud Cutt"], [227, "A hair’s bre"], [228, "Beyond the c"], [229, "Put simply, "], [230, "The thick bl"], [231, "Almost as if"], [232, "Slashes were"], [233, "“Aaah!! They"], [234, "That shriek-"], [235, "The reason f"], [236, "From Al’s pe"], [237, "Down there—"], [238, "“Ha-ha-ha-ha"], [239, "Some distanc"], [240, "It was a per"], [241, "An unknown p"], [242, "Behind Al, w"], [243, "“You sure go"], [244, "“Your old ma"], [245, "At Cecilus’s"], [246, "The man visi"], [247, "“…You’re ser"], [248, "With the for"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

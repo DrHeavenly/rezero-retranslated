@@ -1,0 +1,9 @@
+{
+  "original_proposals": [
+    "GLOSSARY.md:74 (Halibel): Add closed Devices: list — (1) casual contractions (isn't, wasn't, hadn't, wouldn't, honesty's); (2) tag questions for Kansai-flavored confirmations (…, isn't it? / …, wouldn't I?); (3) relaxed conversational openers (Truth be told, Honestly, Well now); (4) laid-back colloquial idioms over formal diction (saved my skin, tipping me off); (5) preserve Su-san and Ce-san. Excluded: fixed English regional accents, eye-dialect respellings, or Kansai-to-Scots/Southern mappings."
+  ],
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "decision": "Do not adopt the proposed closed Devices list as a shared canonical change in this batch. GLOSSARY.md:74 already governs Halibel: laconic, dry, worldly, relaxed dialectal ease; no fixed English regional accent or added eye dialect; preserve Su-san and Ce-san. The writer has fulfilled the request to propose devices; preserve that proposal for future reference work. Its ordinary contractions, conversational tags and colloquial diction are permissible choices under the existing rule rather than a new binding device quota. No frozen-packet or candidate change is required by this disposition. The independent reviewer must check the actual full draft against the unchanged source and existing guidance, repairing any departure."
+}

@@ -1,0 +1,58 @@
+{
+  "replacements": [
+    {
+      "index": 11,
+      "old": "“Oh, look at you worryin’ about me—that’s mighty kind of ya. See, Ana-bo’s pretty tough on me, so hearin’ a little appreciation like that honestly makes me happy.”",
+      "new": [
+        "“Oh, look at you worrying about me—that’s awfully kind of you. See, Ana-bo’s pretty tough on me, so hearing a little appreciation like that honestly makes me happy.”"
+      ]
+    },
+    {
+      "index": 17,
+      "old": "“See, just like that. Tryin’ to settle every last thing with coin-countin’—you’ve grown up into a real uncharming kid… Maybe Ricardo’s hands-off parenting made ya a little too shrewd?”",
+      "new": [
+        "“See, just like that. Trying to settle every last thing with coin-counting—you’ve grown up into a real uncharming kid… Maybe Ricardo’s hands-off parenting made you a little too shrewd?”"
+      ]
+    },
+    {
+      "index": 25,
+      "old": "“Can’t imagine that’s the case. My impression is… the Empire’s zombies are tougher. Word is the kid behind this is messin’ with the Empire’s Great Spirit, so maybe it’s a distance thing.”",
+      "new": [
+        "“Can’t imagine that’s the case. My impression is… the Empire’s zombies are tougher. Word is the kid behind this is messing with the Empire’s Great Spirit, so maybe it’s a distance thing.”"
+      ]
+    },
+    {
+      "index": 36,
+      "old": "“I didn’t see it firsthand, but those zombie kids at the dragon carriages multiplied, didn’t they? That black dragon pulled somethin’ similar on me. See, my whole sellin’ point’s a curse-kill that finishes ya the second it lands, so an opponent that doesn’t stay dead is the worst possible match for me.”",
+      "new": [
+        "“I didn’t see it firsthand, but those zombie kids at the dragon carriages multiplied, didn’t they? That black dragon pulled something similar on me. See, my whole selling point’s a curse-kill that finishes you the second it lands, so an opponent that doesn’t stay dead is the worst possible match for me.”"
+      ]
+    },
+    {
+      "index": 41,
+      "old": "“Not like anyone knowin’ changes much. Even if ya know about it, folks who can avoid takin’ even a single hit from me are pretty rare, right?”",
+      "new": [
+        "“Not like anyone knowing changes much. Even if you know about it, folks who can avoid taking even a single hit from me are pretty rare, right?”"
+      ]
+    },
+    {
+      "index": 49,
+      "old": "“Well, it’s not like I’m gonna cry and throw a fit sayin’ I don’t wanna go, mind you?”",
+      "new": [
+        "“Well, it’s not like I’m gonna cry and throw a fit saying I don’t wanna go, mind you?”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "high",
+    "summary": "Removed added eye-dialect respellings (-in' apostrophes, 'ya') and regional phrasing ('mighty kind') from Halibel's dialogue across six blocks (11, 17, 25, 36, 41, 49) per GLOSSARY.md:74 while preserving his laconic, relaxed register and source Ana-bo; verified all 254 blocks against the Japanese source and output profile."
+  }
+}

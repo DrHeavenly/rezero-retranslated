@@ -1,0 +1,93 @@
+{
+  "replacements": [
+    {
+      "index": 30,
+      "old": "“—Iah-iah-iu.”",
+      "new": [
+        "“—Iah-aah-iah-uh.”"
+      ]
+    },
+    {
+      "index": 37,
+      "old": "“—Oiou-aah-ei-ah.”",
+      "new": [
+        "“—Oh-ih-oh-uh-aah-eh-ih-ah.”"
+      ]
+    },
+    {
+      "index": 58,
+      "old": "For Garfiel, who had been furiously tearin’ apart Lamias, the *Pruning Squad*, and the dragon carriages alike without distinction using his beast-shifted strength and claws.",
+      "new": [
+        "For Garfiel, who had been furiously tearing apart Lamias, the *Pruning Squad*, and the dragon carriages alike without distinction using his beast-shifted strength and claws."
+      ]
+    },
+    {
+      "index": 65,
+      "old": "“Auuh!”",
+      "new": [
+        "“Ah-uuh!”"
+      ]
+    },
+    {
+      "index": 120,
+      "old": "“Nobody let up till the very end!”",
+      "new": [
+        "“Nobody let up till the very end, now!”"
+      ]
+    },
+    {
+      "index": 146,
+      "old": "“If this is an Empire you took even at the cost of killing your little sister… Lady Lamia… then take responsibility for it…! Fulfill your duty as Emperor…!”",
+      "new": [
+        "“If this is an Empire you took even at the cost of killing your little sister… Lady Lamia… then take responsibility for it…! Fulfill your duty as Emperor…!”"
+      ]
+    },
+    {
+      "index": 235,
+      "old": "“I am already here.”",
+      "new": [
+        "“I am already here, yes.”"
+      ]
+    },
+    {
+      "index": 240,
+      "old": "“Resistance is meaningless. Even without that, your conditions differ from the others. If you shed blood pointlessly and cease to suit the Emperor’s wishes, you will have no value.”",
+      "new": [
+        "“Resistance is meaningless. Even without that, your conditions differ from the others. If you shed blood pointlessly and cease to suit the Emperor’s wishes, you will have no value, you see.”"
+      ]
+    },
+    {
+      "index": 247,
+      "old": "“Nice and quick would make no sense. I have no desire to make you suffer; there is merely something I wish to confirm.”",
+      "new": [
+        "“Nice and quick would make no sense. I have no desire to make you suffer; there is merely something I wish to confirm, yes.”"
+      ]
+    },
+    {
+      "index": 258,
+      "old": "“A child—this too does not meet the conditions I desire.”",
+      "new": [
+        "“A child—this too does not meet the conditions I desire, no.”"
+      ]
+    },
+    {
+      "index": 292,
+      "old": "“Still, Ana-bo and the others were sayin’ somethin’ about the same ones turnin’ back into zombies, weren’t they?”",
+      "new": [
+        "“Still, Ana-bo and the others were saying something about the same ones turning back into zombies, weren’t they?”"
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3-flash-preview",
+    "effort": "low",
+    "summary": "Verified all 300 paragraphs against the Japanese source and scoped references. Corrected Spica's nonverbal mora spellings under GLOSSARY.md:54, removed unauthorized -in' eye dialect in narration (index 58) and Halibel's dialogue (index 292) per GLOSSARY.md:74 and the disposition, added a confirmatory tag for Anastasia's sentence-final と (index 120) per GLOSSARY.md:57, and preserved Viva's distinctive katakana sentence-final ダゾ particles across indices 235, 240, 247, and 258."
+  }
+}

@@ -1,0 +1,91 @@
+Window: "", App: Gemini.
+0 standard window Gemini — Mechanical output reminder from the existing output profile:…, Secondary Actions: Raise
+	1 split group
+		2 container
+			3 button Description: Search, Help: Search chats (⇧⌘F), ID: sidebar_header_search
+			4 button Description: Toggle Sidebar, Help: Toggle Sidebar (⌃⌘S), ID: sidebar_toggle
+			5 button Description: Gemini, Help: New chat (⇧⌘O)
+			6 button Description: New chat, Help: New chat (⇧⌘O)
+			7 scroll area Secondary Actions: Scroll Up, Scroll Down
+				8 list Sidebar
+					9 row (selectable)
+					10 row (selectable) Library
+					11 row (selectable) Images
+					12 row (selectable) Scheduled
+					13 row (selectable) Daily brief
+					14 row (selectable) More
+					15 row (selectable) Description: Notebooks, Value: expanded
+					16 row (selectable) New notebook
+					17 row (selectable) Description: All, Value: expanded
+					18 row (selectable) Re:Zero Chapter 1 Translation
+					19 row (selectable) Re:ZERO Chapter 8-69 Translation
+					20 row (selectable) Re:Zero Arc 8 Translations
+					21 row (selectable) [unrelated chat]
+					22 row (selectable) [unrelated chat]
+					23 row (selectable) Literary Translation of Japanese Excerpts
+					24 row (selectable) [unrelated chat]
+					25 row (selectable) Arc 8 Chapter Translation
+					26 row (selectable) Arc 7 Manual Chapter Translation
+					27 row (selectable) Arc 7 Chapter Translation
+					28 row (selectable) Arc 7 Manual Translation Handoff
+					29 row (selectable) Arc 7 Manual Translation
+					30 row (selectable) Arc 7 Manual Translation
+					31 row (selectable) Arc 7 Chapter Translation
+					32 row (selectable) Arc 7 Translation Handoff
+					33 row (selectable) Arc 7 Manual Translation
+					34 row (selectable) Arc 7 Translation Handoff Limitations
+					35 row (selectable) Arc 7 Chapter 2 Translation
+					36 row (selectable) Translation of Arc 7 Chapter 2
+					37 row (selectable) [unrelated chat]
+					38 row (selectable) [unrelated chat]
+					39 row (selectable) [unrelated chat]
+					40 row (selectable) [unrelated chat]
+					41 row (selectable) [unrelated chat]
+					42 row (selectable) [unrelated chat]
+					43 row (selectable) [unrelated chat]
+					44 row (selectable) [unrelated chat]
+					45 row (selectable) [unrelated chat]
+					46 row (selectable) [unrelated chat]
+					47 row (selectable) [unrelated chat]
+				48 scroll bar (settable, float) 0
+					49 value indicator (settable, float) 0
+					50 increment arrow button
+					51 decrement arrow button
+					52 increment page button
+					53 decrement page button
+			54 menu button Account and settings
+		55 splitter (disabled, settable, float) 229.5
+		56 container
+			57 scroll area Ask questions in a temporary chat
+				58 text entry area (settable) Description: Ask questions in a temporary chat, Help: Enter your prompt for Gemini. Type @ for connectors, skills and more.
+			59 button Description: Attach, Help: Add files and tools (⌘U)
+			60 button Description: Share screen, Help: Select screen context options.
+			61 button Description: Hydrogen High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Hydrogen
+			62 button Description: Stop response, ID: stop_button
+			63 scroll area
+				64 container
+					65 row (selectable)
+						66 cell
+							67 heading Secondary Actions: scroll left by a page, scroll right by a page, scroll up by a page, scroll down by a page, Description: Mechanical output reminder from the existing output profile: every quoted wordless beat, including one in Japanese 『』, uses curly American double quotes “…” around the unchanged number of em dashes. Do not use single quotation marks for isolated quoted wordless beats.
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping 
+					68 row (selectable)
+					69 row (selectable)
+				70 scroll bar (settable, float) 0
+					71 value indicator 0
+	72 toolbar
+		73 button Description: New chat, Help: Use temporary chat (⇧⌘N), ID: newChat_button, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Move next, Remove from toolbar
+		74 button Description: Open mini chat, Help: Toggle mini chat (⌘\), ID: collapse_button, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Remove from toolbar
+	75 close button
+	76 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	77 minimize button
+78 menu bar
+	79 Gemini
+	80 File
+	81 Edit
+	82 View
+	83 Chats
+	84 Window
+	85 Help
+
+The focused UI element is 58 text entry area (settable) Description: Ask questions in a temporary chat, Help: Enter your prompt for Gemini. Type @ for connectors, skills and more.

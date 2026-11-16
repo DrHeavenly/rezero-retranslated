@@ -1,0 +1,29 @@
+{
+  "validated_utc": "2026-11-16T05:48:14.204816+00:00",
+  "branch": "main",
+  "commit": "432760d18c7ccf4e0e80720d93aff0c4c0b4b17c",
+  "runs_validated": 74,
+  "accepted_receipts": 45,
+  "accepted_reviewed_final_bytes_match": true,
+  "accepted_writer_reviewer_identities_distinct": true,
+  "all_preexisting_final_and_receipt_hashes_unchanged": true,
+  "new_submissions": 1,
+  "same_chat_regenerations": 0,
+  "valid_draft": false,
+  "writer_attestation_exists": false,
+  "reviewer_packet_prepared": false,
+  "reviewer_launched": false,
+  "rest_of_batch_launched": false,
+  "workers_running": 0,
+  "next_chapter": 46,
+  "next_role": "writer",
+  "pending_count": 29,
+  "all_four_failed_response_hashes": {
+    "writer-invalid-response-1794806201417.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2",
+    "writer-invalid-response-1794806425086.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2",
+    "writer-invalid-response-1794807408976.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2",
+    "writer-invalid-response-1794808030795.txt": "6f978ce0988c2236d46536f67daa69f48e1942ffc61568c67241ff6f4373fda2"
+  },
+  "tool_code_changed": false,
+  "instrument_test_rerun_required": false
+}

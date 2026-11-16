@@ -1,0 +1,30 @@
+{
+  "replacements": [
+    {
+      "index": 156,
+      "old": "The girl who had been flung into this Vollachian Empire alongside Subaru and Rem, who had overcome countless hardships with them ever since and even linked up with this linked dragon carriage—Ubilluk was saying that she, carrying some of the heaviest baggage in this entire world, was necessary to drive back the disaster.",
+      "new": [
+        "The girl who had been flung into this Vollachian Empire alongside Subaru and Rem, who had overcome countless hardships with them ever since and even joined up with this linked dragon carriage—Ubilluk was saying that she, carrying some of the heaviest baggage in this entire world, was necessary to drive back the disaster."
+      ]
+    },
+    {
+      "index": 159,
+      "old": "Having likely followed the exact same train of thought as Subaru,",
+      "new": [
+        "He had likely followed the exact same train of thought as Subaru."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "gemini-3.1-pro",
+    "effort": "high",
+    "summary": "Full bilingual comparison completed across all 221 body blocks. Resolved a translation-caused lexical repetition in paragraph 156 and a sentence-fragment comma across a source period boundary in paragraph 159; all names, titles, First General rank forms, character registers, and formatting rules match the Japanese source."
+  }
+}

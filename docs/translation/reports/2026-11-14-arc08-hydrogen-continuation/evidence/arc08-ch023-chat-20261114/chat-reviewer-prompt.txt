@@ -1,0 +1,1619 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 347 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 347 body blocks; insertion before_index 348 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+Do not add the proposed story fact to shared GLOSSARY.md or REZERO_KNOWLEDGE_BASE.md during this batch. Preserve the writer proposal for targeted future reference maintenance. The existing Rigel / Spica record is explicitly scoped to the Sloth/Rem IF and must not supply main-story identity facts. Treat the main-source naming and its placement as source content, using the writer’s Spica romanization provisionally under the unchanged frozen packet. No new binding reference record or candidate change is required by this disposition. The independent reviewer must verify the spelling, identity, source naming order and any withholding directly against the complete Japanese, without importing the IF relationship.
+Verify the candidate under the unchanged frozen references and source; repair any departure from those existing rules.
+</WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:11 — Emilia Camp
+- **Ram** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:26 — Other Royal Selection Camps
+- **Anastasia Hoshin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:27 — Other Royal Selection Camps
+- **Julius Juukulius** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:60 — Terms & Concepts
+- **Return by Death (死に戻り)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:79 — Web Novel Arcs
+| Arc | Canonical English | Japanese | *(var.)* |
+| 6 | **The Corridor of Memories** | 記憶の回廊 | *Hall of Memories* |
+
+## glossary/false_friends.md:7 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 激情 | dead | violent emotion; fury; raging feeling; churning emotion | passion; ardour |
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 23 — Louis
+
+They really had been in a strange relationship, Natsuki Subaru thought.
+
+Rather than strange, a twisted stroke of fate was a better way to describe what had led Subaru and the others here.
+
+He hated everything about its ideals and its way of being—the Vollachian Empire.
+
+It made him want to cry out, asking why it had to be like this—Rem without her *memories*.
+
+He had loathed her, blaming everything on her—the Sin Archbishop of *Gluttony*, Louis Arneb.
+
+Handed a situation he could only curse, grieving and raging along the rails laid out before him, clashing again and again, Subaru had died and died and survived these days.
+
+There were also people he had connected with, people he had helped and been helped by—the Vollachian Empire.
+
+Her kindness and deep compassion were so unchanged it made him want to cry—Rem without her *memories*.
+
+Again and again, she had risked her life and devoted herself bravely to him—the Sin Archbishop of *Gluttony*, Louis Arneb.
+
+Chewing over the curse laid out for him, refusing to follow the rails set before him, hurting one another gently along the way, Subaru had died and died and survived these days.
+
+Would he curse, grieve, and hate? Or would he not curse, not grieve, and forgive?
+
+The time had come to finally settle that relationship, which had remained ambiguous for so long.
+
+“————”
+
+At Subaru’s declaration upon visiting the guest room, a sense of taut tension settled over the air inside.
+
+There were four people in the room: Rem and Louis, along with Ram and Tanza. Subaru had asked to speak with them—the former two as the parties directly involved, and the latter two as witnesses.
+
+Emilia, Beatrice, and the rest of the group were waiting for the resolution.
+
+Whatever form Natsuki Subaru’s answer might ultimately take.
+
+“…Is your important talk with Abel-san finished?”
+
+While Subaru was still thinking over how to broach the subject, Rem was the first to speak.
+
+Seated with Louis beside her and holding the girl’s hand, Rem’s posture—whether she was conscious of it or not—felt almost like a warning to keep his distance.
+
+At her question, Subaru shook his head.
+
+“It’s on pause for the moment. Unless we settle things on this end, that talk can’t move forward either. …That talk with Abel has to do with Louis, too.”
+
+“Aah-uh?”
+
+“Why would Louis-chan be?”
+
+“Because according to the prophecy of a guy called a *Stargazer*, Louis’s presence is important for winning this battle—that’s how the conversation went.”
+
+“——!”
+
+At Subaru’s unvarnished explanation of the premise, Rem’s expression turned bitter. Still holding Louis’s hand, Rem fixed her pale-blue eyes on Subaru with a “Then,”
+
+“Are you saying you intend to make Louis-chan fight? She is so small, a child who still does not understand anything, and you would do something so cruel…”
+
+“Whether fighting is necessary or not, we’ll table that for now. First, let me address the second part of what you just said. —Thinking Louis is a child who doesn’t understand anything is a mistake.”
+
+“What are you…”
+
+“Even if communicating with words is hard, Louis understands the situation she’s in just fine. She can choose who she wants to side with and who she doesn’t. And on top of that, she’s right here.”
+
+“That is…”
+
+At Subaru’s quiet words, Rem looked down, at a loss for a reply.
+
+Rem knew full well that Subaru’s rebuttal was the truth. Otherwise, Louis would never have been here in the first place.
+
+Being flung into the Vollachian Empire in a state of total confusion and clinging out of something like imprinting to Subaru and Rem, the first people she laid eyes on—they had survived far too many brutal life-or-death gauntlets for a reason like that to explain it.
+
+If imprinting wasn’t affection, just a survival instinct seeking a protector to stay alive, then it went without saying that staying with Subaru and Rem was a massive negative for survival.
+
+If all she wanted was to survive, Louis would have had a much easier time staying away from Subaru and the others.
+
+“On that point, Ram agrees with Barusu. Ram has only heard bits and pieces of the situation from Rem, but the fact that the child is here, separated from both Rem and Barusu, must be the result of her own choice.”
+
+“Nee-sama…”
+
+“Do not misunderstand, Rem. Ram is completely on your side, and has already resolved to tear Barusu limb from limb with you afterward, but Ram will not twist the facts.”
+
+“There was a pretty alarming declaration mixed in there, but thanks.”
+
+Subaru thanked Ram for chiming in, his feelings somewhere between gratitude and a wry grimace.
+
+Subaru sensed that this, too, was a warning check from Ram’s side. At the same time, it was her way of showing that she would approach this matter fairly and had no intention of siding with Rem purely out of emotion.
+
+It was behavior completely in line with the assessment of Ram that Rem herself had voiced so many times.
+
+“Nee-sama is too kind… is that it.”
+
+Whether she heard the under-her-breath murmur or not, Ram said nothing, gave a small snort, crossed her slender legs, and brought her teacup to her lips.
+
+Beside her, Tanza, who had seemed somewhat out of place, turned her dark eyes toward Subaru.
+
+“Like Ram-sama, I will not take Schwartz-sama’s side either. Since I am not fully aware of the circumstances, if you placed me here expecting an ally, please disabuse yourself of that notion.”
+
+“I know. Tanza’s always properly strict with me. I wasn’t expecting you to take my side.”
+
+“————”
+
+“Huh? Did you just get a little sulky? Why?”
+
+Following Ram’s lead with her own declaration as an impartial witness, Tanza’s expression turned slightly sulky.
+
+Tanza rarely showed much change in expression, yet this sulky face was one she made fairly often. Usually, it came out in response to Cecilus’s reckless words and deeds, or whenever Hiain said one word too many.
+
+And, quite frequently, it was directed at Subaru as well.
+
+At any rate, thanks to Ram and Tanza stating their positions, the mental preparation was complete.
+
+With that, Subaru turned squarely to face the main subjects—Rem and Louis.
+
+And then—,
+
+“Louis, I’m going to talk about something important now. I’m going to lay out everything I’ve been thinking about you, without hiding a thing. Will you listen without running away?”
+
+“…Aah-uh!”
+
+“Yeah. Good girl. Thanks.”
+
+After a fraction of a second’s hesitation, Louis nodded with a bright lift in her voice.
+
+That reaction, too, was proof that she properly understood what Subaru and the others around her were saying. Rem’s eyes darted nervously as she peered at Louis’s profile.
+
+Hoping to find the feelings she wished for there, Rem would surely have used the slightest sign of reluctance from Louis as an excuse to cut the conversation short.
+
+Yet in Louis’s profile, she could find no excuse to do so.
+
+“I think both Rem and Louis already know this. That from the very beginning, I was always wary of Louis, always kept her at arm’s length… and always hated her.”
+
+“————”
+
+“That was the biggest reason Rem suspected me so wildly at first, too. Trying to separate the two of you somehow, I even got my fingers broken, didn’t I.”
+
+“About what happened back then… I went too far as well.”
+
+“It’s fine. Looking back now, even that’s a good memory between me and Rem.”
+
+“Huh?”
+
+As Subaru answered while flexing the fingers of his left hand, Rem gave him a look questioning his sanity. Not only Rem, but Ram and Tanza gave him the exact same look, so even though they were talking about his fingers getting broken, Subaru changed the subject with an “Anyway,” before his spirit got broken too.
+
+“I was totally on guard against Louis. And Rem was totally suspicious of me for it. I don’t know what Louis was feeling, but you felt that tense atmosphere, didn’t you?”
+
+“Uuh?”
+
+“Even after we got separated once and met up with everyone from Shudraq, when we fled back from Guaral the first time, and before and after the battle to take Guaral—it was like that the whole time.”
+
+And so, more and more, an unbridgeable gulf had widened between Subaru and Rem.
+
+There was no doubt that a major part of why Subaru found Louis so hateful was how her presence had caused his relationship with Rem to deteriorate.
+
+Even those ill feelings toward Louis had begun to change after he was separated from Rem, headed for the Demon City of Chaosflame, and went through everything that happened there.
+
+Spending time with Louis without Rem between them, watching her throw herself desperately into protecting Subaru, little by little, Subaru had been forced to acknowledge her.
+
+That was why, after being separated in the Demon City and reuniting with Beatrice in the Imperial Capital, he had been genuinely glad that Louis was there too. None of the ill feelings he had harbored at the start remained there anymore.
+
+“If we could have just glossed over it and gone on without thinking too deeply, I’m sure that would’ve been easier. But that’s impossible. It’s just like a wound. Some wounds heal if you leave them alone, and some wounds only get worse and worse if you leave them alone. This is a wound we can’t leave alone.”
+
+To heal a wound, you have to treat it.
+
+And treatment doesn’t just rely on magic or medicine—sometimes, it calls for bold measures.
+
+This, too, was the kind of wound that demanded nothing less.
+
+So—,
+
+“Until now, I never said it once. Why I hated you, Louis.”
+
+“Uah-uh…”
+
+Gazing steadily into those blue eyes, Subaru laid bare his heart.
+
+As if answering Subaru’s earnest gaze and voice, Louis did not look away either. The girl possessed the resolve to accept whatever he might say.
+
+Instead—,
+
+“…Please stop.”
+
+Biting her lip, it was Rem who spoke in a trembling voice.
+
+She spoke in that trembling, almost pleading voice while still holding Louis’s hand. —No, that wasn’t it. That wasn’t right. It wasn’t Louis whose hand was being held.
+
+It was Rem. Rem was the one whose hand Louis was holding—he could see that.
+
+“I do not want to hear it. The reason you hated Louis-chan does not matter at all to me. Is it not enough that you are simply heartless?”
+
+Shaking her head weakly in refusal, Rem rejected Subaru’s words.
+
+Careful not to squeeze the hand resting in Louis’s, Rem instead clenched her other hand so tightly her knuckles creaked, trying to shut out whatever came next.
+
+He wanted to respect Rem’s feelings. He wanted to grant whatever Rem wished for.
+
+“I’m sorry. Even for you, I can’t let you cover your ears to this.”
+
+Still, he couldn’t.
+
+He could neither grant that wish of Rem’s nor respect it.
+
+The only choice left to Rem was to bolt from this room and refuse to listen. If she truly chose to do that, Subaru had no right to stop her.
+
+However, Rem understood it as well.
+
+To cover her ears to Subaru’s words here meant turning her back on her missing *memories*—,
+
+“————”
+
+And betraying the feelings of Ram, who was watching over her in silence.
+
+“Even so, I refuse… I do not want to hear it…!”
+
+Squeezing her eyes shut and clenching her teeth, Rem chose not to run away from this room.
+
+Yet she voiced a fierce, desperate rejection of whatever Subaru was about to say.
+
+Though her words struck his chest like blows, Subaru still did not take his eyes off Louis.
+
+“Uah-uh.”
+
+Louis’s lips moved, shaping an unformed voice into sound.
+
+Subaru knew clearly that the sound was calling his name—“Subaru.”
+
+Because he knew.
+
+“Louis, the reason I hated… and loathed you is—”
+
+“Stop…!”
+
+“—Because you’re the very person who stole Rem’s *memories*, the Sin Archbishop of *Gluttony*.”
+
+—Because he knew, Subaru had to answer her.
+
+***
+
+He had said it all. The words he had held back, at last.
+
+The moment he spoke them, there was none of the emotional release of confessing a secret, nor any cathartic satisfaction in condemning a hated enemy.
+
+All that remained was an anguish that had grown even heavier and more bitter even after spilling what had built up inside his chest.
+
+And that anguish only accelerated with what followed immediately after.
+
+“Waaaah——!!”
+
+Letting out a high-pitched cry, her face crumpled in distress, Rem lunged forward.
+
+Her hands grabbed Subaru by the front of his clothes, forcing him down onto his back with tremendous strength, pinning him beneath her before he could offer any resistance.
+
+He wouldn’t have been able to match her strength even if his body hadn’t shrunk, and with his body as small as it was now, it was even more hopeless.
+
+If Rem seriously put strength into both arms, she could easily have covered Subaru’s mouth.
+
+Yet Rem hadn’t done that before the decisive words came out.
+
+And even now, at the very moment she straddled him like this—,
+
+“Why… why is it like this…!”
+
+Wringing out her voice, her face twisted with violent emotion, glaring down at Subaru’s face from close enough that he could feel her breath, she still refused to use her arms by force.
+
+Even in an outburst of raw emotion, Rem held fast to reason at the very last line.
+
+“————”
+
+Feeling Rem’s hot breath against his face, Subaru raised a hand to hold back the onlookers.
+
+The instant Subaru was pushed down, Tanza had started to move instinctively to protect him. Out of the corner of his eye, Subaru had seen Ram catch Tanza’s arm to hold her back.
+
+Subaru signaled to the two of them that it was fine, then looked back at Rem right in front of him.
+
+From Rem’s pale-blue eyes, tears fell drop by drop onto Subaru’s cheeks.
+
+Neither anger nor sorrow, a deep helplessness dwelled in her eyes, alongside the reason that had made her hold onto that final thread of self-control. All of it was carried in those tears.
+
+And it was—,
+
+“Even without you telling me, I already knew… I knew that Louis-chan had something to do with the *memories* I cannot recall…!”
+
+“Rem…”
+
+“Because there could not be any other reason, could there. Why else would you treat Louis-chan so coldly and try over and over again to keep her away from me, unless being near Louis-chan put me in danger—that was the only possible reason, was it not…!”
+
+Her breath, her voice, her eyes—everything trembled weakly as Rem poured out her heart.
+
+Hearing that, Subaru closed his eyes. Of course she had.
+
+Rem, more than anyone else, was the victim directly suffering the loss of those *memories*.
+
+There was no way Rem herself cared less about her own *memories* than Subaru or anyone else did.
+
+More than anyone, she must have yearned to know where her *memories* were and agonized over them endlessly.
+
+“Of course I would notice, you know… Do you think I am an idiot? Perhaps I am an idiot. An idiotic woman who knows nothing at all. I do not know a single thing about you either! Nor do I want to know! And yet you barge straight in… I hate you, I truly hate you!”
+
+“————”
+
+“You cannot even compare to Louis-chan. Louis-chan has stayed by my side this entire time, and looked after me… And that very Louis-chan is the one who took my…”
+
+Unceasing tears not only struck Subaru’s cheeks, but ran down Rem’s cheeks and chin as well, adorning and disguising both her body and her heart in teardrops.
+
+Knowing the truth, and yet trying to wish she didn’t know.
+
+“All of it, all of it is just some mistake… all of it is just your lie…”
+
+“—Rem.”
+
+“—Ah.”
+
+As she whispered those weak words, Rem’s eyes wavered with tears, and when a large teardrop fell, her blurred vision must have cleared for a moment, letting her see Subaru’s face there.
+
+Pinned beneath her, Subaru gently cupped Rem’s face in both hands, holding her gaze on him.
+
+Dark eyes and blue eyes met, and Subaru spoke to that beloved face soaked with tears.
+
+“It’s not a lie. Everything Rem thought was right, and Louis was our enemy.”
+
+“—What do you mean, an enemy? Because she did something to my, my *memories*? If so… if so!”
+
+Shaking her head hard, Rem pulled free of Subaru’s hands and sat up. Without pausing, she turned back toward Louis, who remained standing in her original spot.
+
+“If so, I… I forgive Louis-chan. I am the one forgiving her, so that is enough, is it not. Look, that settles everything, does it not…”
+
+“No, it doesn’t. That doesn’t settle anything.”
+
+“Why is it not!!”
+
+“—Because I will never forgive Louis for hurting you.”
+
+To Rem, who declared with a cracking voice that she forgave Louis, Subaru stated it flatly.
+
+Hearing Subaru’s words, Rem’s eyes went wide and a hoarse breath escaped her lips. All at once, the strength drained from Rem’s body, and Subaru slowly sat himself up.
+
+With Rem still seated across his lap, Subaru sat upright and met her eyes at point-blank range.
+
+“It’s not just me. Ram, and everyone else—everyone who cares about Rem will never forgive Louis. No matter how much you say you forgive her.”
+
+“That… cannot be…”
+
+“Besides, Rem… what Louis did wasn’t just to you. So many, so many more people are suffering from the sin of *Gluttony* because of what Louis did.”
+
+Even if Rem truly forgave Louis—not in the heat of the moment, but out of genuine mercy from the bottom of her heart—there were countless other “Rems” in this world who could never forgive Louis.
+
+Unless those people were saved, Rem’s desperate plea could never bear fruit.
+
+“…There are many others as well?”
+
+“Yeah. An unimaginable number of people are suffering.”
+
+“Then… then there is nothing that can be done, is there.”
+
+“————”
+
+“From the very beginning, this was a problem with no solution, was it not. Telling me that nothing can be done… is that, is that what you call settling things?”
+
+Her lips trembling violently, big teardrops once again spilled down Rem’s eyes.
+
+Perhaps even more intensely than she grieved over her own *memories*, Rem wept for Louis.
+
+Just as she had cried out emotionally that she didn’t care about her *memories* and only wanted to save Louis—wanted her to be saved—Rem’s lips trembled and her tears fell.
+
+Every tear and every quaver in her voice tore through Subaru with sharp pain.
+
+“Sorry. Sounds like a bad joke, doesn’t it.”
+
+“…Please, do not apologize.”
+
+“Still, I’m sorry. For only being able to say things that keep hurting you and making you suffer.”
+
+“I told you, please do not apologize…! I do not want to hear it…!”
+
+“Sorry, but listen to me.”
+
+“I said…!”
+
+“I don’t want to give up. —I don’t want to leave Louis unforgiven forever.”
+
+“—Eh.”
+
+A sharp breath caught in Rem’s throat, and her eyes widened.
+
+Right in front of Rem, Subaru took a deep breath and licked his lips, making sure every single word of his thoughts came out true and reached the girls he wanted to hear them.
+
+“I feel the exact same way as Rem. I want to forgive Louis. I don’t want to stay unable to forgive her. But I can’t right now. Because Rem is precious to me.”
+
+“——!”
+
+“That’s why I can’t forgive Louis for doing something so awful to Rem, stealing Rem’s *memories*, and making Rem suffer like this even now.”
+
+Reaching out gently, Subaru wiped away a tear trailing down Rem’s cheek with his finger.
+
+Even as he wiped away that single drop, countless teardrops had already drenched Rem’s cheeks. Still, Rem did not break Subaru’s finger.
+
+Taking that as proof he hadn’t been rejected, Subaru went on.
+
+“Everyone yelled at me plenty over this. They scolded the hell out of me, telling me not to say or think such stupid things. Even now, Otto probably thinks things would wrap up cleanest if Louis just died.”
+
+Yet that was surely the natural way to think.
+
+Not quite self-purification, perhaps, but everyone understood in their hearts that things had to go that way. Subaru understood it in his head too, which was precisely why they had opposed him so fiercely.
+
+Still—,
+
+“Julius told me something. That guy is amazing. Or maybe he’s an idiot in the opposite direction. Even though he’s just as much a victim as Rem, no normal person could say something like that. He’s an idiot.”
+
+“————”
+
+“Smart people and idiots both said all kinds of things to me… Cool guys, kind girls, incredible people—lots of them talked to me, and I thought about it. I thought about it a ton, and I decided. My middle ground.”
+
+“A… middle ground…”
+
+“I want to believe in Louis. I want to forgive her. …But I can’t forgive her right this second.”
+
+As he voiced his thoughts and watched Rem’s eyes waver in front of him, the words a certain man had once spoken flashed through Subaru’s mind.
+
+“How could anyone get along with someone who decides whether others live or die on a whim?”
+
+The words spoken by a man he could never see eye to eye with dug painfully into Natsuki Subaru’s soul.
+
+He had been told that an attitude of deciding whether to forgive or not on a whim wasn’t worth trusting.
+
+Those words were surely right. The thing least worthy of trust was Subaru’s own heart.
+
+Even so, he had to come to terms with this heart that he couldn’t hand over to anyone else, and keep going.
+
+Coming to terms with a fragile, pathetic soul so easily swayed, so quick to flip its palm.
+
+“—Ah.”
+
+Subaru pulled Rem—frozen in surprise at his words—into a tight hug.
+
+Accounting for their height difference, Subaru slid out from beneath her weight and wrapped his arms around Rem’s head against his stomach as she sank down.
+
+Wanting with all his heart to convey to Rem just how precious she truly was to him.
+
+And then—,
+
+“—Uah-uh.”
+
+Hearing that voice, Subaru looked toward Louis.
+
+Left standing on the spot after Rem had let go of her hand, Louis had understood that her turn had come and called out to Subaru.
+
+“Uuh…”
+
+Seeing Louis standing there looking lost and uneasy, Rem let out a small “Ah,” and hurriedly stood up from Subaru’s embrace.
+
+Then Rem wrapped her arms around Louis from the front.
+
+“I-I am sorry, Louis-chan… For going ahead on our own like that…”
+
+“Ah-uh, uah-uh, aah-ah-uh.”
+
+“I am… sorry…!”
+
+Apologizing weakly, Rem wiped her face with her sleeve and stood beside Louis.
+
+She took Louis’s hand tightly once more—yet this time without leaning on her. Feeling a tiny pang of jealousy toward Louis for moving Rem’s heart like that, Subaru moved forward.
+
+On top of all that—,
+
+“—Louis, do you still want to become me?”
+
+“…Uh?”
+
+“…What are you talking about?”
+
+Neither of them seemed to understand the meaning of Subaru’s question, and the two tilted their heads in unison.
+
+Yes, both of them tilted their heads. Not only Rem, but Louis as well. —“Louis” as well.
+
+“It’s just like I told Rem a second ago. Even if Rem forgives you, I won’t forgive you, Louis. All the other people who fell victim to *Gluttony* won’t forgive you either. But—”
+
+“…And yet?”
+
+“And yet, Louis, I want to forgive you. If there’s any way I can, I want to. So tell me.”
+
+Making a conscious effort to keep his voice steady and free of tremor, Subaru looked straight at Louis.
+
+He saw Rem squeeze Louis’s hand tightly, and Louis squeeze her hand back. He wished with everything he had that this was the answer to the bond between the two of them.
+
+“Are you a Sin Archbishop? Or are you a possibility?”
+
+“————”
+
+“People told me over and over, and I think so too. This world won’t forgive a Sin Archbishop, and it mustn’t forgive one. The Sin Archbishop of *Gluttony*, Louis Arneb, is someone who must never be forgiven.”
+
+“————”
+
+“But you saved me. You shielded me over and over again. You don’t even know that you wanted to become me. You’re nothing like the Louis Arneb I knew. Even so, you can use the Authority of *Gluttony*. You still hold the Witch Factor.”
+
+That was the entirety of Subaru’s impression of “Louis” from all the time they had spent together.
+
+Despite looking identical to Louis Arneb, the Sin Archbishop he had encountered in the Corridor of Memories, and possessing the very same Authority as her, she acted nothing like the same person.
+
+Just like “Natsuki Subaru” once upon a time, and just like “Rem” right here now.
+
+Something that was the same, yet different.
+
+Something capable of choosing by its own will whether to remain the same or become different.
+
+To this “Louis,” he wanted to ask.
+
+“Are you a Sin Archbishop whom no one in this world will ever forgive? Or are you a possibility that might one day undo what the Sin Archbishop did?”
+
+“Ah, uh…”
+
+“Can you… can you start over and live anew?”
+
+If—just if.
+
+If “Louis’s” situation was the same as “Natsuki Subaru’s” or “Rem’s,” then what Subaru was throwing at her was a terribly cruel and unfair question.
+
+Subaru knew all too well the agony of having debts belonging to another version of yourself—things you had no memory or recollection of—come crashing down on your shoulders. Rem understood it too.
+
+And now, he was trying to place that exact same burden onto Louis.
+
+Even so—,
+
+“If you can do that, if that’s what you want, then take my hand.”
+
+As he spoke, Subaru slowly extended his hand toward Louis.
+
+Louis’s eyes darted back and forth between Subaru’s face and his outstretched hand. Beside the girl, Rem caught her breath and traced Subaru’s eyes and hand with her gaze as well.
+
+“Louis, tons of people curse you the exact same way I did. I can’t speak for how all those people feel. Just one thing, though—”
+
+“————”
+
+“I don’t know what it’ll take for everyone else to forgive you. Only… only, I can tell you what it’ll take for me to forgive you.”
+
+Before coming here, before being granted this time, Emilia had told him.
+
+Emilia had claimed Subaru was the one who taught her, though nothing could be further from the truth. Subaru was always the one being taught everything by everyone else.
+
+He hadn’t even been able to figure out how to resolve his own feelings until someone taught him.
+
+Why Subaru wanted to forgive Louis.
+
+And what it would take for Subaru to be able to forgive her—all of it.
+
+The way to reach that middle ground was—,
+
+“—Louis, save lots of people.”
+
+“————”
+
+“Right now, you’re going through something unfair. I get that you might be forced to carry a ridiculously unfair cross for things you have no memory of doing. Even so—”
+
+Taking a deep breath, looking at Louis with unwavering eyes, he told her.
+
+“Help lots of people.”
+
+“————”
+
+“Help them and help them, and keep on helping more people than you ever took from… If you do that, then at least I—at least I alone—can stand on your side.”
+
+—What you’ve done wrong never simply vanishes into thin air.
+
+Those were the words Anastasia had spoken before, and again just moments ago, freezing Subaru in his tracks.
+
+Words that had taught him there were things even Subaru’s Return by Death could never overturn—advice he now recognized as nothing short of trauma for him.
+
+However, when Anastasia spoke those words, she had also said this alongside them:
+
+“If you want folks to believe you’re in the right, you’ve got to show ’em somethin’ worth believin’. If you wanna change how people judge you, the only way is to overturn it with a different judgment.”
+
+That was the single most important part of the warning that had become Subaru’s trauma.
+
+The very reason Subaru was holding his hand out to Louis now was that her actions had overturned the ill feelings Subaru had held toward her.
+
+To spark that same change of heart that happened in Subaru inside every single person who fell victim to *Gluttony*.
+
+That was—,
+
+“—That’s the ‘From Zero’ I can give you.”
+
+Not even zero—she would have to start from minus on a worldwide scale.
+
+An absurdly, unimaginably vast and outlandish ordeal, a grandiose delusion of an argument that no one could ever believe would succeed.
+
+Yet that was everything Subaru was capable of giving her.
+
+And if it was an absurdly, unimaginably vast and outlandish ordeal, a grandiose delusion of an argument that no one could ever believe would succeed, then Subaru could help her with it.
+
+Just as Natsuki Subaru himself had once been helped in the very same way.
+
+“————”
+
+With his hand still extended, Subaru waited quietly for her answer.
+
+He didn’t rush her. Nor would he wait forever. Taking only the time needed, as much as was needed, he waited steadily for the needed answer to come.
+
+“I… do not know.”
+
+In that silence, beside Subaru and Louis as they stood mute, Rem murmured.
+
+For a brief instant, her words sounded as though she were rejecting Subaru’s proposal. Yet Rem’s gaze said otherwise.
+
+She continued.
+
+“About anything called a Sin Archbishop, or a name like Louis Arneb—any of it.”
+
+“————”
+
+“Still, if this Sin Archbishop, and this person called Louis Arneb, are not permitted to exist in this world… then what is this child supposed to become?”
+
+Her voice was trembling. Yet no tears pooled in her pale-blue eyes.
+
+As if declaring that with vision blurred by tears she could properly see neither the answer she sought nor the answer offered to her, Rem’s eyes were straight and clear.
+
+If she chose to be neither a Sin Archbishop nor Louis Arneb, what would she become?
+
+As “Louis,” carrying a mountain of unfairness, walking a path in search of a forgiveness that might not even exist at the end—who would that girl become?
+
+Asked that question, the words Subaru could give in return were—,
+
+“—Spica.”
+
+“Eh…?”
+
+“To this child, who is going to live a new way of life and a new self, I give this name.”
+
+Rem’s eyes went wide, and Louis’s eyes went wide as well.
+
+If she chose a different way of life from before and aimed for an entirely different future from here on out, Subaru intended to do everything within his power for her.
+
+In a world where no one would forgive a Sin Archbishop, in a world where no one would forgive Louis Arneb, he still wished from the bottom of his heart to forgive the girl standing right before him.
+
+Because he hoped she would become someone whom Subaru could forgive—.
+
+“Spica…”
+
+Speaking that name in stunned, dazed wonder, Rem shifted her gaze to the girl beside her.
+
+The girl was staring intently at Subaru. Subaru, too, looked at the girl without averting his eyes.
+
+He had his own wish for how he wanted things to turn out.
+
+Yet if he voiced it, the girl would surely follow it—she would put Subaru’s wish ahead of her own, so he kept silent.
+
+Because he wanted her to choose it for herself, not for someone else’s sake.
+
+So that after walking and walking and walking on, when she looked back down that road from far ahead, she would be able to feel that it was the path she had chosen and walked herself.
+
+“—Uah-uh.”
+
+“————”
+
+The girl’s thin lips moved. Subaru’s name was spoken softly.
+
+Remaining completely silent, Subaru waited. He didn’t want to rush her. Nor would he wait forever. He wanted to hear the answer she chose after taking the time she needed.
+
+As Subaru desperately held himself back like that, the girl’s expression changed.
+
+“Ah-uh-uah-uh.”
+
+Words spun gently and softly, accompanied by a blooming smile.
+
+Then tears spilled from the corners of her blue eyes, and the girl’s hand softly took Subaru’s outstretched hand.
+
+Welcoming that slender, soft warmth, Subaru squeezed his eyes shut.
+
+A new way of life, neither Sin Archbishop nor Louis Arneb.
+
+An ineradicable past of having been a Sin Archbishop, of having been Louis Arneb.
+
+Gripping tightly so as never to let go of the hand of the girl who would carry all of that as she walked a thorny path—the girl named “Spica”—,
+
+“I want to forgive you someday. —So let’s do our best together.”
+
+“…Ah-uh!”
+
+Grinning broadly, showing her white teeth, Spica smiled through her tears.
+
+Peering at Spica’s smile from the side, Rem’s emotions swelled until they burst.
+
+“——!”
+
+Shedding hotter, even more abundant tears than before, Rem threw her arms around Spica.
+
+Holding her tight, gathering her close, Rem wailed aloud. Drawn along by Rem, Spica’s face—startled at first by the sudden embrace—clouded over and crumpled,
+
+“—Ah-ah-ah-ah-uh!”
+
+Spica, too, cried out at the top of her lungs, her face all crumpled, looking every bit her apparent age even while bearing a fate far beyond her years.
+
+Just like any new life newly born into this world does.
+
+Like a newborn’s first cries, the girls went on wailing and wailing. They kept right on crying.
+
+—Subaru cried a little bit, too.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章２３　『ルイ』
+
+本当に、自分たちは奇妙な関係だったとナツキ・スバルは思う。
+
+　奇妙というよりも、悪質というべき巡り合わせが、スバルたちをここへ導いた。
+
+　その理念も在り方も全部大嫌いだ、ヴォラキア帝国。
+
+　どうしてなんだと泣きたくてたまらない、『記憶』のないレム。
+
+　全部お前の責任だと憎たらしかった、『暴食』の大罪司教ルイ・アルネブ。
+
+　呪うしかない状況をお膳立てされて、敷かれたレールの通りに嘆いて怒って、衝突を繰り返しながら、スバルはこの日々を死んで死んで生き抜いた。
+
+　触れ合い、助け合った人たちもいるのだ、ヴォラキア帝国。
+
+　優しさと思いやり深さは泣きたくなるくらい一緒の、『記憶』のないレム。
+
+　何度も命懸けで健気に尽くしてくれた、『暴食』の大罪司教ルイ・アルネブ。
+
+　お膳立てされた呪いを噛みしめて、敷かれたレールの通りにいくのを拒んで、優しく傷付け合いながら、スバルはこの日々を死んで死んで生き抜いた。
+
+　呪い、嘆き、憎むのか。呪わず、嘆かず、許すのか。
+
+　その、曖昧であり続けた関係に、決着を付けなくてはならないときが訪れたのだ。
+
+「――――」
+
+　客室を訪れたスバルの宣言に、空気の張り詰める感覚が室内を覆った。
+
+　室内にいるのはレムとルイ、それに加えてラムとタンザの合計四人。前者は当事者として、後者は見届け人として、スバルは彼女らと話すことを望んだ。
+
+　エミリアやベアトリス、他の一同は決着を待ってくれている。
+
+　ナツキ・スバルの出す答え、それが如何なる形に結ばれるのであっても。
+
+「……アベルさんとの、大事な話は終わったんですか？」
+
+　切り出し方を考えていたスバルに、先に言葉を発したのはレムだった。
+
+　傍らにルイを座らせ、その手を握ってやっているレムのそれは、彼女が意識しているのかいないのか、牽制のようなものにも思えた。
+
+　その問いかけに、スバルは首を横に振り、
+
+「今は中断ってところだ。こっちの話が片付かないと、その話も進められない。……そのアベルとの話にも、ルイのことが関係してる」
+
+「あーう？」
+
+「どうして、ルイちゃんが？」
+
+「『星詠み』って奴の予言で、この戦いに勝つためにルイの存在が大事だって、そういう話になったからだ」
+
+「――っ」
+
+　包み隠さず、前提を伝えたスバルにレムの表情が苦み走る。ルイの手を握ったまま、レムは「それでは」と薄青の瞳でスバルを見据えて、
+
+「あなたは、ルイちゃんを戦わせようというんですか？　こんなに小さくて、まだ何もわからないような子なのに、そんな残酷なことを……」
+
+「戦うのが必要かどうかってのは、いったん後回しだ。ただ、先に後ろの話だけは言わせてもらう。――ルイが何もわからない子ってのは、それは間違いだよ」
+
+「何を……」
+
+「言葉で意思疎通が難しくても、ルイはちゃんと置かれた状況をわかってる。味方したい相手も、そうしたくない相手も選べる。その上で、こいつはここにいるんだ」
+
+「それは……っ」
+
+　スバルの静かな言葉に、レムが下を向いて言葉に詰まった。
+
+　レムも、スバルの反論が事実だとわかっている。そうでなければ、そもそもルイはこうしてここにはいないのだ。
+
+　ヴォラキア帝国に飛ばされてきた時点で、わけのわからない状況で、初めて対面したスバルやレムに刷り込みのように甘えている。――なんて、そんな理由では説明がつかないぐらい、自分たちはとんでもない修羅場を乗り越えてきた。
+
+　刷り込みが愛情ではなく、自分が生き残るための庇護者を求めた防衛本能の表れなら、スバルやレムといることが生存にマイナスなのは言うまでもないことだ。
+
+　ただ生き残るだけなら、スバルたちといない方がルイにとって楽だった。
+
+「その点は、ラムもバルスに同意見ね。事情はレムからぽつぽつ聞いただけだけど、レムともバルスとも離れてその子がここにいるのは、自分で選んだ結果でしょう」
+
+「姉様……」
+
+「勘違いしないで、レム。ラムはレムの全面的な味方で、あとでバルスを一緒に八つ裂きにすることは心に決めているけれど、事実を捻じ曲げて語りはしないわ」
+
+「一部聞き捨てならない宣言があったけど、ありがとう」
+
+　口を挟んだラムに、スバルは感謝と渋さの合間ぐらいの気持ちで礼を言う。
+
+　それもまた、ラム側からの牽制だとスバルは感じた。同時に、ラムはこの話に公正に関わり、感情的にレムの味方をするつもりはないとの、そういう提示だとも。
+
+　それこそ、レムがたびたび口にしていたラムの評価通りの行動。
+
+「姉様は、優しすぎます……か」
+
+　口の中だけの呟きが聞こえたのか聞こえていないのか、ラムは何も言わずに小さく鼻を鳴らすと、細い足を組んでお茶のカップに口を付けた。
+
+　その傍らで、どこか所在なさげにしていたタンザも、その黒目でスバルを見ると、
+
+「ラム様と同じく、私もシュバルツ様に肩入れはしません。事情も測りかねておりますので、味方のつもりで置いたのでしたら勘違いなさらないようお願いします」
+
+「わかってる。タンザはちゃんと俺に厳しい。味方してくれとは思ってないよ」
+
+「――――」
+
+「あれ？　なんかちょっと不機嫌になった？　なんで？」
+
+　ラムに倣い、公平な立会人宣言をしたタンザの表情がちょっとムッとなった。
+
+　表情変化の少ないタンザだが、わりとするのがこのムッとした顔だ。大抵はセシルスの無茶な言動か、ヒアインが一言多いときなどに飛び出すことが多い。
+
+　あと、高頻度でスバルに向けていることもある。
+
+　ともあれ、ラムとタンザの立場表明のおかげで、マインドセットは終わった。
+
+　そのまま、スバルは改めて本命のレムとルイ、その二人と向き合う。
+
+　そして――、
+
+「ルイ、今から大事な話をする。お前についての、俺の腹の中身を包み隠さずにだ。逃げないで、聞いてくれるか？」
+
+「……あーう！」
+
+「そっか。いい子だ。ありがとな」
+
+　一瞬の躊躇いのあと、ルイが声を弾ませて頷く。
+
+　その反応もまた、彼女がスバルたちの、周りの話をちゃんと理解できていることの証拠だ。そのルイの横顔を、レムが目を泳がせながら覗き見る。
+
+　そこに、自分の望んだ感情があることを期待するレムは、ルイが少しでも嫌がる素振りを見せたら、それを理由に話を中断しただろう。
+
+　でも、ルイの横顔に、それをする理由を彼女は見つけられなかった。
+
+「レムもルイも、わかってると思う。俺が最初から、ルイのことをずっと警戒してて、ずっと疎んでて……ずっと、嫌ってたってことを」
+
+「――――」
+
+「レムが最初、やたら滅多に俺を疑った理由も、それが一番の原因だもんな。何とか二人を引き離そうとして、指まで折られたっけ」
+
+「あのときのことは……私も、やりすぎました」
+
+「いいんだ。今となっちゃ、あれも俺とレムとのいい思い出だよ」
+
+「は？」
+
+　左手の指を折り曲げしながら答えたスバルに、レムが正気を疑う顔をした。レムだけでなく、ラムとタンザにも同じ顔をされたので、指を折られた話なのに、心を折られる前にスバルは「ともかく」と話を変えた。
+
+「俺はバリバリ、ルイのことを警戒してた。そんな俺のことを、レムはバリバリ疑ってた。ルイがどんな気持ちだったかわからないけど、ピリピリした空気は感じてた、よな？」
+
+「うー？」
+
+「一回はぐれて、シュドラクのみんなと合流したあとも、グァラルから一回逃げ帰ったときも、そのあとのグァラル攻略戦の前後も、ずっとそうだった」
+
+　だからますます、スバルとレムとの間には埋め難い溝が広がっていった。
+
+　スバルがルイを憎らしく思った理由に、彼女の存在がレムとの関係悪化を招いたというのが多分に影響していたのは疑いようのないことだ。
+
+　そんなルイへの悪感情も、レムと別行動になって、魔都カオスフレームへ向かい、そこでの出来事で変わることになった。
+
+　レムを介さずルイと過ごし、彼女がその懸命さでスバルを守ろうとして、徐々に徐々に、スバルも認めざるを得なくなって。
+
+　だから、魔都ではぐれたあと、帝都でベアトリスと再会した場にも、ルイがいたことを素直に喜べた。そこに、もう最初の頃にあった悪感情はどこにもなくて。
+
+「そのまま、なあなあで深く考えないでいけたら、きっと楽だったんだと思う。でも、そんなのは無理なんだ。傷口とおんなじなんだよ。放っておいても治る傷もあれば、放っておいたらどんどん悪化する傷もある。これは、放っておいちゃいけない傷なんだ」
+
+　傷口を癒すためには、治療をしなければならない。
+
+　そして治療は、魔法や薬に頼るだけじゃなく、時には大胆な方法を使うこともある。
+
+　これもまた、そうしなくてはならない類の傷なのだ。
+
+　だから――、
+
+「今まで一度も、俺は言わなかった。どうして俺が、ルイ、お前を嫌ってたのかを」
+
+「うあう……」
+
+　じっと、その青い目を見てスバルは心情を吐露する。
+
+　スバルの真剣な眼差しと声に応えるように、ルイもそこから目を逸らさなかった。何を言われても受け入れようと、そういう覚悟が少女にはあった。
+
+　その代わりに――、
+
+「……やめてください」
+
+　唇を噛んで、震える声でそう言ったのはレムの方だった。
+
+　まるで懇願するように震える声を、彼女はルイの手を握ったままで言った。――否、違った。そうではない。手を握られているのは、ルイではなかった。
+
+　レムの方だ。レムの方が、ルイに手を握られていると、それがわかる。
+
+「聞きたく、ありません。あなたがルイちゃんを嫌っていた理由なんて、そんなのどうでもいいです。あなたが薄情なだけで、いいじゃないですか」
+
+　嫌々と、弱々しく首を横に振って、レムがスバルの言葉を拒絶する。
+
+　ぎゅっと、ルイの手に重ねた手に力を込めるのを避けながら、代わりに反対の手を骨が軋むほど強く握りしめて、レムはその先を拒もうとした。
+
+　そのレムの気持ちを尊重してやりたい。レムの望みを何でも叶えてやりたいと思う。
+
+「ごめん。このことは、お前にも耳を塞がせてやれない」
+
+　でも、ダメだった。
+
+　レムのその望みを叶えてやることも、尊重してやることもできなかった。
+
+　レムにあるのはこの部屋を飛び出して、聞かないという選択を取ることだけ。彼女が本気でそれをするなら、スバルにもレムを止める権利はない。
+
+　しかし、レムにもわかっている。
+
+　ここでスバルの言葉に耳を塞ぐということは、自分の欠けた『記憶』に背を向けるということであり――、
+
+「――――」
+
+　無言で自分を見守っている、ラムの気持ちを裏切るということなのだと。
+
+「それでも、嫌です……聞きたく、ない……っ」
+
+　ぎゅっと目をつむり、歯を食い縛って、レムはここから逃げ出すことを選ばない。
+
+　しかし、スバルの言葉の先には拒絶感を強く強く訴える。
+
+　その言葉に胸を叩かれながら、スバルもまた、ルイから目を離さなかった。
+
+「うあう」
+
+　ルイの唇が動いて、そう、言葉にならない声を音にする。
+
+　その音が、『スバル』と自分の名前を呼んでいるのも、ちゃんとわかっていた。
+
+　わかっていたから。
+
+「ルイ、俺がお前を嫌って……憎んでた理由は」
+
+「やめて……っ！」
+
+「――お前が、レムの『記憶』を奪った張本人、『暴食』の大罪司教だからだ」
+
+　――わかっていたから、スバルもそれに応えなくてはならなかった。
+
+　　　　　　　　　　　　　　　　△▼△▼△▼△
+
+　言い切った。言わずにおいた言葉を、ついに。
+
+　告げた瞬間、そこには秘密を打ち明けた感慨や、憎らしい相手を糾弾するような胸のすく感覚は一切なかった。
+
+　あったのは、胸に溜め込んだものを明かしてなお、重さと苦みを増した懊悩。
+
+　そしてそれは、続くその後の展開でさらに加速する。
+
+「わああああ――っ！！」
+
+　高い声を張り上げ、その顔をくしゃくしゃにしながら、レムの手が伸びてくる。
+
+　彼女の手がスバルの胸倉を掴むと、ものすごい力で強引に押し倒され、何の抵抗もできないままに体の上に乗っかられる。
+
+　体が小さくなっていなくても叶わなかったろうが、体が小さい今は余計にそうだ。
+
+　レムが本気でその両腕に力を込めたら、スバルの口なんて簡単に塞がれてしまう。
+
+　でも、レムは決定的な一言が出るまで、それをしなかった。
+
+　そして今、こうしてスバルに馬乗りになった瞬間だって。
+
+「どうして……どうしてなんです……っ」
+
+　声を振り絞り、激情で顔をくしゃくしゃにしながら、息がかかるほどの距離でスバルの顔を睨みながら、その腕を力ずくに用いようとはしない。
+
+　感情を激発させて、それでもレムは、最後の一線で理性的だった。
+
+「――――」
+
+　そのレムの熱い息を顔に感じながら、スバルは伸ばした手で外野を制する。
+
+　スバルが押し倒された瞬間、とっさにタンザはスバルを守るために動こうとした。そのタンザの腕をラムが引き止めていたのが、視界の端に見えていたから。
+
+　スバルの側からも、それでいいと二人に訴え、目の前のレムを見つめる。
+
+　その、レムの薄青の瞳からぽたぽたと、涙がスバルの頬に落ちた。
+
+　怒りでも悲しみでもない、やり切れなさが強く宿った瞳と、彼女に最後の一線の理性を守らせた理由。それが涙にこもっている。
+
+　それは――、
+
+「あなたに言われなくたって、私だってわかっていました……ルイちゃんが、私の思い出せない『記憶』と関係あることは、わかっていました……！」
+
+「レム……」
+
+「だって、他にないじゃないですか。あなたがあんなに、ルイちゃんのことを邪険にして、何度も何度も私から遠ざけようとする理由なんて、ルイちゃんの傍にいたら私が危ないんだって、それしか、ないじゃないですか……っ」
+
+　吐息も、声も、その瞳も、全部を弱々しく震わせて、レムが己の心を吐露する。
+
+　そう聞かされ、スバルは目をつぶった。当然のことだった。
+
+　他ならぬレムこそが、失われた『記憶』という被害の当事者なのだ。
+
+　そのレム自身が、スバルや他のみんなよりも自分の『記憶』を気にしていないなんて、そんな馬鹿なことがあるはずがない。
+
+　誰よりも、自分の『記憶』の在処を焦がれ、悩み抜いていたに決まってる。
+
+「気付きますよ……私のこと、馬鹿だと思ってるんですか？　馬鹿かもしれません。何にも知らない、馬鹿な女です。あなたのことだって何にも知らない！　知りたくもない！　それなのにずけずけと踏み込んで……大嫌いです、あなたなんて！」
+
+「――――」
+
+「あなたなんて、ルイちゃんと比べ物になりません。ルイちゃんはずっと、私と一緒にいてくれて、私を気遣ってくれて……その、ルイちゃんが、私の……」
+
+　とめどなく溢れる涙が、スバルの頬を打つだけでなく、レムの頬も、顎も伝い、涙滴で彼女の身も心も装飾し、偽っていく。
+
+　わかっていて、その上でわからないでいることを望もうとする。
+
+「全部、全部何かの間違いで……全部、あなたの嘘で……」
+
+「――レム」
+
+「――ぁ」
+
+　弱々しく、そうこぼしたレムの瞳が涙で揺れ、大きな涙滴が落ちると、きっと彼女のぼやけた視界は一時的に晴れて、そこにスバルの顔が見えたはずだ。
+
+　押し倒されたスバルが、その両手でレムの顔をそっと挟み、自分に視線を固定する。
+
+　黒瞳と青い瞳とが交錯して、スバルは涙でびしょびしょの愛しい顔に、告げる。
+
+「嘘じゃない。レムの思ってたことは全部そうで、ルイは、俺たちの敵だった」
+
+「――っ、敵って、なんですか。私の、私の『記憶』をどうかしたからですか？　だったら……だったら！」
+
+　強く頭を振って、レムはスバルの手を離れると体を起こした。そのまま彼女は、最初の位置に立ったままのルイを振り向いて、
+
+「だったら、私が……私がルイちゃんを許します。私が許すんですから、それでいいじゃないですか。ほら、それで、全部解決じゃないですか……」
+
+「いいや、ダメだ。それじゃ、何も解決してない」
+
+「なんでですか！！」
+
+「――俺が、お前を苦しめたルイを、絶対に許さないからだ」
+
+　声をひび割れさせ、ルイを許すと、そう言ったレムにスバルは断言した。
+
+　そのスバルの言葉を聞いて、目を見開いたレムが掠れた息を漏らす。ふと、レムの体から力が抜けて、スバルはゆっくりと体を起こした。
+
+　まだ、スバルの体に乗ったままのレムと、体を起こして至近距離で見合う。
+
+「俺だけじゃない。ラムも、他のみんなも、レムを大切だって思ってる全員が、ルイのことを許さない。お前がルイを許すって、どんなに言ってもだ」
+
+「そん、なの……」
+
+「それにな、レム……ルイがしでかしたことは、お前のことだけじゃない。もっと、もっとたくさんの、大勢の人が、ルイのしたことで、『暴食』の罪に苦しんでるんだ」
+
+　たとえレムが本当にルイを許しても、勢い任せでない心からの慈悲で彼女を許しても、この世界にはもっと大勢の、ルイを許せないたくさんの『レム』がいる。
+
+　その人たちが救われない限り、レムの必死の訴えが実を結ぶことは、ない。
+
+「……他にも、大勢の？」
+
+「ああ。途方もないくらい、たくさんの人が苦しんでる」
+
+「じゃあ……じゃあ、どうにもならないじゃないですか」
+
+「――――」
+
+「最初から、どうにもならない、そういう問題じゃないですか。どうにもできないってことを伝えて……それが、それがあなたの言う決着ですか？」
+
+　わなわなと唇を震わせて、レムの瞳をまたしても大粒の涙が伝っていく。
+
+　あるいは自分の『記憶』について苦しむよりも強く、レムはルイのことで涙する。
+
+　自分の『記憶』なんていいからルイを救いたいと、救ってほしいと、そう感情的になった通りに、レムは唇を震わせた。涙した。
+
+　その涙にも、震え声にも、スバルは切り裂かれる痛みを味わった。
+
+「ごめん、ふざけてるよな」
+
+「……謝らないで、ください」
+
+「でも、ごめん。レムにとって、ずっと辛くて苦しいことしか言えなくて」
+
+「だから、謝らないでください……っ。私は、聞きたくない……！」
+
+「ごめん、でも聞いてくれ」
+
+「だから……っ！」
+
+「俺は、諦めたくない。――ルイを、許さないままでいたくない」
+
+「――ぇ」
+
+　ひゅっと、レムの喉から息が漏れて、彼女の目が見開かれる。
+
+　そのレムの正面で、スバルは大きく深呼吸して、自分の唇を舐めた。一言一句、自分の考えが過たず、ちゃんと聞かせたい子たちに伝わるように。
+
+「俺も、レムと同じだ。ルイを許したい。ルイを許せないままでいたくない。でも、無理なんだ。だって俺は、レムのことが大事だから」
+
+「――っ」
+
+「だから、そのレムにひどいことをして、レムの『記憶』を奪って、今もレムをこんな風に苦しめてるルイのことを許してやれない」
+
+　そっと手を伸ばし、スバルはレムの頬を伝う涙を指で拭った。
+
+　その一滴を拭ったところで、たくさんの涙滴がすでにレムの頬を濡らしている。それでも、レムはスバルの指を折らなかった。
+
+　拒絶されなかったのだと、だからスバルは言葉を続ける。
+
+「みんなにも散々言われたよ。馬鹿なこと言うな考えるなって、すげぇ叱られた。たぶん、オットーは今もルイが死んだ方が丸く収まると思ってると思う」
+
+　でもそれが、きっと自然な発想なのだ。
+
+　自浄作用とは言わないが、そうならなくてはいけないと皆が心では理解している。スバルも頭ではわかっていて、だからこそ強く反対された。
+
+　だけど――、
+
+「ユリウスに言われた。あいつ、すげぇ奴だ。逆に馬鹿かもしれない。あいつだって、レムに負けず劣らずの被害者のくせに、あんなこと、普通言えねぇ。馬鹿だよ」
+
+「――――」
+
+「賢い奴にも、馬鹿な奴にも色々言われて……カッコいい奴にも、優しい子にも、すごい人にもたくさん言われて、考えた。いっぱい考えて、決めた。俺の落とし所」
+
+「落とし、どころ……」
+
+「俺は、ルイを信じたい。許したい。……でも、今すぐは許してやれない」
+
+　そう、自分の考えを口にして、目の前のレムの瞳が揺れるのを見ながら、スバルの頭の中を、ある男から言われた言葉が過った。
+
+『好みでコロコロ他人の生き死にを決めるような奴と、付き合えるわけあるか』
+
+　相容れなかった男に言われた言葉が、ナツキ・スバルの魂に痛々しく爪を立てる。
+
+　好みでコロコロ、許す許さないを決めるような態度は、信じるに値しないと言われた。
+
+　きっと、あの言葉は正しい。一番信用ならないのは、スバル自身の心だ。
+
+　それでも、誰に譲るわけにもいかないこの心と折り合いをつけて、やっていく。
+
+　絆されやすくて、すぐに掌を返すような脆くて情けない魂と、折り合いをつけて。
+
+「――ぁ」
+
+　スバルの言葉に驚いて、動けずにいたレムをぎゅっと抱きしめた。
+
+　身長差があるところを、スバルは自分を下敷きにする彼女の体から引き抜いて、へたり込んだレムの頭をお腹に抱えるように抱きしめた。
+
+　スバルが本当に心から、レムを大事に思っていることが伝わってほしくて。
+
+　それから――、
+
+「――うあう」
+
+　その声が聞こえて、呼ばれたスバルはルイの方を見た。
+
+　レムに手を離され、その場に立ち尽くしていたルイは、自分の番がきたのだとわかっていて、スバルのことを呼んだ。
+
+「うー……」
+
+　心細そうに立つルイ、その姿に「あ」と声を漏らし、スバルに抱きしめられていたレムが慌てて立ち上がった。
+
+　そしてレムはルイを正面から抱きしめて、
+
+「ご、ごめんなさい、ルイちゃん……私たちで、勝手に……」
+
+「あう、うあう、あーあう」
+
+「ごめん、なさい……っ」
+
+　弱々しく謝りながら、レムが自分の顔を袖で拭い、ルイの隣に立った。
+
+　また、ルイの手をぎゅっと握り、しかし、寄りかかるのではない顔で。そうレムの心を動かしたルイに、またちょっとだけ嫉妬する。
+
+　その上で――、
+
+「――ルイ、まだ俺になりたいか？」
+
+「……う？」
+
+「……何を、言ってるんですか？」
+
+　スバルの質問、その意味がわからなかったらしく、二人が揃って首を傾げる。
+
+　そう、二人で首を傾げた。レムだけでなく、ルイもまた。――『ルイ』も、また。
+
+「さっき、レムに言った通りだ。たとえレムが許しても、俺はルイを許さない。他の大勢の、『暴食』の被害に遭った人たちも、ルイを許さないはずだ。でも」
+
+「……でも？」
+
+「でも、ルイ、俺はお前を許したい。許せるものなら、そうしたい。だから、聞かせてくれ」
+
+　しっかりと、声が震えないように意識して、スバルはルイを真っ直ぐに見る。
+
+　レムがルイの手をぎゅっと握り、ルイもその手を握り返しているのを見る。それが、二人の関係の答えなのだと、そう願いながら。
+
+「お前は、大罪司教か？　それとも、可能性か？」
+
+「――――」
+
+「散々言われた。俺もそう思ってる。この世界は大罪司教を許さないし、許しちゃいけない。『暴食』の大罪司教、ルイ・アルネブは許されちゃいけない存在なんだ」
+
+「――――」
+
+「でも、お前は俺を助けてくれた。何度も何度も庇ってくれた。自分が、俺になりたがってたことも知らない。俺の知ってるルイ・アルネブとは全然違う。それでも、『暴食』の権能は使える。魔女因子は持ってる」
+
+　それがスバルの、これまで過ごしてきた『ルイ』への印象の全部だ。
+
+『記憶の回廊』で出くわした大罪司教、ルイ・アルネブと同じ見た目をしていて、彼女と同じ権能を持っているにも拘らず、同じ人間とは思えない態度。
+
+　それはいつかの『ナツキ・スバル』のように、今こうしている『レム』のように。
+
+　同じでありながら、違っているもの。
+
+　同じであることも、違っていることも、自分の意思で選び取ることができるもの。
+
+　そんな『ルイ』に、問いたい。
+
+「お前は、この世界の誰も許してくれない大罪司教か？　それとも、大罪司教がしでかしたことを取り戻せるかもしれない、可能性か？」
+
+「あ、うぅ……」
+
+「お前は……お前は、新しく生き直せるか？」
+
+　もしも、もしもだ。
+
+　もしも『ルイ』の置かれている状況が、『ナツキ・スバル』や『レム』と同じなら、スバルが投げかけているのはひどく残酷で、理不尽な問いかけだった。
+
+　身に覚えも、心当たりもない、自分ではない自分の負債が圧し掛かってくる苦しみを、スバルはよく知っている。レムも、わかっている。
+
+　そしてそれと同じものを、こうしてルイにもまた被せようとしているのだ。
+
+　だけど――、
+
+「それができるなら、それを望むなら、俺の手を取ってくれ」
+
+　言いながら、スバルはゆっくりと自分の手を、ルイへと差し出した。
+
+　ルイの目がスバルの顔と、差し出された手とを行き来する。同じように、少女の隣で息を呑んだレムも、スバルの瞳と手とを視線で辿った。
+
+「ルイ、たくさんの人が、俺とおんなじようにお前を呪ってる。その人たちみんなの気持ちを代弁するのは俺にはできない。けど、一個だけ」
+
+「――――」
+
+「お前がどうしたらみんなに許されるのか、俺にはわからない。ただ……ただ、俺がお前を許すために必要なことは、教えてやれる」
+
+　ここにくる前に、この時間を許してもらう前に、エミリアが言ってくれた。
+
+　エミリアは、スバルが教えてくれたなんて言っていたけど、とんでもない。スバルはいつだって、みんなに教えてもらってばっかりだ。
+
+　自分の気持ちの解決方法さえ、教えてもらわなくちゃわからなかった。
+
+　スバルが、どうしてルイを許したいと思っているのかも。
+
+　どうしたら、スバルがルイを許してやることができるのかも、全部。
+
+　その、落とし所へ辿り着くための方法は――、
+
+「――ルイ、大勢の人間を救え」
+
+「――――」
+
+「今、お前は理不尽な目に遭ってる。自分には身に覚えのないことで、とんでもなく理不尽な十字架を背負わされそうになってるのかもしれないってわかってる。それでも」
+
+　大きく息を吸って、揺れない瞳でルイを見て、伝える。
+
+「大勢の人間を助けるんだ」
+
+「――――」
+
+「助けて助けて、助け続けて、奪った以上に助け続けていれば……少なくとも俺は、俺だけは、お前に味方してやれるんだ」
+
+　――やらかしたことは、絶対に消えてなくならない。
+
+　それはアナスタシアが以前、そして直前にも、スバルを凍りつかせた発言だ。
+
+　スバルの『死に戻り』にさえ、決して覆せないものがあると教えた、スバルにとってはトラウマに等しい忠告だと、そう今は思えている言葉。
+
+　しかし、アナスタシアはこの発言のとき、合わせてこうも発言していた。
+
+「自分の正しさを信じてもらいたければ、それなりのものを見せなくちゃいけない。評価を変えるには、別の評価で覆すしかない」
+
+　それこそが、スバルのトラウマになった忠告の、最も重要な部分だ。
+
+　スバルが今、こうしてルイに手を差し出しているのも、彼女の行動が、スバルの抱いていた悪感情を覆したから。
+
+　その、スバルに起こった心の変化を、『暴食』の被害に遭った全ての人たちに起こす。
+
+　それが――、
+
+「――それが、俺がお前に用意してやれる『ゼロから』だ」
+
+　ゼロどころか、世界規模でマイナスから始めなければならない。
+
+　途轍もなく、途方もなく、遠大で荒唐無稽な難題で、やり遂げられるなんて誰が信じられるだろうかという、そんな誇大妄想みたいな理屈。
+
+　だが、それがスバルが用意してやれる精一杯だった。
+
+　そしてこの途轍もなく、途方もなく、遠大で荒唐無稽な難題で、やり遂げられるなんて誰も信じられないような誇大妄想みたいな理屈なら、スバルは手伝ってやれる。
+
+　他ならぬ、ナツキ・スバルがかつてそうしてもらったのと同じように。
+
+「――――」
+
+　手を差し出したまま、スバルはじっと、答えが出るのを待つ。
+
+　急かしもしない。永遠に待つこともしない。必要な時間を、必要なだけかけて、必要な答えが出るのを、じっと待ち続ける。
+
+「私は……知りません」
+
+　その静寂の中、押し黙っているスバルとルイの傍ら、レムが呟いた。
+
+　一瞬、それがスバルの提案を聞き入れないという意味かとも思われる発言だった。しかし、そうではないと、レムの眼差しが言っていた。
+
+　彼女は、続ける。
+
+「大罪司教というものも、ルイ・アルネブなんて名前のことも、全部」
+
+「――――」
+
+「でも、その大罪司教というものも、ルイ・アルネブという人間も、この世界にいることを許されないなら……この子は、何になるんですか？」
+
+　声は、震えていた。でも、その薄青の瞳に涙は湛えていなかった。
+
+　潤んでぼやけた視界では、自分の欲する答えも、相手が提示した答えもちゃんと見えないと、そう訴えかけるように、レムの瞳は真っ直ぐだった。
+
+　大罪司教でも、ルイ・アルネブでもないことを選ぶなら、何になるのか。
+
+『ルイ』として、たくさんの理不尽を背負い、その向こう側にあるかどうかもわからない許しを求める道を往く。――そんな少女が、何者になるのか。
+
+　そう問われ、スバルが返せる言葉は――、
+
+「――スピカ」
+
+「え……？」
+
+「新しい生き方と、新しい自分を生き直すその子に、俺はこの名前を贈る」
+
+　レムの目が見開かれ、そしてルイもまたその瞳を見開いた。
+
+　これまでと違う生き方を選び、これからは全く異なる未来を目指すなら、スバルは自分がしてやれることは全部してやるつもりだ。
+
+　誰も大罪司教を許さない世界で、誰もルイ・アルネブを許さない世界で、それでも目の前の少女を許したいと心から思うから。
+
+　スバルが少女のことを許せるように、そんな何者かになってほしいと望むから――。
+
+「スピカ……」
+
+　唖然と、呆然としながら、その名前を口にして、レムの視線が傍らを見る。
+
+　少女はじっと、スバルを見つめていた。スバルも、目を逸らさずに少女を見ていた。
+
+　こうなってほしいと、そういう願いはある。
+
+　でも、それを口にすれば、きっと少女はそうしてしまうから。自分の願いではなく、スバルの願いを尊重してしまうから、言わない。
+
+　誰かのためじゃなく、自分のために選び取ってほしいから。
+
+　自分が歩いて歩いて歩き続けて、歩き続けた先にその道を振り返ったとき、自分が選んで歩いてきた道だと、そう思えるようであってほしいから。
+
+「――うあう」
+
+「――――」
+
+　少女の薄い唇が動いた。スバルの名前が、柔らかく呼ばれた。
+
+　じっと黙って、スバルは待つ。急かしたくもない。永遠に待ちもしない。必要な時間をかけて、必要なものを選んだ、その答えを聞きたくて。
+
+　そうして、自分を必死で抑え込むスバルに、少女の表情が変わった。
+
+「あううあう」
+
+　緩く柔く、紡がれた言葉と浮かんだ微笑み。
+
+　そして、青い瞳から、その眦から涙が伝い落ちて、少女の手が、差し出されたスバルの手を、そっと握る。
+
+　その細く、柔らかい感触を迎え入れ、スバルはぎゅっと目をつぶった。
+
+　大罪司教でも、ルイ・アルネブでもない、新しい生き方。
+
+　大罪司教であり、ルイ・アルネブであったという、拭い去れない過去。
+
+　それを抱え込み、茨の道を歩んでいくことになる少女――『スピカ』の手を、ぎゅっと強く、手放さないように握りしめて。
+
+「俺は、いつかお前を許したい。――だから、一緒に頑張ろう」
+
+「……あう！」
+
+　ニッと、白い歯を見せて、涙顔でスピカが笑った。
+
+　そのスピカの笑顔を横から覗き込んでいたレムの、その感情が膨れ上がり、決壊する。
+
+「――っ」
+
+　それまで以上に、熱く、たくさんの涙を流したレムがスピカを抱きしめた。
+
+　抱きしめて、掻き抱いて、わんわんと声を上げて、レムが泣く。そのレムにつられ、抱きしめられて驚いたスピカの表情が曇り、くしゃくしゃになり、
+
+「――ああああう！」
+
+　スピカもまた、大きな声で、顔をくしゃくしゃにして、年相応の様相で、年相応とは言えない宿命を背負いながら、泣き出した。
+
+　新しく、この世界に生まれ落ちた存在が、誰もがそうするみたいに。
+
+　産声みたいにわんわんと、少女たちは泣き続けた。泣き続けたのだった。
+
+　――スバルも、ちょっと泣いた。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "They really "], [2, "Rather than "], [3, "He hated eve"], [4, "It made him "], [5, "He had loath"], [6, "Handed a sit"], [7, "There were a"], [8, "Her kindness"], [9, "Again and ag"], [10, "Chewing over"], [11, "Would he cur"], [12, "The time had"], [13, "“————”"], [14, "At Subaru’s "], [15, "There were f"], [16, "Emilia, Beat"], [17, "Whatever for"], [18, "“…Is your im"], [19, "While Subaru"], [20, "Seated with "], [21, "At her quest"], [22, "“It’s on pau"], [23, "“Aah-uh?”"], [24, "“Why would L"], [25, "“Because acc"], [26, "“——!”"], [27, "At Subaru’s "], [28, "“Are you say"], [29, "“Whether fig"], [30, "“What are yo"], [31, "“Even if com"], [32, "“That is…”"], [33, "At Subaru’s "], [34, "Rem knew ful"], [35, "Being flung "], [36, "If imprintin"], [37, "If all she w"], [38, "“On that poi"], [39, "“Nee-sama…”"], [40, "“Do not misu"], [41, "“There was a"], [42, "Subaru thank"], [43, "Subaru sense"], [44, "It was behav"], [45, "“Nee-sama is"], [46, "Whether she "], [47, "Beside her, "], [48, "“Like Ram-sa"], [49, "“I know. Tan"], [50, "“————”"], [51, "“Huh? Did yo"], [52, "Following Ra"], [53, "Tanza rarely"], [54, "And, quite f"], [55, "At any rate,"], [56, "With that, S"], [57, "And then—,"], [58, "“Louis, I’m "], [59, "“…Aah-uh!”"], [60, "“Yeah. Good "], [61, "After a frac"], [62, "That reactio"], [63, "Hoping to fi"], [64, "Yet in Louis"], [65, "“I think bot"], [66, "“————”"], [67, "“That was th"], [68, "“About what "], [69, "“It’s fine. "], [70, "“Huh?”"], [71, "As Subaru an"], [72, "“I was total"], [73, "“Uuh?”"], [74, "“Even after "], [75, "And so, more"], [76, "There was no"], [77, "Even those i"], [78, "Spending tim"], [79, "That was why"], [80, "“If we could"], [81, "To heal a wo"], [82, "And treatmen"], [83, "This, too, w"], [84, "So—,"], [85, "“Until now, "], [86, "“Uah-uh…”"], [87, "Gazing stead"], [88, "As if answer"], [89, "Instead—,"], [90, "“…Please sto"], [91, "Biting her l"], [92, "She spoke in"], [93, "It was Rem. "], [94, "“I do not wa"], [95, "Shaking her "], [96, "Careful not "], [97, "He wanted to"], [98, "“I’m sorry. "], [99, "Still, he co"], [100, "He could nei"], [101, "The only cho"], [102, "However, Rem"], [103, "To cover her"], [104, "“————”"], [105, "And betrayin"], [106, "“Even so, I "], [107, "Squeezing he"], [108, "Yet she voic"], [109, "Though her w"], [110, "“Uah-uh.”"], [111, "Louis’s lips"], [112, "Subaru knew "], [113, "Because he k"], [114, "“Louis, the "], [115, "“Stop…!”"], [116, "“—Because yo"], [117, "—Because he "], [118, "***"], [119, "He had said "], [120, "The moment h"], [121, "All that rem"], [122, "And that ang"], [123, "“Waaaah——!!”"], [124, "Letting out "], [125, "Her hands gr"], [126, "He wouldn’t "], [127, "If Rem serio"], [128, "Yet Rem hadn"], [129, "And even now"], [130, "“Why… why is"], [131, "Wringing out"], [132, "Even in an o"], [133, "“————”"], [134, "Feeling Rem’"], [135, "The instant "], [136, "Subaru signa"], [137, "From Rem’s p"], [138, "Neither ange"], [139, "And it was—,"], [140, "“Even withou"], [141, "“Rem…”"], [142, "“Because the"], [143, "Her breath, "], [144, "Hearing that"], [145, "Rem, more th"], [146, "There was no"], [147, "More than an"], [148, "“Of course I"], [149, "“————”"], [150, "“You cannot "], [151, "Unceasing te"], [152, "Knowing the "], [153, "“All of it, "], [154, "“—Rem.”"], [155, "“—Ah.”"], [156, "As she whisp"], [157, "Pinned benea"], [158, "Dark eyes an"], [159, "“It’s not a "], [160, "“—What do yo"], [161, "Shaking her "], [162, "“If so, I… I"], [163, "“No, it does"], [164, "“Why is it n"], [165, "“—Because I "], [166, "To Rem, who "], [167, "Hearing Suba"], [168, "With Rem sti"], [169, "“It’s not ju"], [170, "“That… canno"], [171, "“Besides, Re"], [172, "Even if Rem "], [173, "Unless those"], [174, "“…There are "], [175, "“Yeah. An un"], [176, "“Then… then "], [177, "“————”"], [178, "“From the ve"], [179, "Her lips tre"], [180, "Perhaps even"], [181, "Just as she "], [182, "Every tear a"], [183, "“Sorry. Soun"], [184, "“…Please, do"], [185, "“Still, I’m "], [186, "“I told you,"], [187, "“Sorry, but "], [188, "“I said…!”"], [189, "“I don’t wan"], [190, "“—Eh.”"], [191, "A sharp brea"], [192, "Right in fro"], [193, "“I feel the "], [194, "“——!”"], [195, "“That’s why "], [196, "Reaching out"], [197, "Even as he w"], [198, "Taking that "], [199, "“Everyone ye"], [200, "Yet that was"], [201, "Not quite se"], [202, "Still—,"], [203, "“Julius told"], [204, "“————”"], [205, "“Smart peopl"], [206, "“A… middle g"], [207, "“I want to b"], [208, "As he voiced"], [209, "“How could a"], [210, "The words sp"], [211, "He had been "], [212, "Those words "], [213, "Even so, he "], [214, "Coming to te"], [215, "“—Ah.”"], [216, "Subaru pulle"], [217, "Accounting f"], [218, "Wanting with"], [219, "And then—,"], [220, "“—Uah-uh.”"], [221, "Hearing that"], [222, "Left standin"], [223, "“Uuh…”"], [224, "Seeing Louis"], [225, "Then Rem wra"], [226, "“I-I am sorr"], [227, "“Ah-uh, uah-"], [228, "“I am… sorry"], [229, "Apologizing "], [230, "She took Lou"], [231, "On top of al"], [232, "“—Louis, do "], [233, "“…Uh?”"], [234, "“…What are y"], [235, "Neither of t"], [236, "Yes, both of"], [237, "“It’s just l"], [238, "“…And yet?”"], [239, "“And yet, Lo"], [240, "Making a con"], [241, "He saw Rem s"], [242, "“Are you a S"], [243, "“————”"], [244, "“People told"], [245, "“————”"], [246, "“But you sav"], [247, "That was the"], [248, "Despite look"], [249, "Just like “N"], [250, "Something th"], [251, "Something ca"], [252, "To this “Lou"], [253, "“Are you a S"], [254, "“Ah, uh…”"], [255, "“Can you… ca"], [256, "If—just if."], [257, "If “Louis’s”"], [258, "Subaru knew "], [259, "And now, he "], [260, "Even so—,"], [261, "“If you can "], [262, "As he spoke,"], [263, "Louis’s eyes"], [264, "“Louis, tons"], [265, "“————”"], [266, "“I don’t kno"], [267, "Before comin"], [268, "Emilia had c"], [269, "He hadn’t ev"], [270, "Why Subaru w"], [271, "And what it "], [272, "The way to r"], [273, "“—Louis, sav"], [274, "“————”"], [275, "“Right now, "], [276, "Taking a dee"], [277, "“Help lots o"], [278, "“————”"], [279, "“Help them a"], [280, "—What you’ve"], [281, "Those were t"], [282, "Words that h"], [283, "However, whe"], [284, "“If you want"], [285, "That was the"], [286, "The very rea"], [287, "To spark tha"], [288, "That was—,"], [289, "“—That’s the"], [290, "Not even zer"], [291, "An absurdly,"], [292, "Yet that was"], [293, "And if it wa"], [294, "Just as Nats"], [295, "“————”"], [296, "With his han"], [297, "He didn’t ru"], [298, "“I… do not k"], [299, "In that sile"], [300, "For a brief "], [301, "She continue"], [302, "“About anyth"], [303, "“————”"], [304, "“Still, if t"], [305, "Her voice wa"], [306, "As if declar"], [307, "If she chose"], [308, "As “Louis,” "], [309, "Asked that q"], [310, "“—Spica.”"], [311, "“Eh…?”"], [312, "“To this chi"], [313, "Rem’s eyes w"], [314, "If she chose"], [315, "In a world w"], [316, "Because he h"], [317, "“Spica…”"], [318, "Speaking tha"], [319, "The girl was"], [320, "He had his o"], [321, "Yet if he vo"], [322, "Because he w"], [323, "So that afte"], [324, "“—Uah-uh.”"], [325, "“————”"], [326, "The girl’s t"], [327, "Remaining co"], [328, "As Subaru de"], [329, "“Ah-uh-uah-u"], [330, "Words spun g"], [331, "Then tears s"], [332, "Welcoming th"], [333, "A new way of"], [334, "An ineradica"], [335, "Gripping tig"], [336, "“I want to f"], [337, "“…Ah-uh!”"], [338, "Grinning bro"], [339, "Peering at S"], [340, "“——!”"], [341, "Shedding hot"], [342, "Holding her "], [343, "“—Ah-ah-ah-a"], [344, "Spica, too, "], [345, "Just like an"], [346, "Like a newbo"], [347, "—Subaru crie"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

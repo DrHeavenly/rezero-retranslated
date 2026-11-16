@@ -1,0 +1,1302 @@
+You are a fresh independent bilingual source reviewer for this chapter. You did not write this draft. Read only the supplied reviewer profile, output profile, scoped references, complete English draft and complete Japanese source below. Work independently without browsing, tools, other agents, prior translations or external story facts.
+
+Read the entire English first for genuine confusion, then compare every paragraph against the entire Japanese source. Correct only source-supported errors, omissions/additions, wrong actors or identities, register/uncertainty drift, broken devices, translation-caused confusion and output-profile violations. Preserve accurate natural English. No cosmetic rewrite quota or separate polishing pass. All 254 source body units, including the divider, are present mechanically; verify actual meaning and paragraph alignment yourself.
+
+Return minimal corrections in ONE fenced JSON code block, followed by nothing else. Do not output the whole chapter. JSON schema: {"replacements":[{"index":1,"old":"exact whole existing English body block","new":["corrected block","optional split block"]}],"insertions":[{"before_index":1,"blocks":["new source-supported block"]}],"completion":{"full_english_read":true,"full_source_read":true,"complete_source_comparison":true,"all_changed_paragraphs_source_checked":true,"unresolved_material_issues":0,"reference_proposals":[],"model":"actual model if known","effort":"actual setting if known","summary":"brief findings without chapter prose"}}. Indices are 1-based original English body blocks, excluding the H1 and including *** as a block; all indices refer to this unchanged input, not partially applied edits. The draft has 254 body blocks; insertion before_index 255 appends after the last one. Empty change lists are valid. Provide exact old-text preconditions. Literal Markdown belongs inside JSON strings where the output profile requires it. Preserve paragraph boundaries; do not reword accurate paragraphs for preference. Report material uncertainty honestly. Do not claim CLI or file checks were run. The coordinator will copy the draft to reviewed.md, apply your exact patches and run the checks.
+
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping into the contemporary Nine Divine Generals of Arc 8: their settled 一将/二将 forms are First General/Second General. Preserve the source’s actual time period and rank; this clarifies existing record scope rather than changing the glossary.
+
+
+<WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+Reject the proposed Halibel device list as a shared canonical change; preserve it unadopted. Existing GLOSSARY.md:74 governs laconic, dry, worldly and relaxed dialectal ease without a fixed English regional accent or added eye dialect, preserving source Su-san and Ce-san. Proposed -in apostrophes and clipped spellings do not gain authorization from this proposal; nickname mappings must follow actual source rather than a new binding list. No frozen-packet or candidate change is required merely to reject this proposal. The fresh reviewer must independently examine every Halibel line against the full source and unchanged guidance, making exact minimal repairs for any actual added eye dialect, unsupported mapping or other departure.
+Verify the candidate under the unchanged frozen references and source; repair any departure from those existing rules.
+</WRITER_REFERENCE_PROPOSAL_DISPOSITION>
+
+<REVIEWER_PROFILE>
+# Check against the Japanese
+
+Work as a fresh reviewer, separate from the writer. Read the complete English first for genuine confusion, then compare every paragraph against the Japanese using the same reference packet.
+
+Correct source-supported mistranslations, missing or added meaning, wrong actors/speakers, register or uncertainty drift, broken devices and translation-caused English confusion. Retain accurate natural English. Do not polish for preference or force a quota of edits.
+
+Copy draft.md to reviewed.md and make minimal corrections there. Preserve the original draft. Follow the supplied output profile. Resolve actionable checks in source context. Record material unresolved issues or reference proposals. Complete the reviewer handoff only after full source comparison and rechecking your changes. A separate English-polishing pass is not part of the process.
+</REVIEWER_PROFILE>
+
+<OUTPUT_PROFILE>
+# Output profile
+
+Translate the complete assigned source file. Each IF part is its own unit. Use one English H1; numbered chapters use `# Chapter N — Title`, extras `# Interlude — Title`. Preserve one body paragraph per Japanese paragraph, blank-line separation, scene-break positions as `***`, isolated wordless beats and their dash counts.
+
+Use curly American double quotes/apostrophes, single … ellipses and closed-up em dashes. No bold, code, HTML, commentary or extra headings. Supplied proper titles inside 『』 are roman Title Case; conceptual terms use italics. Preserve source honorific/address distinctions according to the relevant references. Render ordinary sound-symbolism in English.
+
+The source is immutable. Write only the assigned run files. Propose shared reference changes; the coordinator reconciles them. Do not consult archived English or evaluation candidates for phrasing. Mechanical checks validate their stated properties, not source accuracy.
+</OUTPUT_PROFILE>
+
+<SCOPED_REFERENCES>
+# Relevant reference records
+
+These are scoped project choices, not a story synopsis. Apply each within its stated source/character scope. Source meaning and withholding govern. Selection is lexical, not proof of complete context; use targeted lookup for missing facts.
+
+## GLOSSARY.md:7 — Names — project decisions (KB governs plain spelling)
+- **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
+
+## GLOSSARY.md:8 — Names — project decisions (KB governs plain spelling)
+- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+
+## GLOSSARY.md:12 — Names — project decisions (KB governs plain spelling)
+- **Main-story names deliberately withheld:** Arc 2 ch. 1's curled-haired girl; Arc 3 ch. 1's opening girl and the black-suited messenger's gender; Arc 8 ch. 1's “beautiful lady” and the absent man in the closing line. Preserve each omission until the raw supplies the information.
+
+## GLOSSARY.md:16 — Terminology
+- **Early-arc expressions:** Arc 1 ch. 1 title 『ギザ十は使えない』 → **A Ridged Ten-Yen Coin Is Useless**; **demonically inspired** (鬼がかる), Subaru's coinage modeled on “divinely inspired”; **white lover** (白い恋人), Subaru's playful lowercase epithet for mayonnaise.
+
+## GLOSSARY.md:17 — Terminology
+- **crystal stone** (結晶石) — the item Emilia's camp sought in Priestella; lowercase.
+
+## GLOSSARY.md:20 — Terminology
+- **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
+
+## GLOSSARY.md:21 — Terminology
+- **Cross-section calls:** 『薄紅』 / 薄紅 → **pale pink**; 魔境 → **demon realm**; 『一の騎士』 → **First Knight**.
+
+## GLOSSARY.md:22 — Terminology
+- **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
+
+## GLOSSARY.md:30 — Voice notes
+- **Subaru** — informal, self-narrating voice bleeding into the third-person narration; rambling meta/pop-culture asides, self-interruption, self-mockery, stacked "!"s, "gonna/wanna/dunno." Tics: "Emilia-tan," "*ultra cool*," "Okay, rejected!", third-person self-naming. Don't smooth the digressive run-on register toward neutral prose.
+
+## GLOSSARY.md:31 — Voice notes
+- **Emilia** — earnest, simple, warm. **Markers:** すごーく and kin (chōonpu inside a word); an emphatically doubled clause; the childish reassurance vocabulary へっちゃら／大丈夫; the opener あの; trailing ……; feminine わ／もの／の finals. **Devices:** (1) すごーく → **"reaaally"**, pinned spelling, three a's, one per raw token; (2) a doubled raw clause is doubled in English **with the same words** (「すごーく、すごーく」 → "reaaally, reaaally"); (3) あの opener → **"Um,"**; (4) へっちゃら → **"A-okay"**; (5) trailing …… → **"…"**; (6) plain concrete vocabulary in preference to Latinate abstraction. **Excluded:** contractions removed for formality (she is not formal); added intensifiers with no raw token ("so very", "truly", "ever so"); elongation where the raw has no chōonpu. The repetition is emphasis, not noise.
+
+## GLOSSARY.md:32 — Voice notes
+- **Beatrice** — archaic, haughty, affectionate under the prickliness; preserve each source occurrence of her line-final particles and her self-name **Betty** rather than adding them as blanket tics. Others may call her Beatrice/Beako as the raw does.
+
+## GLOSSARY.md:33 — Voice notes
+- **Ram** — cool, clipped, imperious; blunt declaratives, dry contempt, the snort "hah"; "Barusu" for Subaru. When Ram names herself as **Ram**, render that self-reference as **Ram**.
+
+## GLOSSARY.md:34 — Voice notes
+- **Rem** — **two voices under one name; check which one is speaking before you apply anything below.**
+
+  **Pre-amnesia Rem** (arcs 1–6, and flashbacks/dreams inside arc 7 — e.g. ch003) — gentle, earnest, devoted. Descriptive note, **open** device set. When Rem names herself as **Rem** (raw レムは／レムが as subject), keep that name-self-reference; her 私 is "I." Calls Subaru **スバルくん → "Subaru-kun"**, which is the reliable discriminator: only she says it, and only before the amnesia. Contractions are fine here.
+
+  **Amnesiac Rem (arc 7 on)** — formal, guarded, hostile when the Witch's Lingering Scent triggers suspicion. **Closed list.** Never calls him "Subaru-kun."
+
+  > **Marker: invariant ですます.** She never drops to plain form with Subaru — not in panic, not in fury, not mid-flight, not shouting a warning. It is the only register contrast against Subaru's plain-form voice, which makes it the load-bearing attribution cue in this arc: strip it and the reader cannot tell the two apart.
+  >
+  > **Devices:**
+  > 1. **No contractions anywhere in her dialogue** — "I am not," "do not," "cannot," "it is," "there is."
+  > 2. ～てください → **"please" or "kindly" on the imperative, at every occurrence**, including shouted and emergency lines — **never a bare imperative.** "Answer me!" is a breach; "Please answer me!" is the rendering.
+  > 3. ～てくれませんか／いただけませんか → a modal request: "Could you…?" / "Could I ask you to…?"
+  > 4. ～ね／～よ／～でしょう → one sentence-final tag question (**"…, was it not." / "…, do you not." / "…, is it not."**) or "you know" — one per marked line, never stacked, never invented where the particle is absent.
+  > 5. あの／すみません openers → "Um," / "Excuse me,"
+  > 6. A complete polite predicate in the raw gets a complete clause in English — no verbless fragments.
+  >
+  > **Excluded:** contractions; bare imperatives for ください lines; plain-form bluntness borrowed from Subaru's register.
+
+## GLOSSARY.md:53 — Voice notes
+- **Kuna** (クーナ) — Shudraq; Holly's deadpan straight man, けだるげ and put-upon, never actually leaving. **Markers:** 「アタイ」 (the arc's only アタイ speaker); rough ee-stem elision ねー／てー／せー; sentence-final シ／だシ; the tribal katakana finals (ダ/ゾ/ヨ/ナ/ロ/テ) she shares with every Shudraq. **Devices:** (1) elided colloquial contractions — *gotta, wanna, gonna, -in'*; (2) bare rough imperative headed by *Quit…* / *Don't you go…* / *Shut up*; (3) direct insult as address ("you little weirdo"); (4) sardonic quote-back of the other speaker ("'Meat,' she says"); (5) leading "…" for the けだるげ drag; (6) a grumbled trailing tag for final シ — one of *jeez* / *…is all* / *would you*, one per site; (7) the raw's own ・-spacing carried as period-spaced words ("Whose. Fault. Is. That?!"). **Excluded:** literary inversion or fronted parentheticals; evidential or formal diction. **アタイ has no English carrier** — render "I/we" plainly and land the register elsewhere in the same line.
+
+## GLOSSARY.md:54 — Voice notes
+- **Louis** (ルイ) — nonverbal in arc 7: quoted vowel strings, usually chōonpu-elongated. The consonantal growl in ch. 34 and exact non-chōonpu scream in ch. 58 have scoped exceptions in `glossary/arc_7.md`; otherwise spelling is a **closed table applied compositionally** — one fixed English spelling per raw mora-group, and compounds are built from those spellings and nothing else. A group is spelled the same standing alone as inside a compound. **Devices:** あー → **Aah**; うー → **Uuh**; おー → **Ooh**; あうー → **Auuh**; うあー／うあ → **Uah**; ううぅー → **Uuuuh**; うぁう → **Wauh**; short あ／う／お → **Ah / Uh / Oh**. Compounds follow mechanically (あーうー → **Aah-uuh**, うーあー → **Uuh-aah**, あーおー → **Aah-ooh**). **Joiner — reproduce the raw's own separator and only it:** 、→ comma; full-width space → carry the raw's own ！／？ and start a new capitalized group; nothing between groups → hyphen; っ → em dash before the terminal punctuation; ―― → em dash. **Case:** capital on the utterance's first group — including when quoted inline inside a narration sentence — lowercase on every later group. **Excluded:** bare **Uu／uu** in any position, including compound-internal and lowercase.
+
+## GLOSSARY.md:55 — Voice notes
+- **Roswaal** — courteous, arch, insinuating; the drawl written into the spelling with elongated vowels placed unpredictably ("quiiiiiite," "wooonder"). Reproduce letter for letter; never summarize as "he drawled."
+
+## GLOSSARY.md:56 — Voice notes
+- **Julius** — formal, elevated, courteous even when critical; long subordinate clauses, almost no contractions; "Emilia-sama." Leave every subclause intact.
+
+## GLOSSARY.md:57 — Voice notes
+- **Anastasia** — informal Kansai merchant speech: shrewd, warm, familiar, never deferential. Preserve her source `-chan`/`-kun` address forms. **Markers (any one triggers the rule):** copula や (〜や／やね／やけど／やった／やろ／やし／やと／やん); negatives 〜へん and 〜ん for 〜ない (なってへん, でけん, 言い切れん, 優れん); contrastive やない／やないの／やなしに; ええ for いい; せや(のに); interrogative 〜んか／〜なん; volitional 〜しよか; confirmatory sentence-final て; first person ウチ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) pinned openers — なんや → "Well now", とと → "Whoa there", そうやね → "Right, then", わかってるわかってる → "I know, I know", 大丈夫大丈夫 → "It's fine, it's fine"; (3) sentence-final confirmation tag — "…, isn't it?" / "…, wasn't it?" / "…, are you." for やないの／やったね／やね; (4) dropped copula or auxiliary in questions and fragments (平気なん？ → "You holdin' up all right?"); (5) contract every available auxiliary and negative — no uncontracted "cannot / do not / we are / that is" survives in her lines; (6) fronted evaluative fragment for adjectival exclamations (素直なこと → "Aren't you the honest one."); (7) plain Anglo-Saxon merchant diction over Latinate. **Excluded:** any fixed English regional dialect or eye-dialect respelling — "y'are", "'tis", "aye", "lass", "reckon", "nowt", "innit". **ウチ has no English carrier**: render "I/we" plainly and put the register elsewhere in the same line.
+
+## GLOSSARY.md:58 — Voice notes
+- **Frederica** — polite, formal maid register with dry understatement; "Subaru-sama"; "Garf" affectionately, "my foolish younger brother" when apologizing for him.
+
+## GLOSSARY.md:59 — Voice notes
+- **Meili** — childlike, playful, blunt; dark content stated flatly. **Markers (any one triggers the rule):** sentence- or word-internal chōonpu elongation written into the kana (…ねえ, …なさあい, …ことお, …けどお, …のお, …かしらあ); the addresses お兄さん／お姉さん and 名前＋お姉さん; the flat 「はいはい」 shrug. **Devices:** (1) **one English elongation per raw elongation token, 1:1** — either a vowel tripled in place or a trailing `~`, realized at the position the raw marks, never both on one token and never a token without a raw counterpart; (2) お兄さん → **"Onii-san"**, お姉さん → **"onee-san"**, 名前＋お姉さん → **"&lt;Name&gt;-onee-san"**; (3) dark or callous content rendered as a flat declarative — no softening hedge, no added exclamation; (4) 「はいはい」 → **"Yes, yes."** Also "Mama," "bad animal-sans" (the -san attached to the noun itself). **Excluded:** baby-talk respelling ("widdle", "vewy"); added "!"; cutesy interjections with no raw token; more than one elongation device per raw token; elongation on a line whose raw carries no chōonpu.
+
+## GLOSSARY.md:60 — Voice notes
+- **Garfiel** — rough, clipped, highly colloquial speech; aggression covering wounded pride. **Markers (any one triggers the rule):** the small-ぁ roughening (…ぁく／ぁけ); ってん／っつ contractions; じゃねぇ／ねぇ／ねーか; だろが／やがっ／しやがる; オレ様; んだよ／かよ finals; ぐれぇ／とくれぇ for ぐらい; てめぇ. **Devices:** (1) `-in'` for `-ing` on every participle/gerund in the line; (2) the elided colloquial auxiliaries *gonna / wanna / gotta / oughta*; (3) the clipped pronoun-and-article forms *c'mon / lemme / gimme / dunno / outta / kinda / sorta / ya*; (4) `ain't` for negated be/have; (5) an intensifying oath drawn from *damn / the hell / hell of a* — one per raw marker, never stacked; (6) sentence-final aggression carried as a bare tag question or a jeer ("…, or what?" / "…, huh?") for んだよ／かよ. **Excluded:** any fixed English regional accent or eye-dialect respelling — "aye", "lass", "laddie", "reckon", "nowt", "innit", "blimey", "wee", "bonnie"; ornamental apostrophes on words the device list does not name; Latinate or literary diction.
+
+## GLOSSARY.md:62 — Voice notes
+- **Petra** — bright, warm, dutifully formal with a thirteen-year-old showing through (corrected 2026-08-12: the note read "fourteen-year-old", which is Garfiel's age; arc 7 ch. 005 has Petra give her own as thirteen, and one year apart from his); elongated vowels when her guard drops, "y'know," "Subaru-sama" even while scolding; “Garfiel nii-sama” for Garfiel.
+
+## GLOSSARY.md:63 — Voice notes
+- **Shaula** — brash, flirtatious, ditzy; "Master-sama" for Subaru; "I'm Maicching~" verbatim, tilde kept. Don't normalize the silliness in grave scenes.
+
+## GLOSSARY.md:64 — Voice notes
+- **Reid** — abrasive contractions and repeated terminal “you”; blunt, jeering, and contemptuous without added sophistication.
+
+## GLOSSARY.md:65 — Voice notes
+- **Puck** — light, dry, faintly amused with steel under it; contractions, short sentences; calls Emilia "Lia."
+
+## GLOSSARY.md:66 — Voice notes
+- **Felix** — preserve feline substitutions only where the raw actually uses the `にゃ` register, and preserve **Ferri-chan** only where he actually self-names that way; their disappearance is characterization, not an inconsistency to repair. Subaru's フェリス is **Ferris**; Felix's スバルくん is **Subaru-kun**. Do not restore Ferri-chan after the raw explicitly retires it.
+
+## GLOSSARY.md:72 — Voice notes
+- **Reinhard** — measured, uncontracted, courteous even to a mass murderer; flat declaratives as death sentences. When his composure cracks it shows in *what* he says, never in looser diction.
+
+## GLOSSARY.md:73 — Voice notes
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+
+## GLOSSARY.md:74 — Voice notes
+- **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve "Su-san" and "Ce-san" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.
+
+## GLOSSARY.md:80 — Special source choices
+- Katakana used to estrange a word the writer has a kanji for is content. Greed IF's closing pair — 焼けつくような**アイ** then 愛 — renders as italic *love* and then roman love.
+
+## GLOSSARY.md:82 — Special source choices
+- Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
+
+## REZERO_KNOWLEDGE_BASE.md:6 — Emilia Camp
+- **Natsuki Subaru** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:7 — Emilia Camp
+- **Emilia** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:9 — Emilia Camp
+- **Beatrice** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:10 — Emilia Camp
+- **Rem** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:11 — Emilia Camp
+- **Ram** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:12 — Emilia Camp
+- **Roswaal L. Mathers** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:13 — Emilia Camp
+- **Frederica Baumann** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:14 — Emilia Camp
+- **Petra Leyte** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:15 — Emilia Camp
+- **Garfiel Tinsel** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:16 — Emilia Camp
+- **Otto Suwen** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:21 — Other Royal Selection Camps
+- **Reinhard van Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:26 — Other Royal Selection Camps
+- **Anastasia Hoshin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:27 — Other Royal Selection Camps
+- **Julius Juukulius** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:29 — Other Royal Selection Camps
+- **Ricardo Welkin** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:32 — The Witch Cult (魔女教)
+- **Sin Archbishop (大罪司教)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:52 — Other Figures
+- **Reid Astrea** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:60 — Terms & Concepts
+- **Return by Death (死に戻り)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:61 — Terms & Concepts
+- **Authority (権能)** (canonical spelling)
+
+## REZERO_KNOWLEDGE_BASE.md:86 — Places
+- **Roswaal Manor / Mathers Domain** (canonical spelling)
+
+## glossary/false_friends.md:12 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 微妙 | dead | subtle; delicate; slight — or "iffy/not great" in casual register | exquisite |
+
+## glossary/false_friends.md:13 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 必死 | dead | desperate; frantic | fatal; deadly; mortal |
+
+## glossary/false_friends.md:16 — Context-sensitive word choices
+| JP | liveness | approved English | never |
+| 大丈夫 | dead | all right; fine; safe | robust; a great man |
+
+## glossary/idiom_register.md:74 — Context-sensitive idioms
+| JP | liveness | approved English | banned literal renderings |
+| 発破をかける／受ける | dead | that push from Mizelda; Mizelda's send-off; having been spurred on | Mizelda's blast; Mizelda's charge; set off a charge under him; lit the fuse; blasting powder |
+
+## glossary/if_routes.md:6 — Names
+- **Blue** — Subaru's designation for the broken knight-healer (raw 『青』), in-text identified as Felix Argyle (Pride IF). **Never normalized to "Ferris."** Julius's dying 「ふぇ、りす……君は……」 → "Fe… ris… you…" (a character speaking a name, not the narration resolving the epithet).
+
+## glossary/if_routes.md:7 — Names
+- **Petra-chan** (Pride IF) — a dead friend Meili names; collides with Arc 6's Petra Leyte. Left unglossed, untouched.
+
+## glossary/if_routes.md:10 — Names
+- **Vollachia/Gusteko cast** (Azamuku, Sasageru IF): Chisha Gold (the White Spider), Arakiya (the Spirit Eater; 400 years on, the Diamond Princess), Madelline Eschart (the Cloud Dragon / Flying Dragon General), Berstetz Fondalfon, Cufman Iluluks, Goz Ralphon (the Lion Knight), Olbart Dunkelken (the Wicked Elder), Yorna Mishigure (the Polychrome), Moguro Hagane, Groovy Gamlet, Ubilluk (the Stargazer), Gustav Morello, Priska Benedict, Veig Adgard (the Mad Prince), Rosalind Vollachia (the Unified Emperor), Lumela Ia Juukulius, Nicola Suwen, Clind, Halibel (the Admirer), Cecilus Segmunt, Sigrum.
+
+## glossary/if_routes.md:13 — Names
+- **Numbskull** — Emilia's 「オタンコナス」 for Subaru, in both Wrath IF and Greed IF. Deliberately dated slang, because Greed IF has Subaru answer 「オタンコナスってきょうび聞かねぇな」 → "You don't hear *numbskull* these days"; the rendering has to be a word that reads as out of date.
+
+## glossary/if_routes.md:14 — Names
+- **Rigel / Spica** — Subaru and Rem's son and daughter in Sloth/Rem IF, both named for stars.
+
+## glossary/if_routes.md:19 — Names
+- **Kachua** (カチュア) — Rem's friend in the imperial capital, Azamuku IF, named once.
+
+## glossary/if_routes.md:22 — Names
+- **Wrath IF:** global 薄紅 → **pale pink** is a fixed wording choice; its bracketed callback is italic and its first unbracketed use roman, with identical wording.
+
+## glossary/if_routes.md:25 — Names
+- **三白眼 → sanpaku eyes** — settled on the untranslated form, which Mimagau IF and Subaru's own repeated self-description rely on.
+
+## glossary/if_routes.md:26 — Names
+- **Sloth/Rem IF family register:** 「お父さん」/「お母さん」 → **Papa / Mama** and 「お兄ちゃん」 → **big brother** in Rem's mother-to-baby register. This does **not** conflict with the Arc 6 address-forms entry, which is scoped to Arc 6.
+
+## glossary/if_routes.md:29 — Withheld names — never resolve early
+- **Sloth/Rem IF:** the raw calls Rem only 女性／彼女／母親 until 「レム」 at raw L99.
+
+## glossary/if_routes.md:30 — Withheld names — never resolve early
+- **Wrath IF:** the narration withholds **Natsuki Subaru's own name until raw L1795**, and Halibel until raw L697. A previous render named him ~1,200 lines early inside an attribution tag.
+
+## glossary/if_routes.md:34 — Terminology
+- **Wrath IF:** Pandemonium, Pleiades (the organization — collides with the Watchtower; the raw names both, neither altered), the Purge King, the Heavenly Sword, Dream Sword Masayume / Fiend Sword Murasame / Dragon Sword Reid (一番刀/二番刀 → First Blade / Second Blade), the Nine Divine Generals, **Chief Court Mage** (筆頭宮廷魔術師, Roswaal's office — no KB form, own romanization), **magic ore** (魔鉱石 — distinct from the Magic Hour Crystal and the Black Crystal), **Girar Red Hill** (ギラル赤丘, in Kararagi), **the Great Wide Sea** (Cecilus's katakana 『オオウナバラ』 — set in single quotes inside his line to keep the "a word he does not know" effect).
+
+## glossary/if_routes.md:35 — Terminology
+- **Greed IF:** **the month of Kisdom**, the fourteenth (キスダムの月、十四日); **the Hour of Fire, seven by the sun** (火の刻――陽日の七時 — an in-world clock, rendered literally rather than converted); **save point** (Subaru's own gamer word for his Return by Death anchor, kept roman); **the dragon's blood** (龍の血); **That Person** as settled globally.
+
+## glossary/if_routes.md:36 — Terminology
+- **Azamuku IF:** the Nine Divine Generals and the seats 『壱』–『玖』 → the One … the Nine (一将 → First General); the Sacred Vollachia Empire (the Unified Vollachian Empire, 400 years on); Lupugana; the Crystal Palace; Chaos Flame, the demon city; Ginunhive, the Gladiator Island (剣奴 → gladiator; 『呪則』 → the Curse Rule); the Great Disaster; the Art and a mask (Chisha's power — "the Art" capped, "mask" lowercase); sword wolf (lowercase); the Wise Emperor; the Magritza Guillotine; **Invisible Providence** ("Invi-Pro") for the raw's katakana インビジブル・プロヴィデンス — contrast **Unseen Hand** for 見えざる手; Beatromin.
+
+## glossary/if_routes.md:41 — Voice notes — IF variants
+- **Blue (Felix)** — hollowed out, childlike, repetitive; short broken sentences circling a hole in his memory; "Right? Right?"; "Her Highness" (raw 「殿下」); "Subaru-sama." The repetition is the damage.
+
+## glossary/if_routes.md:48 — Voice notes — IF variants
+- **Azamuku/Sasageru registers** — Vincent's imperial 余 → "I" in archaic formal diction; Chisha's 当方 → "this one," ～次第 → "such is the case," ～なぁ → "I should say"; Madelline's っちゃ → "…, mind"; Berstetz's 私奴 → "this servant"; Gustav's 本職 → "this officer"; Ubilluk's 「ぼかぁ」 → "Myself, I…"; Veig's 我輩 → "we" (his verb-doubling preserved verbatim); Yorna's ありんす courtesan register → elevated old-fashioned diction; Olbart's "Ka-ka-kakka!"; Rosalind's "Impertinence. Impertinence."; Clind's source-marked one-word summarizing nouns stay separate terminal sentences ("Request." "Great debt."); Arakiya terse and fragmentary.
+
+</SCOPED_REFERENCES>
+
+<COMPLETE_ENGLISH_DRAFT>
+# Chapter 32 — Selected Members
+
+—A lightning operation to prevent the fall of the Vollachian Empire to the Great Disaster.
+
+Now that they knew clashing head-on with the endlessly reviving army of corpse soldiers only risked hastening their ruin, what the situation demanded was a decisive strike at breakneck speed.
+
+Since pitting massive armies against each other in a grand showdown between the living and the dead was out of the question, adopting a mission to storm the enemy’s stronghold with a small, elite force was only natural.
+
+The only problem was—
+
+“—figuring out who’s gonna storm the enemy’s main stronghold.”
+
+Arms crossed, plopped down squarely in the middle of the floor, Subaru looked around the room.
+
+Inside a chamber of the grand fortress in the fortress city of Garkla—a spacious hall ideal for gathering a large crowd under one roof—Subaru’s allies, minus anyone affiliated with the Empire, were assembled in full force.
+
+Among them were those who had missed the earlier strategy meeting in order to tend to the wounded—Ram, Garfiel, Petra, Frederica, and Rem as well.
+
+Naturally, as non-Imperials, Anastasia and Julius were there too, though—
+
+“I’m glad you made it back in one piece too, Halibel-san.”
+
+“Oh, look at you worryin’ about me—that’s mighty kind of ya. See, Ana-bo’s pretty tough on me, so hearin’ a little appreciation like that honestly makes me happy.”
+
+Leaning his back against the wall with a tobacco pipe clamped in his teeth, Halibel answered Subaru’s words of appreciation with a grin.
+
+The strongest wolfman in the city-states was the hero of their recent victory, having held off the black dragon—a dragon zombie—that had appeared ahead of the corpse soldiers’ assault during the battle of the linked dragon carriages.
+
+Thanks to him keeping the dragon zombie away from the carriages, damage had been kept to a minimum. And considering he had even pulled off a solo dragon-slaying on top of it, the guy was one outrageous shinobi.
+
+At Halibel’s remark, however, Anastasia frowned in displeasure at being poked fun at.
+
+“What’s that supposed to mean? Put it like that and you make me sound like a cold-hearted employer, don’t you? I’ve already said I’ll pay you fairly for the work you put in, haven’t I?”
+
+“See, just like that. Tryin’ to settle every last thing with coin-countin’—you’ve grown up into a real uncharming kid… Maybe Ricardo’s hands-off parenting made ya a little too shrewd?”
+
+“Haaaliiibeeel.”
+
+“Yeah, yeah, fine, I lose.”
+
+Their back-and-forth in the Kararagi dialect came to a close with Anastasia’s lukewarm drawl of his name.
+
+Even accounting for how long they had known each other, the easy familiarity between them brought to mind an uncle and his young niece. Despite her petite frame and baby face, Anastasia’s personality was the polar opposite of childish, making it rare for anyone to get that impression of her.
+
+Leaving Subaru’s impression aside, Halibel—having conceded defeat to Anastasia—didn’t let the conversation end there. “Thing is, though,” he went on.
+
+“Found out once I tangled with it, though—the zombies in Vollachia work a little differently from the zombies in Kararagi. Honestly, they’re probably a terrible matchup for me.”
+
+“Zombies in Vollachia are different from zombies in Kararagi? What’s that supposed to mean? Don’t tell me there’s a whole separate zombie outbreak happening right now for a different reason?”
+
+“Can’t imagine that’s the case. My impression is… the Empire’s zombies are tougher. Word is the kid behind this is messin’ with the Empire’s Great Spirit, so maybe it’s a distance thing.”
+
+“Distance…”
+
+Bobbing the pipe between his teeth up and down, Halibel shared his assessment.
+
+Never having seen Kararagi’s corpse soldiers for himself, Subaru couldn’t quite grasp the subtle distinction. Still, if someone of Halibel’s caliber felt a difference, there had to be one.
+
+He certainly didn’t want to believe zombies were genuinely being deployed at the exact same time for two unrelated reasons.
+
+“I have the impression it is less a matter of distance than one of refinement.”
+
+“What’s that mean, Julius?”
+
+“Given that Halibel judges them to be formidable, it must be true that the zombies appearing in the Empire are superior in capability. However, chronologically, the zombies in the city-states manifested earlier. Which means what we can deduce from this is…”
+
+“Kararagi’s zombies were the practice run, and Vollachia’s zombies are the real thing. Is that what Sir Julius means to say?”
+
+Prompted by Anastasia, Julius had expanded on his deduction while touching the scar beneath his left eye, drawing that question from Ram. At her words, he gave a sharp nod—“Precisely”—and continued,
+
+“If that theory holds true, it accounts for Halibel’s impression as well. With that in mind, Halibel—may I ask why you believe you are poorly matched against the Empire’s zombies?”
+
+“I didn’t see it firsthand, but those zombie kids at the dragon carriages multiplied, didn’t they? That black dragon pulled somethin’ similar on me. See, my whole sellin’ point’s a curse-kill that finishes ya the second it lands, so an opponent that doesn’t stay dead is the worst possible match for me.”
+
+“————”
+
+“Huh? What’s with the silence?”
+
+“No, it just caught me off guard how casually you said curse-kills are your selling point, Halibel-san.”
+
+Subaru could hardly believe his ears at how breezily Halibel had just laid out his own trump card. Yet at Subaru’s remark, Halibel merely nodded as if to say “Ah,” and replied,
+
+“Not like anyone knowin’ changes much. Even if ya know about it, folks who can avoid takin’ even a single hit from me are pretty rare, right?”
+
+“Hmm, humble and yet totally not humble. Reinhard and Cesshi are the same way—I feel like every nation’s strongest has that in common…”
+
+Subaru couldn’t help admiring Halibel’s unabashed confidence as one of the strong.
+
+Setting aside Cecilus, who was practically a walking bundle of need for validation, even Reinhard—who was humility and sincerity incarnate—possessed absolute confidence in his own strength.
+
+Honestly, when someone that strong tried to say “Oh, little old me?” it sounded completely unconvincing anyway, so being straightforward about it made them way more likable.
+
+At any rate—
+
+“I get that Halibel-san can’t fight ‘zombies’ all that well… but then what should we do? Who would be best to send into the imperial capital?”
+
+“That wasn’t much like Kararagi’s strongest, talkin’ so weak, but I’ll still vouch for Halibel’s skill any day. Don’t go coddlin’ him—I say we put him on the strike team.”
+
+“Well, it’s not like I’m gonna cry and throw a fit sayin’ I don’t wanna go, mind you?”
+
+Halibel gave a wry smile at Anastasia, who remained merciless even without their usual banter.
+
+Truth be told, even if his curse-kill specialty didn’t work on zombies, there was no questioning Halibel’s combat strength when he could hold off a black dragon solo. Figuring they could lock him in as a definite member of the strike team, Subaru raised a hand right where he sat to steer things onto the main topic. “Mind if I jump in?”
+
+And so—
+
+“Just to get this out there first—I’m joining the strike team.”
+
+Before anyone else could volunteer, Subaru staked out his position.
+
+“————”
+
+Every eye turned toward Subaru as he nominated himself, creating a brief blank pause.
+
+Seizing that pause, Subaru launched into his explanation for why he had to be on the team.
+
+“First off, you all saw that Spica’s Authority is a hard counter to zombies—it nullifies their revival. Only problem is, right now she needs me along as her guardian to use it. If even Halibel-san says dealing with the enemy’s resurrection is rough, Spica is an absolute must for clearing this.”
+
+Spica had played a vital role in defeating the formidable foe who attacked the linked dragon carriages, “Poison Princess” Lamia Godwin.
+
+If she mastered the Authority of Gluttony, she could cut off the endlessly reviving corpse soldiers’ escape through death. When it came to bringing down Sphinx, there was no card more effective than Spica.
+
+“Neither Spica nor I can be replaced on this job. …Which naturally means I’m gonna need Beako to come to the imperial capital with me, too.”
+
+“That is precisely what Betty wants, you know. Betty refuses to be separated from Subaru ever again, I suppose.”
+
+“Sorry, and thanks—that helps.”
+
+Sitting neatly beside Subaru, Beatrice tightly clasped his raised hand, agreeing to accompany the strike team herself.
+
+Heartened by his partner’s reply, Subaru looked over at the linchpin of their strategy, Spica—and at Rem, whom Spica was clinging to.
+
+With Spica’s arms wrapped around her waist and her own hands steadying the girl’s shoulders, Rem met Subaru’s gaze.
+
+“…Why are you looking at me with such timid eyes?”
+
+“Well, I’m taking Spica somewhere dangerous all over again, and if that makes you hate me, Rem, my heart’s gonna snap right in half…”
+
+“—It is not as though you cannot simply have Emilia-san comfort you instead, is it?”
+
+“Huh?”
+
+At Subaru’s spineless answer, Rem looked away with a dissatisfied mutter.
+
+While Subaru struggled to digest what she meant by that, Ram—standing right beside her—narrowed her pale-pink eyes. “Rem,” she said.
+
+“What will you do? Tear Barusu limb from limb?”
+
+“Don’t jump straight to something that gruesome, Nee-sama!”
+
+“I am joking. Even if we tore him limb from limb now, he would only come back to life, would he not? A corpse, and multiplying Barusus on top of it… A nightmare. Revolting.”
+
+“Don’t kill me off in your head, multiply me, and then get grossed out about it!”
+
+At Ram’s utterly Ram-like remark, Rem gave a wry smile and shook her head. Then she offered her sister a polite “Thank you very much,” and went on,
+
+“I appreciate your concern, Nee-sama. However, just as you say, no matter what we do to him right now he will simply come back to life, so let us put that off for later. More importantly…”
+
+“Uh?”
+
+“Spica-chan, do you think you can do your best alongside that person?”
+
+Letting her wry smile fade, Rem looked down at Spica clinging to her and asked. At the question, Spica’s blue eyes went wide before her expression immediately turned resolute.
+
+Asked about her role, the girl—fully aware of what she needed to do—bobbed her head up and down over and over,
+
+“Aah-uh!”
+
+she agreed with a forceful nod.
+
+Taking that wordless sound as an affirmative, Rem wore an expression mixed with loneliness and frustration. Mirroring those feelings plainly, her voice trembled as she spoke.
+
+“If I had my way, I would go along as well. …Yet I know that if I went as I am now, I would only be a hindrance. Still…”
+
+“—If that’s what you’re worried about, you don’t need to worry at all, Rem.”
+
+Rem’s earnest plea was cut off by a bold, reassuring voice.
+
+Rem’s pale-blue eyes widened with an involuntary “Eh?”—and there, thumping a fist against her own chest, stood Emilia.
+
+Her lovely violet-blue eyes shining with determination, she nodded at Rem.
+
+“I reaaally understand how worried you are about her, and about Subaru and the others going with her. So I’ll protect them so they’ll be all right no matter what happens!”
+
+“Emilia-san…”
+
+“Leave it to me. I know I might not look it, but I’m reaaally strong.”
+
+Flexing an arm to show off her muscle, Emilia smiled brightly at Rem.
+
+Confronted with Emilia’s overwhelmingly reassuring declaration, Rem blinked in bewilderment, her gaze darting around as she searched for words.
+
+However—
+
+“No, no, no! What are you saying, Emilia-sama?! There’s no way I can approve of you going!”
+
+“Huh?! Why?!”
+
+“What do you mean ‘why’—do you even need to ask?!”
+
+Even more stunned than Emilia—whose eyes had gone round in shock—was Otto.
+
+Ever since they had reunited in the Empire, Otto had worn an almost permanent scowl, so seeing his classic flustered panic again was a welcome sight—except this was hardly a laughing matter.
+
+In fact, this time around, Otto was the one talking sense, not Emilia.
+
+“Be reasonable—this is an operation to charge straight into the single most dangerous place in the entire Empire! I cannot possibly send Emilia-sama off into somewhere like that with a smile and a wave!”
+
+“Still, Otto-bro, if we’re talkin’ dangerous places, it’s a little late for that the second we set foot in Vollachia, ain’t it?”
+
+“That’s hard to argue with, yet there are still degrees of danger to consider. Just as Natsuki-san said, the imperial capital is the enemy’s main stronghold—its headquarters. There’s no chance it’s defended on the same level as some strategically worthless village. The imperial capital is without a doubt the deadliest zone of all.”
+
+“Well, yeah, fair enough.”
+
+Hit right back with a completely sound counterargument, Garfiel backed down.
+
+Riding that momentum, Otto turned his gaze straight toward Subaru and Beatrice.
+
+“To be completely honest, I’m against you and the others going as well, Natsuki-san. Strictly speaking, this is the Empire’s problem, and risking our lives for another country is out of line.”
+
+“Look at Mr. Honesty over here. Still, like I’ve said a million times…”
+
+“I know that. Whether it started in the Kingdom or the Empire, where it happens isn’t the issue. As long as there’s a chance the ‘Witch’ has her sights set on Lugunica, I’m in agreement on that point. Even I would far rather see the Empire reduced to a wasteland than have her show up in my homeland.”
+
+“You’ve really stopped even trying to hide your blatant ‘us first’ bias, haven’t you?”
+
+Otto had always had a pragmatic, unsentimental streak, and in his mind, getting tangled up in the Vollachian Empire’s problems simply didn’t balance the risks against the rewards. That was why he dragged his feet at every turn.
+
+Still, just as Otto acknowledged, for Subaru this wasn’t a question of borders.
+
+Subaru hated the Vollachian Empire too, yet even in this Empire he hated, there were people he had grown to care about. For their sake, he wanted to do everything in his power.
+
+To that end—
+
+“—It’s not just Spica; I need to be in the imperial capital too.”
+
+Volunteering for the strike team partly meant accompanying Spica as her guardian so she could bring her Authority’s full power to bear.
+
+His overriding goal, however, was the imperial capital—certain to become the fiercest battleground in the Empire—where he meant to overturn someone’s inescapable death waiting ahead and repaint fate with his own two hands.
+
+On the Gladiator Island, Subaru had pushed himself to absurd extremes to win every last gladiator over to his side.
+
+Yet it had been worth it. So long as the reward was guaranteed, Subaru would never hesitate.
+
+“Betty feels the exact same way about not wanting Subaru to do anything reckless, you know.”
+
+Speaking up in Subaru’s stead, Beatrice began laying out her reasoning to Otto, who was looking at the two of them.
+
+With the distinctive pattern gleaming in her blue eyes, Beatrice held Otto’s gaze.
+
+“However, that girl’s power will be useful for dismantling the enemy’s Sacrament of the Immortal King, I suppose. Furthermore, should it become necessary to seal Sphinx away, Betty’s power will surely be required, you know.”
+
+“Seal her, you say?”
+
+“If Spica’s Authority fails to work, sealing her away will be the only means left to stop Sphinx’s rampage, I suppose. If she were to take her own life and flee, it would mark the start of an endless game of cat and mouse, you know. Preventing that is precisely where Betty’s magic comes in, I suppose.”
+
+With one hand gripping Subaru’s, Beatrice thrust out her other, free hand.
+
+Looking at that small, rounded child’s hand, an image flashed through Subaru’s mind matching the sealing she had just mentioned—the fate of Roy Alphard, Sin Archbishop of Gluttony, whom they had captured at the Pleiades Watchtower.
+
+Encased from head to toe like hardened wax by Yin magic, Roy was bound in a state where not only his body, but even his thoughts were sealed away.
+
+“If I remember right, the Witch of Envy is locked up with that exact same seal, too…”
+
+“Just so, you know. It is a tried-and-true Witch-sealing method, I suppose. If sealing Sphinx is essential to resolving this crisis, then apologies to you and Petra, but Betty and Subaru are indispensable, you know.”
+
+Following Beatrice’s backup from a magical standpoint, Subaru glanced over at Otto and at Petra standing beside Frederica beyond him.
+
+Petra, who seemed to have grown even more dependable and promising while he hadn’t been looking, clearly wasn’t thrilled about Subaru charging into the imperial capital in his shrunken body.
+
+Being sharp as she was, however, she couldn’t help recognizing the soundness of Beatrice’s argument—and the fact that if they failed to stop the corpse army here, the casualties would grow exponentially.
+
+And so, letting out a deeply reluctant sigh, she said,
+
+“I knew it’d turn out like this, y’know.”
+
+“Petra…”
+
+“Just like Rem-san, I’m not in any position to tag along either. …At least Beatrice-chan is going with you to keep an eye on things—that’s a relief.”
+
+Knowing that he himself was the source of this all-too-understanding girl’s worry made Subaru’s chest ache. Honored by Petra’s trust, Beatrice nodded as though accepting the charge.
+
+“Betty understands how Petra feels quite well, I suppose. So long as Betty is here, she will not let Subaru come to harm, you know.”
+
+“Yeah, thank you, Beatrice-chan.”
+
+“That’s true. Knowing Beatrice will be with Subaru puts my mind at ease, and it makes me happy too. Still, if I went along with the two of them, we’d be even safer…”
+
+“Emilia-sama…”
+
+“Ugh…”
+
+Following Beatrice and Petra’s heartwarming display of friendship, Emilia tried to press her case with zero subtlety, only to be shot down immediately by Otto’s stern glare.
+
+Still, as noted earlier, Subaru agreed with Otto on this point.
+
+Subaru wanted to grant Emilia’s every wish if he could, yet granting this one meant taking her straight into the single most dangerous place in the Empire.
+
+On the other hand, Garfiel had a point too.
+
+Simply being in the Empire already meant they were in danger, and staying behind in Garkla didn’t guarantee anyone’s safety either.
+
+In that sense, keeping everyone he knew right by his side would have been ideal—
+
+“—I am in favor of adding Emilia-sama to the imperial capital strike teaaam.”
+
+“My Lord?!”
+
+Out of nowhere, an opinion a full hundred and eighty degrees opposite to the consensus cut into the room.
+
+Startled beyond belief, Frederica cried out with a look as though she couldn’t trust her ears. She had simply been the first to speak up—almost everyone present was visibly taken aback by Roswaal’s pronouncement.
+
+Amid the shock gripping the room, Anastasia was relatively quick to recover. Stroking her fox scarf, she knitted her brows.
+
+“Well now, that’s an unexpected take, isn’t it? I’d figured everyone except Emilia-san was unanimously against her goin’.”
+
+“For Emilia-sama, the very representative of our camp, to have her opinion dismissed would be far too pitiable… Though I jeeeest, of course. Nor am I simply playing contrarian out of miiischief.”
+
+“…Let’s hear it, then.”
+
+At Roswaal’s shrug, Otto prompted him to continue with tightly controlled voice and expression.
+
+Both Subaru and Emilia—the beneficiary of his backing—held their breath, waiting to hear Roswaal’s reasoning. Under the stares of everyone around him, Roswaal closed his eyes save for his yellow one.
+
+“It is hardly a complicated matter. Within our alliance with the Empire, Emilia-sama’s strength is one of the strongest assets we can bring to the table. Had Anastasia-sama declared she was going, everyone ought to stop her—yet Emilia-sama is not the saaaame. Everyone already acknowledged as much when Emilia-sama fought in the great battle before the zombies ever appeared.”
+
+“Yes, exactly! Look, even back then I clashed with Madelline and Mezoreia, and I made it back A-okay!”
+
+“The circumstances are entirely different. What’s called for here is a surprise strike by a small, elite unit—I hardly think Emilia-sama’s broad… bold fighting style is suited to that.”
+
+“That can be more than compensated for. Moreover, with Emilia-sama present, even if the operation should fail, we can build a recovery plan directly into our strategy. Could she not freeze roughly half the capital solid?”
+
+Raising a single finger, Roswaal tossed out a wild claim—yet it wasn’t actually that far-fetched.
+
+Among Emilia’s irreplaceable unit specs were the absurd reserves of mana she could supply entirely on her own and the ultra-wide-area attacks she could unleash with them.
+
+Put simply, Emilia could turn an entire battlefield into a winter wonderland all by herself and bound around through the bitter cold looking cute and full of energy. To make the most of that overwhelming sustained-combat capability, Subaru had devised Icebrand Arts—a technique even Roswaal had praised.
+
+There was no denying Emilia was one of their camp’s top fighters.
+
+After sending her into the Pleiades Watchtower and the decisive battle at the imperial capital already, claiming she couldn’t go now because it was too dangerous rang pretty hollow.
+
+On top of that, Roswaal possessed a certainty that belonged to him alone.
+
+Namely—
+
+“And Subaru-kun, you will put far more spirit into it with Emilia-sama there, woooon’t you?”
+
+“You…”
+
+Subaru bit his lip at the purely malicious smirk on Roswaal’s face.
+
+That razor-thin phrasing was unmistakably a jab at the Authority only Roswaal knew about—Return by Death.
+
+While Roswaal didn’t know that the trigger for Subaru’s time-rewinding power was death itself, he knew Subaru possessed such a trump card.
+
+And he was certain Subaru wouldn’t hesitate to play it for Emilia’s sake.
+
+Roswaal’s calculation was dead on.
+
+Subaru would use Return by Death no matter who got hurt, yet if Emilia came along, his desperation and resolve would meet—or surpass—everything Roswaal was banking on.
+
+Still, Roswaal was about the only person who could be swayed by that logic.
+
+“My Lord, I am of the same mind as Otto-sama—I must oppose Emilia-sama going.”
+
+Sure enough, even after hearing Roswaal’s argument, the opposition refused to budge.
+
+Even Frederica, who tended to lean closer to Roswaal’s side within the camp, weighed the sheer danger of the situation and objected to putting Emilia on the strike team.
+
+However—
+
+“Of course, I am well aware that Emilia-sama is far stronger than Otto-sama or myself, yet even so, to put her precious person at risk…”
+
+“—Even if I say I shall accompany her, perhaaaaps?”
+
+“Eh?”
+
+Frederica’s eyes went wide as she was mid-protest.
+
+Roswaal had spoken briefly, yet with unmistakable finality. Raising both hands and waving them for all to see, he went on,
+
+“Why not have me accompany Emilia-sama and the others on the imperial capital strike teaaam as well? Fortunately, now that there is no longer any need to conceal my identity, I can unleash both my grand spells and my minor tricks without restraint.”
+
+“Huh, you’re coming, Roswaal? No, wait—you’re going with us?”
+
+“Does that surprise you?”
+
+“Well, it always felt like you were just taking it easy back at the mansion.”
+
+Roswaal gave a wry smile at Emilia’s candid surprise.
+
+“Taking it easy” was a very Emilia way of putting it, though the real reason Roswaal rarely showed up when problems needed solving was that he was usually the one causing them—and fundamentally an ally they couldn’t trust.
+
+Given the circumstances here, however, Roswaal had zero reason to betray them.
+
+Considering there was no chance of Roswaal scheming in the shadows inside the Empire either, in a way, he was far more trustworthy here than back in the Kingdom.
+
+“Though what’s the deal with having an ally who’s more trustworthy when we’re in a foreign country…”
+
+Aside from Beatrice, who was making a scrunched-up grumpy face at the news of Roswaal coming along, Subaru saw nothing but upside to the proposal.
+
+If they were talking about their camp’s top fighters, Roswaal was undeniably one of them.
+
+“I’ll—”
+
+For a split second, Otto nearly blurted something out.
+
+Before the words could escape, though, he bit them back with a grind of his teeth, drew in a deep breath, exhaled, and said,
+
+“Garfiel! Please accompany Natsuki-san and the others.”
+
+“—You sure about that, huh? That’s practically ‘The Three Knights Ride Out’—means all the heavy hitters are gonna be out on the road at once.”
+
+“At this point, committing anything halfway would be the greater folly. Though it irritates me to no end that even this plays right into the Margrave’s palm.”
+
+“Otto-kun really does give me faaaar too much credit at times.”
+
+Roswaal smiled serenely while Otto pressed a hand to his forehead. Seeing his big-brother figure’s agony, Garfiel clicked his fangs together and slammed his fists together before his chest.
+
+Letting the sharp crack ring out, Garfiel planted a foot firmly on the floor.
+
+“Fine by me. Otto-bro’s worries, Petra’s worries, and throwin’ Sis’s worries into the bargain too—my amazing self is gonna carry the whole lot of them.”
+
+“Garf, you left out Ram’s worries.”
+
+“There ain’t no way I’m carryin’ around your worries about Roswaal!”
+
+“Fool. Roswaal-sama needs no worrying over. I am worrying about Garf.”
+
+Having made his grand declaration in high spirits, Garfiel took Ram’s verbal blow and deflated with a pathetic “Gah.”
+
+Having flexed her dangerous charm to full effect, Ram looked over at Roswaal, who had just volunteered for the strike team.
+
+“By all means, do not hold back. Please show the Empire the full extent of Roswaal-sama’s power.”
+
+“Quite so. The Empire takes magic a little too lightly, you seeee.”
+
+At Roswaal’s smile, Ram pinched the hem of her traveling skirt and dropped into a curtsy.
+
+Watching that exchange of trust—neither excessive nor lacking—Emilia blinked rapidly, completely left behind by the flow of the conversation.
+
+“Um, so in the end, Roswaal and Garfiel are coming too, and I’m heading into the imperial capital with Subaru and the others… right?”
+
+“Yeah, that oughta do it. Just like Otto said, it’s our strongest lineup.”
+
+With the Emilia Camp’s top three heavyweights—Emilia, Garfiel, and Roswaal—all marching together, they were bringing their absolute best to the alliance.
+
+If anything, Subaru worried that the trio of himself, Beatrice, and Spica might end up dragging them down.
+
+“Add Halibel-san to that, and… who else—”
+
+“—Subaru.”
+
+Just as he was about to declare their roster the undisputed strongest, a voice called out, and Subaru turned around.
+
+The man calling him was someone not yet named among the group—and someone Subaru would have wanted on the team without question if they were strictly assembling their top fighters.
+
+Yet the man in traditional attire, his handsome features set in a dignified gaze, stated firmly,
+
+“I shall remain at Anastasia-sama’s side. Drawing the enemy’s attention toward this fortress city will also serve to aid your assault.”
+
+“————”
+
+“Naturally, those in whom His Excellency the Emperor places his trust will take charge of the city’s defense, yet I intend to lend my strength as well. Above all…”
+
+Pausing there, Julius looked toward Anastasia standing beside him.
+
+Anastasia had pushed herself to rush all the way into Vollachia to search for Subaru and the others after they vanished. Alongside their gratitude, they owed it to her to make sure she returned home safe and sound.
+
+Which was why Julius declared clearly,
+
+“Because I am Anastasia-sama’s First Knight.”
+
+At that radiant, unclouded declaration of duty, Subaru quietly caught his breath.
+
+He understood that even as Julius was stating his own position, he was also delivering a silent spur to Subaru, who stood in the very same shoes.
+
+—Just as Julius protected Anastasia, Subaru had to protect Emilia.
+
+“Just so you know, staying behind here isn’t gonna be any walk in the park either. Let your guard down and you’re in for a repeat of that humiliation with Reid.”
+
+“How terrifying. Even now, I tremble every time I see the scar on my face in the mirror.”
+
+“Oh, look who’s talking!”
+
+Laughing off Julius’s dry quip, Subaru sprang energetically to his feet.
+
+Sweeping his gaze across everyone in the room, he confirmed the lineup one more time.
+
+“So the ones going are me, Beako, and Spica. Plus Emilia-tan, Garfiel, and Roswaal, with Halibel-san on the roster too.”
+
+“Mm, let’s do our best. Ram, Anastasia-san, everyone staying behind—be super careful around the ‘zombies,’ okay?”
+
+“Comin’ from Emilia-san and the folks stormin’ the enemy’s main stronghold, that doesn’t leave us lookin’ too impressive, does it? Still, how hard things get for your group depends on how flashy a crowd we can draw right here. Time to show off what we’ve got, isn’t it?”
+
+As though her merchant’s spirit had been fired up, Anastasia answered with a wicked grin.
+
+Feeling bolstered by her confidence, Subaru clenched his fist tight ahead of the impending showdown in the Empire.
+
+No matter what, he would give everything he had to stop the Great Disaster.
+
+And for that, they needed to hurry to the imperial capital.
+
+Because—
+
+“—if we leave Cesshi behind and he accidentally goes and slaughters a thousand or ten thousand of ’em, draining the Great Spirit’s mana and wiping out the Empire, it’ll be a total disaster.”
+
+In that event, there would be no telling whether it was Subaru’s fault for bringing Cecilus along, or the Empire’s bill finally coming due for leaving Cecilus unchecked all this time.
+</COMPLETE_ENGLISH_DRAFT>
+
+<COMPLETE_JAPANESE_SOURCE>
+第八章３２　『選抜メンバー』
+
+――『大災』によるヴォラキア帝国の滅亡、その阻止のための電撃作戦。
+
+　蘇り続ける屍人の軍勢、それと真正面からぶつかり合うことが滅びを早めるリスクでしかないとわかった今、求められるのは速攻による決着だ。
+
+　大軍同士をぶつけて、生者と死者の一大決戦をやるわけにいかない以上、少数精鋭で敵陣へ殴り込みをかけるミッションが採択されるのは自然な流れだった。
+
+　問題があるとすれば――、
+
+「――誰が、敵の本丸に殴り込むかって話になる」
+
+　腕を組み、部屋の真ん中でどっかり床に座ったスバルがぐるりと周りを見渡す。
+
+　城塞都市ガークラの大要塞の一室、大人数が一堂に会するのにぴったりな大部屋に、帝国の関係者を除いたスバルの味方がずらりと勢揃いしている。
+
+　そこには負傷者の治療のため、先ほどの会議には参加していなかった面々――ラムやガーフィール、ペトラにフレデリカ、そしてレムも揃っていた。
+
+　当然、帝国関係者以外ということでアナスタシアとユリウスもいるが――、
+
+「ハリベルさんも、無事に戻ってくれててよかったよ」
+
+「お、心配してくれるなんて優しいやないの。なんや、アナ坊は僕に手厳しいから、そうやってねぎらってもらえて素直に嬉しいわ」
+
+　壁に背を預け、煙管をくわえたハリベルがスバルのねぎらいに笑って答える。
+
+　この都市国家最強の狼人は、あの連環竜車の戦いで、屍人の襲撃に先んじて現れた黒竜――ドラゴンゾンビを引き止めてくれた、勝利の功労者だ。
+
+　彼がドラゴンゾンビを竜車に近付けなかったおかげで、被害は最小限に留まった。それで単独で龍殺しまで果たしているのだから、とんでもシノビである。
+
+　と、そんなハリベルの一言に、しかし揶揄されたアナスタシアは不満げな顔をする。
+
+「なんなん？　そんな言われ方したら、ウチが血も涙もない雇い主みたいやないの。ちゃんと働いた分の報酬は払うて言うとるやないの」
+
+「ほら、この通りや。何でもかんでも銭勘定で片付けよなんて、可愛げのない子ぉになってもうて……リカードが放任主義やからしたたかになってもうたんやない？」
+
+「はぁりぃべぇるぅ」
+
+「はいはい、僕の負けでええよ」
+
+　二人のカララギ弁の応酬が、アナスタシアの生温かな呼びかけで決着する。
+
+　古くからの知り合い同士とはいえ、そのやり取りの気安さは親戚のおじさんと娘っ子を彷彿とさせるそれだ。小柄で顔は童顔なアナスタシアだが、子どもっぽさとは対極的な性格をしているため、彼女にそんな印象を抱くのは珍しい。
+
+　そのスバルの印象を余所に、アナスタシアに言い負かされたハリベルが、「それでなんやけど」とやられただけで会話を終わらせず、話を続けた。
+
+「やり合ぅてわかったんやけど、ヴォラキアのゾンビ、カララギのゾンビとちょこっと勝手が違うわ。たぶん、僕めっちゃ相性悪そう」
+
+「ヴォラキアとカララギで、ゾンビが違う？　それ、どういうこと？　まさか、この時期に別の原因でゾンビパニックが起こってるなんて言わないよな？」
+
+「さすがにそれはないと思うわ。僕の印象やと……帝国のゾンビの方が手強い。仕掛けた子ぉが帝国の大精霊に悪さしてるって話やし、距離的なもんかもやね」
+
+「距離……」
+
+　歯で噛んだ煙管を上下させながら、ハリベルが自分の所感をそう明かす。
+
+　その微妙なニュアンスの違いが、カララギの屍人を知らないスバルにはピンとこない。とはいえ、ハリベルほどの実力者が感じた以上、違いは確かにあるのだろう。
+
+　まさか、本当に同時期に別々の理由でゾンビが利用されているとは考えたくないが。
+
+「距離というよりは、完成度の問題という印象もあるな」
+
+「それ、どういう意味なん、ユリウス？」
+
+「ハリベルが手強いと評する以上、帝国で現れるゾンビの方が能力的に優れているのは事実でしょう。ただ、時期的には都市国家のゾンビの方が出現は早い。つまり、ここから推測できるのは……」
+
+「カララギのゾンビは練習台で、ヴォラキアのゾンビが本番用。騎士ユリウスが言いたいのはそういうこと？」
+
+　アナスタシアに問われ、左目の下の傷に触れながら推論を広げたユリウスにラムがそう尋ねる。そのラムの言葉に、彼は「そうです」と顎を引くと、
+
+「今の考えが正しければ、ハリベルの印象にも説明がつく。その上でハリベル、君が帝国のゾンビと相性が悪いと考えた理由を聞いても？」
+
+「僕は直接見てへんけど、竜車に出てきたゾンビの子ぉは増えたらしいやん？　それと似たこと、あの黒い龍もしてきよったんよ。ほら、僕の攻撃って当たったら終わりの呪殺が売りやから、死んで終わらん相手と相性最悪やんか」
+
+「――――」
+
+「あれ？　なにこの沈黙」
+
+「いや、さらっとハリベルさんが呪殺が売りって言ったからビックリしたんだよ」
+
+　自分の手の内をあっさりと暴露したハリベルに、スバルも耳を疑ってしまった。が、彼はそのスバルの指摘に、「ああ」と納得した風に頷いて、
+
+「別に知られてどうなるもんでもないからねえ。知ってても、僕から一発ももらわんなんてできる人の方が少ないやん？」
+
+「うーん、謙虚なようで謙虚じゃない。ラインハルトとかセッシーもそうだけど、各国最強ってそういうとこ共通してる気がする……」
+
+　堂々としたハリベルの強者発言に、スバルはしみじみと感心した。
+
+　承認欲求の塊であるセシルスは言わずもがな、謙虚で誠実が服を着て歩いているようなラインハルトも、自分の力量には絶対の自信があった。
+
+　実際、あのぐらい強くて「自分なんて」と言われても何の説得力もないので、それに関しては堂々としてくれる方がずっと好感度が高いのだが。
+
+　ともあれ――、
+
+「ハリベルさんが『ぞんび』とあんまりうまく戦えないのはわかったけど……でも、そうしたらどうする？　誰が帝都に乗り込むのがいいかしら？」
+
+「カララギ最強らしくない弱音やったけど、それでもハリベルの腕が立つんはウチの太鼓判や。甘やかさんと、突入組に入れるべきやと思うわ」
+
+「まぁ、泣いて騒いで嫌やなんて言わんけどもね？」
+
+　言い合わなくても手厳しいアナスタシアに、ハリベルがそう苦笑する。
+
+　実際、呪殺特攻がゾンビに効かなくても、ハリベルが単独で黒竜と戦える戦力なのは間違いない。彼を突入組に入れるのは確定としていいだろうと思いつつ、スバルは本題へ入るならと、「ちょっといいか？」とその場で挙手をした。
+
+　そして――、
+
+「最初に言っとくと、俺は突入組に参加する」
+
+　そう、他の誰が名乗り出るよりも早く、スバルは自分の立つ瀬を主張した。
+
+「――――」
+
+　立候補したスバルに視線が集まり、一瞬の空白が生まれる。
+
+　その空白に乗じて、スバルは自分が乗り込むべき理由を説明するタイミングを得た。
+
+「まず、スピカの権能がゾンビ特攻……蘇りを無効化する力があるのはみんなもわかったはずだ。ただ、現状じゃそれを使うのに保護者の俺の付き添いが必須。ハリベルさんでも敵の復活がしんどいっていうなら、攻略にスピカは絶対必要だ」
+
+　連環竜車を襲った難敵、『毒姫』ラミア・ゴドウィンの撃破にはスピカの貢献があった。
+
+　彼女が『暴食』の権能を使いこなせば、無限に蘇る屍人の『死に逃げ』を断ち切れる。スピンクスの撃破において、スピカより有用な策はないだろう。
+
+「俺もスピカも、代わりが利かない仕事だ。……なんで必然的に、ベア子には俺と一緒に帝都まできてもらうことになるんだけど」
+
+「ベティーは望むところなのよ。もうスバルと離れ離れは御免かしら」
+
+「悪い、助かる」
+
+　挙手したスバルの隣にちょこんと座るベアトリスが、そのスバルの挙手した手をぎゅっと取り、自分も突入組に同行することを承諾する。
+
+　そのパートナーの返事を心強く思いながら、スバルは作戦の要になるスピカ――彼女と、その彼女が抱き着いているレムのことを見た。
+
+　自分の腰に腕を回して抱き着くスピカ、その肩を支えるレムがスバルの視線を受け、
+
+「……どうして、そんなにビクビクした目で私を見るんですか」
+
+「いや、また危ないところにスピカを連れてくことになるし、それでレムに嫌われると俺の心がバキバキになるから……」
+
+「――。別に、エミリアさんに慰めてもらえばいいじゃないですか」
+
+「え？」
+
+　弱腰なスバルの答えに、レムが不満げに視線を逸らしてそう呟く。
+
+　その言葉の意味をイマイチうまく咀嚼できずにいるスバルを余所に、「レム」と彼女の隣に立つラムが薄紅の瞳を細め、
+
+「どうするの？　バルスを八つ裂きにする？」
+
+「いきなり物騒なこと言い出すなよ、姉様！」
+
+「冗談よ。今八つ裂きにしても蘇ってくるでしょう？　死体な上に増えるバルス……悪夢ね。おぞましい」
+
+「勝手に殺した上に増やしておぞましがるな！」
+
+　ラムのラムすぎる発言、その姉の言葉にレムが苦笑し、首を横に振った。そのまま、レムは「ありがとうございます」と姉に礼を言って、
+
+「姉様のお気遣いは嬉しいです。でも、姉様の言う通り、今は何をしても蘇ってきてしまいますから後回しにしましょう。それよりも……」
+
+「う？」
+
+「スピカちゃん、あの人と頑張れそうですか？」
+
+　苦笑の色を消したレムが、自分に抱き着くスピカを見下ろしてそう尋ねる。その問いかけにスピカは青い目を丸くすると、すぐにキリッとした顔になった。
+
+　役割を問われ、何をすべきかを自認する少女は何度も首を縦に振り、
+
+「あーう！」
+
+　と、そう力強く頷いたのだった。
+
+　その、声にならない声を肯定と受け止め、レムは寂しさと悔しさの入り混じった表情を作る。その心中を如実に表すように、続く彼女の声は震えていた。
+
+「本当なら、私もついていきたいです。……でも、今の私がついていっても、足手まといになるだけなのはわかっていますから。だけど……」
+
+「――それなら、心配しなくて平気よ、レム」
+
+　切実さの込められたレムの訴え、それが頼もしい声に遮られた。
+
+　思わず、レムが「え」と薄青の目を見張った先、彼女にそう告げたのは自分の胸をドンと叩いたエミリアだった。
+
+　彼女はその美しい紫紺の瞳をやる気で満たし、レムに頷きかける。
+
+「その子と、それに一緒にいくスバルたちのことが心配な気持ちは私もすごーくよくわかるの。だから、何があっても大丈夫なように私が守るから！」
+
+「エミリア、さん……」
+
+「任せて。私、こう見えてすごーく力持ちなのよ」
+
+　ぐっと力こぶを作り、エミリアがそうレムに笑いかける。
+
+　その、あまりにも頼もしいエミリアの言葉に、レムは何を言えばいいのかと目を白黒させ、視線を彷徨わせた。
+
+　しかし――、
+
+「いやいやいや！　何を言ってるんですか、エミリア様！　エミリア様がいくなんて、そんなの許可できるわけないでしょう！」
+
+「え！？　どうして！？」
+
+「どうしても何も、聞かなきゃわかりませんかねえ！？」
+
+　目を丸くして仰天するエミリアに、それ以上に仰天していたのはオットーだった。
+
+　帝国で合流して以来、ほぼほぼずっとしかめっ面をしていた印象のあるオットーだが、ようやく彼らしい慌てふためく顔が見られた――とは、笑えないだろう。
+
+　実際、今回はエミリアよりも、オットーの意見の方が真っ当である。
+
+「いくら何でも、この帝国で一番危ないところへ乗り込む作戦ですよ？　そんなところにどうぞとエミリア様を送り出せませんよ」
+
+「ッてもよォ、オットー兄ィ。危ねェとこって話ッすんなら、そもそもヴォラキアにきてる時点で今さらって話じゃァねェかよォ」
+
+「否定しづらいですけど、それでも危険の大小って考えはありますよ。ナツキさんの言う通り、帝都は敵の本丸……本拠地と、戦略的価値のない村の守りが同じ堅さのはずがありません。帝都は間違いなく、一番の危険地帯です」
+
+「まァ、そりゃァそォか」
+
+　真っ当な正論に真っ当に疑問を突き返され、ガーフィールも意見を引っ込める。
+
+　その勢いを駆り、オットーはそのまま視線をスバルとベアトリスの方に向けると、
+
+「正直なことを言えば、ナツキさんたちがいくのも僕は反対ですよ。あくまでこれは帝国の問題で、他国のために命を懸けるのは筋違いですから」
+
+「正直者め。けどな、何べんも言ってるけど……」
+
+「わかってますよ。王国でも帝国でも、どこで起こったかは問題ないって話でしょう。『魔女』の狙いがルグニカの恐れがある以上、そこは僕も同意見ですよ。僕だって故郷で現れるぐらいなら、帝国が荒れ野原になる方がずっとマシです」
+
+「お前も露骨に身内意識の強さを隠さなくなってきたな」
+
+　元々シビアな一面のあるオットーだが、ヴォラキア帝国の問題に関わるのはメリットとデメリットが彼の中で釣り合わないのだろう。だから延々気乗りしない。
+
+　だが、オットーが理解を示してくれた通り、スバルにとっては土地の問題ではない。
+
+　スバルだってヴォラキア帝国は嫌いだが、嫌いな帝国にもスバルが好きになってしまった人たちがいるのだ。その彼らのために、できることは全部したい。
+
+　そのためにも――、
+
+「――スピカだけじゃなく、俺が帝都にいる必要がある」
+
+　突入組にスバルが志願するのは、もちろん、スピカの権能の力を十分に発揮するための保護者として同行する意味もある。
+
+　しかし、最大の目的は帝国で一番の激戦地になるだろう帝都――そこに待ち受ける、避けられない誰かの『死』を覆し、この手で運命を塗り替えるためだ。
+
+『剣奴孤島』で全ての剣奴を味方につけるため、スバルはかなりの無茶をした。
+
+　だが、その甲斐はあった。報酬が約束されているなら、スバルはそれを躊躇わない。
+
+「スバルに危ない真似をさせたくないのはベティーも同じなのよ」
+
+　と、そこでスバルに代わって声を発したベアトリスが、スバルと自分の方を見ているオットーに対し、己の考えを述べ始めた。
+
+　その青い瞳に特徴的な紋様を浮かべたベアトリスは、自分の方を見るオットーと目を合わせながら、
+
+「でも、相手の『不死王の秘蹟』を解体するのにその娘の力は有用かしら。それに万一、スピンクスを封じる必要があるなら、ベティーの力がいるはずなのよ」
+
+「封じる、ですか」
+
+「スピカの権能が通用しなかった場合、スピンクスの暴挙を止める方法は封じ手しかないかしら。自殺して逃げられでもしたら、終わらない追いかけっこの始まりなのよ。それをさせないために、ベティーの魔法の出番かしら」
+
+　片手はスバルの手を握り、もう片方の空いた手をベアトリスが突き出す。
+
+　その幼女特有の丸みのある手を目にして、スバルの脳裏に浮かんだのはベアトリスが口にした『封印』の表現を思わせる光景――プレアデス監視塔で身柄の確保に成功した『暴食』の大罪司教、ロイ・アルファルドの顛末だ。
+
+　その全身を陰魔法で蝋のように固められたロイは、身動きどころか思考も封じられた状態で拘束されていた。
+
+「確か、あれと同じ封印で『嫉妬の魔女』も捕まってるとか……」
+
+「そうなのよ。信頼と実績の『魔女』封じかしら。事態の収拾にスピンクスの封印が必須なら、お前とペトラには悪いけど、ベティーとスバルは欠かせないのよ」
+
+　魔法的な観点からのベアトリスの援護に、スバルはオットーと、その向こうでフレデリカと並んでいるペトラの様子を窺う。
+
+　見ない間にその頼もしさと将来有望ぶりをますます増した感のあるペトラは、当然ながら縮んだ体で帝都へ乗り込もうというスバルを歓迎していない顔だ。
+
+　ただ、聡明な彼女にはベアトリスの意見の妥当性と、ここで屍人の軍勢を止められなければ、被害が指数関数的に増大すると理解できてしまう。
+
+　そのため、彼女はとても不本意そうにため息をついて、
+
+「やっぱり、こうなっちゃうよね」
+
+「ペトラ……」
+
+「レムさんとおんなじで、わたしもついていける立場じゃないもん。……せめて、ベアトリスちゃんがお目付け役でついてってくれるのが救いだけど」
+
+　物分かりが良すぎる少女、その不安の種が他ならぬ自分であることにスバルも胸が痛い。そのペトラに信頼を寄せられ、ベアトリスは請け負うように頷く。
+
+「ペトラの気持ちはちゃんとわかってるかしら。ベティーがいる限り、スバルを危ない目には遭わせないのよ」
+
+「うん、ありがとう、ベアトリスちゃん」
+
+「そうね。ベアトリスがスバルといてくれると安心できるし、私も嬉しいもの。でも、その二人と私が一緒ならもっと安心して……」
+
+「エミリア様……」
+
+「うう……」
+
+　ベアトリスとペトラの美しい友情に続いて、エミリアがちっともうまくないやり方で食い下がろうとし、オットーの厳しい眼差しに撃墜された。
+
+　ただ、前述の通り、この件に関してはスバルもオットーの意見が正論と思っている。
+
+　できればエミリアの願いは何でも叶えてやりたいスバルだが、これを叶えると、そのままエミリアを帝国で最も危ない場所へ連れ出すことになる。
+
+　しかし一方で、ガーフィールの言い分にも一理あった。
+
+　そもそも、帝国まできている時点で危ないのは間違いなく、たとえガークラに残ったところで身の安全が保障されるわけではないと。
+
+　そういう意味では、知っている人間全員をスバルの傍に置いておくのが理想で――。
+
+「――私は、帝都への突入組にエミリア様を加えるのに賛成だーぁね」
+
+「旦那様！？」
+
+　だがそこで、不意にそれまでと百八十度異なる意見が飛び出した。
+
+　その意見にあまりに驚かされ、耳を疑った顔でフレデリカが声を上げる。だが、それは最初に声を上げたのがフレデリカというだけで、その場にいたほとんどの人間が、その意見――ロズワールの発言に驚きを隠せなかった。
+
+　その驚きが支配する中で、比較的立ち直りが早かったのはアナスタシアだ。彼女は狐の襟巻きを撫で付けながら眉を顰め、
+
+「そらまた意外な意見やね。てっきり、エミリアさんらの意見は、エミリアさん以外は全員一致でエミリアさんに反対なんやと思うてたけど」
+
+「陣営の代表であるエミリア様、その意見が聞き入れられないのは不憫すぎる……というのは冗談でーぇすよ。私も悪ふざけで逆張りしたわけじゃーぁない」
+
+「……聞きましょうか」
+
+　肩をすくめたロズワールに、感情を抑えた声と表情でオットーが先を促した。
+
+　スバルも、援護された当事者のエミリアも、ロズワールの考えを固唾を呑んで待つ。その周りの目を向けられながら、ロズワールは黄色い方の瞳を残して目をつむり、
+
+「難しい話じゃないよ。帝国との同盟関係において、エミリア様の実力はこちらから相手へ提案できる有力な内容だ。これがアナスタシア様がいくと言い出したなら全員で止めるべきだが、エミリア様はそうじゃーぁない。それは実際に、ゾンビが現れる前の大戦にエミリア様を参加させた時点で皆が認めるところだ」
+
+「ええ、そう！　ほら、あのときだってマデリンとかメゾレイアともぶつかったけど、ちゃんとへっちゃらで帰ってこられたんだから」
+
+「それとは状況が違いますよ。求められるのは少数精鋭の奇襲攻撃で、エミリア様の大味……大胆な戦い方が向いているとはとても」
+
+「十分補える範囲だよ。それにエミリア様がいれば、仮に作戦が失敗してもその立て直しが作戦に組み込める。都の半分ぐらいは氷漬けにできるのでは？」
+
+　指を一本立てたロズワールのとんでもな発言だが、これが意外と無茶でもない。
+
+　エミリアの替えの利かないユニット性能に、自前で賄えるとんでもないマナの量と、それを駆使した超範囲攻撃というスキルがある。
+
+　早い話、エミリアは一人で戦場を雪景色に変えて、極寒の中で可愛く元気に駆け回ることができるのだ。その圧倒的な継戦能力の高さを最大限活かそうと、スバルが考案したのが『アイスブランド・アーツ』であり、それをロズワールも評価した。
+
+　実際、エミリアが陣営の最高戦力の一人であることは疑いようがないのだ。
+
+　これまで散々、プレアデス監視塔にも、帝都決戦にも参加させておいて、エミリアが危ないから送り出せないというのは説得力がない意見ではあった。
+
+　それに加え、ロズワールには彼だけが有する確信がある。
+
+　それは――、
+
+「スバルくんも、エミリア様がいた方が張り切れるだーぁろう？」
+
+「お前……」
+
+　悪気しかない笑みを浮かべたロズワールに、スバルは思わず唇を噛んだ。
+
+　そのギリギリな言い回しは、ロズワールだけが知っているスバルの権能――『死に戻り』を揶揄したものであるのは明白だった。
+
+　スバルが時間遡行するためのトリガーが『死』だとは知らないロズワールだが、スバルにそうした奥の手があることは知っている。
+
+　エミリアのためなら、その奥の手を惜しまないという確信もあるのだ。
+
+　そのロズワールの目算は正しい。
+
+　他の誰に何があっても『死に戻り』をするが、エミリアがきた場合のスバルの必死さ懸命さは、ロズワールが求めるものか、それ以上のものになるだろう。
+
+　ただし、そうした事情で説得され得るのはロズワールぐらいのものだ。
+
+「旦那様、わたくしもオットー様と同じく、エミリア様がゆかれるのは反対です」
+
+　事実、そのロズワールの意見を聞いても、反対派の感情は揺らがせられなかった。
+
+　比較的、陣営の中ではロズワール寄りに立つことの多いフレデリカでも、状況的な危うさを重視し、エミリアの突入組入りを反対する。
+
+　しかし――、
+
+「もちろん、エミリア様がわたくしやオットー様が及ばないほどお強いことはわかっておりますが、それでも大切なお体を……」
+
+「――私が同行する。そう言ってもかーぁな？」
+
+「え？」
+
+　やはり頷けないと、そう抗弁していたフレデリカが目を見張った。
+
+　短く、しかし聞き間違いようのない断言をしたロズワール。彼は持ち上げた左右の手を皆に見えるようにして振りながら、
+
+「帝都への突入組、私もエミリア様たちと同行しようじゃーぁないか。幸い、素性を隠す必要がなくなった今、私の大技も小技も大盤振る舞いといこう」
+
+「え、ロズワールがきてくれるの？　ううん、一緒にいってくれるの？」
+
+「驚きですか？」
+
+「だって、ロズワールっていつもお屋敷でのんびりしてる印象だったから」
+
+　素直に驚いているエミリアの反応に、ロズワールが苦笑する。
+
+　のんびりとはいささかエミリアらしすぎる表現だが、ロズワールが問題解決の場に居合わせないパターンが多いのは、問題の原因がロズワールであることが多いのと、そもそも彼が信頼の置けない味方であることが大きい。
+
+　ただし、状況的にここでロズワールが信頼を裏切る意味がない。
+
+　帝国でロズワールが何らかの暗躍をする可能性もないことを考えると、ある意味、王国にいるよりもずっとロズワールを信頼できる状況と言えた。
+
+「よその国にいるときの方が信用できる味方ってなんなんだよとも思うが……」
+
+　ロズワールの同行と聞いて、ブチャイクな顔をしているベアトリスを除けば、その提案にはメリットしかないようにスバルには思われた。
+
+　陣営の最高戦力という話をするなら、紛れもなくロズワールもまたその一人で。
+
+「僕も――」
+
+　一瞬、ふっとオットーが何かを言いかけた。
+
+　しかし、その言いかけた言葉は言いかけのところで歯噛みに中断され、オットーは深々と息を吸い、吐くと、
+
+「ガーフィール！　ナツキさんたちに同行してください」
+
+「――。いいのッかよォ。『三騎士がゆく』ってェばかりに、強ェのが全員出張っちまうッことになんだぜ」
+
+「ここまできたら、半端な投入の方が愚策ですよ。それも含めて、辺境伯の掌の上というのが気に入らないんですが」
+
+「オットーくんはたびたび私を買い被ってくれるものだーぁね」
+
+　ロズワールが余裕のある笑みを浮かべ、オットーが額に手を当てる。と、その兄貴分の苦悩を目にし、ガーフィールが牙を噛み鳴らしながら胸の前で拳を合わせた。
+
+　乾いた音を鳴り響かせ、ガーフィールが力強く床を踏み、
+
+「いいッぜ。オットー兄ィの心配もペトラの心配も、ついッでに姉貴の心配もひっくるめッて俺様が持ってってやらァ」
+
+「ガーフ、ラムの心配が抜けているわよ」
+
+「てめェがロズワールの心配する気持ちなんざ持ってッきたくねェ！」
+
+「馬鹿ね。ロズワール様の心配なんていらないわ。ガーフの心配よ」
+
+　気持ちよく決断したガーフィールが、ラムの一撃を浴びて「がお」と勢いが萎む。
+
+　そうして罪な女ぶりを発揮したラムは、突入組に立候補したロズワールを見やり、
+
+「どうぞご存分に。ロズワール様のお力を帝国に見せつけてください」
+
+「そうだね。帝国は少々、魔法を軽んじすぎているからねーぇ」
+
+　そのロズワールの笑みに、ラムが旅装のスカートを摘まんでカーテシー。
+
+　過剰でも過少でもない信頼が交換されたやり取りを見て、話の流れに置いていけぼりを喰らったエミリアが目をぱちくりとさせた。
+
+「ええと、結局、ロズワールとガーフィールもきてくれて、私もスバルたちと一緒に帝都に乗り込む……で、いいのよね？」
+
+「うん、それで大丈夫のはずだよ。オットーの言う通り、最高戦力だな」
+
+　エミリア陣営の最高戦力三人、エミリアとガーフィールとロズワールが連れ立つのだから、同盟者として最高のパフォーマンスを発揮していると言えるだろう。
+
+　スバルとベアトリス、それにスピカの三人が足を引っ張らないか心配だ。
+
+「そこにハリベルさんが加わって、か。あとは――」
+
+「――スバル」
+
+　紛れもない最強メンバーと断じたいところへお呼びがかかり、スバルが振り返る。
+
+　スバルを呼んだのは、今しがた名前の挙がったメンバーに含まれていない男。そして最強メンバーだけを集めるなら、間違いなく加わってもらいたい人物だった。
+
+　しかし、その和装の男は精悍な顔立ちの中、凛々しい目をしたまま言い切る。
+
+「私は、アナスタシア様のお傍に残る。敵の目を城塞都市へ引き付けるのが、君たちの突入を手助けすることにもなるだろう」
+
+「――――」
+
+「無論、皇帝閣下が信を置くものが都市の防衛を担うことになるだろうが、私も助力するつもりだ。何より……」
+
+　そこで一度言葉を区切り、彼――ユリウスは傍らのアナスタシアを見やる。
+
+　消えたスバルたちを探すため、無理をしてヴォラキアへ駆け付けてくれたアナスタシア。彼女には感謝の気持ちと共に、絶対に無事に帰ってもらう必要がある。
+
+　それ故に、ユリウスははっきり告げる。
+
+「私は、アナスタシア様の一の騎士なのだから」
+
+　その晴れ晴れしいまでの自任の言葉に、スバルは静かに息を呑んだ。
+
+　それがユリウスが自分の立ち位置を表明した発言であるのと同時に、同じ立場であるスバルへの発破でもあると理解したからだ。
+
+　――ユリウスがアナスタシアを守るように、スバルにもエミリアを守れと。
+
+「言っとくが、ここに残ったからって楽ができるわけじゃねぇんだ。気ぃ抜いてたら、レイドのときの屈辱再びってなるからな」
+
+「それは恐ろしい。今も、鏡で顔の傷を見るたびに震え上がっているからね」
+
+「言いやがる！」
+
+　ユリウスの軽口をそう笑い飛ばし、スバルはその場に勢いよく立ち上がった。
+
+　そうして一同を見渡し、改めて確認する。
+
+「いくのは俺とベア子、それにスピカ。そこにエミリアたんとガーフィールとロズワールがいて、ハリベルさんもメンバー入りだ」
+
+「ん、頑張りましょう。残ってもらうラムたちも、アナスタシアさんたちも『ぞんび』には十分気を付けて」
+
+「その本丸に乗り込むエミリアさんらに言われたら形無しやね。でも、ここがどれだけ派手な客寄せできるかで、エミリアさんらの難易度が変わる。腕の見せ所やね」
+
+　商人魂を刺激されたとばかりに、アナスタシアが悪い笑みでそう答える。
+
+　それを心強く感じながら、スバルは目前に迫る帝国の決戦に拳を強く固めた。
+
+　なんとしても、『大災』を阻止するために力を尽くす。
+
+　そのためにも、帝都へ急ぐ必要があった。
+
+　何故なら――、
+
+「――今に、置いてきたセッシーがうっかり千人斬りとか万人斬りとかやって、それで大精霊のマナが尽きて帝国が滅んだら目も当てられねぇ」
+
+　その場合、セシルスを連れてきたスバルのせいなのか、今日までセシルスを放置してきた帝国のツケなのか、区別がつきそうもないのだから。
+</COMPLETE_JAPANESE_SOURCE>
+
+<ENGLISH_BODY_INDEX_CUES>
+These are counting aids, not prose additions. Index every blank-line-delimited body block, including wordless dialogue and scene markers; exclude the heading. Copy each old paragraph exactly from COMPLETE_ENGLISH_DRAFT.
+[[1, "—A lightning"], [2, "Now that the"], [3, "Since pittin"], [4, "The only pro"], [5, "“—figuring o"], [6, "Arms crossed"], [7, "Inside a cha"], [8, "Among them w"], [9, "Naturally, a"], [10, "“I’m glad yo"], [11, "“Oh, look at"], [12, "Leaning his "], [13, "The stronges"], [14, "Thanks to hi"], [15, "At Halibel’s"], [16, "“What’s that"], [17, "“See, just l"], [18, "“Haaaliiibee"], [19, "“Yeah, yeah,"], [20, "Their back-a"], [21, "Even account"], [22, "Leaving Suba"], [23, "“Found out o"], [24, "“Zombies in "], [25, "“Can’t imagi"], [26, "“Distance…”"], [27, "Bobbing the "], [28, "Never having"], [29, "He certainly"], [30, "“I have the "], [31, "“What’s that"], [32, "“Given that "], [33, "“Kararagi’s "], [34, "Prompted by "], [35, "“If that the"], [36, "“I didn’t se"], [37, "“————”"], [38, "“Huh? What’s"], [39, "“No, it just"], [40, "Subaru could"], [41, "“Not like an"], [42, "“Hmm, humble"], [43, "Subaru could"], [44, "Setting asid"], [45, "Honestly, wh"], [46, "At any rate—"], [47, "“I get that "], [48, "“That wasn’t"], [49, "“Well, it’s "], [50, "Halibel gave"], [51, "Truth be tol"], [52, "And so—"], [53, "“Just to get"], [54, "Before anyon"], [55, "“————”"], [56, "Every eye tu"], [57, "Seizing that"], [58, "“First off, "], [59, "Spica had pl"], [60, "If she maste"], [61, "“Neither Spi"], [62, "“That is pre"], [63, "“Sorry, and "], [64, "Sitting neat"], [65, "Heartened by"], [66, "With Spica’s"], [67, "“…Why are yo"], [68, "“Well, I’m t"], [69, "“—It is not "], [70, "“Huh?”"], [71, "At Subaru’s "], [72, "While Subaru"], [73, "“What will y"], [74, "“Don’t jump "], [75, "“I am joking"], [76, "“Don’t kill "], [77, "At Ram’s utt"], [78, "“I appreciat"], [79, "“Uh?”"], [80, "“Spica-chan,"], [81, "Letting her "], [82, "Asked about "], [83, "“Aah-uh!”"], [84, "she agreed w"], [85, "Taking that "], [86, "“If I had my"], [87, "“—If that’s "], [88, "Rem’s earnes"], [89, "Rem’s pale-b"], [90, "Her lovely v"], [91, "“I reaaally "], [92, "“Emilia-san…"], [93, "“Leave it to"], [94, "Flexing an a"], [95, "Confronted w"], [96, "However—"], [97, "“No, no, no!"], [98, "“Huh?! Why?!"], [99, "“What do you"], [100, "Even more st"], [101, "Ever since t"], [102, "In fact, thi"], [103, "“Be reasonab"], [104, "“Still, Otto"], [105, "“That’s hard"], [106, "“Well, yeah,"], [107, "Hit right ba"], [108, "Riding that "], [109, "“To be compl"], [110, "“Look at Mr."], [111, "“I know that"], [112, "“You’ve real"], [113, "Otto had alw"], [114, "Still, just "], [115, "Subaru hated"], [116, "To that end—"], [117, "“—It’s not j"], [118, "Volunteering"], [119, "His overridi"], [120, "On the Gladi"], [121, "Yet it had b"], [122, "“Betty feels"], [123, "Speaking up "], [124, "With the dis"], [125, "“However, th"], [126, "“Seal her, y"], [127, "“If Spica’s "], [128, "With one han"], [129, "Looking at t"], [130, "Encased from"], [131, "“If I rememb"], [132, "“Just so, yo"], [133, "Following Be"], [134, "Petra, who s"], [135, "Being sharp "], [136, "And so, lett"], [137, "“I knew it’d"], [138, "“Petra…”"], [139, "“Just like R"], [140, "Knowing that"], [141, "“Betty under"], [142, "“Yeah, thank"], [143, "“That’s true"], [144, "“Emilia-sama"], [145, "“Ugh…”"], [146, "Following Be"], [147, "Still, as no"], [148, "Subaru wante"], [149, "On the other"], [150, "Simply being"], [151, "In that sens"], [152, "“—I am in fa"], [153, "“My Lord?!”"], [154, "Out of nowhe"], [155, "Startled bey"], [156, "Amid the sho"], [157, "“Well now, t"], [158, "“For Emilia-"], [159, "“…Let’s hear"], [160, "At Roswaal’s"], [161, "Both Subaru "], [162, "“It is hardl"], [163, "“Yes, exactl"], [164, "“The circums"], [165, "“That can be"], [166, "Raising a si"], [167, "Among Emilia"], [168, "Put simply, "], [169, "There was no"], [170, "After sendin"], [171, "On top of th"], [172, "Namely—"], [173, "“And Subaru-"], [174, "“You…”"], [175, "Subaru bit h"], [176, "That razor-t"], [177, "While Roswaa"], [178, "And he was c"], [179, "Roswaal’s ca"], [180, "Subaru would"], [181, "Still, Roswa"], [182, "“My Lord, I "], [183, "Sure enough,"], [184, "Even Frederi"], [185, "However—"], [186, "“Of course, "], [187, "“—Even if I "], [188, "“Eh?”"], [189, "Frederica’s "], [190, "Roswaal had "], [191, "“Why not hav"], [192, "“Huh, you’re"], [193, "“Does that s"], [194, "“Well, it al"], [195, "Roswaal gave"], [196, "“Taking it e"], [197, "Given the ci"], [198, "Considering "], [199, "“Though what"], [200, "Aside from B"], [201, "If they were"], [202, "“I’ll—”"], [203, "For a split "], [204, "Before the w"], [205, "“Garfiel! Pl"], [206, "“—You sure a"], [207, "“At this poi"], [208, "“Otto-kun re"], [209, "Roswaal smil"], [210, "Letting the "], [211, "“Fine by me."], [212, "“Garf, you l"], [213, "“There ain’t"], [214, "“Fool. Roswa"], [215, "Having made "], [216, "Having flexe"], [217, "“By all mean"], [218, "“Quite so. T"], [219, "At Roswaal’s"], [220, "Watching tha"], [221, "“Um, so in t"], [222, "“Yeah, that "], [223, "With the Emi"], [224, "If anything,"], [225, "“Add Halibel"], [226, "“—Subaru.”"], [227, "Just as he w"], [228, "The man call"], [229, "Yet the man "], [230, "“I shall rem"], [231, "“————”"], [232, "“Naturally, "], [233, "Pausing ther"], [234, "Anastasia ha"], [235, "Which was wh"], [236, "“Because I a"], [237, "At that radi"], [238, "He understoo"], [239, "—Just as Jul"], [240, "“Just so you"], [241, "“How terrify"], [242, "“Oh, look wh"], [243, "Laughing off"], [244, "Sweeping his"], [245, "“So the ones"], [246, "“Mm, let’s d"], [247, "“Comin’ from"], [248, "As though he"], [249, "Feeling bols"], [250, "No matter wh"], [251, "And for that"], [252, "Because—"], [253, "“—if we leav"], [254, "In that even"]]
+</ENGLISH_BODY_INDEX_CUES>
+
+<END_OF_REVIEW_PACKET>

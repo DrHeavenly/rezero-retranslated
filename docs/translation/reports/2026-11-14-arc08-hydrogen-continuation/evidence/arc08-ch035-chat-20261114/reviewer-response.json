@@ -1,0 +1,23 @@
+{
+  "replacements": [
+    {
+      "index": 189,
+      "old": "With the boy’s caliber of strength, he could, without exaggeration, mow down the vast majority of the zombies overruning the Imperial Capital all by himself. Yet the boy did not do so. And he was agonizing over the fact that he couldn’t quite put into words why he wasn’t doing it.",
+      "new": [
+        "With the boy’s caliber of strength, he could, without exaggeration, mow down the vast majority of the zombies overrunning the Imperial Capital all by himself. Yet the boy did not do so. And he was agonizing over the fact that he couldn’t quite put into words why he wasn’t doing it."
+      ]
+    }
+  ],
+  "insertions": [],
+  "completion": {
+    "full_english_read": true,
+    "full_source_read": true,
+    "complete_source_comparison": true,
+    "all_changed_paragraphs_source_checked": true,
+    "unresolved_material_issues": 0,
+    "reference_proposals": [],
+    "model": "unknown",
+    "effort": "unknown",
+    "summary": "Verified all 204 body blocks and title against the Japanese source, scoped references, rank scope clarification, and output profile; fixed one spelling typo in block 189."
+  }
+}
