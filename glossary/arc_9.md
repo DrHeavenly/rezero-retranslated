@@ -19,6 +19,11 @@
 - **グラシス → Grassis**, **ラチンス → Lachins**, **ガストン → Gaston**, and **カンバリー → Camberley**.
 - **『地竜の都』フランダース → Flanders, the Earth Dragon Capital** and **モゴレード大噴口 → Mogolade Great Crater**.
 - **『黒銀貨』 → the Black Silver Coin**, **『天秤』 → the Scales**, and **『華獄園』 → the Flower Prison Garden** for the named groups.
+- **ヴィルヘルム・トリアス → Wilhelm Trias** for Wilhelm’s birth name and **双剣『トリアス』 → the twin swords Trias**. **『アストレア』 → Astrea** is also a sword name when the source uses it that way.
+- **ハインケル・アストレア → Heinkel Astrea**, **ルアンナ・アストレア → Louanna Astrea**, and **テレシア・ヴァン・アストレア → Theresia van Astrea**. Follow the source’s choice of full or short name.
+- **監獄塔 → Prison Tower** and **王侯館 → the Royal Guest Hall** for the Royal Capital sites. **バーリエル別邸 → the Barielle villa** for the residence there.
+- **『大参謀』 → the Grand Strategist** for Valga Cromwell’s source-marked epithet.
+- **アンネローゼ・ミロード → Annerose Miload** and **アンネローゼ → Annerose**. **スピカ → Spica** and **スピカちゃん → Spica-chan** in main-story Arc 9.
 
 ## Terminology
 
@@ -40,9 +45,15 @@
 - **『念話の加護』 → Divine Protection of Telepathy**, **『遠見の加護』 → Divine Protection of Farsight**, and **『風除けの加護』 → Divine Protection of Wind Warding**.
 - **『対話鏡』 → Conversation Mirror**, **『ミーティア』 → Metia**, and **『星杖』 → Star Staff**.
 - **『亜人戦争』 → the Demi-Human War** and **『亜人連合』 → the Demi-Human Alliance**.
+- **アースブランド・アーツ → Earth Brand Arts**, parallel to **Ice Brand Arts**. **アイシクルライン → Icicle Line** per the Arc 6 glossary.
+- **ゾッダ虫 → zodda bug** as a lowercase common noun. Inflect the number and hyphenate when it modifies a following noun.
+- **イマジナリースバル → Imaginary Subaru** for the recurring designation. Preserve **『スバル』 → *Subaru*** where the source uses the marked form for that referent.
+- **『転移』 → *teleportation***, **『圧縮』 → *compression***, and **『対価』 → *compensation*** in the source-marked conceptual senses. Use roman lowercase for ordinary unmarked uses.
+- **『憂鬱』の魔女因子 → Witch Factor of Melancholy** and **小人族 → small-folk**.
 
 ## Address forms
 
 - Utakata's clipped **エー → Ee** and **アー → Aa** in Chapter 4. Retain the clipped form where the source supplies it.
 - Schult's **エミリー様 → Emily-sama** in Chapter 4. Preserve the shortened name and honorific.
 - Clind's source-marked **確認 → Confirmation.** in Chapters 8–9. His **謝意 → Apology.** in Chapter 9 expresses contrition in that exchange.
+- **クリンド兄様 → Clind nii-sama** and **エミリア姉様 → Emilia nee-sama** in Petra’s address. Preserve her **エミリア姉たま → Emilia nee-tama** where supplied. Meili’s **家令さん → Mr. Steward**.
