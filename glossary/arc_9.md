@@ -24,6 +24,14 @@
 - **監獄塔 → Prison Tower** and **王侯館 → the Royal Guest Hall** for the Royal Capital sites. **バーリエル別邸 → the Barielle villa** for the residence there.
 - **『大参謀』 → the Grand Strategist** for Valga Cromwell’s source-marked epithet.
 - **アンネローゼ・ミロード → Annerose Miload** and **アンネローゼ → Annerose**. **スピカ → Spica** and **スピカちゃん → Spica-chan** in main-story Arc 9.
+- **シルフィ・エルマート → Sylphy Elmart**, **ピコ → Pico**, and **ライプ・バーリエル → Leip Barielle**.
+- **オルタ → Alter** and **オリジン → Origin** for the source callsigns. Preserve the speaker and referent supplied in each exchange.
+- **『肉食獣』ベリ・ハイネルガ → Beri Heinelga, the Carnivore** and **『雪喰』ティスロ → Tisro the Snow-Eater**.
+- **『悲恋歌人』ノタ → Nota the Tragic-Love Bard**, **『血涙鬼』アドヴァン → Advan the Blood-Tear Fiend**, and **『虹幻公』マトクリマ・ジョラドーン → Matocrima Joradorn, the Rainbow-Phantom Lord**.
+- **『圧搾屋』フィグドール → Figdol the Presser**, **『千面聖女』イエルナ → Ielna the Thousand-Faced Saint**, and **『魔弄師』ヤルドレイ → Yaldrei the Spell-Bender**. Use the epithet alone where the source does.
+- **『森の漆黒の王』 → the Jet-Black King of the Forest** for the Guiltylowe’s epithet and **『魔獣の女王』 → the Queen of Witchbeasts** for Meili’s epithet. **『憂鬱の魔女』 → Witch of Melancholy** for the source-marked title.
+- **フィルオーレ・ルグニカ → Filore Lugunica**, **ランドハル・ルグニカ → Randohal Lugunica**, and **フォルド・ルグニカ → Ford Lugunica**. Preserve the source’s full or short forms.
+- **『背剣者』 → Sword-Bearer** for Heinkel and **『金獅子』 → the Golden Lion** for Felt, where the source supplies the epithets.
 
 ## Terminology
 
@@ -50,6 +58,14 @@
 - **イマジナリースバル → Imaginary Subaru** for the recurring designation. Preserve **『スバル』 → *Subaru*** where the source uses the marked form for that referent.
 - **『転移』 → *teleportation***, **『圧縮』 → *compression***, and **『対価』 → *compensation*** in the source-marked conceptual senses. Use roman lowercase for ordinary unmarked uses.
 - **『憂鬱』の魔女因子 → Witch Factor of Melancholy** and **小人族 → small-folk**.
+- **聖金貨 → holy gold coin** in lowercase for the currency denomination. **鳥文 → bird-letter** for messenger-bird correspondence.
+- **石龍刀 → Stone Dragon Blade** for the particular stone weapon in Chapter 37. **『地霊の加護』 → Divine Protection of Earth Spirits** follows the project’s Divine Protection naming.
+- **『蝕』 → Eclipse** in roman Title Case for the bare name of Gluttony’s technique. Preserve any qualifier given in the Japanese. **『悪食』 → Bizarre Eater** for Roy’s epithet, and **『悪食』 → *Bizarre Eating*** for the distinct act or aspect in Chapter 41.
+- **『時間遡行』 → *time reversal*** for the marked concept in Chapters 38 and 43. **『不殺』 → *no-kill* / *non-killing*** as grammar requires for the marked concept in Chapter 41.
+- **フラッシュレムネード → Flash Remnade** for the coined name and **『アルデバスターズ』 → the Aldebusters** for the coalition name. Preserve the full Royal Selection designation only where supplied.
+- **理外人 → outliers** in Chapters 42–43. **竜人 → Dragonkin**. **真名 → true name**, with **True Name** in the Chapter 43 title.
+- **ヒューマ → Huma** and **ウル・ゴーア → Ul Goa** for the named spells. **ペトラｉｎスバル → Petra-in-Subaru** for the source shorthand in Chapter 40.
+- In battlefield callouts, keep the coordinate and unit distinct as in **花の三、女王 → Flower Three, Queen** and **雷の二、貴族 → Lightning Two, Noble**.
 
 ## Address forms
 
@@ -57,3 +73,6 @@
 - Schult's **エミリー様 → Emily-sama** in Chapter 4. Preserve the shortened name and honorific.
 - Clind's source-marked **確認 → Confirmation.** in Chapters 8–9. His **謝意 → Apology.** in Chapter 9 expresses contrition in that exchange.
 - **クリンド兄様 → Clind nii-sama** and **エミリア姉様 → Emilia nee-sama** in Petra’s address. Preserve her **エミリア姉たま → Emilia nee-tama** where supplied. Meili’s **家令さん → Mr. Steward**.
+- Petra’s **ロムお爺さん / ロム爺さん → Grandpa Rom**. The familiar **ロム爺 → Old Man Rom** follows the knowledge base. Preserve other forms where supplied.
+- In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
+- In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
