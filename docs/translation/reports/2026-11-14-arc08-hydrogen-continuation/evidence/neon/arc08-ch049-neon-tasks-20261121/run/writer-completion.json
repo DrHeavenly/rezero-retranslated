@@ -1,0 +1,17 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    {
+      "target": "GLOSSARY.md — Voice notes: Halibel",
+      "proposal": "Closed Devices list for Halibel's relaxed Kansai register: (1) -in' for -ing on participles/gerunds and colloquial contractions throughout; (2) casual elided openings/fragments dropping subject or auxiliary; (3) soft conversational tags (', huh', ', eh?', ', y'know?', ', isn't it.'); (4) preserve polite-casual -san and -bou address forms (Su-san, Ce-san, Olbart-san, Emperor-san, Cursed Tool Maker-san, Ana-bou). Excluded: fixed English regional accents or eye-dialect respellings ('aye', 'reckon', 'nowt', 'innit', 'lass')."
+    },
+    {
+      "target": "glossary/arc_8.md — Terminology",
+      "proposal": "屍人 -> zombie; 第四頂点 -> Fourth Apex; 『邪剣』 -> Wicked Sword; 『荊棘帝』 -> Thorn Emperor (distinct from 『茨の王』 -> King of Thorns); 『呪具師』 -> Cursed Tool Maker; 狼人 / 半狼人 / 人狼 / 土鼠人 -> wolfman / half-wolfman / werewolf / moleman; ワソー -> wasou (italicized on first appearance per chapter); アナ坊 -> Ana-bou."
+    }
+  ],
+  "check_status": "unavailable"
+}

@@ -1,0 +1,42 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "Halibel voice note (GLOSSARY.md:74 closed Devices list): (1) relaxed, conversational contractions (I'm, it's, wouldn't); (2) casual filler/openers ('Well,', 'Fine by me, fine by me'); (3) low-key sentence-final tag questions ('..., would you?'); (4) plain, unhurried diction with 'folks' for general people; (5) preserve 'Su-san' / 'Ce-san' where used. Excluded: fixed English regional accents or eye-dialect respellings ('em, y'all, reckon, ain't).",
+    "Arc 8 terminology/names used in ch. 71: スピンクス → Sphinx (with 要・〇〇です rendered '<Noun>: required.'); ユーガルド・ヴォラキア → Eugard Vollachia; 城塞都市ガークラ → Fortress City of Garkla; 陽剣 → Yang Sword; 『星食』 → *Star-Eating*; 屍人 → corpses; 屍邪龍 → Corpse Evil Dragon; 水晶宮 → Crystal Palace; Cecilus's nickname アーニャ for Arakiya → Anya."
+  ],
+  "decision": "Use wicked dragon for 邪龍 under Chapters 26, 27, 61 and 70. Preserve the added 屍 component where the full epithet appears, with source-appropriate naming scope and typography. Use zombie for animate generic 屍人 while retaining ordinary corpse wording for actual bodies. Use the established Sphinx required construction as a brief clause without an added label or colon. Follow the frozen Halibel guidance and preserve Su-san and Ce-san when sourced. Keep established Garkla, Yang Sword, Star-Eating, Crystal Palace and Anya. Other proposals stay chapter-local.",
+  "required_review_terms": [
+    {
+      "term": "wicked dragon",
+      "supersedes": "evil dragon",
+      "count": 4
+    },
+    {
+      "term": "Elimination required",
+      "supersedes": "Elimination: required",
+      "count": 1
+    },
+    {
+      "term": "Reconsideration required",
+      "supersedes": "Reconsideration: required",
+      "count": 1
+    },
+    {
+      "term": "Countermeasures required",
+      "supersedes": "Countermeasures: required",
+      "count": 1
+    },
+    {
+      "term": "Explanation required",
+      "supersedes": "Explanation: required",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch071-reviewer-20261121T171532434Z",
+    "reviewed_output_sha256": "0b65474859026eeaa35028d4c5d52db9ce02a91dc1e68043a3e2052d3fb9893b",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

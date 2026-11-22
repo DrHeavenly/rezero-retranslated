@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-11-21T03:56:14.013Z",
+  "interface": "fresh temporary native Gemini Chat",
+  "model_ui_at_capture": "Neon High",
+  "selector_line_at_capture": "70 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "dispatch_id": "ecfdd2cd-c951-45d0-8046-05a860ee6a41",
+  "elapsed_seconds": 331,
+  "response_format": "markdown-fence-and-completion-json",
+  "terminal_error": "80 text Value: warning, Something went wrong, Request was cancelled, Secondary Actions: show menu",
+  "copy_response_available": false,
+  "code_widget_available": false,
+  "running": false,
+  "usage_limit_observed": false,
+  "ui_state_file": "writer-terminal-1795233374013-ui.txt",
+  "ui_sha256": "11032a299f564481cfcc8d5873ca67f5a9f324f9b1e2dece3669572738c7da31"
+}

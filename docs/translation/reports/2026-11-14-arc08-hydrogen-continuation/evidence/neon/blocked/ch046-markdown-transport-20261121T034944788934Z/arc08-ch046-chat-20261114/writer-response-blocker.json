@@ -1,0 +1,31 @@
+{
+  "kind": "external-worker-response-error",
+  "observed_utc": "2026-11-16T05:48:14.204816+00:00",
+  "interface": "native Gemini Chat",
+  "requested_selector": "Hydrogen High",
+  "modelHighAtTerminal": true,
+  "pending_identity": "arc08_ch046",
+  "pending_role": "writer",
+  "writer_submitted": true,
+  "writer_packet_submitted": true,
+  "fresh_temporary_chat": true,
+  "exact_input_match_verified": true,
+  "byte_exact_utf8_match": true,
+  "valid_draft_captured": false,
+  "workers_running": 0,
+  "invalid_response_files": [
+    "writer-invalid-response-1794806201417.txt",
+    "writer-invalid-response-1794806425086.txt",
+    "writer-invalid-response-1794807408976.txt",
+    "writer-invalid-response-1794808030795.txt"
+  ],
+  "all_four_responses_byte_identical": true,
+  "saved_response_file_characters": 140,
+  "response_characters_excluding_capture_newline": 139,
+  "usage_limit_observed": false,
+  "new_submissions_this_focused_test": 1,
+  "same_chat_regenerations_this_focused_test": 0,
+  "cumulative_writer_responses": 4,
+  "description": "Chapter 46 returned the same generic content-access message in exactly one further writer submission in a NEW temporary native Gemini Hydrogen High chat, explicitly authorized by the user’s Try one more time instruction. All four saved failed response captures are byte-identical (140 characters including the capture newline). The complete 29,042-character / 45,442-byte packet matched the frozen prompt byte-for-byte, and Hydrogen High was verified at submission and capture. No valid JSON, draft or writer attestation exists. The cause remains unverified; no usage-limit claim was observed. No same-chat regeneration, repeated submission, reviewer dispatch or further batch work occurred during this focused test.",
+  "action_required": "Single authorized retry exhausted. Next ROLE remains Chapter 46 writer; await new user direction or an external change. Do not retry automatically."
+}

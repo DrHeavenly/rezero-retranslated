@@ -1,0 +1,32 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74 (Halibel voice note)",
+      "proposal": "Add a closed Devices list for Halibel's Kansai-inflected ease: (1) contract available auxiliaries and negatives; (2) use '-in'' on casual participles/gerunds when his dialect markers (や／へん／ん／ええ／ねえ) cluster; (3) allow dropped initial subjects/auxiliaries in relaxed remarks ('Long as…', 'Can't keep…', 'Changed this far…'); (4) plain, unhurried, understated diction with wry litotes ('Can't say I don't see…', 'Sure know how to…'); (5) preserve affectionate/casual address forms ('Su-san', 'Ce-san', 'Ana-bo', 'Mr. Emperor' for 皇帝さん). Excluded: fixed English regional dialects or eye-dialect respellings ('aye', 'lass', 'reckon', 'nowt', 'innit', ''tis')."
+    },
+    {
+      "target": "glossary/arc_8.md (Terminology & Names)",
+      "proposal": "Record recurring Arc 8 ch. 66 terms and names: 魔晶砲 -> Magic Crystal Cannon; 水晶宮 -> the Crystal Palace; 『陽剣』 -> the Yang Sword; 屍人 -> zombie; 『星食』 -> *Star-Eating*; 『転移』 -> *Teleportation*; 『石塊』 -> *stone mass*; 『怪腕』ロンダンド -> Strong-Arm Rondand; 『腑分け』のヴィヴァ -> Viva the Dissector; 『巨眼』イズメイル -> Giant-Eye Izmail; アナ坊 -> Ana-bo."
+    },
+    {
+      "target": "GLOSSARY.md:54 (Louis / Spica voice note)",
+      "proposal": "Extend the nonverbal vowel-string note to cover Spica's Arc 8 vocalizations, including her consonant-dropped attempt at 'Beako' (えあおぅ／えあお -> Eh-ah-oh), while retaining the compositional table and bare Uu/uu exclusion."
+    }
+  ],
+  "decision": "Use Great Eye for Izmail’s epithet per the Arc 7 glossary and the Chapter 65 decision. Apply Halibel’s frozen voice note throughout, restoring standard spelling for any added dropped-g eye dialect while retaining source-supported contractions, cadence and address forms. Keep Star-Eating and stone mass under existing Arc 8 usage. Use the frozen Spica voice guidance for her sounds and check the other names and epithets in full source context. Do not add a global device or voice rule.",
+  "required_review_terms": [
+    {
+      "term": "Great Eye",
+      "supersedes": "Giant-Eye",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch066-reviewer-20261121T165351069Z",
+    "reviewed_output_sha256": "52c8a8838482858aa44b1fefc5e64fbd844408d86bf5c655191d464903e05ed0",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

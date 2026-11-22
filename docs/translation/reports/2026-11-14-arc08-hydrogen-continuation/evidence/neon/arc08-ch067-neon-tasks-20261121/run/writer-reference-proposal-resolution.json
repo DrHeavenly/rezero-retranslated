@@ -1,0 +1,36 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "Eugard Vollachia (ユーガルド・ヴォラキア) and epithet the Thorn Emperor (『荊棘帝』)",
+    "Sphinx (スピンクス) — cool, formal, analytical voice (katakana ワタシ, ですます)",
+    "Tanza (タンザ) — earnest, polite register; uses Yorna-sama (ヨルナ様)",
+    "Rowan (ロウアン) and Three-Headed Valgren (『三つ首』バルグレン)",
+    "Garkla (ガークラ) — the Fortress City (『城塞都市』)",
+    "Yang Sword / Yang Sword Vollachia (『陽剣』／『陽剣』ヴォラキア)",
+    "Magic Crystal Cannon (魔晶砲)",
+    "Soul Marriage Technique (『魂婚術』)",
+    "Star-Eating (『星食』) and Cor Leonis (『コル・レオニス』)",
+    "the Steelman (『鋼人』, Moguro Hagane's epithet) and Law of Iron and Blood (鉄血の掟)",
+    "Iris and the King of Thorns (『アイリスと茨の王』) — in-world tale title in italics"
+  ],
+  "decision": "Use Emperor of Thorns for 荊棘帝 and Soul Marriage Art for 魂婚術. Keep established Yang Sword, Magic Crystal Cannon, Star-Eating, Cor Leonis and Iris and the King of Thorns with source naming scope and frozen typography. Follow Chapters 61–63 for Valgren, the fortress city, law of iron and blood and Yorna-sama in the corresponding contexts. Verify Steelman and the speech choices in the full comparison. Remaining proposals stay chapter-local.",
+  "required_review_terms": [
+    {
+      "term": "Emperor of Thorns",
+      "supersedes": "Thorn Emperor",
+      "count": 2
+    },
+    {
+      "term": "Soul Marriage Art",
+      "supersedes": "Soul Marriage Technique",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch067-reviewer-20261121T165407356Z",
+    "reviewed_output_sha256": "f7dbf97d0451297665463b2f336d6692373356559c9a98c91e7723077d0887a2",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

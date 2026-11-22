@@ -1,0 +1,24 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    {
+      "target": "GLOSSARY.md:74",
+      "subject": "Halibel closed Devices list",
+      "proposal": "Add a closed Devices list for Halibel: (1) standard contractions on auxiliaries and negatives ('I'm', 'don't', 'dragon's'); (2) dropped subject or auxiliary in brief laconic openers ('Not letting you have them.', 'Way I see it, ...'); (3) understated casual hedges for Kansai softeners like いやぁ / 〜やけどね ('Well now,', 'Way I see it,'); (4) plain, unhurried, everyday diction over formal or Latinate phrasing; (5) preserve 'Su-san' and 'Ce-san' where used. Excluded: fixed English regional accents, eye-dialect respellings ('-in'', 'ain't', 'reckon', 'aye', 'lass'), and breathless exclamations."
+    },
+    {
+      "target": "GLOSSARY.md",
+      "subject": "Sphinx voice note",
+      "proposal": "Add a voice note for Sphinx: clipped, flat, polite-mechanical register; render her signature telegraphic tag 「要・〇〇です」 as a separate terminal sentence 'Note: <noun/phrase>.' (e.g., 要・対策です -> 'Note: countermeasure required.'; 要・重要です -> 'Note: critical.')."
+    },
+    {
+      "target": "REZERO_KNOWLEDGE_BASE.md",
+      "subject": "Arc 8 canonical names and terms",
+      "proposal": "Record verified Arc 8 spellings used in ch. 70: Sphinx, Balleroy Temeglyph, Eugard Vollachia (the Thorn Emperor), Medium O’Connell ('Abel-chin' for Vincent), Tanza, Heinkel, Imperial Capital Lupugana, Fortress City Garkla, Crystal Palace, Magic Crystal Cannon, Great Disaster, Yang Sword, Al Shario, Save the Vollachian Empire from Ruin Squad."
+    }
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

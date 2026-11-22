@@ -1,0 +1,49 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    {
+      "term": "『魔弾の射手』",
+      "proposed": "the Magic Bullet Marksman",
+      "scope": "Arc 8 ch. 53 title and Balleroy Temeglyph's epithet (roman Title Case)"
+    },
+    {
+      "term": "『魔弾』",
+      "proposed": "Magic Bullet",
+      "scope": "Balleroy Temeglyph's signature light-bullet technique (roman Title Case)"
+    },
+    {
+      "term": "『飛竜乗り』",
+      "proposed": "Flying Dragon Rider",
+      "scope": "Role/practitioner term; italicized where conceptually bracketed in Arc 8 ch. 53"
+    },
+    {
+      "term": "屍人 / 屍飛竜",
+      "proposed": "zombie / zombie flying dragon",
+      "scope": "Arc 8 undead designations for Balleroy and Kariyon"
+    },
+    {
+      "term": "『滅亡から救い隊』",
+      "proposed": "the Save-from-Ruin Squad",
+      "scope": "Subaru's group name for the imperial capital assault"
+    },
+    {
+      "term": "連環竜車",
+      "proposed": "linked dragon carriage",
+      "scope": "Arc 8 battle reference"
+    },
+    {
+      "term": "スピンクス",
+      "proposed": "Sphinx",
+      "scope": "Character name referenced by Balleroy in Arc 8 ch. 53"
+    },
+    {
+      "term": "ミディ / バル兄ぃ / ロズちん / マイルズ兄ぃ",
+      "proposed": "Medi / Bal-nii / Ros-chin / Miles-nii",
+      "scope": "Character-scoped nicknames and honorific addresses in Arc 8 ch. 53 (consistent with existing -chin and -nii conventions)"
+    }
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

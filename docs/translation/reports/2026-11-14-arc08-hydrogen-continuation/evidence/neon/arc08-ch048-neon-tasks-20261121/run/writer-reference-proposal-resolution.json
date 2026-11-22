@@ -1,0 +1,53 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "jp": "『荊棘帝』ユーガルド・ヴォラキア",
+      "proposed_en": "Eugard Vollachia, the Thorn Emperor",
+      "scope": "Arc 8",
+      "note": "Proper name and imperial epithet; archaic formal imperial register using 余 and 我が星 (my star)."
+    },
+    {
+      "jp": "『アイリスと茨の王』 / 『茨の王』",
+      "proposed_en": "Iris and the King of Thorns / the King of Thorns",
+      "scope": "Arc 8",
+      "note": "Title of the imperial tragic romance and Eugard's storied epithet."
+    },
+    {
+      "jp": "『茨の呪い』",
+      "proposed_en": "Curse of Thorns",
+      "scope": "Arc 8",
+      "note": "Chapter title and named curse."
+    },
+    {
+      "jp": "屍人",
+      "proposed_en": "zombie",
+      "scope": "Arc 8",
+      "note": "Risen dead in Arc 8."
+    },
+    {
+      "jp": "『呪具』 / 『呪具師』 / 『血斧』",
+      "proposed_en": "cursed tool / Cursed Tool Maker / Blood Axe",
+      "scope": "Arc 8 (Groovy Gamlet)",
+      "note": "Groovy Gamlet's weaponry, craft epithet, and homing axe tool."
+    },
+    {
+      "jp": "バルロイ",
+      "proposed_en": "Balleroy",
+      "scope": "Arc 8 / Vollachia",
+      "note": "Former Nine Divine General mentioned by Groovy."
+    }
+  ],
+  "decision": "Use Emperor of Thorns for the three instances of 荊棘帝, the same imperial epithet established at its first occurrence in accepted Arc 8 Chapter 29. Preserve King of Thorns for the distinct 茨の王. Confirm Balleroy and the source naming scope per the existing glossary. Check Curse of Thorns, the dramatic title, tool titles and the ordinary risen-dead terminology in source context. Earlier accepted chapters use zombie and corpse soldier in different contexts. These local choices introduce no new shared rules.",
+  "targeted_references": [
+    "glossary/arc_7.md:192",
+    "glossary/arc_7.md:202"
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch048-reviewer-20261121T095312163Z",
+    "reviewed_output_sha256": "ee512b2f140880193ee36af551d0cc8783572f3971f3628e482676249e4c88a0",
+    "verification": "All three draft instances of Thorn Emperor were replaced with the established Emperor of Thorns. The independent reviewer attested full source comparison and rechecked the corrections."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "agent": "gemini-tasks-arc08-ch057-writer-20261121T104917647Z",
+  "role": "writer",
+  "chapter": 57,
+  "observed_utc": "2026-11-21T10:58:54.044968+00:00",
+  "title": "Arc 8 Chapter 57 Production",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "worker_report": "Completed whole-chapter translation and self-check. Full Japanese comparison and an English read recorded in the completion file.",
+  "output_sha256": "e5825a64bd111fd0eb3a86a9515eecf76d869b288e66f22be2b6dea40558c5a6",
+  "completion_sha256": "66f335f7faf3bc162f500ad4e6b82556e8025fa57c865d565c666947f59a9e31",
+  "worker_checks_sha256": "eb6dc88e8c0d201702ed4f4f7d21d9c82b6dad427caff23fee8ac7acc1c84451",
+  "source_body_units": 466,
+  "english_body_units": 466,
+  "source_dividers": 5,
+  "english_dividers": 5
+}

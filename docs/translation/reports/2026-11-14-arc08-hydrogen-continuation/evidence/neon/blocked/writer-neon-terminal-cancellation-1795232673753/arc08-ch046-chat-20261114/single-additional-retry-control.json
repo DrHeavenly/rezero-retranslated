@@ -1,0 +1,11 @@
+{
+  "snapshot": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-single-additional-retry-20261116T054124781722Z",
+  "run": "translations/work/arc08-ch046-chat-20261114",
+  "prompt_chars": 29042,
+  "prompt_bytes": 45442,
+  "prompt_sha256": "a7366eed07163084904266b0d2e0d53d4eddad921e47e3cdbf0b7d6f7593ca73",
+  "maximum_new_submissions": 1,
+  "same_chat_retry_allowed": false,
+  "rest_of_batch_allowed": false,
+  "authorization": "User explicitly says Try one more time; exactly one new temporary Hydrogen High writer submission."
+}

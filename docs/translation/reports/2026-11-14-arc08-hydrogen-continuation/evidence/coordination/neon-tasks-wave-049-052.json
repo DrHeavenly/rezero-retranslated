@@ -1,0 +1,165 @@
+{
+  "chapters": [
+    49,
+    50,
+    51,
+    52
+  ],
+  "stage": "completed",
+  "started_utc": "2026-11-21T10:00:39.666Z",
+  "parallel_authorized_utc": "2026-11-21T10:07:14.381739+00:00",
+  "max_concurrency": 4,
+  "writers": {
+    "49": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch049-writer-20261121T100039666Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch049-neon-tasks-20261121/writer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 49 Translation",
+      "ui_last_observed": "Ready",
+      "seen_ready_during_dispatch_utc": "2026-11-21T10:07:44.714Z",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch049-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:09:04.669634+00:00"
+    },
+    "50": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch050-writer-20261121T100744714Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch050-neon-tasks-20261121/writer-dispatch.json",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch050-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:16:12.648077+00:00",
+      "ui_title": "Arc 8 Chapter 50 Translation"
+    },
+    "51": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch051-writer-20261121T100812256Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch051-neon-tasks-20261121/writer-dispatch.json",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch051-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:18:27.266132+00:00",
+      "ui_title": "Arc 8 Chapter 51 Translation"
+    },
+    "52": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch052-writer-20261121T100829578Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch052-neon-tasks-20261121/writer-dispatch.json",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch052-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:18:27.390301+00:00",
+      "ui_title": "Arc 8 Chapter 52 Translation"
+    }
+  },
+  "reviewers": {
+    "49": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch049-reviewer-20261121T101840653Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch049-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 49 Review",
+      "ui_last_observed": "Ready",
+      "ready_observed_utc": "2026-11-21T10:23:32.193984+00:00",
+      "reviewed_sha256": "def7784892e2847afb23c7a33bbe4e4dc5c443eaff422a888fc74d04e2207363",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch049-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:26:50.698106+00:00",
+      "accepted_utc": "2026-11-21T10:26:50.739561+00:00"
+    },
+    "50": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch050-reviewer-20261121T101855470Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch050-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Bilingual Review of Arc 8 Chapter 50",
+      "ui_last_observed": "Ready",
+      "ready_observed_utc": "2026-11-21T10:25:31.397203+00:00",
+      "reviewed_sha256": "fe2946870537bc8c8f002a7fa20454bf6a894dd89309d8409a0a3c384e4b81ff",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch050-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:26:50.935867+00:00",
+      "accepted_utc": "2026-11-21T10:26:50.977039+00:00"
+    },
+    "51": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch051-reviewer-20261121T101919331Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch051-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 51 Review",
+      "ui_last_observed": "Ready",
+      "ready_observed_utc": "2026-11-21T10:25:31.439050+00:00",
+      "reviewed_sha256": "66ea7e2a4616d07897448d00817f4f095506a4c5ade2eebf8625b97fd9569742",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch051-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:26:51.120397+00:00",
+      "accepted_utc": "2026-11-21T10:26:51.161435+00:00"
+    },
+    "52": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch052-reviewer-20261121T101934842Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch052-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 52 Review",
+      "ui_last_observed": "Completed in current Task",
+      "ready_observed_utc": "2026-11-21T10:26:50.516361+00:00",
+      "reviewed_sha256": "879245d274185ddeaac9281fef567802856f0d5008aea2495e50f3444d996318",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch052-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T10:26:51.301455+00:00",
+      "accepted_utc": "2026-11-21T10:26:51.340400+00:00"
+    }
+  },
+  "background_observation": {
+    "chapter": 49,
+    "role": "writer",
+    "before": "In progress",
+    "after_new_composer": "In progress",
+    "observed_utc": "2026-11-21T10:07:14.381941+00:00"
+  },
+  "overlap_observations": [
+    {
+      "during_submission_utc": "2026-11-21T10:08:29.578Z",
+      "current_task": {
+        "chapter": 52,
+        "role": "writer",
+        "ui": "Stop response"
+      },
+      "background_in_progress": [
+        {
+          "chapter": 50,
+          "role": "writer",
+          "ui_title": "Arc 8 Chapter 50 Translation"
+        },
+        {
+          "chapter": 51,
+          "role": "writer",
+          "ui_title": "Arc 8 Chapter 51 Translation"
+        }
+      ]
+    },
+    {
+      "during_submission_utc": "2026-11-21T10:19:34.842Z",
+      "current_task": {
+        "chapter": 52,
+        "role": "reviewer",
+        "ui": "Stop response"
+      },
+      "background_in_progress": [
+        {
+          "chapter": 49,
+          "role": "reviewer",
+          "ui_title": "Arc 8 Chapter 49 Review"
+        },
+        {
+          "chapter": 50,
+          "role": "reviewer",
+          "ui_title": "Bilingual Review of Arc 8 Chapter 50"
+        },
+        {
+          "chapter": 51,
+          "role": "reviewer",
+          "ui_title": "Arc 8 Chapter 51 Review"
+        }
+      ]
+    }
+  ],
+  "writer_stage_verified_utc": "2026-11-21T10:18:27.425974+00:00",
+  "accepted_utc": "2026-11-21T10:26:51.340400+00:00",
+  "metrics": {
+    "first_writer_to_accept_seconds": 1571.7,
+    "parallel_start_to_accept_seconds": 1146.6,
+    "first_parallel_writer_to_verified_writer_stage_seconds": 642.7,
+    "first_reviewer_to_last_ready_observation_seconds": 489.9,
+    "peak_observed_writers": 3,
+    "peak_observed_reviewers": 4,
+    "writer_submissions": 4,
+    "reviewer_submissions": 4,
+    "observation": "Elapsed time uses recorded submission, readiness observation and CLI acceptance times. The sidebar showed simultaneous in-progress workers and did not expose backend scheduling or generation times."
+  }
+}

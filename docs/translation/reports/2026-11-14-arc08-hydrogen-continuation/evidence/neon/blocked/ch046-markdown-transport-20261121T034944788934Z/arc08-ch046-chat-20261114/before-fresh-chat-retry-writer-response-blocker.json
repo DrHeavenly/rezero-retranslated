@@ -1,0 +1,20 @@
+{
+  "kind": "external-model-response-error",
+  "requested_selector": "Hydrogen High",
+  "modelHighAtTerminalState": true,
+  "running": false,
+  "invalid_response_files": [
+    "writer-invalid-response-1794806201417.txt",
+    "writer-invalid-response-1794806425086.txt"
+  ],
+  "response_lengths": [
+    140,
+    140
+  ],
+  "same_chat_retry_attempted": true,
+  "packet_exactly_verified_before_submission": true,
+  "valid_draft_captured": false,
+  "pending_identity": "arc08_ch046",
+  "pending_role": "writer",
+  "observed_utc": "2026-11-16T05:20:50.412Z"
+}

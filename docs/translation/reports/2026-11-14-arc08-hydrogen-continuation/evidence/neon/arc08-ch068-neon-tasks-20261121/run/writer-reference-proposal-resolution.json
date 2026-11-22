@@ -1,0 +1,43 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "jp": "スピンクス",
+      "proposed": "Sphinx",
+      "scope": "Arc 8 main story; also clinical cadence 要・〇〇です rendered consistently as '… required.' (Correction required. / Response required. / Elimination required. / Repulsion required. / Mindset reform required.)"
+    },
+    {
+      "jp": "ユーガルド",
+      "proposed": "Eugard",
+      "scope": "Arc 8 main story; past emperor wielding the Yang Sword"
+    },
+    {
+      "jp": "屍人",
+      "proposed": "zombie",
+      "scope": "Arc 8 main story; the risen dead"
+    },
+    {
+      "jp": "『陽剣』 / 『陽剣』ヴォラキア",
+      "proposed": "Yang Sword / Yang Sword Vollachia",
+      "scope": "Vollachia imperial treasure blade; roman Title Case for supplied proper title inside 『』"
+    },
+    {
+      "jp": "『ミーティア』",
+      "proposed": "*Metia*",
+      "scope": "Arc 8 Ch 68; conceptual term inside 『』 rendered in italics"
+    },
+    {
+      "jp": "魔核",
+      "proposed": "magic core",
+      "scope": "Arc 8 Ch 68; lowercase common noun for the Crystal Palace's core"
+    },
+    {
+      "jp": "アベルちん / バル兄ぃ / マイルズ兄ぃ / ミディ",
+      "proposed": "Abel-chin / Bal-nii / Miles-nii / Medi",
+      "scope": "Medium's and Balleroy's character address forms in Arc 8 Ch 68, extending settled glossary/arc_7.md conventions"
+    }
+  ],
+  "decision": "Keep Eugard, Sphinx and Yang Sword under established spelling and source naming scope. Verify the clinical cadence and timing of the Witch’s attribution, the names and nicknames used by Medium and Balleroy, and the Metia and core terminology and typography in the complete source comparison. Preserve the source’s address forms under the existing Arc 7 guidance. These proposals stay chapter-local."
+}

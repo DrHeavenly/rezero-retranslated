@@ -1,0 +1,21 @@
+{
+  "agent": "gemini-tasks-arc08-ch067-writer-20261121T164552666Z",
+  "role": "writer",
+  "chapter": 67,
+  "observed_utc": "2026-11-21T16:51:47.831Z",
+  "title": "Arc 8 Chapter 67 Translation",
+  "native_task_id": "c_4621eca2a16e137c",
+  "submitted_utc": "2026-11-21T16:45:52.666Z",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "prompt_matches_chapter_role_run": true,
+  "completion_toolbar_observed": true,
+  "worker_report": "Completed whole-chapter translation and self-check. Worker mechanical check verified.",
+  "output_sha256": "08d9d373f078b446c6778ba0c71ac706809e690458489f5e461f4f433789c9e9",
+  "completion_sha256": "542212dbf6831ea31ae8312d354c554749812669f1d723086600226178b9ee06",
+  "source_body_units": 264,
+  "english_body_units": 264,
+  "source_dividers": 5,
+  "english_dividers": 5,
+  "worker_checks_sha256": "88e7e431bb067ae482b656222fb74358ec720817e36c63e6e08f68b5a8126bd9"
+}

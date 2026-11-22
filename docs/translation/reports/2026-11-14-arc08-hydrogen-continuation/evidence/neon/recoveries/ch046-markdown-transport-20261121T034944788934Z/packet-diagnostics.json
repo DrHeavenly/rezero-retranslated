@@ -1,0 +1,79 @@
+{
+  "chapter": 46,
+  "source": {
+    "bytes": 22542,
+    "sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+    "body_units": 178,
+    "scene_dividers": 2
+  },
+  "previous_accepted_packets": [
+    {
+      "chapter": 27,
+      "selector": "Hydrogen High",
+      "source_bytes": 55661,
+      "body_units": 446,
+      "writer_packet_bytes": 85684
+    },
+    {
+      "chapter": 43,
+      "selector": "Hydrogen High",
+      "source_bytes": 34650,
+      "body_units": 268,
+      "writer_packet_bytes": 55380
+    },
+    {
+      "chapter": 44,
+      "selector": "Hydrogen High",
+      "source_bytes": 33182,
+      "body_units": 251,
+      "writer_packet_bytes": 60789
+    },
+    {
+      "chapter": 45,
+      "selector": "Hydrogen High",
+      "source_bytes": 24036,
+      "body_units": 187,
+      "writer_packet_bytes": 49636
+    }
+  ],
+  "reference_records": 37,
+  "if_glossary_records": 14,
+  "unambiguously_route_only_candidates_for_fresh_preparation": [
+    {
+      "record": "glossary/if_routes.md:6",
+      "scope_reason": "Pride IF epithet and route-specific dialogue"
+    },
+    {
+      "record": "glossary/if_routes.md:13",
+      "scope_reason": "Wrath/Greed IF callback"
+    },
+    {
+      "record": "glossary/if_routes.md:14",
+      "scope_reason": "Sloth IF character names"
+    },
+    {
+      "record": "glossary/if_routes.md:29",
+      "scope_reason": "Sloth IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:30",
+      "scope_reason": "Wrath IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:31",
+      "scope_reason": "Mimagau IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:35",
+      "scope_reason": "Greed IF scene terms and callback"
+    },
+    {
+      "record": "glossary/if_routes.md:41",
+      "scope_reason": "Pride IF character voice"
+    }
+  ],
+  "retain_cross_section_or_mixed_scope_records": true,
+  "reference_packet_changed_in_transport_test": false,
+  "observed_context_or_output_limit": false,
+  "segmentation_would_require_separate_evidence": true
+}

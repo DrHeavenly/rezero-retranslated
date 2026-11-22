@@ -1,0 +1,38 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "Sphinx (スピンクス) voice: detached, formal, contraction-free speech; render signature clipped verbal tic 「要・〇〇です」 consistently as \"[Noun] required.\" (e.g., \"Explanation required.\", \"Verification required.\", \"Reflection required.\") and 「要・確認したいことが」 as \"matter requiring confirmation.\"",
+    "屍人 → zombie (lowercase common noun) for Arc 8 undead.",
+    "星食 → Star Eating (roman Title Case, Spica's Authority).",
+    "滅亡から救い隊 → Save-from-Ruin Squad (roman Title Case).",
+    "陽剣ヴォラキア / 陽剣 → Yang Sword Vollachia / Yang Sword (roman Title Case).",
+    "エル・ジワルド / ジワルド → El Jiwald / Jiwald.",
+    "ジャマル・オーレリー → Jamal Aurelie; バルガ・クロムウェル → Valga Cromwell; リブレ・フエルミ → Libre Fermi.",
+    "亜人戦争 → Demi-Human War; 亜人連合 → Demi-Human Alliance."
+  ],
+  "decision": "Use Star-Eating for 星食, as in the earlier accepted Arc 8 chapters and the same wave’s Chapter 58. Use Save-from-Destruction Squad for the abbreviated group name established in Chapters 51 and 53. Use the existing Libre Fuelmi spelling in glossary/arc_6.md:12. Verify other proposed terms and clinical speaker syntax in context under the frozen guidance. No new shared rule is adopted.",
+  "required_review_terms": [
+    {
+      "term": "Star-Eating",
+      "supersedes": "Star Eating",
+      "count": 5
+    },
+    {
+      "term": "Save-from-Destruction Squad",
+      "supersedes": "Save-from-Ruin Squad",
+      "count": 1
+    },
+    {
+      "term": "Libre Fuelmi",
+      "supersedes": "Libre Fermi",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch059-reviewer-20261121T105939602Z",
+    "reviewed_output_sha256": "37491709caaee1a362bb374636a701b6194bec90bb0b1b15a9b168d17cd7477b",
+    "verification": "Required shared terms verified in the reviewed bytes after independent complete-source comparison."
+  }
+}

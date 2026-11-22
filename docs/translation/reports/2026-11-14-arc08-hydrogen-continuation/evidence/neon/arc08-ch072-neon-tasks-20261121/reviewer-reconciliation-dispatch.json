@@ -1,0 +1,14 @@
+{
+  "chapter": 72,
+  "role": "reviewer",
+  "agent": "gemini-tasks-arc08-ch072-reviewer-20261121T171548772Z",
+  "native_task_id": "c_746dadeed365647c",
+  "submitted_utc": "2026-11-21T17:22:13.684Z",
+  "fresh_task": false,
+  "same_task_preserved": true,
+  "composer_model_ui": "Neon",
+  "exact_composer_prompt_verified": true,
+  "stop_response_visible_after_submit": true,
+  "previous_reviewed_sha256": "a16c8aa945ca261d02360ad67e604c2f2bf3f213541b928f7416d91a1e73b27d",
+  "scope": "one established first-name spelling"
+}

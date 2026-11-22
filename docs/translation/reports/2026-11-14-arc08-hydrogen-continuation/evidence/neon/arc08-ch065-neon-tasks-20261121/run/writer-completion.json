@@ -1,0 +1,13 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    "Add Sphinx (スピンクス) voice note to GLOSSARY.md: flat, clinical polite register with signature 「要・〇〇」 cadence rendered consistently as '… is/was required'.",
+    "Add Arc 8 character names to REZERO_KNOWLEDGE_BASE.md / GLOSSARY.md: Izmail the Giant Eye (『巨眼』イズメイル) and Rowan Segmunt (ロウアン・セグムント).",
+    "Add Arc 8 terminology to GLOSSARY.md: Soul Marriage Technique (『魂婚術』), Magic Crystal Cannon (魔晶砲), and Al Shario (アル・シャリオ).",
+    "Add haori (羽織り) to the romanized Japanese common nouns list in GLOSSARY.md (italicized on first appearance)."
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

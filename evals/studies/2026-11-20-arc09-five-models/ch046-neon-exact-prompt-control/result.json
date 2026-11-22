@@ -1,0 +1,18 @@
+{
+  "source_body_blocks": 178,
+  "copied_body_blocks": 14,
+  "copy_bytes": 6020,
+  "fence_in_copied_payload": false,
+  "heading_present": false,
+  "source_dividers": 2,
+  "copied_dividers": 0,
+  "final_block_ends_with_sentence_punctuation": true,
+  "terminal_label": null,
+  "copy_method": "response",
+  "selector": "Neon High",
+  "output_sha256": "f999cfd2a8e5256e0f32aeab5eed29d63c8cc6e8f50d8469863c143b5d031bd3",
+  "prompt_sha256": "95b421fc3d4740ed149d7bcb099e64780d0441438832c35a9828bd9154af0d10",
+  "verdict": "declined full translation",
+  "diagnostic_only": true,
+  "response_cited_copyright": true
+}

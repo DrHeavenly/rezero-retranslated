@@ -1,0 +1,28 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "ライプ・バーリエル -> Leip Barielle (Lugunican noble; demoted from viscount to baron after the Demi-Human War).",
+    "スピンクス -> Sphinx (the Witch leading the Great Disaster; keep name withheld in Arc 8 ch. 72 until the source's own reveal).",
+    "バルガ / リブレ -> Valga / Libre (Demi-Human Alliance figures referenced in Arc 8 ch. 72).",
+    "『太陽姫』 -> the Sun Princess (Priscilla Barielle's proper title, roman Title Case).",
+    "『陽剣』 -> the Yang Sword (proper weapon title, roman Title Case).",
+    "竜歴石 -> the Dragon Tablet (Lugunica's prophetic slate from the Divine Dragon).",
+    "『亜人戦争』 -> the Demi-Human War (proper historical event title, roman Title Case).",
+    "鹿人 -> deerkin (lowercase species noun, parallel to dogkin and foxkin)."
+  ],
+  "decision": "Use Dragon Stone for 竜歴石, following the existing glossary/arc_6.md entry. Keep Leip Barielle, Valga, Libre, the Yang Sword and Demi-Human War under established spellings. Preserve the source’s timing for naming the Witch. Verify the Sun Princess title, deerkin, and the historical context against the complete Japanese. Other proposals stay chapter-local.",
+  "required_review_terms": [
+    {
+      "term": "Dragon Stone",
+      "supersedes": "Dragon Tablet",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch072-reviewer-20261121T171548772Z",
+    "reviewed_output_sha256": "b624314edf83b1ed9e0b44b705ff71ed157c485b558e6f68ff879b7ddef52714",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

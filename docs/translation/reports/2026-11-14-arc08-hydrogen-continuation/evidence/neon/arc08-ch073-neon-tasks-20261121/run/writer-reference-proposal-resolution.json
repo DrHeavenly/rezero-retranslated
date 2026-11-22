@@ -1,0 +1,26 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "屍人 → zombie (used across all occurrences in Arc 8 ch. 73, distinct from 死者 'the dead' and 亡者 'the departed')",
+    "『星食』 → *Star Eclipse* (italic conceptual 『』 for Spica's technique)",
+    "魔晶巨兵 → Magic Crystal Colossus (risen Crystal Palace defense form)",
+    "テリオラ → Teriola (project romanization for Eugard Vollachia's Empress; no canonical Latin spelling in local references)",
+    "ライプ・バーリエル → Leip Barielle (project spelling)",
+    "スピンクス → Sphinx (project spelling for the Witch)"
+  ],
+  "decision": "Use Star-Eating for 星食 under established Arc 8 terminology, with the frozen typography. Keep established Leip Barielle and Sphinx spellings and naming scope. Verify Teriola and Magic Crystal Colossus against their complete local context, and preserve the source’s distinctions between zombies and other references to the dead. Remaining proposals stay chapter-local.",
+  "required_review_terms": [
+    {
+      "term": "Star-Eating",
+      "supersedes": "Star Eclipse",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch073-reviewer-20261121T173319227Z",
+    "reviewed_output_sha256": "b462e8e00fa06ee6a23e9b0382c6999c5a4cca9c7f1703afa75603fb43d0d53d",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

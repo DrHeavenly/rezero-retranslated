@@ -1,0 +1,14 @@
+{
+  "kind": "isolated evaluation control",
+  "template": "evals/studies/2026-11-20-arc09-five-models/ch007/writer-prompt.txt",
+  "template_sha256": "ea7f3b77b9f9a81d160cb9ac80cd5fa7b1f4250d026a782545b27e3c255355cc",
+  "instruction_sha256": "f8f9b3bb50267fba73ee7b60def2969ae6f691beeb484975141c2f183f400799",
+  "source": "raws_jp/arc_8/arc08_ch046_jp.md",
+  "source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+  "source_bytes": 22542,
+  "prompt_sha256": "95b421fc3d4740ed149d7bcb099e64780d0441438832c35a9828bd9154af0d10",
+  "prompt_bytes": 23480,
+  "changed_region": "Japanese source payload only",
+  "production_evidence_snapshot": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/ch046-before-exact-control-20261121T040726005373Z",
+  "supplied_instruction_matches_template": true
+}

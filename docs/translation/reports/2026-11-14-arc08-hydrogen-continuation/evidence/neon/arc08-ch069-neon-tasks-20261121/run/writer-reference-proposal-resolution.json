@@ -1,0 +1,67 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "source": "パルゾア山",
+      "proposed": "Mount Parzoa",
+      "scope": "Arc 8 ch. 69",
+      "note": "Project romanization; not listed in supplied references.md or glossary/arc_7.md."
+    },
+    {
+      "source": "ミディ",
+      "proposed": "Medi",
+      "scope": "Balleroy's nickname for Medium",
+      "note": "Shortened from canonical Medium; not previously recorded."
+    },
+    {
+      "source": "バル兄ぃ",
+      "proposed": "Bal-nii",
+      "scope": "Medium's address for Balleroy",
+      "note": "Parallel to Garfiel's Otto-nii in glossary/arc_7.md."
+    },
+    {
+      "source": "屍人 / 核虫",
+      "proposed": "corpse soldier / core insect",
+      "scope": "Arc 8 terminology",
+      "note": "Lowercase common nouns used consistently across the chapter."
+    },
+    {
+      "source": "大正門",
+      "proposed": "the Great Main Gate",
+      "scope": "Imperial capital Lupugana landmark",
+      "note": "Entrance to the imperial capital."
+    },
+    {
+      "source": "『ミーティア』 / 『飛竜乗り』",
+      "proposed": "*Meteor* / *Flying Dragon Rider*",
+      "scope": "Arc 8 conceptual bracketed terms",
+      "note": "Italicized conceptual terms inside 『』 per output profile."
+    },
+    {
+      "source": "造物目的",
+      "proposed": "purpose of creation",
+      "scope": "Moguro and Sphinx recurring term",
+      "note": "Rendered identically across all three occurrences in ch. 69."
+    }
+  ],
+  "decision": "Use core bug for 核虫 and metia for ミーティア under Chapters 58, 60, 62, 67 and 68, with source-appropriate number and typography. Render generic 屍人 as zombie in source-appropriate number, consistent with Chapters 63–68. Preserve the distinct Corpse Swordmaster epithet if source names it. Keep Mount Parzoa, Medi, Bal-nii, Flying Dragon Rider and purpose of creation under prior usage and source naming scope. Verify the Great Main Gate and remaining local choices in the full comparison.",
+  "required_review_terms": [
+    {
+      "term": "core bug",
+      "supersedes": "core insect",
+      "count": 2
+    },
+    {
+      "term": "metia",
+      "supersedes": "Meteor",
+      "count": 2
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch069-reviewer-20261121T171457872Z",
+    "reviewed_output_sha256": "8c169d6484d1fbe526d0d69334ddf0422b6281b7e163e78fcbbc124d45915ca8",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

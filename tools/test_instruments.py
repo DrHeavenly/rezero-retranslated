@@ -94,6 +94,36 @@ class ProductionTests(unittest.TestCase):
     def test_self_review_rejected(self):
         run=self.make_run();(run/'draft.md').write_text(EN);tr.attest(run,'writer','a','m','test',0,True);(run/'reviewed.md').write_text(EN)
         with self.assertRaises(ValueError):tr.attest(run,'reviewer','a','m','test',0,True)
+    def test_segmented_writer_requires_exact_coverage_and_independent_review(self):
+        run = self.make_run()
+        data, _ = tr.run_data(run)
+        assignments = zip(JP.split('※※※'), EN.split('***'))
+        records = []
+        for index, (source, draft) in enumerate(assignments, 1):
+            folder = run / 'segments' / f'{index:02d}'
+            folder.mkdir(parents=True)
+            (folder / 'source.txt').write_text(source if index == 1 else '※※※' + source)
+            (folder / 'draft.md').write_text(draft.rstrip() + '\n' if index == 1 else '***' + draft)
+            records.append({'agent': f'writer-{index}', 'model': 'm', 'effort': 'test',
+                            'scope': tr.SEGMENT_WRITER_SCOPE, 'unresolved_material_issues': 0,
+                            'reference_sha256': data['reference_sha256'],
+                            'source_sha256': ac.digest(folder / 'source.txt'),
+                            'output_sha256': ac.digest(folder / 'draft.md')})
+        tr.atomic_json(run / 'writer-segments.json', {'segments': records})
+        (run / 'draft.md').write_text(EN + '\n')
+        with self.assertRaisesRegex(ValueError, 'exact assembly'):
+            tr.attest(run, 'writer', 'writer-group', 'm', 'test', 0, True, segmented=True)
+        (run / 'draft.md').write_text(EN)
+        tr.attest(run, 'writer', 'writer-group', 'm', 'test', 0, True, segmented=True)
+        (run / 'reviewed.md').write_text(EN)
+        with self.assertRaisesRegex(ValueError, 'fresh, separate'):
+            tr.attest(run, 'reviewer', 'writer-2', 'm', 'test', 0, True)
+        tr.attest(run, 'reviewer', 'reviewer-1', 'm', 'test', 0, True)
+        tr.accept(run)
+        final = ac.canonical_final(self.raw, self.root)
+        self.assertTrue(ac.accepted(final, self.root))
+        self.assertEqual(json.loads(ac.receipt_path(final).read_text())['evidence']['writer']['scope'],
+                         tr.ASSEMBLED_WRITER_SCOPE)
     def test_source_change_blocks_run(self):
         run=self.make_run();self.raw.write_text(JP+'\n追加。\n')
         with self.assertRaises(ValueError):tr.run_data(run)

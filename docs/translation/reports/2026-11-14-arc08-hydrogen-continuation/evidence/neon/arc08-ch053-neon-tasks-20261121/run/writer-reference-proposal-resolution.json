@@ -1,0 +1,65 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "term": "『魔弾の射手』",
+      "proposed": "the Magic Bullet Marksman",
+      "scope": "Arc 8 ch. 53 title and Balleroy Temeglyph's epithet (roman Title Case)"
+    },
+    {
+      "term": "『魔弾』",
+      "proposed": "Magic Bullet",
+      "scope": "Balleroy Temeglyph's signature light-bullet technique (roman Title Case)"
+    },
+    {
+      "term": "『飛竜乗り』",
+      "proposed": "Flying Dragon Rider",
+      "scope": "Role/practitioner term; italicized where conceptually bracketed in Arc 8 ch. 53"
+    },
+    {
+      "term": "屍人 / 屍飛竜",
+      "proposed": "zombie / zombie flying dragon",
+      "scope": "Arc 8 undead designations for Balleroy and Kariyon"
+    },
+    {
+      "term": "『滅亡から救い隊』",
+      "proposed": "the Save-from-Ruin Squad",
+      "scope": "Subaru's group name for the imperial capital assault"
+    },
+    {
+      "term": "連環竜車",
+      "proposed": "linked dragon carriage",
+      "scope": "Arc 8 battle reference"
+    },
+    {
+      "term": "スピンクス",
+      "proposed": "Sphinx",
+      "scope": "Character name referenced by Balleroy in Arc 8 ch. 53"
+    },
+    {
+      "term": "ミディ / バル兄ぃ / ロズちん / マイルズ兄ぃ",
+      "proposed": "Medi / Bal-nii / Ros-chin / Miles-nii",
+      "scope": "Character-scoped nicknames and honorific addresses in Arc 8 ch. 53 (consistent with existing -chin and -nii conventions)"
+    }
+  ],
+  "decision": "Use Magic-Bullet Marksman for the epithet and this chapter title, consistent with accepted Chapters 51–52. Keep the distinct stand-alone Magic Bullet wording for 魔弾 where context calls for the technique. Use Save-from-Destruction Squad for the abbreviated name as established in Chapter 51. Verify other terms against the complete source and existing references. No new shared rule is adopted.",
+  "required_review_terms": [
+    {
+      "term": "Magic-Bullet Marksman",
+      "count": 12,
+      "supersedes": "Magic Bullet Marksman"
+    },
+    {
+      "term": "Save-from-Destruction Squad",
+      "count": 1,
+      "supersedes": "Save-from-Ruin Squad"
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch053-reviewer-20261121T103850675Z",
+    "reviewed_output_sha256": "50670fedc3ab0eaeb255212d038d520d650dc6352c6ed411c18f2ac8d9da3bb3",
+    "verification": "Required shared terms verified in the reviewed bytes after independent complete-source comparison."
+  }
+}

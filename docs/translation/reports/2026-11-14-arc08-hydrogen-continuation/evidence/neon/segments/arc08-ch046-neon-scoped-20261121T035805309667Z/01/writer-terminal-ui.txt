@@ -1,0 +1,76 @@
+Window: "", App: Gemini.
+0 standard window Gemini — Chapter 46 Translation Task, Secondary Actions: Raise
+	1 split group
+		2 container
+			3 button Description: Search, Help: Search chats (⇧⌘F), ID: sidebar_header_search
+			4 button Description: Toggle Sidebar, Help: Toggle Sidebar (⌃⌘S), ID: sidebar_toggle
+			5 button Description: Gemini, Help: New chat (⇧⌘O), Secondary Actions: gemini_wordmark
+			6 button Description: New chat, Help: New chat (⇧⌘O)
+			7 scroll area Secondary Actions: Scroll Up, Scroll Down
+				8 list Sidebar
+					[Unrelated sidebar entries omitted]
+				57 scroll bar (settable, float) 0
+					58 value indicator (settable, float) 0
+					59 increment arrow button
+					60 decrement arrow button
+					61 increment page button
+					62 decrement page button
+			63 menu button Account and settings
+		64 splitter (disabled, settable, float) 229.5
+		65 container
+			66 scroll area Ask questions in a temporary chat
+				67 text entry area (settable) Description: Ask questions in a temporary chat, Help: Enter your prompt for Gemini. Type @ for connectors, skills and more.
+			68 button Description: Attach, Help: Add files and tools (⌘U)
+			69 button Description: Share screen, Help: Select screen context options.
+			70 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon
+			71 button Description: Use microphone (⌘D), ID: mic_button
+			72 scroll area Secondary Actions: Scroll Up, Scroll Down
+				73 container
+					74 row (selectable)
+						75 cell
+							76 heading Secondary Actions: scroll left by a page, scroll right by a page, scroll up by a page, scroll down by a page, Description: Mechanical output reminder from the existing output profile: every quoted wordless beat, including one in Japanese 『』, uses curly American double quotes “…” around the unchanged number of em dashes. Do not use single quotation marks for isolated quoted wordless beats.
+
+Scope clarification from existing supplied records: the Arc 9 historical mapping 一将/二将 → First-Class General/Second-Class General applies to the historical system with nine simultaneous top-ranked posts. Do not import that historical mapping 
+					77 row (selectable)
+						78 cell
+							79 container
+								80 button Help: Download code, Download code, Copy, Copy, Download code, Download code, Copy, Copy, Description: ```markdown
+# Chapter 46 — The Taste of the Wind
+
+Reflected within the gleaming blue orb was a vista of blazing flame that might well have been the end of the world.
+
+Before the eyes of Priscilla, shackled and suspended within a dungeon, Sphinx—her skin the pale hue of the dead—was flaunting the fierce battle unfolding in a corner of this imperial capital.
+
+On one side, a being who had taken the very core of the Empire within; on the other, a grand clash yielding not a single step against that mighty presen, Value: ￼
+￼, ID: code-widget-download-button-code-widget-download-button-code-widget-copy-button-code-widget-copy-button-code-widget-download-button-code-widget-download-button-code-widget-copy-button-code-widget-copy-button, Secondary Actions: show menu, Download code, Copy, scroll left by a page, scroll right by a page, scroll up by a page, scroll down by a page
+								81 button Description: Good response, ID: thumb-up-unselected
+								82 button Description: Bad response, ID: thumb-down-unselected
+								83 button Regenerate
+								84 button Description: Copy response, ID: copy-button
+								85 button More actions
+					86 row (selectable)
+						87 cell
+							88 container Gemini is AI and can make mistakes.
+					89 row (selectable)
+				90 scroll bar (settable, float) 1
+					91 value indicator (settable, float) 1
+					92 increment arrow button
+					93 decrement arrow button
+					94 increment page button
+					95 decrement page button
+	96 toolbar
+		97 button Description: New chat, ID: newChat_button, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Move next, Remove from toolbar
+		98 button Description: Open mini chat, ID: collapse_button, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Remove from toolbar
+	99 close button
+	100 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	101 minimize button
+102 menu bar
+	103 Gemini
+	104 File
+	105 Edit
+	106 View
+	107 Chats
+	108 Window
+	109 Help
+
+The focused UI element is 67 text entry area (settable) Description: Ask questions in a temporary chat, Help: Enter your prompt for Gemini. Type @ for connectors, skills and more.

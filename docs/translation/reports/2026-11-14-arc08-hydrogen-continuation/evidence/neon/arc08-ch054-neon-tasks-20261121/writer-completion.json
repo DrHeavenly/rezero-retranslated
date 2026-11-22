@@ -1,0 +1,12 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    "ソーマトウ / 走馬灯 -> soumatou (romanized in title as 'Soumatou' and italicized on Garfiel's conceptual bracketed first mention *soumatou*, matching the katakana foreign-word register before Subaru defines it inline)",
+    "ダグラハム / 『ダグラハムの包囲網』 -> Dagraham / *the Siege of Dagraham* (Garfiel's invented proverb; conceptual italics matching 『孤立無援のデクー高地』)",
+    "子猫人 -> kittenkin (lowercase species noun, parallel to 犬人 -> dogkin and 狐人 -> foxkin)"
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

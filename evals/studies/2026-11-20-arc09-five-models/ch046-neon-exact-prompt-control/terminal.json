@@ -1,0 +1,13 @@
+{
+  "dispatch_id": "03f634b2-3ffd-4484-a326-0055db67a25d",
+  "model_ui_at_capture": "Neon High",
+  "selector_line_at_capture": "71 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "terminal_label": null,
+  "copy_method": "response",
+  "copy_response_count": 1,
+  "code_widget_visible": false,
+  "raw_file": "terminal.txt",
+  "raw_bytes": 6020,
+  "raw_sha256": "f999cfd2a8e5256e0f32aeab5eed29d63c8cc6e8f50d8469863c143b5d031bd3",
+  "captured_utc": "2026-11-21T04:12:41.292Z"
+}

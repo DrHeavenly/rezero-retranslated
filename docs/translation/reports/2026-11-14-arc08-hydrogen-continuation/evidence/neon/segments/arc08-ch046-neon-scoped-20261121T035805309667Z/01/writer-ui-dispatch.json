@@ -1,0 +1,12 @@
+{
+  "fresh_temporary_chat": true,
+  "exact_input_match_verified": true,
+  "byte_exact_utf8_match": true,
+  "model_ui_at_submission": "Neon High",
+  "selector_line_at_submission": "71 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "dispatch_id": "90bd9d63-37b9-42cd-935d-afe7efa93df8",
+  "prompt_sha256": "081c03ca867691decbc5e933b8ee9018b1b4ca7cd55b5def8ec660ffb18401ed",
+  "prompt_bytes": 27128,
+  "response_format": "markdown-fence-and-completion-json",
+  "captured_utc": "2026-11-21T04:13:25.743Z"
+}

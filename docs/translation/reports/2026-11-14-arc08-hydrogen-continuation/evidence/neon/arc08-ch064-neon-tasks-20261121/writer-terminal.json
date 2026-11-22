@@ -1,0 +1,17 @@
+{
+  "agent": "gemini-tasks-arc08-ch064-writer-20261121T110939981Z",
+  "role": "writer",
+  "chapter": 64,
+  "observed_utc": "2026-11-21T11:15:22.776519+00:00",
+  "title": "Arc 8 Chapter 64 Translation",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "worker_report": "Completed whole-chapter translation and self-check. Full Japanese comparison and an English read recorded in the completion file.",
+  "output_sha256": "b1485a28dbf88022dedf6f0c90322ab05baa40ec338b01d94e74dad3b2bcedd3",
+  "completion_sha256": "f3ff768ac4851ac9fa6b2a3425816919a82c16ddd42e84b1eedc0c25dd2ac2be",
+  "worker_checks_sha256": "4ac96ab3821e7003116a17ae6108c1d24f789b6a3e9ad9982caa9dc8e2adfb19",
+  "source_body_units": 255,
+  "english_body_units": 255,
+  "source_dividers": 5,
+  "english_dividers": 5
+}

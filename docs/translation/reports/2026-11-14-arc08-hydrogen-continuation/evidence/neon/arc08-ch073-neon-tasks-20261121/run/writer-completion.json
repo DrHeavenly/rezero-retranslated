@@ -1,0 +1,15 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    "屍人 → zombie (used across all occurrences in Arc 8 ch. 73, distinct from 死者 'the dead' and 亡者 'the departed')",
+    "『星食』 → *Star Eclipse* (italic conceptual 『』 for Spica's technique)",
+    "魔晶巨兵 → Magic Crystal Colossus (risen Crystal Palace defense form)",
+    "テリオラ → Teriola (project romanization for Eugard Vollachia's Empress; no canonical Latin spelling in local references)",
+    "ライプ・バーリエル → Leip Barielle (project spelling)",
+    "スピンクス → Sphinx (project spelling for the Witch)"
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

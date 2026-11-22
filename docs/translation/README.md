@@ -4,6 +4,8 @@ The production process is **prepare → translate → brief independent source r
 
 The writer reads [Translate](01_translating.md), [Output](output.md), the source and the prepared references. The fresh reviewer reads [Check against the Japanese](02_revising.md), the same output profile/references and the draft/source. Neither reads an entire doctrine stack. The coordinator follows the translation skill and uses `tools/translation.py`.
 
+[Gemini Tasks](gemini-tasks.md) documents the file-based workflow used to finish Arc 8 and planned for the start of Arc 9. It keeps whole-chapter writing and independent review while running up to four chapters per wave.
+
 Canonical spellings and voice choices remain in `GLOSSARY.md`, `REZERO_KNOWLEDGE_BASE.md` and `glossary/`. Preparation selects relevant whole records; missing context is looked up specifically. [Reference ownership](05_style_sheet.md) explains scope. [Commands](04_instruments.md) documents execution.
 
 Only `accept` writes a final and its adjacent acceptance receipt. Status and the site use matching accepted bytes, not file existence or the retired ledger. A prose edit makes acceptance stale. Explicit reconciliation revokes affected receipts; unrelated glossary changes do not unpublish the library.

@@ -1,0 +1,12 @@
+{
+  "role": "writer",
+  "agent": "gemini-tasks-arc08-ch050-writer-20261121T100744714Z",
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "effort": "not exposed in Gemini Tasks",
+  "scope": "complete-translation-and-self-check",
+  "completed_utc": "2026-11-21T10:16:12.643604+00:00",
+  "source_sha256": "7b2c21d56caf0b5fe76b61a8dcd18906eb06fba59648a4556be3da49e2ab74db",
+  "reference_sha256": "fbb619318eb6a246622b06f4a600a372c68f2dac2a8ea66347ca5280b8034dd0",
+  "output_sha256": "6d43b3f601de55e49d6dc67d47692decfddcd407dd2ac8c60c670c8f0305a491",
+  "unresolved_material_issues": 0
+}

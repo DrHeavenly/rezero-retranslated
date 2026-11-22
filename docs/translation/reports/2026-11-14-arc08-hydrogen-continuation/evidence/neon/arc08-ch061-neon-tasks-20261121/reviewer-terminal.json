@@ -1,0 +1,21 @@
+{
+  "agent": "gemini-tasks-arc08-ch061-reviewer-20261121T163653774Z",
+  "role": "reviewer",
+  "chapter": 61,
+  "observed_utc": "2026-11-21T16:43:58.349Z",
+  "title": "Arc 8 Chapter 61 Review",
+  "native_task_id": "c_3421ae12ac568190",
+  "submitted_utc": "2026-11-21T16:36:53.774Z",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "prompt_matches_chapter_role_run": true,
+  "completion_toolbar_observed": true,
+  "worker_report": "Completed independent full bilingual review. Worker mechanical check verified.",
+  "output_sha256": "7d6a857ebd9655c2bb4b5ef3c68d1fae516d38317c3ef86f3df69818f5f46d2c",
+  "completion_sha256": "458127cf13343bc94a40a4f2c44d90fdbb3e5f1df56aa5939b2efc2f54fbe034",
+  "source_body_units": 240,
+  "english_body_units": 240,
+  "source_dividers": 8,
+  "english_dividers": 8,
+  "worker_checks_sha256": "9d44abe62e85fda016d6b11b2e4d16da1e5ea8c2f0eaf5f3c45b82ec03eb1aaf"
+}

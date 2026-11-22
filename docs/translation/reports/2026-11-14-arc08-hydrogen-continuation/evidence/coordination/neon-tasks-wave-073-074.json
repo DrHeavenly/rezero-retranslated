@@ -1,0 +1,95 @@
+{
+  "chapters": [
+    73,
+    74
+  ],
+  "stage": "completed",
+  "started_utc": "2026-11-21T17:24:24.055Z",
+  "max_concurrency": 4,
+  "writers": {
+    "73": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch073-writer-20261121T172424055Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch073-neon-tasks-20261121/writer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 73 Translation",
+      "ui_last_observed": "Completed",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch073-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T17:31:13.023Z"
+    },
+    "74": {
+      "state": "checked",
+      "agent": "gemini-tasks-arc08-ch074-writer-20261121T172441843Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch074-neon-tasks-20261121/writer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 74 Translation",
+      "ui_last_observed": "Completed",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch074-neon-tasks-20261121/writer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T17:32:31.180Z"
+    }
+  },
+  "reviewers": {
+    "73": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch073-reviewer-20261121T173319227Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch073-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 73 Review",
+      "ui_last_observed": "Completed",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch073-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T17:41:22.797Z",
+      "reviewed_sha256": "b462e8e00fa06ee6a23e9b0382c6999c5a4cca9c7f1703afa75603fb43d0d53d",
+      "accepted_utc": "2026-11-21T17:43:42.098910+00:00"
+    },
+    "74": {
+      "state": "accepted",
+      "agent": "gemini-tasks-arc08-ch074-reviewer-20261121T173409412Z",
+      "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch074-neon-tasks-20261121/reviewer-dispatch.json",
+      "ui_title": "Arc 8 Chapter 74 Review",
+      "ui_last_observed": "Completed",
+      "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch074-neon-tasks-20261121/reviewer-terminal.json",
+      "terminal_recorded_utc": "2026-11-21T17:43:32.978Z",
+      "reviewed_sha256": "1451513591a61863580f44e5b182955bcf87d134ed6be4b8513c14c90c9857dc",
+      "accepted_utc": "2026-11-21T17:43:42.261662+00:00"
+    }
+  },
+  "overlap_observations": [
+    {
+      "during_submission_utc": "2026-11-21T17:24:41.843Z",
+      "current_task": {
+        "chapter": 74,
+        "role": "writer",
+        "ui": "Stop response"
+      },
+      "background_in_progress": [
+        {
+          "chapter": 73,
+          "role": "writer",
+          "ui_title": "Arc 8 Chapter 73 Translation"
+        }
+      ]
+    },
+    {
+      "during_submission_utc": "2026-11-21T17:34:09.412Z",
+      "current_task": {
+        "chapter": 74,
+        "role": "reviewer",
+        "ui": "Stop response"
+      },
+      "background_in_progress": [
+        {
+          "chapter": 73,
+          "role": "reviewer",
+          "ui_title": "Arc 8 Chapter 73 Review"
+        }
+      ]
+    }
+  ],
+  "accepted_utc": "2026-11-21T17:43:42.261662+00:00",
+  "metrics": {
+    "writer_submissions": 2,
+    "writer_stage_seconds": 487.1,
+    "peak_observed_writers": 2,
+    "reviewer_submissions": 2,
+    "reviewer_stage_seconds": 613.8,
+    "peak_observed_reviewers": 2,
+    "first_writer_to_accept_seconds": 1158.2
+  }
+}

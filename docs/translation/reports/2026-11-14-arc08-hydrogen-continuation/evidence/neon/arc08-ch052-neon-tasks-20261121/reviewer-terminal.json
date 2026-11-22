@@ -1,0 +1,17 @@
+{
+  "agent": "gemini-tasks-arc08-ch052-reviewer-20261121T101934842Z",
+  "role": "reviewer",
+  "chapter": 52,
+  "observed_utc": "2026-11-21T10:26:51.301455+00:00",
+  "title": "Arc 8 Chapter 52 Review",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "worker_report": "Independent full bilingual review completed. The worker ran the CLI check.",
+  "output_sha256": "879245d274185ddeaac9281fef567802856f0d5008aea2495e50f3444d996318",
+  "completion_sha256": "e0eae4dadf459bf081194a2924d59e8141ab872f2a81c1f66fb93192be62dc91",
+  "worker_checks_sha256": "2d72a7724d88fb8d700642c35735858a28f53deb58d95e3aa815fa227975f1b4",
+  "source_body_units": 198,
+  "english_body_units": 198,
+  "source_dividers": 2,
+  "english_dividers": 2
+}

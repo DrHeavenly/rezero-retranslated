@@ -1,0 +1,12 @@
+{
+  "chapter": 45,
+  "running": false,
+  "valid": false,
+  "selector": "Neon High",
+  "selector_line_at_capture": "70 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "dispatch_id": "d4fbbe48-8db8-4c38-b437-a6fd681c3c53",
+  "app_error": "Request was cancelled",
+  "interface_error": true,
+  "captures": [],
+  "captured_utc": "2026-11-21T04:42:49.408Z"
+}

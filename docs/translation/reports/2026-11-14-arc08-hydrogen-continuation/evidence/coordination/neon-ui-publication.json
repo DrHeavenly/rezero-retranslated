@@ -1,0 +1,196 @@
+{
+  "scope": "Unrelated sidebar entries removed from new Chat diagnostic UI captures. Task and error controls and generated evidence retained.",
+  "originals_retained_in_local_ignored_work_directory": "translations/work/arc08-original-ui-evidence-20261122T015628361902Z",
+  "captures": [
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/before-fresh-chat-retry-writer-terminal-ui-state.txt",
+      "original_sha256": "ec6bfc0fd4f0d3425853704902246f582d05984cbcda24e8c7a36d5733bdf2a8",
+      "published_sha256": "e80c174ec2bdb14897e4997f9e21ef982f23bb0205ef38d70e264c815eb7d722"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/single-additional-retry-latest-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/single-additional-retry-model-menu.txt",
+      "original_sha256": "62f8affae4ea954a76ad783b404f0c61d61efe2981c278889d090ba0073aa67a",
+      "published_sha256": "03041ef481f31d50fa050572e478cf30bc6a6700af658e17f96712f9a5b3c06e"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/single-additional-retry-post-submit-ui-state.txt",
+      "original_sha256": "fb3a69e498799595ee9076323088e0eed2441187378fc1fcb73b3a17c53e5588",
+      "published_sha256": "7ed455ab0854997539954d866cf490d91068e099de336da1ef4a969abe1647cf"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/single-additional-retry-pre-submit-guard.txt",
+      "original_sha256": "7ed9070228557fb758db015da373c38d3dc3165e987793c7a12d3e188a55f231",
+      "published_sha256": "ee5a6f859aeaa38848086149cee5991ecc3118daa9117a6d0d683173c378f18f"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/single-additional-retry-ready-ui-state.txt",
+      "original_sha256": "e2d42537fbb0c36185ecf2d1a67d7c52be4936b8325b07999486fe8fb83d357e",
+      "published_sha256": "dee247a42ccd6b2564ab878d98ca0d1a9ace0fa0a058da9ebc83df8ab31f7758"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/writer-fresh-chat-retry-terminal-ui-state.txt",
+      "original_sha256": "8c9b80506278d32fad4ec147e4894c55523a925a94707158c877c5b616c44654",
+      "published_sha256": "b544f4683d82eb6e841996cb6a5eb533d869a99750dff8ac9da77fdc92950279"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/before-neon-resume-20261121T033214406080Z/arc08-ch046-chat-20261114/writer-terminal-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/ch046-before-exact-control-20261121T040726005373Z/ch046-markdown-transport-20261121T034944788934Z/writer-terminal-1795233374013-ui.txt",
+      "original_sha256": "ed58d96c152430948f58c383c214efb0d2f47eb64147ceece2d2a39b7c521a08",
+      "published_sha256": "11032a299f564481cfcc8d5873ca67f5a9f324f9b1e2dece3669572738c7da31"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/ch046-before-exact-control-20261121T040726005373Z/ch046-scoped-references-20261121T035805309667Z/writer-cancelled-code-widget-1795233878206-ui.txt",
+      "original_sha256": "8667cb2775b33b529ef14427a6389e3df91032c9b1ee75d3cfc98d0948a380a7",
+      "published_sha256": "29d2d3e80e46e86d0e7cd8843fcf9558ded7b25ac48b74a8dabf1c1606de0d89"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/before-fresh-chat-retry-writer-terminal-ui-state.txt",
+      "original_sha256": "ec6bfc0fd4f0d3425853704902246f582d05984cbcda24e8c7a36d5733bdf2a8",
+      "published_sha256": "e80c174ec2bdb14897e4997f9e21ef982f23bb0205ef38d70e264c815eb7d722"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/single-additional-retry-latest-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/single-additional-retry-model-menu.txt",
+      "original_sha256": "62f8affae4ea954a76ad783b404f0c61d61efe2981c278889d090ba0073aa67a",
+      "published_sha256": "03041ef481f31d50fa050572e478cf30bc6a6700af658e17f96712f9a5b3c06e"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/single-additional-retry-post-submit-ui-state.txt",
+      "original_sha256": "fb3a69e498799595ee9076323088e0eed2441187378fc1fcb73b3a17c53e5588",
+      "published_sha256": "7ed455ab0854997539954d866cf490d91068e099de336da1ef4a969abe1647cf"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/single-additional-retry-pre-submit-guard.txt",
+      "original_sha256": "7ed9070228557fb758db015da373c38d3dc3165e987793c7a12d3e188a55f231",
+      "published_sha256": "ee5a6f859aeaa38848086149cee5991ecc3118daa9117a6d0d683173c378f18f"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/single-additional-retry-ready-ui-state.txt",
+      "original_sha256": "e2d42537fbb0c36185ecf2d1a67d7c52be4936b8325b07999486fe8fb83d357e",
+      "published_sha256": "dee247a42ccd6b2564ab878d98ca0d1a9ace0fa0a058da9ebc83df8ab31f7758"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/writer-fresh-chat-retry-terminal-ui-state.txt",
+      "original_sha256": "8c9b80506278d32fad4ec147e4894c55523a925a94707158c877c5b616c44654",
+      "published_sha256": "b544f4683d82eb6e841996cb6a5eb533d869a99750dff8ac9da77fdc92950279"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/writer-neon-request-cancelled-1795232337293-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/writer-neon-terminal-cancellation-1795232673753-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/writer-terminal-1795233374013-ui.txt",
+      "original_sha256": "ed58d96c152430948f58c383c214efb0d2f47eb64147ceece2d2a39b7c521a08",
+      "published_sha256": "11032a299f564481cfcc8d5873ca67f5a9f324f9b1e2dece3669572738c7da31"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/ch046-markdown-transport-20261121T034944788934Z/arc08-ch046-chat-20261114/writer-terminal-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/before-fresh-chat-retry-writer-terminal-ui-state.txt",
+      "original_sha256": "ec6bfc0fd4f0d3425853704902246f582d05984cbcda24e8c7a36d5733bdf2a8",
+      "published_sha256": "e80c174ec2bdb14897e4997f9e21ef982f23bb0205ef38d70e264c815eb7d722"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/single-additional-retry-latest-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/single-additional-retry-model-menu.txt",
+      "original_sha256": "62f8affae4ea954a76ad783b404f0c61d61efe2981c278889d090ba0073aa67a",
+      "published_sha256": "03041ef481f31d50fa050572e478cf30bc6a6700af658e17f96712f9a5b3c06e"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/single-additional-retry-post-submit-ui-state.txt",
+      "original_sha256": "fb3a69e498799595ee9076323088e0eed2441187378fc1fcb73b3a17c53e5588",
+      "published_sha256": "7ed455ab0854997539954d866cf490d91068e099de336da1ef4a969abe1647cf"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/single-additional-retry-pre-submit-guard.txt",
+      "original_sha256": "7ed9070228557fb758db015da373c38d3dc3165e987793c7a12d3e188a55f231",
+      "published_sha256": "ee5a6f859aeaa38848086149cee5991ecc3118daa9117a6d0d683173c378f18f"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/single-additional-retry-ready-ui-state.txt",
+      "original_sha256": "e2d42537fbb0c36185ecf2d1a67d7c52be4936b8325b07999486fe8fb83d357e",
+      "published_sha256": "dee247a42ccd6b2564ab878d98ca0d1a9ace0fa0a058da9ebc83df8ab31f7758"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/writer-fresh-chat-retry-terminal-ui-state.txt",
+      "original_sha256": "8c9b80506278d32fad4ec147e4894c55523a925a94707158c877c5b616c44654",
+      "published_sha256": "b544f4683d82eb6e841996cb6a5eb533d869a99750dff8ac9da77fdc92950279"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/writer-neon-request-cancelled-1795232337293-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/writer-neon-terminal-cancellation-1795232673753-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/blocked/writer-neon-terminal-cancellation-1795232673753/arc08-ch046-chat-20261114/writer-terminal-ui-state.txt",
+      "original_sha256": "0e3b31cbe79c6e48ab9c81a4e038d112a804aee91da1372ab7d26ac7902b12e7",
+      "published_sha256": "9d9e1e421666712a93767b4eec36aa20dfe3906390ead4a3999e9f63c9ed7088"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch045-original-whole-chapter-control/writer-terminal-ui.txt",
+      "original_sha256": "ed58d96c152430948f58c383c214efb0d2f47eb64147ceece2d2a39b7c521a08",
+      "published_sha256": "11032a299f564481cfcc8d5873ca67f5a9f324f9b1e2dece3669572738c7da31"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-markdown-transport-20261121T034944788934Z/writer-terminal-1795233374013-ui.txt",
+      "original_sha256": "ed58d96c152430948f58c383c214efb0d2f47eb64147ceece2d2a39b7c521a08",
+      "published_sha256": "11032a299f564481cfcc8d5873ca67f5a9f324f9b1e2dece3669572738c7da31"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-scoped-references-20261121T035805309667Z/writer-cancelled-code-widget-1795233878206-ui.txt",
+      "original_sha256": "8667cb2775b33b529ef14427a6389e3df91032c9b1ee75d3cfc98d0948a380a7",
+      "published_sha256": "29d2d3e80e46e86d0e7cd8843fcf9558ded7b25ac48b74a8dabf1c1606de0d89"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch047-original-whole-chapter-trial/writer-terminal-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/writer-neon-request-cancelled-1795232337293/writer-neon-request-cancelled-1795232337293-ui.txt",
+      "original_sha256": "c84fe8299625ed6be4490d82508bbb22dcc5ea523f50d99c5af2515f4b6644ec",
+      "published_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846"
+    },
+    {
+      "file": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/segments/arc08-ch046-neon-scoped-20261121T035805309667Z/01/writer-terminal-ui.txt",
+      "original_sha256": "f1c930b897ba58ac44af1a805672cc3b3fecf708007b58a852b831d784f8bf35",
+      "published_sha256": "d70d337a1b1ab485d177297e078d5269bc331f96329ef9934b089479b2fa52f1"
+    },
+    {
+      "file": "evals/studies/2026-11-20-arc09-five-models/ch046-neon-exact-prompt-control/terminal-ui.txt",
+      "original_sha256": "96acad2e5352dafc025b97fe833d703d53044ec7f649f767b5b62e0daa1f682c",
+      "published_sha256": "32c69a5459e40da1c18f22730a83de149cf31483f59e932ace361c78ee4cd855"
+    }
+  ]
+}

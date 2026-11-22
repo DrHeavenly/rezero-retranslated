@@ -1,0 +1,13 @@
+{
+  "running": false,
+  "selector": "Neon High",
+  "copyReady": false,
+  "cancelled": true,
+  "tryAgain": true,
+  "selector_line": "70 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "observed_utc": "2026-11-21T03:44:33.754Z",
+  "terminal_ui_file": "writer-neon-terminal-cancellation-1795232673753-ui.txt",
+  "terminal_ui_sha256": "96ed45d08bb18188b874be7e1a8d295861a7bfdbc7298f419ec140fbb2ef7846",
+  "usage_limit_observed": false,
+  "window_count": 1
+}

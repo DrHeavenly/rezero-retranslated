@@ -1,0 +1,44 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "term": "第二頂点",
+      "proposed": "Second Vertex",
+      "scope": "Arc 8 (Imperial Capital Lupugana fortifications)",
+      "note": "Rendered literally as Second Vertex in Arc 8 ch. 56; confirm whether the project standardizes on Second Vertex or Second Bastion across Arc 7/8."
+    },
+    {
+      "term": "アーニャ",
+      "proposed": "Anya",
+      "scope": "Cecilus's nickname for Arakiya",
+      "note": "Used by Cecilus in Arc 8 ch. 56."
+    },
+    {
+      "term": "魔晶石",
+      "proposed": "magic crystal",
+      "scope": "General / Arc 8",
+      "note": "Lowercase common noun, distinct from 結晶石 (crystal stone) and 魔鉱石 (magic ore)."
+    },
+    {
+      "term": "天上の観覧者",
+      "proposed": "Spectators on High",
+      "scope": "Cecilus's theatrical register (Arc 8 ch. 56)",
+      "note": "Used in Cecilus's closing declaration."
+    }
+  ],
+  "decision": "Use Second Point for 第二頂点, as in the same named fortification in accepted Chapter 43. Preserve the established lowercase magic crystal where context calls for it. Check the nickname and closing theatrical address locally. No new shared rule is adopted.",
+  "required_review_terms": [
+    {
+      "term": "Second Point",
+      "count": 2,
+      "supersedes": "Second Vertex"
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch056-reviewer-20261121T103954949Z",
+    "reviewed_output_sha256": "66b0400654f07c432ba6956f3fa1fc02becea280eed824f6d51ac84cafb7aefd",
+    "verification": "Required shared terms verified in the reviewed bytes after independent complete-source comparison."
+  }
+}

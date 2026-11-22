@@ -1,0 +1,17 @@
+{
+  "agent": "gemini-tasks-arc08-ch046-writer-20261121T085616641Z",
+  "role": "writer",
+  "chapter": 46,
+  "observed_utc": "2026-11-21T09:09:17.508331+00:00",
+  "title": "Arc 8 Chapter 46 Translation",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "worker_report": "Completed Arc 8 Chapter 46 translation, full Japanese-to-English comparison, English coherence read, and mechanical check (blocking_errors: 0, checks: []).",
+  "output_sha256": "3646678840a9d2b9ff47719e21983a23666291840202e916753edb3ab751b944",
+  "completion_sha256": "e44fbbed9bf03249211022e945701f78f1ff97b4b0484e1b25118f2201ebdd3c",
+  "worker_checks_sha256": "b1393745aa25d6f65cabb1d509d3ffcb1cfb23213a3229194ba1050bb2f1a6f5",
+  "source_body_units": 178,
+  "english_body_units": 178,
+  "source_dividers": 2,
+  "english_dividers": 2
+}

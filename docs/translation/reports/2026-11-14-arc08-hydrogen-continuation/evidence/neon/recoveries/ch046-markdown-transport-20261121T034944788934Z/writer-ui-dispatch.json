@@ -1,0 +1,15 @@
+{
+  "fresh_temporary_chat": true,
+  "exact_input_match_verified": true,
+  "byte_exact_utf8_match": true,
+  "model_ui_at_submission": "Neon High",
+  "model_ui_after_submission": "Neon High",
+  "selector_line_at_submission": "71 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "dispatch_id": "ecfdd2cd-c951-45d0-8046-05a860ee6a41",
+  "prompt_file": "./translations/work/arc08-ch046-chat-20261114/chat-writer-prompt.txt",
+  "prompt_sha256": "492edf1a3fb2808bcfa34a82688ec8411c771f4d7702a9e75c079d02875545a5",
+  "prompt_characters": 28880,
+  "prompt_bytes": 45274,
+  "response_format": "markdown-fence-and-completion-json",
+  "captured_utc": "2026-11-21T03:50:43.106Z"
+}

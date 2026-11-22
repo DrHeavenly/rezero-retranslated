@@ -1,0 +1,60 @@
+Window: "", App: Gemini.
+0 standard window Gemini — New chat, Secondary Actions: Raise
+	1 split group
+		2 container
+			3 button Description: Search, Help: Search chats (⇧⌘F), ID: sidebar_header_search
+			4 button Description: Toggle Sidebar, Help: Toggle Sidebar (⌃⌘S), ID: sidebar_toggle
+			5 button Description: Gemini, Help: New chat (⇧⌘O)
+			6 button (selected) Description: New chat, Help: New chat (⇧⌘O)
+			7 scroll area Secondary Actions: Scroll Up, Scroll Down
+				8 list Sidebar
+					[Unrelated sidebar entries omitted]
+				48 scroll bar (settable, float) 0
+					49 value indicator (settable, float) 0
+					50 increment arrow button
+					51 decrement arrow button
+					52 increment page button
+					53 decrement page button
+			54 menu button Account and settings
+		55 splitter (disabled, settable, float) 229.5
+		56 scroll area
+			57 text Hi DrHeavenly, what’s on your mind?
+			58 scroll area Ask Gemini
+				59 text entry area (settable) Description: Ask Gemini, Help: Enter your prompt for Gemini. Type @ for connectors, skills and more.
+			60 button Description: Attach, Help: Add files and tools (⌘U)
+			61 button Description: Share screen, Help: Select screen context options.
+			62 button Description: Hydrogen High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Hydrogen
+				63 popover Secondary Actions: Cancel
+					64 container
+						65 button Quick answers, 3.5 Flash-Lite
+						66 button (selected) Everyday help, 4 Hydrogen
+						67 button Detailed research, 3.1 Pro
+						68 button Code & analysis, 4 Argon
+						69 button Most complex work, New, 4 Carbon
+						70 button Description: Thinking level, Value: High
+			71 button Description: Use microphone (⌘D), ID: mic_button
+			72 button Description: Speak to Window, ID: stc_button
+			73 container chat-input-mode-toggle
+				74 button (selected) Description: Chat, Help: Switch to task (⌘.), ID: chat-input-mode-ask
+				75 button Description: Task, Help: Switch to task (⌘.), ID: chat-input-mode-assign
+			76 button Description: Clean and format my spreadsheet, Secondary Actions: Dismiss suggestion
+			77 button Description: Suggest a smarter schedule for me, Secondary Actions: Dismiss suggestion
+			78 button Description: Polish this dialogue for me, Secondary Actions: Dismiss suggestion
+	79 toolbar
+		80 container Help: Toggle mini chat (⌘\), Secondary Actions: Move previous, Move next, Remove from toolbar
+			81 button Description: Temporary chat, Help: Use temporary chat (⇧⌘N), ID: tempChat_button
+			82 button Description: Open mini chat, Help: Toggle mini chat (⌘\), ID: collapse_button
+		83 button Description: Antigravity, Help: Toggle Antigravity (⇧⌘A), ID: codeModeSwitcherButton, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Remove from toolbar
+	84 close button
+	85 full screen button Help: this button also has an action to zoom the window, Secondary Actions: zoom the window
+	86 minimize button
+87 menu bar
+	88 Gemini
+	89 File
+	90 Edit
+	91 View
+	92 Chats
+	93 Window
+	94 Help
+
+The focused UI element is 0 standard window Gemini — New chat, Secondary Actions: Raise

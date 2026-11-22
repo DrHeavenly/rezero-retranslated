@@ -1,0 +1,23 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "セリーナ -> Serena (Serena Dracroy; matches katakana long vowel リー in Arc 8 ch. 72)."
+  ],
+  "decision": "Use Serina for セリーナ, following GLOSSARY.md and glossary/arc_7.md. Preserve the source’s first-name scope at body block 122.",
+  "required_review_terms": [
+    {
+      "term": "Serina",
+      "supersedes": "Serena",
+      "count": 1
+    }
+  ],
+  "original_reviewed_sha256": "a16c8aa945ca261d02360ad67e604c2f2bf3f213541b928f7416d91a1e73b27d",
+  "original_reviewed_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/arc08-ch072-neon-tasks-20261121/before-reviewer-reconciliation/reviewed.md",
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch072-reviewer-20261121T171548772Z",
+    "reviewed_output_sha256": "b624314edf83b1ed9e0b44b705ff71ed157c485b558e6f68ff879b7ddef52714",
+    "verification": "Verified that the original reviewer’s only byte change was Serena to Serina in source-aligned body block 122."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "agent": "gemini-tasks-arc08-ch070-writer-20261121T170152703Z",
+  "role": "writer",
+  "chapter": 70,
+  "observed_utc": "2026-11-21T17:06:56.046Z",
+  "title": "Arc 8 Chapter 70 Production",
+  "native_task_id": "c_655ec171301757bd",
+  "submitted_utc": "2026-11-21T17:01:52.703Z",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "prompt_matches_chapter_role_run": true,
+  "completion_toolbar_observed": true,
+  "worker_report": "Completed whole-chapter translation and self-check. Worker mechanical check verified.",
+  "output_sha256": "717f9b2f8e143235ae5494e93f7727c83ed83f611656f3598dcf08869992f484",
+  "completion_sha256": "bee6b3dffdcdddae740c75aeb37ac4dfe504e2beb18b2eb1da8051cbf61e5dba",
+  "source_body_units": 178,
+  "english_body_units": 178,
+  "source_dividers": 3,
+  "english_dividers": 3,
+  "worker_checks_sha256": "3455ea2538ded05b1e48e8e8e8366ec9a1aebc0e0f44d08aa2d845a7468bd0eb"
+}

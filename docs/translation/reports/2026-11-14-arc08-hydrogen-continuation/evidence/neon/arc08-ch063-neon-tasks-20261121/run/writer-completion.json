@@ -1,0 +1,29 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    {
+      "target": "GLOSSARY.md (Voice notes — Halibel)",
+      "proposal": "Add a closed Devices list for Halibel: (1) contractions throughout (I'm, can't, don't); (2) casual, dry understatement and relaxed clause connectors ('honestly', 'still', 'though'); (3) trailing dry tags ('…, huh.') for やねえ / やね / やな; (4) plain everyday diction for Kansai ease ('good and proper' for ちゃぁんと); (5) preserve 'Su-san' and 'Ce-san' where used. Excluded: fixed English regional accents or eye-dialect respellings ('aye', 'reckon', 'ain't', 'nowt', 'innit')."
+    },
+    {
+      "target": "GLOSSARY.md / Arc 8 Terminology",
+      "proposal": "『邪剣』 / 『邪剣』ムラサメ → Fiend Sword / Fiend Sword Murasame (roman Title Case); 『夢剣』 → Dream Sword (roman Title Case); 『陽剣』ヴォラキア → Yang Sword Vollachia (extending settled Arc 9 Yang Sword)."
+    },
+    {
+      "target": "GLOSSARY.md / Arc 8 Terminology",
+      "proposal": "屍人 → zombie (lowercase common noun); 『屍剣豪』 → Corpse Swordmaster (roman Title Case epithet; preserve withheld identity until Rowan Segmunt is named in Scene 3)."
+    },
+    {
+      "target": "GLOSSARY.md / Arc 8 Names & Terminology",
+      "proposal": "『茨の王』 → Thorn King; 『荊棘帝』 → Emperor of Thorns (roman Title Case epithets for Eugard Vollachia, kept distinct); 『茨の呪い』 → *Curse of Thorns* (conceptual italics, parallel to Arc 7 茨の戒め)."
+    },
+    {
+      "target": "GLOSSARY.md / Arc 8 Names & Terminology",
+      "proposal": "『魔女』スピンクス → Witch Sphinx; ロウアン・セグムント → Rowan Segmunt (full name combining settled Arc 7 Rowan and Segmunt); 『天剣』 → *Heavenly Sword* (italic when conceptually bracketed in 『』, roman when unbracketed)."
+    }
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

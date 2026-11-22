@@ -1,0 +1,18 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    "パラディオ・マネスク -> Palladio Manesque (imperial prince featured in Arc 8 ch. 61; source-compatible project spelling)",
+    "『荊棘帝』 -> the Thorn Emperor (epithet of Eugard Vollachia; roman Title Case)",
+    "『三つ首』バルグレン -> Three-Headed Valgren (revived wicked dragon; roman Title Case for 『三つ首』)",
+    "ギルドレイ山 -> Mount Gildray (border mountain behind Garkla; source-compatible project spelling)",
+    "多腕族 -> multi-armed folk (Gustav Morello's race; parallels magic-eyed folk / one-eyed folk / winged folk in glossary/arc_7.md)",
+    "『城塞都市』ガークラ -> the Fortress City of Garkla (roman Title Case for 『城塞都市』)",
+    "『飛竜乗り』 -> Flying Dragon Rider (roman Title Case for 『飛竜乗り』, paralleling Flying Dragon Tamer)",
+    "『スペシャルフォース』 -> Special Force (squad designation; roman Title Case)",
+    "アル・クラウゼリア -> Al Clauseria; エル・フーラ -> El Fura (spells cast in Arc 8 ch. 61)"
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0, checks=[])"
+}

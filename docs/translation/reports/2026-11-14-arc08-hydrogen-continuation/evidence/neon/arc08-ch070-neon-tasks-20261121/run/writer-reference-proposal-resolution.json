@@ -1,0 +1,35 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "target": "GLOSSARY.md:74",
+      "subject": "Halibel closed Devices list",
+      "proposal": "Add a closed Devices list for Halibel: (1) standard contractions on auxiliaries and negatives ('I'm', 'don't', 'dragon's'); (2) dropped subject or auxiliary in brief laconic openers ('Not letting you have them.', 'Way I see it, ...'); (3) understated casual hedges for Kansai softeners like いやぁ / 〜やけどね ('Well now,', 'Way I see it,'); (4) plain, unhurried, everyday diction over formal or Latinate phrasing; (5) preserve 'Su-san' and 'Ce-san' where used. Excluded: fixed English regional accents, eye-dialect respellings ('-in'', 'ain't', 'reckon', 'aye', 'lass'), and breathless exclamations."
+    },
+    {
+      "target": "GLOSSARY.md",
+      "subject": "Sphinx voice note",
+      "proposal": "Add a voice note for Sphinx: clipped, flat, polite-mechanical register; render her signature telegraphic tag 「要・〇〇です」 as a separate terminal sentence 'Note: <noun/phrase>.' (e.g., 要・対策です -> 'Note: countermeasure required.'; 要・重要です -> 'Note: critical.')."
+    },
+    {
+      "target": "REZERO_KNOWLEDGE_BASE.md",
+      "subject": "Arc 8 canonical names and terms",
+      "proposal": "Record verified Arc 8 spellings used in ch. 70: Sphinx, Balleroy Temeglyph, Eugard Vollachia (the Thorn Emperor), Medium O’Connell ('Abel-chin' for Vincent), Tanza, Heinkel, Imperial Capital Lupugana, Fortress City Garkla, Crystal Palace, Magic Crystal Cannon, Great Disaster, Yang Sword, Al Shario, Save the Vollachian Empire from Ruin Squad."
+    }
+  ],
+  "decision": "Use Emperor of Thorns for 荊棘帝. Follow the frozen Halibel voice guidance and keep Sphinx’s established terse required construction where supported by the source. Remove any inserted Note label that has no source counterpart. Keep Great Disaster, Balleroy Temeglyph, Magic Crystal Cannon, Al Shario and the Save the Vollachian Empire from Ruin Squad under existing usage and source naming scope. Other proposals stay chapter-local.",
+  "required_review_terms": [
+    {
+      "term": "Emperor of Thorns",
+      "supersedes": "Thorn Emperor",
+      "count": 1
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch070-reviewer-20261121T171514148Z",
+    "reviewed_output_sha256": "538e60ccf6f27475cd96a5c36cd5f603fbe5a464556c770583f606f4d6ef1bb9",
+    "verification": "Required terms verified in exact reviewed bytes after complete-source comparison."
+  }
+}

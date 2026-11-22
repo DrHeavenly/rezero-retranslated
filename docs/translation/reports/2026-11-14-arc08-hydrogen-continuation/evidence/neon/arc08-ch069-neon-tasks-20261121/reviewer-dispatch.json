@@ -1,0 +1,21 @@
+{
+  "chapter": 69,
+  "role": "reviewer",
+  "agent": "gemini-tasks-arc08-ch069-reviewer-20261121T171457872Z",
+  "fresh_task": true,
+  "interface": "native Gemini Tasks",
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "effort": "not exposed in Gemini Tasks",
+  "selected_model_ui": "Deeper analysis, 4 Neon",
+  "composer_model_ui": "Neon",
+  "mode_ui": "Task",
+  "repository_ui": "~/Documents/rezero web novel app",
+  "repository_attachment_verified": true,
+  "exact_composer_prompt_verified": true,
+  "submitted_utc": "2026-11-21T17:14:57.872Z",
+  "stop_response_visible_after_submit": true,
+  "run": "translations/work/arc08-ch069-neon-tasks-20261121",
+  "worker_output": "translations/work/arc08-ch069-neon-tasks-20261121/reviewed.md",
+  "worker_completion": "translations/work/arc08-ch069-neon-tasks-20261121/reviewer-completion.json",
+  "input_draft_sha256": "7086998a7df426054d98d2aa53912e2dea1fb402ca0632d560078395e040e963"
+}

@@ -1,0 +1,18 @@
+{
+  "chapter": 46,
+  "role": "writer",
+  "selector": "Neon High",
+  "dispatch_id": "ecfdd2cd-c951-45d0-8046-05a860ee6a41",
+  "action": "fresh temporary chat with Markdown fence and separate JSON completion",
+  "status": "terminal-service-cancellation",
+  "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-markdown-transport-20261121T034944788934Z/attempt.json",
+  "transport_comparison": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/coordination/ch046-before-markdown-transport-20261121T034944788934Z/transport-comparison.json",
+  "dispatch_utc": "2026-11-21T03:50:43.106Z",
+  "prompt_sha256": "492edf1a3fb2808bcfa34a82688ec8411c771f4d7702a9e75c079d02875545a5",
+  "prompt_bytes": 45274,
+  "report_summary": "Chapter 46’s Markdown plus JSON transport test kept the full frozen packet. Neon High displayed “Request was cancelled” again after about five and a half minutes, before exposing a copyable response. The transport change alone did not unblock the chapter.",
+  "observed_utc": "2026-11-21T03:56:14.013Z",
+  "terminal_evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-markdown-transport-20261121T034944788934Z/writer-terminal-1795233374013.json",
+  "complete_response_available": false,
+  "valid_draft_captured": false
+}

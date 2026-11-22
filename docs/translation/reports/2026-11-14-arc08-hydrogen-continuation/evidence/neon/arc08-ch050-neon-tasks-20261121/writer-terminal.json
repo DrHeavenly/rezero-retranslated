@@ -1,0 +1,17 @@
+{
+  "agent": "gemini-tasks-arc08-ch050-writer-20261121T100744714Z",
+  "role": "writer",
+  "chapter": 50,
+  "observed_utc": "2026-11-21T10:16:12.648077+00:00",
+  "title": "Arc 8 Chapter 50 Translation",
+  "composer_model_ui": "Neon",
+  "active": false,
+  "worker_report": "Completed whole-chapter translation and self-check. Full Japanese comparison and an English read recorded in the completion file.",
+  "output_sha256": "6d43b3f601de55e49d6dc67d47692decfddcd407dd2ac8c60c670c8f0305a491",
+  "completion_sha256": "d6fcdd00ec8d89e8fba18e863c791baed8fc65335ae9b5f238cdc5a6cb81b7d1",
+  "worker_checks_sha256": "0b56dce738898b1a01714af70a0ca7d26e8c459a2247112a90bd16fce295cc47",
+  "source_body_units": 265,
+  "english_body_units": 265,
+  "source_dividers": 2,
+  "english_dividers": 2
+}

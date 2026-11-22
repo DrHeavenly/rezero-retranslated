@@ -1,0 +1,19 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "パルゾア山 -> Mount Parzoa (mountain housing the Cloud Sea City of Mezoreia and Madelline's birthplace).",
+    "『雲海都市』メゾレイア -> the Cloud Sea City of Mezoreia (proper place name).",
+    "『竜殻』 -> *dragon husk* (conceptual term italicized on bracketed introduction, roman lowercase dragon husk thereafter).",
+    "竜人 -> dragonkin (lowercase species noun).",
+    "『飛竜乗り』 -> Flying Dragon Rider (imperial role/title).",
+    "水晶宮 -> the Crystal Palace (palace at the northern end of Lupugana).",
+    "『聖域の盾』 -> Shield of the Sanctuary (Garfiel's self-introduced title)."
+  ],
+  "decision": "Retain the current local place names and term choices for source verification. Cloud Sea City, dragon husk, Crystal Palace, and Flying Dragon Rider maintain Arc 8 continuity. Check Madelline’s marked self-reference and speech devices against the frozen guidance and targeted glossary if needed. The chapter-specific title and species forms establish no new shared rule.",
+  "targeted_references": [
+    "glossary/arc_7.md:158",
+    "glossary/arc_7.md:167"
+  ]
+}

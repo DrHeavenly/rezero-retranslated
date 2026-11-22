@@ -1,0 +1,64 @@
+{
+  "chapter": 46,
+  "role": "writer",
+  "selector": "Neon High",
+  "action": "fresh preparation excluding eight route-specific records; same complete source and writer response format",
+  "status": "generating",
+  "prepared_utc": "2026-11-21T03:58:05.309667+00:00",
+  "evidence": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-scoped-references-20261121T035805309667Z/attempt.json",
+  "old_run": "translations/work/arc08-ch046-chat-20261114",
+  "new_run": "translations/work/arc08-ch046-neon-scoped-20261121T035805309667Z",
+  "prior_attempt": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-markdown-transport-20261121T034944788934Z/attempt.json",
+  "previous_unsubmitted_preparation": "docs/translation/reports/2026-11-14-arc08-hydrogen-continuation/evidence/neon/recoveries/ch046-scoped-references-20261121T035725705464Z/preparation-only.json",
+  "unchanged_source_sha256": "d4d13a54e0b5d2018c6fff4fc0150d19a04660d2015e776247c560759cd8a192",
+  "unchanged_profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "original_reference_sha256": "d351f306c6ae07dfac7c8331dff1564ab7af7eb9e4021670e8db0cb3ea50c712",
+  "scoped_reference_sha256": "72805b8e6837a8452cb492271fda6c932538f863ddd9b9c6c765146ecc1665e7",
+  "excluded_records_with_scope_reasons": [
+    {
+      "record": "glossary/if_routes.md:6",
+      "scope_reason": "Pride IF epithet and route-specific dialogue"
+    },
+    {
+      "record": "glossary/if_routes.md:13",
+      "scope_reason": "Wrath/Greed IF callback"
+    },
+    {
+      "record": "glossary/if_routes.md:14",
+      "scope_reason": "Sloth IF character names"
+    },
+    {
+      "record": "glossary/if_routes.md:29",
+      "scope_reason": "Sloth IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:30",
+      "scope_reason": "Wrath IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:31",
+      "scope_reason": "Mimagau IF identity timing"
+    },
+    {
+      "record": "glossary/if_routes.md:35",
+      "scope_reason": "Greed IF scene terms and callback"
+    },
+    {
+      "record": "glossary/if_routes.md:41",
+      "scope_reason": "Pride IF character voice"
+    }
+  ],
+  "reference_record_count_before": 37,
+  "reference_record_count_after": 29,
+  "prior_prompt_bytes": 45274,
+  "prior_prompt_sha256": "492edf1a3fb2808bcfa34a82688ec8411c771f4d7702a9e75c079d02875545a5",
+  "prompt_bytes": 43041,
+  "prompt_sha256": "c074a60b638058efe76c08a23b3064d754cf698f8cdd216be435329358d9da1c",
+  "dispatch_id": "ad5c2514-7b1a-4aab-8bc8-ec9d162feb8c",
+  "dispatch_utc": "2026-11-21T03:58:12.570Z",
+  "report_summary": "A further Chapter 46 Neon High test used a fresh production run with 29 reference records. It excluded eight records whose guidance was specific to IF routes and retained the full source, frozen profiles, and Markdown plus JSON response format. Gemini received the exact 43,041-byte packet and began generating."
+}

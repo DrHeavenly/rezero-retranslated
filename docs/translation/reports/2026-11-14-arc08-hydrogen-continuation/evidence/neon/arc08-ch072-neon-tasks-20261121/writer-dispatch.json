@@ -1,0 +1,20 @@
+{
+  "chapter": 72,
+  "role": "writer",
+  "agent": "gemini-tasks-arc08-ch072-writer-20261121T170229073Z",
+  "fresh_task": true,
+  "interface": "native Gemini Tasks",
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "effort": "not exposed in Gemini Tasks",
+  "selected_model_ui": "Deeper analysis, 4 Neon",
+  "composer_model_ui": "Neon",
+  "mode_ui": "Task",
+  "repository_ui": "~/Documents/rezero web novel app",
+  "repository_attachment_verified": true,
+  "exact_composer_prompt_verified": true,
+  "submitted_utc": "2026-11-21T17:02:29.073Z",
+  "stop_response_visible_after_submit": true,
+  "run": "translations/work/arc08-ch072-neon-tasks-20261121",
+  "worker_output": "translations/work/arc08-ch072-neon-tasks-20261121/draft.md",
+  "worker_completion": "translations/work/arc08-ch072-neon-tasks-20261121/writer-completion.json"
+}

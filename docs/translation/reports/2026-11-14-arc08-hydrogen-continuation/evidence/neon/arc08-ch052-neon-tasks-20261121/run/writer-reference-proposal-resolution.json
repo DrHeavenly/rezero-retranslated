@@ -1,0 +1,39 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    "高揚の加護 -> Divine Protection of Elation (roman Title Case, matching Divine Protection of Earth / Soul Language)",
+    "屍人 -> zombie; 屍飛竜 -> zombie flying dragon (contrasts cleanly with 死んだ -> dead in ch. 52)",
+    "城塞都市ガークラ -> the fortress city of Garkla (parallel to the fortified city of Guaral)",
+    "鉄血の掟 -> the Law of Iron and Blood (roman Title Case for proper imperial code)",
+    "魔弾の射手 -> the Magic Bullet Marksman (Balleroy Temeglyph's epithet, roman Title Case)",
+    "水晶宮 -> the Crystal Palace",
+    "連環竜車 -> linked dragon carriage (lowercase common noun)",
+    "飛竜乗り -> Flying Dragon Rider (italicized when conceptually bracketed, matching Flying Dragon Tamer)",
+    "Medium's addresses: セリ姉 -> Seri-nee, マイルズ兄ぃ -> Miles-nii, バル兄ぃ -> Bal-nii, アベルちん -> Abel-chin, ロズちん -> Ros-chin",
+    "Flop's 皇帝閣下くん -> His Excellency the Emperor-kun (parallel to His Excellency the Emperor + Flop's -kun suffix pattern)"
+  ],
+  "decision": "Use Magic-Bullet Marksman for 魔弾の射手, as in accepted Arc 8 Chapters 9 and 25. Use iron-and-blood code for 鉄血の掟, consistent with accepted Chapter 48 and with title typography where the source treats it as a formal title. Chapters 51 and 52 use linked dragon carriage and preserve Bal-nii where the source uses バル兄ぃ. Follow frozen guidance on naming, honorifics and typography. Verify other proposed terms in full source context. Keep new choices local to the chapter.",
+  "targeted_references": [
+    "glossary/arc_7.md:38",
+    "glossary/arc_7.md:192"
+  ],
+  "required_review_terms": [
+    {
+      "term": "Magic-Bullet Marksman",
+      "count": 3,
+      "supersedes": "Magic Bullet Marksman"
+    },
+    {
+      "term": "iron-and-blood code",
+      "count": 2,
+      "supersedes": "Law of Iron and Blood"
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch052-reviewer-20261121T101934842Z",
+    "reviewed_output_sha256": "879245d274185ddeaac9281fef567802856f0d5008aea2495e50f3444d996318",
+    "verification": "Required shared terms verified in the reviewed bytes after independent complete-source comparison."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    {
+      "term": "ライプ・バーリエル",
+      "proposed_rendering": "Leip Barielle",
+      "scope": "REZERO_KNOWLEDGE_BASE.md / Arc 8",
+      "reason": "Named in Arc 8 ch. 60; not currently listed in the KB or supplied references."
+    },
+    {
+      "term": "スピンクス / 要・[名詞]です",
+      "proposed_rendering": "Sphinx; \"Countermeasures are required.\" / \"Consideration is required.\" / \"Resistance is required.\"",
+      "scope": "GLOSSARY.md / Arc 8",
+      "reason": "Recurring speaker and signature clipped polite pattern in Arc 8 ch. 60; not currently listed in supplied references."
+    },
+    {
+      "term": "屍人",
+      "proposed_rendering": "zombie",
+      "scope": "GLOSSARY.md / Arc 8",
+      "reason": "Applied in Arc 8 ch. 60 to both audience-hall subjects and Sphinx; confirm project-wide Arc 8 rendering."
+    },
+    {
+      "term": "核虫",
+      "proposed_rendering": "core bug",
+      "scope": "GLOSSARY.md / Arc 8",
+      "reason": "Used in Arc 8 ch. 60 for the core insect inside a zombie's head; aligns with lowercase 'Zodda bug' convention."
+    },
+    {
+      "term": "『石塊』",
+      "proposed_rendering": "*stone mass*",
+      "scope": "GLOSSARY.md / Arc 8",
+      "reason": "Used in Arc 8 ch. 60 for the mana-supplying earth mass supporting Vollachia; confirm italic conceptual term vs. proper title."
+    }
+  ],
+  "check_status": "passed (exit_code=0, blocking_errors=0)"
+}

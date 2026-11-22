@@ -1,0 +1,100 @@
+{
+  "status": "resolved",
+  "frozen_packet_changed": false,
+  "candidate_changes_required": false,
+  "original_proposals": [
+    {
+      "term": "屍人",
+      "proposed": "zombie",
+      "scope": "Arc 8 general",
+      "notes": "Lowercase common noun; covers both reanimated soldiers and non-soldier zombies such as Sphinx."
+    },
+    {
+      "term": "『核虫』",
+      "proposed": "*core insect*",
+      "scope": "Arc 8 general",
+      "notes": "Conceptual italics on first bracketed mention; aligns with Sphinx's '核たる虫' (the insect serving as the core)."
+    },
+    {
+      "term": "『茨の呪い』",
+      "proposed": "the Curse of Thorns",
+      "scope": "Arc 8 general",
+      "notes": "Roman Title Case proper curse name, paralleling Arc 7's Curse of Thorns (茨の戒め)."
+    },
+    {
+      "term": "『荊棘帝』",
+      "proposed": "the Thorn Emperor",
+      "scope": "Arc 8 general",
+      "notes": "Roman Title Case epithet."
+    },
+    {
+      "term": "『魔弾の射手』",
+      "proposed": "the Magic Marksman",
+      "scope": "Arc 8 general",
+      "notes": "Roman Title Case epithet."
+    },
+    {
+      "term": "『星食』",
+      "proposed": "Star Eclipse",
+      "scope": "Arc 8 general",
+      "notes": "Roman Title Case proper name for Spica's Authority of Gluttony ability."
+    },
+    {
+      "term": "『飛竜乗り』",
+      "proposed": "the Flying Dragon Rider",
+      "scope": "Arc 8 general",
+      "notes": "Roman Title Case role/epithet, parallel to Arc 7's Flying Dragon Tamer (飛竜繰り)."
+    },
+    {
+      "term": "スピンクス / 要・観察です / 要・対策です",
+      "proposed": "Sphinx; 'Observation required.' / 'Countermeasures required.'",
+      "scope": "Arc 8 Sphinx voice",
+      "notes": "Clinical, formal, zero-contraction register with clipped diagnostic tags."
+    },
+    {
+      "term": "セシ / チェシ",
+      "proposed": "Ceci / Cheshi",
+      "scope": "Olbart's dialogue",
+      "notes": "Preserve Olbart's exact shortened nicknames for Cecilus and Chisha."
+    },
+    {
+      "term": "いああいあう",
+      "proposed": "Iaaiau",
+      "scope": "Arc 8 ch. 58 Spica vocalization",
+      "notes": "Spica's garbled vocalization attempting to say 'Izmail', kept as a continuous romanized string matching the raw."
+    }
+  ],
+  "decision": "Use Emperor of Thorns and Magic-Bullet Marksman under the established Arc 8 choices. Use Star-Eating as in accepted Chapters 28, 30, 35 and 45 and in the same wave’s Chapter 59. Use core bug in source-appropriate number to keep terminology consistent with Chapter 60 and earlier accepted uses. Verify other proposals, character speech and nickname scope in the full comparison. No new shared rule is adopted.",
+  "required_review_terms": [
+    {
+      "term": "Emperor of Thorns",
+      "supersedes": "Thorn Emperor",
+      "count": 1
+    },
+    {
+      "term": "Magic-Bullet Marksman",
+      "supersedes": "Magic Marksman",
+      "count": 2
+    },
+    {
+      "term": "Star-Eating",
+      "supersedes": "Star Eclipse",
+      "count": 5
+    },
+    {
+      "term": "core bug",
+      "supersedes": "core insect",
+      "count": 2
+    },
+    {
+      "term": "core bugs",
+      "supersedes": "core insects",
+      "count": 2
+    }
+  ],
+  "reconciliation": {
+    "reviewer": "gemini-tasks-arc08-ch058-reviewer-20261121T105922908Z",
+    "reviewed_output_sha256": "c739d45ff0f5c7741817d6cdd165e355f175ebcdf120e07ccc7ca1425e6b63c1",
+    "verification": "Required shared terms verified in the reviewed bytes after independent complete-source comparison."
+  }
+}

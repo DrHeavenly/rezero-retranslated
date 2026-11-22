@@ -1,0 +1,13 @@
+{
+  "role": "reviewer",
+  "agent": "gemini-tasks-arc08-ch063-reviewer-20261121T163800986Z",
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "effort": "not exposed in Gemini Tasks",
+  "scope": "complete-source-review",
+  "completed_utc": "2026-11-21T16:44:56.278415+00:00",
+  "source_sha256": "c1925b80f6024c527fd77523c8dcaa3c4aeccd61d70ef1148add7e18422a4d5f",
+  "reference_sha256": "d6be94193179172998d540075323d869dc3d693c55cba29b1dbe0f82fc4c96ce",
+  "output_sha256": "c7072a1ddd7c49b52bd508c1243dcc23230395187c204424a4d845e0e07b5413",
+  "unresolved_material_issues": 0,
+  "draft_sha256": "2bc3a3d174c47fb2bcf23c7f08fa5dde355a1183062263705002729e324cfd52"
+}

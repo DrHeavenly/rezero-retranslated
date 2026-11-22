@@ -1,0 +1,12 @@
+{
+  "complete_source_read": true,
+  "complete_source_comparison": true,
+  "complete_english_read": true,
+  "unresolved_material_issues": [],
+  "reference_proposals": [
+    "Extend settled Arc 7 rendering 青龍刀 → broadsword (ordinary roman lowercase) to Arc 8.",
+    "Record Arc 8 character/weapon spellings: ロウアン → Rowan, 『オニバミ』 → Onibami, アーニャ → Anya (Cecilus’s nickname for Arakiya).",
+    "Record 『青き雷光』 → the Blue Lightning and settle 『物見』 (rendered here as italicized Lookout for Schwartz’s ability) for Arc 8."
+  ],
+  "check_status": "passed (blocking_errors: 0, checks: [])"
+}

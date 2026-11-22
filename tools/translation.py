@@ -19,6 +19,9 @@ from jptext import is_divider, paragraphs, JP_CHAR
 import references
 
 PROFILES = ['01_translating.md', '02_revising.md', 'output.md']
+WHOLE_WRITER_SCOPE = 'complete-translation-and-self-check'
+SEGMENT_WRITER_SCOPE = 'complete-assigned-segment-translation-and-self-check'
+ASSEMBLED_WRITER_SCOPE = 'assembled-complete-translation-with-segment-self-checks'
 
 def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 
@@ -47,18 +50,25 @@ def run_data(run):
         if digest(run/'profiles'/name)!=h:raise ValueError('Run profile snapshot changed')
     return d,source
 
-def prepare(source,run_id=None,kind='production',include=()):
+def prepare(source,run_id=None,kind='production',include=(),exclude_references=()):
     source=source.resolve();final=canonical_final(source,ROOT)
     if not source.is_file():raise ValueError('Japanese source is missing')
     run_id=run_id or source.stem.removesuffix('_jp')+'-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_.-]*',run_id):raise ValueError('Invalid run ID')
     run=ROOT/('translations/work' if kind=='production' else 'evals/runs')/run_id
     if run.exists():raise ValueError('Run already exists; resume it rather than overwrite')
+    records,names=references.select(source,include)
+    excluded_ids=set(exclude_references)
+    excluded=[{'id':r['id'],'file_sha256':r['file_sha256']} for r in records if r['id'] in excluded_ids]
+    if {r['id'] for r in excluded}!=excluded_ids:
+        raise ValueError('Excluded reference IDs must match records selected for this source')
+    records=[r for r in records if r['id'] not in excluded_ids]
+    reference_data={'records':records,'matched_names':names,'selection':'lexical whole-record selection; targeted lookup required for missing facts'}
+    if excluded:reference_data['explicitly_excluded_records']=excluded
     run.mkdir(parents=True);(run/'profiles').mkdir()
     for name in PROFILES:shutil.copyfile(ROOT/'docs/translation'/name,run/'profiles'/name)
-    records,names=references.select(source,include)
     (run/'references.md').write_text(references.render(records))
-    atomic_json(run/'references.json',{'records':records,'matched_names':names,'selection':'lexical whole-record selection; targeted lookup required for missing facts'})
+    atomic_json(run/'references.json',reference_data)
     data={'schema':1,'kind':kind,'policy':POLICY,'created_utc':now(),'source_path':source.relative_to(ROOT).as_posix(),'source_sha256':digest(source),'final_path':final.relative_to(ROOT).as_posix(),'reference_sha256':digest(run/'references.md'),'profile_sha256':{name:digest(run/'profiles'/name) for name in PROFILES}}
     atomic_json(run/'run.json',data)
     return {'run':run.relative_to(ROOT).as_posix(),'source':data['source_path'],'final':data['final_path'],'reference_records':len(records),'reference_words':len((run/'references.md').read_text().split())}
@@ -118,17 +128,56 @@ def check(run,normalize=False):
     atomic_json(run/'checks.json',result)
     return result
 
-def attest(run,role,agent,model,effort,unresolved,complete):
-    data,_=run_data(run)
+def validate_writer_segments(run, data, source, model, effort):
+    manifest = run / 'writer-segments.json'
+    segments = json.loads(manifest.read_text())['segments']
+    if not isinstance(segments, list) or len(segments) < 2:
+        raise ValueError('Segmented writing requires separate handoffs for at least two source segments')
+    raw_parts, english_parts, agents = [], [], []
+    for index, segment in enumerate(segments, 1):
+        folder = run / 'segments' / f'{index:02d}'
+        raw = (folder / 'source.txt').read_bytes()
+        english = (folder / 'draft.md').read_bytes()
+        agent = segment.get('agent')
+        if (not isinstance(agent, str) or not agent.strip() or agent in agents or
+                segment['model'] != model or segment['effort'] != effort or
+                segment['scope'] != SEGMENT_WRITER_SCOPE or segment['unresolved_material_issues'] != 0 or
+                segment['reference_sha256'] != data['reference_sha256'] or
+                segment['source_sha256'] != digest(folder / 'source.txt') or
+                segment['output_sha256'] != digest(folder / 'draft.md') or
+                not raw.strip() or not english.strip() or not english.endswith(b'\n') or
+                english.endswith(b'\n\n') or english.startswith(b'# ') != (index == 1) or
+                (index < len(segments) and not raw.endswith(b'\n'))):
+            raise ValueError(f'Incomplete or stale writer handoff for segment {index}')
+        raw_parts.append(raw)
+        english_parts.append(english)
+        agents.append(agent)
+    if b''.join(raw_parts) != source.read_bytes():
+        raise ValueError('Writer segments must cover the exact Japanese source in order')
+    if b'\n'.join(english_parts) != (run / 'draft.md').read_bytes():
+        raise ValueError('Draft differs from the exact assembly of writer segments')
+    return {'manifest_sha256': digest(manifest), 'agents': agents}
+
+
+def attest(run,role,agent,model,effort,unresolved,complete,segmented=False):
+    data,source=run_data(run)
     if not complete:raise ValueError('Attest only after completing the entire assigned reading/comparison')
     if role not in ['writer','reviewer'] or not all(isinstance(v,str) and v.strip() for v in [agent,model,effort]):raise ValueError('Record the actual role, agent, model and effort')
     if unresolved<0:raise ValueError('Unresolved count cannot be negative')
     candidate=run/('draft.md' if role=='writer' else 'reviewed.md')
+    if segmented and role != 'writer':
+        raise ValueError('Independent review must cover the entire source')
+    scope = WHOLE_WRITER_SCOPE
+    if segmented:
+        scope = ASSEMBLED_WRITER_SCOPE
+        segments = validate_writer_segments(run, data, source, model, effort)
     if role=='reviewer':
         writer=json.loads((run/'writer.json').read_text())
-        if writer['agent']==agent:raise ValueError('Reviewer must be a fresh, separate agent')
+        if writer['agent']==agent or agent in writer.get('segments', {}).get('agents', []):raise ValueError('Reviewer must be a fresh, separate agent')
         if writer['output_sha256']!=digest(run/'draft.md'):raise ValueError('Draft changed after writer handoff')
-    evidence={'role':role,'agent':agent,'model':model,'effort':effort,'scope':'complete-source-review' if role=='reviewer' else 'complete-translation-and-self-check','completed_utc':now(),'source_sha256':data['source_sha256'],'reference_sha256':data['reference_sha256'],'output_sha256':digest(candidate),'unresolved_material_issues':unresolved}
+        scope = 'complete-source-review'
+    evidence={'role':role,'agent':agent,'model':model,'effort':effort,'scope':scope,'completed_utc':now(),'source_sha256':data['source_sha256'],'reference_sha256':data['reference_sha256'],'output_sha256':digest(candidate),'unresolved_material_issues':unresolved}
+    if segmented:evidence['segments']=segments
     if role=='reviewer':evidence['draft_sha256']=digest(run/'draft.md')
     atomic_json(run/(role+'.json'),evidence)
     return {'role':role,'recorded':True,'unresolved_material_issues':unresolved}
@@ -172,7 +221,12 @@ def accept(run,replace=False,saved_repair=False):
     writer=json.loads((run/'writer.json').read_text());reviewer=json.loads((run/'reviewer.json').read_text())
     for evidence,role,name in [(writer,'writer','draft.md'),(reviewer,'reviewer','reviewed.md')]:
         if evidence['role']!=role or evidence['source_sha256']!=data['source_sha256'] or evidence['reference_sha256']!=data['reference_sha256'] or evidence['output_sha256']!=digest(run/name) or evidence['unresolved_material_issues']!=0:raise ValueError('Incomplete, stale or unresolved worker handoff')
-    if writer['scope']!='complete-translation-and-self-check':raise ValueError('Complete writer self-check required')
+    if writer['scope']==ASSEMBLED_WRITER_SCOPE:
+        segments = validate_writer_segments(run, data, source, writer['model'], writer['effort'])
+        if segments != writer.get('segments') or reviewer['agent'] in segments['agents']:
+            raise ValueError('Stale segmented writer evidence or a reviewer who wrote a segment')
+    elif writer['scope']!=WHOLE_WRITER_SCOPE:
+        raise ValueError('Complete writer self-check required')
     if not all(isinstance(e.get(k),str) and e[k].strip() for e in [writer,reviewer] for k in ['agent','model','effort']):raise ValueError('Actual worker identities and settings required')
     if reviewer['scope']!='complete-source-review' or reviewer['draft_sha256']!=writer['output_sha256'] or writer['agent']==reviewer['agent']:raise ValueError('Independent full-source review required')
     final=canonical_final(source,ROOT)
@@ -204,16 +258,16 @@ def status(arc=None):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);subs=p.add_subparsers(dest='command',required=True)
-    x=subs.add_parser('prepare');x.add_argument('source',type=Path);x.add_argument('--run');x.add_argument('--kind',choices=['production','evaluation'],default='production');x.add_argument('--include',action='append',default=[])
+    x=subs.add_parser('prepare');x.add_argument('source',type=Path);x.add_argument('--run');x.add_argument('--kind',choices=['production','evaluation'],default='production');x.add_argument('--include',action='append',default=[]);x.add_argument('--exclude-reference',action='append',default=[],help='Omit this selected record ID from the new frozen packet')
     x=subs.add_parser('check');x.add_argument('run',type=Path);x.add_argument('--normalize',action='store_true')
-    x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true')
+    x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true');x.add_argument('--segmented',action='store_true',help='Attest exact assembly with separate complete writer self-checks for every source segment')
     x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
     x=subs.add_parser('revoke');x.add_argument('final',type=Path);x.add_argument('--reason',required=True)
     x=subs.add_parser('status');x.add_argument('arc',nargs='?')
     a=p.parse_args()
     try:
-        if a.command=='prepare':out=prepare(a.source,a.run,a.kind,a.include)
-        elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete)
+        if a.command=='prepare':out=prepare(a.source,a.run,a.kind,a.include,a.exclude_reference)
+        elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete,a.segmented)
         elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair)
         elif a.command=='revoke':out=revoke(a.final.resolve(),a.reason)
         elif a.command=='status':out=status(a.arc)
