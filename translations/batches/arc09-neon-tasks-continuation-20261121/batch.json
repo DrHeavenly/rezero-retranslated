@@ -90,7 +90,7 @@
     "available_connected_folder": "~/Documents/rezero web novel app",
     "instrument_tests_passed": 44
   },
-  "status": "stopped_writer_repair_required",
+  "status": "writers_attested_ready_for_review",
   "runs": {
     "5": {
       "run": "translations/work/arc09-ch005-neon-tasks-cont-20261121",
@@ -327,6 +327,98 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "e7c1fcc5eabf0be7a75d95fdcf2083d5976e03f9df9d4cf51b7dc3217f2b4bf5"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch005-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "afc622eb5c5bb4ad1c35da19231dcaa9e3a8187f45c9fc5300c8fe72de09d2f5",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason": "Proper named Vollachian/Gladiator Island ritual; rendered in roman Title Case per the output profile, parallel to 『大災』 → the Great Disaster and 『血命の儀』 → the Rite of Blood and Life.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md",
+              "profiles/output.md"
+            ]
+          },
+          {
+            "source_term": "えあお",
+            "english_rendering": "Eh-ah-oh",
+            "reason": "Spica's nonverbal vocalization at raw L61; え is not listed in Louis's Arc 7 あ/う/お compositional table, so rendered compositionally with the same short-vowel + hyphen joiner pattern.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:54"
+            ]
+          },
+          {
+            "source_term": "セッシー",
+            "english_rendering": "Cessy",
+            "reason": "Subaru's casual diminutive for Cecilus Segmunt; preserves the playful doubled-consonant nickname form.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:57",
+              "GLOSSARY.md:73"
+            ]
+          },
+          {
+            "source_term": "アーニャ",
+            "english_rendering": "Anya",
+            "reason": "Cecilus's familiar nickname for First General Arakiya.",
+            "targeted_reference_ids": [
+              "glossary/if_routes.md:10"
+            ]
+          },
+          {
+            "source_term": "鹿人 / 蜥蜴人",
+            "english_rendering": "deer-folk / lizard-folk",
+            "reason": "Peoples designations for Tanza and Hiain, following the Arc 9 glossary pattern for 狼人 → wolf-folk and 土鼠人 → mole-folk.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『石塊』",
+            "english_rendering": "the Boulder",
+            "reason": "Bracketed short proper title for the Great Spirit Muspel the Boulder.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:20"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason_or_scope": "Use the spelling and roman Title Case shared with Chapters 6, 8, and 9 for the named rite."
+          },
+          {
+            "source_term": "えあお",
+            "english_rendering": "Eh-ah-oh",
+            "reason_or_scope": "Extend the closed Spica table with え → Eh and preserve the existing 1:1 group spelling, hyphen joiners, and capitalization."
+          },
+          {
+            "source_term": "セッシー",
+            "english_rendering": "Cessy",
+            "reason_or_scope": "Use the same spelling in Chapters 5 and 6. Cessy keeps the s sound in Cecilus’s diminutive clear."
+          },
+          {
+            "source_term": "アーニャ",
+            "english_rendering": "Anya",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "鹿人 / 蜥蜴人",
+            "english_rendering": "deer-folk / lizard-folk",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『石塊』",
+            "english_rendering": "the Boulder",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "6": {
@@ -588,6 +680,115 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "f239605e3218bd4014163b5aa83c104385941d0c439eff792e867646c15c4014"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch006-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "cc56db6d4f6b8324944254e48798563f3fff7d1e1ee43a68d8162d6b7607042f",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『星食』",
+            "english_rendering": "Star Eclipse",
+            "reason": "Named Gluttony technique used by Spica to return undead souls to Od Laguna; roman Title Case for a supplied proper title in 『』, matching the standard astronomical rendering of 星食.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason": "Named Vollachian initiation/trial rite practiced by the Pleiades Battalion; roman Title Case for a proper rite title inside 『』, consistent with established rite/event titles in glossary/arc_7.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "glossary/arc_7.md"
+            ]
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason": "Proper name of the Witch who resurrected the undead in the Great Disaster; standard transliteration not yet listed in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "REZERO_KNOWLEDGE_BASE.md"
+            ]
+          },
+          {
+            "source_term": "セッシー",
+            "english_rendering": "Cecy",
+            "reason": "Subaru's clipped nickname for Cecilus Segmunt in dialogue; not yet pinned in GLOSSARY.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:73",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "えう / えうー / えあう / あう / うあう / うーう / あうあ / あーう",
+            "english_rendering": "Euh / Euuh / Eauh / Auh / Uah-uh / Uuh-uh / Auh-ah / Aah-uh",
+            "reason": "Compositional extension of Louis's closed vocalization table (GLOSSARY.md:54) for Spica's Arc 9 eh-series and compound utterances, preserving 1:1 joiners and excluding bare Uu/uu.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:54",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『ヴィヌエールの二度漬け』",
+            "english_rendering": "*Vinuelle’s double-dippin’* (lemma: *Vinuelle’s double-dipping*)",
+            "reason": "Garfiel's invented proverb in Arc 9 ch. 6; italic conceptual 『』 per output profile, with -in' applied in Garfiel's dialogue per GLOSSARY.md:60. Own romanization for ヴィヌエール.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "GLOSSARY.md:60"
+            ]
+          },
+          {
+            "source_term": "ナツキ・シュバルツ / シュバルツ",
+            "english_rendering": "Natsuki Schwartz / Schwartz",
+            "reason": "Followed GLOSSARY.md:8 (Schwartz, Arc 8 ch. 1) for the Pleiades Battalion alias; note glossary/arc_7.md records Natsumi Schwarz for ナツミ・シュバルツ. Flagged for coordinator reconciliation.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:8",
+              "glossary/arc_7.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『星食』",
+            "english_rendering": "Star Eclipse",
+            "reason_or_scope": "Follow the established Solar Eclipse and Lunar Eclipse parallel in glossary/arc_6.md for the bracketed technique."
+          },
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason_or_scope": "Use the same roman Title Case as Chapters 5, 8, and 9."
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "セッシー",
+            "english_rendering": "Cessy",
+            "reason_or_scope": "Match Chapter 5’s spelling for the same diminutive."
+          },
+          {
+            "source_term": "えう / えうー / えあう / あう / うあう / うーう / あうあ / あーう",
+            "english_rendering": "Eh-uh / Eh-uuh / Eh-ah-uh / Ah-uh / Uah-uh / Uuh-uh / Ah-uah / Aah-uh",
+            "reason_or_scope": "Use the fixed group spellings and no-separator hyphen rule from GLOSSARY.md:54, including the existing うあ → Uah group, and Chapter 5’s え → Eh."
+          },
+          {
+            "source_term": "『ヴィヌエールの二度漬け』",
+            "english_rendering": "*Vinuelle’s double-dippin’* (lemma: *Vinuelle’s double-dipping*)",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "ナツキ・シュバルツ / シュバルツ",
+            "english_rendering": "Natsuki Schwartz / Schwartz",
+            "reason_or_scope": "Use the alias spelling established by GLOSSARY.md:8. The Arc 7 record applies to the distinct Natsumi Schwarz form."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "7": {
@@ -813,6 +1014,62 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "c3c856496065928b63b00e5c650ca3075a836ed66becc897936d40e285662154"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch007-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "348ba36ccea656cbd8c08a19b557d29bd6ef723f4cd4c301ae71eaa00f558116",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "小紅蠍",
+            "english_rendering": "little Red Scorpion",
+            "reason": "Extends the settled Arc 6/7 rendering of 『紅蠍』 as Red Scorpion (Title Case) to the tiny scorpion emerging from Meili's hair in Arc 9 Chapter 7.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:59",
+              "glossary/arc_7.md:51",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "スバル (Petra to Subaru in Arc 9)",
+            "english_rendering": "Subaru",
+            "reason": "GLOSSARY.md:62 records Petra's earlier \"Subaru-sama\" address, but in Arc 9 Chapter 7 she addresses him plainly as スバル (while keeping -nee-sama for Emilia, Rem, Frederica, and Ram, and Beatrice-chan for Beatrice). Scoped Arc 9 note prevents accidental reversion to \"Subaru-sama\".",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:62",
+              "glossary/arc_6.md:57",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "砂海",
+            "english_rendering": "sea of sand",
+            "reason": "Recurs in Mirula and Augria Sand Dunes narration and dialogue; pinning lowercase \"sea of sand\" keeps it distinct from proper-noun terms such as Augria Sand Dunes and Sand Time.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:23",
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "小紅蠍",
+            "english_rendering": "little Red Scorpion",
+            "reason_or_scope": "Keep the species name Red Scorpion in Title Case and little as the lowercase modifier. Apply this in Chapter 13 as well."
+          },
+          {
+            "source_term": "スバル (Petra to Subaru in Arc 9)",
+            "english_rendering": "Subaru",
+            "reason_or_scope": "Preserve plain address at source-marked sites in Arc 9. Keep honorifics where the Japanese supplies them."
+          },
+          {
+            "source_term": "砂海",
+            "english_rendering": "sea of sand",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "8": {
@@ -1066,6 +1323,90 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "b4f84b630d0de5c7971fb96204e26b3558c773892b23f3ee2653a1e264c77be0"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch008-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "5fbcb1d83a66c884049164da229f53ddb785389e31b56dfb23390901d0284f1a",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason": "Vollachian rite/bout term referenced in Arc 9 ch. 8 with no existing entry in GLOSSARY.md, REZERO_KNOWLEDGE_BASE.md, or glossary/arc_9.md; rendered in roman Title Case as a supplied proper term inside 『』.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "GLOSSARY.md",
+              "REZERO_KNOWLEDGE_BASE.md"
+            ]
+          },
+          {
+            "source_term": "『ウーズルの風の音』",
+            "english_rendering": "*the sound of the wind at Uuzle*",
+            "reason": "Garfiel's invented proverb in Arc 9 ch. 8; rendered as italic conceptual 『』 following the glossary/arc_7.md precedent for 『孤立無援のデクー高地』 and ティノス (Tinoss), with Uuzle as a source-compatible project romanization.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『レイド・アストレア列伝』",
+            "english_rendering": "Chronicles of Reid Astrea",
+            "reason": "Book title chronicling Reid Astrea's life mentioned in Arc 9 ch. 8; rendered in roman Title Case as a supplied proper title inside 『』 with no existing glossary record.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:52",
+              "glossary/arc_6.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "アンネローゼ・ミロード",
+            "english_rendering": "Annerose Miload",
+            "reason": "GLOSSARY.md records Annerose, but the full surname ミロード (Miload) used in Arc 9 ch. 8 is not yet recorded in GLOSSARY.md or REZERO_KNOWLEDGE_BASE.md.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md",
+              "REZERO_KNOWLEDGE_BASE.md"
+            ]
+          },
+          {
+            "source_term": "陰鬱 / 提起 / 謝罪 / 無論 / 健気 / 誠意 / 一礼 / 怪訝 / 確認 / 恒久",
+            "english_rendering": "Gloomy. / Query. / Apology. / Naturally. / Dutiful. / Sincerity. / Bow. / Perplexed. / Confirmation. / Perpetuity.",
+            "reason": "New Clind terminal evaluative tags appearing in Arc 9 ch. 8, extending the settled list in glossary/arc_7.md while keeping 健気 (Dutiful.) distinct from settled 立派 (Admirable.).",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md",
+              "glossary/if_routes.md:48"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『スパルカ』",
+            "english_rendering": "Sparka",
+            "reason_or_scope": "Use the same roman Title Case as Chapters 5, 6, and 9."
+          },
+          {
+            "source_term": "『ウーズルの風の音』",
+            "english_rendering": "*the sound of the wind at Uuzle*",
+            "reason_or_scope": "Use the proposed source-compatible romanization. Preserve the coined proverb as conceptual emphasis."
+          },
+          {
+            "source_term": "『レイド・アストレア列伝』",
+            "english_rendering": "Chronicles of Reid Astrea",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "アンネローゼ・ミロード",
+            "english_rendering": "Annerose Miload",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "陰鬱 / 提起 / 謝罪 / 無論 / 健気 / 誠意 / 一礼 / 怪訝 / 確認 / 恒久",
+            "english_rendering": "Gloomy. / Query. / Apology. / Naturally. / Dutiful. / Sincerity. / Bow. / Perplexed. / Confirmation. / Perpetuity.",
+            "reason_or_scope": "Keep each marked Clind tag in its own terse sentence and use Confirmation. for 確認 in both Chapters 8 and 9."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "9": {
@@ -1355,6 +1696,156 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "5ef36a538c8eb94a0b28f63b15953076300abcd05911bfb643af6ccdb924b0da"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch009-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "4366d7b77492528a887886cac549bb038af0954a2e5b4705993d7420013a4632",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "エッゾ・カドナー",
+            "english_rendering": "Ezzo Cadner",
+            "reason": "Felt camp mage introduced at the Pleiades Watchtower; not yet listed in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason": "Felt camp companion stationed at the Pleiades Watchtower with Ezzo (addressed as Miss Flam / Flam-chan); not yet listed in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ライプ・バーリエル",
+            "english_rendering": "Leip Barielle",
+            "reason": "Priscilla's late husband, named in narration; not yet listed in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "バーリエル領",
+            "english_rendering": "Barielle Domain",
+            "reason": "Domain name aligned with Mathers Domain in REZERO_KNOWLEDGE_BASE.md:86.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:86",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "小人族",
+            "english_rendering": "dwarf / dwarven",
+            "reason": "Ezzo Cadner's race, not yet settled in GLOSSARY.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "高効率魔導式誘導扉",
+            "english_rendering": "High-Efficiency Magical Induction Door",
+            "reason": "Chapter 9 title and Ezzo's formal name for his automatic door spell-formula, contrasting with Flam's 自動扉 (automatic door).",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "陰魔法",
+            "english_rendering": "Yin magic",
+            "reason": "Capitalized to match 陽魔法 → Yang magic in glossary/arc_9.md:18 when the two appear side-by-side in the same sentence (note glossary/arc_6.md:63 uses lowercase yin magic).",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:18",
+              "glossary/arc_6.md:63"
+            ]
+          },
+          {
+            "source_term": "牙のお兄さん",
+            "english_rendering": "Fang-onii-san",
+            "reason": "Meili's nickname for Garfiel, following the <Name>-onee-san / Onii-san convention in GLOSSARY.md:59.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:59",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "スパルカ",
+            "english_rendering": "Sparka",
+            "reason": "Vollachian baptism/ritual referenced in narration (スバルが『スパルカ』する間); not yet recorded in glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "安堵 / 許容 / 疑問 / 思案 / 快答 / 確認 / 条件 / 否定 / 些細 / 謝意 / 配慮 / 肯定 / 揺籃 / 反省",
+            "english_rendering": "Relief. / Acceptable. / Question. / Deliberation. / Ready answer. / Confirmation. / Condition. / Denial. / Trivial. / Apology. / Discretion. / Affirmation. / Cradle. / Reflection.",
+            "reason": "Clind's terminal evaluative tags in Arc 9 Chapter 9, extending the reuse table in glossary/arc_7.md:62.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28",
+              "glossary/arc_7.md:62",
+              "glossary/if_routes.md:48"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "エッゾ・カドナー",
+            "english_rendering": "Ezzo Cadner",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "ライプ・バーリエル",
+            "english_rendering": "Leip Barielle",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "バーリエル領",
+            "english_rendering": "Barielle Domain",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "小人族",
+            "english_rendering": "dwarf / dwarven",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "高効率魔導式誘導扉",
+            "english_rendering": "High-Efficiency Magical Induction Door",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "陰魔法",
+            "english_rendering": "Yin magic",
+            "reason_or_scope": "Use parallel capitalization for Yin magic and Yang magic in the Arc 9 paired discussion. The Arc 6 glossary’s lowercase record is chapter-scope precedent."
+          },
+          {
+            "source_term": "牙のお兄さん",
+            "english_rendering": "Fang-onii-san",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "スパルカ",
+            "english_rendering": "Sparka",
+            "reason_or_scope": "Match Chapters 5, 6, and 8 for the named rite."
+          },
+          {
+            "source_term": "安堵 / 許容 / 疑問 / 思案 / 快答 / 確認 / 条件 / 否定 / 些細 / 謝意 / 配慮 / 肯定 / 揺籃 / 反省",
+            "english_rendering": "Relief. / Acceptable. / Question. / Deliberation. / Ready answer. / Confirmation. / Condition. / Denial. / Trivial. / Thanks. (if gratitude), Apology. (if contrition) / Discretion. / Affirmation. / Cradle. / Reflection.",
+            "reason_or_scope": "Keep each marked Clind tag in its own terse sentence. Share Confirmation. with Chapter 8. Verify the source sense of 謝意 against its full context."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "10": {
@@ -1662,6 +2153,156 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "b4b2ef40f588c9f9e8e30d6fd0100fe245b00bb621fc0d512ff91fabde43ce9f"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch010-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "4eb7c4c7e7eee577f3c2ad8369a1d7e6eed75db4e49d112e71dedc55c5cfb148",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason": "Felt camp mage appearing in Arc 9 Chapter 10; not listed in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md. Preserved his address distinctions: -dono (殿), Miss <Name> (嬢), -kun (くん), and -sama (様).",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:52"
+            ]
+          },
+          {
+            "source_term": "フラム / グラシス",
+            "english_rendering": "Flam / Grassis",
+            "reason": "Twin maids of House Astrea introduced/named in Arc 9 Chapter 10; absent from REZERO_KNOWLEDGE_BASE.md and glossary/arc_9.md. Flam addresses Ezzo as Ezzo-sama (エッゾ様).",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "ラチンス",
+            "english_rendering": "Rachins",
+            "reason": "Felt camp member mentioned by Ezzo as Rachins-kun (ラチンスくん); absent from REZERO_KNOWLEDGE_BASE.md.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "リリアナ",
+            "english_rendering": "Liliana",
+            "reason": "Referenced from the Priestella excavation; absent from REZERO_KNOWLEDGE_BASE.md.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『神龍』",
+            "english_rendering": "Divine Dragon",
+            "reason": "Volcanica's bracketed epithet in Arc 9 Chapter 10; rendered in roman Title Case per output.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:55"
+            ]
+          },
+          {
+            "source_term": "『雲龍』メゾレイア",
+            "english_rendering": "Cloud Dragon Mezoreia",
+            "reason": "Mezoreia's dragon title in Arc 9 Chapter 10; parallels Cloud-Sea City Mezoreia in glossary/arc_9.md:8.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:8"
+            ]
+          },
+          {
+            "source_term": "陰魔法 / 陰属性",
+            "english_rendering": "Yin magic / Yin affinity",
+            "reason": "Capitalized Yin in Arc 9 Chapter 10 to parallel glossary/arc_9.md's Yang magic / Yang affinity; note glossary/arc_6.md uses lowercase yin magic, so coordinator reconciliation is recommended.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "glossary/arc_6.md"
+            ]
+          },
+          {
+            "source_term": "『飛竜乗り』",
+            "english_rendering": "Flying Dragon Riders",
+            "reason": "Imperial role named by Subaru in Arc 9 Chapter 10; rendered in roman Title Case parallel to glossary/arc_7.md:155 (飛竜繰り -> Flying Dragon Tamer).",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:155"
+            ]
+          },
+          {
+            "source_term": "『プリステラ事変』",
+            "english_rendering": "Priestella Incident",
+            "reason": "Named historical event referenced by Ezzo in Arc 9 Chapter 10; rendered in roman Title Case.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:88"
+            ]
+          },
+          {
+            "source_term": "『魔女の遺骨』",
+            "english_rendering": "Witch’s Remains",
+            "reason": "Named object excavated beneath Priestella in Arc 9 Chapter 10; rendered in roman Title Case.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "アストレア家 / バーリエル領",
+            "english_rendering": "House Astrea / Barielle Domain",
+            "reason": "Noble house and domain names appearing in Arc 9 Chapter 10; align with existing House Juukulius and Mathers Domain conventions.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:21",
+              "REZERO_KNOWLEDGE_BASE.md:28",
+              "REZERO_KNOWLEDGE_BASE.md:86"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "フラム / グラシス",
+            "english_rendering": "Flam / Grassis",
+            "reason_or_scope": "Use the shared spelling for Flam and the established Grassis at GLOSSARY.md:10."
+          },
+          {
+            "source_term": "ラチンス",
+            "english_rendering": "Lachins",
+            "reason_or_scope": "Use the established spelling at GLOSSARY.md:10 and preserve source-supplied address suffixes."
+          },
+          {
+            "source_term": "リリアナ",
+            "english_rendering": "Liliana",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『神龍』",
+            "english_rendering": "Divine Dragon",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『雲龍』メゾレイア",
+            "english_rendering": "Cloud Dragon Mezoreia",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "陰魔法 / 陰属性",
+            "english_rendering": "Yin magic / Yin affinity",
+            "reason_or_scope": "Use the paired Arc 9 convention established for Yang magic and Yang affinity."
+          },
+          {
+            "source_term": "『飛竜乗り』",
+            "english_rendering": "Flying Dragon Riders",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『プリステラ事変』",
+            "english_rendering": "Priestella Incident",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『魔女の遺骨』",
+            "english_rendering": "Witch’s Remains",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "アストレア家 / バーリエル領",
+            "english_rendering": "House Astrea / Barielle Domain",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "11": {
@@ -1929,6 +2570,111 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "391bea139e6c828243a17aaff281ba37af698a1454ac504065f01e6ef7a567ac"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch011-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "e7b6cab654043ada60b142f0f0833a8bb485ed4facc5ed21632a3b432d931981",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason": "Character appears and speaks extensively in Arc 9 ch. 11; not present in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flamm",
+            "reason": "House Astrea attendant appears and speaks in Arc 9 ch. 11; not present in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "グラシス",
+            "english_rendering": "Grassis",
+            "reason": "Flamm's sister is named in Arc 9 ch. 11; not present in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "大図書館プレイアデス",
+            "english_rendering": "Great Library Pleiades",
+            "reason": "Named in Arc 9 ch. 11 alongside Taygeta and the Pleiades Watchtower; not explicitly entered in glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:18",
+              "glossary/arc_7.md:121"
+            ]
+          },
+          {
+            "source_term": "西方辺境伯会合",
+            "english_rendering": "Western Margrave Assembly",
+            "reason": "Referenced in Petra's narration in Arc 9 ch. 11; not present in REZERO_KNOWLEDGE_BASE.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "姫さん",
+            "english_rendering": "Princess",
+            "reason": "Al's casual address for Priscilla Barielle in Arc 9 ch. 11; proposed to pair with his established address form 兄弟 → bro.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28",
+              "glossary/arc_7.md:174"
+            ]
+          },
+          {
+            "source_term": "先生",
+            "english_rendering": "Teacher",
+            "reason": "Al's address at the close of Arc 9 ch. 11; preserves the source's withholding of the addressee's identity.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason_or_scope": "Use the given name from Ezzo Cadner when the surname is withheld by the source."
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason_or_scope": "Match Chapters 9, 12, and 13 for the same name."
+          },
+          {
+            "source_term": "グラシス",
+            "english_rendering": "Grassis",
+            "reason_or_scope": "Use the project spelling at GLOSSARY.md:10, also in Chapter 13."
+          },
+          {
+            "source_term": "大図書館プレイアデス",
+            "english_rendering": "Great Library Pleiades",
+            "reason_or_scope": "Use the established spelling at glossary/arc_6.md:16."
+          },
+          {
+            "source_term": "西方辺境伯会合",
+            "english_rendering": "Western Margrave Assembly",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "姫さん",
+            "english_rendering": "Princess",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "先生",
+            "english_rendering": "Teacher",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "12": {
@@ -2209,6 +2955,166 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "ba5e944d777c229d5bf6e3c75e5e2d3e9a11ef3e3be10960ec5cd6c4def505f9"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch012-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "b8c5b5b803adbaba04fc5be2a587e2d7e666e21ff33b4cf4346d492426cc2364",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "那由多",
+            "english_rendering": "nayuta",
+            "reason": "Used in the chapter title 『那由多の先の星明かり』 ('Starlight Beyond a Nayuta') and body prose; preserves the exact numerical unit tying into Aldebaran's loop tallies.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "領域展開、マトリクス再定義",
+            "english_rendering": "Domain expansion, matrix redefinition",
+            "reason": "Aldebaran's recurring stock phrase for invoking and resetting his Authority in Arc 9.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "エッゾ・カドナー",
+            "english_rendering": "Ezzo Cadner",
+            "reason": "Canonical spelling for the mage appearing in Arc 9 Chapter 12; not yet recorded in the knowledge base or Arc 9 glossary.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason": "Canonical spelling for the attendant at the Pleiades Watchtower named in Arc 9 Chapter 12.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "タイゲタ",
+            "english_rendering": "Taygeta",
+            "reason": "Proper name of the Pleiades Watchtower library tier housing the Tomes of the Dead; not yet recorded in the knowledge base or Arc 9 glossary.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "エル・シーハ / ウル・シーハ",
+            "english_rendering": "El Siha / Ul Siha",
+            "reason": "Water-series spell names cast (and feigned) by Ezzo Cadner in Arc 9 Chapter 12.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ドーナ / エル・ドーナ",
+            "english_rendering": "Dona / El Dona",
+            "reason": "Earth-series spell names cast by Aldebaran in Arc 9 Chapter 12.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "小紅蠍 / 小紅蠍ちゃん",
+            "english_rendering": "little crimson scorpion / Little Crimson Scorpion-chan",
+            "reason": "Designation for the small crimson scorpion accompanying Meili in Arc 9 Chapter 12.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "地霊の加護",
+            "english_rendering": "Divine Protection of Earth Spirits",
+            "reason": "Garfiel's Divine Protection referenced in Arc 9 Chapter 12; not yet listed in the shared glossary or knowledge base.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "GLOSSARY.md"
+            ]
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason": "Referenced in Arc 9 Chapter 12 regarding Ol Shamak and the Great Disaster; not yet listed in the knowledge base.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md"
+            ]
+          },
+          {
+            "source_term": "神龍",
+            "english_rendering": "the Divine Dragon",
+            "reason": "Title used for Volcanica (『神龍』ボルカニカ) and Aldebaran (『神龍』アルデバラン) at the close of Arc 9 Chapter 12.",
+            "target_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "那由多",
+            "english_rendering": "nayuta",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "領域展開、マトリクス再定義",
+            "english_rendering": "Territory expansion, matrix redefinition",
+            "reason_or_scope": "Match territory to Chapter 13 and use lowercase matrix as the operational term in Chapters 12 and 14. Preserve source punctuation and emphasis."
+          },
+          {
+            "source_term": "エッゾ・カドナー",
+            "english_rendering": "Ezzo Cadner",
+            "reason_or_scope": "Match Chapter 9. Use only Ezzo where the source supplies only the given name."
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason_or_scope": "Match Chapters 9, 11, and 13 for the same name."
+          },
+          {
+            "source_term": "タイゲタ",
+            "english_rendering": "Taygeta",
+            "reason_or_scope": "Use the established floor name from glossary/arc_6.md:18."
+          },
+          {
+            "source_term": "エル・シーハ / ウル・シーハ",
+            "english_rendering": "El Siha / Ul Siha",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "ドーナ / エル・ドーナ",
+            "english_rendering": "Dona / El Dona",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "小紅蠍 / 小紅蠍ちゃん",
+            "english_rendering": "little Red Scorpion / little Red Scorpion-chan",
+            "reason_or_scope": "Match the descriptive little Red Scorpion in Chapters 7 and 13 and preserve ちゃん where supplied."
+          },
+          {
+            "source_term": "地霊の加護",
+            "english_rendering": "Divine Protection of Earth Spirits",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason_or_scope": "Match the project spelling used in Chapter 6 of this wave."
+          },
+          {
+            "source_term": "神龍",
+            "english_rendering": "the Divine Dragon",
+            "reason_or_scope": "Use roman Title Case for the proper epithet. Preserve each name as supplied and verify the source distinction across Chapters 12–14."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "13": {
@@ -2453,6 +3359,135 @@
           "unresolved_material_issues": 0
         },
         "attestation_sha256": "8d2906552f8f78519e01519d308570953896077ca3b330bae08e9f19aac19c23"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch013-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "7c5ab72a602467aada50ce8b9ac68e58ac8a516eafb28dd15dc61274be57c65c",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:27:37.748538+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason": "Named ambusher at the Pleiades Watchtower in Arc 9 Chapter 13; not present in current production references (targeted lookup in REZERO_KNOWLEDGE_BASE.md and glossary/ returned no match).",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "グラシス",
+            "english_rendering": "Grasis",
+            "reason": "Flam's younger twin sister named by Reinhard in Arc 9 Chapter 13; not present in current production references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason": "Named alongside Garfiel as unconscious at the top of the tower in Arc 9 Chapter 13; not present in current production references (targeted lookup in REZERO_KNOWLEDGE_BASE.md and glossary/ returned no match).",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "小紅蠍",
+            "english_rendering": "Little Red Scorpion",
+            "reason": "The small Witchbeast perched on Meili's head; aligns with the settled 『紅蠍』 → Red Scorpion convention while preserving the 小 diminutive.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:59",
+              "glossary/arc_7.md:51",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『神龍』",
+            "english_rendering": "Divine Dragon",
+            "reason": "Source-bracketed proper title for Volcanica in Arc 9 Chapter 13; rendered in roman Title Case consistent with the Dragon in the knowledge base and output profile rules.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:55",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『念話の加護』",
+            "english_rendering": "Divine Protection of Telepathy",
+            "reason": "Flam's Divine Protection named by Reinhard in Arc 9 Chapter 13; rendered in roman Title Case matching established Divine Protection entries.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:62",
+              "glossary/arc_6.md:26",
+              "glossary/arc_6.md:31",
+              "glossary/arc_6.md:64",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『アルデバラン』",
+            "english_rendering": "*Aldebaran*",
+            "reason": "Conceptual italics in narration to preserve the source's load-bearing distinction between human Aldebaran (アルデバラン) and Volcanica overwritten with Aldebaran's memories (『アルデバラン』) without inventing an unsourced nickname.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28",
+              "REZERO_KNOWLEDGE_BASE.md:55",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "領域",
+            "english_rendering": "territory",
+            "reason": "Aldebaran's deployed ability referenced in Arc 9 Chapter 13; not yet recorded in GLOSSARY.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md",
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason_or_scope": "Use Chapter 9’s spelling for the same name."
+          },
+          {
+            "source_term": "グラシス",
+            "english_rendering": "Grassis",
+            "reason_or_scope": "Use the project spelling at GLOSSARY.md:10."
+          },
+          {
+            "source_term": "エッゾ",
+            "english_rendering": "Ezzo",
+            "reason_or_scope": "Use the given name from Chapter 9’s Ezzo Cadner where the source gives only the given name."
+          },
+          {
+            "source_term": "小紅蠍",
+            "english_rendering": "little Red Scorpion",
+            "reason_or_scope": "Use the same descriptive phrase as Chapter 7. Red Scorpion remains the species designation."
+          },
+          {
+            "source_term": "『神龍』",
+            "english_rendering": "Divine Dragon",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『念話の加護』",
+            "english_rendering": "Divine Protection of Telepathy",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『アルデバラン』",
+            "english_rendering": "*Aldebaran*",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "領域",
+            "english_rendering": "territory",
+            "reason_or_scope": "Match Territory expansion in Chapter 12 for the same ability."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     },
     "14": {
@@ -2529,7 +3564,7 @@
       ],
       "writer": {
         "role": "writer",
-        "state": "repair_required",
+        "state": "attested",
         "submitted_utc": "2026-11-22T03:10:09.484Z",
         "observed_utc": "2026-11-22T03:10:10.842Z",
         "fresh_task": true,
@@ -2557,14 +3592,12 @@
             "Translation draft and writer completion metadata are saved."
           ]
         },
-        "terminal_observed_utc": "2026-11-22T03:23:08.254Z",
+        "terminal_observed_utc": "2026-11-22T03:28:54.640Z",
         "completion": {
           "complete_source_read": true,
           "complete_source_comparison": true,
           "complete_english_read": true,
-          "unresolved_material_issues": [
-            "Mechanical check script (python3 tools/translation.py check translations/work/arc09-ch014-neon-tasks-cont-20261121) could not complete because client shell commands timed out after 5s (CLIENT_TIMEOUT); exact automated verification of the 120-token 何度も repetition count and mechanical lint rules remains pending coordinator/shell execution."
-          ],
+          "unresolved_material_issues": [],
           "reference_proposals": [
             {
               "source_term": "『神龍アルデバラン』 / 『アルデバラン』",
@@ -2682,50 +3715,19 @@
               ]
             }
           ],
-          "check_status": "blocked_shell_timeout: python3 tools/translation.py check translations/work/arc09-ch014-neon-tasks-cont-20261121 timed out on client after 5s across two attempts (CLIENT_TIMEOUT). Manual verification completed for heading, paragraph alignment, scene breaks, curly quotes, single ellipses, and closed-up em dashes."
+          "check_status": "deferred_to_local_coordinator: No shell retries performed per follow-up instructions; all repaired passages and source comparisons verified via file tools."
         },
-        "completion_sha256": "219543bbf836bf01b7063c3f14a9754314bf2a65ca56a7bcb67c9682473339e7",
+        "completion_sha256": "f6528e26a9b569b68eab18057c36b1311065101bf6791d0a94f53bf47096f899",
         "coordinator_check": {
-          "errors": [
-            {
-              "check": "wordless-beat",
-              "paragraph": 1,
-              "reason": "Preserve the source wordless beat and its dash count"
-            },
-            {
-              "check": "wordless-beat",
-              "paragraph": 22,
-              "reason": "Preserve the source wordless beat and its dash count"
-            },
-            {
-              "check": "wordless-beat",
-              "paragraph": 67,
-              "reason": "Preserve the source wordless beat and its dash count"
-            },
-            {
-              "check": "wordless-beat",
-              "paragraph": 111,
-              "reason": "Preserve the source wordless beat and its dash count"
-            },
-            {
-              "check": "wordless-beat",
-              "paragraph": 143,
-              "reason": "Preserve the source wordless beat and its dash count"
-            },
-            {
-              "check": "wordless-beat",
-              "paragraph": 283,
-              "reason": "Preserve the source wordless beat and its dash count"
-            }
-          ],
+          "errors": [],
           "source_body_units": 365,
           "english_body_units": 365,
           "source_dividers": 8,
           "english_dividers": 8,
           "schema": 1,
-          "checked_utc": "2026-11-22T03:23:31.676615+00:00",
+          "checked_utc": "2026-11-22T03:29:15.714198+00:00",
           "candidate": "draft.md",
-          "output_sha256": "c40cdfeb2ac7496eece525bcd2c647226074d558ad96958eefd0411b660b89a4",
+          "output_sha256": "a2457f88eef3e7079595267b30564f949b246bfcb5d6661759b8b76230356f9c",
           "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
           "reference_sha256": "e3c46e658b18b44b65ec65a9e4ed01bf012467b49fc7a9aeb557ee0f60bc34f8",
           "profile_sha256": {
@@ -2733,10 +3735,309 @@
             "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
             "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
           },
-          "pins_sha256": null,
+          "pins_sha256": "aa6217b64931496ca8465cc5724c4f7b063e4550fa58a3808fb108519c384903",
           "semantic_accuracy": "not measured by this command"
         },
-        "coordinator_check_sha256": "c7c86bd6e957d05cf65265cb3e17f30f3b71dd184ee3fe9a47a40540e67d3486"
+        "coordinator_check_sha256": "884d263410fc9fe66dc749f7b81cffa18513ee163d48053b461bd1a11b910b92",
+        "repair": {
+          "state": "completed_and_attested",
+          "turns": [
+            {
+              "turn": 2,
+              "submitted_utc": "2026-11-22T03:25:52.072Z",
+              "native_task_id": "c_bb665d3fa3fed2f1",
+              "state_observed": "In progress",
+              "prompt": "Arc 9 Chapter 14 writer follow-up in this same production Task. Please repair the existing draft in translations/work/arc09-ch014-neon-tasks-cont-20261121 using the same immutable Japanese source, frozen 01_translating.md and output.md, and references.md. Keep the draft whole and preserve unrelated wording. The local coordinator ran the instrument successfully and found six quoted wordless beats with too few em dashes: body units 1, 22, 111, 143, and 283 require four dashes each, and body unit 67 requires two. Keep their curly quote boundaries. These coordinates count prose blocks, excluding the heading and scene dividers. Also recompare all occurrences of 何度も. Body unit 248 has 108 in Japanese, but has 120 instances of “again” in the draft. Preserve all 108 occurrences at that site and the phrase’s cadence. Body unit 182 has two occurrences. Verify how both are conveyed against the source and correct if needed. Save targeted edits directly to draft.md. After checking every changed passage against the Japanese, refresh writer-completion.json in the assigned run, preserving the original reference proposals, stating actual complete scope and unresolved issues, and including a repair_summary with the changed body units, actual counts and your verification of unit 182. The coordinator will run the CLI locally, so please use file tools and your own source comparison and avoid shell retries. Write only in the assigned run. Reply only with status and saved paths."
+            }
+          ],
+          "coordinate_correction": {
+            "reason": "Instrument counts scene dividers among the 1-based source units; the first follow-up misstated that convention.",
+            "source_unit_to_prose_only_unit": {
+              "1": 1,
+              "22": 22,
+              "67": 67,
+              "111": 110,
+              "143": 142,
+              "182": 179,
+              "248": 240,
+              "283": 275
+            }
+          },
+          "original_draft_backup": "c40cdfeb2ac7496eece525bcd2c647226074d558ad96958eefd0411b660b89a4",
+          "original_completion_backup": "219543bbf836bf01b7063c3f14a9754314bf2a65ca56a7bcb67c9682473339e7",
+          "terminal_observed_utc": "2026-11-22T03:28:54.640Z",
+          "verified_utc": "2026-11-22T03:29:46.869669+00:00",
+          "observed_terminal_ui": "Completed; no Stop response; saved repair and completion status in the original Task.",
+          "changed_source_units_including_dividers": [
+            1,
+            22,
+            67,
+            111,
+            143,
+            182,
+            248,
+            283
+          ],
+          "verified_repetition_counts": [
+            {
+              "source_unit": 182,
+              "source_occurrences": 2,
+              "draft_occurrences": 2
+            },
+            {
+              "source_unit": 248,
+              "source_occurrences": 108,
+              "draft_occurrences": 108
+            }
+          ],
+          "verified_wordless_beats": true,
+          "pins_path": "translations/work/arc09-ch014-neon-tasks-cont-20261121/pins.json",
+          "pins_sha256": "aa6217b64931496ca8465cc5724c4f7b063e4550fa58a3808fb108519c384903",
+          "initial_check": {
+            "errors": [
+              {
+                "check": "wordless-beat",
+                "paragraph": 1,
+                "reason": "Preserve the source wordless beat and its dash count"
+              },
+              {
+                "check": "wordless-beat",
+                "paragraph": 22,
+                "reason": "Preserve the source wordless beat and its dash count"
+              },
+              {
+                "check": "wordless-beat",
+                "paragraph": 67,
+                "reason": "Preserve the source wordless beat and its dash count"
+              },
+              {
+                "check": "wordless-beat",
+                "paragraph": 111,
+                "reason": "Preserve the source wordless beat and its dash count"
+              },
+              {
+                "check": "wordless-beat",
+                "paragraph": 143,
+                "reason": "Preserve the source wordless beat and its dash count"
+              },
+              {
+                "check": "wordless-beat",
+                "paragraph": 283,
+                "reason": "Preserve the source wordless beat and its dash count"
+              }
+            ],
+            "source_body_units": 365,
+            "english_body_units": 365,
+            "source_dividers": 8,
+            "english_dividers": 8,
+            "schema": 1,
+            "checked_utc": "2026-11-22T03:23:31.676615+00:00",
+            "candidate": "draft.md",
+            "output_sha256": "c40cdfeb2ac7496eece525bcd2c647226074d558ad96958eefd0411b660b89a4",
+            "source_sha256": "5a71a705d8d419170db51cc4e25ff1da9ce1931f7c05273dc06ca29742547005",
+            "reference_sha256": "e3c46e658b18b44b65ec65a9e4ed01bf012467b49fc7a9aeb557ee0f60bc34f8",
+            "profile_sha256": {
+              "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+              "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+              "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+            },
+            "pins_sha256": null,
+            "semantic_accuracy": "not measured by this command"
+          },
+          "initial_completion_sha256": "219543bbf836bf01b7063c3f14a9754314bf2a65ca56a7bcb67c9682473339e7"
+        }
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch014-neon-tasks-cont-20261121/writer-reference-proposal-resolution.json",
+        "sha256": "5ee75a1d37463651b1157c20c445c7ec9898740039a713f8bf92900f30482115",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-22T03:29:46.869669+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『神龍アルデバラン』 / 『アルデバラン』",
+            "english_rendering": "Divine Dragon Aldebaran / *Aldebaran*",
+            "reason": "Distinguishes the dragon-husk copy carrying Aldebaran's Memories from human Aldebaran in narration while keeping the full title roman Title Case.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28",
+              "REZERO_KNOWLEDGE_BASE.md:55",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『神龍』ボルカニカ",
+            "english_rendering": "Divine Dragon Volcanica",
+            "reason": "Pins the full honorific title alongside the KB spelling Volcanica / the Dragon.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:55"
+            ]
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason": "Referenced by Reinhard and narration in Arc 9 Ch 14; not yet listed in production references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "エッゾ / エッゾ殿",
+            "english_rendering": "Ezzo / Ezzo-dono",
+            "reason": "Referenced in Arc 9 Ch 14 with Reinhard's -dono honorific; not yet listed in production references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ストライド・ヴォラキア",
+            "english_rendering": "Stride Vollachia",
+            "reason": "Named by Aldebaran as a mock Pride Archbishop declaration; not yet listed in production references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason": "Referenced for casting Al Shario in the Vollachian Empire final battle; not yet pinned in production references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "アル・シャリオ / アル・クラム / アル・ゴーア",
+            "english_rendering": "Al Shario / Al Clamm / Al Goa",
+            "reason": "Pins the three Al-tier spells used in Arc 9 Ch 14 consistently with Ol Shamak / Al Shamak.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:20",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "マギア・レールガン",
+            "english_rendering": "Magia Railgun",
+            "reason": "Aldebaran and *Aldebaran*'s combined magic-science railgun technique introduced in Arc 9 Ch 14.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "オド・ラグナ",
+            "english_rendering": "Od Lagna",
+            "reason": "Extends the pinned Arc 6 term Od to the full proper name Od Lagna.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:64",
+              "GLOSSARY.md"
+            ]
+          },
+          {
+            "source_term": "マトリクス",
+            "english_rendering": "Matrix",
+            "reason": "Aldebaran's technical term for his Authority's reset anchor/state in Arc 9.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "後追い星",
+            "english_rendering": "the Following Star",
+            "reason": "Aldebaran's literal astronomical self-epithet declared opposite Reinhard in Arc 9 Ch 14.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『マナ過剰循環体質』",
+            "english_rendering": "*Excessive Mana Circulation Constitution*",
+            "reason": "Conceptual italicized term for Reinhard's innate mana-circulation trait paired with the pinned Flow Method.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:214",
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "『日焼けの加護』 / 『砂遊びの加護』 / 『雲の加護』 / 『玉乗りの加護』 / 『剣聖の加護』 / 『先制の加護』 / 『矢避けの加護』 / 『霧の加護』 / 『靴紐の加護』 / 『重ね着の加護』 / 『火避けの加護』 / 『水避けの加護』 / 『火遊びの加護』 / 『水遊びの加護』 / 『雷雲の加護』 / 『泥抜けの加護』 / 『悪夢の加護』 / 『夜天の加護』 / 『初見の加護』 / 『再臨の加護』 / 『流血の加護』 / 『矢当ての加護』",
+            "english_rendering": "Divine Protection of Sunburn / Divine Protection of Sand-Play / Divine Protection of Clouds / Divine Protection of Ball-Balancing / Divine Protection of the Sword Saint / Divine Protection of First Attack / Divine Protection of Arrow Avoidance / Divine Protection of Mist / Divine Protection of Shoelaces / Divine Protection of Layering / Divine Protection of Fire Avoidance / Divine Protection of Water Avoidance / Divine Protection of Fire-Play / Divine Protection of Water-Play / Divine Protection of Thunderclouds / Divine Protection of Mud-Escaping / Divine Protection of Nightmares / Divine Protection of the Night Sky / Divine Protection of First Sight / Divine Protection of Second Coming / Divine Protection of Bleeding / Divine Protection of Arrow Guarantee",
+            "reason": "Pins the full set of Reinhard's named Divine Protections appearing in Arc 9 Ch 14 in roman Title Case consistent with the KB and Glossary.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:62",
+              "GLOSSARY.md:20",
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『神龍アルデバラン』 / 『アルデバラン』",
+            "english_rendering": "Divine Dragon Aldebaran / *Aldebaran*",
+            "reason_or_scope": "Match the proper epithet in Chapters 10 and 12–14 and the distinction for the separately marked Aldebaran in Chapter 13."
+          },
+          {
+            "source_term": "『神龍』ボルカニカ",
+            "english_rendering": "Divine Dragon Volcanica",
+            "reason_or_scope": "Use the established Volcanica spelling and the shared epithet."
+          },
+          {
+            "source_term": "フラム",
+            "english_rendering": "Flam",
+            "reason_or_scope": "Use the shared spelling in Chapters 9–14."
+          },
+          {
+            "source_term": "エッゾ / エッゾ殿",
+            "english_rendering": "Ezzo / Ezzo-dono",
+            "reason_or_scope": "Use the shared given name and retain source-supplied address suffixes."
+          },
+          {
+            "source_term": "ストライド・ヴォラキア",
+            "english_rendering": "Stride Vollachia",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "スピンクス",
+            "english_rendering": "Sphinx",
+            "reason_or_scope": "Use the shared spelling in Chapters 6 and 12."
+          },
+          {
+            "source_term": "アル・シャリオ / アル・クラム / アル・ゴーア",
+            "english_rendering": "Al Shario / Al Clamm / Al Goa",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "マギア・レールガン",
+            "english_rendering": "Magia Railgun",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "オド・ラグナ",
+            "english_rendering": "Od Laguna",
+            "reason_or_scope": "Use the established project spelling from REZERO_KNOWLEDGE_BASE.md:66."
+          },
+          {
+            "source_term": "マトリクス",
+            "english_rendering": "matrix",
+            "reason_or_scope": "Match the lowercase operational term in Chapter 12. Preserve source emphasis where marked."
+          },
+          {
+            "source_term": "後追い星",
+            "english_rendering": "the Following Star",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『マナ過剰循環体質』",
+            "english_rendering": "*Excessive Mana Circulation Constitution*",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          },
+          {
+            "source_term": "『日焼けの加護』 / 『砂遊びの加護』 / 『雲の加護』 / 『玉乗りの加護』 / 『剣聖の加護』 / 『先制の加護』 / 『矢避けの加護』 / 『霧の加護』 / 『靴紐の加護』 / 『重ね着の加護』 / 『火避けの加護』 / 『水避けの加護』 / 『火遊びの加護』 / 『水遊びの加護』 / 『雷雲の加護』 / 『泥抜けの加護』 / 『悪夢の加護』 / 『夜天の加護』 / 『初見の加護』 / 『再臨の加護』 / 『流血の加護』 / 『矢当ての加護』",
+            "english_rendering": "Divine Protection of Sunburn / Divine Protection of Sand-Play / Divine Protection of Clouds / Divine Protection of Ball-Balancing / Divine Protection of the Sword Saint / Divine Protection of First Attack / Divine Protection of Arrow Avoidance / Divine Protection of Mist / Divine Protection of Shoelaces / Divine Protection of Layering / Divine Protection of Fire Avoidance / Divine Protection of Water Avoidance / Divine Protection of Fire-Play / Divine Protection of Water-Play / Divine Protection of Thunderclouds / Divine Protection of Mud-Escaping / Divine Protection of Nightmares / Divine Protection of the Night Sky / Divine Protection of First Sight / Divine Protection of Second Coming / Divine Protection of Bleeding / Divine Protection of Arrow Guarantee",
+            "reason_or_scope": "Retain the proposed rendering where the complete Japanese and frozen profiles support its source sense and treatment."
+          }
+        ],
+        "reconciliation": "Apply the reconciled terms where supported by the complete Japanese. Record source-grounded objections and preserve the original wording wherever the choice does not apply."
       }
     }
   },
@@ -3216,5 +4517,25 @@
     "source_and_final_bytes_unchanged_from_base": true,
     "previous_acceptances_reverified": true,
     "resume": "Repair Chapter 14’s six quoted wordless beats and verify and reconcile 何度も at body units 182 and 248 against the complete Japanese. Preserve the terminal writer identity and obtain a corrected, complete writer handoff. Recheck and attest the exact draft, resolve wave reference proposals, then dispatch independent reviewers for Chapters 5–14."
+  },
+  "review_readiness": {
+    "verified_utc": "2026-11-22T03:29:46.869669+00:00",
+    "chapters": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "runner_count": 0,
+    "reviewer_tasks_dispatched": 0,
+    "writer_repairs_complete": true,
+    "reference_resolutions_saved": true,
+    "next_step": "Dispatch the ten independent reviewers for Chapters 5–14 with their verified writer drafts and reference resolutions."
   }
 }
