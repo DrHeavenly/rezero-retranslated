@@ -14,6 +14,11 @@
 - **バーリエル領 → Barielle Domain**.
 - **『神龍アルデバラン』 → Divine Dragon Aldebaran**. Preserve the source-marked **『アルデバラン』 → *Aldebaran*** where it distinguishes that referent. **『神龍』ボルカニカ → Divine Dragon Volcanica**.
 - **後追い星 → the Following Star** for Aldebaran's self-epithet in Chapter 14.
+- **ヤエ・テンゼン → Yae Tenzen**, **ヤエ → Yae**, and **ヤエちゃん → Yae-chan**. **『紅桜』 → Crimson Sakura** for her marked epithet.
+- **バルガ・クロムウェル → Valga Cromwell**, **ドルテロ・アムル → Doltero Amul**, and **マンフレッド・マディソン → Manfred Madison**. Use the source's full or short name. **『豚王』 → the Pig King**.
+- **グラシス → Grassis**, **ラチンス → Lachins**, **ガストン → Gaston**, and **カンバリー → Camberley**.
+- **『地竜の都』フランダース → Flanders, the Earth Dragon Capital** and **モゴレード大噴口 → Mogolade Great Crater**.
+- **『黒銀貨』 → the Black Silver Coin**, **『天秤』 → the Scales**, and **『華獄園』 → the Flower Prison Garden** for the named groups.
 
 ## Terminology
 
@@ -30,6 +35,11 @@
 - **陰魔法 → Yin magic** and **陰属性 → Yin affinity**.
 - **領域 → territory** and **マトリクス → matrix** for the abilities in Chapters 12–14. **領域展開、マトリクス再定義 → Territory expansion, matrix redefinition**.
 - **マギア・レールガン → Magia Railgun**. Spell names in Chapter 14 use **アル・シャリオ → Al Shario**, **アル・クラム → Al Clamm**, and **アル・ゴーア → Al Goa**.
+- **竜殻 → dragon husk** for the body used as a vessel. **『龍の血』 → Dragon’s Blood** for the marked term.
+- **死者の書 → Tome of the Dead**, following the established glossary. Use the plural when the source refers to multiple volumes.
+- **『念話の加護』 → Divine Protection of Telepathy**, **『遠見の加護』 → Divine Protection of Farsight**, and **『風除けの加護』 → Divine Protection of Wind Warding**.
+- **『対話鏡』 → Conversation Mirror**, **『ミーティア』 → Metia**, and **『星杖』 → Star Staff**.
+- **『亜人戦争』 → the Demi-Human War** and **『亜人連合』 → the Demi-Human Alliance**.
 
 ## Address forms
 
