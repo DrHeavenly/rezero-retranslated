@@ -1,0 +1,12 @@
+{
+  "chat": "fresh native temporary",
+  "model": "Neon",
+  "selector": [
+    "\t\t\t\t\t78 button (selected) Deeper analysis, 4 Neon",
+    "\t\t\t\t\t80 button Description: Thinking level, Value: High"
+  ],
+  "exact_paste": true,
+  "characters": 9699,
+  "utc": "2026-11-21T02:32:39.550Z",
+  "observed_after_submit": "70 button Description: Neon High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon"
+}

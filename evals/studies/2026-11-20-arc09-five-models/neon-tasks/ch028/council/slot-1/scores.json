@@ -1,0 +1,108 @@
+{
+  "full_read": true,
+  "ranking": ["E", "A", "B", "C", "D", "F"],
+  "candidates": {
+    "E": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.8,
+      "english": 8.3,
+      "voice": 8.7,
+      "completeness": 9.7,
+      "overall": 8.8,
+      "summary": "Most faithful overall: correctly renders the tip-to-tip sword strut, keeps 嗅覚, 『』 memory/telepathy distinction via italics, and the 横槍 'intrusion' sense; held back by literal stiffness ('Before boorish', 'footsteps of the killing ground').",
+      "observations": [
+        {"kind": "strength", "severity": "moderate", "jp": "両手の剣の剣先をピタリと合わせ、顎の閉じ切らぬ支え棒とした", "en": "pressed the tips of the swords in both hands flush against each other, turning them into a strut", "explanation": "Correct mechanism: the blades meet point to point as a prop, which is what the next sentence's counterfactual (tips aimed at the jaws) contrasts against. B, C and D misread this."},
+        {"kind": "strength", "severity": "minor", "jp": "横槍という決まり手だった", "en": "the finishing stroke of a passage of legend, of the summit clash between man and dragon: an intrusion", "explanation": "Captures 横槍 as interference by a third party, the chapter's punchline; also preserves 決まり手 as 'finishing stroke'."},
+        {"kind": "defect", "severity": "minor", "jp": "無粋以前に", "en": "Before boorish", "explanation": "Awkward literalism; 'worse than boorish' or 'before it is even boorish' reads naturally."},
+        {"kind": "defect", "severity": "minor", "jp": "それをさせぬ『死』を拒む嗅覚", "en": "A keen nose for refusing \"death\" that would not allow it", "explanation": "Faithful to 嗅覚 but the relative clause is tangled in English."},
+        {"kind": "uncertain", "severity": "minor", "jp": "不殺の試みは破られる", "en": "shattering its endeavor to take no lives", "explanation": "'its' assigns the no-kill attempt to the dragon; the source leaves the agent open and context suggests the operation's/Sword Devil's side. Minor attribution risk."}
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.7,
+      "english": 8.5,
+      "voice": 8.2,
+      "completeness": 9.5,
+      "overall": 8.7,
+      "summary": "Accurate and fluent, correct on the sword-strut and on the inheritance becoming known; loses the 『』 vs 「」 distinction for Theresia's memories and the dragon's silence, and drops a few intensifiers.",
+      "observations": [
+        {"kind": "strength", "severity": "moderate", "jp": "両手の剣の剣先をピタリと合わせ", "en": "brought the tips of his two swords into perfect alignment against one another", "explanation": "Correct tip-to-tip prop; tie-break preference over B rests largely on this."},
+        {"kind": "strength", "severity": "minor", "jp": "ヴィルヘルムは時を蔑ろにした", "en": "treating time as though it were worth nothing", "explanation": "Good rendering of 蔑ろ, more precise than generic 'squandered'."},
+        {"kind": "defect", "severity": "minor", "jp": "力を発揮できず", "en": "would be unable to unleash its power", "explanation": "Omits the 'full' sense carried from 十全に振るわせない; the dragon is restrained, not powerless."},
+        {"kind": "defect", "severity": "minor", "jp": "『――――』", "en": "“————”", "explanation": "The dragon's silence (and Theresia's/Reinhard's remembered lines) use ordinary quotes, erasing the source's distinction between spoken and remembered/telepathic speech."},
+        {"kind": "defect", "severity": "minor", "jp": "晴れる視界の向こうに", "en": "Beyond his vision as it was cut open and cleared", "explanation": "Slightly garbled: it is the view that clears, and the regret lies beyond it."}
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.6,
+      "english": 8.7,
+      "voice": 8.6,
+      "completeness": 9.6,
+      "overall": 8.7,
+      "summary": "Polished, rhythmic prose with good italic handling of 『』 and a strong 'interloper's thrust' close; misreads the sword-strut mechanism and has small slips ('my and Louanna's', second-person 'you').",
+      "observations": [
+        {"kind": "defect", "severity": "moderate", "jp": "両手の剣の剣先をピタリと合わせ", "en": "wedged the tips of both blades squarely against them", "explanation": "Places the tips against the fangs rather than against each other, which makes the following counterfactual about aiming at the jaws incoherent."},
+        {"kind": "strength", "severity": "minor", "jp": "邪なるものの交わる余地のない剣閃が、全てを美しく割断する", "en": "leaving no room for anything base or crooked to mingle within it, severed everything cleanly and beautifully", "explanation": "Keeps both purity and the 美しく beauty that C drops."},
+        {"kind": "defect", "severity": "minor", "jp": "あの子は、俺とルアンナの子だ", "en": "That boy is my and Louanna's son", "explanation": "Ungrammatical 'my and' in an emotionally key line."},
+        {"kind": "preference", "severity": "minor", "jp": "届けぬはずがないと思わされる", "en": "he made you believe", "explanation": "Shift to second-person 'you' is not in the source's impersonal register."},
+        {"kind": "strength", "severity": "minor", "jp": "横槍という決まり手", "en": "the deciding move of an interloper's thrust", "explanation": "Conveys both 決まり手 and the interference sense, though slightly heavy."}
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 8.6,
+      "voice": 8.1,
+      "completeness": 9.6,
+      "overall": 8.6,
+      "summary": "Fluent and complete with good handling of the funeral scene; misreads the sword-strut, uses plain quotes for all 『』 lines, and has some literal or embellished turns ('bloodshot life', 'Never. Not for a single instant.').",
+      "observations": [
+        {"kind": "defect", "severity": "moderate", "jp": "剣先をピタリと合わせ", "en": "set the points of the swords in both hands squarely against the fangs", "explanation": "Same misreading as B/D: the tips meet each other, not the fangs."},
+        {"kind": "defect", "severity": "minor", "jp": "『花は、好き？』", "en": "\"Do you like flowers?\"", "explanation": "Memory lines and the dragon's 『――――』 are rendered with ordinary quotes, losing the source's marking of remembered speech."},
+        {"kind": "strength", "severity": "minor", "jp": "趨勢は、『剣鬼』と『神龍』には付けられなかった", "en": "the outcome of this clash between transcendent beings was not decided by the Sword Devil or the Divine Dragon", "explanation": "Clearly sets up the third-party intervention."},
+        {"kind": "defect", "severity": "minor", "jp": "剣光に命を血走らせなくてはならない", "en": "had to pour his bloodshot life into the flash of his blades", "explanation": "'Bloodshot life' is an awkward literal calque."},
+        {"kind": "preference", "severity": "minor", "jp": "断じて、否だった。", "en": "Never. Not for a single instant.", "explanation": "Mild embellishment of a curt verdict."}
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.4,
+      "english": 8.9,
+      "voice": 8.3,
+      "completeness": 8.9,
+      "overall": 8.5,
+      "summary": "The most natural English, with good single-quote marking of 『』, but it misreads the sword-strut, drops the leading ―― dashes throughout, and flattens some logic (the 'not that he couldn't remember' contrast, the dropped 否).",
+      "observations": [
+        {"kind": "defect", "severity": "moderate", "jp": "剣先をピタリと合わせ", "en": "lined up the points of the swords in his hands precisely with the fangs", "explanation": "Misreads the mechanism; the tips are aligned with each other."},
+        {"kind": "defect", "severity": "minor", "jp": "――それはまさしく、伝説に語られる戦いの一節だった。", "en": "It was, indeed, a passage from a battle told of in legend.", "explanation": "Leading ―― removed here and on 33, 163, 259, 289, 305 and other lines, flattening the source's emphatic cadence and structural markers."},
+        {"kind": "defect", "severity": "minor", "jp": "思い出せないのではなく、見られなかったから知らないのだ", "en": "He didn't know what it had looked like. He'd never been able to look.", "explanation": "Drops the explicit 'it was not that he could not remember' correction, which is the point of the passage."},
+        {"kind": "strength", "severity": "minor", "jp": "衝突した多くのものを呑み込み", "en": "swallow up much of what it struck", "explanation": "Keeps 多くの; most others overstate it as 'all'."},
+        {"kind": "defect", "severity": "minor", "jp": "一気に、一気に、直下へ向けて落ちていく", "en": "all that way at once, all at once", "explanation": "Clumsy handling of the repetition."}
+      ]
+    },
+    "F": {
+      "status": "translation",
+      "rank": 6,
+      "fidelity": 8.4,
+      "english": 7.8,
+      "voice": 7.8,
+      "completeness": 9.5,
+      "overall": 8.3,
+      "summary": "Close and often precise (tip-to-tip strut, 嗅覚, repetitions), but stiffer English, odd literalisms ('misbuttoned'), a distorted Heinkel line dropping だの, and a casual 'Mom/Dad' register with halting commas.",
+      "observations": [
+        {"kind": "strength", "severity": "moderate", "jp": "剣先をピタリと合わせ", "en": "brought the points of the swords in his two hands precisely together, tip to tip", "explanation": "The clearest correct rendering of the strut."},
+        {"kind": "defect", "severity": "moderate", "jp": "母さんを死なせただの、加護を奪っただの！", "en": "He killed Mom, he stole the blessing!", "explanation": "Drops the quotative だの ('saying that...'), so Heinkel momentarily seems to assert the accusation he is denying."},
+        {"kind": "defect", "severity": "minor", "jp": "俺が、やらなきゃ、いけないことなんだ", "en": "I'm the one, who has to, do this.", "explanation": "Mimics Japanese commas, producing ungrammatical punctuation rather than a halting voice."},
+        {"kind": "defect", "severity": "minor", "jp": "その掛け違った三者の関係", "en": "That misbuttoned relationship among the three", "explanation": "Literal calque of the buttoning idiom; awkward in English."},
+        {"kind": "defect", "severity": "minor", "jp": "寄り道に費やす時間は『剣鬼』にはない。老い、衰えるしかないこの身を", "en": "none, if he meant to make this body", "explanation": "Restructured into a confusing run-on that obscures the condition."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "full_read": true,
+  "ranking": [
+    "E",
+    "A",
+    "B",
+    "F",
+    "D",
+    "C"
+  ],
+  "candidates": {
+    "F": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.3,
+      "english": 8.3,
+      "voice": 8.5,
+      "completeness": 10.0,
+      "overall": 8.5,
+      "summary": "The opening has a distinct Garf and a clear distinction between felt and heard voices. The reversal of Rem’s maid correction and the change to Yae’s denial weaken two linked character beats. The rocky-field close is clear.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全部、俺ッ様が弱ェせいだ",
+          "en": "It's all 'cause my amazin' self is too weak.",
+          "explanation": "The boastful self-address survives inside the apology. Several drafts keep his rough speech but flatten this particular feature."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "シノビならぬ赤髪のメイド",
+          "en": "the red-haired maid—no, shinobi—",
+          "explanation": "Rem starts from shinobi and reclassifies Yae as a maid. Reversing that move undercuts the quarrel over the maid title."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "刻み、刻み、刻み",
+          "en": "sliced, sliced, sliced the morning-ice-star",
+          "explanation": "The sharp triple beat answers Rem’s triple doubling. The compact weapon pun stays intelligible at combat speed."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "違います",
+          "en": "No it doesn't.",
+          "explanation": "After Rem assumes the two women feel the same, Yae rejects Rem’s reading of her. This English reply instead reads as a general denial that being counted on motivates anyone."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全ての起点は相手とその相手",
+          "en": "all of it originated from that speaker and their opponent",
+          "explanation": "The closing scene keeps both combatants’ roles clear while leaving the reporting voice unidentified."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.5,
+      "english": 9.1,
+      "voice": 8.5,
+      "completeness": 9.7,
+      "overall": 8.7,
+      "summary": "The most fluid action prose and a particularly natural Emilia give A the strongest English. Some of that ease comes from smoothing away the voice motif and Rem’s self-correction. The final viewpoint is defensible, with one lost beat in the injury description.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "これだけ本気の声でくる人たちには、応えたくなるでしょう",
+          "en": "When people speak to you with that much feeling, you want to answer them, don’t you?",
+          "explanation": "The feeling survives, but the explicit word ‘voice’ disappears just as Otto explains why he answers. The source has already switched here to ordinary, unmarked 声."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "This makes the exchange about Yae’s presence. Rem is correcting her first description of Yae, and Yae supplies the unstated category of maid."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "リアはのびのびやりなよって教わったわ",
+          "en": "I was always told, ‘Just do what comes naturally, Lia.’",
+          "explanation": "This is particularly idiomatic dialogue and lets the teacher address Lia directly. It also makes Yae’s comparison of their schooling easy to follow."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分が硬い岩場の大地にうつ伏せに倒れているのがわかった",
+          "en": "I realized I was lying facedown on the hard, rocky ground.",
+          "explanation": "First person suits this interior passage and echoes Otto’s opening. Japanese does not require an English pronoun here. The shift from the wider narration is more conspicuous than in the third-person versions."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "I lay somewhere around nine parts dead to one part alive.",
+          "explanation": "Nearby English anchor. The conventional half-dead estimate is omitted. The revision to nine parts dead remains, but Roswaal’s dry escalation loses its premise."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.9,
+      "english": 8.3,
+      "voice": 8.4,
+      "completeness": 10.0,
+      "overall": 8.8,
+      "summary": "E leads on fidelity across the opening, the gorge’s tactical changes and the delayed reveal. It generally preserves distinctions that matter, despite an awkward line about Yae’s reaction and some stiff dialogue.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "たくさんの、多くの、無数の『声』",
+          "en": "So many, so very many, countless ‘voices’",
+          "explanation": "The three steps build naturally from abundance to the impossible count. The marked voices remain distinct from ordinary speech as hearing returns."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "シノビならぬ赤髪のメイド――否、ヤエと名乗った彼女",
+          "en": "the red-haired maid rather than shinobi—or rather, the woman who called herself Yae",
+          "explanation": "Keeps both turns of Rem’s narration, first from shinobi to maid, then from category to Yae’s name. The wording is stiff but the joke’s logic survives."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "しばらくしのげ",
+          "en": "hold out for a while.",
+          "explanation": "Al asks Yae to endure while he falls away. The minimal wording leaves her precise task open until Rem infers he wants time."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "首を傾げたヤエに、そのエミリアの問いは真っ直ぐ突き刺さったようだ",
+          "en": "Emilia’s question seemed to strike straight through Yae’s tilted head.",
+          "explanation": "The question strikes home with Yae as she tilts her head. The English turns the tilt into the target and makes the emotional jolt read like a blow through her skull."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "期待できる状況になかったのだろう",
+          "en": "was probably in no position to expect one.",
+          "explanation": "Retains Roswaal’s tentative self-correction and keeps the speaker unnamed and ungendered while the prose homes in on Roswaal’s identity."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.0,
+      "english": 7.9,
+      "voice": 8.1,
+      "completeness": 10.0,
+      "overall": 8.2,
+      "summary": "The layered ice attack is vivid and the last injury estimate lands. A less supported reading of Otto’s final thought, the two tongue-click sounds and the apparent assignment of the battlefield move make the character and action logic less reliable.",
+      "observations": [
+        {
+          "kind": "uncertain",
+          "severity": "moderate",
+          "jp": "「してやったりだ」と",
+          "en": "they must be gloating, \"Got him.\"",
+          "explanation": "The thinker is unstated, so this reading is possible. Coming directly after Otto laughs at recognition of his old self, the closer reading is that he takes satisfaction in having surprised whoever emptied him. D gives that satisfaction to the attacker."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "包み、包み、包み、その質量を倍化の倍化の倍化して",
+          "en": "layer upon layer upon layer of ice, doubling and doubling and doubling its mass",
+          "explanation": "Both triple runs are audible, and the buildup stays readable before Yae answers with her own repeated cuts."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――っ",
+          "en": "—Tch.",
+          "explanation": "The first reaction becomes a tongue click just before a second click. The source distinguishes the caught breath or startle from the following ちっ and singles out the click inside Al’s helmet."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "権能により、一帯の被害を顧みる必要のない岩地帯に戦場を移し",
+          "en": "Having shifted the battlefield to a barren rocky wasteland where collateral damage need not be feared",
+          "explanation": "The introductory clause makes the usurper appear to be the one who moved the field. The Japanese supplies the Witch’s Authority as the means and leaves the mover unstated."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "半死半生どころか九割死一割生ぐらいの割合",
+          "en": "not merely half-dead, but closer to ninety percent dead and ten percent alive",
+          "explanation": "The contrast and approximate tally preserve the dry turn in the final viewpoint."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 6,
+      "fidelity": 8.1,
+      "english": 7.4,
+      "voice": 8.0,
+      "completeness": 10.0,
+      "overall": 8.1,
+      "summary": "C maintains close third person and keeps the fishing image unusually clear. Its momentary contradiction about whether Rem’s strike lands and its recurring literal English make it the hardest draft to follow.",
+      "observations": [
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "he had no idea at all what he was",
+          "explanation": "Third person is available for this inward perspective. ‘What’ can express identity, although here it can also suggest uncertainty about species. The following ‘who he was’ partly corrects that impression."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "飛んでくるヤエに左の剛腕を叩き付ける",
+          "en": "she slammed her mighty left arm into the flying Yae.",
+          "explanation": "The English confirms impact before the next sentence says Yae dodges. In this sequence the source describes Rem directing the strike at her."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "鎖を掴んだエミリアを一本釣り",
+          "en": "she hauled up Emilia, who had the chain, like a fish on a line",
+          "explanation": "C carries over the specific fishing image without the extra idea of a prize catch, and makes clear what Rem is pulling on."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "レムには手に取るようにわかった",
+          "en": "Rem could read like the palm of her hand what feelings Yae arrived at",
+          "explanation": "A Japanese expression for knowing something with perfect clarity becomes an awkward English mixed idiom at the point where Rem projects her own feelings onto Yae."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "相手も返事を期待していなかった",
+          "en": "She hadn't expected an answer either",
+          "explanation": "The speaker might be identifiable from surrounding chapters, but the packet leaves the subject ungendered. The feminine pronoun commits to more than this scene establishes."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 8.0,
+      "voice": 8.7,
+      "completeness": 10.0,
+      "overall": 8.6,
+      "summary": "B has the most distinctive opening voices and a convincing shouted exchange in free fall. Awkward narration and two changes to local logic, especially Emilia’s challenge to Yae, keep it below A.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "俺様だけじゃ足りねェ分を",
+          "en": "Whatever my amazin' self ain't enough for",
+          "explanation": "Garf’s familiar self-aggrandizement survives even while he admits he cannot do this alone. B preserves it in both speeches."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "地べたに座った自分に地竜が寄り添い",
+          "en": "Sitting on the bare ground, the earth dragon pressed close beside me",
+          "explanation": "The English introductory modifier attaches to the dragon. The rescued narrator is the one sitting on the ground."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "オレの勝ち逃げ！",
+          "en": "And I get to walk off! With the win!",
+          "explanation": "The interrupted phrasing remains playable as shouted dialogue and preserves both getting away and claiming victory."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "じゃあ、あなたはアルに期待してないの？",
+          "en": "Well then, aren't you expecting a lot from Al?",
+          "explanation": "Emilia challenges Yae to deny that she is counting on Al after questioning Rem’s confidence. The English presupposes that Yae expects a great deal, blurring the mirrored wording and changing the thrust of the question."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "一分？　三十秒？",
+          "en": "One minute? Thirty seconds?",
+          "explanation": "The estimates are clipped and remain in the injured observer’s head. The curt report a beat later lands as an answer to an unspoken question."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "全ての起点は相手とその相手",
+          "en": "the one who had spoken and the one he was fighting",
+          "explanation": "The two participants are correctly linked to the upheaval. The masculine pronoun for the speaker is an inference the packet alone does not settle."
+        }
+      ]
+    }
+  }
+}

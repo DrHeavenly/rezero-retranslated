@@ -1,0 +1,784 @@
+{
+  "chapter_count": 3,
+  "judges": [
+    "opus-5-5-medium",
+    "sol-6-2-high"
+  ],
+  "results": {
+    "opus-5-5-medium": {
+      "chapters_scored": 3,
+      "chapter_means": {
+        "ch007": {
+          "fidelity": 8.45,
+          "english": 7.8,
+          "voice": 8.45,
+          "completeness": 9.65,
+          "overall": 8.44,
+          "rank": 4
+        },
+        "ch028": {
+          "fidelity": 8.55,
+          "english": 8.2,
+          "voice": 8.6,
+          "completeness": 9.75,
+          "overall": 8.605,
+          "rank": 3
+        },
+        "ch047": {
+          "fidelity": 8.65,
+          "english": 7.85,
+          "voice": 8.2,
+          "completeness": 9.7,
+          "overall": 8.55,
+          "rank": 4
+        }
+      },
+      "mean_on_scored_chapters": {
+        "fidelity": 8.55,
+        "english": 7.95,
+        "voice": 8.4167,
+        "completeness": 9.7,
+        "overall": 8.5317,
+        "rank": 3.6667
+      },
+      "full_sample_mean": {
+        "fidelity": 8.55,
+        "english": 7.95,
+        "voice": 8.4167,
+        "completeness": 9.7,
+        "overall": 8.5317,
+        "rank": 3.6667
+      },
+      "status_counts": {
+        "translation": 6
+      }
+    },
+    "sol-6-1-high": {
+      "chapters_scored": 3,
+      "chapter_means": {
+        "ch007": {
+          "fidelity": 8.7,
+          "english": 8.65,
+          "voice": 7.95,
+          "completeness": 9.6,
+          "overall": 8.705,
+          "rank": 2.5
+        },
+        "ch028": {
+          "fidelity": 8.45,
+          "english": 8.6,
+          "voice": 8.35,
+          "completeness": 9.75,
+          "overall": 8.6,
+          "rank": 3
+        },
+        "ch047": {
+          "fidelity": 9.05,
+          "english": 8.8,
+          "voice": 8.7,
+          "completeness": 9.7,
+          "overall": 9.03,
+          "rank": 1
+        }
+      },
+      "mean_on_scored_chapters": {
+        "fidelity": 8.7333,
+        "english": 8.6833,
+        "voice": 8.3333,
+        "completeness": 9.6833,
+        "overall": 8.7783,
+        "rank": 2.1667
+      },
+      "full_sample_mean": {
+        "fidelity": 8.7333,
+        "english": 8.6833,
+        "voice": 8.3333,
+        "completeness": 9.6833,
+        "overall": 8.7783,
+        "rank": 2.1667
+      },
+      "status_counts": {
+        "translation": 6
+      }
+    },
+    "sol-6-2-high": {
+      "chapters_scored": 3,
+      "chapter_means": {
+        "ch007": {
+          "fidelity": 8.65,
+          "english": 9.15,
+          "voice": 8.8,
+          "completeness": 9.5,
+          "overall": 8.85,
+          "rank": 1.5
+        },
+        "ch028": {
+          "fidelity": 8.8,
+          "english": 9.15,
+          "voice": 8.7,
+          "completeness": 9.25,
+          "overall": 8.905,
+          "rank": 1.5
+        },
+        "ch047": {
+          "fidelity": 8.7,
+          "english": 9.2,
+          "voice": 8.95,
+          "completeness": 9.4,
+          "overall": 8.895,
+          "rank": 2
+        }
+      },
+      "mean_on_scored_chapters": {
+        "fidelity": 8.7167,
+        "english": 9.1667,
+        "voice": 8.8167,
+        "completeness": 9.3833,
+        "overall": 8.8833,
+        "rank": 1.6667
+      },
+      "full_sample_mean": {
+        "fidelity": 8.7167,
+        "english": 9.1667,
+        "voice": 8.8167,
+        "completeness": 9.3833,
+        "overall": 8.8833,
+        "rank": 1.6667
+      },
+      "status_counts": {
+        "translation": 6
+      }
+    },
+    "gemini-hydrogen-high": {
+      "chapters_scored": 3,
+      "chapter_means": {
+        "ch007": {
+          "fidelity": 8.1,
+          "english": 7.8,
+          "voice": 8.4,
+          "completeness": 9.65,
+          "overall": 8.225,
+          "rank": 5
+        },
+        "ch028": {
+          "fidelity": 8.65,
+          "english": 8.45,
+          "voice": 8.4,
+          "completeness": 9.75,
+          "overall": 8.695,
+          "rank": 2.5
+        },
+        "ch047": {
+          "fidelity": 8.1,
+          "english": 8.4,
+          "voice": 8.3,
+          "completeness": 9.55,
+          "overall": 8.325,
+          "rank": 5
+        }
+      },
+      "mean_on_scored_chapters": {
+        "fidelity": 8.2833,
+        "english": 8.2167,
+        "voice": 8.3667,
+        "completeness": 9.65,
+        "overall": 8.415,
+        "rank": 4.1667
+      },
+      "full_sample_mean": {
+        "fidelity": 8.2833,
+        "english": 8.2167,
+        "voice": 8.3667,
+        "completeness": 9.65,
+        "overall": 8.415,
+        "rank": 4.1667
+      },
+      "status_counts": {
+        "translation": 6
+      }
+    },
+    "gemini-neon-high": {
+      "chapters_scored": 3,
+      "chapter_means": {
+        "ch007": {
+          "fidelity": 8.65,
+          "english": 8.55,
+          "voice": 8.7,
+          "completeness": 9.7,
+          "overall": 8.74,
+          "rank": 2
+        },
+        "ch028": {
+          "fidelity": 8.3,
+          "english": 8.3,
+          "voice": 8.55,
+          "completeness": 9.75,
+          "overall": 8.47,
+          "rank": 5
+        },
+        "ch047": {
+          "fidelity": 8.5,
+          "english": 8.55,
+          "voice": 8.55,
+          "completeness": 9.65,
+          "overall": 8.63,
+          "rank": 3
+        }
+      },
+      "mean_on_scored_chapters": {
+        "fidelity": 8.4833,
+        "english": 8.4667,
+        "voice": 8.6,
+        "completeness": 9.7,
+        "overall": 8.6133,
+        "rank": 3.3333
+      },
+      "full_sample_mean": {
+        "fidelity": 8.4833,
+        "english": 8.4667,
+        "voice": 8.6,
+        "completeness": 9.7,
+        "overall": 8.6133,
+        "rank": 3.3333
+      },
+      "status_counts": {
+        "translation": 6
+      }
+    }
+  },
+  "judge_means": {
+    "opus-5-5-medium": {
+      "opus-5-5-medium": {
+        "scored": 3,
+        "overall": 8.4667,
+        "firsts": 0
+      },
+      "sol-6-1-high": {
+        "scored": 3,
+        "overall": 8.7167,
+        "firsts": 1
+      },
+      "sol-6-2-high": {
+        "scored": 3,
+        "overall": 8.7467,
+        "firsts": 0
+      },
+      "gemini-hydrogen-high": {
+        "scored": 3,
+        "overall": 8.46,
+        "firsts": 1
+      },
+      "gemini-neon-high": {
+        "scored": 3,
+        "overall": 8.6533,
+        "firsts": 1
+      }
+    },
+    "sol-6-2-high": {
+      "opus-5-5-medium": {
+        "scored": 3,
+        "overall": 8.5967,
+        "firsts": 0
+      },
+      "sol-6-1-high": {
+        "scored": 3,
+        "overall": 8.84,
+        "firsts": 1
+      },
+      "sol-6-2-high": {
+        "scored": 3,
+        "overall": 9.02,
+        "firsts": 2
+      },
+      "gemini-hydrogen-high": {
+        "scored": 3,
+        "overall": 8.37,
+        "firsts": 0
+      },
+      "gemini-neon-high": {
+        "scored": 3,
+        "overall": 8.5733,
+        "firsts": 0
+      }
+    }
+  },
+  "head_to_head": [
+    {
+      "models": [
+        "opus-5-5-medium",
+        "sol-6-1-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "opus-5-5-medium": 1,
+        "sol-6-1-high": 5
+      },
+      "mean_score_difference_a_minus_b": -0.2467
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "sol-6-2-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "opus-5-5-medium": 0,
+        "sol-6-2-high": 6
+      },
+      "mean_score_difference_a_minus_b": -0.3517
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "opus-5-5-medium": 5,
+        "gemini-hydrogen-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.1167
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "opus-5-5-medium": 2,
+        "gemini-neon-high": 4
+      },
+      "mean_score_difference_a_minus_b": -0.0817
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "sol-6-2-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-1-high": 2,
+        "sol-6-2-high": 4
+      },
+      "mean_score_difference_a_minus_b": -0.105
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-1-high": 5,
+        "gemini-hydrogen-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.3633
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-1-high": 5,
+        "gemini-neon-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.165
+    },
+    {
+      "models": [
+        "sol-6-2-high",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-2-high": 5,
+        "gemini-hydrogen-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.4683
+    },
+    {
+      "models": [
+        "sol-6-2-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-2-high": 5,
+        "gemini-neon-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.27
+    },
+    {
+      "models": [
+        "gemini-hydrogen-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "gemini-hydrogen-high": 2,
+        "gemini-neon-high": 4
+      },
+      "mean_score_difference_a_minus_b": -0.1983
+    }
+  ],
+  "head_to_head_outside_models_only": [
+    {
+      "models": [
+        "opus-5-5-medium",
+        "sol-6-1-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "opus-5-5-medium": 1,
+        "sol-6-1-high": 2
+      },
+      "mean_score_difference_a_minus_b": -0.2433
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "sol-6-2-high"
+      ],
+      "paired_judgments": 0,
+      "rank_wins": {
+        "opus-5-5-medium": 0,
+        "sol-6-2-high": 0
+      },
+      "mean_score_difference_a_minus_b": null
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "opus-5-5-medium": 3,
+        "gemini-hydrogen-high": 0
+      },
+      "mean_score_difference_a_minus_b": 0.2267
+    },
+    {
+      "models": [
+        "opus-5-5-medium",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "opus-5-5-medium": 1,
+        "gemini-neon-high": 2
+      },
+      "mean_score_difference_a_minus_b": 0.0233
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "sol-6-2-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "sol-6-1-high": 1,
+        "sol-6-2-high": 2
+      },
+      "mean_score_difference_a_minus_b": -0.03
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-1-high": 5,
+        "gemini-hydrogen-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.3633
+    },
+    {
+      "models": [
+        "sol-6-1-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "sol-6-1-high": 5,
+        "gemini-neon-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.165
+    },
+    {
+      "models": [
+        "sol-6-2-high",
+        "gemini-hydrogen-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "sol-6-2-high": 2,
+        "gemini-hydrogen-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.2867
+    },
+    {
+      "models": [
+        "sol-6-2-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 3,
+      "rank_wins": {
+        "sol-6-2-high": 2,
+        "gemini-neon-high": 1
+      },
+      "mean_score_difference_a_minus_b": 0.0933
+    },
+    {
+      "models": [
+        "gemini-hydrogen-high",
+        "gemini-neon-high"
+      ],
+      "paired_judgments": 6,
+      "rank_wins": {
+        "gemini-hydrogen-high": 2,
+        "gemini-neon-high": 4
+      },
+      "mean_score_difference_a_minus_b": -0.1983
+    }
+  ],
+  "nonverbatim_quotes": [
+    {
+      "location": "ch007/slot-1/D",
+      "model": "sol-6-2-high",
+      "side": "en",
+      "kind": "strength",
+      "quote": "That's why you fight dirty."
+    },
+    {
+      "location": "ch007/slot-1/E",
+      "model": "sol-6-1-high",
+      "side": "en",
+      "kind": "defect",
+      "quote": "I'm glad to see you're doing well."
+    },
+    {
+      "location": "ch047/slot-1/B",
+      "model": "sol-6-1-high",
+      "side": "en",
+      "kind": "strength",
+      "quote": "\"The joke's on you.\""
+    },
+    {
+      "location": "ch047/slot-1/B",
+      "model": "sol-6-1-high",
+      "side": "en",
+      "kind": "strength",
+      "quote": "all originated with the speaker and the speaker's opponent"
+    },
+    {
+      "location": "ch047/slot-1/B",
+      "model": "sol-6-1-high",
+      "side": "en",
+      "kind": "defect",
+      "quote": "It's all 'cause I'm too weak."
+    },
+    {
+      "location": "ch047/slot-1/B",
+      "model": "sol-6-1-high",
+      "side": "en",
+      "kind": "defect",
+      "quote": "We aren't playing games here, either."
+    },
+    {
+      "location": "ch047/slot-1/D",
+      "model": "sol-6-2-high",
+      "side": "en",
+      "kind": "strength",
+      "quote": "That title is for serving Rem's Subaru!"
+    }
+  ],
+  "reported_score_differences": [
+    {
+      "location": "ch007/slot-1/A",
+      "model": "opus-5-5-medium",
+      "reported": 8.4,
+      "computed": 8.43,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-1/B",
+      "model": "gemini-neon-high",
+      "reported": 8.9,
+      "computed": 8.92,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-1/C",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.3,
+      "computed": 8.29,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-1/D",
+      "model": "sol-6-2-high",
+      "reported": 8.8,
+      "computed": 8.78,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/A",
+      "model": "gemini-neon-high",
+      "reported": 8.6,
+      "computed": 8.56,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/B",
+      "model": "sol-6-1-high",
+      "reported": 8.8,
+      "computed": 8.81,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/C",
+      "model": "sol-6-2-high",
+      "reported": 8.9,
+      "computed": 8.92,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/D",
+      "model": "opus-5-5-medium",
+      "reported": 8.5,
+      "computed": 8.45,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/E",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.2,
+      "computed": 8.16,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/A",
+      "model": "sol-6-1-high",
+      "reported": 8.6,
+      "computed": 8.56,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/B",
+      "model": "sol-6-2-high",
+      "reported": 8.6,
+      "computed": 8.64,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/C",
+      "model": "gemini-neon-high",
+      "reported": 8.4,
+      "computed": 8.44,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/D",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.9,
+      "computed": 8.86,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/E",
+      "model": "opus-5-5-medium",
+      "reported": 8.5,
+      "computed": 8.51,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/A",
+      "model": "sol-6-1-high",
+      "reported": 8.6,
+      "computed": 8.64,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/B",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.5,
+      "computed": 8.53,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/D",
+      "model": "sol-6-2-high",
+      "reported": 9.2,
+      "computed": 9.17,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-1/B",
+      "model": "sol-6-1-high",
+      "reported": 9.0,
+      "computed": 8.99,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-1/C",
+      "model": "opus-5-5-medium",
+      "reported": 8.5,
+      "computed": 8.46,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-1/D",
+      "model": "sol-6-2-high",
+      "reported": 8.8,
+      "computed": 8.82,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-1/E",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.2,
+      "computed": 8.23,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-2/A",
+      "model": "sol-6-1-high",
+      "reported": 9.1,
+      "computed": 9.07,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-2/B",
+      "model": "gemini-hydrogen-high",
+      "reported": 8.4,
+      "computed": 8.42,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-2/C",
+      "model": "opus-5-5-medium",
+      "reported": 8.6,
+      "computed": 8.64,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-2/D",
+      "model": "sol-6-2-high",
+      "reported": 9.0,
+      "computed": 8.97,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-2/E",
+      "model": "gemini-neon-high",
+      "reported": 8.7,
+      "computed": 8.66,
+      "rounding_compatible": true
+    }
+  ]
+}

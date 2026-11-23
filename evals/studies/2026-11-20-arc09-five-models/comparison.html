@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Arc 9 translation scores</title>
+<style>
+body { margin: 0; font-family: var(--font-sans, system-ui); color: var(--foreground, #17232a); }
+section { padding-block: 12px; }
+h2 { margin: 0 0 4px; font-size: 1.04rem; }
+p { margin: 0 0 12px; color: var(--muted-foreground, #66727c); font-size: 0.82rem; }
+.row { display: grid; grid-template-columns: minmax(125px, 1.5fr) minmax(56px, 2fr) 3.7em;
+       align-items: center; gap: 8px; min-height: 35px; font-size: .82rem; }
+.bar { height: 8px; border-radius: 5px; background: var(--secondary, #e2e7eb); }
+i { height: 100%; display: block; border-radius: inherit; background: var(--chart-1, #347fa1); }
+strong { text-align: right; font-variant-numeric: tabular-nums; }
+.missing { grid-column: span 2; color: var(--muted-foreground, #66727c); }
+</style>
+<section aria-labelledby="score-title">
+<h2 id="score-title">Arc 9 translation scores</h2>
+<p>Mean out of 10 across three chapters and two judges</p>
+
+    <div class="row">
+      <span>GPT-6.2 Sol high</span>
+      <div class="bar" role="meter" aria-label="GPT-6.2 Sol high mean score" aria-valuemin="0"
+        aria-valuemax="10" aria-valuenow="8.883"><i style="width:88.83%"></i></div>
+      <strong>8.883</strong>
+    </div>
+    <div class="row">
+      <span>GPT-6.1 Sol high</span>
+      <div class="bar" role="meter" aria-label="GPT-6.1 Sol high mean score" aria-valuemin="0"
+        aria-valuemax="10" aria-valuenow="8.778"><i style="width:87.78%"></i></div>
+      <strong>8.778</strong>
+    </div>
+    <div class="row">
+      <span>Gemini 4 Neon High</span>
+      <div class="bar" role="meter" aria-label="Gemini 4 Neon High mean score" aria-valuemin="0"
+        aria-valuemax="10" aria-valuenow="8.613"><i style="width:86.13%"></i></div>
+      <strong>8.613</strong>
+    </div>
+    <div class="row">
+      <span>Opus 5.5 medium</span>
+      <div class="bar" role="meter" aria-label="Opus 5.5 medium mean score" aria-valuemin="0"
+        aria-valuemax="10" aria-valuenow="8.532"><i style="width:85.32%"></i></div>
+      <strong>8.532</strong>
+    </div>
+    <div class="row">
+      <span>Gemini 4 Hydrogen High</span>
+      <div class="bar" role="meter" aria-label="Gemini 4 Hydrogen High mean score" aria-valuemin="0"
+        aria-valuemax="10" aria-valuenow="8.415"><i style="width:84.15%"></i></div>
+      <strong>8.415</strong>
+    </div>
+</section></html>

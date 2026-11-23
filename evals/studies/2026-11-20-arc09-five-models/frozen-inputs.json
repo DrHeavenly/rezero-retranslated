@@ -1,0 +1,42 @@
+{
+  "chapters": {
+    "ch007": {
+      "source": "raws_jp/arc_9/arc09_ch007_jp.md",
+      "source_sha256": "d3d78630e0d06f44d776d30e56b8f2ab6d4b50b845587e066ba292477c9f3e79",
+      "characters": 8763,
+      "body_units": 183,
+      "dividers": 2,
+      "prompt_sha256": "ea7f3b77b9f9a81d160cb9ac80cd5fa7b1f4250d026a782545b27e3c255355cc",
+      "evaluation_run": "evals/runs/arc09-five-models-20261120-ch007"
+    },
+    "ch028": {
+      "source": "raws_jp/arc_9/arc09_ch028_jp.md",
+      "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
+      "characters": 8645,
+      "body_units": 173,
+      "dividers": 2,
+      "prompt_sha256": "527bcc2ee402cee57309ea0b9145dfcaede17c520986a75689bba44c2b7675e0",
+      "evaluation_run": "evals/runs/arc09-five-models-20261120-ch028"
+    },
+    "ch047": {
+      "source": "raws_jp/arc_9/arc09_ch047_jp.md",
+      "source_sha256": "ab8c172474e56a124543654c497efd77a8bc4c5d1c3db07664d4ed0de2456bc4",
+      "characters": 7965,
+      "body_units": 185,
+      "dividers": 2,
+      "prompt_sha256": "62e3cafef29a467c9f6a099842d54749ff69d280d35f1e4b4ef3227f147574d7",
+      "evaluation_run": "evals/runs/arc09-five-models-20261120-ch047"
+    }
+  },
+  "writers": [
+    "opus-5-5-medium",
+    "sol-6-1-high",
+    "sol-6-2-high",
+    "gemini-hydrogen-high",
+    "gemini-neon-high"
+  ],
+  "judges": [
+    "opus-5-5-medium",
+    "sol-6-2-high"
+  ]
+}

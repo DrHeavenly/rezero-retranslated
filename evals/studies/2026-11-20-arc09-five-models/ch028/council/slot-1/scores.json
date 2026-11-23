@@ -1,0 +1,62 @@
+{
+  "full_read": true,
+  "ranking": ["D", "B", "A", "E", "C"],
+  "candidates": {
+    "D": {
+      "status": "translation", "rank": 1,
+      "fidelity": 8.8, "english": 8.6, "voice": 8.8, "completeness": 9.8, "overall": 8.9,
+      "summary": "Most accurate: correct fang-prop reading, consistent ―― and 否 pivots kept; minor embellishments ('Never. Not for a single instant.', 'refused to look').",
+      "observations": [
+        {"kind": "strength", "severity": "major", "jp": "それに両手の剣の剣先をピタリと合わせ", "en": "set the points of the swords in both hands squarely against the fangs", "explanation": "それ = the fangs; it keeps the logic of the upper/lower-jaw counterfactual, which three drafts lose."},
+        {"kind": "defect", "severity": "minor", "jp": "断じて、否だった。", "en": "Never. Not for a single instant.", "explanation": "Embellishes a curt denial."},
+        {"kind": "defect", "severity": "minor", "jp": "見られなかったから知らないのだ", "en": "he did not know it because he had refused to look", "explanation": "見られなかった = could not bear to look; 'refused' shifts it."},
+        {"kind": "defensible", "severity": "minor", "jp": "横槍という決まり手", "en": "delivered by a thrust from the side", "explanation": "Keeps the spear image; the interference idiom only partly comes through."}
+      ]
+    },
+    "B": {
+      "status": "translation", "rank": 2,
+      "fidelity": 8.5, "english": 9.1, "voice": 8.4, "completeness": 8.8, "overall": 8.6,
+      "summary": "Most idiomatic English, correct fang reading, excellent closing idiom; loses most ―― and several 否 pivots and one contrast clause.",
+      "observations": [
+        {"kind": "strength", "severity": "major", "jp": "横槍という決まり手", "en": "the deciding stroke was a thrust from the sidelines", "explanation": "Captures both the spear and the 'interference' sense of 横槍."},
+        {"kind": "strength", "severity": "major", "jp": "それに両手の剣の剣先をピタリと合わせ", "en": "lined up the points of the swords in his hands precisely with the fangs", "explanation": "Correct referent."},
+        {"kind": "defect", "severity": "moderate", "jp": "――否、我が物としたのか", "en": "Or had he made her his", "explanation": "Drops the 否 self-correction; the ―― openings are stripped systematically."},
+        {"kind": "defect", "severity": "minor", "jp": "思い出せないのではなく、見られなかったから知らないのだ", "en": "He'd never been able to look.", "explanation": "Omission: the 'not that he couldn't remember' contrast is lost (anchor: 'He'd never been able to look.')."},
+        {"kind": "uncertain", "severity": "minor", "jp": "あんたのやり方じゃ、ルアンナが、取り戻せない", "en": "Your way, we can't... get Louanna back.", "explanation": "The inserted 'we' is an unforced interpretation."}
+      ]
+    },
+    "A": {
+      "status": "translation", "rank": 3,
+      "fidelity": 8.4, "english": 8.5, "voice": 8.5, "completeness": 9.7, "overall": 8.6,
+      "summary": "Accurate and plain; keeps deliberate repetition; misreads the fang prop; one grammatical slip.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "吹き荒ぶ風、放たれる荒ぶる『神龍』の咆哮", "en": "The raging wind, the roar unleashed by the raging Divine Dragon", "explanation": "Keeps the source's deliberate 荒ぶ/荒ぶる echo."},
+        {"kind": "defect", "severity": "moderate", "jp": "それに両手の剣の剣先をピタリと合わせ", "en": "brought the tips of his two swords into perfect alignment against one another", "explanation": "それ = the fangs, not the other blade; the counterfactual loses its sense."},
+        {"kind": "defect", "severity": "minor", "jp": "言ってはならないことを口走ったあと", "en": "after blurting out what he must never have said", "explanation": "Ungrammatical; should be 'should never have said'."},
+        {"kind": "defect", "severity": "minor", "jp": "宿業", "en": "It was a destiny", "explanation": "Loses the karmic weight."}
+      ]
+    },
+    "E": {
+      "status": "translation", "rank": 4,
+      "fidelity": 8.4, "english": 8.3, "voice": 8.4, "completeness": 9.7, "overall": 8.5,
+      "summary": "Faithful emphasis marks and good closing idiom; misreads the fang prop, drops the だの reporting frame, comma-chopped dialogue.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "横槍という決まり手", "en": "the move that decided it—a spear thrust in from the side", "explanation": "Renders the sumo-style 決まり手 well."},
+        {"kind": "defect", "severity": "moderate", "jp": "それに両手の剣の剣先をピタリと合わせ", "en": "brought the points of the swords in his two hands precisely together, tip to tip", "explanation": "Misreads the referent of それ (the fangs)."},
+        {"kind": "defect", "severity": "moderate", "jp": "母さんを死なせただの、加護を奪っただの！", "en": "He killed Mom, he stole the blessing!", "explanation": "Drops the reporting frame, so for a moment Heinkel seems to accuse his son."},
+        {"kind": "defect", "severity": "minor", "jp": "俺が、やらなきゃ、いけないことなんだ", "en": "I'm the one, who has to, do this.", "explanation": "Copies the Japanese commas into ungrammatical English."}
+      ]
+    },
+    "C": {
+      "status": "translation", "rank": 5,
+      "fidelity": 8.3, "english": 8.3, "voice": 8.3, "completeness": 9.7, "overall": 8.4,
+      "summary": "Vigorous fight prose, but misreads the fang prop, adds embellishments and has a doubled clause in the climactic outburst.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "指先を足首を膝を股関節を腰を肋骨を肩を首を頭頂を脱力し", "en": "went completely limp in sync with the tail's sweep—fingertips, ankles, knees", "explanation": "Keeps the breathless list."},
+        {"kind": "defect", "severity": "moderate", "jp": "それに両手の剣の剣先をピタリと合わせ", "en": "pressed the tips of the swords in both hands flush against each other", "explanation": "Misreads the referent of それ (the fangs)."},
+        {"kind": "defect", "severity": "minor", "jp": "お前のせいでテレシアが……お前の祖母が死んだなどと", "en": "that your grandmother died because of you!!", "explanation": "'because of you' is repeated within the same line."},
+        {"kind": "defect", "severity": "minor", "jp": "白くけぶる世界", "en": "In a world hazed white with smoke", "explanation": "Adds 'smoke'; similarly 'toppling' is added for 割り込み."}
+      ]
+    }
+  }
+}

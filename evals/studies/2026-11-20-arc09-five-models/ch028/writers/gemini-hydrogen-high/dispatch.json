@@ -1,0 +1,12 @@
+{
+  "chat": "fresh native temporary",
+  "model": "Hydrogen",
+  "selector": [
+    "\t\t\t\t\t77 button (selected) Everyday help, 4 Hydrogen",
+    "\t\t\t\t\t80 button Description: Thinking level, Value: High"
+  ],
+  "exact_paste": true,
+  "characters": 9581,
+  "utc": "2026-11-21T02:36:09.486Z",
+  "observed_after_submit": "70 button Description: Hydrogen High, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Hydrogen"
+}

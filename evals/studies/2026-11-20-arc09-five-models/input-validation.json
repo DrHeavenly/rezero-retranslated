@@ -1,0 +1,86 @@
+{
+  "ch007": {
+    "body_units": 183,
+    "dividers": 2,
+    "models": {
+      "opus-5-5-medium": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "8edbd880efa79d9ffddb312fa7b326759348ba9944cf0955e27f2340ced9fd67"
+      },
+      "sol-6-1-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "03b14005d6154918346b9c993e0b8eeff653243bd4a35fa8f11def231583c78d"
+      },
+      "sol-6-2-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "14f136bb6665da406e19fbde87535a52e906f2b63b1cbef162858fa15ed4e5f6"
+      },
+      "gemini-hydrogen-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "4e12e49fdcecdd507fb4dace3a383ff4832387a8b3c2388c9b0e36578e6a566a",
+        "verified_app_selection_and_transport": true
+      },
+      "gemini-neon-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "2aa41b217921506bd058789916c47f8ce4409930dfb37c8d6c1891259f909e47",
+        "verified_app_selection_and_transport": true
+      }
+    }
+  },
+  "ch028": {
+    "body_units": 173,
+    "dividers": 2,
+    "models": {
+      "opus-5-5-medium": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "295d1e471d3f1bf99fc7eae01df5488259aa1c60c4e7c081267c069a524e55d3"
+      },
+      "sol-6-1-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "b4068418361ea26259aca147491e9e96def0a83ab90249537d31ec8e19b11a03"
+      },
+      "sol-6-2-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "a9ff1ce486cb99aa88780846719d700095f7691a23e77962b3fbc7c67b368c27"
+      },
+      "gemini-hydrogen-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "56e0c087af34ed8548fcbc13d6915daed1246ed7d648974affb790079f458614",
+        "verified_app_selection_and_transport": true
+      },
+      "gemini-neon-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "6807a1fc47b84f606ff60d10f555d826971bd2492aabc1af81ef46567254a763",
+        "verified_app_selection_and_transport": true
+      }
+    }
+  },
+  "ch047": {
+    "body_units": 185,
+    "dividers": 2,
+    "models": {
+      "opus-5-5-medium": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "1a3a207d9fa296808aa3d44dd0347d5a15a6f32a33eb04306d73b52756dd81b9"
+      },
+      "sol-6-1-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "968fd397ea55cabdd98db3d9f59294df999617fc50703815de7d410171cd88c8"
+      },
+      "sol-6-2-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "d97686fe4b2e5dc6cee01caa88b5c386bea79128837de8776aa14c73232eacfd"
+      },
+      "gemini-hydrogen-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "291978de4179fc8c346220a5cb622e01dca26d316055e9f47a3348de7ea10488",
+        "verified_app_selection_and_transport": true
+      },
+      "gemini-neon-high": {
+        "matched_both_judge_packets": true,
+        "response_sha256": "ef617b36854f1633ebe6426eb11294d5f6a0b452a5767df79362252898b11023",
+        "verified_app_selection_and_transport": true
+      }
+    }
+  }
+}

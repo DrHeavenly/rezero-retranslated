@@ -1,0 +1,253 @@
+{
+  "full_read": true,
+  "ranking": [
+    "C",
+    "F",
+    "B",
+    "A",
+    "D",
+    "E"
+  ],
+  "candidates": {
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.9,
+      "english": 8.6,
+      "voice": 8.3,
+      "completeness": 10.0,
+      "overall": 8.9,
+      "summary": "Most precise logic and imagery in the set (Book of the Dead reasoning, Rem's promise); flattened Petra honorifics cost voice.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "だから、アルにはそれがあると、そう言い切れるわけではない",
+          "en": "That wasn't to say he could declare for certain that Al had the right, either.",
+          "explanation": "Clean handling of the concessive logic in the Book of the Dead passage."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "立ち上がれないほどの絶望",
+          "en": "a despair so deep he couldn't rise from it",
+          "explanation": "Keeps the full force of the image, which F softens."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "フレデリカ姉様とラム姉様は",
+          "en": "Frederica and Ram, please take care",
+          "explanation": "Petra's 姉様 forms dropped or turned into 'Lady Emilia'; Rem's title is lost entirely at 「レム姉様の頭」 → 'Rem's head'."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "とても、とてもまた",
+          "en": "Once again, so very much,",
+          "explanation": "Slightly stiff rendering of the repeated intensifier."
+        }
+      ]
+    },
+    "F": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.7,
+      "english": 8.5,
+      "voice": 9.0,
+      "completeness": 10.0,
+      "overall": 8.8,
+      "summary": "Best preservation of register and character tics; several small additions and softenings keep it below C on fidelity.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "フレデリカ姉様とラム姉様は",
+          "en": "Big Sister Frederica and Big Sister Ram",
+          "explanation": "Keeps Petra's honorifics; Meili's drawl ('eve~r') and Beatrice's tics are also intact."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "できるだけ思い出さないようにしておきます",
+          "en": "I'll try my best not to remember too much.",
+          "explanation": "Added 'too much' weakens Rem's teasing promise."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. So you did...",
+          "explanation": "Adds an interpretation that the source leaves as a broken-off repetition."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腕をひねられかねない",
+          "en": "twist his arm off",
+          "explanation": "Exaggerates the source; 「立ち上がれないほど」 is also softened to 'could barely stand'."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.6,
+      "english": 8.4,
+      "voice": 8.9,
+      "completeness": 10.0,
+      "overall": 8.7,
+      "summary": "Faithful, lively and good on honorifics; dangling constructions and a few small additions.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その心配は寂しいがいらなくなっている",
+          "en": "lonely as it was to admit, they no longer had to worry about her",
+          "explanation": "Handles the Shaula beat well."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "逃げ遅れたベアトリスのほっぺが",
+          "en": "Having missed her chance to escape, her cheeks were poked",
+          "explanation": "Dangling modifier; a similar problem appears at 'So saying, the man who greeted'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "もしかして、俺が思ってたより",
+          "en": "Wait a second. Is the 'Sage's' tower",
+          "explanation": "Adds a beat that is not in the source; 'twist his arm off' also exaggerates."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "ようやく、ヴォラキアからルグニカへ帰還し",
+          "en": "She had finally returned from Vollachia",
+          "explanation": "Narrows a return the whole party made to Rem alone."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.3,
+      "english": 9.2,
+      "voice": 8.6,
+      "completeness": 9.6,
+      "overall": 8.6,
+      "summary": "Best English prose, but drops 主 (master) and paraphrases the title-linked greeting.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "だから、あなたは卑怯です",
+          "en": "That's why you fight dirty.",
+          "explanation": "Idiomatic and true to Rem's tone."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "心から親愛を寄せていた主、プリシラ・バーリエル",
+          "en": "the lady he loved from the bottom of his heart",
+          "explanation": "Drops the master–retainer relationship and makes the bond read as romantic."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "砂風の中、いらっしゃい",
+          "en": "Welcome. Some wind out there.",
+          "explanation": "Paraphrases the set greeting that links to the chapter title; opening ―― dashes are also dropped."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "プリシラと同じ状況に陥り",
+          "en": "as Al had lost Priscilla",
+          "explanation": "The source more likely means Priscilla's irreversible situation, but A's gloss is possible."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.5,
+      "english": 8.5,
+      "voice": 7.6,
+      "completeness": 9.8,
+      "overall": 8.5,
+      "summary": "Accurate on the hard passages, but repeatedly flattens Beatrice's, Petra's and Meili's voices.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "だから、アルにはそれがあると、そう言い切れるわけではない",
+          "en": "That did not mean he could declare with certainty that Al had either the right or the strength",
+          "explanation": "Accurate on the logic."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "前は連れの治療で顔を出さなかっただけなのよ",
+          "en": "I only stayed away because I was treating",
+          "explanation": "Drops Beatrice's tic and switches her to 'I'; tics are also missing at 'Betty is cross!' and 'Concentrate on yourself.'"
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "エミリア姉様とかレム姉様の頭",
+          "en": "Do you pat Emilia's head? Or Rem's?",
+          "explanation": "Petra's 姉様 is dropped throughout; Meili's drawl is flattened to 'Hi there, mister.'"
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "「だねー」と頷いていた",
+          "en": "There sure is. You warned me beforehand",
+          "explanation": "Petra's nod-line is folded into her next speech, merging two beats into one."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 6,
+      "fidelity": 8.3,
+      "english": 7.9,
+      "voice": 8.4,
+      "completeness": 10.0,
+      "overall": 8.4,
+      "summary": "Literal and complete, with consistent honorifics, but has the most stiff literalisms and two small logic slips.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "だから、アルにはそれがあると",
+          "en": "Which was why he couldn't flatly declare",
+          "explanation": "The most literal handling of だから in the set."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "塔への到達という報告を聞いた店主",
+          "en": "heard the report that someone had reached the tower",
+          "explanation": "'Someone' blurs Subaru's own report to the proprietor."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "今回は一緒にいきますっ",
+          "en": "I'm going this time too!",
+          "explanation": "'Too' contradicts Petra's complaint that she is always left behind."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "目を白黒させると",
+          "en": "eyes went wide and spun",
+          "explanation": "Awkward literalism; similar stiffness at 'Is that so?!' / 'It is so!'."
+        }
+      ]
+    }
+  }
+}

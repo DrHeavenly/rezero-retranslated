@@ -1,0 +1,61 @@
+{
+  "full_read": true,
+  "ranking": ["B", "D", "E", "A", "C"],
+  "candidates": {
+    "B": {
+      "status": "translation", "rank": 1,
+      "fidelity": 8.9, "english": 8.6, "voice": 8.8, "completeness": 9.8, "overall": 8.9,
+      "summary": "The most consistently faithful draft, with every character's voice intact; only minor drifts.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "……砂風の中、いらっしゃい", "en": "...Welcome in, out of the sand wind.", "explanation": "Keeps the greeting's tie to the title, which D drops."},
+        {"kind": "strength", "severity": "minor", "jp": "その、対策と待ち合わせなんだ", "en": "We're actually meeting up with our countermeasure right here.", "explanation": "Sets up Meili's entrance cleanly and accurately."},
+        {"kind": "defensible", "severity": "minor", "jp": "アルにはそれがあると、そう言い切れるわけではない", "en": "Al had what it took", "explanation": "それ most naturally means 資格 (the right); 'what it took' leans toward ability."},
+        {"kind": "preference", "severity": "minor", "jp": "実際、自分の髪の毛をアトラクション扱いされる", "en": "Predictably, having her hair treated", "explanation": "'Predictably' drifts slightly from 実際."}
+      ]
+    },
+    "D": {
+      "status": "translation", "rank": 2,
+      "fidelity": 8.6, "english": 9.0, "voice": 8.7, "completeness": 9.5, "overall": 8.8,
+      "summary": "The most natural English, with voices preserved, but several small liberties with images and logic.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "だから、あなたは卑怯です", "en": "That's why you fight dirty.", "explanation": "A sharp, idiomatic rendering of 卑怯."},
+        {"kind": "defect", "severity": "minor", "jp": "……砂風の中、いらっしゃい", "en": "...Welcome. Some wind out there.", "explanation": "Loses the formulaic greeting and its echo of the title."},
+        {"kind": "defect", "severity": "minor", "jp": "いつまで経っても成長できないスバルでも", "en": "However long it took him to grow up", "explanation": "The source says he never grows up; D reframes it as a question of timing."},
+        {"kind": "defect", "severity": "minor", "jp": "傲慢で尊大なものばかりだが", "en": "each one more haughty and imperious than the last", "explanation": "Adds an escalation the source does not have."}
+      ]
+    },
+    "E": {
+      "status": "translation", "rank": 3,
+      "fidelity": 8.6, "english": 8.6, "voice": 7.6, "completeness": 9.6, "overall": 8.6,
+      "summary": "Accurate and clean, but flattens the voices of Beatrice, Petra, Garfiel and Meili.",
+      "observations": [
+        {"kind": "strength", "severity": "minor", "jp": "そう言い切れるわけではない", "en": "Al had either the right or the strength", "explanation": "Handles the ambiguity of それ well."},
+        {"kind": "defect", "severity": "major", "jp": "フレデリカ姉様とラム姉様は", "en": "Frederica, Ram, please take care", "explanation": "Drops Petra's 姉様; together with Beatrice losing なのよ and Garfiel losing 兄ィ, this flattens the cast's voices."},
+        {"kind": "defect", "severity": "minor", "jp": "元気してそうでよかったわあ", "en": "I'm glad to see you're doing well.", "explanation": "Meili's drawn-out speech is lost."},
+        {"kind": "defect", "severity": "minor", "jp": "離れていた時間が愛を育てるのさ", "en": "Time apart makes love grow fonder", "explanation": "Mixes up the proverb."}
+      ]
+    },
+    "A": {
+      "status": "translation", "rank": 4,
+      "fidelity": 8.4, "english": 7.9, "voice": 8.4, "completeness": 9.7, "overall": 8.4,
+      "summary": "Close to the source and keeps the honorifics, but has a reversal in Petra's line and stiff literalisms.",
+      "observations": [
+        {"kind": "defect", "severity": "moderate", "jp": "わたし、今回は一緒にいきますっ", "en": "I'm going this time too!", "explanation": "'Too' contradicts the contrast with her always being left behind (いつも置いてけぼり)."},
+        {"kind": "defect", "severity": "minor", "jp": "塔への到達という報告を聞いた店主", "en": "the report that someone had reached the tower", "explanation": "Blurs that the report is Subaru's own news that he made it."},
+        {"kind": "defect", "severity": "minor", "jp": "目を白黒させると", "en": "eyes went wide and spun", "explanation": "An awkward literalism."},
+        {"kind": "strength", "severity": "minor", "jp": "任せッとけや、オットー兄ィ", "en": "leave it ta me, Otto-bro", "explanation": "Preserves Garfiel's register."}
+      ]
+    },
+    "C": {
+      "status": "translation", "rank": 5,
+      "fidelity": 8.2, "english": 7.8, "voice": 8.4, "completeness": 9.7, "overall": 8.3,
+      "summary": "Lively voices, but two distortions in emotional beats and wordy prose.",
+      "observations": [
+        {"kind": "defect", "severity": "moderate", "jp": "レムをゆっくり休ませたいの", "en": "let her rest in peace", "explanation": "This English idiom means death, distorting Ram's line about her returned sister."},
+        {"kind": "defect", "severity": "moderate", "jp": "とても、とてもまた", "en": "Once again—all too easily", "explanation": "The repetition stresses how much he burdened them; 'all too easily' changes the meaning."},
+        {"kind": "defect", "severity": "minor", "jp": "そう言って胸を押され", "en": "Poked lightly in the chest", "explanation": "The source says pushed, not poked."},
+        {"kind": "strength", "severity": "minor", "jp": "砂だらけなんだからあ", "en": "as covered in sand as eve~r", "explanation": "Keeps Meili's drawl."}
+      ]
+    }
+  }
+}

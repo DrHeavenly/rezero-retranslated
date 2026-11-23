@@ -1,0 +1,3135 @@
+{
+  "opus-5-5-medium": {
+    "response_sha256": "8edbd880efa79d9ffddb312fa7b326759348ba9944cf0955e27f2340ced9fd67",
+    "candidate_sha256": "ecc7925e3e54449faf6f0c242ed3824d4621f1173e7e512dc73ef9fd7121b54d",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 1,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 5,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 6,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 7,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 8,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 9,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 10,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 11,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 12,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 13,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 14,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 16,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 17,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 18,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 19,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 21,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 22,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 23,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 24,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 25,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 27,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 29,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 30,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 31,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 32,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 34,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 35,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 37,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 38,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 39,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 41,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 41,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 42,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 43,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 44,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 47,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 51,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 52,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 53,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 54,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 56,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 57,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 58,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 59,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 60,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 61,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 65,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 66,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 69,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 70,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 72,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 74,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 75,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 77,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 78,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 79,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 80,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 82,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 86,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 89,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 90,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 91,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 92,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 93,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 97,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 99,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 100,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 102,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 105,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 106,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 107,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 108,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 109,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 111,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 113,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 114,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 117,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 119,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 120,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 120,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 121,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 123,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 124,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 125,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 131,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 132,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 133,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 134,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 136,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 137,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 139,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 140,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 141,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 142,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 143,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 144,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 148,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 149,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 150,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 151,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 152,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 153,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 154,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 155,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 156,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 157,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 158,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 160,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 162,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 163,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 165,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 166,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 167,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 168,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 170,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 171,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 173,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 174,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 177,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 180,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 181,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 183,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "sol-6-1-high": {
+    "response_sha256": "03b14005d6154918346b9c993e0b8eeff653243bd4a35fa8f11def231583c78d",
+    "candidate_sha256": "f2483f5a7757218beec0e95163e22fb5552ac4188b3226e09da9e015dbf4b918",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 58,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "sol-6-2-high": {
+    "response_sha256": "14f136bb6665da406e19fbde87535a52e906f2b63b1cbef162858fa15ed4e5f6",
+    "candidate_sha256": "aa3acf96e100cfa0915d12116982c6aaf06d51d0cff4808915e0f8d5a009283d",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 41,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 41,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 89,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 106,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 111,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 120,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 120,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "gemini-hydrogen-high": {
+    "response_sha256": "4e12e49fdcecdd507fb4dace3a383ff4832387a8b3c2388c9b0e36578e6a566a",
+    "candidate_sha256": "e16713f1cef04821c528561baa77c06d26de5764cd528af1b4fdcd98e8fce7e8",
+    "outer_fence_removed": false,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 5,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 6,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 7,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 8,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 9,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 10,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 12,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 13,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 14,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 16,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 17,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 18,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 19,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 21,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 22,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 23,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 24,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 25,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 27,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 29,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 30,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 31,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 32,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 34,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 35,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 36,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 38,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 39,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 41,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 41,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 42,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 43,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 44,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 45,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 47,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 52,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 53,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 54,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 56,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 57,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 58,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 59,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 60,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 65,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 66,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 69,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 70,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 72,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 74,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 75,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 77,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 78,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 79,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 80,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 86,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 89,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 90,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 91,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 92,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 93,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 97,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 99,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 100,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 101,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 102,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 105,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 106,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 107,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 108,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 109,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 111,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 114,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 117,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 119,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 120,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 120,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 121,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 123,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 124,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 125,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 127,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 131,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 132,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 133,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 134,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 136,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 137,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 139,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 140,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 141,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 143,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 144,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 148,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 149,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 150,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 151,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 152,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 153,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 155,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 156,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 157,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 158,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 160,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 162,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 163,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 165,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 166,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 167,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 168,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 170,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 171,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 172,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 173,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 177,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 180,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 181,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 183,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "gemini-neon-high": {
+    "response_sha256": "2aa41b217921506bd058789916c47f8ce4409930dfb37c8d6c1891259f909e47",
+    "candidate_sha256": "706529a6cb20662b00983f9c5aa41d64919a48f9f6be86920070513cb7f60fd2",
+    "outer_fence_removed": false,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 6,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 7,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 8,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 9,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 10,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 13,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 14,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 16,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 17,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 18,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 19,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 21,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 22,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 23,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 24,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 27,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 29,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 30,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 31,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 32,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 34,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 35,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 36,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 38,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 39,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 41,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 41,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 42,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 43,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 44,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 45,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 47,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 52,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 54,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 57,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 58,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 59,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 60,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 65,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 66,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 69,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 70,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 72,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 74,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 75,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 77,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 78,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 79,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 80,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 86,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 89,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 90,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 91,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 92,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 93,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 95,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 97,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 99,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 100,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 102,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 105,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 106,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 108,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 109,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 111,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 114,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 117,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 119,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 120,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 120,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 121,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 123,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 124,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 125,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 127,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 131,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 132,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 133,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 134,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 136,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 137,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 139,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 140,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 141,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 143,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 144,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 148,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 149,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 150,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 151,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 152,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 153,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 155,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 156,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 157,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 158,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 160,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 162,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 163,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 165,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 166,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 167,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 168,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 170,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 171,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 172,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 173,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 177,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 180,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 181,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 183,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "neon-tasks": {
+    "response_sha256": "5caee4f0db772e2701a80dce593a15c97508568420accf082c40872bcfb69f9b",
+    "candidate_sha256": "ed3042edb2de95d0598d5ad0b30572d0d589d603d08f522152481cff4a20ff67",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "typography",
+          "paragraph": 4,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 5,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 6,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 7,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 8,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 9,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 10,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 12,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 13,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 14,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 15,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 16,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 17,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 18,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 19,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 21,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 22,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 23,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 24,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 25,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 27,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 28,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 29,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 30,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 31,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 32,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 33,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 34,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 35,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 36,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 38,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 39,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 40,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 41,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 41,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 42,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 43,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 44,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 45,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 47,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 52,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 53,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 54,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 57,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 58,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 59,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 60,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 61,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 64,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 65,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 66,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 69,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 70,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 72,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 73,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 74,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 75,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 77,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 78,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 79,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 80,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 83,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 84,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 86,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 89,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 90,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 91,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 92,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 93,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 97,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 98,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 99,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 100,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 101,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 102,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 103,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 104,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 105,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 106,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 108,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 109,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 110,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 111,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 114,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 117,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 119,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 120,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 120,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "typography",
+          "paragraph": 121,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 123,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 124,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 125,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 126,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 127,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 129,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 131,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 132,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 133,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 134,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 136,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 137,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 138,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 139,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 140,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 141,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 143,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 144,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 145,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 146,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 148,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 149,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 150,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 151,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 152,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 153,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 155,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 156,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 157,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 158,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 159,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 160,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 161,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 162,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 163,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 164,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 165,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 166,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 167,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 168,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 169,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 170,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 171,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 173,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 177,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 180,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 181,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 182,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        },
+        {
+          "check": "typography",
+          "paragraph": 183,
+          "reason": "Use curly quotes/apostrophes and single ellipses"
+        }
+      ],
+      "source_body_units": 183,
+      "english_body_units": 183,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  }
+}

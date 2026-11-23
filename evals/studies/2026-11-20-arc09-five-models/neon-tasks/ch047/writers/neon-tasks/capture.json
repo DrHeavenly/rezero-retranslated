@@ -1,0 +1,12 @@
+{
+  "method": "Task-written local file",
+  "bytes": 20884,
+  "selector": "75 button Description: Neon, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+  "controls": [
+    "75 button Description: Neon, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+    "90 button Description: Copy response, ID: copy-button",
+    "107 button Description: Completed, Help: Show plan progress, Secondary Actions: Increment, Decrement, Delete, Cancel, Move previous, Move next, Remove from toolbar"
+  ],
+  "captured_utc": "2026-11-21T04:59:33.850Z",
+  "workspace_bytes": 20884
+}

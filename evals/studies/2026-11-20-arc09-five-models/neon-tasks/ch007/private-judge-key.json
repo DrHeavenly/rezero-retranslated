@@ -1,0 +1,24 @@
+{
+  "slot-1": {
+    "judge": "opus-5-5-medium",
+    "labels": {
+      "A": "sol-6-2-high",
+      "B": "gemini-neon-high",
+      "C": "neon-tasks",
+      "D": "sol-6-1-high",
+      "E": "opus-5-5-medium",
+      "F": "gemini-hydrogen-high"
+    }
+  },
+  "slot-2": {
+    "judge": "sol-6-2-high",
+    "labels": {
+      "A": "sol-6-1-high",
+      "B": "neon-tasks",
+      "C": "opus-5-5-medium",
+      "D": "gemini-hydrogen-high",
+      "E": "sol-6-2-high",
+      "F": "gemini-neon-high"
+    }
+  }
+}

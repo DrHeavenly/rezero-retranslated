@@ -1,0 +1,282 @@
+{
+  "full_read": true,
+  "ranking": [
+    "A",
+    "D",
+    "E",
+    "C",
+    "B"
+  ],
+  "candidates": {
+    "D": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.8,
+      "english": 9.2,
+      "voice": 9.1,
+      "completeness": 9.4,
+      "overall": 9.0,
+      "summary": "The most fluid English, with especially clear midair action and distinctive speech. The closing change to first person, the shortened death ratio, and reduced pause punctuation put it just behind A.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "歯ァ食い縛っとけ",
+          "en": "grit yer teeth",
+          "explanation": "The brusque imperative sounds like the same boy who later calls Otto Big Bro. Young master gives the dragon a plainly different relationship to Otto."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "「してやったりだ」と。",
+          "en": "the joke was on them",
+          "explanation": "The laughter and recognition of Otto’s old character support reading the thought as his own small victory. The phrasing settles the direction of the gloat where the Japanese leaves its speaker implicit."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "思考停止は悪だ",
+          "en": "giving up on thinking was wrong",
+          "explanation": "This gives Priscilla’s warning its practical weight. The same principle carries into Rem’s split-second replanning, and the wording avoids the heightened religious shade of A, B, C and E’s ‘sin.’"
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "踏ん張るのに用い",
+          "en": "She planted herself on it, hauled on the line, and reeled Emilia up by the chain.",
+          "explanation": "The sequence makes the footing, chain tension, and direction of rescue immediately legible. It preserves the fishing image in a smoother sentence than E’s ‘single hooked catch.’"
+        },
+        {
+          "kind": "preference",
+          "severity": "moderate",
+          "jp": "自分が硬い岩場の大地にうつ伏せに倒れているのがわかった",
+          "en": "I realized I was lying facedown on the hard, rocky ground.",
+          "explanation": "First person creates a deliberate echo of the opening and is possible in subject-light Japanese. Here it makes the named narration in the closing line a sharper viewpoint switch than the source requires."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "somewhere around nine parts dead to one part alive",
+          "explanation": "Nearby English anchor. The nine-to-one ratio survives, but the setup that explicitly invokes half dead and then rejects it is omitted. That setup gives the grim arithmetic its dry humor."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.7,
+      "english": 8.1,
+      "voice": 8.4,
+      "completeness": 9.6,
+      "overall": 8.6,
+      "summary": "Careful about repetition, action logic, and scene structure. English stiffness and occasional additions to the source’s viewpoint or action keep it below E.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "何か、できることはありませんか？",
+          "en": "Is there nothing I can do?",
+          "explanation": "The Japanese is a courteous offer to help. The English negative question suggests that Otto anticipates being unable to contribute, which weakens the initiative that prompts the two responses."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "倍化の倍化の倍化して",
+          "en": "doubling its mass, doubling it again, doubling it again",
+          "explanation": "The full threefold beat sets up Yae’s triple carving and splitting. C also keeps the estimate in 十メートル級 with ‘ten-meter-class,’ where A, B and D give an unqualified measurement."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "飛んでくるヤエに左の剛腕を叩き付ける",
+          "en": "she slammed her mighty left arm into the flying Yae.",
+          "explanation": "The English reports contact. Yae dodges in the following beat, so the attack has to be understood as aimed at her. A and D keep the trajectory clear."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "手に取るようにわかった",
+          "en": "Rem could read like the palm of her hand",
+          "explanation": "The idiom signals how readily Rem reads Yae’s feelings, a confidence that sets up Yae’s sharp correction. The English image is hard to parse and slows the exchange."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "相手も返事を期待していなかった",
+          "en": "She hadn't expected an answer either",
+          "explanation": "The Japanese leaves the speaker’s gender unstated. The battlefield establishes the speaker’s role in the fight, and the packet gives no firm ground for ‘she.’ A preserves that uncertainty."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "半死半生どころか九割死一割生ぐらい",
+          "en": "not half dead and half alive, but more like ninety percent dead and ten percent alive",
+          "explanation": "Both halves of the grotesque calculation survive with the approximate ratio and dry cadence. D drops the setup."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.1,
+      "english": 8.8,
+      "voice": 8.9,
+      "completeness": 9.6,
+      "overall": 9.1,
+      "summary": "The strongest balance of fidelity, readable action, and social register. It keeps the sensed and audible voices distinct and handles the unnamed closing speaker carefully. Some titles and movement phrasing are stiff.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "感じる『声』と聞こえる声と",
+          "en": "The ‘voices’ I felt and the voices I heard",
+          "explanation": "The differentiated marks persist through the dragon and boy’s double-voiced speech. A’s nested quotes make the overlap visible, with plain ‘voices’ at Otto’s later comment about sincerity."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "勝ち逃げ",
+          "en": "I’d have gotten away! With the win!",
+          "explanation": "Al claims victory as well as escape, and the interrupted cadence fits the exchange of blows. B’s ‘clean getaway’ carries only the escape."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "横殴りの豪風を纏った氷槌",
+          "en": "the ice hammer swept sideways in a gale",
+          "explanation": "The source gives the sideways motion to the gale enveloping the hammer. The draft assigns lateral motion to the hammer, making the trajectory more specific than the Japanese."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "じゃあ、あなたはアルに期待してないの？",
+          "en": "Then aren’t you counting on Al?",
+          "explanation": "Emilia turns Yae’s challenge back on her with the same language of reliance. The draft makes the reason for Yae’s hesitation clearer than E’s shift toward expecting ‘a lot.’"
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "『氷結の魔女』",
+          "en": "‘Witch of Glaciation.’",
+          "explanation": "This can convey freezing as a process, but ‘glaciation’ sounds geological in a spoken battle introduction. C’s ‘Witch of Ice’ is easier to say and gives up some specificity."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全ての起点は相手とその相手",
+          "en": "all originated with the speaker and the speaker’s opponent",
+          "explanation": "The draft makes both participants identifiable by role and leaves the voice’s gender open, a distinction the other drafts settle. The repeated noun is slightly stiff, but the delayed reveal of Roswaal remains clear."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.2,
+      "english": 8.4,
+      "voice": 8.6,
+      "completeness": 9.6,
+      "overall": 8.4,
+      "summary": "Energetic and structurally complete, with strong character markers and a clear account of the time reset. It makes several consequential choices about agency and implication that the source leaves open.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "自分をこうした誰かがいるなら、「してやったりだ」と。",
+          "en": "they must be gloating, \"Got him.\"",
+          "explanation": "The translation assigns the triumph to the person responsible. Imagined enemy gloating is possible with the subject unexpressed, but the immediately preceding recognition and laugh favor Otto claiming a small victory. ‘Must’ makes the alternative categorical."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ちゃんとした声になっていたか",
+          "en": "had formed proper words",
+          "explanation": "Otto wonders whether the sensed voice has become an audible voice. ‘Proper words’ redirects the question toward articulation and blurs the opening’s central distinction."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "万能お役立ちメイド、ヤエちゃんです",
+          "en": "all-purpose, super-useful maid, Yae-chan!",
+          "explanation": "The sales-pitch enthusiasm and playful self-address distinguish Yae from formal Rem. The choice preserves the self-diminutive more explicitly than A’s bare ‘Yae.’"
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "勝ち逃げ",
+          "en": "My clean getaway!",
+          "explanation": "Al’s defense also claims the previous round as a win. Losing that claim changes the banter, which A and E preserve."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "権能により",
+          "en": "Having shifted the battlefield to a barren rocky wasteland",
+          "explanation": "The opening participle makes the usurper the apparent agent of the relocation. The Japanese attributes the shift to the Witch’s Authority and then introduces the combatants, a relation spelled out cleanly in A and E."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "耳鳴りはうるさいを通り越して無音となる",
+          "en": "the ringing in his ears crossed past deafening into sheer silence",
+          "explanation": "The sound collapsing into silence retains the source’s paradox and cues the last failed attempt to hear. The close third person sustains the delayed identification of the injured man."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 8.6,
+      "voice": 8.8,
+      "completeness": 9.6,
+      "overall": 8.7,
+      "summary": "Strong character texture and momentum through all three scenes. It edges C on fluency and voice, with a visible dangling modifier and several smaller shifts in action and dialogue.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "俺様だけじゃ足りねェ分を",
+          "en": "Whatever my amazin' self ain't enough for",
+          "explanation": "The repeated self-aggrandizing pronoun creates an audible tension with Garf’s admission of inadequacy. E gives that tic English form where A and D convey the swagger mainly through dialect."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "地べたに座った自分に地竜が寄り添い",
+          "en": "Sitting on the bare ground, the earth dragon pressed close beside me",
+          "explanation": "The opening modifier attaches to the dragon. Otto is the one sitting on the bare ground, and the dragon draws close to him. A places both bodies accurately."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "同時に放たれ",
+          "en": "the morningstar shot forth with the force of a cannonball at the same moment the ice hammer struck",
+          "explanation": "The source synchronizes the launch of the two weapons. E synchronizes the ball’s launch with the hammer’s impact, altering the sequence of the combined attack."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "モーニング氷塊スターを刻み、刻み、刻み",
+          "en": "slicing, slicing, slicing the morning-iceberg-star",
+          "explanation": "The three beats answer Rem’s three coatings. ‘Iceberg’ enlarges the image slightly, and the compact coinage makes the weapon joke easy to catch at speed."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "アルに期待してないの？",
+          "en": "aren't you expecting a lot from Al?",
+          "explanation": "Emilia asks whether Yae is counting on Al at all. ‘A lot’ shifts her challenge to the degree of expectation and weakens its connection to the earlier claim about a dear person’s trust."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "簒奪者と、正当なる竜人とが相対する",
+          "en": "stood face-to-face with a rightful dragonkin",
+          "explanation": "E keeps the usurper and the rightful opponent distinct. The preceding sentence assigns the relocation to the Witch’s Authority, so the reader enters the last scene with both the combatants and the cause of the move clear."
+        }
+      ]
+    }
+  }
+}

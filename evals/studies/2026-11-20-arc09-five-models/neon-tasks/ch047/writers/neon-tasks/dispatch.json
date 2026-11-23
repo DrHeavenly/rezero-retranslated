@@ -1,0 +1,16 @@
+{
+  "exact_paste": true,
+  "characters": 9262,
+  "selector": [
+    "\t\t\t73 button arc09-ch047-neon-task",
+    "\t\t\t75 button Description: Neon, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+    "\t\t\t\t\t\t79 button (selected) Deeper analysis, 4 Neon",
+    "\t\t\t\t84 button (selected) Description: Task, Help: Switch to chat (⌘.), ID: chat-input-mode-assign"
+  ],
+  "folder": "73 button arc09-ch047-neon-task",
+  "after": [
+    "75 button Description: Neon, Choose model, Help: Next model (⇧⌘]), Next model (⇧⌘]), ID: tab_stop_model_selector, Secondary Actions: Neon",
+    "76 button Description: Stop response, ID: stop_button"
+  ],
+  "captured_utc": "2026-11-21T04:56:12.052Z"
+}

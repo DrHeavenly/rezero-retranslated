@@ -1,0 +1,303 @@
+{
+  "full_read": true,
+  "ranking": [
+    "C",
+    "B",
+    "A",
+    "D",
+    "E"
+  ],
+  "candidates": {
+    "B": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.8,
+      "english": 8.7,
+      "voice": 8.3,
+      "completeness": 9.6,
+      "overall": 8.8,
+      "summary": "The most careful about Subaru’s uncertainty over Priscilla and Al. The tavern reveal reads cleanly. Petra’s forms of address and Rem’s teasing are less distinct than in C, and the handover briefly puts the drinks in the wrong order.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "冷たいミルクのグラスを最後に差し出す",
+          "en": "the glass of cold milk Subaru had ordered last",
+          "explanation": "The proprietor serves the cold glass last. Subaru ordered first. Moving the timing onto the order contradicts the opening exchange."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "それを彼が読むことを拒絶しないのではとも思えた",
+          "en": "Subaru felt she might not refuse to let him read it.",
+          "explanation": "The conditional sympathy remains Subaru’s inference. The extra hesitation matters in a scene where he is trying to respect Priscilla’s convictions, and E is more definite at the same point."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "アルにはそれがあると",
+          "en": "Al had either the right or the strength",
+          "explanation": "The preceding sentence raises both entitlement and the ability to endure the reading. The next sentence returns to entitlement, so D’s narrower reading is also plausible."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "できるだけ思い出さないようにしておきます",
+          "en": "I’ll try not to remember too much",
+          "explanation": "Rem teasingly promises to hold off on remembering as far as she can. ‘Too much’ sounds like she intends to allow herself some progress and dulls the joke."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "エミリア姉様とかレム姉様",
+          "en": "Do you pat Emilia’s head? Or Rem’s?",
+          "explanation": "The plain names make fast dialogue, but the missing deferential address matters when Petra asks to be treated on the same footing as the women she looks up to."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その、対策と待ち合わせなんだ",
+          "en": "We’re meeting up with our answer to that.",
+          "explanation": "The concise line leaves the nature of the solution to the entrance reveal."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章",
+          "en": "# Chapter 7 — Reunion in the Sand-Laden Wind",
+          "explanation": "Title anchor for a true omission. The title preserves the installment number 7 and omits the Japanese title’s ninth-division marker."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.4,
+      "english": 8.5,
+      "voice": 8.6,
+      "completeness": 9.6,
+      "overall": 8.6,
+      "summary": "Lively repartee, with Garfiel and the head-pat exchange especially distinct. Several additions intensify the source, and the flashback becomes less precise about Subaru’s reservations concerning Al.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "なんだ、その絵面",
+          "en": "What the hell is this sight?",
+          "explanation": "The proprietor’s dry interruption gets both an added swear and an awkward literal ‘sight’. B and C keep the reaction short and deadpan."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "オットー兄ィ",
+          "en": "Bro Otto",
+          "explanation": "The familiar address carries Garfiel’s affection as well as the rough register of his promise. B keeps the slang but drops that distinction in how he addresses Otto."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それをする資格もないし、読んで耐えられるものとも思えなかった。だから、アルにはそれがあると",
+          "en": "Not that he could say for certain Al had what it took, either.",
+          "explanation": "Subaru has raised both the right to read and the ability to bear it. The follow-up sounds chiefly like a test of Al’s mettle, weakening the link to the next paragraph about who has the right."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "今なら撫で放題かしら",
+          "en": "Right now it is all-you-can-pat, I suppose.",
+          "explanation": "‘All-you-can-pat’ gives Beatrice’s mock offer the sound of an advertised deal and carries the joke into Subaru’s plea to keep the service running."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腕をひねられかねない",
+          "en": "she might just twist his arm off.",
+          "explanation": "‘Off’ escalates Subaru’s fear from having his arm twisted to having it wrenched off. The source already gets the gag across through his caution."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "その挑戦を阻む要因に一番なりえる",
+          "en": "the single greatest obstacle to that attempt",
+          "explanation": "The source describes what is most likely to stop the upcoming trip. ‘Single greatest’ turns an assessment of likelihood into a categorical comparison of severity."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章",
+          "en": "# Chapter 7 — Reunion in the Sand Wind",
+          "explanation": "Title anchor for a true omission. The title preserves the installment number 7 and omits the Japanese title’s ninth-division marker."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8,
+      "english": 7.8,
+      "voice": 8.4,
+      "completeness": 9.6,
+      "overall": 8.2,
+      "summary": "Keeps the forms of address and Meili’s lilting entrance, but literal English slows the tavern scene. A funerary idiom and greater certainty about Priscilla’s wishes distort the flashback.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "口の中にある砂の感触を指で追い出す",
+          "en": "used a finger to dig out the gritty feel of sand inside his mouth",
+          "explanation": "The English makes a sensation the physical object of ‘dig out’. B’s ‘scrape the grit out of his mouth’ makes the action immediate."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "レムをゆっくり休ませたいの",
+          "en": "I intend to let her rest in peace.",
+          "explanation": "Ram wants her living sister to get some proper rest. The English idiom suggests death in a chapter already occupied with mourning and muddles the setup to Ram’s jab about overwork."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それを彼が読むことを拒絶しないのではとも思えた",
+          "en": "she wouldn't forbid him from doing so.",
+          "explanation": "The surrounding sentence still gives Subaru’s perspective and the condition. Within that condition, ‘wouldn’t forbid’ makes his conclusion firmer than the source’s tentative possibility."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. So you did...",
+          "explanation": "An explicit confirmation replaces the halting repeat through which the proprietor absorbs the news. C and D keep the caught breath within the repeated words."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "やほ、お兄さん、無事に戻ってこられたのねえ",
+          "en": "Yoo-hoo, Big Brother~ Looks like you made it back safe and sound.",
+          "explanation": "The lilting greeting is more distinctive than B’s. ‘Big Brother’ can suggest a literal relationship in English, while the Japanese can also be affectionate address for a familiar older boy or young man."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章",
+          "en": "# Chapter 7 — Reunion in the Sandwind",
+          "explanation": "Title anchor for a true omission. The title preserves the installment number 7 and omits the Japanese title’s ninth-division marker."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.7,
+      "english": 9.3,
+      "voice": 8.9,
+      "completeness": 9.5,
+      "overall": 8.9,
+      "summary": "The most fluid rendering across the banter, flashback and reunion. Petra’s address and Meili’s delivery stay distinct. The biggest loss is the explicit relationship between Al and his liege, and some of the narration’s dash-led beats are smoothed away.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "そのときのミルクマンが俺",
+          "en": "I’m that very same Milk Man.",
+          "explanation": "The emphatic recognition and comic self-bestowed title land together. B’s lowercase ‘milkman’ reads more readily as the everyday occupation."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "左右から異なる指につつかれる",
+          "en": "a finger prodded each of her cheeks, one from either side",
+          "explanation": "Both sides remain, but the line leaves less indication that the two people who just agreed about Beatrice’s cheeks both join in."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "心から親愛を寄せていた主、プリシラ・バーリエル",
+          "en": "the lady he loved from the bottom of his heart, Priscilla Barielle",
+          "explanation": "‘The lady he loved’ can imply romance and leaves the relationship of service unstated. D’s use of ‘master’ keeps that fact explicit alongside his affection, which matters to Subaru’s later consideration of who is entitled to read."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "わかります。――だから、あなたは卑怯です",
+          "en": "I do. ...That’s why you fight dirty.",
+          "explanation": "The idiom can convey the affectionate rebuke confirmed by Rem’s later teasing. It also suggests a deliberate tactic more strongly than the broader ‘unfair’ in A and D."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "撫でないな。撫でない",
+          "en": "I don’t pat either of them on the head. I don’t.",
+          "explanation": "The spare echo keeps Subaru’s moment of self-confirmation and sets up Petra’s equally blunt refusal."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "元気してそうでよかったわあ",
+          "en": "look like they’re doing well, too. I’m glaaad.",
+          "explanation": "The stretched vowel gives Meili an audible entrance and preserves the warmth of her greeting, where B’s phrasing is more neutral."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章",
+          "en": "# Chapter 7 — A Reunion in the Sand Wind",
+          "explanation": "Title anchor for a true omission. The title preserves the installment number 7 and omits the Japanese title’s ninth-division marker."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 7.7,
+      "voice": 8.5,
+      "completeness": 9.6,
+      "overall": 8.5,
+      "summary": "Retains Petra’s deference, the repeated physical beats and much of the source’s emotional timing. Syntactic awkwardness recurs, and the report that moves the proprietor loses its immediate connection to Subaru.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "酒場で立て続けにミルクを注文され",
+          "en": "Getting three orders of milk in a row, in a bar of all places, Subaru could see",
+          "explanation": "The introductory phrase grammatically attaches to Subaru. The orders are coming in to the proprietor, whose reaction Subaru is watching."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "アルにはそれがあると",
+          "en": "he couldn't flatly declare that Al did have that right, either.",
+          "explanation": "The next paragraph asks who has the right, which supports this reading. The preceding reference to enduring the experience also leaves room for B’s two-part reading."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "できるだけ思い出さないようにしておきます",
+          "en": "I'll try as hard as I can not to remember anything.",
+          "explanation": "The effort goes into holding back, which makes the pointed joke in Rem’s promise clearer than B’s ‘not to remember too much’."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "塔への到達という報告を聞いた店主",
+          "en": "the owner, having heard the report that someone had reached the tower",
+          "explanation": "The report here is Subaru’s own confirmation that he made it. ‘Someone’ recalls the earlier rumor and loosens the link between Subaru’s answer and the proprietor’s emotional reaction."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "エミリア姉様とかレム姉様",
+          "en": "Emilia-neesama's or Rem-neesama's heads",
+          "explanation": "The repeated address preserves Petra’s deference at precisely the point where she asks to be treated as their equal. The suffix-heavy possessives are less fluid than C’s phrasing."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章",
+          "en": "# Chapter 7 — Reunion in the Sand Wind",
+          "explanation": "Title anchor for a true omission. The title preserves the installment number 7 and omits the Japanese title’s ninth-division marker."
+        }
+      ]
+    }
+  }
+}

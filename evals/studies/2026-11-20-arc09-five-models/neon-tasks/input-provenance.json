@@ -1,0 +1,59 @@
+{
+  "ch007": {
+    "preparation_metadata": {
+      "schema": 1,
+      "kind": "evaluation",
+      "policy": "compact-source-review-v1",
+      "created_utc": "2026-11-21T04:50:25.393953+00:00",
+      "source_path": "raws_jp/arc_9/arc09_ch007_jp.md",
+      "source_sha256": "d3d78630e0d06f44d776d30e56b8f2ab6d4b50b845587e066ba292477c9f3e79",
+      "final_path": "final_chapters/arc_9/arc09_ch007_final.md",
+      "reference_sha256": "76b38c5ca27ca679a328623d461ae117fd5663cfb5ff74094c25a507375e123c",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "task_prompt_sha256": "56001d8cf0b42c1dbe69391b2290e4ac516813406170484c5bcde598ab3fbd68",
+    "shared_writer_prompt_sha256": "ea7f3b77b9f9a81d160cb9ac80cd5fa7b1f4250d026a782545b27e3c255355cc"
+  },
+  "ch028": {
+    "preparation_metadata": {
+      "schema": 1,
+      "kind": "evaluation",
+      "policy": "compact-source-review-v1",
+      "created_utc": "2026-11-21T04:50:25.449600+00:00",
+      "source_path": "raws_jp/arc_9/arc09_ch028_jp.md",
+      "source_sha256": "59709e06e9fd9aaea06d5be04572cece8f903baf7580ae1a74976fab16b57454",
+      "final_path": "final_chapters/arc_9/arc09_ch028_final.md",
+      "reference_sha256": "40dbbfccfdce8b045df321162363d015755b04ed7e0b4b32af02b3e160c55122",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "task_prompt_sha256": "cad54fc570089a5604da3f9206cf8e96aa6398e92d9858af79b2ec71374fbe55",
+    "shared_writer_prompt_sha256": "527bcc2ee402cee57309ea0b9145dfcaede17c520986a75689bba44c2b7675e0"
+  },
+  "ch047": {
+    "preparation_metadata": {
+      "schema": 1,
+      "kind": "evaluation",
+      "policy": "compact-source-review-v1",
+      "created_utc": "2026-11-21T04:50:25.512890+00:00",
+      "source_path": "raws_jp/arc_9/arc09_ch047_jp.md",
+      "source_sha256": "ab8c172474e56a124543654c497efd77a8bc4c5d1c3db07664d4ed0de2456bc4",
+      "final_path": "final_chapters/arc_9/arc09_ch047_final.md",
+      "reference_sha256": "39cb1b21f53e5505a59857bd5129b2f6366bb12b2baf21d715b043afae48b799",
+      "profile_sha256": {
+        "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+        "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+        "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+      }
+    },
+    "task_prompt_sha256": "c5d246f1ac31fa839438d6e1d4fd22c72644a390817e134e275692bf88ba5102",
+    "shared_writer_prompt_sha256": "62e3cafef29a467c9f6a099842d54749ff69d280d35f1e4b4ef3227f147574d7"
+  }
+}

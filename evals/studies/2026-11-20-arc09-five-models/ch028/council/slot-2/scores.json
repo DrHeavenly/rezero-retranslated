@@ -1,0 +1,331 @@
+{
+  "full_read": true,
+  "ranking": [
+    "D",
+    "C",
+    "A",
+    "B",
+    "E"
+  ],
+  "candidates": {
+    "E": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.3,
+      "english": 8.3,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.5,
+      "summary": "The differentiated memory voices and exact spoken reprise stand out. The closed jaws and tip-to-tip brace confuse the first fight’s physical logic, and the final word loses the image of outside interference as a thrust.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "両手の剣の剣先をピタリと合わせ",
+          "en": "pressed the tips of the swords in both hands flush against each other",
+          "explanation": "The construction points back to the attacking fangs. Alignment with them supplies a brace and explains why aiming into the jaws themselves would fail. The explicit tip-to-tip construction leaves unclear what keeps the jaws apart."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "顎の閉じ切らぬ支え棒とした",
+          "en": "snapped its jaws mercilessly shut upon the Sword Demon",
+          "explanation": "The approach and bite are followed by a brace that prevents full closure. “Shut” states the outcome the next paragraph says Wilhelm prevented. B’s “clamping down” describes the bite in progress."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "嘆かれなくとも、アストレア家は安泰です、お祖父様",
+          "en": "So you needn't grieve, Grandfather—House Astrea is safe.",
+          "explanation": "The formal courtesy suits the child trying to console his grandfather. Italics also distinguish recalled speech from Wilhelm’s spoken refusals and preserve a contrast that is harder to follow in A, B and C."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "白くけぶる世界",
+          "en": "In a world hazed white with smoke",
+          "explanation": "The Japanese allows smoky-looking white haze. Naming smoke as its cause gives physical certainty to an image poised between the clash and the flower-field recollection."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "――俺が、やらなきゃ、いけないことなんだ",
+          "en": "I'm the one who has to do it.",
+          "explanation": "The whole refrain lands in the same words as Heinkel’s earlier insistence. The direct “I” keeps personal obligation in view while the shift from the faltering lead-in to the full sentence lets his resolve come through."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "an intrusion",
+          "explanation": "“Finishing stroke” supplies the result earlier in the sentence. “Intrusion” identifies interference but leaves out the image that makes Heinkel’s actual thrust the form of that interference. D closes with both senses in one phrase."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章２８",
+          "en": "Chapter 28 — A Passage of Legend",
+          "explanation": "The English quotation is an anchor. The heading retains installment 28 and the title’s legend motif, but leaves out the ninth-arc identifier."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.1,
+      "english": 9.2,
+      "voice": 9.0,
+      "completeness": 9.7,
+      "overall": 9.2,
+      "summary": "The most readable and precise across all three scenes. It preserves the physical cause and effect of the bite, the fight’s projection imagery and the closing double sense. Some narrative punctuation and conceptual emphasis are flattened.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "両手の剣の剣先をピタリと合わせ",
+          "en": "lined up the points of the swords in his hands precisely with the fangs",
+          "explanation": "The preceding それに most readily refers to the fangs. D makes the implied target clear and keeps the distinction between a brace against the fangs and a strike aimed into the upper and lower jaws. B likewise preserves this geometry."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "都合のいい結果を現実に張り付け、上映させる",
+          "en": "to paste whatever outcome suited it onto reality and project it there",
+          "explanation": "The separate verbs preserve the pasted-on reality and the motion-picture image of 上映. “Project” is more specific here than the versions that simply say the outcome plays out."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "生きとし生ける全てのものが、無機物有機物問わずに",
+          "en": "every last thing in the royal capital of Lugunica, living or lifeless",
+          "explanation": "The scope survives. The compression tidies away the deliberate collision of “all living things” with the explicit inorganic and organic distinction, which C retains."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "テレシアの『死』を、『生』を、『人生』を",
+          "en": "Theresia's death, her life, her whole lifetime",
+          "explanation": "Despite removing the typographic emphasis, D carries the progression through death, life and the lifetime as a whole. “Whole lifetime” keeps the temporal sense that several drafts turn into existence."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "見られなかったから知らないのだ",
+          "en": "He'd never been able to look.",
+          "explanation": "The preceding sentence gives the intended realization about Reinhard’s face, but “never” can widen Wilhelm’s failure to look beyond the immediate aftermath of what he said. C states the local cause more precisely."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "ルアンナが、取り戻せない",
+          "en": "we can't... get Louanna back",
+          "explanation": "The Japanese leaves the agent implicit. “We” could encompass the family’s predicament, though it adds a collective claim where Heinkel’s next lines insist on his own responsibility."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "横槍という決まり手",
+          "en": "the deciding stroke was a thrust from the sidelines",
+          "explanation": "“Sidelines” locates the attacker outside the duel and “thrust” names Heinkel’s act. Together they carry the wordplay without suggesting the blade came from a different direction than the preceding reveal."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章２８",
+          "en": "Chapter 28 — A Passage from Legend",
+          "explanation": "The English quotation is an anchor. The heading retains installment 28 and the title’s legend motif, but leaves out the ninth-arc identifier."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 8.3,
+      "voice": 8.0,
+      "completeness": 9.7,
+      "overall": 8.5,
+      "summary": "The fang brace and spatial blast are especially clear. Recurrent intensification, reduced speech marking and a muddier funeral accusation weigh against it. The clearer first-fight mechanics give it the edge over E at the displayed tie.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "両手の剣の剣先をピタリと合わせ",
+          "en": "set the points of the swords in both hands squarely against the fangs",
+          "explanation": "As in D, the brace engages the fangs and addresses the immediate threat. That makes the following contrast with targeting the jaws intelligible."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "魂にこびり付いた返り血の重み",
+          "en": "the arterial spray crusted onto his soul",
+          "explanation": "返り血 is blood spattered back on someone. “Arterial” adds an anatomical cause and gives the narrator a clinically graphic register at a moment about the weight of past battles."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "お前のせいでテレシアが……お前の祖母が死んだなどと",
+          "en": "because of you, Theresia…… that your grandmother died",
+          "explanation": "The Japanese marks Theresia as the subject and then renames her as the boy’s grandmother. The English punctuation briefly makes “Theresia” read as direct address and leaves the repaired clause without an explicit causal phrase. C and A attach the accusation clearly to the death."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "見られなかったから知らないのだ",
+          "en": "he had refused to look",
+          "explanation": "Wilhelm says he could not bear to look and therefore does not know the child’s expression. “Refused” credits him with a more deliberate choice at the point of that realization."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "あんたのやり方じゃ、ルアンナが、取り戻せない",
+          "en": "With your way of doing things, I can’t get Louanna back.",
+          "explanation": "The explicit subject is an inference supported by the immediate insistence that Heinkel himself must act. It gives his motive force without D’s extra collective “we,” although the delivery smooths the source’s catch before the verb."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "delivered by a thrust from the side",
+          "explanation": "It preserves the decisive thrust, but the phrase reads chiefly as a claim about attack angle after the preceding wound comes from behind. The image carries an outsider’s intervention as well as the blade."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章２８",
+          "en": "Chapter 28 — A Passage of Legend",
+          "explanation": "The English quotation is an anchor. The heading retains installment 28 and the title’s legend motif, but leaves out the ninth-arc identifier."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.7,
+      "english": 8.1,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.7,
+      "summary": "It preserves unusually fine detail in the narrator’s paradoxes and Wilhelm’s reflections, with distinct family registers. Awkward literal syntax, the misplaced sword tips and the literal spear at the end limit the score.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "precisely together, tip to tip",
+          "explanation": "The most immediate referent of それ is the fangs pressing in. C introduces contact between the sword tips and obscures how the brace keeps the jaw from closing. D and B make the contact point legible."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "生きとし生ける全てのものが、無機物有機物問わずに",
+          "en": "everything in the royal capital Lugunica that lives and breathes, inorganic and organic alike",
+          "explanation": "The strange inclusion of inorganic things in the formula for all living things survives, where D and B regularize it. The English syntax is stiff, but the oddity in the image is purposeful."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "思い出せないのではなく、見られなかったから知らないのだ",
+          "en": "It was not that he could not remember. He had not been able to look, and so he did not know.",
+          "explanation": "The two sentences keep the precise turn from failed recollection to an expression he never saw, without B’s implication of a deliberate refusal. They follow naturally from the image of the unfinished vessel."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "テレシアの『死』を、『生』を、『人生』を",
+          "en": "Theresia's \"death,\" her \"life,\" her whole \"lifetime\"",
+          "explanation": "C keeps the linked marked terms and preserves the full span of her lived years as the third step. The same terms carry the color motif from Theresia back to the family relationship."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "母さんを死なせただの、加護を奪っただの",
+          "en": "He killed Mom, he stole the blessing!",
+          "explanation": "The following protest shows Heinkel rejects both claims, but the English first asserts them as facts. The repeated だの frames them as allegations, and 死なせた need not imply direct killing. “Mom” itself fits the personal speech."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "俺が、やらなきゃ、いけないことなんだ",
+          "en": "I'm the one, who has to, do this.",
+          "explanation": "The phrase visibly echoes the earlier defense of Reinhard and falters in the same places. The English comma after “one” is more disruptive than the Japanese pause. A’s ellipsis carries the hesitation more fluently."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "横槍という決まり手",
+          "en": "a spear thrust in from the side",
+          "explanation": "横槍 evokes a spear in its literal imagery but idiomatically marks outside interference. The thrust just traced to Astrea is explicitly a sword thrust. An unqualified “spear” clashes with that physical reveal and weakens the double meaning."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章２８",
+          "en": "Chapter 28 — A Passage of Legend",
+          "explanation": "The English quotation is an anchor. The heading retains installment 28 and the title’s legend motif, but leaves out the ninth-arc identifier."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 8.7,
+      "voice": 8.2,
+      "completeness": 9.8,
+      "overall": 8.6,
+      "summary": "The draft moves cleanly through the street fight and gives Heinkel’s reprise a convincing cadence. It introduces an unsupported sword brace, dilutes the repeated single flash in the breath sequence and turns the central maxims back toward recollection.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "the tips of his two swords into perfect alignment against one another",
+          "explanation": "That specifies sword against sword, whereas the nearest reference is to the dragon’s fangs. With no stated contact between the brace and the fangs, the next sentence’s counterfactual makes less physical sense."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "美しい剣閃と白光とが正面から衝突した",
+          "en": "beautiful sword strokes collided head-on with the white light",
+          "explanation": "Japanese can leave number implicit, but the instantaneous collision and later return to 剣閃 foreground one flash. Repeating plural “strokes” shifts emphasis from the luminous event toward a sequence of cuts."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "口にしなかった言葉は、相手に伝わらない",
+          "en": "Words left unspoken did not reach another person.",
+          "explanation": "The source changes register from recollection to a general truth, then uses its counterpart about spoken words to connect the funeral to Heinkel. A’s past tense and later “he should have offered” absorb more of that passage into Wilhelm’s particular history."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "お前のせいでテレシアが……お前の祖母が死んだなどと",
+          "en": "that Theresia… that your grandmother died because of you",
+          "explanation": "The self-correction survives, and the delayed accusation clearly attaches to the death. This is stronger than B’s momentary suggestion that Wilhelm is addressing Theresia."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "俺が、やらなきゃ、いけないことなんだ",
+          "en": "I’m the one… who has to do it.",
+          "explanation": "A keeps the hinge phrase word for word across the two appearances. The pause sounds like breath catching in English, and the change from “It isn’t you” to the explicit “Father” stays audible."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "decided: by a thrust from the side",
+          "explanation": "This preserves the literal thrust but suggests a lateral blow after the text establishes entry from behind. The figurative arrival of a third participant is less legible here than in D."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "第九章２８",
+          "en": "Chapter 28 — A Passage from Legend",
+          "explanation": "The English quotation is an anchor. The heading retains installment 28 and the title’s legend motif, but leaves out the ninth-arc identifier."
+        }
+      ]
+    }
+  }
+}

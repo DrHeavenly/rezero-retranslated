@@ -1,0 +1,288 @@
+{
+  "full_read": true,
+  "ranking": [
+    "B",
+    "D",
+    "E",
+    "A",
+    "F",
+    "C"
+  ],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.0,
+      "english": 8.8,
+      "voice": 8.5,
+      "completeness": 9.7,
+      "overall": 8.4,
+      "summary": "Fluent and complete, but reverses the meaning of Otto's closing してやったり, the scene's key beat; minor 'Back then' error.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "major",
+          "jp": "してやったりだ",
+          "en": "they must be gloating, \"Got him.\"",
+          "explanation": "Gives the triumph to the culprit; source has Otto laughing that he got one over on them."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そのときは指だけでなく",
+          "en": "Back then, I might have broken",
+          "explanation": "Hypothetical 'in that case' turned into a past time frame."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "レムたちも遊びではありませんので",
+          "en": "Rem and Lady Emilia aren't playing games here, either.",
+          "explanation": "Keeps Rem's third-person self-reference."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "すごーく手強い！",
+          "en": "He's reeeally tough!",
+          "explanation": "Subjectless; singular possible but plural better fits the following praise of the pair."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.6,
+      "english": 9.2,
+      "voice": 8.4,
+      "completeness": 9.6,
+      "overall": 8.8,
+      "summary": "Most natural English; correct on key beats (してやったり, passive two-on-one, アルさん); some flattening of run-on rhythm and a questionable 俺が俺が reading.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "major",
+          "jp": "してやったりだ",
+          "en": "the joke was on them",
+          "explanation": "Correctly gives Otto the triumph over whoever emptied him; A reverses this."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "まるで私とあの人のような",
+          "en": "much like me and my dear",
+          "explanation": "Catches Rem's coy allusion that Emilia then picks up as Subaru."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分が硬い岩場の大地にうつ伏せに倒れている",
+          "en": "I realized I was lying facedown",
+          "explanation": "First-person Roswaal scene follows the source's 自分 viewpoint and makes the final name line a reveal."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "俺が俺がとレムに迫っていたら",
+          "en": "insisting, “It’s me! It’s me!”",
+          "explanation": "俺が俺が idiomatically means pushy self-assertion, not an identity claim."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "彼女が亡くなっても",
+          "en": "Priscilla was gone, and her teaching lived on",
+          "explanation": "Concessive 'even though' flattened to 'and'."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 6,
+      "fidelity": 8.1,
+      "english": 8.3,
+      "voice": 8.0,
+      "completeness": 9.6,
+      "overall": 8.3,
+      "summary": "Generally competent with correct closing beat, but accumulates semantic slips (stutter for ッ, 'expecting a lot', 'Back then', misattributed two-on-one) and dangling syntax.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "Got the better of you.",
+          "explanation": "Correct direction of the triumph."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ッけど、大丈夫だ",
+          "en": "B-but it's gonna be fine",
+          "explanation": "Garfiel's ッ tic rendered as a fearful stutter."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "あなたはアルに期待してないの？",
+          "en": "aren't you expecting a lot from Al?",
+          "explanation": "Changes 'don't you believe in Al?' into an over-expectation jab."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "一時的に二対一の状況を作られ",
+          "en": "Realizing she had momentarily created a two-on-one situation",
+          "explanation": "Passive misattributed to Rem."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "もらった勇気",
+          "en": "borrowed courage",
+          "explanation": "Received courage misrendered."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.6,
+      "english": 8.3,
+      "voice": 8.3,
+      "completeness": 9.7,
+      "overall": 8.6,
+      "summary": "Most detail-complete and careful (シノビならぬ, そのときは, アルさん, neutral speaker); English competent but occasionally stiff.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "シノビならぬ赤髪のメイド",
+          "en": "the red-haired maid rather than shinobi",
+          "explanation": "Keeps the full correction chain others trim or invert."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全ての起点は相手とその相手",
+          "en": "all originated with the speaker and the speaker’s opponent",
+          "explanation": "Leaves the unnamed speaker's gender open as the source does."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "曲がりなりにも",
+          "en": "For all her faults",
+          "explanation": "Embellishment; source means 'after a fashion'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そのエミリアの問いは真っ直ぐ突き刺さったようだ",
+          "en": "strike straight through Yae’s tilted head",
+          "explanation": "Literal attachment produces an odd image."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "『氷結の魔女』",
+          "en": "‘Witch of Glaciation.’",
+          "explanation": "Awkward epithet choice."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.2,
+      "english": 8.6,
+      "voice": 8.6,
+      "completeness": 9.4,
+      "overall": 8.4,
+      "summary": "Lively, strong Garfiel voice; inverts the maid/shinobi correction, merges a two-speaker exchange, misattributes the two-on-one.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "my amazin' self is too weak",
+          "explanation": "Preserves Garfiel's 俺様 self-styling."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "シノビならぬ赤髪のメイド",
+          "en": "the red-haired maid—no, shinobi—who called herself Yae",
+          "explanation": "Reverses the source's correction (not shinobi but maid)."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "まだまだ――！！",
+          "en": "We're just getting—",
+          "explanation": "まだまだ dropped; two lines fused into one split sentence."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "一時的に二対一の状況を作られ",
+          "en": "having inadvertently created a temporary two-on-one",
+          "explanation": "Passive (enemy caused it) recast as Rem's own doing."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "リアはのびのびやりなよって教わった",
+          "en": "I was taught to just let Lia do things freely.",
+          "explanation": "Quoted advice garbled into awkward reported speech."
+        }
+      ]
+    },
+    "F": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.5,
+      "english": 7.4,
+      "voice": 7.9,
+      "completeness": 9.6,
+      "overall": 8.3,
+      "summary": "Literal and detail-faithful, but English is the weakest (broken syntax, literalisms); third-person Otto and an unsupported 'she'.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "お前には、やってもらわなきゃならねぇことがあるんだからな",
+          "en": "There's something you still have to do for me.",
+          "explanation": "Accurate to Al's demand on Orta."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "he had no idea at all what he was",
+          "explanation": "Valid 何者 reading, but third person distances a 自分-interior passage."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "相手も返事を期待していなかった",
+          "en": "She hadn't expected an answer either",
+          "explanation": "Speaker's gender not given in source."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "力の入らない手足は、二対がそれぞれちゃんと胴体と接続されているかわからない",
+          "en": "His limbs, which had no strength in them, he couldn't tell",
+          "explanation": "Ungrammatical literal calque."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "何か、できることはありませんか？",
+          "en": "Is there nothing I can do?",
+          "explanation": "Shifts an eager offer toward despair."
+        }
+      ]
+    }
+  }
+}

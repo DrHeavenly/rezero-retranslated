@@ -1,0 +1,372 @@
+{
+  "full_read": true,
+  "ranking": [
+    "E",
+    "C",
+    "B",
+    "A",
+    "D",
+    "F"
+  ],
+  "candidates": {
+    "E": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.2,
+      "english": 9.4,
+      "voice": 9.0,
+      "completeness": 9.8,
+      "overall": 9.3,
+      "summary": "The most fluent draft. It carries the tavern’s warmth into the quieter farewell and handles the final reveal cleanly. Al’s relationship to Priscilla is less explicit than in C, and the framing loses a few formal cues.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "砂風の中、いらっしゃい",
+          "en": "Welcome. Some wind out there.",
+          "explanation": "The clipped delivery suits the proprietor, but the greeting substitutes generic wind for the sand wind that also names the chapter."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "心から親愛を寄せていた主",
+          "en": "the lady he loved from the bottom of his heart",
+          "explanation": "“Lady” can suggest a noble patron, but the sentence leaves the service relationship implicit and invites a romantic reading. C, B, D and F make her authority over Al explicit."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "だから、あなたは卑怯です",
+          "en": "That’s why you fight dirty.",
+          "explanation": "The idiom catches Rem’s accusation that Subaru has made it hard for her to object. It gives the line a more combative edge than C’s “you’re unfair,” before Rem checks herself."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. I... see.",
+          "explanation": "The internal break lets the acceptance catch in his throat before he wipes his eyes. D turns the second beat into a complete statement."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "離れていた時間が愛を育てるのさ",
+          "en": "Absence makes the heart grow fonder.",
+          "explanation": "The familiar English saying fits Subaru’s mock authority and gives Petra a natural opening to turn the joke back on him."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その、対策と待ち合わせなんだ",
+          "en": "We’re meeting up with our answer to that here.",
+          "explanation": "This keeps the playful treatment of a waiting person as a solution, and it flows into the interruption more naturally than the versions that say “countermeasure.”"
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 9.3,
+      "english": 8.4,
+      "voice": 8.8,
+      "completeness": 10.0,
+      "overall": 9.1,
+      "summary": "The strongest overall fidelity and the most complete preservation of isolated beats. It keeps the address distinctions and the closing braid detail, with several literal constructions that weigh down the English.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その旅程も吹っ飛ばしてしまった",
+          "en": "that itinerary had been blown away along with him",
+          "explanation": "The repeated image links Subaru’s physical displacement to the loss of his plans. E conveys the result with a separate idiom."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "なんだ、その絵面",
+          "en": "What is this picture I'm looking at?",
+          "explanation": "The literal picture metaphor makes a dry interruption sound laborious. E and A catch the proprietor’s incredulity with a shorter question."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "心から親愛を寄せていた主",
+          "en": "the master he'd loved from the bottom of his heart",
+          "explanation": "Both allegiance and affection survive, which explains the urgency of Al’s plea while keeping the relationship clearer than E’s “lady.”"
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "だから、あなたは卑怯です",
+          "en": "That's why you're unfair.",
+          "explanation": "The plain word leaves room for genuine hurt and teasing. The polite exchange and Rem’s immediate apology can carry that ambiguity."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "今なら撫で放題かしら",
+          "en": "Right now it's all-you-can-pat, in fact.",
+          "explanation": "The comic offer has the commercial ring Subaru picks up with his request for a permanent service. Petra’s use of “Emilia-neesama” and “Rem-neesama” also keeps the two women in the same category."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "その心配は寂しいがいらなくなっている",
+          "en": "that worry, lonely as it was, was no longer needed",
+          "explanation": "The English attaches loneliness to the worry. Subaru’s sadness is at having no further need to worry about Shaula, a distinction E makes more legible."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "待ってましたと振り返り",
+          "en": "turned around as if they'd been waiting for it",
+          "explanation": "The narration makes an eager response to an expected arrival. “As if” muffles the payoff after Subaru has explicitly said they are meeting someone."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.8,
+      "english": 8.1,
+      "voice": 8.9,
+      "completeness": 9.9,
+      "overall": 8.8,
+      "summary": "Preserves more of the character-specific address and delivery than A and B. Local overstatement and cumbersome prose hurt the reading, especially in Ram’s line and in the narration around the dunes.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腐っても客商売だ",
+          "en": "professional in the hospitality trade",
+          "explanation": "The formal job description weighs down Subaru’s wry concession that even this grump knows how to serve customers."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "朝日の中に光となって消えていったプリシラ",
+          "en": "watched Priscilla dissolve into light amid the morning sun",
+          "explanation": "The image keeps Priscilla’s transformation and the surrounding dawn distinct, and sustains the quiet tone of Subaru’s recollection."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "レムをゆっくり休ませたいの",
+          "en": "I intend to let her rest in peace.",
+          "explanation": "The idiom normally describes the dead. Ram wants her living sister to recuperate and saves the death joke for Subaru in the following sentence."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "プリシラと最後に話したスバルにしか",
+          "en": "you were the one who spoke with Priscilla at the very end",
+          "explanation": "This makes clear why Subaru’s experience matters while leaving the exact order of the final conversation open."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "今なら撫で放題かしら",
+          "en": "Right now it's all-you-can-pat, I suppose.",
+          "explanation": "The commercial joke and Beatrice’s signature ending work together. Petra’s repeated “Big Sister” forms also preserve the parallel between Emilia and Rem."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "その挑戦を阻む要因に一番なりえる魔獣",
+          "en": "the witchbeasts that posed the greatest threat to blocking their attempt",
+          "explanation": "The doubled construction blurs the direction of the threat. The beasts are the most likely thing to stop the attempt."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "やほ、お兄さん、無事に戻ってこられたのねえ",
+          "en": "Yoo-hoo, Big Brother~ Looks like you made it back safe and sound.",
+          "explanation": "The greeting and stretched delivery distinguish her more strongly than A’s. “Big Brother” does risk sounding like literal kinship in English, where the Japanese can be a familiar address."
+        }
+      ]
+    },
+    "F": {
+      "status": "translation",
+      "rank": 6,
+      "fidelity": 8.6,
+      "english": 8.4,
+      "voice": 8.7,
+      "completeness": 9.8,
+      "overall": 8.7,
+      "summary": "A full draft with lively voices and several sharp jokes. It has the largest accumulation of added emphasis and factual overstatement, especially in the exchange about Priscilla and the hazards of the dunes.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "もちもちランド",
+          "en": "Squishy Land",
+          "explanation": "The compact invented name sounds like an attraction and lets Subaru’s joke land faster than the more elaborate versions."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "左右から異なる指につつかれる",
+          "en": "poked from both sides by different pairs of fingers",
+          "explanation": "The source gives one finger on each side from two people. “Pairs” changes the physical gag by adding fingers. E gives the action cleanly."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "死したプリシラの本を読み、彼女の想いに触れること",
+          "en": "to open the deceased Priscilla's book and touch her feelings",
+          "explanation": "The main clause still gives Al’s goal as reading. The restatement reduces reading to opening and makes contact with Priscilla’s feelings sound physically tactile."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "moderate",
+          "jp": "プリシラと最後に話したスバルにしか",
+          "en": "you were the last one to speak with Priscilla.",
+          "explanation": "The phrasing commits to a possible but unestablished sequence of speakers. The passage makes Subaru a witness to Priscilla’s final exchange with Al, and D’s wording keeps that sequence open."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "そう言って胸を押され",
+          "en": "a gentle push against his chest",
+          "explanation": "The small physical gesture carries the affectionate turn of the exchange. D changes it to a poke."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "あれがすげぇ助かったよ",
+          "en": "Those saved our hides big time.",
+          "explanation": "The Japanese credits the birds with substantial help. The English turns that gratitude into a claim about survival, and “single greatest obstacle” shortly after also drops the source’s sense of likelihood."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "相変わらずこのあたりって砂だらけなんだからあ",
+          "en": "just as full of sand as ever~",
+          "explanation": "The stretched ending restores some of Meili’s distinctive cadence after the neutral narration, a voice cue A and B mostly leave to context."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 9.0,
+      "english": 8.7,
+      "voice": 8.5,
+      "completeness": 9.9,
+      "overall": 9.0,
+      "summary": "Strong on the flashback’s core facts and several comic beats. It preserves the timing of Subaru’s conversation with Priscilla better than A and F, while smoothing away some meaningful differences in Petra’s address.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "もちもちランド",
+          "en": "Squishy-Squish Land",
+          "explanation": "The invented place name and reduplication suit Subaru’s exuberance and carry the amusement-park joke into the cheek-poking."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "資格があるとしたら、それはアベルとヨルナ、そしてアルの誰かだ",
+          "en": "if anyone did have the right, it was Abel, Yorna, or Al.",
+          "explanation": "The preceding doubt and the short list keep permission at the center of Subaru’s reasoning. Al is a credible candidate for that right, with room for Subaru’s reservations."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "プリシラと最後に話したスバルにしか",
+          "en": "only you can do it, because you're the one who spoke with Priscilla at the end.",
+          "explanation": "The timing supports Emilia’s trust in Subaru and leaves open who spoke last. A and F make that secondary chronology definite."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "とても、とてもまた",
+          "en": "Once again, so very much",
+          "explanation": "The Japanese puts weight on the recurring burden. The English leaves the intensifier suspended and makes the guilty thought harder to follow."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "今日は俺の奢りだ！",
+          "en": "Today's on the house!",
+          "explanation": "The idiom lands briskly after the man wipes his eye and sets up Subaru’s attempt to get supplies for free."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "エミリア姉様とかレム姉様",
+          "en": "Lady Emilia's or Rem's head",
+          "explanation": "Petra gives both women the same respectful, sisterly address while asking whether she can be treated as their equal. The English assigns Emilia a title and leaves Rem with a bare name."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "あれがすげぇ助かったよ",
+          "en": "That saved our skins big time.",
+          "explanation": "Subaru says the tip helped a great deal. The English makes it a rescue from mortal danger, which the line leaves open."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.8,
+      "english": 9.0,
+      "voice": 8.6,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "An easy read with good comic timing and a clean final entrance. It ranks behind B because several fluent choices change relationships or chronology in the flashback and flatten Petra’s social register.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "店主の不機嫌は必要経費と割り切り",
+          "en": "accepted the proprietor’s ill humor as part of the price of admission",
+          "explanation": "The English carries over Subaru’s transactional joke and sounds more conversational than D’s “necessary overhead cost.”"
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "心から親愛を寄せていた主",
+          "en": "his deeply beloved mistress",
+          "explanation": "“Mistress” can mean a woman he serves, but paired with “deeply beloved” it readily suggests a lover. C gives the reader a clearer first account of the relationship."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "moderate",
+          "jp": "プリシラと最後に話したスバルにしか",
+          "en": "you were the last one to talk to Priscilla.",
+          "explanation": "A literal last-speaker reading is possible. The scene establishes that Subaru was present for the final encounter, including an exchange between Priscilla and Al, so “at the end” leaves the relative timing appropriately open."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "できるだけ思い出さないようにしておきます",
+          "en": "I’ll try not to remember too much",
+          "explanation": "Rem’s tease is a promise to hold off remembering as far as she can. “Too much” lets her remember some and softens the deliberate absurdity."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. I... see...",
+          "explanation": "The hesitation and trailing pause keep his emotion audible before he slaps the counter."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "エミリア姉様とかレム姉様",
+          "en": "Do you pat Emilia’s head? Or Rem’s?",
+          "explanation": "The bare names remove the repeated address Petra uses for the older girls whose treatment she is asking to share. The same flattening is apparent when she assigns duties at the mansion."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "待ってましたと振り返り",
+          "en": "turned with the air of people whose wait was over",
+          "explanation": "Their anticipation resolves immediately when they hear the voice. The turn is more purposeful here than in C’s “as if they’d been waiting for it” reading."
+        }
+      ]
+    }
+  }
+}
