@@ -64,10 +64,10 @@
     "raws_jp/arc_9/arc09_ch059_jp.md"
   ],
   "current_wave": [
-    49,
-    50,
-    51,
-    52
+    53,
+    54,
+    55,
+    56
   ],
   "max_concurrency": 4,
   "extras": false,
@@ -84,7 +84,7 @@
     "available_connected_folder": "~/Documents/rezero web novel app",
     "instrument_tests_passed": 44
   },
-  "status": "accepted_49_52",
+  "status": "accepted_53_56",
   "runs": {
     "5": {
       "run": "translations/work/arc09-ch005-neon-tasks-cont-20261121",
@@ -27869,17 +27869,17 @@
       }
     },
     "53": {
-      "run": "translations/work/arc09-ch053-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch053-neon-tasks-resume-20261123",
       "reading_order": 749,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:18.204307+00:00",
+        "created_utc": "2026-11-23T07:03:24.733986+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch053_jp.md",
         "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
         "final_path": "final_chapters/arc_9/arc09_ch053_final.md",
-        "reference_sha256": "fba403c8218cc2668e3149d0234070338189ca8f2343700cb1942519548b7217",
+        "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -27927,14 +27927,18 @@
         "glossary/arc_9.md:28",
         "glossary/arc_9.md:33",
         "glossary/arc_9.md:34",
-        "glossary/arc_9.md:46",
-        "glossary/arc_9.md:49",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:38",
         "glossary/arc_9.md:50",
-        "glossary/arc_9.md:58",
-        "glossary/arc_9.md:67",
-        "glossary/arc_9.md:74",
-        "glossary/arc_9.md:75",
+        "glossary/arc_9.md:53",
+        "glossary/arc_9.md:54",
+        "glossary/arc_9.md:62",
+        "glossary/arc_9.md:71",
         "glossary/arc_9.md:78",
+        "glossary/arc_9.md:86",
+        "glossary/arc_9.md:87",
+        "glossary/arc_9.md:90",
+        "glossary/arc_9.md:92",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:13",
         "glossary/if_routes.md:14",
@@ -27954,20 +27958,590 @@
         "Priscilla",
         "Satella",
         "Subaru"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch053-neon-tasks-cont-20261121",
+        "reading_order": 749,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:18.204307+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch053_jp.md",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "final_path": "final_chapters/arc_9/arc09_ch053_final.md",
+          "reference_sha256": "fba403c8218cc2668e3149d0234070338189ca8f2343700cb1942519548b7217",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:7",
+          "GLOSSARY.md:16",
+          "GLOSSARY.md:17",
+          "GLOSSARY.md:20",
+          "GLOSSARY.md:30",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:33",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:53",
+          "GLOSSARY.md:56",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:58",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:62",
+          "GLOSSARY.md:63",
+          "GLOSSARY.md:65",
+          "GLOSSARY.md:66",
+          "GLOSSARY.md:73",
+          "REZERO_KNOWLEDGE_BASE.md:6",
+          "REZERO_KNOWLEDGE_BASE.md:7",
+          "REZERO_KNOWLEDGE_BASE.md:20",
+          "REZERO_KNOWLEDGE_BASE.md:28",
+          "REZERO_KNOWLEDGE_BASE.md:32",
+          "REZERO_KNOWLEDGE_BASE.md:33",
+          "REZERO_KNOWLEDGE_BASE.md:43",
+          "REZERO_KNOWLEDGE_BASE.md:61",
+          "REZERO_KNOWLEDGE_BASE.md:87",
+          "glossary/idiom_register.md:74",
+          "glossary/idiom_register.md:82",
+          "glossary/arc_9.md:10",
+          "glossary/arc_9.md:12",
+          "glossary/arc_9.md:15",
+          "glossary/arc_9.md:16",
+          "glossary/arc_9.md:17",
+          "glossary/arc_9.md:20",
+          "glossary/arc_9.md:23",
+          "glossary/arc_9.md:28",
+          "glossary/arc_9.md:33",
+          "glossary/arc_9.md:34",
+          "glossary/arc_9.md:46",
+          "glossary/arc_9.md:49",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:58",
+          "glossary/arc_9.md:67",
+          "glossary/arc_9.md:74",
+          "glossary/arc_9.md:75",
+          "glossary/arc_9.md:78",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:13",
+          "glossary/if_routes.md:14",
+          "glossary/if_routes.md:20",
+          "glossary/if_routes.md:25",
+          "glossary/if_routes.md:29",
+          "glossary/if_routes.md:30",
+          "glossary/if_routes.md:35",
+          "glossary/if_routes.md:36",
+          "glossary/if_routes.md:41",
+          "glossary/if_routes.md:48"
+        ],
+        "lexical_matched_names": [
+          "Aldebaran",
+          "Emilia",
+          "Felt",
+          "Priscilla",
+          "Satella",
+          "Subaru"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 53 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch053_jp.md from scratch. Read only translations/work/arc09-ch053-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch053-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch053-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch053-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch053-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch053-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch053-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_e81f387107b0bfca",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 53,
+        "submitted_utc": "2026-11-23T07:03:40.802Z",
+        "observed_utc": "2026-11-23T07:03:42.212Z",
+        "native_search_conversation_id": "c_e81f387107b0bfca",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 53,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:17:13.757Z",
+          "active": false,
+          "native_task_id": "c_16065025f9602790",
+          "usageAlert": [],
+          "response": [
+            "Arc 9 Chapter 53 translation is complete, compared against the full Japanese source, read through in English, and passed the repository mechanical check with zero blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_16065025f9602790",
+        "terminal_utc": "2026-11-23T07:17:13.757Z",
+        "terminal_observation": {
+          "chapter": 53,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:17:13.757Z",
+          "active": false,
+          "native_task_id": "c_16065025f9602790",
+          "usageAlert": [],
+          "response": [
+            "Arc 9 Chapter 53 translation is complete, compared against the full Japanese source, read through in English, and passed the repository mechanical check with zero blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "カララギ都市国家",
+              "english_rendering": "the Kararagi City-States",
+              "reason": "Full formal name for Kararagi's polity as used in Arc 9 Chapter 53; the knowledge base currently lists only the short name Kararagi.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:90"
+              ]
+            },
+            {
+              "source_term": "『三英傑』",
+              "english_rendering": "the Three Great Heroes",
+              "reason": "Standard proper-title rendering for the historical trio who sealed the Witch of Envy; not currently listed in the glossary or knowledge base.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "『記憶』のフラッシュグレネード",
+              "english_rendering": "*Memory* flash grenade",
+              "reason": "Recurring Arc 9 callback to Felt's composite force weapon; italicizes the bracketed conceptual term 『記憶』 per the output profile.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "フィルオーレちゃん",
+              "english_rendering": "Filore-chan",
+              "reason": "Aldebaran's informal address for Felt in Arc 9 Chapter 53, extending the settled full name Filore Lugunica.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:33"
+              ]
+            },
+            {
+              "source_term": "剣奴孤島",
+              "english_rendering": "the Gladiator Island",
+              "reason": "Used consistently as a proper title throughout Arc 9 Chapter 53, aligning with the IF routes glossary entry while noting the open question in GLOSSARY.md.",
+              "targeted_reference_ids": [
+                "glossary/if_routes.md:36",
+                "GLOSSARY.md"
+              ]
+            },
+            {
+              "source_term": "ギルティラウ",
+              "english_rendering": "Guiltylowe",
+              "reason": "Verified via targeted lookup in the glossary for Arc 9 Chapter 53; not pre-selected in references.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:32",
+                "glossary/arc_7.md:46"
+              ]
+            },
+            {
+              "source_term": "魔獣",
+              "english_rendering": "Witchbeast",
+              "reason": "Verified via targeted lookup in the knowledge base; not pre-selected in references.md.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:93"
+              ]
+            },
+            {
+              "source_term": "大瀑布",
+              "english_rendering": "Great Waterfall",
+              "reason": "Verified via targeted lookup in the Arc 6 glossary; not pre-selected in references.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_6.md:21"
+              ]
+            },
+            {
+              "source_term": "『大災』",
+              "english_rendering": "the Great Disaster",
+              "reason": "Verified via targeted lookup in the Arc 7 glossary; not pre-selected in references.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:9"
+              ]
+            },
+            {
+              "source_term": "ロイ・アルファルド",
+              "english_rendering": "Roy Alphard",
+              "reason": "Verified via targeted lookup in the knowledge base; not pre-selected in references.md.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:38"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch053-neon-tasks-resume-20261123 exited with code 0 (blocking_errors: 0, checks: [], semantic_accuracy: not measured by this command)"
+        },
+        "completion_sha256": "40051d8f0119d66afff8e94f8198bb6735baff6268c8eb0a4746f960414b9575",
+        "candidate_sha256": "1d0924ab612017868fe2c142db715180df47469284d1d68232f0286d48491944",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 281,
+          "english_body_units": 281,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:16:13.657188+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "1d0924ab612017868fe2c142db715180df47469284d1d68232f0286d48491944",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "a5b37faf6cdedf7a36111f5741ebbe0790bacd3ef8323841d545451381f0779e",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 281,
+          "english_body_units": 281,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:17:25.182390+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "1d0924ab612017868fe2c142db715180df47469284d1d68232f0286d48491944",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "64a6c1fa800fd0848cac4f8d8fe310927d8253f6fcc9ad16a75a97d39fa9ebdd",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_e81f387107b0bfca",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T07:17:25.221431+00:00",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "output_sha256": "1d0924ab612017868fe2c142db715180df47469284d1d68232f0286d48491944",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "1e6317de02c702a0416a7772d6c56f2f51f3e9702680a8514347f2c705ff4516"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch053-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "62e4022c28d64cc0e68dd9ac8b25093d8ff3aaf3db20a5d0a1bba4dac51df087",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T07:17:25.269933+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "カララギ都市国家",
+            "english_rendering": "the Kararagi City-States",
+            "reason": "Full formal name for Kararagi's polity as used in Arc 9 Chapter 53; the knowledge base currently lists only the short name Kararagi.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:90"
+            ]
+          },
+          {
+            "source_term": "『三英傑』",
+            "english_rendering": "the Three Great Heroes",
+            "reason": "Standard proper-title rendering for the historical trio who sealed the Witch of Envy; not currently listed in the glossary or knowledge base.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『記憶』のフラッシュグレネード",
+            "english_rendering": "*Memory* flash grenade",
+            "reason": "Recurring Arc 9 callback to Felt's composite force weapon; italicizes the bracketed conceptual term 『記憶』 per the output profile.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "フィルオーレちゃん",
+            "english_rendering": "Filore-chan",
+            "reason": "Aldebaran's informal address for Felt in Arc 9 Chapter 53, extending the settled full name Filore Lugunica.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:33"
+            ]
+          },
+          {
+            "source_term": "剣奴孤島",
+            "english_rendering": "the Gladiator Island",
+            "reason": "Used consistently as a proper title throughout Arc 9 Chapter 53, aligning with the IF routes glossary entry while noting the open question in GLOSSARY.md.",
+            "targeted_reference_ids": [
+              "glossary/if_routes.md:36",
+              "GLOSSARY.md"
+            ]
+          },
+          {
+            "source_term": "ギルティラウ",
+            "english_rendering": "Guiltylowe",
+            "reason": "Verified via targeted lookup in the glossary for Arc 9 Chapter 53; not pre-selected in references.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:32",
+              "glossary/arc_7.md:46"
+            ]
+          },
+          {
+            "source_term": "魔獣",
+            "english_rendering": "Witchbeast",
+            "reason": "Verified via targeted lookup in the knowledge base; not pre-selected in references.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:93"
+            ]
+          },
+          {
+            "source_term": "大瀑布",
+            "english_rendering": "Great Waterfall",
+            "reason": "Verified via targeted lookup in the Arc 6 glossary; not pre-selected in references.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_6.md:21"
+            ]
+          },
+          {
+            "source_term": "『大災』",
+            "english_rendering": "the Great Disaster",
+            "reason": "Verified via targeted lookup in the Arc 7 glossary; not pre-selected in references.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:9"
+            ]
+          },
+          {
+            "source_term": "ロイ・アルファルド",
+            "english_rendering": "Roy Alphard",
+            "reason": "Verified via targeted lookup in the knowledge base; not pre-selected in references.md.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:38"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "呪印",
+            "english_rendering": "curse seal",
+            "reason_or_scope": "Shared binding-seal terminology for the same meaning in Chapters 53 and 56. Verify referent against the complete source."
+          },
+          {
+            "source_term": "剣奴孤島",
+            "english_rendering": "the Gladiator Island",
+            "reason_or_scope": "Use the established proper title for the Arc 9 referent, with article as English grammar requires."
+          },
+          {
+            "source_term": "『記憶』のフラッシュグレネード",
+            "english_rendering": "*Memory* flash grenade",
+            "reason_or_scope": "Verify the concept and capitalization in context. Use the established Flash Remnade only where the Japanese supplies フラッシュレムネード."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "カララギ都市国家",
+          "『三英傑』",
+          "『記憶』のフラッシュグレネード",
+          "フィルオーレちゃん",
+          "剣奴孤島",
+          "ギルティラウ",
+          "魔獣",
+          "大瀑布",
+          "『大災』",
+          "ロイ・アルファルド"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 53 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch053-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch053-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch053-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch053-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch053_jp.md. Copy the existing draft to translations/work/arc09-ch053-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch053-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch053-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch053-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch053-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_dacef4ec45a7a93a",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 53,
+        "submitted_utc": "2026-11-23T07:17:36.900Z",
+        "observed_utc": "2026-11-23T07:17:38.446Z",
+        "native_search_conversation_id": "c_dacef4ec45a7a93a",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 53,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:22:52.065Z",
+          "active": false,
+          "native_task_id": "c_ba6e18264ff4bc62",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 53 and saved the reviewed candidate and completion report:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_ba6e18264ff4bc62",
+        "terminal_utc": "2026-11-23T07:22:52.065Z",
+        "terminal_observation": {
+          "chapter": 53,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:22:52.065Z",
+          "active": false,
+          "native_task_id": "c_ba6e18264ff4bc62",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 53 and saved the reviewed candidate and completion report:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [],
+          "check_status": {
+            "command": "python3 tools/translation.py check translations/work/arc09-ch053-neon-tasks-resume-20261123",
+            "ran": true,
+            "exit_code": 0,
+            "candidate": "reviewed.md",
+            "blocking_errors": 0,
+            "checks": [],
+            "shell_limitation": null
+          },
+          "completed_scope": {
+            "draft_preserved": true,
+            "reviewed_file": "translations/work/arc09-ch053-neon-tasks-resume-20261123/reviewed.md",
+            "corrections_applied": 3,
+            "correction_summary": [
+              "Line 25: removed unsupported downward-motion verb ('descending') and redundant wording on 天使再臨しながら / 再び背負い.",
+              "Line 143: corrected ダメ元で確かめた from 'asked about on a whim' to 'asked about on the off chance'.",
+              "Line 561: corrected 同士 (mutual counterparts/sides) misread as 同志 ('Comrades') to 'Two sides'."
+            ],
+            "resolution_decisions_verified": [
+              "呪印 -> curse seal (confirmed binding-seal referent on Roy Alphard's actions)",
+              "剣奴孤島 -> the Gladiator Island (confirmed throughout flashbacks and present narration)",
+              "『記憶』のフラッシュグレネード -> *Memory* flash grenade (confirmed source uses フラッシュグレネード, not フラッシュレムネード)"
+            ],
+            "provisional_terms_verified": [
+              "カララギ都市国家 -> the Kararagi City-States",
+              "『三英傑』 -> the Three Great Heroes",
+              "『記憶』のフラッシュグレネード -> *Memory* flash grenade",
+              "フィルオーレちゃん -> Filore-chan",
+              "剣奴孤島 -> the Gladiator Island",
+              "ギルティラウ -> Guiltylowe",
+              "魔獣 -> Witchbeast",
+              "大瀑布 -> Great Waterfall",
+              "『大災』 -> the Great Disaster",
+              "ロイ・アルファルド -> Roy Alphard"
+            ]
+          }
+        },
+        "completion_sha256": "f74a73c9c522de3c9e4cba4b4d6538733bfecc928b58c6c5cea0c86a42c90316",
+        "candidate_sha256": "d46bd0a20acb028e6ffc41688f4badcd239838e9b5a9ec43e24298ec5eece5e4",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 281,
+          "english_body_units": 281,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:21:25.144283+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "d46bd0a20acb028e6ffc41688f4badcd239838e9b5a9ec43e24298ec5eece5e4",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "23d68404c395ce24993d0a44e513b61cb8ca4f67a328320234611b07db1ccb92",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 281,
+          "english_body_units": 281,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:22:59.379403+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "d46bd0a20acb028e6ffc41688f4badcd239838e9b5a9ec43e24298ec5eece5e4",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "24c51668b6cb7eb586061014915c66d087910e71598aeaa9b14b21b591b08cd9",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_dacef4ec45a7a93a",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:22:59.428553+00:00",
+          "source_sha256": "47c9afeacaabd4976c721fe28c53522a6df9b2847b6f7685818697b0b78fe072",
+          "reference_sha256": "ae61a82e8c9cc305449692e65f7c05da74cf51f69bf378bcaa12960ecbd8f58e",
+          "output_sha256": "d46bd0a20acb028e6ffc41688f4badcd239838e9b5a9ec43e24298ec5eece5e4",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "1d0924ab612017868fe2c142db715180df47469284d1d68232f0286d48491944"
+        },
+        "attestation_sha256": "a3ad3fc03f11ec628e7f464cf1cc4cfba5fb296aff6ff4baaf25a76221a349ae"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch053-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "cc9cf8a636b5a96a4a75a9070aa1036313e7c14c5891909ddd07ec4df4b4407f",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:27:04.008353+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [],
+        "decisions": [
+          {
+            "source_term": "呪印 / 剣奴孤島 / カララギ都市国家 / 『三英傑』",
+            "decision": "Adopt the reviewed curse seal, Gladiator Island, Kararagi City-States and Three Great Heroes terms in the Arc 9 glossary. Retain the targeted names and terms in their reviewed contexts."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 53,
+        "final": "final_chapters/arc_9/arc09_ch053_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch053_final.md.acceptance.json",
+        "reviewed_output_sha256": "d46bd0a20acb028e6ffc41688f4badcd239838e9b5a9ec43e24298ec5eece5e4",
+        "receipt_sha256": "8be39f5abfb8a5ba4eabd354c1a50ea346f9b6a2d634923382310b6a6995899e",
+        "acceptance_check_sha256": "f26eceb5ce06c04b81fc1dd4e33dc9c983d2359275b85df53c210144a5557aed",
+        "accepted_utc": "2026-11-23T07:27:04.126300+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     },
     "54": {
-      "run": "translations/work/arc09-ch054-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch054-neon-tasks-resume-20261123",
       "reading_order": 750,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:18.308422+00:00",
+        "created_utc": "2026-11-23T07:03:24.831786+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch054_jp.md",
         "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
         "final_path": "final_chapters/arc_9/arc09_ch054_final.md",
-        "reference_sha256": "64e01648927dc789008992849eab9f555fb23b9fc53f79046b698f5690941776",
+        "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -28033,22 +28607,29 @@
         "glossary/arc_9.md:32",
         "glossary/arc_9.md:33",
         "glossary/arc_9.md:34",
-        "glossary/arc_9.md:49",
-        "glossary/arc_9.md:50",
-        "glossary/arc_9.md:52",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:38",
+        "glossary/arc_9.md:53",
         "glossary/arc_9.md:54",
         "glossary/arc_9.md:56",
         "glossary/arc_9.md:58",
-        "glossary/arc_9.md:59",
         "glossary/arc_9.md:60",
         "glossary/arc_9.md:62",
+        "glossary/arc_9.md:63",
         "glossary/arc_9.md:64",
-        "glossary/arc_9.md:65",
-        "glossary/arc_9.md:67",
-        "glossary/arc_9.md:72",
+        "glossary/arc_9.md:66",
+        "glossary/arc_9.md:68",
+        "glossary/arc_9.md:69",
+        "glossary/arc_9.md:71",
         "glossary/arc_9.md:75",
         "glossary/arc_9.md:76",
-        "glossary/arc_9.md:77",
+        "glossary/arc_9.md:78",
+        "glossary/arc_9.md:84",
+        "glossary/arc_9.md:87",
+        "glossary/arc_9.md:88",
+        "glossary/arc_9.md:89",
+        "glossary/arc_9.md:91",
+        "glossary/arc_9.md:92",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:7",
         "glossary/if_routes.md:13",
@@ -28077,7 +28658,1588 @@
         "Rem",
         "Rom",
         "Subaru"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch054-neon-tasks-cont-20261121",
+        "reading_order": 750,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:18.308422+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch054_jp.md",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "final_path": "final_chapters/arc_9/arc09_ch054_final.md",
+          "reference_sha256": "64e01648927dc789008992849eab9f555fb23b9fc53f79046b698f5690941776",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:6",
+          "GLOSSARY.md:7",
+          "GLOSSARY.md:16",
+          "GLOSSARY.md:17",
+          "GLOSSARY.md:20",
+          "GLOSSARY.md:30",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:32",
+          "GLOSSARY.md:33",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:56",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:58",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:62",
+          "GLOSSARY.md:63",
+          "GLOSSARY.md:65",
+          "GLOSSARY.md:66",
+          "GLOSSARY.md:72",
+          "GLOSSARY.md:73",
+          "GLOSSARY.md:74",
+          "GLOSSARY.md:82",
+          "REZERO_KNOWLEDGE_BASE.md:6",
+          "REZERO_KNOWLEDGE_BASE.md:7",
+          "REZERO_KNOWLEDGE_BASE.md:9",
+          "REZERO_KNOWLEDGE_BASE.md:10",
+          "REZERO_KNOWLEDGE_BASE.md:11",
+          "REZERO_KNOWLEDGE_BASE.md:14",
+          "REZERO_KNOWLEDGE_BASE.md:15",
+          "REZERO_KNOWLEDGE_BASE.md:16",
+          "REZERO_KNOWLEDGE_BASE.md:20",
+          "REZERO_KNOWLEDGE_BASE.md:21",
+          "REZERO_KNOWLEDGE_BASE.md:22",
+          "REZERO_KNOWLEDGE_BASE.md:32",
+          "REZERO_KNOWLEDGE_BASE.md:51",
+          "REZERO_KNOWLEDGE_BASE.md:60",
+          "REZERO_KNOWLEDGE_BASE.md:61",
+          "REZERO_KNOWLEDGE_BASE.md:62",
+          "REZERO_KNOWLEDGE_BASE.md:67",
+          "glossary/false_friends.md:12",
+          "glossary/false_friends.md:13",
+          "glossary/false_friends.md:14",
+          "glossary/false_friends.md:16",
+          "glossary/false_friends.md:18",
+          "glossary/idiom_register.md:82",
+          "glossary/arc_9.md:12",
+          "glossary/arc_9.md:13",
+          "glossary/arc_9.md:15",
+          "glossary/arc_9.md:16",
+          "glossary/arc_9.md:17",
+          "glossary/arc_9.md:18",
+          "glossary/arc_9.md:19",
+          "glossary/arc_9.md:23",
+          "glossary/arc_9.md:25",
+          "glossary/arc_9.md:32",
+          "glossary/arc_9.md:33",
+          "glossary/arc_9.md:34",
+          "glossary/arc_9.md:49",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:52",
+          "glossary/arc_9.md:54",
+          "glossary/arc_9.md:56",
+          "glossary/arc_9.md:58",
+          "glossary/arc_9.md:59",
+          "glossary/arc_9.md:60",
+          "glossary/arc_9.md:62",
+          "glossary/arc_9.md:64",
+          "glossary/arc_9.md:65",
+          "glossary/arc_9.md:67",
+          "glossary/arc_9.md:72",
+          "glossary/arc_9.md:75",
+          "glossary/arc_9.md:76",
+          "glossary/arc_9.md:77",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:7",
+          "glossary/if_routes.md:13",
+          "glossary/if_routes.md:14",
+          "glossary/if_routes.md:19",
+          "glossary/if_routes.md:23",
+          "glossary/if_routes.md:25",
+          "glossary/if_routes.md:26",
+          "glossary/if_routes.md:29",
+          "glossary/if_routes.md:30",
+          "glossary/if_routes.md:35",
+          "glossary/if_routes.md:41",
+          "glossary/if_routes.md:48"
+        ],
+        "lexical_matched_names": [
+          "Aldebaran",
+          "Beatrice",
+          "Emilia",
+          "Felt",
+          "Garfiel",
+          "Meili",
+          "Otto",
+          "Petra",
+          "Ram",
+          "Reinhard",
+          "Rem",
+          "Rom",
+          "Subaru"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 54 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch054_jp.md from scratch. Read only translations/work/arc09-ch054-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch054-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch054-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch054-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch054-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch054-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch054-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_112f10850c272477",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 54,
+        "submitted_utc": "2026-11-23T07:03:50.729Z",
+        "observed_utc": "2026-11-23T07:03:52.227Z",
+        "native_search_conversation_id": "c_112f10850c272477",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 54,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:14:10.005Z",
+          "active": false,
+          "native_task_id": "c_800af5713d5c0e6b",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 54 translation, full source comparison, English read, and mechanical check (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_800af5713d5c0e6b",
+        "terminal_utc": "2026-11-23T07:14:10.005Z",
+        "terminal_observation": {
+          "chapter": 54,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:14:10.005Z",
+          "active": false,
+          "native_task_id": "c_800af5713d5c0e6b",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 54 translation, full source comparison, English read, and mechanical check (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "『魔人』",
+              "english_rendering": "Fiend",
+              "reason": "Used in the Chapter 54 title (『『魔人』VS『魔女』』) and as Petra's recurring epithet for Al (恐るべき『魔人』, 『魔人』としての絶対性); not currently settled in GLOSSARY.md or glossary/arc_9.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "陰の六、戦士！　風の五、魔法使い！　花の八、王！ / 花の八、魔女！！",
+              "english_rendering": "Six of Yin, Warrior! Five of Wind, Mage! Eight of Flower, King! / Eight of Flower, Witch!!",
+              "reason": "Valga Cromwell / Old Man Rom's battlefield tactical code callouts in Chapter 54; not currently recorded in glossary/arc_9.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "ペトラ嬢ちゃん / メィリィ嬢ちゃん / レム嬢ちゃん (Aldebaran's address form)",
+              "english_rendering": "little Miss Petra / little Miss Meili / little Miss Rem",
+              "reason": "Aldebaran's recurring casual diminutive address suffix in Chapter 54; distinct from Todd's standalone 嬢ちゃん -> little lady in Arc 7.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md",
+                "glossary/arc_7.md:60"
+              ]
+            },
+            {
+              "source_term": "ぶっちれ！！",
+              "english_rendering": "Blast to bits!!",
+              "reason": "Felt's repeated firing shout with the Star Staff across Loops 146-148; not currently recorded in glossary/arc_9.md.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch054-neon-tasks-resume-20261123 exited 0 (blocking_errors: 0, checks: [])"
+        },
+        "completion_sha256": "06d236c41814a380280bf160bb331bbb6d11fffe1994c7e45a1184e11a4caf3f",
+        "candidate_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 326,
+          "english_body_units": 326,
+          "source_dividers": 30,
+          "english_dividers": 30,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:13:12.789436+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "67b54534697947207d7049a5b7e12e228d89329828d1664bb9aa50dfb5b021b3",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 326,
+          "english_body_units": 326,
+          "source_dividers": 30,
+          "english_dividers": 30,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:14:17.100527+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "f3d1af7df97ede6915514d4732f326c82f304a7af9ca2b43bb764e6b4b9f97e9",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_112f10850c272477",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T07:14:17.163176+00:00",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "output_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "ad82ead6ae127f6c09722ef7b7832f40594619b0c650960c8e6574664f629f57"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch054-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "75c03188f89ceaa100a8fd7460020ba0b4a8a0202b829ae89644ced8f30ba3b4",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T07:15:56.029412+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『魔人』",
+            "english_rendering": "Fiend",
+            "reason": "Used in the Chapter 54 title (『『魔人』VS『魔女』』) and as Petra's recurring epithet for Al (恐るべき『魔人』, 『魔人』としての絶対性); not currently settled in GLOSSARY.md or glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "陰の六、戦士！　風の五、魔法使い！　花の八、王！ / 花の八、魔女！！",
+            "english_rendering": "Six of Yin, Warrior! Five of Wind, Mage! Eight of Flower, King! / Eight of Flower, Witch!!",
+            "reason": "Valga Cromwell / Old Man Rom's battlefield tactical code callouts in Chapter 54; not currently recorded in glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ペトラ嬢ちゃん / メィリィ嬢ちゃん / レム嬢ちゃん (Aldebaran's address form)",
+            "english_rendering": "little Miss Petra / little Miss Meili / little Miss Rem",
+            "reason": "Aldebaran's recurring casual diminutive address suffix in Chapter 54; distinct from Todd's standalone 嬢ちゃん -> little lady in Arc 7.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md",
+              "glossary/arc_7.md:60"
+            ]
+          },
+          {
+            "source_term": "ぶっちれ！！",
+            "english_rendering": "Blast to bits!!",
+            "reason": "Felt's repeated firing shout with the Star Staff across Loops 146-148; not currently recorded in glossary/arc_9.md.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "陰の六、戦士 / 風の五、魔法使い / 花の八、王 / 花の八、魔女",
+            "english_rendering": "Yin Six, Warrior / Wind Five, Mage / Flower Eight, King / Flower Eight, Witch",
+            "reason_or_scope": "Follow the Arc 9 glossary order for battlefield coordinates such as Flower Three, Queen. Keep the distinct units and source punctuation."
+          },
+          {
+            "source_term": "『魔人』",
+            "english_rendering": "Fiend",
+            "reason_or_scope": "Verify the marked epithet in this context and the title. The named Melancholy Devil epithet for Hector is an established separate referent."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "『魔人』",
+          "陰の六、戦士！　風の五、魔法使い！　花の八、王！ / 花の八、魔女！！",
+          "ペトラ嬢ちゃん / メィリィ嬢ちゃん / レム嬢ちゃん (Aldebaran's address form)",
+          "ぶっちれ！！"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 54 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch054-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch054-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch054-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch054-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch054_jp.md. Copy the existing draft to translations/work/arc09-ch054-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch054-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch054-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch054-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch054-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_158e0aab0593a5fe",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 54,
+        "submitted_utc": "2026-11-23T07:17:47.379Z",
+        "observed_utc": "2026-11-23T07:17:48.865Z",
+        "native_search_conversation_id": "c_158e0aab0593a5fe",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 54,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:19.474Z",
+          "active": false,
+          "native_task_id": "c_756613fb59bc5b33",
+          "usageAlert": [],
+          "response": [
+            "I’ve completed the production review for Arc 9 Chapter 54 and saved both files while preserving the original draft and frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_756613fb59bc5b33",
+        "terminal_utc": "2026-11-23T07:26:19.474Z",
+        "terminal_observation": {
+          "chapter": 54,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:19.474Z",
+          "active": false,
+          "native_task_id": "c_756613fb59bc5b33",
+          "usageAlert": [],
+          "response": [
+            "I’ve completed the production review for Arc 9 Chapter 54 and saved both files while preserving the original draft and frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "『魔人』",
+              "english_rendering": "Fiend",
+              "reason": "Verified against arc09_ch054_jp.md in the chapter title (『『魔人』VS『魔女』』 -> Fiend vs. Witch) and three body occurrences in Petra's POV (恐るべき『魔人』, 『魔人』としての絶対性, 魔女因子に精通した『魔人』), all referring to Aldebaran and distinct from Hector's Melancholy Devil epithet.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "ペトラ嬢ちゃん / メィリィ嬢ちゃん / レム嬢ちゃん",
+              "english_rendering": "little Miss Petra / little Miss Meili / little Miss Rem",
+              "reason": "Verified against arc09_ch054_jp.md in Loop 246 (ペトラ嬢ちゃん, メィリィ嬢ちゃん) and Loop 37 (レム嬢ちゃん) as Aldebaran's recurring casual diminutive address form for female characters, distinct from Todd's standalone 嬢ちゃん.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "ぶっちれ！！",
+              "english_rendering": "Blast to bits!!",
+              "reason": "Verified against arc09_ch054_jp.md across Loops 146–148 as Felt's recurring firing shout with the Star Staff.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch054-neon-tasks-resume-20261123 exited 0 on reviewed.md (blocking_errors: 0, checks: [])",
+          "completed_scope": "Read complete draft.md first with scoped review packet and writer-reference-proposal-resolution.json, then read complete immutable raws_jp/arc_9/arc09_ch054_jp.md and targeted glossary/arc_9.md. Compared every paragraph and scene break, copied draft.md to reviewed.md, applied 6 minimal source-backed edits (3 tactical coordinate order fixes per resolution decision, 1 Meili recovery-time compression actor fix, 1 Compress Agony 9-fragment split fix, and 1 Loop 246 relative-clause grammar fix), rechecked all edits against Japanese, and passed mechanical checks."
+        },
+        "completion_sha256": "be514c3ed4778dda9e791b5ead021238b99ce782e6d24bc99c2ffda6615ba8c1",
+        "candidate_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 326,
+          "english_body_units": 326,
+          "source_dividers": 30,
+          "english_dividers": 30,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:24:01.638435+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "210d0a3f0e562b0f8468dc0b0480b7dc1ce04545c847d2f75d4947dd04a31a65",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 326,
+          "english_body_units": 326,
+          "source_dividers": 30,
+          "english_dividers": 30,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:26:35.448958+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "8e121fc73d81d3294861fb25ab92347b2489a19ee67b27a6ce169d1eb5671413",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_158e0aab0593a5fe",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:26:35.494082+00:00",
+          "source_sha256": "7e962615d22abed5c07496401a576f4d8594397e156d5fbc80ece2ec61b17023",
+          "reference_sha256": "f6631643108a6be56e4f300fe354ae700f004d2e03a4e83ea0931458ee241c99",
+          "output_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "112be2ce82e14ffe01e59e63aea9eba8e968443e33ef8b5d322b94baf506a875"
+        },
+        "attestation_sha256": "c5ee6d34bf24cc3d073d32aa073897b3ef4b6a561aa8b4f5c8bec0dace327689"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch054-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "b1c0b02bb593a3d2c3c415f5b0a3873778647534dcb6aab16c54a69e3d1e1a77",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:27:04.008893+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『魔人』",
+            "english_rendering": "Fiend",
+            "reason": "Verified against arc09_ch054_jp.md in the chapter title (『『魔人』VS『魔女』』 -> Fiend vs. Witch) and three body occurrences in Petra's POV (恐るべき『魔人』, 『魔人』としての絶対性, 魔女因子に精通した『魔人』), all referring to Aldebaran and distinct from Hector's Melancholy Devil epithet.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ペトラ嬢ちゃん / メィリィ嬢ちゃん / レム嬢ちゃん",
+            "english_rendering": "little Miss Petra / little Miss Meili / little Miss Rem",
+            "reason": "Verified against arc09_ch054_jp.md in Loop 246 (ペトラ嬢ちゃん, メィリィ嬢ちゃん) and Loop 37 (レム嬢ちゃん) as Aldebaran's recurring casual diminutive address form for female characters, distinct from Todd's standalone 嬢ちゃん.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "ぶっちれ！！",
+            "english_rendering": "Blast to bits!!",
+            "reason": "Verified against arc09_ch054_jp.md across Loops 146–148 as Felt's recurring firing shout with the Star Staff.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『魔人』 / 陰の六、戦士 / 風の五、魔法使い / 花の八、王 / 花の八、魔女",
+            "decision": "Use Fiend for the source-marked epithet and retain the confirmed established coordinate order. Keep the reviewer-confirmed address and firing call in context."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 54,
+        "final": "final_chapters/arc_9/arc09_ch054_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch054_final.md.acceptance.json",
+        "reviewed_output_sha256": "dfe0e4cf4d19a2c797e15c8a854b85458c2b487d12851504dcd1b54b6e38311e",
+        "receipt_sha256": "7a3258f4d806771f6540728c0fffb78d1ec90e7e09a487b71fe5ee45a77fe513",
+        "acceptance_check_sha256": "888295ec95f06e2387cbc806e752fd2428ab72d790fb2ad3fc7c01be066327e6",
+        "accepted_utc": "2026-11-23T07:27:04.201490+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
+    },
+    "55": {
+      "run": "translations/work/arc09-ch055-neon-tasks-resume-20261123",
+      "reading_order": 751,
+      "manifest": {
+        "schema": 1,
+        "kind": "production",
+        "policy": "compact-source-review-v1",
+        "created_utc": "2026-11-23T07:03:24.899358+00:00",
+        "source_path": "raws_jp/arc_9/arc09_ch055_jp.md",
+        "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+        "final_path": "final_chapters/arc_9/arc09_ch055_final.md",
+        "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        }
+      },
+      "reference_records": [
+        "GLOSSARY.md:6",
+        "GLOSSARY.md:7",
+        "GLOSSARY.md:16",
+        "GLOSSARY.md:17",
+        "GLOSSARY.md:20",
+        "GLOSSARY.md:30",
+        "GLOSSARY.md:31",
+        "GLOSSARY.md:33",
+        "GLOSSARY.md:34",
+        "GLOSSARY.md:52",
+        "GLOSSARY.md:53",
+        "GLOSSARY.md:56",
+        "GLOSSARY.md:57",
+        "GLOSSARY.md:58",
+        "GLOSSARY.md:59",
+        "GLOSSARY.md:60",
+        "GLOSSARY.md:62",
+        "GLOSSARY.md:63",
+        "GLOSSARY.md:65",
+        "GLOSSARY.md:66",
+        "GLOSSARY.md:72",
+        "GLOSSARY.md:73",
+        "GLOSSARY.md:74",
+        "GLOSSARY.md:80",
+        "GLOSSARY.md:82",
+        "REZERO_KNOWLEDGE_BASE.md:6",
+        "REZERO_KNOWLEDGE_BASE.md:7",
+        "REZERO_KNOWLEDGE_BASE.md:10",
+        "REZERO_KNOWLEDGE_BASE.md:11",
+        "REZERO_KNOWLEDGE_BASE.md:14",
+        "REZERO_KNOWLEDGE_BASE.md:15",
+        "REZERO_KNOWLEDGE_BASE.md:20",
+        "REZERO_KNOWLEDGE_BASE.md:21",
+        "REZERO_KNOWLEDGE_BASE.md:22",
+        "REZERO_KNOWLEDGE_BASE.md:28",
+        "REZERO_KNOWLEDGE_BASE.md:32",
+        "REZERO_KNOWLEDGE_BASE.md:60",
+        "REZERO_KNOWLEDGE_BASE.md:61",
+        "REZERO_KNOWLEDGE_BASE.md:62",
+        "glossary/false_friends.md:7",
+        "glossary/false_friends.md:14",
+        "glossary/idiom_register.md:62",
+        "glossary/arc_9.md:10",
+        "glossary/arc_9.md:12",
+        "glossary/arc_9.md:13",
+        "glossary/arc_9.md:15",
+        "glossary/arc_9.md:16",
+        "glossary/arc_9.md:17",
+        "glossary/arc_9.md:18",
+        "glossary/arc_9.md:19",
+        "glossary/arc_9.md:27",
+        "glossary/arc_9.md:32",
+        "glossary/arc_9.md:34",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:37",
+        "glossary/arc_9.md:38",
+        "glossary/arc_9.md:53",
+        "glossary/arc_9.md:54",
+        "glossary/arc_9.md:56",
+        "glossary/arc_9.md:58",
+        "glossary/arc_9.md:62",
+        "glossary/arc_9.md:63",
+        "glossary/arc_9.md:64",
+        "glossary/arc_9.md:68",
+        "glossary/arc_9.md:69",
+        "glossary/arc_9.md:71",
+        "glossary/arc_9.md:72",
+        "glossary/arc_9.md:75",
+        "glossary/arc_9.md:76",
+        "glossary/arc_9.md:78",
+        "glossary/arc_9.md:87",
+        "glossary/arc_9.md:88",
+        "glossary/arc_9.md:89",
+        "glossary/arc_9.md:90",
+        "glossary/arc_9.md:91",
+        "glossary/arc_9.md:92",
+        "glossary/if_routes.md:6",
+        "glossary/if_routes.md:7",
+        "glossary/if_routes.md:13",
+        "glossary/if_routes.md:14",
+        "glossary/if_routes.md:19",
+        "glossary/if_routes.md:25",
+        "glossary/if_routes.md:26",
+        "glossary/if_routes.md:29",
+        "glossary/if_routes.md:30",
+        "glossary/if_routes.md:35",
+        "glossary/if_routes.md:36",
+        "glossary/if_routes.md:41"
+      ],
+      "lexical_matched_names": [
+        "Aldebaran",
+        "Emilia",
+        "Felt",
+        "Garfiel",
+        "Petra",
+        "Priscilla",
+        "Ram",
+        "Reinhard",
+        "Rem",
+        "Rom",
+        "Subaru"
+      ],
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 55 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch055_jp.md from scratch. Read only translations/work/arc09-ch055-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch055-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch055-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch055-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch055-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch055-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch055-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_df3919da5529a6f3",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 55,
+        "submitted_utc": "2026-11-23T07:04:01.074Z",
+        "observed_utc": "2026-11-23T07:04:02.674Z",
+        "native_search_conversation_id": "c_df3919da5529a6f3",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 55,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:15:21.808Z",
+          "active": false,
+          "native_task_id": "c_2051e242f57812d3",
+          "usageAlert": [],
+          "response": [
+            "Translation of Arc 9 Chapter 55 is complete, compared against the full Japanese source, read through in English, and passed the mechanical check with zero blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_2051e242f57812d3",
+        "terminal_utc": "2026-11-23T07:15:21.808Z",
+        "terminal_observation": {
+          "chapter": 55,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:15:21.808Z",
+          "active": false,
+          "native_task_id": "c_2051e242f57812d3",
+          "usageAlert": [],
+          "response": [
+            "Translation of Arc 9 Chapter 55 is complete, compared against the full Japanese source, read through in English, and passed the mechanical check with zero blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "被害者 / 加害者 (領域の加害者)",
+              "english_rendering": "victim / aggressor (The Aggressor of the Territory; the *territory*’s aggressor)",
+              "reason": "Paired terminology introduced by the Witch of Greed to define the *territory* bug’s initiative exchange and used as the Chapter 55 title and recurring motif.",
+              "target_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "『画線法』",
+              "english_rendering": "*tally marks*",
+              "reason": "Source-marked conceptual term for the five-count tally mark Old Man Rom scratches into the ground before collapsing.",
+              "target_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            },
+            {
+              "source_term": "プレイボール",
+              "english_rendering": "Play ball.",
+              "reason": "Aldebaran’s repeated baseball cue marking the start of the loop against Petra at the end of Chapter 55.",
+              "target_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            }
+          ],
+          "check_status": "passed (python3 tools/translation.py check translations/work/arc09-ch055-neon-tasks-resume-20261123 exited 0 with blocking_errors: 0, checks: [])"
+        },
+        "completion_sha256": "05fa5fe7bcc90e1008b4eab4a395cbc565b17021c81d190faf51dd5f2c6248f4",
+        "candidate_sha256": "2c0df4e01c9f1be98db9df8640738a85371a9fe619cd67074aa63e9c0d1bc641",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 244,
+          "english_body_units": 244,
+          "source_dividers": 7,
+          "english_dividers": 7,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:14:12.317635+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "2c0df4e01c9f1be98db9df8640738a85371a9fe619cd67074aa63e9c0d1bc641",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "049b3e43286ee9007a0288b07caa74a6c1248d61bf62ea895333eafcfc7214e7",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 244,
+          "english_body_units": 244,
+          "source_dividers": 7,
+          "english_dividers": 7,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:15:29.128179+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "2c0df4e01c9f1be98db9df8640738a85371a9fe619cd67074aa63e9c0d1bc641",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "bd844f61892292ec39309d71a020594173758a84799aadf9fa5140bfc9ee04da",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_df3919da5529a6f3",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T07:15:29.207480+00:00",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "output_sha256": "2c0df4e01c9f1be98db9df8640738a85371a9fe619cd67074aa63e9c0d1bc641",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "d7a9569ba2cd51e9e541bc3c3ef332c652a98bb662473b90741303fde8c17dce"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch055-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "135d17af11f780e7b0566bd7013c7b7280e96437e376b2501c398074e26c6fa5",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T07:15:56.029983+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "被害者 / 加害者 (領域の加害者)",
+            "english_rendering": "victim / aggressor (The Aggressor of the Territory; the *territory*’s aggressor)",
+            "reason": "Paired terminology introduced by the Witch of Greed to define the *territory* bug’s initiative exchange and used as the Chapter 55 title and recurring motif.",
+            "target_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "『画線法』",
+            "english_rendering": "*tally marks*",
+            "reason": "Source-marked conceptual term for the five-count tally mark Old Man Rom scratches into the ground before collapsing.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          },
+          {
+            "source_term": "プレイボール",
+            "english_rendering": "Play ball.",
+            "reason": "Aldebaran’s repeated baseball cue marking the start of the loop against Petra at the end of Chapter 55.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "加害者 / 被害者",
+            "english_rendering": "aggressor / victim",
+            "reason_or_scope": "Shared terms for the paired territory roles in Chapters 55 and 56. Keep title capitalization where the words appear in a heading."
+          },
+          {
+            "source_term": "プレイボール",
+            "english_rendering": "Play ball",
+            "reason_or_scope": "Use the shared baseball cue across Chapters 55 and 56. Preserve tone and punctuation in each occurrence."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "被害者 / 加害者 (領域の加害者)",
+          "『画線法』",
+          "プレイボール"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 55 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch055-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch055-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch055-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch055-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch055_jp.md. Copy the existing draft to translations/work/arc09-ch055-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch055-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch055-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch055-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch055-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_9efc8221ccaf6f40",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 55,
+        "submitted_utc": "2026-11-23T07:17:57.480Z",
+        "observed_utc": "2026-11-23T07:17:59.342Z",
+        "native_search_conversation_id": "c_9efc8221ccaf6f40",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 55,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:21.389Z",
+          "active": false,
+          "native_task_id": "c_c5f9e047a8cfebe4",
+          "usageAlert": [],
+          "response": [
+            "I've completed the Arc 9 Chapter 55 production review and saved the reviewed candidate and completion record:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_c5f9e047a8cfebe4",
+        "terminal_utc": "2026-11-23T07:26:21.389Z",
+        "terminal_observation": {
+          "chapter": 55,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:21.389Z",
+          "active": false,
+          "native_task_id": "c_c5f9e047a8cfebe4",
+          "usageAlert": [],
+          "response": [
+            "I've completed the Arc 9 Chapter 55 production review and saved the reviewed candidate and completion record:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "『画線法』",
+              "english_rendering": "*tally marks*",
+              "reason": "Verified against the complete Japanese source (four short vertical strokes crossed by a thick horizontal line, counting five to a bundle). Source-marked conceptual term rendered in italics per output profile.",
+              "target_reference_ids": [
+                "glossary/arc_9.md"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch055-neon-tasks-resume-20261123 exited 0 (candidate=reviewed.md, blocking_errors=0, checks=0; no shell limitations)"
+        },
+        "completion_sha256": "679393d081819a0d2eecea20b6b91a5500fcdb3f6a5f20d9e9a5c7c8ff201dde",
+        "candidate_sha256": "e8b9572acbcd64025cd27a224f5b10611e1a2513cf55d84c1a625550a18cca41",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 244,
+          "english_body_units": 244,
+          "source_dividers": 7,
+          "english_dividers": 7,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:24:38.840228+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "e8b9572acbcd64025cd27a224f5b10611e1a2513cf55d84c1a625550a18cca41",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "eb466ee5bed5d4ef873abc0f5f3c61ad7662209f8cb77c3cfb5fb5e0f3dcbcd6",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 244,
+          "english_body_units": 244,
+          "source_dividers": 7,
+          "english_dividers": 7,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:26:35.548627+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "e8b9572acbcd64025cd27a224f5b10611e1a2513cf55d84c1a625550a18cca41",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "62a45cf04d973a85a78b8e29fa7e815d9406b244f6027a039feb9e52841ea1ed",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_9efc8221ccaf6f40",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:26:35.591531+00:00",
+          "source_sha256": "b96c6e3dd9d7bdfb03003e8b26ef3457ad65febeb35800284672e9c9f37d92d2",
+          "reference_sha256": "e1c0b4cff6f695d76fd6edaa1a8da757804a5bcd9776d99bf93f5c8704f522a9",
+          "output_sha256": "e8b9572acbcd64025cd27a224f5b10611e1a2513cf55d84c1a625550a18cca41",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "2c0df4e01c9f1be98db9df8640738a85371a9fe619cd67074aa63e9c0d1bc641"
+        },
+        "attestation_sha256": "a08052b35e836598514bc251b09405da7067f6bd3daa663d757ad633858b9084"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch055-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "4bf464d06b99b3940e08dfd3e4820917fca9ba5e42199584f5e6d55436db4ab0",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:27:04.009127+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "『画線法』",
+            "english_rendering": "*tally marks*",
+            "reason": "Verified against the complete Japanese source (four short vertical strokes crossed by a thick horizontal line, counting five to a bundle). Source-marked conceptual term rendered in italics per output profile.",
+            "target_reference_ids": [
+              "glossary/arc_9.md"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "加害者 / 被害者 / プレイボール / 『画線法』",
+            "decision": "Adopt the shared territory roles and baseball call in the Arc 9 glossary. Keep tally marks in its source-marked Chapter 55 context."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 55,
+        "final": "final_chapters/arc_9/arc09_ch055_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch055_final.md.acceptance.json",
+        "reviewed_output_sha256": "e8b9572acbcd64025cd27a224f5b10611e1a2513cf55d84c1a625550a18cca41",
+        "receipt_sha256": "c7035e9be46ae64cc8e207cc57437cf6bcfd7033e6588b918629d0ba7fecb946",
+        "acceptance_check_sha256": "4b2b013e8340df835057e705396d80777131993ad659b10deba03851f546eb18",
+        "accepted_utc": "2026-11-23T07:27:04.273293+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
+    },
+    "56": {
+      "run": "translations/work/arc09-ch056-neon-tasks-resume-20261123",
+      "reading_order": 752,
+      "manifest": {
+        "schema": 1,
+        "kind": "production",
+        "policy": "compact-source-review-v1",
+        "created_utc": "2026-11-23T07:03:24.980139+00:00",
+        "source_path": "raws_jp/arc_9/arc09_ch056_jp.md",
+        "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+        "final_path": "final_chapters/arc_9/arc09_ch056_final.md",
+        "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+        "profile_sha256": {
+          "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+          "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+          "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+        }
+      },
+      "reference_records": [
+        "GLOSSARY.md:6",
+        "GLOSSARY.md:7",
+        "GLOSSARY.md:16",
+        "GLOSSARY.md:17",
+        "GLOSSARY.md:20",
+        "GLOSSARY.md:21",
+        "GLOSSARY.md:30",
+        "GLOSSARY.md:31",
+        "GLOSSARY.md:32",
+        "GLOSSARY.md:33",
+        "GLOSSARY.md:34",
+        "GLOSSARY.md:54",
+        "GLOSSARY.md:55",
+        "GLOSSARY.md:56",
+        "GLOSSARY.md:57",
+        "GLOSSARY.md:58",
+        "GLOSSARY.md:59",
+        "GLOSSARY.md:60",
+        "GLOSSARY.md:62",
+        "GLOSSARY.md:63",
+        "GLOSSARY.md:65",
+        "GLOSSARY.md:66",
+        "GLOSSARY.md:72",
+        "GLOSSARY.md:73",
+        "GLOSSARY.md:74",
+        "GLOSSARY.md:80",
+        "GLOSSARY.md:82",
+        "REZERO_KNOWLEDGE_BASE.md:6",
+        "REZERO_KNOWLEDGE_BASE.md:7",
+        "REZERO_KNOWLEDGE_BASE.md:9",
+        "REZERO_KNOWLEDGE_BASE.md:10",
+        "REZERO_KNOWLEDGE_BASE.md:11",
+        "REZERO_KNOWLEDGE_BASE.md:12",
+        "REZERO_KNOWLEDGE_BASE.md:13",
+        "REZERO_KNOWLEDGE_BASE.md:14",
+        "REZERO_KNOWLEDGE_BASE.md:15",
+        "REZERO_KNOWLEDGE_BASE.md:16",
+        "REZERO_KNOWLEDGE_BASE.md:17",
+        "REZERO_KNOWLEDGE_BASE.md:20",
+        "REZERO_KNOWLEDGE_BASE.md:21",
+        "REZERO_KNOWLEDGE_BASE.md:22",
+        "REZERO_KNOWLEDGE_BASE.md:23",
+        "REZERO_KNOWLEDGE_BASE.md:24",
+        "REZERO_KNOWLEDGE_BASE.md:28",
+        "REZERO_KNOWLEDGE_BASE.md:32",
+        "REZERO_KNOWLEDGE_BASE.md:51",
+        "REZERO_KNOWLEDGE_BASE.md:60",
+        "REZERO_KNOWLEDGE_BASE.md:61",
+        "REZERO_KNOWLEDGE_BASE.md:86",
+        "glossary/false_friends.md:12",
+        "glossary/false_friends.md:13",
+        "glossary/false_friends.md:14",
+        "glossary/false_friends.md:18",
+        "glossary/idiom_register.md:10",
+        "glossary/idiom_register.md:30",
+        "glossary/idiom_register.md:47",
+        "glossary/idiom_register.md:62",
+        "glossary/idiom_register.md:74",
+        "glossary/idiom_register.md:82",
+        "glossary/arc_9.md:10",
+        "glossary/arc_9.md:12",
+        "glossary/arc_9.md:15",
+        "glossary/arc_9.md:16",
+        "glossary/arc_9.md:17",
+        "glossary/arc_9.md:20",
+        "glossary/arc_9.md:22",
+        "glossary/arc_9.md:23",
+        "glossary/arc_9.md:26",
+        "glossary/arc_9.md:32",
+        "glossary/arc_9.md:33",
+        "glossary/arc_9.md:34",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:38",
+        "glossary/arc_9.md:53",
+        "glossary/arc_9.md:54",
+        "glossary/arc_9.md:55",
+        "glossary/arc_9.md:56",
+        "glossary/arc_9.md:62",
+        "glossary/arc_9.md:63",
+        "glossary/arc_9.md:64",
+        "glossary/arc_9.md:66",
+        "glossary/arc_9.md:68",
+        "glossary/arc_9.md:69",
+        "glossary/arc_9.md:70",
+        "glossary/arc_9.md:71",
+        "glossary/arc_9.md:75",
+        "glossary/arc_9.md:76",
+        "glossary/arc_9.md:77",
+        "glossary/arc_9.md:78",
+        "glossary/arc_9.md:84",
+        "glossary/arc_9.md:86",
+        "glossary/arc_9.md:87",
+        "glossary/arc_9.md:88",
+        "glossary/arc_9.md:89",
+        "glossary/arc_9.md:91",
+        "glossary/arc_9.md:92",
+        "glossary/if_routes.md:6",
+        "glossary/if_routes.md:7",
+        "glossary/if_routes.md:13",
+        "glossary/if_routes.md:14",
+        "glossary/if_routes.md:19",
+        "glossary/if_routes.md:23",
+        "glossary/if_routes.md:25",
+        "glossary/if_routes.md:26",
+        "glossary/if_routes.md:29",
+        "glossary/if_routes.md:30",
+        "glossary/if_routes.md:34",
+        "glossary/if_routes.md:35",
+        "glossary/if_routes.md:41",
+        "glossary/if_routes.md:48"
+      ],
+      "lexical_matched_names": [
+        "Aldebaran",
+        "Beatrice",
+        "Crusch",
+        "Emilia",
+        "Felix",
+        "Felt",
+        "Frederica",
+        "Garfiel",
+        "Meili",
+        "Otto",
+        "Petra",
+        "Priscilla",
+        "Ram",
+        "Reinhard",
+        "Rem",
+        "Rom",
+        "Roswaal",
+        "Ryuzu",
+        "Subaru"
+      ],
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 56 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch056_jp.md from scratch. Read only translations/work/arc09-ch056-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch056-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch056-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch056-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch056-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch056-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_0266d3dc97be841d",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 56,
+        "submitted_utc": "2026-11-23T07:04:11.340Z",
+        "observed_utc": "2026-11-23T07:04:12.966Z",
+        "native_search_conversation_id": "c_0266d3dc97be841d",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 56,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:12:37.876Z",
+          "active": false,
+          "native_task_id": "c_ef497458237d2b7d",
+          "usageAlert": [],
+          "response": [
+            "Arc 9 Chapter 56 translation is complete and passed python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123 with 0 blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_ef497458237d2b7d",
+        "terminal_utc": "2026-11-23T07:12:37.876Z",
+        "terminal_observation": {
+          "chapter": 56,
+          "role": "writer",
+          "observed_utc": "2026-11-23T07:12:37.876Z",
+          "active": false,
+          "native_task_id": "c_ef497458237d2b7d",
+          "usageAlert": [],
+          "response": [
+            "Arc 9 Chapter 56 translation is complete and passed python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123 with 0 blocking errors."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "プレイボール",
+              "english_rendering": "Play ball.",
+              "reason": "Aldebaran's recurring loop-reset cue throughout Arc 9 Chapter 56, echoed by Petra and Imaginary Subaru.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "コンティニューだ",
+              "english_rendering": "Continue.",
+              "reason": "Aldebaran's alternate loop-reset cue in Arc 9 Chapter 56.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "ゲームセットだ！",
+              "english_rendering": "Game set!",
+              "reason": "Aldebaran's declaration ending the aggressor loop to re-bind his territory in Arc 9 Chapter 56.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "加害者 / 被害者",
+              "english_rendering": "aggressor / victim",
+              "reason": "Distinguishes the two polarity roles of Aldebaran's territory Authority in Arc 9 Chapter 56.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "呪印",
+              "english_rendering": "curse seal",
+              "reason": "Consistent rendering for the binding seal Aldebaran uses to restrict Roy Alphard's Authority of Gluttony in Arc 9 Chapter 56.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "『青』のフェリス / 『青』のフェリックス・アーガイル",
+              "english_rendering": "Ferris of Blue / Felix Argyle of Blue",
+              "reason": "Main-story Arc 9 use of Felix's title 『青』, aligning with the canonical name and IF-route title.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:24",
+                "glossary/if_routes.md:6"
+              ]
+            },
+            {
+              "source_term": "ナツキ・リゲル",
+              "english_rendering": "Natsuki Rigel",
+              "reason": "Aldebaran's revealed true name at the end of Arc 9 Chapter 56, matching the established spelling of Rigel.",
+              "targeted_reference_ids": [
+                "glossary/if_routes.md:14"
+              ]
+            }
+          ],
+          "targeted_reference_lookups": [
+            "REZERO_KNOWLEDGE_BASE.md:86 (アーラム → Earlham Village)",
+            "REZERO_KNOWLEDGE_BASE.md:38 (ロイ・アルファルド → Roy Alphard)"
+          ],
+          "check_status": "passed (exit_code=0, blocking_errors=0 via python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123)"
+        },
+        "completion_sha256": "5aa62d6af3d0259821632302cdbd69057f3aea35012328b2b2520a5fa3c5dc6a",
+        "candidate_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 563,
+          "english_body_units": 563,
+          "source_dividers": 24,
+          "english_dividers": 24,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:11:01.437483+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "e774445ef5741bfdfbcbf7119b5730d6ba005f4af4a085817beb3ea1beeebe24",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 563,
+          "english_body_units": 563,
+          "source_dividers": 24,
+          "english_dividers": 24,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:12:48.582414+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "6f4269f3fe9288934e445a4c31276e0a4ca4cfd1170c56f28ed690d249411f2a",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_0266d3dc97be841d",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T07:12:48.653633+00:00",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "output_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "f9f6726e57aeeb4d8913708c7162495bee87c49ca82edd147bcf7cac8e0d8a66"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch056-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "c056aa38c7048a982ece066321c43a284a75fff4fc9a6f425b5544f764f65194",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T07:15:56.030213+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "プレイボール",
+            "english_rendering": "Play ball.",
+            "reason": "Aldebaran's recurring loop-reset cue throughout Arc 9 Chapter 56, echoed by Petra and Imaginary Subaru.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "コンティニューだ",
+            "english_rendering": "Continue.",
+            "reason": "Aldebaran's alternate loop-reset cue in Arc 9 Chapter 56.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "ゲームセットだ！",
+            "english_rendering": "Game set!",
+            "reason": "Aldebaran's declaration ending the aggressor loop to re-bind his territory in Arc 9 Chapter 56.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "加害者 / 被害者",
+            "english_rendering": "aggressor / victim",
+            "reason": "Distinguishes the two polarity roles of Aldebaran's territory Authority in Arc 9 Chapter 56.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "呪印",
+            "english_rendering": "curse seal",
+            "reason": "Consistent rendering for the binding seal Aldebaran uses to restrict Roy Alphard's Authority of Gluttony in Arc 9 Chapter 56.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『青』のフェリス / 『青』のフェリックス・アーガイル",
+            "english_rendering": "Ferris of Blue / Felix Argyle of Blue",
+            "reason": "Main-story Arc 9 use of Felix's title 『青』, aligning with the canonical name and IF-route title.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:24",
+              "glossary/if_routes.md:6"
+            ]
+          },
+          {
+            "source_term": "ナツキ・リゲル",
+            "english_rendering": "Natsuki Rigel",
+            "reason": "Aldebaran's revealed true name at the end of Arc 9 Chapter 56, matching the established spelling of Rigel.",
+            "targeted_reference_ids": [
+              "glossary/if_routes.md:14"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "加害者 / 被害者",
+            "english_rendering": "aggressor / victim",
+            "reason_or_scope": "Shared terms for the paired territory roles in Chapters 55 and 56."
+          },
+          {
+            "source_term": "プレイボール",
+            "english_rendering": "Play ball",
+            "reason_or_scope": "Match the recurring cue in Chapter 55. Preserve each occurrence’s tone and punctuation."
+          },
+          {
+            "source_term": "呪印",
+            "english_rendering": "curse seal",
+            "reason_or_scope": "Verify and keep where the same seal or category occurs across Chapters 53 and 56."
+          },
+          {
+            "source_term": "『青』のフェリス / 『青』のフェリックス・アーガイル",
+            "english_rendering": "Ferris the Blue / Felix Argyle the Blue",
+            "reason_or_scope": "Use the main Arc 9 title order parallel to Ezzo Cadner the Gray where the same title construction applies. Preserve the source’s nickname or full name, and flag any source-based reason for a different form."
+          },
+          {
+            "source_term": "ナツキ・リゲル",
+            "english_rendering": "Natsuki Rigel",
+            "reason_or_scope": "Use the frozen and targeted production references to verify the name supplied here. Preserve this as a source-specific identity and do not infer other identities."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "プレイボール",
+          "コンティニューだ",
+          "ゲームセットだ！",
+          "加害者 / 被害者",
+          "呪印",
+          "『青』のフェリス / 『青』のフェリックス・アーガイル",
+          "ナツキ・リゲル"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 56 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch056-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch056-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch056-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch056-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch056_jp.md. Copy the existing draft to translations/work/arc09-ch056-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch056-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch056-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch056-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_3a15befaccde8793",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 56,
+        "submitted_utc": "2026-11-23T07:18:07.964Z",
+        "observed_utc": "2026-11-23T07:18:09.435Z",
+        "native_search_conversation_id": "c_3a15befaccde8793",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 56,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:23.642Z",
+          "active": false,
+          "native_task_id": "c_520ea81cecd328d4",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 56 and saved both output files while preserving draft.md and all frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_520ea81cecd328d4",
+        "terminal_utc": "2026-11-23T07:26:23.642Z",
+        "terminal_observation": {
+          "chapter": 56,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:26:23.642Z",
+          "active": false,
+          "native_task_id": "c_520ea81cecd328d4",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 56 and saved both output files while preserving draft.md and all frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "コンティニューだ",
+              "english_rendering": "Continue.",
+              "reason": "Verified in raws_jp/arc_9/arc09_ch056_jp.md as Aldebaran's alternate loop-reset cue in Arc 9 Chapter 56.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            },
+            {
+              "source_term": "ゲームセットだ！",
+              "english_rendering": "Game set!",
+              "reason": "Verified in raws_jp/arc_9/arc09_ch056_jp.md as Aldebaran's declaration ending the aggressor loop to re-bind his territory in Arc 9 Chapter 56.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:53"
+              ]
+            }
+          ],
+          "check_status": {
+            "command": "python3 tools/translation.py check translations/work/arc09-ch056-neon-tasks-resume-20261123",
+            "ran": true,
+            "exit_code": 0,
+            "candidate": "reviewed.md",
+            "blocking_errors": 0,
+            "checks": [],
+            "shell_limitation": null
+          }
+        },
+        "completion_sha256": "f34368e99810dbf441fcc574b778d75ba360ddc9c98424f80c58d365257c0cd0",
+        "candidate_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 563,
+          "english_body_units": 563,
+          "source_dividers": 24,
+          "english_dividers": 24,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:22:24.987497+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "ef070d71aae226ab8fab5fba0b4b9c321cc56d910d642189d160f34ccf068015",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 563,
+          "english_body_units": 563,
+          "source_dividers": 24,
+          "english_dividers": 24,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:26:35.669691+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "4591a6058acdab47fdf56c9514665508fc3ce6e5426f92045926aeefd14d6b1c",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_3a15befaccde8793",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:26:35.723848+00:00",
+          "source_sha256": "bd5b0b1ba864ed8052cc309ea1c65601e38155b52086c585838bac817e5cf301",
+          "reference_sha256": "5ceb1441a17198f1ccac72b2743b686edceed5dad4c5a384644dae0b9cfd2303",
+          "output_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "5fbfbfd6d0eb70a8432c9476703b26e6df15fecb7bf42e5c532e6405c9374d68"
+        },
+        "attestation_sha256": "0a4f0ef3645038a4962867c6faeb90e3ce3b4d24bd3512fee440af48db68bcf8"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch056-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "2f2dc6dff781da9f96104afdca4b3ebcf3b02bae5c66a3c276a1608c6cd9eb9b",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:27:04.009324+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "コンティニューだ",
+            "english_rendering": "Continue.",
+            "reason": "Verified in raws_jp/arc_9/arc09_ch056_jp.md as Aldebaran's alternate loop-reset cue in Arc 9 Chapter 56.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          },
+          {
+            "source_term": "ゲームセットだ！",
+            "english_rendering": "Game set!",
+            "reason": "Verified in raws_jp/arc_9/arc09_ch056_jp.md as Aldebaran's declaration ending the aggressor loop to re-bind his territory in Arc 9 Chapter 56.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:53"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "加害者 / 被害者 / プレイボール / コンティニューだ / ゲームセットだ / 呪印 / 『青』 / ナツキ・リゲル",
+            "decision": "Adopt the checked shared roles, calls and seal term. Use Ferris the Blue and Felix Argyle the Blue for the corresponding name forms, and Natsuki Rigel where the source supplies the full name."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 56,
+        "final": "final_chapters/arc_9/arc09_ch056_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch056_final.md.acceptance.json",
+        "reviewed_output_sha256": "1d4d635d18c43690d468b2e2429ce05ff0457292bed82047c0f4b8eac8f6555b",
+        "receipt_sha256": "87e9a14a81ecdc2f1209d3163052e963f4272fca6c47b3014bb793b7550cdc1c",
+        "acceptance_check_sha256": "b0b0ed4e4157dd79c45b7d354bae248b0d9d026473e6aec72e78688e7b33c7fa",
+        "accepted_utc": "2026-11-23T07:27:04.355147+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     }
   },
   "overlap_observations": [
@@ -30831,6 +32993,37 @@
       "translation_active_or_queued": 0,
       "raw_reviewed_final_and_receipt_hashes_verified": true,
       "glossary_sha256": "7ca33e1192efb069b787e8ae8caccd2c331a39b2a4ecf00b92e62e3f8b6b223e"
+    },
+    {
+      "chapters": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "prepared_utc": "2026-11-23T07:03:24.989903+00:00",
+      "writer_peak": {
+        "observed_utc": "2026-11-23T07:04:16.537Z",
+        "active": 4,
+        "queued": 0
+      },
+      "writers_verified_utc": "2026-11-23T07:17:25.312501+00:00",
+      "reviewer_peak": {
+        "observed_utc": "2026-11-23T07:18:12.842Z",
+        "active": 4,
+        "queued": 0
+      },
+      "closeout_utc": "2026-11-23T07:27:04.996765+00:00",
+      "accepted": [
+        53,
+        54,
+        55,
+        56
+      ],
+      "arc_accepted": 56,
+      "translation_active_or_queued": 0,
+      "raw_reviewed_final_and_receipt_hashes_verified": true,
+      "glossary_sha256": "e2eecb7ca81852d050be36f4e7c7675851bac1697a2a39fc06ebf6e496fad7cf"
     }
   ]
 }

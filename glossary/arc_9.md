@@ -36,6 +36,9 @@
 - **『雲龍』メゾレイア → Cloud Dragon Mezoreia** and **『邪龍』バルグレン → Evil Dragon Valgren**. **『灰色』のエッゾ・カドナー → Ezzo Cadner the Gray** where the source supplies the title.
 - **『最初の魔法使い』 → the First Mage** for the marked title. **フジロウ・テンゼン → Fujiro Tenzen** and **『赤の八番』 → Red Eight** for Yae’s designation before naming.
 - **夢の城 → Castle of Dreams** for the Witch’s named setting in Aldebaran’s memories.
+- **カララギ都市国家 → the Kararagi City-States**, **『三英傑』 → the Three Great Heroes**, and **剣奴孤島 → the Gladiator Island** for the Arc 9 referents.
+- **『魔人』 → Fiend** for Aldebaran’s marked epithet in Chapter 54. **ナツキ・リゲル → Natsuki Rigel** where the source supplies the full name.
+- **『青』のフェリス → Ferris the Blue** and **『青』のフェリックス・アーガイル → Felix Argyle the Blue** for the marked Arc 9 title. Keep the source’s nickname or full name.
 
 ## Terminology
 
@@ -78,6 +81,8 @@
 - **超魔法 → super-magic** for the spell class. **アル・セクステット → Al Sextet** for the named spell.
 - **封枷 → Sealing Shackle** in Clind’s release commands. Render **第二解禁 → Second Release** and **第三解禁 → Third Release**.
 - **鋼糸 → steel thread(s)** as a noun and **steel-thread** as a modifier. For **鋼糸術**, use **steel-thread technique** for a particular technique and **steel-thread arts** for the broader discipline.
+- **加害者 → aggressor** and **被害者 → victim** for the paired territory roles. **呪印 → curse seal** for the binding seal.
+- **プレイボール → Play ball**, **コンティニューだ → Continue**, and **ゲームセットだ → Game set** for Aldebaran’s calls. Follow the punctuation supplied in each occurrence.
 
 ## Address forms
 
