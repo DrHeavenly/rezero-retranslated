@@ -18,13 +18,18 @@
 - **アル玉 → Al-orb** for Subaru’s shorthand for the orb containing Al. **ラインハルト走法 → Reinhard Method** for Subaru’s nickname for the running technique.
 - **徽章 → insignia** and **竜珠 → dragon jewel** for the Royal Selection insignia and its gem. Preserve source modifiers, as in **紅の竜珠 → crimson dragon jewel**.
 - **王立霊園 → Royal Cemetery** for the location in the Royal Capital.
+- For the Royal Capital’s districts, use **貴族街 → Noble District**, **商業街 → Commercial District**, and **平民街 → Commoner District**.
 - **尼僧服 → habit** and **教典 → scripture** in the Church of the Divine Dragon context.
 - **竜歴石 → Dragon Stone** for the Lugunican artifact. **竜の巫女 → Dragon Maiden** in the Royal Selection context.
 - **『不死王の秘蹟』 → Sacrament of the Immortal King** for the named rite, following the main glossary.
 - **『幼女使い』 → *Lolimancer*** for Subaru’s marked conceptual epithet, following the Arc 7 glossary.
+- **『龍の眼』 → Dragon’s Eye** and **『龍眼』 → Dragon Eye** for the expanded and compact forms naming Crusch’s eye. Use roman Title Case for both forms.
+- For Crusch, **百人一太刀 → Hundred-Man Slash** names her sword technique and **『風見の加護』 → Divine Protection of Wind Indication** names her Divine Protection.
+- **屍兵 → corpse soldier** for a reanimated combatant.
 
 ## Address forms
 
 - In Felt’s familiar address, **エミリア姉ちゃん → Big Sis Emilia**, **アナスタシア姉ちゃん → Big Sis Anastasia**, **クルシュ姉ちゃん → Big Sis Crusch**, and **スバルの兄ちゃん → Big Bro Subaru**.
 - In Meili’s familiar address, **スバルお兄さん → Subaru-onii-san**. In Felix’s familiar address, **ヴィル爺 → Old Man Wil**.
-- **マイフレンド → My Friend** in Subaru’s familiar address to Tiga. In Miklotov’s formal address, **ナツキ殿 → Natsuki-dono** and **フィルオーレ嬢 → Miss Filore**.
+- **マイフレンド → My Friend** in the familiar address shared by Subaru and Tiga. In Miklotov’s formal address, **ナツキ殿 → Natsuki-dono** and **フィルオーレ嬢 → Miss Filore**.
+- In Meili’s familiar address, **ガーフお兄さん → Garf-onii-san**, **オットーお兄さん → Otto-onii-san**, and **エミリアお姉さん → Emilia-onee-san**.
