@@ -64,10 +64,10 @@
     "raws_jp/arc_9/arc09_ch059_jp.md"
   ],
   "current_wave": [
-    45,
-    46,
-    47,
-    48
+    49,
+    50,
+    51,
+    52
   ],
   "max_concurrency": 4,
   "extras": false,
@@ -84,7 +84,7 @@
     "available_connected_folder": "~/Documents/rezero web novel app",
     "instrument_tests_passed": 44
   },
-  "status": "accepted_45_48",
+  "status": "accepted_49_52",
   "runs": {
     "5": {
       "run": "translations/work/arc09-ch005-neon-tasks-cont-20261121",
@@ -25251,17 +25251,17 @@
       }
     },
     "49": {
-      "run": "translations/work/arc09-ch049-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch049-neon-tasks-resume-20261123",
       "reading_order": 745,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:17.772266+00:00",
+        "created_utc": "2026-11-23T06:37:24.667025+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch049_jp.md",
         "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
         "final_path": "final_chapters/arc_9/arc09_ch049_final.md",
-        "reference_sha256": "3b064c18adc2e3034fe1646e04117fc3caf8e0096f0d536a6109da3c0c003b41",
+        "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -25288,14 +25288,17 @@
         "glossary/arc_9.md:15",
         "glossary/arc_9.md:19",
         "glossary/arc_9.md:34",
-        "glossary/arc_9.md:42",
-        "glossary/arc_9.md:49",
-        "glossary/arc_9.md:50",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:36",
+        "glossary/arc_9.md:44",
         "glossary/arc_9.md:51",
-        "glossary/arc_9.md:59",
-        "glossary/arc_9.md:60",
-        "glossary/arc_9.md:66",
-        "glossary/arc_9.md:72",
+        "glossary/arc_9.md:52",
+        "glossary/arc_9.md:53",
+        "glossary/arc_9.md:61",
+        "glossary/arc_9.md:62",
+        "glossary/arc_9.md:68",
+        "glossary/arc_9.md:75",
+        "glossary/arc_9.md:79",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:23",
         "glossary/if_routes.md:34",
@@ -25305,20 +25308,711 @@
         "Felix",
         "Felt",
         "Roswaal"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch049-neon-tasks-cont-20261121",
+        "reading_order": 745,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:17.772266+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch049_jp.md",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "final_path": "final_chapters/arc_9/arc09_ch049_final.md",
+          "reference_sha256": "3b064c18adc2e3034fe1646e04117fc3caf8e0096f0d536a6109da3c0c003b41",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:6",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:53",
+          "GLOSSARY.md:55",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:66",
+          "REZERO_KNOWLEDGE_BASE.md:12",
+          "REZERO_KNOWLEDGE_BASE.md:20",
+          "REZERO_KNOWLEDGE_BASE.md:24",
+          "REZERO_KNOWLEDGE_BASE.md:62",
+          "REZERO_KNOWLEDGE_BASE.md:86",
+          "glossary/false_friends.md:14",
+          "glossary/arc_9.md:13",
+          "glossary/arc_9.md:15",
+          "glossary/arc_9.md:19",
+          "glossary/arc_9.md:34",
+          "glossary/arc_9.md:42",
+          "glossary/arc_9.md:49",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:51",
+          "glossary/arc_9.md:59",
+          "glossary/arc_9.md:60",
+          "glossary/arc_9.md:66",
+          "glossary/arc_9.md:72",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:23",
+          "glossary/if_routes.md:34",
+          "glossary/if_routes.md:41"
+        ],
+        "lexical_matched_names": [
+          "Felix",
+          "Felt",
+          "Roswaal"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 49 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch049_jp.md from scratch. Read only translations/work/arc09-ch049-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch049-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch049-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch049-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch049-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch049-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch049-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_099b3652ffa66c2a",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 49,
+        "submitted_utc": "2026-11-23T06:37:41.717Z",
+        "native_search_conversation_id": "c_099b3652ffa66c2a",
+        "stop_response_visible": true,
+        "observed_utc": "2026-11-23T06:37:43.102Z",
+        "native_task_id": "c_7022b6edf5265105",
+        "last_ui_observation": {
+          "chapter": 49,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:45:38.874Z",
+          "active": false,
+          "native_task_id": "c_7022b6edf5265105",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 49 translation, full source comparison, English read, and mechanical check (blocking_errors: 0, exit code 0). No blockers encountered."
+          ],
+          "terminal": "complete"
+        },
+        "terminal_utc": "2026-11-23T06:45:38.874Z",
+        "terminal_observation": {
+          "chapter": 49,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:45:38.874Z",
+          "active": false,
+          "native_task_id": "c_7022b6edf5265105",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 49 translation, full source comparison, English read, and mechanical check (blocking_errors: 0, exit code 0). No blockers encountered."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "アル・セクステット",
+              "english_rendering": "Al Sextet",
+              "reason": "Combined six-affinity spell cast by Roswaal and Ezzo in Arc 9 Chapter 49; follows the established Al-tier spell naming convention.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:52"
+              ]
+            },
+            {
+              "source_term": "封枷、第三解禁",
+              "english_rendering": "Seal-Shackle, Third Release",
+              "reason": "Clind's release call in Arc 9 Chapter 49; preserves both 封 (seal) and 枷 (shackle) components alongside the numbered release.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:28"
+              ]
+            },
+            {
+              "source_term": "ロズワール・Ｊ・メイザース女史",
+              "english_rendering": "Lady Roswaal J. Mathers",
+              "reason": "Predecessor two generations prior named by Ezzo; applies settled 女史 -> Lady honorific and Roswaal L. Mathers canonical spelling pattern.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:12",
+                "glossary/if_routes.md:23",
+                "glossary/arc_7.md:33"
+              ]
+            },
+            {
+              "source_term": "『均衡環流』 / 『統合環流』",
+              "english_rendering": "*equilibrium circulation* / *integrated circulation*",
+              "reason": "Paired conceptual mana-circulation theories contrasted by Roswaal and Ezzo; italicized as conceptual 『』 terms.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『二属性交差式』 / 『多属性交差式』",
+              "english_rendering": "*dual-affinity cross-formula* / *multi-affinity cross-formula*",
+              "reason": "Paired conceptual spell-construction formulas discussed by Ezzo and Roswaal; italicized as conceptual 『』 terms.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『三脚重心制御』",
+              "english_rendering": "*tripod center-of-gravity control*",
+              "reason": "Conceptual three-affinity stabilization method in Roswaal and Ezzo's exchange; italicized as a conceptual 『』 term.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『五重共鳴点』",
+              "english_rendering": "*quintuple resonance point*",
+              "reason": "Conceptual five-affinity resonance breakthrough named by Roswaal; italicized as a conceptual 『』 term.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『最初の魔法使い』",
+              "english_rendering": "the First Mage",
+              "reason": "Proper title in 『』; roman Title Case keeping lexical alignment with 魔法使い -> mage across Chapter 49.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "センセイさん",
+              "english_rendering": "Mr. Professor",
+              "reason": "The usurper's colloquial, mocking-casual katakana address for Ezzo in Chapter 49.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:13"
+              ]
+            },
+            {
+              "source_term": "クリンド終端評語（驚嘆／得心／心服／失笑／望外／証明／鬼畜／感謝）",
+              "english_rendering": "Astonishment. / Convinced. / Admiration. / Laughable. / Unexpected. / Proven. / Fiend. / Gratitude.",
+              "reason": "Clind's Chapter 49 clipped one-word terminal evaluative tags preserved as standalone terminal sentences per Clind's voice rule.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:28",
+                "glossary/arc_7.md:57"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch049-neon-tasks-resume-20261123 exited 0 with blocking_errors: 0 (checks: [], semantic_accuracy: not measured by this command)"
+        },
+        "completion_sha256": "f7c8aad49f3f6c764d3875877482def1ef6a2fc9e51989817a07715db81260df",
+        "candidate_sha256": "dc9ab7690d798f7be8684ad571a4e51ad1592b951f074ac8e6c917c4abf61e1b",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 203,
+          "english_body_units": 203,
+          "source_dividers": 3,
+          "english_dividers": 3,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:43:45.009123+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "dc9ab7690d798f7be8684ad571a4e51ad1592b951f074ac8e6c917c4abf61e1b",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "c0bd9f97f06c1250199488d3cb9fd9cfafe99f8a745d20447eba331ef34e4369",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 203,
+          "english_body_units": 203,
+          "source_dividers": 3,
+          "english_dividers": 3,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:45:57.974676+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "dc9ab7690d798f7be8684ad571a4e51ad1592b951f074ac8e6c917c4abf61e1b",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "db46c47898c3bb85c25b21d5b0630f573a2d34740991647039d7c4be2cd68767",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_099b3652ffa66c2a",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T06:45:58.019778+00:00",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "output_sha256": "dc9ab7690d798f7be8684ad571a4e51ad1592b951f074ac8e6c917c4abf61e1b",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "07e91bc0d6f954df35330f4ca84738ce79320a1d52c30ae92b6e7aa8f9f37870"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch049-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "4c597271f2d5719d83cb160bd4c7534f9e2f7fe90002711b543720251bc5e6d2",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T06:52:12.288091+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "アル・セクステット",
+            "english_rendering": "Al Sextet",
+            "reason": "Combined six-affinity spell cast by Roswaal and Ezzo in Arc 9 Chapter 49; follows the established Al-tier spell naming convention.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:52"
+            ]
+          },
+          {
+            "source_term": "封枷、第三解禁",
+            "english_rendering": "Seal-Shackle, Third Release",
+            "reason": "Clind's release call in Arc 9 Chapter 49; preserves both 封 (seal) and 枷 (shackle) components alongside the numbered release.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28"
+            ]
+          },
+          {
+            "source_term": "ロズワール・Ｊ・メイザース女史",
+            "english_rendering": "Lady Roswaal J. Mathers",
+            "reason": "Predecessor two generations prior named by Ezzo; applies settled 女史 -> Lady honorific and Roswaal L. Mathers canonical spelling pattern.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:12",
+              "glossary/if_routes.md:23",
+              "glossary/arc_7.md:33"
+            ]
+          },
+          {
+            "source_term": "『均衡環流』 / 『統合環流』",
+            "english_rendering": "*equilibrium circulation* / *integrated circulation*",
+            "reason": "Paired conceptual mana-circulation theories contrasted by Roswaal and Ezzo; italicized as conceptual 『』 terms.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『二属性交差式』 / 『多属性交差式』",
+            "english_rendering": "*dual-affinity cross-formula* / *multi-affinity cross-formula*",
+            "reason": "Paired conceptual spell-construction formulas discussed by Ezzo and Roswaal; italicized as conceptual 『』 terms.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『三脚重心制御』",
+            "english_rendering": "*tripod center-of-gravity control*",
+            "reason": "Conceptual three-affinity stabilization method in Roswaal and Ezzo's exchange; italicized as a conceptual 『』 term.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『五重共鳴点』",
+            "english_rendering": "*quintuple resonance point*",
+            "reason": "Conceptual five-affinity resonance breakthrough named by Roswaal; italicized as a conceptual 『』 term.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『最初の魔法使い』",
+            "english_rendering": "the First Mage",
+            "reason": "Proper title in 『』; roman Title Case keeping lexical alignment with 魔法使い -> mage across Chapter 49.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "センセイさん",
+            "english_rendering": "Mr. Professor",
+            "reason": "The usurper's colloquial, mocking-casual katakana address for Ezzo in Chapter 49.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:13"
+            ]
+          },
+          {
+            "source_term": "クリンド終端評語（驚嘆／得心／心服／失笑／望外／証明／鬼畜／感謝）",
+            "english_rendering": "Astonishment. / Convinced. / Admiration. / Laughable. / Unexpected. / Proven. / Fiend. / Gratitude.",
+            "reason": "Clind's Chapter 49 clipped one-word terminal evaluative tags preserved as standalone terminal sentences per Clind's voice rule.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28",
+              "glossary/arc_7.md:57"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "封枷、第三解禁",
+            "english_rendering": "Sealing Shackle, Third Release",
+            "reason_or_scope": "Match the Chapter 48 reviewer’s source-verified Sealing Shackle, Second Release. Confirm the same command stem against this source."
+          },
+          {
+            "source_term": "『最初の魔法使い』",
+            "english_rendering": "the First Mage",
+            "reason_or_scope": "The Chapter 48 reviewer confirmed First Mage as a source-marked title. Preserve what the source actually names here."
+          },
+          {
+            "source_term": "超魔法",
+            "english_rendering": "super-magic",
+            "reason_or_scope": "Use for the same spell class as in accepted Chapter 48. Keep distinct from individual spell names."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "アル・セクステット",
+          "封枷、第三解禁",
+          "ロズワール・Ｊ・メイザース女史",
+          "『均衡環流』 / 『統合環流』",
+          "『二属性交差式』 / 『多属性交差式』",
+          "『三脚重心制御』",
+          "『五重共鳴点』",
+          "『最初の魔法使い』",
+          "センセイさん",
+          "クリンド終端評語（驚嘆／得心／心服／失笑／望外／証明／鬼畜／感謝）"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 49 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch049-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch049-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch049-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch049-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch049_jp.md. Copy the existing draft to translations/work/arc09-ch049-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch049-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch049-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch049-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch049-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_78422f9312a31258",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 49,
+        "submitted_utc": "2026-11-23T06:52:27.027Z",
+        "observed_utc": "2026-11-23T06:52:28.447Z",
+        "native_search_conversation_id": "c_78422f9312a31258",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 49,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:00:09.430Z",
+          "active": false,
+          "native_task_id": "c_93e056d558343786",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 49 and saved the reviewed candidate and completion record:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_93e056d558343786",
+        "terminal_utc": "2026-11-23T07:00:09.430Z",
+        "terminal_observation": {
+          "chapter": 49,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:00:09.430Z",
+          "active": false,
+          "native_task_id": "c_93e056d558343786",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 49 and saved the reviewed candidate and completion record:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "completed_scope": "Read complete draft.md first with scoped review packet and writer-reference-proposal-resolution.json, then read complete raws_jp/arc_9/arc09_ch049_jp.md and compared all 200 paragraphs and 3 scene breaks against draft.md. Applied 3 source-backed corrections in reviewed.md (reconciled Sealing Shackle, Third Release per resolution decision; fixed dangling modifier attributing Clind's near-fall to Roswaal; fixed subject-object inversion on 光柱は全てを呑み込む力に還元されていく) and rechecked all edits against Japanese. Verified all explicit resolution decisions and all 10 provisional terms against the source.",
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "アル・セクステット",
+              "english_rendering": "Al Sextet",
+              "reason": "Source-verified combined six-affinity spell cast by Roswaal and Ezzo in Arc 9 Chapter 49; follows established Al-tier spell naming.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:52"
+              ]
+            },
+            {
+              "source_term": "封枷、第三解禁",
+              "english_rendering": "Sealing Shackle, Third Release",
+              "reason": "Source-verified identical 封枷 command stem; applied coordinator decision matching Chapter 48's Sealing Shackle, Second Release.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:28"
+              ]
+            },
+            {
+              "source_term": "ロズワール・Ｊ・メイザース女史",
+              "english_rendering": "Lady Roswaal J. Mathers",
+              "reason": "Source-verified predecessor two generations prior; applies settled 女史 -> Lady honorific and Roswaal L. Mathers canonical spelling pattern.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:12",
+                "glossary/if_routes.md:23",
+                "glossary/arc_7.md:33"
+              ]
+            },
+            {
+              "source_term": "『均衡環流』 / 『統合環流』",
+              "english_rendering": "*equilibrium circulation* / *integrated circulation*",
+              "reason": "Source-verified paired conceptual mana-circulation theories contrasted by Roswaal and Ezzo; italicized as conceptual 『』 terms.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『二属性交差式』 / 『多属性交差式』",
+              "english_rendering": "*dual-affinity cross-formula* / *multi-affinity cross-formula*",
+              "reason": "Source-verified paired conceptual spell-construction formulas discussed by Ezzo and Roswaal; italicized as conceptual 『』 terms.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『三脚重心制御』",
+              "english_rendering": "*tripod center-of-gravity control*",
+              "reason": "Source-verified conceptual three-affinity stabilization method in Roswaal and Ezzo's exchange; italicized as a conceptual 『』 term.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『五重共鳴点』",
+              "english_rendering": "*quintuple resonance point*",
+              "reason": "Source-verified conceptual five-affinity resonance breakthrough named by Roswaal; italicized as a conceptual 『』 term.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:61"
+              ]
+            },
+            {
+              "source_term": "『最初の魔法使い』",
+              "english_rendering": "the First Mage",
+              "reason": "Source-verified proper title in 『』; matches coordinator decision and Chapter 48 confirmation.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "超魔法",
+              "english_rendering": "super-magic",
+              "reason": "Source-verified spell class in Chapter 49; matches coordinator decision and Chapter 48 usage.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "センセイさん",
+              "english_rendering": "Mr. Professor",
+              "reason": "Source-verified colloquial katakana address used by the usurper for Ezzo in Chapter 49.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:13"
+              ]
+            },
+            {
+              "source_term": "クリンド終端評語（驚嘆／得心／心服／失笑／望外／証明／鬼畜／感謝）",
+              "english_rendering": "Astonishment. / Convinced. / Admiration. / Laughable. / Unexpected. / Proven. / Fiend. / Gratitude.",
+              "reason": "All 8 source-verified Clind terminal evaluative tags in Chapter 49 preserved as standalone terminal sentences without colliding with existing glossary/arc_7.md ch. 4 tags.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:28",
+                "glossary/arc_7.md:57"
+              ]
+            }
+          ],
+          "check_status": {
+            "ran": true,
+            "command": "python3 tools/translation.py check translations/work/arc09-ch049-neon-tasks-resume-20261123",
+            "exit_code": 0,
+            "candidate": "reviewed.md",
+            "blocking_errors": 0,
+            "checks_count": 0,
+            "shell_limitations": null
+          }
+        },
+        "completion_sha256": "94562a270b2aeb66b651f3adb44053d521373f36ab7b5c4459e36e8def21f200",
+        "candidate_sha256": "3f758e1bed8f0b3da83415fe79c1247725885533e0a238cf7de2f1b9dc070a5c",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 203,
+          "english_body_units": 203,
+          "source_dividers": 3,
+          "english_dividers": 3,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:57:31.150405+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "3f758e1bed8f0b3da83415fe79c1247725885533e0a238cf7de2f1b9dc070a5c",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "ec5f7acb7d97d83b7bf4c37a86b03877c4d1eb0bf231bbf517636c8b4181f8c0",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 203,
+          "english_body_units": 203,
+          "source_dividers": 3,
+          "english_dividers": 3,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:00:17.190604+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "3f758e1bed8f0b3da83415fe79c1247725885533e0a238cf7de2f1b9dc070a5c",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "d5d96cac5cea58981d3690fab2a2f09b8bb45d526ebcee7b93132261af46866e",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_78422f9312a31258",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:00:17.296972+00:00",
+          "source_sha256": "06778d57c28dd0669c1606766edecb839d3e20ff4a0419f0f5cb12ab7ff7d464",
+          "reference_sha256": "aab1a3a1061d3792f8c9d74d95112343ab6bfadecff92d0d6eedfb39bc2489e7",
+          "output_sha256": "3f758e1bed8f0b3da83415fe79c1247725885533e0a238cf7de2f1b9dc070a5c",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "dc9ab7690d798f7be8684ad571a4e51ad1592b951f074ac8e6c917c4abf61e1b"
+        },
+        "attestation_sha256": "62165553eac4ffb6dfbafd8236dbef195231d57ec2e90420c5f8cafb15c7dd89"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch049-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "e7253e801bc04eba6e784d67216733abe1bb2dac6386f1142f8c47d8034f83d3",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:03:18.387150+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "アル・セクステット",
+            "english_rendering": "Al Sextet",
+            "reason": "Source-verified combined six-affinity spell cast by Roswaal and Ezzo in Arc 9 Chapter 49; follows established Al-tier spell naming.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:52"
+            ]
+          },
+          {
+            "source_term": "封枷、第三解禁",
+            "english_rendering": "Sealing Shackle, Third Release",
+            "reason": "Source-verified identical 封枷 command stem; applied coordinator decision matching Chapter 48's Sealing Shackle, Second Release.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28"
+            ]
+          },
+          {
+            "source_term": "ロズワール・Ｊ・メイザース女史",
+            "english_rendering": "Lady Roswaal J. Mathers",
+            "reason": "Source-verified predecessor two generations prior; applies settled 女史 -> Lady honorific and Roswaal L. Mathers canonical spelling pattern.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:12",
+              "glossary/if_routes.md:23",
+              "glossary/arc_7.md:33"
+            ]
+          },
+          {
+            "source_term": "『均衡環流』 / 『統合環流』",
+            "english_rendering": "*equilibrium circulation* / *integrated circulation*",
+            "reason": "Source-verified paired conceptual mana-circulation theories contrasted by Roswaal and Ezzo; italicized as conceptual 『』 terms.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『二属性交差式』 / 『多属性交差式』",
+            "english_rendering": "*dual-affinity cross-formula* / *multi-affinity cross-formula*",
+            "reason": "Source-verified paired conceptual spell-construction formulas discussed by Ezzo and Roswaal; italicized as conceptual 『』 terms.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『三脚重心制御』",
+            "english_rendering": "*tripod center-of-gravity control*",
+            "reason": "Source-verified conceptual three-affinity stabilization method in Roswaal and Ezzo's exchange; italicized as a conceptual 『』 term.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『五重共鳴点』",
+            "english_rendering": "*quintuple resonance point*",
+            "reason": "Source-verified conceptual five-affinity resonance breakthrough named by Roswaal; italicized as a conceptual 『』 term.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:61"
+            ]
+          },
+          {
+            "source_term": "『最初の魔法使い』",
+            "english_rendering": "the First Mage",
+            "reason": "Source-verified proper title in 『』; matches coordinator decision and Chapter 48 confirmation.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "超魔法",
+            "english_rendering": "super-magic",
+            "reason": "Source-verified spell class in Chapter 49; matches coordinator decision and Chapter 48 usage.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "センセイさん",
+            "english_rendering": "Mr. Professor",
+            "reason": "Source-verified colloquial katakana address used by the usurper for Ezzo in Chapter 49.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:13"
+            ]
+          },
+          {
+            "source_term": "クリンド終端評語（驚嘆／得心／心服／失笑／望外／証明／鬼畜／感謝）",
+            "english_rendering": "Astonishment. / Convinced. / Admiration. / Laughable. / Unexpected. / Proven. / Fiend. / Gratitude.",
+            "reason": "All 8 source-verified Clind terminal evaluative tags in Chapter 49 preserved as standalone terminal sentences without colliding with existing glossary/arc_7.md ch. 4 tags.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28",
+              "glossary/arc_7.md:57"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "アル・セクステット / 封枷、第三解禁 / 『最初の魔法使い』 / 超魔法",
+            "decision": "Adopt the independently verified forms in the Arc 9 glossary. Retain verified names, spell formula terminology and contextual address forms in the checked candidate."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 49,
+        "final": "final_chapters/arc_9/arc09_ch049_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch049_final.md.acceptance.json",
+        "reviewed_output_sha256": "3f758e1bed8f0b3da83415fe79c1247725885533e0a238cf7de2f1b9dc070a5c",
+        "receipt_sha256": "aacc8cb3b160b1f77bbdd486bda7dedc5691812891db0500f0c63c95fbb3f72b",
+        "acceptance_check_sha256": "6c8d50036b47ae3e35faf280e471bfa9671033381bf6b736f590c326fa615507",
+        "accepted_utc": "2026-11-23T07:03:18.524956+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     },
     "50": {
-      "run": "translations/work/arc09-ch050-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch050-neon-tasks-resume-20261123",
       "reading_order": 746,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:17.917579+00:00",
+        "created_utc": "2026-11-23T06:37:24.784722+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch050_jp.md",
         "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
         "final_path": "final_chapters/arc_9/arc09_ch050_final.md",
-        "reference_sha256": "5c3f95a1050a3a56fcf84006ce6ef1f9ee5d5e78acf00a1b5e6588e6ebd78a24",
+        "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -25376,21 +26070,25 @@
         "glossary/arc_9.md:20",
         "glossary/arc_9.md:21",
         "glossary/arc_9.md:22",
-        "glossary/arc_9.md:49",
-        "glossary/arc_9.md:50",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:36",
         "glossary/arc_9.md:51",
         "glossary/arc_9.md:52",
-        "glossary/arc_9.md:56",
+        "glossary/arc_9.md:53",
+        "glossary/arc_9.md:54",
         "glossary/arc_9.md:58",
-        "glossary/arc_9.md:62",
+        "glossary/arc_9.md:60",
         "glossary/arc_9.md:64",
         "glossary/arc_9.md:66",
-        "glossary/arc_9.md:67",
-        "glossary/arc_9.md:72",
-        "glossary/arc_9.md:74",
+        "glossary/arc_9.md:68",
+        "glossary/arc_9.md:69",
         "glossary/arc_9.md:75",
-        "glossary/arc_9.md:76",
-        "glossary/arc_9.md:77",
+        "glossary/arc_9.md:79",
+        "glossary/arc_9.md:81",
+        "glossary/arc_9.md:82",
+        "glossary/arc_9.md:83",
+        "glossary/arc_9.md:84",
+        "glossary/arc_9.md:86",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:13",
         "glossary/if_routes.md:14",
@@ -25415,20 +26113,501 @@
         "Rom",
         "Roswaal",
         "Subaru"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch050-neon-tasks-cont-20261121",
+        "reading_order": 746,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:17.917579+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch050_jp.md",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "final_path": "final_chapters/arc_9/arc09_ch050_final.md",
+          "reference_sha256": "5c3f95a1050a3a56fcf84006ce6ef1f9ee5d5e78acf00a1b5e6588e6ebd78a24",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:7",
+          "GLOSSARY.md:16",
+          "GLOSSARY.md:17",
+          "GLOSSARY.md:20",
+          "GLOSSARY.md:30",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:33",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:52",
+          "GLOSSARY.md:53",
+          "GLOSSARY.md:55",
+          "GLOSSARY.md:56",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:58",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:62",
+          "GLOSSARY.md:63",
+          "GLOSSARY.md:65",
+          "GLOSSARY.md:66",
+          "GLOSSARY.md:73",
+          "GLOSSARY.md:74",
+          "GLOSSARY.md:80",
+          "GLOSSARY.md:82",
+          "REZERO_KNOWLEDGE_BASE.md:6",
+          "REZERO_KNOWLEDGE_BASE.md:7",
+          "REZERO_KNOWLEDGE_BASE.md:8",
+          "REZERO_KNOWLEDGE_BASE.md:10",
+          "REZERO_KNOWLEDGE_BASE.md:11",
+          "REZERO_KNOWLEDGE_BASE.md:12",
+          "REZERO_KNOWLEDGE_BASE.md:15",
+          "REZERO_KNOWLEDGE_BASE.md:22",
+          "REZERO_KNOWLEDGE_BASE.md:28",
+          "REZERO_KNOWLEDGE_BASE.md:61",
+          "REZERO_KNOWLEDGE_BASE.md:86",
+          "glossary/false_friends.md:13",
+          "glossary/false_friends.md:16",
+          "glossary/idiom_register.md:30",
+          "glossary/idiom_register.md:69",
+          "glossary/idiom_register.md:83",
+          "glossary/arc_9.md:7",
+          "glossary/arc_9.md:10",
+          "glossary/arc_9.md:12",
+          "glossary/arc_9.md:13",
+          "glossary/arc_9.md:15",
+          "glossary/arc_9.md:16",
+          "glossary/arc_9.md:17",
+          "glossary/arc_9.md:20",
+          "glossary/arc_9.md:21",
+          "glossary/arc_9.md:22",
+          "glossary/arc_9.md:49",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:51",
+          "glossary/arc_9.md:52",
+          "glossary/arc_9.md:56",
+          "glossary/arc_9.md:58",
+          "glossary/arc_9.md:62",
+          "glossary/arc_9.md:64",
+          "glossary/arc_9.md:66",
+          "glossary/arc_9.md:67",
+          "glossary/arc_9.md:72",
+          "glossary/arc_9.md:74",
+          "glossary/arc_9.md:75",
+          "glossary/arc_9.md:76",
+          "glossary/arc_9.md:77",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:13",
+          "glossary/if_routes.md:14",
+          "glossary/if_routes.md:15",
+          "glossary/if_routes.md:19",
+          "glossary/if_routes.md:25",
+          "glossary/if_routes.md:26",
+          "glossary/if_routes.md:29",
+          "glossary/if_routes.md:30",
+          "glossary/if_routes.md:34",
+          "glossary/if_routes.md:35",
+          "glossary/if_routes.md:41"
+        ],
+        "lexical_matched_names": [
+          "Aldebaran",
+          "Emilia",
+          "Garfiel",
+          "Priscilla",
+          "Puck",
+          "Ram",
+          "Rem",
+          "Rom",
+          "Roswaal",
+          "Subaru"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 50 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch050_jp.md from scratch. Read only translations/work/arc09-ch050-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch050-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch050-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch050-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch050-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch050-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_e9423a69e1ab3c57",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 50,
+        "submitted_utc": "2026-11-23T06:37:51.595Z",
+        "native_search_conversation_id": "c_e9423a69e1ab3c57",
+        "stop_response_visible": true,
+        "observed_utc": "2026-11-23T06:37:52.612Z",
+        "last_ui_observation": {
+          "chapter": 50,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:51:50.919Z",
+          "active": false,
+          "native_task_id": "c_6590496b11a978ec",
+          "usageAlert": [],
+          "response": [
+            "Status: Complete — Arc 9 Chapter 50 translated from scratch, compared against the full Japanese source, read in full in English, and verified with python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_6590496b11a978ec",
+        "terminal_utc": "2026-11-23T06:51:50.919Z",
+        "terminal_observation": {
+          "chapter": 50,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:51:50.919Z",
+          "active": false,
+          "native_task_id": "c_6590496b11a978ec",
+          "usageAlert": [],
+          "response": [
+            "Status: Complete — Arc 9 Chapter 50 translated from scratch, compared against the full Japanese source, read in full in English, and verified with python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "朗報 / 断言 / 返還 / 納得 / 完遂 (Clind terminal tags)",
+              "english_rendering": "Good news. / Assertion. / Returned. / Understood. / Accomplished.",
+              "reason": "Clind's clipped one-word evaluative speech tags in Chapter 50, rendered as standalone terminal sentences consistent with his established voice rule and pinned Arc 9 Confirmation tag.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:28",
+                "glossary/arc_9.md:81"
+              ]
+            },
+            {
+              "source_term": "超魔法",
+              "english_rendering": "super-magic",
+              "reason": "Recurring term in Chapter 50 for the combined six-color spell cast by Roswaal and Ezzo; no existing glossary entry was found.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "鋼糸の居合術",
+              "english_rendering": "steel-thread *iaijutsu*",
+              "reason": "Yae Tenzen's hidden steel-thread quick-draw technique introduced in Chapter 50; preserves the specific martial-arts draw concept.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "悪辣翁 / 城郭都市グァラル",
+              "english_rendering": "the Wicked Elder / the fortified city of Guaral",
+              "reason": "Cross-arc terms recalled in Chapter 50; confirmed via targeted lookup in Arc 7 glossary for continuity in Arc 9.",
+              "targeted_reference_ids": [
+                "glossary/arc_7.md:276",
+                "glossary/arc_7.md:280",
+                "glossary/arc_7.md:37"
+              ]
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 exited 0 with blocking_errors=0 and checks=[] (semantic_accuracy: not measured by this command)"
+        },
+        "completion_sha256": "b5b3499303d82afe9a150cdf2ae2d911f46223f03bc60478cbf5fc9480852cb3",
+        "candidate_sha256": "078ffbf812ef5fcc93241ff189a19937e033ca351f2a20efdec39c90c207cdce",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 341,
+          "english_body_units": 341,
+          "source_dividers": 4,
+          "english_dividers": 4,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:50:27.857915+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "078ffbf812ef5fcc93241ff189a19937e033ca351f2a20efdec39c90c207cdce",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "eacb06988f909beaa70eef5daf98a21a478a6031a8f670fbcfae2baaa96cbb49",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 341,
+          "english_body_units": 341,
+          "source_dividers": 4,
+          "english_dividers": 4,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:51:58.747138+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "078ffbf812ef5fcc93241ff189a19937e033ca351f2a20efdec39c90c207cdce",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "e4fccc4c839512c1df08d10602b725881c45ae2fd288c141174f4182c80e1ef8",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_e9423a69e1ab3c57",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T06:51:58.792453+00:00",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "output_sha256": "078ffbf812ef5fcc93241ff189a19937e033ca351f2a20efdec39c90c207cdce",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "1ccb1e1e646703dfc78ae44497d14828ca17d36ac45eb630e6729e4afc34e9eb"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch050-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "b186a1cdc6d5fe10872098d9d81af5892f41e42bcbbd3d9ca9ceca67e6a2ca39",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T06:52:12.289287+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "朗報 / 断言 / 返還 / 納得 / 完遂 (Clind terminal tags)",
+            "english_rendering": "Good news. / Assertion. / Returned. / Understood. / Accomplished.",
+            "reason": "Clind's clipped one-word evaluative speech tags in Chapter 50, rendered as standalone terminal sentences consistent with his established voice rule and pinned Arc 9 Confirmation tag.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:28",
+              "glossary/arc_9.md:81"
+            ]
+          },
+          {
+            "source_term": "超魔法",
+            "english_rendering": "super-magic",
+            "reason": "Recurring term in Chapter 50 for the combined six-color spell cast by Roswaal and Ezzo; no existing glossary entry was found.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "鋼糸の居合術",
+            "english_rendering": "steel-thread *iaijutsu*",
+            "reason": "Yae Tenzen's hidden steel-thread quick-draw technique introduced in Chapter 50; preserves the specific martial-arts draw concept.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "悪辣翁 / 城郭都市グァラル",
+            "english_rendering": "the Wicked Elder / the fortified city of Guaral",
+            "reason": "Cross-arc terms recalled in Chapter 50; confirmed via targeted lookup in Arc 7 glossary for continuity in Arc 9.",
+            "targeted_reference_ids": [
+              "glossary/arc_7.md:276",
+              "glossary/arc_7.md:280",
+              "glossary/arc_7.md:37"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "超魔法",
+            "english_rendering": "super-magic",
+            "reason_or_scope": "Use for the same spell class as in accepted Chapter 48. Keep distinct from individual spell names."
+          },
+          {
+            "source_term": "鋼糸",
+            "english_rendering": "steel threads",
+            "reason_or_scope": "Use steel thread(s) as a noun and steel-thread as a modifier for the same fighting material in Chapters 50 and 51. Retain any more specific technique named by the source."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "朗報 / 断言 / 返還 / 納得 / 完遂 (Clind terminal tags)",
+          "超魔法",
+          "鋼糸の居合術",
+          "悪辣翁 / 城郭都市グァラル"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 50 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch050-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch050-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch050-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch050-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch050_jp.md. Copy the existing draft to translations/work/arc09-ch050-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch050-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch050-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch050-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_c01fb232821bd677",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 50,
+        "submitted_utc": "2026-11-23T06:52:37.086Z",
+        "observed_utc": "2026-11-23T06:52:38.590Z",
+        "native_search_conversation_id": "c_c01fb232821bd677",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 50,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:01:32.140Z",
+          "active": false,
+          "native_task_id": "c_62eee88a559b89bd",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 50 and saved both files:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_62eee88a559b89bd",
+        "terminal_utc": "2026-11-23T07:01:32.140Z",
+        "terminal_observation": {
+          "chapter": 50,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:01:32.140Z",
+          "active": false,
+          "native_task_id": "c_62eee88a559b89bd",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 50 and saved both files:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "completed_scope": "Read complete draft.md and scoped review packet first, then read complete raws_jp/arc_9/arc09_ch050_jp.md and compared all five sections paragraph by paragraph against the Japanese. Copied draft.md to reviewed.md, applied one source-backed material-consistency correction (灼熱の糸撃: 'lashes of wire' -> 'lashes of thread' to match the settled steel-thread decision and later 糸撃 rendering), verified all decisions and provisional terms in writer-reference-proposal-resolution.json against the source and targeted glossary/arc_7.md records, rechecked the edit against the Japanese, and ran translation.py check.",
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "朗報 / 断言 / 返還 / 納得 / 完遂 (Clind terminal tags)",
+              "english_rendering": "Good news. / Assertion. / Returned. / Understood. / Accomplished.",
+              "reason": "Verified in arc09_ch050_jp.md Section 1 alongside 確認 (Confirmation.); each appears as Clind's clipped one-word terminal evaluative tag and matches glossary/arc_7.md:28 and glossary/arc_9.md:81."
+            },
+            {
+              "source_term": "鋼糸の居合術 / 鋼糸術",
+              "english_rendering": "steel-thread *iaijutsu* / steel-thread technique",
+              "reason": "Verified in arc09_ch050_jp.md Section 5; applies the settled steel-thread modifier decision while retaining the source's specific iaijutsu draw technique."
+            },
+            {
+              "source_term": "悪辣翁 / 城郭都市グァラル",
+              "english_rendering": "the Wicked Elder / the fortified city of Guaral",
+              "reason": "Verified in arc09_ch050_jp.md Sections 3 and 5; matches existing settled Arc 7 glossary records (glossary/arc_7.md:276, 280, 37) for cross-arc continuity in Arc 9."
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch050-neon-tasks-resume-20261123 exited 0 (candidate: reviewed.md, blocking_errors: 0, checks: [])"
+        },
+        "completion_sha256": "8061ffbe515a94704b35b5db44f386dedcdb18f10871c31cd7e68b06919fcd5b",
+        "candidate_sha256": "d43583ee96a5b4bced90f072d3b75b98219d94cb9d21dd7d3cc6c4b2b094e038",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 341,
+          "english_body_units": 341,
+          "source_dividers": 4,
+          "english_dividers": 4,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:58:35.315526+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "d43583ee96a5b4bced90f072d3b75b98219d94cb9d21dd7d3cc6c4b2b094e038",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "583747916311c3e67ccc54cbc392e2a96139350ae585474cb1f18750ffdc6c0a",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 341,
+          "english_body_units": 341,
+          "source_dividers": 4,
+          "english_dividers": 4,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:01:39.466388+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "d43583ee96a5b4bced90f072d3b75b98219d94cb9d21dd7d3cc6c4b2b094e038",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "36da033285d274393e8a538054f540c14fbce7127738959c46c20b70db35c31b",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_c01fb232821bd677",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:01:39.513544+00:00",
+          "source_sha256": "ca8d3812a5f3398a1e4e943a5e5b991db6471aa529f302b76a714a940f74bc84",
+          "reference_sha256": "3a870901f8981cf1a5adf14104b5c347ff3e11e2ca9fb1ad0246c6c61a30f0c6",
+          "output_sha256": "d43583ee96a5b4bced90f072d3b75b98219d94cb9d21dd7d3cc6c4b2b094e038",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "078ffbf812ef5fcc93241ff189a19937e033ca351f2a20efdec39c90c207cdce"
+        },
+        "attestation_sha256": "fd0c065f75a0746511b8131fb77fe2a783b6f7c9b052d248e9b9a209e2b73c8f"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch050-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "a79b023b1491099bd146d7ed438e38f7d679731ec91fbc7b7d77caa91ee9431b",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:03:18.387641+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "朗報 / 断言 / 返還 / 納得 / 完遂 (Clind terminal tags)",
+            "english_rendering": "Good news. / Assertion. / Returned. / Understood. / Accomplished.",
+            "reason": "Verified in arc09_ch050_jp.md Section 1 alongside 確認 (Confirmation.); each appears as Clind's clipped one-word terminal evaluative tag and matches glossary/arc_7.md:28 and glossary/arc_9.md:81."
+          },
+          {
+            "source_term": "鋼糸の居合術 / 鋼糸術",
+            "english_rendering": "steel-thread *iaijutsu* / steel-thread technique",
+            "reason": "Verified in arc09_ch050_jp.md Section 5; applies the settled steel-thread modifier decision while retaining the source's specific iaijutsu draw technique."
+          },
+          {
+            "source_term": "悪辣翁 / 城郭都市グァラル",
+            "english_rendering": "the Wicked Elder / the fortified city of Guaral",
+            "reason": "Verified in arc09_ch050_jp.md Sections 3 and 5; matches existing settled Arc 7 glossary records (glossary/arc_7.md:276, 280, 37) for cross-arc continuity in Arc 9."
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "超魔法 / 鋼糸 / 鋼糸の居合術 / 鋼糸術",
+            "decision": "Keep super-magic and steel thread(s), with steel-thread as a modifier. Keep the particular steel-thread technique and steel-thread iaijutsu in their source contexts. Preserve recovered cross-arc names and the context-verified terminal tags."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 50,
+        "final": "final_chapters/arc_9/arc09_ch050_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch050_final.md.acceptance.json",
+        "reviewed_output_sha256": "d43583ee96a5b4bced90f072d3b75b98219d94cb9d21dd7d3cc6c4b2b094e038",
+        "receipt_sha256": "fabebdb5e621133ccc5fe9bd60799c5cc5c24912cda652ef70354531cd3e8d00",
+        "acceptance_check_sha256": "95b61c77bc1efaa9357b792af17bc7125d35794e7e48433ef716b44ada2830fb",
+        "accepted_utc": "2026-11-23T07:03:18.591963+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     },
     "51": {
-      "run": "translations/work/arc09-ch051-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch051-neon-tasks-resume-20261123",
       "reading_order": 747,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:18.014127+00:00",
+        "created_utc": "2026-11-23T06:37:24.891758+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch051_jp.md",
         "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
         "final_path": "final_chapters/arc_9/arc09_ch051_final.md",
-        "reference_sha256": "1ed47ec981d73d3b4ee5d453f66c36a924cbb9575bd0d714050ddb7f9367d855",
+        "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -25475,14 +26654,16 @@
         "glossary/arc_9.md:29",
         "glossary/arc_9.md:33",
         "glossary/arc_9.md:34",
-        "glossary/arc_9.md:41",
-        "glossary/arc_9.md:50",
-        "glossary/arc_9.md:58",
-        "glossary/arc_9.md:64",
-        "glossary/arc_9.md:67",
-        "glossary/arc_9.md:75",
-        "glossary/arc_9.md:77",
-        "glossary/arc_9.md:78",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:43",
+        "glossary/arc_9.md:52",
+        "glossary/arc_9.md:60",
+        "glossary/arc_9.md:66",
+        "glossary/arc_9.md:69",
+        "glossary/arc_9.md:82",
+        "glossary/arc_9.md:84",
+        "glossary/arc_9.md:85",
+        "glossary/arc_9.md:86",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:10",
         "glossary/if_routes.md:13",
@@ -25506,20 +26687,664 @@
         "Priscilla",
         "Rem",
         "Subaru"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch051-neon-tasks-cont-20261121",
+        "reading_order": 747,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:18.014127+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch051_jp.md",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "final_path": "final_chapters/arc_9/arc09_ch051_final.md",
+          "reference_sha256": "1ed47ec981d73d3b4ee5d453f66c36a924cbb9575bd0d714050ddb7f9367d855",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:6",
+          "GLOSSARY.md:7",
+          "GLOSSARY.md:16",
+          "GLOSSARY.md:17",
+          "GLOSSARY.md:20",
+          "GLOSSARY.md:30",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:33",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:53",
+          "GLOSSARY.md:54",
+          "GLOSSARY.md:56",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:58",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:62",
+          "GLOSSARY.md:63",
+          "GLOSSARY.md:65",
+          "GLOSSARY.md:66",
+          "GLOSSARY.md:73",
+          "GLOSSARY.md:82",
+          "REZERO_KNOWLEDGE_BASE.md:6",
+          "REZERO_KNOWLEDGE_BASE.md:7",
+          "REZERO_KNOWLEDGE_BASE.md:10",
+          "REZERO_KNOWLEDGE_BASE.md:16",
+          "REZERO_KNOWLEDGE_BASE.md:20",
+          "REZERO_KNOWLEDGE_BASE.md:28",
+          "REZERO_KNOWLEDGE_BASE.md:32",
+          "glossary/false_friends.md:7",
+          "glossary/false_friends.md:14",
+          "glossary/idiom_register.md:30",
+          "glossary/idiom_register.md:74",
+          "glossary/arc_9.md:10",
+          "glossary/arc_9.md:17",
+          "glossary/arc_9.md:27",
+          "glossary/arc_9.md:29",
+          "glossary/arc_9.md:33",
+          "glossary/arc_9.md:34",
+          "glossary/arc_9.md:41",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:58",
+          "glossary/arc_9.md:64",
+          "glossary/arc_9.md:67",
+          "glossary/arc_9.md:75",
+          "glossary/arc_9.md:77",
+          "glossary/arc_9.md:78",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:10",
+          "glossary/if_routes.md:13",
+          "glossary/if_routes.md:14",
+          "glossary/if_routes.md:19",
+          "glossary/if_routes.md:21",
+          "glossary/if_routes.md:25",
+          "glossary/if_routes.md:26",
+          "glossary/if_routes.md:29",
+          "glossary/if_routes.md:30",
+          "glossary/if_routes.md:35",
+          "glossary/if_routes.md:36",
+          "glossary/if_routes.md:41",
+          "glossary/if_routes.md:48"
+        ],
+        "lexical_matched_names": [
+          "Chisha",
+          "Emilia",
+          "Felt",
+          "Otto",
+          "Priscilla",
+          "Rem",
+          "Subaru"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 51 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch051_jp.md from scratch. Read only translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch051-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch051-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch051-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch051-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch051-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "agent": "gemini-tasks-c_c1f67bc4dc3bbf82",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 51,
+        "submitted_utc": "2026-11-23T06:38:10.360Z",
+        "native_search_conversation_id": "c_c1f67bc4dc3bbf82",
+        "stop_response_visible": true,
+        "observed_utc": "2026-11-23T06:38:11.906Z",
+        "last_ui_observation": {
+          "chapter": 51,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:48:13.044Z",
+          "active": false,
+          "native_task_id": "c_4b4618f8feb1b579",
+          "usageAlert": [],
+          "response": [
+            "Translation complete and verified with 0 blocking check errors."
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_4b4618f8feb1b579",
+        "terminal_utc": "2026-11-23T06:48:13.044Z",
+        "terminal_observation": {
+          "chapter": 51,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:48:13.044Z",
+          "active": false,
+          "native_task_id": "c_4b4618f8feb1b579",
+          "usageAlert": [],
+          "response": [
+            "Translation complete and verified with 0 blocking check errors."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "targeted_reference_ids": [
+            "REZERO_KNOWLEDGE_BASE.md:28",
+            "REZERO_KNOWLEDGE_BASE.md:57",
+            "REZERO_KNOWLEDGE_BASE.md:89",
+            "REZERO_KNOWLEDGE_BASE.md:99",
+            "glossary/arc_9.md:17",
+            "glossary/arc_9.md:85"
+          ],
+          "reference_proposals": [
+            {
+              "source_term": "フジロウ・テンゼン",
+              "english_rendering": "Fujiro Tenzen",
+              "reason": "Yae Tenzen's namer and former senior instructor in the Shinobi Village; not listed in supplied references.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "星が悪かったんだよ",
+              "english_rendering": "Your stars were bad.",
+              "reason": "Al's recurring catchphrase and central motif of Arc 9 Chapter 51, echoed in Yae's polite variations; not pinned in supplied references.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:28"
+              ]
+            },
+            {
+              "source_term": "『赤の八番』",
+              "english_rendering": "Red Eight",
+              "reason": "Yae's pre-naming designation in the Shinobi Village, rendered in roman Title Case as a supplied proper title inside 『』.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "『蟲毒』",
+              "english_rendering": "*kodoku*",
+              "reason": "The mutual-slaughter shinobi ritual; kept as an italicized conceptual/ritual loanword consistent with shinobi terminology.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "『選帝の儀』",
+              "english_rendering": "the Imperial Selection Ceremony",
+              "reason": "Vollachian imperial succession ritual referenced in comparison to kodoku; rendered in roman Title Case as a supplied proper title.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "『血染めの花嫁』",
+              "english_rendering": "the Bloody Bride",
+              "reason": "Priscilla Barielle's source-marked epithet; rendered in roman Title Case per output profile.",
+              "targeted_reference_ids": [
+                "REZERO_KNOWLEDGE_BASE.md:28"
+              ]
+            },
+            {
+              "source_term": "下忍 / 中忍 / 上忍",
+              "english_rendering": "genin / chunin / jonin",
+              "reason": "Shinobi rank hierarchy in the Shinobi Village; rendered in standard unaccented ASCII loanwords.",
+              "targeted_reference_ids": []
+            },
+            {
+              "source_term": "鋼糸 / 鋼糸術",
+              "english_rendering": "steel threads / steel-thread arts",
+              "reason": "Yae Tenzen's signature weapon and fighting style throughout the chapter.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:17"
+              ]
+            },
+            {
+              "source_term": "白雪桜",
+              "english_rendering": "snow-white cherry blossoms",
+              "reason": "Preserves the visual contrast of white cherry blossoms dyed crimson with blood on the night Yae received the epithet Crimson Sakura.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:17"
+              ]
+            },
+            {
+              "source_term": "『特別アレルギー』",
+              "english_rendering": "*special allergy*",
+              "reason": "Yae's coined conceptual term for her visceral aversion to being treated as *special*; italicized as a conceptual term inside 『』.",
+              "targeted_reference_ids": []
+            }
+          ],
+          "check_status": "passed: python3 tools/translation.py check translations/work/arc09-ch051-neon-tasks-resume-20261123 exited 0 with 0 blocking_errors (semantic_accuracy not measured by this command)"
+        },
+        "completion_sha256": "838bd0450b2d63227cd538f6fafe11679ca4142a2368ee769ce7bc3cd3a8e192",
+        "candidate_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 410,
+          "english_body_units": 410,
+          "source_dividers": 10,
+          "english_dividers": 10,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:47:13.372536+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "1f85b75391775221f7f679e9061b51686d4c382e74c084d3bdc7988d6459bf96",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 410,
+          "english_body_units": 410,
+          "source_dividers": 10,
+          "english_dividers": 10,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:48:21.235380+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "2c84b4515badfcef997b073d0b03ddb992fed7de1c4ebd75719a6489a5128461",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_c1f67bc4dc3bbf82",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T06:48:21.446607+00:00",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "output_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "31393914b25e6afc89250f48067739b3098143dfc8e216ac84e585fe5e426865"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch051-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "6546daeb012f4c2d52a225f7ac5d9b2e997856542e10be4edf97fa3876c66543",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T06:52:12.288774+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "フジロウ・テンゼン",
+            "english_rendering": "Fujiro Tenzen",
+            "reason": "Yae Tenzen's namer and former senior instructor in the Shinobi Village; not listed in supplied references.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "星が悪かったんだよ",
+            "english_rendering": "Your stars were bad.",
+            "reason": "Al's recurring catchphrase and central motif of Arc 9 Chapter 51, echoed in Yae's polite variations; not pinned in supplied references.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28"
+            ]
+          },
+          {
+            "source_term": "『赤の八番』",
+            "english_rendering": "Red Eight",
+            "reason": "Yae's pre-naming designation in the Shinobi Village, rendered in roman Title Case as a supplied proper title inside 『』.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『蟲毒』",
+            "english_rendering": "*kodoku*",
+            "reason": "The mutual-slaughter shinobi ritual; kept as an italicized conceptual/ritual loanword consistent with shinobi terminology.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『選帝の儀』",
+            "english_rendering": "the Imperial Selection Ceremony",
+            "reason": "Vollachian imperial succession ritual referenced in comparison to kodoku; rendered in roman Title Case as a supplied proper title.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "『血染めの花嫁』",
+            "english_rendering": "the Bloody Bride",
+            "reason": "Priscilla Barielle's source-marked epithet; rendered in roman Title Case per output profile.",
+            "targeted_reference_ids": [
+              "REZERO_KNOWLEDGE_BASE.md:28"
+            ]
+          },
+          {
+            "source_term": "下忍 / 中忍 / 上忍",
+            "english_rendering": "genin / chunin / jonin",
+            "reason": "Shinobi rank hierarchy in the Shinobi Village; rendered in standard unaccented ASCII loanwords.",
+            "targeted_reference_ids": []
+          },
+          {
+            "source_term": "鋼糸 / 鋼糸術",
+            "english_rendering": "steel threads / steel-thread arts",
+            "reason": "Yae Tenzen's signature weapon and fighting style throughout the chapter.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:17"
+            ]
+          },
+          {
+            "source_term": "白雪桜",
+            "english_rendering": "snow-white cherry blossoms",
+            "reason": "Preserves the visual contrast of white cherry blossoms dyed crimson with blood on the night Yae received the epithet Crimson Sakura.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:17"
+            ]
+          },
+          {
+            "source_term": "『特別アレルギー』",
+            "english_rendering": "*special allergy*",
+            "reason": "Yae's coined conceptual term for her visceral aversion to being treated as *special*; italicized as a conceptual term inside 『』.",
+            "targeted_reference_ids": []
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "『選帝の儀』",
+            "english_rendering": "Rite of Imperial Selection",
+            "reason_or_scope": "Use the established GLOSSARY.md form for the same Vollachian rite."
+          },
+          {
+            "source_term": "星が悪かったんだよ",
+            "english_rendering": "Your stars were bad.",
+            "reason_or_scope": "Provisional recurring line. Verify register, tense and whether its echoes should retain the same stars phrasing."
+          },
+          {
+            "source_term": "鋼糸",
+            "english_rendering": "steel threads",
+            "reason_or_scope": "Use steel thread(s) as a noun and steel-thread as a modifier for the same fighting material in Chapters 50 and 51. Retain any more specific technique named by the source."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "フジロウ・テンゼン",
+          "星が悪かったんだよ",
+          "『赤の八番』",
+          "『蟲毒』",
+          "『選帝の儀』",
+          "『血染めの花嫁』",
+          "下忍 / 中忍 / 上忍",
+          "鋼糸 / 鋼糸術",
+          "白雪桜",
+          "『特別アレルギー』"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 51 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch051-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch051-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch051_jp.md. Copy the existing draft to translations/work/arc09-ch051-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch051-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch051-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch051-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch051-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_2343023c9daa0e3e",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 51,
+        "submitted_utc": "2026-11-23T06:52:47.271Z",
+        "observed_utc": "2026-11-23T06:52:48.759Z",
+        "native_search_conversation_id": "c_2343023c9daa0e3e",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 51,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:02:44.905Z",
+          "active": false,
+          "native_task_id": "c_9dcd8d15f79d2b8e",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 51 and saved both files without altering draft.md or any frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_9dcd8d15f79d2b8e",
+        "terminal_utc": "2026-11-23T07:02:44.905Z",
+        "terminal_observation": {
+          "chapter": 51,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T07:02:44.905Z",
+          "active": false,
+          "native_task_id": "c_9dcd8d15f79d2b8e",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 51 and saved both files without altering draft.md or any frozen inputs:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "フジロウ・テンゼン",
+              "english_rendering": "Fujiro Tenzen",
+              "reason": "Verified in source; Yae Tenzen's namer, memory-processing instructor, and previous Tenzen."
+            },
+            {
+              "source_term": "星が悪かったんだよ",
+              "english_rendering": "Your stars were bad.",
+              "reason": "Verified register (casual, matter-of-fact, non-gloating), past tense, and consistent stars phrasing across Al's recurring line, Yae's polite echoes (星が悪かったんですよ -> Your stars were bad, I’m afraid. / Your stars… were bad, you know.), and narrative/spoken callbacks (悪いのは、全部、星…… -> It’s all… the stars’ fault…)."
+            },
+            {
+              "source_term": "『赤の八番』",
+              "english_rendering": "Red Eight",
+              "reason": "Verified in source; Yae's pre-naming designation in the Shinobi Village, rendered in roman Title Case."
+            },
+            {
+              "source_term": "『蟲毒』",
+              "english_rendering": "*kodoku*",
+              "reason": "Verified in source; italicized conceptual ritual term inside 『』."
+            },
+            {
+              "source_term": "『血染めの花嫁』",
+              "english_rendering": "the Bloody Bride",
+              "reason": "Verified in source; Priscilla Barielle's source-marked epithet, rendered in roman Title Case."
+            },
+            {
+              "source_term": "下忍 / 中忍 / 上忍",
+              "english_rendering": "genin / chunin / jonin",
+              "reason": "Verified in source; Shinobi Village rank hierarchy in standard lowercase unaccented loanwords."
+            },
+            {
+              "source_term": "鋼糸 / 鋼糸術",
+              "english_rendering": "steel thread(s) / steel-thread arts",
+              "reason": "Verified consistent with coordinator decision (noun: steel thread(s); modifier: steel-thread). No separately named steel-thread technique appears in Chapter 51."
+            },
+            {
+              "source_term": "白雪桜",
+              "english_rendering": "snow-white cherry blossoms",
+              "reason": "Verified in source; preserves the white-blossoms-dyed-crimson visual origin of Yae's Crimson Sakura epithet."
+            },
+            {
+              "source_term": "『特別アレルギー』",
+              "english_rendering": "*special allergy*",
+              "reason": "Verified in source; Yae's coined conceptual term inside 『』, italicized."
+            }
+          ],
+          "check_status": {
+            "ran": false,
+            "status": "shell_unavailable_timeout",
+            "command": "python3 tools/translation.py check translations/work/arc09-ch051-neon-tasks-resume-20261123",
+            "detail": "client:run_command timed out (CLIENT_TIMEOUT) on repeated attempts to run the check script. Coordinator should run the mechanical check against reviewed.md."
+          },
+          "completed_scope": {
+            "review_packet_read": [
+              "translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/02_revising.md",
+              "translations/work/arc09-ch051-neon-tasks-resume-20261123/profiles/output.md",
+              "translations/work/arc09-ch051-neon-tasks-resume-20261123/references.md",
+              "translations/work/arc09-ch051-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json"
+            ],
+            "draft_preserved": true,
+            "reviewed_file": "translations/work/arc09-ch051-neon-tasks-resume-20261123/reviewed.md",
+            "source_file": "raws_jp/arc_9/arc09_ch051_jp.md",
+            "decisions_applied": [
+              "Applied established GLOSSARY.md rendering 'Rite of Imperial Selection' for 『選帝の儀』.",
+              "Verified 'Your stars were bad.' register, past tense, and consistent stars phrasing across all echoes.",
+              "Verified 'steel thread(s)' / 'steel-thread' noun/modifier consistency for 鋼糸 / 鋼糸術."
+            ],
+            "corrections_count": 6,
+            "corrections_summary": [
+              "Replaced 'absurd monster' with 'outrageous figure' for とんでもない相手 to avoid conflating with 化け物 ('monster') reserved for Al.",
+              "Updated 'the Imperial Selection Ceremony' to 'the Rite of Imperial Selection' for 『選帝の儀』 per coordinator decision.",
+              "Fixed passive subject alignment on 邪魔され、そのチャンスも指をすり抜けさせられた so Yae is clearly the one deprived of the opening.",
+              "Corrected 'Pleading fiercely' to 'Declaring this fiercely' for そう強く訴える.",
+              "Clarified 'read that power ... from sheer measurement' to 'gauged that power directly from the blood-stained white fist' for 実測からそれを見取る.",
+              "Removed ungrounded hedge 'a little' from こちらも、ズルをしました ('—I cheated too.')."
+            ]
+          }
+        },
+        "completion_sha256": "b80f72f46124dded3bc89b1f340e00fbfd22fdc9ca8fd945f55bf5e8648a19ea",
+        "candidate_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 410,
+          "english_body_units": 410,
+          "source_dividers": 10,
+          "english_dividers": 10,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:48:21.235380+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "2c84b4515badfcef997b073d0b03ddb992fed7de1c4ebd75719a6489a5128461",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 410,
+          "english_body_units": 410,
+          "source_dividers": 10,
+          "english_dividers": 10,
+          "schema": 1,
+          "checked_utc": "2026-11-23T07:02:52.238884+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "18457208ceb91d2929a1c8b27e5a9eb47dc0571efd88fbe970c6f1f77e261dd3",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_2343023c9daa0e3e",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T07:02:52.284858+00:00",
+          "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
+          "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+          "output_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c"
+        },
+        "attestation_sha256": "f9df6bd983e282ad729466af137d902cbcf31075b5402fa911e0450bd9fed9d5"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch051-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "104fdb4ee7c5c2ae750dfad1335039931a42f60ae67bddd8e8f8a797e7afecc0",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:03:18.387840+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "フジロウ・テンゼン",
+            "english_rendering": "Fujiro Tenzen",
+            "reason": "Verified in source; Yae Tenzen's namer, memory-processing instructor, and previous Tenzen."
+          },
+          {
+            "source_term": "星が悪かったんだよ",
+            "english_rendering": "Your stars were bad.",
+            "reason": "Verified register (casual, matter-of-fact, non-gloating), past tense, and consistent stars phrasing across Al's recurring line, Yae's polite echoes (星が悪かったんですよ -> Your stars were bad, I’m afraid. / Your stars… were bad, you know.), and narrative/spoken callbacks (悪いのは、全部、星…… -> It’s all… the stars’ fault…)."
+          },
+          {
+            "source_term": "『赤の八番』",
+            "english_rendering": "Red Eight",
+            "reason": "Verified in source; Yae's pre-naming designation in the Shinobi Village, rendered in roman Title Case."
+          },
+          {
+            "source_term": "『蟲毒』",
+            "english_rendering": "*kodoku*",
+            "reason": "Verified in source; italicized conceptual ritual term inside 『』."
+          },
+          {
+            "source_term": "『血染めの花嫁』",
+            "english_rendering": "the Bloody Bride",
+            "reason": "Verified in source; Priscilla Barielle's source-marked epithet, rendered in roman Title Case."
+          },
+          {
+            "source_term": "下忍 / 中忍 / 上忍",
+            "english_rendering": "genin / chunin / jonin",
+            "reason": "Verified in source; Shinobi Village rank hierarchy in standard lowercase unaccented loanwords."
+          },
+          {
+            "source_term": "鋼糸 / 鋼糸術",
+            "english_rendering": "steel thread(s) / steel-thread arts",
+            "reason": "Verified consistent with coordinator decision (noun: steel thread(s); modifier: steel-thread). No separately named steel-thread technique appears in Chapter 51."
+          },
+          {
+            "source_term": "白雪桜",
+            "english_rendering": "snow-white cherry blossoms",
+            "reason": "Verified in source; preserves the white-blossoms-dyed-crimson visual origin of Yae's Crimson Sakura epithet."
+          },
+          {
+            "source_term": "『特別アレルギー』",
+            "english_rendering": "*special allergy*",
+            "reason": "Verified in source; Yae's coined conceptual term inside 『』, italicized."
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "星が悪かったんだよ / フジロウ・テンゼン / 『赤の八番』 / 鋼糸 / 鋼糸術 / 『選帝の儀』",
+            "decision": "Pin the stars phrasing, Fujiro Tenzen, Red Eight and shared steel-thread terminology. Steel-thread arts applies to the broader discipline. Confirm the established Rite of Imperial Selection. Retain the other reviewed renderings where they occur."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 51,
+        "final": "final_chapters/arc_9/arc09_ch051_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch051_final.md.acceptance.json",
+        "reviewed_output_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+        "receipt_sha256": "775f6dd3405a5c97182b18f6f565fce2591367b94d73bf2869432c75886c3aaf",
+        "acceptance_check_sha256": "a459595047909705beeb4706211235e54446c2e6f82d92cdf9a46ffc86a87cc1",
+        "accepted_utc": "2026-11-23T07:03:18.658648+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     },
     "52": {
-      "run": "translations/work/arc09-ch052-neon-tasks-cont-20261121",
+      "run": "translations/work/arc09-ch052-neon-tasks-resume-20261123",
       "reading_order": 748,
       "manifest": {
         "schema": 1,
         "kind": "production",
         "policy": "compact-source-review-v1",
-        "created_utc": "2026-11-22T21:46:18.105680+00:00",
+        "created_utc": "2026-11-23T06:37:25.018936+00:00",
         "source_path": "raws_jp/arc_9/arc09_ch052_jp.md",
         "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
         "final_path": "final_chapters/arc_9/arc09_ch052_final.md",
-        "reference_sha256": "3ee5903a1b279e44bd875ff65d56587637399378991f0da1a0edc2abc181c1ea",
+        "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
         "profile_sha256": {
           "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
           "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
@@ -25565,13 +27390,14 @@
         "glossary/arc_9.md:22",
         "glossary/arc_9.md:27",
         "glossary/arc_9.md:29",
-        "glossary/arc_9.md:49",
-        "glossary/arc_9.md:50",
-        "glossary/arc_9.md:58",
-        "glossary/arc_9.md:59",
-        "glossary/arc_9.md:67",
-        "glossary/arc_9.md:75",
-        "glossary/arc_9.md:77",
+        "glossary/arc_9.md:35",
+        "glossary/arc_9.md:51",
+        "glossary/arc_9.md:52",
+        "glossary/arc_9.md:60",
+        "glossary/arc_9.md:61",
+        "glossary/arc_9.md:69",
+        "glossary/arc_9.md:82",
+        "glossary/arc_9.md:84",
         "glossary/if_routes.md:6",
         "glossary/if_routes.md:13",
         "glossary/if_routes.md:14",
@@ -25592,7 +27418,455 @@
         "Reinhard",
         "Rem",
         "Subaru"
-      ]
+      ],
+      "superseded_undispatched_run": {
+        "run": "translations/work/arc09-ch052-neon-tasks-cont-20261121",
+        "reading_order": 748,
+        "manifest": {
+          "schema": 1,
+          "kind": "production",
+          "policy": "compact-source-review-v1",
+          "created_utc": "2026-11-22T21:46:18.105680+00:00",
+          "source_path": "raws_jp/arc_9/arc09_ch052_jp.md",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "final_path": "final_chapters/arc_9/arc09_ch052_final.md",
+          "reference_sha256": "3ee5903a1b279e44bd875ff65d56587637399378991f0da1a0edc2abc181c1ea",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          }
+        },
+        "reference_records": [
+          "GLOSSARY.md:7",
+          "GLOSSARY.md:16",
+          "GLOSSARY.md:17",
+          "GLOSSARY.md:20",
+          "GLOSSARY.md:30",
+          "GLOSSARY.md:31",
+          "GLOSSARY.md:32",
+          "GLOSSARY.md:33",
+          "GLOSSARY.md:34",
+          "GLOSSARY.md:56",
+          "GLOSSARY.md:57",
+          "GLOSSARY.md:58",
+          "GLOSSARY.md:59",
+          "GLOSSARY.md:60",
+          "GLOSSARY.md:62",
+          "GLOSSARY.md:63",
+          "GLOSSARY.md:65",
+          "GLOSSARY.md:66",
+          "GLOSSARY.md:72",
+          "GLOSSARY.md:73",
+          "GLOSSARY.md:82",
+          "REZERO_KNOWLEDGE_BASE.md:6",
+          "REZERO_KNOWLEDGE_BASE.md:7",
+          "REZERO_KNOWLEDGE_BASE.md:9",
+          "REZERO_KNOWLEDGE_BASE.md:10",
+          "REZERO_KNOWLEDGE_BASE.md:21",
+          "REZERO_KNOWLEDGE_BASE.md:28",
+          "REZERO_KNOWLEDGE_BASE.md:61",
+          "glossary/false_friends.md:13",
+          "glossary/idiom_register.md:74",
+          "glossary/arc_9.md:10",
+          "glossary/arc_9.md:12",
+          "glossary/arc_9.md:15",
+          "glossary/arc_9.md:16",
+          "glossary/arc_9.md:17",
+          "glossary/arc_9.md:22",
+          "glossary/arc_9.md:27",
+          "glossary/arc_9.md:29",
+          "glossary/arc_9.md:49",
+          "glossary/arc_9.md:50",
+          "glossary/arc_9.md:58",
+          "glossary/arc_9.md:59",
+          "glossary/arc_9.md:67",
+          "glossary/arc_9.md:75",
+          "glossary/arc_9.md:77",
+          "glossary/if_routes.md:6",
+          "glossary/if_routes.md:13",
+          "glossary/if_routes.md:14",
+          "glossary/if_routes.md:19",
+          "glossary/if_routes.md:25",
+          "glossary/if_routes.md:26",
+          "glossary/if_routes.md:29",
+          "glossary/if_routes.md:30",
+          "glossary/if_routes.md:35",
+          "glossary/if_routes.md:36",
+          "glossary/if_routes.md:41"
+        ],
+        "lexical_matched_names": [
+          "Aldebaran",
+          "Beatrice",
+          "Emilia",
+          "Priscilla",
+          "Reinhard",
+          "Rem",
+          "Subaru"
+        ]
+      },
+      "writer": {
+        "role": "writer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 52 — production translation writer. Work in the selected local repository. Translate the entire immutable Japanese source raws_jp/arc_9/arc09_ch052_jp.md from scratch. Read only translations/work/arc09-ch052-neon-tasks-resume-20261123/profiles/01_translating.md, translations/work/arc09-ch052-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch052-neon-tasks-resume-20261123/references.md as your production packet. Use targeted lookup in the production references for specific missing facts. Keep the chapter whole. Use the Japanese as the only source of prose. Avoid prior translations, evaluation files, archives, and the reviewer profile.\n\nSave the complete English directly as translations/work/arc09-ch052-neon-tasks-resume-20261123/draft.md. Compare it against the complete Japanese and complete an English read. Run python3 tools/translation.py check translations/work/arc09-ch052-neon-tasks-resume-20261123 if the shell is available. Write only inside translations/work/arc09-ch052-neon-tasks-resume-20261123. The coordinator handles attestations and acceptance.\n\nSave translations/work/arc09-ch052-neon-tasks-resume-20261123/writer-completion.json with complete_source_read, complete_source_comparison, and complete_english_read as truthful booleans, unresolved_material_issues and reference_proposals as arrays, and check_status describing the actual check result or shell limitation. Include each proposed source term and English rendering with its reason and any targeted reference IDs. Report only status and saved paths in chat. Report any block honestly.",
+        "submitted_utc": "2026-11-23T06:38:31.311Z",
+        "stop_response_visible": true,
+        "observed_utc": "2026-11-23T06:38:32.496Z",
+        "native_search_conversation_id": "c_94d183d7a9113b9d",
+        "native_task_id": "c_68955d8122fcf3ed",
+        "agent": "gemini-tasks-c_94d183d7a9113b9d",
+        "agent_identity_source": "native Gemini search conversation and Task backup link",
+        "last_ui_observation": {
+          "chapter": 52,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:45:45.676Z",
+          "active": false,
+          "native_task_id": "c_68955d8122fcf3ed",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 52 translation draft and verification (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "terminal_utc": "2026-11-23T06:45:45.676Z",
+        "terminal_observation": {
+          "chapter": 52,
+          "role": "writer",
+          "observed_utc": "2026-11-23T06:45:45.676Z",
+          "active": false,
+          "native_task_id": "c_68955d8122fcf3ed",
+          "usageAlert": [],
+          "response": [
+            "Completed the Arc 9 Chapter 52 translation draft and verification (blocking_errors: 0)."
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "夢の城",
+              "english_rendering": "Castle of Dreams",
+              "reason": "Used twice in Arc 9 Chapter 52 for the Witch's dream-world tea party space; not currently listed in GLOSSARY.md or REZERO_KNOWLEDGE_BASE.md.",
+              "targeted_reference_ids": [
+                "GLOSSARY.md",
+                "REZERO_KNOWLEDGE_BASE.md"
+              ]
+            },
+            {
+              "source_term": "先生 (Aldebaran addressing the Witch)",
+              "english_rendering": "Teacher",
+              "reason": "Establishes Aldebaran's flashback form of address for the Witch for consistency across Arc 9 Aldebaran chapters.",
+              "targeted_reference_ids": [
+                "glossary/arc_9.md:82",
+                "glossary/arc_9.md:84"
+              ]
+            },
+            {
+              "source_term": "アルデバラン (voice note)",
+              "english_rendering": "Casual, wry, contracted speech with rough elisions (-in', gonna, ya, ’em) and modern Earth/gaming slang (leveling up, flashbang, bullet-hell shooter, debuff, purge) while retaining formal/emotional restraint in serious Witch flashbacks.",
+              "reason": "Aldebaran has no voice note entry in GLOSSARY.md; adding one would standardize his register across Arc 9.",
+              "targeted_reference_ids": [
+                "GLOSSARY.md:30",
+                "GLOSSARY.md:68"
+              ]
+            }
+          ],
+          "check_status": "passed (exit_code=0, blocking_errors=0 via python3 tools/translation.py check translations/work/arc09-ch052-neon-tasks-resume-20261123)"
+        },
+        "completion_sha256": "51a85a8e9d74289aa254e17357222aaeed969e897c5aa1d82ecdef8ace26b070",
+        "candidate_sha256": "8b310db8da3179775e3abf756bde35c98e825ded396dce7abd31ec5b3e5ad0b9",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 272,
+          "english_body_units": 272,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:44:03.676882+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "8b310db8da3179775e3abf756bde35c98e825ded396dce7abd31ec5b3e5ad0b9",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "47183569ca949d760b2fb428055a5355aa9088745157900fbd9ef4c0dffb5402",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 272,
+          "english_body_units": 272,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:45:58.873411+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "8b310db8da3179775e3abf756bde35c98e825ded396dce7abd31ec5b3e5ad0b9",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "fb485d39372c364e1679f45cc22e9c84d9bfa7f8b1d013f03ebf6f0d39bfc428",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "writer",
+          "agent": "gemini-tasks-c_94d183d7a9113b9d",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-translation-and-self-check",
+          "completed_utc": "2026-11-23T06:45:58.919501+00:00",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "output_sha256": "8b310db8da3179775e3abf756bde35c98e825ded396dce7abd31ec5b3e5ad0b9",
+          "unresolved_material_issues": 0
+        },
+        "attestation_sha256": "9c8331dfe49f3f4820ca1ae00a76fd5d4368f9dc7d9be468dbada81304f8e46c"
+      },
+      "writer_reference_resolution": {
+        "path": "translations/work/arc09-ch052-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json",
+        "sha256": "ba09756facad1b47abe0c42d84bddeb1ee0eab72d3a00588846d72a6bb1b7734",
+        "status": "resolved_for_review",
+        "decided_utc": "2026-11-23T06:52:12.289045+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "夢の城",
+            "english_rendering": "Castle of Dreams",
+            "reason": "Used twice in Arc 9 Chapter 52 for the Witch's dream-world tea party space; not currently listed in GLOSSARY.md or REZERO_KNOWLEDGE_BASE.md.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md",
+              "REZERO_KNOWLEDGE_BASE.md"
+            ]
+          },
+          {
+            "source_term": "先生 (Aldebaran addressing the Witch)",
+            "english_rendering": "Teacher",
+            "reason": "Establishes Aldebaran's flashback form of address for the Witch for consistency across Arc 9 Aldebaran chapters.",
+            "targeted_reference_ids": [
+              "glossary/arc_9.md:82",
+              "glossary/arc_9.md:84"
+            ]
+          },
+          {
+            "source_term": "アルデバラン (voice note)",
+            "english_rendering": "Casual, wry, contracted speech with rough elisions (-in', gonna, ya, ’em) and modern Earth/gaming slang (leveling up, flashbang, bullet-hell shooter, debuff, purge) while retaining formal/emotional restraint in serious Witch flashbacks.",
+            "reason": "Aldebaran has no voice note entry in GLOSSARY.md; adding one would standardize his register across Arc 9.",
+            "targeted_reference_ids": [
+              "GLOSSARY.md:30",
+              "GLOSSARY.md:68"
+            ]
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "先生",
+            "english_rendering": "Teacher",
+            "reason_or_scope": "Verify speaker and address in source. Retain consistent address where the same relationship and wording recur."
+          }
+        ],
+        "provisional_terms_to_verify_in_source": [
+          "夢の城",
+          "先生 (Aldebaran addressing the Witch)",
+          "アルデバラン (voice note)"
+        ],
+        "reconciliation": "Apply the explicit decisions where the source confirms their referents. Verify all other proposals against the complete source and scoped production references. Report source-backed disagreements or unresolved material issues. Preserve the frozen packet and original draft."
+      },
+      "reviewer": {
+        "role": "reviewer",
+        "state": "attested",
+        "fresh_task": true,
+        "mode_ui": "Task",
+        "selected_model_ui": "Deeper analysis, 4 Neon",
+        "composer_model_ui": "Neon",
+        "folder_ui": "~/Documents/rezero web novel app",
+        "exact_prompt_observed_in_composer": true,
+        "prompt": "Arc 9 Chapter 52 — production review. This is a fresh reviewer Task. In the selected local repository, use translations/work/arc09-ch052-neon-tasks-resume-20261123/profiles/02_revising.md, translations/work/arc09-ch052-neon-tasks-resume-20261123/profiles/output.md, and translations/work/arc09-ch052-neon-tasks-resume-20261123/references.md as the scoped review packet. Read the complete checked English translations/work/arc09-ch052-neon-tasks-resume-20261123/draft.md first, then compare every part with the complete immutable Japanese raws_jp/arc_9/arc09_ch052_jp.md. Copy the existing draft to translations/work/arc09-ch052-neon-tasks-resume-20261123/reviewed.md and make only source-backed corrections needed for accuracy, completeness, voice and output compliance. Preserve the draft itself and all frozen inputs. Apply the applicable decisions and verify the open checks in translations/work/arc09-ch052-neon-tasks-resume-20261123/writer-reference-proposal-resolution.json against the source. Use only targeted production reference lookup as needed. Do not read archive, evaluation or existing translated prose outside the assigned draft. Recheck each correction against Japanese. Run python3 tools/translation.py check translations/work/arc09-ch052-neon-tasks-resume-20261123 if the shell is available. Record any shell limitation separately in check_status for coordinator checking. Save translations/work/arc09-ch052-neon-tasks-resume-20261123/reviewer-completion.json with english_read_first, complete_source_read, complete_source_comparison, corrections_rechecked (booleans), unresolved_material_issues and reference_proposals (arrays), and check_status. Record actual completed scope and any source-backed terminology proposals. Except for checks.json written by the check command, write only reviewed.md and reviewer-completion.json inside translations/work/arc09-ch052-neon-tasks-resume-20261123. Leave the candidate and completion file saved, then report their status briefly without chapter prose.",
+        "agent": "gemini-tasks-c_7aaaac82182850ed",
+        "agent_identity_source": "native Gemini search history recent row",
+        "chapter": 52,
+        "submitted_utc": "2026-11-23T06:53:02.517Z",
+        "observed_utc": "2026-11-23T06:53:03.949Z",
+        "native_search_conversation_id": "c_7aaaac82182850ed",
+        "stop_response_visible": true,
+        "last_ui_observation": {
+          "chapter": 52,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T06:58:51.408Z",
+          "active": false,
+          "native_task_id": "c_2649b0ef018fc436",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 52 and saved both output files:"
+          ],
+          "terminal": "complete"
+        },
+        "native_task_id": "c_2649b0ef018fc436",
+        "terminal_utc": "2026-11-23T06:58:51.408Z",
+        "terminal_observation": {
+          "chapter": 52,
+          "role": "reviewer",
+          "observed_utc": "2026-11-23T06:58:51.408Z",
+          "active": false,
+          "native_task_id": "c_2649b0ef018fc436",
+          "usageAlert": [],
+          "response": [
+            "I've completed the production review for Arc 9 Chapter 52 and saved both output files:"
+          ],
+          "terminal": "complete"
+        },
+        "completion": {
+          "english_read_first": true,
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "corrections_rechecked": true,
+          "unresolved_material_issues": [],
+          "reference_proposals": [
+            {
+              "source_term": "夢の城",
+              "english_rendering": "Castle of Dreams",
+              "verified_in_source": true,
+              "reason": "Verified twice in raws_jp/arc_9/arc09_ch052_jp.md for the Witch's dream-world tea party space; confirmed absent from GLOSSARY.md and REZERO_KNOWLEDGE_BASE.md."
+            },
+            {
+              "source_term": "先生 (Aldebaran addressing the Witch)",
+              "english_rendering": "Teacher",
+              "verified_in_source": true,
+              "reason": "Verified in raws_jp/arc_9/arc09_ch052_jp.md as Aldebaran's flashback form of address to the Witch; decision from writer-reference-proposal-resolution.json confirmed and retained in reviewed.md; confirmed absent from glossary/arc_9.md."
+            },
+            {
+              "source_term": "アルデバラン (voice note)",
+              "english_rendering": "Casual, wry, contracted speech with rough elisions (-in', gonna, ya, ’em) and modern Earth/gaming slang (leveling up, flashbang, bullet-hell shooter, debuff, purge) while retaining restraint in serious Witch flashbacks.",
+              "verified_in_source": true,
+              "reason": "Verified against Aldebaran's dialogue and narration in raws_jp/arc_9/arc09_ch052_jp.md; confirmed absent from GLOSSARY.md."
+            }
+          ],
+          "check_status": "passed (python3 tools/translation.py check translations/work/arc09-ch052-neon-tasks-resume-20261123 exited 0; candidate: reviewed.md; blocking_errors: 0; checks: [])",
+          "completed_scope": "Read complete draft.md first, read complete immutable raws_jp/arc_9/arc09_ch052_jp.md, compared every paragraph and scene break against the Japanese source and scoped review packet, verified writer-reference-proposal-resolution.json decisions and provisional terms against the source and targeted production references, copied draft.md to reviewed.md, applied 4 source-backed corrections (1 wrong-actor correction on あちらは in the Beatrice line, 2 English clarity/awkwardness fixes, and 1 overlapping-quote spacing fix), rechecked all 4 corrections against the Japanese source, and ran mechanical checks."
+        },
+        "completion_sha256": "b386108ea8620f9a13fb98c8de6a50300c9f3cf83fdea79903603c812d67d159",
+        "candidate_sha256": "6d5d655ab6d1a61e96f1e3cadf1ec93eed2e4c85a6e8059fe390b0e2886cf5f3",
+        "saved_task_check": {
+          "errors": [],
+          "source_body_units": 272,
+          "english_body_units": 272,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:57:51.162461+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "6d5d655ab6d1a61e96f1e3cadf1ec93eed2e4c85a6e8059fe390b0e2886cf5f3",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "saved_task_check_sha256": "817ca8b84b44e79793c7318e083f59e0abee7c50e0ebb5805534cfc83a5d87d9",
+        "coordinator_check": {
+          "errors": [],
+          "source_body_units": 272,
+          "english_body_units": 272,
+          "source_dividers": 5,
+          "english_dividers": 5,
+          "schema": 1,
+          "checked_utc": "2026-11-23T06:58:56.833934+00:00",
+          "candidate": "reviewed.md",
+          "output_sha256": "6d5d655ab6d1a61e96f1e3cadf1ec93eed2e4c85a6e8059fe390b0e2886cf5f3",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "profile_sha256": {
+            "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+            "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+            "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+          },
+          "pins_sha256": null,
+          "semantic_accuracy": "not measured by this command"
+        },
+        "coordinator_check_sha256": "3664e2c638f5e9adf78d1419b4d521506733c39f7e37a20fdae5a6eb948149cf",
+        "coordinator_check_actor": "Codex metadata coordinator",
+        "attestation": {
+          "role": "reviewer",
+          "agent": "gemini-tasks-c_7aaaac82182850ed",
+          "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+          "effort": "not exposed in Gemini Tasks",
+          "scope": "complete-source-review",
+          "completed_utc": "2026-11-23T06:58:56.884512+00:00",
+          "source_sha256": "4597502c482b5e86f9fb8dc46a42ac018b31574ef0d6cba18786e94c77368359",
+          "reference_sha256": "e93849515fccab40c597916e2d74d0aa7159bcf248ad29bb16807abce056365e",
+          "output_sha256": "6d5d655ab6d1a61e96f1e3cadf1ec93eed2e4c85a6e8059fe390b0e2886cf5f3",
+          "unresolved_material_issues": 0,
+          "draft_sha256": "8b310db8da3179775e3abf756bde35c98e825ded396dce7abd31ec5b3e5ad0b9"
+        },
+        "attestation_sha256": "0ebdc4389ded7847f3cecb95278f24c7e7db1e979f8f11fc34cfa741da392627"
+      },
+      "reviewer_reference_resolution": {
+        "path": "translations/work/arc09-ch052-neon-tasks-resume-20261123/reviewer-reference-proposal-resolution.json",
+        "sha256": "eb442d4fa726bf5c898a65924f40565127103c5f2c62660df7bc2ed95e9faa4b",
+        "status": "resolved_for_acceptance",
+        "decided_utc": "2026-11-23T07:03:18.388011+00:00",
+        "frozen_packet_changed": false,
+        "original_proposals": [
+          {
+            "source_term": "夢の城",
+            "english_rendering": "Castle of Dreams",
+            "verified_in_source": true,
+            "reason": "Verified twice in raws_jp/arc_9/arc09_ch052_jp.md for the Witch's dream-world tea party space; confirmed absent from GLOSSARY.md and REZERO_KNOWLEDGE_BASE.md."
+          },
+          {
+            "source_term": "先生 (Aldebaran addressing the Witch)",
+            "english_rendering": "Teacher",
+            "verified_in_source": true,
+            "reason": "Verified in raws_jp/arc_9/arc09_ch052_jp.md as Aldebaran's flashback form of address to the Witch; decision from writer-reference-proposal-resolution.json confirmed and retained in reviewed.md; confirmed absent from glossary/arc_9.md."
+          },
+          {
+            "source_term": "アルデバラン (voice note)",
+            "english_rendering": "Casual, wry, contracted speech with rough elisions (-in', gonna, ya, ’em) and modern Earth/gaming slang (leveling up, flashbang, bullet-hell shooter, debuff, purge) while retaining restraint in serious Witch flashbacks.",
+            "verified_in_source": true,
+            "reason": "Verified against Aldebaran's dialogue and narration in raws_jp/arc_9/arc09_ch052_jp.md; confirmed absent from GLOSSARY.md."
+          }
+        ],
+        "decisions": [
+          {
+            "source_term": "夢の城 / 先生 / アルデバラン",
+            "decision": "Use Castle of Dreams for the named setting and Teacher in Aldebaran’s address to the Witch. Keep the reviewer-confirmed variation in register in context."
+          }
+        ]
+      },
+      "acceptance": {
+        "chapter": 52,
+        "final": "final_chapters/arc_9/arc09_ch052_final.md",
+        "receipt": "final_chapters/arc_9/arc09_ch052_final.md.acceptance.json",
+        "reviewed_output_sha256": "6d5d655ab6d1a61e96f1e3cadf1ec93eed2e4c85a6e8059fe390b0e2886cf5f3",
+        "receipt_sha256": "413643ff82670cdab28c4d9fc87e8815b26d72341e7446b8a1176748b0466b11",
+        "acceptance_check_sha256": "61bd3370ad482b680777fb97afdf4330ec93e7e13b5754c7ddef53484b5d47d9",
+        "accepted_utc": "2026-11-23T07:03:18.723896+00:00",
+        "final_bytes_match_reviewed": true,
+        "receipt_valid_under_publication_gate": true
+      }
     },
     "53": {
       "run": "translations/work/arc09-ch053-neon-tasks-cont-20261121",
@@ -28525,6 +30799,38 @@
       "translation_active_or_queued": 0,
       "raw_reviewed_final_and_receipt_hashes_verified": true,
       "glossary_sha256": "47688a840435859fded95460676f982d82c3536d45db57375ecebd0f95f78edc"
+    },
+    {
+      "chapters": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "prepared_utc": "2026-11-23T06:37:25.031257+00:00",
+      "writer_peak": {
+        "observed_utc": "2026-11-23T06:40:37.033Z",
+        "active": 4,
+        "queued": 0,
+        "evidence": "Four in-progress sidebar rows for Arc 9 Chapters 49–52"
+      },
+      "writers_verified_utc": "2026-11-23T06:52:12.294114+00:00",
+      "reviewer_peak": {
+        "observed_utc": "2026-11-23T06:53:07.274Z",
+        "active": 4,
+        "queued": 0
+      },
+      "closeout_utc": "2026-11-23T07:03:19.275666+00:00",
+      "accepted": [
+        49,
+        50,
+        51,
+        52
+      ],
+      "arc_accepted": 52,
+      "translation_active_or_queued": 0,
+      "raw_reviewed_final_and_receipt_hashes_verified": true,
+      "glossary_sha256": "7ca33e1192efb069b787e8ae8caccd2c331a39b2a4ecf00b92e62e3f8b6b223e"
     }
   ]
 }

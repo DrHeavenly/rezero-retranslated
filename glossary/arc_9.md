@@ -34,6 +34,8 @@
 - **『背剣者』 → Sword-Bearer** for Heinkel and **『金獅子』 → the Golden Lion** for Felt, where the source supplies the epithets.
 - **アグザッド渓谷 → Aguzad Canyon** for the Kararagi location. **『英雄の介添え人』 → the Hero’s Attendant** for Rem’s source-marked epithet.
 - **『雲龍』メゾレイア → Cloud Dragon Mezoreia** and **『邪龍』バルグレン → Evil Dragon Valgren**. **『灰色』のエッゾ・カドナー → Ezzo Cadner the Gray** where the source supplies the title.
+- **『最初の魔法使い』 → the First Mage** for the marked title. **フジロウ・テンゼン → Fujiro Tenzen** and **『赤の八番』 → Red Eight** for Yae’s designation before naming.
+- **夢の城 → Castle of Dreams** for the Witch’s named setting in Aldebaran’s memories.
 
 ## Terminology
 
@@ -73,6 +75,9 @@
 - **『蝕連星』 → Eclipsing Binary** for Roy’s named technique and **『コンプレス・アゴニー』 → Compress Agony** for Petra’s named technique.
 - **神様、仏様、オド・ラグナ様 → God, Buddha, Od Laguna** in Petra’s recurring invocation.
 - **竜鱗 → dragon scales** and **竜暈 → dragon halo** for the Divine Dragon’s defenses. **『心核』 → *heart-core*** when marked and **心核 → heart-core** in roman type when unmarked.
+- **超魔法 → super-magic** for the spell class. **アル・セクステット → Al Sextet** for the named spell.
+- **封枷 → Sealing Shackle** in Clind’s release commands. Render **第二解禁 → Second Release** and **第三解禁 → Third Release**.
+- **鋼糸 → steel thread(s)** as a noun and **steel-thread** as a modifier. For **鋼糸術**, use **steel-thread technique** for a particular technique and **steel-thread arts** for the broader discipline.
 
 ## Address forms
 
@@ -84,3 +89,4 @@
 - In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
 - Clind’s **報告 → Report.** when used as his short speech tag. Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
+- In Aldebaran’s address to the Witch, **先生 → Teacher**. For **星が悪かったんだよ → Your stars were bad**, preserve the reference to stars in echoes and adjust the register for the speaker.
