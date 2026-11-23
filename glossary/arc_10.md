@@ -8,6 +8,7 @@
 - **賢人会 → Sage Council** for the Lugunican institution, following the Arc 7 glossary. **近衛騎士団 → Royal Guard** and **近衛騎士団長 → Captain of the Royal Guard** for the corps and its formal title.
 - **『茶道の加護』 → Divine Protection of Tea Ceremony** for Reinhard’s named protection.
 - **カチュア → Katya** in the main story. **『聖女』 → Saint** for the formal Church of the Divine Dragon title. **修道女 → nun** for the religious role.
+- **商業組合 → Merchants’ Guild** for Russell Fellow’s Lugunican organization. **親竜王国 → Dragonfriend Kingdom** for Lugunica’s formal epithet.
 
 ## Terminology
 
@@ -17,8 +18,13 @@
 - **アル玉 → Al-orb** for Subaru’s shorthand for the orb containing Al. **ラインハルト走法 → Reinhard Method** for Subaru’s nickname for the running technique.
 - **徽章 → insignia** and **竜珠 → dragon jewel** for the Royal Selection insignia and its gem. Preserve source modifiers, as in **紅の竜珠 → crimson dragon jewel**.
 - **王立霊園 → Royal Cemetery** for the location in the Royal Capital.
+- **尼僧服 → habit** and **教典 → scripture** in the Church of the Divine Dragon context.
+- **竜歴石 → Dragon Stone** for the Lugunican artifact. **竜の巫女 → Dragon Maiden** in the Royal Selection context.
+- **『不死王の秘蹟』 → Sacrament of the Immortal King** for the named rite, following the main glossary.
+- **『幼女使い』 → *Lolimancer*** for Subaru’s marked conceptual epithet, following the Arc 7 glossary.
 
 ## Address forms
 
 - In Felt’s familiar address, **エミリア姉ちゃん → Big Sis Emilia**, **アナスタシア姉ちゃん → Big Sis Anastasia**, **クルシュ姉ちゃん → Big Sis Crusch**, and **スバルの兄ちゃん → Big Bro Subaru**.
 - In Meili’s familiar address, **スバルお兄さん → Subaru-onii-san**. In Felix’s familiar address, **ヴィル爺 → Old Man Wil**.
+- **マイフレンド → My Friend** in Subaru’s familiar address to Tiga. In Miklotov’s formal address, **ナツキ殿 → Natsuki-dono** and **フィルオーレ嬢 → Miss Filore**.
