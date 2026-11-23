@@ -7,13 +7,18 @@
 - **『神龍教会』 → Church of the Divine Dragon** for the institution. **秘蹟 → sacrament** for its rite.
 - **賢人会 → Sage Council** for the Lugunican institution, following the Arc 7 glossary. **近衛騎士団 → Royal Guard** and **近衛騎士団長 → Captain of the Royal Guard** for the corps and its formal title.
 - **『茶道の加護』 → Divine Protection of Tea Ceremony** for Reinhard’s named protection.
+- **カチュア → Katya** in the main story. **『聖女』 → Saint** for the formal Church of the Divine Dragon title. **修道女 → nun** for the religious role.
 
 ## Terminology
 
 - **魔晶石 → magic crystal** in the material sense. **魔石機関 → magic-stone engine** and **魔石機関車 → magic-stone locomotive** in Subaru’s terminology. **連環竜車 → linked dragon carriages** for the Vollachian transport design.
 - **夢法 → Dream Arts** for the named discipline and **夢幻術師 → Dream Mage** for its practitioner.
 - **巨人族 → Giant Clan** and **鬼族 → Oni Clan** for the groups named together in Chapter 4.
+- **アル玉 → Al-orb** for Subaru’s shorthand for the orb containing Al. **ラインハルト走法 → Reinhard Method** for Subaru’s nickname for the running technique.
+- **徽章 → insignia** and **竜珠 → dragon jewel** for the Royal Selection insignia and its gem. Preserve source modifiers, as in **紅の竜珠 → crimson dragon jewel**.
+- **王立霊園 → Royal Cemetery** for the location in the Royal Capital.
 
 ## Address forms
 
 - In Felt’s familiar address, **エミリア姉ちゃん → Big Sis Emilia**, **アナスタシア姉ちゃん → Big Sis Anastasia**, **クルシュ姉ちゃん → Big Sis Crusch**, and **スバルの兄ちゃん → Big Bro Subaru**.
+- In Meili’s familiar address, **スバルお兄さん → Subaru-onii-san**. In Felix’s familiar address, **ヴィル爺 → Old Man Wil**.
