@@ -32,6 +32,8 @@
 - **『森の漆黒の王』 → the Jet-Black King of the Forest** for the Guiltylowe’s epithet and **『魔獣の女王』 → the Queen of Witchbeasts** for Meili’s epithet. **『憂鬱の魔女』 → Witch of Melancholy** for the source-marked title.
 - **フィルオーレ・ルグニカ → Filore Lugunica**, **ランドハル・ルグニカ → Randohal Lugunica**, and **フォルド・ルグニカ → Ford Lugunica**. Preserve the source’s full or short forms.
 - **『背剣者』 → Sword-Bearer** for Heinkel and **『金獅子』 → the Golden Lion** for Felt, where the source supplies the epithets.
+- **アグザッド渓谷 → Aguzad Canyon** for the Kararagi location. **『英雄の介添え人』 → the Hero’s Attendant** for Rem’s source-marked epithet.
+- **『雲龍』メゾレイア → Cloud Dragon Mezoreia** and **『邪龍』バルグレン → Evil Dragon Valgren**. **『灰色』のエッゾ・カドナー → Ezzo Cadner the Gray** where the source supplies the title.
 
 ## Terminology
 
@@ -66,6 +68,11 @@
 - **理外人 → outliers** in Chapters 42–43. **竜人 → Dragonkin**. **真名 → true name**, with **True Name** in the Chapter 43 title.
 - **ヒューマ → Huma** and **ウル・ゴーア → Ul Goa** for the named spells. **ペトラｉｎスバル → Petra-in-Subaru** for the source shorthand in Chapter 40.
 - In battlefield callouts, keep the coordinate and unit distinct as in **花の三、女王 → Flower Three, Queen** and **雷の二、貴族 → Lightning Two, Noble**.
+- **理外者 → outlier** for the same category as 理外人 in Chapter 45. Inflect for number and capitalize in the chapter title.
+- **『魂の胃袋』 → *stomach of the soul*** for Roy’s marked conceptual term. **食活 → feasting** for his recurring expression in Chapter 46.
+- **『蝕連星』 → Eclipsing Binary** for Roy’s named technique and **『コンプレス・アゴニー』 → Compress Agony** for Petra’s named technique.
+- **神様、仏様、オド・ラグナ様 → God, Buddha, Od Laguna** in Petra’s recurring invocation.
+- **竜鱗 → dragon scales** and **竜暈 → dragon halo** for the Divine Dragon’s defenses. **『心核』 → *heart-core*** when marked and **心核 → heart-core** in roman type when unmarked.
 
 ## Address forms
 
@@ -76,3 +83,4 @@
 - Petra’s **ロムお爺さん / ロム爺さん → Grandpa Rom**. The familiar **ロム爺 → Old Man Rom** follows the knowledge base. Preserve other forms where supplied.
 - In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
+- Clind’s **報告 → Report.** when used as his short speech tag. Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
