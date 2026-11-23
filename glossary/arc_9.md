@@ -38,7 +38,8 @@
 - **夢の城 → Castle of Dreams** for the Witch’s named setting in Aldebaran’s memories.
 - **カララギ都市国家 → the Kararagi City-States**, **『三英傑』 → the Three Great Heroes**, and **剣奴孤島 → the Gladiator Island** for the Arc 9 referents.
 - **『魔人』 → Fiend** for Aldebaran’s marked epithet in Chapter 54. **ナツキ・リゲル → Natsuki Rigel** where the source supplies the full name.
-- **『青』のフェリス → Ferris the Blue** and **『青』のフェリックス・アーガイル → Felix Argyle the Blue** for the marked Arc 9 title. Keep the source’s nickname or full name.
+- **『青』のフェリス → Ferris the Blue** and **『青』のフェリックス・アーガイル → Felix Argyle the Blue** for the marked Arc 9 title. Use **Blue** where the title stands alone.
+- **ペトラ・バウマン → Petra Baumann** where the source supplies that name. **フリューゲルの大樹 → Flugel’s Great Tree** and **大図書館プレアデス → Great Library Pleiades** follow the established forms for Flugel and the library.
 
 ## Terminology
 
@@ -83,6 +84,8 @@
 - **鋼糸 → steel thread(s)** as a noun and **steel-thread** as a modifier. For **鋼糸術**, use **steel-thread technique** for a particular technique and **steel-thread arts** for the broader discipline.
 - **加害者 → aggressor** and **被害者 → victim** for the paired territory roles. **呪印 → curse seal** for the binding seal.
 - **プレイボール → Play ball**, **コンティニューだ → Continue**, and **ゲームセットだ → Game set** for Aldebaran’s calls. Follow the punctuation supplied in each occurrence.
+- **『不死鳥の加護』 → Divine Protection of the Phoenix** and **『剣聖の加護』 → Divine Protection of the Sword Saint** for Reinhard’s source-marked protections.
+- **魔玉 → magic orb** for the object in Chapter 59.
 
 ## Address forms
 
@@ -94,4 +97,4 @@
 - In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
 - Clind’s **報告 → Report.** when used as his short speech tag. Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
-- In Aldebaran’s address to the Witch, **先生 → Teacher**. For **星が悪かったんだよ → Your stars were bad**, preserve the reference to stars in echoes and adjust the register for the speaker.
+- In Aldebaran’s address to the Witch, **先生 → Teacher**. For **星が悪かったんだよ**, preserve the reference to stars and adjust the register for the speaker. Use **Your stars were bad** where the person is clear and **The stars were bad** where the referent is withheld, as in Chapter 59.
