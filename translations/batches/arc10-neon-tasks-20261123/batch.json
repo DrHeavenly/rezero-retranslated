@@ -1657,6 +1657,64 @@
         "prompt": "Arc 10 Chapter 9 — production translation. Use the selected local repository. Work on the whole chapter in this fresh Task. Read translations/work/arc10-ch009-neon-tasks-20261123/profiles/01_translating.md, translations/work/arc10-ch009-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch009-neon-tasks-20261123/references.md and translations/work/arc10-ch009-neon-tasks-20261123/targeted-reference-lookup.md. Translate the complete immutable Japanese source raws_jp/arc_10/arc10_ch009_jp.md from scratch to translations/work/arc10-ch009-neon-tasks-20261123/draft.md. Compare all units and the title to the Japanese and read the entire English for readability. Use targeted production glossary lookup for specific missing facts. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run and leave frozen files untouched. Run python3 tools/translation.py check translations/work/arc10-ch009-neon-tasks-20261123 if available and correct any findings. Save translations/work/arc10-ch009-neon-tasks-20261123/writer-completion.json with role, chapter, complete_source_read, complete_source_comparison, complete_english_read, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Count body units including dividers, excluding the title. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
         "requested_utc": "2026-11-23T18:22:39.976Z",
         "observed_after_submit_utc": "2026-11-23T18:22:41.508Z",
+        "status": "terminal",
+        "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+        "effort": "not exposed in Gemini Tasks",
+        "selector": "Deeper analysis, 4 Neon",
+        "folder": "~/Documents/rezero web novel app",
+        "fresh_task": true,
+        "initial_evidence": "Native Task showed Stop response after submission.",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-23T18:30:12.636Z",
+        "terminal_evidence": "Plan marked Completed, final response names writer-completion.json, and Stop response control is absent.",
+        "native_execution_id": "c_1ef2ad4e44e53bd3",
+        "native_execution_id_observed_utc": "2026-11-23T18:30:12.636Z",
+        "native_execution_identity_source": "View backups link in the native Task",
+        "completion_record": "translations/work/arc10-ch009-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "2cb82a0862bd8e74b0ebf8339f0d069f27cb4679782011d422b74d6ec5b81204",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 300,
+          "english_body_units": 300
+        },
+        "worker_count_convention": {
+          "source": "includes dividers",
+          "english": "includes dividers"
+        },
+        "worker_check_status": "passed (0 blocking errors via python3 tools/translation.py check translations/work/arc10-ch009-neon-tasks-20261123; mechanical check does not measure semantic accuracy)",
+        "reference_proposal_count": 3,
+        "check": {
+          "performed_by": "Codex coordinator",
+          "recorded_utc": "2026-11-23T18:30:22.115052+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "42306900cd1d7fd7ff042e9b69f4af573f41111a495836afc4aea093fde010fa",
+          "source_body_units": 300,
+          "source_dividers": 3,
+          "english_body_units": 300,
+          "english_dividers": 3,
+          "record": "translations/work/arc10-ch009-neon-tasks-20261123/writer-coordinator-check.json",
+          "record_sha256": "35503d76c120e97eebd730f5fa5424047af9c626eff4de13026c41072cf2c5de"
+        },
+        "attestation": "translations/work/arc10-ch009-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "51818d60f552d6f977bd155f8d6144b3752711c4c49feada2d08bb7442f05522",
+        "reference_resolution": "translations/work/arc10-ch009-neon-tasks-20261123/writer-reference-proposal-resolution.json",
+        "reference_resolution_sha256": "935e6f0a1bcf770cfdfcebe69a59308bb76256e71bf3dddb2e44870ef98cd479"
+      },
+      "reviewer": {
+        "chapter": 9,
+        "agent": "gemini-task:c_170b17a5ba911e79",
+        "ui_id": "gemini_search_row_c_170b17a5ba911e79",
+        "native_task_id": "c_170b17a5ba911e79",
+        "identity_source": "Native Gemini Search Recent row",
+        "role": "reviewer",
+        "prompt": "Arc 10 Chapter 9 — production review. Use the selected local repository. Work on the whole chapter in this fresh independent Task. Read translations/work/arc10-ch009-neon-tasks-20261123/profiles/02_revising.md, translations/work/arc10-ch009-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch009-neon-tasks-20261123/references.md, translations/work/arc10-ch009-neon-tasks-20261123/targeted-reference-lookup.md and translations/work/arc10-ch009-neon-tasks-20261123/writer-reference-proposal-resolution.json. Read the entire translations/work/arc10-ch009-neon-tasks-20261123/draft.md in English first and copy it to translations/work/arc10-ch009-neon-tasks-20261123/reviewed.md. Compare every unit and the title with the complete immutable Japanese source raws_jp/arc_10/arc10_ch009_jp.md. Apply scoped terminology decisions in chapter context. Make minimal necessary corrections, recheck them against the source, then read the final English. Leave draft.md and frozen files untouched. Use targeted production glossary lookup if needed. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run. Run python3 tools/translation.py check translations/work/arc10-ch009-neon-tasks-20261123 if available, and correct any findings. Save translations/work/arc10-ch009-neon-tasks-20261123/reviewer-completion.json with role, chapter, english_read_first, complete_source_read, complete_source_comparison, complete_english_read, corrections_rechecked, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
+        "requested_utc": "2026-11-23T18:36:30.415Z",
+        "observed_after_submit_utc": "2026-11-23T18:36:32.066Z",
         "status": "active",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
@@ -1664,8 +1722,7 @@
         "folder": "~/Documents/rezero web novel app",
         "fresh_task": true,
         "initial_evidence": "Native Task showed Stop response after submission."
-      },
-      "reviewer": null
+      }
     },
     "10": {
       "run": "translations/work/arc10-ch010-neon-tasks-20261123",
@@ -1709,6 +1766,64 @@
         "prompt": "Arc 10 Chapter 10 — production translation. Use the selected local repository. Work on the whole chapter in this fresh Task. Read translations/work/arc10-ch010-neon-tasks-20261123/profiles/01_translating.md, translations/work/arc10-ch010-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch010-neon-tasks-20261123/references.md and translations/work/arc10-ch010-neon-tasks-20261123/targeted-reference-lookup.md. Translate the complete immutable Japanese source raws_jp/arc_10/arc10_ch010_jp.md from scratch to translations/work/arc10-ch010-neon-tasks-20261123/draft.md. Compare all units and the title to the Japanese and read the entire English for readability. Use targeted production glossary lookup for specific missing facts. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run and leave frozen files untouched. Run python3 tools/translation.py check translations/work/arc10-ch010-neon-tasks-20261123 if available and correct any findings. Save translations/work/arc10-ch010-neon-tasks-20261123/writer-completion.json with role, chapter, complete_source_read, complete_source_comparison, complete_english_read, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Count body units including dividers, excluding the title. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
         "requested_utc": "2026-11-23T18:25:10.996Z",
         "observed_after_submit_utc": "2026-11-23T18:25:12.112Z",
+        "status": "terminal",
+        "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+        "effort": "not exposed in Gemini Tasks",
+        "selector": "Deeper analysis, 4 Neon",
+        "folder": "~/Documents/rezero web novel app",
+        "fresh_task": true,
+        "initial_evidence": "Native Task showed Stop response after submission.",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-23T18:34:52.559Z",
+        "terminal_evidence": "Plan marked Completed, final response names writer-completion.json, and Stop response control is absent.",
+        "native_execution_id": "c_769768a8674bd466",
+        "native_execution_id_observed_utc": "2026-11-23T18:34:52.559Z",
+        "native_execution_identity_source": "View backups link in the native Task",
+        "completion_record": "translations/work/arc10-ch010-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "2fc9a409a3acd908d00552965dde85059c76bdaeaedf12abb625e7044ac7acd3",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 334,
+          "english_body_units": 334
+        },
+        "worker_count_convention": {
+          "source": "includes dividers",
+          "english": "includes dividers"
+        },
+        "worker_check_status": "passed (blocking_errors: 0; mechanical check only, semantic accuracy verified manually against full source)",
+        "reference_proposal_count": 4,
+        "check": {
+          "performed_by": "Codex coordinator",
+          "recorded_utc": "2026-11-23T18:35:02.909674+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "4c98cca974a65bdf55695a20c3e90c845f79bfd61669fee8ad78e7c6861c8f4c",
+          "source_body_units": 334,
+          "source_dividers": 2,
+          "english_body_units": 334,
+          "english_dividers": 2,
+          "record": "translations/work/arc10-ch010-neon-tasks-20261123/writer-coordinator-check.json",
+          "record_sha256": "c00fc9a91db47354211fff6dd5f3776324dbff255c8e72128cf081a6c6ac9465"
+        },
+        "attestation": "translations/work/arc10-ch010-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "1b849124c3ee4f99bc268a2c06eb344987671135e4656910b53bae32e9eb7cfb",
+        "reference_resolution": "translations/work/arc10-ch010-neon-tasks-20261123/writer-reference-proposal-resolution.json",
+        "reference_resolution_sha256": "8397ab5ef1793219fa241a55baf3e157cff54fd7ab76e847b024204708b74a6c"
+      },
+      "reviewer": {
+        "chapter": 10,
+        "agent": "gemini-task:c_7c733bb8c69efd63",
+        "ui_id": "gemini_search_row_c_7c733bb8c69efd63",
+        "native_task_id": "c_7c733bb8c69efd63",
+        "identity_source": "Native Gemini Search Recent row",
+        "role": "reviewer",
+        "prompt": "Arc 10 Chapter 10 — production review. Use the selected local repository. Work on the whole chapter in this fresh independent Task. Read translations/work/arc10-ch010-neon-tasks-20261123/profiles/02_revising.md, translations/work/arc10-ch010-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch010-neon-tasks-20261123/references.md, translations/work/arc10-ch010-neon-tasks-20261123/targeted-reference-lookup.md and translations/work/arc10-ch010-neon-tasks-20261123/writer-reference-proposal-resolution.json. Read the entire translations/work/arc10-ch010-neon-tasks-20261123/draft.md in English first and copy it to translations/work/arc10-ch010-neon-tasks-20261123/reviewed.md. Compare every unit and the title with the complete immutable Japanese source raws_jp/arc_10/arc10_ch010_jp.md. Apply scoped terminology decisions in chapter context. Make minimal necessary corrections, recheck them against the source, then read the final English. Leave draft.md and frozen files untouched. Use targeted production glossary lookup if needed. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run. Run python3 tools/translation.py check translations/work/arc10-ch010-neon-tasks-20261123 if available, and correct any findings. Save translations/work/arc10-ch010-neon-tasks-20261123/reviewer-completion.json with role, chapter, english_read_first, complete_source_read, complete_source_comparison, complete_english_read, corrections_rechecked, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
+        "requested_utc": "2026-11-23T18:36:43.694Z",
+        "observed_after_submit_utc": "2026-11-23T18:36:45.130Z",
         "status": "active",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
@@ -1716,8 +1831,7 @@
         "folder": "~/Documents/rezero web novel app",
         "fresh_task": true,
         "initial_evidence": "Native Task showed Stop response after submission."
-      },
-      "reviewer": null
+      }
     },
     "11": {
       "run": "translations/work/arc10-ch011-neon-tasks-20261123",
@@ -1760,6 +1874,64 @@
         "prompt": "Arc 10 Chapter 11 — production translation. Use the selected local repository. Work on the whole chapter in this fresh Task. Read translations/work/arc10-ch011-neon-tasks-20261123/profiles/01_translating.md, translations/work/arc10-ch011-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch011-neon-tasks-20261123/references.md and translations/work/arc10-ch011-neon-tasks-20261123/targeted-reference-lookup.md. Translate the complete immutable Japanese source raws_jp/arc_10/arc10_ch011_jp.md from scratch to translations/work/arc10-ch011-neon-tasks-20261123/draft.md. Compare all units and the title to the Japanese and read the entire English for readability. Use targeted production glossary lookup for specific missing facts. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run and leave frozen files untouched. Run python3 tools/translation.py check translations/work/arc10-ch011-neon-tasks-20261123 if available and correct any findings. Save translations/work/arc10-ch011-neon-tasks-20261123/writer-completion.json with role, chapter, complete_source_read, complete_source_comparison, complete_english_read, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Count body units including dividers, excluding the title. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
         "requested_utc": "2026-11-23T18:25:23.583Z",
         "observed_after_submit_utc": "2026-11-23T18:25:24.756Z",
+        "status": "terminal",
+        "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+        "effort": "not exposed in Gemini Tasks",
+        "selector": "Deeper analysis, 4 Neon",
+        "folder": "~/Documents/rezero web novel app",
+        "fresh_task": true,
+        "initial_evidence": "Native Task showed Stop response after submission.",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-23T18:35:51.914Z",
+        "terminal_evidence": "Plan marked Completed, final response names writer-completion.json, and Stop response control is absent.",
+        "native_execution_id": "c_73f857f22e4cec35",
+        "native_execution_id_observed_utc": "2026-11-23T18:35:51.914Z",
+        "native_execution_identity_source": "View backups link in the native Task",
+        "completion_record": "translations/work/arc10-ch011-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "be08f47c2f5fe19972336a94551b26903cb6d18c5b6b2c7ad730626e6da26ff5",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 260,
+          "english_body_units": 260
+        },
+        "worker_count_convention": {
+          "source": "includes dividers",
+          "english": "includes dividers"
+        },
+        "worker_check_status": "passed (0 blocking errors via python3 tools/translation.py check translations/work/arc10-ch011-neon-tasks-20261123; semantic accuracy not measured by mechanical check)",
+        "reference_proposal_count": 4,
+        "check": {
+          "performed_by": "Codex coordinator",
+          "recorded_utc": "2026-11-23T18:35:56.954516+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "98773ceb0becb7b6963705b72537911cd199e612ac567ae8e97e2e86b0cf793e",
+          "source_body_units": 260,
+          "source_dividers": 1,
+          "english_body_units": 260,
+          "english_dividers": 1,
+          "record": "translations/work/arc10-ch011-neon-tasks-20261123/writer-coordinator-check.json",
+          "record_sha256": "ab64f993d9be3a7c684c03d90e50884bf6242a0fe9c6ec07f9b2cc848b53a6c9"
+        },
+        "attestation": "translations/work/arc10-ch011-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "3ecf9dcdb9787356e372fce8288af3b0ef010466cb23280bc082f71194d8a501",
+        "reference_resolution": "translations/work/arc10-ch011-neon-tasks-20261123/writer-reference-proposal-resolution.json",
+        "reference_resolution_sha256": "31bc9cedb83c1981f36e3d366b705f846fc4353114f7030cd64ce71f90871961"
+      },
+      "reviewer": {
+        "chapter": 11,
+        "agent": "gemini-task:c_073aaf76bba011d9",
+        "ui_id": "gemini_search_row_c_073aaf76bba011d9",
+        "native_task_id": "c_073aaf76bba011d9",
+        "identity_source": "Native Gemini Search Recent row",
+        "role": "reviewer",
+        "prompt": "Arc 10 Chapter 11 — production review. Use the selected local repository. Work on the whole chapter in this fresh independent Task. Read translations/work/arc10-ch011-neon-tasks-20261123/profiles/02_revising.md, translations/work/arc10-ch011-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch011-neon-tasks-20261123/references.md, translations/work/arc10-ch011-neon-tasks-20261123/targeted-reference-lookup.md and translations/work/arc10-ch011-neon-tasks-20261123/writer-reference-proposal-resolution.json. Read the entire translations/work/arc10-ch011-neon-tasks-20261123/draft.md in English first and copy it to translations/work/arc10-ch011-neon-tasks-20261123/reviewed.md. Compare every unit and the title with the complete immutable Japanese source raws_jp/arc_10/arc10_ch011_jp.md. Apply scoped terminology decisions in chapter context. Make minimal necessary corrections, recheck them against the source, then read the final English. Leave draft.md and frozen files untouched. Use targeted production glossary lookup if needed. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run. Run python3 tools/translation.py check translations/work/arc10-ch011-neon-tasks-20261123 if available, and correct any findings. Save translations/work/arc10-ch011-neon-tasks-20261123/reviewer-completion.json with role, chapter, english_read_first, complete_source_read, complete_source_comparison, complete_english_read, corrections_rechecked, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
+        "requested_utc": "2026-11-23T18:36:52.593Z",
+        "observed_after_submit_utc": "2026-11-23T18:36:53.934Z",
         "status": "active",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
@@ -1767,8 +1939,7 @@
         "folder": "~/Documents/rezero web novel app",
         "fresh_task": true,
         "initial_evidence": "Native Task showed Stop response after submission."
-      },
-      "reviewer": null
+      }
     },
     "12": {
       "run": "translations/work/arc10-ch012-neon-tasks-20261123",
@@ -1811,6 +1982,64 @@
         "prompt": "Arc 10 Chapter 12 — production translation. Use the selected local repository. Work on the whole chapter in this fresh Task. Read translations/work/arc10-ch012-neon-tasks-20261123/profiles/01_translating.md, translations/work/arc10-ch012-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch012-neon-tasks-20261123/references.md and translations/work/arc10-ch012-neon-tasks-20261123/targeted-reference-lookup.md. Translate the complete immutable Japanese source raws_jp/arc_10/arc10_ch012_jp.md from scratch to translations/work/arc10-ch012-neon-tasks-20261123/draft.md. Compare all units and the title to the Japanese and read the entire English for readability. Use targeted production glossary lookup for specific missing facts. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run and leave frozen files untouched. Run python3 tools/translation.py check translations/work/arc10-ch012-neon-tasks-20261123 if available and correct any findings. Save translations/work/arc10-ch012-neon-tasks-20261123/writer-completion.json with role, chapter, complete_source_read, complete_source_comparison, complete_english_read, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Count body units including dividers, excluding the title. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
         "requested_utc": "2026-11-23T18:25:31.911Z",
         "observed_after_submit_utc": "2026-11-23T18:25:33.668Z",
+        "status": "terminal",
+        "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+        "effort": "not exposed in Gemini Tasks",
+        "selector": "Deeper analysis, 4 Neon",
+        "folder": "~/Documents/rezero web novel app",
+        "fresh_task": true,
+        "initial_evidence": "Native Task showed Stop response after submission.",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-23T18:34:56.045Z",
+        "terminal_evidence": "Plan marked Completed, final response names writer-completion.json, and Stop response control is absent.",
+        "native_execution_id": "c_6f829df8cdef74b6",
+        "native_execution_id_observed_utc": "2026-11-23T18:34:56.045Z",
+        "native_execution_identity_source": "View backups link in the native Task",
+        "completion_record": "translations/work/arc10-ch012-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "22c83735a563d0d5a0ea99665ebd9bc3ca562eab1f015e3f91a190d7b1fbb304",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 179,
+          "english_body_units": 179
+        },
+        "worker_count_convention": {
+          "source": "includes dividers",
+          "english": "includes dividers"
+        },
+        "worker_check_status": "passed (exit_code=0, blocking_errors=0; mechanical checks only, semantic accuracy verified manually against complete Japanese source)",
+        "reference_proposal_count": 4,
+        "check": {
+          "performed_by": "Codex coordinator",
+          "recorded_utc": "2026-11-23T18:35:02.982258+00:00",
+          "candidate": "draft.md",
+          "output_sha256": "737c7d59fbdcca21ab73a56685fe0eacf978a0e1f85b55f80ec475915d3331ff",
+          "source_body_units": 179,
+          "source_dividers": 1,
+          "english_body_units": 179,
+          "english_dividers": 1,
+          "record": "translations/work/arc10-ch012-neon-tasks-20261123/writer-coordinator-check.json",
+          "record_sha256": "3665e9d3fba5e16c0297c71a29fe62ffe1d4d7ee9c3a6f70727e87b9d8a3ee72"
+        },
+        "attestation": "translations/work/arc10-ch012-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "14379cd00ca42c1d246d7c733ca53fbc12f40dae9c45140dc1d7003c1bd420ab",
+        "reference_resolution": "translations/work/arc10-ch012-neon-tasks-20261123/writer-reference-proposal-resolution.json",
+        "reference_resolution_sha256": "915a240d6dbb05da97220c4f976d1cc0eaf499c092ccd6371eaae5a1e9a1ad75"
+      },
+      "reviewer": {
+        "chapter": 12,
+        "agent": "gemini-task:c_78bc879265f6c5a4",
+        "ui_id": "gemini_search_row_c_78bc879265f6c5a4",
+        "native_task_id": "c_78bc879265f6c5a4",
+        "identity_source": "Distinct Native Gemini Search Recent row after indexing",
+        "role": "reviewer",
+        "prompt": "Arc 10 Chapter 12 — production review. Use the selected local repository. Work on the whole chapter in this fresh independent Task. Read translations/work/arc10-ch012-neon-tasks-20261123/profiles/02_revising.md, translations/work/arc10-ch012-neon-tasks-20261123/profiles/output.md, translations/work/arc10-ch012-neon-tasks-20261123/references.md, translations/work/arc10-ch012-neon-tasks-20261123/targeted-reference-lookup.md and translations/work/arc10-ch012-neon-tasks-20261123/writer-reference-proposal-resolution.json. Read the entire translations/work/arc10-ch012-neon-tasks-20261123/draft.md in English first and copy it to translations/work/arc10-ch012-neon-tasks-20261123/reviewed.md. Compare every unit and the title with the complete immutable Japanese source raws_jp/arc_10/arc10_ch012_jp.md. Apply scoped terminology decisions in chapter context. Make minimal necessary corrections, recheck them against the source, then read the final English. Leave draft.md and frozen files untouched. Use targeted production glossary lookup if needed. Use no other draft, historical English, archive, evaluation or external translation. Write only inside the assigned run. Run python3 tools/translation.py check translations/work/arc10-ch012-neon-tasks-20261123 if available, and correct any findings. Save translations/work/arc10-ch012-neon-tasks-20261123/reviewer-completion.json with role, chapter, english_read_first, complete_source_read, complete_source_comparison, complete_english_read, corrections_rechecked, source_body_units, english_body_units, unresolved_material_issues, reference_proposals and check_status. Use booleans for coverage, a number for unresolved issues and a list of proposals with exact Japanese, chosen English, scope and rationale. State actual scope and limits. Return only saved-file and completion status. The coordinator handles attestation and acceptance.",
+        "requested_utc": "2026-11-23T18:37:00.832Z",
+        "observed_after_submit_utc": "2026-11-23T18:37:01.939Z",
         "status": "active",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
@@ -1818,8 +2047,7 @@
         "folder": "~/Documents/rezero web novel app",
         "fresh_task": true,
         "initial_evidence": "Native Task showed Stop response after submission."
-      },
-      "reviewer": null
+      }
     }
   },
   "overlap_observations": [
@@ -1924,6 +2152,18 @@
       ],
       "queued_chapters": [],
       "evidence": "All four fresh writer Tasks confirmed through the three prior active Translation sidebar rows and the active Chapter 12 Stop response control. Stopped reviewer rows have stale In progress badges and native You stopped this response evidence."
+    },
+    {
+      "observed_utc": "2026-11-23T18:37:08.819Z",
+      "role": "reviewer",
+      "active_chapters": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "queued_chapters": [],
+      "evidence": "One native accessibility snapshot showed all four fresh review rows In progress. Three earlier stopped rows with duplicate titles separately showed Ready."
     }
   ],
   "accepted": [
@@ -2078,7 +2318,21 @@
       "glossary_sha256": "9f948579c0571edd411ecd00ccef1558d3bd78903c8cc16dab3db332c8b6d40d",
       "source_hashes_verified": 45,
       "reviewed_final_receipt_bytes_verified": 4,
-      "local_commit": "a8054f33c870c8f38255620753c437e6cb3f66e9"
+      "local_commit": "a8054f33c870c8f38255620753c437e6cb3f66e9",
+      "instrument_tests_passed": 44,
+      "lint": "passed",
+      "build": "passed",
+      "build_warning_count": 2,
+      "prerendered_arc10_chapter_routes": [
+        "/arc/10/ch001",
+        "/arc/10/ch002",
+        "/arc/10/ch003",
+        "/arc/10/ch004",
+        "/arc/10/ch005",
+        "/arc/10/ch006",
+        "/arc/10/ch007",
+        "/arc/10/ch008"
+      ]
     }
   ],
   "current_wave": [
