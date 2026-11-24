@@ -303,7 +303,7 @@
       "source_sha256": "2afc7f5ed0052abce33d23593c5535f6e88d659adf0b3f513483d995f8558293"
     }
   ],
-  "status": "writing_in_progress",
+  "status": "writers_attested",
   "runs": {
     "1": {
       "run": "translations/work/arc10-ch001-neon-tasks-20261123",
@@ -4737,7 +4737,7 @@
         "prompt_sha256": "8424e6f3ea543493544974e95f9692012a4a01d86f64d096b226ae14873006a5",
         "requested_utc": "2026-11-24T01:12:48.691Z",
         "observed_after_submit_utc": "2026-11-24T01:12:50.071Z",
-        "status": "in_progress",
+        "status": "terminal",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
         "selector": "Deeper analysis, 4 Neon",
@@ -4747,7 +4747,36 @@
         "agent": "gemini-task:c_91ddad10371f2459",
         "ui_id": "gemini_search_row_c_91ddad10371f2459",
         "native_task_id": "c_91ddad10371f2459",
-        "identity_source": "Native Gemini Search Recent row after indexing"
+        "identity_source": "Native Gemini Search Recent row after indexing",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-24T06:32:07.695Z",
+        "terminal_evidence": "Native plan marked Completed, the final response named both saved writer files and confirmed complete scope, and Stop response was absent. Native search row matched the original recorded identity.",
+        "terminal_window": "Arc 10 Chapter 29 Translation",
+        "completion_record": "translations/work/arc10-ch029-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "e76be350eb1c0dd6bb467bddd6e558075fc4a315f12aabedbeb1ba9c68ccf751",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 279,
+          "english_body_units": 279
+        },
+        "worker_check_status": "passed (0 blocking errors via python3 tools/translation.py check translations/work/arc10-ch029-neon-tasks-20261123; semantic accuracy not measured by mechanical check)",
+        "reference_proposal_count": 7,
+        "check": {
+          "path": "translations/work/arc10-ch029-neon-tasks-20261123/checks.json",
+          "sha256": "04f03e615f26e34f83f5d0d572ef95fa12bea9e713921116f74a0c90a131f95a",
+          "output_sha256": "5e2acf8f3994ad0af78affe05d2df942259cc5144946d0db9f3fdbba356cf4f8",
+          "blocking_errors": 0
+        },
+        "attestation": "translations/work/arc10-ch029-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "e54e8adf385b8f85658230882cd68e12e9a4b4278a9e9f0a56d7ba93d5b97543",
+        "native_execution_id": "c_a384cdc0f0249cfa",
+        "native_execution_id_observed_utc": "2026-11-24T06:32:07.695Z",
+        "native_execution_identity_source": "View backups link in the native Task"
       }
     },
     "30": {
@@ -4787,7 +4816,7 @@
         "prompt_sha256": "0c555c10c91b1efde12d86b5b7d7615e59ee13c2f726aa7f7c6d9ad5764554b4",
         "requested_utc": "2026-11-24T01:12:57.996Z",
         "observed_after_submit_utc": "2026-11-24T01:12:59.125Z",
-        "status": "in_progress",
+        "status": "terminal",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
         "selector": "Deeper analysis, 4 Neon",
@@ -4797,7 +4826,33 @@
         "agent": "gemini-task:c_e22448b005511f3d",
         "ui_id": "gemini_search_row_c_e22448b005511f3d",
         "native_task_id": "c_e22448b005511f3d",
-        "identity_source": "Native Gemini Search Recent row after indexing"
+        "identity_source": "Native Gemini Search Recent row after indexing",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-24T06:32:10.081Z",
+        "terminal_evidence": "Native plan marked Completed, the final response named both saved writer files and confirmed complete scope, and Stop response was absent. Native search row matched the original recorded identity.",
+        "terminal_window": "Arc 10 Chapter 30 Production Translation",
+        "completion_record": "translations/work/arc10-ch030-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "00d4e702a7406d3b87fd05b3e9f414fcea9dbe22a236f82aae14c229e14c3d56",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 244,
+          "english_body_units": 244
+        },
+        "worker_check_status": "passed (blocking_errors: 0 via python3 tools/translation.py check translations/work/arc10-ch030-neon-tasks-20261123)",
+        "reference_proposal_count": 8,
+        "check": {
+          "path": "translations/work/arc10-ch030-neon-tasks-20261123/checks.json",
+          "sha256": "352f0bd949bdb43d65da7656a47e1bea6b7bd46585ba4312025595b5e94d60a1",
+          "output_sha256": "47d0fdb0e9891cf93d9cae505929b04c4574f5721343eeb924fd97ec566ecced",
+          "blocking_errors": 0
+        },
+        "attestation": "translations/work/arc10-ch030-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "d1ab859fb8a866a349f59bfcdd1b5e14e883a625a4079ac8a785be7c91695f55"
       }
     },
     "31": {
@@ -4835,7 +4890,7 @@
         "prompt_sha256": "05de02513aabcb4bbbcfe2cb2a34c8ba4d3feabc7ec4185ea6ced74bd063654f",
         "requested_utc": "2026-11-24T01:13:09.860Z",
         "observed_after_submit_utc": "2026-11-24T01:13:11.436Z",
-        "status": "in_progress",
+        "status": "terminal",
         "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
         "effort": "not exposed in Gemini Tasks",
         "selector": "Deeper analysis, 4 Neon",
@@ -4845,7 +4900,36 @@
         "agent": "gemini-task:c_30581c736eb79e70",
         "ui_id": "gemini_search_row_c_30581c736eb79e70",
         "native_task_id": "c_30581c736eb79e70",
-        "identity_source": "Native Gemini Search Recent row after indexing"
+        "identity_source": "Native Gemini Search Recent row after indexing",
+        "terminal_state": "complete",
+        "terminal_observed_utc": "2026-11-24T06:32:12.610Z",
+        "terminal_evidence": "Native plan marked Completed, the final response named both saved writer files and confirmed complete scope, and Stop response was absent. Native search row matched the original recorded identity.",
+        "terminal_window": "Arc 10 Chapter 31 Translation",
+        "completion_record": "translations/work/arc10-ch031-neon-tasks-20261123/writer-completion.json",
+        "completion_sha256": "0149994c4c0225bbd1ce1045291661a6d25757af9353b85e9c115769243342d6",
+        "coverage": {
+          "complete_source_read": true,
+          "complete_source_comparison": true,
+          "complete_english_read": true
+        },
+        "unresolved_material_issues": 0,
+        "worker_counts": {
+          "source_body_units": 261,
+          "english_body_units": 261
+        },
+        "worker_check_status": "passed (blocking_errors: 0; mechanical check only, semantic accuracy verified manually against complete Japanese source)",
+        "reference_proposal_count": 8,
+        "check": {
+          "path": "translations/work/arc10-ch031-neon-tasks-20261123/checks.json",
+          "sha256": "eed8c228261e0ebae8ef12272e115021eec123b99c9337c0d612b4dddd352f8f",
+          "output_sha256": "f1fba12a48d8081373607ae9136ae23a211480773343a6ee478abb7cbbba6f70",
+          "blocking_errors": 0
+        },
+        "attestation": "translations/work/arc10-ch031-neon-tasks-20261123/writer.json",
+        "attestation_sha256": "60e88e753764df43e220f39895c6e7e47c751abcd738c812160a541af3a4bab3",
+        "native_execution_id": "c_9f452ea1f8b26f06",
+        "native_execution_id_observed_utc": "2026-11-24T06:32:12.610Z",
+        "native_execution_identity_source": "View backups link in the native Task"
       }
     },
     "32": {
@@ -6449,6 +6533,35 @@
           "Whole-project NFT trace from next.config.ts"
         ],
         "isolated_prerendered_arc10_chapter_route_count": 28
+      }
+    },
+    {
+      "authorization": "Resume",
+      "started_utc": "2026-11-24T06:32:07.695Z",
+      "base_commit": "7831edb4911522f0cae41f8b4203e1fb004b652c",
+      "accepted_at_start": 28,
+      "first_wave": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "preflight": {
+        "native_connection_available": true,
+        "composer_observed_utc": "2026-11-24T06:32:43.456Z",
+        "composer_state": "Task mode, editable prompt field and Neon selector; no usage notice.",
+        "recovered_terminal_writers": [
+          29,
+          30,
+          31
+        ],
+        "all_writers_checked_and_attested": [
+          29,
+          30,
+          31,
+          32
+        ],
+        "reviewers_dispatched": 0
       }
     }
   ]
