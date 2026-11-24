@@ -6,6 +6,7 @@
 - **ティーガ・ラウレオン → Tiga Rauleon** and **サクラ・エレメント → Sakura Element**. Preserve the source’s full or short form.
 - **『神龍教会』 → Church of the Divine Dragon** for the institution. **秘蹟 → sacrament** for its rite.
 - **賢人会 → Sage Council** for the Lugunican institution, following the Arc 7 glossary. **近衛騎士団 → Royal Guard** and **近衛騎士団長 → Captain of the Royal Guard** for the corps and its formal title.
+- **近衛騎士団副団長 → Vice-Captain of the Royal Guard** and **副団長 → Vice-Captain** for the corresponding short form when it identifies the Royal Guard rank.
 - **『茶道の加護』 → Divine Protection of Tea Ceremony** for Reinhard’s named protection.
 - **カチュア → Katya** in the main story. **『聖女』 → Saint** for the formal Church of the Divine Dragon title. **修道女 → nun** for the religious role.
 - **商業組合 → Merchants’ Guild** for Russell Fellow’s Lugunican organization. **親竜王国 → Dragonfriend Kingdom** for Lugunica’s formal epithet.
@@ -14,6 +15,7 @@
 - **『六枚舌』 → Six Tongues** for the Lugunican intelligence organization. **『銀狐』 → Silver Fox** and **『青蛇』 → Blue Snake** for its codenames.
 - **『戦乙女』 → Valkyrie** for Crusch’s epithet. **騎士ゼオル → Knight Zeol** where the source supplies his title.
 - **メイエルズ → the Meyers** for the group of Ryuzu Meyer’s clones.
+- **『巌』 → Crag** for Marcos’s epithet and **岩ヅラ → Stoneface** in Felt’s familiar address to him.
 
 ## Terminology
 
@@ -35,6 +37,7 @@
 - **『愛し子』 → Beloved Children** for the faction, with **Beloved Child** for an individual member where the source uses the singular.
 - **『目利きの加護』 → Divine Protection of Appraisal** for Russell Fellow’s named protection.
 - **『認識阻害』 → *recognition inhibition*** for the magical concealment effect.
+- In the Church of the Divine Dragon, **聖議会 → Holy Council**, **牧師 → pastor** for Tiga’s role, and **執務官 → administrative officer** for Sakura’s role.
 
 ## Address forms
 
