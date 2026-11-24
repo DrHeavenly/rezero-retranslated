@@ -13,9 +13,14 @@
 - **ボルドー・ツェルゲフ → Bordeaux Zellgef** and **リッケルト・ホフマン → Rickert Hoffman**. Preserve the source’s full or short form.
 - **『白羊』 → White Sheep** and **『黒狗』 → Black Hound** for the codenames. **『割り物』クラリッサ → Clarissa the Breaker** when both the name and epithet appear. Preserve **『割り物』 → Breaker** where the source uses the epithet alone.
 - **『六枚舌』 → Six Tongues** for the Lugunican intelligence organization. **『銀狐』 → Silver Fox** and **『青蛇』 → Blue Snake** for its codenames.
+- For the Six Tongues, use **『灰星』 → Gray Star**, **『司書』 → Librarian**, **『長っ舌』 → Long Tongue**, **『翠麗』 → Jade Beauty**, and **『桃兎』 → Peach Rabbit**. The Chapter 29 title uses **Gray Star Mission**.
 - **『戦乙女』 → Valkyrie** for Crusch’s epithet. **騎士ゼオル → Knight Zeol** where the source supplies his title.
 - **メイエルズ → the Meyers** for the group of Ryuzu Meyer’s clones.
 - **『巌』 → Crag** for Marcos’s epithet and **岩ヅラ → Stoneface** in Felt’s familiar address to him.
+- **ディスケン・モロー → Disken Moreau** and **モロー邸 → Moreau Manor** for the viscount and his estate.
+- **ナツミ・シュバルツ → Natsumi Schwarz**, following the established full name in Arc 7. **リューズ・シーマ → Ryuzu Shima** for the Sanctuary clone.
+- **『荒れ地のホーシン』 → Hoshin of the Wastes** for the historical epithet. **リーファウス平原 → Liphas Plains**, following Arc 6.
+- **クーゲルシュライバー城 → Castle Kugelschreiber** for Echidna’s castle. Preserve the German name for the source’s ballpoint-pen wordplay.
 
 ## Terminology
 
@@ -35,6 +40,7 @@
 - **屍兵 → corpse soldier** for a reanimated combatant.
 - **論功式 → commendation ceremony** in the Lugunican court context.
 - **『愛し子』 → Beloved Children** for the faction, with **Beloved Child** for an individual member where the source uses the singular.
+- **『入れ替え人形』 → *replacement doll*** for the marked term associated with the Beloved Children. **朱鹿 → crimson deer** for the animal specimen.
 - **『目利きの加護』 → Divine Protection of Appraisal** for Russell Fellow’s named protection.
 - **『認識阻害』 → *recognition inhibition*** for the magical concealment effect.
 - In the Church of the Divine Dragon, **聖議会 → Holy Council**, **牧師 → pastor** for Tiga’s role, and **執務官 → administrative officer** for Sakura’s role.
@@ -46,3 +52,4 @@
 - **マイフレンド → My Friend** in the familiar address shared by Subaru and Tiga. In Miklotov’s and Russell’s formal address to Subaru, **ナツキ殿 → Natsuki-dono**. In Miklotov’s formal address to Filore, **フィルオーレ嬢 → Miss Filore**.
 - In Meili’s familiar address, **ガーフお兄さん → Garf-onii-san**, **オットーお兄さん → Otto-onii-san**, and **エミリアお姉さん → Emilia-onee-san**.
 - **レム殿 → Rem-dono** in Wilhelm’s formal address to Rem.
+- Preserve the distinct forms of Subaru’s Echidna nicknames with **母ドナ → Mamadna**, **親ドナ → Momdna**, **過去ドナ → Pastdna**, and **若ドナ → Youngdna**. Follow the closed pattern established by **Scarfdna** in Arc 6.
