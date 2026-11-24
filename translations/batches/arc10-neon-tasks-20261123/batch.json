@@ -8860,7 +8860,8 @@
       "arc10_glossary": "glossary/arc_10.md",
       "glossary_sha256": "c4e1395892cf099d9c124f1938f7e7e1b2c8d25fdcf15c86e95aa4abcecd95ae",
       "source_hashes_verified": 45,
-      "reviewed_final_receipt_bytes_verified": 1
+      "reviewed_final_receipt_bytes_verified": 1,
+      "local_commit": "36fe0899585b5db8453ebd31ee39ac1c34ca9185"
     }
   ],
   "current_wave": [],
