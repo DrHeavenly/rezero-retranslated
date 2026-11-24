@@ -57,6 +57,8 @@
 - **『貪欲』の魔眼 → magic eye of *Voracity*** for the ability. Preserve the italics on the marked conceptual label.
 - **『制天球』 → Sky-Control Orb** for the device and **『球ハンドル』 → Orb-Wheel** for Subaru’s nickname for it.
 - **『裏の守護者』 → *shadow guardians*** for Felt’s marked term. **ミーニャ → Minya** for the spell, following the main glossary.
+- **『裏切りのメルティ作戦』 → Operation Melty’s Betrayal** for the named operation.
+- **インプロ → InPro** for Subaru’s shorthand for Invisible Providence. Preserve the source’s choice of short or full form.
 - **『目利きの加護』 → Divine Protection of Appraisal** for Russell Fellow’s named protection.
 - **『認識阻害』 → *recognition inhibition*** for the magical concealment effect.
 - In the Church of the Divine Dragon, **聖議会 → Holy Council**, **牧師 → pastor** for Tiga’s role, and **執務官 → administrative officer** for Sakura’s role.
@@ -69,4 +71,6 @@
 - In Meili’s familiar address, **ガーフお兄さん → Garf-onii-san**, **オットーお兄さん → Otto-onii-san**, and **エミリアお姉さん → Emilia-onee-san**.
 - **レム殿 → Rem-dono** in Wilhelm’s formal address to Rem.
 - **猫耳 → Cat-Ears** in Felt’s direct address to Felix. Preserve the ordinary description in literal uses.
+- **アゴヒゲ → Beard** in Felt’s familiar address to Russell Fellow.
 - Preserve the distinct forms of Subaru’s Echidna nicknames with **母ドナ → Mamadna**, **親ドナ → Momdna**, **過去ドナ → Pastdna**, and **若ドナ → Youngdna**. Follow the closed pattern established by **Scarfdna** in Arc 6.
+- Use **エミリアーゼ → Emiliase**, **ベアトロミン → Beatromin**, and **スバルリン → Subarulin** for Subaru’s parallel coinages, following Arc 7 for the first two.
