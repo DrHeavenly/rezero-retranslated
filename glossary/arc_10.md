@@ -9,6 +9,8 @@
 - **『茶道の加護』 → Divine Protection of Tea Ceremony** for Reinhard’s named protection.
 - **カチュア → Katya** in the main story. **『聖女』 → Saint** for the formal Church of the Divine Dragon title. **修道女 → nun** for the religious role.
 - **商業組合 → Merchants’ Guild** for Russell Fellow’s Lugunican organization. **親竜王国 → Dragonfriend Kingdom** for Lugunica’s formal epithet.
+- **ボルドー・ツェルゲフ → Bordeaux Zellgef** and **リッケルト・ホフマン → Rickert Hoffman**. Preserve the source’s full or short form.
+- **『白羊』 → White Sheep** and **『黒狗』 → Black Hound** for the codenames. **『割り物』クラリッサ → Clarissa the Breaker** when both the name and epithet appear. Preserve **『割り物』 → Breaker** where the source uses the epithet alone.
 
 ## Terminology
 
@@ -26,10 +28,13 @@
 - **『龍の眼』 → Dragon’s Eye** and **『龍眼』 → Dragon Eye** for the expanded and compact forms naming Crusch’s eye. Use roman Title Case for both forms.
 - For Crusch, **百人一太刀 → Hundred-Man Slash** names her sword technique and **『風見の加護』 → Divine Protection of Wind Indication** names her Divine Protection.
 - **屍兵 → corpse soldier** for a reanimated combatant.
+- **論功式 → commendation ceremony** in the Lugunican court context.
+- **『愛し子』 → Beloved Children** for the faction, with **Beloved Child** for an individual member where the source uses the singular.
 
 ## Address forms
 
 - In Felt’s familiar address, **エミリア姉ちゃん → Big Sis Emilia**, **アナスタシア姉ちゃん → Big Sis Anastasia**, **クルシュ姉ちゃん → Big Sis Crusch**, and **スバルの兄ちゃん → Big Bro Subaru**.
 - In Meili’s familiar address, **スバルお兄さん → Subaru-onii-san**. In Felix’s familiar address, **ヴィル爺 → Old Man Wil**.
-- **マイフレンド → My Friend** in the familiar address shared by Subaru and Tiga. In Miklotov’s formal address, **ナツキ殿 → Natsuki-dono** and **フィルオーレ嬢 → Miss Filore**.
+- **マイフレンド → My Friend** in the familiar address shared by Subaru and Tiga. In Miklotov’s and Russell’s formal address to Subaru, **ナツキ殿 → Natsuki-dono**. In Miklotov’s formal address to Filore, **フィルオーレ嬢 → Miss Filore**.
 - In Meili’s familiar address, **ガーフお兄さん → Garf-onii-san**, **オットーお兄さん → Otto-onii-san**, and **エミリアお姉さん → Emilia-onee-san**.
+- **レム殿 → Rem-dono** in Wilhelm’s formal address to Rem.
