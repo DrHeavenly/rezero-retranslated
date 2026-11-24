@@ -28,6 +28,8 @@
 - **カルステン公爵 → Duchess Karsten** where Crusch uses the title with the family name.
 - **プーカ → Pooka** where the source gives the spirit’s name. Preserve the spirit’s playful, colloquial voice. **イア → Ia** for Julius’s spirit.
 - **リーファウス街道 → Liphas Highway**, following **Liphas Plains**. **ファラダール → Faradal** for the place name.
+- **ミレスタ → Milesta**, **ミレスタ竜背橋 → Milesta Dragonback Bridge**, **ミレスタ峡谷 → Milesta Gorge**, and **『竜の背』 → the Dragon’s Back** for the bridge’s nickname. Preserve the source’s use of the full or short form.
+- **ルチエレカ → Luciereca** for the character’s name. **『騎士の中の騎士』 → Knight Among Knights** for Reinhard’s epithet.
 
 ## Terminology
 
@@ -53,6 +55,8 @@
 - **魔法斬り → magic-cutting** for the spell-slicing technique. **片裁ち鋏 → half-shears** for the separated shears blade. **撃杖 → striking staff** for the weapon.
 - **『災厄の魔眼』 → Magic Eye of Calamity** for the historical title and **『魔女戦争』 → Witch War** for the historical conflict.
 - **『貪欲』の魔眼 → magic eye of *Voracity*** for the ability. Preserve the italics on the marked conceptual label.
+- **『制天球』 → Sky-Control Orb** for the device and **『球ハンドル』 → Orb-Wheel** for Subaru’s nickname for it.
+- **『裏の守護者』 → *shadow guardians*** for Felt’s marked term. **ミーニャ → Minya** for the spell, following the main glossary.
 - **『目利きの加護』 → Divine Protection of Appraisal** for Russell Fellow’s named protection.
 - **『認識阻害』 → *recognition inhibition*** for the magical concealment effect.
 - In the Church of the Divine Dragon, **聖議会 → Holy Council**, **牧師 → pastor** for Tiga’s role, and **執務官 → administrative officer** for Sakura’s role.
@@ -64,4 +68,5 @@
 - **マイフレンド → My Friend** in the familiar address shared by Subaru and Tiga. In Miklotov’s and Russell’s formal address to Subaru, **ナツキ殿 → Natsuki-dono**. In Miklotov’s formal address to Filore, **フィルオーレ嬢 → Miss Filore**.
 - In Meili’s familiar address, **ガーフお兄さん → Garf-onii-san**, **オットーお兄さん → Otto-onii-san**, and **エミリアお姉さん → Emilia-onee-san**.
 - **レム殿 → Rem-dono** in Wilhelm’s formal address to Rem.
+- **猫耳 → Cat-Ears** in Felt’s direct address to Felix. Preserve the ordinary description in literal uses.
 - Preserve the distinct forms of Subaru’s Echidna nicknames with **母ドナ → Mamadna**, **親ドナ → Momdna**, **過去ドナ → Pastdna**, and **若ドナ → Youngdna**. Follow the closed pattern established by **Scarfdna** in Arc 6.
