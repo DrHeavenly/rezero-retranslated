@@ -21,6 +21,10 @@
 - **ナツミ・シュバルツ → Natsumi Schwarz**, following the established full name in Arc 7. **リューズ・シーマ → Ryuzu Shima** for the Sanctuary clone.
 - **『荒れ地のホーシン』 → Hoshin of the Wastes** for the historical epithet. **リーファウス平原 → Liphas Plains**, following Arc 6.
 - **クーゲルシュライバー城 → Castle Kugelschreiber** for Echidna’s castle. Preserve the German name for the source’s ballpoint-pen wordplay.
+- **ベラリス → Bellaris**, **リボーン → Reborn**, **トルネル → Tornel**, and **ダンドン → Dandon** for the Beloved Children. **『薬指』 → Ring Finger** for the epithet, with **Bellaris of the Ring Finger** when the source supplies both.
+- **メルティ・プリスティス → Melty Pristis** and **メルティ → Melty**. Preserve the source’s use of the full or short name.
+- **『卑劣術師』 → Vile Sorcerer** for Black Hound’s epithet and **『執行者』 → Enforcer** for the operative title.
+- **『青』 → Blue** for the healer’s title. Use **Ferris the Blue** for **『青』のフェリス** and **Felix Argyle the Blue** for **『青』のフェリックス・アーガイル**, following Arc 9.
 
 ## Terminology
 
@@ -41,6 +45,9 @@
 - **論功式 → commendation ceremony** in the Lugunican court context.
 - **『愛し子』 → Beloved Children** for the faction, with **Beloved Child** for an individual member where the source uses the singular.
 - **『入れ替え人形』 → *replacement doll*** for the marked term associated with the Beloved Children. **朱鹿 → crimson deer** for the animal specimen.
+- **『遠回り』 → *detour*** for Tornel’s marked ability. Use **『無音』 → *Soundless***, **『決壊』 → *Breach***, and **『迷子』 → *Lost Child*** for Subaru’s provisional labels. Preserve the echo of *Soundless* where the source repeats the word family, and the dam-breach sense of *Breach*.
+- **『人誑し』 → *Charmer*** for Melty’s marked ability. **呪印 → curse seal** for the binding seal, following Arc 9.
+- **魔法斬り → magic-cutting** for the spell-slicing technique. **片裁ち鋏 → half-shears** for the separated shears blade. **撃杖 → striking staff** for the weapon.
 - **『目利きの加護』 → Divine Protection of Appraisal** for Russell Fellow’s named protection.
 - **『認識阻害』 → *recognition inhibition*** for the magical concealment effect.
 - In the Church of the Divine Dragon, **聖議会 → Holy Council**, **牧師 → pastor** for Tiga’s role, and **執務官 → administrative officer** for Sakura’s role.
