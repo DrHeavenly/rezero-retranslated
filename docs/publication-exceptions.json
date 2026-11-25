@@ -225,48 +225,68 @@
       "source_path": "raws_jp/arc_7/arc07_ch014_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch014_final.md",
       "source_sha256": "f3fe8b6da342abd560edf49bff40836f979c8d82e5f31ae1965707e48c8dc2ab",
-      "output_sha256": "cb1e581062904442d68031a92ab35559d432e89353d70f5d29d2a76aea8a92ed",
+      "output_sha256": "60e1adb9991be23cecbcbc5ede19d70e358e998b7dd9f51f2d978d06cc2cc47a",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch014-repair",
         "baseline_sha256": "f81cdd1c3dd69f30b76ee5d1e35fcb3d90bbb7584ddffd0edfd3009426bea5d3",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:46:38.129341+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch014",
+        "baseline_sha256": "cb1e581062904442d68031a92ab35559d432e89353d70f5d29d2a76aea8a92ed",
+        "applied_utc": "2026-11-25T18:36:24.896801+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch015_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch015_final.md",
       "source_sha256": "aa7a7fbfeb55a6d087a49686da955d5db4d88ddd6c5ab213a97a34e735a4c84d",
-      "output_sha256": "80cea92d2316d1410968bd32a714a5117b0a3957803aeae3fee6d9aa4262bcce",
+      "output_sha256": "d4da1d2098d74193bbe4f85e8aac5e0f3b1ec7cfa5bfe495f109e748b6329021",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch015-repair",
         "baseline_sha256": "1428088d44a702d061335dc49bfbdc115c4a5cb98091d011c04cc3e9888c3b8a",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:46:38.235896+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch015",
+        "baseline_sha256": "80cea92d2316d1410968bd32a714a5117b0a3957803aeae3fee6d9aa4262bcce",
+        "applied_utc": "2026-11-25T18:39:03.210356+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch016_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch016_final.md",
       "source_sha256": "30413dcf841b661e44d9caeded229798558e5a54c0f4720b3ee07c6efd8f41dc",
-      "output_sha256": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb",
+      "output_sha256": "44d39c44cf5fd89a49f19947404792fb94c294ee74e608499b21fdfa200aa877",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch016-repair",
         "baseline_sha256": "581473d59b9aca94815965f477f35330bcce2c9e383ea45dcc27c152de8b9f81",
         "authorization": "User resumed main Arc 7 repair/retranslation rollout, then requested: Stop as soon as there is a natural stopping point. Finish active 016–018 wave and stop; no later chapters.",
         "applied_utc": "2026-11-13T03:59:45.945825+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch016",
+        "baseline_sha256": "16914f7509f745dfe1386cdc859a405986345ae527dc42da901f917778eae9fb",
+        "applied_utc": "2026-11-25T18:41:29.031677+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch017_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch017_final.md",
       "source_sha256": "808b9a63218ed6d201dc302ce88f4327c685d4eb7ba04128642cab818f545b9b",
-      "output_sha256": "31dcf277b077c5c73ee73ea8a60807f7b5e93f35ffe9b9469b6096dbe21625cc",
+      "output_sha256": "17e7815579dfc19407c0c788876295ca8d0b6abba979ee7e28e2c051323fe42e",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch017-repair",
         "baseline_sha256": "d523d616ccd3aa92286eb90ddc319cadacd0cd7db3df1d5dc3c7572539c1d12b",
         "authorization": "User resumed main Arc 7 repair/retranslation rollout, then requested: Stop as soon as there is a natural stopping point. Finish active 016–018 wave and stop; no later chapters.",
         "applied_utc": "2026-11-13T03:59:46.072407+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch017",
+        "baseline_sha256": "31dcf277b077c5c73ee73ea8a60807f7b5e93f35ffe9b9469b6096dbe21625cc",
+        "applied_utc": "2026-11-25T18:38:32.730321+00:00"
       }
     },
     {

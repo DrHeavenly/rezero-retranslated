@@ -1,4 +1,4 @@
-# Chapter 14 — Unbridgeable Values
+# Chapter 14 — An Unbridgeable Gulf in Values
 
 “————”
 
@@ -10,15 +10,15 @@ Not out of any failure to grasp the meaning of the words, nor out of awe at find
 
 True, even in another world, this was the very first time Subaru had met a member of a royal family in person.
 
-By the time Subaru was summoned to this other world, the entire royal family of the Kingdom of Lugunica had already succumbed to illness. Felt, who was suspected of being a surviving member of the royal bloodline, did not count—partly because Felt herself refused to acknowledge it, and mostly because she lacked a single royal bone in her body.
+By the time Subaru was summoned to this other world, the entire royal family of the Kingdom of Lugunica had already succumbed to illness. Felt, who was suspected of being a surviving member of the royal bloodline, did not count—partly because Felt herself refused to acknowledge it, and mostly because there was nothing remotely royal about her.
 
 By that measure, the highest-ranking people Subaru had met in this world up to now were probably the members of the Sage Council he had seen at the Royal Selection assembly, or Crusch, who held the title of Duchess.
 
 Roswaal, who held the rank of Margrave, stood fairly high up the ladder as well. —Which raised the question of what rank Emilia, as a candidate competing in the Royal Selection to become the next ruler, actually corresponded to.
 
-“…No, this is no time to be escaping from reality.”
+“…No, running away from reality, there’s no time for that now.”
 
-Catching his scattering thoughts just before they spun completely off the rails, he reined himself back in.
+He reeled in his jumbled thoughts just before they scattered in every direction.
 
 Above all, what mattered right now was Abel, who had just declared himself the *Emperor*. Ever since their first encounter out on the grassy plain in the jungle, Subaru had sensed the man was no ordinary person.
 
@@ -30,13 +30,13 @@ Provided, of course—
 
 “Do you doubt my words?”
 
-“Of course I doubt them! How the heck would I wind up bumping into the single highest-ranking guy in the entire country out in the middle of the woods?! I’ll gladly believe your nerve is Emperor-class, except…”
+“Of course I doubt them! How the heck would I wind up bumping into the single highest-ranking guy in the entire country out in the middle of the woods?! I’ll grant you’ve got Emperor-class nerve, but…”
 
 Cutting his words off there, Subaru glared straight across at Abel behind his fearsome mask.
 
 A standoff where the most Subaru could read from Abel’s side was the sharpness of his gaze through the eyeholes was hardly fair. Granted, Abel’s voice carried an iron strength of will that only someone of extraordinary stature could possess.
 
-Subaru’s gut instinct—honed by whatever twist of fate had brought him into contact with people of high station across this other world—vouched for that much. —Even so, that and this were two separate matters.
+Subaru’s gut instinct—honed by whatever twist of fate had brought him into contact with all sorts of people of standing in this other world—vouched for that much. —But that was one thing and this was another.
 
 “I told you a little while ago, didn’t I? How the hell am I supposed to trust a word from a guy who won’t even show his face?”
 
@@ -48,7 +48,7 @@ Back then, when Abel had been hiding his face behind a ragged cloth rather than 
 
 And upon hearing it, Abel had undone the cloth and bared his face.
 
-“An endlessly tiresome, noisy man.”
+“You are a tiresome man. Always prattling.”
 
 Saying that, he set the removed mask down beside him—just as he had done back then.
 
@@ -62,7 +62,7 @@ As Subaru stared openly at his bare face, Abel’s dry barb pricked back at him.
 
 Just as he had answered, Subaru and Abel both belonged to the category of human beings. Once you subdivided that category any further, however, the leagues they belonged to could hardly have been further apart.
 
-Glossy black hair, and long, narrow, striking eyes. While his features gave off a fiercely commanding impression, his face held a singular, magnetic allure from which it was hard to tear one’s eyes away—
+Glossy black hair and a dignified gaze from long, narrow eyes. His looks were distinctly intimidating, but there was something bewitching about that face, a singular allure that made it hard to look away—
 
 So this was the august countenance of the Emperor of the Sacred Vollachian Empire.
 
@@ -72,7 +72,7 @@ Even so, Abel’s face rang no bells whatsoever for Subaru—not even for a Suba
 
 “There is no reason the likes of you would know it. From the outset, my face is seldom seen outside the imperial capital. There are far too many in this country who covet my head.”
 
-“For self-defense, you mean? Have you bought yourself that many grudges?”
+“For self-defense, you mean? Have you made that many people hold a grudge against you?”
 
 “Incorrect. It is because martial strength is the creed of the imperial citizenry. The feeble ought to die, the fragile ought to die, the weakling soldier shall die… By that same token, the strong are entitled to claim all things.”
 
@@ -80,7 +80,7 @@ Even so, Abel’s face rang no bells whatsoever for Subaru—not even for a Suba
 
 “The throne of the Emperor is no exception. That is the very reason the Empire stands as a mighty nation without peer.”
 
-Propping his cheek on his fist atop his knee, Abel spoke of Vollachia’s extreme ideology in a tone that left Subaru at a loss for words.
+Propping his cheek on his fist atop his knee, Abel spoke of Vollachia’s extreme ideology, leaving Subaru at a loss for words.
 
 Having spent several days inside the imperial soldiers’ encampment, Subaru knew full well that the man was not exaggerating. Both Todd and the other imperial soldiers would wholeheartedly endorse what Abel had just said.
 
@@ -100,7 +100,7 @@ And for that sake, launching a surprise attack on an encampment of their fellow 
 
 “Fool. As if I would stroll out into their waiting arms. I harbor no death wish. Do not lump me in with the likes of you.”
 
-“I don’t have a death wish either! Wait—suicide…?”
+“I don’t have a death wish either! But suicide…?”
 
 He could not understand why the Emperor making contact with his own country’s soldiers would be called an act of suicide.
 
@@ -114,7 +114,7 @@ Namely—
 
 “Don’t brush it off! That’s a massive detail! Being driven from the Emperor’s throne means…”
 
-Looking at Abel’s utterly unmoved expression made Subaru wonder if this man was really constructed like a normal human being.
+Looking at Abel’s utterly unmoved expression made Subaru wonder if this man really was human, the same as him.
 
 Because if the situation Abel found himself in was what Subaru suspected, it had to be nothing short of desperate.
 
@@ -128,19 +128,19 @@ Before a breathless Subaru, Abel lowered his gaze slightly toward the crackling 
 
 Listening to that dying cry, Abel quietly closed one eye.
 
-“The camp of imperial soldiers deployed outside Buddheim was dispatched by my political enemies to dispose of me. You, quite simply, were caught up in the collateral.”
+“The imperial soldiers encamped outside Buddheim were dispatched by my political enemies to dispose of me. So you really were caught up in someone else’s affairs.”
 
-“Except… except the people at the camp never said a word about anything like that! Those guys said their mission was to negotiate with the People of Shudraq in the forest!”
+“But… but the people at the camp never said a word about anything like that! Those guys said their mission was to negotiate with the People of Shudraq in the forest!”
 
 Subaru possessed no special power to see through people’s lies.
 
 Even so, inside an encampment crowded with dozens upon dozens of men, the idea that every single soldier had coordinated their stories purely to deceive outsiders like Subaru and Rem was flatly unrealistic.
 
-Which meant the imperial soldiers—Todd and the others—had genuinely believed that their target was the People of Shudraq.
+Which meant the imperial soldiers—Todd and the others—must have believed that their target was the People of Shudraq.
 
 “And yet you’re telling me their real objective was to capture you…?”
 
-“Do not dress it up in pretty words. It was you yourself who told us they were plotting an attack. And to protect yourself and your woman, you weighed the Shudraq and the imperial soldiers upon the scales.”
+“Do not dress it up in pretty words. You yourself said they were plotting an attack. And to protect yourself and the woman, you weighed the Shudraq and the imperial soldiers upon the scales.”
 
 “That’s not—!”
 
@@ -172,7 +172,7 @@ And above all—
 
 He did not have the stomach to throw himself into *Return by Death* for their sake.
 
-Even if he redid everything from scratch, what were the odds that things would turn out any better? That both Rem and Subaru were safe and whole right now was, if not the absolute best outcome, unquestionably the next best thing.
+Even if he went back and did it all over again, what were the odds that things would turn out any better? Having both Rem and Subaru safe this time might not be the best outcome, but he could call it the next best thing.
 
 Wishing for more than this was synonymous with throwing himself into an endless trial with no finish line in sight.
 
@@ -180,7 +180,7 @@ Grinding down his own life for that sake—how far could he possibly—
 
 “You are a foolish man burdened with inscrutable anguish.”
 
-Into Subaru’s ears as he wrestled silently with himself, Abel’s voice struck without warning.
+As Subaru questioned himself, Abel’s words struck his ears without warning.
 
 Not immediately registering what had been said to him, Subaru blinked his eyes open in a daze. Directly across from him, beyond the wavering flames, Abel was gazing steadily at Subaru.
 
@@ -192,7 +192,7 @@ And that gaze looked almost as though he were pitying him.
 
 “You look only at others. You have deliberately fashioned yourself to be so. Much as a warrior hones his martial craft, you have cloaked your own heart beneath the deception of charity.”
 
-“—Hk, you’ve got no right to talk to me like you know a damn thing about me!”
+“—Hk, you’ve got no right to say all that to me!”
 
 At Abel’s all-knowing tone, a surge of unbearable anger flared up in Subaru’s chest.
 
@@ -200,13 +200,13 @@ Someone who knew nothing of *Return by Death* and nothing of Subaru himself coul
 
 Abel had no reason to lecture him, and no reason to pity him either.
 
-“In the first place, you still haven’t answered my question! The imperial soldiers’ target was the People of Shudraq! Nobody said a single word about you—”
+“In the first place, you still haven’t answered my question! The imperial soldiers’ target was the People of Shudraq! Nobody said a single word about you…”
 
-“It is not a matter that would be passed down to a mere foot soldier. In all likelihood, not even the camp commander knew the truth of it. That the Emperor has been driven into the wilds is no tale that can be allowed to leak outside the imperial capital. Even those who ousted me have no desire to see the Empire shaken to its foundations.”
+“It is not a matter that would be passed down to a mere foot soldier. In all likelihood, not even the camp commander knew the truth of it. That the Emperor has fallen from power is no tale that can be allowed to leak outside the imperial capital. Even those who ousted me have no desire to see the Empire shaken.”
 
 “————”
 
-“Moreover, that they targeted the Shudraq was an inevitability. The only force that might possibly take the Emperor’s hand after he has been driven from the throne and fled the imperial capital is the Shudraq. —Therefore, slaughtering the Shudraq is tantamount to severing the limbs of a man barely keeping his head above water and sinking him to the bottom.”
+“Moreover, that they targeted the Shudraq was an inevitability. The only force that might possibly take the Emperor’s hand after he has been driven from the throne and fled the imperial capital is the Shudraq. —Therefore, slaughtering the Shudraq is tantamount to cutting off my limbs when I am barely keeping my head above water, then sending me to the bottom.”
 
 As that matter-of-fact explanation sank into his brain, Subaru’s lingering doubts melted away like ice.
 
@@ -214,61 +214,61 @@ Why Todd and the imperial soldiers had encircled the jungle, why their mission h
 
 “…Why are the Shudraq the only ones you can rely on?”
 
-“In times past, an Emperor of Vollachia rescued the Shudraq from dire straits. The Shudraq do not forget a debt of gratitude. And there is the Rite of Blood and Life besides. That was my calculation for victory.”
+“In times past, an Emperor of Vollachia rescued the Shudraq from dire straits. The Shudraq do not forget a debt of gratitude. And there is the Rite of Blood and Life besides. That is what gives me a chance of victory.”
 
-An ancient debt of gratitude to the Emperor that bridged their peoples, and the Shudraq’s own way of life that prized ritual above all.
+An ancient debt of gratitude to the Emperor that bridged their peoples, and the Shudraq’s own way of life that placed great weight on ritual.
 
-Driven from the imperial capital, Abel had staked his fortunes on that bond and sought contact with the People of Shudraq. And to forestall that move, Abel’s political enemies had dispatched imperial troops to the jungle to bury the Emperor alongside the tribe.
+Driven from the imperial capital, Abel had staked his fortunes on both and sought contact with the People of Shudraq. And to forestall that move, Abel’s political enemies had dispatched imperial troops to the jungle in an attempt to bury the Emperor.
 
 The odds had been stacked against him, yet it seemed fair to say that Abel had won that gamble.
 
-Outmaneuvering his enemies’ designs, he had crushed the first wave sent to corner him. Even so, Subaru could tell. —There was no way the other side would back down after this.
+He had neatly outmaneuvered his enemies and repelled the first wave sent to corner him. Even so, Subaru could tell. —There was no way the other side would back down after this.
 
 “The fight between you and your enemies isn’t over.”
 
-“Of course not. —Death would be the end of it. Yet I live. Therefore, to reclaim what is mine, I shall marshal every ounce of strength at my disposal and take it back.”
+“Of course not. —Death would be the end of it. Yet I live. Therefore, to reclaim what is mine, I shall marshal every ounce of strength at my disposal and go seize it.”
 
 That was the choice of Abel—of Vincent Abellux—as Emperor of Vollachia.
 
-To Subaru’s ears, the word *mine* coming from the man’s mouth sounded as though it had *the country* written directly above it. It was a scale of looking at the world entirely removed from his own.
+To Subaru, the *what is mine* that Abel had uttered seemed to have *the country* written directly above it. It was a way of looking at things on a wholly different scale from Subaru’s.
 
 Overwhelmed by the sheer magnitude of it, Subaru arrived at a belated realization in the same breath.
 
-“Wait—does that mean from here on out, you’re gonna start a war alongside the people of Shudraq?!”
+“So from here on out… you’re gonna start a war alongside the people of Shudraq?!”
 
 “Indeed. I have bound them to a promise of cooperation. The outcome of the Rite of Blood and Life, coupled with the covenant with the former Emperor. Those who exalt pride are simple to handle. They shall fight at my side.”
 
 “After all that bloodshed… you’re telling me it’s still not enough?!”
 
-Reclaiming the Emperor’s throne meant countless unavoidable battles lay ahead.
+Reclaiming the Emperor’s throne meant many unavoidable battles lay ahead.
 
 That meant war—the raising of the curtain on a brutal conflict where human beings fought human beings and took one another’s lives.
 
 “————”
 
-At the burned-out imperial encampment, as far as Subaru knew, over a hundred imperial soldiers had been stationed.
+At the burned-out imperial encampment, as far as Subaru knew, a hundred or more imperial soldiers had been stationed.
 
-And if Abel and the Shudraq had attacked more than that one camp, even accounting for those who had managed to flee, the dead numbered well over a hundred. Short of a thousand, perhaps, yet somewhere in that range.
+And if Abel and the Shudraq had attacked more than that one camp, even accounting for those who had managed to flee, the losses would be a hundred or more. Under a thousand, probably. Was that about right?
 
-—During the few hours Subaru had been unconscious, more than a hundred human beings had lost their lives.
+—During the few hours Subaru had been unconscious, a hundred or more human beings had lost their lives.
 
 “That alone…”
 
 Across all the days Subaru had lived in this other world, it was the greatest loss of life he had ever experienced.
 
-There had been casualties in the battle against the White Whale, and in the battle against Petelgeuse as well. In the fighting in Priestella, there had been many he could not save, and many more who remained unsaved even now.
+There had been casualties in the battle against the White Whale, and in the battle against Petelgeuse as well. In the fighting in Priestella, there were many he had failed to save and many he still had not been able to save.
 
 Yet the number of lives lost right here exceeded all of those unavoidable casualties combined.
 
-And the ones fighting had not been witchbeasts or incarnations of pure evil—it had been human beings slaughtering human beings.
+And there had been neither witchbeasts nor evil beings on the other side. It had been human beings fighting each other.
 
-Not monsters beyond reason, but people who could have understood one another had they only talked.
+They hadn’t faced anyone beyond reason. If only they had talked, they could have come to an understanding.
 
 “Why do you have to kill them…?”
 
 “There is no other way. That is all.”
 
-“…Is that really true? Did you genuinely look for another way? Before killing them and robbing them of every last possibility, right down to the very end—”
+“…Is that really true? Did you genuinely look for another way? Before you killed them and took away every possibility, did you keep looking right up to the very end?”
 
 “————”
 
@@ -286,7 +286,7 @@ Most of the people he had met in this other world were reasonable; they lent an 
 
 The only ones with whom conversation had proven utterly impossible due to incompatible values had been the Witches and the Sin Archbishops.
 
-And by defining them clearly in his mind as *different* beings, Subaru had been spared having to reconcile his values with theirs.
+And by defining them clearly in his mind as *different* beings, Subaru had been spared having to put his own values up against theirs.
 
 Abel, however, was different. And so were the People of Shudraq, and the imperial soldiers.
 
@@ -300,7 +300,7 @@ And yet—
 
 From here on out, Abel’s war to reclaim the Emperor’s throne would begin.
 
-Had this been someone else’s affair—or a tale of the past handed down in some biography or chronicle—Subaru’s heart might have beat faster with excitement as he turned the pages.
+Had this been someone else’s affair—or a tale of the past handed down in some biography or chronicle—Subaru’s heart might have raced as he hurried to turn the pages.
 
 Yet this was reality.
 
@@ -312,7 +312,7 @@ To reunite as quickly as possible with Emilia, Beatrice, and their friends from 
 
 He could not afford to get dragged into anything outside of that.
 
-“—Tell me where the nearest town or village is. I’ll find a way home from there.”
+“—Tell me where the nearest town or village is. I’ll look for a way home from there.”
 
 Slapping both cheeks with his palms, Subaru narrowed his focus down to a single goal and declared it flatly.
 
@@ -334,13 +334,13 @@ At the lone Emperor closing one eye as their gazes crossed.
 
 “I rescued not only that girl, but also the other one alongside her.”
 
-“That second one was uncalled for. …Thanks to that, my biggest headache gets put on hold for a while longer.”
+“That second one was uncalled for. …Thanks to that, my problem’s on hold for a while.”
 
-Of course, had Louis perished back at the imperial encampment, that would hardly have resolved Subaru’s problems cleanly either. Where his relationship with Rem was concerned, in fact, it almost certainly would have made things far worse.
+Of course, had Louis perished back at the imperial encampment, that would hardly have resolved Subaru’s problems cleanly either. Where his relationship with Rem was concerned, in fact, it would likely have made things worse.
 
 Which outcome was truly better, he had no way of knowing. And because he did not know—
 
-“I’m gonna choose the path I can live with. …My feelings on this are complicated as hell, except good luck on your end. Just… with the people of Shudraq…”
+“I’m gonna choose the path I can live with. …I’ve got mixed feelings about it, but good luck with your side of things. But the people of Shudraq…”
 
 “Do not drag them into it, is that it? Either way, had neither I nor you intervened, their fate was to be burned alive together with their forest. This is already their battle as well.”
 
@@ -356,7 +356,7 @@ Even so—
 
 Shaking his head, Subaru murmured those words as he looked down at Abel.
 
-Abel closed one eye—the opposite eyelid from the one he had closed a moment ago. In fact, Abel’s way of blinking was distinctly unusual: he closed only one eye at a time, never shutting both eyes at once.
+Abel closed one eye—this time it was the other one. In fact, Abel’s way of blinking was distinctly unusual: he closed only one eye at a time, never shutting both eyes at once.
 
 Subaru understood why: it was so that he never closed both eyes even for the briefest instant.
 
@@ -364,7 +364,7 @@ And toward the Emperor of Vollachia who had survived in a world that made such a
 
 Catching Subaru’s murmur, Abel kept one eye closed as he replied:
 
-“Need you say it. Neither you nor anyone else could ever stand in my stead.”
+“Of course. Neither you nor anyone else could ever stand in my stead.”
 
 So he declared.
 
@@ -400,7 +400,7 @@ If she was simply getting swept up in the fervor around her without understandin
 
 “…I see.”
 
-As Utakata answered without hesitation and proudly showed off the bow slung across her back, Subaru let out a quiet sigh.
+As Utakata spoke, she showed him the bow slung across her back, and Subaru let out a sigh.
 
 Wishing that a young child could remain innocent of war—that piece of self-deception, too, was evidently naive wishful thinking that held no currency in this jungle.
 
@@ -414,7 +414,7 @@ Even so—
 
 “Uu won’t die! Su, don’t die either—do your best!”
 
-Meaning to offer her words of encouragement, he received an even bigger cheer in return; his throat tightening, Subaru managed a faint, wobbly smile in answer.
+He had meant to cheer her on, but she came back with an even louder cheer. Subaru’s words caught in his throat, and he managed to muster a weak smile in reply.
 
 Honestly, he could not begin to guess what odds of victory Abel and the Shudraq actually had in the battles ahead.
 
@@ -430,7 +430,7 @@ Of course, using the same uncanny generalship that had allowed him to launch a o
 
 Lost in thoughts he had supposedly already put behind him, Subaru jumped at the voice calling out from beside him.
 
-Spinning around with a jolt of his shoulders, his startled reaction made the other party widen her eyes as well.
+At once, Subaru’s shoulders gave a jolt and he spun around. He turned so abruptly that her eyes widened too.
 
 “——? What is the matter with you, jumping like that?”
 
@@ -440,15 +440,15 @@ With a wooden cane in one hand and a small bundle of supplies slung over her sho
 
 —Indeed, when it came to breaking the news of his decision to leave this forest, the person who had shown the most unexpected reaction of all had been none other than Rem.
 
-Truth be told, Subaru had fully expected Rem to dig in her heels and resist, requiring a long, uphill struggle to persuade her.
+Truth be told, Subaru had fully expected Rem to dig in her heels and resist, and figured he would have to talk her around.
 
 In the worst case, he had even braced himself to carry a sleeping Rem out by force and slip away from the Shudraq settlement like a thief in the night.
 
 Yet when Subaru had steeled himself for rejection and laid out the situation to her face-to-face, Rem’s reply had been astonishingly simple and brisk:
 
-*“—. Understood. I shall have my preparations finished by tomorrow.”*
+*“—. I understand. I shall have my preparations finished by tomorrow.”*
 
-Which was why, even looking at Rem fully dressed for travel right in front of him, Subaru still had a hard time accepting that this was actually happening without a hitch.
+That was why, even seeing Rem ready for the journey right in front of him, Subaru still had a hard time accepting that this was actually happening.
 
 “…Um?”
 
@@ -460,7 +460,7 @@ Which was why, even looking at Rem fully dressed for travel right in front of hi
 
 His reply came out so stiff and awkward that it earned him a deeply dubious look from Rem.
 
-Not that he was trying to butter her up. Still, not having Rem fight him every step of the way was an immense relief right now, so maintaining the current ceasefire between them was highly desirable.
+Not that he was trying to butter her up. Still, it helped that Rem wasn’t resisting him right now, so he’d prefer things between them to stay as they were if possible.
 
 Though ideally, he hoped they could warm up to each other a lot more down the road.
 
@@ -474,7 +474,7 @@ Right now, his honest wish was simply to put distance between themselves and the
 
 “Yeah, I’m all set on my end. We barely have any luggage to begin with, and you’re carrying most of it anyway, Rem.”
 
-“…Except you are going to be carrying me along with it, you know.”
+“…But you are going to be carrying me along with it, you know.”
 
 Lowering the pitch of her voice, Rem glanced toward the handmade wooden contraption sitting in the square.
 
@@ -484,9 +484,9 @@ With a cane, Rem could walk haltingly on her own two feet, yet getting from here
 
 Matching their pace to Rem’s walking speed across that whole distance would take no telling how long. For that reason, Subaru had put this frame together with the help of the Shudraq.
 
-“It’s got a pretty strong handmade vibe to it, except the sturdiness should be fine. I already load-tested it properly with Taritta-san, who’s heavier than you, Rem.”
+“It’s got a pretty strong handmade vibe to it, but it should be sturdy enough. I already load-tested it properly with Taritta-san, who’s heavier than you, Rem.”
 
-“I am not particularly sensitive about weight, however I think that is quite rude to Taritta-san.”
+“I do not particularly care about weight, but I think that is rude to Taritta-san.”
 
 Earning Rem’s displeasure yet again, Subaru gave a wry smile and scratched his cheek.
 
@@ -498,17 +498,17 @@ Even setting that aside, taking his eyes off a Sin Archbishop was out of the que
 
 Up to now, there had been plenty of moments when he had taken his eyes off her, giving Louis ample opportunity to bare her true colors had she wanted to—and he had no intention of letting that happen going forward.
 
-Even if he was starting to suspect that Louis’s current demeanor was not an act, and genuinely who she was right now.
+Even if he was starting to think that Louis’s behavior was no act, that she really was like this.
 
 “Aah, uuh.”
 
-As for Louis herself, her long hair had been tied up neatly behind her head and her white outfit mended clean, giving her a strikingly different look from before.
+As for Louis herself, her long hair had been tied up neatly behind her head and her white outfit repaired, giving her a strikingly different look from before.
 
 Evidently she had been doted on around the Shudraq settlement, and the repaired outfit seemed to be a gift from the women of the village.
 
-“Sorry for owing you guys for everything from top to bottom.”
+“Sorry for leaning on you guys for absolutely everything.”
 
-“Pay it no mind, Subaru. You overcame the Rite of Blood and Life and showed the brilliance of your soul. For us to lend you our strength is the natural honor due to our kin.”
+“Pay it no mind, Subaru. You overcame the Rite of Blood and Life and showed the brilliance of your soul. It is only fitting that we honor our kin by lending you our strength.”
 
 “Kin…”
 
@@ -524,7 +524,7 @@ As if reading the turmoil inside his chest, however, Mizelda spoke firmly.
 
 “Mizelda-san…”
 
-“We fight, and thereby prove our worth. However, protecting what is precious to the very end is also how the future is forged. It is a way of thinking essential to preserving a clan.”
+“We fight, and thereby prove our worth. But when we protect what matters to the end, we build a future. We need that way of thinking to protect our clan.”
 
 “————”
 
@@ -544,11 +544,11 @@ Standing beside Holly was the slender Kuna, her hair dyed green. Paired with the
 
 Along the road to the nearest town—Guaral—they were set to guard Subaru, Rem, and Louis against any dangers along the way.
 
-“Having an armed escort felt like way more than we deserved, except…”
+“Having an escort felt like way more than we deserved, but…”
 
 This was a foreign land, and Subaru had already died multiple times in the span of just a few days.
 
-Special though those circumstances had been, you could never be too careful. Without even needing to guard against overconfidence, Subaru had next to no combat strength on his own, and expecting Rem or Louis to fight was out of the question.
+Special though those circumstances had been, you could never be too careful. Subaru had too little fighting strength for overconfidence to even come into it, and expecting Rem or Louis to fight was out of the question.
 
 He did not know what Kuna could do yet, whereas he had seen Holly effortlessly lift an enormous boulder with his own two eyes. As escorts for the road ahead, they were more than reliable enough.
 
@@ -558,15 +558,15 @@ And then—
 
 Hoisting the carrying frame onto his shoulders with a heave, Subaru called back over his shoulder to Rem.
 
-Because the carrying frame placed them back-to-back, Subaru could not see Rem’s face from his side. He had packed as many soft leaves and cloths as he could into the frame to hold Rem’s body securely in place, though a long journey was bound to bring plenty of discomforts along the way.
+They were practically back-to-back across the carrying frame, so Subaru could not see Rem’s face. He had packed leaves and cloth as soft as he could find into the frame to hold Rem’s body securely in place, though a long journey was bound to bring plenty of inconveniences.
 
 “I am fine. …What about you—can you actually manage this?”
 
-“Hey, I’ve kept up a decent workout routine, you know. My stamina isn’t a hundred percent back yet, except if an emergency hits, we don’t want Holly and Kuna’s hands tied up carrying luggage.”
+“Hey, I’ve kept up a decent workout routine, you know. My stamina isn’t a hundred percent back yet, but I want Holly and Kuna to have their hands free if anything happens.”
 
 In the first place, having them escort the group was already a massive favor; asking them to haul Rem on top of that was something he could never bring himself to do.
 
-With Subaru showing that bit of stubborn pride and Rem settled on his back, Louis trotted up to stand beside him, while their escorts Holly and Kuna stood ready in light travel gear.
+With Subaru showing that bit of stubborn pride and Rem settled on his back, Louis stepped neatly into place beside him, while their escorts Holly and Kuna stood ready in light travel gear.
 
 At the entrance to the settlement, the People of Shudraq gathered in a crowd to see them off.
 
@@ -576,7 +576,7 @@ At the entrance to the settlement, the People of Shudraq gathered in a crowd to 
 
 At the call of Mizelda standing at the fore, the other Shudraq raised their voices in unison.
 
-Feeling a tingling sensation as though a gust of wind had risen through the clearing, Subaru answered their spirited send-off with the best smile he could muster and a loud “Yeah!”
+Feeling a tingling sensation as though a gust of wind had risen, Subaru at least gave them a smile and a “Yeah!” in return for their show of spirit.
 
 “Thank you, everyone! Take care of yourselves!”
 
@@ -604,6 +604,6 @@ And so—
 
 “Uuh!”
 
-Atop Subaru’s almost desperate shout, Louis’s high voice rang out in unison.
+Subaru called out with a kind of reckless abandon, and Louis’s voice rang out alongside his.
 
 Leaving the People of Shudraq behind and seeking to escape the flames of war soon to erupt, Subaru and his companions took their first step toward the nearest town of Guaral.
