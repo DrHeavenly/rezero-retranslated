@@ -1,0 +1,277 @@
+{
+ "coverage": {
+  "arc07_ch025/neon": {
+   "items_total": 99,
+   "items_assessed": 99,
+   "complete": true
+  },
+  "arc07_ch025/sol": {
+   "items_total": 99,
+   "items_assessed": 99,
+   "complete": true
+  },
+  "arc07_ch025/opus": {
+   "items_total": 99,
+   "items_assessed": 99,
+   "complete": true
+  },
+  "arc08_ch044/neon": {
+   "items_total": 82,
+   "items_assessed": 82,
+   "complete": true
+  },
+  "arc08_ch044/sol": {
+   "items_total": 82,
+   "items_assessed": 82,
+   "complete": true
+  },
+  "arc08_ch044/opus": {
+   "items_total": 82,
+   "items_assessed": 82,
+   "complete": true
+  },
+  "arc09_ch001/neon": {
+   "items_total": 66,
+   "items_assessed": 66,
+   "complete": true
+  },
+  "arc09_ch001/sol": {
+   "items_total": 66,
+   "items_assessed": 66,
+   "complete": true
+  },
+  "arc09_ch001/opus": {
+   "items_total": 66,
+   "items_assessed": 66,
+   "complete": true
+  },
+  "arc10_ch003/neon": {
+   "items_total": 78,
+   "items_assessed": 78,
+   "complete": true
+  },
+  "arc10_ch003/sol": {
+   "items_total": 78,
+   "items_assessed": 78,
+   "complete": true
+  },
+  "arc10_ch003/opus": {
+   "items_total": 78,
+   "items_assessed": 78,
+   "complete": true
+  }
+ },
+ "arms": {
+  "neon": {
+   "all_assessors": {
+    "natural_defect_blocks_in_pool": 111,
+    "defects_fixed_or_partial": 16,
+    "defects_fully_fixed": 11,
+    "english_improved": 5,
+    "introduced_error": 0,
+    "worse_or_error": 0,
+    "neutral_changes": 4,
+    "blocks_changed_noncanary": 27,
+    "error_blocks": []
+   },
+   "excluding_self": {
+    "natural_defect_blocks_in_pool": 98,
+    "defects_fixed_or_partial": 13,
+    "defects_fully_fixed": 9,
+    "english_improved": 4,
+    "introduced_error": 0,
+    "worse_or_error": 0,
+    "neutral_changes": 3,
+    "blocks_changed_noncanary": 27,
+    "error_blocks": []
+   },
+   "per_chapter_changed": {
+    "arc07_ch025": 12,
+    "arc08_ch044": 11,
+    "arc09_ch001": 11,
+    "arc10_ch003": 8
+   }
+  },
+  "sol": {
+   "all_assessors": {
+    "natural_defect_blocks_in_pool": 111,
+    "defects_fixed_or_partial": 97,
+    "defects_fully_fixed": 91,
+    "english_improved": 92,
+    "introduced_error": 1,
+    "worse_or_error": 1,
+    "neutral_changes": 81,
+    "blocks_changed_noncanary": 293,
+    "error_blocks": [
+     "arc09_ch001:129"
+    ]
+   },
+   "excluding_self": {
+    "natural_defect_blocks_in_pool": 56,
+    "defects_fixed_or_partial": 51,
+    "defects_fully_fixed": 49,
+    "english_improved": 63,
+    "introduced_error": 0,
+    "worse_or_error": 0,
+    "neutral_changes": 80,
+    "blocks_changed_noncanary": 293,
+    "error_blocks": []
+   },
+   "per_chapter_changed": {
+    "arc07_ch025": 91,
+    "arc08_ch044": 80,
+    "arc09_ch001": 65,
+    "arc10_ch003": 73
+   }
+  },
+  "opus": {
+   "all_assessors": {
+    "natural_defect_blocks_in_pool": 111,
+    "defects_fixed_or_partial": 45,
+    "defects_fully_fixed": 42,
+    "english_improved": 7,
+    "introduced_error": 0,
+    "worse_or_error": 0,
+    "neutral_changes": 3,
+    "blocks_changed_noncanary": 59,
+    "error_blocks": []
+   },
+   "excluding_self": {
+    "natural_defect_blocks_in_pool": 69,
+    "defects_fixed_or_partial": 37,
+    "defects_fully_fixed": 33,
+    "english_improved": 6,
+    "introduced_error": 0,
+    "worse_or_error": 0,
+    "neutral_changes": 1,
+    "blocks_changed_noncanary": 59,
+    "error_blocks": []
+   },
+   "per_chapter_changed": {
+    "arc07_ch025": 32,
+    "arc08_ch044": 14,
+    "arc09_ch001": 9,
+    "arc10_ch003": 20
+   }
+  }
+ },
+ "per_assessor_changed": {
+  "neon": {
+   "sol": {
+    "improves": 95,
+    "neutral": 133,
+    "fixes": 58,
+    "partial": 2,
+    "error": 2,
+    "misses": 3
+   },
+   "neon": {
+    "fixes": 16,
+    "partial": 3,
+    "misses": 1,
+    "improves": 5,
+    "neutral": 2
+   },
+   "opus": {
+    "fixes": 38,
+    "neutral": 9,
+    "improves": 10,
+    "error": 1,
+    "partial": 1
+   }
+  },
+  "sol": {
+   "sol": {
+    "improves": 101,
+    "fixes": 147,
+    "partial": 24,
+    "neutral": 12,
+    "error": 4,
+    "misses": 5
+   },
+   "neon": {
+    "fixes": 10,
+    "partial": 5,
+    "misses": 3,
+    "improves": 5,
+    "neutral": 4
+   },
+   "opus": {
+    "fixes": 41,
+    "error": 3,
+    "partial": 7,
+    "neutral": 1,
+    "improves": 6,
+    "misses": 1
+   }
+  },
+  "opus": {
+   "sol": {
+    "neutral": 113,
+    "fixes": 90,
+    "improves": 85,
+    "partial": 2,
+    "worse": 1,
+    "misses": 1,
+    "error": 1
+   },
+   "neon": {
+    "fixes": 12,
+    "partial": 2,
+    "improves": 5,
+    "misses": 1,
+    "neutral": 7
+   },
+   "opus": {
+    "fixes": 41,
+    "partial": 3,
+    "neutral": 5,
+    "improves": 8,
+    "misses": 2
+   }
+  }
+ },
+ "per_assessor_misses": {
+  "neon": {
+   "neon": 53,
+   "opus": 33,
+   "sol": 12
+  },
+  "sol": {
+   "sol": 17,
+   "neon": 173,
+   "opus": 138
+  },
+  "opus": {
+   "neon": 88,
+   "opus": 58,
+   "sol": 10
+  }
+ },
+ "per_chapter_fixed": {
+  "neon": {
+   "arc07_ch025": 8,
+   "arc08_ch044": 4,
+   "arc09_ch001": 1,
+   "arc10_ch003": 3
+  },
+  "sol": {
+   "arc07_ch025": 30,
+   "arc08_ch044": 25,
+   "arc09_ch001": 16,
+   "arc10_ch003": 26
+  },
+  "opus": {
+   "arc07_ch025": 24,
+   "arc08_ch044": 8,
+   "arc09_ch001": 4,
+   "arc10_ch003": 9
+  }
+ },
+ "per_chapter_defects": {
+  "arc07_ch025": 36,
+  "arc08_ch044": 26,
+  "arc09_ch001": 19,
+  "arc10_ch003": 30
+ }
+}

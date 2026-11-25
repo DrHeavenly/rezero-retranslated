@@ -1,0 +1,2287 @@
+{
+  "coverage": {
+    "items_total": 99,
+    "items_assessed": 99,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 2,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The gaze, ruined top floor, and blazing sword are all there, but piled modifiers and the inverted clause make the sentence hard to follow."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clarifies what everyone is looking at without losing the imagery."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The strong impression from behind is present, but the figure readying the blade and the presence stamping itself onto the scene are clumsy."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the physical impression and immediate recognition read clearly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 5,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The opening participles dangle from Subaru’s thoughts instead of Subaru."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives the stare and the spread arms an explicit subject."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 6,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "息苦しさ is difficulty breathing rather than a specified sensation in the chest. The opening modifier also dangles from the word Why."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores difficulty breathing and makes Subaru the one who forgets."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 7,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "ここ leaves the scope of here open, while the input supplies the Vollachian Empire as the specific focus of Subaru’s question."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Leaves here unqualified."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Leaves here unqualified."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Leaves here unqualified."
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 12,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The taunt about Subaru’s expression and Priscilla’s nobility is intact, but wearing a slack-jawed face is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the first taunt idiomatic while keeping Priscilla’s register."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Subaru is wide-eyed at her answer, and はずがない conveys that her presence should have been impossible. No earthly business can suggest she has no right or purpose to be there."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the answer as the trigger and the incredulity about her presence."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 17,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source explicitly has events move slowly. On the floor is supplied, and the situation began to move is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the slow pace and removes the extra location."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the slow pace and drops the extra location, though the phrasing stays stiff."
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 20,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "かろうじてでも and ぐらい describe an approximate list of people who could barely move. The input hardens it into an exclusive list without conveying how impaired they are."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the tentative assessment and the barely mobile condition."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 21,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "The sentence introduces the person who caused the devastation. Facing supplies a different action and leaves the construction dangling."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes Arakiya the person who did it."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Correctly introduces the perpetrator."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Correctly links the perpetrator to all the preceding damage."
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 24,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "静かに marks Priscilla’s quiet manner. Squarely conveys the focus of 見据える but leaves out that manner."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Recovers the quiet confrontation and retains the narrowed gaze."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "一将 is the First General rank and 『弐』 is the separate seat designation the Two. The input folds them into a title with the Second Seat."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Separates the established seat and rank."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Preserves both titles distinctly."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Preserves both titles distinctly."
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 26,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "片鱗 says she has shown only a glimpse of her strength. The input calls it overwhelming power without that limit and leaves the apparent meeting of gazes syntactically hanging."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the glimpse and the eyepatch detail while keeping the interruption."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Restores the glimpse, but the eyepatch remains implicit."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the glimpse, the eyepatch, and the head-on gaze."
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 28,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "確固たる describes a firmly sustained inner world. Untouchable suggests invulnerability rather than stability."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys the security of the world she had been maintaining."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 31,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "危険な雰囲気 is a dangerous air, while lethal battle aura is more specific. 確かめる is trying to confirm what she sees."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Moves the repetition toward verification but retains the exaggerated aura."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 35,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The link to their history and its effect on Arakiya’s will to fight are accurate. The repeated that and nested of phrases impede the reading."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Smoother phrasing for the same inference from their past relationship."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 37,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "かもしれない leaves the intended embrace conjectural. Ready to throw herself presents it as a settled intention."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the narrator’s uncertainty."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores uncertainty and keeps the sense of immediately continuing forward."
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 38,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "だろう marks the embrace as an inference. The English fragment can inherit conjecture from the previous line, but the input there presents the intent as settled."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Marks the inference locally with it seemed."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "error",
+          "note": "No doubt hardens the narrator’s inference into stronger certainty."
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 40,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "ひめさ is the interrupted address to a princess. Prince as a complete English word can momentarily suggest a male title."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Cuts the established address before it reads as a different title."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "火力 compares the strength of the fire to a campfire. Shin height is a separate detail. The input makes both comparisons about height."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Distinguishes the fire’s strength from its height."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 47,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "その気になれば makes willingness the condition, and 跨げる describes stepping over. The input substitutes hopping without breaking stride."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the conditional and the easy step over the fire."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Priscilla is asking why Arakiya tried to come over to her. Approach my side is stilted even in her elevated register."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the formal question while making the movement idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 52,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The contempt and real exasperation shut off any rapprochement with Arakiya. The input changes their effect to ending Arakiya’s joy."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Priscilla’s refusal to meet her halfway and the genuine exasperation."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "error",
+          "note": "Recasts Priscilla’s refusal to reconcile as the blocking of an attempt by Arakiya to approach."
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The narrator infers that Arakiya understood the gulf. The input asserts she could not miss the rejection and adds a condescending even. Scrambled desperately inside her head is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the gulf and the narrator’s inference."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the gulf, the inference, and the additive sense of も."
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 56,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The reproach about time, rank, and failure to change is accurate, but the passage of years and rising to high station are awkwardly coordinated."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clarifies the progression while keeping the formal challenge."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 58,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "興醒め expresses anticlimax or disappointment after expectations have been deflated. Tiresome mainly suggests irritation or boredom."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Names the disappointment confirmed by the following narration."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Conveys the disillusionment in Priscilla’s elevated register."
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 62,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The source describes Arakiya’s wavering eye and says it would have been understandable for her to crumple under the hurt. The input makes it look as though she is already visibly about to collapse."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Recovers the eye, the hypothetical collapse, and the surge of fierce emotion."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Recovers the wavering eye and hypothetical collapse, but let a violent emotion kindle adds volition."
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 65,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Priscilla asks whether Arakiya can make her interested again. Reclaim my interest is an awkward collocation."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Rekindle makes the same challenge idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 68,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "とりもどす refers to restoring Princess’s own lost place in the Empire. Take back a place for Princess blurs the claim to her former place, and for that sake is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes recovering Princess’s own place the goal."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 70,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Abel is watching events unfold from the balcony and becomes the target of Arakiya’s intense emotion. The input omits his watching and supplies a path past Priscilla’s shoulder."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores Abel’s watchfulness and removes the invented sightline, but rage narrows 激情."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the shift of attention, the emotional target, and Abel’s watchfulness."
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 71,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "The angry outburst calls His Excellency a liar while retaining the title. The apposition communicates both."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Reordering the title and insult is a reasonable voice choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 72,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Arakiya ignores the barrier between her and Priscilla and aims at Abel. The input adds vaulting over the barrier and gives the balcony as the destination without identifying Abel as the target."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the target, the relation to the flames, and the emotional intensity."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Text is identical to the input."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores Abel as the target and avoids an unsupported trajectory through the scene."
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 76,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "気安い explicitly reproaches Subaru for being too familiar. Mind your tongue does not itself convey that, although the next question implies it."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Directly rebukes the overfamiliarity as well as the lack of an honorific."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 82,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The source describes a half-collapsed balcony, its rail, and bleeding from Abel’s forehead. It does not specify stone, a crack in the rail, or a one-handed grip here."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Keeps the established setting and action without the unsupported specifics."
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 84,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input gives Abel’s lack of weapon and strength and Subaru’s confusion accurately, but the descriptions of Abel dangle from the question."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives Abel an explicit subject and makes the question clear."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 92,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "ピンと伸ばされた describes the taut extension of Abel’s right arm, and the curtain has been drawn out onto the balcony. Raised and trailing leave both details vague."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Recovers the taut arm and the curtain’s placement."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 95,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "『弐』 is the seat designation the Two. Second of the Nine Divine Generals makes it an ordinal description rather than the named seat."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Names the seat while retaining Divine General membership."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Names the seat while retaining Divine General membership."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Names the seat while retaining Divine General membership."
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 100,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "The support held up one pillar, the one Rem felled, and 雑兵 identifies rank-and-file soldiers. The list also switches awkwardly from nouns to a dangling action."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Matches the single pillar and rank-and-file soldiers and gives Arakiya’s last action a subject."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 103,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The amount of power the branch holds is unknown. Its unfathomable power can read as an assertion that the power is already known to be immense."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the branch’s strength an open question."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 105,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Subaru’s certainty about Abel’s fate makes his pupils contract in alarm. Narrowed his dark pupils with urgency and tension is awkward English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Brings out the causal link and conveys alarm idiomatically."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 107,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Al recognizes Subaru from his voice just now and treats it as surprising even for him. Not even I recognized that was you is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Preserves the colloquial surprise while making the recognition immediate and clear."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 109,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "削がれて says Arakiya’s charge lost momentum, not that its momentum was redirected. The input also obscures the blade’s thickness and repeats broad and heavy awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Preserves the thick blade, the active parry, and the check to Arakiya’s charge."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Recovers the thickness but leaves the misleading redirection of momentum."
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Restores the loss of momentum and the active parry, but the blade’s thickness is still implicit."
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 110,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The failed surprise attack, landing, and frustrated stamping are recognizable. Full-power sneak attack is less natural than the source’s straightforward action."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Renders the all-out surprise attack and the reaction more idiomatically."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 111,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "腕 is Al’s arm. The input narrows it to his wrist and adds a twig to the complaint, although the nearby action does involve the branch."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Corrects the injury location but retains the extra reference to the twig."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Corrects the injury location but retains the extra reference to the twig."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the arm and keeps the complaint focused on his all-out blow."
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 112,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "想像の埒外 makes the newcomer someone Subaru had not imagined appearing. Half expected reverses his prior expectation."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores that Subaru did not imagine the man would show up."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the surprise at the newcomer’s identity."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the surprise at the newcomer’s identity."
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The input retains the helm, clothes, and missing arm but compresses the man’s outlandish appearance and the emphasis on his missing arm as his distinguishing feature."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the unusual appearance and makes the missing arm the standout feature."
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 116,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The source gives a questioning recognition with only a question mark. The added exclamation makes it more forceful."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Keeps the hesitant questioning beat."
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 121,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Al calls Subaru bro around this passage but does not use the address in this line."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the inserted address and keeps the reference to taking more than one try."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Removes the inserted address and keeps Al’s colloquial delivery."
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 122,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Arakiya is telling Al to move so she can kill Abel. Your Excellency reads as a direct address and muddles the target."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Identifies His Excellency as the target and preserves the clipped protest."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The narrator tentatively identifies a deep feeling with a nostalgic tinge in Al’s gaze. A deeply moved reflection on the past adds a more definite mental act and reads awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Returns the nostalgia and deep emotion to what can be read from the look."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 128,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Who are you is a natural English rendering of the short, puzzled 誰？."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": "The more fragmentary question is also defensible."
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "地味に gives the hurt an understated quality. Cuts a guy deep exaggerates it, and Al refers to the wording without quoting her question."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the understated sting and the reference to what she just said."
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 130,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "距離を取った says Al opened up distance. The source gives neither a hop nor a specific single step."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps Al’s distancing tactic without inventing the movement."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 132,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Priscilla asks whether Al knows what she expects of him after bringing him instead of Schult. The input turns her expectation into a general question of why he was brought."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes explicit that she expects him to do something and orders him to work."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 134,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input correctly picks up the joke about being beaten to a pulp and looking much the same, but its explicit conditional and comparison make the comeback cumbersome."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Lets the previous line supply the setup, leaving Priscilla’s retort quick and clear."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 139,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Al says that hearing this from a young woman really hurts a middle-aged man. The input adds prettiness, repeats her words, and assigns her explicit venom."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the invented description and delivers the same teasing complaint."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Removes the invented venom and quotation, but in her prime introduces a stronger characterization of the girl."
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 150,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The actions are accurate, but the repeated names and repeated setup about Subaru make the sequence unnecessarily labored."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Presents the previously shielded Rem’s approach directly and preserves her unsteadiness."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 158,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The continuing danger is accurate, but balcony battlefield and that danger still continued are stiff and redundant."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "States that Abel and Al are still a few seconds from disaster in more natural English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 165,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The widening eye and suppressed cry show the movement was involuntary rather than an unfamiliar attack. Attack motion beyond an ordinary person’s understanding is hard to parse."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Reads naturally and lets her expression and groan establish what the movement is."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Abel shouts in response to an opening. Shouted at the opening makes the opportunity sound like the thing he addressed."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clarifies why he shouted and preserves his position and tone."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 173,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "種明かしはあとで頼まぁ is a request to reveal the trick later. You can explain it afterward weakens it into permission and leaves the trick implicit."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Al’s request for the method behind the opening."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 178,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The preceding paragraph specifies that Al turns the blade to use the spine. Pull his blow suggests holding back the force, which the impact shows he did not do."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Distinguishes the change to the blade angle from a reduction in force."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "The input preserves Priscilla’s arrogance, deep forethought, and correct anticipation. Proved right is a compact way to connect her judgment to what follows."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "error",
+          "note": "Retains her arrogant manner and correct prediction but loses the explicit description of her deep forethought."
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 182,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The broken bone is not described as jagged and white. The input also calls the striking surface a blunt blade despite the established use of the spine."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Removes the invented bone details but leaves the misleading wording for the striking surface."
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 183,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "致命打にはなり得ない explicitly excludes a fatal blow. The input reverses the negation."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Clearly states that the strike was not a killing blow."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores both the negation and the impossibility."
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Restores the negation but adds the stronger judgment that it was nowhere near fatal."
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 184,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The sound and the impression that Al’s face stiffens are present, but the construction makes a sense come from behind his helmet along with the groan."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Separates the audible groan from the inferred expression."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I067",
+      "block": 189,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Arakiya changes her legs back from flame and moves to kill Abel. The input describes only her ability to kill him, omits the starting state, and uses the redundant reverted back."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the change from fire and her immediate attempt on Abel’s life."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I068",
+      "block": 193,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "気迫 is the assailant’s fierce bearing. The input shifts it to the physical force of the attack and makes the recognition phrasing abstract."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Gives Subaru the act of recognition and identifies the source of his momentary confusion."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I069",
+      "block": 194,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The physical description and sudden recognition are present. A wounded, well-trained tall figure stacks qualities unnaturally and makes physical conditioning sound like training competence."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the tall, conditioned build clear and separates it from the injuries."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I070",
+      "block": 197,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Mizelda does not respond when Subaru calls her name. Answering her name is an unnatural way to put it here."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "States the unanswered call naturally and keeps the image of the roar."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I071",
+      "block": 198,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source names Mizelda and explicitly says she was burned all over. The input substitutes a title and leaves the extent of the burns unstated here."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores Mizelda’s name and the extent of the burns, but meant to slightly overstates her intent in the life-burning simile."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I072",
+      "block": 206,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "瀕死の命を燃やす depicts Mizelda spending what remains of her life in the attack. Dying and ferocious do not retain that relationship, and by roughly swinging is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys Mizelda expending her remaining life and keeps Arakiya’s casual defense."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I073",
+      "block": 208,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The branch disarms Mizelda and is thrust into her torso. The subject it is ambiguous after a sentence about both the branch and the knife."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes clear that Arakiya thrusts the branch, while preserving the timing and the disarming blow."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I074",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The violence to Mizelda’s insides and the threat to her life are intact. Drive that body into death is an awkward rendering of the last clause."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the visceral actions and makes the threat to Mizelda idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I075",
+      "block": 211,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The line trails off as Arakiya thinks she has finally cleared the obstacle. With this, finally reads like a calque."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the unfinished thought in natural, terse English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I076",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The blood, blazing eyes, grin, and two-handed grip are present, but the opening participle attaches to Mizelda’s eyes instead of Mizelda."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Corrects the dangling description and makes the hand and branch easy to track."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I077",
+      "block": 219,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The Shudraq and Subaru are too impaired to act. Centered around their desperately fighting chieftain reads awkwardly as a physical arrangement."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the chieftain’s struggle and renders the group’s condition without the distracting spatial implication."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I078",
+      "block": 220,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "常からの marks Rem’s existing trouble with her legs. The source also refers to reaching or acting in the opening, without giving them as a literal target."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the longstanding leg trouble, but still inserts a target for reach."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I079",
+      "block": 224,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "届かない refers back to the opening their side cannot exploit. Reach her supplies a concrete target that the line does not have."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Connects the limitation on their allies to the tactical opening."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I080",
+      "block": 228,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Arakiya realizes who is approaching and cannot bring herself to counterattack. Recognized that presence blurs recognition of identity, and became unable to do it reads mechanically."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Clarifies both the recognition and the resulting emotional inability to strike."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I081",
+      "block": 232,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The warning that Arakiya should prepare herself before their next meeting is intact, but have your resolve settled is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Uses a natural expression for preparing herself and keeps it framed as a previous warning."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I082",
+      "block": 233,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "There was a past promise whose meaning no outsider had any right to pry into. The input’s what clause has no clear grammatical role."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the promise and the exclusion of outsiders clear in idiomatic English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Uses the past promise as a readable topic and preserves the narrative restraint."
+        }
+      }
+    },
+    {
+      "item": "I083",
+      "block": 234,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The promise is the answer to both the merciless blow and Arakiya’s inability to let go. Born of asserts that both feelings and actions originated in the promise and omits that her attachment is unbreakable."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Uses the promise to explain both the blow and Arakiya’s inability to let go."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I084",
+      "block": 237,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "手足を投げ出す depicts their limbs splayed after they fall. Hanging limp suggests suspension rather than the position on the floor."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Shows them sprawled and retains the cut-string puppet image."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I085",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The passage retains the abrupt silence and the impression that time stopped. Felt the illusion is an awkward collocation."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Expresses the subjective impression in idiomatic English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I086",
+      "block": 242,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Rem breaks the apparent stillness by crying out. Raised a tense cry is stilted for her urgent reaction."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the urgent cry the natural subject of the action. The previous paragraph establishes the figurative frozen time."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I087",
+      "block": 245,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Rem reacts to Mizelda’s injuries and tries to keep her alive. Pressed both palms against her body and the placement of with a desperate expression make the actor and patient briefly unclear."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Names Mizelda as the patient and attaches the expression directly to Rem."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I088",
+      "block": 247,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The small ぁ is a faint vocalization without an exclamation marker. The input punctuation makes it sound sharper and louder."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Renders a subdued response."
+        }
+      }
+    },
+    {
+      "item": "I089",
+      "block": 253,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Abel’s comeback, Subaru’s grimace, and the action with the drapery are accurate. His cheek twisting at an Abel who is a stiff construction."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps Abel’s habitual retort and Subaru’s response in natural English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I090",
+      "block": 254,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Subaru and Abel are wrecked, and Subaru wants to collapse and lose consciousness. The Abel he was hauling up and let consciousness go are awkward in English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Uses idiomatic wording for their condition and his urge to go limp and pass out. The hauling is clear from the immediately prior block."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I091",
+      "block": 257,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The input omits the second sentence, which says Subaru cannot afford to lose consciousness and sets up the consequence in the next block."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the missing thought in idiomatic English."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the complete thought, though had no room is stiff."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the thought, though letting go of consciousness reads literally."
+        }
+      }
+    },
+    {
+      "item": "I092",
+      "block": 262,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source explicitly says Subaru grabs Abel’s hand when it comes within reach. The input skips that action and leaves it to be inferred from the returned grip. Back teeth is also awkward here."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the initial grab, the returned grip, and an idiomatic description of Subaru gritting his teeth."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I093",
+      "block": 263,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source locates the breathless Abel in front of Subaru as Subaru lands seated. The input shifts the action to Subaru facing him and uses an awkward description of the hanging."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the spatial relation and makes Abel the one leading into the following speech."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I094",
+      "block": 268,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Priscilla orders them to stop acting without leave and asks who controls the scene. Who do you imagine stands as the master is cumbersome even for her register."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the question direct and preserves the imperious tone."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I095",
+      "block": 271,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The repeated 腕 makes the precise anatomy awkward, but she explicitly lifts her folded arms as if to show off. The input gives only the placement of folded arms beneath her chest."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the lift and the apparent display without having to resolve the repeated anatomical wording."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I096",
+      "block": 278,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Abel acknowledges Priscilla’s command of the current situation, with the force of であろうよ. The input adds a game-board metaphor and hardens the assertion with undeniably."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps Abel’s formal concession, removes the added metaphor, and restores his modal phrasing."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Retains the situation as the object of control and conveys Abel’s strong inference."
+        }
+      }
+    },
+    {
+      "item": "I097",
+      "block": 279,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Abel speaks in place of Subaru, who can neither move nor speak. Subaru was answered for by Abel is an awkward passive that obscures who acts."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes Abel’s role explicit in two direct sentences."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Preserves the focus on Abel and makes the actor clear."
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Preserves the emphasis on Abel while giving the clauses a natural order."
+        }
+      }
+    },
+    {
+      "item": "I098",
+      "block": 280,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Arakiya earlier says only Priska with an honorific. The narration notes the shared sound without implying that she used the full Priska Benedict or that it slipped out."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Links the two utterances without attributing the full name to Arakiya."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I099",
+      "block": 291,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The sole voice breaking the tense atmosphere is Al’s unanswered plea. The input shifts only to what Al can do and makes his plea sound as though he consciously sends it through the air."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the plea as the sole sound, but rang hollow can suggest insincerity rather than a plea going unanswered."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    }
+  ],
+  "limitations": []
+}

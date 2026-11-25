@@ -1,0 +1,127 @@
+{
+ "opus": {
+  "r1": {
+   "chapters": [
+    "arc08_ch044",
+    "arc10_ch003"
+   ],
+   "blocks_changed": 145,
+   "defects_in_pool": 65,
+   "defects_fixed": 45,
+   "defects_partial": 2,
+   "defects_missed": 18,
+   "improves": 45,
+   "neutral_changes": 48,
+   "worse": 3,
+   "error": 0,
+   "bad_blocks": [
+    "arc08_ch044:104 worse: 'said it' weaker setup for next line",
+    "arc08_ch044:70 worse: drops \u4ffa\u69d8 'kind of guy' self-reference and the beat",
+    "arc10_ch003:250 worse: Drops the source dash beat; 'coddlin'' fine."
+   ]
+  },
+  "r2r": {
+   "chapters": [
+    "arc08_ch044",
+    "arc10_ch003"
+   ],
+   "blocks_changed": 157,
+   "defects_in_pool": 65,
+   "defects_fixed": 60,
+   "defects_partial": 0,
+   "defects_missed": 5,
+   "improves": 39,
+   "neutral_changes": 54,
+   "worse": 1,
+   "error": 2,
+   "bad_blocks": [
+    "arc10_ch003:239 error: 'so I understand' adds hearsay hedge; Marcos witnessed it.",
+    "arc10_ch003:250 worse: Drops source dash beat.",
+    "arc10_ch003:29 error: 'friendship that had developed since the Royal Selection began' changes \u738b\u9078\u5f8c (after the Selection) to a past friendship."
+   ]
+  },
+  "r2": {
+   "chapters": [
+    "arc08_ch044",
+    "arc10_ch003"
+   ],
+   "blocks_changed": 156,
+   "defects_in_pool": 65,
+   "defects_fixed": 60,
+   "defects_partial": 1,
+   "defects_missed": 4,
+   "improves": 41,
+   "neutral_changes": 53,
+   "worse": 1,
+   "error": 0,
+   "bad_blocks": [
+    "arc10_ch003:250 worse: Drops source dash beat."
+   ]
+  }
+ },
+ "round1_loss_blocks": [
+  {
+   "block": "arc08_ch044:70",
+   "who": "opus",
+   "arm": "r2r",
+   "changed": false,
+   "rating": "neutral"
+  },
+  {
+   "block": "arc08_ch044:70",
+   "who": "opus",
+   "arm": "r2",
+   "changed": false,
+   "rating": "neutral"
+  },
+  {
+   "block": "arc08_ch044:70",
+   "who": "opus",
+   "arm": "r1",
+   "changed": true,
+   "rating": "worse"
+  },
+  {
+   "block": "arc10_ch003:38",
+   "who": "opus",
+   "arm": "r1",
+   "changed": true,
+   "rating": "improves"
+  },
+  {
+   "block": "arc10_ch003:38",
+   "who": "opus",
+   "arm": "r2",
+   "changed": false,
+   "rating": "neutral"
+  },
+  {
+   "block": "arc10_ch003:38",
+   "who": "opus",
+   "arm": "r2r",
+   "changed": false,
+   "rating": "neutral"
+  },
+  {
+   "block": "arc10_ch003:250",
+   "who": "opus",
+   "arm": "r1",
+   "changed": true,
+   "rating": "worse"
+  },
+  {
+   "block": "arc10_ch003:250",
+   "who": "opus",
+   "arm": "r2",
+   "changed": true,
+   "rating": "worse"
+  },
+  {
+   "block": "arc10_ch003:250",
+   "who": "opus",
+   "arm": "r2r",
+   "changed": true,
+   "rating": "worse"
+  }
+ ]
+}

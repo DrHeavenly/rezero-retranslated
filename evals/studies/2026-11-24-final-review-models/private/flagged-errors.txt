@@ -1,0 +1,56 @@
+### arc07_ch025[38] arm=opus  flagged by [('sol', 'error')]
+ JP: 抱き着いて、己の胸中に湧き上がる激情に従おうとしたのだろう。
+ IN: To embrace her and give in to the violent emotion welling up inside her chest.
+ RV: To embrace her, no doubt, and give in to the violent emotion welling up inside her chest.
+  - sol: No doubt hardens the narrator’s inference into stronger certainty.
+### arc07_ch025[52] arm=opus  flagged by [('sol', 'error')]
+ JP: 重ねられるプリシラの言葉には、アラキアに対する侮蔑が滲んでいた。言葉通りの呆れさえ孕んだそれは、アラキアへの歩み寄りを完全に遮断している。
+ IN: Every syllable out of Priscilla’s mouth dripped with open contempt and exasperation, slamming the door shut on Arakiya’s joy.
+ RV: Every syllable out of Priscilla’s mouth dripped with open contempt and exasperation, slamming the door shut on any attempt by Arakiya to draw near.
+  - sol: Recasts Priscilla’s refusal to reconcile as the blocking of an attempt by Arakiya to approach.
+### arc07_ch025[179] arm=opus  flagged by [('sol', 'error')]
+ JP: そして、傲岸不遜な深謀遠慮の持ち主たる彼女の眼力は、正しく事態を予見した。
+ IN: And the insight of that arrogant, farseeing schemer proved right.
+ RV: And the keen eye of that arrogant, farsighted woman read the outcome correctly.
+  - sol: Retains her arrogant manner and correct prediction but loses the explicit description of her deep forethought.
+### arc07_ch025[280] arm=sol  flagged by [('opus', 'worse')]
+ JP: 片膝を床についたまま、違う名前でプリシラのことを呼んだアベル。しかし、その響きは彼だけでなく、倒れる前のアラキアも口にしたものだった。
+ IN: From one knee on the floor, Abel addressed Priscilla by a different name. Yet it was the same name Arakiya had let slip before she fell.
+ RV: From one knee on the floor, Abel addressed Priscilla by a different name. There was an echo of what Arakiya had called her before she fell.
+  - opus: "an echo of" blurs that it was the same name.
+### arc08_ch044[70] arm=sol  flagged by [('sol', 'error')]
+ JP: 「ッけど、俺様ァまだやれる。――やれる俺様で、よかったぜ」
+ IN: “Still, I can keep goin’. —Damn glad I’m the kind of guy who still can.”
+ RV: “Still, I can keep goin’—damn glad I still can.”
+  - sol: Reduces being that sort of person to the bare ability to keep going.
+### arc08_ch044[135] arm=opus  flagged by [('neon', 'error')]
+ JP: 唇に指を当てて、何のてらいもないエミリアの言葉にスバルは動揺。熱くなる頬を誤魔化すように、濡れた顔を袖で拭おうとすると、そこへ横から手拭いが差し出された。――二つの手拭いが左右から、ベアトリスとタンザだ。
+ IN: Resting a finger against her lips, Emilia delivered that utterly unselfconscious remark, leaving Subaru flustered. Trying to hide his flushing cheeks by wiping his wet face on his sleeve, he was suddenly offered a hand towel from the side—two hand towels, actually, from left and right, held out by Beatrice and Tanza.
+ RV: Pressing a finger to his lips, Subaru was flustered by Emilia’s utterly unselfconscious words. Trying to hide his flushing cheeks by wiping his wet face on his sleeve, he was suddenly offered a hand towel from the side—two hand towels, actually, from left and right, held out by Beatrice and Tanza.
+  - neon: Misattributes 唇に指を当てて ('Pressing a finger to his lips') from Emilia to Subaru.
+### arc09_ch001[27] arm=sol  flagged by [('neon', 'error')]
+ JP: ふと、自分を腕に抱くユーガルドの言葉に、アイリス＝ヨルナは息を詰めた。その胸の内を適切に、これ以上ないほど正確に切開された気がして。
+ IN: At the sudden words of Eugard holding her in his arms, Iris-Yorna’s breath caught. She felt as though the inside of her chest had been laid open with the utmost, unerring precision.
+ RV: Still in Eugard’s arms, Iris-Yorna caught her breath at the sudden turn in his words. She felt as though the inside of her chest had been laid open with the utmost, unerring precision.
+  - neon: 'Caught her breath' means recovering breath, misrendering 息を詰めた ('her breath caught').
+### arc09_ch001[95] arm=sol  flagged by [('neon', 'error')]
+ JP: 「でも、一将さんたちって大変なんですね。あれから何日も経ってないのに、他の街にも飛び回らないといけないなんて」
+ IN: “Still, the First-Class Generals must have it really rough. It’s barely been any days since then, and they already have to rush off to other cities.”
+ RV: “Still, the First-Class Generals must have it really rough. It’s only been a few days, and already they have to rush from city to city.”
+  - neon: 'It's only been a few days' contradicts block 50's 一夜明けた (only one night has passed).
+### arc09_ch001[129] arm=sol  flagged by [('sol', 'error'), ('opus', 'error')]
+ JP: と、その口を閉ざしたペトラに代わり、別の角度から声が割り込んできた。その声にペトラとズィクルが振り向くと、視線の先、ゆっくりと歩いてくるのはセリーナだ。
+ IN: Breaking in from another angle in place of the silenced Petra came a new voice. When Petra and Zikr turned toward it, walking slowly toward them was Serina.
+ RV: With Petra silent, another voice broke in with a different take. Petra and Zikr turned at the sound and saw Serina walking slowly toward them.
+  - sol: Substitutes a different opinion for the physical direction of the voice.
+  - opus: 'with a different take' recasts spatial 別の角度から as a viewpoint.
+### arc10_ch003[38] arm=sol  flagged by [('sol', 'error')]
+ JP: 「どーも、その理由が見かけねーツラしたテメーらっぽいな？」
+ IN: “Looks like the reason for that is you two unfamiliar mugs, huh?”
+ RV: “Looks like I’ve got you two new faces to thank for that, huh?”
+  - sol: The sarcastic thanks reads smoothly, but “new faces” blunts the insult in テメーら and ツラ.
+### arc10_ch003[250] arm=sol  flagged by [('sol', 'error')]
+ JP: 「いらねーよ、そんな気遣い。――ラインハルト」
+ IN: “Don’t need that kinda consideration. —Reinhard.”
+ RV: “Don’t need that kinda coddlin’. Reinhard.”
+  - sol: “Coddlin’” adds a charge of patronizing treatment to Miklotov’s tact.

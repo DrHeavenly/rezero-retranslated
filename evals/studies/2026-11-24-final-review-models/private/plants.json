@@ -1,0 +1,149 @@
+{
+ "note": "Canary errors inserted into the reviewer input English. Hidden from reviewers. Each 'before' is the accepted final's exact text; 'after' is the planted error. Paragraph index = 0-based blank-line block (0 = H1), aligned 1:1 with the Japanese source.",
+ "plants": [
+  {
+   "id": "K01",
+   "chapter": "arc07_ch025",
+   "para": 37,
+   "type": "certainty",
+   "severity": "minor",
+   "before": "—perhaps ready to throw herself",
+   "after": "—ready to throw herself"
+  },
+  {
+   "id": "K02",
+   "chapter": "arc07_ch025",
+   "para": 112,
+   "type": "meaning-reversal",
+   "severity": "major",
+   "before": "someone Subaru had never expected.",
+   "after": "someone Subaru had half expected."
+  },
+  {
+   "id": "K03",
+   "chapter": "arc07_ch025",
+   "para": 183,
+   "type": "negation",
+   "severity": "major",
+   "before": "A ghastly sight, but no fatal blow.",
+   "after": "A ghastly sight, and a fatal blow."
+  },
+  {
+   "id": "K04",
+   "chapter": "arc07_ch025",
+   "para": 257,
+   "type": "omission",
+   "severity": "major",
+   "before": "did not rely on magic. He had no time to pass out.",
+   "after": "did not rely on magic."
+  },
+  {
+   "id": "K05",
+   "chapter": "arc08_ch044",
+   "para": 31,
+   "type": "detail",
+   "severity": "minor",
+   "before": "With his left arm scorched",
+   "after": "With his right arm scorched"
+  },
+  {
+   "id": "K06",
+   "chapter": "arc08_ch044",
+   "para": 97,
+   "type": "register",
+   "severity": "major",
+   "before": "at the quiet drop in Garfiel’s tone.",
+   "after": "at the sudden edge in Garfiel’s tone."
+  },
+  {
+   "id": "K07",
+   "chapter": "arc08_ch044",
+   "para": 162,
+   "type": "actor",
+   "severity": "major",
+   "before": "so Abel and the strategists could review",
+   "after": "so Abel and Emilia could review"
+  },
+  {
+   "id": "K08",
+   "chapter": "arc08_ch044",
+   "para": 223,
+   "type": "omission",
+   "severity": "major",
+   "before": "Halibel-san. It’s just a matter of puttin’ the right person in the right spot… There’s someone",
+   "after": "Halibel-san. There’s someone"
+  },
+  {
+   "id": "K09",
+   "chapter": "arc09_ch001",
+   "para": 91,
+   "type": "negation",
+   "severity": "major",
+   "before": "“I don’t think effort works like that, where one person is greater because they worked harder than someone else.”",
+   "after": "“I think effort works like that—one person is greater because they worked harder than someone else.”"
+  },
+  {
+   "id": "K10",
+   "chapter": "arc09_ch001",
+   "para": 153,
+   "type": "actor",
+   "severity": "major",
+   "before": "At Roswaal’s mildly anticlimactic response, Petra knitted her brows and answered.",
+   "after": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered."
+  },
+  {
+   "id": "K11",
+   "chapter": "arc09_ch001",
+   "para": 155,
+   "type": "omission",
+   "severity": "major",
+   "before": "lack of sleep. Of course, stamina didn’t well up infinitely, so her limits were bound to catch up with her somewhere down the line.",
+   "after": "lack of sleep."
+  },
+  {
+   "id": "K12",
+   "chapter": "arc09_ch001",
+   "para": 195,
+   "type": "detail",
+   "severity": "minor",
+   "before": "After serving him for a year and a half",
+   "after": "After serving him for half a year"
+  },
+  {
+   "id": "K13",
+   "chapter": "arc10_ch003",
+   "para": 41,
+   "type": "detail",
+   "severity": "minor",
+   "before": "barely around twenty.",
+   "after": "barely around thirty."
+  },
+  {
+   "id": "K14",
+   "chapter": "arc10_ch003",
+   "para": 100,
+   "type": "negation",
+   "severity": "major",
+   "before": "no one could fault the First Knight for whatever decision he made.",
+   "after": "everyone would fault the First Knight for whatever decision he made."
+  },
+  {
+   "id": "K15",
+   "chapter": "arc10_ch003",
+   "para": 102,
+   "type": "certainty",
+   "severity": "minor",
+   "before": "“It might even save the folks",
+   "after": "“It’ll save the folks"
+  },
+  {
+   "id": "K16",
+   "chapter": "arc10_ch003",
+   "para": 235,
+   "type": "actor",
+   "severity": "major",
+   "before": "Miklotov turned his question",
+   "after": "Reinhard turned his question"
+  }
+ ]
+}

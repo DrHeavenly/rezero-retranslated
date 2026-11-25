@@ -1,0 +1,162 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 252
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 31,
+      "jp_quote": "息吹を浴びた左腕を焦げ付かせながら",
+      "before": "With his right arm scorched",
+      "after": "With his left arm scorched",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "The Japanese says the left arm was scorched; the draft had the right."
+    },
+    {
+      "id": "C002",
+      "block": 43,
+      "jp_quote": "めぇええざああわぁぁありぃぃぃだっちゃぁぁぁ",
+      "before": "“Soooo in the waaay, miiiind!!”",
+      "after": "“Whaaat an eyesooore, miiiind!!”",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "目障り means 'eyesore', not the earlier 邪魔 'in the way'. The draft merged the two lines and created an echo the Japanese doesn't have. Elongation is kept."
+    },
+    {
+      "id": "C003",
+      "block": 73,
+      "jp_quote": "そうできる自分で、本当によかった。",
+      "before": "He was truly glad he had made himself strong enough to do that.",
+      "after": "He was truly glad to be someone who could.",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the added idea of self-made strength and echoes the line in block 70 (やれる俺様で、よかった)."
+    },
+    {
+      "id": "C004",
+      "block": 97,
+      "jp_quote": "ガーフィールの静かな声音に",
+      "before": "at the sudden edge in Garfiel’s tone",
+      "after": "at the quietness of Garfiel’s tone",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "静かな means quiet; 'sudden edge' gives the tone the opposite quality."
+    },
+    {
+      "id": "C005",
+      "block": 104,
+      "jp_quote": "「大将が、言ったんだよ」",
+      "before": "“Captain told me to.”",
+      "after": "“Captain’s the one who said it.”",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Reshaped so block 108 can carry the emphatic 俺様に without repeating 'told me'."
+    },
+    {
+      "id": "C006",
+      "block": 108,
+      "jp_quote": "「――俺様に！　空飛んでブイブイ言わせッてる龍を落としてこいってなァ！！」",
+      "before": "“—Told me to go knock that high-and-mighty flyin’ Dragon right out of the sky!!”",
+      "after": "“—Told me—me!—to go knock that high-and-mighty flyin’ Dragon right outta the sky!!”",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the exclamatory 俺様に！ (to me!), which had been dropped, in Garfiel's clipped register."
+    },
+    {
+      "id": "C007",
+      "block": 135,
+      "jp_quote": "唇に指を当てて、何のてらいもないエミリアの言葉にスバルは動揺。",
+      "before": "Resting a finger against her lips, Emilia delivered that utterly unselfconscious remark, leaving Subaru flustered.",
+      "after": "Pressing a finger to his lips, Subaru was flustered by Emilia’s utterly unselfconscious words.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The て-clause shares its subject with スバルは動揺, so the finger-to-lips gesture is Subaru's. It follows his 'とと' catch."
+    },
+    {
+      "id": "C008",
+      "block": 151,
+      "jp_quote": "強い絆で結ばれた",
+      "before": "Bound together by fierce loyalty,",
+      "after": "Bound together by strong bonds,",
+      "category": "meaning",
+      "severity": "polish",
+      "rationale": "絆 is bonds, not loyalty."
+    },
+    {
+      "id": "C009",
+      "block": 160,
+      "jp_quote": "その後の負債は甘んじて受ける覚悟だ",
+      "before": "he was more than ready to pay the interest afterward.",
+      "after": "he was more than ready to pay off the debt afterward.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "負債 is the debt itself, and it matches the 'bill' in block 159. The Japanese has no 'interest'."
+    },
+    {
+      "id": "C010",
+      "block": 162,
+      "jp_quote": "アベルたち識者が戦況を確認しつつ",
+      "before": "so Abel and Emilia could review the war situation",
+      "after": "so Abel and the others in the know could review the war situation",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "アベルたち識者 means Abel and the other knowledgeable people. Emilia is not named, and she is with Subaru in this scene."
+    },
+    {
+      "id": "C011",
+      "block": 174,
+      "jp_quote": "都市国家最強と名高いハリベル、彼のお墨付きに",
+      "before": "Renowned as the strongest in the city-states, Halibel’s stamp of approval nearly had",
+      "after": "Halibel was renowned as the strongest in the city-states, and his stamp of approval nearly had",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes a dangling modifier."
+    },
+    {
+      "id": "C012",
+      "block": 223,
+      "jp_quote": "ただ、適材適所っていうか……",
+      "before": "the strongest person we’ve got here, Halibel-san. There’s someone else",
+      "after": "the strongest person we’ve got here, Halibel-san. It’s just, it’s more about the right person for the right job… There’s someone else",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "Restores the dropped 'right person for the right job' clause. It is Subaru's actual justification."
+    },
+    {
+      "id": "C013",
+      "block": 239,
+      "jp_quote": "知り得たというスバルの『嘘』を",
+      "before": "that he had somehow learned",
+      "after": "that he had learned",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "'Somehow' is not in the Japanese and tips the withheld lie."
+    },
+    {
+      "id": "C014",
+      "block": 250,
+      "jp_quote": "ナツキ・スバルができることをしただけ",
+      "before": "doing what only he could do",
+      "after": "doing what he could do",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "'Only' is added. The Japanese echoes block 240 「俺のできることをする」."
+    }
+  ],
+  "unresolved": [
+    {
+      "block": 184,
+      "jp_quote": "ハリベル殿も、そーぉれはスバルくんに言われたくないんじゃーぁないかね",
+      "en_quote": "surely you wouldn’t want to hear thaaat coming from Subaru-kun",
+      "concern": "What それ refers to is unclear. It may be Halibel's imperturbability in block 183 rather than anything actually said. The draft keeps the ambiguity, so I left it unchanged."
+    }
+  ],
+  "limitations": [
+    "Comparison was done mainly through aligned.md. I did not separately recheck that it matches source_jp.md and draft.md byte for byte."
+  ]
+}

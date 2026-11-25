@@ -1,0 +1,134 @@
+{
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "chapters": {
+    "arc07_ch025": {
+      "sidebar_title": "Neon Model Evaluation Review",
+      "task_identity": "c_bffb0235c09ec0bf",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/packets/arc07_ch025/neon/REVIEW_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your packet folder is evals/studies/2026-11-24-final-review-models/packets/arc07_ch025/neon/. Read and write only files inside that folder: save reviewed.md and review.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the paths of reviewed.md and review.json, the number of changes, and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:29:59.283Z",
+      "terminal_at_utc": "2026-11-24T16:41:21.995Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": " * reviewed.md (evals/studies/2026-11-24-final-review-models/packets/arc07_ch025/neon/reviewed.md)\n * review.json (evals/studies/2026-11-24-final-review-models/packets/arc07_ch025/neon/review.json)\n * **Changes:** 12 (2 major, 8 minor, 2 polish)\n * **Limitations:** None.\n",
+      "outputs": {
+        "reviewed.md": {
+          "exists": true,
+          "bytes": 28792,
+          "sha256": "a0af913409c4ef9b1f8bb913766e14e67cd959099aa4321051fe7fd6d22815b4"
+        },
+        "review.json": {
+          "exists": true,
+          "bytes": 6544,
+          "sha256": "086a922074d38f208f7713b1136b74e5774b58b4e08a664bd55dcf676a96a423",
+          "parses_as_json": true
+        }
+      },
+      "draft_unchanged": true,
+      "retries": [],
+      "failure_limit_or_refusal_messages": [],
+      "draft_sha256": "14e828c502c36227cbc0b0b1c968c270144ba197fd5f94e8c79efdba7ac60bfb",
+      "draft_sha256_expected": "14e828c502c36227cbc0b0b1c968c270144ba197fd5f94e8c79efdba7ac60bfb"
+    },
+    "arc08_ch044": {
+      "sidebar_title": "Neon Model Evaluation Review",
+      "task_identity": "c_5e6646f89452caee",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/packets/arc08_ch044/neon/REVIEW_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your packet folder is evals/studies/2026-11-24-final-review-models/packets/arc08_ch044/neon/. Read and write only files inside that folder: save reviewed.md and review.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the paths of reviewed.md and review.json, the number of changes, and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:30:26.237Z",
+      "terminal_at_utc": "2026-11-24T16:41:20.360Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": " * reviewed.md (evals/studies/2026-11-24-final-review-models/packets/arc08_ch044/neon/reviewed.md)\n * review.json (evals/studies/2026-11-24-final-review-models/packets/arc08_ch044/neon/review.json)\n * **Changes:** 11\n * **Limitations:** None\n",
+      "outputs": {
+        "reviewed.md": {
+          "exists": true,
+          "bytes": 30403,
+          "sha256": "441f5c0983bd19793a879386bafc4e952c09632c5b4a8666a2d5a4a4926e4920"
+        },
+        "review.json": {
+          "exists": true,
+          "bytes": 6200,
+          "sha256": "80975248f8a23a6d0db999c70d5c46617602c016b5178a683611215eb6cb8df2",
+          "parses_as_json": true
+        }
+      },
+      "draft_unchanged": true,
+      "retries": [],
+      "failure_limit_or_refusal_messages": [],
+      "draft_sha256": "9f9310513805b29b3901c6b1225f56d59c719b07b780973d0993c0ce4a3ab4d9",
+      "draft_sha256_expected": "9f9310513805b29b3901c6b1225f56d59c719b07b780973d0993c0ce4a3ab4d9"
+    },
+    "arc09_ch001": {
+      "sidebar_title": "Neon Model Review Execution",
+      "task_identity": "c_002696071e274edd",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/packets/arc09_ch001/neon/REVIEW_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your packet folder is evals/studies/2026-11-24-final-review-models/packets/arc09_ch001/neon/. Read and write only files inside that folder: save reviewed.md and review.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the paths of reviewed.md and review.json, the number of changes, and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:30:40.818Z",
+      "terminal_at_utc": "2026-11-24T16:39:36.091Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": " * evals/studies/2026-11-24-final-review-models/packets/arc09_ch001/neon/reviewed.md\n * evals/studies/2026-11-24-final-review-models/packets/arc09_ch001/neon/review.json\n * **Changes:** 11\n * **Limitations:** None.\n",
+      "outputs": {
+        "reviewed.md": {
+          "exists": true,
+          "bytes": 27885,
+          "sha256": "ab65ad8fe781befa975fb8dd9517f77948124da2d5d04399b29dbd762c4f5f4e"
+        },
+        "review.json": {
+          "exists": true,
+          "bytes": 5843,
+          "sha256": "a8d24183eeb74ec65dc0ed98a6e8f76383c024a4979d8aa66447c4010ff73ec0",
+          "parses_as_json": true
+        }
+      },
+      "draft_unchanged": true,
+      "retries": [],
+      "failure_limit_or_refusal_messages": [],
+      "draft_sha256": "a961254f39c77e092854b34c707d4d8dbe89a224d41e912cbab0f398f4184b10",
+      "draft_sha256_expected": "a961254f39c77e092854b34c707d4d8dbe89a224d41e912cbab0f398f4184b10"
+    },
+    "arc10_ch003": {
+      "sidebar_title": "Neon Packet Review Completion",
+      "task_identity": "c_8852022c2659e570",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/packets/arc10_ch003/neon/REVIEW_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your packet folder is evals/studies/2026-11-24-final-review-models/packets/arc10_ch003/neon/. Read and write only files inside that folder: save reviewed.md and review.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the paths of reviewed.md and review.json, the number of changes, and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:30:53.218Z",
+      "terminal_at_utc": "2026-11-24T16:41:18.597Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": " * reviewed.md (evals/studies/2026-11-24-final-review-models/packets/arc10_ch003/neon/reviewed.md)\n * review.json (evals/studies/2026-11-24-final-review-models/packets/arc10_ch003/neon/review.json)\n * **Changes:** 8 (3 major, 4 minor, 1 polish)\n * **Limitations:** None\n",
+      "outputs": {
+        "reviewed.md": {
+          "exists": true,
+          "bytes": 34018,
+          "sha256": "529d44cf4fa9daa1348aa6a445fdfabe108dbd7b17cb0079ea99f04a6a1b61bf"
+        },
+        "review.json": {
+          "exists": true,
+          "bytes": 4392,
+          "sha256": "10f280ea498e8f5670a3ca3f008b2a47f731067e13a4568daa928f5c56dbc040",
+          "parses_as_json": true
+        }
+      },
+      "draft_unchanged": true,
+      "retries": [],
+      "failure_limit_or_refusal_messages": [],
+      "draft_sha256": "fa141c94fa75372163f5f9f2e6ca2858d9565cee4eb8ccb25ff37641732b2533",
+      "draft_sha256_expected": "fa141c94fa75372163f5f9f2e6ca2858d9565cee4eb8ccb25ff37641732b2533"
+    }
+  },
+  "terminal_time_basis": "First observed terminal state in Gemini Tasks, UTC"
+}

@@ -1,0 +1,695 @@
+{
+  "coverage": {
+    "blocks_listed": 124,
+    "blocks_checked": 124,
+    "complete": true
+  },
+  "decisions": [
+    {
+      "block": 1,
+      "decision": "amend",
+      "element": "The opening adjective and the two similes build to the identification as crimson.",
+      "final_text": "—Vivid, like scorching flame, like deep-hued, fragrant blood, she was a maiden of *crimson*."
+    },
+    {
+      "block": 2,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 3,
+      "decision": "amend",
+      "element": "Even her back makes a forceful impression of who she is, beyond merely being recognizable.",
+      "final_text": "With dazzling orange hair, a sumptuous dress the color of blood, and a voluptuous figure, she stood with her sword at the ready. Even from behind, her presence made it strikingly clear who she was."
+    },
+    {
+      "block": 5,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 6,
+      "decision": "amend",
+      "element": "Why is a single charged word as well as a question.",
+      "final_text": "For that one instant Subaru forgot the pain all over his body and how hard it was to breathe. A single word took on a life of its own, bouncing wildly around in his empty head: *Why?*"
+    },
+    {
+      "block": 7,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 12,
+      "decision": "amend",
+      "element": "Priscilla mocks the stupidity of his expression, rather than merely observing a blank look.",
+      "final_text": "“What a witless look you have. Has my nobility scorched your eyes?”"
+    },
+    {
+      "block": 15,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 16,
+      "decision": "amend",
+      "element": "Subaru thought she could not be here, and he cannot find words to dispute her claim.",
+      "final_text": "Wide-eyed at the reply from a woman who should not have been here, Subaru could not even find the words to dispute the absurd claim that she could read his face from the sound of his breathing."
+    },
+    {
+      "block": 17,
+      "decision": "amend",
+      "element": "Standing dumbfounded is all Subaru can do while events move in front of him.",
+      "final_text": "In front of Subaru, who could only stare dumbfounded, the situation slowly began to shift."
+    },
+    {
+      "block": 20,
+      "decision": "amend",
+      "element": "The roster of people who can still move is qualified.",
+      "final_text": "Ravaged by the sudden intruder’s attack, city hall was barely recognizable. With so many of the People of Shudraq injured and Zikr unconscious, about the only ones on their side still able to move at all were Subaru, Rem behind him, and Abel out on the balcony."
+    },
+    {
+      "block": 21,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 24,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 25,
+      "decision": "amend",
+      "element": "The rank comes before the seat label and the name closes the reveal.",
+      "final_text": "Standing silent under that gaze was the brown-skinned, silver-haired half-beast—an Imperial First General, the Two, Arakiya."
+    },
+    {
+      "block": 26,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 27,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 28,
+      "decision": "amend",
+      "element": "Arakiya had been actively keeping her own world intact.",
+      "final_text": "Right up until a heartbeat ago, Arakiya had remained aloof, keeping her own world firmly intact. Yet a beat after Priscilla’s gaze fell upon her, that world crumbled to dust."
+    },
+    {
+      "block": 32,
+      "decision": "amend",
+      "element": "The comparison reveals an attachment, specifically the weaker party's urge to cling.",
+      "final_text": "Like a lost child reuniting with a parent, or little brothers and sisters tugging on the bond that tied them to their older siblings, it offered a glimpse of the desperate attachment that drove the weak to cling to the strong."
+    },
+    {
+      "block": 33,
+      "decision": "amend",
+      "element": "The pair is named first, and what outsiders cannot understand is their relationship.",
+      "final_text": "—Priscilla and Arakiya. What lay between them was beyond any outsider’s understanding."
+    },
+    {
+      "block": 37,
+      "decision": "amend",
+      "element": "Arakiya has been gripping the branch tightly as she lowers it.",
+      "final_text": "Lowering the slender wooden branch she had been clutching, an overwhelmed Arakiya started to step forward. Perhaps she meant to throw herself straight into Priscilla’s arms then and there."
+    },
+    {
+      "block": 38,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 40,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 43,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 44,
+      "decision": "amend",
+      "element": "The flames seem to bar further progress, and there is no dash break here.",
+      "final_text": "Barely a few centimeters from Arakiya’s bare toes as she started to take a step, a crimson flash swept past, and crimson flames flared up as though to bar any further advance."
+    },
+    {
+      "block": 46,
+      "decision": "amend",
+      "element": "The campfire comparison sets an upper bound on force.",
+      "final_text": "The flames were no stronger than a campfire and came only as high as Arakiya’s shins."
+    },
+    {
+      "block": 47,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 48,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 49,
+      "decision": "amend",
+      "element": "Priscilla asks why Arakiya tried to come to her side.",
+      "final_text": "“Arakiya, why did you try to come to my side just now?”"
+    },
+    {
+      "block": 51,
+      "decision": "amend",
+      "element": "Priscilla herself would take Arakiya in her arms, and her response is utter exasperation.",
+      "final_text": "“Do not tell me you imagined my heart would leap at this reunion and that I would take you in these arms of mine? If so, I can only be utterly exasperated by how blithely oblivious you are.”"
+    },
+    {
+      "block": 52,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 53,
+      "decision": "amend",
+      "element": "Arakiya's search for the best possible answer is desperate.",
+      "final_text": "Arakiya seemed to grasp that there was no bridging the gulf between them. Her single crimson eye wavering in shock, she racked her brain, desperate to find the best possible answer to Priscilla’s words."
+    },
+    {
+      "block": 56,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 58,
+      "decision": "amend",
+      "element": "The soil has grown barren over time.",
+      "final_text": "“What a disappointment. Returning to the soil of my homeland after so long, only to find it has grown this barren, stirs not a shred of sentiment in me.”"
+    },
+    {
+      "block": 59,
+      "decision": "amend",
+      "element": "Priscilla openly shows her deep disappointment.",
+      "final_text": "Priscilla’s verdict made no attempt to hide how deeply disappointed she was."
+    },
+    {
+      "block": 62,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 64,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 65,
+      "decision": "amend",
+      "element": "Priscilla’s last command uses courtly diction and prods Arakiya to speak.",
+      "final_text": "“—. Oh, you have decided, have you? Can you win back my interest? Speak, then. What have you decided?”"
+    },
+    {
+      "block": 66,
+      "decision": "amend",
+      "element": "Arakiya shouts only the subject of her declaration, holding the rest back.",
+      "final_text": "Whether she really cared to hear the answer or not, Priscilla met Arakiya’s quiet appeal with that provocative prompt. At that, Arakiya lifted her head and roared, “I!”"
+    },
+    {
+      "block": 67,
+      "decision": "amend",
+      "element": "The narration bends with her knees into the next shouted line rather than stopping at a full sentence.",
+      "final_text": "Arakiya bent her knees, her slender frame dipping as she roared,"
+    },
+    {
+      "block": 68,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 69,
+      "decision": "amend",
+      "element": "The sentence leads the reader toward Priscilla as the target before explicitly negating it.",
+      "final_text": "The target of Arakiya’s sudden outburst was Priscilla, standing before her and refusing to listen. Except it wasn’t."
+    },
+    {
+      "block": 70,
+      "decision": "amend",
+      "element": "The repeated reference to the target and Priscilla's position directly in front of Arakiya carry the misdirection.",
+      "final_text": "Arakiya’s single eye shifted away from Priscilla directly before her and turned in an altogether unexpected direction. The target of her fury was the man still watching events unfold from the balcony, Abel."
+    },
+    {
+      "block": 72,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 76,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 77,
+      "decision": "amend",
+      "element": "Subaru objects to what Priscilla is saying as he trails off.",
+      "final_text": "“This isn’t the time to go on about that…”"
+    },
+    {
+      "block": 82,
+      "decision": "amend",
+      "element": "Abel is still holding the railing and has yet to dangle from the curtain.",
+      "final_text": "Abel held on to the railing of the half-collapsed balcony, blood running from his forehead."
+    },
+    {
+      "block": 84,
+      "decision": "amend",
+      "element": "The narrator stresses that Abel’s lack of strength for the matchup is common knowledge.",
+      "final_text": "Unarmed as ever, Abel lacked the strength to face one of the Empire’s mightiest warriors, and everyone knew it. Why did he not despair? Subaru could not understand it."
+    },
+    {
+      "block": 92,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 95,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 100,
+      "decision": "amend",
+      "element": "The tornado scattered rank-and-file soldiers, and the transformation caps an escalation.",
+      "final_text": "Fire that burned Mizelda, a violent tornado that scattered the rank and file, candywork that braced the falling pillar, a gale that disarmed Rem, and now she had even turned part of her own body into flame."
+    },
+    {
+      "block": 103,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 105,
+      "decision": "amend",
+      "element": "Abel’s fate is Subaru’s one certainty amid the unknowns.",
+      "final_text": "That alone was certain, and alarm and tension narrowed the pupils of Subaru’s dark eyes."
+    },
+    {
+      "block": 109,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 110,
+      "decision": "amend",
+      "element": "The narration turns from Arakiya’s motion to the other fighter landing and stamping his feet.",
+      "final_text": "The newcomer, meanwhile, landed after his full-power sneak attack was effortlessly parried and stamped his feet in frustration, crying, “Daaaah!”"
+    },
+    {
+      "block": 111,
+      "decision": "amend",
+      "element": "Al’s first complaint is a rough yelp of pain, and his last remark drops into a deflated grumble.",
+      "final_text": "“Dammit, my arm’s killing me! Don’t go batting away a guy’s best shot like it’s nothing. Really gets me down.”"
+    },
+    {
+      "block": 112,
+      "decision": "amend",
+      "element": "Al caps the exchange with whining.",
+      "final_text": "Retreating and shaking the arm that had been knocked aside, the man capped the whole chain of events with a whine. Once again, it was someone Subaru never would have imagined seeing here."
+    },
+    {
+      "block": 113,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 116,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 117,
+      "decision": "amend",
+      "element": "Al talks loosely about crossing the border, and the reunion is a strange chance encounter.",
+      "final_text": "“Yo, bro! Never figured I’d cross the border and run into you on the other side. Much as I’d love to give my thoughts on that outfit of yours and celebrate this crazy chance meeting together…”"
+    },
+    {
+      "block": 121,
+      "decision": "amend",
+      "element": "Al picks up on Subaru’s surprise, which could be at either his defense or the branch.",
+      "final_text": "“Go ahead and be surprised. Ain’t like I got it right on the first try.”"
+    },
+    {
+      "block": 122,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 129,
+      "decision": "amend",
+      "element": "Al plays down the hurt before putting the emphasis on their history.",
+      "final_text": "“That kinda hurts, you know. After we trusted each other with our lives!”"
+    },
+    {
+      "block": 130,
+      "decision": "amend",
+      "element": "Arakiya is puzzled by Al’s familiarity, and the fragment comes from the floor.",
+      "final_text": "Arakiya knitted her brows in puzzlement at Al’s familiar tone. He kicked a piece of the broken floor at her slender frame to keep her at bay and backed off to put some distance between them."
+    },
+    {
+      "block": 132,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 134,
+      "decision": "amend",
+      "element": "The mocking comparison is expressly to how Al looks now.",
+      "final_text": "“In appearance, at least, you would look much as you do now, would you not?”"
+    },
+    {
+      "block": 135,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 137,
+      "decision": "amend",
+      "element": "The strikes come in rapid succession as Al desperately parries them one by one.",
+      "final_text": "Arakiya wheeled through the air more freely than a bird. Her branch struck out again and again, and Al desperately parried one blow, then another."
+    },
+    {
+      "block": 139,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 145,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 152,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 154,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 155,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 161,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 162,
+      "decision": "amend",
+      "element": "The strike is still imminent when the narration breaks off.",
+      "final_text": "Al lost his balance and was about to take the next attack without a guard—and that was when it happened."
+    },
+    {
+      "block": 165,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 167,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 171,
+      "decision": "amend",
+      "element": "Abel’s command has a grand, almost ceremonious delivery as well as sternness.",
+      "final_text": "It was the dangling Abel whose voice rang out, more stern than angry, more grandiose than arrogant. Still hanging from the drapery, he shouted the moment an opening appeared in the battle overhead."
+    },
+    {
+      "block": 173,
+      "decision": "amend",
+      "element": "Al asks to be let in on the trick later in his usual rough register.",
+      "final_text": "“Tell me the trick later, would ya!!”"
+    },
+    {
+      "block": 175,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 176,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 178,
+      "decision": "amend",
+      "element": "Priscilla curtly dismisses what Al did.",
+      "final_text": "Seeing Al’s little trick to spare her life, Priscilla spat out the curt remark."
+    },
+    {
+      "block": 179,
+      "decision": "amend",
+      "element": "Priscilla’s arrogance and her accurate advance prediction are both explicit.",
+      "final_text": "And that arrogant, farseeing schemer had seen what was coming."
+    },
+    {
+      "block": 182,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 183,
+      "decision": "amend",
+      "element": "The impossibility applies to the blow in front of them.",
+      "final_text": "A ghastly sight, but it could not be a fatal blow."
+    },
+    {
+      "block": 189,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 190,
+      "decision": "amend",
+      "element": "The opening dash supplies the interruption without an added exclamation.",
+      "final_text": "—A black shadow came hurtling furiously at Arakiya’s back."
+    },
+    {
+      "block": 192,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 193,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 194,
+      "decision": "amend",
+      "element": "The first dash leads into Subaru's startled recognition, and the narration ends without a second dash.",
+      "final_text": "A tall, well-conditioned figure, wounded and charred black, black hair streaked with red dye, and the white markings of the People of Shudraq painted on her skin—Subaru recognized her with a start and cried out."
+    },
+    {
+      "block": 197,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 198,
+      "decision": "amend",
+      "element": "The attacks look as though they are consuming her life, without ascribing that intention to her.",
+      "final_text": "When Arakiya burst in, Mizelda had been a victim of her first attack. Still a painful sight, burned all over by the flames, she kept attacking as though she were burning her very life away."
+    },
+    {
+      "block": 200,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 206,
+      "decision": "amend",
+      "element": "Arakiya swings the branch roughly, with no suggestion that she lacks control of it.",
+      "final_text": "Mizelda was burning through what remained of her life with every attack, yet Arakiya grimaced in annoyance and parried them all easily with rough swings of her wooden branch."
+    },
+    {
+      "block": 208,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 209,
+      "decision": "amend",
+      "element": "The sound is sickening, with its exact quality unspecified.",
+      "final_text": "With a sickening sound, the wooden branch pierced Mizelda’s abdominal muscles, hardened like steel from training, without meeting any resistance."
+    },
+    {
+      "block": 210,
+      "decision": "amend",
+      "element": "The final phrase keeps the emphasis on the tough body being driven toward death.",
+      "final_text": "It churned up Mizelda’s insides without restraint, destroying vital organs wholesale as if to drive that tough Amazon body to its death—"
+    },
+    {
+      "block": 214,
+      "decision": "amend",
+      "element": "Blood foams at the corner of Mizelda’s mouth, and the grin shows the blood staining her white teeth.",
+      "final_text": "Bloody froth gathered at the corner of Mizelda’s mouth as her eyes shone fiercely. She grinned ferociously, blood staining her white teeth, and clamped both hands around Arakiya’s right hand, the one holding the branch."
+    },
+    {
+      "block": 215,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 218,
+      "decision": "amend",
+      "element": "Mizelda creates the opening by giving of herself, in a context that gives the act the force of self-sacrifice.",
+      "final_text": "Yet not one of their allies, Subaru included, could capitalize on the instant Abel’s cunning and Mizelda’s self-sacrifice had created."
+    },
+    {
+      "block": 220,
+      "decision": "amend",
+      "element": "Rem’s long-standing trouble with her legs limits her, with the precise impairment unspecified.",
+      "final_text": "Even Rem, who had brought down the pillar, could not reach them in that instant because of the longstanding trouble with her legs."
+    },
+    {
+      "block": 223,
+      "decision": "amend",
+      "element": "The plea brings about Priscilla’s swing and carries no suggestion of payment.",
+      "final_text": "“—Hold your head as high as you like, daughter of the oni. It was your plea that called forth this single swing of my blade.”"
+    },
+    {
+      "block": 224,
+      "decision": "amend",
+      "element": "The narration marks a third party as a separate case before revealing what she does.",
+      "final_text": "Except their allies couldn’t reach her. A third party was another matter."
+    },
+    {
+      "block": 227,
+      "decision": "amend",
+      "element": "Arakiya only starts to counter and means to slam Mizelda into the person behind her.",
+      "final_text": "In an instant, Arakiya sensed the presence closing in behind her and started to counter. She meant to send the tall Mizelda, still gripping her arm, crashing into the enemy behind her."
+    },
+    {
+      "block": 228,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 232,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 233,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 234,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 239,
+      "decision": "amend",
+      "element": "Churning the air with sword and flame is the narrator’s comparison for the state of affairs.",
+      "final_text": "Events had kept whirling madly, as if sword and flame were endlessly churning the air, until sudden silence swallowed it all. To Subaru it felt as though time itself had stopped."
+    },
+    {
+      "block": 242,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 245,
+      "decision": "amend",
+      "element": "Rem inhales sharply and shows desperate resolve as she puts both hands on Mizelda.",
+      "final_text": "Kneeling beside her, Rem drew a sharp breath and pressed both hands to Mizelda’s body, her face set in desperate resolve, trying to keep her alive with the faint glow of healing magic."
+    },
+    {
+      "block": 253,
+      "decision": "amend",
+      "element": "Abel’s comeback is the immediate cause of Subaru’s grimace.",
+      "final_text": "Grimacing at Abel, who always had a comeback, Subaru grabbed the drapery and began pulling him up."
+    },
+    {
+      "block": 254,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 257,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 262,
+      "decision": "amend",
+      "element": "Subaru grasps the hand as it comes within reach and relies on the sensation of Abel gripping back.",
+      "final_text": "Clenching his back teeth, Subaru dragged on the drapery and caught Abel’s hand as soon as it came within reach. Feeling that hand grip his in return, he somehow hauled up a man taller than himself."
+    },
+    {
+      "block": 263,
+      "decision": "amend",
+      "element": "Subaru lands on his backside, and Abel is the subject of the beat leading into dialogue.",
+      "final_text": "Subaru landed on his backside. In front of him, Abel had made it back up and was slightly out of breath as he said,"
+    },
+    {
+      "block": 268,
+      "decision": "amend",
+      "element": "Priscilla forbids Subaru to act on his own authority.",
+      "final_text": "“—Do not move without my leave, common fool. Who, precisely, do you take to be in command here?”"
+    },
+    {
+      "block": 271,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 278,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 279,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 280,
+      "decision": "amend",
+      "element": "The narrator notes the echo of the earlier name in the same beat, leaving it implicit as the source does.",
+      "final_text": "From one knee on the floor, Abel addressed Priscilla by a different name. Yet it was a name Arakiya had uttered as well, before she fell."
+    },
+    {
+      "block": 282,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 286,
+      "decision": "amend",
+      "element": "The flame and lightning are comparisons for the pressure from their gazes, and Subaru is already caught up in it.",
+      "final_text": "Their gazes clashed in a storm with the force of flame or lightning. Subaru, caught up in it beside them, could only bow his head to keep from being blown away."
+    },
+    {
+      "block": 290,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 291,
+      "decision": "amend",
+      "element": "The ending connects to the suspended lead-in, delaying the revelation of Al’s predicament and ending on the unanswered plea.",
+      "final_text": "only the pitiful voice of Al, knocked off the balcony and caught on an exterior crystal lamp, stirred the air with a plea for help that went unanswered."
+    }
+  ],
+  "limitations": []
+}

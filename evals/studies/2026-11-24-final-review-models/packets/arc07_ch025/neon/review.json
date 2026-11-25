@@ -1,0 +1,133 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 292
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 7,
+      "jp_quote": "何故、ここに彼女がいるのか。",
+      "before": "Why was she here in the Vollachian Empire?",
+      "after": "Why was she here?",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "The Japanese states only ここに ('here') without naming the Vollachian Empire; removing the added gloss restores fidelity and keeps the crisp parallelism with blocks 8 and 9."
+    },
+    {
+      "id": "C002",
+      "block": 21,
+      "jp_quote": "そして、それを成し遂げたのが――、",
+      "before": "And facing the culprit behind that devastation—",
+      "after": "And the one who had wrought that devastation was—",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The Japanese directly introduces the perpetrator leading into Priscilla naming Arakiya in block 22; the draft's 'And facing the culprit...' shifted the meaning and left an ungrammatical dangling fragment."
+    },
+    {
+      "id": "C003",
+      "block": 25,
+      "jp_quote": "帝国一将『弐』のアラキア。",
+      "before": "Imperial First General of the Second Seat, Arakiya.",
+      "after": "Imperial First General Arakiya, the Two.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "references.md establishes 『弐』 → the Two for the Nine Divine Generals seat labels, kept distinct from rank wording such as 一将 → First General."
+    },
+    {
+      "id": "C004",
+      "block": 26,
+      "jp_quote": "その看板に違わぬ実力の片鱗を見せつけた存在。",
+      "before": "she had just demonstrated overwhelming power worthy of that title.",
+      "after": "she had just shown a glimpse of power worthy of that title.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "The Japanese specifies 実力の片鱗 ('a glimpse of [her] power'), indicating she had only revealed a fraction of her strength rather than 'overwhelming power.'"
+    },
+    {
+      "id": "C005",
+      "block": 72,
+      "jp_quote": "狙いをバルコニーのアベルへと定めた。",
+      "before": "on a direct trajectory toward the balcony.",
+      "after": "on a direct trajectory toward Abel on the balcony.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "The Japanese explicitly names Abel (バルコニーのアベル) as the target of Arakiya's leap, which was omitted in the draft."
+    },
+    {
+      "id": "C006",
+      "block": 95,
+      "jp_quote": "しかし、相手は『九神将』、それも『弐』の実力者なのだ。",
+      "before": "His attacker, however, was the Second of the Nine Divine Generals.",
+      "after": "His attacker, however, was one of the Nine Divine Generals—the Two, no less.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "references.md specifies 『弐』 → the Two for the Nine Divine Generals seat labels rather than 'the Second.'"
+    },
+    {
+      "id": "C007",
+      "block": 109,
+      "jp_quote": "身幅の分厚い青龍刀の剣撃、",
+      "before": "swung a heavy, broad-bladed broadsword",
+      "after": "swung a heavy, thick-bladed broadsword",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "'broad-bladed broadsword' is tautological in English, while 'thick-bladed' matches 分厚い and preserves the project rendering 青龍刀 → broadsword."
+    },
+    {
+      "id": "C008",
+      "block": 111,
+      "jp_quote": "「クソ、腕が痛ぇ！",
+      "before": "“Dammit, my wrist is killing me!",
+      "after": "“Dammit, my arm is killing me!",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The Japanese says 腕 ('arm'), matching 払われた腕 in block 112, rather than 'wrist.'"
+    },
+    {
+      "id": "C009",
+      "block": 112,
+      "jp_quote": "それをしたのは、またしてもスバルの想像の埒外の人物だった。",
+      "before": "Once again, he was someone Subaru had half expected.",
+      "after": "Once again, he was someone completely beyond Subaru’s expectations.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "想像の埒外 means outside the bounds of imagination / completely unexpected—the opposite of 'half expected'—and sets up Subaru's realization in block 114 that he should have expected him."
+    },
+    {
+      "id": "C010",
+      "block": 183,
+      "jp_quote": "痛々しい惨状、だが、致命打にはなり得ない。",
+      "before": "A ghastly sight, and a fatal blow.",
+      "after": "A ghastly sight—yet it could not be a fatal blow.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "The draft dropped the negation in 致命打にはなり得ない and reversed だが to 'and,' wrongly calling Al's blunt-edge strike a fatal blow when the Japanese explicitly states it could not be fatal."
+    },
+    {
+      "id": "C011",
+      "block": 257,
+      "jp_quote": "治癒魔法を使えるものが貴重な環境では、魔法に頼らない応急手当も必要になる。意識を手放している余裕などない。",
+      "before": "With so few people able to use healing magic, they also needed first aid that did not rely on magic.",
+      "after": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. He had no room to let himself pass out.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "The second sentence of the Japanese block (意識を手放している余裕などない。) was dropped from the draft."
+    },
+    {
+      "id": "C012",
+      "block": 279,
+      "jp_quote": "動けず、喋れないスバルに代わり、そう口を開いたのはアベルだった。",
+      "before": "Unable to move or speak, Subaru was answered for by Abel.",
+      "after": "In place of Subaru, who could neither move nor speak, it was Abel who spoke up.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "'Subaru was answered for by Abel' is awkward passive English and shifts 口を開いた ('spoke up'); active phrasing is clearer and more natural."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

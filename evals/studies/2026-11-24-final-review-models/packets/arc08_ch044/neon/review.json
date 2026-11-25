@@ -1,0 +1,123 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 252
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 15,
+      "jp_quote": "しかし、プレアデス監視塔と帝都決戦と、エミリアは二度も『龍』と激突する機会を得て、そのどちらでも見事に生還を果たした。",
+      "before": "and now in the battle for the Imperial Capital",
+      "after": "and in the battle for the Imperial Capital",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "The Japanese refers to the earlier decisive battle for the Imperial Capital (from which Emilia already survived and told Garfiel about Mezoreia), not the current fight; adding 'now' distorts the timeline."
+    },
+    {
+      "id": "C002",
+      "block": 31,
+      "jp_quote": "息吹を浴びた左腕を焦げ付かせながら、",
+      "before": "With his right arm scorched by the blast",
+      "after": "With his left arm scorched by the blast",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "左腕 means Garfiel's left arm, not his right arm."
+    },
+    {
+      "id": "C003",
+      "block": 36,
+      "jp_quote": "メゾレイアがひと際大きく息を吐いた。",
+      "before": "who let out an especially loud huff",
+      "after": "who exhaled an especially huge breath",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "In context, 息を吐いた is Mezoreia unleashing a massive breath blast that blows the thrown house apart in block 38, rather than merely letting out a loud huff."
+    },
+    {
+      "id": "C004",
+      "block": 43,
+      "jp_quote": "『めぇええざああわぁぁありぃぃぃだっちゃぁぁぁ！！』",
+      "before": "“Soooo in the waaay, miiiind!!”",
+      "after": "“Whaaat an eyeeesore, miiiind!!”",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "目障り means 'eyesore' rather than 'in the way' (which rendered 邪魔 in block 37), so 'eyesore' preserves the distinct Japanese wording and its elongated delivery."
+    },
+    {
+      "id": "C005",
+      "block": 49,
+      "jp_quote": "左右から竜爪を叩き付ける。",
+      "before": "slammed its dragon claws down from both sides",
+      "after": "slammed its dragon claws in from both sides",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The claws close in horizontally from left and right in a clapping motion (confirmed in block 50), not downward."
+    },
+    {
+      "id": "C006",
+      "block": 97,
+      "jp_quote": "と、ガーフィールの静かな声音にハインケルが目を見張った。",
+      "before": "at the sudden edge in Garfiel’s tone.",
+      "after": "at Garfiel’s quiet tone.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "静かな声音 means a quiet, calm voice rather than a 'sudden edge,' which reverses the register of Garfiel's delivery."
+    },
+    {
+      "id": "C007",
+      "block": 155,
+      "jp_quote": "「そう？　それならいいんだけど、",
+      "before": "“You think so? Well, if you say so, that’s good,",
+      "after": "“Really? Well, if you say so, that’s good,",
+      "category": "meaning",
+      "severity": "polish",
+      "rationale": "そう？ in response to Subaru's 'I'm fine. Trust me' means 'Really?' rather than 'You think so?', which sounds slightly off here."
+    },
+    {
+      "id": "C008",
+      "block": 162,
+      "jp_quote": "アベルたち識者が戦況を確認しつつ、",
+      "before": "so Abel and Emilia could review the war situation",
+      "after": "so Abel and the other strategists could review the war situation",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "アベルたち識者 refers to Abel and the other strategists/learned minds, not Emilia, who is standing right next to Subaru in this scene."
+    },
+    {
+      "id": "C009",
+      "block": 174,
+      "jp_quote": "都市国家最強と名高いハリベル、彼のお墨付きに手放しに喜びかけたスバルは、続いたその言葉に目を丸くして、それから真剣に頷いた。",
+      "before": "Renowned as the strongest in the city-states, Halibel’s stamp of approval nearly had Subaru cheering outright—until the follow-up remark made his eyes go wide, followed by a serious nod.",
+      "after": "Getting the stamp of approval from Halibel—renowned as the strongest in the city-states—nearly had Subaru cheering outright, until the follow-up remark made his eyes go wide, followed by a serious nod.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes a dangling modifier that grammatically attributed 'renowned as the strongest in the city-states' to 'Halibel’s stamp of approval' instead of Halibel himself."
+    },
+    {
+      "id": "C010",
+      "block": 223,
+      "jp_quote": "ただ、適材適所っていうか……ハリベルさんには、他に止めてもらいたい相手がいる」",
+      "before": "Halibel-san. There’s someone else I need you to stop.”",
+      "after": "Halibel-san. It’s just, you know, the right person for the right job… There’s someone else I need you to stop.”",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the omitted clause ただ、適材適所っていうか…… ('It's just, you know, the right person for the right job…'), which directly answers Halibel's tactical question."
+    },
+    {
+      "id": "C011",
+      "block": 250,
+      "jp_quote": "これは、ナツキ・スバルができることをしただけ。",
+      "before": "doing what only he could do.",
+      "after": "doing what he could do.",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "The Japanese has no 'only' (しか), and keeping it plain preserves the direct echo with Subaru's line in block 240 ('I'm gonna do what I can do')."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

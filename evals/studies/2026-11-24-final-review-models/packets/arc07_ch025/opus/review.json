@@ -1,0 +1,342 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 292
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 7,
+      "jp_quote": "何故、ここに彼女がいるのか。",
+      "before": "Why was she here in the Vollachian Empire?",
+      "after": "Why was she here?",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "The source asks only why she is here; 'in the Vollachian Empire' is added."
+    },
+    {
+      "id": "C002",
+      "block": 17,
+      "jp_quote": "ゆっくりと状況は動く",
+      "before": "the situation on the floor began to move once more.",
+      "after": "the situation slowly began to move.",
+      "category": "omission",
+      "severity": "polish",
+      "rationale": "Restores ゆっくりと (slowly); 'on the floor' and 'once more' are unsupported."
+    },
+    {
+      "id": "C003",
+      "block": 21,
+      "jp_quote": "そして、それを成し遂げたのが――、",
+      "before": "And facing the culprit behind that devastation—",
+      "after": "And the one who had wrought all that was—",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The source sets up the identity of the one responsible, answered by the next line; 'facing' adds an action not in the Japanese."
+    },
+    {
+      "id": "C004",
+      "block": 25,
+      "jp_quote": "帝国一将『弐』のアラキア",
+      "before": "Imperial First General of the Second Seat, Arakiya.",
+      "after": "Imperial First General Arakiya, the Two.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Applies the project convention 『弐』 → the Two, kept distinct from the rank First General."
+    },
+    {
+      "id": "C005",
+      "block": 26,
+      "jp_quote": "その看板に違わぬ実力の片鱗を見せつけた",
+      "before": "she had just demonstrated overwhelming power worthy of that title. Meeting Priscilla’s iron-willed gaze with her uncovered crimson right eye",
+      "after": "she had just shown a glimpse of power that lived up to that billing. Meeting Priscilla’s iron-willed gaze head-on with the crimson right eye her eyepatch left uncovered",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "片鱗 is a glimpse, not a full demonstration; restores the eyepatch and 真っ向から."
+    },
+    {
+      "id": "C006",
+      "block": 37,
+      "jp_quote": "あるいはそのまま、彼女はプリシラの胸に飛び込もうとしたのかもしれない。",
+      "before": "tried to step forward—ready to throw herself straight into Priscilla’s arms right then and there.",
+      "after": "tried to step forward. Perhaps she meant to throw herself straight into Priscilla’s arms right then and there.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restores the narrator's hedge かもしれない."
+    },
+    {
+      "id": "C007",
+      "block": 38,
+      "jp_quote": "従おうとしたのだろう",
+      "before": "To embrace her and give in to the violent emotion welling up inside her chest.",
+      "after": "To embrace her, no doubt, and give in to the violent emotion welling up inside her chest.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restores the conjectural のだろう."
+    },
+    {
+      "id": "C008",
+      "block": 52,
+      "jp_quote": "アラキアへの歩み寄りを完全に遮断している",
+      "before": "slamming the door shut on Arakiya’s joy.",
+      "after": "slamming the door shut on any attempt by Arakiya to draw near.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "歩み寄り is Arakiya's approach toward her, not her joy."
+    },
+    {
+      "id": "C009",
+      "block": 53,
+      "jp_quote": "その隔絶がアラキアにもわかったのだろう。",
+      "before": "Even Arakiya could not miss the rejection in that tone.",
+      "after": "Arakiya, too, must have sensed that gulf.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restores the conjecture and removes the implied 'even she' slight; 隔絶 is a gulf/severance."
+    },
+    {
+      "id": "C010",
+      "block": 58,
+      "jp_quote": "興醒めじゃな。",
+      "before": "How thoroughly tiresome.",
+      "after": "How disenchanting.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "興醒め is echoed in block 62 (興醒めと言われて); a matching word preserves the callback."
+    },
+    {
+      "id": "C011",
+      "block": 62,
+      "jp_quote": "真っ向から興醒めと言われて瞳を揺らしたアラキアは、その傷に蹲ってもおかしくなかった。しかし、彼女は蹲る代わりに、その赤い隻眼に激情を宿す。",
+      "before": "Rejected coldly to her face, Arakiya looked ready to crumple to her knees on the spot. Instead of collapsing, however, a fierce, desperate light flared inside her single crimson eye.",
+      "after": "Called disenchanting to her face, her eye wavering, Arakiya could well have crumpled under that wound. Instead of crumpling, however, she let a violent emotion kindle in her single crimson eye.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Restores the 興醒め echo, the wavering eye, the hedge おかしくなかった, the 蹲る repetition and 激情 (violent emotion)."
+    },
+    {
+      "id": "C012",
+      "block": 70,
+      "jp_quote": "見当違いの方向へと向く。激情の矛先、それが向いたのはなおもバルコニーで成り行きを見守るアベルだ。",
+      "before": "Swinging her single crimson eye past Priscilla’s shoulder, Arakiya locked her sights squarely onto the man still standing out on the shattered balcony—Abel.",
+      "after": "Her single eye slid off Priscilla in front of her and turned somewhere else entirely. The target of her violent emotion was Abel, still watching events unfold from the balcony.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores 見当違いの方向, the repeated 激情の矛先 and 成り行きを見守る."
+    },
+    {
+      "id": "C013",
+      "block": 72,
+      "jp_quote": "激情に瞳を燃やして…彼女はプリシラとの間の炎の障壁を無視し、狙いをバルコニーのアベルへと定めた。",
+      "before": "Her eye blazing with fanatical purpose, Arakiya launched her slender frame high into the air, vaulting clean over Priscilla’s line of fire on a direct trajectory toward the balcony.",
+      "after": "Her eye blazing with violent emotion, Arakiya launched her slender frame high into the air. Ignoring the wall of flame between her and Priscilla, she set her sights on Abel on the balcony.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "'Line of fire' misreads the flame barrier; 激情 is violent emotion, not fanatical purpose."
+    },
+    {
+      "id": "C014",
+      "block": 82,
+      "jp_quote": "半壊したバルコニーの手すりに掴まり",
+      "before": "Out on the half-collapsed stone balcony, blood trickling down his forehead, Abel stood gripping the cracked stone balustrade with one hand.",
+      "after": "Out on the half-collapsed balcony, blood trickling down his forehead, Abel gripped its railing.",
+      "category": "addition",
+      "severity": "polish",
+      "rationale": "Removes added 'stone', 'cracked' and 'with one hand'."
+    },
+    {
+      "id": "C015",
+      "block": 95,
+      "jp_quote": "『九神将』、それも『弐』の実力者なのだ",
+      "before": "His attacker, however, was the Second of the Nine Divine Generals.",
+      "after": "His attacker, however, was one of the Nine Divine Generals—and the Two at that.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Applies the seat label convention 『弐』 → the Two and keeps それも emphasis."
+    },
+    {
+      "id": "C016",
+      "block": 109,
+      "jp_quote": "それをアラキアは手首を返して枝で打ち払い、しかし、突進の勢いを削がれて宙へ舞い上がる。",
+      "before": "Forced to flick her wrist to parry the heavy steel blade with her wooden branch, Arakiya had her forward momentum deflected, sending her rising through the air.",
+      "after": "Arakiya flicked her wrist and batted the heavy blade away with her wooden branch—but the blow sapped her charge of its momentum, and she went sailing up into the air.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "'Forced to' is unsupported; the source has her parry easily but lose her momentum."
+    },
+    {
+      "id": "C017",
+      "block": 111,
+      "jp_quote": "クソ、腕が痛ぇ！　人の渾身を軽々と打ち返すんじゃねぇよ",
+      "before": "Dammit, my wrist is killing me! Don’t just bat away a guy’s full-power sneak attack with a twig like it’s nothing",
+      "after": "Dammit, my arm’s killing me! Don’t just bat away a guy’s all-out swing like it’s nothing",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "腕 is the arm (matching block 112's 払われた腕); 'with a twig' is added."
+    },
+    {
+      "id": "C018",
+      "block": 112,
+      "jp_quote": "またしてもスバルの想像の埒外の人物だった",
+      "before": "Once again, he was someone Subaru had half expected.",
+      "after": "Once again, it was someone utterly beyond anything Subaru had imagined.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Reversed meaning: 想像の埒外 means outside his imagination, not expected."
+    },
+    {
+      "id": "C019",
+      "block": 113,
+      "jp_quote": "異様な風体の男だ。野伏せりか野盗といった風貌",
+      "before": "He was a man clad in a pitch-black full-face helm and rough, bandit-like clothing—his thick right arm gripping the heavy curved broadsword, and his left arm missing from the shoulder.",
+      "after": "He was a man of outlandish appearance, his head encased in a pitch-black full-face helm and everything below the neck done up in bandit fashion. Looking every bit the brigand or highwayman, he was most notable for his missing arm: opposite the thick right arm gripping the broadsword, his left was gone from the shoulder.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores 異様な風体, 野伏せりか野盗といった風貌 and 特徴的 (most notable)."
+    },
+    {
+      "id": "C020",
+      "block": 116,
+      "jp_quote": "「――アル？」",
+      "before": "“—Al?!”",
+      "after": "“—Al?”",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Source has a plain question mark."
+    },
+    {
+      "id": "C021",
+      "block": 121,
+      "jp_quote": "驚いてくれていいぜ。",
+      "before": "“Feel free to be impressed, bro—took me more than one try",
+      "after": "“Feel free to be impressed—took me more than one try",
+      "category": "addition",
+      "severity": "polish",
+      "rationale": "No 兄弟 in this line."
+    },
+    {
+      "id": "C022",
+      "block": 128,
+      "jp_quote": "「……誰？」",
+      "before": "“…Who are you?”",
+      "after": "“…Who?”",
+      "category": "voice",
+      "severity": "polish",
+      "rationale": "Arakiya is terse and fragmentary; the source is a bare 誰."
+    },
+    {
+      "id": "C023",
+      "block": 129,
+      "jp_quote": "その言われよう、地味にオレも傷付くぜ。",
+      "before": "“Ouch, ‘Who are you?’ cuts a guy deep!",
+      "after": "“Ouch, being asked that kinda stings, y’know.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "地味に is a low-key sting, not a deep cut; follows C022."
+    },
+    {
+      "id": "C024",
+      "block": 139,
+      "jp_quote": "年頃の娘にそう言われっと、オッサンの心は本気で痛むぜ",
+      "before": "Hearing a pretty young girl say ‘You’re in the way’ with that much venom really hurts a middle-aged guy’s feelings, you know!",
+      "after": "Getting told that by a girl in her prime really hurts an old guy’s heart, you know!",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "'Pretty' and 'with that much venom' are added; 年頃の娘 is a young woman of that age."
+    },
+    {
+      "id": "C025",
+      "block": 179,
+      "jp_quote": "傲岸不遜な深謀遠慮の持ち主たる彼女の眼力",
+      "before": "And the insight of that arrogant, farseeing schemer proved right.",
+      "after": "And the keen eye of that arrogant, farsighted woman read the outcome correctly.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "深謀遠慮 is foresight; 'schemer' adds a negative judgment; 予見 is foreseeing."
+    },
+    {
+      "id": "C026",
+      "block": 182,
+      "jp_quote": "褐色の肌を折れた骨が突き破り",
+      "before": "her elbow bending backward as jagged white bone punched through",
+      "after": "her elbow bending backward as broken bone punched through",
+      "category": "addition",
+      "severity": "polish",
+      "rationale": "'Jagged white' is added; the source says 折れた骨."
+    },
+    {
+      "id": "C027",
+      "block": 183,
+      "jp_quote": "痛々しい惨状、だが、致命打にはなり得ない。",
+      "before": "A ghastly sight, and a fatal blow.",
+      "after": "A ghastly sight—but nowhere near a fatal blow.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Reversed negation: 致命打にはなり得ない means it could not be fatal, which drives the next beat."
+    },
+    {
+      "id": "C028",
+      "block": 233,
+      "jp_quote": "交わされた過去の約束、その真意は余人には立ち入る資格もない。",
+      "before": "What past promise lay between them, no outsider had the right to intrude upon its true meaning.",
+      "after": "A promise exchanged in the past—no outsider had the right to intrude upon its true meaning.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes an ungrammatical sentence without changing meaning."
+    },
+    {
+      "id": "C029",
+      "block": 247,
+      "jp_quote": "「――ぁ」",
+      "before": "“—Ah!”",
+      "after": "“—Ah.”",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "The source is a faint ぁ with no exclamation."
+    },
+    {
+      "id": "C030",
+      "block": 257,
+      "jp_quote": "意識を手放している余裕などない。",
+      "before": "With so few people able to use healing magic, they also needed first aid that did not rely on magic.",
+      "after": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. There was no time to be letting go of consciousness.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the dropped second sentence."
+    },
+    {
+      "id": "C031",
+      "block": 278,
+      "jp_quote": "業腹だが、この状況の支配者は貴様であろうよ",
+      "before": "Galling as it is to admit, the master of the board at this moment is undeniably you—Priska Benedict.",
+      "after": "Galling as it is to admit, the master of this situation must be you—Priska Benedict.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Removes the added board metaphor so 支配者 echoes Priscilla's line in block 268; であろうよ is assertive conjecture, not 'undeniably'."
+    },
+    {
+      "id": "C032",
+      "block": 279,
+      "jp_quote": "動けず、喋れないスバルに代わり、そう口を開いたのはアベルだった。",
+      "before": "Unable to move or speak, Subaru was answered for by Abel.",
+      "after": "It was Abel who spoke up in place of Subaru, who could neither move nor speak.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The passive construction is awkward and blurs who spoke."
+    }
+  ],
+  "unresolved": [
+    {
+      "block": 100,
+      "jp_quote": "倒れる柱を支えた飴細工",
+      "en_quote": "taffy-like supports that held up the falling pillars",
+      "concern": "柱 is number-neutral; the plural depends on the earlier chapter's scene, which is not in the packet."
+    }
+  ],
+  "limitations": [
+    "Only the packet was available; continuity with earlier chapters (e.g. pillar count, Mizelda's knife type) could not be checked."
+  ]
+}

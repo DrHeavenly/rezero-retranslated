@@ -1,0 +1,410 @@
+{
+  "coverage": {
+    "blocks_listed": 76,
+    "blocks_checked": 76,
+    "complete": true
+  },
+  "decisions": [
+    {
+      "block": 11,
+      "decision": "amend",
+      "element": "The declaration gets both of them past their hesitation before Felt steps forward.",
+      "final_text": "She said it to get them both past any last hesitation, then broke through that thin film of resistance and stepped forward."
+    },
+    {
+      "block": 12,
+      "decision": "amend",
+      "element": "Felt appears in the opening. The Japanese leaves the exact motion of her head unspecified.",
+      "final_text": "Her knight—Reinhard—nodded and opened the door. When Felt appeared in the open doorway, she found the chamber as crowded as ever and thick with an eerie tension."
+    },
+    {
+      "block": 13,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 16,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 18,
+      "decision": "amend",
+      "element": "Constant demands are overwhelming Felt, as expressed by 忙殺.",
+      "final_text": "After all, she was swamped with having to meet people, far more than she’d ever met in the slums, and figure out what they were after. If she had been forced to rebuild that way of judging people from scratch, there was no telling how much grief it would have cost her."
+    },
+    {
+      "block": 20,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 24,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 25,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 27,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 28,
+      "decision": "amend",
+      "element": "The goodwill runs specifically from the other camp toward Felt’s side.",
+      "final_text": "If all the goodwill went one way, from them to us, they were the only ones at a disadvantage."
+    },
+    {
+      "block": 29,
+      "decision": "amend",
+      "element": "The prospective friendship is for after the Royal Selection. The review shifted it to a friendship developing since the start.",
+      "final_text": "Felt suspected that very thing had been Anastasia’s core strategy—her true aim in inviting the other camps to Priestella—though unfortunately for her, that calculation seemed to have been shattered now that things were headed toward friendship with Emilia after the Royal Selection."
+    },
+    {
+      "block": 34,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 41,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 46,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 48,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 49,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 51,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 54,
+      "decision": "amend",
+      "element": "Sakura drawls the question ending. Stretching ‘too’ gives that word extra emphasis.",
+      "final_text": "“So you’re going to make me out to be the villain too, are youuu, Tiga-chan? I’m already in a tough spot thanks to that girl’s selfishness, and now my only ally says that to me—I’m crushed, you knooow.”"
+    },
+    {
+      "block": 62,
+      "decision": "amend",
+      "element": "Tiga and Sakura conspicuously stand out from the castle’s atmosphere. ‘At odds’ suggests antagonism.",
+      "final_text": "Taking in the pair of them, Tiga and Sakura, Felt understood. There was no doubt that these two, who stood out so plainly against the mood in the castle, were the very reason Reinhard had hurried Felt away from the Royal Guest Hall—"
+    },
+    {
+      "block": 64,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 70,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 75,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 81,
+      "decision": "amend",
+      "element": "Sakura singles out the slums themselves as an example of the Church’s positive impact.",
+      "final_text": "“Oh myyy, do you dislike the Church too, Felt-chan? I’d like to think our activities have done some good in the slums too, for one thing, you knooow.”"
+    },
+    {
+      "block": 86,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 88,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 90,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 93,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 99,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 100,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 102,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 105,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 113,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 115,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 120,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 122,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 126,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 138,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 144,
+      "decision": "amend",
+      "element": "The woman made contact on her own. The sentence presents her Church affiliation and her initiative without specifying how she came.",
+      "final_text": "“The person from the Church of the Divine Dragon we have been discussing, who approached us on her own… is a woman with lovely golden hair and red eyes. Moreover…”"
+    },
+    {
+      "block": 146,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 148,
+      "decision": "amend",
+      "element": "Filore herself pointed out the shared name. The review correctly resolves who went missing.",
+      "final_text": "“She gave her name as Filore, saying it was the same as that of the girl who vanished fifteen years ago—the daughter of the King’s younger brother, Lord Ford Lugunica.”"
+    },
+    {
+      "block": 151,
+      "decision": "amend",
+      "element": "The passage stresses the significance that someone bearing that name exists.",
+      "final_text": "That name and the very existence of the person who bore it meant a great deal to the Kingdom of Lugunica. To Felt in particular, they meant a great, great deal."
+    },
+    {
+      "block": 152,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 154,
+      "decision": "amend",
+      "element": "Felt would have had to disregard others’ hopes completely. ‘Turn a blind eye’ recasts that as deliberately overlooking them.",
+      "final_text": "The age matched Felt’s, and Felt’s hair and eye colors matched the traits seen in the Lugunica royal family. Of course, Felt had never once thought of herself as a member of royalty, nor had she ever tried to exploit the notion. Yet she wasn’t selfish enough to ignore completely what those around her hoped she might be."
+    },
+    {
+      "block": 155,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 156,
+      "decision": "amend",
+      "element": "The narration narrows the scope from the whole kingdom to those who were there, including Reinhard.",
+      "final_text": "Whatever Felt thought she was, hopes and longings like those weren’t something people could just set aside. That was human nature. And there was no need to look as far as the Kingdom’s people at large. Even those involved who’d been there when the start of the Royal Selection was declared, even Reinhard himself, had harbored a sliver of that hope."
+    },
+    {
+      "block": 159,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 160,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 165,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 169,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 174,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 179,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 183,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 185,
+      "decision": "amend",
+      "element": "Felt receives the push from Reinhard unexpectedly. ‘As it turned out’ merely identifies who provided it.",
+      "final_text": "She had already known that, yet she had needed a push to plant her feet and own it outright. To her surprise, it was Reinhard who gave her that push. Felt was vexed, yet she didn’t click her tongue."
+    },
+    {
+      "block": 187,
+      "decision": "amend",
+      "element": "割り切り refers to Felt coming to terms with the situation internally.",
+      "final_text": "Felt had only just come to terms with it."
+    },
+    {
+      "block": 191,
+      "decision": "revert",
+      "element": "Felt is relieved to have steadied herself before the meeting. ‘Made up my mind’ suggests choosing a course of action.",
+      "final_text": "“Time to meet her face-to-face, huh. Good thing I got my head straight first.”"
+    },
+    {
+      "block": 203,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 206,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 209,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 210,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 214,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 216,
+      "decision": "amend",
+      "element": "Felt asks whether Filore’s presumed childhood luxury caused this particular height difference.",
+      "final_text": "“She’s way taller than me. Is that from livin’ in luxury as a kid?”"
+    },
+    {
+      "block": 217,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 219,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 222,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 228,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 230,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 235,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 239,
+      "decision": "amend",
+      "element": "Marcos completes Felt’s prompt with his eyewitness report. ‘So I understand’ makes it sound like secondhand information.",
+      "final_text": "“—That the wicked flame lodged within Duchess Crusch Karsten’s body has been cut off from what sustained it and lost its hold.”"
+    },
+    {
+      "block": 243,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 244,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 248,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 250,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 253,
+      "decision": "amend",
+      "element": "Felt checks the object by feel and flicks it at once. ‘Took a split second’ puts emphasis on a pause before the flick.",
+      "final_text": "At once, Felt checked by touch what was in her palm and flicked it straight ahead with her fingers—toward Filore."
+    },
+    {
+      "block": 255,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 258,
+      "decision": "amend",
+      "element": "The insignia shines in response to Filore holding it. ‘She was making’ suggests she was actively producing the effect.",
+      "final_text": "Felt pointed with a raised thumb toward Filore, who had cupped what she’d caught in both hands. There, between her palms, the insignia shone brilliantly at her touch."
+    },
+    {
+      "block": 259,
+      "decision": "keep",
+      "element": ""
+    }
+  ],
+  "limitations": []
+}

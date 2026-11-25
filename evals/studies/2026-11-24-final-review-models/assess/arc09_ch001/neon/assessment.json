@@ -1,0 +1,934 @@
+{
+  "coverage": {
+    "items_total": 66,
+    "items_assessed": 66,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 0,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Poetic, accurate rendering of the elliptical title 『祈りよ雲のように』."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "More literal to vocative 祈りよ, but slightly stiffer; defensible taste."}
+      }
+    },
+    {
+      "item": "I002",
+      "block": 1,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Literal 'were something that slipped by' for 〜ものだった is wordy and stiff."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Removes wordy 'were something that' and flows naturally."}
+      }
+    },
+    {
+      "item": "I003",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Stiff passive 'Called thus' with a dangling modifier ('brimming with more affection...')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Splits cleanly to fix the dangling modifier and passive opener."}
+      }
+    },
+    {
+      "item": "I004",
+      "block": 5,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'If you cut out that instant alone' is a literal calque of 切り取ってみれば that suggests deleting the moment."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Replaces awkward calque with idiomatic 'when taken on its own'."}
+      }
+    },
+    {
+      "item": "I005",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Top-heavy nominative absolute attaching Eugard's eyes to 'the gentle shimmer' as main subject."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Clean two-sentence structure and restores 細めて ('narrowed')."}
+      }
+    },
+    {
+      "item": "I006",
+      "block": 21,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "生かしてもらった ('kept me alive / sustained me') is rendered as 'let me live' (spared me), and 祝福 ('blessing') drifts to 'grace'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Accurately renders 生かしてもらった ('kept me alive'), 祝福 ('blessed me'), and 過ち ('wrong')."}
+      }
+    },
+    {
+      "item": "I007",
+      "block": 23,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier: 'burned by wrath...' grammatically modifies 'Eugard's hatred' instead of Eugard."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Fixes the dangling modifier cleanly."}
+      }
+    },
+    {
+      "item": "I008",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'At the sudden words of Eugard holding her in his arms' is clunky English."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "improves", "note": "Smooths the phrasing faithfully ('from Eugard as he held her in his arms')."},
+        "C": {"rating": "error", "note": "'Caught her breath' means recovering breath, misrendering 息を詰めた ('her breath caught')."}
+      }
+    },
+    {
+      "item": "I009",
+      "block": 28,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Defensible rendering of the 私→わっち pronoun shift into Yorna's archaic register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Smoother ('as for me—') but drops the archaic register cue; defensible trade-off."}
+      }
+    },
+    {
+      "item": "I010",
+      "block": 29,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural rendering of Eugard's line."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative for 十全に果たすことだ."}
+      }
+    },
+    {
+      "item": "I011",
+      "block": 33,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Echoing block 32's その幸福を願える, 願う means wishing her happiness/well; 'wished for her' implies wanting to obtain her."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Clarifies to 'wished her happiness', matching block 32."}
+      }
+    },
+    {
+      "item": "I012",
+      "block": 36,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Unidiomatic negative tag ('have no choice..., do I not.') with no corresponding Japanese particle."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Removes the awkward tag and carries Yorna's elevated register naturally ('devote the rest of my days')."}
+      }
+    },
+    {
+      "item": "I013",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Literal calque 'the distance ... drew closer than anything else' is illogical in English."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Recasts naturally ('no two people in the world were closer than this man and woman')."}
+      }
+    },
+    {
+      "item": "I014",
+      "block": 43,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Literal calque 'the distance slowly parted' is unidiomatic in English."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Fixes to 'they slowly drew apart' and smooths the eye-contact clause."}
+      }
+    },
+    {
+      "item": "I015",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Forever, without ever fading, I adore you' has an awkward dangling modifier ('without ever fading' attached to 'I')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Resolves the dangling modifier into natural, lyrical English."}
+      }
+    },
+    {
+      "item": "I016",
+      "block": 47,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling participles ('Exchanging a kiss, passing words of love..., the smile...')."
+      },
+      "versions": {
+        "A": {"rating": "improves", "note": "Fixes the dangling participles cleanly while preserving the lyrical cadence and その唇."},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Fixes the dangling participles cleanly."}
+      }
+    },
+    {
+      "item": "I017",
+      "block": 48,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and readable rendering of the closing sentence."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I018",
+      "block": 52,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and follows glossary city names."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic rephrasing."}
+      }
+    },
+    {
+      "item": "I019",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Wrapped the Vollachia Empire' is a literal, unidiomatic rendering of 包む for an abstract mood."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "More idiomatic ('settled over the Vollachia Empire')."}
+      }
+    },
+    {
+      "item": "I020",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible rephrasing."}
+      }
+    },
+    {
+      "item": "I021",
+      "block": 57,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Clunky parenthetical ('—so unlike himself, who answered all things...')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Unpacks the tangled parenthetical into clear, natural sentences."}
+      }
+    },
+    {
+      "item": "I022",
+      "block": 62,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I023",
+      "block": 66,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I024",
+      "block": 67,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Between like and dislike, Vollachia still leaned toward dislike for her' is an awkward calque of 好きと嫌いでは嫌い寄りのヴォラキア."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Natural, idiomatic recast ('Petra leaned more toward disliking Vollachia than liking it')."}
+      }
+    },
+    {
+      "item": "I025",
+      "block": 71,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits 本当の意味で ('in the truest sense')."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores 'in the truest sense'."},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Restores 'in the truest sense'."}
+      }
+    },
+    {
+      "item": "I026",
+      "block": 75,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I027",
+      "block": 85,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Puffing tension into her cheeks' is unidiomatic and misstates 頬に力を込めていた (tensing her cheeks)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Clean, accurate phrasing ('her cheeks tensed')."}
+      }
+    },
+    {
+      "item": "I028",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Treated Petra like a person in her own right—someone she genuinely liked' ambiguously attaches 'someone' to Petra instead of Zikr."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Removes the syntactic ambiguity cleanly."}
+      }
+    },
+    {
+      "item": "I029",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misromanizes カフマ as 'Cufman', adding a final 'n' absent from the Japanese."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "fixes", "note": "Corrects 'Cufman' to 'Kafma'."},
+        "C": {"rating": "misses", "note": "Retains 'Cufman'."}
+      }
+    },
+    {
+      "item": "I030",
+      "block": 91,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Flips negation of ないと思います: input says 'I think effort works like that' instead of 'I don't think...'."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the negation accurately."},
+        "B": {"rating": "fixes", "note": "Restores the negation accurately."},
+        "C": {"rating": "fixes", "note": "Restores the negation accurately and naturally."}
+      }
+    },
+    {
+      "item": "I031",
+      "block": 93,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'Sharp-eyed' means observant, misrendering 目つきの険しい (stern/fierce-eyed)."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Corrects 'sharp-eyed' to 'stern-eyed'."}
+      }
+    },
+    {
+      "item": "I032",
+      "block": 95,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'It's barely been any days since then' is unidiomatic English."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "improves", "note": "Idiomatic and faithful to 何日も経ってない ('Hardly any days have passed')."},
+        "C": {"rating": "error", "note": "'It's only been a few days' contradicts block 50's 一夜明けた (only one night has passed)."}
+      }
+    },
+    {
+      "item": "I033",
+      "block": 96,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and preserves the 睨む hook for Petra's next line."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible idiomatic alternative."}
+      }
+    },
+    {
+      "item": "I034",
+      "block": 97,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and matches block 96."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible alternative consistent with C's block 96."}
+      }
+    },
+    {
+      "item": "I035",
+      "block": 98,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Bare 'in straits' without a modifier is unidiomatic English."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Fixes to idiomatic 'in such desperate straits'."}
+      }
+    },
+    {
+      "item": "I036",
+      "block": 102,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible rephrasing."}
+      }
+    },
+    {
+      "item": "I037",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misromanizes カフマ as 'Cufman'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "fixes", "note": "Corrects 'Cufman' to 'Kafma'."},
+        "C": {"rating": "misses", "note": "Retains 'Cufman'."}
+      }
+    },
+    {
+      "item": "I038",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misromanizes カフマ as 'Cufman'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "fixes", "note": "Corrects 'Cufman' to 'Kafma'."},
+        "C": {"rating": "misses", "note": ""}
+      }
+    },
+    {
+      "item": "I039",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'Me and the other older girls' wrongly implies thirteen-year-old Petra is one of the older girls (姉様たち), and 'Me and...' is overly casual for her polite register with Zikr."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "fixes", "note": "Removes 'other' so Petra is no longer grouped as an older girl."},
+        "C": {"rating": "fixes", "note": "Fixes the 'other' error, matches Petra's polite register, and improves 裏方にいました ('behind the lines')."}
+      }
+    },
+    {
+      "item": "I040",
+      "block": 114,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and fits Zikr's gallant register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I041",
+      "block": 118,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering of 慮外の幸福者 and follows glossary for 'fortified city'."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic choice echoing block 19."}
+      }
+    },
+    {
+      "item": "I042",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits おそらくは ('probably/likely') and adds minimizing 'simply a bit'."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores 'probably' and drops 'simply a bit'."},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Restores 'likely', drops 'simply a bit', and reads smoothly."}
+      }
+    },
+    {
+      "item": "I043",
+      "block": 128,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and idiomatic rendering of 信賞必罰を是とされる."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible paraphrase."}
+      }
+    },
+    {
+      "item": "I044",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Two awkward inverted sentences back-to-back ('Breaking in... came a new voice. ... walking slowly toward them was Serina.')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Natural, direct English without losing meaning."}
+      }
+    },
+    {
+      "item": "I045",
+      "block": 132,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible slight tweak ('keep managing')."}
+      }
+    },
+    {
+      "item": "I046",
+      "block": 138,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible alternative for かえって目が冴えている."}
+      }
+    },
+    {
+      "item": "I047",
+      "block": 140,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Beside their exchange' is a literal, unidiomatic rendering of そのやり取りの傍ら."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Idiomatic 'As they spoke, Roswaal turned his gaze toward Petra.'"}
+      }
+    },
+    {
+      "item": "I048",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible alternative capturing the sisterly nuance of 妹分."}
+      }
+    },
+    {
+      "item": "I049",
+      "block": 149,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and fits Roswaal's register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible alternative."}
+      }
+    },
+    {
+      "item": "I050",
+      "block": 153,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Swaps actors: JP says Petra frowned and answered at Roswaal's mildly anticlimactic reply, not Roswaal at Petra's."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the correct actors."},
+        "B": {"rating": "fixes", "note": "Restores the correct actors."},
+        "C": {"rating": "fixes", "note": "Restores the correct actors and renders 肩透かし idiomatically."}
+      }
+    },
+    {
+      "item": "I051",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Omits the entire second sentence about stamina not being endless and Petra eventually hitting her limit."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the omitted sentence accurately."},
+        "B": {"rating": "fixes", "note": "Restores the omitted sentence accurately and idiomatically."},
+        "C": {"rating": "fixes", "note": "Restores the omitted sentence accurately and naturally."}
+      }
+    },
+    {
+      "item": "I052",
+      "block": 159,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Roswaal made Petra turn her face away' is awkwardly causative for 〜見てくるロズワールにペトラは顔を背けた."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Cleanly separates Roswaal's look and Petra's reaction."}
+      }
+    },
+    {
+      "item": "I053",
+      "block": 170,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'Answer me.' fits Petra's stern demand."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible choice preserving surface politeness of ください."}
+      }
+    },
+    {
+      "item": "I054",
+      "block": 172,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misparses 人間味の薄い光 ('light thin on humanity / scarcely human') as 'thin, inhuman light'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Accurately renders 人間味の薄い光 as 'almost inhuman gleam'."}
+      }
+    },
+    {
+      "item": "I055",
+      "block": 174,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Contrasts the unnaturalness with Roswaal's wrongs rather than with Subaru and the others' near-total forgiveness of them (許してしまっているのと、異なる何か)."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Correctly contrasts with their near-total forgiveness of Roswaal's wrongs."}
+      }
+    },
+    {
+      "item": "I056",
+      "block": 176,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to 焙る."}
+      }
+    },
+    {
+      "item": "I057",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'A secret that neither Petra nor anyone else could step into' is an unidiomatic calque of 入り込めない."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "More idiomatic ('get close to') while preserving the sense."}
+      }
+    },
+    {
+      "item": "I058",
+      "block": 190,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Which way the scale tipping would turn out well' is grammatically clunky."
+      },
+      "versions": {
+        "A": {"rating": "improves", "note": "Fixes the clunky grammar and drops unprompted 'most'."},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Clean, natural recast of the whole sentence."}
+      }
+    },
+    {
+      "item": "I059",
+      "block": 191,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Tautological 'if there was one thing Petra could do, it was just one'."
+      },
+      "versions": {
+        "A": {"rating": "improves", "note": "Fixes the tautology cleanly ('if there was anything..., it was just one thing')."},
+        "B": {"rating": "improves", "note": "Fixes the tautology ('anything... just one thing')."},
+        "C": {"rating": "improves", "note": "Fixes the tautology smoothly."}
+      }
+    },
+    {
+      "item": "I060",
+      "block": 195,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Mistranslates 一年半 ('a year and a half') as 'half a year', also contradicting block 196."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Corrects to 'a year and a half already'."},
+        "B": {"rating": "fixes", "note": "Corrects to 'a year and a half'."},
+        "C": {"rating": "fixes", "note": "Corrects to 'a year and a half'."}
+      }
+    },
+    {
+      "item": "I061",
+      "block": 201,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and captures 可愛らしい自分史上."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I062",
+      "block": 207,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "ピンとこない means 'didn't click / make sense to her', not 'didn't ring a bell'; also awkward apposition in the first sentence."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": ""},
+        "B": {"rating": "misses", "note": ""},
+        "C": {"rating": "fixes", "note": "Fixes both 'ring a bell' ('couldn't make much of it') and the first sentence's structure."}
+      }
+    },
+    {
+      "item": "I063",
+      "block": 211,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I064",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and poetic."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    },
+    {
+      "item": "I065",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Beside Petra and Roswaal's exchange' is an awkward calque of やり取りの傍ら."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "improves", "note": "Clean, idiomatic rendering."}
+      }
+    },
+    {
+      "item": "I066",
+      "block": 216,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and fits Zikr's formal voice."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": ""},
+        "B": {"rating": "neutral", "note": ""},
+        "C": {"rating": "neutral", "note": "Defensible stylistic preference."}
+      }
+    }
+  ],
+  "limitations": []
+}

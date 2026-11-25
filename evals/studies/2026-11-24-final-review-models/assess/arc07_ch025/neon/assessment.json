@@ -1,0 +1,1396 @@
+{
+  "coverage": {
+    "items_total": 99,
+    "items_assessed": 99,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 2,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Faithful to JP, but stacked front-loaded clauses make the sentence heavy and awkward."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Splits the clause stack cleanly while preserving all JP details."}
+      }
+    },
+    {
+      "item": "I002",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and readable."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I003",
+      "block": 5,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier attaches 'Staring speechlessly... with both arms still spread wide' to 'Subaru's thoughts'."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Fixes the dangling modifier cleanly."}
+      }
+    },
+    {
+      "item": "I004",
+      "block": 6,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier attaches 'Forgetting the pain...' to 'the only word'."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Fixes the dangling modifier and trims the unprompted 'battered'."}
+      }
+    },
+    {
+      "item": "I005",
+      "block": 7,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds 'in the Vollachian Empire', which is absent from JP (何故、ここに彼女がいるのか) and disrupts the terse anaphora."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Removes the unprompted addition."},
+        "B": {"rating": "fixes", "note": "Removes the unprompted addition."},
+        "C": {"rating": "fixes", "note": "Removes the unprompted addition."}
+      }
+    },
+    {
+      "item": "I006",
+      "block": 12,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I007",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits 答えに ('at her answer'), reducing it to staring at the woman."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Restores 答えに ('at the answer from a woman...')."}
+      }
+    },
+    {
+      "item": "I008",
+      "block": 17,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits ゆっくりと ('slowly') and adds 'on the floor' and 'once more'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores 'slowly' and removes both additions."},
+        "C": {"rating": "fixes", "note": "Restores 'slowly' and removes 'on the floor' ('again' is a negligible contextual gloss)."}
+      }
+    },
+    {
+      "item": "I009",
+      "block": 20,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative; 'looked able' slightly softens the direct statement."}
+      }
+    },
+    {
+      "item": "I010",
+      "block": 21,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Mistranslates そして、それを成し遂げたのが――、 ('And the one who had done that was—') as a dangling 'And facing the culprit...'."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the exact introductory structure leading into Arakiya's name."},
+        "B": {"rating": "fixes", "note": "Restores the exact introductory structure leading into Arakiya's name."},
+        "C": {"rating": "fixes", "note": "Restores the exact introductory structure leading into Arakiya's name."}
+      }
+    },
+    {
+      "item": "I011",
+      "block": 24,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits 静かに ('quietly / in silence')."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Restores 静かに ('in silence')."}
+      }
+    },
+    {
+      "item": "I012",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Uses 'of the Second Seat' instead of the settled glossary rendering 'the Two' for 『弐』."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Applies the settled glossary form 'the Two' alongside 'Imperial First General'."},
+        "B": {"rating": "fixes", "note": "Applies the settled glossary form 'the Two' alongside 'Imperial First General'."},
+        "C": {"rating": "fixes", "note": "Applies the settled glossary form 'the Two' alongside 'Imperial First General'."}
+      }
+    },
+    {
+      "item": "I013",
+      "block": 26,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Turns 片鱗 ('a glimpse') into 'overwhelming power' and omits 眼帯 ('eyepatch') from 眼帯に覆われていない."
+      },
+      "versions": {
+        "A": {"rating": "partial", "note": "Restores 'a glimpse' for 片鱗, but still omits 'eyepatch'."},
+        "B": {"rating": "fixes", "note": "Restores 片鱗, 眼帯, and 真っ向から ('head-on')."},
+        "C": {"rating": "fixes", "note": "Restores both 片鱗 and 眼帯."}
+      }
+    },
+    {
+      "item": "I014",
+      "block": 28,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I015",
+      "block": 31,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative slightly closer to 確かめるように."}
+      }
+    },
+    {
+      "item": "I016",
+      "block": 35,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward 'And that that' repetition and heavy 'of... of...' chain."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Eliminates 'that that' and smooths the syntax faithfully."}
+      }
+    },
+    {
+      "item": "I017",
+      "block": 37,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Drops the epistemic hedge あるいは……のかもしれない ('perhaps she meant to...')."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores the speculative 'Perhaps she meant to...'."},
+        "C": {"rating": "fixes", "note": "Restores the speculative 'Perhaps she meant to...'."}
+      }
+    },
+    {
+      "item": "I018",
+      "block": 38,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Drops the conjectural marker のだろう from 従おうとしたのだろう."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores のだろう with 'no doubt'."},
+        "C": {"rating": "fixes", "note": "Restores のだろう with 'it seemed'."}
+      }
+    },
+    {
+      "item": "I019",
+      "block": 40,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Acceptable cut-off rendering of ひめさ――."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative avoiding the visual overlap with 'Prince'."}
+      }
+    },
+    {
+      "item": "I020",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Turns 焚火のような火力 ('campfire-like intensity/strength') into height ('rose no higher than a campfire')."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Separates campfire-like strength (火力) from shin-high height."}
+      }
+    },
+    {
+      "item": "I021",
+      "block": 47,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and idiomatic."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to その気になれば and 跨げる."}
+      }
+    },
+    {
+      "item": "I022",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's imperious voice."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I023",
+      "block": 52,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Mistranslates アラキアへの歩み寄りを完全に遮断している ('completely cut off any drawing closer / rapprochement') as 'on Arakiya's joy'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores the sense of cutting off any attempt to draw near."},
+        "C": {"rating": "fixes", "note": "Restores both 言葉通りの呆れ and 歩み寄り ('meeting Arakiya halfway')."}
+      }
+    },
+    {
+      "item": "I024",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Flattens その隔絶がアラキアにもわかったのだろう ('Arakiya too must have sensed that gulf') to 'Even Arakiya could not miss the rejection in that tone'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores 隔絶 ('gulf') and the conjectural のだろう."},
+        "C": {"rating": "fixes", "note": "Restores 隔絶 ('gulf') and the conjectural のだろう."}
+      }
+    },
+    {
+      "item": "I025",
+      "block": 56,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I026",
+      "block": 58,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Renders 興醒め ('disenchanting / disappointing') as 'thoroughly tiresome', losing the disillusionment echoed in blocks 59 and 62."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Accurately renders 興醒め as 'How disenchanting'."},
+        "C": {"rating": "fixes", "note": "Accurately renders 興醒め as 'What a disappointment'."}
+      }
+    },
+    {
+      "item": "I027",
+      "block": 62,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Drops the callback to 興醒めと言われて and 瞳を揺らした, renders 激情 as 'a fierce, desperate light' (adding 'desperate'), and has a dangling modifier ('Instead of collapsing, however, a fierce... light flared')."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores 興醒め, 瞳を揺らした, glossary-aligned 'violent emotion' for 激情, and fixes the dangling modifier."},
+        "C": {"rating": "fixes", "note": "Restores 興醒め, 瞳を揺らした, 'fierce emotion' for 激情, and fixes the dangling modifier."}
+      }
+    },
+    {
+      "item": "I028",
+      "block": 65,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible word-choice alternative ('rekindle' for 'reclaim')."}
+      }
+    },
+    {
+      "item": "I029",
+      "block": 68,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative matching JP's bare trailing em dash."}
+      }
+    },
+    {
+      "item": "I030",
+      "block": 70,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits 見当違いの方向 ('an unexpected/wrong direction'), 激情の矛先 ('target of her violent emotion'), and 成り行きを見守る ('watching events unfold'), while adding 'past Priscilla's shoulder' and 'shattered'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores all omitted clauses and uses glossary-aligned 'violent emotion' for 激情."},
+        "C": {"rating": "partial", "note": "Restores the omitted clauses, but translates 激情 as 'rage' despite block 63 stating it is not anger (怒りとは違う)."}
+      }
+    },
+    {
+      "item": "I031",
+      "block": 71,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible word-order alternative."}
+      }
+    },
+    {
+      "item": "I032",
+      "block": 72,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits Abel as the explicit target (バルコニーのアベルへと), shifts 激情 to 'fanatical purpose', and turns 炎の障壁を無視し ('ignoring the barrier of flame') into 'vaulting clean over'."
+      },
+      "versions": {
+        "A": {"rating": "partial", "note": "Restores Abel as target, but retains 'fanatical purpose' and 'vaulting clean over'."},
+        "B": {"rating": "fixes", "note": "Restores Abel, 'violent emotion' for 激情, and 'Ignoring the wall of flame'."},
+        "C": {"rating": "fixes", "note": "Restores Abel, 'violent emotion' for 激情, and 'ignoring the wall of flames'."}
+      }
+    },
+    {
+      "item": "I033",
+      "block": 76,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's tone."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to 気安いぞ."}
+      }
+    },
+    {
+      "item": "I034",
+      "block": 82,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds unprompted details ('stone', 'cracked stone balustrade', 'with one hand') absent from JP."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Removes the added details cleanly."},
+        "C": {"rating": "misses", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I035",
+      "block": 84,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward participial lead-in attached to an interrogative clause."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Cleanly separates the premise from the question."}
+      }
+    },
+    {
+      "item": "I036",
+      "block": 92,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Softens ピンと伸ばされた ('stretched taut') to 'raised' and 引き込まれた ('drawn/pulled out onto') to 'trailing out onto', obscuring Abel's deliberate setup."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Restores both 'stretched taut' and 'drawn out onto the balcony'."}
+      }
+    },
+    {
+      "item": "I037",
+      "block": 95,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Uses 'the Second' instead of the settled glossary seat label 'the Two' for 『弐』 and flattens それも ('no less / at that')."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Uses 'the Two' and preserves それも."},
+        "B": {"rating": "fixes", "note": "Uses 'the Two' and preserves それも."},
+        "C": {"rating": "fixes", "note": "Uses 'the Two' and preserves それも."}
+      }
+    },
+    {
+      "item": "I038",
+      "block": 100,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful overall (plural 'pillars' is a tiny slip vs. the single pillar in block 109)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative, slightly closer to 雑兵, 飴細工, and singular pillar."}
+      }
+    },
+    {
+      "item": "I039",
+      "block": 103,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I040",
+      "block": 105,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, if slightly literal."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Smoother, though slightly compresses 焦りと緊迫 into 'alarm'."}
+      }
+    },
+    {
+      "item": "I041",
+      "block": 107,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'recognized that was you' is a bit stiff for Al."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "More natural, idiomatic Al voice while staying faithful."}
+      }
+    },
+    {
+      "item": "I042",
+      "block": 109,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'Forced to flick her wrist to parry' contradicts JP's effortless parry (打ち払い、しかし; cf. block 110 難なく防がれ), and 'broad-bladed broadsword' is redundant."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Fixes 'broad-bladed broadsword' to 'thick-bladed', but leaves the 'Forced to' fidelity nuance."},
+        "B": {"rating": "fixes", "note": "Fixes the effortless parry + deflected charge nuance (though keeps 'broad-bladed broadsword')."},
+        "C": {"rating": "fixes", "note": "Fixes both the effortless parry nuance and the 'broad-bladed broadsword' redundancy."}
+      }
+    },
+    {
+      "item": "I043",
+      "block": 110,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I044",
+      "block": 111,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Mistranslates 腕 ('arm', echoed in block 112 払われた腕) as 'wrist', and adds 'sneak attack with a twig' not in JP."
+      },
+      "versions": {
+        "A": {"rating": "partial", "note": "Corrects 'wrist' to 'arm', but keeps the added 'sneak attack with a twig'."},
+        "B": {"rating": "fixes", "note": "Corrects 'wrist' to 'arm' and removes the unprompted additions."},
+        "C": {"rating": "partial", "note": "Corrects 'wrist' to 'arm', but keeps the added 'sneak attack with a twig'."}
+      }
+    },
+    {
+      "item": "I045",
+      "block": 112,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Reverses 想像の埒外 ('beyond Subaru's imagination / completely unexpected') into 'someone Subaru had half expected'."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Corrects the reversed meaning."},
+        "B": {"rating": "fixes", "note": "Corrects the reversed meaning."},
+        "C": {"rating": "fixes", "note": "Corrects the reversed meaning."}
+      }
+    },
+    {
+      "item": "I046",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits 異様な風体 ('outlandish appearance') and 野伏せりか野盗といった風貌 ('looking like a brigand or highwayman'), while adding 'heavy curved'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Restores the omitted description and removes 'heavy curved'."},
+        "C": {"rating": "misses", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I047",
+      "block": 116,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds an exclamation mark where JP has only a question mark (「――アル？」), inflating the tone."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Matches JP's bare question mark."},
+        "C": {"rating": "misses", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I048",
+      "block": 121,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and idiomatic (adding 'bro' fits Al's voice though absent in this line)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Trims unprompted 'bro'; defensible preference."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I049",
+      "block": 122,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Arakiya is addressing Al, not Abel, so 'Your Excellency' gets the addressee wrong (should be 'His Excellency'); 'with you there' also pads her terse register."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Corrects 'Your Excellency' to 'His Excellency' and restores Arakiya's terse delivery."}
+      }
+    },
+    {
+      "item": "I050",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I051",
+      "block": 128,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Defensible terser rendering matching JP 誰？."},
+        "C": {"rating": "neutral", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I052",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and idiomatic for Al."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Defensible alternative closer to 地味に and その言われよう."},
+        "C": {"rating": "neutral", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I053",
+      "block": 130,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to 距離を取った."}
+      }
+    },
+    {
+      "item": "I054",
+      "block": 132,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I055",
+      "block": 134,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's sardonic tone."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible tighter alternative."}
+      }
+    },
+    {
+      "item": "I056",
+      "block": 139,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds 'pretty' and 'with that much venom' and expands そう言われっと into repeating 'You're in the way'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Removes the unprompted additions faithfully."},
+        "C": {"rating": "fixes", "note": "Removes the unprompted additions naturally."}
+      }
+    },
+    {
+      "item": "I057",
+      "block": 150,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though slightly repetitive ('Rem... Rem...')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Smoother flow and avoids repeating 'Rem'."}
+      }
+    },
+    {
+      "item": "I058",
+      "block": 158,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible tighter alternative."}
+      }
+    },
+    {
+      "item": "I059",
+      "block": 165,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Stiff translationese ('attack motion beyond an ordinary person's understanding') with a clunky compound subject."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Natural, readable English preserving the exact meaning."}
+      }
+    },
+    {
+      "item": "I060",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'shouted at the opening' reads ambiguously as shouting toward a hole rather than calling out upon seeing a tactical opening."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Removes the ambiguity cleanly ('saw the opening... and shouted')."}
+      }
+    },
+    {
+      "item": "I061",
+      "block": 173,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative slightly closer to 種明かし."}
+      }
+    },
+    {
+      "item": "I062",
+      "block": 178,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'pull his blow' misrepresents 不殺の小細工: Al swung at full power (block 182 渾身の一撃) but flipped the blade to its blunt spine (block 176)."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "misses", "note": "Unchanged."},
+        "C": {"rating": "fixes", "note": "Accurately describes turning the blade so the strike would not kill her."}
+      }
+    },
+    {
+      "item": "I063",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Defensible alternative closer to 眼力 and 深謀遠慮."},
+        "C": {"rating": "neutral", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I064",
+      "block": 182,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and vivid ('jagged white' is a slight visual flourish on 折れた骨)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Trims 'jagged white' to literal 'broken bone'; defensible preference."},
+        "C": {"rating": "neutral", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I065",
+      "block": 183,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Reverses negation: だが、致命打にはなり得ない ('but it could not be a fatal blow') was rendered as 'and a fatal blow'."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the negation accurately."},
+        "B": {"rating": "fixes", "note": "Restores the negation accurately."},
+        "C": {"rating": "fixes", "note": "Restores the negation accurately."}
+      }
+    },
+    {
+      "item": "I066",
+      "block": 184,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I067",
+      "block": 189,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative slightly closer to 炎から and 摘み取らんとした."}
+      }
+    },
+    {
+      "item": "I068",
+      "block": 193,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Stiff translationese ('nearly put the attacker's identity beyond comprehension') for 理解を飛び越しかける."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Clear, natural English capturing the exact sense."}
+      }
+    },
+    {
+      "item": "I069",
+      "block": 194,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward modifier order ('A wounded, well-trained tall figure charred black')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Smoother, more idiomatic phrasing ('A tall, muscular figure, wounded and charred black')."}
+      }
+    },
+    {
+      "item": "I070",
+      "block": 197,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'Without answering her name' is slightly unidiomatic."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "More idiomatic English ('did not answer when he called')."}
+      }
+    },
+    {
+      "item": "I071",
+      "block": 198,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I072",
+      "block": 206,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I073",
+      "block": 208,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Pronoun 'it' in 'it thrust into' is ambiguous between the knife and the branch and gives the branch awkward agency."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Clarifies actor and object cleanly ('Arakiya thrust the branch into...')."}
+      }
+    },
+    {
+      "item": "I074",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'drive that mighty Amazon's body into death' is slightly clunky."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "More vivid, natural English and closer to 掻き回し ('churned')."}
+      }
+    },
+    {
+      "item": "I075",
+      "block": 211,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I076",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier attaches 'Frothing red blood at the corners of her mouth' to 'Mizelda's eyes'."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Fixes the dangling modifier and restores 白い歯 ('white teeth')."}
+      }
+    },
+    {
+      "item": "I077",
+      "block": 219,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'centered around their desperately fighting chieftain' is slightly stiff."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Smoother, more natural English."}
+      }
+    },
+    {
+      "item": "I078",
+      "block": 220,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I079",
+      "block": 224,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I080",
+      "block": 228,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Stiff translationese ('she became unable to do it') for できなくなったのだ."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Natural, idiomatic English ('could no longer bring herself to do it')."}
+      }
+    },
+    {
+      "item": "I081",
+      "block": 232,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's formal register."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I082",
+      "block": 233,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Broken syntax ('What past promise lay between them, no outsider had the right to intrude upon its true meaning')."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "improves", "note": "Fixes the broken syntax cleanly."},
+        "C": {"rating": "improves", "note": "Fixes the broken syntax cleanly and idiomatically."}
+      }
+    },
+    {
+      "item": "I083",
+      "block": 234,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to 答え."}
+      }
+    },
+    {
+      "item": "I084",
+      "block": 237,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative ('sprawled' fits lying on the floor well)."}
+      }
+    },
+    {
+      "item": "I085",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I086",
+      "block": 242,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'raised a tense cry' is slightly stiff."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Cleaner, more natural phrasing."}
+      }
+    },
+    {
+      "item": "I087",
+      "block": 245,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative clarifying 'Mizelda's body'."}
+      }
+    },
+    {
+      "item": "I088",
+      "block": 247,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds an exclamation mark to a soft small-kana breath 「――ぁ」."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Removes the unprompted exclamation mark."},
+        "C": {"rating": "misses", "note": "Unchanged."}
+      }
+    },
+    {
+      "item": "I089",
+      "block": 253,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and uses the glossary idiom, though 'at an Abel who...' is slightly clunky."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Keeps the glossary idiom while reading much more naturally."}
+      }
+    },
+    {
+      "item": "I090",
+      "block": 254,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Literal translationese ('throw out his arms and legs and let consciousness go') for 手足を投げ出して意識を手放したい."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Natural, idiomatic English ('let his limbs go slack and pass out')."}
+      }
+    },
+    {
+      "item": "I091",
+      "block": 257,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Omits the entire second sentence 意識を手放している余裕などない ('He had no luxury to pass out')."
+      },
+      "versions": {
+        "A": {"rating": "fixes", "note": "Restores the omitted sentence."},
+        "B": {"rating": "fixes", "note": "Restores the omitted sentence."},
+        "C": {"rating": "fixes", "note": "Restores the omitted sentence."}
+      }
+    },
+    {
+      "item": "I092",
+      "block": 262,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful overall, though slightly stiff ('Clenching his back teeth', 'dragged on') and elides the grab (掴む)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Smoother, more idiomatic English and restores 'He grabbed it'."}
+      }
+    },
+    {
+      "item": "I093",
+      "block": 263,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I094",
+      "block": 268,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and fits Priscilla's imperious voice."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible stylistic alternative."}
+      }
+    },
+    {
+      "item": "I095",
+      "block": 271,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful sensible rendering of the JP gesture (despite JP's apparent typo 豊満な腕)."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative ('show off her figure')."}
+      }
+    },
+    {
+      "item": "I096",
+      "block": 278,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Introduces an unprompted 'master of the board' metaphor for この状況の支配者 and strengthens であろうよ to 'undeniably'."
+      },
+      "versions": {
+        "A": {"rating": "misses", "note": "Unchanged."},
+        "B": {"rating": "fixes", "note": "Removes the board metaphor and restores the modal であろうよ ('must be')."},
+        "C": {"rating": "fixes", "note": "Removes the board metaphor and restores the modal であろうよ ('I daresay')."}
+      }
+    },
+    {
+      "item": "I097",
+      "block": 279,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward passive construction ('Subaru was answered for by Abel')."
+      },
+      "versions": {
+        "A": {"rating": "improves", "note": "Fixes the awkward passive cleanly."},
+        "B": {"rating": "improves", "note": "Fixes the awkward passive cleanly."},
+        "C": {"rating": "improves", "note": "Fixes the awkward passive cleanly and concisely."}
+      }
+    },
+    {
+      "item": "I098",
+      "block": 280,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "neutral", "note": "Defensible alternative closer to その響き."}
+      }
+    },
+    {
+      "item": "I099",
+      "block": 291,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful overall, though 'Al could only let his pathetic plea... tremble emptily' is slightly awkward."
+      },
+      "versions": {
+        "A": {"rating": "neutral", "note": "Unchanged."},
+        "B": {"rating": "neutral", "note": "Unchanged."},
+        "C": {"rating": "improves", "note": "Smoother English and closer to 声だけが空しく空気を揺すっていた."}
+      }
+    }
+  ],
+  "limitations": []
+}

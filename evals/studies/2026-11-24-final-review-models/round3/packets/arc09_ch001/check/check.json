@@ -1,0 +1,495 @@
+{
+  "coverage": {
+    "blocks_listed": 90,
+    "blocks_checked": 90,
+    "complete": true
+  },
+  "decisions": [
+    {
+      "block": 0,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 1,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 3,
+      "decision": "amend",
+      "element": "The narrator’s affirmative pickup and the contrast between the level voice and its overflowing affection.",
+      "final_text": "Yes, the call came in a level voice, yet it held more affection than it could contain, and Iris-Yorna’s long eyelashes fluttered as she looked up at the man beside her."
+    },
+    {
+      "block": 5,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 8,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 9,
+      "decision": "amend",
+      "element": "Yorna judges the impulse as womanish as well as clinging.",
+      "final_text": "She congratulated herself on keeping her voice steady and on letting none of the womanish, clinging feelings that might hold him back spill out. At their parting long ago, Iris-Yorna had been unable to leave him any words. Yet every time she looked back on that age across her reincarnations, she had thought, time and again, *If only there were a second chance*."
+    },
+    {
+      "block": 10,
+      "decision": "amend",
+      "element": "Her doubled insistence is an absolute refusal.",
+      "final_text": "If there were ever a second chance, she never, ever wanted to leave behind the tearful complaints of a weak woman."
+    },
+    {
+      "block": 15,
+      "decision": "amend",
+      "element": "His eyes are already narrow in shape before he narrows them further.",
+      "final_text": "His long, slender eyes narrowing as he—Eugard Vollachia—looked back on those bygone days and the people who had been there, the gentle shimmer in his gaze struck Yorna in the heart."
+    },
+    {
+      "block": 19,
+      "decision": "amend",
+      "element": "Eugard’s happiness exceeded what he had hoped for.",
+      "final_text": "“Do not fret, my star. I was a man blessed beyond anything I had hoped for.”"
+    },
+    {
+      "block": 21,
+      "decision": "amend",
+      "element": "Eugard’s third recollection begins with parting from her, repeating the structure of the first two, and returns to her in its closing phrase.",
+      "final_text": "“I met you, and you let me live. I walked with you, and you gave me your blessing. I parted from you, and even the wrong I committed afterward, I was granted the chance to set right when I crossed paths with you once more.”"
+    },
+    {
+      "block": 23,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 27,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 28,
+      "decision": "amend",
+      "element": "Yorna breaks off a plain first-person form and restarts in her marked, old-fashioned register.",
+      "final_text": "“Your Excellency… I… I, for my part…”"
+    },
+    {
+      "block": 30,
+      "decision": "amend",
+      "element": "Iris-Yorna was inclined to take the more straightforward course, an active choice.",
+      "final_text": "Those words gently took away Iris-Yorna’s option of following the more straightforward course, caught as she was in doubt over where an unnatural existence like herself belonged."
+    },
+    {
+      "block": 33,
+      "decision": "amend",
+      "element": "The phrasing treats the fearsome epithet with a touch of dismissal against the tenderness that follows.",
+      "final_text": "Though people called him the Thorn King and feared him more than anyone, Iris-Yorna’s beloved emperor, with a love too vast to hold, thought earnestly of Iris-Yorna, respected her, and wished her happiness."
+    },
+    {
+      "block": 35,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 36,
+      "decision": "amend",
+      "element": "Yorna places the obligation on herself in her old-fashioned courtesan register.",
+      "final_text": "“—For my part, I have no choice but to devote the remainder of my days to proving it.”"
+    },
+    {
+      "block": 37,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 38,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 39,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 41,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 43,
+      "decision": "amend",
+      "element": "The repeated duration measures the intimate contact of their lips.",
+      "final_text": "Just like that, the closest touch in the world lingered on for a while, and a while, and a while, until at last they slowly drew apart—and Iris-Yorna’s eyes and Eugard’s met."
+    },
+    {
+      "block": 46,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 47,
+      "decision": "amend",
+      "element": "The words they exchange carry the force of their spoken love.",
+      "final_text": "They shared a kiss, gave each other words charged with love, and it ended with a smile taking shape on those lips."
+    },
+    {
+      "block": 48,
+      "decision": "amend",
+      "element": "The true fall of the curtain lands after the history of the tale’s deferred ending.",
+      "final_text": "And so Iris and the Thorn King, a tale begun in an ancient age whose ending had been put off all the way until now, truly came to its final curtain."
+    },
+    {
+      "block": 51,
+      "decision": "amend",
+      "element": "The undead raged in regions across the Empire, without a claim of universal coverage.",
+      "final_text": "The menace of the undead that had raged across the Empire had been driven back by the unity of its subjects, who upheld the Law of Iron and Blood, and at their head had stood the heroic figure of the man who had raised the Yang Sword high and crossed blades head-on with the enemy’s leader. That was the foremost sword wolf of Vollachia, Vincent Vollachia."
+    },
+    {
+      "block": 52,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 54,
+      "decision": "amend",
+      "element": "The matters required rulings from those in command.",
+      "final_text": "Of course, looking ahead, the leadership could not afford to bask in victory forever. Damage reports poured in one after another from across the realm, along with any number of matters those in command had to rule on. All of it passed among them, and they had no time even to sleep."
+    },
+    {
+      "block": 57,
+      "decision": "amend",
+      "element": "The source explicitly repeats that Vincent heard news of the woman’s death.",
+      "final_text": "Hearing that news of her death in a room of the Fortress City that served as temporary headquarters in place of the collapsed imperial capital, Emperor Vincent Vollachia lapsed into a silence uncharacteristic of a man who thought every matter through in an instant and answered at once, then, after keeping his head lowered for a while, said just one thing—"
+    },
+    {
+      "block": 62,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 64,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 65,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 66,
+      "decision": "amend",
+      "element": "The narration stresses the weight of Petra’s anger without characterizing it as simple.",
+      "final_text": "Most of the reason Petra couldn’t bring herself to like the Empire was the anger she felt—it was the place that had forcibly carried off Natsuki Subaru, someone dear to her as family and the boy she was in love with."
+    },
+    {
+      "block": 68,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 71,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 72,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 75,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 80,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 85,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 86,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 91,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 92,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 93,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 95,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 96,
+      "decision": "amend",
+      "element": "Zikr adds the two reasons in a short, separate beat.",
+      "final_text": "“Yes. The Generals in each region are handling things, of course, but the influence of a First-Class General showing their face in person can’t be ignored. For the soldiers’ morale, and for keeping people in line with a stern look.”"
+    },
+    {
+      "block": 97,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 98,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 101,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 102,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 107,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 111,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 113,
+      "decision": "amend",
+      "element": "Petra and the others served as members of the healer corps.",
+      "final_text": "“The older girls and I were working behind the scenes as part of the healer corps, so I feel that all the more.”"
+    },
+    {
+      "block": 114,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 118,
+      "decision": "amend",
+      "element": "Zikr happened to be on assignment in the city, and his good fortune exceeded his expectations.",
+      "final_text": "“If you ask about a reward, this sight, this outcome, is the very reward. When His Excellency the Emperor fled east, I happened to be on assignment in the fortified city. Thanks to that turn of fate, I was granted the honor of accompanying His Excellency and being here to witness this. I am a man blessed beyond all expectation.”"
+    },
+    {
+      "block": 125,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 128,
+      "decision": "amend",
+      "element": "Serina objects specifically to a decorated soldier voicing so little desire for a reward of his own.",
+      "final_text": "“—Still, His Excellency Vincent makes a point of rewarding merit and punishing wrongdoing without fail. When a man of merit talks as though he wants so little for himself, it makes it harder for the soldiers to speak up for themselves. I can hardly approve of that.”"
+    },
+    {
+      "block": 129,
+      "decision": "amend",
+      "element": "They see someone approaching slowly before the narration identifies her as Serina.",
+      "final_text": "A voice broke in from another direction, speaking in place of the now silent Petra. When she and Zikr turned toward it, the one they saw walking slowly toward them was Serina."
+    },
+    {
+      "block": 132,
+      "decision": "amend",
+      "element": "Serina needles Roswaal about his habitual ability to make people dislike him.",
+      "final_text": "“How do you keep managing to be hated this much by someone young enough to be your daughter? Deliberately keeping someone who harbors mutinous thoughts right at your side—you couldn’t complain if she stabbed you in the back.”"
+    },
+    {
+      "block": 133,
+      "decision": "amend",
+      "element": "Roswaal drawls the closing thought marker in a statement.",
+      "final_text": "“I wouldn’t hire a child who couldn’t think that far ahead, I thiiink. Whatever they think of me, it’s precisely because they’re capable that I keep them around. Petra-kun and Otto-kun alike.”"
+    },
+    {
+      "block": 138,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 144,
+      "decision": "amend",
+      "element": "Petra presents Frederica as finally giving in to her repeated requests. Frederica is still resting.",
+      "final_text": "“…Frederica nee-sama was busy the whole time, so she’s resting right now. I asked her over and over, and she finally gave in and went to rest.”"
+    },
+    {
+      "block": 146,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 147,
+      "decision": "amend",
+      "element": "Ram and Garfiel overcame Frederica’s resistance.",
+      "final_text": "Even now, Petra’s pleas hadn’t been enough to make Frederica rest. It had taken Ram and Garfiel pressing her until she finally gave in."
+    },
+    {
+      "block": 153,
+      "decision": "amend",
+      "element": "Roswaal’s response was a slight anticlimax for Petra.",
+      "final_text": "Roswaal’s response was something of an anticlimax, and Petra frowned as she answered."
+    },
+    {
+      "block": 155,
+      "decision": "amend",
+      "element": "The narrator describes the limited effect Petra can expect from her self-treatment.",
+      "final_text": "In Petra’s case, she was still uneasy about using it on other people, yet by applying Yang magic to herself, she could at least expect it to compensate for flagging stamina and lack of sleep. Of course, stamina couldn’t keep welling up forever, so she was bound to hit her limit sooner or later."
+    },
+    {
+      "block": 157,
+      "decision": "amend",
+      "element": "Roswaal speaks of occasions in life when people have to overtax themselves. Pushing past a hard limit is stronger than his claim.",
+      "final_text": "“—. No, I won’t stop you. Everyone has moments in life when they must override reason and common sense with passion and overtax themselves. If that moment is now for you, Petra-kun, I have no intention of taking it away.”"
+    },
+    {
+      "block": 159,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 163,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 166,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 170,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 172,
+      "decision": "amend",
+      "element": "Roswaal looks at Petra with a light that seems barely human and puts her ill at ease.",
+      "final_text": "Faced with it, Roswaal let out a small breath. He closed one eye again and looked at her, this time with his yellow one—with that barely human light that put Petra ill at ease."
+    },
+    {
+      "block": 176,
+      "decision": "amend",
+      "element": "Slowly roasting Roswaal over a flame is a comparison for Petra and Otto’s deliberate, quiet pressure.",
+      "final_text": "Naturally, Petra and Otto always dealt with Roswaal with an edge of tension. Of course, they didn’t want to make waves, so that tension was like quietly roasting him over a flame. What Petra hated about Roswaal was how he could be roasted over that flame without changing his expression one bit."
+    },
+    {
+      "block": 180,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 184,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 185,
+      "decision": "amend",
+      "element": "Roswaal addresses Petra first and drawls the end of his question.",
+      "final_text": "“Petra-kun, what do you think would be the right course for me to take, I wooonder?”"
+    },
+    {
+      "block": 187,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 190,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 191,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 194,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 195,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 197,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 198,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 201,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 207,
+      "decision": "amend",
+      "element": "Petra cannot make sense of the claim that the power loves her.",
+      "final_text": "Indeed, Roswaal was up against something that left him feeling powerless, something he knew all too painfully he could not defeat. Even when he told her she was loved by something like that, Petra couldn’t make sense of it."
+    },
+    {
+      "block": 209,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 211,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 213,
+      "decision": "amend",
+      "element": "Petra prays for the clouds to shield her loved ones from the hardship falling on them like sunlight.",
+      "final_text": "Earnestly wishing that this prayer, every bit of it, might hang like clouds over the people she loved so much and shield them from all the hardship that poured down like sunlight."
+    },
+    {
+      "block": 214,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 215,
+      "decision": "amend",
+      "element": "Serina sees considerable promise in the people of the Kingdom.",
+      "final_text": "“Well? The people of the Kingdom show some real promise too, don’t they? Thoroughly tangled and bizarre—just to my taste.”"
+    },
+    {
+      "block": 216,
+      "decision": "keep",
+      "element": ""
+    }
+  ],
+  "limitations": []
+}

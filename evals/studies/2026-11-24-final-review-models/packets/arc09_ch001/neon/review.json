@@ -1,0 +1,123 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 217
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 27,
+      "jp_quote": "ふと、自分を腕に抱くユーガルドの言葉に、アイリス＝ヨルナは息を詰めた。",
+      "before": "At the sudden words of Eugard holding her in his arms,",
+      "after": "At those sudden words from Eugard as he held her in his arms,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaces the awkward phrasing 'words of Eugard holding her in his arms' with natural English while keeping the exact meaning."
+    },
+    {
+      "id": "C002",
+      "block": 90,
+      "jp_quote": "ゴズ一将やカフマ一将",
+      "before": "First-Class General Cufman",
+      "after": "First-Class General Kafma",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The Japanese name カフマ has no trailing '-n' and begins with 'Ka-'; Kafma is the accurate rendering."
+    },
+    {
+      "id": "C003",
+      "block": 91,
+      "jp_quote": "「頑張りを、どっちの方が頑張ったから偉いとかはないと思います」",
+      "before": "“I think effort works like that—one person is greater because they worked harder than someone else.”",
+      "after": "“I don’t think effort works like that—that one person is greater because they worked harder than someone else.”",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Restores the dropped negation (ないと思います), which had reversed Petra's point and contradicted her self-reproach in block 93."
+    },
+    {
+      "id": "C004",
+      "block": 95,
+      "jp_quote": "あれから何日も経ってないのに",
+      "before": "It’s barely been any days since then,",
+      "after": "Hardly any days have passed since then,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaces the unidiomatic 'barely been any days' with natural English faithful to 何日も経ってないのに."
+    },
+    {
+      "id": "C005",
+      "block": 104,
+      "jp_quote": "カフマ一将も、一将への昇格を受けてすぐに",
+      "before": "First-Class General Cufman",
+      "after": "First-Class General Kafma",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Corrects the name カフマ (no trailing '-n') consistently with block 90."
+    },
+    {
+      "id": "C006",
+      "block": 106,
+      "jp_quote": "カフマ一将も、それがわかっていたから",
+      "before": "First-Class General Cufman",
+      "after": "First-Class General Kafma",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Corrects the name カフマ (no trailing '-n') consistently with blocks 90 and 104."
+    },
+    {
+      "id": "C007",
+      "block": 113,
+      "jp_quote": "「わたしや他の姉様たちは、癒者団として裏方にいましたから、なおさらそう思います」",
+      "before": "Me and the other older girls",
+      "after": "Me and the older girls",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Removes 'other,' which mistakenly implied thirteen-year-old Petra was counting herself among the older girls rather than pairing herself with them."
+    },
+    {
+      "id": "C008",
+      "block": 153,
+      "jp_quote": "微妙に肩透かしなロズワールの受け答えに、ペトラは眉を顰めてそう答える。",
+      "before": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+      "after": "At Roswaal’s mildly anticlimactic response, Petra knitted her brows and answered.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "Fixes the swapped actors: in the Japanese, Petra knits her brows and answers in response to Roswaal's mildly anticlimactic reply."
+    },
+    {
+      "id": "C009",
+      "block": 155,
+      "jp_quote": "もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+      "before": "she could at least compensate for flagging stamina and lack of sleep.",
+      "after": "she could at least compensate for flagging stamina and lack of sleep. Of course, stamina didn’t well up endlessly, so she was bound to hit her limit sooner or later.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "Restores the omitted final sentence of the paragraph, which notes that stamina is finite and sets up Petra's next line about pushing herself."
+    },
+    {
+      "id": "C010",
+      "block": 191,
+      "jp_quote": "わからないなりに、ペトラができることがあるとすれば、一個だけ。",
+      "before": "Not knowing, if there was one thing Petra could do, it was just one.",
+      "after": "Not knowing, if there was anything Petra could do, it was just one thing.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Eliminates the awkward tautology ('if there was one thing... it was just one') while staying faithful to できることがあるとすれば、一個だけ."
+    },
+    {
+      "id": "C011",
+      "block": 195,
+      "jp_quote": "そんなことは、もう一年半も彼に仕えてわかり切ったことだった。",
+      "before": "After serving him for half a year,",
+      "after": "After serving him for a year and a half,",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Corrects 一年半 ('a year and a half'), which had been mistranslated as 'half a year' and contradicted block 196."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

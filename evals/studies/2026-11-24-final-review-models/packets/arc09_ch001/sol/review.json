@@ -1,0 +1,693 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 217
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 0,
+      "jp_quote": "祈りよ雲のように",
+      "before": "Prayers, Like Clouds",
+      "after": "Prayer, Be Like Clouds",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The title addresses the prayer directly. Keeping it singular also carries the echo into Petra’s closing wish."
+    },
+    {
+      "id": "C002",
+      "block": 1,
+      "jp_quote": "穏やかに、驚くほど静かに過ぎてゆくものだった",
+      "before": "were something that slipped by gently, with an astonishing quiet",
+      "after": "slipped by gently, astonishingly quiet",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The simpler predicate keeps the quiet pace without the empty construction."
+    },
+    {
+      "id": "C003",
+      "block": 3,
+      "jp_quote": "声の調子は平坦に、それなのに包み切れないほどの愛情を込めた呼びかけ",
+      "before": "Called thus in a level tone—yet brimming with more affection than it could contain—Iris-Yorna fluttered her long eyelashes and looked up at the man beside her.",
+      "after": "His tone was level, with more affection in it than it could hold. At his call, Iris-Yorna fluttered her long eyelashes and looked up at the man beside her.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The voice brims with affection. The draft’s opening modifier can attach that description to Iris-Yorna."
+    },
+    {
+      "id": "C004",
+      "block": 5,
+      "jp_quote": "その瞬間だけを切り取ってみれば",
+      "before": "if you cut out that instant alone",
+      "after": "when taken on its own",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The image is of isolating each moment to look at it, while ‘cut out’ can read as deleting it."
+    },
+    {
+      "id": "C005",
+      "block": 15,
+      "jp_quote": "眼の光彩を優しげに揺らすのにヨルナは胸を衝かれる",
+      "before": "His long, narrow eyes softening as he—Eugard Vollachia—looked back on those bygone days and the people who had been there, the gentle shimmer in his gaze struck Yorna straight through the heart.",
+      "after": "He—Eugard Vollachia—narrowed his long eyes as he looked back on those bygone days and the people who had been there. The gentle shimmer in his gaze struck Yorna straight through the heart.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Giving Eugard the first sentence restores the explicit gesture of narrowing his eyes and leaves the shimmer as what moves Yorna."
+    },
+    {
+      "id": "C006",
+      "block": 21,
+      "jp_quote": "生かしてもらった",
+      "before": "you let me live",
+      "after": "you kept me alive",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Eugard speaks of receiving something life-sustaining from her. ‘Let me live’ suggests she spared his life or gave him permission to live."
+    },
+    {
+      "id": "C007",
+      "block": 21,
+      "jp_quote": "祝福をもらった",
+      "before": "you gave me grace",
+      "after": "you blessed me",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Eugard says that he received a blessing from her. Using the same word echoed in the following narration links his statement to Yorna’s account of his blessings."
+    },
+    {
+      "id": "C008",
+      "block": 21,
+      "jp_quote": "犯した過ち",
+      "before": "the sin I committed",
+      "after": "the wrong I committed",
+      "category": "register",
+      "severity": "minor",
+      "rationale": "過ち is the wrong he subsequently set right, without the religious weight that ‘sin’ can introduce."
+    },
+    {
+      "id": "C009",
+      "block": 23,
+      "jp_quote": "怒りにその身を焼かれたユーガルドの憎悪が遺した",
+      "before": "In that ancient age, burned by wrath at the loss of his beloved Iris, Eugard’s hatred had left behind a wrongful law",
+      "after": "In that ancient age, Eugard had burned with wrath at the loss of his beloved Iris, and his hatred had left behind a wrongful law",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "In Japanese Eugard himself burns with wrath. Naming him as the subject prevents the modifier from attaching to his hatred."
+    },
+    {
+      "id": "C010",
+      "block": 27,
+      "jp_quote": "ふと、自分を腕に抱くユーガルドの言葉に",
+      "before": "At the sudden words of Eugard holding her in his arms, Iris-Yorna’s breath caught.",
+      "after": "Still in Eugard’s arms, Iris-Yorna caught her breath at the sudden turn in his words.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This retains the physical intimacy and the unexpected turn without making the long modifying phrase interrupt the reaction."
+    },
+    {
+      "id": "C011",
+      "block": 28,
+      "jp_quote": "私……わっちは",
+      "before": "I… indeed, I—",
+      "after": "I… as for me—",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "The Japanese breaks off and restarts with Yorna’s distinctive first-person form. The shift to a more mannered restart marks the change without adding an affirmation."
+    },
+    {
+      "id": "C012",
+      "block": 29,
+      "jp_quote": "それを、十全に果たすことだ",
+      "before": "See it through to the fullest.",
+      "after": "Carry it through, all the way.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revised imperative keeps Eugard’s emphasis on doing it fully without combining competing English expressions."
+    },
+    {
+      "id": "C013",
+      "block": 33,
+      "jp_quote": "真摯に考え、敬い、願う",
+      "before": "and wished for her with a love too vast to hold",
+      "after": "and wished her happiness with a love too vast to hold",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The preceding sentence supplies happiness as the implicit object of wishing. The draft can sound as though Eugard wishes to possess or be reunited with her."
+    },
+    {
+      "id": "C014",
+      "block": 36,
+      "jp_quote": "わっちが、残りの生涯をかけて証明していくしかありんせん",
+      "before": "Then I have no choice but to spend the remainder of my life proving it, do I not.",
+      "after": "Then I have no choice but to devote the rest of my days to proving it.",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "The Japanese is a resolved declaration in Yorna’s elevated register. The tag in the draft sounds as though she is asking Eugard to agree."
+    },
+    {
+      "id": "C015",
+      "block": 41,
+      "jp_quote": "その距離が世界で、今最も近付いた",
+      "before": "the distance between a man and a woman who had both lost their lives in that bygone age—who had achieved a reunion that by all rights should never have come to pass—drew closer than anything else in the world",
+      "after": "in that moment no two people in the world were closer than this man and woman, who had both lost their lives in that bygone age and yet found their way back to each other when a reunion should have been impossible",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The pair are now the closest in the world. A distance cannot itself draw closer."
+    },
+    {
+      "id": "C016",
+      "block": 43,
+      "jp_quote": "しばらく、しばらく、しばらく続き、やがてその距離がゆっくりと離れ",
+      "before": "for a while, and a while, and a while longer, until at last the distance slowly parted—and Iris-Yorna’s eyes and Eugard’s met",
+      "after": "for a while, and a while, and a while, until at last they slowly drew apart—and Iris-Yorna’s eyes met Eugard’s",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The three time phrases repeat exactly in Japanese. The lovers draw apart after the lingering contact."
+    },
+    {
+      "id": "C017",
+      "block": 46,
+      "jp_quote": "ずっと、永久に薄れることなく、あなたをお慕いしています",
+      "before": "Forever, without ever fading, I adore you.",
+      "after": "I adore you, and I always shall, with a love that will never fade.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "It is her love that will never fade. The original placement leaves ‘without ever fading’ hanging off ‘I.’"
+    },
+    {
+      "id": "C018",
+      "block": 47,
+      "jp_quote": "口付けを交わし、愛の言霊を渡し合い、その唇が微笑みを象ったのが最後だった",
+      "before": "Exchanging a kiss, passing words of love to one another, the smile that shaped his lips was the last of it.",
+      "after": "They exchanged a kiss and spoke words of love to each other. The last thing was the smile that formed on his lips.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Making the two people the subject of the reciprocal actions fixes the dangling participles and gives the smile its own closing beat."
+    },
+    {
+      "id": "C019",
+      "block": 48,
+      "jp_quote": "本当の意味での終幕だった",
+      "before": "the true curtain fall of Iris and the Thorn King",
+      "after": "when the curtain truly fell on Iris and the Thorn King",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The English keeps the theatrical image of a curtain falling and preserves the emphasis on this being the tale’s actual close."
+    },
+    {
+      "id": "C020",
+      "block": 52,
+      "jp_quote": "『帝都』ルプガナを中心に",
+      "before": "Centered on the Imperial Capital of Lupugana, damage had reached each of Vollachia’s major cities",
+      "after": "The damage was centered on the Imperial Capital of Lupugana and had spread to Vollachia’s other major cities",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Stating the center explicitly makes the relationship between the capital and the other affected cities clear."
+    },
+    {
+      "id": "C021",
+      "block": 53,
+      "jp_quote": "ヴォラキア帝国を包むのは戦勝の機運",
+      "before": "the spirit of victory wrapped the Vollachia Empire",
+      "after": "a sense of victory settled over the Vollachia Empire",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "‘Settled over’ conveys the widespread mood without the unnatural image of the spirit wrapping the country."
+    },
+    {
+      "id": "C022",
+      "block": 55,
+      "jp_quote": "静かに忍ばされるように入り込んだ一報",
+      "before": "Among those reports was one piece of news slipped in as though quietly tucked away.",
+      "after": "One piece of news found its way into those reports as though it had been slipped in quietly.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revision keeps the sense of news entering almost unnoticed without the redundant ‘slipped in’ and ‘tucked away.’"
+    },
+    {
+      "id": "C023",
+      "block": 57,
+      "jp_quote": "何事にも瞬時の熟考で即答する彼らしからぬ沈黙を作り",
+      "before": "Emperor Vincent Vollachia—so unlike himself, who answered all things immediately after an instant’s deliberation—fell into silence, kept his face lowered for a while, and then left behind a single phrase—",
+      "after": "Emperor Vincent Vollachia fell silent. He usually thought things through in an instant and answered at once. This time he kept his head lowered for a while before saying just one thing—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The separate sentences set his usual speed against the silence without the distracting ‘so unlike himself, who’ construction."
+    },
+    {
+      "id": "C024",
+      "block": 62,
+      "jp_quote": "たくましく顔を上げ、一人、また一人と立ち上がり",
+      "before": "lifted their heads with resilience, rising one after another",
+      "after": "raised their heads undaunted and rose, one after another,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The more natural description preserves the two movements and the successive rising."
+    },
+    {
+      "id": "C025",
+      "block": 66,
+      "jp_quote": "大事な身内であり、ペトラの想い人である",
+      "before": "her precious family and the person she loved",
+      "after": "one of her own and the boy she was in love with",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Subaru is both part of Petra’s close circle and her romantic interest. Calling the boy ‘her precious family’ suggests either a collective or a literal sibling relation."
+    },
+    {
+      "id": "C026",
+      "block": 67,
+      "jp_quote": "好きと嫌いでは嫌い寄りのヴォラキア",
+      "before": "Even setting that aside, between like and dislike, Vollachia still leaned toward dislike for her; yet even so, Petra and the others had lent their help and struggled with everything they had so this country wouldn’t be destroyed.",
+      "after": "Even setting that aside, Petra leaned more toward disliking Vollachia than liking it. Yet she and the others had lent their help and struggled with everything they had so this country wouldn’t be destroyed.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Petra is the one weighing her feelings. The draft makes Vollachia the grammatical subject of that judgment."
+    },
+    {
+      "id": "C027",
+      "block": 71,
+      "jp_quote": "本当の意味できっと",
+      "before": "the boy who had surely worked harder for this Empire than anyone",
+      "after": "the boy who, in the truest sense, had surely worked harder for this Empire than anyone",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "This restores Petra’s emphasis on what counts as genuinely working for the Empire."
+    },
+    {
+      "id": "C028",
+      "block": 75,
+      "jp_quote": "大きな大きな、深くて痛々しい傷を生んだ",
+      "before": "had carved a huge, deep, aching wound into Subaru’s heart",
+      "after": "had left a great, great wound in Subaru’s heart, deep and painful",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The doubled adjective carries Petra’s emotional emphasis. ‘Left’ also avoids suggesting Priscilla deliberately inflicted the wound."
+    },
+    {
+      "id": "C029",
+      "block": 85,
+      "jp_quote": "きゅっと唇を結び、頬に力を込めていた",
+      "before": "Pressing her lips tight and puffing tension into her cheeks",
+      "after": "With her lips pressed tight and her cheeks tensed",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Petra is holding her face tense. ‘Puffing tension into her cheeks’ suggests a different and unclear physical action."
+    },
+    {
+      "id": "C030",
+      "block": 86,
+      "jp_quote": "ペトラを一人の人間として接してくれる好感の持てる人だ",
+      "before": "Never putting on airs about his rank, he treated Petra like a person in her own right—someone she genuinely liked.",
+      "after": "Petra liked him. He never put on airs about his rank and treated her as a person in her own right.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The point is that Petra likes Zikr for the way he treats her. The detached description in the draft seems to attach to Petra."
+    },
+    {
+      "id": "C031",
+      "block": 90,
+      "jp_quote": "私が果たせた役割など、ゴズ一将やカフマ一将のように精力的に動いておられる方々と比べれば",
+      "before": "the part I was able to play hardly bears comparison to those working so tirelessly—like First-Class General Goz and First-Class General Cufman.",
+      "after": "my part hardly compares with the work of those who have been so tireless—First-Class General Goz and First-Class General Cufman, for instance.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revised comparison is between their contributions and keeps Zikr’s deferential tone."
+    },
+    {
+      "id": "C032",
+      "block": 91,
+      "jp_quote": "どっちの方が頑張ったから偉いとかはないと思います",
+      "before": "I think effort works like that—one person is greater because they worked harder than someone else.",
+      "after": "I don’t think working harder than someone else makes you any better than they are.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Petra rejects ranking people by who worked harder. Her self-reproach two blocks later depends on her having said the opposite of what she privately did."
+    },
+    {
+      "id": "C033",
+      "block": 93,
+      "jp_quote": "目つきの険しい皇帝",
+      "before": "that sharp-eyed Emperor’s",
+      "after": "that stern-eyed Emperor’s",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The description concerns the severity of his gaze. ‘Sharp-eyed’ more commonly describes powers of observation."
+    },
+    {
+      "id": "C034",
+      "block": 95,
+      "jp_quote": "あれから何日も経ってないのに、他の街にも飛び回らないといけない",
+      "before": "It’s barely been any days since then, and they already have to rush off to other cities.",
+      "after": "It’s only been a few days, and already they have to rush from city to city.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This expresses the short interval naturally and conveys the sense of the generals dashing about."
+    },
+    {
+      "id": "C035",
+      "block": 96,
+      "jp_quote": "睨みを利かせる",
+      "before": "both for the soldiers’ morale, and to keep a stern eye on things.",
+      "after": "both for the soldiers’ morale and for keeping people in line.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The First-Class Generals’ visible presence is meant to deter opportunists. The idiom goes beyond watching things closely."
+    },
+    {
+      "id": "C036",
+      "block": 97,
+      "jp_quote": "睨むっていうのは",
+      "before": "but keeping a stern eye on things…?",
+      "after": "but what do you mean by keeping people in line…?",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Petra repeats the expression she wants Zikr to explain, so the two lines need to use the same wording."
+    },
+    {
+      "id": "C037",
+      "block": 98,
+      "jp_quote": "困窮している状況だからこそ",
+      "before": "because everyone is in straits",
+      "after": "because people are in such desperate straits",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "‘In desperate straits’ is idiomatic and keeps Zikr’s emphasis on hardship as the enabling condition."
+    },
+    {
+      "id": "C038",
+      "block": 102,
+      "jp_quote": "問題は国の目線から個々人の目線に逆戻り",
+      "before": "people’s problems snapped right back from the scale of the nation to the scale of the individual",
+      "after": "people went right back to looking at their problems from their own point of view instead of the country’s",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "目線 marks a change in people’s viewpoint and priorities, which prompts the selfish acts described next."
+    },
+    {
+      "id": "C039",
+      "block": 104,
+      "jp_quote": "帝都におられた奥方の無事が確認できて",
+      "before": "his wife’s safety in the imperial capital was confirmed",
+      "after": "he had word that his wife, who had been in the imperial capital, was safe",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The Japanese puts his wife in the capital before the confirmation and leaves her location at that point unstated."
+    },
+    {
+      "id": "C040",
+      "block": 113,
+      "jp_quote": "わたしや他の姉様たちは、癒者団として裏方にいましたから、なおさらそう思います",
+      "before": "Me and the other older girls were in the back as part of the healer corps, so I feel that even more.",
+      "after": "The older girls and I were working behind the lines with the healer corps, so I feel that all the more.",
+      "category": "register",
+      "severity": "minor",
+      "rationale": "Petra is speaking politely to Zikr here, and the draft also risks putting her among the older girls."
+    },
+    {
+      "id": "C041",
+      "block": 114,
+      "jp_quote": "女性からのそのお言葉だけで、このズィクル・オスマン、心底から報われた心地です",
+      "before": "Those words alone from a lady leave this Zikr Osman feeling rewarded from the bottom of my heart.",
+      "after": "Those words alone, coming from a lady, make this Zikr Osman feel truly rewarded.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The line retains his gallantry and his name-self-reference while avoiding the clashing grammatical perspectives."
+    },
+    {
+      "id": "C042",
+      "block": 118,
+      "jp_quote": "私は慮外の幸福者です",
+      "before": "I am a man fortunate beyond all reckoning.",
+      "after": "I am a man blessed beyond all expectation.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Zikr’s rare phrasing for unexpected good fortune echoes Eugard’s earlier line about his blessings."
+    },
+    {
+      "id": "C043",
+      "block": 125,
+      "jp_quote": "そのペトラ嬢が頭に思い浮かべた誰かの範囲が、おそらくはあなたよりも大きいのです",
+      "before": "the circle of people corresponding to that someone you just pictured is simply a bit wider than yours, Miss Petra",
+      "after": "I likely have a wider circle of people I feel that way about than you do, Miss Petra",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "This restores おそらく and expresses the comparison in Zikr’s analogy without the artificial ‘people corresponding to that someone.’"
+    },
+    {
+      "id": "C044",
+      "block": 128,
+      "jp_quote": "信賞必罰を是とされる",
+      "before": "holds to strict rewards and punishments",
+      "after": "insists that good service be rewarded and offenses punished",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Serina invokes a principle that guarantees due rewards as well as punishments. The guarantee of rewards matters to her criticism of Zikr."
+    },
+    {
+      "id": "C045",
+      "block": 129,
+      "jp_quote": "その口を閉ざしたペトラに代わり、別の角度から声が割り込んできた",
+      "before": "Breaking in from another angle in place of the silenced Petra came a new voice. When Petra and Zikr turned toward it, walking slowly toward them was Serina.",
+      "after": "With Petra silent, another voice broke in with a different take. Petra and Zikr turned at the sound and saw Serina walking slowly toward them.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The different angle is Serina’s point of view in the conversation. ‘From another angle’ can sound like the physical direction of her voice."
+    },
+    {
+      "id": "C046",
+      "block": 132,
+      "jp_quote": "相変わらず",
+      "before": "how do you manage to be hated like this",
+      "after": "how do you keep managing to be hated like this",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Serina treats Roswaal provoking this reaction as an established pattern."
+    },
+    {
+      "id": "C047",
+      "block": 138,
+      "jp_quote": "かえって目が冴えている",
+      "before": "my mind’s only grown clearer for it",
+      "after": "if anything, I’m more awake than ever",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Serina describes wakefulness that prevents sleep, without claiming her judgment or thinking has improved."
+    },
+    {
+      "id": "C048",
+      "block": 140,
+      "jp_quote": "そのやり取りの傍ら",
+      "before": "Meanwhile, beside their exchange, Roswaal’s gaze turned toward Petra.",
+      "after": "As they spoke, Roswaal turned his gaze toward Petra.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The wording makes the simultaneity clear and removes the awkward spatial phrasing."
+    },
+    {
+      "id": "C049",
+      "block": 146,
+      "jp_quote": "妹分としては心配でならない",
+      "before": "yet as her junior, Petra couldn’t help worrying",
+      "after": "yet Petra, who was like a little sister to her, couldn’t help worrying",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "妹分 describes a sister-like relationship here, beyond relative seniority among the maids."
+    },
+    {
+      "id": "C050",
+      "block": 149,
+      "jp_quote": "決して、ペトラくんを軽視したわけじゃない",
+      "before": "It isn’t as though she was making light of you, Petra-kun.",
+      "after": "It wasn’t that she didn’t take you seriously, Petra-kun.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Roswaal assures Petra that Frederica had taken her seriously. ‘Making light of you’ can suggest Frederica joked about her."
+    },
+    {
+      "id": "C051",
+      "block": 153,
+      "jp_quote": "ロズワールの受け答えに、ペトラは眉を顰めてそう答える",
+      "before": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+      "after": "Roswaal’s reply had taken a little of the wind out of her sails, and Petra frowned as she answered.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "Roswaal gives the earlier disarming reply. Petra is the one who frowns and answers about her Yang magic."
+    },
+    {
+      "id": "C052",
+      "block": 155,
+      "jp_quote": "もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+      "before": "she could at least compensate for flagging stamina and lack of sleep.",
+      "after": "she could at least compensate for flagging stamina and lack of sleep. Of course, she couldn’t draw on an endless supply of energy. Sooner or later, she was bound to hit her limit.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "The omitted sentence establishes that the magic cannot sustain her indefinitely and that pushing herself will catch up with her."
+    },
+    {
+      "id": "C053",
+      "block": 159,
+      "jp_quote": "ロズワールにペトラは顔を背けた",
+      "before": "Closing one eye and looking at her with his blue one, Roswaal made Petra turn her face away.",
+      "after": "Roswaal closed one eye and looked at her with his blue one. Petra turned her face away from him.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Petra reacts to his look. The revision gives both people their own actions."
+    },
+    {
+      "id": "C054",
+      "block": 170,
+      "jp_quote": "答えてください",
+      "before": "Answer me.",
+      "after": "Please answer me.",
+      "category": "register",
+      "severity": "minor",
+      "rationale": "Petra is direct while still using a polite request form with her employer."
+    },
+    {
+      "id": "C055",
+      "block": 172,
+      "jp_quote": "人間味の薄い光",
+      "before": "that thin, inhuman light",
+      "after": "that almost inhuman gleam",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The gleam has little human warmth. ‘Thin’ is awkward here, and ‘almost’ preserves the degree."
+    },
+    {
+      "id": "C056",
+      "block": 174,
+      "jp_quote": "それを、ほとんど全面的にスバルたちが許してしまっているのと、異なる何か",
+      "before": "Petra suspected it was something distinct from the outrageous wrongs Roswaal had committed against her home of Earlham Village and against the Sanctuary where Frederica and Garfiel had grown up—wrongs that Subaru and the others had practically forgiven outright.",
+      "after": "Petra suspected that something else was at play besides Subaru and the others’ near-total forgiveness of Roswaal for the outrageous wrongs he had done to her home of Earlham Village and to the Sanctuary where Frederica and Garfiel had grown up.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Petra distinguishes Subaru’s peculiar bond with Roswaal from the group’s forgiveness of his crimes. The draft makes the crimes the main term of comparison and relegates the forgiveness to an aside."
+    },
+    {
+      "id": "C057",
+      "block": 176,
+      "jp_quote": "炎で静かに焙るようなものだ",
+      "before": "it was the kind of tension that simmered quietly like a low flame",
+      "after": "it was more like holding him quietly over a low flame",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The flame is directed at Roswaal. Keeping that relation makes the image continue cleanly into his impassive reaction and the blue flame in the next block."
+    },
+    {
+      "id": "C058",
+      "block": 179,
+      "jp_quote": "誰にも入り込めない秘密",
+      "before": "could step into",
+      "after": "could get close to",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revision keeps the barrier around the shared secret in more idiomatic English."
+    },
+    {
+      "id": "C059",
+      "block": 190,
+      "jp_quote": "どちらがどちらに傾くのが、ペトラにとって――否、ペトラの大事な人にとって、いいことになるのかわからない",
+      "before": "Between that red and that blue, Petra had no idea which way the scale tipping would turn out well for her—no, for the person most precious to her.",
+      "after": "With the red and blue before her, Petra couldn’t tell which way the balance would have to tip for things to go well for her—no, for the person dear to her.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "This clarifies Petra’s uncertainty about the outcome while keeping the weighing image and her self-correction. 大事な人 carries no explicit superlative."
+    },
+    {
+      "id": "C060",
+      "block": 191,
+      "jp_quote": "ペトラができることがあるとすれば、一個だけ",
+      "before": "Not knowing, if there was one thing Petra could do, it was just one.",
+      "after": "Even without knowing, there was still one thing Petra could do.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The original stresses that Petra has one option. The draft restates the number in a way that obscures the setup for her threat."
+    },
+    {
+      "id": "C061",
+      "block": 195,
+      "jp_quote": "もう一年半も彼に仕えて",
+      "before": "After serving him for half a year",
+      "after": "After a year and a half in his service",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Petra has served Roswaal for a year and a half. The same interval is repeated in the next block."
+    },
+    {
+      "id": "C062",
+      "block": 201,
+      "jp_quote": "可愛らしい自分史上",
+      "before": "in her entire adorable history",
+      "after": "of her whole adorable life",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The change keeps the wry endearment while making it sound natural in Petra’s narration."
+    },
+    {
+      "id": "C063",
+      "block": 207,
+      "jp_quote": "無力感を、勝てないと痛感する何かを相手にしている",
+      "before": "Indeed, Roswaal was confronting a sense of powerlessness—something he felt in his bones he could not beat.",
+      "after": "Indeed, Roswaal was up against something that left him feeling powerless, something he knew in his bones he couldn’t beat.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The source frames powerlessness as Roswaal’s experience of facing an opponent he cannot defeat. The draft makes his own powerlessness sound like the opponent."
+    },
+    {
+      "id": "C064",
+      "block": 207,
+      "jp_quote": "ピンとこない",
+      "before": "it didn’t ring a bell for Petra",
+      "after": "Petra couldn’t make much of it",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Petra cannot relate the claim to anything she understands. ‘Didn’t ring a bell’ usually describes a failure to remember or recognize a reference."
+    },
+    {
+      "id": "C065",
+      "block": 211,
+      "jp_quote": "エミリア姉様も、スバルも",
+      "before": "Emilia nee-sama, and Subaru, to be smiling",
+      "after": "both Emilia nee-sama and Subaru to be smiling",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "‘Both’ preserves her separate emphasis on the two names without splitting the subject from its complement with commas."
+    },
+    {
+      "id": "C066",
+      "block": 213,
+      "jp_quote": "この祈りの全部が",
+      "before": "all of this prayer",
+      "after": "every bit of this prayer",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The wording preserves the singular prayer and the wish that all of it shelter the people Petra loves."
+    },
+    {
+      "id": "C067",
+      "block": 214,
+      "jp_quote": "その、ペトラとロズワールのやり取りの傍ら",
+      "before": "Beside Petra and Roswaal’s exchange, watching the master and servant brimming with crackling tension, Serina smiled at Zikr.",
+      "after": "As Petra and Roswaal spoke, Serina watched the master and servant, tension crackling between them, and smiled at Zikr.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revision makes the parallel action clear and lets the tension crackle between the pair."
+    },
+    {
+      "id": "C068",
+      "block": 216,
+      "jp_quote": "そう微笑まれる上級伯はお美しい",
+      "before": "You look most beautiful when you smile like that",
+      "after": "You look beautiful when you smile like that",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Zikr compliments the smile he is seeing. The source does not rank it against her other expressions."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

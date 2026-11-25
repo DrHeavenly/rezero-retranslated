@@ -1,0 +1,843 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 252
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 2,
+      "jp_quote": "戦いの余波",
+      "before": "cracked and torn up by the aftermath of battle",
+      "after": "cracked and torn up in the fighting",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The damage is the aftermath itself. The shorter phrase removes a redundant causal layer."
+    },
+    {
+      "id": "C002",
+      "block": 3,
+      "jp_quote": "流れる血の巡る音が早く",
+      "before": "The rush of his coursing blood was swift, his heartbeat loud and high, like a war drum rousing his entire being.",
+      "after": "He heard the swift rush of his blood, his heartbeat loud and high like a war drum rousing his entire being.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The source foregrounds the sound of his blood. The revision avoids the redundant ‘rush of his coursing blood.’"
+    },
+    {
+      "id": "C003",
+      "block": 7,
+      "jp_quote": "白き『雲龍』の眼光に己を映しながら",
+      "before": "Meeting him from above was that airborne majesty—reflecting himself in the piercing gaze of the white Cloud Dragon, Garfiel’s blood, flesh, and soul could not hold back a roar of acclaim.",
+      "after": "The majestic figure in the sky moved to meet him. As Garfiel saw himself reflected in the white Cloud Dragon’s piercing gaze, his blood, flesh, and soul could not hold back a roar of acclaim.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Garfiel sees himself reflected in the Dragon’s eyes. The original participle attaches the reflection to his blood, flesh, and soul."
+    },
+    {
+      "id": "C004",
+      "block": 9,
+      "jp_quote": "『九神将』に迫る男",
+      "before": "a man who rivaled the Nine Divine Generals, and then one of the Nine Divine Generals themselves",
+      "after": "a man who came close to the Nine Divine Generals in strength, and then one of the Generals himself",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "迫る puts the first man near their level. The Japanese distinguishes him from the actual General."
+    },
+    {
+      "id": "C005",
+      "block": 10,
+      "jp_quote": "武人として本当の誉れだ",
+      "before": "Clashing with the Generals of the famed Vollachian Empire was a genuine honor as a warrior.",
+      "after": "For a warrior, it was a genuine honor to clash with the Generals of the famed Vollachian Empire.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Placing ‘for a warrior’ first clarifies whose honor is at stake."
+    },
+    {
+      "id": "C006",
+      "block": 13,
+      "jp_quote": "親竜王国ルグニカの民ならば",
+      "before": "Anyone born in the Dragon Kingdom of Lugunica",
+      "after": "Anyone from the Dragon Kingdom of Lugunica",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "民 refers to the kingdom’s people without specifying birthplace."
+    },
+    {
+      "id": "C007",
+      "block": 15,
+      "jp_quote": "そのどちらでも見事に生還を果たした",
+      "before": "twice—and come back alive both times",
+      "after": "twice and made it back alive both times—no small feat",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "見事に presents both survivals as an accomplishment."
+    },
+    {
+      "id": "C008",
+      "block": 16,
+      "jp_quote": "私、ビックリしっ放しだったもの！",
+      "before": "I couldn’t stop being surprised the whole time!",
+      "after": "It was one surprise after another!",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The line describes sustained astonishment in Emilia’s plain spoken register."
+    },
+    {
+      "id": "C009",
+      "block": 22,
+      "jp_quote": "あれと同じものが放たれるかと身構えるガーフィールへと目掛けて",
+      "before": "Bracing himself for the exact same breath that had scorched the Imperial Capital moments earlier, Garfiel watched Mezoreia unleash a blast true to every omen.",
+      "after": "Garfiel braced himself for another blast like the one that had just scorched the Imperial Capital. Mezoreia let loose the breath he’d been expecting, straight at him.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "目掛けて specifies that Garfiel is the target. 前兆通り refers to the immediate signs of the attack."
+    },
+    {
+      "id": "C010",
+      "block": 25,
+      "jp_quote": "灼熱とも極寒とも異なる、奇妙な熱と衝撃",
+      "before": "Struck by a bizarre blend of heat and shockwave—neither scorching fire nor bitter frost—Garfiel let out a groan of pain.",
+      "after": "A strange heat, neither scorching nor freezing, struck Garfiel along with the shock of the blast, and he let out a groan of pain.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The source distinguishes the temperature from the impact and describes the temperature without identifying fire or frost."
+    },
+    {
+      "id": "C011",
+      "block": 27,
+      "jp_quote": "何事か、と目を眩ませるまでもなく",
+      "before": "He didn’t even need to blink in confusion to grasp what his opponent had done.",
+      "after": "What his opponent had done was clear before he even had time to wonder what had hit him.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The draft turns an absence of disorientation into a confusing description of how he worked out the attack."
+    },
+    {
+      "id": "C012",
+      "block": 31,
+      "jp_quote": "息吹を浴びた左腕",
+      "before": "his right arm",
+      "after": "his left arm",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "左腕 identifies the left arm as the one scorched by the breath."
+    },
+    {
+      "id": "C013",
+      "block": 33,
+      "jp_quote": "ガーフィールに被害を及ばせる",
+      "before": "exposing Garfiel inside to the onslaught",
+      "after": "leaving the blasts to strike Garfiel inside",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The expected outcome was harm to Garfiel himself."
+    },
+    {
+      "id": "C014",
+      "block": 36,
+      "jp_quote": "質量弾が自らに迫るのを前に、メゾレイアがひと際大きく息を吐いた",
+      "before": "Spinning furiously through the air while raining chunks of street behind it, the house-cannonball—by sheer coincidence, the very same tactic Natsuki Subaru had pulled during the retreat from the Imperial Capital—hurtled toward Mezoreia, who let out an especially loud huff as the massive projectile closed in.",
+      "after": "The house-cannonball spun furiously through the air, scattering chunks of street. By sheer coincidence, Garfiel was using the same tactic Natsuki Subaru had used during the retreat from the Imperial Capital. As the massive projectile bore down on Mezoreia, the Dragon let out an especially powerful blast of breath.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The coincidence is between two tactics. 大きく describes the scale of the exhalation that destroys the house in the next block."
+    },
+    {
+      "id": "C015",
+      "block": 41,
+      "jp_quote": "豪快に投げ込んでいく",
+      "before": "grabbed one neatly lined building after another from the capital’s streets and launched them exuberantly at the Cloud Dragon in the sky",
+      "after": "grabbed buildings from the capital’s neat rows one after another and sent them hurtling at the Cloud Dragon overhead",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revised wording places the buildings in rows and makes the forceful action easier to picture."
+    },
+    {
+      "id": "C016",
+      "block": 42,
+      "jp_quote": "ガーフィールの膂力と、度重なる衝撃で帝都の地盤が緩んだことの合わせ技",
+      "before": "It was a combination of Garfiel’s brute strength and the ground beneath the capital having been loosened by repeated impacts, yet the unhinged barrage of massive projectiles made Mezoreia’s golden eyes go wide.",
+      "after": "Garfiel’s brute strength made it possible, and the repeated impacts had loosened the ground beneath the capital. Even so, Mezoreia’s golden eyes widened at the unhinged barrage of massive projectiles.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The recast sentence identifies both factors in the feat without an awkward nominalization."
+    },
+    {
+      "id": "C017",
+      "block": 43,
+      "jp_quote": "めぇええざああわぁぁありぃぃぃ",
+      "before": "Soooo in the waaay, miiiind!!",
+      "after": "You’re suuuch an eyesooore, miiiind!!",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "目障り shifts to something offensive to the sight. Separate wording preserves the escalation from 邪魔 and retains the drawn-out delivery."
+    },
+    {
+      "id": "C018",
+      "block": 49,
+      "jp_quote": "左右から竜爪を叩き付ける",
+      "before": "and slammed its dragon claws down from both sides",
+      "after": "and slammed its dragon claws in from both sides",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The claws close in horizontally from both sides, as the handclap image in the next block makes clear."
+    },
+    {
+      "id": "C019",
+      "block": 50,
+      "jp_quote": "胸の前で手を打つような軌道に挟まれ",
+      "before": "Caught in a trajectory like giant hands clapping before a chest, Garfiel shot his shield-clad arms out midair to strike back",
+      "after": "As the claws closed in like hands clapping in front of the Dragon’s chest, Garfiel shot out his shield-clad arms to meet them in midair",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Stating whose chest and what was closing in makes the handclap simile legible."
+    },
+    {
+      "id": "C020",
+      "block": 53,
+      "jp_quote": "頬を歪めて笑みを向け",
+      "before": "twisted his cheek into a grin",
+      "after": "gave it a crooked grin",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The expression is a grin directed at Mezoreia. The revision keeps its crookedness in natural English."
+    },
+    {
+      "id": "C021",
+      "block": 54,
+      "jp_quote": "どォ――",
+      "before": "How d’ya—",
+      "after": "How’s—",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "His retort is the interrupted first part of どうだ. ‘How’s—’ sets up the missing ‘that?’ in the next block."
+    },
+    {
+      "id": "C022",
+      "block": 55,
+      "jp_quote": "だ、と気迫を見せるより前に",
+      "before": "Before he could even finish roaring *like that* in defiance, the Dragon’s tail plummeted straight from above and slammed directly into his pinned body—blasting Garfiel away faster than sound itself, tumbling over and over and over as the shockwave reshaped the city streets, until he crashed from the inside against the capital’s outer wall and came to a stop.",
+      "after": "Before he could get the defiant *that?* out, the Dragon’s tail came down from directly above and struck him while he was still pinned between its arms. Garfiel flew faster than sound, rolling over and over and over, each impact reshaping the streets, until he crashed into the inner face of the capital’s outer wall and came to a stop.",
+      "category": "clarity",
+      "severity": "major",
+      "rationale": "だ finishes the interrupted retort, and the source describes Garfiel’s impacts as he rolls across the city. The revision clarifies the speaker’s unfinished words and the trajectory of the blow."
+    },
+    {
+      "id": "C023",
+      "block": 57,
+      "jp_quote": "ガーフィールが地面を跳ね、削り、砕いた痕跡",
+      "before": "a man staring at the trail where Garfiel had bounced, gouged, and shattered the street—Heinkel—felt his voice crack",
+      "after": "the man staring at the trail Garfiel had left as he bounced off the street, gouging and shattering it—Heinkel—cried out, his voice cracking",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Separating what bounced from what was gouged fixes the broken parallelism."
+    },
+    {
+      "id": "C024",
+      "block": 58,
+      "jp_quote": "常人なら百人単位で挽き肉に変えそうな威力",
+      "before": "with enough force to turn a hundred ordinary men into mincemeat",
+      "after": "that looked like it could turn hundreds of ordinary men into mincemeat",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "百人単位 is an order of magnitude, and 変えそう presents the destructive capacity as an estimate."
+    },
+    {
+      "id": "C025",
+      "block": 60,
+      "jp_quote": "勝手に、殺すんじゃァ、ねェよ",
+      "before": "Don’t go… killin’ me off… on your own…",
+      "after": "Don’t go… decidin’ I’m… dead…",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Garfiel is objecting to being pronounced dead. The phrasing keeps the labored pauses and his rough voice."
+    },
+    {
+      "id": "C026",
+      "block": 66,
+      "jp_quote": "半ばで折れた歯が中途半端に生え変わろうとしていて",
+      "before": "the broken tooth already trying to regrow halfway up the stump",
+      "after": "that the tooth had snapped halfway down and was already starting to grow back",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "半ば locates the break. The source leaves the tooth’s exact stage of regrowth imprecise."
+    },
+    {
+      "id": "C027",
+      "block": 70,
+      "jp_quote": "――やれる俺様で、よかったぜ",
+      "before": "I can keep goin’. —Damn glad I’m the kind of guy who still can.",
+      "after": "I can keep goin’—damn glad I still can.",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "The em dash is closed up. Repeating ‘can’ retains the beat of やれる."
+    },
+    {
+      "id": "C028",
+      "block": 73,
+      "jp_quote": "そうできる自分で、本当によかった",
+      "before": "He was truly glad he had made himself strong enough to do that.",
+      "after": "He really was glad he could still get back up.",
+      "category": "addition",
+      "severity": "major",
+      "rationale": "The source expresses relief and pride at being able to rise. It makes no claim about how he acquired that strength."
+    },
+    {
+      "id": "C029",
+      "block": 86,
+      "jp_quote": "――違う。噛み砕く。",
+      "before": "terror. —Wrong. Chew that thought up and crush it.",
+      "after": "terror—wrong. He bit down and crushed the thought.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The refrain describes what Garfiel does. The same phrasing recurs through the sequence, preserving the link with gritted teeth."
+    },
+    {
+      "id": "C030",
+      "block": 87,
+      "jp_quote": "――違う。噛み砕く。",
+      "before": "panic. —Wrong. Chew that thought up and crush it.",
+      "after": "panic—wrong. He bit down and crushed the thought.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The second instance repeats the same rejection and action verbatim."
+    },
+    {
+      "id": "C031",
+      "block": 88,
+      "jp_quote": "――違う。噛み砕く。",
+      "before": "second. —Wrong. Chew that thought up and crush it.",
+      "after": "second—wrong. He bit down and crushed the thought.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The third instance repeats the rejection and action again."
+    },
+    {
+      "id": "C032",
+      "block": 89,
+      "jp_quote": "全部噛み砕く",
+      "before": "Every weak thought, every faltering impulse, every excuse to lose his nerve—he chewed them all to dust.",
+      "after": "Every weak thought, every impulse to give in, every reason to lose his nerve—he bit down and crushed them all.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "噛み砕く returns as the same action, now applied to all the doubts together."
+    },
+    {
+      "id": "C033",
+      "block": 90,
+      "jp_quote": "全部全部、そうして噛み砕いた先に",
+      "before": "Because he believed that once you chewed through every last bit of that, what emerged on the other side was the face of a man gritting his teeth and standing up for his wish—that was why he crushed it all.",
+      "after": "All of it, every last bit. He bit down and crushed it because he believed that was how you ended up with the face of a man gritting his teeth and fighting for what he wished for.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The emphatic doubling and repeated biting action lead into the image of the man gritting his teeth."
+    },
+    {
+      "id": "C034",
+      "block": 97,
+      "jp_quote": "ガーフィールの静かな声音",
+      "before": "the sudden edge in Garfiel’s tone",
+      "after": "the quiet in Garfiel’s voice",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "静かな means quiet or calm. Heinkel is taken aback by that quiet delivery."
+    },
+    {
+      "id": "C035",
+      "block": 104,
+      "jp_quote": "大将が、言ったんだよ",
+      "before": "Captain told me to.",
+      "after": "Captain said it.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The first installment identifies Captain as the speaker and leaves his words pending until Garfiel’s next line."
+    },
+    {
+      "id": "C036",
+      "block": 105,
+      "jp_quote": "世界を焼き焦がさんとする龍の息吹が足先を掠める",
+      "before": "the Dragon’s world-scorching breath grazed the soles of his feet",
+      "after": "the Dragon’s breath, fierce enough to scorch the world, grazed his toes",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "足先 refers to his toes and ties back to 爪先 two blocks earlier. The wider scorching is a threat, not a stated event."
+    },
+    {
+      "id": "C037",
+      "block": 106,
+      "jp_quote": "まだ原形を残した壁につく。――直後",
+      "before": "planted his soles against a section of the wall still intact. —A heartbeat later, he kicked off",
+      "after": "planted his soles against a section of the wall that still held its shape—then kicked off",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "The closed-up dash links the two movements, and 原形 describes the wall still holding its shape."
+    },
+    {
+      "id": "C038",
+      "block": 107,
+      "jp_quote": "生え変わったばかりの鋭い牙に、大口を開けて風を浴びせながら",
+      "before": "hurtling toward the Cloud Dragon soaring over the Imperial Capital, mouth wide open as the rushing wind washed over his freshly grown fangs",
+      "after": "he hurtled toward the Cloud Dragon soaring over the Imperial Capital, opening his mouth wide to let the wind rush over his sharp new fangs",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The draft places the open mouth next to the Cloud Dragon. Garfiel is the one baring his new fangs."
+    },
+    {
+      "id": "C039",
+      "block": 108,
+      "jp_quote": "――俺様に！",
+      "before": "—Told me to go knock that high-and-mighty flyin’ Dragon right out of the sky!!",
+      "after": "—To me! Told me to go knock that high-and-mighty flyin’ Dragon right outta the sky!!",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "俺様に is a separate emphatic outburst. Restoring it completes the delayed answer and emphasizes Subaru’s choice of Garfiel."
+    },
+    {
+      "id": "C040",
+      "block": 110,
+      "jp_quote": "引き絞った両腕を同時に正面へ発射し",
+      "before": "fired both drawn-back fists forward in unison, slamming into Mezoreia’s snout with the destructive force of a cannonball",
+      "after": "drove both drawn-back fists forward at once and caught Mezoreia on the snout with the force of a cannonball",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The strike is delivered with both fists simultaneously. This phrasing avoids making it sound like Garfiel’s whole body crashes into the Dragon."
+    },
+    {
+      "id": "C041",
+      "block": 111,
+      "jp_quote": "大音が空に響き渡り",
+      "before": "echoed across the sky; taking the blow square on, the Cloud Dragon reared back and, the next instant, spurted bright red blood.",
+      "after": "echoed across the sky. The blow struck the Cloud Dragon square on, and it reared back, spurting bright red blood a moment later.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Splitting the sentence makes the report of the impact and the sequence of the recoil easier to follow."
+    },
+    {
+      "id": "C042",
+      "block": 112,
+      "jp_quote": "砕かれた鼻面",
+      "before": "battered snout",
+      "after": "shattered snout",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "砕かれた describes the snout being broken by the blow."
+    },
+    {
+      "id": "C043",
+      "block": 113,
+      "jp_quote": "龍に鼻血ッ出させてッやったぜ！",
+      "before": "Made a Dragon get a nosebleed!",
+      "after": "I gave a Dragon a nosebleed!",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The more idiomatic boast keeps the punch line and Garfiel’s ownership of the feat."
+    },
+    {
+      "id": "C044",
+      "block": 118,
+      "jp_quote": "それと同等の、空気の変化が帝都の各所で生じた",
+      "before": "Heinkel’s weak murmur came at almost the exact same moment that shifts in the atmosphere—every bit as electric as the battlefield Garfiel had forged against the Dragon—erupted across the Imperial Capital.",
+      "after": "Almost the moment Heinkel mumbled those words, the mood shifted in several places across the Imperial Capital just as it had on the battlefield Garfiel had created by facing down the Dragon.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The Japanese compares the shift elsewhere to the one brought about by this confrontation, without specifying that the mood was electric."
+    },
+    {
+      "id": "C045",
+      "block": 120,
+      "jp_quote": "動けない",
+      "before": "Unable to run, unable even to stand, he remained frozen.",
+      "after": "He couldn’t run, couldn’t even stand. He could not move.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The closing sentence repeats Heinkel’s inability to move from the preceding block, setting up the unchanged grip on his sword."
+    },
+    {
+      "id": "C046",
+      "block": 123,
+      "jp_quote": "龍虎相打つ戦場の完成よりわずかに遡る",
+      "before": "The clock turns back just slightly before the battlefield of clashing dragon and tiger took shape.",
+      "after": "The clock turns back a little, to just before the dragon and tiger’s battlefield took shape.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The adjustment supplies the direction of the time shift clearly and keeps the dragon-and-tiger callback."
+    },
+    {
+      "id": "C047",
+      "block": 125,
+      "jp_quote": "冷たい水が頬を、額を打つ感触",
+      "before": "The splash of cold water hitting his cheeks and forehead snapped Subaru’s consciousness wide awake.",
+      "after": "The splash of cold water against his cheeks and forehead snapped Subaru fully alert.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The physical sensation brings him to full alertness. This wording leaves room for the next block’s statement that he was already awake."
+    },
+    {
+      "id": "C048",
+      "block": 127,
+      "jp_quote": "幼さを残したというか、幼いとしか言いようのない目つきの悪い顔",
+      "before": "In the rippling water of the bucket before him, he saw his own face wavering and distorted—a mean-eyed scowl that didn’t just retain a trace of youth, it looked flat-out childish.",
+      "after": "In the rippling water of the bucket before him, he saw his own face wavering and distorted, with its mean-looking eyes. It wasn’t just a face that still looked a little young. It was the face of a kid, plain and simple.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The narrator revises ‘looks young’ into ‘actually looks like a child.’ Childish can suggest his expression or behavior instead of his apparent age."
+    },
+    {
+      "id": "C049",
+      "block": 129,
+      "jp_quote": "もしかして、どこか調子が悪いの？",
+      "before": "Are you feeling sick somewhere, maybe?",
+      "after": "Do you feel sick, maybe?",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Emilia is checking whether anything is wrong. ‘Sick somewhere’ suggests an awkward question about location."
+    },
+    {
+      "id": "C050",
+      "block": 140,
+      "jp_quote": "待て待て待て待て",
+      "before": "Whoa, whoa, whoa, hold on, why are you two fighting?!",
+      "after": "Wait, wait, wait, wait, why are you two fighting?!",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The same urgent interruption is repeated four times in the Japanese."
+    },
+    {
+      "id": "C051",
+      "block": 146,
+      "jp_quote": "シュバルツ様のすることですから",
+      "before": "Such is Schwartz-sama’s way.",
+      "after": "It is Schwartz-sama, after all.",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Tanza is relenting on account of who he is. The draft makes her explanation into a general maxim about his conduct."
+    },
+    {
+      "id": "C052",
+      "block": 148,
+      "jp_quote": "良しとしておく",
+      "before": "made it all worth it",
+      "after": "was enough for him to let it go",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Subaru decides he can live with the outcome after Emilia pats his head."
+    },
+    {
+      "id": "C053",
+      "block": 151,
+      "jp_quote": "強い絆で結ばれた",
+      "before": "Bound together by fierce loyalty",
+      "after": "Bound by strong ties",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "絆 describes the bonds among the battalion. ‘Loyalty’ specifies an allegiance where the source leaves the bond broader."
+    },
+    {
+      "id": "C054",
+      "block": 160,
+      "jp_quote": "元気の前借りで乗り切れるなら、その後の負債は甘んじて受ける",
+      "before": "if taking out an advance on his energy would get them through this, he was more than ready to pay the interest afterward",
+      "after": "if he could get through this on borrowed energy, he was ready to pay what he owed afterward",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The metaphor is repayment of the accumulated debt from the preceding block. Interest is unspecified."
+    },
+    {
+      "id": "C055",
+      "block": 162,
+      "jp_quote": "アベルたち識者が戦況を確認しつつ",
+      "before": "so Abel and Emilia could review the war situation",
+      "after": "so Abel and the other advisers could review the war situation",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The source identifies Abel and a group of people qualified to assess the situation. It does not single out Emilia as the other participant."
+    },
+    {
+      "id": "C056",
+      "block": 171,
+      "jp_quote": "立派に頑張ってて偉い偉いと思うてたんよ",
+      "before": "When I was tangling with that dragon zombie, she was putting up a mighty fine fight—thought to myself, ‘What a good girl.’",
+      "after": "She did a fine job while I was fighting that dragon zombie. ‘Good girl, good girl,’ I thought.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "偉い偉い is a repeated piece of affectionate praise. The revision retains the repetition without giving Halibel a marked regional expression."
+    },
+    {
+      "id": "C057",
+      "block": 173,
+      "jp_quote": "君は果報者や。――アナ坊やらこの子らやら",
+      "before": "You’re a lucky guy. —Having Ana-bou and these kids and everyone worrying over you.",
+      "after": "You’re a lucky guy—having Ana-bou and these kids and everyone worrying over you.",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "The dash introducing the reason for Halibel’s assessment is closed up."
+    },
+    {
+      "id": "C058",
+      "block": 174,
+      "jp_quote": "都市国家最強と名高いハリベル、彼のお墨付きに手放しに喜びかけたスバル",
+      "before": "Renowned as the strongest in the city-states, Halibel’s stamp of approval nearly had Subaru cheering outright—until the follow-up remark made his eyes go wide, followed by a serious nod.",
+      "after": "Approval from Halibel, renowned as the strongest in the city-states, nearly had Subaru cheering outright. Then the follow-up remark made his eyes go wide, and he nodded solemnly.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Halibel is renowned for his strength. The revision also makes Subaru the explicit subject of the final nod."
+    },
+    {
+      "id": "C059",
+      "block": 175,
+      "jp_quote": "改めて思う。――自分は、恵まれている",
+      "before": "again. —He truly was blessed.",
+      "after": "again—he truly was blessed.",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "The closed-up em dash introduces Subaru’s realization."
+    },
+    {
+      "id": "C060",
+      "block": 177,
+      "jp_quote": "申し訳ないか",
+      "before": "how apologetic that made him feel",
+      "after": "how bad he felt for imposing on them",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "申し訳ない is Subaru’s guilt over the others indulging him. ‘Apologetic’ makes it sound more like an outward manner."
+    },
+    {
+      "id": "C061",
+      "block": 178,
+      "jp_quote": "俺もやれること全部",
+      "before": "I’ve gotta do every single thing I can.",
+      "after": "I’ve gotta do every single thing I can, too.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "も casts Subaru’s effort as reciprocation for what the others are doing."
+    },
+    {
+      "id": "C062",
+      "block": 181,
+      "jp_quote": "またそうやってすぐに破る",
+      "before": "See, there you go breaking it already.",
+      "after": "See, there you go breaking it again, just like that.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "また marks this as a recurring habit. すぐに shows how quickly he starts finding exceptions."
+    },
+    {
+      "id": "C063",
+      "block": 191,
+      "jp_quote": "困ったものでーぇすよ。――心配せずとも",
+      "before": "would be quiiite a predicament. —Never fear, over there",
+      "after": "would be quiiite a predicament. Never fear, over there",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "A sentence break retains the pause without the space before an internal em dash."
+    },
+    {
+      "id": "C064",
+      "block": 191,
+      "jp_quote": "むしろ、私は邪魔というわーぁけです",
+      "before": "I was merely in the waaaay.",
+      "after": "I’d only be in the waaaay.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Roswaal explains what his continued presence would mean during Vincent’s current address."
+    },
+    {
+      "id": "C065",
+      "block": 192,
+      "jp_quote": "ロズワールが悪巧みしなければいいだけだから",
+      "before": "As long as you don’t scheme up anything bad, that is.",
+      "after": "As long as you don’t go plotting anything bad.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revision keeps Emilia’s playful condition in plain words."
+    },
+    {
+      "id": "C066",
+      "block": 194,
+      "jp_quote": "罰当たり極まりない",
+      "before": "which was utterly incorrigible of him.",
+      "after": "which was downright sacrilegious of him.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "罰当たり extends the religious joke made by Emilia’s ‘angelic reply’ in the preceding block."
+    },
+    {
+      "id": "C067",
+      "block": 197,
+      "jp_quote": "感極まったその歓声は",
+      "before": "These weren’t war cries meant to psych themselves up for battle, but cheers overcome with emotion—the sheer joy of soldiers being spoken to directly by the Emperor they served.",
+      "after": "These weren’t war cries to raise morale for battle. The soldiers were cheering, overcome with joy at hearing directly from the Emperor they served.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "It is the soldiers who are overcome, and those feelings account for the cheering."
+    },
+    {
+      "id": "C068",
+      "block": 202,
+      "jp_quote": "アベルが耳に入れれば、しかめっ面になりそうな",
+      "before": "guaranteed to make Abel scowl if he overheard",
+      "after": "that would probably make Abel scowl if he heard it",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "なりそう signals a likely reaction."
+    },
+    {
+      "id": "C069",
+      "block": 202,
+      "jp_quote": "皇帝らしい発想",
+      "before": "the Emperor’s grand gesture",
+      "after": "an idea befitting an emperor",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "皇帝らしい comments on how fitting the idea is for an emperor."
+    },
+    {
+      "id": "C070",
+      "block": 204,
+      "jp_quote": "べったり一緒にいさせてるスピカ",
+      "before": "I hope Spica stickin’ to her like glue is helpin’ take Medium-san’s mind off things",
+      "after": "I hope havin’ Spica stick close to her is helpin’ take Medium-san’s mind off things",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The causative いさせてる indicates that Spica is being kept close to Medium."
+    },
+    {
+      "id": "C071",
+      "block": 210,
+      "jp_quote": "ヨルナ様を拒まれている時点で",
+      "before": "From the moment he rejected Yorna-sama, His Excellency’s heartlessness has been a matter of common knowledge.",
+      "after": "The fact that he turned down Yorna-sama makes it plain to everyone how heartless His Excellency is.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Tanza cites the rejection as sufficient evidence. The draft recasts it as the starting date of his reputation."
+    },
+    {
+      "id": "C072",
+      "block": 212,
+      "jp_quote": "刃傷沙汰は避けられない",
+      "before": "badmouthing him openly was a surefire way to get someone’s sword drawn",
+      "after": "badmouthing him openly was bound to end in bloodshed",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "刃傷沙汰 implies actual violence with a blade, and 避けられない makes it inevitable."
+    },
+    {
+      "id": "C073",
+      "block": 212,
+      "jp_quote": "「それで」と片目をつむり",
+      "before": "Roswaal then closed one eye and added, “Now then,”—",
+      "after": "Roswaal then closed one eye. “Now then.”",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "The new punctuation leads into his speech without stacking a comma, closing quotation mark, and dash."
+    },
+    {
+      "id": "C074",
+      "block": 213,
+      "jp_quote": "スバルくんの大抜擢に、気合い十分みたいだーぁね",
+      "before": "hard. —He seems all fired up over Subaru-kun’s bold appointment, it appeaaars.",
+      "after": "hard. He’s all fired up that Subaru-kun picked him for such a big job, it appeaaars.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "大抜擢 emphasizes that Subaru singled Garfiel out for a significant assignment. The revision preserves the drawled conclusion."
+    },
+    {
+      "id": "C075",
+      "block": 217,
+      "jp_quote": "スバルの期待に応えようとしてくれている証だ。――『雲龍』メゾレイアとマッチアップしてほしいと、そう頼んだスバルの期待に。",
+      "before": "It was proof he was putting everything he had into living up to Subaru’s expectations—Subaru’s request that he take on the Cloud Dragon, Mezoreia, one-on-one.",
+      "after": "It showed how hard he was trying to live up to Subaru’s expectations—the expectations behind Subaru’s request that he go up against the Cloud Dragon, Mezoreia.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The source repeats ‘Subaru’s expectations’ to link the request back to Garfiel’s response to it."
+    },
+    {
+      "id": "C076",
+      "block": 219,
+      "jp_quote": "君らの指示になるたけ従うように",
+      "before": "For the record, Ana-bou told me to follow your lead as much as possible, though… I’m stronger than that tiger kid, you know?",
+      "after": "Ana-bou did tell me to do what you folks ask, as far as I can… but I’m stronger than that tiger kid, you know?",
+      "category": "actor",
+      "severity": "minor",
+      "rationale": "君ら refers to the group. The conversation is with Subaru, but the instruction from Anastasia is broader."
+    },
+    {
+      "id": "C077",
+      "block": 223,
+      "jp_quote": "ただ、適材適所っていうか……",
+      "before": "There’s someone else I need you to stop.",
+      "after": "It’s just about getting the right person for the job, I guess… There’s someone else I need you to stop.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "The missing clause states the tactical principle behind his decision and supplies Subaru’s hesitation before the assignment."
+    },
+    {
+      "id": "C078",
+      "block": 224,
+      "jp_quote": "龍は後回しにして他のとこて",
+      "before": "Putting the Dragon on the back burner for somewhere else… that’d mean there’s someone even more troublesome than a Dragon, wouldn’t it?",
+      "after": "If you want me to leave the Dragon for later and go somewhere else… there’s got to be someone more troublesome than a Dragon, right?",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The revision makes clear that Halibel is the one being sent elsewhere and the Dragon is being left for later from his perspective."
+    },
+    {
+      "id": "C079",
+      "block": 238,
+      "jp_quote": "離れた場所にいる相手の居所を掴み、塔内の問題に対処させた",
+      "before": "pinpointing the locations of people far away and allowing him to coordinate responses throughout the tower",
+      "after": "locating people at a distance and making it possible to deal with the trouble inside the tower",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The source credits the power with locating people and enabling a response to the trouble in the tower. It does not specify the precision or the method of response."
+    },
+    {
+      "id": "C080",
+      "block": 239,
+      "jp_quote": "どこに誰を向かわせるのがベストな選択か知り得た",
+      "before": "They believed Subaru’s *lie*: that he had somehow learned the best possible placement for each person",
+      "after": "They believed Subaru’s *lie* that he had learned where best to send each of them",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The original English is abstract about assigning positions. The Japanese is direct about sending particular people to particular places."
+    },
+    {
+      "id": "C081",
+      "block": 244,
+      "jp_quote": "パトラッシュがスバルに応じるように嘶く",
+      "before": "Reaching out to stroke her neck once more, Subaru heard Patrasche give a low whinny in answer.",
+      "after": "Subaru reached out and stroked her neck again. Patrasche whinnied as if in answer.",
+      "category": "actor",
+      "severity": "minor",
+      "rationale": "Patrasche is the subject of the whinny, which sounds like an answer. The draft specifies an unmarked low pitch and turns her reaction into what Subaru heard."
+    },
+    {
+      "id": "C082",
+      "block": 249,
+      "jp_quote": "これが最善のはずだ。――ちゃんと確かめた",
+      "before": "Yeah, this has gotta be the best way. —I made sure of it.",
+      "after": "Yeah, this should be the best way—I checked to make sure.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "はず expresses a grounded expectation. 確かめた says he verified the plan and leaves the means unstated."
+    },
+    {
+      "id": "C083",
+      "block": 250,
+      "jp_quote": "ナツキ・スバルができることをしただけ",
+      "before": "doing what only he could do",
+      "after": "doing what he could",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "だけ limits the claim to doing what he could. The original English instead makes him uniquely capable, weakening the echo of his earlier stated intention."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

@@ -1,0 +1,38 @@
+{
+ "profile": "c4dc32ca64076d51c647356edebef1af2f1e76012dbc7f28152975cd94f17d77",
+ "checker": "ced6d7d71ec58e9713736bb65895aba35c8afa12e5b69a4e7d7135d1d66f48da",
+ "chapters": {
+  "arc07_ch025": {
+   "REVIEW_INSTRUCTIONS.md": "c4dc32ca64076d51c647356edebef1af2f1e76012dbc7f28152975cd94f17d77",
+   "aligned.md": "942131dfc6fda4dab4d96391ba402284f48c3373b569d8d4f411d55f7ce63be1",
+   "draft.md": "14e828c502c36227cbc0b0b1c968c270144ba197fd5f94e8c79efdba7ac60bfb",
+   "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+   "references.md": "7d8ba363f54943631b8dc063095c69a046894d696c205917b0eced8f18ecb921",
+   "source_jp.md": "687528aeee17c9c7f0c0db46a6bb787f1f613850c7d5487ec9fc4a34b02ae7cb"
+  },
+  "arc08_ch044": {
+   "REVIEW_INSTRUCTIONS.md": "c4dc32ca64076d51c647356edebef1af2f1e76012dbc7f28152975cd94f17d77",
+   "aligned.md": "39f6ab3e3aa4b4464f15cbac21d67fd2c58491cf72a821ecb064aa88daec6eda",
+   "draft.md": "9f9310513805b29b3901c6b1225f56d59c719b07b780973d0993c0ce4a3ab4d9",
+   "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+   "references.md": "6a335abfd69a8640612e6a77cd99967021748b1d0097122881f9964e873b499b",
+   "source_jp.md": "83b8fbb8e6725fb5c16467a2d0cd893b03bc1894e4ad7fe624b21dfde8677892"
+  },
+  "arc09_ch001": {
+   "REVIEW_INSTRUCTIONS.md": "c4dc32ca64076d51c647356edebef1af2f1e76012dbc7f28152975cd94f17d77",
+   "aligned.md": "83a85e93ab76e684d29ccbe40589a2ed48a6daed8e28d94231e0a814eecd466d",
+   "draft.md": "a961254f39c77e092854b34c707d4d8dbe89a224d41e912cbab0f398f4184b10",
+   "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+   "references.md": "5252ba5db0498f9f64896c05a83daa86674dbbc5c88fd431f6113827f81a0c54",
+   "source_jp.md": "1f2248c6ec92039686d98d9343e9a388b6562f597b5a3d9efbeaf09bf0760029"
+  },
+  "arc10_ch003": {
+   "REVIEW_INSTRUCTIONS.md": "c4dc32ca64076d51c647356edebef1af2f1e76012dbc7f28152975cd94f17d77",
+   "aligned.md": "25bc63600183200ea681087a1414c4b9fa158c57cfbeb62bb7043c736b418fe7",
+   "draft.md": "fa141c94fa75372163f5f9f2e6ca2858d9565cee4eb8ccb25ff37641732b2533",
+   "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4",
+   "references.md": "acb88c4df3c843df3ac006ea522a76dd4d92c2432c0c4539ca6314d803a7fdf3",
+   "source_jp.md": "afe8f5f6550b0624112669aee9b31e036d04fb9268a6c29a5e5286e147f1da0e"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+  "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
+  "chapters": {
+    "arc07_ch025": {
+      "sidebar_title": "Neon Assessment Implementation",
+      "task_identity": "c_b1147a41dd6561a2",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/assess/arc07_ch025/neon/ASSESSMENT_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your assessment folder is evals/studies/2026-11-24-final-review-models/assess/arc07_ch025/neon/. Read and write only files inside that folder: save assessment.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the path of assessment.json, the number of items assessed and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:45:00.909Z",
+      "terminal_at_utc": "2026-11-24T16:55:40.032Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": "Saved assessment.json (evals/studies/2026-11-24-final-review-models/assess/arc07_ch025/neon/assessment.json).\n * **Items assessed:** 99 / 99 (I001–I099, complete)\n * **Limitations:** None\n",
+      "outputs": {
+        "assessment.json": {
+          "exists": true,
+          "bytes": 49927,
+          "sha256": "28c4a437c3c454d5b3da8d04456319e007e83ef5c6601751915ebfc684ecf78c",
+          "parses_as_json": true
+        }
+      },
+      "retries": [],
+      "failure_limit_or_refusal_messages": []
+    },
+    "arc08_ch044": {
+      "sidebar_title": "Neon Model Assessment Completion",
+      "task_identity": "c_9cd199a9cda30d07",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/assess/arc08_ch044/neon/ASSESSMENT_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your assessment folder is evals/studies/2026-11-24-final-review-models/assess/arc08_ch044/neon/. Read and write only files inside that folder: save assessment.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the path of assessment.json, the number of items assessed and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:45:18.943Z",
+      "terminal_at_utc": "2026-11-24T16:53:20.369Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": "evals/studies/2026-11-24-final-review-models/assess/arc08_ch044/neon/assessment.json\n * **Items assessed:** 82 / 82\n * **Limitations:** None\n",
+      "outputs": {
+        "assessment.json": {
+          "exists": true,
+          "bytes": 39281,
+          "sha256": "14b12025055e9a4a8e8eb13c614fb977a1a3dde5a41ed94535e0c051395029b3",
+          "parses_as_json": true
+        }
+      },
+      "retries": [],
+      "failure_limit_or_refusal_messages": []
+    },
+    "arc09_ch001": {
+      "sidebar_title": "Neon Model Assessment Execution",
+      "task_identity": "c_2a29e0e4affdaeca",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/assess/arc09_ch001/neon/ASSESSMENT_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your assessment folder is evals/studies/2026-11-24-final-review-models/assess/arc09_ch001/neon/. Read and write only files inside that folder: save assessment.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the path of assessment.json, the number of items assessed and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:45:32.024Z",
+      "terminal_at_utc": "2026-11-24T16:52:00.965Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": "I've saved the completed assessment to assessment.json (evals/studies/2026-11-24-final-review-models/assess/arc09_ch001/neon/assessment.json).\n * **Items assessed:** 66 of 66\n * **Limitations:** None\n",
+      "outputs": {
+        "assessment.json": {
+          "exists": true,
+          "bytes": 31788,
+          "sha256": "0b13cbb1b11c8e697170675062cfbe9bebc47551930e62459af6f90cc9ecdcdf",
+          "parses_as_json": true
+        }
+      },
+      "retries": [],
+      "failure_limit_or_refusal_messages": []
+    },
+    "arc10_ch003": {
+      "sidebar_title": "ARC10 Assessment Execution",
+      "task_identity": "c_d33000afa229ceb6",
+      "model_selector": "Deeper analysis, 4 Neon",
+      "composer_model": "Neon",
+      "effort": "not exposed in Gemini Tasks",
+      "attached_folder": ".",
+      "prompt": "Read evals/studies/2026-11-24-final-review-models/assess/arc10_ch003/neon/ASSESSMENT_INSTRUCTIONS.md in the attached repository folder and follow it exactly. Your assessment folder is evals/studies/2026-11-24-final-review-models/assess/arc10_ch003/neon/. Read and write only files inside that folder: save assessment.json there. Do not open any other file or folder in the repository and do not search the web. When finished, reply with the path of assessment.json, the number of items assessed and any limitation.",
+      "submitted_at_utc": "2026-11-24T16:45:49.009Z",
+      "terminal_at_utc": "2026-11-24T16:53:22.426Z",
+      "terminal_state": "finished",
+      "last_observed_state": "finished",
+      "final_reply": "Saved assessment.json (evals/studies/2026-11-24-final-review-models/assess/arc10_ch003/neon/assessment.json).\n * **Items assessed:** 78 of 78\n * **Limitations:** None\n",
+      "outputs": {
+        "assessment.json": {
+          "exists": true,
+          "bytes": 38661,
+          "sha256": "1244d450bac5d19c91a140266531e52bfc6e015afb7183781a1d3ed4a85e7f8a",
+          "parses_as_json": true
+        }
+      },
+      "retries": [],
+      "failure_limit_or_refusal_messages": []
+    }
+  },
+  "terminal_time_basis": "First observed terminal state in Gemini Tasks, UTC"
+}

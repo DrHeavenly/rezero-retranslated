@@ -1,0 +1,2287 @@
+{
+ "coverage": {
+  "items_total": 99,
+  "items_assessed": 99,
+  "complete": true
+ },
+ "items": [
+  {
+   "item": "I001",
+   "block": 2,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input conveys the scene faithfully."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Restructured; equivalent."
+    }
+   }
+  },
+  {
+   "item": "I002",
+   "block": 3,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "何者か強烈に印象付ける: identity is unmistakable even from behind; input shifts to generic \"presence\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"no mistaking who she was\" restores identity."
+    }
+   }
+  },
+  {
+   "item": "I003",
+   "block": 5,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Dangling participle: \"Staring..., Subaru's thoughts\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": "Fixes the dangling modifier."
+    }
+   }
+  },
+  {
+   "item": "I004",
+   "block": 6,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Dangling participle: \"Forgetting..., the only word\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": "Grammatical, same content."
+    }
+   }
+  },
+  {
+   "item": "I005",
+   "block": 7,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Adds \"in the Vollachian Empire\"; source has only ここ."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I006",
+   "block": 12,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Equivalent phrasing."
+    }
+   }
+  },
+  {
+   "item": "I007",
+   "block": 16,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "彼女の答えに瞠目: wide-eyed at her answer; input drops \"answer\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "Restores \"at the answer\"."
+    }
+   }
+  },
+  {
+   "item": "I008",
+   "block": 17,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "ゆっくりと (slowly) omitted; \"on the floor\" added."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "Restores \"slowly\"."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "Restores \"slowly\"; \"again\" is defensible."
+    }
+   }
+  },
+  {
+   "item": "I009",
+   "block": 20,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "\"looked able\" adds slight hedge; \"even barely\" fine."
+    }
+   }
+  },
+  {
+   "item": "I010",
+   "block": 21,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "それを成し遂げたのが: \"the one who did it was\"; input recasts as \"facing the culprit\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I011",
+   "block": 24,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "静かに (quietly) omitted; \"squarely\" added."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"in silence\" restores 静かに."
+    }
+   }
+  },
+  {
+   "item": "I012",
+   "block": 25,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "『弐』 must be \"the Two\" per references; input \"of the Second Seat\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "Correct terms; slightly clunky order."
+    }
+   }
+  },
+  {
+   "item": "I013",
+   "block": 26,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "実力の片鱗 = a glimpse of power; input \"overwhelming power\" overstates; 真っ向から dropped."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "\"glimpse\"."
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "\"glimpse\", head-on, eyepatch."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"glimpse\", eyepatch."
+    }
+   }
+  },
+  {
+   "item": "I014",
+   "block": 28,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful; \"crumbled to dust\" mild embellishment."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I015",
+   "block": 31,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "確かめるように rendered acceptably."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "\"to make sure\" slightly closer; equivalent."
+    }
+   }
+  },
+  {
+   "item": "I016",
+   "block": 35,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"And that that connection\" is clumsy."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": "Clean cleft sentence."
+    }
+   }
+  },
+  {
+   "item": "I017",
+   "block": 37,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "あるいは…かもしれない (perhaps) rendered as fact."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "\"Perhaps\"."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"Perhaps\"."
+    }
+   }
+  },
+  {
+   "item": "I018",
+   "block": 38,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "だろう conjecture lost."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "\"no doubt\"."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"it seemed\"."
+    }
+   }
+  },
+  {
+   "item": "I019",
+   "block": 40,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"Prince—\" reads as a different word rather than a cut-off \"Princess\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": "\"Princ—\" reads as truncation."
+    }
+   }
+  },
+  {
+   "item": "I020",
+   "block": 46,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "火力 is intensity, not height; input makes campfire a height comparison."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"little stronger than a campfire\"."
+    }
+   }
+  },
+  {
+   "item": "I021",
+   "block": 47,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "その気になれば (if she wanted) omitted."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"if she had wanted to\"."
+    }
+   }
+  },
+  {
+   "item": "I022",
+   "block": 49,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful, wordy."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I023",
+   "block": 52,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "アラキアへの歩み寄りを遮断: shuts off any approach/rapprochement toward Arakiya; input \"shut on Arakiya's joy\" changes object."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "partial",
+     "note": "Approach restored but reversed to Arakiya's attempt."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"meeting Arakiya halfway\"; 言葉通りの呆れ captured."
+    }
+   }
+  },
+  {
+   "item": "I024",
+   "block": 53,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "だろう conjecture lost; \"Even Arakiya\" implies dullness not in source."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I025",
+   "block": 56,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I026",
+   "block": 58,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "興醒め = disappointment/letdown, not \"tiresome\"; echoed in block 62."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I027",
+   "block": 62,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Drops 瞳を揺らした and the hypothetical (蹲ってもおかしくなかった); adds \"desperate\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I028",
+   "block": 65,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I029",
+   "block": 68,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "\"a place for Princess\" loses her own 居場所; \"for that sake—!\" awkward and adds !."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I030",
+   "block": 70,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Omits that Abel was watching events unfold; adds \"shattered\", \"past her shoulder\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I031",
+   "block": 71,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I032",
+   "block": 72,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Source: she ignored the fire barrier and aimed at Abel; input invents vaulting over the line of fire, \"fanatical purpose\" for 激情."
+   },
+   "versions": {
+    "A": {
+     "rating": "partial",
+     "note": "Adds Abel but keeps the invented vaulting and \"fanatical\"."
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I033",
+   "block": 76,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "気安いぞ (you are overly familiar) only loosely carried by \"mind your tongue\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"You grow familiar\"."
+    }
+   }
+  },
+  {
+   "item": "I034",
+   "block": 82,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Adds \"stone\", \"cracked\", \"with one hand\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I035",
+   "block": 84,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"Still unarmed..., why did he not despair?\" is a dangling construction."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I036",
+   "block": 92,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "ピンと伸ばされた (stretched taut) and 引き込まれた (deliberately drawn out, setting up the hidden lifeline) weakened to \"raised\"/\"trailing\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I037",
+   "block": 95,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "『弐』 should be \"the Two\"; \"Second of the Nine\" conflates."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I038",
+   "block": 100,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful list."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Grammatical tidy-up; equivalent."
+    }
+   }
+  },
+  {
+   "item": "I039",
+   "block": 103,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "どれだけの威力を秘めているのかわからない = unknown power; \"unfathomable\" implies immense."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I040",
+   "block": 105,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Condensed; \"alarm\" for 焦りと緊迫 acceptable."
+    }
+   }
+  },
+  {
+   "item": "I041",
+   "block": 107,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I042",
+   "block": 109,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "\"Forced to flick her wrist\" adds compulsion; \"broad-bladed broadsword\" redundant; final clause clunky."
+   },
+   "versions": {
+    "A": {
+     "rating": "partial",
+     "note": "Fixes redundancy only; \"Forced\" remains."
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I043",
+   "block": 110,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I044",
+   "block": 111,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "腕 = arm, not wrist; \"with a twig\" added."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "Arm fixed; twig remains."
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "Arm fixed and additions removed."
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "Arm fixed; twig remains."
+    }
+   }
+  },
+  {
+   "item": "I045",
+   "block": 112,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "想像の埒外 = beyond imagination; input says \"half expected\" (opposite)."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I046",
+   "block": 113,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Omits 異様な風体 and 野伏せりか野盗といった風貌."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I047",
+   "block": 116,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "「――アル？」 has only ？; input adds \"!\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I048",
+   "block": 121,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Adds \"bro\" absent from the line."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I049",
+   "block": 122,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "She speaks to Al; 閣下 is third-person, so \"Your Excellency\" misdirects address; \"with you there\" added."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I050",
+   "block": 125,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "\"tinged with nostalgia\" slightly closer; equivalent."
+    }
+   }
+  },
+  {
+   "item": "I051",
+   "block": 128,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "\"Who are you?\" acceptable for 誰？."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    }
+   }
+  },
+  {
+   "item": "I052",
+   "block": 129,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "地味に (quietly, low-key) hurt becomes \"cuts a guy deep\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "\"kinda stings\"."
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I053",
+   "block": 130,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "距離を取った ≈ \"hopped back a step\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I054",
+   "block": 132,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I055",
+   "block": 134,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful, elaborate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I056",
+   "block": 139,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Adds \"pretty\" and \"with that much venom\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I057",
+   "block": 150,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I058",
+   "block": 158,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"that danger still continued\" awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I059",
+   "block": 165,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I060",
+   "block": 171,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"shouted at the opening\" reads oddly."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I061",
+   "block": 173,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I062",
+   "block": 178,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I063",
+   "block": 179,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "深謀遠慮の持ち主 is \"one of deep foresight\"; \"schemer\" adds pejorative; 眼力 predicted events."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I064",
+   "block": 182,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "\"jagged white\" embellishes 折れた骨."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I065",
+   "block": 183,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "致命打にはなり得ない: could not be fatal; input says \"a fatal blow\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I066",
+   "block": 184,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I067",
+   "block": 189,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "んとした (she set about taking) rendered as mere possibility \"could\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "\"made to take\"."
+    }
+   }
+  },
+  {
+   "item": "I068",
+   "block": 193,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"put the attacker's identity beyond comprehension\" is stiff."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I069",
+   "block": 194,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"well-trained tall figure\" unidiomatic."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I070",
+   "block": 197,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I071",
+   "block": 198,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I072",
+   "block": 206,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I073",
+   "block": 208,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "Clarifies actor; equivalent."
+    }
+   }
+  },
+  {
+   "item": "I074",
+   "block": 210,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I075",
+   "block": 211,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I076",
+   "block": 214,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Dangling participle: \"Frothing..., Mizelda's eyes\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I077",
+   "block": 219,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I078",
+   "block": 220,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "\"with her legs as they were\" adequate for 常からの足の不備."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I079",
+   "block": 224,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I080",
+   "block": 228,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"became unable to do it\" stiff."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I081",
+   "block": 232,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I082",
+   "block": 233,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"What past promise lay between them, no outsider…\" is ungrammatical."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I083",
+   "block": 234,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I084",
+   "block": 237,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I085",
+   "block": 239,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"felt the illusion that\" awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I086",
+   "block": 242,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I087",
+   "block": 245,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"her body\" ambiguous (Rem vs Mizelda)."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I088",
+   "block": 247,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "「――ぁ」 is a small gasp; input adds \"!\"."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I089",
+   "block": 253,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"His cheek twisting at an Abel…\" awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I090",
+   "block": 254,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"throw out his arms and legs\" overly literal."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I091",
+   "block": 257,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Omits 意識を手放している余裕などない."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I092",
+   "block": 262,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I093",
+   "block": 263,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I094",
+   "block": 268,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I095",
+   "block": 271,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Source (likely 腕 typo for 胸): she lifts/displays her bust with folded arms; input loses the display."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "partial",
+     "note": "Restores display but \"lifted her folded arms\" is odd."
+    }
+   }
+  },
+  {
+   "item": "I096",
+   "block": 278,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "であろう (I suppose) rendered \"undeniably\"; \"board\" metaphor added."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I097",
+   "block": 279,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"Subaru was answered for by Abel\" awkward passive."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I098",
+   "block": 280,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Faithful."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "worse",
+     "note": "\"an echo of\" blurs that it was the same name."
+    }
+   }
+  },
+  {
+   "item": "I099",
+   "block": 291,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "\"let his plea tremble emptily\" awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "Unchanged."
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  }
+ ],
+ "limitations": []
+}

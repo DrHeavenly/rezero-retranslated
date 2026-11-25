@@ -1,0 +1,477 @@
+{
+  "coverage": {
+    "blocks_listed": 89,
+    "blocks_checked": 89,
+    "complete": true
+  },
+  "decisions": [
+    {
+      "block": 2,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 3,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 7,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 9,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 11,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 12,
+      "decision": "amend",
+      "element": "The formal-sounding “To think” blunts Garfiel’s rough, exultant surprise.",
+      "final_text": "“Who’d have thought I’d get a shot at goin’ toe-to-toe with a Dragon!”"
+    },
+    {
+      "block": 13,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 14,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 15,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 16,
+      "decision": "amend",
+      "element": "Emilia describes being continuously astonished, without dividing that feeling into a series of separate surprises.",
+      "final_text": "“A Dragon? Well, both Volcanica and Mezoreia were reaaally strong. They were huge, and their breath was dangerous… I was amazed the whole time!”"
+    },
+    {
+      "block": 18,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 22,
+      "decision": "amend",
+      "element": "Mezoreia’s actual shot is explicitly identified as a blast of breath, as is the attack Garfiel anticipates.",
+      "final_text": "As Garfiel braced himself in case it let loose the same breath that had scorched the Imperial Capital moments earlier, Mezoreia fired a blast of breath straight at him, just as the buildup had promised."
+    },
+    {
+      "block": 25,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 26,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 27,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 28,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 31,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 33,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 35,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 36,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 37,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 41,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 43,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 45,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 49,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 50,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 52,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 53,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 55,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 57,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 58,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 60,
+      "decision": "amend",
+      "element": "Garfiel is rebuking Heinkel for assuming he is already dead. The reference to permission changes the joke.",
+      "final_text": "“…Don’t go… killin’ me off… in your head…”"
+    },
+    {
+      "block": 66,
+      "decision": "amend",
+      "element": "The broken tooth is being replaced. “Grow back a little” suggests the broken tooth itself is regrowing.",
+      "final_text": "Probing inside his mouth with his tongue, he found the tooth that had snapped halfway down. A new tooth was starting to come in before the old one was out, so he jammed a finger in and yanked the broken tooth out by the root. Instantly, he felt the tip of the new tooth poking through where the old one had been, and gave his neck a twist that cracked loudly."
+    },
+    {
+      "block": 71,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 73,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 86,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 87,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 88,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 89,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 90,
+      "decision": "amend",
+      "element": "Garfiel pictures a man confronting his wish head-on. “Standing up for” suggests defending the wish.",
+      "final_text": "Once you chewed it all to bits, all of it, what emerged on the other side was the face of a man gritting his teeth and facing what he wished for head-on. That was what he believed, and that was why he chewed it to bits."
+    },
+    {
+      "block": 97,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 99,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 105,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 106,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 107,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 108,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 112,
+      "decision": "amend",
+      "element": "The Japanese specifies a nosebleed, which Garfiel explicitly boasts about in the next block.",
+      "final_text": "Blood gushed from the Dragon’s nostrils after its snout shattered, showering Garfiel after the recoil of his own punch slammed him back into the ground. Drenched in it, Garfiel laughed."
+    },
+    {
+      "block": 118,
+      "decision": "amend",
+      "element": "The other shifts are on par with the change Garfiel brought about. “Much as” only makes them sound alike.",
+      "final_text": "Almost at the very moment Heinkel murmured those words weakly, the atmosphere shifted just as dramatically at several points across the Imperial Capital as it had on the battlefield Garfiel had created by facing the Dragon."
+    },
+    {
+      "block": 119,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 123,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 125,
+      "decision": "amend",
+      "element": "The change is in Subaru’s mental clarity. “Jolted Subaru fully awake” suggests that he had been sleepy or asleep.",
+      "final_text": "The splash of cold water hitting his cheeks and forehead brought Subaru’s mind into sharp focus."
+    },
+    {
+      "block": 126,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 127,
+      "decision": "amend",
+      "element": "Subaru corrects himself about how young he looks. “Childish” can describe demeanor and obscures his actual youthful appearance.",
+      "final_text": "In the rippling water of the bucket before him, he saw his own face wavering and distorted—a mean-eyed face that still had a trace of youth—or, really, it was unmistakably a kid’s face."
+    },
+    {
+      "block": 129,
+      "decision": "amend",
+      "element": "Emilia tentatively asks whether he feels off in any way. “Sick” narrows the concern to illness.",
+      "final_text": "“Subaru, are you all right? Are you feeling off at all?”"
+    },
+    {
+      "block": 136,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 139,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 140,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 141,
+      "decision": "amend",
+      "element": "The narration marks the squabble as inexplicable to Subaru and ends with a clipped repetition as the punch line.",
+      "final_text": "Stepping between the two when they started squabbling for some reason, Subaru used both towels in an attempt to smooth things over—only for both girls to sigh at his solution. He didn’t smooth things over."
+    },
+    {
+      "block": 151,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 153,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 157,
+      "decision": "amend",
+      "element": "Emilia asks him to reflect on the reason. “Take a good look at yourself” sounds like a broader, harsher judgment of his character.",
+      "final_text": "“Try giving some real thought to why that might be.”"
+    },
+    {
+      "block": 160,
+      "decision": "amend",
+      "element": "Subaru is resigned to accepting the cost willingly, beyond simply being prepared to pay it.",
+      "final_text": "Even so, if taking out an advance on his energy would get them through this, he was ready to shoulder the debt afterward without complaint."
+    },
+    {
+      "block": 162,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 171,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 174,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 176,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 177,
+      "decision": "amend",
+      "element": "The two positive reactions mark their dependability and the encouragement he draws from it. “Reassuring” and “heartening” both emphasize his feelings.",
+      "final_text": "How much he could count on them, how heartening that was—and how sorry it made him feel."
+    },
+    {
+      "block": 181,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 186,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 191,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 194,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 197,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 201,
+      "decision": "amend",
+      "element": "Subaru seeks confirmation twice. The first “Right!” reads as a declaration.",
+      "final_text": "“Right?! This isn’t a dream, right?! Whew, that was a close one—all Abel’s fault.”"
+    },
+    {
+      "block": 202,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 204,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 207,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 210,
+      "decision": "amend",
+      "element": "The rejection alone is enough for Tanza to treat the Emperor’s heartlessness as established.",
+      "final_text": "“Given that His Excellency the Emperor rejected Yorna-sama, his heartlessness is already a matter of common knowledge.”"
+    },
+    {
+      "block": 211,
+      "decision": "amend",
+      "element": "Roswaal’s drawl lands on the sentence-final appeal for agreement. The revision stretches the word “conversation” instead.",
+      "final_text": "“I’d really rather no one from the Empire overheard this conversation, you knooow.”"
+    },
+    {
+      "block": 212,
+      "decision": "amend",
+      "element": "The return is a triumph, and the predicted violence specifically involves blades. The review correctly restores actual injury.",
+      "final_text": "In a camp buzzing over the Emperor’s triumphant return, badmouthing him openly would be bound to end with blades drawn and blood spilled—or so Roswaal’s wry smile suggested amid the scathing remarks aimed at Abel. Still smiling wryly, Roswaal suddenly closed one eye and said, “Now then”—"
+    },
+    {
+      "block": 213,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 217,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 222,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 223,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 226,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 238,
+      "decision": "amend",
+      "element": "The ability let Subaru have people deal with the problems. The reviewer’s impersonal phrasing removes that causative agency.",
+      "final_text": "The proven track record of *Cor Leonis* at the Pleiades Watchtower—locating people at a distance and letting Subaru direct them to deal with the problems inside the tower—made Emilia and the others believe Subaru."
+    },
+    {
+      "block": 241,
+      "decision": "keep",
+      "element": ""
+    },
+    {
+      "block": 244,
+      "decision": "amend",
+      "element": "Patrasche actually feels Subaru stroke her neck. The revision has Subaru reach out intending to stroke her.",
+      "final_text": "Subaru reached out and stroked her neck again, and Patrasche whinnied as if in answer."
+    },
+    {
+      "block": 249,
+      "decision": "amend",
+      "element": "Subaru presents the check as completed and conclusive. “Checked to make sure” states the purpose of the check more directly than its result.",
+      "final_text": "“Yeah, this should be the best way. —I made sure of it.”"
+    },
+    {
+      "block": 250,
+      "decision": "keep",
+      "element": ""
+    }
+  ],
+  "limitations": []
+}

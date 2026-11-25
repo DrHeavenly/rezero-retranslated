@@ -37,6 +37,9 @@ def library(source=None):
     if source:
         arc = re.search(r'arc_(\d+)', str(source))
         section = ROOT/'glossary'/('arc_'+arc[1]+'.md' if arc else 'if_routes.md')
+        # Characters and terms recur across Arcs 7+; earlier main-arc records still match lexically.
+        if arc and int(arc[1]) > 7:
+            paths += [ROOT/'glossary'/f'arc_{n}.md' for n in range(7, int(arc[1]))]
         if section.exists(): paths.append(section)
         if arc and int(arc[1]) >= 7: paths.append(ROOT/'glossary/if_routes.md')
     else:

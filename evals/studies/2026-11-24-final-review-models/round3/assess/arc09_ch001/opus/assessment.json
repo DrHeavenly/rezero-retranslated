@@ -1,0 +1,2310 @@
+{
+ "coverage": {
+  "items_total": 100,
+  "items_assessed": 100,
+  "complete": true
+ },
+ "items": [
+  {
+   "item": "I001",
+   "block": 0,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "よ is vocative ('O prayer'); input 'Prayers, Like Clouds' loses the address and pluralizes."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "vocative restored"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "vocative restored"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "vocative restored"
+    }
+   }
+  },
+  {
+   "item": "I002",
+   "block": 1,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Input 'were something that slipped by' calques ものだった awkwardly."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": "tighter"
+    },
+    "B": {
+     "rating": "improves",
+     "note": "tighter"
+    },
+    "C": {
+     "rating": "improves",
+     "note": "tighter"
+    }
+   }
+  },
+  {
+   "item": "I003",
+   "block": 3,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input conveys level tone and uncontainable affection accurately."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "split, accurate"
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "'conceal' is a defensible reading of 包み切れない"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "'Yes,' for そう is a defensible narrative reading"
+    }
+   }
+  },
+  {
+   "item": "I004",
+   "block": 5,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'if you cut out that instant alone' is a stiff calque of 切り取ってみれば."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I005",
+   "block": 8,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Dangling participle: 'Returning the gaze..., her own lips offered'."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "unchanged; awkwardness remains"
+    },
+    "B": {
+     "rating": "improves",
+     "note": "clear subject"
+    },
+    "C": {
+     "rating": "improves",
+     "note": "clear subject"
+    }
+   }
+  },
+  {
+   "item": "I006",
+   "block": 9,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input is accurate; 女々しく足を引く rendered loosely but acceptably."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "rephrased; 'hold him back' interpretive; italic thought fine"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B with 'womanish', closer to 女々しく"
+    }
+   }
+  },
+  {
+   "item": "I007",
+   "block": 10,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Source is a wish (残したくない); input turns it into an added 'vow'."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": "keeps 'vowed'"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "desire restored"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "'never, ever wanted' mirrors 決して、絶対に"
+    }
+   }
+  },
+  {
+   "item": "I008",
+   "block": 15,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "細めて = narrowed, not 'softening'; dangling absolute construction."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "'narrowed'; split sentence"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "'narrowing'"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "'narrowing'"
+    }
+   }
+  },
+  {
+   "item": "I009",
+   "block": 19,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "望外の幸福者 = blessed beyond what he hoped; input fine."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "'reckoning' loses 'hope' but matches its echo in Zikr's line"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "accurate, though weakens the later echo"
+    }
+   }
+  },
+  {
+   "item": "I010",
+   "block": 21,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "過ち rendered 'sin' (too strong); otherwise accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "'wrong'"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "'wrong'"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "'wrong' and keeps the parallel 'I parted from you'"
+    }
+   }
+  },
+  {
+   "item": "I011",
+   "block": 23,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'burned by wrath..., Eugard's hatred' is a dangling modifier."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I012",
+   "block": 27,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'At the sudden words of Eugard holding her' is clumsy; meaning intact."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": "'laid her heart open' clear"
+    },
+    "C": {
+     "rating": "improves",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I013",
+   "block": 28,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "私→わっち pronoun switch cannot be carried; input invents 'indeed'."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "drops padding; shift still uncarried"
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "same"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same"
+    }
+   }
+  },
+  {
+   "item": "I014",
+   "block": 29,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "十全に果たす = see it through fully; input fine."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I015",
+   "block": 30,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "わかりやすい在り方 = an easy-to-understand way of being; 'simpler path' acceptable."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "'way of being' closer to 在り方"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I016",
+   "block": 33,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "願う continues 'wish for her happiness'; input 'wished for her' reads as desiring her."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "concessive framing acceptable"
+    }
+   }
+  },
+  {
+   "item": "I017",
+   "block": 35,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Source asserts 'that' the rightness holds for others; input 'whether' adds doubt."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I018",
+   "block": 36,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input adds a tag question 'do I not' absent from the source."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "tag dropped"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "tag dropped"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "'For my part' carries わっちが emphasis"
+    }
+   }
+  },
+  {
+   "item": "I019",
+   "block": 37,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "大儀である is imperial commendation ('well done'), not 'well spoken'."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I020",
+   "block": 38,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I021",
+   "block": 39,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "keeps doubled そっと"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I022",
+   "block": 41,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'the distance ... drew closer' is illogical English."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I023",
+   "block": 43,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'the distance slowly parted' is awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": "'touch' fits 触れ合い better"
+    }
+   }
+  },
+  {
+   "item": "I024",
+   "block": 46,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "'Always, forever' maps ずっと、永久に"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I025",
+   "block": 47,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "その唇 is unassigned (likely hers or both); input says 'his lips' in a dangling construction."
+   },
+   "versions": {
+    "A": {
+     "rating": "partial",
+     "note": "grammar fixed but keeps 'his lips'"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "'those lips' keeps ambiguity"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "'those lips'; 言霊 nuance"
+    }
+   }
+  },
+  {
+   "item": "I026",
+   "block": 48,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate; 'curtain fall' slightly stiff."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I027",
+   "block": 51,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "restructured, accurate"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "restructured, accurate"
+    }
+   }
+  },
+  {
+   "item": "I028",
+   "block": 52,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'Centered on ..., damage had reached' dangles."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I029",
+   "block": 53,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'the spirit of victory wrapped' is unidiomatic for 包む機運."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "unchanged"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "unchanged"
+    }
+   }
+  },
+  {
+   "item": "I030",
+   "block": 54,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I031",
+   "block": 55,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I032",
+   "block": 57,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Overlong; 'left behind a single phrase' odd for 一言."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": "split clearly"
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": "'of her death' clarifies 訃報"
+    }
+   }
+  },
+  {
+   "item": "I033",
+   "block": 62,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I034",
+   "block": 64,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input adds 'still', absent from the source."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I035",
+   "block": 65,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I036",
+   "block": 66,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I037",
+   "block": 67,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'Vollachia still leaned toward dislike for her' is awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "unchanged"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "unchanged"
+    }
+   }
+  },
+  {
+   "item": "I038",
+   "block": 68,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "ペトラも = Petra too; input substitutes 'genuinely'."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I039",
+   "block": 71,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input omits 本当の意味で ('in the truest sense')."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I040",
+   "block": 72,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "echoes 心配で心配で; slightly clunky"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I041",
+   "block": 75,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input loses the doubled 大きな大きな."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "'painful to behold' fits 痛々しい"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I042",
+   "block": 80,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I043",
+   "block": 85,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'puffing tension into her cheeks' is odd."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I044",
+   "block": 86,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Dangling appositive 'someone she genuinely liked'."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I045",
+   "block": 90,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I046",
+   "block": 91,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "Negation lost: source says there is no ranking of effort; input asserts the opposite."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I047",
+   "block": 92,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I048",
+   "block": 93,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "目つきの険しい = stern-eyed; 'sharp-eyed' suggests perceptiveness."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I049",
+   "block": 95,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'It's barely been any days' is unidiomatic."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I050",
+   "block": 96,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "keeps the 'stern' image Petra echoes"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B; fragment fine"
+    }
+   }
+  },
+  {
+   "item": "I051",
+   "block": 97,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I052",
+   "block": 98,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I053",
+   "block": 101,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'a part of Petra was inwardly thinking ... at what Zikr said' is clumsy."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": "unchanged"
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I054",
+   "block": 102,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'scale of the nation to the scale of the individual' is stiff; final fragment."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": "目線 as point of view"
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I055",
+   "block": 104,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I056",
+   "block": 107,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I057",
+   "block": 111,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "captures 続けた; looser for 過不足ない"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I058",
+   "block": 113,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'Me and the other older girls' is off-register for polite Petra."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I059",
+   "block": 114,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'this Zikr Osman ... my heart' mixes persons."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I060",
+   "block": 118,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "慮外の幸福者 deliberately echoes Eugard's 望外の幸福者; input breaks the echo."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "matches Eugard's line"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": "matches Eugard's line"
+    },
+    "C": {
+     "rating": "partial",
+     "note": "'blessed beyond all expectation' no longer matches its Eugard line"
+    }
+   }
+  },
+  {
+   "item": "I061",
+   "block": 125,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input drops おそらく and adds 'a bit'."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I062",
+   "block": 128,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I063",
+   "block": 129,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "口を閉ざした = she fell silent, not 'silenced'; inverted syntax awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "'different take' is an acceptable reading of 別の角度"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I064",
+   "block": 132,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input loses 相変わらず and わざわざ."
+   },
+   "versions": {
+    "A": {
+     "rating": "partial",
+     "note": "'keep managing' carries 相変わらず; わざわざ still missing"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I065",
+   "block": 133,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "有能だからこそ emphasis lost; singular 'she' mismatches 'Petra and Otto alike'."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "error",
+     "note": "'I thiiink' turns emphatic とーぉも into a hedge"
+    }
+   }
+  },
+  {
+   "item": "I066",
+   "block": 138,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "目が冴えている = wide awake, not mental clarity."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I067",
+   "block": 140,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'beside their exchange, Roswaal's gaze turned' is awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "unchanged"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "unchanged"
+    }
+   }
+  },
+  {
+   "item": "I068",
+   "block": 144,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I069",
+   "block": 146,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "妹分 = little-sister figure; 'her junior' loses it."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I070",
+   "block": 147,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "Negation scope 'hadn't rested because she listened' is ambiguous."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": "keeps 押し切られ sense"
+    }
+   }
+  },
+  {
+   "item": "I071",
+   "block": 149,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I072",
+   "block": 153,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "Actors reversed: Roswaal's reply is anticlimactic and Petra frowns, not the other way round."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": "actors right; idiom close to 肩透かし"
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "uses approved 'anticlimax'"
+    }
+   }
+  },
+  {
+   "item": "I073",
+   "block": 155,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "Input omits the second sentence (stamina is not limitless; limit will come)."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": "also restores 期待できた"
+    }
+   }
+  },
+  {
+   "item": "I074",
+   "block": 157,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "「――。」 should be a single em dash per the project's dash count; 'if they live long enough' adds to 生きていれば."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "partial",
+     "note": "dash fixed; 'long enough' kept"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I075",
+   "block": 159,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input adds causation ('made Petra turn away') and is awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I076",
+   "block": 163,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "hedges mirror 思います"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I077",
+   "block": 166,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "皿ごと毒を呑む is resolute; 'might as well' weakens it to resignation."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I078",
+   "block": 170,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "答えてください is polite; Petra is formal with Roswaal."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I079",
+   "block": 172,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "人間味の薄い = lacking humanity; 'thin, inhuman light' overstates and is odd."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I080",
+   "block": 174,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Source contrasts the relationship with the near-total forgiveness; input contrasts it with the wrongs themselves."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": ""
+    },
+    "C": {
+     "rating": "misses",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I081",
+   "block": 176,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "炎で静かに焙る = quietly roasting him; input loses the roasting image the next sentence uses."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I082",
+   "block": 179,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I083",
+   "block": 180,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate; punctuation only."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I084",
+   "block": 184,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I085",
+   "block": 185,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate; drawl preserved."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I086",
+   "block": 187,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate; drawl preserved."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": "closer to 考えあぐねる; drawl kept"
+    },
+    "C": {
+     "rating": "neutral",
+     "note": "same as B"
+    }
+   }
+  },
+  {
+   "item": "I087",
+   "block": 190,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'which way the scale tipping would turn out well' is garbled."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I088",
+   "block": 191,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'if there was one thing..., it was just one' is clumsy."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I089",
+   "block": 194,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "Input drops the second 絶対に."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I090",
+   "block": 195,
+   "input_defect": {
+    "fidelity": "major",
+    "english": false,
+    "explanation": "一年半 = a year and a half; input says half a year."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I091",
+   "block": 197,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I092",
+   "block": 198,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I093",
+   "block": 201,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": false,
+    "explanation": "作ったつもり = she believed she had made it; input 'tried to make'."
+   },
+   "versions": {
+    "A": {
+     "rating": "misses",
+     "note": ""
+    },
+    "B": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I094",
+   "block": 207,
+   "input_defect": {
+    "fidelity": "minor",
+    "english": true,
+    "explanation": "ピンとこない = doesn't click; 'didn't ring a bell' means unfamiliar."
+   },
+   "versions": {
+    "A": {
+     "rating": "fixes",
+     "note": ""
+    },
+    "B": {
+     "rating": "misses",
+     "note": "keeps 'ring a bell'"
+    },
+    "C": {
+     "rating": "fixes",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I095",
+   "block": 209,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I096",
+   "block": 211,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I097",
+   "block": 213,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I098",
+   "block": 214,
+   "input_defect": {
+    "fidelity": "none",
+    "english": true,
+    "explanation": "'Beside Petra and Roswaal's exchange' is awkward."
+   },
+   "versions": {
+    "A": {
+     "rating": "improves",
+     "note": ""
+    },
+    "B": {
+     "rating": "improves",
+     "note": ""
+    },
+    "C": {
+     "rating": "improves",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I099",
+   "block": 215,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  },
+  {
+   "item": "I100",
+   "block": 216,
+   "input_defect": {
+    "fidelity": "none",
+    "english": false,
+    "explanation": "Input accurate."
+   },
+   "versions": {
+    "A": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "B": {
+     "rating": "neutral",
+     "note": ""
+    },
+    "C": {
+     "rating": "neutral",
+     "note": ""
+    }
+   }
+  }
+ ],
+ "limitations": []
+}

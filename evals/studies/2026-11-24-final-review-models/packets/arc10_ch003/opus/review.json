@@ -1,0 +1,215 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 260
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 23,
+      "jp_quote": "あれでエミリアにも",
+      "before": "In her own way, Emilia possessed",
+      "after": "For all that, Emilia did possess",
+      "category": "meaning",
+      "severity": "polish",
+      "rationale": "あれで means 'despite how she seems', not 'in her own way'."
+    },
+    {
+      "id": "C002",
+      "block": 29,
+      "jp_quote": "王選後にエミリアとお友達になる、という流れ",
+      "before": "by the turn of events of becoming friends with Emilia",
+      "after": "by this whole business of becoming Emilia’s friends",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Stilted phrasing smoothed without changing meaning."
+    },
+    {
+      "id": "C003",
+      "block": 39,
+      "jp_quote": "二人の男女",
+      "before": "the young man and woman",
+      "after": "the man and woman",
+      "category": "addition",
+      "severity": "polish",
+      "rationale": "'young' not in the source here; block 41 supplies it, avoiding redundancy."
+    },
+    {
+      "id": "C004",
+      "block": 41,
+      "jp_quote": "二十歳そこそこ",
+      "before": "barely around thirty",
+      "after": "barely past twenty",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Source gives their age as about twenty, not thirty."
+    },
+    {
+      "id": "C005",
+      "block": 80,
+      "jp_quote": "『神龍教会』ってのがよくねーな",
+      "before": "The Church of the Divine Dragon, huh. I don’t like the sound of that.",
+      "after": "Problem is, it’s the Church of the Divine Dragon.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Felt's point is that the Church being the rescuer is the problem (clarified in 82), not general dislike."
+    },
+    {
+      "id": "C006",
+      "block": 86,
+      "jp_quote": "確かにクルシュは対立陣営だが",
+      "before": "Crusch was a rival camp",
+      "after": "Crusch belonged to a rival camp",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "A person is not a camp."
+    },
+    {
+      "id": "C007",
+      "block": 88,
+      "jp_quote": "王選の場において宣言しました",
+      "before": "declared before the Royal Selection",
+      "after": "declared at the Royal Selection",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "'Before' could read as temporal; she declared it at the Royal Selection assembly."
+    },
+    {
+      "id": "C008",
+      "block": 100,
+      "jp_quote": "誰にも責められない",
+      "before": "everyone would fault the First Knight",
+      "after": "no one could fault the First Knight",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Negation reversed: no one could blame him for whatever he chose."
+    },
+    {
+      "id": "C009",
+      "block": 102,
+      "jp_quote": "助けられるかもしれねー",
+      "before": "It’ll save the folks",
+      "after": "Might save the folks",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Source hedges with かもしれねー."
+    },
+    {
+      "id": "C010",
+      "block": 106,
+      "jp_quote": "プリシラが死亡し、今回のことでクルシュが脱落するのだとしたら",
+      "before": "Yet if Priscilla had died",
+      "after": "Yet with Priscilla having died",
+      "category": "certainty",
+      "severity": "major",
+      "rationale": "Priscilla's death is a fact; only Crusch's dropout is hypothetical."
+    },
+    {
+      "id": "C011",
+      "block": 144,
+      "jp_quote": "赤い瞳をした女性なのです",
+      "before": "a young woman",
+      "after": "a woman",
+      "category": "addition",
+      "severity": "polish",
+      "rationale": "'young' added without source basis."
+    },
+    {
+      "id": "C012",
+      "block": 148,
+      "jp_quote": "十五年前に行方をくらました、王弟フォルド・ルグニカ様のご息女",
+      "before": "Lord Ford Lugunica, who vanished fifteen years ago",
+      "after": "Lord Ford Lugunica—the daughter who vanished fifteen years ago",
+      "category": "actor",
+      "severity": "minor",
+      "rationale": "Draft attached the disappearance to Ford; the vanished one is the daughter (cf. block 153)."
+    },
+    {
+      "id": "C013",
+      "block": 152,
+      "jp_quote": "竜珠",
+      "before": "Dragon Jewel",
+      "after": "dragon jewel",
+      "category": "reference",
+      "severity": "polish",
+      "rationale": "references.md: 竜珠 → dragon jewel, lowercase."
+    },
+    {
+      "id": "C014",
+      "block": 155,
+      "jp_quote": "消えた王族の可能性",
+      "before": "a surviving royal",
+      "after": "the vanished royal",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Source says 消えた (vanished), echoing the vanished Filore."
+    },
+    {
+      "id": "C015",
+      "block": 180,
+      "jp_quote": "なんて目ぇしてやがんだ、お前は",
+      "before": "What kind of look is that, huh?",
+      "after": "What kinda look is that you’re givin’ me, huh?",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Restores the addressed お前 and Felt's rough register."
+    },
+    {
+      "id": "C016",
+      "block": 235,
+      "jp_quote": "マイクロトフが水を向けた",
+      "before": "Reinhard turned his question",
+      "after": "Miklotov turned his question",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "Wrong actor: Miklotov asks Marcos."
+    },
+    {
+      "id": "C017",
+      "block": 244,
+      "jp_quote": "そのフェルトの味わった難解な感慨、それと似たもの",
+      "before": "Accepting a similarly tangled sentiment",
+      "after": "Accepting with the grace of his years a sentiment much like the knotty one Felt had just tasted",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the explicit comparison to Felt's feeling."
+    },
+    {
+      "id": "C018",
+      "block": 253,
+      "jp_quote": "手の中で感触を確かめた",
+      "before": "The instant Felt felt it against her hand, she flicked it",
+      "after": "The instant she had its feel in her hand, Felt flicked it",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes 'Felt felt' jingle."
+    },
+    {
+      "id": "C019",
+      "block": 255,
+      "jp_quote": "目を瞬かせた彼女に、フェルトは小さく鼻を鳴らした",
+      "before": "Blinking in surprise at Felt’s sudden move, she drew a small snort from Felt.",
+      "after": "Felt gave a small snort at her as she blinked in surprise at the sudden move.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Awkward construction; Felt is the actor of the snort."
+    },
+    {
+      "id": "C020",
+      "block": 259,
+      "jp_quote": "竜珠に選ばれし巫女",
+      "before": "the Dragon Jewel (x2)",
+      "after": "the dragon jewel (x2)",
+      "category": "reference",
+      "severity": "polish",
+      "rationale": "references.md lowercase dragon jewel."
+    }
+  ],
+  "unresolved": [],
+  "limitations": [
+    "Comparison done via aligned.md block pairs; source_jp.md not separately diffed against aligned.md."
+  ]
+}

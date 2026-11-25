@@ -161,7 +161,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 ## Shared imperial names: Japanese lookup aliases
 
-- **カフマ → Cufman Iluluks / Cufman** — existing canonical spelling from glossary/if_routes.md; never Kafma. Do not supply the full name before the source does.
+- **カフマ → Kafma Irulux / Kafma** — the established English fan spelling (WCT, Re:Zero Wiki); no official English spelling found. Replaced the earlier project spelling "Cufman Iluluks", which had no traceable source, on 2026-11-24; finals still reading Cufman are converted in the Arcs 7–10 final pass. Do not supply the full name before the source does.
 - **オルバルト → Olbart Dunkelken / Olbart** — existing canonical spelling and **Ka-ka-kakka!** laugh from glossary/if_routes.md; preserve source naming scope.
 - **ヨルナ → Yorna Mishigure / Yorna** — existing canonical spelling; source-marked ありんす uses the elevated old-fashioned courtesan register settled in glossary/if_routes.md.
 - **マデリン → Madelline Eschart / Madelline** — existing canonical spelling; source-marked っちゃ → **…, mind** from glossary/if_routes.md. Preserve source naming scope.
@@ -290,7 +290,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 
 ## Quality rollout: ch 054 (settled 2026-11-14)
 
-- **闘蟲将 → Battle Insect General** — Cufman Iluluks’s explicit epithet at ch. 54 L301 (Q054-P001 / Q054-VP001). Preserve the battle/fighting and insect components; the source supplies no cage component. Use roman Title Case for the source-marked title, without introducing it elsewhere. Both repairer and separate complete-source reviewer support this source-compatible project form; no external canonical English title is claimed.
+- **闘蟲将 → Battle Insect General** — Kafma Irulux’s explicit epithet at ch. 54 L301 (Q054-P001 / Q054-VP001). Preserve the battle/fighting and insect components; the source supplies no cage component. Use roman Title Case for the source-marked title, without introducing it elsewhere. Both repairer and separate complete-source reviewer support this source-compatible project form; no external canonical English title is claimed.
 
 ## Quality rollout: ch 055 (settled 2026-11-14)
 

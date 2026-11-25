@@ -1,0 +1,104 @@
+{
+ "opus": {
+  "r1": {
+   "chapters": [
+    "arc07_ch025",
+    "arc09_ch001"
+   ],
+   "blocks_changed": 148,
+   "defects_in_pool": 74,
+   "defects_fixed": 46,
+   "defects_partial": 5,
+   "defects_missed": 22,
+   "improves": 50,
+   "neutral_changes": 45,
+   "worse": 1,
+   "error": 0,
+   "bad_blocks": [
+    "arc07_ch025:280 worse: 'an echo' vague"
+   ]
+  },
+  "r2r": {
+   "chapters": [
+    "arc07_ch025",
+    "arc09_ch001"
+   ],
+   "blocks_changed": 206,
+   "defects_in_pool": 74,
+   "defects_fixed": 67,
+   "defects_partial": 4,
+   "defects_missed": 2,
+   "improves": 47,
+   "neutral_changes": 86,
+   "worse": 1,
+   "error": 0,
+   "bad_blocks": [
+    "arc07_ch025:154 worse: no terminal punctuation"
+   ]
+  },
+  "r2": {
+   "chapters": [
+    "arc07_ch025",
+    "arc09_ch001"
+   ],
+   "blocks_changed": 206,
+   "defects_in_pool": 74,
+   "defects_fixed": 69,
+   "defects_partial": 2,
+   "defects_missed": 1,
+   "improves": 49,
+   "neutral_changes": 83,
+   "worse": 2,
+   "error": 1,
+   "bad_blocks": [
+    "arc07_ch025:154 worse: no terminal punctuation",
+    "arc07_ch025:291 worse: lowercase fragment start, garbled",
+    "arc09_ch001:133 error: 'I thiiink' turns emphatic \u3068\u30fc\u3049\u3082 into a hedge"
+   ]
+  }
+ },
+ "round1_loss_blocks": [
+  {
+   "block": "arc09_ch001:129",
+   "who": "opus",
+   "arm": "r1",
+   "changed": true,
+   "rating": "fixes"
+  },
+  {
+   "block": "arc09_ch001:129",
+   "who": "opus",
+   "arm": "r2r",
+   "changed": true,
+   "rating": "fixes"
+  },
+  {
+   "block": "arc09_ch001:129",
+   "who": "opus",
+   "arm": "r2",
+   "changed": true,
+   "rating": "fixes"
+  },
+  {
+   "block": "arc07_ch025:280",
+   "who": "opus",
+   "arm": "r2r",
+   "changed": true,
+   "rating": "neutral"
+  },
+  {
+   "block": "arc07_ch025:280",
+   "who": "opus",
+   "arm": "r1",
+   "changed": true,
+   "rating": "worse"
+  },
+  {
+   "block": "arc07_ch025:280",
+   "who": "opus",
+   "arm": "r2",
+   "changed": true,
+   "rating": "neutral"
+  }
+ ]
+}

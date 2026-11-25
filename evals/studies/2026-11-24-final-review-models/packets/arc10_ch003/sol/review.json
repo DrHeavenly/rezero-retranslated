@@ -1,0 +1,773 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 260
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 1,
+      "jp_quote": "いつも",
+      "before": "—Whenever Felt set foot inside the royal castle, she was always struck by the sensation of breaking through a thin film of resistance.",
+      "after": "—Whenever Felt set foot inside the royal castle, she felt as though she were breaking through a thin film of resistance.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "“Whenever” already conveys the recurring sensation."
+    },
+    {
+      "id": "C002",
+      "block": 4,
+      "jp_quote": "城に登城する機会があるたび",
+      "before": "whenever she had occasion to attend the castle",
+      "after": "whenever she had occasion to visit the castle",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "“Attend” does not naturally take the castle as its object."
+    },
+    {
+      "id": "C003",
+      "block": 8,
+      "jp_quote": "見つめ返した",
+      "before": "Meeting the blue eyes of her knight, who had his hand on the door and was looking back at her, with her own red ones, Felt gave a small snort and answered curtly, “It’s nothin’.”",
+      "after": "Her knight had his hand on the door and was looking back at her. Felt met his blue eyes with her red ones, gave a small snort, and answered curtly, “It’s nothin’.”",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Separating the knight’s action from Felt’s response keeps the two pairs of eyes clear."
+    },
+    {
+      "id": "C004",
+      "block": 11,
+      "jp_quote": "自他に踏ん切りを付けさせ",
+      "before": "With that declaration to settle both herself and him, Felt broke through that thin film of resistance and stepped forward.",
+      "after": "With those words, Felt steeled them both, then broke through that thin film of resistance and stepped forward.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "踏ん切りを付ける refers to settling one’s resolve to act."
+    },
+    {
+      "id": "C005",
+      "block": 12,
+      "jp_quote": "扉の向こうに顔を出すと",
+      "before": "Her knight—Reinhard—nodded and pushed the door open. Beyond it, just as always, the chamber was packed with the presence of a great many people and filled with an eerie tension.",
+      "after": "Her knight—Reinhard—nodded and opened the door. As Felt looked in, she found the chamber as crowded as ever and filled with the same eerie tension.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "The Japanese lands on Felt coming into view through the door and encountering the packed room."
+    },
+    {
+      "id": "C006",
+      "block": 15,
+      "jp_quote": "そういう気持ちも少なかねー",
+      "before": "I’ve got plenty of that same mindset myself.",
+      "after": "I do my share of sizin’ people up too.",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Felt’s rough, direct description calls back to the appraising stares. “Plenty of that same mindset” sounds abstract in her mouth."
+    },
+    {
+      "id": "C007",
+      "block": 16,
+      "jp_quote": "自分に有用か不要か、裏ではどんなことを考えているのか",
+      "before": "Gauging whether the person in front of her was useful or useless, and what they were scheming behind her back",
+      "after": "Gauging whether the person in front of her would be any use to her, and what they might be thinking under the surface",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The criterion is usefulness to Felt. The second question is about concealed thoughts and does not assume the person is already scheming behind her back."
+    },
+    {
+      "id": "C008",
+      "block": 18,
+      "jp_quote": "その狙いを見定めなくてはならない機会に忙殺されている",
+      "before": "she was swamped with occasions to meet far more people than she ever had in the slums and see through their motives",
+      "after": "she was swamped with meetings, facing far more people than she ever had in the slums and having to size up what each of them wanted",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The burden comes from having to determine each person’s aims. The draft makes this effort sound like an opportunity."
+    },
+    {
+      "id": "C009",
+      "block": 25,
+      "jp_quote": "友達にされちまったし",
+      "before": "Ended up lettin’ her make friends with me, too.",
+      "after": "And she went and made me her friend.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The mock-aggrieved passive casts the friendship as something Emilia did to Felt. The next block supplies the counterpoint that Felt chose to accept."
+    },
+    {
+      "id": "C010",
+      "block": 27,
+      "jp_quote": "バチバチとやり合っている",
+      "before": "when rival camps were clashing sparks head-on.",
+      "after": "when rival camps were going at each other and sparks were flying.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The idiom keeps the audible, combative spark imagery in natural English."
+    },
+    {
+      "id": "C011",
+      "block": 27,
+      "jp_quote": "手心を加えない判断ができた",
+      "before": "to make ruthless decisions",
+      "after": "to make hard decisions without going easy on anyone",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "手心を加えない is about giving no special consideration to the other camp. “Ruthless” implies a degree of cruelty the source does not require."
+    },
+    {
+      "id": "C012",
+      "block": 29,
+      "jp_quote": "――残念ながらその思惑は、王選後にエミリアとお友達になる、という流れで粉砕されていそうだが。",
+      "before": " —Though unfortunately for her, that calculation seemed to have been shattered by the turn of events of becoming friends with Emilia after the Royal Selection.",
+      "after": " Unfortunately for her, that calculation seemed to have fallen apart once friendship with Emilia after the Royal Selection was on the table.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The awkward nominal chain obscures the prospect of friendship after the Selection. The English also drops the spaced mid-paragraph dash."
+    },
+    {
+      "id": "C013",
+      "block": 34,
+      "jp_quote": "一件――『賢者』の塔への道を案内できると、そう自らの価値を売り込んだメィリィ・ポートルートの実績",
+      "before": "the Augria Sand Dunes and the Pleiades Watchtower—and on the track record of Meili Portroute, who had sold her own worth by offering to guide the way to the Sage’s tower",
+      "after": "the Augria Sand Dunes and the Pleiades Watchtower—proof of what Meili Portroute could do after she had pitched herself as a guide to the Sage’s tower",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The incident substantiates Meili’s pitch. The dash introduces that connection rather than appending a separate report on her general record."
+    },
+    {
+      "id": "C014",
+      "block": 38,
+      "jp_quote": "その理由が見かけねーツラしたテメーらっぽいな",
+      "before": "Looks like the reason for that is you two unfamiliar mugs, huh?",
+      "after": "Looks like I’ve got you two new faces to thank for that, huh?",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "The recast gives Felt a blunt, idiomatic way to make the unfamiliar faces the reason for the stares."
+    },
+    {
+      "id": "C015",
+      "block": 41,
+      "jp_quote": "二十歳そこそこ",
+      "before": "a man and a woman, both young, barely around thirty",
+      "after": "a young man and woman, both about twenty",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "二十歳そこそこ puts them at around twenty, not thirty."
+    },
+    {
+      "id": "C016",
+      "block": 46,
+      "jp_quote": "魅力の落差に、思わずクラクラしちゃう",
+      "before": "the gap in your charm is enough to make a person dizzyyy",
+      "after": "the contrast is enough to make a person dizzyyy",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "落差 is the contrast between her adorable appearance and her bold behavior. “Gap in your charm” suggests a deficiency."
+    },
+    {
+      "id": "C017",
+      "block": 48,
+      "jp_quote": "その答えにげんなりとするフェルトに",
+      "before": "At Felt’s weary reply, the woman giggled in a sultry tone.",
+      "after": "The answer left Felt thoroughly put off, and the woman gave a sultry giggle.",
+      "category": "actor",
+      "severity": "minor",
+      "rationale": "Felt’s dismay is directed at Sakura’s answer about the rumors."
+    },
+    {
+      "id": "C018",
+      "block": 49,
+      "jp_quote": "その装いと雰囲気はどこかの書記官か",
+      "before": "Clad in attire as deep a crimson as ripe fruit, with a matching hat perched at a tilt over her lovely face, her dress and bearing suggested a scribe from somewhere, or perhaps a lady-in-waiting to some noble personage.",
+      "after": "She wore clothes as deep a crimson as ripe fruit, with a matching hat tilted over her lovely face. Her dress and bearing suggested a scribe from somewhere, or perhaps a lady-in-waiting to some noble personage.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The clothes and hat belong to Sakura. The original modifier attaches grammatically to her dress and bearing."
+    },
+    {
+      "id": "C019",
+      "block": 51,
+      "jp_quote": "そういつもの調子でヌルッと話しかけるのはやめてくれよ。命がいくつあっても足りやしない",
+      "before": "Quit sliding up to her in your usual tone like that. We wouldn’t have enough lives to spare.",
+      "after": "Quit sidling up to her with that smooth talk of yours. No matter how many lives we had, it wouldn’t be enough.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "His warning is that even multiple lives would not be enough, an exaggeration about the danger of her overfamiliar approach."
+    },
+    {
+      "id": "C020",
+      "block": 55,
+      "jp_quote": "初対面の印象は後々にまで尾を引くもんだ",
+      "before": "First impressions drag on for a long time.",
+      "after": "First impressions have a way of sticking.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The idiom refers to a first impression persisting, not a first meeting dragging out."
+    },
+    {
+      "id": "C021",
+      "block": 64,
+      "jp_quote": "はい。――『神龍教会』からの使者のお二人です",
+      "before": "Yes. —They are two envoys from the Church of the Divine Dragon.",
+      "after": "Yes—they are two envoys from the Church of the Divine Dragon.",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Closes up the em dash within the paragraph and preserves Reinhard’s measured delivery and the two-person reference."
+    },
+    {
+      "id": "C022",
+      "block": 74,
+      "jp_quote": "とってもお耳が早いんですねぇ",
+      "before": "has such sharp ears, doesn’t sheee.",
+      "after": "does hear things quickly, doesn’t sheee?",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Sakura comments on how fast the news reached Felt. Felt then pivots from fast news to Reinhard’s literal hearing."
+    },
+    {
+      "id": "C023",
+      "block": 75,
+      "jp_quote": "アタシが便所いくのにベッドを降りた足音",
+      "before": "This bastard hears my footsteps gettin’ out of bed at night just to go take a piss.",
+      "after": "This bastard can hear my feet hit the floor when I get out of bed at night to take a piss.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The recast makes Felt, rather than her footsteps, the one getting out of bed."
+    },
+    {
+      "id": "C024",
+      "block": 77,
+      "jp_quote": "ふてぶてしくしてろ",
+      "before": "look brazen about it",
+      "after": "act like you don’t give a damn",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "“Look brazen about it” is awkward for Felt’s instruction to act unfazed and intimidate the envoys."
+    },
+    {
+      "id": "C025",
+      "block": 78,
+      "jp_quote": "聞き分けそうなのは事実だし",
+      "before": "it was a fact that he could probably distinguish the sound of a pin dropping a kilometer away.",
+      "after": "he probably really could pick out the sound of a pin dropping a kilometer away.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This keeps Felt’s joking emphasis and her qualified assessment without the awkward collision of “fact” and “probably.”"
+    },
+    {
+      "id": "C026",
+      "block": 81,
+      "jp_quote": "あらぁ、フェルトちゃんも教会がお嫌いですかぁ？　私たちの活動って、例えば貧民街にもいい影響を与えていたと思うんですけどねぇ",
+      "before": "Oh myyy, do you dislike the Church too, Felt-chan? I’d like to think our activities have had a positive impact on the slums as well, you knooow.",
+      "after": "Oh myyy, do you dislike the Church toooo, Felt-chan? I think our work’s done some good in the slums, for one, you knooow.",
+      "category": "register",
+      "severity": "minor",
+      "rationale": "Sakura names the slums as an example and says she thinks the work helped. The replacement retains the marked drawls."
+    },
+    {
+      "id": "C027",
+      "block": 86,
+      "jp_quote": "――ただし唯一、クルシュが『神龍教会』の手を借りることだけは、食い合わせがすこぶる悪い。",
+      "before": "recover. —Except that Crusch taking the hand of the Church of the Divine Dragon was the single worst match imaginable.",
+      "after": "recover. The one thing that sat very badly was the thought of Crusch accepting help from the Church of the Divine Dragon.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "The Church is the one exception to wanting every available measure taken. The source calls the combination particularly ill-suited without the absolute superlative."
+    },
+    {
+      "id": "C028",
+      "block": 86,
+      "jp_quote": "確かにクルシュは対立陣営だが、彼女が今の状態に陥った理由が理由だ。",
+      "before": "True, Crusch was a rival camp, yet the reason she had fallen into her current state was what it was.",
+      "after": "True, Crusch was a rival, but there was no getting around how she’d ended up in that state.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The reason for her condition overrides their rivalry. The recast keeps that reason unstated, as the Japanese does."
+    },
+    {
+      "id": "C029",
+      "block": 88,
+      "jp_quote": "王選の場において宣言しました",
+      "before": "declared before the Royal Selection",
+      "after": "declared at the Royal Selection",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "王選の場において identifies the occasion at which Crusch made the declaration."
+    },
+    {
+      "id": "C030",
+      "block": 88,
+      "jp_quote": "その庇護された安寧から脱却する",
+      "before": "break free from the sheltered complacency of its protection",
+      "after": "break free of the peace the Kingdom had enjoyed under its protection",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "安寧 describes the peace or security afforded by the Dragon. The source does not directly ascribe complacency in Miklotov’s account."
+    },
+    {
+      "id": "C031",
+      "block": 90,
+      "jp_quote": "『賢人会』の列で椅子に腰掛けた長い髭の老人",
+      "before": "an old man with a long beard seated among the row of the Sage Council",
+      "after": "a long-bearded old man seated in the row of Sage Council members",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The people form the row. This also keeps Miklotov’s seat and appearance clear."
+    },
+    {
+      "id": "C032",
+      "block": 98,
+      "jp_quote": "彼の友であり、今まさに苦しみの最中にあるクルシュの一の騎士である『青』の称号を持つ人物",
+      "before": "Reinhard spoke the name of his friend—Crusch’s First Knight, bearer of the title Blue, who was even now in the midst of torment.",
+      "after": "Reinhard spoke the name of Crusch’s First Knight, his friend who bore the title Blue and was even now in torment.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The relative clause belongs to Ferris, as his evident suffering in the next block makes clear. Moving it keeps it from appearing to modify the title."
+    },
+    {
+      "id": "C033",
+      "block": 100,
+      "jp_quote": "それは誰にも責められない",
+      "before": "If offered a means to save her, everyone would fault the First Knight for whatever decision he made.",
+      "after": "If he were offered a way to save her, no one could fault the First Knight for whatever decision he made.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "誰にも責められない rules out blaming him. The draft says everyone would blame him."
+    },
+    {
+      "id": "C034",
+      "block": 102,
+      "jp_quote": "助けられるかもしれねー",
+      "before": "It’ll save the folks in Priestella who got hit, too.",
+      "after": "It could save the folks in Priestella who got hit, too.",
+      "category": "certainty",
+      "severity": "major",
+      "rationale": "Felt raises the possibility that the treatment could help the other victims. She does not guarantee it."
+    },
+    {
+      "id": "C035",
+      "block": 104,
+      "jp_quote": "できっと思うか",
+      "before": "Do I look like I can be?",
+      "after": "You think I can be?",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Felt asks whether he thinks she can accept this. She makes no appeal to how she looks."
+    },
+    {
+      "id": "C036",
+      "block": 106,
+      "jp_quote": "プリシラが死亡し、今回のことでクルシュが脱落するのだとしたら",
+      "before": "Yet if Priscilla had died in the recent events in the Empire, and Crusch were to drop out over this, that was nothing like the way Felt wanted the contest settled.",
+      "after": "Yet Priscilla had died in the recent events in the Empire. If Crusch dropped out over this too, the contest would be settled in a way Felt had never wanted.",
+      "category": "certainty",
+      "severity": "major",
+      "rationale": "Felt treats Priscilla’s death as an event that has happened. The conditional concerns Crusch dropping out."
+    },
+    {
+      "id": "C037",
+      "block": 115,
+      "jp_quote": "「で？」と隣のラインハルトに",
+      "before": "Felt turned a “So?” toward Reinhard beside her, and then swept her question over everyone else in the hall.",
+      "after": "Felt turned to Reinhard beside her with a “So?” then put her question to everyone else in the hall as well.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The recast makes the movement and the widening of her address easier to follow."
+    },
+    {
+      "id": "C038",
+      "block": 122,
+      "jp_quote": "お互いに全力を出し切れる環境ではなかったはずだが",
+      "before": "had supposedly taken place under conditions where neither could bring their full strength to bear",
+      "after": "had, as far as Felt could tell, taken place under conditions that kept both from fighting at full strength",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Felt witnessed the battle and infers that neither could fight at full strength. “Supposedly” reads as secondhand information about the conditions."
+    },
+    {
+      "id": "C039",
+      "block": 130,
+      "jp_quote": "その治療ってのがクルシュ姉ちゃんに振る舞われてるはずだろ",
+      "before": "that treatment’s supposed to be gettin’ carried out on Big Sis Crusch right now, ain’t it?",
+      "after": "they’re supposed to be treatin’ Big Sis Crusch right now, right?",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Felt’s incredulous question calls for a direct verb. The timing and expectation remain."
+    },
+    {
+      "id": "C040",
+      "block": 134,
+      "jp_quote": "どこまで本気と信じていいのか、サクラの言葉には真剣味が欠けている。",
+      "before": "Hard as it was to tell how much of Sakura’s words to take seriously, they lacked any real gravity.",
+      "after": "Sakura sounded so far from serious that it was hard to know how much of what she said to believe.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The lack of seriousness is why Felt is unsure what to believe."
+    },
+    {
+      "id": "C041",
+      "block": 135,
+      "jp_quote": "向こう見ずな人材がいたものだ",
+      "before": "apparently had some reckless personnel of its own",
+      "after": "apparently had a loose cannon in its ranks too",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This brings the close narration back to Felt’s idiom and keeps the focus on the one member they have just described."
+    },
+    {
+      "id": "C042",
+      "block": 138,
+      "jp_quote": "我々が抱える問題において、フェルト様は当事者ですので",
+      "before": "regarding the matter we face, you are a concerned party",
+      "after": "the matter we face concerns you directly",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "当事者 means someone directly involved, not simply someone with an interest or concern."
+    },
+    {
+      "id": "C043",
+      "block": 144,
+      "jp_quote": "単身で我々に接触してきた人物なのですが……美しい金色の髪に、赤い瞳をした女性なのです",
+      "before": "The individual from the Church of the Divine Dragon who contacted us alone, of whom we have been speaking… is a young woman with lovely golden hair and red eyes.",
+      "after": "The person we have been discussing, the one from the Church of the Divine Dragon who approached us on her own… she is a woman with lovely golden hair and red eyes.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "単身 refers to the envoy coming by herself. Miklotov identifies her as a woman here and leaves her age unstated."
+    },
+    {
+      "id": "C044",
+      "block": 146,
+      "jp_quote": "フェルトも察しが悪いわけではないつもりだ",
+      "before": "Felt was not so slow on the uptake that she couldn’t guess what they meant.",
+      "after": "Felt liked to think she was quick enough on the uptake to guess what they meant.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "つもりだ presents the judgment as Felt’s own opinion of herself."
+    },
+    {
+      "id": "C045",
+      "block": 148,
+      "jp_quote": "十五年前に行方をくらました、王弟フォルド・ルグニカ様のご息女",
+      "before": "claiming the very same name as the daughter of the King’s younger brother, Lord Ford Lugunica, who vanished fifteen years ago.",
+      "after": "the very name of the girl who vanished fifteen years ago, the daughter of the King’s younger brother, Lord Ford Lugunica.",
+      "category": "clarity",
+      "severity": "major",
+      "rationale": "The girl disappeared fifteen years ago. The draft’s final relative clause appears to attach to Lord Ford."
+    },
+    {
+      "id": "C046",
+      "block": 151,
+      "jp_quote": "大きな大きな意味を持っている",
+      "before": "The weight carried by that name and existence was immense for the Kingdom of Lugunica, yet for Felt above all, it carried a massive, overwhelming meaning.",
+      "after": "That name and the existence of the girl who bore it meant a great deal to the Kingdom of Lugunica. To Felt in particular, they meant a great, great deal.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The source intensifies the second statement by repeating 大きな. The English now keeps the repetition and clarifies what carries the weight."
+    },
+    {
+      "id": "C047",
+      "block": 152,
+      "jp_quote": "王選参加資格である竜珠の嵌め込まれた徽章を光らせられたことと同等か、それ以上の理由として",
+      "before": "After all, behind Felt’s having been dragged into the Royal Selection—at least as much as her having made the insignia set with a Dragon Jewel shine, the qualification to participate—lay the suspicion that Felt herself might be that vanished Filore.",
+      "after": "After all, Felt had been dragged into the Royal Selection because she could make the insignia set with a dragon jewel light up, which qualified her to enter. Just as important, if not more so, was the suspicion that Felt herself might be the missing Filore.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The ability to make the insignia glow and the suspicion about Felt’s origins are separate reasons. The recast clarifies their relative weight and uses the scoped lowercase term."
+    },
+    {
+      "id": "C048",
+      "block": 154,
+      "jp_quote": "――だが、周囲が自分にどういった可能性を期待しているか、それを完全に無視できるほど身勝手でもなかった。",
+      "before": "notion. —Yet neither was she selfish enough to completely ignore what possibility those around her were hoping to see in her.",
+      "after": "notion—yet she could hardly be so selfish as to ignore what the people around her hoped she might turn out to be.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Those around her hope she might be a member of the royal family. The recast makes it clear that Felt recognizes and considers their expectations."
+    },
+    {
+      "id": "C049",
+      "block": 155,
+      "jp_quote": "消えた王族",
+      "before": "the possibility of a surviving royal",
+      "after": "the possibility that she was the missing royal child",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The immediate reference is to the member of the royal family who disappeared. The broader idea of a surviving royal follows in block 157."
+    },
+    {
+      "id": "C050",
+      "block": 156,
+      "jp_quote": "王国民なんて大きな枠組みで言わずとも",
+      "before": "And never mind a framework as broad as the Kingdom’s citizenry—even the officials present on the day the Royal Selection had been declared, even Reinhard himself, had harbored a sliver of that hope.",
+      "after": "And she did not have to look as far as the Kingdom at large. Even the people there when the start of the Royal Selection was declared, even Reinhard himself, had harbored a sliver of that hope.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The narration narrows from the population to those present at the announcement. 関係者たち does not restrict them to officials."
+    },
+    {
+      "id": "C051",
+      "block": 160,
+      "jp_quote": "事情がストンと胸に落ちて",
+      "before": "The pieces dropped cleanly into place inside her chest, and Felt murmured the words beneath her breath.",
+      "after": "The pieces clicked into place, and Felt murmured the words under her breath.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The English keeps the sudden understanding without mixing puzzle pieces and an anatomical location."
+    },
+    {
+      "id": "C052",
+      "block": 165,
+      "jp_quote": "――違う、認めよう",
+      "before": "his voice. —No, admit it.",
+      "after": "his voice—no, admit it.",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Closes up the em dash and keeps Felt interrupting her own account."
+    },
+    {
+      "id": "C053",
+      "block": 169,
+      "jp_quote": "否定ではなく、あくまで疑いではある",
+      "before": "And now it had been denied. —No, not denied; it had only ever been a suspicion.",
+      "after": "And now it had been denied—or no, it had only been called into question.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Felt backs away from taking the new claimant as proof against her own royal connection, even though the news feels like a definitive denial."
+    },
+    {
+      "id": "C054",
+      "block": 171,
+      "jp_quote": "その期待を裏切ることへの、フェルトにはどうしようもない落ち度による失望",
+      "before": "It was disappointment—over an unavoidable failing on her part that betrayed the expectations of those who had hoped Felt was of royal blood.",
+      "after": "She was disappointed in herself for letting down the people who had hoped she was of royal blood, even though there was nothing she could do about it.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Felt recognizes her own disappointment at letting them down over something outside her control. “An unavoidable failing” obscures where she places the blame."
+    },
+    {
+      "id": "C055",
+      "block": 179,
+      "jp_quote": "雄大なまでのフェルトへの信頼",
+      "before": "a vast, unshakable trust in Felt",
+      "after": "a vast trust in Felt",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The narration describes the magnitude of his trust. “Unshakable” is reserved for the loyalty Reinhard names in his reply."
+    },
+    {
+      "id": "C056",
+      "block": 183,
+      "jp_quote": "胸の内を占めた感情が一気に軽くなった",
+      "before": "had swept the heavy weight right out of her chest in an instant",
+      "after": "had lightened the weight in her chest in an instant",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The source describes an immediate easing of the feeling. It does not quite say the feeling disappeared altogether."
+    },
+    {
+      "id": "C057",
+      "block": 185,
+      "jp_quote": "図らずもそれをラインハルトに与えられ、フェルトは不服に感じつつも舌打ちしない",
+      "before": "Having been handed that push unwittingly by Reinhard, Felt felt vexed, yet she didn’t click her tongue.",
+      "after": "Reinhard had given her that push without meaning to, and it vexed her, but she didn’t click her tongue.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This keeps Reinhard’s unwitting help and preserves the deliberate echo of “vexed” in the next block."
+    },
+    {
+      "id": "C058",
+      "block": 187,
+      "jp_quote": "確かな割り切りが行われた直後",
+      "before": "It was right after Felt had made that clean break within herself.",
+      "after": "Felt had only just settled the matter for herself when—",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Felt has reconciled herself to the situation. “Clean break” suggests cutting ties or ending a previous commitment."
+    },
+    {
+      "id": "C059",
+      "block": 195,
+      "jp_quote": "そう感想するのをフェルトは聞いた",
+      "before": "Felt heard the voice of the figure who slipped through the throne room doors and peered inside.",
+      "after": "Felt heard that remark from the figure who had slipped through the throne room doors and peered inside.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Felt hears the newcomer make the observation in the preceding block, not just the sound of her voice."
+    },
+    {
+      "id": "C060",
+      "block": 203,
+      "jp_quote": "背中を向けようとする",
+      "before": "tried to turn her back and bolt",
+      "after": "began to turn away",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Here she starts to turn her back. The narration confirms that she meant to flee a few blocks later."
+    },
+    {
+      "id": "C061",
+      "block": 209,
+      "jp_quote": "王国民のために祈りを尽くすのは『神龍教会』の本懐",
+      "before": "To devote our prayers for the people of the Kingdom is the true calling of the Church of the Divine Dragon; I merely followed our doctrine!",
+      "after": "To pray with all our hearts for the people of the Kingdom is the true calling of the Church of the Divine Dragon. I merely followed our doctrine!",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The revision fixes the unnatural “devote our prayers for” while keeping the pious cadence of her defense."
+    },
+    {
+      "id": "C062",
+      "block": 210,
+      "jp_quote": "どうもこうも",
+      "before": "How’s what…",
+      "after": "That’s hardly the point…",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The reply dismisses her defense. It is not a request to clarify what she meant by “How’s that?”"
+    },
+    {
+      "id": "C063",
+      "block": 213,
+      "jp_quote": "胸を張り、堂々と言い放った直後にその虚勢が砕かれる",
+      "before": "Right after puffing out her chest and declaring herself boldly, her bravado crumbled.",
+      "after": "She had scarcely finished her speech, chest puffed out, before her bravado crumbled.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "This removes the dangling modifier and keeps the speed of her deflation."
+    },
+    {
+      "id": "C064",
+      "block": 214,
+      "jp_quote": "パッと見の第一印象と雰囲気が違った",
+      "before": "whose whole vibe was miles away from her first impression at a glance",
+      "after": "whose whole manner was miles away from what Felt had expected at first glance",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The first impression was Felt’s. The draft’s possessive could instead refer to Filore’s own impression."
+    },
+    {
+      "id": "C065",
+      "block": 217,
+      "jp_quote": "教会の慈悲と施しの精神の大半は",
+      "before": "Nearly all of the Church’s mercy and charity goes outward",
+      "after": "Most of the Church’s mercy and charity go outward",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "大半 denotes most or the greater part. It need not be nearly all."
+    },
+    {
+      "id": "C066",
+      "block": 222,
+      "jp_quote": "うちの恥を大きな声で言って回るんじゃない",
+      "before": "Don’t go shouting our dirty laundry at the top of your lungs.",
+      "after": "Don’t go airing our dirty laundry at the top of your lungs.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "“Air our dirty laundry” is the idiom for making private embarrassments public."
+    },
+    {
+      "id": "C067",
+      "block": 230,
+      "jp_quote": "『宵闇に紛れて為された悪事も、龍の眼には真昼の篝火の如く。隠し通せると驕ることこそ、自ら作りし迷妄の闇なり』と",
+      "before": "*Even misdeeds committed under cover of dusk stand as a bonfire at noon before the Dragon’s eyes; to boast that one can keep them hidden is itself the darkness of delusion one weaves!*",
+      "after": "‘Even misdeeds done under cover of dusk shine before the Dragon’s eyes like a bonfire at noon. The pride of thinking them hidden is the darkness of delusion one makes for oneself’!",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The scripture condemns the arrogance of thinking the deeds can be concealed. It does not require boasting aloud. Nested quotation marks distinguish the scripture from Filore’s own exclamation."
+    },
+    {
+      "id": "C068",
+      "block": 235,
+      "jp_quote": "マイクロトフが水を向けたのは",
+      "before": "Reinhard turned his question",
+      "after": "Miklotov turned his question",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The source names Miklotov as the speaker who asks the Captain of the Royal Guard for his report."
+    },
+    {
+      "id": "C069",
+      "block": 239,
+      "jp_quote": "その命脈を絶たれ、影響を失った",
+      "before": "has had its lifeblood severed and lost its hold",
+      "after": "has been snuffed out and no longer has any effect",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "“Lifeblood severed” mixes images. The replacement retains both the ending of the flame and its loss of influence."
+    },
+    {
+      "id": "C070",
+      "block": 244,
+      "jp_quote": "年の功で受け入れ",
+      "before": "with the grace of his years",
+      "after": "with the wisdom of his years",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "年の功 is the wisdom or judgment gained through age and experience."
+    },
+    {
+      "id": "C071",
+      "block": 248,
+      "jp_quote": "おそらくはこの場に居合わせるフェルトへの配慮だろう",
+      "before": "was almost certainly out of consideration",
+      "after": "was probably out of consideration",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "The Japanese conveys a probable explanation for his restraint."
+    },
+    {
+      "id": "C072",
+      "block": 250,
+      "jp_quote": "いらねーよ、そんな気遣い。――ラインハルト",
+      "before": "Don’t need that kinda consideration. —Reinhard.",
+      "after": "Don’t need that kinda coddlin’. Reinhard.",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Felt recognizes that Miklotov is holding back for her sake and waves off the courtesy in blunt speech."
+    },
+    {
+      "id": "C073",
+      "block": 253,
+      "jp_quote": "瞬間、フェルトは手の中で感触を確かめたそれを",
+      "before": "The instant Felt felt it against her hand,",
+      "after": "The instant she felt it in her palm,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The recast avoids an inadvertent repetition of Felt’s name and the verb “felt.”"
+    },
+    {
+      "id": "C074",
+      "block": 255,
+      "jp_quote": "とっさに出した両手で捕まえる。いきなりのフェルトの行動に目を瞬かせた彼女に、フェルトは小さく鼻を鳴らした。",
+      "before": "Filore caught the flying object with both hands shot out on reflex. Blinking in surprise at Felt’s sudden move, she drew a small snort from Felt.",
+      "after": "Filore shot out both hands and caught it on reflex. She blinked in surprise at the sudden move, and Felt gave a small snort.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Two direct actions clarify who catches the object and who snorts."
+    },
+    {
+      "id": "C075",
+      "block": 258,
+      "jp_quote": "フィルオーレ――その両手の内で、受け止めた徽章を光り輝かせる彼女の姿があった",
+      "before": "Where Felt pointed with a raised thumb stood Filore, cupping what she had caught in both hands—and within those palms, the insignia she had caught was shining brilliantly.",
+      "after": "Felt pointed with her thumb at Filore, who had both hands cupped around what she’d caught. There in her palms, the insignia was shining brilliantly.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The recast allows the object to remain unnamed until the reveal and keeps the repeated focus on Filore’s hands."
+    },
+    {
+      "id": "C076",
+      "block": 259,
+      "jp_quote": "竜珠に選ばれし巫女の証。――第六の、竜珠に認められた巫女の存在を祝福する、鮮やかな光の萌し",
+      "before": "It was, beyond a shadow of a doubt, the mark of a maiden chosen by the Dragon Jewel. —A vivid glimmer of light, blessing the existence of a sixth maiden acknowledged by the Dragon Jewel.",
+      "after": "It was, beyond a shadow of a doubt, the mark of a maiden chosen by the dragon jewel—a vivid glimmer of light blessing the existence of a sixth maiden acknowledged by the dragon jewel.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "The scoped term is lowercase. The closed-up dash preserves the emphatic title echo and the separate descriptions “chosen” and “acknowledged.”"
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

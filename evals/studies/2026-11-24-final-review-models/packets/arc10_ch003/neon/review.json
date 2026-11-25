@@ -1,0 +1,93 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 260
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 29,
+      "jp_quote": "王選後にエミリアとお友達になる、という流れで粉砕されていそうだが。",
+      "before": "by the turn of events of becoming friends with Emilia after the Royal Selection.",
+      "after": "by the turn of events leading to becoming friends with Emilia after the Royal Selection.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes the awkward stacked 'of ... of ...' phrasing while keeping the exact meaning and unstated subject of the Japanese."
+    },
+    {
+      "id": "C002",
+      "block": 41,
+      "jp_quote": "どちらも若い二十歳そこそこの男女だ。",
+      "before": "barely around thirty.",
+      "after": "barely around twenty.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "二十歳そこそこ means barely around twenty, not thirty."
+    },
+    {
+      "id": "C003",
+      "block": 54,
+      "jp_quote": "そうやってティーガちゃんまで、私を悪者にするんですかぁ？",
+      "before": "Even you’re gonna make me out to be the villain, Tiga-chan?",
+      "after": "Even you’re going to make me out to be the villain, Tiga-chan?",
+      "category": "register",
+      "severity": "minor",
+      "rationale": "Sakura speaks in a polite, languid register throughout; 'gonna' is out of character compared with her other lines."
+    },
+    {
+      "id": "C004",
+      "block": 100,
+      "jp_quote": "一の騎士がいかなる決断をしたとしても、それは誰にも責められない。",
+      "before": "everyone would fault the First Knight for whatever decision he made.",
+      "after": "no one could fault the First Knight for whatever decision he made.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "誰にも責められない means no one could blame or fault him, the exact opposite of 'everyone would fault'."
+    },
+    {
+      "id": "C005",
+      "block": 102,
+      "jp_quote": "被害に遭ったプリステラの連中も助けられるかもしれねー。",
+      "before": "It’ll save the folks in Priestella who got hit, too.",
+      "after": "It might save the folks in Priestella who got hit, too.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "助けられるかもしれねー expresses possibility ('might save'), matching Miklotov's preceding uncertainty rather than stating a certainty."
+    },
+    {
+      "id": "C006",
+      "block": 152,
+      "jp_quote": "竜珠の嵌め込まれた徽章を光らせられたこと",
+      "before": "the insignia set with a Dragon Jewel",
+      "after": "the insignia set with a dragon jewel",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Matches references.md (glossary/arc_10.md:40), which specifies lowercase 'dragon jewel' for 竜珠."
+    },
+    {
+      "id": "C007",
+      "block": 235,
+      "jp_quote": "マイクロトフが水を向けたのは、フィルオーレと共に玉座の間に入った近衛騎士団長だ。",
+      "before": "Reinhard turned his question to the Captain of the Royal Guard",
+      "after": "Miklotov turned his question to the Captain of the Royal Guard",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The Japanese explicitly names Miklotov (マイクロトフ), not Reinhard, as the one questioning Captain Marcos."
+    },
+    {
+      "id": "C008",
+      "block": 259,
+      "jp_quote": "竜珠に選ばれし巫女の証。――第六の、竜珠に認められた巫女の存在を祝福する",
+      "before": "chosen by the Dragon Jewel. —A vivid glimmer of light, blessing the existence of a sixth maiden acknowledged by the Dragon Jewel.",
+      "after": "chosen by the dragon jewel. —A vivid glimmer of light, blessing the existence of a sixth maiden acknowledged by the dragon jewel.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Matches references.md (glossary/arc_10.md:40), which specifies lowercase 'dragon jewel' for 竜珠."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

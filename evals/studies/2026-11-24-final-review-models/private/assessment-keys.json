@@ -1,0 +1,70 @@
+{
+ "arc07_ch025": {
+  "neon": {
+   "A": "neon",
+   "B": "opus",
+   "C": "sol"
+  },
+  "sol": {
+   "A": "sol",
+   "B": "neon",
+   "C": "opus"
+  },
+  "opus": {
+   "A": "neon",
+   "B": "opus",
+   "C": "sol"
+  }
+ },
+ "arc08_ch044": {
+  "neon": {
+   "A": "opus",
+   "B": "sol",
+   "C": "neon"
+  },
+  "sol": {
+   "A": "sol",
+   "B": "opus",
+   "C": "neon"
+  },
+  "opus": {
+   "A": "sol",
+   "B": "neon",
+   "C": "opus"
+  }
+ },
+ "arc09_ch001": {
+  "neon": {
+   "A": "opus",
+   "B": "neon",
+   "C": "sol"
+  },
+  "sol": {
+   "A": "sol",
+   "B": "opus",
+   "C": "neon"
+  },
+  "opus": {
+   "A": "sol",
+   "B": "opus",
+   "C": "neon"
+  }
+ },
+ "arc10_ch003": {
+  "neon": {
+   "A": "opus",
+   "B": "sol",
+   "C": "neon"
+  },
+  "sol": {
+   "A": "opus",
+   "B": "sol",
+   "C": "neon"
+  },
+  "opus": {
+   "A": "sol",
+   "B": "neon",
+   "C": "opus"
+  }
+ }
+}

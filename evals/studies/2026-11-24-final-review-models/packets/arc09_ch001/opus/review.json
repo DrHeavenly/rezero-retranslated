@@ -1,0 +1,110 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 217
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 91,
+      "jp_quote": "どっちの方が頑張ったから偉いとかはないと思います",
+      "before": "“I think effort works like that—one person is greater because they worked harder than someone else.”",
+      "after": "“I don’t think effort is something where one person is greater because they worked harder than someone else.”",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "The draft dropped the negation and reversed Petra's point; she says no one is greater for having worked harder, which block 93 depends on."
+    },
+    {
+      "id": "C002",
+      "block": 153,
+      "jp_quote": "微妙に肩透かしなロズワールの受け答えに、ペトラは眉を顰めてそう答える",
+      "before": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+      "after": "At Roswaal’s mildly anticlimactic reply, Petra knitted her brows and answered.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The actors were swapped: Roswaal's reply was anticlimactic, and Petra frowned while answering with block 152's line."
+    },
+    {
+      "id": "C003",
+      "block": 195,
+      "jp_quote": "もう一年半も彼に仕えて",
+      "before": "After serving him for half a year,",
+      "after": "After serving him for a year and a half already,",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "The duration was wrong (一年半 is a year and a half) and contradicted block 196; the draft also dropped もう."
+    },
+    {
+      "id": "C004",
+      "block": 155,
+      "jp_quote": "もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+      "before": "she could at least compensate for flagging stamina and lack of sleep.",
+      "after": "…lack of sleep. Of course, stamina didn’t well up endlessly, so somewhere along the line her limit was bound to burst through.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "The draft left out the block's whole second sentence, which says the Yang magic cannot hold off her limit for good."
+    },
+    {
+      "id": "C005",
+      "block": 125,
+      "jp_quote": "おそらくはあなたよりも大きいのです",
+      "before": "is simply a bit wider than yours, Miss Petra.",
+      "after": "is probably wider than yours, Miss Petra.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "The draft dropped the hedge おそらく and added a 'bit' that is not in the Japanese."
+    },
+    {
+      "id": "C006",
+      "block": 71,
+      "jp_quote": "本当の意味できっと",
+      "before": "Petra worried over the boy who had surely worked harder",
+      "after": "Petra worried over the boy who had surely, in the truest sense, worked harder",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the omitted 本当の意味で."
+    },
+    {
+      "id": "C007",
+      "block": 47,
+      "jp_quote": "その唇が微笑みを象ったのが最後だった",
+      "before": "Exchanging a kiss, passing words of love to one another, the smile that shaped his lips was the last of it.",
+      "after": "They exchanged a kiss, passed words of love to one another, and the smile those lips shaped was the last of it.",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "The draft resolved the Japanese's unspecified その唇 as 'his', and its participles had no proper subject. The fix keeps the ambiguity and the grammar."
+    },
+    {
+      "id": "C008",
+      "block": 190,
+      "jp_quote": "どちらがどちらに傾くのが、ペトラにとって――否、ペトラの大事な人にとって、いいことになるのか",
+      "before": "which way the scale tipping would turn out well for her—no, for the person most precious to her.",
+      "after": "which way the scale should tip for things to turn out well for her—no, for the person precious to her.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Repairs the garbled syntax and drops the 'most', which the Japanese does not have."
+    },
+    {
+      "id": "C009",
+      "block": 191,
+      "jp_quote": "わからないなりに、ペトラができることがあるとすれば、一個だけ。",
+      "before": "Not knowing, if there was one thing Petra could do, it was just one.",
+      "after": "Even without knowing, if there was anything Petra could do, it was just one thing.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the tautology ('one thing… just one') and restores the concessive なりに."
+    }
+  ],
+  "unresolved": [
+    {
+      "block": 28,
+      "jp_quote": "閣下……私……わっちは",
+      "en_quote": "“Your Excellency… I… indeed, I—”",
+      "concern": "Yorna moves from the plain 私 to her courtesan わっち. English has no carrier for that shift, so the self-correction comes through only weakly in 'indeed, I'. I left the line as it was."
+    }
+  ],
+  "limitations": []
+}

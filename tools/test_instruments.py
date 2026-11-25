@@ -60,6 +60,10 @@ class ProductionTests(unittest.TestCase):
         self.assertTrue(any('spoiler text' in r['text'] for r in refs.library()))
     def test_table_record_keeps_header_and_cell(self):
         p=self.root/'glossary/arc_7.md';p.write_text('# Terms\n\n## Names\n| JP | English |\n|---|---|\n| スバル | Subaru |\n| 未使用 | Other |\n');text=refs.render(refs.select(self.raw)[0]);self.assertIn('| JP | English |',text);self.assertIn('| スバル | Subaru |',text);self.assertNotIn('Other',text)
+    def test_later_arc_selects_matching_earlier_arc_record(self):
+        (self.root/'glossary/arc_7.md').write_text('# Names\n\n## Cast\n- **スバル → Subaru** — arc 7 record.\n- **未使用 → Other** — unrelated.\n')
+        raw=self.root/'raws_jp/arc_9/arc09_ch001_jp.md';raw.parent.mkdir(parents=True);raw.write_text(JP)
+        text=refs.render(refs.select(raw)[0]);self.assertIn('arc 7 record',text);self.assertNotIn('unrelated',text)
     def test_clean_mechanics(self):self.assertEqual(tr.mechanical(JP,EN,'arc07_ch007_final.md')['errors'],[])
     def test_variant_heading_identity(self):
         en=EN.replace('Chapter 7','Chapter 54B')

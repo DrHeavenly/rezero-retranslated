@@ -1,0 +1,1530 @@
+{
+  "coverage": {
+    "items_total": 66,
+    "items_assessed": 66,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 0,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The title addresses prayer with よ. The comma leaves the address and wish faint in English."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the address and implied wish explicit."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 1,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The final time passes gently and surprisingly quietly. The sentence weighs this down with “were something that.”"
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Cuts the filler and keeps the two qualities of the passage of time."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "He calls to her in a level voice full of affection. The opening modifier makes the sentence hard to parse."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clearly attaches the tone and affection to his call."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 5,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Each call is special viewed on its own. “Cut out that instant” is a literal and awkward rendering of the image."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the act of considering each moment in isolation idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Eugard narrows his already elongated eyes. The gentle quality belongs to the gleam in them."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the physical narrowing and keeps the gentle gleam separate."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 21,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "He credits her with keeping him alive and blessing him, and calls his later act a wrong. “Let me live” sounds like permission, and “sin” adds moral coloring."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores her positive role and removes the added religious coloring."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 23,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Eugard is burned by rage, and his hatred leaves the law behind. The English opening modifier hangs on “hatred.”"
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives the wrath and its aftermath clear subjects."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Eugard's words catch her by surprise while he holds her. The English stacks modifiers awkwardly around his name."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Sets up the embrace and her surprise in a more readable order."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Clearly attaches the words and the action of holding her to Eugard."
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 28,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "She breaks off ordinary 私 and restarts in Yorna's marked わっち register. “Indeed” adds assent and loses the change of voice."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Removes the invented assent, but the restart still lacks the marked voice."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 29,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Eugard asks her to carry her work of forging bonds through fully. “See it through to the fullest” is an awkward blend of expressions."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the closing exhortation idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 33,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "願う picks up wishing for someone's happiness from the preceding paragraph. “Wished for her” instead suggests he wanted her."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores her happiness as the object of his wish."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 36,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Yorna declares that she must spend the rest of her life proving it. The added tag makes her declaration sound like a question."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps the sentence declarative and preserves the lifetime commitment."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The two reunited lovers come closer than anyone else. A distance cannot itself “draw closer” in idiomatic English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the lovers the ones who are closer."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 43,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Their contact lasts through three repeated beats before they separate. “The distance slowly parted” gives the action to an abstraction."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the separation idiomatic and repeats the three beats in the same words."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Yorna pledges that her love will never fade. The fronted “without ever fading” has no clear grammatical subject."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the love the thing that will never fade and retains the elevated tone."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 47,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The lovers kiss and exchange declarations. その唇 leaves the ownership of the final smile unstated, and the English participles dangle from “the smile.”"
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": "Gives the shared actions a subject, but still assigns the final smile to Eugard."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Gives the mutual actions a subject and leaves the ownership of the lips unstated."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 48,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "This is the tale's true ending, expressed through a theatrical image. “True curtain fall” is an awkward English collocation."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the theatrical image in an idiomatic construction."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 52,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The capital is the center of the damage, which also reaches the other major cities. The opening modifier reads awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "States the capital's relation to the damage directly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "A mood of victory suffuses the Empire despite its wounds. “The spirit of victory wrapped” is a stiff collocation."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Expresses the atmosphere of victory more naturally."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "A piece of news quietly finds its way among the reports. “Slipped in as though quietly tucked away” joins two awkwardly overlapping images."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the quiet insertion and gives the sentence a clear movement."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 57,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Vincent's silence is unusual because he normally deliberates and answers at once. “So unlike himself, who” makes the comparison hard to follow."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Separates his usual conduct from his reaction to the news."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 62,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The people respond with resilience, lifting their heads and rising one after another. “Lifted their heads with resilience” sounds translated."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Places the resilience directly in their posture and keeps the sequence of actions."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 66,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "身内 names Subaru as someone dear within Petra's own circle. “Her precious family” reads awkwardly of one person and can imply literal kinship."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys his place among her own people and preserves her romantic feelings."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 67,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Petra still leans toward disliking Vollachia. The phrasing makes Vollachia the grammatical subject of that preference, though the context identifies Petra."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives Petra the preference explicitly and removes the redundant transition."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 71,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "本当の意味で gives extra emphasis to Petra's judgment that Subaru did more for the Empire than anyone."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the emphasis as part of Petra's judgment."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the omitted emphasis."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 75,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The repeated 大きな gives the wound a doubled emphasis. “Carved” also makes the causal wording more active and forceful than 生んだ."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the repetition and describes the wound as a consequence."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 85,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Petra tenses her cheeks. “Puffing tension” is awkward and suggests inflating them."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Describes the cheeks as tensed."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Petra likes Zikr for how he treats her. The final apposition reads as though Petra herself is “someone she genuinely liked.”"
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes Zikr the object of Petra's approval and keeps its reasons clear."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "uncertain",
+        "english": true,
+        "explanation": "Zikr compares his contribution with the other generals' work. Putting his contribution next to the men as people makes the English comparison awkward. The packet supplies no fixed spelling for カフマ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Compares his contribution with other people's work."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": "Kafma is a plausible reading of カフマ. The references do not settle the spelling."
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 91,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Petra rejects the idea that working harder makes someone superior. The input says she endorses it."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Petra's rejection in idiomatic dialogue."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the negation and the target of Petra's objection."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the negation and the target of Petra's objection."
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 93,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "険しい describes the Emperor's stern look. “Sharp-eyed” readily suggests perceptiveness instead. “Worrying over Subaru in her head” is also clunky."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Correctly describes the Emperor's expression as stern."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 95,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Only a short time has passed and the generals are already making trips to other cities. “Barely been any days” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the timing conversational and catches the sense of rushing about."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": "Rephrases the timing, but “hardly any days have passed” is still stilted in Petra's dialogue."
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 96,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "睨みを利かせる is about using their presence to deter misbehavior, as Zikr explains next. “Keep a stern eye” stresses observation, and the parallel construction is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the deterrent purpose explicit."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 97,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Petra echoes the eye-related phrase and asks what Zikr means by it."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "An intelligible echo of the preceding wording in this version."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 98,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source says people may exploit the situation precisely because it is one of hardship. “Everyone” adds a universal claim, and “in straits” on its own is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the unsupported universal and makes the description of hardship idiomatic."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 102,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "People revert from taking the country's perspective to pursuing their own concerns. The input makes it sound as though the size of the problems changed."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the change in people's point of view."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "帝都におられた identifies where Goz's wife had been. “His wife's safety in the imperial capital” can instead assert where she was safe or where it was confirmed."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the capital explicitly modify his wife's earlier whereabouts."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": "Leaves the attachment unchanged. Kafma is a plausible spelling, with no preferred form provided."
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "uncertain",
+        "english": false,
+        "explanation": "The statement about the nine posts, vacancies and Cufman's decision follows the source. The packet supplies no fixed spelling for カフマ."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": "Kafma is a plausible reading of カフマ. The references do not settle the spelling."
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Petra distinguishes herself from the older girls she worked with. “Me and the other older girls” groups her among them and is too casual for her polite speech."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Separates Petra from the older girls and better fits her register."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Removes the implication that Petra counts as one of the older girls, although the casual grammar remains."
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 114,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Zikr is genuinely grateful for Petra's praise. “Feeling rewarded from the bottom of my heart” is awkward in English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Retains his formal self-reference and makes the depth of his gratitude idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 118,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Zikr regards the result as his reward and calls himself unexpectedly fortunate, echoing Eugard. “Happened by chance” is redundant."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Makes the echo of Eugard's wording more exact. The input already conveys the sense and much of the echo."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "おそらく hedges the claim that his circle is wider. “Simply a bit wider” drops the hedge and adds a degree, in an awkward paraphrase."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the hedge, drops the added degree and clarifies the comparison."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the hedge and drops the added degree."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 128,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "信賞必罰 ties rewards to merit and punishment to wrongdoing. “Strict rewards and punishments” obscures that relationship and reads awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes both sides of Vincent's principle explicit."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "A voice comes from another direction, and both turn to see Serina approach. The inverted English sentences are hard to parse."
+      },
+      "versions": {
+        "A": {
+          "rating": "error",
+          "note": "Substitutes a different opinion for the physical direction of the voice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 132,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "相変わらず makes Serina's teasing refer to a recurring or familiar pattern. “Honestly” supplies exasperation but drops that meaning."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the idea of a continuing pattern."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 138,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "目が冴えている in this context concerns feeling wide awake, as the following line about sleep confirms. The input shifts this to clearer thinking."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores wakefulness, but “than ever” adds a superlative to the contrast."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 140,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Roswaal turns his attention to Petra during the exchange. “Meanwhile, beside their exchange” is an awkwardly literal transition."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the timing natural and identifies Roswaal as the actor."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "妹分 makes Petra a little-sister figure to Frederica. “Junior” preserves relative standing but loses that bond."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the sisterlike relationship."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 149,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Roswaal says Frederica did take Petra seriously. “Making light of you” can imply mockery and is awkward with a person as its object."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes clear that Frederica was taking Petra seriously."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 153,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Petra frowns and answers after Roswaal's mildly anticlimactic reply. The input swaps both actors."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores both actors and conveys Petra's mild deflation."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Correctly attributes the reply to Roswaal and the frown and answer to Petra."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Correctly attributes the reply to Roswaal and the frown and answer to Petra."
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The input omits the warning that Yang magic cannot give Petra endless stamina and she will eventually reach her limit."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the limitation and its consequence."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the limitation and its consequence, though the last phrase is stiff."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the limitation and its consequence."
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 159,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Petra turns away when Roswaal looks at her with his blue eye. The causative from his point of view is awkward for her reaction."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives each character their own action without implying deliberate pressure."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 170,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Petra makes a direct but polite ください request of her employer. The bare imperative loses that register."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the politeness without making the question less direct."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 172,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "薄い describes how little humanity the gleam has, and 苦手 expresses Petra's unease. “Thin, inhuman” splits the modifier and sharpens the judgment."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores a degree of humanity by qualifying “inhuman,” but keeps the stronger “couldn't stand.”"
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 174,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Petra thinks general forgiveness of Roswaal cannot explain his particular relationship with Subaru. The input sets that relationship apart from Roswaal's misdeeds themselves."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the near-total forgiveness the point of comparison."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 176,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The controlled hostility is like quietly roasting Roswaal. The input has the tension itself simmer like a flame, blurring the directed image."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the direction of the heat toward Roswaal."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The secret is shared by Subaru and Roswaal and closed to anyone else. “Step into” is awkward with a secret."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes outsider inaccessibility clearer while keeping the two men's shared secret."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 190,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "大事な人 means someone dear to Petra, with no explicit superlative. The clause about which way the balance tips is ungrammatical."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the superlative and clarifies the balance image."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes the superlative and clarifies the balance image."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 191,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Despite her uncertainty, Petra sees just one possible action. The repeated “one thing” makes the English sentence tautological."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Expresses her one available course of action concisely."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Removes the tautology and retains the conditional wording."
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Removes the tautology, although the opening still hangs awkwardly."
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 195,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "一年半 is a year and a half. The input shortens Petra's service by a year and conflicts with the following paragraph."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the full duration."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the full duration and gives some emphasis to もう."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the full duration."
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 201,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The narration jokingly measures Petra's stern face against her own cute life. “In her entire adorable history” reads awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Preserves the self-mocking joke with a more natural phrase."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 207,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Roswaal is facing something he cannot defeat, and it leaves him feeling powerless. The input makes the feeling itself the thing he is up against."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Separates the thing Roswaal faces from the feeling it causes and clarifies Petra's reaction."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 211,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Petra wants both Emilia and Subaru to smile. The medial commas make the English coordination sound broken."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Carries both occurrences of も with smooth coordination and keeps the trailing lament."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Petra wants the whole prayer to shield her loved ones like clouds. “All of this prayer” is an awkward partitive."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the completeness of the prayer's protection more idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Serina watches Petra and Roswaal's tense exchange while smiling at Zikr. “Beside Petra and Roswaal's exchange” is a strained rendering of 傍ら."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Expresses the simultaneous actions directly and keeps the tension between the pair."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 216,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Zikr calls Serina beautiful as she smiles. There is no superlative in お美しい."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the added comparison while retaining the compliment."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "The supplied references do not establish a preferred romanization of カフマ."
+  ]
+}

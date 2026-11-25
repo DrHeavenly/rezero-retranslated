@@ -1,0 +1,1896 @@
+{
+  "coverage": {
+    "items_total": 82,
+    "items_assessed": 82,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 2,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The street is cracked and torn up from the effects of battle. “By the aftermath of battle” is an awkward way to describe the damage."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Describes the street damage naturally while retaining its connection to the fighting."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The source describes the quick sound of circulating blood and likens the pulse to a drum."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Drops the redundant “rush of his coursing blood” and makes the audible sensation clear."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 7,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Garfiel is reflected in the Dragon’s gaze. The loose modifier obscures that relationship."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes Garfiel and the reflection explicit."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 9,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "迫る indicates approaching the Generals’ level, while “rivaled” can imply parity. “One of … themselves” is also clumsy."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys that he comes close and straightens out the singular construction."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 10,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The clashes are an honor from Garfiel’s perspective as a warrior. The input attaches “as a warrior” awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Places the perspective where it modifies the judgment cleanly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 13,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "民 means the people of Lugunica and does not require birth there."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the unsupported birthplace requirement."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "見事に praises Emilia’s achievement in surviving both encounters. The input states only that she survived."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the narrator’s appraisal with “no small feat.”"
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": "Removing “now” leaves the appraisal missing."
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input preserves Emilia’s “reaaally” and continued surprise, but “couldn’t stop being surprised” is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Uses an idiomatic expression for her continued surprise."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 22,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Mezoreia aims the breath at Garfiel while he braces. The input substitutes watching for being targeted, and “true to every omen” is overwrought."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the target and treats the breath as a response to the visible buildup."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The extremes describe the strange heat, which accompanies the impact. The input blurs the two sensations and adds fire and frost."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Separates the strange heat from the force of the blast."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The opponent’s move is apparent before Garfiel has to be bewildered. “Blink in confusion” supplies an odd physical action."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys immediate recognition without inventing a blink."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 31,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "左腕 is the left arm that was scorched."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects the arm to left."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects the arm to left."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Corrects the arm to left."
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 33,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The successive blasts were expected to harm Garfiel, beyond merely exposing him to them."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Says that the blasts would reach and strike him."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 36,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "The Dragon lets out a larger blast that stops the house. “Loud huff” describes a sound and obscures the attack. The parenthetical also equates the projectile with the tactic."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the attack and identifies Garfiel as the one repeating Subaru’s tactic."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Restores the scale of the exhalation, but the wording and mismatched parenthetical are still awkward."
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "豪快 describes how forcefully or spectacularly Garfiel throws the houses. “Exuberantly” shifts that force into a mood."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Shows the buildings being sent hurtling without assigning him a mood."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 42,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The two enabling factors and Mezoreia’s surprise are accurate. The long “ground … having been loosened” construction weighs down the sentence."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes both factors easy to follow."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 43,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The drawn-out 目障り expresses visual annoyance. The input repeats the previous sense of 邪魔 instead."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the visual insult but singles out a “you” where the target is unstated."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the visual annoyance while keeping its target implicit."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the visual annoyance while keeping its target implicit."
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The claws close from left and right like a clap. The tail is the attack that comes down from above."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects the claws’ direction."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Corrects the claws’ direction."
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 50,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input conveys the clapping motion and Garfiel’s crossed blocks. “Caught in a trajectory” and “before a chest” are unclear English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clarifies the claws’ closing motion and whose chest the clap is in front of."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "頬を歪めて gives Garfiel a crooked grin aimed at Mezoreia. “Twisted his cheek into a grin” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Keeps the crooked grin and its direction in natural English."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 54,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Garfiel begins a taunt equivalent to “How do you like that?” and is interrupted."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "A plausible alternative opening when read with its matching continuation."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "He is held between the Dragon’s arms, and the damage to the street comes as he repeatedly hits it. The input assigns it to a shockwave and leaves the tumbling modifier loose."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Identifies the hold and ties the damage to the impacts while retaining the interrupted taunt."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 57,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Heinkel gives a cracking cry as he sees the marks. “Felt his voice crack” adds an inward perception and the verbs make “bounced” awkwardly take “the street.”"
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Reports the audible cry and clarifies what Garfiel bounced off."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 58,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "百人単位 is on the scale of hundreds and そうな marks an estimate. The input makes it a flat assertion about a hundred."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores both the approximate scale and the estimate."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 60,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Garfiel rebukes Heinkel for declaring him dead. “On your own” reads as if the issue were acting without help."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Clarifies the rebuke but loses the joke of telling Heinkel to quit killing him off."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 66,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "半ば describes where the tooth broke, and 中途半端 describes the incomplete replacement. The input instead locates the regrowth partway up the stump."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Corrects where the tooth broke, but says only that it was starting to grow back."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 70,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Garfiel is glad to be the sort of person who can keep going, and the repeated self-reference carries that pride."
+      },
+      "versions": {
+        "A": {
+          "rating": "error",
+          "note": "Reduces being that sort of person to the bare ability to keep going."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 73,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Garfiel is glad to be someone capable of standing again. The source does not attribute that capacity to having made himself stronger."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Removes the invented self-improvement but compresses the emphasis on the kind of person he is."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Keeps the reflection on who he is and removes the invented backstory."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Garfiel rejects and crushes the thought in the narration. The input turns the repeated action into a command."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps the rejection and turns the refrain back into narrated action."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 87,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Heinkel may have been holding the sword unthinkingly, then Garfiel crushes that thought. Forgetting in panic is narrower, and the command changes the refrain."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the narrated refrain but keeps the unsupported specificity about forgetting in panic."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 88,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Garfiel actively crushes the possibility he considers. The input presents that action as a command instead."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the narrated refrain."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 89,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The list includes the impulse to give in and the reasons to lose courage. “Faltering impulse” obscures the first of those and “excuse” colors the second."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes both objects of the metaphor clear."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The emphatic 全部全部 and recurring 噛み砕く drive the passage. The input smooths the repetition, and “standing up for his wish” is stilted."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the emphatic repetition and uses the biting image consistently with the preceding edits."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 97,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Heinkel reacts to the quietness of Garfiel’s voice. The input gives the voice a sudden edge."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the quiet delivery."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the quiet delivery."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the quiet delivery."
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Garfiel first says his captain said something. The later outburst identifies the recipient and the order. “Told me to” presents the return as ordered before the reveal."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Leaves what the captain said for the later line."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Leaves the order for the later line and emphasizes the captain as speaker."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 105,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The breath grazes the front of Garfiel’s feet, specifically his toes in the preceding block. The soles are mentioned separately when he hits the wall."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects the contact point to the toes."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The wall still retains its shape, which need not mean the section is undamaged."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps the description to the section’s surviving shape."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 107,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The source emphasizes the sharpness of the newly regrown fangs. The input preserves the regrowth but drops the sharpness."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the sharp new fangs."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 108,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The singled-out 俺様に is a separate, emphatic beat. The input leaves “me” unstressed."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the emphasis, but the isolated “To me! Told me” reads stiffly in succession."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the emphasis on the recipient in a plausible Garfiel cadence."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 110,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Garfiel launches both drawn-back arms together and delivers cannonball-like force to the snout."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "A fluid alternative of similar fidelity and force."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 111,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The explosion simile and the order of events are accurate, but the nested simile and the following clause make the sentence cumbersome."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Splits the impact into its own sentence and keeps the sequence."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 112,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "砕かれた describes a shattered snout. “Battered” weakens it, and “showering down in a crimson downpour” is repetitive."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Restores the extent of the injury, but keeps “gushed” and the overwrought shower in a passage where the blood runs from the snout."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Garfiel boasts that he caused a Dragon’s nosebleed. “Made a Dragon get” is a stiff causative for this register."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Uses the direct idiomatic boast."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 118,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source says there were comparable shifts in the mood at several locations. “Electric” and “erupted” assign a specific kind of excitement and force."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Removes the invented excitement and specifies multiple locations, but “just as it had” is less explicit about comparable magnitude."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 120,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The repeated 動けない reiterates Heinkel’s inability to move from the preceding block. “Remained frozen” smooths out the deliberate echo."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restates “could not move” as in the source."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 123,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The narrative goes back a little to before the dragon and tiger’s battlefield was formed. “Back just slightly before” crowds the temporal modifiers."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clarifies the shift in time while keeping the named combatants as its marker."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Cold water brings Subaru fully to awareness. “Snapped Subaru’s consciousness wide awake” is an unnatural collocation."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes Subaru himself the one snapped alert."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 127,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Subaru sees the hostile-looking eyes on an unmistakably young face. “Scowl” adds an expression and “childish” can suggest behavior. The second half is comma-spliced."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Preserves the unfriendly eyes and clarifies that the reflection is of a child."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Emilia asks whether Subaru feels unwell in any way. “Feeling sick somewhere” is an unnatural rendering of どこか調子が悪い."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Asks about illness in plain, natural speech."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 135,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The opening action most naturally goes with the main subject, Subaru, who is reacting to Emilia’s preceding remark and about to wipe his face."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Assigns the gesture to Subaru, the subject of the main clause."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 140,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "The line conveys Subaru’s four beats of frantic interruption, even though the last beat is worded differently."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Reproduces the four identical tokens directly. Both versions convey the interruption."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Tanza’s ですから offers the fact that Schwartz-sama did it as a reason to relent. The input generalizes to a claim about his habitual ways."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Tanza’s understated “after all” rationale."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 148,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Emilia’s pat leads Subaru to accept what happened. “Made it all worth it” turns that into a claim that the reward justified it."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the sense of letting it pass."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 151,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "強い絆 denotes strong mutual bonds. “Fierce loyalty” specifies a different basis for the tie."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the strong ties."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the strong bonds."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Emilia acknowledges Subaru’s reassurance conditionally before asking for a promise."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": "“Really?” is a natural alternative to “You think so?”"
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 160,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The price of borrowing energy is the debt he’ll accept later. “Interest” narrows it to an extra charge."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the idea of owing and repaying the energy."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the debt while keeping the advance metaphor."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 162,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "アベルたち識者 means Abel and the other informed people examining the situation. The source does not identify Emilia as one of them."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the informed group with a plausible contextual description."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores Abel and the other people in the know without naming them."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the relevant group, with “strategists” a plausible description in this military context."
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Halibel praises Patrasche for doing a fine job, with repeated approval. The input makes her effort into fighting and reduces the repetition to one compliment."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Leaves Patrasche’s role open and keeps the repeated praise."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 173,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Halibel agrees, then points out how fortunate Subaru is to have so many people worrying over him."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Joins the reason to the main clause while preserving the pause."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 174,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Halibel is the one renowned for his strength. The opening modifier grammatically attaches that reputation to his stamp of approval."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Attaches the reputation to Halibel and gives Subaru’s reaction a clear sequence."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Directly identifies Halibel as the one renowned, though the last phrase stays loose."
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Places the modifier next to Halibel, though the last phrase stays loose."
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 175,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Halibel’s remark renews Subaru’s awareness of how fortunate he is."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Adjusts sentence punctuation while keeping the same reveal."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 177,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "申し訳ない expresses Subaru’s guilt about imposing on his friends. “Feel apologetic” is abstract and can suggest a disposition to offer an apology."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Expresses guilt about the imposition explicitly."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 178,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "俺も connects Subaru’s effort to the efforts of his friends. The input drops that note of reciprocity."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the reciprocal “too.”"
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 181,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "また marks repetition and すぐに marks how quickly he does it. “Already” alone foregrounds only the speed."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Retains both the repetition and the immediacy."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 191,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Roswaal explains that he is in the way at this stage of Vincent’s work. “Was” confines that reason to the past."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Better fits Vincent’s present activity, but turns Roswaal’s explanation into a hypothetical."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 192,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Emilia’s assurance and her condition about Roswaal’s plotting are accurate. “Scheme up anything bad” is unnatural phrasing for her."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Uses a plain, idiomatic expression for plotting."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I067",
+      "block": 194,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "罰当たり extends the joke about an angelic reply into irreverence. “Incorrigible” drops the religious coloring."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Preserves the playful irreverence and its connection to the preceding line."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I068",
+      "block": 197,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input conveys why the soldiers cheer, but “cheers overcome with emotion” attributes the feelings to the sound."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Gives the feeling to the soldiers and keeps the distinction between cheers and war cries."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I069",
+      "block": 202,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "なりそう suggests Abel would probably scowl. 皇帝らしい発想 praises how fitting the idea is for an emperor, while “grand gesture” emphasizes spectacle."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores both the likelihood and the description of the idea."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I070",
+      "block": 204,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The causative いさせてる implies someone is having Spica stay close to Medium. The input presents it simply as Spica’s behavior."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the arrangement while leaving the responsible person implicit."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I071",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "At issue is that turning down Yorna-sama is enough for Tanza to declare his heartlessness common knowledge. “From the moment” adds a chronology to that judgment."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes his rejection the evidence for Tanza’s pointed conclusion."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I072",
+      "block": 212,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "刃傷沙汰 implies an actual violent altercation with blades. Drawing a sword alone understates the consequence."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Conveys the expectation of bloodshed and retains Roswaal’s wry reaction."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I073",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The context identifies Subaru as the person who picked Garfiel for an important assignment. The possessive leaves who was picked unclear, and “seems … appears” is redundant."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Identifies who chose whom and preserves Roswaal’s drawn-out hedge."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I074",
+      "block": 217,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The request pairs Garfiel against Mezoreia. “One-on-one” makes it sound as if Subaru stipulated that he work alone."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Removes the exclusive stipulation but “how hard he was trying” softens the explicit “with all his might.”"
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I075",
+      "block": 219,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Halibel asks why, acknowledges Ana-bou’s direction and states his superior strength matter-of-factly."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "A defensible alternative with a similarly relaxed tone."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I076",
+      "block": 223,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The input omits Subaru’s tactical rationale that each person should be assigned to the role they are best suited to."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the principle and Subaru’s tentative phrasing."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the principle in conversational speech."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores the principle and keeps Subaru’s hesitant lead-in."
+        }
+      }
+    },
+    {
+      "item": "I077",
+      "block": 224,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Halibel draws the implication of being sent elsewhere. “On the back burner for somewhere else” expresses that relationship awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the condition and implication clear in relaxed speech."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I078",
+      "block": 238,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Cor Leonis located people and enabled the tower’s problems to be dealt with. The input specifies Subaru coordinating responses throughout the tower, a role the sentence leaves open."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps the contribution of the power without assigning the coordination to Subaru."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I079",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The source reports Subaru’s claim to have learned the best assignments. “Somehow” adds a note of uncertainty about the method to a statement the others believe."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the added hedge and directly describes whom to send where."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes the added hedge while retaining the sense of the assignments."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I080",
+      "block": 244,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Patrasche whinnies as if in reply. The input adds a low pitch, treats the answer as definite and shifts the focus to Subaru hearing it."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Reports the whinny and preserves the comparison without specifying pitch."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I081",
+      "block": 249,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "はず conveys Subaru’s expectation based on checking, with residual uncertainty. “Has gotta be” makes that claim more emphatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Keeps the qualified expectation and the act of checking."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I082",
+      "block": 250,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The restriction in しただけ is that Subaru did only what he was able to do. “What only he could do” claims he alone was able to do it."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the false exclusivity."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes the false exclusivity."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Removes the false exclusivity."
+        }
+      }
+    }
+  ],
+  "limitations": []
+}

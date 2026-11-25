@@ -1,0 +1,1804 @@
+{
+  "coverage": {
+    "items_total": 78,
+    "items_assessed": 78,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 1,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The recurring sensation is accurate, but “whenever” and “always” duplicate each other."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Removes the redundant frequency marker while keeping the sensation."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 4,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "登城 means going to the castle in her capacity as a candidate. “Attend the castle” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "“Visit the castle” reads naturally with the official capacity still stated."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 8,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The eye contact, hand on the door, snort and short answer are all present. The intervening relative clause tangles the sentence."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Splits the action and makes the exchanged look easy to follow."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 11,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "踏ん切りを付けさせる means bringing both of them to the point of taking the step. “Settle both herself and him” sounds like calming them down."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "“Steeled them both” restores the act of mustering resolve."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 12,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source shows Felt looking in past the doorway. The input leaves that action implicit and describes the crowded room awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores Felt looking in and makes the description of the room idiomatic."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The same appraising attitude is conveyed by context, but “plenty of that same mindset” is stiff in this line of dialogue."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Uses the established idea of sizing people up in Felt’s speech."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "裏ではどんなことを考えているのか asks what people are privately thinking. “Scheming behind her back” assumes hostile plotting aimed at Felt."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores private thoughts and keeps usefulness relative to Felt."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 18,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "見定めなくてはならない makes judging each person’s aims a necessity. The input casts it as an occasion to see through them."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the obligation to judge what people want and removes the awkward construction."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 23,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "あれで carries a concession about Emilia’s apparent guilelessness. “In her own way” suggests a distinctive mode of perception instead. “A solid eye for people” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "The concessive “For all that” restores the point of Felt’s assessment."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "友達にされちまった presents the friendship as something Emilia went and did to Felt. “Lettin’ her” makes Felt sound more deliberately permissive."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Gives Emilia the initiative and keeps Felt’s rueful tone."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "手心を加えない means making a judgment without going easy on a rival. “Ruthless” implies greater cruelty, and “clashing sparks” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores making hard judgments without favor and renders the clash idiomatically."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 29,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The plan and the prospect of post-selection friendship are present. “The turn of events of becoming friends” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the awkward causal phrase conversational and keeps the future friendship."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Conveys the developing prospect of friendship in a natural causal construction."
+        },
+        "C": {
+          "rating": "improves",
+          "note": "Makes the sequence grammatical without changing the proposed friendship."
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 34,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The dunes and tower episode is Meili’s demonstrated achievement. The input treats her track record as a second object of the report and phrases her pitch awkwardly."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes the episode evidence of what Meili could do and renders her pitch naturally."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 38,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The unfamiliar faces and Felt’s rough accusation are accurate. “The reason for that is you two unfamiliar mugs” is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "error",
+          "note": "The sarcastic thanks reads smoothly, but “new faces” blunts the insult in テメーら and ツラ."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 39,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "This block identifies a man and woman. Their youth is stated after the silent beat. “Striding … walked” also repeats the movement."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Leaves the age description for its source position."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "二十歳そこそこ puts both people around twenty. The input says thirty, and “barely around” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the age to about twenty."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Gives both ages as about twenty in idiomatic English."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Corrects thirty to twenty. The existing “barely around” remains awkward."
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "魅力の落差 is the striking contrast between her endearing appearance and imposing attitude. “Gap in your charm” can suggest a shortfall in charm."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes the contrast explicit and ties it to the preceding description."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 48,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Sakura’s answer about the rumors made Felt feel put off. The input treats Felt’s own reply as the occasion for the giggle and leaves out Felt’s reaction to Sakura’s answer."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Puts the dismay back with Felt as a reaction to Sakura’s answer."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The description is substantially accurate, but the opening modifier grammatically applies the clothes and hat to her dress and bearing."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Gives the opening description a person as its subject."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 51,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "ヌルッと話しかける describes the manner of starting to talk, and no number of lives would suffice. The input muddles speech with movement and weakens the hyperbole."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Restores the no-number-of-lives joke. “Sidling up” still suggests movement and “smooth talk” narrows her familiar manner."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 54,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Sakura’s first question mixes polite diction and a drawn-out final vowel. “Gonna” coarsens the register and the question loses the drawl."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "partial",
+          "note": "“Going to” is closer to Sakura’s register. The first question still lacks its marked elongation."
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "尾を引く means the effects of first impressions linger. “First impressions drag on” is unidiomatic here."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "“Have a way of sticking” conveys the lingering effect naturally."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 64,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Reinhard affirms the identification and names the two envoys with the prescribed Church title."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Joins the affirmation and identification with a pause. The content is the same."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 74,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "お耳が早い praises Felt for getting wind of news quickly. “Sharp ears” can reduce it to literal hearing before Felt makes that turn herself."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Brings back the idea of quick news, although “hear things quickly” is an awkward way to express it."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 75,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Reinhard hears the sound of Felt getting out of bed. The input makes “gettin’ out of bed” appear to modify her footsteps."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes Felt the one getting out of bed and keeps the sound as the example."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 77,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Felt tells Reinhard to adopt a brazen, unfazed demeanor. “Look brazen about it” is stiff in her speech."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Expresses the unfazed demeanor in language that fits Felt."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 78,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The narrator affirms how plausible the pin example is. “It was a fact that he could probably” is awkward in English."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Keeps the conjecture emphatic in an idiomatic sentence."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 80,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The Church’s involvement is the complication. “I don’t like the sound of that” turns the line into a looser expression of personal distaste."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Identifies the Church as the sticking point, setting up Felt’s clarification."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 81,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "例えば makes the slums one example. The input leaves that relation implicit and uses stiff phrasing amid Sakura’s playful speech."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the example with “for one” and gives the question its missing drawl."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Crusch heads the rival side, and taking Church help is the one especially ill-fitting option. “Was a rival camp” is awkward and “worst match imaginable” overstates the claim."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Straightens out the camp wording but retains the overstatement and “taking the hand.”"
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Presents Crusch as a rival and Church help as the one especially bad fit."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 88,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "王選の場において locates the declaration at the Royal Selection. “Before” suggests an earlier time, and 安寧 is peace or security without an explicit charge of complacency."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Fixes the timing but keeps the added judgment of complacency."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the timing and the protected peace Crusch wanted the Kingdom to leave behind."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Miklotov, his seat and Felt’s reaction are all correct. “Seated among the row of the Sage Council” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Clearly places him in the row of Council members."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 98,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "今まさに苦しみの最中にある most naturally modifies Crusch, whose suffering is the source of Ferris’s anguish in the next paragraphs. The input gives the modifier to Ferris."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Reorders the apposition but still explicitly makes Ferris the one in torment here."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 100,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "誰にも責められない means nobody could blame him. The input reverses that judgment to everyone faulting him."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the negation and identifies the First Knight as the one receiving the offer."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the negation and makes the recipient of the offer clear."
+        },
+        "C": {
+          "rating": "partial",
+          "note": "Restores the negation, but “if offered” now dangles from “no one” instead of referring to the First Knight."
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 102,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "かもしれねー makes help for the Priestella victims a possibility. “It’ll save” makes their recovery certain."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "The clipped “Might save” restores the uncertainty in Felt’s voice."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "“Could save” restores the uncertainty."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "“Might save” restores the uncertainty."
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Felt asks if he thinks she can accept it. “Do I look like” adds an appeal to her outward appearance."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes it a challenge to what he thinks and keeps the echo of his question."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Priscilla’s death is established background. The hypothetical is Crusch dropping out now. The input puts doubt on both events."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Establishes Priscilla’s death and reserves the conditional for Crusch."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Establishes the death but makes Crusch’s withdrawal sound as though it would settle the entire contest."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 115,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The question is for Reinhard and everyone present. “Turned a ‘So?’ toward” and “swept her question” are awkward constructions."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes it easy to follow how Felt addresses Reinhard and the rest of the room."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 122,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The limitation on both fighters is an inference in Felt’s account of a fight she witnessed. “Supposedly” suggests outside reporting or skepticism."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Locates the inference with Felt, the eyewitness."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 130,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The particular treatment is understood, but “supposed to be gettin’ carried out on” is cumbersome for Felt’s question."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Puts the treatment in plain spoken English and keeps it ongoing."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 134,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Sakura’s lack of seriousness makes it hard to tell what to believe. “Hard as” sets those two observations against each other."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes the lack of seriousness the reason that Felt hesitates to believe her."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 135,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The Church having a reckless person of its own is accurate. “Reckless personnel” sounds bureaucratic in Felt’s narration."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Uses an idiomatic description of the person who went ahead on her own."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 138,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "当事者 identifies Felt as someone directly involved. The final clause conveys this, but its bureaucratic wording is awkward even in formal speech."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes Felt’s direct stake clear while keeping Miklotov’s courtesy."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 144,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "女性 establishes a woman, with no age yet specified. “Who contacted us alone, of whom we have been speaking” is also awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the premature age description."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes the premature age and makes clear she approached them on her own."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "つもりだ frames Felt’s perceptiveness as her own estimation. The input asserts it from the narrator’s perspective."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "“Liked to think” restores whose estimation it is."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 148,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "The daughter Filore disappeared fifteen years ago, as block 153 confirms. The English relative clause attaches most readily to Lord Ford."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Explicitly attaches the disappearance to the daughter."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes the missing girl the antecedent before naming her father."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 151,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The name and existence matter especially to Felt. The input conveys the emphasis through the awkward combination of carrying weight and carrying a meaning."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Expresses the significance directly and keeps the emphatic repetition."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 152,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The project term is lowercase “dragon jewel.” The input also obscures the comparison between the qualification and the suspicion."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects the project term."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects the term and clearly states the suspicion’s relative weight."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Corrects the project term."
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 154,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Felt sees why people hope she could be royalty. “What possibility those around her were hoping to see in her” is awkward."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "States what people hoped Felt might turn out to be in natural English."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "消えた王族 refers to the specific missing royal, Filore, in the preceding paragraph. “A surviving royal” makes the identification generic."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the specific vanished royal as the possibility."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Identifies the possibility as Felt being the missing royal child."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 156,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "関係者 covers the people involved at the announcement. “Officials” narrows that group, and “a framework as broad as the Kingdom’s citizenry” is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the wider group of people present and puts the contrast with the Kingdom at large plainly."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 160,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The input conveys sudden understanding and a quiet mutter. “Pieces … inside her chest” mixes images, and “beneath her breath” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Uses familiar English idioms for both the sudden understanding and the mutter."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 165,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "The narration accurately moves from missing Reinhard’s emotion to Felt correcting herself."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Makes the self-correction an interruption within the sentence. The same shift is present."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 169,
+      "input_defect": {
+        "fidelity": "uncertain",
+        "english": false,
+        "explanation": "疑い can be read as the new doubt cast on Felt’s royal identity or as the original suspicion being described as only a suspicion. Felt’s self-correction permits both readings."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Keeps the reading that her royal identity had only been suspected."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Uses the defensible reading that the new claim calls her identity into question."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Felt is disappointed at letting down those who hoped she was royal over something she cannot change. The input expresses this with an awkward chain of abstractions."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes her disappointment in herself and her inability to change the situation direct."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "雄大なまでの describes immense trust. “Unshakable” anticipates the distinct description of loyalty Reinhard makes in block 181."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Keeps the scale of the trust and leaves immovability for Reinhard’s own line."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 180,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The input tones down the rough second-person address in してやがんだ、お前は."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Makes the address direct and restores more of Felt’s rough diction."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 183,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "軽くなった says her feelings suddenly became lighter. “Swept the heavy weight right out” suggests that they vanished."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores sudden relief without claiming that the feeling vanished."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 185,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "図らずも presents the push as unexpected in Felt’s experience. “Unwittingly by Reinhard” specifies what he knew, which the source leaves open."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Smooths the English but still assigns the lack of intent specifically to Reinhard."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 187,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "割り切り is Felt coming to terms with the situation. “Clean break” suggests she severed a tie, and “within herself” is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Makes this an inner resolution and preserves the timing before the interruption."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 195,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "そう感想する ties what Felt heard to the person’s specific observation about the crowd. The input mentions only hearing her voice."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Identifies what Felt heard as the preceding remark."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 203,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "At this point Filore tries to turn her back. Her intent to flee is confirmed later, but the input advances her action to trying to bolt."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Keeps the action at beginning to turn away."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 209,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The Church’s calling is to pray to the fullest for the Kingdom’s people. “Devote our prayers for” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Expresses wholehearted prayer naturally and keeps Filore’s justification."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "どうもこうも is an exasperated dismissal of Filore’s attempted defense. “How’s what” can sound like a request for clarification."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Gives the reply the intended dismissive force."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Filore makes a bold declaration and loses her nerve. The dangling modifier makes her bravado seem to puff out its chest."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes Filore the acting subject and preserves the abrupt deflation."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Her manner differs from the impression she made at a glance. “Her first impression at a glance” is redundant and can mean an impression Filore formed."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Clearly attributes the first impression to Felt and makes the contrast readable."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I067",
+      "block": 217,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "大半 supports “most” or “the bulk,” not the near totality claimed by “nearly all.” The subject and verb also misagree."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the proportion and corrects the verb agreement."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I068",
+      "block": 222,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "国の中枢 refers to the seat of government or its leading officials. “Heart of the country” is vague, and “shouting our dirty laundry” is unidiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Improves the idiom but leaves who was kept in the dark vague."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I069",
+      "block": 230,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "驕る describes the arrogance of thinking one can keep a misdeed hidden. “To boast” can imply saying it aloud."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Restores the inward pride but shifts the thought from being able to keep deeds concealed to thinking they are already hidden."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I070",
+      "block": 235,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "マイクロトフ asks the Captain of the Royal Guard the question. The input attributes it to Reinhard."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Miklotov as the speaker."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores Miklotov as the speaker."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Restores Miklotov as the speaker."
+        }
+      }
+    },
+    {
+      "item": "I071",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "The wicked flame has been put to an end and no longer affects Crusch. “Has had its lifeblood severed” is awkward English."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Uses an idiom appropriate to a flame and retains the loss of its effect."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I072",
+      "block": 244,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "年の功 is wisdom gained from experience. “Grace of his years” suggests poise instead."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": "Names Felt as the comparison, but retains “grace” for the wisdom of experience."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the sense of age-earned wisdom."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I073",
+      "block": 248,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "おそらくは … だろう conveys a probable inference. “Almost certainly” gives Felt stronger confidence."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "“Probably” restores the degree of certainty."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I074",
+      "block": 250,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Felt brusquely rejects Miklotov’s consideration and calls to Reinhard. “That kinda consideration” is stiff in her voice."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "error",
+          "note": "“Coddlin’” adds a charge of patronizing treatment to Miklotov’s tact."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I075",
+      "block": 253,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Felt checks the object by touch within her hand. “Felt felt it against her hand” is awkward and reduces the check to registering contact."
+      },
+      "versions": {
+        "A": {
+          "rating": "partial",
+          "note": "Places the object in her hand, but “had its feel” is awkward and does not clearly convey a tactile check."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Naturally places the object in her palm, but still gives only a sensation without the act of checking."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I076",
+      "block": 255,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Filore catches the object and blinks, and Felt snorts at her. “Hands shot out on reflex” and “drew a small snort from Felt” are clumsy."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Makes the snort a clear action by Felt in response to Filore."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Makes both the catch and the reactions direct and easy to follow."
+        },
+        "C": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I077",
+      "block": 258,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "The source actively describes Filore making the insignia shine. The input leaves that agency implicit and repeats that she caught it."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Removes the awkward repetition but still leaves Filore’s role in making it shine implicit."
+        },
+        "C": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I078",
+      "block": 259,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "The prescribed term is lowercase “dragon jewel.” The input capitalizes it both times."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Applies the prescribed lowercase term in both places."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Applies the prescribed term and keeps the closing glimmer with an em-dash pause."
+        },
+        "C": {
+          "rating": "fixes",
+          "note": "Applies the prescribed lowercase term in both places."
+        }
+      }
+    }
+  ],
+  "limitations": []
+}
