@@ -9,7 +9,7 @@
 - **ギルドレイ山 → Mount Gildray**. This is the project spelling established in Chapter 3.
 - **『太陽姫』 → the Sun Princess** for Priscilla's source-marked epithet.
 - **セッシー → Cessy**, **アーニャ → Anya**, and **スピンクス → Sphinx**.
-- **ナツキ・シュバルツ → Natsuki Schwartz** and **シュバルツ → Schwartz**. Follow the source's use of the full or short name.
+- **ナツキ・シュバルツ → Natsuki Schwarz** and **シュバルツ → Schwarz** (Arc 7 spelling; Schwartz retired 2026-11-24). Follow the source's use of the full or short name.
 - **エッゾ・カドナー → Ezzo Cadner**, **エッゾ → Ezzo**, and **フラム → Flam**. Preserve an address suffix when supplied, as in **エッゾ殿 → Ezzo-dono**.
 - **バーリエル領 → Barielle Domain**.
 - **『神龍アルデバラン』 → Divine Dragon Aldebaran**. Preserve the source-marked **『アルデバラン』 → *Aldebaran*** where it distinguishes that referent. **『神龍』ボルカニカ → Divine Dragon Volcanica**.

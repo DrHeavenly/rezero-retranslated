@@ -202,7 +202,7 @@ Names and court registers in glossary/if_routes.md also apply to the main-story 
 - **Curse of Thorns** (茨の戒め) — ch. 80’s named curse; use the source’s conceptual italics where applicable. Do not collapse it into bodily resurrection.
 - **Scorching Lord** (灼熱公) — Serina’s epithet in ch. 81; retain the source’s title/name distinction.
 - **Dragonfriend Ceremony** (親竜儀) — ritual title in ch. 81, consistent with the Dragonfriend Kingdom.
-- **Natsumi Schwarz** (ナツミ・シュバルツ) — source-disclosed name in ch. 81; do not add an identity explanation.
+- **Natsumi Schwarz** (ナツミ・シュバルツ) — source-disclosed name in ch. 81; do not add an identity explanation. The short form シュバルツ is **Schwarz**, and ナツキ・シュバルツ (Arcs 8–9) is **Natsuki Schwarz**; never "Schwartz".
 - **Tinoss** (ティノス) — retained project spelling for the name in Garfiel’s ch. 79 proverb. The kana do not uniquely determine the Latin spelling; do not invent an identity or explanation.
 
 ## Quality rollout: ch 096 (settled 2026-11-12)

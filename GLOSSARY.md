@@ -5,7 +5,7 @@ Established project spellings, terms and conditional voice choices. Apply only r
 ## Names — project decisions (KB governs plain spelling)
 - **Tom, Dick, and Harry** — the alley thugs. The raw dubs the trio 「トンチンカン」 and calls them トン/チン/カン; the English stock phrase reproduces the device.
 - **Onii-san** — Meili's 「お兄さん」 for Subaru, never "mister."
-- **Lamia Godwin / Idra Missanga / Schwartz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
+- **Lamia Godwin / Idra Missanga / Schwarz** — names introduced in Arc 8 ch. 1. **Mezoreia** is the Cloud Dragon.
 - **Eugard Vollachia / Iris-Yorna / Zikr Osman / Serina Dracroy / Garkla / Glarasia** — names introduced or settled in Arc 9 ch. 1.
 - **Annerose / Lachins / Grassis** — names introduced in Arc 10 ch. 1.
 - **Trisha** (トリーシャ) — settled spelling.
