@@ -4,19 +4,19 @@
 
 “Kyah! Subaru-sama, I’m so sorry!”
 
-Drenched head to toe by a sudden cascade of water from overhead, Subaru let out a yelp, and a high-pitched apology came flying down at him at once.
+Water came splashing down over Subaru’s head, soaking him through, and no sooner had he let out a startled yelp than a high-pitched apology came flying at him.
 
-Shaking his wet head and looking up, he saw curtains fluttering inside an open second-floor window and met the eyes of the girl looking down at him—Petra.
+Shaking his wet head and looking up, he saw curtains fluttering from an open window and met the eyes of the girl looking down at him—Petra.
 
-Evidently, Petra had just tossed a bucket of water out the second-floor window.
+Evidently, Petra had just thrown water out of a second-floor window.
 
 Of course, she would never be so ill-mannered as to dump water randomly into the yard. She must have aimed for the edge of the flowerbed where no one would normally be standing.
 
-“And yet, with my rotten luck, that’s the exact spot where I happened to be crouching in the dirt…”
+“And yet, with my rotten luck, there I was, messing with the soil right in that spot…”
 
 “I-I’m so sorry, Subaru-sama! I’ll bring you a change of clothes right away…”
 
-“Ah, it’s fine, it’s fine, don’t worry about it. I just got soaked, that’s all… Ugh, it stinks! Wait, this isn’t just plain water!?”
+“Ah, it’s fine, it’s fine, don’t worry about it. I just got soaked, that’s all… Ugh, it reeks! I didn’t just get soaked!?”
 
 “Because it was the water from cleaning the rooms… Anyway! I’ll be right there, so wait by the well!”
 
@@ -26,19 +26,19 @@ Smiling wryly after the flustered Petra—and smiling even more wryly at his own
 
 “Well, I was gonna change once I finished messing with the soil anyway…”
 
-He consoled himself that his schedule had simply been moved up a bit.
+He consoled himself that he was just changing a little sooner than planned.
 
 If Petra was bringing him fresh clothes, he ought to wash the grime off first. Before drawing water from the well, Subaru quickly peeled off his soaked shirt—
 
-“—Hmph, stripping right down in the open like that—you are quite bold, Su-bou.”
+“—Hm, getting naked all of a sudden like that is quite bold of you, Su-bou.”
 
 “Wait—kyaaaaah!?”
 
 “Ooh, what a maidenly shriek. …Ordinarily, would our roles not be reversed here?”
 
-Watching Subaru shriek from where she sat perched on a garden rock beside the well was a pink-haired girl—the grandmotherly Ryuzu.
+Sitting on a garden rock beside the well as she watched Subaru after his shriek, the speaker was a pink-haired girl—or rather, Ryuzu, an old woman who looked like one.
 
-Looking over Subaru as he clutched his wet shirt across his bare chest to cover himself, she let her wise, ancient eyes—so at odds with her childlike face—crinkle with amusement.
+As she glanced at Subaru, who held his shirt to his chest to hide his bare upper body, a flicker passed through her discerning eyes, so at odds with her childlike looks.
 
 “No need to hide yourself like that; I have seen plenty of bare-chested boys in my time. I lived under the same roof as Gar-bou, remember.”
 
@@ -48,19 +48,19 @@ Looking over Subaru as he clutched his wet shirt across his bare chest to cover 
 
 “See, that makes it even more embarrassing!? Ryuzu-san, isn’t this way out of character for you!?”
 
-With her unhurried, grandmotherly way of speaking so at odds with her young appearance, Ryuzu had always given the impression of someone earnestly devoted to the duties entrusted to her.
+Ryuzu stood out for the mismatch between her looks and her manner, such as the unhurried, composed way she spoke. Set her looks aside, and she had always struck Subaru as someone faithful to the role she had been given.
 
-Hearing her comment on Subaru’s bare chest and tease him like that took him completely by surprise.
+It surprised him, then, when she remarked on his bare upper body and got in a little dig.
 
-“Don’t tell me getting freed from the heavy responsibility of leading the Sanctuary changed you this much?”
+“So getting freed from the heavy responsibility of leading the Sanctuary really did make a big difference, huh?”
 
-“In no small part, I expect it did. Though even after leaving the Sanctuary, we moved onto the lands Roz-bou prepared for us, and I still look after things in much the same role there. So if the weight has been lifted from these old shoulders of mine…”
+“In no small part, I expect it did. Though even after leaving the Sanctuary, we settled in the various places Roz-bou had set aside for us, and even there I have been entrusted with much the same position. So if the weight has been lifted from these old shoulders of mine…”
 
-As she spoke, Ryuzu narrowed her eyes and looked past him toward the mansion right behind them.
+As she spoke, Ryuzu narrowed her eyes and looked right behind them—toward the mansion.
 
-Or to be exact, she was looking not at the building itself, but at the people living inside it—specifically, the sister and brother she doted on like her own grandchildren.
+Or to be exact, she was looking not at the building itself, but at the people living inside it. More precisely, she was probably thinking of the sister and brother she doted on like her own grandchildren.
 
-Now that Garfiel and Frederica had reconciled, Garfiel too had been freed from the cross he had carried for so many years. Though as a result of being freed from it, he had turned into an even rowdier brat than Subaru had expected.
+Now that Garfiel and Frederica had reconciled, Garfiel too had been freed from the cross he had carried for so many years. It had come as a surprise, though, that being freed from it had turned him into an even rowdier brat than Subaru had imagined.
 
 “Ryuzu-san, doesn’t it get lonely living apart from Garfiel and Frederica?”
 
@@ -68,27 +68,27 @@ Now that Garfiel and Frederica had reconciled, Garfiel too had been freed from t
 
 “Was that sudden? I just got to thinking about it, is all. For the sake of Emilia-tan’s Royal Selection campaign, having the two of them here at the mansion helps us out a ton. Still…”
 
-“It cannot be helped, child. Both I and the other replicas… my sisters, have too many problems to live at this mansion. Nor could we be of much use here.”
+“It cannot be helped, child. For me, of course, and for the other replicas… my sisters, there are too many difficulties involved in living at this mansion. And I doubt we could be of any use here.”
 
 “————”
 
-At Ryuzu’s reply, voiced with a quiet sound in her throat, Subaru pressed his lips together.
+At Ryuzu’s reply, accompanied by a quiet sound in her throat, Subaru pressed his lips together.
 
 The emotional part of Subaru wanted to shout that he wasn’t talking about who was useful and who wasn’t.
 
-Yet this was not a matter where a child’s stubbornness could carry the day.
+Yet this was not a matter where reasoning that amounted to a child’s tantrum would get him anywhere.
 
-At the current Roswaal manor, only those with a clear role to play and the ability to shoulder responsibility were permitted to stay. That was how tight a ship they had to run right now.
+At Roswaal Manor now, only those with a role to play and the ability to fulfill their responsibilities were permitted to stay. That was how tight a ship they had to run right now.
 
 “…Even so, Garfiel is fourteen, right? He’s still a kid.”
 
 “—. You are a kind boy, Su-bou. Worried about Gar-bou, are you?”
 
-“Course I am. …When I was fourteen, I was a total snot-nosed brat. Not that I’m much better now, mind you, but back then I was way worse. If I’d been separated from my parents at that age, I probably would’ve been disgusted with myself for how helpless I was.”
+“Course I am. …When I was fourteen, I was a total snot-nosed little shit. I’m still a little shit now, sure, but back then I was way worse. If I’d been separated from my parents at that age, I probably would’ve been disgusted with myself for how helpless I was.”
 
-Measured against the harsh realities of this world, of course, the life Subaru had led at fourteen was less like lukewarm bathwater and more like being rocked gently in a cradle.
+Of course, by this other world’s standards, the days Subaru had known had probably been so sheltered that calling them a soak in lukewarm water didn’t go far enough. He might as well have been rocked in a cradle.
 
-Even if fourteen was middle-school age back home, those standards did not apply here, and Garfiel was far more grown-up than Subaru had been at his age.
+Garfiel was fourteen—middle-school age or thereabouts—but that comparison didn’t hold in this world, and he was far more grown-up than Subaru had been at fourteen.
 
 Even so—
 
@@ -96,11 +96,11 @@ Even so—
 
 “Heh-heh, let me put it another way, then. You are not merely kind, Su-bou—you are soft and green.”
 
-“Hey, there’s a famous line where I’m from that goes: a man can’t just be strong, he’s gotta be kind too… Wait. Going by that logic, since I’m not strong, does that mean I’m not a man? Then what am I?”
+“Hey, there’s this great line I know about how a man’s gotta be kind as well as strong… Wait. Going by that logic, since I’m not strong, does that mean I’m not a man? Then what am I?”
 
-When Subaru tripped over his own self-defense, Ryuzu chuckled in her throat. Seeing Subaru look put out, she dabbed at the corner of her eye with a finger and a “My apologies, my apologies.”
+Ryuzu gave a low chuckle at Subaru’s failed attempt to defend himself. When Subaru took offense at her reaction, she wiped the corner of her eye with a finger and said, “My apologies, my apologies.”
 
-“I take your meaning well enough, Su-bou. I shall make sure to drop by often enough that Gar-bou and Frederica never have cause to feel lonely. Will that do, child?”
+“I take your meaning well enough, Su-bou. I shall drop by often so Gar-bou and Frederica do not grow lonely. Will that do, child?”
 
 “Makes me feel kinda bad, like an outsider nagging you into it.”
 
@@ -108,7 +108,7 @@ When Subaru tripped over his own self-defense, Ryuzu chuckled in her throat. See
 
 “Oh, you mean…”
 
-Just as Subaru guessed whom she meant, quick footsteps came pattering toward them. When Subaru and Ryuzu turned to look, Petra came running up the path.
+Just as Subaru thought he knew whom she meant, quick footsteps came pattering toward them. When Subaru and Ryuzu turned to look, Petra came running up.
 
 Carrying a fresh change of clothes for Subaru in both hands, Petra called out a bright “Subaru-sama~!” as she ran—only to freeze dead in her tracks just short of the well.
 
@@ -124,9 +124,9 @@ Red all the way to the tips of her ears, Petra let out a flustered “Wah, wah!�
 
 “Asking me to carry on like that at my age—you really are a sinful boy, Su-bou… What good would it do if I did? I am an old woman, you know.”
 
-“Aside from that old-timer way you talk, nothing about you looks like an old woman, Ryuzu-san…”
+“That old-timer way you talk is the only thing about you that says ‘old woman,’ Ryuzu-san…”
 
-Answering Ryuzu’s unhurried remark, Subaru hauled a bucket of water up from the well. Dumping the cold water straight over his head with a “Brrr, cold!”, he shook himself off.
+Answering Ryuzu’s unhurried remark, Subaru hauled a bucket of water up from the well. He dumped the cold water straight over his head with a “Brrr, cold!”
 
 “Still, that reaction of yours is pretty precocious, Petra.”
 
@@ -134,35 +134,35 @@ Answering Ryuzu’s unhurried remark, Subaru hauled a bucket of water up from th
 
 “Even if it’s just because of how your birthdays line up, the fact that there’s a window where you and Garfiel are only a year apart is pretty wild to think about…”
 
-Personality aside, Garfiel’s combat strength and rough exterior made him hard to picture as fourteen. And here was Petra, still petite and adorable, yet steadily beginning to blossom from a bud into a flower.
+Personality aside, Garfiel’s combat strength and appearance didn’t quite fit the picture of a fourteen-year-old. And here was Petra, still looking young and adorable, yet steadily beginning to blossom from a bud into a flower.
 
 You could not stop the passage of time, of course, and watching someone grow up was a precious thing.
 
-“I’m eighteen myself, and Emilia-tan and Beako aren’t gonna change outwardly at all. In that department, I sense tremendous potential in you, Petra…”
+“I’m eighteen myself, and people like Emilia-tan and Beako look the same as ever. In that department, I sense tremendous potential in you, Petra…”
 
-“Su-bou, Su-bou, I wonder whether a boy still in his teens ought to be looking at a girl with eyes like a doting grandfather’s.”
+“Su-bou, Su-bou, I wonder whether a child still in his teens ought to look at things that way.”
 
-“Hey, can’t help how I feel… Oh, thanks for the clothes, Petra. Though you dropped ’em right on the ground when you were staring at me shirtless.”
+“Well, what am I supposed to say to that… Oh, thanks for the clothes, Petra. Though they slipped right outta your hands while you were gawking at me shirtless.”
 
 Shaking his head vigorously to scatter the water droplets, Subaru picked up the shirt at Petra’s feet, brushed the dirt off, and slipped his arms through the sleeves. Realizing only now that she had dropped the clean laundry, Petra gasped “Wah!” and blushed all over again at her blunder.
 
 “Uuu~, I’m sorry. Your clean clothes, and the water earlier…”
 
-“Aw, don’t sweat it, it’s a cute mistake. Leaving the shirt aside, getting splashed earlier was just my own bad timing. Thanks to that, I ended up putting on an indecent show for two lovely maidens.”
+“Aw, don’t sweat it, it’s a cute mistake. The clothes aside, getting drenched earlier was just my bad luck. Thanks to that, I ended up showing myself in a pretty indecent state to two maidens.”
 
-“Counting me as a maiden too, are you… Dear me, Su-bou, you certainly know how to flatter an old woman.”
+“Counting me as a maiden too, are you… Dear me, Su-bou, you certainly know how to sweet-talk an old woman.”
 
-As Ryuzu shook her head slowly with her usual dry humor, Subaru grinned wryly. Patting the still-crestfallen Petra lightly on the head, he gave her a reassuring smile with an “It’s all good.”
+Ryuzu slowly shook her head, and Subaru gave a wry smile at her all-too-typical reaction. Then he patted Petra lightly on the head while she was still feeling bad about what she’d done, smiled at her, and said, “It’s all good.”
 
 “Everybody makes mistakes, and nobody got hurt. No problemo, no problemo.”
 
-“…Okay, understood. I’ll make sure to write this down properly in today’s diary.”
+“…Yes, I understand. I’ll make sure to write it down in today’s entry.”
 
 “You keep a diary? Good for you. I’m actually pretty good at sticking with daily routines, but for whatever reason I’ve never been able to keep a diary going.”
 
-Daily strength training and jogging were habits he could stick to without fail, yet diaries always fizzled out on him. Probably because the things worth writing down varied too much from day to day.
+Daily strength training and jogging were habits he could stick to without fail, yet for some reason a diary was the one thing he couldn’t keep up. Probably because what he had to write about varied from day to day.
 
-And back when he had been skipping school, every day had been so identical that there had been nothing to write anyway.
+And back when he had hardly been going to school, every day had been so identical that there had been nothing to write anyway.
 
 “Though my Beako Lovely Diary is still going strong…”
 
@@ -170,7 +170,7 @@ And back when he had been skipping school, every day had been so identical that 
 
 “Yep, I wanna show off just how much I treasure Beako every single day.”
 
-Plus, Beatrice’s over-the-top reactions were adorable. When it came to doting on Beatrice, Subaru could even conquer his lifelong inability to keep a journal.
+Plus, Beatrice’s over-the-top reactions were adorable. To dote on Beatrice, Subaru was determined to overcome even that weakness of his and keep a diary going.
 
 At any rate—
 
@@ -180,25 +180,25 @@ At any rate—
 
 “Home-sick… You mean missing home?”
 
-Touching a finger to her lip as she puzzled out the unfamiliar word, Petra knitted her brows. After thinking it over for a moment with a “Let’s see…”, she looked up.
+Touching a finger to her lip as she puzzled out the unfamiliar word, Petra knitted her brows. “Hmm, let’s see…” She thought it over for a moment.
 
-“Sometimes I do feel a little lonely, y’know? But working here is what I decided for myself I wanted to do, and I’m right in the middle of giving it my all. So I can’t go whining about it.”
+“I do get lonely sometimes, y’know? But I decided for myself that this was what I wanted to do, and I’m right in the middle of it. So I can’t go whining now.”
 
 “Whoa, listen to how grown-up you are… Ryuzu-san, did you hear that?”
 
 “I heard, I heard. Goodness me, look at that boastful face of yours.”
 
-Proud of Petra’s spirited answer, Subaru beamed back at Ryuzu, who nodded fondly.
+Proud of the answer Petra gave with her chest puffed out, Subaru turned to Ryuzu, who nodded.
 
 Petra had hit the nail right on the head.
 
-When you were right in the middle of giving your all to something you had chosen for yourself—
+You had decided for yourself what you wanted to do, and you were right in the middle of trying to see it through.
 
-You could not afford to whine; no matter how rough things got, you had to smile and keep your chin up.
+Then you couldn’t go whining. You had to smile and raise your head even when it hurt.
 
 “Subaru-sama, was my answer okay?”
 
-“—. Yeah, of course it was. Leave it to Petra! That was the exact answer I needed to hear!”
+“—. Yeah, of course it was. That’s our Petra! That was just the answer I wanted!”
 
 “Kyah!”
 
@@ -212,39 +212,39 @@ He had lifted her the same way he always lifted Beatrice, except compared to Bea
 
 “Oh, thanks.”
 
-Turning her flushed face aside with a little huff, Petra indulged Subaru’s whim anyway. Taking full advantage of her kindness, Subaru savored the fleeting remainder of Petra’s childhood a moment longer.
+Turning her face aside with a little huff, Petra indulged Subaru’s whim anyway. Taking full advantage of her kindness, Subaru lingered a little longer over Petra’s childhood, loath to let it go.
 
 Watching the two of them carry on like that,
 
 “Dear me, there is no telling which of the two is the child.”
 
-Ryuzu murmured in her grandmotherly voice with a child’s face.
+Ryuzu murmured, sounding every bit the old woman, even with a child’s face.
 
 ***
 
-—Splashed head to toe in dark, blackish blood, Subaru’s dying flashback snapped off.
+—Blood, so dark it was almost black, came splashing down over Subaru’s head, and the memories flashing before his eyes cut out.
 
-True, taking liquid straight over the head was the common thread, yet if Petra ever found out he had been reminded of her by a shower of snake blood, she would be furious with him later.
+True, taking liquid straight over the head was the common thread, but if he told Petra he’d remembered all that at a moment like this, he’d probably get one hell of a scolding later.
 
-And if he wanted to live long enough to get scolded by her, he could not afford to stand frozen here.
+And if he wanted to live long enough to get scolded by her, he couldn’t stop here.
 
 “Why did the Hunter’s arrow hit the giant snake…!?”
 
 His reluctant flight with Louis in his arms had been cut off by a giant serpent lurking in the forest.
 
-And at the exact instant its gaping jaws had been about to swallow Subaru whole, a devastating shot had slammed home, saving Subaru’s life by a hair’s breadth.
+And at the exact instant its gaping jaws had been about to swallow Subaru whole, a tremendous blow had stopped it in its tracks, saving Subaru’s life by a hair’s breadth.
 
 “————”
 
-Piercing clean through the serpent’s thick body—easily as wide around as three Subarus put together—was an arrow loosed by the very Hunter who had been hounding them moments before.
+The arrow that pierced the serpent’s thick body, about as wide as three Subarus side by side by the look of it, had been loosed by the very Hunter who’d been giving Subaru and the others hell until a moment ago.
 
-For a second he wondered if the archer had missed him and hit the snake by accident, yet given how squarely the shaft had struck the center of the serpent’s coils, a stray shot felt almost impossible to believe.
+It did cross his mind that the shot might have gone astray, but it had caught the serpent square in the middle of its body, and that made an accident seem much less likely.
 
 Which meant—
 
 “They saved me…!?”
 
-Even as his mind rebelled that it made no sense, no other explanation came to him.
+It made no sense to him, but he couldn’t come up with any other explanation.
 
 It was hard to imagine the Hunter acting on a sudden whim, or launching into some *shonen manga* rivalry where they declared *The only one allowed to kill you is me!*
 
@@ -254,11 +254,11 @@ Yet looking purely at the result, Subaru’s life had just been saved. And the i
 
 Skewered through the body and gushing blood, the giant serpent let out a shriek that seemed to grate against the sky itself.
 
-Forgetting all about Subaru’s retreating back, the wounded serpent whipped around toward the direction the arrow had come from—locking onto the archer who had pierced it—and surged furiously through the undergrowth.
+Instead of going after Subaru’s retreating back, the serpent turned toward where the arrow had come from—the archer who had pierced it was its target now, and it began slithering furiously through the forest.
 
-Watching a ten-meter serpent slither at top speed after its prey was a breathtaking sight.
+The sight of a ten-meter serpent slithering over the ground and closing in on its prey was breathtaking.
 
-Betraying none of the sluggishness its massive bulk suggested, it glided across the earth so smoothly that the forest floor itself looked to be heaving in motion.
+Betraying none of the sluggishness its massive bulk suggested, it glided across the earth so smoothly that the forest floor itself even seemed to be moving.
 
 As the giant snake closed in, the Hunter loosed another arrow in reply, but the shot missed its mark.
 
@@ -276,27 +276,27 @@ And then—
 
 “Rem, gimme your hand! We’re getting out of here while they’re busy!”
 
-“—Kh, is that girl unharmed?”
+“—Hk, is that girl unharmed?”
 
 “Yeah, annoyingly enough, she’s sleeping like a log! C’mon, hurry!”
 
-Subaru reached a hand down to Rem as she braced her back against the wall of the pit. Looking at his outstretched hand, however, Rem shook her head with a “No” and dug her own fingers into the rim of the hole to haul herself up.
+Subaru reached a hand down to Rem as she braced her back against the wall of the pit. Looking at his outstretched hand, however, Rem shook her head with a “No” and took hold of the rim of the pit on her own.
 
-Even now, she stubbornly refused to take Subaru’s hand. Accepting that without argument, Subaru pulled his hand back, uncoiled his whip from his waist, and lashed Louis’s unconscious body securely against his own back.
+She seemed determined not to take Subaru’s hand. Accepting that without argument, Subaru withdrew his hand. He pulled out his whip instead and used it to lash Louis to his back.
 
-If he left Louis behind here, he would be right back to square one arguing with Rem. That was the last thing he needed.
+If he left Louis behind here, he’d probably have another row with Rem. That was the last thing he needed.
 
 “And on top of that—!”
 
-“W-wait—”
+“Wai—”
 
-Once he had made sure Louis was tied fast to his back and would not slip loose, Subaru bent down and scooped Rem—who had just hauled herself out of the pit—straight up into his arms.
+Once he had made sure Louis was tied fast to his back and would not slip loose, Subaru scooped Rem straight up into his arms as soon as she’d hauled herself out of the pit, giving her no say in the matter.
 
-Lifted in a princess carry before she could protest, Rem stiffened in his arms.
+Rem’s face tightened when she suddenly found herself in a princess carry.
 
 Even so—
 
-“Right now, just ask yourself which is the least bad option between me, the Hunter, and the giant snake!”
+“Right now, just ask yourself who’s the least bad of the three of us—me, the Hunter, or the snake!”
 
 “…If we could speak the same language, it would be the snake.”
 
@@ -304,23 +304,23 @@ Even so—
 
 Acknowledging that ranking as only fair, Subaru averted his eyes from Rem’s conflicted expression and bolted flat-out from the battlefield, leaving the Hunter and the giant serpent locked in combat behind them.
 
-Whichever of the two won—Hunter or serpent—the victor would almost certainly come after Subaru’s group next. Whether the fight ended quickly or dragged out, they needed to put as much distance behind them as possible right now.
+Whichever of the two won, the Hunter or the serpent, the victor would most likely come after Subaru and the others next. He had no idea how soon the fight would end, but he wanted to put as much distance between them as he could.
 
 “—What are you going to do?”
 
-“Both of ’em know these woods way better than we do…! We need a way to shake their pursuit, except with my body odor, hiding from a Witchbeast is hopeless. So all we can do is pray…”
+“Both of ’em know these woods way better than we do…! We need a way to lose them, but with my body odor, I’ve got no hope of getting away from the snake. So if nothing else…”
 
-He had to pray that the Hunter came out on top.
+He could only hope the Hunter would come out on top.
 
-If their pursuer was the human archer who could not smell the Witch’s Lingering Scent clinging to Subaru, then there were ways to throw them off the trail.
+If the Witch’s Lingering Scent hanging around Subaru meant nothing to whoever pursued them, then there were ways to throw them off the trail.
 
 “Stick to ground where we leave as few footprints as possible, cover our tracks, and then…”
 
-“We leave false tracks pointing another way… is that not right!”
+“We leave traces in another direction… do we not!?”
 
 Even as she spoke, Rem snapped off a branch that nearly brushed against her and hurled it far away, scarring trees in a direction other than their line of flight.
 
-Splitting the decoy trail between broken branches and scarred bark in two separate directions ought to buy them at least a moment’s hesitation from a tracker.
+Would the broken branch in one place and the scars in a different direction be enough to confuse whoever came after them?
 
 “————”
 
@@ -332,93 +332,93 @@ Except back then, the sister he had been carrying in his arms had been Ram, not 
 
 “You are out of breath. At this rate, they will catch up to us, you know.”
 
-“I know that! Sheesh, both sisters—hah—really don’t cut a guy any slack…!”
+“I know that! Sheesh, both sisters… hah, really don’t cut a guy any slack…!”
 
 He was carrying the other sister this time, yet the biting commentary from his arms was practically identical.
 
-Spurred on by that wry thought, Subaru whipped his flagging body forward, leaving the rear watch to Rem as he ran through the jungle with everything he had.
+Spurred on by the thought, Subaru urged his winded self on and ran desperately through the forest, leaving Rem to keep watch behind them.
 
-Honestly, he had been running nonstop all day.
+In any case, he’d been on the move all day without a break.
 
-Battered to the limit in both body and mind, he wanted nothing more than to sprawl out flat and pass out. In fact, the second they shook their pursuers, he swore he was going to sleep for eight hours straight.
+Battered to the limit in both body and mind, he wanted nothing more than to lie down and sprawl, arms and legs out. In fact, once they shook their pursuers, that was exactly what he was going to do. He was going to sleep for eight hours.
 
 “So hold together until then, body of mine—!!”
 
-“—Kh, please wait!”
+“—Hk, please wait!”
 
 “Ow, ow, ow, ow!? What is it!?”
 
 Just as Subaru shouted to rouse himself, Rem yanked hard on his ear from inside his arms. As Subaru winced at the sharp sting, Rem pointed off to the side of their current heading.
 
-“I can hear the sound of water. Flowing water… a river? Could we not use that to erase our trail? Besides, you said earlier that we needed to secure water, did you not?”
+“I can hear the sound of water. Flowing water… a river? Could we not use that to erase our trail? Besides, you said earlier that we needed water, did you not?”
 
-“Wait, you were actually listening to my survival lecture… Putting how moved I am on hold for later, if there’s a river nearby, that’s a massive help! Once we cross running water, tracking us gets a whole lot harder…!”
+“Wait, you actually listened to all that survival stuff… Okay, I can get all moved about it later. A river would definitely help! Once we cross it, they shouldn’t be able to follow us that easily…!”
 
 With his own pounding heartbeat and ragged breathing roaring in his ears, Subaru could not hear the water himself, but he had zero reason to doubt Rem’s ears.
 
-Following Rem’s finger as she pointed and said, “It is that way,” Subaru veered off course and sprinted toward the sound of the river.
+Rem pointed and said, “It is that way,” so Subaru changed course and raced off to find the river.
 
-Bursting past a dense stand of trees and vaulting over a wall of tall grass, he broke out into the open—
+Racing past a stand of trees and leaping over a patch of grass, he broke out into the open—
 
-“—A river! …Wait, a, second?”
+“—A river! …How-ev-er?”
 
-The instant the trees parted and the view opened up before them, Subaru finally heard the thunderous roar of rushing water—yes, a thunderous roar—for himself.
+The instant the trees parted and the view opened up before them, Subaru finally heard the thunderous roar of water—yes, the thunderous roar of water—for himself.
 
-And no wonder—what roared below them was no stream, but a massive, raging river. Worse yet, it surged along at the bottom of a sheer drop nearly ten meters below the cliff edge where they stood.
+And no wonder. The sound was coming from a great river. What was more, the river was flowing at the foot of the cliff, nearly ten meters below them.
 
-As if mocking his rosy notion of wading across a gentle creek to wash away their tracks.
+As if mocking him for thinking they could just cross the water and erase their tracks.
 
 “This is… no matter how you look at it…”
 
 In his arms, Rem caught her breath as she stared down at the raging torrent below.
 
-Given both the sheer height of the cliff and the violent whitewater churning at its base, her speechlessness was only natural. Having led them here by trusting her own ears, she was likely blaming herself too.
+Given the height of the cliff and the force of the water rushing below, her speechlessness was only natural. Having led them here by trusting her own instincts, she was likely blaming herself too.
 
-Yet they had neither the time for Subaru to blame her nor the time to comfort her.
+Yet there was no time to fault her for it, and no time to comfort her either.
 
 “—Damn it, did they settle their fight already!?”
 
 Somewhere far back in the forest behind them, a monstrous roar echoed into the sky.
 
-It sounded like the cry of the giant serpent—and whether that bellow meant victory or its dying breath, whichever combatant had survived would be coming straight for this cliff next.
+There was some feeling in what sounded like the giant serpent’s cry. Whether it meant victory or defeat, whichever of the two had survived would come for Subaru and the others.
 
 “Before they get here, we’ve gotta…”
 
 “—Please leave me behind.”
 
-Just as Subaru tried to spot a way along the cliff edge, Rem spoke quietly against his chest.
+Subaru was thinking they had to get away when Rem spoke from where he held her against his chest.
 
-At the taut, controlled note in her voice, Subaru let out a sharp breath.
+At the taut note in Rem’s voice, Subaru breathed out a sharp “Ha.”
 
-“What… did you just say?”
+“Wh-what?”
 
-“Please leave me here and go. Because of me, you took a needless detour to a dead end. There is not a single moment to spare. I will find some way to hold our pursuer back here, so…”
+“Please leave me here and go. I made you take a needless detour. There is not a single moment to spare. I will try to hold our pursuer back somehow, so…”
 
 “D-don’t talk crazy! Like hell I’m leaving you behind…!”
 
-“Then what are you going to do!? Carrying a woman whose legs will not move and an unconscious child, when you are already gasping for breath with your knees trembling beneath you—what more can you possibly do!?”
+“Then what are you going to do!? With a woman whose legs will not move and a child in tow, when you are already gasping for breath and your knees are shaking, what more can you possibly do!”
 
 “————”
 
 Flushed red, Rem cried out her plea from inches away. It was not that her intensity cowed him, yet for a heartbeat Subaru had no ready answer.
 
-Asked how he intended to get them out of this, Subaru was not clever enough to pull a brilliant counterplan out of thin air.
+Asked how he intended to get them out of this, Subaru was not clever enough to come up with an alternative on the spot.
 
 Precisely because he was not clever, however, he could give the answer that required no cleverness at all without a second’s hesitation.
 
-“—No way. Not happening. I am never leaving you behind.”
+“—No. Forget it. I’m not leaving you behind.”
 
-“—Kh, how can you be so stubborn…”
+“—Hk, you are being so stubborn…”
 
-“Look who’s talking about stubborn! I can tell you’re feeling responsible for leading us to this cliff, okay!? But you’re pointing that sense of responsibility in the completely wrong direction! Who the hell could ever leave you behind!?”
+“Look who’s talking about stubborn! I get that you feel responsible, okay!? But you’re pointing that sense of responsibility in the completely wrong direction! Who the hell could ever leave you behind!?”
 
 “Wh…”
 
-“If you’re not there at the end of it, none of this means a damn thing! If you were going to die, I’d rather die myself! What’s it gonna take to get that through your head!?”
+“Without you, none of this means a damn thing! If you were going to die, I’d rather die myself! What’s it gonna take for you to understand!?”
 
 Hurling his raw, unfiltered feelings straight at her, Subaru tried to get Rem to withdraw her proposal.
 
-Every word of it was the truth. Of course Subaru did not want to die either. Even with Return by Death giving him another chance, he did not want to die. It was simply a choice between the worst possible outcome and the absolute rock-bottom unthinkable one.
+Every word of it was the truth. Of course Subaru did not want to die either. Even if Return by Death gave him another chance, he did not want to die. It only came down to which was less awful, the worst choice or the most wretched one.
 
 And even then—
 
@@ -426,19 +426,19 @@ And even then—
 
 “…And what about the girl tied to your back?”
 
-“If you’d let me use her as a decoy, I’d do it in a heartbeat, but if I tried that you’d never forgive me. So for now, I’m hauling her out of here with us too.”
+“I’d use her as a decoy if you’d let me, but then I’d have you putting up a fight about it, and I don’t need that. So for now, I’m hauling her out of here with us too.”
 
 More than anything, it galled him how Louis kept ending up wedged right in the middle of everything between him and Rem.
 
-Yet if he cut Louis loose here, his relationship with Rem would be broken beyond repair. That option did not exist. So no matter how much he loathed her, he would carry her through too.
+Yet if he left Louis behind here, his relationship with Rem would probably be broken beyond repair. That option did not exist. So however much he loathed her, he wouldn’t leave her behind.
 
 “————”
 
 Faced with Subaru’s unyielding resolve, Rem widened her eyes and fell silent.
 
-Behind her gaze, he could still see the turmoil warring inside her—unable to reconcile the man speaking to her now with the unbearable, wicked stench clinging to his body.
+He caught a glimpse of the struggle she was still having over how to judge Subaru when he was shrouded in that wicked scent she couldn’t stomach.
 
-Catching that conflict out of the corner of his eye, Subaru scanned the cliff edge for any way out.
+Subaru kept half an eye on her struggle as he looked all around for a way out.
 
 Naturally, no convenient path to safety presented itself. It really was a hopeless enough corner that anyone could understand why Rem had offered to stay behind as a decoy.
 
@@ -448,23 +448,23 @@ Which left only one way forward—
 
 “Wh… p-please wait! That truly is madness! You see the state we are in, do you not!?”
 
-“Yeah, I know: a dead-weight anchor tied to my back, a Rem whose legs won’t move, and a dead-tired me with three broken fingers and a couple of ribs that feel pretty iffy…”
+“There’s a dead weight tied to my back, a Rem whose legs won’t move, and a dead-tired me with three broken fingers and ribs that feel a little iffy…”
 
-“Your fingers… Anyway! Jumping in this condition is sheer recklessness! Plunging from a cliff this high into rapids like those, we will simply lose consciousness on impact and drown!”
+“Your fingers… Anyway! Jumping in this condition is sheer recklessness! From a height like this… the moment we hit the water, we will simply lose consciousness and drown!”
 
-Pointing down at the raging river below, Rem raised every sensible objection.
+Pointing down at the great river below them, Rem raised a practical objection.
 
-A ten-meter drop into churning whitewater, with an injured, exhausted boy having to keep two people who could not swim for themselves afloat and somehow reach the far bank—calling it suicide was only common sense.
+It was a ten-meter drop, and one injured person would have to look after two who could barely move. They would have to withstand that savage current and somehow reach the far bank. Of course it sounded like outright suicide.
 
-“Maybe so, but it’s not suicide. And even if it is, hey—at least we’ll die together.”
+“But it’s not suicide. And even if it is, if we die, we die together.”
 
-“I refuse that with all my heart!”
+“I absolutely refuse!”
 
 “Owww!”
 
-Subaru’s white-toothed attempt at a dashing grin was met squarely by the flat of Rem’s palm. With his head snapped sideways by a slap of considerable force, Subaru rubbed his smarting red cheek with an “Ow, ow, ow.”
+Rem’s open palm came down hard on Subaru’s grin, his teeth still flashing. The slap had enough force to snap his head sideways, and he let out an “Ow, ow, ow” as the cheek she had struck went red.
 
-“Got it. Since you put your foot down, we’re not dying.”
+“Got it. Since you say so, I won’t die.”
 
 “————”
 
@@ -476,17 +476,17 @@ Not because her lost memories had stirred, most likely, but out of sheer disbeli
 
 And that was fine by him.
 
-He had not said it for Rem’s sake just now. —He had said it to cast a spell on the pathetic, bluffing boy reflected in Rem’s pale-blue eyes.
+He hadn’t said that for Rem’s benefit. —All he’d wanted was to cast a spell on the man reflected in her pale-blue eyes, the man hiding how pathetic he was behind a show of bravado.
 
 “Hold on tight.”
 
-Sensing danger closing in fast from the trees behind them, Subaru let out a breath and murmured the warning.
+Sensing danger drawing near, Subaru let out a breath as he said it.
 
-Rem opened her mouth to protest again, but before she could choose the words to stop him, Subaru’s feet were already kicking off the ground. Feeling the drop coming, Rem’s fingers clenched tight into the front of Subaru’s jacket.
+Rem still tried to resist, but before she could choose the words to stop him, Subaru’s feet were already kicking off the ground. Feeling the drop coming, Rem grabbed hold of Subaru’s clothes, her grip tight.
 
 And then—
 
-“—If we die, I will never forgive you!”
+“—If you die, I will never forgive you!”
 
 *Yeah, guess I really can’t afford to die then*, Subaru thought with a wry smile—and kicked hard off the edge of the cliff.
 
@@ -494,45 +494,45 @@ And then—
 
 With a thunderous splash, a pillar of white water erupted skyward as the raging current swallowed them whole and spun them head over heels.
 
-Having barely managed to hit the water feet-first, Subaru had kept the impact of the landing to a minimum.
+Having barely managed to hit the water feet-first, Subaru had kept the damage from the landing to a minimum.
 
-Even that minimum hit like a hammer, though, and with his stamina gauge already deep in the red, Subaru felt as if he were holding onto consciousness by sheer stubbornness alone.
+Yet even the minimum packed more than enough force, and with his stamina gauge already deep in the red, Subaru couldn’t wipe away the feeling that he’d gritted his teeth and hung on with the last scrap of his willpower.
 
-But there was no need to wipe that impression away.
+But he hardly needed to wipe that feeling away.
 
-“Ghb!”
+“Glub.”
 
-Without even wiping that impression away, Subaru was already drenched from head to toe. The churning current had him completely at its mercy, tossing him end over end like a hand towel tumbling inside a washing machine.
+And never mind wiping away that feeling. Subaru was soaked from head to toe. The churning current had him completely at its mercy, tossing him end over end like a hand towel tumbling inside a washing machine.
 
-He needed to break the surface and get a breath of air, yet he had no free limbs to swim with. Even kicking his legs to rise was impossible while clutching someone precious in his arms.
+He needed to break the surface and get a breath of air, but he couldn’t move freely. He couldn’t even flail his way up with his arms and legs, not with something precious held in his arms.
 
 “————”
 
-Battered and tumbled by the rapids as he was, he could still feel the girl he loved held tight against his chest and the target of his hatred lashed fast to his back. Neither the whip binding Louis nor his right arm around Rem had come undone.
+Battered and tumbled by the rapids as he was, he could still feel the object of his love held to his heart and the object of his hatred lashed to his back. The whip he’d tied was still fast, and his arm still held firm around the one he’d drawn close.
 
-“Ghbh, glb!”
+“Glub, glub.”
 
-The shock of hitting the water had knocked most of the air out of his lungs right at the start.
+The shock of hitting the water had forced out much of the air he’d drawn in.
 
-Even without swimming properly, simply staying conscious took both stamina and oxygen—and with both reserves nearly empty, he had seconds left at best.
+He was hardly swimming, but he still needed both stamina and oxygen just to keep his wits about him. With both about to run out, he couldn’t afford to take his time.
 
-“Ghb, glbh!”
+“Glub, glub.”
 
 Water forced its way up his nose and down his throat, feeling as though it were pouring in through his eyes and ears as well.
 
-His flailing limbs pawed uselessly at the current, giving him the helpless sensation of being swallowed down the gullet of a colossal beast called a river toward its stomach. And once he reached that stomach, there would be no coming back.
+His flailing limbs pawed uselessly at the current. He felt as though the great river were an enormous living creature and he was being carried helplessly down its gullet toward its stomach. And once he got *there*, there would be no coming back.
 
 Before the current dragged them that far, he had to do something.
 
-“Ghbh, glb!”
+“Glub, glub.”
 
-As he thrashed desperately in the dark water, stray thoughts tumbled chaotically through his oxygen-starved brain.
+As he pawed desperately at the water, all sorts of stray thoughts crawled around inside his head.
 
-Just as being splashed with snake blood had reminded him of Petra and Ryuzu, and sprinting through the forest had reminded him of carrying Ram, fragments of memory flickered past one after another.
+Just as being splashed with blood had reminded him of Petra and Ryuzu, just as sprinting through the forest had reminded him of carrying Ram, all sorts of things flashed through his mind.
 
-Were Emilia, Beatrice, Ram, and Meili safe? Julius, Anastasia, and Echidna would manage somehow. As long as Patrasche was there, everyone would be fine. If only Patrasche were here right now, she would have hauled them out in no time. Saving and being saved in turn had brought him all this way, and Rem had always been at the heart of that, yet she had snapped three of his fingers. Looking back, that had hurt like hell—amazing he hadn’t screamed and cried on the spot. Good job, him. He never wanted to look pathetic in front of Rem. Or in front of Emilia, or Beatrice, or Petra, or Garfiel either. Otto, Clind, and Frederica already knew how pathetic he was, so that ship had sailed. If Roswaal caught wind of it, though, there would be hell to pay, so he had to keep up a front there. He needed to get back to Priestella soon, help the people counting on them, the Royal Selection, tomorrow, everyone—
+Emilia, Beatrice, Ram, Meili. Were they safe? Julius, Anastasia, and Echidna would manage somehow. With Patrasche there, everyone would be fine. If only Patrasche were here right now, she could’ve saved him. He’d gotten this far by saving people and being saved, over and over, and Rem should’ve been the one he’d shared that with most, yet she’d broken his fingers. Bit late to think of it, but that had hurt like hell, and he’d done well to keep from screaming and crying. Good job, him. He didn’t want to look pathetic in front of Rem. Or in front of Emilia, or Beatrice, or Petra, or Garfiel either. Otto, Clind, and Frederica already knew how pathetic he was, so that was okay. If Roswaal caught wind of it, though, there would be hell to pay, so he had to keep it from him somehow. He needed to get back to Priestella soon, help the people in trouble, and the Royal Selection, and tomorrow, and everyone—
 
-“Ghbh, glb!”
+“Glub, glub.”
 
 Everyone—
 
@@ -540,7 +540,7 @@ Everyone—
 
 “—Ghk, cough!”
 
-Throwing his left arm out with everything he had left, Subaru snagged a low-hanging branch at the water’s edge and hauled himself in. Grabbing the branch with his left hand sent a shriek of agony through his three ruined fingers, yet he barely registered it.
+Reaching as far as he could, Subaru just managed to catch a branch and haul himself toward it. His three ruined fingers screamed when he grabbed it with his left hand, but he didn’t care.
 
 Chilled to the marrow, his whole body felt distant and numb. For all he knew, all five fingers on his left hand were broken now instead of three, and even that felt like someone else’s problem.
 
@@ -548,39 +548,39 @@ Chilled to the marrow, his whole body felt distant and numb. For all he knew, al
 
 Doubling over in a fit of coughing, he retched up a torrent of river water from his stomach.
 
-Even as he heaved, he hauled the weight in his right arm up alongside him, bringing her face clear of the water. Staring at her limp, unconscious profile, he clung desperately to the branch and dragged them both up onto the riverbank.
+Even as he heaved, he managed to pull the weight in his right arm close and lift her face out of the water. Staring at her limp, unconscious profile, he clung desperately to the branch and crawled up onto the riverbank.
 
 “Cough, kh, agh!”
 
-Collapsed on the bank he had somehow crawled onto, he surrendered to the waves of nausea and vomited up a great deal of water. Fighting off the lingering sensation of water still inside him, he laid the girl he had pulled from the river flat on the ground.
+On the bank he’d somehow crawled onto, he gave in to the nausea and vomited up a great deal of water. Fighting off the lingering sensation of water still inside him, he laid the girl he had pulled from the river flat on the ground.
 
 “————”
 
-Pressing his ear close to her mouth, he checked for breathing. Nothing. Biting his lip, he planted his hands over the center of her chest and pressed down hard, performing chest compressions.
+Pressing his ear close to her mouth, he checked for breathing. There was no response. Biting his lip, he pressed down firmly on the girl’s chest, performing CPR.
 
 Still she did not breathe. Just as he bent down and brought his face close, considering mouth-to-mouth, she spat up water with a “Ghk, cough!” Quickly tilting her head to the side, he let the water drain from her mouth.
 
 “Hah, hah…”
 
-Enduring the crushing exhaustion weighing down every limb, he untied the whip cutting into his shoulders and lowered the dead weight from his back. Perhaps because she had been unconscious before they ever hit the water, the girl he set down on the grass was breathing faintly on her own.
+Enduring the crushing exhaustion weighing down every limb, he untied the whip from around his body and lowered the dead weight from his back. Perhaps it had helped that she’d been unconscious from the start. The dead weight was breathing faintly when he set her down.
 
-Which meant all three of them had made it through alive—
+That meant all of them had made it out, safely—
 
-“A-live…”
+“Safe-ly…”
 
-His head swayed violently, and Subaru pitched sideways onto the dirt.
+His head swayed violently, and Subaru collapsed right there with a thud.
 
-Part of him knew he needed to drag them away from the open bank and hide in the bushes at the very least, yet his body refused to obey a single command. Every last drop of his stamina was gone.
+He knew he had to get away from the bank somehow and at least take cover in the bushes, yet his body refused to obey a single command. Every last drop of his stamina was gone.
 
-Unable to twitch a single finger, he felt his consciousness sinking into a heavy, dreamless dark.
+Unable to twitch a single finger, he felt his consciousness sinking into a deep, unbroken darkness.
 
-Like slipping down the funnel of an antlion pit, he fell deeper and deeper into a pitch-black world with no bottom.
+Like slipping down the funnel of an antlion pit, he fell on and on into a world of darkness.
 
-And the one prayer he clung to before his awareness winked out completely was that someone—anyone other than the Hunter or that giant snake—would find them first—
+And the one prayer he clung to before his awareness winked out completely was that someone, anyone other than the Hunter or the snake, would—
 
-“R… Rem…”
+“R-Rem…”
 
-If nothing else, please let her be saved—that single wish was all he had left.
+Please let her, at least, be rescued unharmed. That was all he wished for.
 
 ***
 
@@ -594,43 +594,43 @@ If nothing else, please let her be saved—that single wish was all he had left.
 
 Slowly, his consciousness was dragged back up from the bottom of the cold dark.
 
-Remembering how to breathe, Subaru drew air quietly back into his empty lungs. Starved for oxygen like a drowning man, he opened his mouth wide for another deep breath—
+Breathing came quietly back to Subaru, and he drew air into his empty body. He needed more, more. Like someone who’d been drowning, he was desperate for oxygen, and he opened his mouth wide—
 
 “—Quit wheezin’ so damn loud, you.”
 
 “Mghf!”
 
-Something hard and filthy was jammed roughly into his open mouth along with a barked curse.
+Something was forced into his wide-open mouth as someone shouted abuse at him.
 
-His eyes flew open in shock, only to see nothing but darkness. Evidently something had been wrapped tight around his head to blindfold him. All he could tell was that the rough someone in front of him had shoved something into his mouth.
+His eyes flew open in shock, but he couldn’t see a thing. Evidently something had been wrapped across his face, covering his eyes. All he could tell was that some rough stranger had shoved something into his mouth.
 
-From the taste of dirt and grass and the big, hard object between his teeth, he knew at once what it was: a shoe.
+There was the taste of dirt and grass and the feel of something big and hard against his teeth—he guessed at once that it was a shoe.
 
 Someone was grinding the toe of their boot straight into Subaru’s open mouth.
 
 “Ghk! Bwah! Wh-what the… ghoah!”
 
-“Who the hell told you to spit it out? Still don’t get what position you’re in, huh?”
+“What the hell do you think you’re doing, fighting back? Still don’t get what position you’re in, huh?”
 
 “Ghk, gah!”
 
-The instant he spat the boot out of his mouth, that same toe drove hard into his solar plexus. As Subaru curled up on the ground, gasping and coughing with the wind knocked out of him, the rough-voiced man spat down on him from above.
+The instant he reflexively spat out the boot, that same toe drove hard into his solar plexus. As Subaru choked and coughed from the blow, the rough man looked down at him and spat at him.
 
-Curled in the dirt, Subaru’s mind spun in utter confusion.
+All the while, Subaru was utterly confused.
 
-Blindfolded, understanding nothing of where he was, and beaten without warning the second he woke up.
+He couldn’t see, couldn’t make sense of anything, and out of nowhere someone was beating him.
 
-Even when he tried to clutch his aching chest, he found his wrists bound tight behind his back. His ankles were tied together too, leaving him no way to stand or run.
+To top it off, he couldn’t even rub his aching chest, with his arms tied behind his back. His legs seemed to be tied too, so getting up and running was out of the question.
 
 “Wh-what is…”
 
-“Huh? How long’re you gonna keep screwing around—”
+“Huh? How long’re you gonna keep screwing around…”
 
 “—Now, now, take it easy! The guy doesn’t know what’s going on yet! Can’t blame him for being confused! Here, let’s take that blindfold off him first!”
 
 “Tch.”
 
-Directly above Subaru as he lay drooling into the dirt, two men traded words. The second man talked the rough one down, and a moment later Subaru heard a click of the tongue and heavy footsteps stomping away.
+As Subaru crouched there drooling, two men argued in front of him. The one who’d stepped in talked the rough man down, and Subaru heard a click of the tongue and sensed that hostile presence moving away.
 
 Then, with an easygoing “Good grief,” the calmer man spoke closer at hand.
 
@@ -644,20 +644,20 @@ And then—
 
 “—Where… is this?”
 
-Filling his returning vision were rows of pitched tents and burning campfires. All around them, rough-looking men clad in armor and carrying swords bustled back and forth through the camp.
+As his sight came back, tents and campfires stretched out before him. All around them, rough-looking men clad in armor and carrying swords bustled back and forth through the camp.
 
-Robbed of speech for a moment, Subaru could think of only one image that fit the scene spread out before his eyes—
+Stunned into silence, Subaru thought of the image that best fit the scene spread out before him—
 
-“…I’ve seen a camp like this in a taiga drama before.”
+“…I’ve seen something like this in a taiga drama before.”
 
-Not because he had just taken a dive into a great river—a *taiga*—moments ago, what flashed across Subaru’s mind was a scene straight out of a historical *taiga* drama: a military encampment in the middle of preparations right before a battle.
+It wasn’t because he’d just seen a great river, a *taiga*. What flashed through Subaru’s mind was a scene from a historical taiga drama, a military encampment bustling with preparations just before a battle.
 
-It looked like a period-drama set brought to life—except this was no set.
+It looked like a reenactment of that scene—no, that wasn’t it.
 
-“Happened to spot you washed up on the bank when we went down to fetch water, see. Sorry to break it to you, pal, but you’re our prisoner now.”
+“You were found just as somebody went to fetch water, see. Sorry to break it to you, pal, but you’re our prisoner now.”
 
 The man who stepped around into view in front of him was probably the one who had just untied his blindfold.
 
-Resting a hand on his hip, he looked down at Subaru with an almost apologetic, good-natured smile.
+He put a hand on his hip as he said it, wearing a troubled look that somehow made him seem good-natured.
 
 —Natsuki Subaru had been taken prisoner.

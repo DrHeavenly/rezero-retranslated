@@ -26,48 +26,68 @@
       "source_path": "raws_jp/arc_7/arc07_ch002_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch002_final.md",
       "source_sha256": "42bb7bfd440b1d7830a0fbd2ee250a7e1f28b72982ba9e26f77dbdfcfb15e282",
-      "output_sha256": "0d096b7f545854d87e70b03a1c0be0eebe685be76a3fbe1d411bcb63ae3cccdd",
+      "output_sha256": "f60dd9b248cc703e0d6187eb6e3c896799d654c1258036786d09a8050be67111",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch002-repair",
         "baseline_sha256": "ea13ce4524d1cca66ec0ee56139173c1a4b79c58f502412040b066f73cfdc8d1",
         "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
         "applied_utc": "2026-11-12T21:46:10.012893+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch002",
+        "baseline_sha256": "0d096b7f545854d87e70b03a1c0be0eebe685be76a3fbe1d411bcb63ae3cccdd",
+        "applied_utc": "2026-11-25T03:11:20.178181+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch003_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch003_final.md",
       "source_sha256": "3ef264f31dc692b3bfe734d8e9d2fc16eb2ec9ee86e9bff4f9c1c9db6df9fb8c",
-      "output_sha256": "eb6c54251db6b8b7ed81831e237be87769f784efe04d66516a54f8481f58d438",
+      "output_sha256": "f875c89fbe654971a59cf8038027a7d72e8d4da510b24a4515d979035f24efde",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch003-repair",
         "baseline_sha256": "8f0efeb296866b7f252d68db8d4ab6ddd651dd4517c545fa2de147878d4328c8",
         "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
         "applied_utc": "2026-11-12T21:46:10.111998+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch003",
+        "baseline_sha256": "eb6c54251db6b8b7ed81831e237be87769f784efe04d66516a54f8481f58d438",
+        "applied_utc": "2026-11-25T03:12:56.008400+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch004_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch004_final.md",
       "source_sha256": "dce623a468609c7d9a6effdb98ef6217a30dbfdd1599df756b7cd6aa8a6418a8",
-      "output_sha256": "9d3246b8b0164cf54df129bd3397d3e32c9133370d578e5a4014d5a9484d253f",
+      "output_sha256": "ad5863ac6151704c79cc6ea65b0552cada5ff6e95a4d4f3ae224a7b883799458",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch004-repair",
         "baseline_sha256": "3c8c72ef5f59e8a97053f50680a9846a75b8eaccd21f3fd490109c3cdfe5cc3e",
         "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
         "applied_utc": "2026-11-12T21:52:49.055629+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch004",
+        "baseline_sha256": "9d3246b8b0164cf54df129bd3397d3e32c9133370d578e5a4014d5a9484d253f",
+        "applied_utc": "2026-11-25T03:10:54.121769+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch005_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch005_final.md",
       "source_sha256": "6148f9ca4a1e65218c831dc88b6f4c6863686034c1a0f639af60c7fef80cadf6",
-      "output_sha256": "82be84b02ec7827eeb6656d0301467e1018e1de192be74b83eff24b14abe2d84",
+      "output_sha256": "901fd43dde4115a2a2e739e112c24c5a8c11f4a7be5e25bc2ddf888754f5199f",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch005-repair",
         "baseline_sha256": "5e58baf615b39f33dacacb962c3fe5c5535da7a4ed3c39cf8c49de88172b3792",
         "authorization": "User: resume plan. Ongoing main Arc 7 source repair/retranslation resumed November 12, 2026.",
         "applied_utc": "2026-11-12T21:52:49.161235+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch005",
+        "baseline_sha256": "82be84b02ec7827eeb6656d0301467e1018e1de192be74b83eff24b14abe2d84",
+        "applied_utc": "2026-11-25T03:16:07.580301+00:00"
       }
     },
     {
