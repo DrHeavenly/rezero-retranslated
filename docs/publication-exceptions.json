@@ -157,48 +157,68 @@
       "source_path": "raws_jp/arc_7/arc07_ch010_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch010_final.md",
       "source_sha256": "df6b22f9c562fe9f58929d764f977d7b39bd9768e14c05c20e92d3f81981e185",
-      "output_sha256": "4f35377abbf2a1b016bbefebc6abd562bc4fb2522b6fb0bd5ea0feeae7c78d45",
+      "output_sha256": "5386be265e8060ddcc883073d7979815a76068dbef280670bd12bc9f13feb283",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch010-repair",
         "baseline_sha256": "a533b072c3a36dc631e2eae48eb1d19d27b62f30732f4cc4ffd093bd0a4be6e7",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:35:33.813663+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch010",
+        "baseline_sha256": "4f35377abbf2a1b016bbefebc6abd562bc4fb2522b6fb0bd5ea0feeae7c78d45",
+        "applied_utc": "2026-11-25T07:18:20.051483+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch011_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch011_final.md",
       "source_sha256": "71178c5f3c3ce2d471cd3b23faf24d2a0cc70ce99ae47c4a0cce13443a184dbd",
-      "output_sha256": "5d8ffa1fd5666bb6dfda4a4b14758ac4bf4fc9b38b57d23151a41cb0e29e3095",
+      "output_sha256": "881572b27e17fbdc4cefc709d9848c6ca6ed036b455397437706dabafa9ac80b",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch011-repair",
         "baseline_sha256": "6db40c95f64fd582f6fb6d7f54a203dbbd81cec910a80b3b0c5e78f5268a1729",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:35:33.921213+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch011",
+        "baseline_sha256": "5d8ffa1fd5666bb6dfda4a4b14758ac4bf4fc9b38b57d23151a41cb0e29e3095",
+        "applied_utc": "2026-11-25T07:18:48.831918+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch012_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch012_final.md",
       "source_sha256": "53f95468aeb22b57a50305acc69a5cd12609a4c86776b17444baff14609f4360",
-      "output_sha256": "0e3577ec12d335ba5ad1b66ea432064c1e750b410c14d2109ac6d4172f06c58b",
+      "output_sha256": "0bdb5b1e29728d3ec9a4f9964697a7c267f493e09225dae2c2bd38c237487b43",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch012-repair",
         "baseline_sha256": "4fb4728aad9756b3a52c3844e4740adfc3da1ef287e91d682c4d106d6e2b5af2",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:35:34.020465+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch012",
+        "baseline_sha256": "0e3577ec12d335ba5ad1b66ea432064c1e750b410c14d2109ac6d4172f06c58b",
+        "applied_utc": "2026-11-25T07:13:54.326677+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch013_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch013_final.md",
       "source_sha256": "cebc7cc66ea603e313606cb32c982f3db69f9777bd16a6c764b03a4a73a9d4ba",
-      "output_sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab",
+      "output_sha256": "5c886d37f1bdce874bba1119a6093bec71946743125be9fa54524c523a573394",
       "last_repair": {
         "run": "translations/work/Q20261112-arc07_ch013-repair",
         "baseline_sha256": "8de83b7832e0f70d193fe8c3dff938bdb5a7c26ea6f744290d351e25baf708d2",
         "authorization": "User: Read handoff and resume plan. Add about ten percentage points and round as finish line. Main Arc 7 repair/retranslation through 81/116 identities (rounded 70%).",
         "applied_utc": "2026-11-13T03:46:38.022103+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch013",
+        "baseline_sha256": "1708965de16caa6c388640ed6a46181071f630f6339d19d61f827f5300f466ab",
+        "applied_utc": "2026-11-25T07:15:56.481561+00:00"
       }
     },
     {

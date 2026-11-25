@@ -8,17 +8,17 @@ Round and round, round and round it spun with furious momentum, a vortex swallow
 
 Somewhere out there—no, at the very center of himself—that vortex was swirling round and round.
 
-Fierce as a storm that swallows all things, vivid as lightning, searing as magma—a vicious black vortex was swirling and churning.
+Swallowing up everything, fierce as a storm, vivid as lightning, searing as magma—a vicious black vortex was swirling and churning.
 
 Perhaps it was a hideous curse that had slumbered deep within this body all along.
 
 A curse of *death*, never to be untangled, endlessly intertwined, knotted together, and bound fast.
 
-A greedy curse-mark declaring this life already spoken for, refusing to hand it over to anyone else.
+A greedy curse-mark declaring this life already spoken for, refusing to sell it off to anyone else.
 
-Curses of malice that by rights ought to eat away at his life interfered with one another, hated one another, refused to surrender their prize to the other, resisted, and fought to claim it.—And in the end, arrived at a contradictory answer.
+Curses of malice that by rights ought to eat away at his life interfere with one another, hate one another, refuse to surrender their prize to one another, resist, and fight to claim it.—The result is a contradictory answer.
 
-The curses refused to let this vessel die.
+The curses are determined not to let this vessel die.
 
 Round and round, round and round it spun with furious momentum, a vortex swallowing everything whole.
 
@@ -44,19 +44,19 @@ To prepare for the White Whale’s appearance, when they had taken up positions 
 
 After that, he had had several opportunities to camp outdoors on a smaller scale. Still, those had been strictly makeshift affairs, nothing nearly as full-fledged as the Empire’s.
 
-Helped along by sheer curiosity, he had observed the layout here and there quite closely.
+So, partly because of the novelty, he thought he had taken a good, close look all around the camp.
 
-Of course, with the exception of one man, the imperial soldiers had hardly looked upon him favorably; had he tried poking his nose into any truly sensitive area, Subaru’s head and torso would have parted ways on the spot, so he had only seen the surface level.
+Of course, with the exception of one man, the imperial soldiers did not seem to have a very good impression of him. Had he tried poking his nose into any truly sensitive area, Subaru’s head and torso would have parted ways on the spot, so he had only seen what was on the surface.
 
 Even so, knowledge on that level alone—
 
-“—Is more than useful enough. Having intelligence versus having none at all is the difference between heaven and earth… Above all, knowing the layout of their camp allows one to deduce the approximate strength of the enemy force. What remains—”
+“—Is useful enough. Having intelligence versus having none at all is the difference between heaven and earth… Above all, knowing the layout of their camp allows one to deduce the approximate strength of the enemy force. What remains—”
 
 “Is solely to demonstrate our courage and strength. We know it well, O kin.”
 
 “Indeed, show it to the fullest. The pride and martial prowess of the People of Shudraq—the brave warriors who once rode side by side with the Emperor hailed as the Warrior Emperor and mowed down every foe before them.”
 
-Drifting in and out of sleep, a heavy languor settled over him as though he were floating in warm water.
+As he drifted in and out of sleep, he felt heavy with languor, as though he were floating in lukewarm water.
 
 Filtering through that haze were the voices of a man and a woman brimming with vigor.
 
@@ -66,7 +66,7 @@ Beyond the man and woman to whom those voices belonged, he could hear the breath
 
 He felt the presence of a crowd—of a great many human beings.
 
-He felt something hot—a burning fervor radiating from a great many people.
+From a crowd—from a great many human beings—he felt something hot, so hot, something like fervor.
 
 Feeling all of it swell so strangely, with himself at its center—
 
@@ -88,11 +88,11 @@ He had once read in some book about a method of torture where a towel was placed
 
 “Th-there’s nothing I can tell you…!”
 
-“Ooh, Su is awake. Back on your feet—Uu is relieved too.”
+“Ooh, Su is awake. You’re better. Uu’s relieved too.”
 
 “Ah, huh…?”
 
-Hearing a voice far too young to belong to a torturer, Subaru shook his head sideways in surprise. The cloth draped over his face slipped off, restoring his field of vision.
+At the sound of a voice far too young for a torturer, Subaru turned his head to the side in surprise. The cloth draped over his face slipped aside, restoring his field of vision.
 
 Evidently it had not been torture after all; in his cleared sight, the sky peeked faintly through a canopy of broad tree leaves. And popping her face into view as if to block out that sky was—
 
@@ -116,23 +116,23 @@ Granted, judging by that beaming smile, they were on friendly terms this time ar
 
 To make the People of Shudraq recognize them, they had challenged the Rite of Blood and Life.
 
-A coming-of-age ritual passed down among the Shudraq to prove oneself a full-fledged warrior. Subaru and Abel, who had been locked up right alongside him, had tackled it together as a pair.
+It was a coming-of-age rite handed down among the Shudraq, a way to earn recognition as a full-fledged member. Subaru and Abel, who had been taken prisoner just as he had, had tackled it together.
 
 Their opponent in that ritual had been Elgina, the giant snake witchbeast inhabiting the Buddheim Jungle.
 
 At the risk of their lives, Subaru and Abel had somehow attempted to break the giant snake’s horn—
 
-“…No good. Maybe because I was so out of my head at the time, I can’t remember the second half at all. If I survived, does that mean Abel pulled something off at the end…?”
+“…No good. Maybe I was so caught up in it that I can’t remember the second half at all. If I survived, does that mean Abel managed to pull something off for me…?”
 
 “——? Su doesn’t remember? Mi was howling with laughter.”
 
 “Howling with laughter—at how pathetic I looked? Give me a break… wait.”
 
-Grimacing at a head-tilting Utakata, Subaru braced himself to push his upper body upright. Halfway through planting his right hand against the floor, a bizarre sensation stopped him cold.
+Subaru grimaced as Utakata tilted her head, then braced himself to sit up. As he planted his right hand on the floor, he felt something odd.
 
 It was not the sort of oddness that came from the floor being wet or having something hard lying on it. It felt as though the cause lay somewhere far more fundamental.
 
-Put plainly, the strange sensation felt like it was coming not from the floor, and instead from Subaru’s own arm.
+Put plainly, the floor didn’t feel like the problem. It felt as though the trouble lay in Subaru’s own arm.
 
 “—. Um, Utakata-san? Is there, uh, something going on with my right hand?”
 
@@ -140,7 +140,7 @@ Put plainly, the strange sensation felt like it was coming not from the floor, a
 
 “Went *squelch-squelch* and then *fwoosh*?!”
 
-Strung along by sound effects that inspired nothing except dread, Subaru’s eyes flew wide.
+Subaru’s eyes flew wide at that string of sound effects, none of which boded well.
 
 Taking several deep breaths to brace himself mentally first, he steeled his resolve. First, he turned his head toward his left hand. Three fingers were broken. It hurt, yet it was a relief.
 
@@ -152,37 +152,37 @@ For a second, the state of it was so bizarre he thought his eyes had to be playi
 
 Originally, hideous black mottled markings had run across Subaru’s right arm—an aftereffect of his clash with the Sin Archbishop of Lust in the Watergate City of Priestella.
 
-Capella of Lust had proclaimed her own blood to be dragon’s blood and doused both Subaru and Crusch in it. As a result, Crusch had been left with an unhealing affliction, while Subaru—as if taking part of the hideous blood coursing through her body onto himself—had been branded with pitch-black markings across his right arm.
+Capella of Lust had grandly proclaimed her own blood to be dragon’s blood and doused both Subaru and Crusch in it. As a result, Crusch had been left with a wound that would not heal, while Subaru had been branded with pitch-black markings across his right arm, as though he’d taken on the hideous blood coursing through her body.
 
-Still, because it caused no ill effects beyond its appearance, Subaru normally hid it under long sleeves and had never made a big deal out of it.
+Still, because it caused no ill effects beyond its appearance, Subaru normally hid it under long sleeves and had shown no particular sign that it still bothered him.
 
 Yet those black markings—
 
 “————”
 
-Were no longer mere markings—not by a long shot.
+Were packed so thickly together that you could hardly call them markings at all.
 
-Subaru’s right arm, from his fingertips to his wrist, and halfway up his forearm from wrist to elbow, was dyed pitch-black as though he had pulled on a black glove.
+From his fingertips to his wrist, and then about halfway from his wrist to his elbow, Subaru’s right arm was dyed pitch-black, as though he had pulled on a black glove.
 
 Swallowing hard, Subaru gingerly reached out with his left hand to touch that black right hand.
 
-Against his left hand, it felt spongy and elastic, whereas the sensation of being touched barely registered in his right hand at all. His right hand felt as though it were encased in a thick rubber glove, its movements sluggish—
+Against his left hand, it felt spongy and elastic, whereas the sensation of being touched barely registered in his right hand at all. His right hand felt as though it were inside a rubber glove, its movements sluggish—
 
 “…Wait, could this be—”
 
-To test the hunch prickling at his mind, Subaru dug the nails of his left hand firmly into his black right hand. Pressing his fingers in deep, he scraped upward as if scratching at it.
+To pin down what felt wrong, Subaru dug the nails of his left hand firmly into his black right hand. He pressed his fingers in and dragged them as if to scratch it.
 
-Whereupon the black layer covering his right hand flaked right off in a chunk, like dried mud peeling away from a wall.
+Whereupon the black layer covering his right hand flaked right off in a chunk, like a piece peeling off an earthen wall.
 
-Yelping “Bwuh?!” in shock, Subaru wedged his fingers into the gap where it had peeled and began stripping it off like a man possessed; before long, every bit of the black coating from his fingertips to his forearm had sloughed away, revealing a clean, brand-new right hand of Natsuki Subaru underneath.
+Yelping “Bwuh?!” in shock, Subaru wedged his fingers into the gap where it had peeled and set to stripping it off like a man possessed. Before long, all the black markings from his fingertips to his forearm came away, and there underneath, clean and brand-new, was Natsuki Subaru’s right hand.
 
-“Wh-what in the world is thiiiiis?!”
+“Wh-what in the world is thiiiiis—?!”
 
 “Ukyan?!”
 
 Staring at the shocking phenomenon that had just unfolded on his own body, Subaru let out a shriek. Startled by the volume of his voice, Utakata landed flat on her backside.
 
-Yet Subaru had no room to spare to offer a hand to the fallen girl.
+But Subaru himself was in no state to offer the fallen girl a hand.
 
 “Wh-wh-what… what is going on with my hand?! This is… my hand, right?”
 
@@ -206,21 +206,21 @@ This was the man’s voice—namely—
 
 Snorting as he said that was Abel, whose ever-present masked figure had grown quite familiar by now.
 
-Having challenged the Rite of Blood and Life alongside Subaru, he had evidently survived the battle with Elgina without dying. Or rather, Subaru owed his own survival to the man.
+Having challenged the Rite of Blood and Life alongside Subaru, he had evidently survived the battle with Elgina without dying. Or perhaps it would be more accurate to say Subaru owed his own survival to the man.
 
 In all likelihood, Abel was the one who had finished Elgina off.
 
 “—Hm. What happened to that right arm of yours? Have you done away with that hideous look?”
 
-“Could you stop making it sound like I can swap the color scheme of my right arm at will? This isn’t a Western RPG character creation screen, I don’t have that kind of customization freedom. …When I scratched at the black part, it peeled clean off. Right, Utakata?”
+“Could you stop making it sound like I can swap the color scheme of my right hand at will? This isn’t a Western game’s character creation screen. I don’t have that kind of freedom. …When I scratched at the black part, it peeled clean off. Right, Utakata?”
 
 “Yeah, yeah! Su’s right hand peeled right off in chunks! Super gross!”
 
-“I mean, I get why you’d say that, except still!”
+“Yeah, I get it, but still!”
 
 His cheek twitching at Utakata’s blunt assessment, Subaru held his right hand out toward Abel. Examining the unharmed right hand from several angles, Abel murmured, “I see.”
 
-“In any case, if it has returned to normal, it matters not. I never imagined you would punch the beast together with the magic-sealing stone ring itself. When your hand was blown clean off from the wrist down, I thought you were beyond saving.”
+“In any case, if it has returned to normal, it matters not. I never imagined you would strike the beast, magic-sealing stone ring and all. When you lost everything past your wrist, I thought you were beyond saving.”
 
 “Hold it, hold it, hold it—are you telling me a horror story right now? Whose hand got blown off from the wrist down?!”
 
@@ -234,11 +234,11 @@ A chill ran down Subaru’s spine at their matching answers as he stared down at
 
 “C-come on now, quit pulling my leg. If it was gone, then what’s this right hand right here?”
 
-“That was the hideous and bizarre phenomenon I witnessed. With your hand gone, I forced you to spit out your words while you were on the verge of death. I expected you to expire shortly thereafter… only for a black ooze to well forth from your stump.”
+“That was the hideous and bizarre phenomenon I witnessed. With your arm gone, I forced you to spit out your words while you were on the verge of death. I expected you to expire shortly thereafter… only for a black ooze to well forth from where your hand had been.”
 
 “B-black ooze…?”
 
-“In the blink of an eye, it took the shape of an arm and became a blackened limb. If you mean to ask what happened, I ought to be the one asking you what trick you pulled.”
+“In the blink of an eye, it took the shape of an arm and became a black arm. If you mean to ask what happened, I ought to be the one asking you what you meant by it.”
 
 Skewered by that sharp gaze, Subaru choked on his breath.
 
@@ -260,7 +260,7 @@ Why it had happened here and now—
 
 Across Subaru’s aching body, the broken fingers on his left hand were still broken just as he had checked a moment ago, and the wound near his shoulder blade on his back, an unfamiliar burn along the side of his neck, and countless bruises all over remained completely unhealed.
 
-In dead earnest, only the injury to his right hand had been regenerated—raising the distinct possibility that because the black markings had resided on his right arm, only his right arm had been restored.
+It really had healed only the injury to his right hand. For all he knew, it had passed over all his other injuries because that hand was where the black markings had been.
 
 “And since the markings on my right hand disappeared along with it, it probably won’t ever do that again… Not that I could blow my right hand off a second time just to test it anyway.”
 
@@ -272,13 +272,13 @@ Pulling a sour face as he muttered that reply, Subaru let out a sudden “Ah.”
 
 He had been leisurely turning the anomaly of his right hand over in his head and confirming that Abel was in one piece, only to remember what had to take top priority over everything else.
 
-If his participation in the Rite of Blood and Life and its completion had carried on without his dying, that meant time had continued to flow while Subaru was unconscious.
+If he had gone through the Rite of Blood and Life to the end without dying, that meant time had continued to flow while Subaru was unconscious.
 
 Which meant several more hours had passed since then—
 
-“—Rem. That’s right, Rem! I can’t be sitting around like this, Rem is…”
+“—Rem. That’s right, Rem! I can’t be sitting around like this. I have to get Rem…”
 
-His original objective: bringing back Rem, whom he had been forced to leave behind.
+His original objective: bringing back Rem, whom he had ended up leaving behind.
 
 He had challenged the Rite of Blood and Life for that exact purpose; if the passage of time cost him his chance to save her, the entire meaning of throwing himself into that life-or-death battle would be lost.
 
@@ -288,9 +288,9 @@ He had challenged the Rite of Blood and Life for that exact purpose; if the pass
 
 Driven by surging impatience, Subaru shifted his weight to scramble down from his bed.
 
-Only now did he notice that he had apparently been laid inside a peculiar bed—a palanquin-like wooden box assembled from logs—and carried outside the buildings.
+Only now did he notice that he had apparently been laid inside a peculiar bed—a palanquin-like wooden box assembled from logs—and carried out of the building.
 
-The moment he hopped down from it with too much momentum, a searing jolt of pain tore through his entire body, wringing a groan from his throat.
+The moment he jumped down from it in a rush, a searing jolt of pain tore through his entire body, wringing a groan from his throat.
 
 “Gah, *hah*…!”
 
@@ -300,13 +300,13 @@ The moment he hopped down from it with too much momentum, a searing jolt of pain
 
 Looking down at Subaru as he crumpled to his knees in agony, Abel let his cold voice fall upon him.
 
-As if to bear out Abel’s words, Subaru noticed a sensation deep within his core—as though something vital were slowly seeping out of him.
+As if to bear out Abel’s words, Subaru noticed a sensation deep within his core—as though something were slowly seeping out of him.
 
 Acquainted with fatal pain many times over, Subaru recognized this immediately as a danger signal.
 
-Like a balloon or a bucket punctured where it must never be pierced, the water or air keeping him inflated was steadily leaking away—
+He felt like a balloon or a bucket with a hole where no hole should ever be, the water or air that kept him full steadily leaking away—
 
-“Even so, Rem…”
+“But I have to get Rem…”
 
 “—. Even in this state, you concern yourself with the woman rather than yourself. Very well. I knew as much already. It is what you wished for even when your right hand was gone.”
 
@@ -322,7 +322,7 @@ Letting out an exasperated sigh at Subaru’s words, Abel gave a jerk of his chi
 
 “No, I can manage… If I leaned on your shoulder, Utakata, the height difference would probably make it even rougher on me.”
 
-Offering a wry smile to Utakata as she peered up into his face with concern.
+He gave Utakata a wry smile as she peered up into his face with concern.
 
 Subaru took a deep breath and somehow forced himself upright. Dragging his feet, he caught up to Abel walking ahead of him.
 
@@ -336,7 +336,7 @@ And then—
 
 “—Look.”
 
-Following the small jerk of the man’s chin once more, Subaru raised his head.
+The man gave another small jerk of his chin, and Subaru obeyed and raised his head.
 
 Lifting his gaze, Subaru took in the sight spread out below the high ground, and his jaw dropped open.
 
@@ -352,23 +352,23 @@ Black smoke billowed into the sky from an encampment wrapped in flames—the fie
 
 “—Hk!!”
 
-Raising fierce war cries and singing an unfamiliar song high and clear were the brown-skinned female warriors with bows slung over their backs, racing freely across the length and breadth of the battlefield.
+The ones raising fierce war cries or singing an unfamiliar song high and clear were the brown-skinned female warriors with bows slung over their backs, racing freely across the length and breadth of the battlefield.
 
-Caught in a surprise attack by the People of Shudraq, the imperial soldiers’ encampment had been plunged into utter ruin; stripped of any means of organized resistance, the imperial soldiers could only scatter in panic and be cut down one after another.
+Caught in a surprise attack by the People of Shudraq, the imperial soldiers’ encampment had been plunged into utter ruin; stripped of any means of resistance, the imperial soldiers could only scatter in panic and be cut down one after another.
 
 “This… is…”
 
-“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout.—An unsightly display for those who call themselves Sword Wolves.”
+“Seize the offensive, strip them of their weapons, burn their medical supplies, and pierce their commander through. Once a force loses its fingers and its head, naught remains save to turn tail and flee in blind rout.—An unsightly display for Sword Wolves.”
 
 “————”
 
 Far below, driven before the black smoke and the heavy bows, imperial soldiers could be seen fleeing for their lives in desperate disarray.
 
-Yet there was no escaping the People of Shudraq, who made their living hunting beasts through the dense forest. Loosed by eyes that could see far into the distance, their arrows struck home with unerring accuracy through the hearts of the soldiers running with their backs turned.
+Yet there was no escaping the People of Shudraq, who made their living hunting beasts in the forest. The women could see far into the distance, and their arrows struck the fleeing soldiers squarely through the heart as they ran with their backs turned.
 
 How many had managed to escape? How many had survived?
 
-How many had died down there?
+Just how many had died?
 
 “How could…!”
 
@@ -380,13 +380,13 @@ Unable to stomach that, Subaru lunged upright and seized Abel by the collar.
 
 Grabbing Abel with his newly restored right arm, he glared into the man’s eyes from inches away.
 
-“I wished for this, you say?! For a sight like this?! Don’t give me that bull—”
+“You say I wished for this? For this, for a sight like this?! Don’t give me that bull…”
 
 “—Then did you imagine your wish would be granted without bloodshed?”
 
 “—Hk.”
 
-Into Subaru, who had tried to tear into him in a surge of fury, Abel bit straight back. Carved apart by the razor edge of that tongue, Subaru could not find a single word to say in return.
+Subaru tried to snap at him in his fury, but Abel snapped right back. Carved apart by the razor edge of that tongue, Subaru could not find a single word to say in return.
 
 “————”
 
@@ -400,17 +400,17 @@ Because—
 
 “—Ah.”
 
-“An absurd notion. A foolish, incorrigible delusion. Did you genuinely believe that so long as you bled yourself, you could halt third parties locked in conflict from shedding blood? That is a hero-fantasy even more warped in nature than that laughable hero-craving you wear on your sleeve.”
+“An absurd notion. A foolish, incorrigible delusion. Did you genuinely believe that so long as you bled yourself, you could stop other people from fighting each other? That is a hero-fantasy even more warped in nature than that laughable hero-craving you wear on your sleeve.”
 
 “————”
 
 “You are human, Natsuki Subaru. Neither a hero nor a sage. Therefore, whether you are present or not, human beings will shed blood, lose their lives, and repeat the cycle of taking and being taken from.”
 
-Still held by the collar, Abel battered a strength-drained Subaru mercilessly with his words.
+Still held by the collar, Abel battered Subaru mercilessly with his words as Subaru’s strength drained away.
 
 Struck by every syllable, Subaru’s teeth chattered as he shook his head from side to side in denial.
 
-Perhaps that really was how the world worked.
+It was probably true.
 
 An undeniable fact. He understood that in his head. Even so, Subaru could not swallow it.
 
@@ -426,27 +426,27 @@ He could not accept the ways and common sense of the battlefield as normal.
 
 Strength draining from his fingers, Subaru sank back to his knees on the spot, unable to comprehend Abel.
 
-This was the man who had challenged the Rite of Blood and Life beside him and presumably helped snatch victory from it. Their conversational tempo meshed surprisingly well, and their chemistry was hardly bad. Yet Subaru had no idea what went on inside his head.
+This was the man who had challenged the Rite of Blood and Life beside him and had presumably snatched victory from it. Their conversational tempo meshed surprisingly well, and he thought they got along well enough. Yet Subaru had no idea what went on inside his head.
 
-And how could he?—How could anyone come to understand someone who would not even show his own face?
+Of course.—How could he and a man who would not even show his face ever come to understand each other like that?
 
-“How am I supposed to understand a guy who won’t even show his face…”
+“A guy who won’t even show his face… how am I supposed to…”
 
 “My face, is it.—Then I shall show you.”
 
 Subaru was not even given time to let out a “Huh?” of surprise.
 
-Hearing Subaru’s desperate, barely audible protest, Abel raised a hand to his own face. And as his fingers undid the ragged knot of the cloth mask wrapped around his head, a gust of wind blew across the bluff.
+Hearing Subaru’s desperate protest, faint as a mosquito’s whine, Abel raised a hand to his own face. And as his fingers undid the knot in the rag wrapped around his face as a mask, the wind blew.
 
 Caught by the strong wind, the mask whipped free and sailed into the air.
 
-Flying, flying, it soared out over the encampment-turned-battlefield, riding the wind bound for the distant horizon farther and farther away—
+Flying, flying, it soared out over the encampment-turned-battlefield, riding the wind into the distance, flying on and on, farther and farther away—
 
 “Perhaps it will fly all the way to the imperial capital.—To the capital where stands the throne upon which I ought to sit.”
 
 “————”
 
-Watching the scrap of cloth carried off by the wind, Abel spoke those grand words as if they were the simplest truth.
+Watching the scrap of cloth carried off by the wind, Abel made that grand pronouncement.
 
 Beholding the man’s newly bared face, Subaru quietly held his breath, unable to tear his eyes away.
 
@@ -454,11 +454,11 @@ He was a striking, black-haired young man with arrestingly long, narrow eyes.
 
 Several years older than Subaru, he looked to be in his early-to-mid twenties. His features were so finely chiseled they stole the eye; although his hair was disheveled and his cheeks smudged with dirt from his days spent in the forest and the settlement, even that only served to accentuate his natural good looks.
 
-Set atop slender, long limbs and a lean frame, that face gave him the complete, unmistakable presence of a peerless beauty.
+With that face, long, slender limbs, and a lean torso, he looked every inch the handsome man.
 
-Yet the single most defining feature of the man remained those dark eyes of his.
+Yet the single most defining feature of the man remained those black eyes of his.
 
-A piercing gaze accompanied by an overwhelming aura and majesty that seemed to command every living thing it fell upon to prostrate itself.
+His piercing gaze carried such force of will and such an imposing presence that anyone who met it seemed bound to fall prostrate.
 
 Turned squarely upon him from dead ahead, that gaze made Subaru—already on his knees—feel rooted to the spot for reasons wholly apart from his wounds or exhaustion.
 
@@ -488,7 +488,7 @@ Turning his head reflexively toward it, he saw a figure striding their way while
 
 Softening her bellicose expression into an approachable grin, Mizelda spoke.
 
-“The subjugation of the camp is complete. Our losses were minimal, and… Oho? Abel, this is the first I have seen your face, and what a handsome fellow you are…”
+“The camp is secured. Our losses were minimal, and… Oho? Abel, this is the first I have seen your face, and what a handsome fellow you are…”
 
 “Mizelda-san…”
 
@@ -500,7 +500,7 @@ It was a warm smile offered as a parting gift to a living man standing at death�
 
 That she could speak to him so brightly all the same could only be chalked up to the difference in their views of life and death.
 
-Still, what she did next immediately made clear that her difference in worldview was not the only reason Mizelda was smiling.
+What Mizelda did next made it clear at once that their different views of life and death were only part of the reason she was smiling.
 
 “Holly, bring her over here.”
 
@@ -510,17 +510,17 @@ When Mizelda looked back over her shoulder and called out, a cheerful, unhurried
 
 Lumbering steadily toward them was the woman with her hair dyed yellow who had carried that enormous boulder with effortless ease—the girl called Holly.
 
-And cradled under the arm of the beaming Holly was—
+And held in the arms of the beaming Holly was—
 
 “Mustn’t thrash arooound~. Poor Kuna still hasn’t woken up after getting sent flyiiing~.”
 
 “You are doing whatever you please…! Please let go of me! What do you intend to do with me?!”
 
-“Geez, what a handful of a girl who won’t listen to a word people saaay~.”
+“Oh, this girl’s a handful. She won’t listen to a word I saaay~.”
 
-Beneath Holly’s troubled expression, a girl was twisting and struggling inside her arm.
+Holly wore a troubled look as a girl twisted and struggled in her arms.
 
-With blue hair and lovely features flushed with anger, she was the very girl Subaru had wanted most to see, to hear, and to reunite with right here and now—
+With blue hair and lovely features flushed with anger, she was the girl Subaru had wanted most to see, whose voice he had wanted most to hear, and with whom he had wanted most to be reunited, right here and now—
 
 “—Rem!”
 
@@ -528,7 +528,7 @@ In that instant, forgetting the ruin of his own body, the awe he had felt toward
 
 His pace was agonizingly slow. Because jumping straight off the boulder might accidentally kill him on impact, he had to scramble down and drag his feet along at a pace slower than a child’s trot.
 
-Making his way over to Rem in Holly’s arms—
+And then Subaru made his way over to Rem in Holly’s arms—
 
 “You are…”
 
@@ -542,15 +542,15 @@ With a sharp *smack* echoing across the bluff, Holly, Mizelda, and even Utakata 
 
 Yet he did not fly back. Nor, having been struck, did he voice a single complaint asking why.
 
-He had no complaint anywhere in him.
+He had no complaint at all.
 
 Because Rem was alive right here, speaking to him—and that alone was enough.
 
 “Rem…”
 
-“—Hk, you really are thoroughly—”
+“—Hk, there is no end to your—”
 
-Slapped hard across the cheek, Subaru paid it no mind and pulled Rem’s body into a tight embrace. Snatched out of Holly’s hold and drawn against Subaru’s chest, Rem blinked in surprise before flushing crimson with anger.
+Slapped hard across the cheek, Subaru paid it no mind and pulled Rem’s body into a tight embrace. When he drew her against his chest, all but snatching her from Holly’s arms, Rem was startled, then flushed crimson with anger.
 
 Balling her fist to drive a crushing blow straight into him—
 
@@ -562,7 +562,7 @@ Before she could deliver the finishing blow to Subaru’s body, she seemed to no
 
 With relief draining the last of his strength, Subaru slumped to the ground on the spot. Still held in his arms, Rem lost her voice at the sight of the injuries covering Subaru’s body—his shoulder, his torso, his legs, and his broken left hand.
 
-“…Well, the left hand was broken by you, Rem.”
+“…Well, you’re the one who broke my left hand, Rem, remember?”
 
 “I know that full well! Even so, all these other wounds… With wounds like these, you will die, you know! Unless they are treated immediately…”
 
@@ -574,7 +574,7 @@ At the finality in her tone, Rem involuntarily jerked her head up with an “Eh?
 
 Meeting Rem’s gaze, Mizelda slowly shook her head from side to side.
 
-“Subaru’s wounds run deep; they are not something that will mend with treatment. Sheer willpower has kept him standing until now, and even that will soon give out.”
+“Subaru’s wounds run deep; they are not something that will mend with treatment. Sheer willpower has kept him going until now. Even that will likely give out soon.”
 
 “Give out… why would that happen so suddenly…!”
 
@@ -592,15 +592,15 @@ Rem’s breath caught with a sharp gasp, while Subaru, unable even to hold his h
 
 While Mizelda’s straightforward words of trust made him happy, a part of him resented them too.
 
-Because Subaru himself knew better than anyone that their assessment was dead on the mark. Which meant he was about to saddle Rem right here with a needless burden, making her steps heavier still.
+Because Subaru himself knew their judgment and what they had said were right. Which meant he was about to saddle Rem right here with a needless burden, making her steps heavier still.
 
 Making feet that were already hard enough to move even heavier—
 
-“Why… why are you like this…?”
+“Why… why would you…?”
 
 With no strength left even to keep his neck upright, Subaru heard Rem’s voice fall from above.
 
-He realized both that Rem’s voice was trembling, and that before he knew it, instead of Subaru holding Rem in his arms, it was Rem’s arms supporting his collapsing weight.
+He realized her voice was trembling. And somewhere along the way, Rem, the one he had been holding, had ended up supporting him in her arms.
 
 Her pale-blue eyes wavering, Rem looked down at Subaru with a mixture of doubt, distrust, and sorrow.
 
@@ -608,13 +608,13 @@ Her pale-blue eyes wavering, Rem looked down at Subaru with a mixture of doubt, 
 
 “————”
 
-“Why do you do this?”
+“Why would you do all this?”
 
 She was asking him. Why he would go to such lengths.
 
-He remembered having been asked this exact question once before.
+He remembered being asked a question like this once before.
 
-Asked the very same thing by someone precious to him, what had Subaru answered back then?
+A girl dear to him had asked him in much the same way. What had he answered back then?
 
 His memory was growing hazy, his consciousness slipping away, and he could not quite recall the words.
 
@@ -630,31 +630,31 @@ Because that was what she had asked him.
 
 “I want you… to smile. …That’s all I need.”
 
-Surrounded by so much love, standing in the same place as the people she cherished most, he wanted her to smile.
+He wanted her, surrounded by so much love and there with the people she loved dearly, to smile.
 
 Like a flower coming into bloom, like a cloudless blue sky, like the stars shining dazzlingly far, far across the heavens, he wanted her to smile.
 
-He just wanted her to smile.
+He just wanted her to smile. For you to smile.
 
 “————”
 
-“—Eh? Wait, please wait a moment…!”
+“—Eh? Wait a moment, please wait…!”
 
-Limply, the remaining strength ebbed slowly out of Subaru’s body.
+Subaru went limp as the strength slowly drained from his body.
 
-His head drooped, his neck no longer able to support its weight, and his upper body began to sag sideways. Pulling him tightly against her on reflex, Rem called out to Subaru with his head resting right beside hers.
+His head drooped, his neck no longer able to support its weight, and his upper body began to sag. Rem pulled him tightly against her on reflex and called out to Subaru, whose head was now right beside hers.
 
 There was no answer.
 
-“—To our kin, peace to the spirit of a warrior.”
+“—Peace to our kin, peace to a warrior’s spirit.”
 
-Straightening her posture, Mizelda wove a song of respect and sending-off from her lips.
+Mizelda straightened her back and gave voice to her respect, lending it weight with a song.
 
 Following Mizelda’s lead, Holly, Utakata, and the other People of Shudraq—the very warriors who had been singing the song of victory down on the battlefield—joined their voices to hers.
 
-It was the requiem sending off a warrior who had fought to the very end and fulfilled his pride—
+It was the requiem sending off a warrior who had fought to the very end and done his pride justice—
 
-“Please, wait. This… but I… this man…”
+“Wait, please. No… but I… this man…!”
 
 Sent off by the requiem, Subaru was slowly letting go of his life. Looking down at Subaru’s peaceful face, Rem shook her head desperately from side to side.
 
@@ -666,15 +666,15 @@ Even the words he had spoken to her had not truly answered the question Rem want
 
 Yet knowing that if things ended here, that answer would be lost forever—
 
-“Please, not in a place like this—please do not die, please do not die, please do not die…”
+“Please, not in a place like this, do not die, do not die, do not die…”
 
-Her very soul cried out that she must not lose this man here—this man who, even while clad in an unbearable, hideous stench she instinctively wanted to recoil from, had looked upon Rem to the bitter end with eyes overflowing with tenderness.
+Her very soul cried out that she must not lose this man here—this man who, even while clad in an unbearable, hideous stench she instinctively wanted to recoil from, had looked on her with seemingly boundless tenderness.
 
 Driven by that cry, Rem bit her lip hard, wishing desperately for salvation—
 
 “Aah-uuh?”
 
-Suddenly, alongside a child’s soft coo, she felt a small hand rest upon her shoulder.
+Suddenly, with a child’s low, wordless murmur, she felt a hand rest on her shoulder.
 
 “—Ah.”
 
@@ -686,27 +686,27 @@ Then, as the girl let out a soft “Uah-uuh”—
 
 Steadily, a warm sensation began flowing into Rem from the shoulder the girl was touching.
 
-Soft and gentle, it made the depths of her chest ache with a tingling warmth; Rem’s breathing grew tight, and before she knew it, she could no longer hold back the tears spilling down her cheeks.
+The feeling was soft, with a growing tickle deep in her chest; Rem’s breathing grew tight, and before she knew it, she could no longer hold back the tears spilling down her cheeks.
 
-What flowed from the girl’s palm was awakening an unfamiliar sensation deep inside Rem herself.
+What flowed from the girl’s palm was stirring a strange sensation already there within Rem.
 
-She could not keep holding that swelling warmth inside her. Obeying the instinct telling her she had to pour it out somewhere, Rem released it from her whole being.
+She could not keep holding that swelling sensation inside her. Obeying the instinct telling her she had to pour it out somewhere, Rem poured it out of her whole body.
 
-Traveling from the girl’s touching palm, it brimmed over through Rem, and flowed straight into—
+It traveled from the girl’s palm where it touched her, overflowed from Rem, and kept going—
 
 “————”
 
-The body of Subaru, whom she held tight in her arms on the verge of letting go of his life.
+It flowed into Subaru’s body as she held him tight, just as he was about to let go of his life.
 
 “—I see, healing magic. Now this, even I did not foresee.”
 
 “Eh…?”
 
-Not even understanding what she herself was doing, Rem heard a man’s voice strike her ears. Raising her head, she saw the black-haired man with his arms folded, narrowing his eyes as he watched them.
+Rem could not make sense of what was happening or of what she herself was doing when a man’s voice broke in. Raising her head, she saw the black-haired man with his arms folded, narrowing his eyes as he watched them.
 
-She parted her lips to ask him what he meant—
+She started to open her mouth to ask him—
 
-“Keep your mouth shut, woman. That power, unconscious even to you, is a kind of miracle activating only because the right conditions have aligned. Let your focus slip, and the activation will break and lose its effect.”
+“Keep your mouth shut, woman. What you are doing without even realizing it is a kind of miracle, triggered only because the right conditions have fallen into place. Let your focus slip, and it will cut out and lose its effect.”
 
 “————”
 
@@ -716,19 +716,19 @@ The man’s words carried an undeniable weight, and Rem closed her mouth without
 
 Doing as the man said, she poured all her concentration into channeling that warmth into Subaru’s body inside her arms.
 
-What sort of power this warmth held, Rem herself did not know. Only that the breath that had been fading away in her arms was faintly regaining its strength.
+Rem herself had no idea what effect this warmth could have. All she knew was that the breath in her arms, which had seemed bound to fade away, was growing a little stronger.
 
 For Rem right now, that alone was enough.
 
-“…Right now, I still do not understand what you are. Even so—”
+“…Right now, I still do not understand what you are. But…”
 
-Pausing after “Even so,” and hesitating over the words that followed, Rem closed her eyes.
+Pausing after “But,” and hesitating over the words that followed, Rem closed her eyes.
 
-Because when he had told her that he wanted her to be happy, those words had sounded like no lie.
+It was because his words, when he told her he wanted her to be happy, had not sounded like a lie.
 
 “Unless you stay alive, you will not be able to see me smile either, you know.”
 
-So she called out to him in a whisper.
+So she spoke to him, barely above a whisper.
 
 ***
 
@@ -736,17 +736,17 @@ So she called out to him in a whisper.
 
 “————”
 
-With his arms folded as he looked down upon the scene, the man—who had given his name as Vincent Abellux—let out a quiet sigh at Subaru, who had tethered his nearly severed thread of life back together.
+With his arms folded as he looked down upon the scene, the man—who had given his name as Vincent Abellux—let out a sigh at Subaru, who had come so close to death and pulled through.
 
 What a man with the devil’s own luck, he thought. On the brink of death, he had won the hearts of the People of Shudraq, reclaimed what he wished to reclaim, and even snatched his own life back from the jaws of death to boot.
 
-One might almost suspect he had calculated from the start that reclaiming that blue-haired girl—Rem—would save his own life in the end.
+One might almost suspect he had calculated that reclaiming that blue-haired girl—Rem—would save his own life in the end.
 
 “Were he that adroit, he would have had the broken fingers on his left hand healed first.”
 
-Leaving the fingers Rem had broken untouched, the man had covered himself in blood and mud simply to beg for her rescue.
+The fingers Rem had broken were still unhealed. Covered in blood and mud, he had begged to have her brought back.
 
-Had all of this been the fruit of cold calculation, it would have been worthy of being called uncanny generalship; yet the man gave off not the slightest air or presence of a master schemer.
+If he were capable of that kind of calculation, it would indeed be uncanny generalship. Yet there was no hint of the formidable presence or bearing of someone that clever.
 
 Indeed, there was not a single shred in him of the *hero* spoken of in rumors.
 
@@ -762,7 +762,7 @@ The unprecedented political upheaval that had befallen the mighty Sacred Vollach
 
 However—
 
-“Chancellor Berstetz, the turncoat Nine Divine Generals, and the foolish imperial soldiers who know not their pinnacle.”
+“Chancellor Berstetz, the Nine Divine Generals who turned their coats, and the foolish imperial soldiers who know not who stands at the summit.”
 
 Atop the hill swept by heat-laden winds, the man—Abel—turned to face the distant west, toward the imperial capital.
 
@@ -772,4 +772,4 @@ The heart of the Sacred Vollachian Empire, the imperial capital of Lupugana, whe
 
 And then—
 
-“Since you have gone to the trouble of surviving, you shall keep me company, Natsuki Subaru.—In order to take back the Vollachian Empire into my hands.”
+“Now that you have managed to survive, you shall join me, Natsuki Subaru.—To take the Vollachian Empire back into my own hands.”
