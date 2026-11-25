@@ -127,7 +127,7 @@ def check(run,normalize=False):
         if changed!=en:atomic_bytes(candidate,changed.encode());en=changed
     pins=json.loads((run/'pins.json').read_text()) if (run/'pins.json').exists() else []
     result=mechanical(source.read_text(),en,Path(data['final_path']).name,pins)
-    if data.get('pass')=='final':result['surface_warnings']=surface_warnings(run/'draft.md',candidate)
+    if data.get('pass')=='final':result['surface_warnings']=surface_warnings(run/'draft.md',candidate,run/'source_jp.md')
     result.update(schema=1,checked_utc=now(),candidate=candidate.relative_to(run).as_posix(),output_sha256=digest(candidate),source_sha256=data['source_sha256'],reference_sha256=data['reference_sha256'],profile_sha256=data['profile_sha256'],pins_sha256=digest(run/'pins.json') if (run/'pins.json').exists() else None,semantic_accuracy='not measured by this command')
     atomic_json(run/'checks.json',result)
     return result
@@ -401,16 +401,19 @@ def attest_final(run, data, role, agent, model, effort, unresolved, complete):
     return {'role': role, 'recorded': True, 'unresolved_material_issues': unresolved}
 
 
-def surface_warnings(draft, candidate):
-    """Cheap English read of changed blocks: fragment starts and missing end marks."""
+def surface_warnings(draft, candidate, source=None):
+    """Cheap English read of changed blocks: fragment starts and missing end marks.
+
+    A block whose Japanese ends in 、 legitimately leads into the next line, so it needs no end mark."""
     warnings = []
+    jp = jp_blocks(source.read_text()) if source else []
     for i, (a, b) in enumerate(zip(paragraphs(draft.read_text()), paragraphs(candidate.read_text()))):
         if a == b or i == 0 or b == '***':
             continue
         core = b.strip('*').lstrip('“‘(—…')
         if core[:1].islower():
             warnings.append({'block': i, 'reason': 'starts lowercase'})
-        if not re.search(r'[.!?…—”’)]\**$', b):
+        if not re.search(r'[.!?…—”’)]\**$', b) and not (i < len(jp) and jp[i].endswith('、')):
             warnings.append({'block': i, 'reason': 'no closing punctuation'})
     return warnings
 
