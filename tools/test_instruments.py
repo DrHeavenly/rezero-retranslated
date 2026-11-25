@@ -23,7 +23,7 @@ class ProductionTests(unittest.TestCase):
         self.patches=[patch.object(tr,'ROOT',self.root),patch.object(refs,'ROOT',self.root)]
         for p in self.patches:p.start()
         docs=self.root/'docs/translation';docs.mkdir(parents=True)
-        for n in tr.PROFILES+['acceptance-policy.json']:shutil.copyfile(PROJECT/'docs/translation'/n,docs/n)
+        for n in set(tr.PROFILES+tr.FINAL_PROFILES)|{'acceptance-policy.json'}:shutil.copyfile(PROJECT/'docs/translation'/n,docs/n)
         (self.root/'glossary').mkdir();(self.root/'glossary/aliases.json').write_text('{"Subaru":["スバル"]}')
         (self.root/'GLOSSARY.md').write_text('# Glossary\n\n## Voice notes\n- **Subaru** — informal.\n\n  Keep interruptions.\n- **Emilia** — warm.\n')
         (self.root/'REZERO_KNOWLEDGE_BASE.md').write_text('# Names\n\n## Cast\n- **Subaru** — spoiler text excluded from routine names.\n')
@@ -242,6 +242,68 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
         self.assertEqual(proc.returncode,0,proc.stderr)
         self.assertEqual(json.loads(proc.stdout),[False,True,entry['source_path'],False,False,False,False,False,False,False,False])
         self.assertFalse(ac.accepted(final,self.root))
+    def final_review(self,run,reviewed,changes=1):
+        (run/'reviewed.md').write_text(reviewed)
+        blocks=json.loads((run/'run.json').read_text())['blocks']
+        (run/'review.json').write_text(json.dumps({'coverage':{'english_read_first':True,'complete_source_read':True,'complete_source_comparison':True,'changes_rechecked':True,'blocks_compared':blocks},'changes':[{}]*changes,'unresolved':[]}))
+        tr.attest(run,'reviewer','sol-review','sol','high',0,True)
+    def final_check(self,run,final,decisions,agent='sol-check'):
+        tr.build_changes(run);(run/'check/final.md').write_text(final)
+        (run/'check/check.json').write_text(json.dumps({'coverage':{'blocks_listed':len(decisions),'blocks_checked':len(decisions),'complete':True},'decisions':decisions}))
+        tr.attest(run,'checker',agent,'sol','high',0,True)
+    def test_final_pass_from_receipt_keeps_writer_and_records_checker(self):
+        _,final=self.publish();before=final.read_text()
+        out=tr.prepare_final(self.raw,'fp');run=self.root/out['run'];self.assertEqual(out['seed'],'receipt')
+        self.assertEqual((run/'draft.md').read_text(),before);self.assertIn('[1] JP: スバル。\n[1] EN: Subaru.',(run/'aligned.md').read_text())
+        self.final_review(run,EN.replace('Subaru.','Subaru, then.'))
+        self.final_check(run,EN.replace('Subaru.','Subaru, then!'),[{'block':1,'decision':'amend'}])
+        tr.accept(run,True)
+        self.assertEqual(final.read_text(),EN.replace('Subaru.','Subaru, then!'));self.assertTrue(ac.accepted(final,self.root))
+        r=json.loads(ac.receipt_path(final).read_text())['evidence']
+        self.assertEqual((r['writer']['agent'],r['reviewer']['agent'],r['checker']['agent']),('writer-1','sol-review','sol-check'))
+        self.assertEqual((self.root/'archive/superseded/fp'/final.name).read_text(),before)
+    def test_final_pass_changes_lists_context(self):
+        self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        self.final_review(run,EN.replace('Subaru.','Subaru, then.'));self.assertEqual(tr.build_changes(run)['changed_blocks'],1)
+        text=(run/'check/changes.md').read_text();self.assertIn('## Block 1',text);self.assertIn('JP [0]: # Japanese title',text);self.assertIn('**Reviewed EN**: Subaru, then.',text)
+    def test_final_pass_without_changes_needs_no_checker(self):
+        _,final=self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        self.final_review(run,EN,0);self.assertEqual(tr.accept(run,True)['changed_blocks'],0);self.assertTrue(ac.accepted(final,self.root))
+    def test_final_pass_checker_must_be_fresh_and_exact(self):
+        self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        self.final_review(run,EN.replace('Subaru.','Subaru, then.'))
+        with self.assertRaisesRegex(ValueError,'fresh'):self.final_check(run,EN.replace('Subaru.','Subaru, then.'),[{'block':1,'decision':'keep'}],'sol-review')
+        (run/'check/final.md').write_text(EN.replace('Subaru.','Subaru, then.').replace('Test','Trial'))
+        with self.assertRaisesRegex(ValueError,'block 0'):tr.attest(run,'checker','sol-check','sol','high',0,True)
+        (run/'check/final.md').write_text(EN.replace('Subaru.','Subaru, then.'))
+        (run/'check/check.json').write_text(json.dumps({'coverage':{'blocks_listed':1,'blocks_checked':1,'complete':True},'decisions':[{'block':1,'decision':'revert'}]}))
+        with self.assertRaisesRegex(ValueError,'block 1'):tr.attest(run,'checker','sol-check','sol','high',0,True)
+        with self.assertRaises(ValueError):tr.accept(run,True)
+    def test_final_pass_rejects_incomplete_review_and_changed_seed(self):
+        _,final=self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        (run/'reviewed.md').write_text(EN);(run/'review.json').write_text(json.dumps({'coverage':{'english_read_first':True,'complete_source_read':True,'complete_source_comparison':False,'changes_rechecked':True,'blocks_compared':4},'changes':[]}))
+        with self.assertRaisesRegex(ValueError,'coverage'):tr.attest(run,'reviewer','sol-review','sol','high',0,True)
+        self.final_review(run,EN,0);final.write_text(EN.replace('Subaru.','Subaru!'))
+        with self.assertRaisesRegex(ValueError,'changed since'):tr.accept(run,True)
+    def test_final_pass_on_exception_updates_manifest_without_receipt(self):
+        final=ac.canonical_final(self.raw,self.root);final.parent.mkdir(parents=True);final.write_text(EN)
+        manifest=self.root/'docs/publication-exceptions.json'
+        manifest.write_text(json.dumps({'schema':1,'entries':[{'source_path':self.raw.relative_to(self.root).as_posix(),'final_path':final.relative_to(self.root).as_posix(),'source_sha256':ac.digest(self.raw),'output_sha256':ac.digest(final)}]}))
+        out=tr.prepare_final(self.raw,'fp');run=self.root/out['run'];self.assertEqual(out['seed'],'exception')
+        self.final_review(run,EN.replace('Subaru.','Subaru, then.'));self.final_check(run,EN.replace('Subaru.','Subaru, then.'),[{'block':1,'decision':'keep'}])
+        tr.accept(run,True);entry=json.loads(manifest.read_text())['entries'][0]
+        self.assertEqual(entry['output_sha256'],ac.digest(final));self.assertEqual(entry['last_final_pass']['run'],'translations/work/fp')
+        self.assertFalse(ac.receipt_path(final).exists());self.assertEqual(final.read_text(),EN.replace('Subaru.','Subaru, then.'))
+    def test_final_pass_needs_valid_provenance(self):
+        final=ac.canonical_final(self.raw,self.root);final.parent.mkdir(parents=True);final.write_text(EN)
+        with self.assertRaisesRegex(ValueError,'neither'):tr.prepare_final(self.raw,'fp')
+        final.unlink();run,final=self.publish();tr.revoke(final,'fixture')
+        with self.assertRaisesRegex(ValueError,'stale or revoked'):tr.prepare_final(self.raw,'fp')
+    def test_final_pass_surface_warnings(self):
+        self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        self.final_review(run,EN.replace('Subaru.','then Subaru'))
+        self.final_check(run,EN.replace('Subaru.','then Subaru'),[{'block':1,'decision':'keep'}])
+        reasons={w['reason'] for w in tr.check(run)['surface_warnings']};self.assertEqual(reasons,{'starts lowercase','no closing punctuation'})
     def test_skill_symlink(self):self.assertEqual((PROJECT/'.agents/skills').resolve(),(PROJECT/'.claude/skills').resolve())
 
 if __name__=='__main__':unittest.main(verbosity=2)

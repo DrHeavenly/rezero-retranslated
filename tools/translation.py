@@ -2,6 +2,8 @@
 """One production interface: prepare, attest, check, accept, revoke, status.
 
 Workers write draft.md/reviewed.md in a run. Only accept places a canonical final.
+Final-pass runs (prepare-final) seed draft.md from an accepted or exception-published
+final, add a nuance checker over the reviewer's changed blocks, and accept check/final.md.
 """
 from pathlib import Path
 import argparse
@@ -19,6 +21,7 @@ from jptext import is_divider, paragraphs, JP_CHAR
 import references
 
 PROFILES = ['01_translating.md', '02_revising.md', 'output.md']
+FINAL_PROFILES = ['03_final_pass.md', '03_final_check.md', 'output.md']
 WHOLE_WRITER_SCOPE = 'complete-translation-and-self-check'
 SEGMENT_WRITER_SCOPE = 'complete-assigned-segment-translation-and-self-check'
 ASSEMBLED_WRITER_SCOPE = 'assembled-complete-translation-with-segment-self-checks'
@@ -50,7 +53,7 @@ def run_data(run):
         if digest(run/'profiles'/name)!=h:raise ValueError('Run profile snapshot changed')
     return d,source
 
-def prepare(source,run_id=None,kind='production',include=(),exclude_references=()):
+def prepare(source,run_id=None,kind='production',include=(),exclude_references=(),profiles=PROFILES):
     source=source.resolve();final=canonical_final(source,ROOT)
     if not source.is_file():raise ValueError('Japanese source is missing')
     run_id=run_id or source.stem.removesuffix('_jp')+'-'+datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
@@ -66,10 +69,10 @@ def prepare(source,run_id=None,kind='production',include=(),exclude_references=(
     reference_data={'records':records,'matched_names':names,'selection':'lexical whole-record selection; targeted lookup required for missing facts'}
     if excluded:reference_data['explicitly_excluded_records']=excluded
     run.mkdir(parents=True);(run/'profiles').mkdir()
-    for name in PROFILES:shutil.copyfile(ROOT/'docs/translation'/name,run/'profiles'/name)
+    for name in profiles:shutil.copyfile(ROOT/'docs/translation'/name,run/'profiles'/name)
     (run/'references.md').write_text(references.render(records))
     atomic_json(run/'references.json',reference_data)
-    data={'schema':1,'kind':kind,'policy':POLICY,'created_utc':now(),'source_path':source.relative_to(ROOT).as_posix(),'source_sha256':digest(source),'final_path':final.relative_to(ROOT).as_posix(),'reference_sha256':digest(run/'references.md'),'profile_sha256':{name:digest(run/'profiles'/name) for name in PROFILES}}
+    data={'schema':1,'kind':kind,'policy':POLICY,'created_utc':now(),'source_path':source.relative_to(ROOT).as_posix(),'source_sha256':digest(source),'final_path':final.relative_to(ROOT).as_posix(),'reference_sha256':digest(run/'references.md'),'profile_sha256':{name:digest(run/'profiles'/name) for name in profiles}}
     atomic_json(run/'run.json',data)
     return {'run':run.relative_to(ROOT).as_posix(),'source':data['source_path'],'final':data['final_path'],'reference_records':len(records),'reference_words':len((run/'references.md').read_text().split())}
 
@@ -117,14 +120,15 @@ def mechanical(raw,en,final_name,pins=None):
 
 def check(run,normalize=False):
     data,source=run_data(run)
-    candidate=run/('reviewed.md' if (run/'reviewed.md').exists() else 'draft.md')
+    candidate=next(run/n for n in ['check/final.md','reviewed.md','draft.md'] if (run/n).exists() or n=='draft.md')
     en=candidate.read_text()
     if normalize:
         changed=re.sub(r"(?<=\w)'(?=\w)",'’',en).replace('...','…')
         if changed!=en:atomic_bytes(candidate,changed.encode());en=changed
     pins=json.loads((run/'pins.json').read_text()) if (run/'pins.json').exists() else []
     result=mechanical(source.read_text(),en,Path(data['final_path']).name,pins)
-    result.update(schema=1,checked_utc=now(),candidate=candidate.name,output_sha256=digest(candidate),source_sha256=data['source_sha256'],reference_sha256=data['reference_sha256'],profile_sha256=data['profile_sha256'],pins_sha256=digest(run/'pins.json') if (run/'pins.json').exists() else None,semantic_accuracy='not measured by this command')
+    if data.get('pass')=='final':result['surface_warnings']=surface_warnings(run/'draft.md',candidate)
+    result.update(schema=1,checked_utc=now(),candidate=candidate.relative_to(run).as_posix(),output_sha256=digest(candidate),source_sha256=data['source_sha256'],reference_sha256=data['reference_sha256'],profile_sha256=data['profile_sha256'],pins_sha256=digest(run/'pins.json') if (run/'pins.json').exists() else None,semantic_accuracy='not measured by this command')
     atomic_json(run/'checks.json',result)
     return result
 
@@ -161,6 +165,7 @@ def validate_writer_segments(run, data, source, model, effort):
 
 def attest(run,role,agent,model,effort,unresolved,complete,segmented=False):
     data,source=run_data(run)
+    if data.get('pass')=='final':return attest_final(run,data,role,agent,model,effort,unresolved,complete)
     if not complete:raise ValueError('Attest only after completing the entire assigned reading/comparison')
     if role not in ['writer','reviewer'] or not all(isinstance(v,str) and v.strip() for v in [agent,model,effort]):raise ValueError('Record the actual role, agent, model and effort')
     if unresolved<0:raise ValueError('Unresolved count cannot be negative')
@@ -215,6 +220,7 @@ def accept(run,replace=False,saved_repair=False):
     run=run.resolve()
     data,source=run_data(run)
     if data['kind']!='production':raise ValueError('Evaluation candidates cannot become production finals')
+    if data.get('pass')=='final':return accept_final(run,data,source,replace)
     result=check(run)
     if result['candidate']!='reviewed.md' or result['errors']:raise ValueError('Complete source review and passing mechanical checks required')
     if saved_repair:return accept_saved_repair(run,data,source,result,replace)
@@ -242,6 +248,238 @@ def accept(run,replace=False,saved_repair=False):
     data['accepted_utc']=receipt['accepted_utc'];data['accepted_output_sha256']=receipt['output_sha256'];atomic_json(run/'run.json',data)
     return {'accepted':data['final_path'],'receipt':receipt_path(final).relative_to(ROOT).as_posix()}
 
+# ---- Final pass: reviewer over an existing final, then a nuance checker on changed blocks ----
+
+FINAL_REVIEW_SCOPE = 'complete-final-pass-review'
+FINAL_CHECK_SCOPE = 'complete-changed-block-check'
+CHECK_FILES = {'source_jp.md': 'source_jp.md', 'input_en.md': 'draft.md', 'reviewed.md': 'reviewed.md',
+               'references.md': 'references.md', 'output.md': 'profiles/output.md',
+               '03_final_check.md': 'profiles/03_final_check.md'}
+
+
+def jp_blocks(text):
+    """Title line plus body units, so block N pairs with English paragraph N."""
+    return [s.strip() for s in text.splitlines() if s.strip()]
+
+
+def changed_blocks(a, b):
+    if len(a) != len(b):
+        raise ValueError('Block count changed; keep one English block per Japanese block')
+    return [i for i, (x, y) in enumerate(zip(a, b)) if x != y]
+
+
+def final_seed(final, data):
+    """The provenance a final pass builds on: a valid production receipt or an exact-byte exception."""
+    if receipt_path(final).exists():
+        if not accepted(final, ROOT):
+            raise ValueError('The final has a stale or revoked receipt; resolve it before a final pass')
+        receipt = json.loads(receipt_path(final).read_text())
+        return {'kind': 'receipt', 'final_sha256': digest(final), 'receipt_sha256': digest(receipt_path(final)),
+                'prior_run': receipt['evidence']['run'], 'writer': receipt['evidence']['writer']}
+    manifest = ROOT/'docs/publication-exceptions.json'
+    entries = json.loads(manifest.read_text())['entries'] if manifest.exists() else []
+    entry = next((x for x in entries if x['final_path'] == data['final_path']), None)
+    if not entry or entry['source_sha256'] != data['source_sha256'] or entry['output_sha256'] != digest(final):
+        raise ValueError('The final has neither a valid receipt nor a matching publication exception')
+    return {'kind': 'exception', 'final_sha256': digest(final), 'writer': None}
+
+
+def prepare_final(source, run_id=None, include=(), exclude_references=()):
+    source = source.resolve()
+    final = canonical_final(source, ROOT)
+    if not final.is_file():
+        raise ValueError('A final pass needs an existing final')
+    run_id = run_id or source.stem.removesuffix('_jp') + '-final-' + datetime.datetime.now().strftime('%Y%m%d-%H%M%S')
+    seed = final_seed(final, {'final_path': final.relative_to(ROOT).as_posix(), 'source_sha256': digest(source)})
+    out = prepare(source, run_id, 'production', include, exclude_references, profiles=FINAL_PROFILES)
+    run = ROOT/out['run']
+    jp, en = jp_blocks(source.read_text()), paragraphs(final.read_text())
+    if len(jp) != len(en):
+        raise ValueError('Final and source blocks do not align')
+    shutil.copyfile(source, run/'source_jp.md')
+    shutil.copyfile(final, run/'draft.md')
+    (run/'aligned.md').write_text('\n\n'.join(f'[{i}] JP: {j}\n[{i}] EN: {e}' for i, (j, e) in enumerate(zip(jp, en))) + '\n')
+    data = json.loads((run/'run.json').read_text())
+    data.update({'pass': 'final', 'seed': seed, 'draft_sha256': digest(run/'draft.md'),
+                 'aligned_sha256': digest(run/'aligned.md'), 'blocks': len(jp)})
+    atomic_json(run/'run.json', data)
+    out.update(seed=seed['kind'], blocks=len(jp))
+    return out
+
+
+def final_inputs(run, data):
+    if digest(run/'draft.md') != data['draft_sha256'] or digest(run/'source_jp.md') != data['source_sha256']:
+        raise ValueError('Final-pass draft or source copy changed')
+
+
+def build_changes(run):
+    """Make check/: the checker's folder, with changes.md listing each changed block in context."""
+    data, _ = run_data(run)
+    if data.get('pass') != 'final':
+        raise ValueError('Not a final-pass run')
+    final_inputs(run, data)
+    reviewer = json.loads((run/'reviewer.json').read_text())
+    if reviewer['output_sha256'] != digest(run/'reviewed.md'):
+        raise ValueError('reviewed.md changed after the reviewer handoff')
+    jp, dr, rv = jp_blocks((run/'source_jp.md').read_text()), paragraphs((run/'draft.md').read_text()), paragraphs((run/'reviewed.md').read_text())
+    idx = changed_blocks(dr, rv)
+    folder = run/'check'
+    if folder.exists():
+        raise ValueError('check/ already exists; resume it rather than rebuild')
+    folder.mkdir()
+    for name, src in CHECK_FILES.items():
+        shutil.copyfile(run/src, folder/name)
+    out = [f'# Changed blocks — {len(idx)}\n']
+    for i in idx:
+        out.append(f'## Block {i}\n')
+        for j in range(max(0, i - 1), min(len(jp), i + 2)):
+            out.append(f"{'**JP**' if j == i else f'JP [{j}]'}: {jp[j]}\n")
+        out.append(f'**Input EN**: {dr[i]}\n\n**Reviewed EN**: {rv[i]}\n')
+    (folder/'changes.md').write_text('\n'.join(out))
+    return {'check_folder': folder.relative_to(ROOT).as_posix(), 'changed_blocks': len(idx)}
+
+
+def validate_review(run, data):
+    review = json.loads((run/'review.json').read_text())
+    cov = review['coverage']
+    if not all(cov.get(k) is True for k in ['english_read_first', 'complete_source_read', 'complete_source_comparison', 'changes_rechecked']) or cov.get('blocks_compared') not in (data['blocks'], data['blocks'] - 1):
+        raise ValueError('review.json does not report complete coverage')
+    return review
+
+
+def validate_check(run, data):
+    """The checker saw exactly the reviewed run, decided every changed block, and touched nothing else."""
+    folder = run/'check'
+    for name, src in CHECK_FILES.items():
+        if digest(folder/name) != digest(run/src):
+            raise ValueError(f'check/{name} differs from the run copy')
+    dr, rv, fn = (paragraphs((p).read_text()) for p in [run/'draft.md', run/'reviewed.md', folder/'final.md'])
+    idx = changed_blocks(dr, rv)
+    changed_blocks(rv, fn)
+    report = json.loads((folder/'check.json').read_text())
+    cov = report['coverage']
+    decisions = {d['block']: d['decision'] for d in report['decisions']}
+    if cov.get('complete') is not True or cov.get('blocks_listed') != len(idx) or cov.get('blocks_checked') != len(idx) or sorted(decisions) != idx or len(report['decisions']) != len(idx):
+        raise ValueError('check.json must decide every changed block exactly once')
+    for i in range(len(rv)):
+        d = decisions.get(i)
+        ok = (fn[i] == rv[i] if d in (None, 'keep') else fn[i] == dr[i] if d == 'revert' else d == 'amend' and fn[i] != rv[i])
+        if not ok:
+            raise ValueError(f'final.md block {i} does not match its check decision ({d or "unchanged"})')
+    return report, idx
+
+
+def attest_final(run, data, role, agent, model, effort, unresolved, complete):
+    if not complete:
+        raise ValueError('Attest only after completing the entire assigned reading/comparison')
+    if role not in ['reviewer', 'checker'] or not all(isinstance(v, str) and v.strip() for v in [agent, model, effort]):
+        raise ValueError('Final passes attest reviewer then checker, with actual agent, model and effort')
+    if unresolved < 0:
+        raise ValueError('Unresolved count cannot be negative')
+    final_inputs(run, data)
+    prior = (data['seed'].get('writer') or {}).get('agent')
+    evidence = {'role': role, 'agent': agent, 'model': model, 'effort': effort, 'completed_utc': now(),
+                'source_sha256': data['source_sha256'], 'reference_sha256': data['reference_sha256'],
+                'draft_sha256': data['draft_sha256'], 'unresolved_material_issues': unresolved}
+    if role == 'reviewer':
+        if agent == prior:
+            raise ValueError('Reviewer must be a fresh agent, not the original writer')
+        review = validate_review(run, data)
+        evidence.update(scope=FINAL_REVIEW_SCOPE, output_sha256=digest(run/'reviewed.md'), report_sha256=digest(run/'review.json'),
+                        changes_reported=len(review['changes']), unresolved_listed=len(review.get('unresolved', [])))
+    else:
+        reviewer = json.loads((run/'reviewer.json').read_text())
+        if agent in (prior, reviewer['agent']):
+            raise ValueError('Checker must be a fresh agent, separate from the reviewer and writer')
+        if reviewer['output_sha256'] != digest(run/'reviewed.md'):
+            raise ValueError('reviewed.md changed after the reviewer handoff')
+        report, idx = validate_check(run, data)
+        counts = {k: sum(d['decision'] == k for d in report['decisions']) for k in ['keep', 'amend', 'revert']}
+        evidence.update(scope=FINAL_CHECK_SCOPE, reviewed_sha256=digest(run/'reviewed.md'), output_sha256=digest(run/'check/final.md'),
+                        report_sha256=digest(run/'check/check.json'), changed_blocks=len(idx), decisions=counts)
+    atomic_json(run/(role + '.json'), evidence)
+    return {'role': role, 'recorded': True, 'unresolved_material_issues': unresolved}
+
+
+def surface_warnings(draft, candidate):
+    """Cheap English read of changed blocks: fragment starts and missing end marks."""
+    warnings = []
+    for i, (a, b) in enumerate(zip(paragraphs(draft.read_text()), paragraphs(candidate.read_text()))):
+        if a == b or i == 0 or b == '***':
+            continue
+        core = b.strip('*').lstrip('“‘(—…')
+        if core[:1].islower():
+            warnings.append({'block': i, 'reason': 'starts lowercase'})
+        if not re.search(r'[.!?…—”’)]\**$', b):
+            warnings.append({'block': i, 'reason': 'no closing punctuation'})
+    return warnings
+
+
+def accept_final(run, data, source, replace):
+    final = canonical_final(source, ROOT)
+    seed = data['seed']
+    final_inputs(run, data)
+    if not replace:
+        raise ValueError('A final pass replaces an existing final; pass --replace')
+    if digest(final) != seed['final_sha256']:
+        raise ValueError('The final changed since this final pass was prepared')
+    if seed['kind'] == 'receipt' and (not accepted(final, ROOT) or digest(receipt_path(final)) != seed['receipt_sha256']):
+        raise ValueError('The receipt changed since this final pass was prepared')
+    if seed['kind'] == 'exception':
+        final_seed(final, data)
+    reviewer = json.loads((run/'reviewer.json').read_text())
+    if reviewer['scope'] != FINAL_REVIEW_SCOPE or reviewer['output_sha256'] != digest(run/'reviewed.md') or reviewer['report_sha256'] != digest(run/'review.json'):
+        raise ValueError('Stale or incomplete reviewer handoff')
+    changes = changed_blocks(paragraphs((run/'draft.md').read_text()), paragraphs((run/'reviewed.md').read_text()))
+    checker = None
+    if changes:
+        if not (run/'checker.json').exists():
+            raise ValueError('Changed blocks need a checker handoff')
+        checker = json.loads((run/'checker.json').read_text())
+        validate_check(run, data)
+        if checker['scope'] != FINAL_CHECK_SCOPE or checker['output_sha256'] != digest(run/'check/final.md') or checker['reviewed_sha256'] != reviewer['output_sha256'] or checker['report_sha256'] != digest(run/'check/check.json'):
+            raise ValueError('Stale or incomplete checker handoff')
+    for e in [reviewer, checker]:
+        if e and (e['source_sha256'] != data['source_sha256'] or e['reference_sha256'] != data['reference_sha256'] or e['unresolved_material_issues'] != 0):
+            raise ValueError('Stale or unresolved worker handoff')
+    result = check(run)
+    candidate = 'check/final.md' if changes else 'reviewed.md'
+    if result['candidate'] != candidate or result['errors']:
+        raise ValueError(f'{candidate} must be the candidate and pass mechanical checks')
+    backup = ROOT/'archive/superseded'/run.name
+    backup.mkdir(parents=True, exist_ok=False)
+    shutil.copy2(final, backup/final.name)
+    if receipt_path(final).exists():
+        shutil.copy2(receipt_path(final), backup/receipt_path(final).name)
+    (run/'changes.diff').write_text(''.join(difflib.unified_diff((run/'draft.md').read_text().splitlines(True), (run/candidate).read_text().splitlines(True), fromfile='draft.md', tofile=candidate)))
+    final_pass = {'run': run.relative_to(ROOT).as_posix(), 'seed': seed, 'reviewer': reviewer, 'checker': checker,
+                  'check_record_sha256': digest(run/'checks.json'), 'surface_warnings': result['surface_warnings']}
+    applied = now()
+    if seed['kind'] == 'receipt':
+        receipt = {'schema': 1, 'kind': 'production', 'policy': POLICY, 'revoked': False, 'accepted_utc': applied,
+                   'source_path': data['source_path'], 'source_sha256': data['source_sha256'], 'final_path': data['final_path'],
+                   'output_sha256': result['output_sha256'], 'reference_sha256': data['reference_sha256'], 'profile_sha256': data['profile_sha256'],
+                   'evidence': {'run': final_pass['run'], 'review_scope': 'complete-source-review', 'checks': 'passed',
+                                'check_record_sha256': final_pass['check_record_sha256'], 'writer': seed['writer'],
+                                'reviewer': reviewer, 'checker': checker, 'final_pass': {'seed_final_sha256': seed['final_sha256'], 'prior_receipt_sha256': seed['receipt_sha256'], 'prior_run': seed['prior_run']}}}
+        atomic_bytes(final, (run/candidate).read_bytes())
+        atomic_json(receipt_path(final), receipt)
+    else:
+        manifest_path = ROOT/'docs/publication-exceptions.json'
+        manifest = json.loads(manifest_path.read_text())
+        entry = next(x for x in manifest['entries'] if x['final_path'] == data['final_path'])
+        atomic_bytes(final, (run/candidate).read_bytes())
+        entry.update(output_sha256=result['output_sha256'], last_final_pass={'run': final_pass['run'], 'baseline_sha256': seed['final_sha256'], 'applied_utc': applied})
+        atomic_json(manifest_path, manifest)
+    final_pass.update(applied_utc=applied, output_sha256=result['output_sha256'], backup_path=backup.relative_to(ROOT).as_posix(),
+                      production_receipt=seed['kind'] == 'receipt')
+    atomic_json(run/'final-pass-applied.json', final_pass)
+    data.update(accepted_utc=applied, accepted_output_sha256=result['output_sha256'])
+    atomic_json(run/'run.json', data)
+    return {'accepted': data['final_path'], 'seed': seed['kind'], 'changed_blocks': len(changes),
+            'surface_warnings': result['surface_warnings'], 'backup': final_pass['backup_path']}
+
+
 def revoke(final,reason):
     data=json.loads(receipt_path(final).read_text())
     if canonical_final(ROOT/data['source_path'],ROOT)!=final.resolve():raise ValueError('Noncanonical final')
@@ -259,20 +497,24 @@ def status(arc=None):
 def main():
     p=argparse.ArgumentParser(description=__doc__);subs=p.add_subparsers(dest='command',required=True)
     x=subs.add_parser('prepare');x.add_argument('source',type=Path);x.add_argument('--run');x.add_argument('--kind',choices=['production','evaluation'],default='production');x.add_argument('--include',action='append',default=[]);x.add_argument('--exclude-reference',action='append',default=[],help='Omit this selected record ID from the new frozen packet')
+    x=subs.add_parser('prepare-final',help='Seed a final-pass run from an accepted or exception-published final');x.add_argument('source',type=Path);x.add_argument('--run');x.add_argument('--include',action='append',default=[]);x.add_argument('--exclude-reference',action='append',default=[])
+    x=subs.add_parser('changes',help='Build check/ for the nuance checker after the final-pass reviewer attests');x.add_argument('run',type=Path)
     x=subs.add_parser('check');x.add_argument('run',type=Path);x.add_argument('--normalize',action='store_true')
-    x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true');x.add_argument('--segmented',action='store_true',help='Attest exact assembly with separate complete writer self-checks for every source segment')
+    x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer','checker']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true');x.add_argument('--segmented',action='store_true',help='Attest exact assembly with separate complete writer self-checks for every source segment')
     x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
     x=subs.add_parser('revoke');x.add_argument('final',type=Path);x.add_argument('--reason',required=True)
     x=subs.add_parser('status');x.add_argument('arc',nargs='?')
     a=p.parse_args()
     try:
         if a.command=='prepare':out=prepare(a.source,a.run,a.kind,a.include,a.exclude_reference)
+        elif a.command=='prepare-final':out=prepare_final(a.source,a.run,a.include,a.exclude_reference)
+        elif a.command=='changes':out=build_changes(a.run.resolve())
         elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete,a.segmented)
         elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair)
         elif a.command=='revoke':out=revoke(a.final.resolve(),a.reason)
         elif a.command=='status':out=status(a.arc)
         else:
-            d=check(a.run,a.normalize);out={'candidate':d['candidate'],'blocking_errors':len(d['errors']),'checks':d['errors'],'semantic_accuracy':d['semantic_accuracy']};print(json.dumps(out,ensure_ascii=False,indent=2));return int(bool(d['errors']))
+            d=check(a.run,a.normalize);out={'candidate':d['candidate'],'blocking_errors':len(d['errors']),'checks':d['errors'],'surface_warnings':d.get('surface_warnings',[]),'semantic_accuracy':d['semantic_accuracy']};print(json.dumps(out,ensure_ascii=False,indent=2));return int(bool(d['errors']))
         print(json.dumps(out,ensure_ascii=False,indent=2));return 0
     except (OSError,ValueError,KeyError,TypeError,json.JSONDecodeError) as e:print('Error: '+str(e),file=sys.stderr);return 1
 

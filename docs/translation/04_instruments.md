@@ -31,3 +31,27 @@ Check verifies heading identity, paragraph/divider sequence, wordless beats, sup
 `tools/batch_status.py` is a short batch view of the same acceptance predicate. `tools/references.py <query>` performs targeted whole-record lookup. `tools/dialogue_speaker_map.py` remains optional presentation work after user editing, on explicit request. Fetching uses `tools/scrape/scrape_syosetu_raws.py`.
 
 After changing tools, run `python3 tools/test_instruments.py`. Tests cover supported mechanics, identity, receipt parity and invalidation; historical instrument implementations are archived.
+
+## Final pass (Arcs 7–10)
+
+The third pass over finished chapters, chosen in [the reviewer study](../../evals/studies/2026-11-24-final-review-models/REPORT.md): a fresh GPT-6.2 Sol (high) reviewer reads the whole chapter against the Japanese with [03_final_pass.md](03_final_pass.md), then a second fresh Sol (high) session checks only the changed blocks with [03_final_check.md](03_final_check.md). The profile wording is the tested v3 wording; only run-folder paths differ.
+
+```sh
+python3 tools/translation.py prepare-final raws_jp/arc_8/arc08_ch001_jp.md   # draft.md = current final, aligned.md, fresh references
+# reviewer: writes reviewed.md + review.json in the run folder
+python3 tools/translation.py attest translations/work/<run> reviewer --agent <id> --model gpt-6.2-sol --effort high --complete
+python3 tools/translation.py changes translations/work/<run>                 # builds check/ with changes.md
+# checker: works only in check/, writes final.md + check.json
+python3 tools/translation.py attest translations/work/<run> checker --agent <other-id> --model gpt-6.2-sol --effort high --complete
+python3 tools/translation.py check translations/work/<run>                   # also lists surface_warnings
+python3 tools/translation.py accept translations/work/<run> --replace
+```
+
+Seeding needs valid provenance and never invents a writer. A final with a production receipt gets a new receipt that keeps the original writer evidence and records the final-pass reviewer and checker. A final published through `docs/publication-exceptions.json` (most of Arc 7) has no writer provenance, so accept updates that exception's exact bytes and `last_final_pass` and does not mint a receipt. A stale or revoked receipt blocks preparation.
+
+The checker attestation verifies that check/ holds exact copies of the run, that check.json decides every changed block once, and that final.md differs from reviewed.md only where the decision says amend or revert. With no changed blocks, no checker runs and reviewed.md is accepted. `surface_warnings` (changed blocks starting lowercase or lacking closing punctuation) are a cheap English read for the coordinator; they do not block acceptance. The prior final and receipt are backed up under `archive/superseded/<run>/`.
+
+Dispatch prompts (T3 `delegate_task`, provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`, one fresh session per role per chapter):
+
+- Reviewer: "Work yourself; do not delegate. Open `<run>` and follow `<run>/profiles/03_final_pass.md` there exactly. Read only the files it names."
+- Checker: "Work yourself; do not delegate. Open `<run>/check` and follow `<run>/check/03_final_check.md` there exactly. Read only the files in that folder."
