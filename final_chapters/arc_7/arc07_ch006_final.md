@@ -22,21 +22,21 @@ On the board, Subaru held the upper hand, though the match was still a back-and-
 
 “Hm? Ohh! So that’s how it works, huh! Saved my skin there, Otto-nii!”
 
-When Otto casually pointed out the best move at a glance, Subaru and Garfiel reacted in opposite ways. Paying no mind to Subaru—who had just been put on the ropes by a single move—Otto murmured, “Even so,” and tilted his head.
+When Otto pointed out the best move at a glance, Subaru and Garfiel each reacted in his own way. Paying no mind to Subaru, who had just been put on the ropes by a single move, Otto murmured, “Even so,” before going on.
 
 “Are you interested in traveling alone, Garfiel?”
 
 “If ya ask whether I’m interested or not, sure I am! It’s just my amazing self was cooped up in the Sanctuary the whole damn time, see. Never once gone out travelin’ anywhere.”
 
-“Ah, I see. So it really is just curiosity. Well, whether it’s fending for yourself or defending yourself, you certainly meet the mark on both counts, Garfiel. Natsuki-san, on the other hand, wouldn’t last a day.”
+“Ah, I see. So it really is just curiosity. Well, you seem up to scratch when it comes to fending for yourself and defending yourself, Garfiel. Natsuki-san wouldn’t stand a chance, of course.”
 
-“Hey now, don’t sell me short like that. Master’s been praising how much I’ve improved lately, you know?”
+“Hey now, don’t sell me short like that. Master’s been saying good things about my progress lately. Haven’t you heard?”
 
 “He must have decided to try praising you to help you grow. He did seem torn between praising you and scolding you.”
 
-Gentle with Garfiel, ruthless with Subaru—classic Otto commentary.
+Otto’s comment was indulgent toward Garfiel and stern toward Subaru.
 
-Though in fairness, toward a Garfiel who was hard enough on himself already and a Subaru who got carried away at the slightest compliment, that was probably the right approach.
+In fact, given how strictly Garfiel could discipline himself and how easily Subaru got carried away, that was probably the right approach.
 
 At any rate—
 
@@ -44,9 +44,9 @@ At any rate—
 
 “Are we still on that subject?”
 
-“Cap’n might just be askin’ outta curiosity, but my amazing self wants to hear it too, Otto-nii. For Otto-nii to call somethin’ bad, what’d ya do, get tangled up with a dragon or what?”
+“Cap’n might just be askin’ outta curiosity, but my amazing self’s interested, Otto-nii. If even Otto-nii thought he was in trouble, did a dragon come after ya or what?”
 
-“And just what do you think I am, Garfiel!?”
+“Now you too, Garfiel? Just what do you take me for!?”
 
 It would take a disaster on the scale of a dragon to corner Otto.
 
@@ -60,13 +60,13 @@ If you polled the entire camp on who was the most formidable, everyone would pro
 
 “A dangerous bunch, huh? What, ya get jumped by bandits or somethin’?”
 
-“—. Well, something along those lines. Separated from Frufoo and my dragon carriage, stripped of every weapon and tool I carried, and trussed up like a reed mat—I honestly braced myself to die.”
+“—. Well, something along those lines. I was separated from Frufoo and my dragon carriage, left without weapons or tools, and rolled up and trussed tight in a reed mat. I really did brace myself to die.”
 
 Hearing Otto murmur with a distant look in his eyes, Subaru and Garfiel exchanged a look.
 
-He must have gone through something genuinely terrifying; Otto’s words carried far more weight than usual.
+He must have been through something genuinely terrifying. Even so, there was more weight in Otto’s words than the story seemed to warrant.
 
-“Ain’t that a total dead end? Regular *stranded-and-friendless on the Dekuu Heights*, right there.”
+“Ain’t that about as screwed as it gets? Regular *stranded-and-friendless on the Dekuu Heights*, right there.”
 
 “It really was. Had some kind passersby not happened along by sheer chance and rescued me, I wouldn’t be sitting here today. —Which is why I’ll never forget it.”
 
@@ -82,9 +82,9 @@ Bound hand and foot by bandits, stripped of his gear, with his very life in his 
 
 “——? What’s with that lukewarm answer? Creepy.”
 
-Because Otto’s reaction was so weirdly flat, Subaru pulled a face. Even at that, Otto merely kept an inscrutable, almost saintly smile on his face.
+Otto’s reaction was so completely unexpected that Subaru pulled a face. Even at Subaru’s reply, Otto stayed as mystifyingly serene as a bodhisattva.
 
-Beside Subaru, who felt a faint chill run down his spine, Garfiel balled a fist with a “Still, though!”
+Beside Subaru, who felt shivers run down his spine, Garfiel balled a fist and said, “Still, though!”
 
 “I get that Otto-nii went through hell back then. Well, don’t ya worry! From here on out, my amazing self ain’t ever gonna let Otto-nii go through crap like that again!”
 
@@ -92,7 +92,7 @@ Beside Subaru, who felt a faint chill run down his spine, Garfiel balled a fist 
 
 “Quit lining me and Garfiel up side by side to compare muscle! You’re gonna make all the training I’m putting in right now feel like it’s all for nothing!”
 
-With empty hands, Subaru mimed cracking an invisible whip through the air—only for Garfiel to mime chomping it in half with his fangs, leaving Subaru right back where he started.
+With empty hands, Subaru mimed cracking an invisible whip through the air—only for Garfiel to mime chomping it in half with his fangs, leaving Subaru feeling powerless.
 
 Watching Subaru groan “Grrr…!” while Garfiel grinned in triumph, Otto let out a faint sigh.
 
@@ -102,29 +102,29 @@ Watching Subaru groan “Grrr…!” while Garfiel grinned in triumph, Otto let 
 
 “Hm? Ohh! That wraps the whole thing up, don’t it! Cap’n, you’re weak as hell!!”
 
-“Look who’s talking when Otto’s making your moves for you!!”
+“You’re one to talk!!”
 
-Across the *shatranj* board, Subaru howled right alongside his cornered pieces. Crushed flat before the combined forces of Garfiel and Otto, his defeat was sealed—nothing left to do but howl like a beaten dog.
+Across the *shatranj* board, Subaru howled right alongside his cornered pieces. A crushing defeat was inevitable against the combined forces of Garfiel and Otto—it really was the howl of a beaten dog.
 
 ***
 
 —Prisoner.
 
-Hearing that single word, that late-night bull session was the first thing that flashed across Subaru’s mind.
+At that single word, the memory of that late-night bull session flashed across Subaru’s mind.
 
-Stripped of his weapons and tools, deprived of his freedom, and held captive by strangers whose motives he did not know. Just as Otto had said, it was a situation where bracing oneself for *death* was only natural.
+He had been stripped of his weapons and tools, deprived of his freedom, and taken captive by people he knew nothing about. Just as Otto had said, it was a situation where bracing oneself for *death* was only natural.
 
 “————”
 
-All around him, the place where Subaru was being held looked just like a field encampment pitched for battle in a taiga drama.
+Looking around, Subaru could see he was being held in what looked like one of those field camps they set up for a battle in a taiga drama.
 
-Rows of tents stood alongside racks of armor and weapons waiting to be donned. Grim-faced men strode back and forth between them, looking to be a mixed force of humans and demi-humans.
+He could see tent after tent, along with armor and weapons laid out waiting to be taken up. The men passing back and forth had a menacing air, and they looked to be a mixed force of humans and demi-humans.
 
 Seated on the hard-packed dirt beneath a simple windbreak awning, Subaru had his wrists bound behind his back and his ankles lashed together, robbing him of any way to move freely.
 
 Yet what mattered far more to Subaru than his own bindings was—
 
-“Rem… There was a girl with me when we washed up. What happened to her?”
+“Rem… There should’ve been a girl with me. What happened to her?”
 
 “Oh, told you’re a prisoner and the very first thing you ask about is a girl? Safe to assume those girls are precious to you, then?”
 
@@ -132,7 +132,7 @@ At Subaru’s quiet question, the man crouching in front of him—the young man 
 
 With bright orange hair, he looked a little older than Subaru. His smile was affable enough, though given the circumstances, it did nothing to ease Subaru’s tension.
 
-While he was not wearing full armor at the moment, the light under-padding he wore was clearly meant to go beneath battle gear, marking him as one of the warriors of this camp. —Not a knight, but a warrior.
+He wore no armor, though his light clothing was meant to be worn beneath battle gear. He was probably one of the warriors in this camp too. —Not a knight, but a warrior.
 
 “————”
 
@@ -142,39 +142,39 @@ Knights were polished and resplendent, whereas warriors were rough-hewn and prac
 
 A knight needed not only skill at arms, but a bearing that reassured the public at a glance. That demanded a certain clean-cut nobility of appearance, as Reinhard and Julius proved all too well.
 
-What a warrior needed, by contrast, was simply the strength to fight and win.
+What a warrior needed, by contrast, was simply the strength to fight.
 
 By that measure, the men gathered in this camp were warriors through and through, and the orange-haired young man before him was no exception.
 
 “…I’ll ask you one more time. Where’s the girl who was with me?”
 
-“Stubborn, aren’t you. Not that I dislike that in a guy. …They’re safe, safe. Both of ’em are doing just fine. In fact, a little too lively.”
+“Stubborn, aren’t you. Can’t say I dislike it, though. …They’re safe, safe. Both of ’em are lively. Lively enough to be a little too lively.”
 
 “—Hk, really!?”
 
-At the young man’s wryly smiling answer, Subaru lunged forward.
+The young man answered with a wry smile, and Subaru seized on his reply.
 
-Eager as Subaru was upon hearing the answer he had prayed for, the young man planted a hand lightly against Subaru’s forehead with a “Whoa there” to keep him from pitching flat on his face.
+Hearing the answer he’d been hoping for, Subaru eagerly leaned forward. The young man said, “Whoa there,” and held a hand to Subaru’s forehead to keep him from leaning any farther.
 
-“Your hands and feet are tied, remember? Lunge forward like that and you’ll tip right over and bite your tongue. Ah, quit glaring at me like that. Both of ’em are unharmed, I’m not lying to you.”
+“Your hands and feet are tied, remember? Lunge forward like that and you’ll tip right over and bite your tongue. Ah, quit glaring at me like that. Both of ’em are unharmed. I’m not lying to you.”
 
-“Skip the ‘both of ’em’ part. As long as the blue-haired girl is safe, that’s all I care about.”
+“Don’t give me a half-answer like ‘both of ’em.’ As long as the blue-haired girl is safe, that’s all I care about.”
 
 “Whoa, that’s a pretty cold-blooded thing to say about the other one!?”
 
-It was the flat honest truth, no exaggeration, though explaining why to this guy would have been pointless.
+It was the flat honest truth, no exaggeration, though telling the young man as much would have been pointless.
 
 At any rate, taking the young man at his word for now, the next problem was where Subaru and the girls stood. A moment ago, he had called Subaru their prisoner.
 
 “Hard as it is to swallow being called a prisoner, suppose I accept it for a second… Why am I being kept apart from Rem and the kid?”
 
-“If you wanna see ’em, I’ll take you to ’em in a bit—provided you answer our questions honestly first, pal. …Right now, we’ve got those two locked in a cage.”
+“If you wanna see ’em, I’ll take you to ’em in a bit—provided you answer our questions honestly first, pal. …Right now, we’ve got those two in the lockup.”
 
-“A cage!? Why the hell would you put ’em in a cage!?”
+“A lockup!? Why the hell would you do that!?”
 
-The word *cage* conjured up a brutal image in Subaru’s mind at once. Before he could demand an explanation, however, a blinding bolt of agony tore through the three broken fingers of his bound left hand.
+At the word *lockup*, a grim image flashed through Subaru’s mind. But as he tried to ask for details, a bolt of agony tore through the three still-broken fingers of his bound left hand.
 
-“Gwah—kh!” Sparks burst across his vision as Subaru clenched his teeth; standing right behind his back, grinding a heavy boot heel down onto his injured fingers, was a man wearing an eyepatch over one eye.
+“Gwah…kh!” Sparks burst across Subaru’s vision as he clenched his teeth. Behind him, grinding a boot into the injured fingers of his bound hand, stood a man with an eyepatch.
 
 Grinding his boot down savagely on Subaru’s broken fingers, the one-eyed man snarled.
 
@@ -182,11 +182,11 @@ Grinding his boot down savagely on Subaru’s broken fingers, the one-eyed man s
 
 “Cut it out, Jamal! You’re gonna make him pass out all over again!”
 
-“Pisses me off when a captive doesn’t know his place. Long as his head’s still attached to his neck, he can talk. And if three of his fingers are already snapped, then the other two…”
+“Pisses me off when a captive doesn’t know his place. Long as he’s fine from the neck up, he can talk. And if three of his fingers are already snapped, then the other two…”
 
 “—Jamal.”
 
-As the man crushing Subaru’s hand underfoot—Jamal—bared his teeth in a vicious grin, the orange-haired young man called his name in a quiet, level voice.
+Subaru was curled up, his hand under the man’s boot. As the man—Jamal—ground his foot down and delivered the threat with a vicious grin, the young man suddenly called his name in a quiet voice.
 
 Hearing that tone, Jamal held his breath for a beat, then grudgingly pulled his boot back with a “Yeah, yeah, fine.”
 
@@ -194,23 +194,23 @@ Hearing that tone, Jamal held his breath for a beat, then grudgingly pulled his 
 
 “Tch. Thank Todd. Makes me sick.”
 
-Spitting the words down at Subaru as he gasped for air, Jamal turned on his heel and stalked out of the tent in irritation.
+Spitting the words down at Subaru, who could breathe again now that his broken fingers were free, Jamal turned on his heel and stalked out of the tent in irritation.
 
 Once the heavy footsteps faded into the camp outside, the young man—Todd—scratched his head with an easygoing “Good grief.”
 
-“Sorry about that, pal. Jamal’s nerves are on edge right now. See, it was Jamal’s squad that found you pals washed up on the riverbank, except…”
+“Sorry about that. Jamal’s nerves are on edge right now. See, it was Jamal’s squad that found you pals by the river, except…”
 
 “Except… what?”
 
-“Well, pal, apparently that girl you were with put up one hell of a fight. Put half the men in his squad out of commission, and left Jamal’s pride as squad leader in tatters.”
+“Well, pal, apparently that girl you were with put up one hell of a fight. She put half his squad out of commission, and Jamal lost all face as squad leader.”
 
 “Ah…”
 
 Piecing together what must have happened on the riverbank, Subaru wanted to hold his head in his hands too.
 
-After dragging them onto the bank, Subaru had passed out cold. Waking up before he did, Rem must have seen Jamal’s patrol closing in and laid into them tooth and nail—which explained why Jamal had it out for them.
+It must have happened after Subaru crawled up onto the bank and lost consciousness. Rem had woken up before him and beaten the daylights out of Jamal and his men when they came along. No wonder Jamal was in a foul mood.
 
-On the surface, Rem looked like a delicate young girl whose legs could not even move, so you could hardly blame Jamal’s men for letting their guard down and eating a preemptive strike. Even so—
+At first glance, Rem looked like a delicate young girl who couldn’t move her legs, so you could hardly blame Jamal’s men for letting her get the first strike in. You could hardly blame them, but—
 
 “I really hate that guy…”
 
@@ -218,17 +218,17 @@ On the surface, Rem looked like a delicate young girl whose legs could not even 
 
 “Broken. …The pain’s settling down a little, though.”
 
-They were still throbbing fiercely behind his back, of course, but Subaru ground his back teeth together and shut out the urge to groan. He could pay off his debt to the pain later once they were out of the woods; right now, he needed to deal with the man in front of him.
+His fingers still throbbed insistently, but Subaru clenched his back teeth and shut out, for the moment, the part of him that wanted to groan. He’d face his mounting debt of pain later, for as long as time allowed. Right now, there was the man in front of him—
 
 “It’s Todd, right?”
 
-“Heh, you were listening closely even through all that. Yep, I’m Todd. And now Todd-san here has a question for you, pal. Like I told you a minute ago…”
+“Heh, you were listening closely even through all that. Yep, I’m Todd. And now Todd-san here has a question for you. Like I told you a minute ago…”
 
 “I just have to answer honestly, right? …What do you wanna know?”
 
-At the end of the day, Natsuki Subaru was just a powerless teenager from another world.
+At the end of the day, Natsuki Subaru was just an unremarkable nobody from another world.
 
-He knew nothing about how to cross between worlds, nor did he possess the encyclopedic modern knowledge needed to pull off the classic otherworld-protagonist cheat code. Thinking about how little he had to work with almost made him want to cry.
+He knew nothing about how to cross between worlds, and unfortunately he didn’t have the specialist know-how to pull off the classic otherworld-story trick of using knowledge from home as a cheat code. Nothing here, nothing there. The more he thought about it, the more he felt like crying.
 
 “Not sure how much a guy like me can tell you, but shoot.”
 
@@ -244,7 +244,7 @@ And the moment Subaru echoed the unfamiliar name back at him, Todd clapped a han
 
 “Hey, hold on a second. I haven’t even answered you yet. Aren’t you jumping the gun a little…?”
 
-“Not a bit. Nobody asked whether they belong to a warrior clan ever lies about it—or acts like they’ve never heard the name before. Even if you turned around and claimed to be one of the People of Shudraq now, nobody here would buy it.”
+“Not a bit. Nobody lies when you ask which warrior clan they belong to. Nobody draws a blank on the name, either. Even if you turned around and claimed to be one of the People of Shudraq now, nobody here would buy it.”
 
 “————”
 
@@ -256,15 +256,15 @@ Which raised the obvious follow-up question—
 
 “Then who’re these People of Shudraq supposed to be?”
 
-“The folks we’re out here looking for. Hiding somewhere inside that massive forest… the Buddheim Jungle.”
+“The folks we’re out here looking for. They’re somewhere inside that massive forest… the Buddheim Jungle.”
 
-Answering the question, Todd pointed a thumb over Subaru’s shoulder. Bound hand and foot, however, Subaru could not easily twist around to look. Seeing that, Todd gave a wry “Right, my bad,” took Subaru by the shoulders, and swiveled him around on the spot. And there—
+Answering the question, Todd pointed behind Subaru. Bound hand and foot, however, Subaru could not easily twist around to look. Seeing that, Todd said, “Guess I’ll have to help,” put a hand on Subaru’s shoulder, and swiveled him around on the spot. Then—
 
 “—The Buddheim Jungle.”
 
 “This whole region as far as the eye can see is forest. Poking around in there bit by bit, who knows how many years it’d take to comb through it all.”
 
-Todd sounded thoroughly unenthusiastic, and looking out past the tent flap, Subaru could hardly blame him.
+Todd sounded thoroughly unenthusiastic as he muttered it, and Subaru could hardly blame him.
 
 The forest really was that vast.
 
@@ -276,13 +276,13 @@ And they were supposed to track down a single tribe called the People of Shudraq
 
 “You think so too, pal? Man, tell me about it. If this campaign drags on for years before we get to go home, my fiancée’s gonna give up waiting on me.”
 
-The timeless lament of a soldier shipped off to the front lines and separated from his sweetheart.
+The sorrow of a soldier shipped off to the front lines and separated from his sweetheart.
 
-Hearing a note so close to home in Todd’s complaint, Subaru felt a twinge of sympathy for the guy. Though since Subaru himself was separated from the people precious to him right this second, he could not afford to spend long feeling sorry for someone else. His own problem came first.
+There was something of that sorrow in Todd’s words, and Subaru couldn’t help feeling a little sorry for him. But Subaru himself was separated from someone precious to him right this second, so his sympathy didn’t last long. The problem in front of him mattered more.
 
-“Look, Todd-san. Going by what you just said, you know I answered you honestly. So I’d really appreciate it if you held up your end of the bargain now.”
+“Look, Todd-san. I think you can see I answered you honestly. So I’d really appreciate it if you held up your end of the bargain now.”
 
-“Here a guy is pouring his heart out about missing his fiancée, and all you care about is seeing your girl? Cold, pal, real cold.”
+“Here I am lamenting that I can’t see my fiancée, and you’re asking me to let you see a girl? You’ve got no heart at all, huh.”
 
 “I don’t wanna hear that from the buddy of a guy who stomps on an injured prisoner’s broken fingers.”
 
@@ -290,49 +290,49 @@ Hearing a note so close to home in Todd’s complaint, Subaru felt a twinge of s
 
 Far from taking offense at Subaru’s cheeky reply, Todd burst out laughing. Crouching down beside Subaru, he loosened the rope binding Subaru’s ankles just enough to let him shuffle his feet apart.
 
-“You oughta be able to manage short steps like that. C’mon, I’ll take you over to the cages.”
+“You oughta be able to manage short steps like that. C’mon, I’ll take you over to the lockup.”
 
 Hooking his hands under Subaru’s arms, Todd hauled him upright. Once on his feet, Subaru found he had roughly half a normal stride’s worth of slack between his ankles.
 
-Good enough to walk with. Thank goodness he had short legs—had Subaru been blessed with model-length legs, a hobble this tight would have sent him pitching flat on his face on the first step.
+He could walk like this. Thank goodness he had short legs. If Subaru had legs as long as a model’s, he’d probably have been thrown badly off balance.
 
 “All right, lead the way.”
 
 “Man, you’ve got some nerve for a prisoner… What’re you, some kind of highborn young master, pal?”
 
-Given a light clap on the back by a grinning Todd, Subaru started forward in a shuffling hobble.
+Todd gave him a clap on the back with a wry smile, and Subaru shuffled forward in tiny steps.
 
-As he was led out of the prisoner tent shuffling along in tiny steps, Subaru felt curious gazes turn on him from the soldiers around the camp. More than a few wore mocking smirks, but Subaru paid them no mind, using the walk to take stock of the camp in return.
+As he was led out of the prisoner tent and shuffled along in tiny steps, Subaru could tell the men around him were watching with curiosity. There was a hint of mockery in some of their looks, but Subaru paid it no mind. He studied the men right back.
 
-Everything he saw confirmed it was a military field camp pitched for an active campaign.
+Just as he’d thought, it looked like a camp built for battle.
 
-A rough wooden palisade ringed the perimeter, and well over a hundred soldiers were stationed inside. Even so, a hundred men was nowhere near enough to comb an entire jungle that size—no wonder Todd sounded so pessimistic about it.
+A hastily built wooden palisade and other defenses ringed the camp, and it looked like there were at least a hundred people inside. But a hundred men couldn’t possibly comb the whole forest. Subaru could see why Todd was complaining.
 
 And as Subaru was feeling sympathy for Todd and his fiancée—
 
-“Oh, speaking of highborn folks, that reminds me… When we went through your things earlier, we found a knife on you. Where’d you get a blade like that, pal?”
+“Oh, speaking of highborn folks, that reminds me… When we rummaged through your things, pal, we found a knife. Where’d you get it?”
 
 “————”
 
-At Todd’s casual, almost afterthought of a question, Subaru knitted his brows for a fraction of a second as he pictured the knife in question.
+Todd sounded as though the question had just occurred to him. Subaru’s brow creased for a second, and he immediately thought back to the knife Todd meant.
 
-Given to him by the masked man he had met in the forest, that knife had saved his skin more than once against both the jungle undergrowth and Rem’s vine snare. —Wait: could that masked man have been one of the People of Shudraq these soldiers were hunting?
+Given to him by the masked man he had met in the forest, that knife had been a huge help getting through the tangled forest and past Rem’s trap. —It was a little late to be wondering, but could that masked man have been one of the People of Shudraq these soldiers were hunting?
 
 If he was, giving away the man’s existence here would be repaying a lifesaver with betrayal.
 
-“What’s the matter, pal?”
+“What’s the matter?”
 
 “Nothing, just…”
 
-Todd eyed his silence curiously while Subaru weighed a tricky choice inside his head.
+Todd found the silence odd, but Subaru was wrestling with a difficult choice between two options.
 
-Granted, for a captor, Todd had treated him reasonably well so far—yet at the end of the day, Subaru was still his prisoner. Calling Todd an ally would have been a stretch.
+Granted, for a captor, Todd had treated him reasonably well so far—yet at the end of the day, Subaru was still his prisoner. You could hardly call him friendly.
 
-The masked man, on the other hand, was someone he might never cross paths with again, yet the man had given him the exact advice he needed to find Rem and handed over that knife for free. That made him a major benefactor.
+The masked man, on the other hand, was someone he would probably never cross paths with again, yet the man had given him advice that helped him find Rem and handed over that knife. Subaru owed him a great deal.
 
 Which meant—
 
-“Hey, cat got your tongue?”
+“Hey, what’s the matter?”
 
 “—. That knife belongs to my family. It’s an heirloom.”
 
@@ -342,17 +342,17 @@ Which meant—
 
 After weighing his options, Subaru decided to cover for his benefactor.
 
-He lied on the spot—only for Todd’s voice to pitch up in genuine surprise.
+That was what led Subaru to lie, and Todd’s voice rose a little in surprise.
 
-When Subaru blinked at him in confusion, Todd went on in an impressed tone.
+Subaru had no idea what had surprised him, but Todd was already starting to explain.
 
-“Because that knife bears the national crest of the Sword Wolf, pal. From what I’ve heard, blades like that are bestowed directly by the Emperor upon his retainers. Which means you come from a distinguished house yourself, don’t you?”
+“Because that knife bears the Sword Wolf national crest. From what I’ve heard, the Emperor gives blades like that directly to his retainers. Which means you come from a distinguished family yourself, right, pal?”
 
 “—Wait.”
 
 As Todd spoke in an animated voice, Subaru’s breath caught in his throat.
 
-The story behind the masked man’s knife could wait for later—surprising as that revelation was in its own right, he set it aside for the moment.
+The origins of the knife he’d been given could wait. There seemed to be a surprising story behind it, too, but he’d set it aside for the moment.
 
 The real bombshell lay somewhere else entirely. —The national crest of the Sword Wolf, and an Emperor.
 
@@ -360,13 +360,13 @@ The real bombshell lay somewhere else entirely. —The national crest of the Swo
 
 Pressing his lips tight together, Subaru stopped dead in his tracks and looked around the camp with fresh eyes.
 
-The rows of tents, the campfires, the jeering soldiers, the sprawling jungle—and there, flying beside a large tent, a blue banner snapping in the wind.
+There were tents, campfires, mocking men, the impossibly vast forest—and then, beside a large tent, he saw a blue banner fluttering in the wind.
 
 —Emblazoned across the center of that blue field was a black wolf run through by a sword.
 
 Over a year had passed since Subaru first arrived in this world.
 
-Introduced more and more often as Emilia’s First Knight, he had been studying up on the basic geography and politics of this world so he could not go on coasting forever on being from another world.
+Introduced more and more often as Emilia’s First Knight, he was right in the middle of studying all the things people in this world took for granted, so he wouldn’t go on coasting forever on being from another world.
 
 And what he had learned in those lessons clicked together with the emblem of the wolf pierced by a sword—the Sword Wolf.
 
@@ -374,7 +374,7 @@ It was—
 
 “—The Sacred Vollachian Empire.”
 
-South of the Dragonfriend Kingdom of Lugunica, across the national border—the crest of the southern Empire.
+South of the Dragonfriend Kingdom of Lugunica, across the national border, lay the empire whose crest he was looking at.
 
 Only at that exact moment did Subaru realize for the first time that they had been flung clear across the border into another nation entirely.
 
@@ -386,17 +386,17 @@ That was the name of the land—no, the nation—in which Subaru now stood as a 
 
 From what Subaru had picked up in his studies of this world, his honest impression of Vollachia had been: *Just like in video games, an ‘Empire’ always sounds like the bad guys’ headquarters, doesn’t it.*
 
-One of the Four Great Nations upholding the balance of power across the continent alongside the Kingdom of Lugunica, the Vollachian Empire was the largest nation by landmass, dominating the south of the world map.
+One of the Four Great Nations upholding the balance of power across the world alongside the Kingdom of Lugunica, the Vollachian Empire was the largest nation by landmass, dominating the south of the world map.
 
 Blessed with fertile land, a warm climate, and richer soil than Gusteko to the north or Kararagi to the west, Vollachia had apparently developed a system of *survival of the fittest* as a matter of course.
 
-Countless races and clans jostled for dominance within its borders; the strong took everything they wanted, while the weak had everything taken from them and were trampled underfoot.
+Many races and peoples mingled there. The strong took everything while the weak lost everything and were trampled underfoot.
 
-That was the law of the land in the Vollachian Empire—in short, a country populated by the exact sort of people Natsuki Subaru got along with worst.
+Outrages like that went unchecked in the Vollachian Empire—in short, a country populated by the exact sort of people Natsuki Subaru got along with worst.
 
 “—The Sacred Vollachian Empire.”
 
-Staring up at the military banner snapping beside the command tent, Subaru let the name slip from his lips a second time.
+The sight of the military banner fluttering beside the tent made the name slip from Subaru’s lips.
 
 Hearing Subaru’s stunned murmur, Todd raised his brows slightly.
 
@@ -404,29 +404,29 @@ Hearing Subaru’s stunned murmur, Todd raised his brows slightly.
 
 “Whoa!?”
 
-Nearly jumping out of his skin as Todd barked the salute right behind his ear, Subaru spun half around, making Todd burst into a hearty “Hahaha!”
+A voice suddenly erupted right behind Subaru, startling him out of his wits. When Subaru jumped, Todd laughed, “Hahaha!”
 
-“What’s with that reaction, pal? You’re the one who started the call-and-response!”
+“Hey, hey, what’s with that reaction, pal? You’re the one who started it!”
 
 “Long live Vollachia?”
 
 “Long live Vollachia.”
 
-It was a false charge he hadn’t earned, yet Subaru caught on quickly enough.
+The accusation was news to Subaru, but he got the rough idea.
 
-When someone spoke the full name of the Sacred Vollachian Empire, you answered with *Long live Vollachia!* That was basic common sense among its citizens, and a glimpse into the national character.
+If you called out the name of the Sacred Vollachian Empire, they answered, “Long live Vollachia.” They took it for granted, and it showed something of their national character.
 
 And at the same time, another realization hit home.
 
-“…I can’t let slip that I’m from Lugunica.”
+“…Guess I can’t go letting it slip that I’m from Lugunica now.”
 
-Quietly, that realization dealt Subaru’s plans a heavy blow.
+That was a bigger setback for Subaru than it might seem.
 
-Back home, Subaru held the standing of First Knight to Emilia, a candidate in the Kingdom of Lugunica’s Royal Selection. Formally knighted under Margrave Roswaal’s sponsorship, Subaru technically ranked—for his own lifetime, at least—at the very bottom rung of Lugunica’s nobility.
+Subaru was currently First Knight to Emilia, a candidate in the Kingdom of Lugunica’s Royal Selection. Formally knighted under Roswaal’s patronage, Subaru was in fact a minor member of Lugunica’s nobility, though his status lasted only his lifetime.
 
 And even setting titles aside, practically everyone inside the Kingdom of Lugunica knew about the Royal Selection.
 
-So as long as they were anywhere inside the Kingdom, giving his name and station would have opened doors and secured them help. —In fact, once he confirmed Rem was safe, he had been planning to explain his identity to the reasonable-seeming Todd.
+That meant he might be able to get some help by revealing his station. —At the very least, once he confirmed Rem was safe, he had planned to tell Todd, who seemed someone he could reason with.
 
 If this was the Vollachian Empire, however, that plan went straight out the window.
 
@@ -434,111 +434,111 @@ If this was the Vollachian Empire, however, that plan went straight out the wind
 
 Even from the basic history books Subaru had read, he knew all too well how bitter relations were between the Kingdom of Lugunica and the Vollachian Empire.
 
-More than four centuries ago, the two nations had fought war after bloody war over territory, until the Kingdom of Lugunica forged its covenant with the Divine Dragon four hundred years back and major hostilities finally subsided.
+More than four centuries ago, the two nations had fought major war after major war over territory. They had stayed clear of major hostilities since the Kingdom of Lugunica forged its covenant with the Divine Dragon four hundred years ago.
 
 Even since then, however, small skirmishes had broken out sporadically, leaving the two nations locked in an ongoing cold war to this day. Before the start of the Royal Selection was proclaimed, Subaru had heard, arrangements had been made to keep the Empire from taking the opportunity to launch a war.
 
-In the middle of the Vollachian Empire, what would happen if a captive blurted out that he was a knight in service to one of Lugunica’s royal candidates?
+What would happen if he said here in the Vollachian Empire that he was a minor Lugunican noble?
 
-If he were dealing with a level-headed imperial nobleman, that might be one thing—but this was a frontline field camp. —Leaving Todd aside, could he really expect hot-blooded soldiers like Jamal to treat him as an honored foreign guest?
+If he were dealing with a level-headed imperial nobleman, that might be one thing—but this was a camp on the fringes of a battlefield. —Leaving Todd aside, could he really expect hot-blooded soldiers like Jamal to give him the honors due a state guest?
 
 “Not a chance in hell.”
 
-Which meant revealing his true identity here was completely off the table.
+In other words, Subaru could no longer be careless about revealing his station.
 
-Looked at that way, the fact that the companion with him was an amnesiac Rem who did not remember their affiliation either was a small mercy—truly a tiny mercy amid misfortune upon misfortune upon misfortune.
+Looked at that way, it was a stroke of luck in all this misfortune that his companion was Rem, since she’d forgotten even his station—truly a tiny stroke of luck amid misfortune upon misfortune upon misfortune.
 
-“Hey, seriously, what’s wrong, pal? Did your legs give out on you along with your fingers?”
+“Hey, seriously, what’s wrong? Did your legs give out on you along with your fingers?”
 
-“Nah, nothing like that. Hearing you shout ‘Long live Vollachia!’ just filled my chest with such a wave of awe that I had to stop and tremble for a second…”
+“Nah, nothing like that. Hearing you say ‘Long live Vollachia!’ sent a shiver of awe up from deep in my chest, and I just couldn’t hold it back…”
 
-“Ah, I getcha. Can’t blame you there. Anyone with ties to an imperial noble house is bound to feel stirred by the Empire’s majesty. My bad for not being more considerate.”
+“Ah, I getcha. Can’t blame you there. Anyone with ties to the imperial nobility is bound to be moved by the way the Empire does things. My bad for not being more considerate.”
 
 “Haha, yeah, well, ahaha…”
 
-Had his hands been free, Subaru would have been scratching the back of his neck furiously; as it was, all he could manage was a stiff smile.
+If Subaru could have scratched his head, he would have. All he could muster in reply to Todd was a forced, polite laugh.
 
-Reading about it in books was one thing, but this was what the Empire was like.
+Now he understood. He’d only read about this way of seeing the world, but this was the *Empire*.
 
-Seeing how deeply imperial pride was ingrained even in an ordinary rank-and-file soldier like Todd made Subaru quietly grit his teeth.
+Imperialism ran deep, right down to ordinary soldiers like Todd. Subaru could see it in what Todd had just said and done, and he quietly gritted his teeth.
 
-His trump card—using his official standing to arrange safe passage back to the Mathers domain—was officially sealed.
+He could write off the closest thing he had to a trump card. He wouldn’t be getting back to the Mathers Domain by revealing his station.
 
 Perhaps a sensible imperial citizen might respect his standing, yet—
 
-“…Gambling our lives on a coin flip like that is way too risky.”
+“…Two ways this could go, and the odds are a little too far against me to bet on it.”
 
-“What’re you muttering to yourself about now? Look, pal—here’s the reunion you’ve been waiting for.”
+“What’re you muttering to yourself about now? Look, here’s the reunion you’ve been waiting for.”
 
 “—Ah.”
 
-Given a light pat on the shoulder as he shuffled forward, Subaru looked up.
+With a push to the back, Subaru shuffled forward in tiny steps, then felt a tap on his shoulder.
 
-At the edge of the encampment stood a row of iron cages set directly on the dirt. And sitting quietly inside one of those barred cages was the girl he had been searching for—
+At Todd’s words, Subaru looked up. Todd had brought him to a neat row of iron cages at the edge of the camp. And there, sitting flat on the ground in one of the cages, was a girl—
 
 “Rem!”
 
 “—Hk, you are…”
 
-Spotting her at last, Subaru lunged straight for the bars. Looking up at his approach, Rem knitted her brows at his momentum and fixed him with the exact same wary glare as before.
+Subaru spotted the girl he’d been looking for and lunged straight for the bars. Rem noticed him, knitted her brows at his headlong approach, and glared at him with the same hostility as before.
 
-He could not have cared less. As long as he could see with his own eyes that she was unharmed—
+He could not have cared less. First he had to make sure she was unharmed—
 
 “Man, thank goodness! Did they do anything to you? Are you hurt anywhere… bwah!”
 
 “Oof, that looked painful.”
 
-Trying to sprint with his ankles hobbled together tangled his feet up and sent him pitching headlong. With his hands still tied behind his back and unable to break his fall, Subaru slammed face-first into the iron bars of the cage.
+Trying to hurry forward in tiny steps tangled his feet up and sent him pitching headlong. With his hands still tied behind his back and unable to break his fall, Subaru slammed face-first into the iron bars of the cage.
 
-Letting out a strangled “Gwah!”, he bounced off the bars and toppled backward onto the dirt.
+He let out a strangled “Khah!” and toppled backward.
 
 “W-wait, what are you doing all of a sudden!?”
 
-“Ugh, sorry… d-didn’t mean to startle you…”
+“Nah, sorry… d-didn’t mean to scare you, I…”
 
-“You did not startle me! Please do not treat me like a fool. …Are your nose and teeth all right?”
+“I was not frightened! Please do not treat me like a fool. …Are your nose and teeth all right?”
 
 “Huh!? Wait, are you worried about me!?”
 
 “What? Certainly not.”
 
-As Subaru wriggled upright like an inchworm and sniffled through his bruised nose, Rem’s reply came back ice-cold.
+As Subaru wriggled upright like an inchworm and sniffled, Rem’s reply came back ice-cold.
 
 Even so, just having her pale-blue eyes fixed on him made a quiet sigh tinged with happiness slip from Subaru’s chest—which only made Rem’s cheeks stiffen further behind the bars.
 
-“All right, all right, I can see this is a touching reunion and all, though the two of you don’t seem to be on the same page at all. So, let’s see—safe to call you Rem-san, then, miss?”
+“All right, all right, I can see it’s a touching reunion, but you two are talking past each other a little. So, uh… it’s Rem-san, is that right?”
 
-“—. Who can say.”
+“—. Who can say?”
 
 “Aw, c’mon now, give a guy a break. There’s a limit to being stubborn, you know.”
 
-Stepping in between Subaru and the cage, Todd pulled a wry face.
+Todd cut into their reunion with a grimace.
 
-Turning her chin sharply away, Rem gave Todd the cold shoulder too—which told Subaru she had been treating the imperial soldiers here with the exact same frosty refusal to cooperate that she showed him.
+Rem turned her face pointedly away. By the looks of it, she gave the rest of the camp the same cold shoulder she gave Subaru—that meant Todd and the other imperials too.
 
 In its own way, you could say that too was like Rem, only ever bold on her own ground.
 
 “Keep snapping at everybody who comes near you like that and they’re gonna start calling you a mad dog, you know.”
 
-“Of all the things you could say, now you are calling me a dog? Not only does your body reek, you have no manners whatsoever, do you.”
+“Of all the things you could say, now you are calling me a dog? Your body odor is bad enough, and you are rude besides, are you not.”
 
-“What does my body odor have to do with manners!? You mean I look unhygienic? Look, ‘cleanliness’ as a vibe is a super vague standard to begin with, okay?”
+“How is my body odor rude!? You mean I don’t look clean enough? But I don’t even know what ‘looking clean’ actually means.”
 
 There was an old saying that when you hate the monk, you hate his robes too, and Rem’s attitude toward Subaru right now was a textbook example.
 
-Having failed to clear up her terrible first impression of him before they got captured was coming back to bite him hard.
+The trouble was, they’d ended up here before he’d had a chance to undo that awful first impression.
 
-“Anyway, yeah, her name’s Rem. Thanks for pulling us out of the river… though seeing her locked inside an iron cage makes it kinda hard to say thank you with a straight face.”
+“Anyway, yeah, she’s Rem. Thanks for helping us… though seeing her locked in this cage makes it hard to say thank you.”
 
 “Like I told you earlier, she beat Jamal’s squad black and blue. If we didn’t at least keep her behind bars after that, we couldn’t save face. Don’t worry, we won’t harm her.”
 
 “…Can I take your word for that?”
 
-“You’ve got a connection to an imperial noble house backing you up, pal. Not even Jamal can go picking a fight with that.”
+“You’ve got an imperial noble’s trust. Not even Jamal can raise a fuss about that.”
 
-Reaching into his tunic as he spoke, Todd pulled out the leather-sheathed knife they had confiscated from Subaru. As Subaru’s eyes widened, Todd drew the blade and sliced cleanly through the ropes binding Subaru’s wrists and ankles.
+Reaching into his tunic as he spoke, Todd pulled out that knife. As Subaru’s eyes widened, Todd drew the blade and sliced cleanly through the ropes binding Subaru’s wrists and ankles.
 
-Freed from his bindings all at once, Subaru let out a surprised “Oh” as he flexed his stiff shoulders.
+Freed from his bindings all at once, Subaru breathed out an “Oh” of relief.
 
 “You’re going to let me go just like that?”
 
@@ -546,29 +546,29 @@ Freed from his bindings all at once, Subaru let out a surprised “Oh” as he f
 
 “————”
 
-“Whoa, don’t give me a glare like that, pal. I’m not trying to give you a hard time. Like you can see for yourself, our unit is deployed out here to fight the People of Shudraq in the jungle—and we’re hardly the only camp pitched around these woods. Wander around carelessly, and another camp’s soldiers will haul you in.”
+“Whoa, don’t give me a glare like that. I’m not trying to give you a hard time. Like you can see for yourself, we’re deployed here to fight the People of Shudraq in the jungle. But we aren’t the only ones they’ve deployed. Wander around carelessly, and another camp’s soldiers will haul you in.”
 
 That probably meant encampments were scattered at various points to take on that vast jungle.
 
-Which meant that even if Subaru and Rem walked out of this camp today, stumbling into another unit’s sector would get them captured and interrogated all over again.
+So if Subaru and the others stumbled into another camp’s territory, they could be taken prisoner or questioned, just as they had been here.
 
 Or worse—
 
-“If we run into a camp full of guys like Jamal, we’ll get force-fed boots until we’re full, huh.”
+“If we run into a camp full of guys like Jamal, we could get force-fed boots till we’re full, huh.”
 
-“Strange as it sounds coming from me, an easygoing guy like me is a pretty rare breed in the imperial army, pal. Personally, I hate pain and ugly business, so I always prefer talking things out when I can.”
+“Feels a little strange saying it myself, but I’m a pretty rare breed in the imperial army. I don’t like pain and all that, so I try to get things done by talking where I can.”
 
-“Whereas most of your comrades are overbearing brutes like that rude man earlier, I take it.”
+“So most of your men are as overbearing as that rude gentleman, I take it.”
 
-“Well, acting like a brute is what earned him a beating from you, miss, so he brought that one on himself.”
+“Well, that’s what earned him your wrath, so he brought it on himself.”
 
-Rem’s voice was still hard and brimming with distaste.
+Rem’s voice was hard and full of loathing.
 
-Even knowing nothing of the details, Subaru could tell her first encounter with Jamal on the riverbank must have been awful—especially since Todd was making zero effort to defend his own comrade’s behavior.
+Subaru could hardly like Jamal either, but Rem’s first encounter with him must have been especially awful. Todd seemed to know what had happened, and even he wouldn’t speak up for Jamal. Whatever he’d done, not even his own side could defend it.
 
-“Okay, Todd-san, I get that you’re looking out for our safety here. Still, what’re we supposed to do then? Even you admitted earlier that clearing this jungle could take forever, so we can’t exactly sit around camp waiting for the war to end.”
+“Okay, Todd-san, I get that you’re looking out for our safety here. Still, what’re we supposed to do? You were complaining about the campaign yourself. If you’re asking us to stay till you’ve got the forest under control, I can’t agree to that.”
 
-“Course not—and if we kept outsiders loafing around a military camp for weeks, the brass would have our hides too. Don’t sweat it, pal: in a few days, a supply convoy’s heading to a nearby town. Ride along with that supply unit when they pull out, and you’ll get to town without any trouble.”
+“You’re right, and if we kept outsiders in camp too long, we’d catch hell for it too. Don’t worry. In a few days, a supply convoy’s headed to a nearby town. Leave camp with them and you oughta get out without stirring up any more trouble.”
 
 “A supply convoy, huh. That makes sense.”
 
@@ -576,17 +576,17 @@ Feeding a large number of people took substantial amounts of food and water. Sin
 
 So this camp had people assigned to that role too, and Todd was recommending that Subaru and the girls accompany them.
 
-“So you don’t mind putting us up here for a few days until they leave?”
+“So it’s okay if we stay here and impose on you for a little while… right?”
 
-“Don’t see why not. The battle lines aren’t likely to move that fast anyway… Just do yourself a favor and steer clear of Jamal while you’re here, pal. Unless you’ve got a craving for another mouthful of boot leather.”
+“Don’t see why not. I doubt things on the battlefield are gonna change that soon… You’re better off steering clear of Jamal, though, if you don’t wanna be force-fed another boot.”
 
-“Trust me, I learned that one the hard way. …Rem, you okay with holding tight here for a few days too?”
+“Believe me, that lesson went right to the bone. …Rem, does that plan work for you too?”
 
 “————”
 
-Turning her face away with a sharp huff, Rem gave him no answer.
+Her face still turned pointedly away, Rem gave him no answer.
 
-Still, the fact that she did not object aloud meant she had no better plan to offer either. For now, Subaru decided to chalk it up as cute stubbornness.
+Still, if she wasn’t going to tell him no to his face, she probably didn’t have an objection or another plan. He’d take it as a cute little act of defiance.
 
 “Still, you pals really have a funny dynamic, don’t you? What’s the story between you?”
 
@@ -594,45 +594,45 @@ Still, the fact that she did not object aloud meant she had no better plan to of
 
 “You are still saying such things…”
 
-Hearing how Subaru answered Todd’s question only deepened the distrust in Rem’s eyes. Subaru knew perfectly well it was hurting his case with her, yet he still could not stomach calling Louis one of their party.
+Subaru’s answer to Todd only deepened Rem’s distrust. He knew he’d slipped up, yet he still could not stomach calling Louis one of their party.
 
-Honestly, if the imperial army wanted to take Louis off their hands, they were welcome to her.
+Honestly, if the Empire was willing to take Louis in, he’d be glad to let it.
 
-“Come to think of it, that kid isn’t in the cage with Rem. Where’d you put her?”
+“Come to think of it, that kid isn’t in the cage with Rem. Where’d she go?”
 
 “—. If you mean that little girl, they took her away to have her wound treated. It seems she cut her forehead somewhere during that reckless plunge into the river.”
 
-“Treated… Wait. Treated?”
+“Treated… Treated?”
 
-At Rem’s curt reply, Subaru blinked blankly for a second—and then the blood drained from his face.
+Rem averted her gaze as she answered. Subaru stared blankly for a moment, then his expression turned serious.
 
-Rattling the iron bars as he grabbed hold of them, he leaned in.
+Then he lunged for the cage.
 
 “Did you just say she’s getting treated!?”
 
-“Wh-what is the matter with you? Yes, treated. Or are you so spiteful toward a child you dislike that you begrudge her even having a cut tended to?”
+“Wh-what is the matter with you? Yes, she was taken for treatment. Are you saying you do not even want that girl you dislike to have her injury treated?”
 
-“Honestly I wouldn’t mind skipping it, sure, but that’s not the problem right now! Hey, Todd-san! Where’s Louis getting treated!? Which tent!?”
+“Sure, you’ve got me there, but there’s a whole other problem! Hey, Todd-san! Where’s Louis getting treated!? Which tent!?”
 
-Startled by the sudden intensity in Subaru’s voice as he whipped around, Todd blinked with a “Huh?” Seizing Todd by the shoulders before the man could ask what the fuss was about, Subaru demanded “Which tent!?” a second time.
+Subaru wheeled around so fiercely that Todd blurted, “Huh?” Todd had no idea how serious this was. Subaru grabbed him by the shoulder and demanded again, “Where?”
 
-“If she’s getting patched up, that’d be the medical tent with the red flag out front. Wait, what’s got into you all of a sudden, pal?”
+“If she’s getting patched up, that’d be the tent with the red flag. Wait, what’s got into you all of a sudden?”
 
 “Never mind why—everybody’s going to die!”
 
 Shoving past a wide-eyed Todd, Subaru bolted flat-out across the camp toward the tent flying a red flag.
 
-Left behind in the dust, Rem and Todd exchanged a bewildered look.
+Rem and Todd were taken aback by Subaru’s urgency and couldn’t help exchanging a look.
 
-“What the heck is up with him? Better go after him before he causes a scene…”
+“What was that about? Guess I’d better go after him anyway…”
 
-“Please go after him. If no one stops him, there is no telling what reckless thing he will do.”
+“Please go after him. He is liable to do something reckless if no one stops him.”
 
-“Man, why am I taking orders from the prisoner in the cage now…”
+“Man, why am I the one getting told what to do…”
 
 Scratching his head, Todd hurried off after Subaru’s retreating back.
 
-And once both of their backs had disappeared between the rows of tents,
+And once Subaru’s retreating back was out of sight,
 
 “…What is wrong with that man? He keeps dragging me from one thing to the next.”
 
@@ -640,25 +640,25 @@ Rem murmured the words in a voice too quiet for anyone else to hear.
 
 “————”
 
-Meanwhile, tearing across the campgrounds, Subaru searched frantically for the red banner.
+Meanwhile, Subaru’s eyes darted around the camp, searching for the tent with the red flag he’d just heard about.
 
 The instant he heard Louis was receiving medical treatment, the worst-case scenario had flashed across his mind.
 
 What if Louis, who for some reason seemed to have lost her sanity, returned to normal through treatment and revived as one of the Sin Archbishops of *Gluttony*?
 
-If that happened, neither Subaru nor an amnesiac Rem whose legs wouldn’t move would stand a ghost of a chance. Even if Todd, Jamal, and every soldier in this camp threw themselves at her together, it would be a bloodbath.
+If that happened, Subaru couldn’t take her on, of course. Even Rem, with her memories gone, wouldn’t be able to stand against her. Even if Todd, Jamal and all the imperials in camp banded together, there would likely be heavy casualties.
 
-He could never let that happen. Driven by cold dread, Subaru refused to allow it.
+He couldn’t let that happen. It mustn’t happen. Subaru was frantic to stop it.
 
 Then Subaru spotted the red flag ahead and charged straight for the tent entrance—
 
-“Outta the way! There’s a terrifying blonde brat in here who—”
+“Sorry! Is there a terrifying blonde brat in here—”
 
 “Aah-uuh-aah!!”
 
-The split second Subaru yanked the tent flap aside, a golden cannonball shot out from inside at breakneck speed.
+The instant Subaru went to lift the tent flap, a golden bullet came hurtling out from inside.
 
-Slamming dead center into the philtrum right beneath Subaru’s nose, the headbutt rocked his skull and knocked him flat onto his backside with a strangled “Gwah!”
+Its aim was true. It hit Subaru right under the nose—the philtrum. He gasped, “Gwah,” as his upper body reeled and his head swam. He went straight down on his backside.
 
 And on pure reflex, he threw his left hand back to catch himself against the ground—the left hand with three broken fingers.
 
@@ -666,55 +666,55 @@ And on pure reflex, he threw his left hand back to catch himself against the gro
 
 “Aah! Aah! Uuh-aah!”
 
-As Subaru writhed on the dirt in blinding agony, the little demon responsible straddled his chest, bouncing up and down in gleeful high spirits—Louis.
+Subaru writhed in excruciating pain. As he writhed, a demon straddled him, giggling and bouncing in delight. —Louis.
 
-Wearing the exact same wide-eyed, guileless smile she had shown when she woke him on the grassland, the embodiment of pint-sized malice nuzzled happily against his chest.
+She wore the same smile she’d had when she woke him on the grassland, a smile that made her look like innocent evil incarnate, and nuzzled against his chest.
 
-Much as he wanted to shove her off, the white-hot pain searing up his left arm refused to let him move a muscle.
+Much as he wanted to shove her off, the pain burning through his mind wouldn’t let him.
 
 “Gh, kh, ah, agh… kh.”
 
-“Oof, did you catch yourself on that bad left hand, pal? Man, that hurts just watching… Though hey, looks like the little girl’s doing just fine too, now that they’ve bandaged up her forehead.”
+“Oof, did you catch yourself on your left hand? That’s, oof, that’s rough… But hey, this little girl seems fine too, from the looks of it. They’ve dressed that cut on her forehead and everything.”
 
-Catching up to the groaning Subaru, Todd reached down and scooped Louis easily off Subaru’s chest. Louis kicked her legs with an “Aah-uuh,” not that Todd paid it any mind.
+Catching up to Subaru, who was still writhing, Todd reached down and gently scooped Louis off Subaru’s chest, where she was still bouncing about. Louis flailed her arms and legs with an “Aah-uuh,” not that Todd paid it any mind.
 
-Just as Todd said, a clean white bandage was wrapped around Louis’s head where she had cut her forehead—applied by ordinary first aid rather than healing magic.
+Just as Todd said, Louis had a bandage wrapped around her head, and it looked as if the cut on her forehead had been taken care of. They’d used ordinary first aid, though, with no magic.
 
-“Kh, ah… I-I see. By ‘treatment,’ she just meant bandages…”
+“Kh, ah… S-so that’s what she meant by treating her head…”
 
-Assuming they would heal her wound with magic had sent him into a panic, but that method was hardly going to heal the part of her he did not want healed.
+He’d panicked because he’d assumed they would heal her wound with magic. This kind of treatment could hardly heal the part of her he didn’t want healed.
 
-For the moment, at least, Subaru’s worst fear seemed to have been a needless worry.
+Subaru’s fear seemed to have been unfounded, at least for now.
 
-“Calling a kid who’s this attached to you a total stranger, while the girl you treasure gives you the cold shoulder… I don’t pretend to get your situation, pal, but you’ve got a rough life, huh.”
+“You treat a kid who’s this attached to you like a stranger, and the girl you treasure gives you the cold shoulder. …I can’t quite make sense of it, pal, but you sure seem to have it rough.”
 
 “…Not gonna argue with you there. You won’t find many guys who go through as much hell as I do.”
 
-If there was a lifetime quota on how much hardship one human being was supposed to endure, was Subaru simply getting his entire life’s share dumped on his head at once? Or did Return by Death reset the counter every time, dooming him never to catch a break for all eternity?
+If there was a lifetime quota on how much hardship one human being was supposed to endure, was Subaru simply getting his entire life’s share dumped on his head at once? Or did *Return by Death* reset the counter every time, dooming him never to catch a break for all eternity?
 
-Just thinking about it made him shudder. Even so—
+The thought alone was terrifying. Terrifying, but—
 
-“For now, we’re alive. That’s what counts.”
+“Alive for now. That’s what counts.”
 
-“Setting the bar pretty low there, pal. …So, what’s the plan? Should I go ahead and put you down to ride out with the supply convoy in a few days?”
+“Setting the bar pretty low there. …So, what’re you gonna do, pal? Should I go ahead and put you down to ride out with the supply convoy in a few days?”
 
 “Y-yeah, please do. Though I feel kinda bad freeloading off your camp until then.”
 
-“Hm? Oh, don’t you worry on that score, pal. We don’t keep freeloaders around an imperial camp.”
+“Hm? Oh, don’t you worry about that. We’ve got no plans to keep freeloaders around.”
 
-Sitting cross-legged on the dirt, Subaru looked up with a “Huh?” Setting the kicking Louis down on her feet, Todd planted a hand on his hip.
+At Todd’s words, Subaru looked up from where he sat cross-legged in the dirt. “Huh?” Todd set Louis down on the ground with her legs still kicking, then planted a hand on his hip.
 
-Gesturing with his other hand toward the sprawling military camp behind him, Todd grinned.
+Then Todd gestured with a hand toward the imperial camp spread out behind him.
 
-“In a camp this size, we can always use another pair of hands. There’s a mountain of chores that need doing, so we’ll be putting you to work earning your keep, pal.”
+“A camp this size never has enough hands. There’s a mountain of work to do, so we’re gonna need you to help out here and there.”
 
 “…*Those who don’t work don’t eat*, huh?”
 
-When Subaru muttered the proverb under his breath, Todd repeated “Those who don’t work…” to himself and nodded in satisfaction.
+When Subaru muttered the proverb under his breath, Todd echoed, “*Those who don’t work…*”
 
 “Yep, that hits the nail right on the head. You know some good sayings, pal.”
 
-Beside Todd as he nodded away, Louis mimicked him by nodding her head up and down with enthusiasm.
+Todd nodded and nodded, and beside him Louis nodded and nodded as if copying him.
 
 Looking up at the two of them from the dirt, Subaru cracked his neck loudly.
 
