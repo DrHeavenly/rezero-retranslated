@@ -1,0 +1,193 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 252
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 22,
+      "jp_quote": "身構えるガーフィールへと目掛けて、メゾレイアは前兆通りの息吹を放った。",
+      "before": "Bracing himself for the exact same breath that had scorched the Imperial Capital moments earlier, Garfiel watched Mezoreia unleash a blast true to every omen.",
+      "after": "Taking aim at Garfiel—who braced himself for the exact same breath that had scorched the Imperial Capital moments earlier—Mezoreia unleashed a blast true to every omen.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "The draft shifted the grammatical actor to Garfiel watching and dropped へと目掛けて ('aiming at Garfiel'). Restoring Mezoreia as the subject taking aim at Garfiel preserves the Japanese focus and action."
+    },
+    {
+      "id": "C002",
+      "block": 31,
+      "jp_quote": "息吹を浴びた左腕を焦げ付かせながら、",
+      "before": "With his right arm scorched by the blast,",
+      "after": "With his left arm scorched by the blast,",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "The source explicitly specifies 左腕 (left arm), not right arm."
+    },
+    {
+      "id": "C003",
+      "block": 41,
+      "jp_quote": "ガーフィールは整然と並べられた帝都の街並みを次々と掴み取り、",
+      "before": "grabbed one neatly lined building after another from the capital’s streets",
+      "after": "grabbed one neatly aligned building after another from the capital’s streets",
+      "category": "clarity",
+      "severity": "polish",
+      "rationale": "'Neatly lined building' suggests an interior lining rather than buildings arranged in neat rows; 'neatly aligned' conveys 整然と並べられた clearly."
+    },
+    {
+      "id": "C004",
+      "block": 55,
+      "jp_quote": "だ、と気迫を見せるより前に、",
+      "before": "Before he could even finish roaring *like that* in defiance,",
+      "after": "Before he could even finish his defiant “—like that!”,",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Italicized '*like that*' after 'roaring' could be misread as an adverbial manner phrase rather than the cut-off completion of block 54's 'How d’ya—'. Quoting '—like that!' makes the split phrase unmistakable."
+    },
+    {
+      "id": "C005",
+      "block": 73,
+      "jp_quote": "そうできる自分で、本当によかった。",
+      "before": "He was truly glad he had made himself strong enough to do that.",
+      "after": "He was truly glad he was someone who could do that.",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "The draft inserted 'had made himself strong enough', which is absent from そうできる自分 and weakened the verbal echo of block 70 ('the kind of guy who still can')."
+    },
+    {
+      "id": "C006",
+      "block": 97,
+      "jp_quote": "と、ガーフィールの静かな声音にハインケルが目を見張った。",
+      "before": "Heinkel’s eyes widened at the sudden edge in Garfiel’s tone.",
+      "after": "Heinkel’s eyes widened at the quiet tone of Garfiel’s voice.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "静かな声音 means a quiet/calm tone of voice, whereas 'sudden edge' conveys the opposite sharpness."
+    },
+    {
+      "id": "C007",
+      "block": 113,
+      "jp_quote": "「だっはっはっは！　龍に鼻血ッ出させてッやったぜ！」",
+      "before": "“Da-ha-ha-ha! Made a Dragon get a nosebleed!”",
+      "after": "“Da-ha-ha-ha! Gave a Dragon a nosebleed!”",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "'Gave a Dragon a nosebleed!' is more idiomatic and punchy than 'Made a Dragon get a nosebleed!' while preserving Garfiel's boast."
+    },
+    {
+      "id": "C008",
+      "block": 123,
+      "jp_quote": "――時は、龍虎相打つ戦場の完成よりわずかに遡る。",
+      "before": "—The clock turns back just slightly before the battlefield of clashing dragon and tiger took shape.",
+      "after": "—The clock turns back to just slightly before the battlefield of clashing dragon and tiger took shape.",
+      "category": "clarity",
+      "severity": "polish",
+      "rationale": "Adding 'to' fixes the missing target preposition so the clause clearly means the timeline rewinds to a moment slightly prior to that battle."
+    },
+    {
+      "id": "C009",
+      "block": 127,
+      "jp_quote": "幼いとしか言いようのない目つきの悪い顔だ。",
+      "before": "a mean-eyed scowl that didn’t just retain a trace of youth,",
+      "after": "a mean-eyed face that didn’t just retain a trace of youth,",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "目つきの悪い顔 refers to Subaru's naturally fierce/sharp-eyed face rather than an active 'scowl'."
+    },
+    {
+      "id": "C010",
+      "block": 130,
+      "jp_quote": "宝石のように綺麗な紫紺の瞳でこちらを覗き込むエミリアがいた。",
+      "before": "Right in front of him was Emilia, peering in with her jewel-like violet-blue eyes.",
+      "after": "Right in front of him was Emilia, peering at him with her jewel-like violet-blue eyes.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "After Subaru lifted his face from the water bucket, 'peering in' sounds as though Emilia is looking into the bucket rather than looking closely at Subaru (こちらを覗き込む)."
+    },
+    {
+      "id": "C011",
+      "block": 155,
+      "jp_quote": "「そう？　それならいいんだけど、",
+      "before": "“You think so? Well, if you say so, that’s good,",
+      "after": "“Really? Well, if you say so, that’s good,",
+      "category": "meaning",
+      "severity": "polish",
+      "rationale": "In reply to Subaru stating 'I know that full well, so I’m fine', そう？ is 'Really?' / 'Is that so?', whereas 'You think so?' sounds oddly skeptical of a self-report."
+    },
+    {
+      "id": "C012",
+      "block": 162,
+      "jp_quote": "アベルたち識者が戦況を確認しつつ、",
+      "before": "so Abel and Emilia could review the war situation",
+      "after": "so Abel and the strategists could review the war situation",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "アベルたち識者 means Abel and the strategists/advisors (such as Roswaal, as confirmed in block 189); Emilia is talking with Subaru by the dragon carriages rather than conferring with Abel."
+    },
+    {
+      "id": "C013",
+      "block": 170,
+      "jp_quote": "その大きな口にくわえた煙管を唇で上下に揺すり、",
+      "before": "rolled the pipe clamped in his large jaws up and down with his lips—",
+      "after": "bobbed the pipe clamped in his large jaws up and down with his lips—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "A pipe cannot be 'rolled' up and down; 'bobbed' accurately renders 上下に揺すり in natural English."
+    },
+    {
+      "id": "C014",
+      "block": 174,
+      "jp_quote": "都市国家最強と名高いハリベル、彼のお墨付きに手放しに喜びかけたスバルは、続いたその言葉に目を丸くして、それから真剣に頷いた。",
+      "before": "Renowned as the strongest in the city-states, Halibel’s stamp of approval nearly had Subaru cheering outright—until the follow-up remark made his eyes go wide, followed by a serious nod.",
+      "after": "A stamp of approval from Halibel—renowned as the strongest in the city-states—nearly had Subaru cheering outright, until the follow-up remark made his eyes go wide, followed by a serious nod.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the dangling modifier that grammatically attached 'Renowned as the strongest in the city-states' to 'Halibel’s stamp of approval' instead of Halibel."
+    },
+    {
+      "id": "C015",
+      "block": 197,
+      "jp_quote": "感極まったその歓声は、",
+      "before": "but cheers overcome with emotion—",
+      "after": "but cheers brimming with emotion—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "People are overcome with emotion rather than cheers themselves; 'cheers brimming with emotion' is natural and faithful."
+    },
+    {
+      "id": "C016",
+      "block": 212,
+      "jp_quote": "それからふとロズワールは「それで」と片目をつむり、",
+      "before": "Smiling wryly, Roswaal then closed one eye and added, “Now then,”—",
+      "after": "Smiling wryly, Roswaal then closed one eye and added, “Now then”—",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Removes the awkward comma immediately preceding the line-break em dash after the short tag 'Now then'."
+    },
+    {
+      "id": "C017",
+      "block": 223,
+      "jp_quote": "「ハリベルさんが、今いるメンバーで最強なのは疑ってないよ。ただ、適材適所っていうか……ハリベルさんには、他に止めてもらいたい相手がいる」",
+      "before": "“I don’t doubt for a second that you’re the strongest person we’ve got here, Halibel-san. There’s someone else I need you to stop.”",
+      "after": "“I don’t doubt for a second that you’re the strongest person we’ve got here, Halibel-san. It’s just about puttin’ the right person in the right job, y’know… There’s someone else I need you to stop.”",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restores the omitted clause ただ、適材適所っていうか……, which directly answers Halibel's question about why Garfiel was chosen over him despite Halibel being stronger."
+    },
+    {
+      "id": "C018",
+      "block": 250,
+      "jp_quote": "これは、ナツキ・スバルができることをしただけ。",
+      "before": "This was simply Natsuki Subaru doing what only he could do.",
+      "after": "This was simply Natsuki Subaru doing what he could.",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the added 'only he', which shifted できることをしただけ ('merely did what he could') into a claim of unique capability rather than Subaru's self-justification that he wasn't being reckless."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

@@ -1,0 +1,1587 @@
+{
+  "coverage": {
+    "items_total": 83,
+    "items_assessed": 83,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 2,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurately renders 戦いの余波に as 'by the aftermath of battle'."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Substitutes 'in the fighting', softening the 'aftermath' (余波) nuance."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 3,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural and faithful; 'rush' captures 流れる血の巡る音."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Makes 音 explicit with 'He heard'; defensible rephrasing."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 7,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'reflecting himself' is unidiomatic for 己を映しながら and dangles against 'Garfiel’s blood, flesh, and soul'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the dangling participle and awkward 'reflecting himself' while staying faithful."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 9,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and clear."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible rephrasing; 'himself' assumes gender where 一角 is unmarked."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 10,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Readable, though 'Clashing... was a genuine honor as a warrior' slightly lacks an agent for 'as a warrior'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restructures cleanly with 'For a warrior, it was...' while keeping full fidelity."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 13,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and idiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "'from' is marginally closer to 民 than 'born in'; taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Clear and accurate, though 見事に is left implicit."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Adds '—no small feat' to reflect 見事に; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'I couldn’t stop being surprised the whole time!' is stiff translationese for ビックリしっ放しだったもの."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Natural, plain Emilia phrasing ('It was one surprise after another!') preserving all required voice markers."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 22,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Omits ガーフィールへと目掛けて (aiming at Garfiel), shifting it to 'Garfiel watched', and 'true to every omen' is stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores 'straight at him' and renders 前兆通り naturally as 'the breath he’d been expecting'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores 'Taking aim at Garfiel', though retains the stiff 'true to every omen'."
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Readable and faithful to 奇妙な熱と衝撃."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible alternative sticking closer to 奇妙な熱と衝撃 without 'blend/fire/frost'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "'blink in confusion' is slightly loose for 目を眩ませる, but clear."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Cleanly conveys 何事か、と目を眩ませるまでもなく without the awkward 'blink in confusion'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 31,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Mistranslates 左腕 (left arm) as 'right arm'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects 'right arm' to 'left arm'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects 'right arm' to 'left arm'."
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 33,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and idiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible paraphrase of 被害を及ばせる."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 36,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Renders ひと際大きく息を吐いた (unleashed a huge breath) as 'loud huff', obscuring how the house is blown away next, and omits Garfiel as the subject of 駆使した."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores Garfiel as the tactic's user and clarifies 'an especially powerful blast of breath'."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'one neatly lined building after another' is unidiomatic for 整然と並べられた帝都の街並み."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Fixes 'neatly lined building' to 'the capital’s neat rows', but drops 豪快に ('exuberantly')."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Replaces 'lined' with 'aligned' while preserving 'exuberantly'."
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 42,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Splits into two sentences; slightly softens 合わせ技 ('combination')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 43,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "'in the way' is slightly loose for 目障り (eyesore), repeating block 37's 邪魔, though idiomatic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Captures 目障り as 'eyesooore', though 'You’re' specifies a person where JP is open."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate, though 'down from both sides' slightly clashes with the horizontal clapping motion in block 50."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Changes 'down' to 'in' ('in from both sides'), matching the clapping trajectory in block 50."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 50,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Caught in a trajectory like giant hands clapping before a chest' is stiff translationese and leaves 'a chest' unspecified."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Natural phrasing ('As the claws closed in...') and clarifies 'the Dragon’s chest'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 53,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'twisted his cheek into a grin' is a literal, unidiomatic calque of 頬を歪めて."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Natural English ('gave it a crooked grin')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 54,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Valid split of どォ――だ across blocks 54–55."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Alternative split ('How’s—' / 'that?') coordinating with its block 55."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Readable, though 'roaring *like that*', 'as the shockwave reshaped', and 'crashed from the inside against' are slightly clunky."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Tighter prose, accurately reflects 'pinned between its arms' and 'each impact reshaping the streets'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Removes ungrounded 'roaring' and quotes '—like that!', leaving the rest unchanged."
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 57,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'felt his voice crack' makes an outward cry (声を裏返らせる) weirdly passive, and 'bounced, gouged, and shattered the street' is an awkward zeugma."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes both the zeugma and 'felt his voice crack' ('cried out, his voice cracking')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 58,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Clear; 'a hundred' softens 百人単位で (by the hundreds) slightly."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More accurate on 百人単位で ('hundreds of'); defensible phrasing."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 60,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithfully keeps the literal sense of 勝手に、殺すんじゃァ、ねェよ."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Idiomatic paraphrase ('decidin’ I’m dead'), slightly flatter than the literal joke."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 66,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'regrow halfway up the stump' garbles 半ばで折れた歯が中途半端に生え変わろうとしていて (a tooth snapped halfway trying to regrow imperfectly)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Clarifies that the tooth had snapped halfway down and was starting to grow back."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 70,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and preserves the やれる俺様 self-reference."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Slightly smoother, though drops the 俺様 self-reference ('kind of guy')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 73,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds ungrounded 'had made himself strong enough' to そうできる自分で、本当によかった."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes the ungrounded addition, paraphrasing そうできる自分 as 'he could still get back up'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes the ungrounded addition and matches そうできる自分 closely ('he was someone who could do that')."
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Renders third-person vivid-present narration 噛み砕く as a second-person imperative ('Chew...'), clashing with third-person past in blocks 89–90."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores third-person narration ('He bit down and crushed the thought') consistent with blocks 89–90."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 87,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Renders third-person vivid-present narration 噛み砕く as a second-person imperative ('Chew...'), clashing with blocks 89–90."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores third-person narration ('He bit down and crushed the thought') consistent with blocks 89–90."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 88,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Renders third-person vivid-present narration 噛み砕く as a second-person imperative ('Chew...'), clashing with blocks 89–90."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores third-person narration ('He bit down and crushed the thought') consistent with blocks 89–90."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 89,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Third-person past here is faithful and vivid."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Aligns 'bit down and crushed' with its edits in 86–88 and renders 理由 as 'reason'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Because he believed... —that was why he crushed it all' is clunky and redundant, and compresses 全部全部."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restores 'All of it, every last bit' cleanly and eliminates the redundant 'Because... —that was why'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 97,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Mistranslates 静かな声音 (quiet tone of voice) as 'sudden edge in Garfiel’s tone'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects 'sudden edge' to 'the quiet in Garfiel’s voice'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects 'sudden edge' to 'the quiet tone of Garfiel’s voice'."
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural setup for block 108 ('—Told me to go knock...')."
+      },
+      "versions": {
+        "A": {
+          "rating": "worse",
+          "note": "'Captain said it.' is awkward, unidiomatic English as a reply to 'why I came back'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 105,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and vivid."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "'his toes' is slightly closer to 足先 than 'soles of his feet'; taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and readable."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible rephrasing of 原形を残した and 直後."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 107,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Dramatic fragment works well leading into block 108, though drops 鋭い ('sharp')."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Supplies a finite verb ('he hurtled') and restores 'sharp' (鋭い); defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 108,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and fits Garfiel's voice."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Restores emphatic 俺様に ('—To me!') and uses Garfiel's glossary form 'outta'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 110,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and dynamic."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible rephrasing; omits 'destructive' from 破壊力."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 111,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and clear."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Splits cleanly into two sentences; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 112,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'battered' softens 砕かれた slightly."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "'shattered' is closer to 砕かれた than 'battered'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 113,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Made a Dragon get a nosebleed!' is unidiomatic English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Idiomatic ('I gave a Dragon a nosebleed!')."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Idiomatic and preserves Garfiel's clipped subject-drop ('Gave a Dragon a nosebleed!')."
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 118,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'electric' and 'erupted' slightly heighten 同等の and 生じた."
+      },
+      "versions": {
+        "A": {
+          "rating": "error",
+          "note": "Omits 弱々しく ('weakly') and weakens 同等の (equivalent in scale) to 'the mood shifted... just as it had'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 120,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural rendering of 動けない."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Echoes 'could not move' from block 119; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 123,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Missing preposition 'to' in 'turns back just slightly before...'."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Restores missing 'to' cleanly, but drops 相打つ ('clashing') from 龍虎相打つ."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Restores the missing 'to' while keeping 'clashing dragon and tiger' intact."
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 125,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "'splash... hitting' and 'consciousness wide awake' are slightly clunky translationese."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Cleaner, natural English ('splash of cold water against... snapped Subaru fully alert')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 127,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds ungrounded 'scowl' for 目つきの悪い顔, and 'childish' implies immaturity rather than physically looking like a young child (幼いとしか言いようのない)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Fixes both 'scowl' and 'childish' ('mean-looking eyes... face of a kid, plain and simple')."
+        },
+        "B": {
+          "rating": "partial",
+          "note": "Replaces 'scowl' with 'face', but retains the misleading 'childish'."
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 129,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'feeling sick somewhere' is unidiomatic translationese for どこか調子が悪いの."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Natural English ('Do you feel sick, maybe?') suited to Emilia."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 130,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'peering in' lacks a clear referent/place for こちらを覗き込む."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Fixes 'peering in' to 'peering at him', matching こちらを覗き込む."
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 140,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural rendering of 待て待て待て待て."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More literal 'Wait, wait, wait, wait'; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and fits Tanza's polite register."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible paraphrase, slightly vaguer without すること ('way')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 148,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Readable, though 'made it all worth it' slightly shifts 良しとしておく (decided to let it pass/count it as fine)."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "More accurately captures 良しとしておく ('was enough for him to let it go')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 151,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Mistranslates 強い絆 (strong bonds/ties) as 'fierce loyalty'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects 'fierce loyalty' to 'strong ties'."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'You think so?' misreads そう？ ('Really? / Is that so?') in response to Subaru's 'I know that full well, so I'm fine. Trust me.'"
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": ""
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects 'You think so?' to 'Really?'."
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 160,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and idiomatic, extending the debt metaphor."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Closer to 負債 ('what he owed' vs 'interest'); defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 162,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Replaces 識者 (knowledgeable advisers/strategists) with 'Emilia', contradicting the scene where Emilia is talking with Subaru by the water bucket."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Replaces 'Emilia' with 'the other advisers' for たち識者."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Replaces 'Emilia' with 'the strategists' for たち識者."
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 170,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'rolled the pipe... up and down' is physically awkward/unidiomatic for 上下に揺すり."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Replaces 'rolled' with 'bobbed', matching 上下に揺すり naturally."
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'mighty fine' is mild colloquialism."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Preserves doubled 偉い偉い ('Good girl, good girl') and avoids 'mighty fine'; defensible choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 173,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Punctuation taste change ('. —Having' to '—having')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 174,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Renowned as the strongest in the city-states, Halibel’s stamp of approval...' is a dangling modifier."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the dangling modifier and streamlines the 'until... followed by' syntax."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Fixes the dangling modifier cleanly."
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 175,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Punctuation taste change ('. —He' to '—he')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 177,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate, though 'apologetic' is slightly stiff for 申し訳ない."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Idiomatic paraphrase ('bad he felt for imposing on them')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 178,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural and clear."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Adds ', too' to explicitly reflect 俺も; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 181,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Idiomatic, though leaves またそうやって implicit."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Explicitly renders またそうやって ('again, just like that') while softening すぐに ('already')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 191,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and preserves Roswaal's drawls; 'I was merely' is slightly past-tense for 邪魔というわけです."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "'I’d only be' fits the present situation better; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I067",
+      "block": 192,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and natural for Emilia."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible wording variation ('go plotting' vs 'scheme up')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I068",
+      "block": 194,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Idiomatic rendering of 罰当たり極まりない."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "'sacrilegious' is more literal to 罰当たり, echoing 'angelic'; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I069",
+      "block": 197,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'cheers overcome with emotion' misapplies 'overcome' to cheers rather than the soldiers."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Attaches 'overcome with joy' to 'The soldiers' naturally."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Replaces 'overcome' with 'brimming' so 'cheers' makes sense."
+        }
+      }
+    },
+    {
+      "item": "I070",
+      "block": 202,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Overstates なりそうな as 'guaranteed', and shifts 皇帝らしい発想 ('an idea befitting an emperor') to 'the Emperor’s grand gesture'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects both 'guaranteed' ('would probably') and 'grand gesture' ('an idea befitting an emperor')."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I071",
+      "block": 204,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Natural Subaru voice, though leaves the causative in いさせてる implicit."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Restores the causative ('havin’ Spica stick close') while softening べったり ('like glue')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I072",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misreads logical 時点で ('the very fact that...') temporally as 'From the moment...'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Fixes the temporal misreading ('The fact that he turned down Yorna-sama...')."
+        },
+        "B": {
+          "rating": "misses",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I073",
+      "block": 212,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and clear, aside from minor punctuation ',\"—'."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Defensible paraphrase ('bound to end in bloodshed') and period before 'Now then.'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Removes redundant comma inside '\"Now then\"—'."
+        }
+      }
+    },
+    {
+      "item": "I074",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful and keeps Roswaal's drawl."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More conversational ('picked him for such a big job'); defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I075",
+      "block": 217,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Readable, though adds 'one-on-one' and slightly conflates 'expectations' with 'request'."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Clarifies 'expectations behind Subaru’s request' and removes ungrounded 'one-on-one', though softens 証 ('proof') to 'showed'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I076",
+      "block": 219,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate and natural."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Preserves plural 君ら ('you folks') and relaxed Halibel phrasing."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I077",
+      "block": 223,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Completely omits the middle clause ただ、適材適所っていうか……, which is Subaru's direct answer to Halibel's question."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the omitted clause ('It’s just about getting the right person for the job, I guess…')."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores the omitted clause in Subaru's voice ('It’s just about puttin’ the right person in the right job, y’know…')."
+        }
+      }
+    },
+    {
+      "item": "I078",
+      "block": 224,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'back burner for somewhere else' is slightly mixed."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Literal rendering of 後回しにして他のとこて; defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I079",
+      "block": 238,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Clear and accurate."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Closer to 問題に対処させた ('deal with the trouble'); defensible taste choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I080",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'somehow' is a minor filler addition."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Drops filler 'somehow' and colon, closer to どこに誰を向かわせる."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I081",
+      "block": 244,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Minor 'low' addition and 'as if' (ように) omission, but clear."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Cleaner syntax, removes ungrounded 'low', and restores ように ('as if')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I082",
+      "block": 249,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "'I made sure of it' is slightly ambiguous for ちゃんと確かめた (verified/checked properly)."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Unambiguously conveys 確かめた ('I checked to make sure') and はずだ ('should be')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I083",
+      "block": 250,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds ungrounded 'only' ('what only he could do') where JP says できること ('what he could do')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes ungrounded 'only' ('doing what he could')."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes ungrounded 'only' ('doing what he could')."
+        }
+      }
+    }
+  ],
+  "limitations": []
+}

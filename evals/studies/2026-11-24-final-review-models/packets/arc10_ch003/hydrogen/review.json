@@ -1,0 +1,163 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 260
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 29,
+      "jp_quote": "王選後にエミリアとお友達になる、という流れで粉砕されていそうだが。",
+      "before": "by the turn of events of becoming friends with Emilia after the Royal Selection.",
+      "after": "by how events had turned toward becoming friends with Emilia after the Royal Selection.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes the awkward stacked 'of' phrasing ('turn of events of becoming') while preserving the exact meaning."
+    },
+    {
+      "id": "C002",
+      "block": 41,
+      "jp_quote": "どちらも若い二十歳そこそこの男女だ。",
+      "before": "barely around thirty.",
+      "after": "barely twenty or so.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "二十歳そこそこ means around twenty years old, not thirty."
+    },
+    {
+      "id": "C003",
+      "block": 42,
+      "jp_quote": "紫の髪を短くまとめた美女。",
+      "before": "short-cropped purple hair",
+      "after": "short, neatly gathered purple hair",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "短くまとめた indicates hair gathered or arranged short rather than cropped close to the head."
+    },
+    {
+      "id": "C004",
+      "block": 46,
+      "jp_quote": "魅力の落差に、思わずクラクラしちゃうって評判ですよぉ",
+      "before": "the gap in your charm",
+      "after": "the contrast in your charm",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "In English, 'gap in your charm' sounds like a deficiency, whereas 魅力の落差 refers to the striking contrast between her small cuteness and bold bearing."
+    },
+    {
+      "id": "C005",
+      "block": 54,
+      "jp_quote": "そうやってティーガちゃんまで、私を悪者にするんですかぁ？",
+      "before": "Even you’re gonna make me out to be the villain, Tiga-chan?",
+      "after": "Even you’re going to make me out to be the villain, Tiga-chan?",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Sakura speaks in polite ですます form with drawn-out vowels, so the rough slang 'gonna' clashes with her register and bleeds into Felt's voice."
+    },
+    {
+      "id": "C006",
+      "block": 100,
+      "jp_quote": "一の騎士がいかなる決断をしたとしても、それは誰にも責められない。",
+      "before": "everyone would fault the First Knight for whatever decision he made.",
+      "after": "no one could fault the First Knight for whatever decision he made.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "誰にも責められない means no one could blame him, the exact opposite of 'everyone would fault'."
+    },
+    {
+      "id": "C007",
+      "block": 102,
+      "jp_quote": "被害に遭ったプリステラの連中も助けられるかもしれねー。",
+      "before": "It’ll save the folks in Priestella who got hit, too.",
+      "after": "It might save the folks in Priestella who got hit, too.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "かもしれねー expresses possibility rather than certainty."
+    },
+    {
+      "id": "C008",
+      "block": 131,
+      "jp_quote": "うちの辛抱効かない子が、一人で先走っちゃったんですよぉ",
+      "before": "one of our impatient little ones",
+      "after": "one impatient girl of ours",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "子 refers to a single female colleague (Filore, who is taller than Felt), and 'little ones' introduces an unintended diminutive plural group."
+    },
+    {
+      "id": "C009",
+      "block": 152,
+      "jp_quote": "王選参加資格である竜珠の嵌め込まれた徽章",
+      "before": "Dragon Jewel",
+      "after": "dragon jewel",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "references.md specifies lowercase 'dragon jewel' for 竜珠."
+    },
+    {
+      "id": "C010",
+      "block": 179,
+      "jp_quote": "あるのはただただ、雄大なまでのフェルトへの信頼、それだけで。",
+      "before": "a vast, unshakable trust in Felt",
+      "after": "a vast trust in Felt",
+      "category": "device",
+      "severity": "polish",
+      "rationale": "Removes an unprompted 'unshakable' that anticipates and dilutes Reinhard's 揺るがない ('unshakable loyalty') two blocks later."
+    },
+    {
+      "id": "C011",
+      "block": 235,
+      "jp_quote": "マイクロトフが水を向けたのは、フィルオーレと共に玉座の間に入った近衛騎士団長だ。",
+      "before": "Reinhard turned his question",
+      "after": "Miklotov turned his question",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The Japanese explicitly identifies Miklotov (マイクロトフ), not Reinhard, as the one questioning Marcos."
+    },
+    {
+      "id": "C012",
+      "block": 257,
+      "jp_quote": "「ここにいる全員、これが見たかったんだろ？」",
+      "before": "didn’tcha?",
+      "after": "didn’t you?",
+      "category": "voice",
+      "severity": "polish",
+      "rationale": "Removes an isolated '-cha' eye-dialect spelling that does not appear anywhere else in Felt's dialogue."
+    },
+    {
+      "id": "C013",
+      "block": 258,
+      "jp_quote": "その両手の内で、受け止めた徽章を光り輝かせる彼女の姿があった。",
+      "before": "the insignia she had caught was shining brilliantly.",
+      "after": "the insignia was shining brilliantly.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Eliminates the immediate repetition of 'she had caught' in the same sentence."
+    },
+    {
+      "id": "C014",
+      "block": 259,
+      "jp_quote": "それはまさしく、竜珠に選ばれし巫女の証。",
+      "before": "chosen by the Dragon Jewel.",
+      "after": "chosen by the dragon jewel.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "references.md specifies lowercase 'dragon jewel' for 竜珠."
+    },
+    {
+      "id": "C015",
+      "block": 259,
+      "jp_quote": "第六の、竜珠に認められた巫女の存在を祝福する、鮮やかな光の萌しなのだった。",
+      "before": "acknowledged by the Dragon Jewel.",
+      "after": "acknowledged by the dragon jewel.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "references.md specifies lowercase 'dragon jewel' for 竜珠."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

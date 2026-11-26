@@ -1,0 +1,42 @@
+{
+ "arc07_ch025": {
+  "opus": {
+   "A": "sol",
+   "B": "hydrogen"
+  },
+  "hydrogen": {
+   "A": "sol",
+   "B": "hydrogen"
+  }
+ },
+ "arc08_ch044": {
+  "opus": {
+   "A": "hydrogen",
+   "B": "sol"
+  },
+  "hydrogen": {
+   "A": "sol",
+   "B": "hydrogen"
+  }
+ },
+ "arc09_ch001": {
+  "opus": {
+   "A": "hydrogen",
+   "B": "sol"
+  },
+  "hydrogen": {
+   "A": "hydrogen",
+   "B": "sol"
+  }
+ },
+ "arc10_ch003": {
+  "opus": {
+   "A": "sol",
+   "B": "hydrogen"
+  },
+  "hydrogen": {
+   "A": "sol",
+   "B": "hydrogen"
+  }
+ }
+}

@@ -1,0 +1,1473 @@
+{
+  "coverage": {
+    "items_total": 77,
+    "items_assessed": 77,
+    "complete": true
+  },
+  "items": [
+    {
+      "item": "I001",
+      "block": 1,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurately renders 感覚を味わわされる and いつも."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Simpler phrasing ('felt as though'); defensible stylistic choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I002",
+      "block": 4,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'attend the castle' for 城に登城する is unidiomatic English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Replaces unidiomatic 'attend the castle' with 'visit the castle'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I003",
+      "block": 8,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Clunky clause nesting leaves 'with her own red ones' stranded after the relative clause."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Splits into two clean sentences while preserving all details."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I004",
+      "block": 11,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'to settle both herself and him' is awkward for 自他に踏ん切りを付けさせ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'steeled them both' captures 踏ん切りを付けさせ naturally."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I005",
+      "block": 12,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Omits explicit 顔を出すと and uses stiff 'packed with the presence of a great many people'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restores 'As Felt looked in' and replaces stiff phrasing with 'as crowded as ever'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I006",
+      "block": 15,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful to そういう気持ちも少なかねーもんだからな, though 'mindset' is slightly stiff for Felt."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'do my share of sizin' people up too' fits Felt's voice much better."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I007",
+      "block": 16,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering of 有用か不要か and 裏ではどんなことを考えているのか."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More literal to 考えている ('thinking under the surface'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I008",
+      "block": 18,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'swamped with occasions' is slightly wordy."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Cleaner syntax, though 'swamped with meetings' sounds slightly modern/corporate."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I009",
+      "block": 25,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Acceptable colloquial rendering of 友達にされちまったし."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Tighter rendering closer to passive されちまった; defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I010",
+      "block": 27,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'clashing sparks head-on' is an awkward mixed idiom for バチバチとやり合っている."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes 'clashing sparks' and renders 手心を加えない判断 accurately as 'without going easy on anyone'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I011",
+      "block": 29,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'the turn of events of becoming' is clunky English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Smooths the final clause, though slightly loosens 粉砕されていそう ('fallen apart')."
+        },
+        "B": {
+          "rating": "improves",
+          "note": "Fixes the clunky phrasing while preserving 'shattered' and the dash."
+        }
+      }
+    },
+    {
+      "item": "I012",
+      "block": 34,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'track record' and '—and on' misframe the appositive 一件――...実績."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Captures the appositive link and 実績 ('proof of what Meili Portroute could do') cleanly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I013",
+      "block": 38,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful to 見かけねーツラしたテメーら."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Slightly tamer ('new faces' vs 'unfamiliar mugs'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I014",
+      "block": 41,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Mistranslates 二十歳そこそこ ('around twenty') as 'barely around thirty'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects age to 'about twenty'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects age to twenty, though 'barely twenty or so' is slightly awkward phrasing."
+        }
+      }
+    },
+    {
+      "item": "I015",
+      "block": 42,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering of 短くまとめた as 'short-cropped' (neat short style)."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Alternative reading of 短くまとめた ('short, neatly gathered'); defensible taste."
+        }
+      }
+    },
+    {
+      "item": "I016",
+      "block": 46,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'the gap in your charm' for 魅力の落差 sounds like a deficiency/flaw in English rather than an appealing contrast."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Replaces 'gap in your charm' with 'the contrast'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Replaces 'gap' with 'contrast' while keeping 'in your charm'."
+        }
+      }
+    },
+    {
+      "item": "I017",
+      "block": 48,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Reasonable reading of その答えにげんなりとするフェルトに."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Reads その答え as Sakura's answer leaving Felt put off; defensible alternative."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I018",
+      "block": 49,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier: 'Clad in attire..., her dress and bearing suggested...'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the dangling participle by splitting cleanly with 'She wore'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I019",
+      "block": 51,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'sliding up to her in your usual tone' awkwardly mixes physical motion and speech."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'sidling up to her with that smooth talk of yours' is much more idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I020",
+      "block": 54,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful to Sakura's teasing polite register."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Changes 'gonna' to 'going to'; defensible taste."
+        }
+      }
+    },
+    {
+      "item": "I021",
+      "block": 55,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'First impressions drag on for a long time' is unidiomatic for 尾を引く."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'First impressions have a way of sticking' is natural and idiomatic."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I022",
+      "block": 64,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering of 「はい。――『神龍教会』からの使者のお二人です」."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Minor punctuation change ('Yes—they')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I023",
+      "block": 74,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'sharp ears' preserves the wordplay link to Felt'sの地獄耳 in the next block."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More literal to お耳が早い ('hear things quickly'), though weakens the 'ears' link to block 75."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I024",
+      "block": 75,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'hears my footsteps gettin' out of bed' is awkward (footsteps don't get out of bed), and 'just' is unprompted."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the awkward phrasing ('my feet hit the floor when I get out of bed') and drops 'just'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I025",
+      "block": 77,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'look brazen about it' is stiff and unnatural for Felt."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'act like you don't give a damn' fits Felt's voice and ふてぶてしくしてろ much better."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I026",
+      "block": 78,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'it was a fact that he could probably' is clunky and self-contradictory phrasing."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Smooths to 'he probably really could pick out'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I027",
+      "block": 81,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful overall, though omits 例えば and elongates 'myyy' rather than ですかぁ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restores 例えば ('for one'), matches ですかぁ elongation ('toooo'), and sounds more natural."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I028",
+      "block": 86,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'Crusch was a rival camp' equates a person with a camp, and 'single worst match imaginable' is awkward for 食い合わせ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes 'rival camp' to 'rival' and renders 食い合わせがすこぶる悪い idiomatically as 'sat very badly'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I029",
+      "block": 88,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'sheltered complacency' adds pejorative nuance not in 庇護された安寧 ('peace under protection'), and 'before the Royal Selection' is temporally ambiguous for 王選の場において."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Clarifies 'at the Royal Selection' and renders 安寧 accurately as 'the peace the Kingdom had enjoyed under its protection'."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I030",
+      "block": 90,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'among the row of the Sage Council' is only slightly stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Slightly tidier ('in the row of Sage Council members'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I031",
+      "block": 98,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Slightly tighter phrasing; defensible stylistic choice."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I032",
+      "block": 100,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Reverses the negation in それは誰にも責められない ('no one could fault him' rendered as 'everyone would fault')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores 'no one could fault'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores 'no one could fault'."
+        }
+      }
+    },
+    {
+      "item": "I033",
+      "block": 102,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Drops the uncertainty of 助けられるかもしれねー ('might/could save') and states 'It'll save' as certain."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores possibility with 'could save'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Restores possibility with 'might save'."
+        }
+      }
+    },
+    {
+      "item": "I034",
+      "block": 104,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'Do I look like I can be?' shifts できっと思うか？ ('Do you think I can be?') and reads oddly after 'satisfied with that'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Matches できっと思うか？ ('You think I can be?') naturally."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I035",
+      "block": 106,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Misscopes たら onto プリシラが死亡し, turning Priscilla's confirmed death into a hypothetical ('if Priscilla had died')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Separates Priscilla's actual death from the conditional on Crusch dropping out."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I036",
+      "block": 115,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'turned a \"So?\" toward' and 'swept her question over' are awkward phrasing."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Natural phrasing ('turned to Reinhard... with a \"So?\" then put her question to')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I037",
+      "block": 122,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'supposedly' for はずだが implies secondhand hearsay even though Felt just stated she witnessed the fight up close."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "'as far as Felt could tell' accurately captures Felt's own inference (はずだが)."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I038",
+      "block": 130,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'gettin' carried out on Big Sis Crusch' is clunky."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "First sentence is much smoother, though dropping 'that treatment' leaves 'why the hell is…' without a matching subject."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I039",
+      "block": 131,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'impatient little ones' implies multiple young children for うちの辛抱効かない子."
+      },
+      "versions": {
+        "A": {
+          "rating": "misses",
+          "note": "Unchanged."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Replaces 'impatient little ones' with 'impatient girl of ours'."
+        }
+      }
+    },
+    {
+      "item": "I040",
+      "block": 134,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'Hard as it was to tell..., they lacked any real gravity' inverts the Japanese logic (lack of seriousness makes it hard to know what to believe)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores the proper causal relation smoothly."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I041",
+      "block": 135,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'reckless personnel' is stiff and corporate for 向こう見ずな人材."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'a loose cannon in its ranks' fits Felt's POV narration much better."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I042",
+      "block": 138,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'regarding the matter we face, you are a concerned party' is slightly stiff."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'the matter we face concerns you directly' is cleaner and still appropriately formal."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I043",
+      "block": 144,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward stacked relative clauses ('who contacted us alone, of whom we have been speaking'), plus unprompted 'young'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Untangles the clause order cleanly and removes unprompted 'young'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I044",
+      "block": 146,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Mostly faithful, though omits つもりだ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restores つもりだ ('liked to think') and removes the awkward double negative."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I045",
+      "block": 148,
+      "input_defect": {
+        "fidelity": "major",
+        "english": true,
+        "explanation": "Misplaced relative clause makes 'Lord Ford Lugunica, who vanished fifteen years ago' sound as though Ford vanished rather than his daughter Filore."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Reorders the apposition so 'the girl who vanished fifteen years ago' clearly modifies Filore."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I046",
+      "block": 151,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Repeats 'carried' awkwardly ('weight carried... carried a massive, overwhelming meaning') and inflates 大きな大きな."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Eliminates repetition and echoes 大きい / 大きな大きな cleanly ('meant a great deal' / 'meant a great, great deal')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I047",
+      "block": 152,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "Capitalizes 'Dragon Jewel' contrary to glossary/arc_10.md:40 ('dragon jewel'), with tangled nested syntax."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Lowercases 'dragon jewel' per glossary and untangles the sentence cleanly."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Lowercases 'dragon jewel' per glossary, though keeps the convoluted syntax."
+        }
+      }
+    },
+    {
+      "item": "I048",
+      "block": 154,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful, though 'ignore what possibility those around her were hoping to see in her' is slightly wordy."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Smoother ending, though drops 完全に ('completely'); defensible trade-off."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I049",
+      "block": 155,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Translates 消えた王族 as 'a surviving royal', anticipating block 157's 王族の生き残り instead of 'missing/vanished royal'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores 消えた ('missing royal child')."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I050",
+      "block": 156,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'never mind a framework as broad as the Kingdom's citizenry' is stiff translationese for 王国民なんて大きな枠組みで言わずとも."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Renders the clause idiomatically ('did not have to look as far as the Kingdom at large')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I051",
+      "block": 160,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'pieces dropped cleanly into place inside her chest' is a mixed metaphor."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the mixed metaphor ('The pieces clicked into place')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I052",
+      "block": 165,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Punctuation-only change ('. —No' to '—no')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I053",
+      "block": 169,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Misses the contrast in 否定ではなく、あくまで疑いではある ('not refuted/denied, merely in doubt/called into question')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "'it had only been called into question' captures 疑いではある accurately."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I054",
+      "block": 171,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Heavy nominalized phrasing ('over an unavoidable failing on her part that betrayed')."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Much clearer and more natural while staying faithful to 落ち度 and どうしようもない."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I055",
+      "block": 179,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Adds 'unshakable', which is not in 雄大なまでのフェルトへの信頼 (anticipating 揺るがない in block 181)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Removes unprompted 'unshakable'."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Removes unprompted 'unshakable'."
+        }
+      }
+    },
+    {
+      "item": "I056",
+      "block": 183,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'swept the heavy weight right out' slightly dramatizes 軽くなった."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Closer to 軽くなった ('lightened the weight'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I057",
+      "block": 185,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward passive opening and unintentional 'Felt felt' repetition."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Eliminates 'Felt felt' and the clunky passive participle."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I058",
+      "block": 187,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'made that clean break within herself' misreads 割り切り (coming to terms / settling the matter in her mind)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "'settled the matter for herself' accurately renders 割り切り and leads smoothly into the announcement."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I059",
+      "block": 195,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Omits そう感想する ('make that remark'), leaving only 'heard the voice'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores 'heard that remark from'."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I060",
+      "block": 203,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Faithful; 'and bolt' slightly embellishes 背中を向けようとする."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Closer to 背中を向けようとする ('began to turn away'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I061",
+      "block": 209,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'devote our prayers for' is unidiomatic preposition pairing in English."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'pray with all our hearts for' fixes the preposition mismatch naturally."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I062",
+      "block": 210,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": true,
+        "explanation": "'How's what…' overly literalizes どうもこうも……, making Tiga sound as if he misheard instead of brushing off Filore's 'How's that?'."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Captures the idiomatic dismissal ('That's hardly the point…')."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I063",
+      "block": 213,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Dangling modifier: 'Right after puffing out her chest..., her bravado crumbled'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes the dangling participle with explicit subject 'She'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I064",
+      "block": 214,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'whole vibe' is anachronistically modern slang here, paired awkwardly with 'first impression at a glance'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Clean, natural prose ('whole manner... at first glance')."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I065",
+      "block": 217,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Minor phrasing change ('Most... go' vs 'Nearly all... goes'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I066",
+      "block": 222,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Slightly mixed idiom ('shouting our dirty laundry')."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'airing our dirty laundry' fixes the idiom cleanly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I067",
+      "block": 230,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "In the scripture quote, drops 如く ('like a bonfire'), renders 驕ること ('pride/presumption') as 'boast', and italicizes the direct quote instead of using nested quotation marks."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Restores 'like a bonfire', 'The pride of thinking', 'makes for oneself', and proper nested single quotes."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I068",
+      "block": 235,
+      "input_defect": {
+        "fidelity": "major",
+        "english": false,
+        "explanation": "Wrong actor: attributes the question to 'Reinhard' instead of マイクロトフ (Miklotov)."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects actor to Miklotov."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Corrects actor to Miklotov."
+        }
+      }
+    },
+    {
+      "item": "I069",
+      "block": 239,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "'flame... has had its lifeblood severed' is an awkward mixed metaphor for 命脈を絶たれ."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "'has been snuffed out and no longer has any effect' resolves the mixed metaphor cleanly."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I070",
+      "block": 244,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "'grace of his years' misrenders 年の功で ('wisdom/experience of his years')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Corrects to 'with the wisdom of his years'."
+        },
+        "B": {
+          "rating": "misses",
+          "note": "Unchanged."
+        }
+      }
+    },
+    {
+      "item": "I071",
+      "block": 248,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate; 'almost certainly' is slightly stronger than おそらくは."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "More literal to おそらくは ('probably'); defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I072",
+      "block": 250,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering of そんな気遣い and ――ラインハルト."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": "Colloquializes to 'coddlin'' and drops the dash; defensible taste."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I073",
+      "block": 253,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Awkward 'Felt felt' repetition."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Fixes 'Felt felt' cleanly with 'she felt it in her palm'."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I074",
+      "block": 255,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Clunky 'with both hands shot out on reflex' and awkward inversion 'she drew a small snort from Felt'."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Restores natural active agency and smooth syntax."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I075",
+      "block": 257,
+      "input_defect": {
+        "fidelity": "none",
+        "english": false,
+        "explanation": "Accurate rendering fitting Felt's register."
+      },
+      "versions": {
+        "A": {
+          "rating": "neutral",
+          "note": ""
+        },
+        "B": {
+          "rating": "neutral",
+          "note": "Changes 'didn'tcha' to 'didn't you'; defensible taste."
+        }
+      }
+    },
+    {
+      "item": "I076",
+      "block": 258,
+      "input_defect": {
+        "fidelity": "none",
+        "english": true,
+        "explanation": "Clumsy repetition of 'what she had caught' / 'the insignia she had caught' and stiff inversion."
+      },
+      "versions": {
+        "A": {
+          "rating": "improves",
+          "note": "Removes the repetition and flows naturally."
+        },
+        "B": {
+          "rating": "neutral",
+          "note": ""
+        }
+      }
+    },
+    {
+      "item": "I077",
+      "block": 259,
+      "input_defect": {
+        "fidelity": "minor",
+        "english": false,
+        "explanation": "Capitalizes 'Dragon Jewel' twice contrary to glossary/arc_10.md:40 ('dragon jewel')."
+      },
+      "versions": {
+        "A": {
+          "rating": "fixes",
+          "note": "Lowercases both instances of 'dragon jewel' and smooths the dash."
+        },
+        "B": {
+          "rating": "fixes",
+          "note": "Lowercases both instances of 'dragon jewel'."
+        }
+      }
+    }
+  ],
+  "limitations": []
+}

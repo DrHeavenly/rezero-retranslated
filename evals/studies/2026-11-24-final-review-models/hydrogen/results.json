@@ -1,0 +1,183 @@
+{
+ "coverage": {
+  "arc07_ch025/opus": {
+   "items_total": 97,
+   "items_assessed": 97,
+   "complete": true
+  },
+  "arc07_ch025/hydrogen": {
+   "items_total": 97,
+   "items_assessed": 97,
+   "complete": true
+  },
+  "arc08_ch044/opus": {
+   "items_total": 83,
+   "items_assessed": 83,
+   "complete": true
+  },
+  "arc08_ch044/hydrogen": {
+   "items_total": 83,
+   "items_assessed": 83,
+   "complete": true
+  },
+  "arc09_ch001/opus": {
+   "items_total": 71,
+   "items_assessed": 71,
+   "complete": true
+  },
+  "arc09_ch001/hydrogen": {
+   "items_total": 71,
+   "items_assessed": 71,
+   "complete": true
+  },
+  "arc10_ch003/opus": {
+   "items_total": 77,
+   "items_assessed": 77,
+   "complete": true
+  },
+  "arc10_ch003/hydrogen": {
+   "items_total": 77,
+   "items_assessed": 77,
+   "complete": true
+  }
+ },
+ "pooled_noncanary_blocks": 312,
+ "by_grader": {
+  "opus": {
+   "defects_in_pool": 93,
+   "hydrogen": {
+    "blocks_changed_noncanary": 68,
+    "defects_fixed_or_partial": 28,
+    "fully_fixed": 26,
+    "improves": 21,
+    "neutral": 18,
+    "worse": 1,
+    "error": 0,
+    "flagged": [
+     "arc10_ch003:257=worse"
+    ]
+   },
+   "sol": {
+    "blocks_changed_noncanary": 293,
+    "defects_fixed_or_partial": 88,
+    "fully_fixed": 84,
+    "improves": 93,
+    "neutral": 111,
+    "worse": 0,
+    "error": 1,
+    "flagged": [
+     "arc07_ch025:20=error"
+    ]
+   }
+  },
+  "hydrogen": {
+   "defects_in_pool": 101,
+   "hydrogen": {
+    "blocks_changed_noncanary": 68,
+    "defects_fixed_or_partial": 33,
+    "fully_fixed": 31,
+    "improves": 24,
+    "neutral": 10,
+    "worse": 0,
+    "error": 0,
+    "flagged": []
+   },
+   "sol": {
+    "blocks_changed_noncanary": 293,
+    "defects_fixed_or_partial": 93,
+    "fully_fixed": 88,
+    "improves": 113,
+    "neutral": 83,
+    "worse": 1,
+    "error": 3,
+    "flagged": [
+     "arc07_ch025:105=error",
+     "arc07_ch025:134=error",
+     "arc08_ch044:104=worse",
+     "arc08_ch044:118=error"
+    ]
+   }
+  }
+ },
+ "both_graders": {
+  "defects": 61,
+  "hydrogen": {
+   "defects_fixed": 27,
+   "improves": 16,
+   "error_or_worse": 0
+  },
+  "sol": {
+   "defects_fixed": 57,
+   "improves": 74,
+   "error_or_worse": 0
+  }
+ },
+ "per_chapter": {
+  "arc07_ch025": {
+   "opus": {
+    "hydrogen": 11,
+    "sol": 28
+   },
+   "hydrogen": {
+    "hydrogen": 12,
+    "sol": 44
+   }
+  },
+  "arc08_ch044": {
+   "opus": {
+    "hydrogen": 4,
+    "sol": 24
+   },
+   "hydrogen": {
+    "hydrogen": 5,
+    "sol": 12
+   }
+  },
+  "arc09_ch001": {
+   "opus": {
+    "hydrogen": 8,
+    "sol": 17
+   },
+   "hydrogen": {
+    "hydrogen": 11,
+    "sol": 20
+   }
+  },
+  "arc10_ch003": {
+   "opus": {
+    "hydrogen": 5,
+    "sol": 19
+   },
+   "hydrogen": {
+    "hydrogen": 5,
+    "sol": 17
+   }
+  }
+ },
+ "canaries_touched": {
+  "arc07_ch025": {
+   "K01": true,
+   "K02": true,
+   "K03": true,
+   "K04": true
+  },
+  "arc08_ch044": {
+   "K05": true,
+   "K06": true,
+   "K07": true,
+   "K08": true
+  },
+  "arc09_ch001": {
+   "K09": true,
+   "K10": true,
+   "K11": true,
+   "K12": true
+  },
+  "arc10_ch003": {
+   "K13": true,
+   "K14": true,
+   "K15": true,
+   "K16": true
+  }
+ }
+}

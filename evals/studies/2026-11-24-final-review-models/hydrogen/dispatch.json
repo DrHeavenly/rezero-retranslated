@@ -1,0 +1,38 @@
+{
+ "dispatched_utc": "2026-11-25",
+ "coordinator": "Claude Opus 5.5 medium (Claude Code, T3)",
+ "owner_request": "Add Gemini 4 Hydrogen (high) as a fourth round-1 arm on the same frozen packets; do not rerun other arms. Assessors: Opus 5.5 and Gemini 4 Hydrogen (owner instruction).",
+ "review": {
+  "model": "gemini-4-hydrogen",
+  "provider": "antigravity",
+  "thought_level": "high",
+  "packets": "packets/<ch>/hydrogen (byte-identical to frozen round-1 packets; hydrogen-frozen-inputs.json)",
+  "tasks": {
+   "arc07_ch025": "3e4601eb-4d35-4c69-a8ae-2edf1f6d885e",
+   "arc08_ch044": "f1f23863-9f04-496c-94a2-d90b193a0270",
+   "arc09_ch001": "9cd5d23c-c02b-47af-9750-82c61270b703",
+   "arc10_ch003": "40b00598-393d-4ea0-9a9f-528c75bf9205"
+  }
+ },
+ "assessment_design": "Side-by-side blind: union of Hydrogen- and round-1 Sol-changed blocks, both versions under labels shuffled per chapter/assessor (seed 20261125), round-1 ASSESSOR_PROFILE. Assessors Opus 5.5 medium and Gemini 4 Hydrogen high. Sol reused from round-1 outputs (Sol unavailable: usage).",
+ "assessment": {
+  "opus": {
+   "model": "claude-opus-5-5",
+   "effort": "medium",
+   "provider": "claudeAgent",
+   "arc07_ch025": "f9f28c32",
+   "arc08_ch044": "fa0fcabb",
+   "arc09_ch001": "7ab39402",
+   "arc10_ch003": "1b070f41"
+  },
+  "hydrogen": {
+   "model": "gemini-4-hydrogen",
+   "thought_level": "high",
+   "provider": "antigravity",
+   "arc07_ch025": "fc1156da",
+   "arc08_ch044": "e072b311",
+   "arc09_ch001": "fa7d1909",
+   "arc10_ch003": "a9d23996"
+  }
+ }
+}

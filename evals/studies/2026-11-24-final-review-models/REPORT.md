@@ -25,6 +25,8 @@ November 24, 2026. Three models each reviewed the same four accepted chapters (o
 - **Self-grading.** Each grader may recognise its own wording. Sol rated its own fixes most generously (147 "fixes", against 90 from Opus and 58 from Neon). Neon rated its own Kafma change a "fix". Sol's lead holds when its own grades are removed: the other two graders still agree on 51 of its fixes.
 - **Neon-produced chapters.** On Arcs 9–10, which Neon originally wrote and reviewed, Neon fixed 8% of the majority-agreed defects against 19% on Arcs 7–8. Opus fell similarly, from 52% to 27%, while Sol stayed at 86–89%. The Neon-produced chapters' remaining defects seem harder to spot in general, so this sample doesn't isolate a Neon blind spot to its own prose. Neon was the weakest reviewer everywhere.
 
+**Add-on, Nov 25: Gemini 4 Hydrogen high** ([report](hydrogen/REPORT.md)). Hydrogen restored all 16 planted errors but, in blind side-by-side grading against round-1 Sol, fixed 27 of 61 agreed defects against Sol's 57. Its edits were precise (1 confirmed minor register loss in 68). It places between round-1 Opus and Neon. The recommendation below is unchanged.
+
 ## Recommendation (updated after rounds 2–3)
 
 Run the Arcs 7–10 final pass with **GPT-6.2 Sol high, the v3 brief ([round3/REVIEWER_PROFILE_v3.md](round3/REVIEWER_PROFILE_v3.md)), then a fresh Sol high nuance check of its diff ([round3/CHECKER_PROFILE_v3.md](round3/CHECKER_PROFILE_v3.md))**. Before the pass, the reference fix in `tools/references.py` lands, and all Cufman finals become Kafma.

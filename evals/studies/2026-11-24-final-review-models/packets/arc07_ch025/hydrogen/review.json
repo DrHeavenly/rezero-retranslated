@@ -1,0 +1,293 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 292
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 6,
+      "jp_quote": "全身の痛みと息苦しさをその瞬間だけは忘れ、空っぽの頭の中で無秩序に跳ね回るのは、『何故』という疑問の言霊だった。",
+      "before": "Forgetting the pain in his battered body and the tightness in his chest for that single instant, the only word bouncing wildly around the inside of his empty skull was the question *Why?*",
+      "after": "For that single instant, he forgot the pain throughout his body and the tightness in his chest, and all that bounced wildly inside his empty skull was the question *Why?*",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixed the dangling participle ('Forgetting..., the only word...') and removed minor unprompted additions ('battered', 'only') to match the Japanese."
+    },
+    {
+      "id": "C002",
+      "block": 7,
+      "jp_quote": "何故、ここに彼女がいるのか。",
+      "before": "Why was she here in the Vollachian Empire?",
+      "after": "Why was she here?",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removed the added setting explanation 'in the Vollachian Empire', which is not present in the Japanese line."
+    },
+    {
+      "id": "C003",
+      "block": 17,
+      "jp_quote": "ただ唖然と呆けるしかできないスバルの前で、ゆっくりと状況は動く。",
+      "before": "Before a dumbfounded Subaru, the situation on the floor began to move once more.",
+      "after": "Before a dumbfounded Subaru, the situation slowly began to move.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Restored 'slowly' (ゆっくりと) instead of the substituted 'on the floor ... once more'."
+    },
+    {
+      "id": "C004",
+      "block": 21,
+      "jp_quote": "そして、それを成し遂げたのが――、",
+      "before": "And facing the culprit behind that devastation—",
+      "after": "And the one who had wrought it all—",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Corrected the syntax and meaning of それを成し遂げたのが so the line properly introduces Arakiya in block 22 rather than leaving a dangling participle."
+    },
+    {
+      "id": "C005",
+      "block": 25,
+      "jp_quote": "帝国一将『弐』のアラキア。",
+      "before": "Imperial First General of the Second Seat, Arakiya.",
+      "after": "Imperial First General, the Two, Arakiya.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Aligned the Nine Divine Generals seat label 『弐』 to 'the Two' and kept it distinct from the rank 'First General', as required by references.md."
+    },
+    {
+      "id": "C006",
+      "block": 26,
+      "jp_quote": "その看板に違わぬ実力の片鱗を見せつけた存在。",
+      "before": "she had just demonstrated overwhelming power worthy of that title.",
+      "after": "she had just shown a glimpse of power worthy of that reputation.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "実力の片鱗 means 'a glimpse of her power', not 'overwhelming power'."
+    },
+    {
+      "id": "C007",
+      "block": 37,
+      "jp_quote": "あるいはそのまま、彼女はプリシラの胸に飛び込もうとしたのかもしれない。",
+      "before": "ready to throw herself straight into Priscilla’s arms right then and there.",
+      "after": "—perhaps even meaning to throw herself straight into Priscilla’s arms.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restored the Japanese speculative hedging (あるいは〜かもしれない) that had been flattened into certainty."
+    },
+    {
+      "id": "C008",
+      "block": 62,
+      "jp_quote": "しかし、彼女は蹲る代わりに、その赤い隻眼に激情を宿す。",
+      "before": "Instead of collapsing, however, a fierce, desperate light flared inside her single crimson eye.",
+      "after": "Instead of collapsing, however, she let violent emotion blaze in her single crimson eye.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Replaced 'fierce, desperate light' with the approved rendering 'violent emotion' for 激情 (distinct from 必死) and fixed the dangling modifier."
+    },
+    {
+      "id": "C009",
+      "block": 65,
+      "jp_quote": "「――。ほう、決めたとはな。",
+      "before": "“—. Hoh, made up your mind, have you?",
+      "after": "“—Hoh, made up your mind, have you?",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Removed the invalid period immediately following an opening em dash ('—.')."
+    },
+    {
+      "id": "C010",
+      "block": 72,
+      "jp_quote": "激情に瞳を燃やして、アラキアの細身が高々と跳び上がる。彼女はプリシラとの間の炎の障壁を無視し、狙いをバルコニーのアベルへと定めた。",
+      "before": "Her eye blazing with fanatical purpose, Arakiya launched her slender frame high into the air, vaulting clean over Priscilla’s line of fire on a direct trajectory toward the balcony.",
+      "after": "Her eye blazing with violent emotion, Arakiya launched her slender frame high into the air. Ignoring the barrier of flame between herself and Priscilla, she set her sights on Abel out on the balcony.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Restored 'violent emotion' for 激情 per references.md and translated 炎の障壁を無視し accurately as ignoring the barrier of flame rather than 'line of fire'."
+    },
+    {
+      "id": "C011",
+      "block": 95,
+      "jp_quote": "しかし、相手は『九神将』、それも『弐』の実力者なのだ。",
+      "before": "His attacker, however, was the Second of the Nine Divine Generals.",
+      "after": "His attacker, however, was one of the Nine Divine Generals—and the Two at that.",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Used the settled Nine Divine Generals seat convention 'the Two' for 『弐』 per references.md."
+    },
+    {
+      "id": "C012",
+      "block": 109,
+      "jp_quote": "身幅の分厚い青龍刀の剣撃",
+      "before": "broad-bladed broadsword",
+      "after": "wide-bladed broadsword",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Eliminated the awkward repetition 'broad-bladed broadsword'."
+    },
+    {
+      "id": "C013",
+      "block": 111,
+      "jp_quote": "「クソ、腕が痛ぇ！　人の渾身を軽々と打ち返すんじゃねぇよ、凹むぜ」",
+      "before": "“Dammit, my wrist is killing me! Don’t just bat away a guy’s full-power sneak attack with a twig like it’s nothing—talk about demoralizing!”",
+      "after": "“Dammit, my arm is killing me! Don’t just bat away a guy’s full-power sneak attack like it’s nothing—talk about demoralizing!”",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Changed 'wrist' to 'arm' (腕, matching block 112) and removed the unprompted addition 'with a twig'."
+    },
+    {
+      "id": "C014",
+      "block": 112,
+      "jp_quote": "それをしたのは、またしてもスバルの想像の埒外の人物だった。",
+      "before": "Once again, he was someone Subaru had half expected.",
+      "after": "Once again, he was someone completely beyond Subaru’s expectations.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "想像の埒外 means completely outside/beyond Subaru's imagination, the exact opposite of 'half expected' (which also undermined the realization in block 114)."
+    },
+    {
+      "id": "C015",
+      "block": 139,
+      "jp_quote": "「年頃の娘にそう言われっと、オッサンの心は本気で痛むぜ」",
+      "before": "“Hearing a pretty young girl say ‘You’re in the way’ with that much venom really hurts a middle-aged guy’s feelings, you know!”",
+      "after": "“Hearing a young girl say ‘You’re in the way’ like that really hurts a middle-aged guy’s feelings, you know!”",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removed 'pretty' and 'with that much venom', which were added without Japanese support."
+    },
+    {
+      "id": "C016",
+      "block": 141,
+      "jp_quote": "両者を見下ろしながら目を怒らせ、アラキアの全身を闘気が迸っていく。",
+      "before": "Looking down at them both with fury in her eye, Arakiya’s whole body radiated fighting spirit.",
+      "after": "Glaring down at them both with fury in her eye, Arakiya radiated fighting spirit from every inch of her body.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixed the dangling participle attaching 'Looking down' to 'Arakiya’s whole body'."
+    },
+    {
+      "id": "C017",
+      "block": 153,
+      "jp_quote": "「――。ふん、殊勝な物言いよな。",
+      "before": "“—. Hmph, a commendably humble manner of speaking.",
+      "after": "“—Hmph, a commendably humble manner of speaking.",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Removed the invalid period immediately following an opening em dash ('—.')."
+    },
+    {
+      "id": "C018",
+      "block": 159,
+      "jp_quote": "「だ！　が！　あお！　ごぁ！　うぼぁ！」",
+      "before": "“Gah! Guh! Whoa! Gwah! Uboah!”",
+      "after": "“Gah! Guh! Agh! Gwah! Urgh!”",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Replaced unadapted romaji 'Uboah' and mismatched 'Whoa' with ordinary English impact grunts per output.md."
+    },
+    {
+      "id": "C019",
+      "block": 168,
+      "jp_quote": "激しい攻防の渦中に置かれていたはずの仕掛け人――、",
+      "before": "and the architect who should have been caught in the thick of that fierce exchange—",
+      "after": "and the schemer who should have been caught in the thick of that fierce exchange—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaced bare 'the architect' (awkward without a complement) with 'the schemer' to render 仕掛け人 naturally."
+    },
+    {
+      "id": "C020",
+      "block": 183,
+      "jp_quote": "痛々しい惨状、だが、致命打にはなり得ない。",
+      "before": "A ghastly sight, and a fatal blow.",
+      "after": "A ghastly sight—yet far from a fatal blow.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Restored the dropped negation and contrast (だが、致命打にはなり得ない), which had flipped the meaning into saying Al's blow was fatal."
+    },
+    {
+      "id": "C021",
+      "block": 200,
+      "jp_quote": "アベルが「仕掛けろ」と命じた対象が彼女だと理解した。",
+      "before": "Watching her fight, Subaru belatedly realized that she was the one Abel had ordered to *Strike now!*",
+      "after": "Watching her fight, Subaru belatedly realized that she was the one Abel had meant when he ordered, “Strike now!”",
+      "category": "format",
+      "severity": "polish",
+      "rationale": "Used quotation marks rather than conceptual italics for Abel's quoted spoken command and smoothed the surrounding syntax."
+    },
+    {
+      "id": "C022",
+      "block": 214,
+      "jp_quote": "血の泡を口の端に浮かべながら、爛々とミゼルダの目が光り輝く。",
+      "before": "Frothing red blood at the corners of her mouth, Mizelda’s eyes shone fiercely.",
+      "after": "Bloody froth gathering at the corners of her mouth, Mizelda’s eyes blazed fiercely.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixed the dangling participle attaching 'Frothing' to 'Mizelda’s eyes'."
+    },
+    {
+      "id": "C023",
+      "block": 228,
+      "jp_quote": "だが、それはできなかった。――気配の正体を察して、できなくなったのだ。",
+      "before": "But she could not.—The instant she recognized that presence, she became unable to do it.",
+      "after": "But she could not.—The instant she recognized that presence, she could no longer bring herself to.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaced the stilted literal 'became unable to do it' with natural English."
+    },
+    {
+      "id": "C024",
+      "block": 233,
+      "jp_quote": "交わされた過去の約束、その真意は余人には立ち入る資格もない。",
+      "before": "What past promise lay between them, no outsider had the right to intrude upon its true meaning.",
+      "after": "No outsider had any right to intrude upon the true meaning of the past promise between them.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixed the awkward hanging relative clause at the start of the sentence."
+    },
+    {
+      "id": "C025",
+      "block": 240,
+      "jp_quote": "何もかもが夢幻のようにバラバラになってしまうような強迫観念が――。",
+      "before": "shattering it all like an illusion—",
+      "after": "shattering it all like a fleeting dream—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Varied 'illusion' (used for 錯覚 in block 239 and repeated in block 242) to reflect 夢幻 accurately."
+    },
+    {
+      "id": "C026",
+      "block": 257,
+      "jp_quote": "治癒魔法を使えるものが貴重な環境では、魔法に頼らない応急手当も必要になる。意識を手放している余裕などない。",
+      "before": "With so few people able to use healing magic, they also needed first aid that did not rely on magic.",
+      "after": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. He could not afford to lose consciousness.",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restored the dropped second sentence 意識を手放している余裕などない。"
+    },
+    {
+      "id": "C027",
+      "block": 279,
+      "jp_quote": "動けず、喋れないスバルに代わり、そう口を開いたのはアベルだった。",
+      "before": "Unable to move or speak, Subaru was answered for by Abel.",
+      "after": "In place of Subaru, who could neither move nor speak, it was Abel who spoke up.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaced the awkward passive 'Subaru was answered for by Abel' with clear active phrasing."
+    },
+    {
+      "id": "C028",
+      "block": 280,
+      "jp_quote": "しかし、その響きは彼だけでなく、倒れる前のアラキアも口にしたものだった。",
+      "before": "Yet it was the same name Arakiya had let slip before she fell.",
+      "after": "Yet it was the same name Arakiya had spoken before she fell.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Changed 'let slip' (which implies accidental disclosure) to 'spoken' to match 口にした."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

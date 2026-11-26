@@ -1,0 +1,253 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 217
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 5,
+      "jp_quote": "その瞬間だけを切り取ってみれば特別だ",
+      "before": "if you cut out that instant alone.",
+      "after": "if you isolated that instant on its own.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "\"Cut out\" in English suggests removing or omitting the instant rather than isolating/framing a single moment in time as 切り取る means."
+    },
+    {
+      "id": "C002",
+      "block": 8,
+      "jp_quote": "見下ろしてくる眼差しを見返し、唇からこちらも返礼を込めた愛の呼びかけ。",
+      "before": "Returning the gaze looking down upon her, her own lips offered a loving call in reply.",
+      "after": "Returning the gaze looking down upon her, she offered a loving call in reply from her lips.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the dangling participle so the subject returning the gaze is Iris-Yorna rather than \"her own lips.\""
+    },
+    {
+      "id": "C003",
+      "block": 23,
+      "jp_quote": "愛しいアイリスを失ったことで、怒りにその身を焼かれたユーガルドの憎悪が遺した",
+      "before": "In that ancient age, burned by wrath at the loss of his beloved Iris, Eugard’s hatred had left behind",
+      "after": "In that ancient age, the hatred of Eugard—burned by wrath at the loss of his beloved Iris—had left behind",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the dangling participle so \"burned by wrath\" clearly modifies Eugard rather than \"Eugard’s hatred.\""
+    },
+    {
+      "id": "C004",
+      "block": 28,
+      "jp_quote": "「閣下……私……わっちは」",
+      "before": "“Your Excellency… I… indeed, I—”",
+      "after": "“Your Excellency… I… I—”",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the unprompted \"indeed,\" which has no Japanese counterpart and interrupts her hesitant shift in self-reference."
+    },
+    {
+      "id": "C005",
+      "block": 35,
+      "jp_quote": "そして、その正しさがアイリス＝ヨルナ以外にとっても正しいということは――、",
+      "before": "And as for whether that rightness was right for others besides Iris-Yorna—",
+      "after": "And that this rightness was right for others besides Iris-Yorna too—",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "ということは introduces the fact/proposition that his rightness holds for others as well, not an uncertain \"whether\" (かどうか)."
+    },
+    {
+      "id": "C006",
+      "block": 36,
+      "jp_quote": "「――わっちが、残りの生涯をかけて証明していくしかありんせん」",
+      "before": "“—Then I have no choice but to spend the remainder of my life proving it, do I not.”",
+      "after": "“—I have no choice but to spend the remainder of my life proving it.”",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the added \"Then\" and tag question \"do I not,\" restoring the resolute declarative force of しかありんせん."
+    },
+    {
+      "id": "C007",
+      "block": 47,
+      "jp_quote": "口付けを交わし、愛の言霊を渡し合い、その唇が微笑みを象ったのが最後だった。",
+      "before": "Exchanging a kiss, passing words of love to one another, the smile that shaped his lips was the last of it.",
+      "after": "They exchanged a kiss and passed words of love to one another, and the smile that shaped his lips was the last of it.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the dangling participles that previously had \"the smile\" as their grammatical subject."
+    },
+    {
+      "id": "C008",
+      "block": 64,
+      "jp_quote": "「あんまり、帝国のことは好きじゃないけど……」",
+      "before": "“I still don’t really like the Empire, though…”",
+      "after": "“I don’t really like the Empire, though…”",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the added \"still,\" which has no token in this line."
+    },
+    {
+      "id": "C009",
+      "block": 76,
+      "jp_quote": "帝都決戦へ臨む同じ陣営にいた彼女と、",
+      "before": "when they were in the same camp preparing for the decisive battle at the imperial capital,",
+      "after": "when they were on the same side preparing for the decisive battle at the imperial capital,",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Avoids the Re:Zero-specific Royal Selection \"camp\" collision right before block 78 explains that Priscilla and Emilia are rival candidates."
+    },
+    {
+      "id": "C010",
+      "block": 85,
+      "jp_quote": "きゅっと唇を結び、頬に力を込めていたペトラが呼びかけに顔を上げると、",
+      "before": "Pressing her lips tight and puffing tension into her cheeks,",
+      "after": "Pressing her lips tight and tensing her cheeks,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaces the unidiomatic \"puffing tension into her cheeks\" with natural English matching block 201’s rendering of the same phrase."
+    },
+    {
+      "id": "C011",
+      "block": 86,
+      "jp_quote": "彼はその立場にも偉ぶらず、ペトラを一人の人間として接してくれる好感の持てる人だ。",
+      "before": "Never putting on airs about his rank, he treated Petra like a person in her own right—someone she genuinely liked.",
+      "after": "Never putting on airs about his rank, he was a likable man who treated Petra like a person in her own right.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "Prevents \"someone she genuinely liked\" from reading as an appositive for Petra rather than describing Zikr (好感の持てる人)."
+    },
+    {
+      "id": "C012",
+      "block": 91,
+      "jp_quote": "「頑張りを、どっちの方が頑張ったから偉いとかはないと思います」",
+      "before": "“I think effort works like that—one person is greater because they worked harder than someone else.”",
+      "after": "“I don’t think effort works like that—someone isn’t greater just because they worked harder than someone else.”",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Restores the dropped negation (ないと思います); the draft reversed Petra’s meaning and contradicted her self-reflection in block 93."
+    },
+    {
+      "id": "C013",
+      "block": 92,
+      "jp_quote": "恐縮した様子のズィクルが、そのペトラの指摘にますます恐縮する。",
+      "before": "Already looking modest, Zikr grew even more bashful at Petra’s remark.",
+      "after": "Already looking humbled, Zikr grew even more abashed at Petra’s remark.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Aligns 恐縮 with Zikr’s humbled, apologetic deference rather than \"modest\" and \"bashful.\""
+    },
+    {
+      "id": "C014",
+      "block": 95,
+      "jp_quote": "あれから何日も経ってないのに、",
+      "before": "It’s barely been any days since then,",
+      "after": "It’s barely been a few days since then,",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Replaces the unidiomatic phrasing \"barely been any days\" with natural English."
+    },
+    {
+      "id": "C015",
+      "block": 98,
+      "jp_quote": "いえ、困窮している状況だからこそ、",
+      "before": "—no, precisely because everyone is in straits—",
+      "after": "—no, precisely because everyone is in dire straits—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Supplies the idiomatic modifier in \"in dire straits\" rather than leaving bare \"in straits.\""
+    },
+    {
+      "id": "C016",
+      "block": 101,
+      "jp_quote": "ズィクルの返答の内容に、ペトラは実は内心で「やっぱり」と納得していた。",
+      "before": "Truth be told, a part of Petra was inwardly thinking *I figured as much* at what Zikr said.",
+      "after": "Truth be told, Petra was inwardly thinking *I figured as much* at what Zikr said.",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Removes the ungrounded hedge \"a part of,\" which has no counterpart in the Japanese."
+    },
+    {
+      "id": "C017",
+      "block": 125,
+      "jp_quote": "そのペトラ嬢が頭に思い浮かべた誰かの範囲が、おそらくはあなたよりも大きいのです。",
+      "before": "is simply a bit wider than yours, Miss Petra.",
+      "after": "is probably a bit wider than yours, Miss Petra.",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restores Zikr’s hedge おそらくは (\"probably\") instead of \"simply.\""
+    },
+    {
+      "id": "C018",
+      "block": 132,
+      "jp_quote": "「相変わらず、娘ほども歳の離れた相手にどうしたらこうも嫌われる？",
+      "before": "“Honestly, how do you manage to be hated like this by someone young enough to be your daughter?",
+      "after": "“As ever, how do you manage to be hated like this by someone young enough to be your daughter?",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "Translates 相変わらず accurately as \"As ever\" rather than \"Honestly.\""
+    },
+    {
+      "id": "C019",
+      "block": 153,
+      "jp_quote": "微妙に肩透かしなロズワールの受け答えに、ペトラは眉を顰めてそう答える。",
+      "before": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+      "after": "At Roswaal’s mildly anticlimactic response, Petra knitted her brows and answered.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "Corrects the reversed actors: Roswaal gave the anticlimactic response in block 151, and Petra knitted her brows as she answered in block 152."
+    },
+    {
+      "id": "C020",
+      "block": 155,
+      "jp_quote": "もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+      "before": "yet by applying Yang magic to herself, she could at least compensate for flagging stamina and lack of sleep.",
+      "after": "yet by applying Yang magic to herself, she could at least compensate for flagging stamina and lack of sleep. Of course, stamina didn’t well up endlessly, so her limit was bound to burst out at some point.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "Restores the omitted second sentence of the paragraph."
+    },
+    {
+      "id": "C021",
+      "block": 190,
+      "jp_quote": "その赤と青、どちらがどちらに傾くのが、ペトラにとって――否、ペトラの大事な人にとって、いいことになるのかわからない。",
+      "before": "Petra had no idea which way the scale tipping would turn out well for her—",
+      "after": "Petra had no idea which one tipping the scale would turn out well for her—",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Fixes the awkward clause \"which way the scale tipping would turn out well\" so the subject of \"would turn out well\" is grammatical."
+    },
+    {
+      "id": "C022",
+      "block": 191,
+      "jp_quote": "わからないなりに、ペトラができることがあるとすれば、一個だけ。",
+      "before": "Not knowing, if there was one thing Petra could do, it was just one.",
+      "after": "Not knowing, if there was anything Petra could do, it was just one thing.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Eliminates the awkward repetition of \"one thing ... just one\" while matching できることがあるとすれば、一個だけ."
+    },
+    {
+      "id": "C023",
+      "block": 195,
+      "jp_quote": "そんなことは、もう一年半も彼に仕えてわかり切ったことだった。",
+      "before": "After serving him for half a year, she knew that much inside and out.",
+      "after": "After serving him for a year and a half, she knew that much inside and out.",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Fixes the mistranslation of 一年半 (\"a year and a half\") as \"half a year,\" which also contradicted block 196."
+    },
+    {
+      "id": "C024",
+      "block": 207,
+      "jp_quote": "そんなものに愛されていると言われても、ペトラにはピンとこない。",
+      "before": "Even if he told her she was loved by something like that, it didn’t ring a bell for Petra.",
+      "after": "Even if he told her she was loved by something like that, it didn’t really click for Petra.",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "\"Ring a bell\" implies half-remembering something familiar, whereas ピンとこない means she cannot grasp or feel what he means."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}
