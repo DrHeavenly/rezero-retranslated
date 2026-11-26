@@ -458,24 +458,34 @@
       "source_path": "raws_jp/arc_7/arc07_ch028_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch028_final.md",
       "source_sha256": "3f5b43c0838f7886e8c3f2f0320ebbd82ae77b8980611219a2d764a3be649532",
-      "output_sha256": "6b117d100e638032459871686853db76bcc5ed855a8546369bc7172392eaafcf",
+      "output_sha256": "122c6c41a9ea2c4a17f6b21007b3c2d0ebce3cc815425b77cbde86613e8e3a6e",
       "last_repair": {
         "run": "translations/work/Q20261113-arc07_ch028-repair",
         "baseline_sha256": "9f5fe8ad7e4be6b5191c823267df91c70c969c7a24d31bdae43a0fb787e50f96",
         "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
         "applied_utc": "2026-11-14T00:56:18.483750+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch028",
+        "baseline_sha256": "6b117d100e638032459871686853db76bcc5ed855a8546369bc7172392eaafcf",
+        "applied_utc": "2026-11-26T19:03:25.486471+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch029_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch029_final.md",
       "source_sha256": "0b55956b2f7c1ed906f978f630151169dad064bb548edad719130bcb92ca4b88",
-      "output_sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+      "output_sha256": "d68a41f6876e5d637177e30f6cc4dd13d609001ffc20fcf011226d6c562a5ff7",
       "last_repair": {
         "run": "translations/work/Q20261113-arc07_ch029-repair",
         "baseline_sha256": "75dd8c719d19caef07416a31357819b9176751ee05c1e5867b6b8653e86878a0",
         "authorization": "User: Read handoff and resume plan. Continue ongoing Arc 7 main-source repair/retranslation with fresh complete-source reviews.",
         "applied_utc": "2026-11-14T00:56:18.494700+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch029",
+        "baseline_sha256": "1b6f3bfca52687d9c18022de4f3771db9a25b76121a86ea5f6ee9c5cea2c6a3c",
+        "applied_utc": "2026-11-26T19:04:17.039532+00:00"
       }
     },
     {
