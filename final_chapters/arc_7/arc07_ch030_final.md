@@ -2,7 +2,7 @@
 
 Having declared that she would yield the position of Chieftain, Mizelda wore an unwavering expression.
 
-The fierce, untamed presence of her piercing beauty had not dimmed in the slightest, unchanged by even a hair from the impression she had left the very first time Subaru laid eyes on her. Through and through, she remained the very picture of a strong woman.
+Her wild beauty and piercing eyes still carried the same commanding presence, and the impression she made had not changed in the slightest since Subaru first laid eyes on her. Through and through, she remained the very picture of a strong woman.
 
 True to that impression, having lost her right leg, Mizelda had decided to step down from the seat of Chieftain.
 
@@ -10,41 +10,41 @@ True to that impression, having lost her right leg, Mizelda had decided to step 
 
 It was those gathered around Mizelda who harbored deep, unmistakable grief.
 
-Having witnessed the strength of their Chieftain, Mizelda, up close for so long, the frustration and sense of loss felt by the People of Shudraq were nothing that could easily be wiped away.
+The People of Shudraq had seen the strength of their Chieftain, Mizelda, up close all this time. Their frustration and sense of loss could never be wiped away so easily.
 
 Kuna’s face had frozen into an expressionless mask that doubled down on her usual aloofness, and even Holly, who ordinarily never lost her easygoing pace, wore a crestfallen look. A tearful Utakata bit her lip and stared at the floor, while the other Shudraq all wore uniformly somber expressions.
 
 Yet the one most deeply shaken of all was—
 
-“S-Sister, it is impossible. For someone like me to serve as Chieftain, there is no way I could…”
+“S-Sister, it is impossible. Me, serve as Chieftain? There is no way I could…”
 
 “—Taritta.”
 
-“It was a role only you could fulfill, Sister! I do not possess such caliber… kh.”
+“It was a role only you could fulfill, Sister! I do not have what it takes… Hk.”
 
-Shaking her head desperately from side to side, Taritta pleaded with all her heart.
+Shaking her head from side to side in refusal, Taritta pleaded desperately.
 
-The younger sister personally named as the next Chieftain by Mizelda—from her everyday words and actions, it was easy to see how deeply she revered her older sister, harboring feelings bordering on worship.
+Mizelda herself had named her younger sister the next Chieftain. From the little things Taritta said and did every day, it was easy to surmise how deeply she loved and revered her sister, almost to the point of worship.
 
-All the more for that, unable to come to terms with the fact that Mizelda had lost her leg, Taritta was terribly distraught. Her agitation looked almost greater than that of Mizelda herself.
+All the more for that, unable to come to terms with the fact that Mizelda had lost her leg, Taritta was terribly distraught. She even seemed to be more shaken than Mizelda herself, the one who had lost her leg.
 
 “…It is due to my own lack of strength.”
 
-Following Taritta’s anguished plea, a faint voice blamed itself.
+At Taritta’s anguished plea, a faint voice spoke up in self-reproach.
 
-It belonged to Rem, standing haggardly at the edge of the floor crowded with the wounded, leaning upon a staff.
+It belonged to Rem, looking haggard as she stood leaning on a staff at the edge of the floor crowded with wounded people.
 
-Treasured as the sole person present capable of wielding healing magic, Rem had been rushing left and right to save as many of the wounded as she could. Just how grueling an ordeal that had been was plain to see from her bloodstained clothes, her disheveled hair, and the exhaustion etched across her face.
+Relied on as the only person there who could use healing magic, Rem had been rushing left and right to save as many of the wounded as she could. Just how grueling an ordeal that had been was plain to see from her bloodstained clothes, her disheveled hair, and the exhaustion etched across her face.
 
 Mind you, she herself refused to admit it, stubbornly insisting “I am fine” even when Subaru had first tried to thank her for her hard work.
 
 Even so, no one here had any right to fault Rem for a lack of strength.
 
-Without her, achieving an outcome with zero fatalities from Arakiya’s assault would never have been possible. Everyone present understood that full well.
+Without her, they could never have come through Arakiya’s assault without losing anyone. Everyone present understood that full well.
 
 Hence—
 
-“Rem, there is no need for you to trouble your heart. Fighting a General of the Empire and getting away with losing only a single leg was good fortune. …No, it was thanks to your aid.”
+“Rem, you have no need to fret. I fought a General of the Empire and got off with the loss of only one leg. That was luck. …No, it was thanks to your aid.”
 
 “Mizelda-san… Even so…”
 
@@ -52,13 +52,13 @@ Hence—
 
 Thanked once more by none other than Mizelda herself, Rem could say nothing further.
 
-Beside the silent Rem, Louis nestled close with her long golden hair in tangles. Resting a hand upon the shoulder of Louis, who was gently tugging at her hem, Rem quietly lowered her eyes.
+Beside the silent Rem, Louis nestled close with her long golden hair in tangles. Louis was lightly holding the hem of Rem’s clothes between her fingers. Rem rested a hand on Louis’s shoulder and quietly lowered her eyes.
 
 Subaru understood all too painfully the self-reproach and helplessness Rem was feeling. Yet before Subaru could open his mouth to speak, the black-haired, handsome man stepped forward first.
 
 “Mizelda, you have no intention of changing your mind, I take it.”
 
-To Abel’s question as he stepped forward, Mizelda nodded from where she sat on the fixture.
+From where she sat on the fixture, Mizelda nodded in answer to Abel, who had stepped forward.
 
 Touching her fingers to the bandaged stump of her severed leg,
 
@@ -66,11 +66,11 @@ Touching her fingers to the bandaged stump of her severed leg,
 
 “——. Understood. Mizelda, you have served me well.”
 
-“Hmph.”
+“Heh.”
 
-To the reply of Mizelda, whose resolve to step down was firm, Abel folded his arms in understanding. Receiving those words, Mizelda let out a small breath and softened her expression.
+Mizelda’s mind was made up about stepping down, and Abel folded his arms to show he understood her answer. At his acknowledgment, Mizelda let out a small breath and her expression softened.
 
-With a faint smile on her lips, she looked up at Abel through her lashes,
+With a faint smile on her lips, she looked up at Abel,
 
 “While you are at it, show me a smile. That is the duty of a handsome man.”
 
@@ -88,9 +88,9 @@ And then—
 
 “—Hear me, my kin!”
 
-Tightening the smile on her face, Mizelda raised her head and lifted her voice.
+Her smile fading as her expression grew serious, Mizelda raised her head and lifted her voice.
 
-Hearing that fierce tone, the Shudraq straightened their postures in unison and stood at attention to listen.
+Hearing that fierce tone, the Shudraq straightened up in unison, ready to listen.
 
 “As I declared moments ago, I can no longer fulfill the duty of Chieftain! Therefore, I hereby pass the role of Chieftain to my younger sister, Taritta! All of you, obey Taritta!”
 
@@ -102,15 +102,15 @@ Hearing that fierce tone, the Shudraq straightened their postures in unison and 
 
 At Mizelda’s closing words, the Shudraq echoed the chant in unison.
 
-Subaru had no knowledge of their customs or age-old traditions. Even to an outsider and layperson like Subaru, however, it was unmistakably clear by feel alone that this had been their rite of succession.
+Subaru had no knowledge of their customs or age-old traditions. But even Subaru, an outsider and a layman, could tell instinctively that this had been their rite of succession.
 
-Brief and unceremonious, a succession blending practicality with spiritual conviction.
+Brief and unceremonious, a succession blending the practical with the symbolic.
 
 Here and now, the seat of Chieftain of the People of Shudraq had been passed from Mizelda to Taritta.
 
 “Sister…”
 
-“Do not wear a crestfallen face, Chieftain. Your hesitation is our hesitation. Your faltering is our faltering. Your death becomes our death.”
+“Do not wear a crestfallen face, Chieftain. Your doubts are our doubts. Your hesitation is our hesitation. Your death becomes our death.”
 
 “————”
 
@@ -122,7 +122,7 @@ After a stretch of silence, Taritta gave a hesitant, wordless nod.
 
 “————”
 
-The complex emotion that flickered across Mizelda’s eyes as she watched that went unseen by Taritta, whose head was bowed. —And it was a sanctuary upon which no one other than her had any right to remark.
+A complex emotion flickered in Mizelda’s eyes when she saw Taritta nod, but Taritta had her head down and missed it. —And it was a sanctuary upon which no one other than her had any right to remark.
 
 ***
 
@@ -130,7 +130,7 @@ The complex emotion that flickered across Mizelda’s eyes as she watched that w
 
 Once the transfer of the Chieftainship and the casualty reports had concluded, Subaru called out to Abel with those words.
 
-Halted in his tracks and handed an observation lacking a subject, Abel furrowed his brow, asking succinctly in a displeased tone, “What did?” to press for Subaru’s meaning.
+Called to a halt by a remark that left its subject unstated, Abel frowned in displeasure and cut straight to the point. “What did?”
 
 “There is much that I must consider. Do not add yourself to the list of things troubling me.”
 
@@ -140,7 +140,7 @@ Halted in his tracks and handed an observation lacking a subject, Abel furrowed 
 
 “Here I was sure you’d say something like, ‘What’s losing a single leg? Work for me until you drop dead.’”
 
-Knowing full well it was an extreme view, Subaru conveyed his honest impression to Abel.
+Even as he thought it was far too extreme a view, Subaru conveyed his honest impression to Abel.
 
 This was an Emperor who had brought the People of Shudraq into his forces to reclaim his throne, and who at worst had even considered poisoning the fortified city of Guaral.
 
@@ -156,23 +156,23 @@ Before the taken-aback Subaru, Abel gazed from afar at the Shudraq conversing am
 
 “————”
 
-“Performance exceeding my estimation merely throws off my calculations. From my subordinates, I demand neither more nor less. And Mizelda fulfilled her due part. If so, all that remains for me to grant her is a reward.”
+“Performance exceeding my estimation merely throws off my calculations. From my subordinates, I demand neither more nor less. And Mizelda did her part. If so, all that remains for me to grant her is a reward.”
 
-Spurring people on with words, drawing out more than their natural ability with rewards, and securing their promise for the next battle with expressions of gratitude.
+You spur people on with words, use rewards to get them to perform beyond their abilities, and secure a promise for next time by acknowledging their efforts.
 
 Subaru had always assumed that was how people in power bent subordinates to their will. And so Abel’s answer ran directly counter to the image Subaru had pictured.
 
 Not demanding performance beyond a subordinate’s ability.
 
-In a way, that sounded like an easy environment for subordinates to work in, while at the exact same time feeling like a terribly lonely one.
+After all, it sounded like an easy place for subordinates to work, in a way, and a lonely one at the same time.
 
-“Needless to say, performance unworthy of appraisal is repaid with punishment. Reward for merit and punishment for fault—you understand the meaning, do you not?”
+“Needless to say, I repay work that falls short with punishment. Reward for merit and punishment for fault—you understand the meaning, do you not?”
 
-“…Does that mean you’re gonna hand down punishment to me?”
+“…Does that mean you’re gonna punish *me*?”
 
 “Were you my subordinate, that would be so. However, are you my subordinate?”
 
-Stared at squarely from the front, Subaru widened his eyes at Abel’s words.
+Abel looked him squarely in the eye. Subaru’s eyes widened at his words.
 
 Of course, so far as Subaru’s own feelings went, he had zero recollection of ever becoming Abel’s subordinate. During the discussion with Priscilla, Abel had treated Subaru as his military advisor, yet Subaru had no intention of accepting any such appointment.
 
@@ -196,19 +196,19 @@ Considering their current situation, anyone calling Abel a friend right now had 
 
 And then—
 
-“I have a conversation to resume with Priscilla. You, go and fulfill your own part.”
+“I have a conversation to resume with Priscilla. You go and do your own part.”
 
 “My own part…”
 
 “You ought to know what it is without being told.”
 
-Cut through by those narrow eyes, Subaru’s gaze shifted away from Abel toward the corner of the room.
+Those long, narrow eyes cut right through him, and Subaru’s gaze slid away from Abel toward the corner of the room.
 
 Sitting flat on the floor over there was Rem. Though he could not make out her downturned expression from this distance, there was no mistaking that he could not leave her alone.
 
 Even if having Abel point it out to him first rubbed him the wrong way a little.
 
-“I’ll pass on you butting heads with Priscilla and starting another fight. Watch how you talk to her, okay?”
+“I don’t need you butting heads with Priscilla and starting another battle. Watch how you talk to her, okay?”
 
 “Most would advise that you, rather than I, are the one who ought to take those words to heart.”
 
@@ -216,13 +216,13 @@ Having his parting shot returned with interest, Subaru parted ways with Abel as 
 
 Because the way the People of Shudraq operated would change due to Mizelda’s leg, Abel would likely need to factor those circumstances into his talks with Priscilla as well.
 
-Mind you, in a conversation between two creatures above the clouds like Abel and Priscilla, there was little room for Subaru to step onto the stage.
+Mind you, in a conversation between two people as far above ordinary folk as Abel and Priscilla, there was little room for Subaru to step onto the stage.
 
 What took priority right now was a talk that only Subaru could have.
 
 “—Rem, have you got a minute?”
 
-Taking a light breath to steady himself, he walked over to Rem’s side.
+Taking one quick, deep breath to steady himself, he walked over to Rem’s side.
 
 Sitting with her knees folded and her back resting against the wall, Rem shifted slightly at Subaru’s words, reflecting his figure in her hazy pale-blue eyes.
 
@@ -232,13 +232,13 @@ Sitting with her knees folded and her back resting against the wall, Rem shifted
 
 “Is that so. Then our conversation is over. Please go and change your clothes.”
 
-“Don’t brush me off that fast!”
+“You can’t just brush me off like that!”
 
 Given the cold shoulder with zero room to gain a foothold, Subaru raised his voice. At that, Rem sharpened her gaze and said, “Please be quiet.”
 
 Then, jerking her chin toward the girl leaning against her left shoulder,
 
-“You will wake Louis-chan while she is sleeping. Please show some consideration.”
+“Louis-chan is asleep. You will wake her. Please show some consideration.”
 
 “That’s…”
 
@@ -248,43 +248,43 @@ Then, jerking her chin toward the girl leaning against her left shoulder,
 
 Breathing soft, steady breaths in her sleep, Louis nestled against Rem.
 
-Subaru had heard that Louis, her white clothes stained with blood in several spots, had been helping Rem as she went around treating the wounded. Judging by Rem’s demeanor and what he had heard from Utakata, clumsy though she was, Louis had dutifully followed instructions and done everything she was told.
+Subaru had heard that Louis, her white clothes stained with blood in several spots, had been helping Rem as she went around treating the wounded. Judging by Rem’s demeanor and what he had heard from Utakata, clumsy though she was, Louis had done just as she was told.
 
 Naturally, Subaru’s inner feelings on the matter remained complicated.
 
-“When you make a grim face dressed like that, it throws me off, you know.”
+“When you make such a grim face looking like that, it throws me off, you know.”
 
 “Ah, yeah, sorry. My makeup’s a smeared mess too, so it must be an eyesore.”
 
-“It has been unsightly ever since your makeup was still properly in place.”
+“You looked unsightly even when your makeup was properly in place.”
 
-“Sheesh…”
+“Aw, man…”
 
-At Rem’s ever-biting words, Subaru slumped his shoulders in a show of dejection. Then, slowly lowering himself onto the floor to Rem’s right—on the side opposite Louis—he sat down beside her.
+At Rem’s ever-biting words, Subaru slumped his shoulders in a show of dejection. Then he slowly lowered himself to the floor on Rem’s right, opposite Louis, and sat beside her.
 
-A brief, protesting glance flew his way from Rem, which he consciously ignored as he spoke,
+Rem shot him a brief look of protest, but he made a point of ignoring it as he spoke,
 
 “Rem, you did great out there. Thanks to you, everyone was saved.”
 
-“…I also keenly felt my own lack of strength. To speak honestly, I am ashamed of my inadequacy.”
+“…I was keenly aware of my lack of strength, too. To be honest, I am ashamed that I fell short.”
 
 “Rem…”
 
 In answer to his words of appreciation, Rem looked down in frustration at both of her hands. Gazing at her white fingers, Rem weakly bit her lip.
 
-“You have nothing to be ashamed of. Even with your memories still hazy, you’ve learned to use healing magic splendidly and saved so many people. And yet…”
+“You didn’t fall short at all. Even with your memories still hazy, you’ve gotten good at healing magic and saved a whole lot of people. And yet…”
 
-“I can tell. That originally, this magic was not merely at this level.”
+“I can tell. This magic should have been capable of more than this.”
 
-“What do you mean, not merely at this level…?”
+“What do you mean, capable of more than this?”
 
-“Healing magic, that is. The magic I am using right now is based on instinct—in other words, it is self-taught. With Louis-chan assisting me, it somehow takes shape, and yet…”
+“Healing magic, I mean. The magic I am using now is guided by feel. In other words, I taught myself. With Louis-chan’s help, I just about manage to make it work, but…”
 
 Rem’s words did not continue past that point.
 
-They did not continue because the rest went without saying, and because she knew that putting it into words would turn it into a blade that cut into herself—while also knowing that even a sliver of pain would offer her some comfort.
+They did not continue because the rest went without saying, and because she knew that putting it into words would turn it into a blade that would cut her, and that the pain would give her at least a little comfort.
 
-Giving voice to weakness hurts both oneself and others. In exchange, it lightens the weight in one’s chest by just a fraction. And Rem refused to let her own burden be lightened.
+Giving voice to one’s weakness hurts both oneself and others. In exchange, it lightens the weight in one’s chest by just a fraction. And Rem refused to let her own burden be lightened.
 
 It was proof positive that she genuinely blamed her own lack of strength for failing to save another.
 
@@ -292,15 +292,15 @@ It was proof positive that she genuinely blamed her own lack of strength for fai
 
 Once again, Subaru understood Rem’s feelings so acutely it hurt.
 
-The regret that one could have done more torments a person far worse than an unreachable wall ever could. All the more so when it concerns the future of someone else rather than oneself.
+The regret that one could have done more torments a person far worse than an unreachable wall ever could. All the more so when it concerns someone’s future, someone other than oneself.
 
 —The matter of Mizelda losing her leg had left a heavy weight deep within Subaru’s chest as well.
 
 It was not her life. Even so, the magnitude of losing one of one’s four limbs was not hard to imagine.
 
-Right nearby, Al himself was a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting *Gluttony* in the heat of battle.
+The closest example was Al himself, a one-armed man who had lost his left arm. And back in the Watergate City of Priestella, Ricardo had lost an arm while confronting *Gluttony* in the heat of battle.
 
-It was a terribly shocking event, yet it was not a tragedy so distant that it could never happen. Rather, for those who placed themselves upon the battlefield, calling it an ever-present tragedy might be more accurate.
+It was a terribly shocking event, yet it was not a tragedy so distant that it could never happen. Rather, for those who placed themselves upon the battlefield, it might be more accurate to say this kind of tragedy is close at hand.
 
 Even so—
 
@@ -308,21 +308,21 @@ Even so—
 
 “…Yes.”
 
-At Subaru’s parched murmur, Rem gave a small nod right beside him.
+At Subaru’s dry murmur, Rem gave a small nod right beside him.
 
 An honest nod free of pushback was practically a first from her, yet unfortunately he was in no frame of mind to rejoice over it. And to Subaru, carrying that heavy knot deep in his chest, Rem cast a brief glance.
 
-“Had it been the old… had it been the old me, how would it have gone, I wonder.”
+“If it had been the old… the old me, how would things have turned out, I wonder?”
 
 “…You mean Rem from when you had your memories?”
 
 “Yes. With my healing magic back then, would Mizelda-san’s leg…”
 
-*—have been saved?* Knowing how those words would continue, Subaru closed his eyes.
+*Have been saved?* That was how her question would have ended, and Subaru closed his eyes.
 
-It was not as though he could not understand Rem’s feelings. Yet judging to what extent the presence or absence of her memories affected Rem’s healing magic was difficult for a layperson like Subaru to say.
+It was not as though he could not understand Rem’s feelings. But Subaru was no expert, so it was hard for him to judge how much difference it made to Rem’s healing magic whether she had her memories or not.
 
-Even if her healing power could be quantified in numbers, evaluating it would be beyond Subaru.
+Even if her healing power could be quantified in numbers, Subaru would still have a hard time assessing it.
 
 However—
 
@@ -346,7 +346,7 @@ After several seconds of agonizing thought that felt far longer inside Subaru’
 
 That even if Rem had possessed her memories, and even if her healing magic had been at full strength, she likely could not have saved Mizelda’s leg.
 
-It was not a question of what the objective fact would have been.
+What really would have happened was beside the point.
 
 Once one started talking about “what ifs,” there was no end to it. True, Rem had been unable to save Mizelda’s leg. Yet she had saved the lives of so many other wounded people besides Mizelda.
 
@@ -368,21 +368,21 @@ If anyone were to curse their own lack of strength, that blame ought to rain dow
 
 “All of it is my fault.”
 
-After grandly preaching a *bloodless surrender*, reality had invited a result far removed from it.
+He had made a great show of proclaiming a *bloodless surrender*, and what had actually happened was a far cry from that.
 
-Arakiya’s intrusion had left scores of people wounded, and her subsequent recapture had claimed the lives of multiple city guards as well. Though no one in their immediate circle had died, looking at Mizelda’s missing leg, how could anyone possibly call this *bloodless*?
+Arakiya’s intrusion had left scores of people wounded, and her being snatched back had cost several city guards their lives as well. Though no one in their immediate circle had died, how could anyone look at Mizelda’s missing leg and call this *bloodless*?
 
-He had failed. Piling failure upon failure, letting chances to recover slip through his fingers and stacking up mistakes.
+He had failed. He had piled failure upon failure, missed his chance to recover, and piled up still more failures.
 
-What he had sought was the best possible happy ending, and yet what lay before Subaru’s eyes was a passable happy ending at best, or what ought to be called a passable bad ending.
+What he had sought was the best possible happy ending, and yet what lay before Subaru’s eyes was a passable happy ending, or what ought to be called a passable bad ending.
 
-Following Abel’s words from earlier—reward for merit and punishment for fault—Subaru deserved to be punished.
+Going by Abel’s words earlier, reward for merit and punishment for fault—Subaru deserved to be punished.
 
-Had Subaru been Abel’s subordinate, this was a disaster where it would be no wonder if his head were lopped off on the spot.
+Had Subaru been Abel’s subordinate, it would have been no surprise if he had been beheaded for a disaster like this.
 
 —At worst, even if it meant using *Return by Death*.
 
-To the point where that very thought flashed across the back of his mind.
+So much so that the thought actually crossed his mind.
 
 If he were to do that, the most likely point he would loop back to was right in the middle of that blood-soaked battle against Todd in Guaral. —Merely remembering it made every hair on his body stand on end with terror.
 
@@ -392,13 +392,13 @@ Even so, even if he had to return to that moment of sheer terror, if doing so me
 
 Abruptly, those words struck the eardrums of the brooding Subaru.
 
-Jerking his head up on reflex, his eyes met Rem’s head-on as she stared fixedly at him.
+He jerked his head up on reflex and met Rem’s steady gaze head-on.
 
-Rem’s eyes, which had been glistening with self-reproach until moments ago, for some reason now housed even stronger self-reproach as she looked straight at Subaru.
+A moment ago Rem’s eyes had been glistening with self-reproach. Now, for some reason, they held even more self-reproach as she stared straight at him.
 
-“Why does this become your fault?”
+“Why would this be your fault?”
 
-Shaken by Rem’s gaze and pinned in place, Subaru had more words heaped upon him.
+Rem’s gaze left Subaru shaken and pinned in place as she went on.
 
 With her eyes still glistening, she reached out a hand to gesture across the devastated city hall,
 
@@ -406,27 +406,27 @@ With her eyes still glistening, she reached out a hand to gesture across the dev
 
 “Yeah, it is. If I’d prepared more thoroughly, things wouldn’t have turned out like this.”
 
-“You devised a stratagem and properly achieved results with a plan that looked reckless. You firmly secured the Second General and enabled everyone to enter the city without fighting. Just as planned.”
+“You came up with a strategy, and you got results even though the plan looked reckless. You kept the Second General firmly under control and got everyone into the city without anyone having to fight. Just as planned.”
 
 “Yeah, but what came after…”
 
 “—What happened after that!”
 
-As Subaru pressed back, Rem knitted her brows and raised her voice. Because she turned so abruptly, Louis’s body, which had been leaning against her shoulder, slipped down onto Rem’s lap.
+As Subaru persisted, Rem’s brows went up in anger and she raised her voice. Because she turned so abruptly, Louis’s body, which had been leaning against her shoulder, slipped down onto Rem’s lap.
 
-Stirring faintly with a tiny murmur, Louis did not wake. Supporting Louis’s shoulder with one hand, Rem breathed slightly ragged breaths as she looked squarely at Subaru once more.
+Stirring faintly with a tiny murmur, Louis did not wake. Still supporting Louis by the shoulder and breathing a little faster, Rem looked at Subaru again.
 
 “What happened after that was something no one could have foreseen. That half-naked woman appearing, and her going on a rampage—all of it was impossible to predict. And yet…”
 
 “————”
 
-“And yet, why do you take responsibility for all of it upon yourself?”
+“And yet, why do you take all the responsibility upon yourself?”
 
-Asked “Why?” a second time, Subaru caught his breath.
+When she asked him why again, Subaru caught his breath.
 
 If asked why, Subaru believed it was because that was the responsibility of one who possessed power.
 
-Just as Rem lamented the insufficiency of her healing magic, Subaru too regretted and lamented what his own Authority had failed to cover. And with *Return by Death*, that scope was vastly larger.
+Just as Rem lamented the insufficiency of her healing magic, there were times when Subaru too regretted and lamented what his own Authority had been unable to make up for. And with *Return by Death*, that scope was greater still.
 
 Because if Subaru exercised his power, the future could be made either better or worse.
 
@@ -438,7 +438,7 @@ However—
 
 Nor was it limited to Rem alone.
 
-The truth of the Authority Subaru possessed was the one thing he could never reveal, no matter how deeply he opened his heart to someone. —No, it was precisely to those he cared about most that he could never speak of it.
+The truth of the Authority Subaru possessed was the one thing he could never reveal, no matter how deeply he opened his heart to someone. —No, it was precisely the people he shared a close bond with that he could never tell.
 
 How could he ever reveal a truth when merely speaking of it might sentence the listener to death?
 
@@ -448,7 +448,7 @@ Who could ever grow used to the excruciating agony of having their heart gripped
 
 Yet what was truly terrifying was not pain, but loss.
 
-Did anything more terrifying than losing someone exist anywhere in this world?
+Was there anything in this world more terrifying than loss?
 
 Was it not precisely because he feared that to the absolute limit that this Authority had been given to Natsuki Subaru in the first place?
 
@@ -460,31 +460,31 @@ As if giving up on the silent Subaru, who could offer no reply, Rem continued sp
 
 For a moment, not registering what she was referring to, Subaru blinked.
 
-“When we were attacked by that half-naked woman. After I toppled the pillar and even that did not work… when that woman charged at us, you stood in front of me.”
+“I mean when that half-naked woman attacked us. Even toppling the pillar did not stop her… when that woman came at us, you stood in front of me.”
 
 To save Rem as Arakiya bore down on her, Subaru had thrown himself in front of her without a second thought.
 
 Spreading both arms wide, he had been desperate to keep every threat away from Rem. In that instant, even if Arakiya had claimed his life right there, Subaru would not have cared.
 
-For even a single second longer, he had wanted Rem to outlive him.
+Even if only by a single second, he had wanted Rem to outlive him.
 
 And that was—
 
-“The outcome of proposing the bloodless surrender, shielding me in that place, and even Mizelda-san losing her leg—you try to shoulder every last bit of it by yourself…”
+“What came of the plan you put forward for a bloodless surrender, the fact that you shielded me back there, even the loss of Mizelda-san’s leg—you try to shoulder every last bit of it by yourself…”
 
 “————”
 
-“You are not a strong enough person to do all of that. …At first, I was on my guard because of that horrible stench of yours, however…”
+“You are not a strong enough person to do all of that. …At first, that horrible stench of yours put me on my guard, but…”
 
 Pausing there, Rem dropped her gaze once toward Louis resting on her lap.
 
 Gently stroking that golden hair, Rem held her breath for a beat before quietly lifting her eyes back to Subaru,
 
-“I, Louis-chan, Abel-san, Mizelda-san and her people, Medium-san, and Flop-san are all human beings with wills of our own, and there is no need for you to work yourself up trying to protect us all.”
+“Louis-chan and I, Abel-san, Mizelda-san and her people, Medium-san and Flop-san—we are all people with wills of our own. There is no need for you to work yourself up trying to keep every one of us safe.”
 
 “Ah…”
 
-“Please do not try to carry everything through all by yourself. There is no need for you to take responsibility for our actions…”
+“Please do not try to see every last thing through on your own. There is no need for you to take responsibility for our actions…”
 
 Overwhelmed by the torrent of words washing over him, Subaru opened and closed his mouth soundlessly.
 
@@ -502,21 +502,21 @@ Even though he had known he must not let her say it.
 
 ***
 
-Unsteadily, unsteadily, Subaru walked through the halls of the city hall as though wandering in a daze.
+Unsteadily, unsteadily, Subaru wandered through city hall as if in a daze.
 
-He had set no destination. In the first place, he was not even clear on when he had started walking. Before he knew it, his feet had been moving, and even now his awareness remained lost in a hazy fog.
+He had no destination. He did not even know when he had started walking. By the time he noticed, he was already walking, and even now his mind was still in a fog.
 
-“——Hk.”
+“—Hk.”
 
-Abruptly, he collided head-on with a hard impact.
+All of a sudden, he collided head-on with something hard.
 
-Looking up, he realized that because he had been walking while staring only at his feet, he had walked straight into a wall. Having struck his forehead against the bare wall, Subaru pressed a hand to his aching brow and let out a breath.
+He looked up. Apparently, he had been staring so fixedly at his feet that he had walked into a wall. Having struck his forehead against the bare wall, Subaru pressed a hand to his aching brow and let out a breath.
 
-Then, almost without thinking, he knocked his bruised forehead against that hard wall a second time.
+Then, almost without thinking, he knocked his aching forehead against that hard wall a second time.
 
-With a hard impact and a dull thud, Subaru felt a numbing ache shoot through his skull.
+With a hard impact and a dull thud, Subaru felt a numbing ache shoot through his brain.
 
-Jolting his brain from the outside like that gave him the sensation that the stagnant sludge slowly seeping through his entire body was receding, even if only a little.
+Jolting his brain from the outside like that gave him the sensation that something like stagnant sludge, slowly seeping through his entire body, was receding.
 
 In that same rhythm, over and over, Subaru slammed his forehead against the wall.
 
@@ -524,8 +524,8 @@ Slamming it, slamming it, slamming it—
 
 “—Whoa, whoa, knock it off, bro.”
 
-As he drew his shoulder back to slam his head again, a hand grabbed him from behind and a voice called out.
+As he drew his shoulder back to slam his head again, a hand grabbed that shoulder from behind and a voice called out.
 
-Turning around, Subaru’s field of vision collided with a gaze peering at him through the slit of an iron helmet. Keeping a firm grip on Subaru’s shoulder, the man cracked his neck,
+Subaru turned and met the gaze of someone watching him from behind an iron helmet. Still gripping Subaru’s shoulder, the man cracked his neck,
 
 “I get feeling like you wanna die, y’know. Still, no matter how many times you do that, there’s no end to it, man.”

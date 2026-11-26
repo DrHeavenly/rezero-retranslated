@@ -1,8 +1,8 @@
-# Chapter 31 — A Talk Between Hometown Compatriots
+# Chapter 31 — A Talk Between Countrymen
 
-Grabbed by the shoulder with a brawny arm, Subaru turned around with wide eyes.
+A brawny arm grabbed Subaru by the shoulder. He turned and his eyes widened.
 
-To that degree, the demeanor of the iron helmet gazing back at him—Al—was completely unexpected.
+That was how unexpected it was to see that iron helmet staring back at him—Al—act like this.
 
 “————”
 
@@ -12,15 +12,15 @@ The grip of the arm resting on his shoulder was strong as well, impossible to br
 
 “…Ah.”
 
-Meeting his gaze, Subaru let out a breath as the words of restraint were repeated a second time.
+Subaru met his gaze, and a breath escaped him at the repeated command to stop.
 
-In that instant, realizing that the bizarre behavior he had been engaging in right up until a moment ago had been caught red-handed, a wave of sheer patheticness welled up from the bottom of his gut. He had looked just like a video game character being made to run endlessly into a wall.
+All at once he realized Al had called him out on the bizarre thing he’d been doing right up to that moment, and shame at how pathetic he’d been welled up from deep in his gut. He was like a video game character being made to run straight at a wall.
 
-Including the part where his head had been completely empty of thought, wasn’t that a dead ringer for the state he was in?
+Even the part where he hadn’t been thinking at all fit the picture exactly, didn’t it?
 
 “Keep pulling a stunt like that and turn yourself into an idiot, see if I care. Wait, I stepped in to stop you specifically because I couldn’t just say ‘see if I care’ and leave you to it.”
 
-“…Right, sorry to put you to the trouble.”
+“…In that case, I apologize for the trouble I’ve caused you.”
 
 “What’s with the polite speech? Also, your voice is so raspy it’s freaking me out.”
 
@@ -32,13 +32,13 @@ And naturally so. After all, Subaru had been told by none other than Rem—
 
 “—Did what that little missy said to you really hit you that hard?”
 
-“——Hk.”
+“—Hk.”
 
 “Whoa, scary! Don’t look at me with eyes like that. Even dressed the way you are, you give me the chills.”
 
 As Subaru’s head snapped up as though spring-loaded, Al gave a theatrical shrug of his shoulders.
 
-Glared at, Al took a step back, yet Subaru closed the exact distance he had retreated, latching squarely onto the words Al had just spoken.
+Al backed away under Subaru’s glare, but Subaru closed the gap by exactly as much and seized on what Al had just said.
 
 “You were listening…?!”
 
@@ -50,9 +50,9 @@ Glared at, Al took a step back, yet Subaru closed the exact distance he had retr
 
 As he spoke, Al pointed at the forehead of his own helmet.
 
-No doubt he meant to say that, sure enough, his worst fears had been on the mark. Rather than Al being particularly observant, Subaru had probably just looked so transparently despairing that anyone would have thought the same.
+No doubt he meant to say that, sure enough, his fears had proved right. It probably wasn’t that Al was particularly observant. Subaru’s despair had probably just been obvious enough to make Al worry.
 
-At the spot Al pointed to, the ache in his bruised forehead flared up again, and Subaru looked down in awkward embarrassment.
+The spot Al pointed to on his helmet was right where Subaru had been banging his forehead. The pain flared up again, and Subaru looked down in embarrassment.
 
 “…What about Rem?”
 
@@ -60,13 +60,13 @@ At the spot Al pointed to, the ache in his bruised forehead flared up again, and
 
 “What did Rem do? Uh, after she finished talking with me…”
 
-“Whoa, whoa, don’t tell me what that girl said shocked you so bad it knocked your memories loose? Give me a break, man. If you come down with amnesia on me, bro, I’ll lose the only hometown buddy I’ve got.”
+“Whoa, whoa, don’t tell me what that girl said shocked you so bad it knocked your memories loose? Give me a break, man. If you come down with amnesia on me, bro, I’ll lose the only buddy in the same boat as me.”
 
 Fiddling with the metal fittings of his helmet with a hand reached behind his head, Al answered Subaru’s question.
 
-Unfortunately, if we were talking about the scenario Al was worried about, that had already happened to Subaru once before. Even so, to Subaru this was a blow on par with losing his memories, so it was no wonder his mental equilibrium was wobbling.
+Unfortunately, the very thing Al was worried about had already happened. Still, to Subaru this was every bit as serious as losing his memories, so of course it had thrown him off balance.
 
-Perhaps reading what was going through Subaru’s chest from his face, Al prefaced his reply with a “Nothing to worry about,”
+Perhaps reading what was going through Subaru’s mind from his expression, Al prefaced his reply with a “Nothing to worry about,”
 
 “Even after you went pale as a sheet, you still answered her normally, bro. So I don’t think that little missy suspected anything was off with you, y’know?”
 
@@ -82,35 +82,35 @@ In any case—
 
 “A second ago?”
 
-“…About getting how I feel wanting to die, and all that.”
+“…That bit about understanding the way I feel, wanting to die and all that.”
 
-Pressing a hand to his aching forehead, Subaru asked after the true meaning behind the words Al had called out to him.
+Pressing a hand to his aching forehead, Subaru asked what Al had really meant by that.
 
 *“I get feeling like you wanna die, y’know. Still, no matter how many times you do that, there’s no end to it, man.”*
 
-Feeling like wanting to die, and the remark that no matter how many times you did it, there was no end to it.
+The feeling of wanting to die, and that remark about there being no end to it no matter how many times you did it.
 
-Frankly, part of him knew it wasn’t an expression worth getting that hung up on. On the other hand, spoken to Subaru in that specific situation, the words carried far too heavy a ring of meaning.
+Honestly, he could see how there might not be that much to read into the wording. But for Al to say it to Subaru in that situation, it sounded far too loaded.
 
 Almost enough to make him wonder if Al knew about Subaru’s peculiarity—about his Authority—
 
-“——. Aaah, that part.”
+“—. Aaah, that part.”
 
 “Yeah. That sounded pretty… pretty loaded, didn’t it? Don’t tell me you…”
 
-*—actually know something about me?*
+*—actually know something?*
 
 With that thought, Subaru directed a gaze heavy with suspicion at Al. Even straining his eyes to discern the emotions hidden deep behind that cold iron helmet, he could see neither Al’s expression nor his eyes.
 
-Just like that, with neither face nor eyes visible, Al gave a small snort,
+With his expression and eyes still hidden, Al gave a small snort,
 
-“Hate to break it to you, but I’m a full-grown middle-aged guy myself, y’know? Ugly messes like the one you just went through, bro—I’ve been through plenty of ’em too. —Including making a total fool of myself in front of a cute girl.”
+“Hate to say it, but I’m a middle-aged guy myself, y’know? I’ve been through some real ugly scenes like the one you just went through, too, bro. —I’ve made a fool of myself in front of a cute girl, too.”
 
 “…Huh?”
 
 “Don’t ‘Huh?’ me. Making a massive idiot of yourself and wanting to die of embarrassment is a rite of passage every guy goes through. Heck, even at my age, I still screw up like that pretty regularly. And whenever I do, the Princess looks at me like I’m an actual bug.”
 
-Laughing sheepishly, Al clapped Subaru on the shoulder, offering a lesson like a seasoned veteran.
+With a goofy laugh, Al clapped Subaru on the shoulder, offering a lesson like a seasoned veteran.
 
 Taking in the content of his words and his demeanor, Subaru stared intently back at Al, trying to gauge whether he was playing it off or telling the truth.
 
@@ -126,7 +126,7 @@ At the same time, however, he reflected that he was being overly jumpy himself.
 
 “There’s no way he could know, huh…”
 
-Al’s phrasing had simply happened to snag on Subaru’s raw nerves by coincidence.
+Al’s wording had just happened to stick in Subaru’s mind. That was all.
 
 If Al actually knew about Return by Death, he would surely have signaled it to Subaru in a much clearer way. —The Authority of Return by Death was something whose very existence was dangerous.
 
@@ -138,9 +138,9 @@ And at the same time—
 
 While he did not know the details of Al’s circumstances, it seemed safe to assume as much.
 
-After all, if some kind of special power dwelled within Al, shouldn’t he have been able to prevent the loss of his missing left arm in the first place?
+After all, if some kind of special power dwelled within Al, then that missing left arm of his—wouldn’t he have been able to keep from losing it, too?
 
-For instance, if Subaru were ever to fall into a situation where he lost an arm the same way, he would use his Authority to return to before he lost his left arm—
+For instance, if Subaru ever wound up losing an arm the same way, he’d use his Authority to get back to a time before he lost his left arm—
 
 “…Would I really go back?”
 
@@ -156,7 +156,7 @@ Had he somehow survived those encounters and kept living day after day without t
 
 Yet if so, just how far would he rely on it?
 
-An arm or a leg, a finger or an eye—how much would have to be lost before he decided to “rely” on it? Above all, what if the limb lost belonged not to himself, but to Emilia or Rem?
+An arm or a leg, a finger, an eye—how much would have to be lost before he could decide to *rely* on it? Above all, what if it were Emilia or Rem who lost an arm or a leg instead of him?
 
 In the Watergate City of Priestella, Subaru had not used Return by Death for the arm Ricardo had lost. And today, at this very moment, he had not used Return by Death for Mizelda, who had lost her leg.
 
@@ -178,19 +178,19 @@ And that was why—
 
 “Even Rem… Dzaah?!”
 
-“You’re caught in a bad loop inside your head, bro.”
+“That’s a bad loop, bro.”
 
-Even from Rem, he had ended up drawing out those devastating words.
+He’d even made Rem say that one decisive thing to him.
 
-Just as Subaru was sinking into that spiral, his forehead was snapped back by a fierce finger-flick. Tears springing to his eyes from the sharp crack, Subaru looked at Al with a “Wh-Wh…”
+Just as Subaru started to sink into despair, a hard flick caught him square in the forehead. The sharp crack brought tears to his eyes as he looked at Al and stammered, “Wh-Wh…”
 
 “Ooh, that made a pretty nice sound. Wait, I just piled right onto that headbutt you gave the wall earlier. Didn’t mean to do that, my bad, my bad.”
 
-“Forget about that… wait, no, what the heck was that for just now?!”
+“That’s fine… no, wait, what the heck was that just now?!”
 
-“A forehead flick. And with that, the right to ask questions moves over to my turn, so I’m gonna ask you one.”
+“A forehead flick. And with that, the right to ask questions passes to me. I’ve got one for you too.”
 
-As surprise came first and the pain caught up a beat later, Al pointed the finger he had just flicked right in Subaru’s face. With a finger thrust right before the bridge of his nose, Subaru reflexively flinched back and shut his mouth.
+As surprise came first and the pain caught up a beat later, Al jabbed the finger he’d just used right in Subaru’s face. With that finger thrust right in front of his nose, Subaru reflexively flinched back and shut his mouth.
 
 Into that pause, Al continued with a “Listen here, man,”
 
@@ -198,25 +198,25 @@ Into that pause, Al continued with a “Listen here, man,”
 
 “That’s…”
 
-“Having you wobble on your feet over something on that level is a real problem for me. Embarrassing as it is just saying this out loud… I’ve got high hopes for you, y’know, bro?”
+“I can’t have you getting all rattled on me over a little thing like that. Embarrassing as it is just saying this out loud… I’ve got high hopes for you, y’know, bro?”
 
 “—High hopes?”
 
 Addressed with words he had never expected to hear, Subaru was simply taken aback.
 
-Seeing Subaru’s reaction, Al gave a deep nod with a “Damn straight.”
+Seeing Subaru’s reaction, Al gave a deep nod with a “Yeah, that’s right.”
 
 “That speech you gave back in Priestella—you remember it, right, bro?”
 
 “Y-Yeah, I gave it, buuut…”
 
-“Back then, I told you straight up, didn’t I? That broadcasting yourself across the city like that meant you were gonna be carrying a *hero-fantasy* on your back from here on out.”
+“Back then, I told you straight up, didn’t I? That going on the air there meant you were gonna be carrying a *hero-fantasy* on your back from then on.”
 
 Under suffocating tension, the city had been attacked by the Sin Archbishops, and countless people had been trapped in a desperate plight.
 
-Amidst that crisis, when a role had been demanded of him and Subaru had been hesitating to take that final step forward, the words Al had spoken to him had been *hero-fantasy*, as Subaru recalled.
+In the middle of that crisis, when Subaru had been called on to play a role but couldn’t bring himself to take that last step, the words Al had said to him, as Subaru recalled, were *hero-fantasy*.
 
-An existence shouldering the expectations and hopes of the masses all on his own, never permitted to lose.
+It meant being someone who carried the expectations and hopes of others, of so many people, on his shoulders alone and wasn’t allowed to lose.
 
 Carrying upon his back the *fantasy* named *hero* that everyone wished him to be.
 
@@ -224,7 +224,7 @@ And back then, Subaru had answered all too lightly.
 
 —That it was no different from how things always were.
 
-“It’s the exact same thing right here. You got denied by one person—so what? That doesn’t overturn everything you’ve pulled off up to now, and it doesn’t flip your resolve upside down either, does it, bro?”
+“It’s the exact same thing right here. One person shot you down. So what? That doesn’t overturn everything you’ve pulled off up to now, and it doesn’t flip your resolve upside down either, does it, bro?”
 
 “————”
 
@@ -234,7 +234,7 @@ Once again, Al, who knew of Subaru’s achievements in the Watergate City, clapp
 
 Deeds of Subaru’s unknown to Rem, who had forgotten everything; unknown to Louis, who had regressed to a child; and naturally unknown to Abel, Flop, Medium, or any of the People of Shudraq.
 
-As for Priscilla, even if she knew of them, it was dubious whether she had bothered to remember.
+As for Priscilla, even if she knew about them, Subaru had his doubts she’d bothered to remember.
 
 “I haven’t forgotten. And sorry, bro, but I’m not letting you run away from it this late in the game.”
 
@@ -250,15 +250,15 @@ He realized that his broadcast back in the Watergate City had rippled out not on
 
 Once you hang up that sign, you cannot take it down until the day you die.
 
-And unfortunately for Subaru, true “death” would never come for him.
+And unfortunately for Subaru, *death* would never come for him.
 
 Which meant he had no choice but to keep on fighting—
 
 “…All this time.”
 
-Covering his face with both hands at Al’s words and shutting out his field of vision, a voice spilled from Subaru’s lips.
+At Al’s words, Subaru covered his face with both hands, shutting everything out of sight, and a voice escaped him.
 
-Echoing endlessly inside his head was that fatal single line Rem had spoken to him. Words of absolute death that tore Subaru’s heart to shreds and threatened to drown him in the pouring blood.
+Echoing endlessly inside his head was that fatal single line Rem had spoken to him. Words that meant certain death, tearing Subaru’s heart to shreds and threatening to drown him in the blood that poured out.
 
 *“—Because you are not a hero.”*
 
@@ -278,13 +278,13 @@ Echoing endlessly inside his head was that fatal single line Rem had spoken to h
 
 That he was a hero—so Rem had told him.
 
-They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling before the sleeping Rem, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a vital part in his desperate struggle to save the Watergate City after it fell into enemy hands, and shaken the very soul of an amnesiac Natsuki Subaru to conquer the Pleiades Watchtower.
+They had stopped Subaru’s feet when he tried to throw everything away and run, kept his knees from buckling at the sight of Rem lying asleep, driven him to take on the difficult challenges of the closed-off Sanctuary and the mansion, played a part in his frantic efforts to save the Watergate City after it fell into enemy hands, and shaken the very soul of Natsuki Subaru when he’d lost his *memories*, spurring him to conquer the Pleiades Watchtower.
 
 And that—
 
 *“—Because Subaru-kun is Rem’s hero.”*
 
-Because he had had those words, that trust, and that support, he had made it all the way to today.
+When it was that one line, that trust, that support that had carried him this far.
 
 And having that taken away from him, Natsuki Subaru—
 
@@ -300,7 +300,7 @@ Almost immediately, Subaru’s back hit the wall, leaving him nowhere left to ba
 
 And then—
 
-“Take it back. Both that little missy’s expectations, and your own confidence in yourself, bro.”
+“Take it back. That little missy’s expectations and your own confidence, bro. Both of ’em.”
 
 “Her expectations, and my confidence…”
 
@@ -308,11 +308,11 @@ And then—
 
 “————”
 
-“Lost expectations and lost respect can only be won back by putting up even bigger results. You’ve been through that enough times yourself to know it inside and out, haven’t you, bro?”
+“Lost expectations and lost respect can only be won back by getting even better results than before. You’ve been through it yourself plenty of times, so you know that, don’t you, bro?”
 
-Leaning his face right up close, the cold iron of Al’s helmet bumped against Subaru’s forehead.
+Al leaned right into Subaru’s face, and the cold iron of his helmet bumped against Subaru’s forehead.
 
-Yet without even noticing that their foreheads were pressing together, Al appealed to Subaru with fierce, unwavering sincerity. The impact that fact had on Subaru was immense. Above all, Al’s words seemed to make a good deal of sense.
+Yet with their foreheads still touching, Al pressed his point with such fierce, fierce sincerity that he didn’t even seem to notice. The impact that fact had on Subaru was immense. Above all, it seemed like Al had a point, and then some.
 
 Lost expectations and respect—for Subaru, the bitterest memory of all was, of course, his disgrace at the Royal Castle.
 
@@ -322,47 +322,47 @@ It had certainly never been by wallowing in despair and bashing his forehead aga
 
 “…Am I an idiot? No, I really am an idiot.”
 
-Why, hadn’t he changed not one bit from when he had royally screwed up at the Royal Castle?
+He hadn’t changed a bit since he’d screwed up at the Royal Castle, had he?
 
-Back then, too, in order to run away from the overwhelming pain right in front of him, Subaru had used asking Wilhelm to train him with a sword as a convenient excuse to look away from the gaping hole inside himself.
+Back then, too, in order to run away from the overwhelming pain right in front of him, Subaru had tried to look away from that gaping hole on the pretext of asking Wilhelm to train him.
 
 Right now, however, Subaru did not have the luxury of being so spineless.
 
-He had to protect Rem and bring her home. And unlike back then, there was no one else here he could lean on to do it for him. —For Rem, there was only Subaru.
+He had to protect Rem and bring her home. And unlike back then, he had no one he could lean on for help. —For Rem, there was only Subaru.
 
 And to give Rem, who was surrounded by anxiety without her memories, even a sliver of peace of mind, he could no longer afford to show her such a pathetic side of himself.
 
 Even if Rem—who had forgotten everything—told Subaru that he was not a hero.
 
-Even if those words that had supported Subaru’s back with such strength were taken back by the exact same face and the exact same voice.
+Even if those words that had kept holding Subaru up with such strength were taken back by the exact same face and the exact same voice.
 
 “—I am Rem’s hero.”
 
-Keeping his chest puffed out and holding fast to that truth—wasn’t that the very essence of Natsuki Subaru?
+To keep standing tall in that conviction—wasn’t that the one thing Natsuki Subaru did best?
 
-“…Managed to get a little bit of your fight back?”
+“…Got a little of your fight back?”
 
 Hearing Subaru’s resolve, the sharp edge faded from Al’s voice as well. Answering that question with a “Yeah,” Subaru looked up at Al from point-blank range,
 
 “Feeling way better now. Still, back off and step away already. Who the heck is this *kabedon* supposed to be fan service for?”
 
-“True that! You’re in drag, bro, and I’m a one-armed middle-aged guy pushing forty!”
+“True that! You’re in drag, bro, and I’m a middle-aged guy with one hand, pushing forty!”
 
-Laughing heartily, Al pulled his hand back from the wall and stepped away.
+Clearly delighted, Al laughed as he pulled his hand back from the wall and stepped away.
 
-As Subaru’s field of vision opened up again, he felt as though not just the view right in front of him, but his entire perspective had been thrown wide open.
+As the view opened up in front of him again, Subaru felt as though his whole outlook had opened up far wider.
 
-—Truth be told, Al’s words were only first aid; the mortal wound had not completely closed up.
+—Truth be told, Al’s words were only first aid, and the mortal wound hadn’t closed completely.
 
 No doubt the moment he stepped in front of Rem again, his legs would tremble, and he would end up anxiously reading her face, terrified of being hit with those same words again.
 
-Nor had he found an answer as to what for, and how far, he ought to use the Authority of Return by Death.
+Nor had he figured out what to use the Authority of Return by Death for, or how far he should go with it.
 
 More than likely, no matter how much he turned it over in his head, he would never be able to reach a conclusion until the exact moment arrived.
 
 Still, there was one thing he could say for certain.
 
-This arrogant Authority possessed by Natsuki Subaru was indispensable for making the *hero-fantasy* he had to carry upon his back into the genuine article.
+This arrogant Authority of Natsuki Subaru’s was indispensable if he was going to make the *hero-fantasy* he had to carry on his back into something real.
 
 And so, from here on out as well, he would surely keep agonizing over how to live with this Authority.
 
@@ -370,7 +370,7 @@ And so, from here on out as well, he would surely keep agonizing over how to liv
 
 Looking down at both his hands, Subaru was renewing his resolve. Watching him, Al suddenly spoke up as though broaching a touchy subject.
 
-Seeing Al, who had shown zero hesitation up to now, act so reserved made Subaru narrow his eyes in curiosity.
+Al hadn’t held back once up to now, and his hesitation struck Subaru as odd.
 
 “What’s with the hesitation this late in the game? If there’s something you wanna ask, just ask.”
 
@@ -380,7 +380,7 @@ Tilting his head, Al voiced the question. If anything was late in the game to as
 
 Even so, hearing it asked from Al’s mouth made Subaru realize for the first time that he had never explained a thing about her to him.
 
-“She’s the companion you brought all the way out to the sticks of the Empire, bro. She ain’t the half-elf little missy, and she ain’t the little girl you’re contracted with either. On top of that, you’re treating her like your wife, right?”
+“She’s the companion you brought all the way out to the Empire, bro. She ain’t the half-elf little missy, and she ain’t the little girl you’re contracted with either. On top of that, you’re treating her like your wife, right?”
 
 “That’s strictly for convenience’s sake, and she hates it herself.”
 
@@ -390,7 +390,7 @@ Lowering his voice slightly, Al asked with uncharacteristic gravity.
 
 At his words, Subaru furrowed his brow and searched his memories, confirming that there was no prior acquaintance between Al and Rem—at least, not in this timeline.
 
-In the first place, Subaru had never even brought up Rem’s name in front of Al before. It was only natural that Al would not know who Rem was. And yet something about the way he asked snagged slightly at Subaru’s mind.
+In the first place, Subaru had never even talked about Rem in front of Al before. It was only natural that Al would not know who Rem was. And yet something about it still nagged at him a little.
 
 Most likely, the cause was Al’s own demeanor as he asked the question.
 
@@ -398,9 +398,9 @@ Most likely, the cause was Al’s own demeanor as he asked the question.
 
 His expression could not be seen. Yet Subaru could feel the heat dwelling in his gaze.
 
-Subaru sensed that it was a sign of deadly seriousness and tension. Including their exchange just moments ago, being shown so many unfamiliar sides of Al in such a short span left Subaru bewildered.
+Subaru could tell from that heat how serious and tense Al was. Between this and the exchange they’d just had, he’d seen a side of Al he didn’t know, and it bewildered him to see it in so short a time.
 
-His sole hometown compatriot surviving in this other world, always breezy, casual, and unserious.
+The only other person from back home getting by in this other world, always so unflappable, so casual, never serious.
 
 Feeling his impression of Al shifting inside him,
 
@@ -414,25 +414,25 @@ When Subaru stated the facts concisely, Al put a hand to his chin and nodded sev
 
 As Subaru tilted his head at the words that slipped from Al’s mouth, Al chimed in with a “Yeah,”
 
-“A bunch of things were nagging at me, y’know. …She was supposed to be a girl I’d never met, yet she looked dead-on like a girl I do know. It was nagging at the back of my throat like a stuck fishbone.”
+“A bunch of things were nagging at me, y’know. …She should’ve been a stranger, but she looked like a girl I know. It kept making itself felt, like a fishbone stuck in my throat.”
 
 “Not knowing her, yet knowing someone she looks like… Wait, do you mean Ram?”
 
 “Ooh, yeah, that’s the one.”
 
-As an unexpected connection popped out, Al’s voice perked up before the wide-eyed Subaru.
+The unexpected connection made Subaru’s eyes go wide, and Al’s voice perked up as he answered him.
 
 With that, however, Al’s reaction finally clicked for Subaru as well.
 
-How people reacted when the memories of one half of the twin sisters, Ram and Rem, dropped away was something Subaru had been made to feel all too acutely thanks to everyone in the Emilia camp.
+Thanks to everyone in the Emilia camp, Subaru knew all too well how people reacted when their memories of one of the twins, Ram or Rem, dropped away.
 
 Even Roswaal and Frederica, who had known them for years, had completely forgotten Rem’s existence until laying eyes on her in person, yet once they met her face-to-face, they never doubted the fact that the two were twin sisters.
 
 Setting aside their personalities and dispositions, the twins Ram and Rem truly looked like two peas in a pod. —Or rather, lately Subaru had been made to feel that even their dispositions might actually be surprisingly alike, just as one would expect of sisters.
 
-At any rate, the true nature of the incongruity Al had been feeling was now clear.
+At any rate, now Subaru knew what had felt off to Al.
 
-If he knew Ram and suddenly spotted Rem, who looked like her spitting image, no wonder it had thrown him for a loop.
+If he knew Ram and spotted Rem, her spitting image, no wonder it had thrown him for a loop.
 
 “Still, this is the first I’ve heard of you and Ram knowing each other.”
 
@@ -442,9 +442,9 @@ If he knew Ram and suddenly spotted Rem, who looked like her spitting image, no 
 
 Reuniting Rem with Ram was the top priority.
 
-And upon that foundation, having everyone in the Emilia camp welcome Rem back and bringing her home to where she belonged was Subaru’s overarching goal. For that very reason, he could not afford to leave Rem’s trust in him lost.
+After that, Subaru’s ultimate goal was for the whole Emilia camp to welcome Rem back and bring her home to where she belonged. That was all the more reason he couldn’t leave things as they were, with Rem’s trust in him gone.
 
-No matter what it took, he had to win back her trust and have her squeeze this hand back.
+No matter what it took, he had to win back her trust and have her squeeze this hand in return.
 
 “—Alright, got it. I’ll back you up, bro.”
 
@@ -464,7 +464,7 @@ In spite of himself, Subaru let out a dopey “Aeh?”
 
 “That’s not funny, man.”
 
-Told that with an almost suffocating level of enthusiasm, Subaru fired back a retort on reflex even as he stood bewildered.
+Faced with that almost obnoxious enthusiasm, Subaru fired back a retort on reflex even as he stood bewildered.
 
 And naturally so. He had no idea what part of his story had struck such a chord with Al.
 
@@ -480,13 +480,13 @@ It was a way of cutting him off that brooked no refusal.
 
 Spoken strongly and quietly, the hidden heat within that single declaration threatened to scorch Subaru’s very heart.
 
-“…Just kidding, y’know.”
+“Or something like that, anyway.”
 
 However, that fierce heat evaporated in the next breath at Al’s joking follow-up.
 
-As Subaru was whiplash-tossed by the sudden shift in tone, Al waved his hand with a “My bad, my bad,”
+As Subaru reeled from the sudden change, Al waved his hand with a “My bad, my bad,”
 
-“Still, let’s roll with that kind of spirit, bro. Throwing out a little bluff and burning our bridges behind us is the best way for lazybones like you and me to brace ourselves up.”
+“Still, let’s roll with that kind of spirit, bro. Lazybones like you and me take things more seriously if we bluff a little and cut off our own retreat.”
 
 Saying so, Al spun on his heel and began walking off with an easy, unhurried stride.
 
@@ -494,7 +494,7 @@ A beat behind that confident gait, Subaru called out to him with an “Al.”
 
 “What you said just now…”
 
-“Whoops, let’s save the extra chatter for later. After all, I just remembered I came out here to call you back to the conference hall, bro. Getting chewed out big time by the Princess is already locked in.”
+“Whoops, that’s enough extra chatter for now. After all, I just remembered I came out here to call you back to the conference hall, bro. Getting chewed out big time by the Princess is already locked in.”
 
 “————”
 
@@ -504,11 +504,11 @@ Looking back over his shoulder as he said that, Al shrugged and mimed breaking i
 
 He did not know how far he ought to take Al’s words just now at face value.
 
-Even so, having someone look him dead in the eye and declare “I’ll back you up” gave Subaru no small push to face forward again.
+Even so, Al had come right out and said, “I’ll back you up,” and that went a long way toward getting Subaru to face forward again.
 
 Even if he had to force himself to do it, Subaru had to face forward.
 
-Puffing out his chest, straightening his spine, and striding forward with wide steps—
+And so he had to hold his chest high, straighten his back, and take long strides forward—
 
 “—Rem’s…”
 
