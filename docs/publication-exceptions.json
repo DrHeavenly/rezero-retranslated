@@ -827,12 +827,17 @@
       "source_path": "raws_jp/arc_7/arc07_ch050_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch050_final.md",
       "source_sha256": "28dbcf2a6758d78ee6fed1163b9349c69b263a262195289ac0a1cfdcfa48e97d",
-      "output_sha256": "76c70bd976cb4217194cea00b4c0501186d5ed85e1b49a931122f8386a8ee6a6",
+      "output_sha256": "e149bd75ead4dd50eb7ac287537e902db1df99cf087bfed2c3c1ffc7b89be76a",
       "last_repair": {
         "run": "translations/work/Q20261114-arc07_ch050-repair",
         "baseline_sha256": "11c575d75d5e4c9d3b087fbfd4ffea2e54eb327855dc249a3aed64278255e05a",
         "authorization": "User: Resume, next checkpoint is 50. Continue Arc 7 main-source repair/retranslation through 050 with separate fresh complete-source reviews.",
         "applied_utc": "2026-11-14T06:39:23.103818+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch050",
+        "baseline_sha256": "76c70bd976cb4217194cea00b4c0501186d5ed85e1b49a931122f8386a8ee6a6",
+        "applied_utc": "2026-11-27T18:23:49.943195+00:00"
       }
     },
     {
