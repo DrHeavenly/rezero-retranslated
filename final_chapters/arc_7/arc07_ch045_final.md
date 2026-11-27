@@ -2,21 +2,21 @@
 
 —A tiger at the front gate, a wolf at the back door.
 
-Though the specifics differed slightly, that old proverb was what flashed across Subaru’s mind.
+Strictly speaking, the situation was different, but those were the words that flashed across Subaru’s mind.
 
-Except the fact that even that proverb took a little time to surface showed all too clearly how troublesome his current situation was.
+Still, the fact that even that proverb took a little time to surface showed all too clearly how troublesome his current situation was.
 
-“Nearly a hundred enemies waiting for us outside?!”
+“Nearly a hundred enemies?!”
 
-As Taritta peered out a crack in the inn’s back door and delivered that bombshell report, Al’s voice cracked in shock.
+As Taritta peered outside through the inn’s back door and delivered that bombshell report, Al’s voice cracked in shock.
 
-Giving a quiet nod with a “Yes,” Taritta continued in a hushed voice,
+In answer, Taritta gave a quiet nod and a “Yes” before continuing,
 
 “We are surrounded. What I sense from them feels less like hostility and more like vigilance, however…”
 
 “Were it one or two, perhaps we could overlook them, yet nearly a hundred cannot be ignored.”
 
-As Taritta eased the back door shut, Abel offered that calm assessment.
+Abel said this to Taritta as she shut the back door and lowered her voice.
 
 When Taritta gave a tense nod in agreement, Abel’s gaze shifted sideways from her to land squarely on Subaru. Behind the oni mask, his dark eyes narrowed, pinning Subaru with a piercing stare.
 
@@ -26,13 +26,13 @@ And then—
 
 “—Ah.”
 
-“Your arms and legs were shrunk in defiance of nature’s laws. Whatever side effects may follow are hardly cause for surprise.”
+“Your arms and legs shrank in defiance of nature’s laws. Whatever happens now should come as no surprise.”
 
-With a faint sigh, Abel called out the abnormality Subaru had just tried to hide.
+With a faint sigh, Abel pointed this out, having noticed that something was wrong with Subaru.
 
-At Abel’s words, Subaru felt his small cheeks burn hot with shame—both at having his slip-up seen right through by Abel, and at the gnawing awareness that he was becoming a liability to the group.
+At Abel’s words, Subaru felt his cheeks burn with shame. Abel had seen right through him and spotted what was wrong, and Subaru knew he was already holding everyone back.
 
-For a split second, a childish urge flared up inside him to puff out his chest and insist nothing was wrong.
+He even felt the urge to brazen it out and insist there was nothing wrong.
 
 However—
 
@@ -44,29 +44,29 @@ Digging his heels in out of pride here wouldn’t solve a thing. Worse, if his s
 
 And so—
 
-“Truth is, uh… I think something weird is happening to my memory. Stuff I know by heart is getting really hard to pull up inside my head, and I’ve got a bad feeling about it.”
+“Truth is, uh… I think something weird is happening to my memory. Stuff I should remember isn’t coming back to me properly, and that might be bad.”
 
 “…So that’s why you were acting weird just now.”
 
-Swallowing his pride and coming clean, Subaru’s confession left Al momentarily speechless.
+Subaru swallowed his pride and came clean, leaving Al speechless.
 
-Clearly Al had felt something was off about Subaru’s reaction on the stairs too. And hearing what it actually was made a fresh wave of unease ripple through Al as well.
+Al must have sensed something off about Subaru’s reaction earlier too. Hearing exactly what was wrong made him uneasy as well.
 
 Because what had happened to Subaru was hardly someone else’s problem for Al.
 
-“——. Be specific.”
+“——. What exactly?”
 
-“…The name of a precious member of my family wouldn’t come out. Wait! Uh, it’s more like it took a while to come out.”
+“…The name of someone important, someone in my family, wouldn’t come to me. No! Uh, it’s more like it took a while to come to me.”
 
 “Bro, now really ain’t the time to be putting on a brave front…”
 
 “I’m not putting on a brave front…”
 
-Right as he started to snap back that he wasn’t, Subaru caught himself and wondered if even that denial was just wishful thinking.
+Subaru was about to say automatically that he wasn’t, but he caught himself and wondered if saying so would itself be putting on a brave front.
 
-He couldn’t bear to have anyone tell him he was forgetting the people who mattered most to him. He still remembered Beatrice, and Emilia, and Rem crystal clear!
+He didn’t want anyone telling him flat out that he was forgetting names that mattered to him. He remembered Beatrice just fine, and Emilia, and Rem.
 
-And he still remembered all the friends waiting for them back at the mansion too—didn’t he?
+And he still remembered the friends he’d left behind at the mansion just fine, too, or at least he should.
 
 “Like I said, I’m not trying to act tough…”
 
@@ -74,29 +74,29 @@ And he still remembered all the friends waiting for them back at the mansion too
 
 “Eh?”
 
-“Have those memories vanished from your head entirely, or does it merely take time to draw them out? Which is it?”
+“Did you forget? Or does it take time to say it aloud? Which is it?”
 
 Asked that point-blank, Subaru stammered in surprise.
 
-Closing the distance by a single step, Abel’s question carried an uncompromising edge that brooked no lies.
+Abel closed the distance by a single step and asked with a force and sharpness that brooked no lies.
 
 Feeling as though his brain had gone numb, Subaru couldn’t tear his attention away from the man before him. As Subaru fell silent, Abel repeated, “Which is it?”
 
 “After losing your ability to look at what is around you, have you now lost the ability to look inside your own head as well?”
 
-“—Hk, no! I haven’t forgotten her—it’s just getting harder to recall things on the spot! The memories are still in there, they just get stuck when I try to pull them out!”
+“—Hk, no! I haven’t forgotten. I’m just having trouble remembering! Yeah, it just won’t come to me properly, but I haven’t forgotten!”
 
-“…So it takes time to draw them to the surface, is it.”
+“…So it takes time to draw it out, then.”
 
 When Subaru snapped back at that ruthless prod, Abel quietly accepted the distinction.
 
-Even to Subaru himself, it was an excuse whose distinction he couldn’t explain. Which made it all the more surprising that Abel didn’t brush it off.
+Subaru himself couldn’t tell what the difference was, even as he made the excuse. So it surprised him that Abel didn’t dismiss it out of hand.
 
-In fact, Al sounded way more skeptical than Abel, barking an irritated “Hey,”
+In fact, Al snapped, “Hey,” clearly irritated by Abel’s reaction.
 
 “What difference does that make? Is this really something to get hung up on right now?”
 
-“It makes all the difference in the world. Between a memory that has been erased and a memory that is merely slow to surface lies a world of difference.”
+“It makes a great deal of difference. Forgetting something and having trouble drawing it out are worlds apart.”
 
 “Huh?”
 
@@ -104,17 +104,17 @@ Though Al gave a dissatisfied grunt, Abel offered no further answer.
 
 Leaving the puzzled Subaru and Al behind, Abel turned back toward Taritta as she listened to the sounds outside,
 
-“What of the situation outside? Have they still made no move to storm the building?”
+“What of the situation outside? Have they still made no move to attack?”
 
 “For the moment, they are simply holding their positions in silence. Even though their encirclement of the inn already appears to be complete.”
 
-“Which means we have not yet triggered the condition for them to attack.”
+“Which means we have yet to meet their condition.”
 
-“The condition… for them to attack?”
+“Their condition…?”
 
 Without answering Taritta’s puzzled murmur, Abel stroked his chin once with a finger in thought, and then turned his gaze squarely back onto Subaru.
 
-Still struggling to keep up with the speed of Abel’s thoughts, Subaru reflexively leaned back as he turned. Closing that same distance, Abel brought his face close to Subaru’s and asked,
+Still struggling to keep up with the speed of Abel’s thoughts, Subaru reflexively recoiled as Abel turned toward him. Abel closed the gap Subaru had opened, leaned right into his face and asked,
 
 “—What triggers those waiting outside to attack us?”
 
@@ -136,9 +136,9 @@ Trampling right over Subaru’s hesitation and confusion, Abel hurled the demand
 
 “Answer me, Natsuki Subaru!”
 
-“I-I don’t know the details! All I know is that the second we step outside the inn, they attack us! That’s all I know!”
+“I-I don’t know! Th-the second we step outside, they attack us! That’s all I know!”
 
-Rattled into blurting that out at the top of his lungs, Subaru’s eyes flew wide as he clapped both hands over his own chest in terror.
+Intimidated into answering, Subaru went wide-eyed and pressed a hand to his chest.
 
 Once again, he had impulsively blurted out information gained through *Return by Death*. He trembled at the possibility of once more suffering the penalty for breaking the taboo. Yet nothing happened.
 
@@ -152,57 +152,57 @@ Growling fiercely as she wedged her small body directly between Subaru and Abel,
 
 Having his grip shaken off Subaru’s shoulders, Abel turned an annoyed look on Louis. But a stalwart ally, Medium, immediately stepped up beside her.
 
-“Abel-chin! Quit bullying Subaru-chin like that! If you don’t stop being mean to him, I’m telling an-chan on you!”
+“Abel-chin! Quit picking on Subaru-chin! I’m telling an-chan on you!”
 
-“…And if you tell that brother of yours, what do you imagine it will accomplish with me? To begin with, I merely extracted the information required for our survival. —So stepping outside the inn is the trigger that sets them off.”
+“…Tell that brother of yours, and what of it? In the first place, I merely had him tell us what we needed to know. —So stepping outside the inn is the trigger, then.”
 
-Showing zero remorse for shaking the boy down, Abel shrugged off Medium’s indignant scolding and turned the new piece of the puzzle over in his head.
+Unrepentant, Abel shrugged at Medium’s accusing look.
 
-Seeing Abel go right back to thinking without apologizing, Medium planted her hands on her hips with a “Honest-ly!” before turning around to check on Subaru instead.
+As Abel fell into thought, Medium put her hands on her hips with an “Honestly!” and turned away from him to face Subaru.
 
-“Subaru-chin, you okay? Abel-chin was super-duper scary just now, wasn’t he~?”
+“Subaru-chin, you okay? Abel-chin was scary, wasn’t he~?”
 
 “I-It’s not like I was scared of him or anything! He just caught me off guard, is all… yeah.”
 
-“Really? Well, if you say so, okay—strong boy, strong boy, Subaru-chin!”
+“Really? Well, if you’re sure. Subaru-chin, you’re a strong boy, strong boy.”
 
-Smiling warmly, Medium reached out and gently patted Subaru’s black hair with her palm.
+As she spoke, Medium gently stroked Subaru’s black hair with her palm.
 
-Between the gentle warmth of her hand and getting praised with a “strong boy,” Subaru felt embarrassed all over again. Even so, there was no denying that her touch helped slow his racing heart back down.
+Her gentle touch and the praise in her words, “strong boy,” made Subaru feel embarrassed all over again. Even so, there was no denying that his racing heart was slowly settling.
 
 Something was wrong—really, truly wrong.
 
-Not just the relief he felt at Medium’s comfort—what unsettled him far more was the indescribable resistance he felt toward Abel, and something like fear.
+The relief he felt when Medium comforted him was part of it. What troubled him more was a resistance to Abel that he couldn’t put into words, along with something like fear.
 
-Why had he been completely unable to push back against Abel’s pressure, cowering like a scolded child?
+He hadn’t been able to stand up to Abel’s intensity. Abel had pushed him around the whole time, hadn’t he?
 
 Almost as if—
 
-“Looked just like a grown-up towering over a little kid back there. And I don’t just mean physically.”
+“Almost as if I was watching a grown-up and a kid. And I ain’t just talking about how you look.”
 
 “Ugh…”
 
 As Subaru stood looking down at the floor with a hand still pressed over his chest, Al’s quiet observation hit him from the side.
 
-With the lingering friction from his own clash with Abel still hardening his voice, Al’s words felt to Subaru like an indictment of his own spinelessness, making his cheek twitch.
+The exchange with Abel still hung in the air. Al’s voice was stiff, and Subaru’s cheek twitched as he felt like Al was blaming him.
 
-*A grown-up and a little kid*—hearing Al put it into words made the horrifying piece click into place inside Subaru’s head.
+*A grown-up and a kid.* Hearing Al put it that way cleared up what had been puzzling Subaru too.
 
-Yes, what Al had just pointed out hit the nail right on the head. In fact, that exchange between Abel and Subaru had been close to the power dynamic of an adult and a child.
+Yes, what Al had just pointed out hit the nail right on the head. In fact, that exchange between Abel and Subaru had come close to the balance of power between a kid and a grown-up.
 
 As if not just his appearance, but what was inside him too, was being dragged along with it.
 
 “—Listen up. I have an idea who is arrayed against us.”
 
-“I-Is that true, Abel…?!”
+“I-Is that true…?!”
 
-Right as a cold shudder ran down Subaru’s spine at what was happening to his own mind, Abel’s low voice cut through the hallway.
+As Subaru felt a dread he couldn’t quite place, it was Abel who spoke up, his voice low and firm.
 
-At Abel’s declaration, Taritta’s eyes went wide in astonishment. Nor was she the only one; aside from Louis, who hadn’t been following the tactical talk to begin with, everyone in the hallway stared at Abel in disbelief.
+At Abel’s declaration, Taritta’s eyes went wide in astonishment. Everyone else in the same predicament was stunned too. To be precise, everyone but Louis, who hadn’t been able to follow the discussion.
 
 Drawing every pair of eyes in the corridor onto himself, Abel gave a single nod with an “Indeed.”
 
-“Put together the conditions set forth by that fellow Olbart and the nearly one hundred hostiles Taritta sensed… Eliminate the impossible, and the possibilities naturally narrow.”
+“Put together the conditions set forth by that wretch Olbart and the sheer number of enemies Taritta sensed, a hundred or so… Eliminate the impossible, and the possibilities naturally narrow.”
 
 “Alright, let’s hear what our resident genius Abel-chan came up with! Who’s waiting out there to jump us?”
 
@@ -214,99 +214,99 @@ To Al’s prompt and Medium’s bewildered question, Abel gave a solemn nod.
 
 Looking across the faces of Subaru and the others as they struggled to connect the dots, Abel spelled it out:
 
-“Chaos Flame… which is to say, the residents of this Demon City themselves. Those surrounding this inn and waiting for the chance to attack us must be the citizens of this city.”
+“Chaos Flame… which is to say, the residents of the Demon City. Those surrounding this inn and waiting for the chance to attack us must be the residents of this city themselves.”
 
 ***
 
-—The enemies surrounding them were the ordinary citizens of Chaos Flame itself, Abel declared without a shred of doubt.
+—The enemies surrounding them were the residents of Chaos Flame, Abel declared without a shred of doubt.
 
 “————”
 
-At that pronouncement, Subaru’s mouth opened and closed like a goldfish without a sound coming out. —And not just Subaru’s; Al, Medium, and Taritta all looked equally floored.
+At that pronouncement, Subaru could only open and close his mouth, speechless. —No, it wasn’t just Subaru. Al and the others each looked stunned too.
 
 How could they not be? Being told out of nowhere that the people of the city had turned against them was a lot to take in.
 
-“Hold on, how do you jump straight to the townspeople being our enemies?! What’s your basis for thinking that?”
+“You can’t just tell us that and expect us to go, ‘Oh, is that so?’ How’d you come up with that?”
 
-“It is the most elementary deduction possible. To begin with, the factions capable of mobilizing a hundred fighters to surround an inn are limited. From the outset, there are only two possibilities: the Emperor’s retinue, or the forces of the Demon City. However, that fellow Chisha is impersonating me. What I would never do, he cannot easily do either.”
+“It follows perfectly naturally. To begin with, the factions capable of mobilizing a hundred fighters to surround an inn are limited. That alone narrows it down to two possibilities… the Emperor’s retinue or the forces of the Demon City. However, that wretch Chisha is impersonating me. What I would never do, he cannot easily do either.”
 
 “Right, so he doesn’t blow his cover as the real you. And what is it that you’d never do here?”
 
-“Such a reckless act as marching into the Demon City at the head of his own troops.”
+“The folly of marching into the Demon City at the head of his troops, as if he had nothing to worry about.”
 
-While Abel stated that as an ironclad rule, Subaru couldn’t judge whether it was certain information. A hundred soldiers accompanying a king—was that a lot or a little?
+Abel sounded so sure that Subaru nearly nodded along, but he couldn’t tell how solid the information really was. A hundred soldiers accompanying a king—was that a lot or a little?
 
 Having that many along didn’t seem strange at all.
 
-“Um, I don’t really know much about army stuff, buuut how many soldiers do you usually have back at your castle, Abel-chin?”
+“I don’t know much about this stuff, but how many soldiers are there at your castle, Abel-chin?”
 
-“Are you asking the size of the standing garrison in the imperial capital? If so…”
+“Are you asking how many soldiers there are in the imperial capital? If so…”
 
-When Medium raised her hand to ask, Abel glanced briefly toward Subaru. Subaru couldn’t fathom what that look meant; Abel touched the forehead of his oni mask and, after a little thought, answered,
+When Medium raised her hand to ask, Abel glanced briefly toward Subaru. Subaru couldn’t tell what the look meant. Abel touched the forehead of his oni mask and, after a little thought, answered,
 
-“Never fewer than thirty thousand. However, the question here is not how many troops are at his disposal, but whether the Emperor would bring them along. And on that point—”
+“No fewer than thirty thousand. However, the question here is not how many troops are at his disposal, but whether the Emperor would bring them along. And—”
 
 “Were it the true Emperor, he would never bring a troop escort into this city.”
 
 “Precisely.”
 
-Nodding at Taritta’s summary, Abel ruled out the fake Emperor’s faction as the source of the hundred-man ambush.
+Nodding at Taritta’s summary, Abel dismissed the possibility that the impostor would make such a careless decision.
 
-Even after hearing that, Subaru still felt it was possible the impostor had simply slipped up. But he kept quiet, knowing that saying so wouldn’t get him anywhere.
+Even after hearing that, Subaru still felt it was possible the impostor had simply slipped up. But he kept quiet, figuring they probably wouldn’t listen if he said so.
 
 Furthermore—
 
 “The Emperor declared that no hand was to be laid upon us, and Olbart showed that he would obey. Given that, sending his troops against us would make no sense.”
 
-“…Wait, what if he’s pulling a ‘Technically *I* didn’t touch them, my nameless goons did!’ loophole?”
+“…What if he pulls the whole ‘I didn’t lay a hand on them myself’ thing?”
 
 “Then allow me to ask you this: do you imagine I would allow that reasoning?”
 
 “I do not.”
 
-Right beside Taritta as she answered without a beat of hesitation, Al shook his cloth-wrapped head in agreement too.
+Next to her, Al shook his cloth-wrapped head in agreement as she answered.
 
 So long as the fake Emperor was impersonating Abel, his standards of judgment should match Abel’s as Emperor. Which meant the fake Emperor couldn’t allow anything Abel wouldn’t allow.
 
 Which meant the fake Emperor had to keep acting terribly narrow-minded too.
 
-“Even if Chisha were tempted to twist the wording of his own decree, Cufman Iluluks would never stomach it. That man is inflexible to a fault. While that very rigidity makes him a valuable officer, Second General Cufman would never turn a blind eye to such underhanded sophistry.”
+“Even if he contrived some petty argument, Kafma Irulux would never stomach it. That man is inflexible. While that very rigidity makes him a valuable officer, Second General Kafma would never let such a twisted interpretation pass.”
 
-“Cufman… You mean that serious-looking guy from yesterday?”
+“Kafma… You mean that guy from yesterday who seemed like a stickler?”
 
-“While he is obedient to the Emperor, whenever something defies reason, he will remonstrate without hesitation even against a First General. Not even Olbart’s cunning could bend Cufman’s principles on that score.”
+“While he is obedient to the Emperor, whenever something defies reason, he will remonstrate without hesitation even against a First General. I doubt even Olbart’s seasoned cunning could bend Kafma’s principles.”
 
 “That guy has that much clout?”
 
-“At one point, he was formally tapped for promotion into the Nine Divine Generals himself. Though due to certain circumstances, the appointment was shelved.”
+“At one point, he was approached about a promotion to the Nine Divine Generals. It was put aside for various reasons, though.”
 
 Hearing that credential from Abel’s own mouth made Al let out a disgusted “Ugeh.”
 
-If that was true, yesterday inside the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, three, counting the fake Emperor as well!
+If that was true, yesterday inside the Crimson Lapis Castle there had been two people of Nine Divine Generals caliber—no, the fake Emperor himself was one of them, which made three!
 
-That might indeed be more reliable company than bringing along a poorly matched force.
+They might indeed be more dependable than a contingent of run-of-the-mill troops.
 
-“Okay, I’m convinced it’s not the fake Emperor’s men outside. Which means…”
+“But if the fake Emperor isn’t the enemy here…”
 
 By process of elimination, Abel’s conclusion began to look more plausible.
 
-Those waiting outside were the residents of Chaos Flame, the Demon City—and the person directing them was—
+So the ones waiting outside were the residents of Chaos Flame, the Demon City, and the ringleader who could set them in motion was—
 
 “Does that mean Yorna-chan is ordering the townspeople to attack us?!”
 
 “…Hard to think of anybody else, right? Besides, who else knows about us and has a reason to set people on us?”
 
-“——. What’s your read on why she’s doing this, Abel?”
+“——. What do you think, Abel?”
 
 Someone who could move the residents of Chaos Flame like pawns—naturally, the first person who came to mind was the ruler of the Demon City, Yorna Mishigure.
 
-Yet could she, whose thoughts were as unreadable as Olbart’s—no, even more so—really be the mastermind who had arranged all this?
+Yet could she, whose thoughts were as unreadable as Olbart’s—no, even more so—really be the mastermind who had set the stage and arranged the whole thing?
 
-When Subaru put that suspicion to Abel, Abel tapped the forehead of his oni mask with one finger,
+At Subaru’s skeptical question, Abel tapped the forehead of his oni mask with one finger.
 
 “It makes no sense.”
 
-And delivered that curt reply.
+His reply was brief.
 
 “Doesn’t make sense… Um, you mean you can’t accept it? Why?”
 
@@ -322,7 +322,7 @@ While Abel hadn’t told them in detail what he had written in the letter—
 
 “In that missive, I wrote that I would reward her with what she desires.”
 
-“What that big sis wants most… Wait, you mean the Empress’s seat?!”
+“What that big sis wants… So, the imperial consort’s seat?”
 
 “A bride?”
 
@@ -338,41 +338,41 @@ Which meant promising to give her what she desired should amount to that.
 
 “Aaah, wait—what if she hated the idea of becoming your wife enough to kill over it, Abel-chan…?”
 
-Or what if Abel’s phrasing in the “love letter” had been so insufferably high-handed and condescending that it sent Yorna into a homicidal rage?!
+Or what if Abel had written something so rude in the letter that she wanted to kill him?!
 
 Given how Abel talked to people face-to-face, Subaru figured the odds that he had been just as high-handed with the woman he was proposing to were very high.
 
 Abel, however, dismissed their theories with a derisive snort,
 
-“She would do so if necessary. Feelings are secondary. She is not Priscilla.”
+“If need be, she would go through with it. Feelings are secondary. It is not as though she were Priscilla.”
 
 “Personally, I thought that big sis had something in common with my Princess when it came to being trouble!”
 
-On that point, Subaru was 100 percent in Al’s camp: both Priscilla and Yorna were terrifying in the exact same way.
+Subaru agreed with Al there. Priscilla and Yorna were both scary.
 
-Yet the certainty in Abel’s voice made his reasoning seem to have merit. And remembering Yorna yesterday brought another thought to mind.
+Yet the certainty in Abel’s voice made his reasoning seem to have merit. —Besides, thinking back on Yorna yesterday made him feel the same way.
 
-“I too am the mistress of this Demon City; with my own attendants present, I shall speak no falsehood.”
+“I too am the mistress of this Demon City. With my own attendants present, I shall speak no falsehood.”
 
-When Yorna had spoken those words up in the keep with that alluring smile, she had specifically promised not to throw away the letter they had delivered without reading it.
+Yes, those were the words Yorna had spoken with that alluring smile. She had specifically promised not to throw away the letter they had delivered without reading it.
 
-And afterward, when Subaru and the others had fallen into the stables, Yorna’s attendant Tanza had told them, “Yorna has acknowledged you.”
+But afterward, Yorna’s attendant Tanza had come to the stables where Subaru and the others had fallen and told them, “Yorna has acknowledged you.”
 
 At least to Subaru, Yorna hadn’t seemed like a woman who would casually go back on her word.
 
 Because of that, he wanted to believe Abel’s reasoning too.
 
-“Regardless of who ordered them here, the crowd outside is beginning to lose patience. What is our move?”
+“Either way, those outside are about to lose patience. What should we do?”
 
-Keeping her eyes fixed on the seam of the back door, Taritta warned them that their time was running out.
+Still watching for trouble outside, Taritta asked what they should do now that they were nearly out of time.
 
 The condition for attack Abel had mentioned—what would prompt them to strike—was currently thought to be stepping outside. But with the enemy prepared to attack, there was no telling when they might force their way in.
 
 And on top of that, Subaru and the others were in the middle of *hide-and-seek*.
 
-“Even knowing the folks outside are waiting to jump us, we still *have* to go outside to find Grandpa, right?”
+“Even if we know the folks outside are gonna come rushing at us with a yell, we still have to go out, right?”
 
-“Well, unless Gramps pulled a double reverse psychology move and hid inside this inn a second time in a row… Hey, just in case, wanna check our room upstairs one more time?”
+“Well, unless Gramps pulled a double reverse psychology move and hid inside this inn a second time in a row… Hey, just in case, wanna check the room one more time?”
 
 “Had he not given us the hint *an abyss with a fine view*, I would have considered that as well.”
 
@@ -380,43 +380,43 @@ When Abel shot down that hope, Al tilted his head in disappointment.
 
 Truth be told, Subaru had considered Olbart hiding in the first room again too. But no matter how hard he thought, he couldn’t connect that to *an abyss with a fine view*, so he hadn’t said it.
 
-Which left them with only one path forward:
+Even as they talked, their course of action became clear.
 
 They had to go out and fight their way through. The only question was what plan could make that succeed.
 
-“—Taritta, you will draw their eyes and hold their attention.”
+“—Taritta, draw their attention.”
 
 “Abel?!”
 
 In that instant, Abel issued what seemed like the cruelest possible order.
 
-As Taritta’s brown cheeks stiffened, Subaru’s voice cracked in outrage at Abel. Ignoring Subaru’s protest entirely, Abel kept his dark eyes fixed on Taritta and continued:
+Taritta’s face tightened at the order, and Subaru’s voice cracked as he lashed out at Abel. Abel ignored him, kept his eyes on Taritta and went on.
 
-“Raise a grand commotion at the rear entrance and draw the mob’s focus onto yourself. While their eyes are fixed on you, the rest of us shall slip through the gap into the city.”
+“Wreak havoc and draw the attention of those outside. While you do that, the rest of us shall make our escape from the inn.”
 
 “Abel-chan, I get it, but isn’t there a better plan…?”
 
 “There is not. With the cards currently in our hand, this is the best play. Had you not been shrunk, we could have explored other options.”
 
-“One word too many!”
+“You just had to add that!”
 
 “Auuh—!”
 
-When Al voiced his concern for Taritta, Abel coldly cut him off by throwing their infantilization back in his face.
+With those words, Abel cut Al short when he tried to speak up for Taritta’s safety.
 
 Subaru snapped at that coldness, and Louis barked an indignant protest right alongside him. Yet in response to their protests—
 
-“No—I understand. I will go out first and draw the attention of the enemies outside.”
+“No—I understand. I will draw the attention of those outside.”
 
 “Taritta-san! No matter how you look at it…”
 
-Shaking her head at Subaru’s plea, Taritta accepted Abel’s brutal assignment without hesitation.
+Shaking her head at Subaru’s plea, Taritta was prepared to go along with Abel’s reckless order.
 
-Subaru desperately racked his brains for some clever alternative that wouldn’t leave Taritta alone in the fire, yet inside his sluggish, child-sized head, nothing came to him beyond raw fear of what waited outside that door.
+Subaru wanted to find a better plan somehow, one that would keep her safe. But all that came to mind now was wariness and anxiety about the dangerous enemies outside.
 
 “Taritta, hand me the bag. We shall need it later.”
 
-“Here you are. Once I have drawn sufficient numbers onto myself, please use the opening to slip past them. I doubt I will have the margin to send you a signal, however…”
+“Here you are. Once I have drawn enough of their attention, please seize the chance to slip out. I doubt I will have time to give you a signal, though…”
 
 “Medium will judge the timing for our break.”
 
@@ -424,9 +424,9 @@ Subaru desperately racked his brains for some clever alternative that wouldn’t
 
 Taking the bag Taritta had carried, Abel slung it over his slender shoulder. At his next assignment, Medium’s eyes went round as she heard herself named.
 
-Looking down at the child-sized Medium, Abel gave a single nod with an “Indeed.”
+Turning to look at Medium, Abel gave a single nod with an “Indeed.”
 
-“Even if you have shrunk, your eye for an opening remains intact. Among those here, you are best suited.”
+“Even if you have shrunk, your eye for an opening remains intact. Of those here, I would say you are best suited.”
 
 “Mmmm—got it! I’ll watch carefully too! So be careful out there, Taritta-chan.”
 
@@ -434,11 +434,11 @@ Looking down at the child-sized Medium, Abel gave a single nod with an “Indeed
 
 Leaving Subaru behind, the plan moved ahead smoothly.
 
-Leaving Abel aside, both Taritta’s and Medium’s nerves of steel put Subaru to shame—especially Taritta, who was about to leap solo into a hundred-person hornet’s nest.
+Abel aside, Taritta and Medium were way too steady under pressure. Especially Taritta, when she’d been given the most dangerous job of all.
 
 “Then I am heading out.”
 
-Gripping her bow tightly in one hand, Taritta rested her other hand on the latch of the back door. Unable to hold his tongue as she prepared to charge out, Subaru called after her back, “Taritta-san!”
+Gripping her bow tightly, Taritta edged up to the back door and put a hand on it. Subaru couldn’t stay quiet any longer. She had her back to him when he called out, “Taritta-san!”
 
 “Um, p-please don’t die out there…!”
 
@@ -446,9 +446,9 @@ Gripping her bow tightly in one hand, Taritta rested her other hand on the latch
 
 Why had he blurted out something so obvious that it didn’t even serve as encouragement? He hated himself for it. If he couldn’t offer a useful idea or a winning strategy, the least he could do was say something to lift Taritta’s spirits.
 
-And yet, at Subaru’s shaky, childlike plea, the corners of Taritta’s tense eyes softened ever so slightly,
+And yet all he could manage was a trembling plea. —But Taritta’s eyes softened a little at the corners,
 
-“Yes. I will see all of you again shortly.”
+“Yes. Let us meet again later.”
 
 Offering a faint smile, Taritta launched herself out into the alley as though propelled forward.
 
@@ -456,17 +456,17 @@ And just before she headed out into enemy territory, Abel tossed one final remar
 
 Those words were—
 
-“Taritta, there is no need to hold back. Give it your all. —For within this city, no one can be killed easily.”
+“Taritta, there is no need to hold back. Give it your all. —No one from this city is easy to kill.”
 
 Neither words of encouragement nor a plan for victory, it was an eerie, cryptic warning.
 
 ***
 
-—The instant she burst outside the back door, a tidal wave of hostility surged up from every side to meet her.
+—The instant she stepped outside, hostility swelled in a violent rush.
 
 Feeling that prickling pressure against her brown skin, Taritta narrowed her eyes and swept her gaze across the entire alleyway left and right in a single heartbeat.
 
-For the People of Shudraq, who lived as hunters amidst the lethal depths of the jungle, grasping the terrain and enemy positions in a split second was a baseline survival skill, and Taritta was no exception.
+For the People of Shudraq, who lived as hunters deep in the jungle, taking in the terrain and what was happening around them in an instant was a basic survival skill, and Taritta was no exception.
 
 —No, Taritta had been entrusted with the Chieftain’s role by her elder sister Mizelda.
 
@@ -474,41 +474,41 @@ And so, even among her fellow Shudraq, Taritta needed to stand out in those skil
 
 “—Ah.”
 
-Letting out a short, sharp breath from the back of her throat, Taritta mapped out every source of hostility locking onto her position.
+With a faint catch of breath in the back of her throat, Taritta counted the sources of hostility directed at her.
 
 While roughly a hundred people around her bore a will to fight, fewer than twenty had registered Taritta bursting out the back door.
 
-And among those, even fewer would be able to move quickly.
+And among those, even fewer would likely be able to move quickly.
 
 For now, she would start with the legs of those who had turned toward her—
 
 “—No.”
 
-Flashing through her head was Abel’s parting warning: Give it your all.
+*Give it your all.* Abel’s warning just before she sprang outside flashed through her mind.
 
 Abel was an arrogant man with a handsome face. While he checked the boxes of the sort of man Mizelda liked, Taritta herself had trouble with people like him. Naturally diffident and easily swept along, she couldn’t voice a single opinion when faced with someone like her sister or Abel.
 
-Left to her own preferences, Taritta much preferred someone who listened. She took time to organize her thoughts, and being hurried often left her head spinning.
+That was why Taritta preferred someone who would listen to her. She was especially slow to organize her thoughts, and being hurried often left her head spinning.
 
 From that point of view, someone like Flop, whom they had left behind in Guaral, was very—
 
-“—Hk, what am I thinking at a time like this?!”
+“—Hk, what am I thinking?”
 
 Flushing in a moment of embarrassment, Taritta pulled back her bowstring as if taking her feelings out on it.
 
-And in the next instant, she loosed—not one arrow, but three at once. Taritta’s archery came into its own as the three arrows each sought a different target.
+And in the next instant, she loosed the arrows she had nocked—three at once. Taritta’s archery came into its own as the three arrows each sought their own quarry.
 
 One flew dead straight while the other two curved along whipping arcs through the alley wind, burying themselves deep into their marks.
 
-Catching three men as they turned toward her and started forward, her arrows pierced their necks and chests, instantly taking them out of the fight.
+She caught three men as they turned toward her and were about to step forward. Her arrows pierced their necks and chests, putting them out of the fight for the moment.
 
 “Hunting is nice.”
 
 Because on the hunt, she did not need to speak to anyone. It suited her.
 
-The quarry did not want Taritta to speak, and Taritta did not want to share her feelings with the quarry. The only conversation required was the flight of her arrows meeting the enemy.
+The quarry did not want Taritta to speak, and Taritta had no wish to reach an understanding with the quarry. The only thing like a conversation was the moment a loosed arrow met its mark.
 
-And the answer of life or death required no debate at all.
+Even then, life or death could be decided without talking it through.
 
 “—Ooooh!”
 
@@ -516,33 +516,33 @@ Raising a roar, several figures rushed into the alley, replacing the fallen men.
 
 Filling Taritta’s vision first was a towering bullkin beastman she had to look up at. With short, thick horns jutting from his skull, he launched a furious charge using all his bulk.
 
-Taking a charge of that mass head-on would shatter every bone in Taritta’s slender body.
+Taking a charge of that mass head-on would probably shatter every bone in Taritta’s slender body.
 
 Yet there was nowhere to escape behind her or to either side, and if she jumped up, someone would likely catch her feet.
 
-Reading that entire sequence in a blink, Taritta dropped her center of gravity low and sprinted straight *forward* into the bullkin’s charge.
+Having weighed that much, Taritta ducked low and ran *forward*.
 
 “Wha—?!”
 
-Caught off guard, the bullkin’s eyes widened and his throat tightened. Taritta stretched a leg toward his face, crushing his nose with her kick as she used it as a foothold.
+Perhaps she had caught the bullkin off guard. His eyes went wide and his throat tightened. Taritta stretched a leg toward his face, crushing his nose with her kick as she used it as a foothold.
 
-Flexing her knee to absorb his forward momentum while blood erupted from the bullkin’s shattered nose, Taritta kicked off his face and soared high into the air above the alley, flipping inverted at the apex of her leap.
+Taritta bent her knee to cushion the impact and sprang lightly into the air off the bullkin’s face as blood gushed from his nose. With a half turn, she went upside down in midair.
 
 “————”
 
-Spinning in midair, she secured a full three-hundred-and-sixty-degree view, including what had been behind her. At once, she located everyone poised to attack from behind buildings, atop roofs, and on the scaffolding spread throughout the city.
+Spinning in midair, she secured a full three-hundred-and-sixty-degree view, including the area behind her that she hadn’t been able to see a moment earlier. At once, she located everyone poised to attack from behind buildings, atop roofs, and on the scaffolding spread throughout the city.
 
-“I am going to run short of arrows at this rate.”
+“I do not have enough arrows.”
 
 Even as she spoke, she pulled a handful of arrows from the quiver on her back, nocking them at dizzying speed and unleashing repeated bursts of three shots to whittle down the enemy.
 
 The number of enemies she had spotted outstripped her supply of arrows. With no choice but to prioritize, she relied on years of instinct to target the most capable first.
 
-Ignoring for the moment the strange incongruity tugging at the corner of her mind about how these ambushers were dressed—
+Ignoring for the moment the sense that something looked off about the people she had spotted—
 
 “Uwooooooh—?!”
 
-Her relentless barrage tore through the alley and scaffolding like a hurricane, blowing grown men backward off their feet from the sheer kinetic force of her bowshots.
+Her arrows raged like a storm, and the impact sent the people they struck flying.
 
 Following Abel’s warning, she mercilessly targeted vital points, aiming for chests and necks—and eyes or mouths where she could—to inflict fatal wounds on roughly thirty enemies.
 
@@ -550,25 +550,25 @@ With that opening aerial blitz, however, her quiver had been emptied to the last
 
 Now she could only recover as many of her arrows as possible and keep serving as the decoy—
 
-“…Now this is somewhat unexpected.”
+“…This is a little unexpected, though.”
 
-Right as Taritta went to retrieve her arrows from those she had shot down, her feet stopped.
+Taritta stopped short as she went to recover her arrows from those she had shot down.
 
-As a Shudraq warrior, Taritta had shot countless beasts in her life. Even when the shape was a little different, she could tell when she had struck a living creature’s vital point from the feel of the shot.
+As a Shudraq warrior, Taritta had shot countless beasts in her life. Even when the shape was a little different, she could tell when she had struck a living creature’s vital point from the feel of the bowstring as she loosed.
 
-She knew for an absolute fact that the thirty people lying around this alley had been dealt fatal wounds.
+From that experience, she was certain she had killed the people she’d shot.
 
-“Guh… guh…”
+“Guh-guh…”
 
 And yet, groaning as they pushed themselves back up, not a single one of those she had shot had died.
 
-Even if they hadn’t died, they should at least have been on the verge of death. Instead, the men rising back to their feet glared at Taritta with eyes brimming with undiminished fighting spirit.
+Even if they hadn’t died, they should at least have been on the verge of death. Instead, the people getting back up were nowhere near death. From the way they glared at Taritta, they hadn’t even lost the will to fight.
 
-And right before Taritta’s eyes, something inside those glaring eyes changed.
+Then something changed in the eyes trained on Taritta.
 
-“What on earth… is that?”
+“What on earth is that?”
 
-Furrowing her brow, Taritta murmured that question toward the towering bullkin whose nose she had kicked in moments ago. Though the bullkin did not answer with words, the phenomenon manifesting across his face spoke louder than any shout.
+Furrowing her brow, Taritta put the question to the bullkin, who had risen to his feet. He gave no answer, but the change that had come over him was so strange it drew the eye.
 
 —His right eye was covered in a bright red flame.
 
@@ -578,15 +578,15 @@ Nor was the bullkin the only one whose eye had caught fire.
 
 Everyone Taritta had shot down was staring at her with a red flame in one eye, though it differed from person to person whether it was the right or the left.
 
-And not only the ones she had shot had burning eyes.
+The people Taritta had shot weren’t the only ones with a burning eye.
 
-The others who arrived later to surround Taritta also had crimson flames flickering and scattering sparks inside one eye.
+The others who arrived later to surround Taritta each had a red flame in one eye, too. The flames wavered as they burned, scattering sparks.
 
 Most astonishing of all was that the same flames burned and healed the wounds of the bullkin and the others.
 
 Both the bullkin’s crushed nose and the others’ arrow wounds were healed completely.
 
-“…Were your parting words not rather too sparing with the details, Abel?”
+“…Were you not a little sparing with the details, Abel?”
 
 Connecting that sight with Abel’s earlier warning, Taritta let out those words on a breath.
 
@@ -600,19 +600,19 @@ Even so—
 
 And in terms of concentrating on her own role, she could say things were going well.
 
-The only real complication was—
+That just left—
 
-“…Of course they snap the shafts.”
+“…Of course they are snapping the arrows.”
 
 Those she had shot grabbed the arrows that fell from their bodies and snapped them one after another. With her plan of recovering her spent arrows cut off, Taritta’s signature archery was effectively sealed.
 
-Assuming a warrior of the Shudraq was helpless without her arrows, however, was a grave mistake.
+It would be a mistake, though, to think that left her without options.
 
-“On the hunt, a hunter makes full use of daggers and thrown stones as well.”
+“After all, you use daggers and throw stones when you hunt, too.”
 
-Dropping her stance low, Taritta readied both the dagger hidden beneath the formal clothes she had been dressed in and her bow, now without arrows to loose.
+As she spoke, Taritta crouched low and readied both the dagger she had tucked under the formal clothes she had been dressed in and her bow, now without arrows to loose.
 
-Her battle to buy time for her comrades had only just begun.
+Taritta’s fight to hold up her end of the plan had still only just begun.
 
 ***
 
@@ -620,13 +620,13 @@ Her battle to buy time for her comrades had only just begun.
 
 Subaru’s voice trembled as he ran, watching the people whose wounds and eyes were aflame.
 
-The sheer level of martial skill Taritta had just displayed as their decoy blew right past anything Subaru had pictured.
+They’d sent Taritta out, and what a fight she was putting up. Her skill blew right past anything Subaru had pictured.
 
 In all honesty, because Taritta was shy and quiet, Subaru had considerably underestimated her strength among the Shudraq.
 
-Especially after seeing how helpless she had felt against Olbart inside the inn room earlier.
+He’d also just seen how helpless she’d felt against Olbart.
 
-Of course, he had known in his head that Mizelda wouldn’t have named her the next Chieftain if she weren’t on par with Kuna and Holly.
+Of course, he’d figured Taritta was on par with Kuna and Holly, given that Mizelda thought enough of her to name her the next Chieftain.
 
 Yet watching that accurate aim, rapid fire, and magnificent display against overwhelming numbers made Subaru wonder whether she might match even Mizelda—or surpass her.
 
@@ -642,11 +642,11 @@ Those same citizens had surrounded Subaru’s group and, even after receiving fa
 
 From what Subaru could see at a distance, women and children were mixed in among the attackers. Perhaps the fact that they weren’t an assembly of hardened warriors was troubling Taritta too.
 
-Thanks to Taritta drawing their attention and Medium calling the opening, Subaru and the others had slipped out into the city. But was it really all right to flee? Shouldn’t they be helping Taritta?
+Taritta had drawn their attention brilliantly, and at Medium’s signal, Subaru and the others had rushed out into the city. But was it really all right to flee? Shouldn’t they be helping Taritta?
 
 Unable to tell what was right, Subaru kept turning the options over and over in his head.
 
-Right beside Subaru, Abel adjusted the travel bag on his shoulder while glancing at the same scene—
+Right beside Subaru, Abel adjusted the travel bag on his shoulder with a sidelong glance at the same scene—
 
 “Just as I suspected, she has spread the *Soul Marriage Art*—konkon-jutsu—across the entire city.”
 
@@ -656,11 +656,11 @@ Right beside Subaru, Abel adjusted the travel bag on his shoulder while glancing
 
 As Al pounded along, Abel gave his question an answer that didn’t quite answer it.
 
-The words wouldn’t quite sink in for Subaru, but one thing was clear: Abel had some idea of the connection between those burning eyes and the attackers.
+The words wouldn’t quite sink in for Subaru, but one thing was clear. —Abel had some idea of the connection between those burning eyes and the attackers.
 
-“Abel! Quit keeping secrets to yourself! Spill the whole thing right now while we run!”
+“Abel! Quit keeping secrets! Tell us everything!”
 
-“—. It is one of the secret arts recorded in ancient texts, thought to have been lost. Known as the *Soul Marriage Art*, it adds to another’s worth by bestowing a portion of one’s own soul upon them.”
+“——. It is one of the secret arts recorded in ancient texts, thought to have been lost. Known as the *Soul Marriage Art*, it adds to another’s worth by bestowing a portion of one’s own soul upon them.”
 
 “I don’t get it! What does that mean?!”
 
