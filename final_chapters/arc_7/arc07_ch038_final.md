@@ -1,22 +1,22 @@
-# Chapter 38 — A Reward Eight Years in the Making
+# Chapter 38 — A Reward Eight Years On
 
 —*Abel ticks me off.*
 
-That slogan was what Subaru had figured would be the key to winning over “the Polychrome,” Yorna Mishigure.
+That slogan was what Subaru had figured would be the key to winning over Yorna Mishigure, the Polychrome.
 
-After all, she was a woman notorious for having raised the banner of rebellion time and time again, branded by even a man of character like Zikr as someone harboring a death wish.
+After all, she was said to have rebelled time and time again, and even a man of such character as Zikr had branded her as someone harboring a wish for her own ruin.
 
-In requesting an audience with her, the pitch Subaru had put forward was that *a figure of considerable standing wishes to speak with her privately about raising the banner of rebellion against the current Emperor of Vollachia.*
+In requesting an audience with her, the pitch Subaru had put forward was that *a figure of sufficient power wishes to speak with her privately with a view to raising the banner of rebellion against the current Emperor of Vollachia.*
 
-Under that cover story, Subaru’s trio had visited the Crimson Lapis Castle carrying a personal letter from that high-ranking figure.
+Under that cover story, Subaru’s trio had visited the Crimson Lapis Castle carrying a personal letter from that powerful figure.
 
 And in all honesty, not a single word of it had been a lie.
 
-“The current Emperor of Vollachia” meant none other than the impostor who had driven Abel out and usurped his name and throne. And since the “figure of considerable standing” wishing to speak with her privately was the true Emperor who rightfully belonged upon that throne, their claim was the unvarnished truth.
+“The current Emperor of Vollachia” meant none other than the impostor who had driven Abel out and usurped his name and position. And since the “figure of sufficient power” wishing to speak with her privately was the true Emperor who rightfully belonged upon that throne, there was no falsehood in their claim.
 
 Ultimately, the goal of Subaru’s group was simply to get her to accept the letter from Abel. If it helped them pull that off, Subaru was ready to string together eight hundred or eight thousand lies if need be.
 
-*“Now this is what you call a stratagem of Natsumi Schwarz—!!”*
+*“Now this is what you call a Natsumi Schwarz stratagem—!!”*
 
 That display of uncanny generalship had earned him a round of applause from Al and Medium.
 
@@ -24,59 +24,59 @@ And yet—
 
 “—Rebels plotting against His Excellency, you say?”
 
-With the pretext they had given Yorna’s gatekeeper laid bare before the room, the air inside the great hall plunged toward freezing.
+With the pretext they had given Yorna laid bare before the room, the air inside the great hall began to chill.
 
-Radiating a hostility so intense it felt like a physical chill was the man who had been running hottest in this room from the start—Vincent’s bodyguard, Cufman Iluluks.
+Radiating a hostility so intense it felt like a physical chill was the man who had been running hottest in this room from the start—Vincent’s bodyguard, Kafma Irulux.
 
 One look at the lethal edge in his eyes told Subaru that a peaceful withdrawal from this chamber was officially off the table.
 
-—*The schemer drowns in his own scheme*; never in his life had Subaru felt the weight of that proverb more keenly.
+—*The schemer drowns in his own scheme.* Never in his life had Subaru felt the weight of that proverb more keenly.
 
 “Still, are not both this atrocious timing and the lack of shared information entirely Abel’s fault…?”
 
 “Shut that mouth of yours. —First General Yorna!”
 
-Cornered into an absurd predicament and cursing Abel under his breath, Subaru was snapped into silence by Cufman. Turning his piercing glare straight onto Yorna at the front of the hall, Cufman demanded,
+Kafma silenced Subaru, who had been cornered into an absurd predicament and was cursing Abel. He then turned his piercing glare on Yorna at the front of the hall and addressed her.
 
 “Did you seat His Excellency in the same room as these people knowing full well what they came here for?!”
 
 “————”
 
-“I demand an answer!”
+“I must ask you to answer!”
 
-Raising his voice, Cufman directed his fury not at Subaru’s group as they braced themselves, but at Yorna for orchestrating this collision.
+Raising his voice, Kafma directed his fury not at Subaru’s group as they grew tenser, but at Yorna, who had put the two parties on a collision course.
 
 And that was not because the responsibility lay with Yorna.
 
-Put far more simply, it was proof that Cufman did not even register Subaru’s trio as a credible threat.
+More simply, it was probably a sign that Kafma did not see Subaru’s trio as a threat.
 
-Indeed, the fighting spirit rolling off Cufman as he rose to his feet carried the same kind of pressure as Arakiya back at the city hall in Guaral—making Subaru taste the overwhelming menace of the truly strong.
+Indeed, the fighting spirit rolling off Kafma when he sprang to his feet made Subaru feel the same kind of menace he’d felt when they encountered Arakiya at city hall in Guaral—the menace of a truly strong opponent.
 
-There was zero doubt that this man possessed the strength to merit being appointed as the Emperor’s personal escort.
+At the very least, there was no doubt that this man possessed the strength to merit being appointed as the Emperor’s personal escort.
 
-From the perspective of someone on that level, judging not only Subaru, but even Al and Medium to be beneath his wariness was perhaps only natural.
+To someone on that level, Subaru was obviously no cause for concern, and it was perhaps only natural that even Al and Medium did not warrant his caution.
 
-“Left out of the loop even though we’re the ones on the chopping block, huh? Can’t tell if that’s lucky or insulting…”
+“Left out of the loop even though we’re right in the middle of this, huh? Can’t tell if that’s good or bad…”
 
-While Subaru silently agreed with Al’s muttered complaint, the tense exchange up front pressed on without them. Confronted by Cufman, Yorna touched her pipe to her lips and exhaled a plume of purple smoke.
+While Subaru silently agreed with Al’s muttered complaint, the tense exchange up front pressed on without them. Pressed for answers by Kafma, Yorna touched her pipe to her lips and exhaled a plume of purple smoke.
 
-Then, swaying her vivid hair ornaments with a soft clink, she tilted her head with a “Now then.”
+Then, her vivid hair ornaments swayed as she tilted her head and said, “Hmm?”
 
 “When you say ‘knowing full well,’ pray tell, what might you mean by that?”
 
 “Do not play innocent with me…! Just as I have counseled His Excellency time and again, you truly are dangerous!”
 
-“What an obvious thing to say. The countless outrages I have piled up over the years… surely you are not going to tell me you were unaware of them, sir?”
+“Come now, do not state the obvious. All those outrages I have committed, one after another… surely you were not unaware of them, sir?”
 
-“——Hk.”
+“—Hk.”
 
-At Yorna’s openly provocative attitude, a vein bulged on Cufman’s forehead.
+A vein bulged on Kafma’s forehead at what could only be taken as a provocation from Yorna.
 
-Strange as it was to admit, judging strictly from their exchange, Subaru’s sympathies lay entirely with Cufman. Frankly, even from Subaru’s perspective, Yorna’s personality was the absolute worst.
+Strange as it was to admit, judging strictly from their exchange, Subaru’s own view leaned toward Kafma’s. Frankly, even from Subaru’s perspective, Yorna’s personality was the absolute worst.
 
 He had braced himself to some extent based on her advance reputation, yet her actual malice blew right past his expectations.
 
-Even so, her aim did not appear to be simply handing Subaru’s group over as rebels to Vincent’s party because the Emperor happened to be visiting.
+Even so, her aim did not appear to be simply handing Subaru’s group over as rebels to Vincent’s party, who happened to be visiting.
 
 For a scene where traitors were being presented to the Emperor, the atmosphere between them was far too taut.
 
@@ -90,7 +90,7 @@ At Vincent’s frigid words, Yorna arched a shapely brow ever so slightly,
 
 “Oh my, was it not to Your Excellency’s liking?”
 
-“Fool. When a contest is too one-sided, it is no different from setting a rabbit to hunt a hound. I have not grown so bored with the Empire as to take mere slaughter for sport.”
+“Fool. When a contest is too one-sided, it is no different from setting a rabbit to hunt a hound. I have not grown so bored with the Empire as to take mere cruelty for sport.”
 
 Matter-of-fact, yet heavy with unmistakable imperial authority, came Vincent’s reply.
 
@@ -104,13 +104,13 @@ Brought face-to-face with self-proclaimed rebels plotting against his throne, wh
 
 Because Subaru knew the man sitting before him was a fake Emperor, fathoming his inner thoughts was even harder than guessing what the real Abel was thinking.
 
-Since the impostor had driven Abel from the capital, presumably he bore ill will toward the real Emperor as well—
+Since the impostor had ousted Abel, presumably he, too, bore Abel ill will—
 
 “Yet there is no way he would be foolish enough to let that show in front of everyone here…”
 
 “—You there.”
 
-“——Hk!”
+“—Hk!”
 
 As Subaru’s breath caught, Vincent’s dark eyes pierced him straight through.
 
@@ -118,37 +118,37 @@ In that instant, forbidden even to look away, Subaru found himself locked eye-to
 
 Fashioned by who knew what art, that fabricated face looked like the spitting image of the real man.
 
-True and false alike shared those razor-sharp black eyes that seemed to see straight through everything in front of them. And because that gaze made the inside of Subaru’s chest itch with irritation—
+True and false alike shared those sharp black eyes that seemed bent on seeing through every part of him. Something about that gaze got under Subaru’s skin—
 
 “If you have something you wish to say to me, then speak it.”
 
 “…Those really are infuriating eyes you have.”
 
-“Wha—?!”
+“Wha…?!”
 
-“Ah! No, wait, that came out wrong! Completely wrong! That just slipped out on reflex!”
+“Ah! No, I did not mean that! I did not mean that at all! That just slipped out on reflex!”
 
 With the worst possible timing imaginable, the fake Emperor’s prompt and Subaru’s leaked grievance collided head-on.
 
-At an insult hurled straight into the Emperor’s face, Cufman stood struck dumb in utter disbelief. As Subaru frantically waved his hands to walk it back, Vincent himself closed one eye and fell silent.
+At an insult hurled straight into the Emperor’s face, Kafma stood struck dumb in utter disbelief. As Subaru frantically waved his hands to walk it back, Vincent himself closed one eye and fell silent.
 
-Though there was a trace of surprise in his gaze, at the exact same time he was looking Subaru up and down as though appraising his worth.
+He was surprised, but at the same time he looked as though he was sizing Subaru up.
 
-In the Buddheim Jungle, at the Shudraq settlement, and inside the city hall of Guaral—it was the exact same kind of gaze the real Abel had turned upon Subaru.
+The look the real Abel had given Subaru in the Buddheim Jungle, at the Shudraq settlement, and at city hall in Guaral—it was the same kind of look.
 
-“U-Um, in any event, as for us…”
+“Um, in any event, as for us…”
 
 Behind him, Al and Medium were holding their breath as they watched the exchange unfold.
 
-After Subaru’s jaw-dropping slip of the tongue, the two of them must have been feeling crushing pressure as well. The air in the hall was stretched thin as ice, ready to shatter into a million pieces at a single added misstep.
+After Subaru’s jaw-dropping insult, the two of them must have been feeling considerable pressure as well. The air in the hall had gone ice-cold and taut, and one more ill-chosen word would shatter it to pieces.
 
 To begin with, the position they were in was overwhelmingly stacked against them.
 
-Yorna was beyond them, of course, and even Cufman looked like someone Subaru’s group stood zero chance of beating in a straight fight.
+Yorna was beyond them, of course, and even Kafma did not look like someone Subaru’s group could stand up to.
 
-In that case, wasn’t the smartest play here to retract the story they had fed Yorna’s gatekeeper, bow their heads to insist that calling themselves rebels had been a terrible misunderstanding, and slink out of the castle even if it killed the mood?
+In that case, wasn’t the smartest play here to retract the case they had put to Yorna, bow their heads and insist that the very idea of their being rebels was preposterous, and slink out of the castle even if it killed the mood?
 
-Resigning himself to that course, Subaru tried to loosen the corners of his mouth into an ingratiating smile—
+Resigning himself to that course, Subaru relaxed the corners of his mouth to put on an ingratiating smile—
 
 —and noticed Yorna’s eyes fixed steadily upon him.
 
@@ -156,7 +156,7 @@ Resigning himself to that course, Subaru tried to loosen the corners of his mout
 
 With her pipe resting against her lips, Yorna was silently watching Subaru’s next move.
 
-It was an elusive gaze hovering right on the border between indifference and interest. As fleeting and ungraspable as the curling purple smoke rising from her pipe, it looked like a phantom that would vanish the instant one reached out to seize it.
+It was an elusive gaze that might or might not have been indifferent. As fleeting and ungraspable as the curling purple smoke rising from her pipe, it looked like a phantom that would vanish the instant one reached out to seize it.
 
 Pinning their hopes on a look like that was sheer lunacy, he knew.
 
@@ -166,7 +166,7 @@ Those eyes, balanced on the razor’s edge of losing all interest in Subaru’s 
 
 Which meant they would never again have a chance to win Yorna Mishigure’s cooperation.
 
-And that was synonymous with sealing their slender path to victory in pitch darkness forever.
+It amounted to closing off their tenuous path to victory in darkness.
 
 Therefore—
 
@@ -174,43 +174,43 @@ Therefore—
 
 “What I mean to say is—”
 
-Taking a pause far too long to call a single beat, Subaru lifted his head to meet Vincent’s question.
+In answer to Vincent’s question, Subaru waited far too long for the pause to count as a single beat, then lifted his head.
 
-The fake Emperor’s eyes narrowed, while Cufman beside him sharpened his focus on Subaru as well. Behind him, Al and Medium tensed to the limit, and up on the dais, Yorna held the purple smoke she had drawn into her lungs.
+The fake Emperor’s eyes narrowed, while Kafma beside him turned his attention to Subaru as well. Behind Subaru, the tension in Al and Medium mounted, and Yorna held the purple smoke she had drawn into her lungs.
 
 Catching every one of those shifts in the corner of his vision, Subaru looked Vincent dead in the eye and spoke.
 
-“It is just as Lady Yorna says. We are here to declare war upon you.”
+“It is just as Lady Yorna says. We hereby declare war upon you.”
 
-Clinging fast to the one piece he could not afford to yield at a crossroads where retreating meant defeat.
+Yes, he was at a point in the game when he must not retreat, and he spoke as though clinging to a piece he must not give up.
 
-Rem waiting for his return back in Guaral, Abel standing by away from this hall, and Al and Medium bracing themselves right behind him—all of them had entrusted this judgment to Subaru.
+Rem waiting for his return back in Guaral, Abel, who was not here, and Al and Medium bracing themselves right behind him—all of them had entrusted this judgment to Subaru.
 
-So that Natsuki Subaru would not misread the weight of that trust and throw it all away—
+He spoke so that Natsuki Subaru would neither misread the meaning and weight of that trust nor throw it all away—
 
 “————”
 
-Having open hostility declared straight to his face, Vincent’s dark eyes flickered ever so slightly.
+At that declaration of open hostility to his face, Vincent’s dark eyes flickered ever so slightly.
 
 Whether that flicker belonged to joy, anger, sorrow, or amusement, however, was beyond Subaru’s power to read. All he could feel was his own tongue drying out rapidly from the heat of the words he had just spoken.
 
-And naturally so. Unlike Abel, who had been stripped of the real authority of the Emperor of Vollachia and its vast realm, the fake Emperor sitting before him held that entire empire firmly in his grasp as a spear.
+And naturally so. Unlike Abel, who had been stripped of the real authority of the Emperor of Vollachia and its vast realm, the fake Emperor sitting before him held that authority firmly in his grip as a spear.
 
-In point of fact, had Vincent not raised a hand ever so slightly to hold him back, Cufman would have exploded the instant Subaru spoke those words, scattering Subaru’s life across the floorboards.
+In point of fact, had Vincent not raised a hand ever so slightly to hold him back, Kafma would have exploded the instant Subaru spoke those words, blowing Subaru’s life to pieces.
 
 Yet that had not happened. Because Vincent had stopped him from doing so.
 
-“Kufu…”
+“Heh…”
 
 Looking down from the raised dais upon the standoff between Subaru and Vincent, Yorna gave a soft hum in her throat.
 
-Smoke wisped from the corner of her lips in a suppressed laugh, her shoulders trembling with genuine delight. At the very least, Subaru’s life-or-death declaration seemed to have succeeded in staving off her boredom.
+Smoke wisped from the corner of her lips in a suppressed laugh, and she looked thoroughly delighted, her shoulders trembling. At the very least, the declaration Subaru had risked his life to make seemed to have succeeded in staving off her boredom.
 
 “What is so amusing, Yorna Mishigure?”
 
 “First and foremost, that our guest here did not walk back her bold words, I should say. On top of that, perhaps these three might even place Your Excellency’s person in real peril… How will you handle them, I wonder?”
 
-“Incorrigible woman. Even you, who make a creed of defying me, already know my answer.”
+“Wily woman. Even you, who make a creed of defying me, already know my answer.”
 
 To Yorna’s sidelong, provocative glance, Vincent replied without a single shift in expression.
 
@@ -224,39 +224,39 @@ Then, reflecting Subaru—who had just declared himself an enemy—in those dark
 
 With a curt snort, Vincent brushed aside Subaru’s barb.
 
-Right down to that reaction, Vincent’s bearing was a flawless trace of the real man’s. Even if the real Abel had been sitting in that spot, Subaru was certain he would have responded in the exact same way down to the last syllable.
+Right down to that reaction, Vincent’s bearing was an exact copy of the real man’s. Subaru thought that even if the real Abel had been sitting in that spot, he would have responded in exactly the same way.
 
 Enough to make Subaru half-tempted to wonder if the Abel traveling with their group might actually be the fake instead.
 
 Though if that turned out to be the case, Subaru’s group would be completely dead in the water, so he really needed that not to be true.
 
-“However, the value of my head is not so cheap that I shall hand it over to the likes of you so easily.”
+“However, my head does not come so cheap that I would give it away so easily to the likes of you.”
 
-“——. Then what do you intend to do with us?”
+“—. Then what do you intend to do with us?”
 
 “That is the question.”
 
-Holding back Cufman on the verge of erupting, Vincent had acknowledged the spine of Subaru’s group in baring their fangs straight at the Emperor. Yet going by the words that followed, the frigid gaze he turned upon his enemies had not softened by a fraction.
+Vincent had held back Kafma on the verge of erupting and acknowledged Subaru’s group for openly declaring their rebellion against the Emperor. Yet going by the words that followed, the frigid gaze he turned upon his enemies had not softened by a fraction.
 
 Even if he respected their nerve, he had zero reason to go easy on people who had just announced their intent to bring him down.
 
 Inch by inch, as Subaru’s and Vincent’s dark eyes locked, the air in the hall seemed to scorch and crackle.
 
-“Aaah, what a sinful woman I am. Being shown men vying with one another for my wealth like this truly sets my blood simmering.”
+“Aaah, what a sinful woman I am. Being shown men vying with one another for my wealth like this fairly sets my blood racing.”
 
-“Speaking as though you are a mere spectator… To begin with, two of the three over there are women. Calling them ‘men’ misses the mark entirely.”
+“Speaking as though you are a mere spectator… To begin with, there are more women than men over there. Calling them ‘men’ misses the mark entirely.”
 
-“Kufu.”
+“Heh.”
 
-Into the glaring match between Subaru and Vincent, Yorna dropped a wildly out-of-place musing. At the irritated Cufman’s correction, she merely gave an amused hum in her throat.
+Into the glaring match between Subaru and Vincent, Yorna dropped a wildly out-of-place musing. Kafma corrected her in irritation, and she gave what sounded like a mocking little chuckle.
 
-Seeing her reaction, the fury on Cufman’s face darkened further still,
+Seeing her reaction, the fury on Kafma’s face darkened further still,
 
 “Your Excellency! Please give me the order! Those people…”
 
-“—Now, now, Cufman my boy, you’ve been barking way too loud for a while now, y’know.”
+“—Say, Kafma, y’know what? You keep piping up way too loud.”
 
-Losing patience with the stalemate, Cufman tried to appeal directly to Vincent for permission to strike. Yet the voice that cut him off belonged neither to Vincent nor to Yorna, but to someone else entirely.
+Losing patience with the stalemate, Kafma tried to appeal directly to Vincent. Yet the voice that cut him off belonged neither to Vincent nor to Yorna, but to someone else entirely.
 
 “Ah…”
 
@@ -264,19 +264,19 @@ Turning his eyes toward the voice, a small gasp slipped involuntarily from Subar
 
 To that degree, the owner of that voice had been sitting completely outside Subaru’s awareness, making the mere fact that he had spoken up hit Subaru like a bolt from the blue.
 
-It was one of the three escorts Vincent had brought with him—a diminutive figure separate from Cufman, sitting cross-legged atop the wooden floorboards.
+It was one of the three escorts Vincent had brought with him—a diminutive figure separate from Kafma, planted cross-legged on the wooden floorboards.
 
 “When His Excellency puts his mind to somethin’, nine times outta ten it comes together way better than anything we’d cook up ourselves, right? So when we go yapping and squeaking on the sidelines like that, we’re seriously just gettin’ in his way, honest truth.”
 
-Speaking those words was a wizened old man with snow-white hair and eyebrows grown absurdly long.
+Speaking those words was a wizened old man with long white hair and long white eyebrows.
 
 Both his drawling tone and the content of his words were steeped in an air of finding everything a massive bother. Looking right at him now, his appearance carried such an unforgettable impact that Subaru could not fathom how he had failed to notice the old man sitting there until this moment.
 
-—No, the old man had been inside his field of vision the whole time. He had simply been erased from Subaru’s conscious awareness.
+—No, he had been in Subaru’s field of vision the whole time. He just hadn’t entered Subaru’s awareness.
 
 Most likely, he had been erasing his presence in the truest sense of the word.
 
-Toward the old man who had chided him, Cufman glanced back with a “However,”
+Kafma turned back toward the old man who had chided him and began to object with a “However.”
 
 “Removing nuisances from His Excellency’s path is the duty of a loyal vassal as well, is it not, Elder Olbart?!”
 
@@ -284,39 +284,39 @@ Toward the old man who had chided him, Cufman glanced back with a “However,”
 
 “Guh… kh.”
 
-Shaking his head slowly from side to side, the old man—addressed as Olbart—dug a pinky finger into his ear canal. Whatever pressure Cufman felt from that casual gesture made his cheeks stiffen tight.
+Shaking his head slowly from side to side, the old man—addressed as Olbart—picked at the inside of his ear. Whatever pressure he felt at that gesture, Kafma’s cheeks tightened.
 
-Yet Cufman was not the only one whose cheeks froze. Hearing the name Cufman had just spoken aloud, Subaru’s face went every bit as rigid.
+Yet Kafma was not the only one whose cheeks tightened. At the name Kafma had just spoken, Subaru felt his own cheeks tighten the same way.
 
 “Elder… Olbart…”
 
-“Oh? That’s me, alright—you heard of me? I am a pretty famous guy, after all.”
+“Oh? That’s me. You heard of me? I’m kinda famous, after all.”
 
 “…Yes, if you yourself are aware of how famous you are, then surely…”
 
 As Subaru’s lips trembled around the name, Olbart himself perked up in response.
 
-Given that reaction to Subaru’s shock, there could be no mistake. Subaru had heard Olbart’s name back at the city hall in Guaral, and again during their carriage ride toward the Demon City.
+If Olbart reacted like that even after seeing Subaru’s shock, there could be no mistake. Subaru had heard Olbart’s name back at the city hall in Guaral, and again on the way to the Demon City.
 
-One of the Nine Divine Generals whom Subaru and the others could never avoid confronting as they fought to win back the Empire. Yorna was one of them, and sitting right there across the floor was another—
+The Nine Divine Generals. From here on out, there was no getting around them if Subaru and the others meant to take the Empire. Yorna was one of them, and then there was—
 
-“‘The Wicked Elder,’ Olbart Dunkelken…!”
+“The Wicked Elder, Olbart Dunkelken…!”
 
 “Can’t say I’m a big fan of that nickname, y’know. ‘Wicked Elder’ is way too harsh, ain’t it? Do I really look like that nasty an old geezer to you? Well, I guess if I ask you straight to your face, you ain’t gonna say yes anyway. Course you wouldn’t. Ka-ka-kakka!”
 
 Opening his mouth wide, the old man cackled, flashing a row of white teeth remarkably intact for his age.
 
-Subaru, however, could not feel less like laughing. —Having come here to win Yorna over to their side, not only had they run headlong into the fake Emperor Vincent, he had brought Olbart along with him.
+Subaru, however, could not feel less like laughing. —They had come here to win Yorna over to their side, run headlong into the fake Emperor Vincent, and then found that, on top of everything, he had brought Olbart along.
 
-Didn’t that mean Olbart was already firmly in the enemy’s camp as well?!
+Didn’t that mean that, as things stood, Olbart was in the enemy’s camp too?
 
 “Arakiya and Chisha, and now Olbart on top of them…”
 
 Seeing what looked like members of the Nine Divine Generals already snapped up by the enemy camp—and seemingly cherry-picked from the highest-ranked seats among them, at that—made Subaru want to clutch his head in despair.
 
-Worse still, the problem was not just what this meant for the war down the road; their immediate survival right here in this room had just taken a nosedive off a cliff.
+And trouble down the road was only part of it. The situation right in front of him was getting worse faster and faster.
 
-Dealing with Cufman alone was already beyond them, and now Olbart of the Nine Divine Generals was sitting right beside him.
+Kafma alone was more than they could handle, and now they had Olbart of the Nine Divine Generals to contend with as well.
 
 A lineup of worst-case conditions this lethal could never have been assembled even if someone tried—
 
@@ -328,13 +328,13 @@ Sweat beading on Subaru’s forehead trickled down his cheek and dripped from th
 
 Right in the middle of that suffocating tension, an unexpected voice made Olbart arch a long white eyebrow. Reaching a hand up from right behind Subaru was none other than Al.
 
-As Al leaned forward, Subaru’s eyes went wide with a whispered “Al?!”
+As Al leaned forward, Subaru’s eyes went wide in surprise. “Al?”
 
 “What are you doing all of a sudden… Right now, every single word and move we make could cost us our heads, you know?!”
 
-“Keeping up the polite lady talk in a spot like this is pretty wild itself, Natsumi-chan, buuut it’s not like I’m jumping in without thinking here. Wait, okay, not that I had a plan, buuut… Hey, gramps! It’s me, it’s me!”
+“Keeping up the polite lady talk in a spot like this is pretty wild itself, Natsumi-chan, but it’s not like I’m jumping in without thinking here. Wait, okay, not that I had a plan… Hey, gramps! It’s me, it’s me!”
 
-“Do not try to pull an ‘It’s me, it’s me’ phone scam on him…”
+“You sound like one of those ‘It’s me, it’s me’ phone scammers…”
 
 Just because the guy was an old man, assuming a cheap con artist routine would work on him was beyond reckless. Sure enough, at Al’s call, Olbart tilted his whole body to the side with a drawn-out “Hmmm~?”
 
@@ -346,11 +346,11 @@ Just because the guy was an old man, assuming a cheap con artist routine would w
 
 “Yeah, that’s the one. —Little Miss Arakiya was there with us too.”
 
-Lowering his voice slightly, the name Al dropped was none other than that of the terrifying girl who belonged to the same Nine Divine Generals as Olbart and had put Subaru’s group through the wringer back in Guaral—Arakiya.
+Al lowered his voice slightly and spoke the name of the terrifying girl who, like Olbart, was one of the Nine Divine Generals and had put Subaru’s group through the wringer. Arakiya.
 
 Al’s words rang zero bells for Subaru, yet the instant Olbart heard them, his long white eyebrows shot straight up as he barked a lively “Ooh!”
 
-“Wait, you’re that guy! The fella who helped Araki take back the island! Now that you mention it, your build does look pretty familiar, yeah! Ka-ka-kakka, to think you were still kicking after all this time!”
+“Wait, you’re that guy! The fella who took back the island with Araki! Now that you mention it, I guess you do kinda look the same. Ka-ka-kakka! To think you’re still kicking!”
 
 “Yup, still kicking, still kicking. Somehow the stars lined up and kept me breathing.”
 
@@ -358,11 +358,11 @@ Al’s words rang zero bells for Subaru, yet the instant Olbart heard them, his 
 
 Olbart cackled loudly as Al traded banter with him like an old friend.
 
-Having no idea what history the two of them shared, all Subaru could do was blink in bewilderment. Right now, he could not even tell whether this development was tipping the scales in their favor or making things worse.
+Having no idea what history the two of them shared, Subaru was left reeling. Right now, he could not even tell whether things were taking a turn for the better or not.
 
-“——. Olbart, is he a face known to you?”
+“—. Olbart, is he a face known to you?”
 
-Stepping in to put an end to that uncertainty was Vincent himself.
+Vincent cut in, and it looked as if he might put an end to that uncertainty.
 
 At the folded-armed fake Emperor’s question, Olbart replied with an “Ooh, sure is,”
 
@@ -370,11 +370,11 @@ At the folded-armed fake Emperor’s question, Olbart replied with an “Ooh, su
 
 “Elder Olbart, His Excellency ascended the throne eight years ago now…”
 
-“Huh? Wasn’t it like three years back? Whoopsie-daisy, anything inside the last ten years or so feels like ‘just the other day’ to an old geezer like me, so I mixed ’em right up.”
+“Huh? Wasn’t it like three years back? Whoops, whoops, anything within the last ten years or so feels like ‘just the other day’ to me, so I went and got it wrong.”
 
-“Never mind that; continue. What about eight years ago?”
+“Never mind that. Go on. What about eight years ago?”
 
-As Olbart’s sense of time wandered off course, Vincent steered him briskly back on track. Following that prompt, Olbart pointed a finger straight at Al with a “Right, so anyway,”
+As Olbart kept taking the story off on tangents, Vincent steered him briskly back on track. Following that prompt, Olbart pointed a finger straight at Al with a “Right, so anyway,”
 
 “Back then, when that rebellion broke out on Ginunhive… the ones who put a stop to the whole mess were that helmeted fella right there and Araki.”
 
@@ -386,7 +386,7 @@ While it was hard to tell whether the needle had swung toward favor or hostility
 
 Seizing upon that opening, Al took a step forward to line up shoulder to shoulder with Subaru,
 
-“With all due respect, Your Excellency the Emperor, as Gramps Olbart over there can attest… truth is, eight years ago I did Your Excellency a pretty solid turn, and I still haven’t collected my reward for it.”
+“With all due respect, Your Excellency the Emperor, Gramps Olbart over there oughta know about this… See, I’m pretty sure I did Your Excellency a good turn eight years ago, and I still haven’t collected my reward for it.”
 
 “Though as I recall, he was the one who said he didn’t want anything back then.”
 
@@ -398,9 +398,9 @@ In the hush that fell, Subaru almost hallucinated the sound of the air in the gr
 
 With brazen fearlessness, Al was demanding a reward eight years after the fact for his own past exploit. Both the sheer nerve of the demand and the stroke of luck that someone who could vouch for Al’s deed happened to be sitting in the room made it a high-stakes gamble well worth throwing the dice on.
 
-Having heard Subaru’s declaration of war without ordering their immediate execution, the fake Emperor—Vincent—clearly had both a reason and the resolve to play the part of Emperor Vincent Vollachia to the hilt.
+The fake Emperor—Vincent—had heard Subaru’s declaration of war and chosen to spare them immediate execution. He had both a reason and the resolve to conduct himself as the Emperor of Vollachia.
 
-And if the real Abel’s words were true, the Emperor’s core creed was *rewards for merit, and punishment for transgression.*
+And if the real Abel’s words were true, part of the Emperor’s creed was that *merit must be rewarded and wrongdoing must be punished*.
 
 In which case—
 
@@ -410,7 +410,7 @@ In which case—
 
 As he spoke, Al turned just his head to glance back at Subaru. Catching on immediately to what Al was signaling for, Subaru reached into his breast pocket and drew out the envelope.
 
-The personal letter containing Abel’s missive—delivering this was the entire reason they had come here in the first place.
+The envelope with Abel’s personal letter inside—delivering this was the entire reason they had come here in the first place.
 
 “Delivering this personal letter into Lady Yorna’s hands is our sole objective here today. If you would be so gracious as to reward my companion’s past service, we ask that you permit us to do so.”
 
@@ -418,21 +418,21 @@ The personal letter containing Abel’s missive—delivering this was the entire
 
 “From our… master, a love letter to Lady Yorna.”
 
-Hesitating for a fraction of a second before saying *master*, Subaru silently stuck his tongue out inside his head as he tacked on the second half of the description.
+Hesitating to call him *master*, Subaru inwardly stuck out his tongue at what he said next.
 
-Hearing the words *love letter*, Yorna up on the dais gave a throaty “Kufu” of a laugh. That seemed to have piqued her curiosity nicely. And Vincent’s reaction did not look unfavorable, either.
+Hearing the words *love letter*, Yorna up on the dais gave a throaty little “Heh.” That seemed to have piqued her curiosity nicely. And Vincent’s reaction did not look unfavorable, either.
 
 Narrowing his dark eyes, Vincent mulled it over for just a few seconds,
 
-“Though eight years have passed since, your service in the matter of the Gladiator Island was commendable.”
+“Though it has been eight years, your service in the matter of the Gladiator Island was commendable.”
 
 “Oh…”
 
-“If you desire a reward, I shall grant it. Hand that personal letter of yours over to Yorna Mishigure.”
+“If you desire a reward, I shall grant it. Hand that personal letter you speak of over to Yorna Mishigure.”
 
 With a jerk of his chin, Vincent gestured toward Yorna.
 
-For a split second, it took Subaru a moment to fully process what Vincent had just permitted. The instant it sank in that Al’s all-or-nothing gamble had paid off, however, Subaru, Al, and Medium exchanged a quick look.
+It took Subaru a moment to grasp what Vincent meant. The instant it sank in that Al’s gamble had paid off, however, Subaru, Al, and Medium exchanged a quick look.
 
 In a make-or-break roll of the dice, Al’s call to step up had hit the jackpot—
 
@@ -460,15 +460,15 @@ Asked that by Subaru, Yorna let her gaze wander idly through the empty air for a
 
 Then, tipping her *kiseru* upside down, she tapped the ash out into a small jar held ready by her attending *kamuro*,
 
-“I too am a woman… Having others watch me tear open the seal in eager haste the instant I receive a love letter would be rather embarrassing. And so… only after all of my guests have departed my castle shall I read it over at my leisure and pen my reply.”
+“I too am a woman… I would not care to be seen breaking the seal in eager haste the very moment I receive a love letter. And so… once my guests have left my castle, I should like to read it at my leisure and pen my reply.”
 
-“——. Once we leave the castle, you will read it without fail, then?”
+“—. Once we leave the castle, you will read it, then?”
 
-“I am the lady of this Demon City; before the eyes of my own attendants, I do not speak falsehoods.”
+“I am the lady of this Demon City, after all. I would not speak falsely before my own attendants.”
 
 Whether the gleam dwelling in her blue eyes was genuine good faith or childlike mischief, Subaru, who did not know her, had no way of telling for sure. Regardless, they had no other cards left to play.
 
-Even if they tried changing the terms of Al’s reward right now to ask for safe passage out of the castle instead, Vincent would probably grant it—yet doing so would mean leaving without delivering the letter.
+If, for instance, they asked for safe passage out of the castle as Al’s reward instead, Vincent would probably grant that as well.
 
 And just like before, that would sever any chance of winning Yorna over to their side.
 
@@ -478,7 +478,7 @@ Which meant—
 
 Before locking in his final resolve, Subaru called the names of the two companions standing behind him.
 
-What was about to happen next—and what they needed to pull off—would be impossible without the two of them giving it everything they had. Getting their nod before kicking the hornet’s nest was only right.
+For what was about to happen and what they needed to do, Subaru would need help from both Al and Medium. Getting their assent before he acted was only right.
 
 As Subaru glanced back over his shoulder, Al and Medium met his gaze and nodded in turn,
 
@@ -486,7 +486,7 @@ As Subaru glanced back over his shoulder, Al and Medium met his gaze and nodded 
 
 “And an-chan asked me to look after you, too! Told me to take good care of Natsumi-chan!”
 
-Al tilted his head, while Medium answered with forceful words.
+Al tilted his head, while Medium’s words rang with conviction.
 
 Drawing courage from their replies, Subaru gave them both a firm nod in return.
 
@@ -500,27 +500,27 @@ Up close to her bewitching beauty, amidst the sweet fragrance drifting on the ai
 
 “Yes, we are well aware.”
 
-Slender white fingers accepted the letter, while her smiling words cheerfully wished disaster upon their immediate future.
+Graceful fingers accepted the letter, while her smiling words hung like a curse over what awaited Subaru and the others.
 
 Yet Subaru answered her words with poised grace, and spun around on his heel.
 
 And then—
 
-“—Your Majesty the Emperor, with all due respect, we shall be claiming that throne of yours for ourselves.”
+“—Your Imperial Majesty, if we may be so bold, we shall be claiming that throne of yours for ourselves.”
 
 Looking the impostor dead in the eye, Subaru delivered a declaration of war even clearer than the first.
 
 ***
 
-What unfolded in the next split second was nothing short of explosive.
+What happened in the next instant was dramatic.
 
 “Well barked, you insolent scoundrels—!!”
 
-The instant Subaru’s declaration of war left his lips, Cufman’s eyes flew wide.
+The instant Subaru declared war to Vincent’s face, Kafma’s eyes flew wide.
 
-In response to a declaration that scaled the absolute heights of lèse-majesté, Cufman Iluluks moved to prove his loyalty to the Emperor with every ounce of his might.
+In response to Subaru’s declaration, an outrage of the highest order and the very height of lèse-majesté, Kafma Irulux moved to prove his loyalty to the Emperor with his own strength.
 
-—Thrusting both arms forward, Cufman’s jacket burst apart from within as a tidal wave of thorns surged straight at Subaru.
+—And so Kafma’s jacket burst apart as he thrust out both arms, and countless thorns surged straight at Subaru.
 
 Dark-green thorny vines writhed forward like a nest of vipers, their overwhelming mass blotting out Subaru’s entire field of vision. A wall-to-wall saturation attack leaving nowhere to run—the thorny vines, each bearing needles as thick as Subaru’s arm, were built to constrict their prey and wring out every last drop of life.
 
@@ -534,11 +534,11 @@ Yet what hit the stiffened Subaru was not pain, but the jolt of landing hard on 
 
 Shielding Subaru behind his back, Al parried the incoming wave of thorns with the thick, heavy blade he had whipped from its sheath. He had not managed to deflect every last vine, and dark blood was already seeping steadily from gashes across his shoulder and flank.
 
-Even so, Al had protected Subaru from that overwhelming wall of mass.
+Even so, Al had kept Subaru safe all the way through that overwhelming onslaught of thorns.
 
 “Wait—Medium-san?!”
 
-“Uwah—! That was super close! If I hadn’t done just like Al-chin told me beforehand, I’d be dead right now!”
+“Uuh-aah! That was clooose—! If I hadn’t done just like Al-chin told me, I’d be dead right now!”
 
 Right beside Subaru as he whipped his head around in panic, Medium answered at the top of her lungs with both machetes drawn.
 
@@ -548,23 +548,23 @@ Seeing both her rock-solid skill and the fact that she was unharmed made Subaru 
 
 “My, what an awfully flashy magic trick that is.”
 
-“——Hk.”
+“—Hk.”
 
-Right behind Subaru’s group as they braced themselves sat Yorna, who had stood squarely inside the firing line of the thorns as well. Still in the exact posture in which she had received the letter, she had pulled her *kamuro* into the crook of her arm and exhaled a lazy puff of purple smoke.
+Right behind Subaru’s group as they braced themselves sat Yorna, who had likely been in range of the thorns as well. Still in the exact posture in which she had received the letter, she drew her *kamuro* into her arms and exhaled purple smoke.
 
 Marks on the floor showed that the thorns had surged right up to her dais as well, yet they had swerved around her with pinpoint precision, twisting unnaturally as though an invisible sphere surrounded Yorna’s seat.
 
-Whether Cufman had deliberately bent their trajectory away from her or Yorna herself had done something to deflect them was impossible to tell, and yet—
+Whether Kafma had deliberately bent their trajectory away from her or Yorna herself had done something was impossible to tell, and yet—
 
 “Pray forgive us for raising such a ruckus in your hall. We shall take our leave now.”
 
-“Do take care on your way home. After all, should the three of you fail to make it out of my castle alive…”
+“Do take care on your way home. Should the three of you fail to leave my castle…”
 
-“The letter will go unread. We bear that firmly in mind.”
+“The letter will go unread. We understand, yes.”
 
-Spelled out that plainly a second time, even the slowest wit in the world could grasp Yorna’s rules for this game. The contest that Vincent had so deliberately drawn the lines for—
+Once she had spelled it out that plainly a second time, even someone slow on the uptake could grasp what Yorna meant. This was the contest Vincent had deliberately made plain—
 
-“A race to see if we can make it outside the castle walls alive. —Al, Medium-san!”
+“The contest lasts until we make it out of the castle. —Al, Medium-san!”
 
 “You got it!”
 
@@ -576,27 +576,27 @@ The instant their spirited replies rang out, Subaru barked that direction at the
 
 Catching his intent without missing a beat, his two companions moved as one, three blades flashing through the air.
 
-Al’s single-armed broadsword and Medium’s supple twin machetes tore ferociously into the thicket of thorns, blasting open a gap in the green wall blocking both their sight and their path, and all three of them burst out into the clear.
+Al swung his broadsword with his only arm, Medium swept her twin machetes in supple arcs, and their blades tore ferociously through the thorns. They blasted away the mass blocking both sight and path, and all three burst out beyond the green.
 
 Kicking off the wooden floorboards, they poured on every ounce of speed and momentum they had.
 
-“Do you think I shall let you escape?!”
+“Do you think I shall let you escape!!”
 
 Barely one stride into their sprint, however, a needle as thick as a man’s thumb grazed past the tip of Subaru’s nose.
 
 Distinct from the thorny vines, in the split second it streaked across his vision it looked like a shard of white bone. Nor had it been fired merely to herd him back—that shot had been aimed to punch straight through his temple.
 
-Had Al not reflexively thrust the flat of his blade into the needle’s flight path, Subaru would have died on the spot.
+Had Al not reflexively thrust his blade into the needle’s flight path, Subaru would have died on the spot.
 
-“First thorns and now bone needles—what is he, a walking freak show?!”
+“First thorns and now needles—what is he, a walking freak show?!”
 
 “That guy’s one of the insect-cage folk! He fights using insects put inside his own body!”
 
-“What is he, a member of the Aburame clan?!”
+“It’s not like he’s from the Aburame clan!”
 
-Trading rapid-fire retorts that meant nothing to anyone else, Subaru kept his center of gravity low and sprinted forward under Al’s and Medium’s cover. Their destination was not the main doors at the back of the hall.
+Trading pointless retorts, Subaru kept his center of gravity low and sprinted forward under Al’s and Medium’s cover. They were headed for the hall’s exit—except they weren’t.
 
-Even if they made it out those doors, they would have to fight their way back down every winding floor of the keep they had climbed to get here. Surviving Cufman’s relentless barrage over that entire distance was flatly impossible.
+Even if they headed that way, they would have to retrace the long route they had taken up to the keep. Staying exposed to Kafma’s attacks over that entire distance was flatly impossible.
 
 Which meant Subaru’s group needed a drastic shortcut out of the castle.
 
@@ -604,7 +604,7 @@ Therefore—
 
 “Medium-san!”
 
-“Hup—!”
+“Hup!”
 
 “Give it everything you’ve got!!”
 
@@ -612,21 +612,21 @@ Therefore—
 
 The instant Subaru cheered her on, without a shred of exaggeration, Medium’s entire body surged with explosive momentum.
 
-With her long golden hair streaming behind her, she swung the twin machetes gripped in both hands like a whirlwind, violently batting aside the thorny vines lunging at her along wildly unpredictable trajectories.
+With her long hair streaming behind her, she swung the twin machetes gripped in both hands, violently batting aside the thorny vines lunging at her along bizarre, intricate paths.
 
-Naturally, her own formidable skill was the foundation of that charge. Yet on top of that—
+Naturally, Medium’s own skill played a part. But there was more to it.
 
 “Right! Right knee! Back of the neck! Sexy waist!!”
 
 “Hup! Ha! Doryaaah!”
 
-Al’s hoarse, blood-curdling callouts pinpointed the exact target of every lethal strike before it reached her. Responding in a split second to every call, Medium parried and sliced apart the incoming thorns a hair’s breadth before impact.
+Al’s screams, as though he were coughing up blood, told Medium just where each incoming attack was aimed. Responding in a split second to every call, Medium blocked and deflected the incoming thorns a hair’s breadth before impact.
 
-Just how far ahead could those eyes behind his helmet see? The uncanny survival instinct Al had displayed against Arakiya back in Guaral apparently worked not just for keeping himself alive, but for guiding an ally through a storm of blades as well.
+Just how far could he see? Al’s remarkable knack for staying alive, which he’d shown against Arakiya, apparently worked for others as well as for himself.
 
 Riding the momentum of that support, Medium reached the outer window of the great hall. Smashing the wooden latticework to splinters with a single swing, she lashed out with a long leg and kicked the outer wall clean open.
 
-Thirty meters or more above the ground below, the side of the topmost keep was blown wide open, filling their vision with the blue sky of the Demon City as a violent gust of wind roared in to greet them.
+Well over thirty meters above the ground, the hall in the keep was blown wide open, filling their vision with the blue sky of the Demon City as a violent gust of wind roared in to greet them.
 
 Calling this an all-or-nothing leap of faith did not even begin to cover it, and yet—
 
@@ -634,7 +634,7 @@ Calling this an all-or-nothing leap of faith did not even begin to cover it, and
 
 Yorna would break the seal and read Abel’s letter.
 
-And having agreed to those terms himself, Vincent and his men would presumably call off their pursuit once Subaru’s party cleared the castle grounds. Probably—maybe—even if nobody had actually signed a written contract to that effect.
+And since Vincent had agreed to those terms, he and his men ought to leave Subaru’s group alone once they were out of the castle. Probably, maybe, although they might never have spelled out any such promise.
 
 Still, since they had nothing else left to bet their lives on, banking on that rule was their one and only—
 
@@ -642,13 +642,13 @@ Still, since they had nothing else left to bet their lives on, banking on that r
 
 Called by Medium right after she kicked down the wall, Subaru threw appearances to the wind and sprinted at full tilt.
 
-He silently thanked his lucky stars that he had chosen trousers over a skirt today. If his cause of death went down as tripping over a hem while cross-dressing, he could never face the spirits of the trailblazers who had paved the way before him.
+He was thankful he hadn’t made the mistake of coming in a skirt. If cross-dressing went down as his cause of death, he could never face all those who had worked to pave the way before him.
 
-Forgetting even to keep up his ladylike expression in the heat of the moment, Subaru kicked off the floorboards hard enough to punch through the wood.
+At the last moment, Subaru forgot even to keep up his ladylike expression and kicked off so hard he nearly put his foot through the floorboards.
 
-Catching up to Medium in two bounds, right as he moved to leap out the shattered wall alongside her—
+He caught up to Medium and was about to leap out through the wall alongside her—
 
-“Sorry ’bout this, buuut technically speaking, I gotta do my job here too, y’know.”
+“Sorry ’bout this, but I’ve gotta do my job too, y’know.”
 
 “Kaf… kh!”
 
@@ -658,39 +658,39 @@ The impact knocked the wind clean out of Subaru’s lungs. Having taken a direct
 
 And yet—
 
-“Natsumi-chan! Nothing’s wrong!”
+“Natsumi-chan! We’re fine!”
 
 “Eh?!”
 
 With Medium’s booming voice ringing right beside his ear, Subaru yanked his slipping consciousness back from the brink. Frantically looking down at his own chest, he saw zero damage where Olbart’s knifehand had struck him.
 
-There was no blood spurting out, nor any sign that his heart had been plucked from his ribcage without breaking the skin.
+He wasn’t bleeding, and there was no sign that his heart had been pulled out without drawing blood, either.
 
 “Here we go, Natsumi-chan! Don’t bite your tongue, okay?!”
 
 As Subaru’s head spun in confusion, Medium belted out that warning and grabbed him by the scruff of his collar. Taking one giant stride across the shattered sill, she flung both of them out of the Crimson Lapis Castle without a second’s hesitation.
 
-Tangled together, Subaru and Medium shot out into the open blue sky—the brief sensation of rising from her jump vanishing in a heartbeat as gravity seized them and hurled them down a plummeting arc.
+Tangled together, Subaru and Medium shot out into the open blue sky, the sensation of rising from the jump vanishing in an instant, and a second later they were hurled into a downward arc.
 
-“U-Kyaaaaaah—!”
+“Uh, eeaaah—!”
 
 Letting out a high-pitched shriek, Subaru wrapped one arm tight around Medium and fumbled at his hip with the other. Snatching the familiar grip holstered at his waist, he readied his weapon in midair—his whip.
 
 Jumping out of a keep thirty meters up with zero plan would have been nothing more than suicide.
 
-While the odds had been paper-thin from the start, Yorna’s provocation, his declaration of war to Vincent, and surviving Cufman and Olbart’s gauntlet had all been a string of desperate gambles.
+He hadn’t been able to give them much of a chance of winning to begin with, but Yorna’s provocation, the declaration of war to Vincent, and then the clashes with Kafma and Olbart had been one gamble after another.
 
-Having scraped through every single one of them by the skin of their teeth, all he could do was believe they could hit one last jackpot on the way down.
+They had barely managed to pull off every one of them. All he could do was believe they would pull off this very last one, too.
 
 “Rea—aaach!!”
 
-Holding tight to Medium’s slender waist with one arm, Subaru swung his other arm wide and cracked his whip through the air. The leather tip shot out not into empty space, but toward one of the heavy wooden beams jutting across the Demon City—part of the spiderweb of scaffolding strung all over Chaosflame, one beam of which reached right up beside the outer wall of the Crimson Lapis Castle.
+Holding tight to Medium’s slender waist with one arm, Subaru swung his other arm wide and cracked his whip through the air. Its tip shot not into empty space, but toward one of the beams jutting across the Demon City—the beams were strung all over the city like a spiderweb, and one of them reached all the way to the outer wall of the Crimson Lapis Castle.
 
-Hooking his whip around that beam and using the swing to fling them clear outside the castle grounds—that was the one desperate escape route Subaru had spotted amidst the chaos in the hall.
+Hooking his whip around that beam and using the swing to fling them clear outside the castle grounds—that was the best move Subaru had been able to scrape together in the chaos of the hall.
 
-“——Hk!”
+“—Hk!”
 
-Feeling the tip bite and catch hard around the timber, Subaru used every ounce of his strength to loop the slack of the whip around his own wrist. That way, even if his grip strength gave out, at worst the leather would shatter the bones of his wrist rather than letting them plummet to the street below.
+Feeling a tug on his arm, Subaru used every ounce of his strength to wrap the whip around his wrist. That way, if his grip was too weak, his wrist would still hold his weight. At worst, it would cost him a shattered wrist.
 
 All that was left was—
 
@@ -700,29 +700,29 @@ All that was left was—
 
 The exact instant the whip snapped taut, Al’s airborne body slammed full-force into Subaru’s back. Evidently, he too had leaped right out the hole in the wall after them.
 
-Completing a bone-rattling midair rendezvous, the three of them clung together in a tangle, hanging nearly a hundred and fifty kilograms of combined weight off Subaru’s single right arm.
+Completing a bone-rattling midair rendezvous, the three of them clung together in a tangle, hanging nearly a hundred and fifty kilograms of combined weight off one of Subaru’s arms.
 
 “Gugaaaaaah—!”
 
-Replacing the silent screams of his muscle fibers, wrist, elbow, and shoulder socket with a blood-curdling roar from his own throat, Subaru’s right arm held fast as the three of them swung in a wide pendulum arc beneath the beam outside the Crimson Lapis Castle.
+Subaru let out a real scream in place of the screams of his arm and wrist, elbow and shoulder, his entire right arm, as the three of them swung in an arc with the beam outside the Crimson Lapis Castle as their pivot.
 
 Ideally, once the swing lost momentum, they would climb the whip one by one up onto the beam. Weighing the time that would take against his right arm dying, Subaru ground his back teeth—
 
 ““—Ah.””
 
-Right as Subaru strained every muscle for the upswing, Al’s and Medium’s voices overlapped in a quiet gasp.
+Just as Subaru strained with all his strength, Al’s and Medium’s voices overlapped.
 
-Faster than Subaru could look up to see why, the crushing load threatening to rip his right arm out of its socket vanished into thin air. —No, to be precise, the load had not vanished; the wooden beam his whip was wrapped around had just been snapped clean in two.
+Before Subaru could find out what they were reacting to, the load on his right arm vanished. —No, to be precise, the load hadn’t vanished. The beam his whip was hooked around had been snapped in two.
 
 Smashed apart by a massive surge of dark-green thorns erupting from the shattered wall of the keep above.
 
-“U-Aaaaaaaaah—?!”
+“Uh, aaaaaaaaah—?!”
 
 With Subaru’s trailing scream echoing across the sky, the three of them went flying through the air in a tangled heap. Carrying the full forward momentum of their pendulum swing, their bodies traced a long parabola across the castle grounds.
 
-While a sideways arc beat plummeting straight down from the top of the keep, slamming into the ground from over twenty meters up would still turn ordinary humans like Subaru and Al into paste.
+This was better than jumping straight from the keep, but being thrown to the ground from twenty meters or more would still kill Subaru and Al, with their ordinary human bodies.
 
-Screaming at the top of his lungs as he frantically racked his brains for any way to break their fall, the faces of Emilia, Beatrice, and Rem flashed one after another behind Subaru’s eyelids—
+His scream trailing behind him, Subaru desperately searched for a way out, and the faces of Emilia, Beatrice, and Rem flashed one after another through his mind—
 
 “————”
 
