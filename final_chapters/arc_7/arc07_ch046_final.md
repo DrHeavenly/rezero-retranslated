@@ -2,25 +2,25 @@
 
 “The people in the city have the exact same power as Yorna…!?”
 
-Running desperately down the alleyway, Subaru’s eyes went wide at the words Abel had told him.
+As he ran desperately down the alleyway, Subaru’s eyes went wide at what Abel had told him.
 
-The foxkin woman they had met face-to-face in the keep of the Crimson Lapis Castle, who gave glimpses of something unfathomable—a figure who could well be called the empress ruling this Demon City—Subaru did not know the true extent of her strength.
+The foxkin woman they’d met face-to-face in the keep of the Crimson Lapis Castle gave glimpses of something unfathomable—a figure who might as well be called the empress ruling this Demon City. Subaru had no idea how strong she really was.
 
 However, since she had been selected as one of the Nine Divine Generals, and had survived and been kept alive no matter how many times she rebelled against the Emperor, there was no doubt that she was very strong.
 
-To think that everyone in the city possessed the exact same amount of power as that very strong Yorna.
+To think that everyone in the city had just as much power as someone as strong as Yorna.
 
 “There’s no way something that scary could be real! *Soul Marriage Art* or whatever…”
 
-“Do you think I am spouting baseless nonsense? Then how do you explain the phenomenon of your shrunken limbs? The Kingdom and the Empire differ in the foundations of their techniques and the studies they have cultivated. Naturally, there are things that bring about phenomena beyond your imagination. Lost arts are too numerous to count.”
+“Do you think I am spouting baseless nonsense? Then how do you explain the phenomenon of your shrunken limbs? The Kingdom and the Empire have built their arts on different foundations and honed them in different ways. Naturally, there may well be arts that bring about phenomena beyond your imagination. Lost arts are too numerous to count.”
 
 “Even if you tell me all that…”
 
 Confronted with a string of difficult words, Subaru bit the inside of his cheek in frustration and looked down.
 
-His feet nearly tangled and sent him tumbling, full of unsteady steps, but he endured it so he wouldn’t get left behind by his companions. Because their bodies had shrunk, neither Subaru, nor Al, nor Medium had shoes that fit their feet properly. As a result, their feet were wrapped up in cloth like makeshift *tabi* socks.
+His feet tangled and he almost fell, but he caught himself so he wouldn’t fall behind his companions. Because their bodies had shrunk, Subaru, Al, and Medium all had to make do without shoes that fit their feet properly. As a result, their feet were wrapped up in cloth like makeshift *tabi* socks.
 
-If he tripped, or if the cloth came undone, his feet would be stopped in their tracks. That couldn’t happen.
+If he fell or the cloth came undone, he’d be stopped in his tracks. That couldn’t happen.
 
 Even if he couldn’t keep up with the conversation, his body at the very least had to keep up.
 
@@ -28,9 +28,9 @@ Even if he couldn’t keep up with the conversation, his body at the very least 
 
 “…Going by the way you put that, Abel-chan, does that mean you didn’t know big sis was a user of the *Soul Marriage Art* either?”
 
-“Even now, I suspect whether there might be some other explanation. That is how far removed from sanity the deed is.”
+“Even now, I wonder whether there might be some other explanation. That is how far this is from the act of a sane mind.”
 
-Lightly catching his breath, Abel answered as he ran with the gaze of his *oni mask* fixed straight ahead. At those words, Al let out a low groan in his throat, and Medium turned her face toward Abel.
+Slightly out of breath, Abel answered as he ran with the gaze of his *oni mask* fixed straight ahead. At those words, Al let out a low groan in his throat, and Medium turned her face toward Abel.
 
 Even after becoming small, Medium seemed to be the liveliest of them physically. Subaru was still holding up for now, but before long he would run out of breath. Keeping on the run forever would be difficult.
 
@@ -38,11 +38,11 @@ Even after becoming small, Medium seemed to be the liveliest of them physically.
 
 Though he surely had not done it out of consideration for Subaru, Abel suddenly brought everyone’s feet to a stop.
 
-Just short of the alleyway’s exit, the five of them hid themselves in the shadow of a cluttered pile of scrap wood, catching their breath while keeping a wary eye on the street outside.
+Just short of the alleyway’s exit, the five of them hid themselves behind a jumble of scrap materials, catching their breath while keeping a wary eye on the street outside.
 
 “I wonder if Taritta-chan is okay. She was moving way better than I thought she would, though.”
 
-“Huh? Oh, yeah, she was amazing. Like, hopping and bouncing all over, and shooting her bow and arrows *fwoosh, fwoosh*…”
+“Huh? Oh, oh yeah, she was amazing. Like, hopping and bouncing all over, and shooting arrows with her bow, *fwoosh, fwoosh*…”
 
 “Bro, are you doing that on purpose? Or…”
 
@@ -50,17 +50,17 @@ Just short of the alleyway’s exit, the five of them hid themselves in the shad
 
 Tilting his head, Subaru frowned at Al’s question.
 
-Had he said something strange? Matching Medium’s admiration, he had only been praising how hard Taritta was working in his own way.
+Had he said something strange? He’d only been echoing Medium’s admiration, praising Taritta in his own way for how hard she was fighting.
 
 At that answer, Al shook his head and replied, “Nothin’,” looking as though it were anything but nothing, before turning his face straight toward Abel. And then,
 
 “What did you mean just now about it not being the act of a sane mind?”
 
-“—. I believe I told you. The *Soul Marriage Art* cedes a portion of one’s own soul to another. The soul is, namely, the Od at the root of one’s being.”
+“—. I believe I told you. The *Soul Marriage Art* cedes a portion of one’s own soul to another. The soul is the Od at the root of one’s being.”
 
 “Od… ceding it, huh.”
 
-Ruminating on the words, Al’s voice trembled at that fact.
+Al turned the words over, his voice trembling at what he’d just learned.
 
 An Od was, just as Abel had said, the root of a being’s existence—something at the center not just of the body, but of the more spiritual part of oneself, like a spring from which mana welled up.
 
@@ -68,13 +68,13 @@ In this world, it was often treated as the exact same thing as the *soul*. So th
 
 “But why do they get stronger when their souls stick together?”
 
-“To give a close example, it is the relationship between a spirit arts user and a spirit. By forming a contractual relationship, the user and the spirit connect to each other’s roots. By doing so, it can be called a relationship in which they draw out power from one another. Physical distance has no bearing upon it. You should have some familiarity with that.”
+“A close comparison would be the relationship between a spirit arts user and a spirit. By forming a contractual relationship, the user and the spirit connect to each other’s roots. That makes theirs a relationship in which they can draw out power from one another. Physical distance has no bearing upon it. You should have some familiarity with that.”
 
-“A relationship where you draw out power from each other… yeah, I get that, but…”
+“A relationship where you draw out power from each other, yeah, I get that, but…”
 
 When the topic of spirit arts users was brought up as an example, Subaru clutched tightly at his own chest.
 
-Though his ability wasn’t anything to brag about, Subaru too was a minor spirit arts user. He had formed a contract with a girl in a cute dress—Beatrice—and borrowed her power to do all sorts of things. Only in small amounts, though.
+Though his ability wasn’t anything to brag about, Subaru too was a minor spirit arts user. He had formed a contract with a girl in a cute dress—Beatrice—and could borrow her power to do all sorts of things. A rather short list, though.
 
 And, right, Emilia was a spirit arts user too. Even if he hadn’t seen that little kitten for a while.
 
@@ -84,13 +84,13 @@ And, right, Emilia was a spirit arts user too. Even if he hadn’t seen that lit
 
 “Uh-huh, uh-huh.”
 
-“I-I think that’d be really hard to do.”
+“H-hard to do, I think.”
 
-To Medium, who was a good listener and drew his words out politely without rushing him, Subaru honestly conveyed what he thought.
+Medium was a good listener and coaxed the words out of him gently, without rushing him, so Subaru told her honestly what he thought.
 
 A contractual relationship with a spirit was something very precious, and doing the exact same thing with a large number of partners would be difficult. At the very least, it would be impossible for Subaru with anyone other than Beatrice.
 
-He couldn’t help feeling that even setting aside how Beatrice had originally been a girl bound by that kind of promise, he wouldn’t have been able to do it otherwise anyway.
+He couldn’t help thinking that even if Beatrice hadn’t already been bound by that kind of promise, he probably couldn’t have done it anyway.
 
 And hearing Subaru’s doubt, Abel nodded and said, “That is it.”
 
@@ -98,13 +98,13 @@ And hearing Subaru’s doubt, Abel nodded and said, “That is it.”
 
 “When you say the *Soul Marriage Art* is bad news, that’s what you mean?”
 
-“You may think of the *Soul Marriage Art* itself as being able to form the sort of contractual relationship forged with a spirit, regardless of the target. However, the act of bestowing it upon an unspecified multitude is difficult to believe.”
+“You may think of the *Soul Marriage Art* itself as being able to form the sort of contractual relationship forged with a spirit, regardless of the target. However, using it indiscriminately on so many people is a deed that defies belief.”
 
 “————”
 
-“Though I said a portion, it is still the ceding of one’s soul. It is nothing less than tearing what forms the very foundation of oneself into countless pieces and handing them out indiscriminately. Maintaining one’s ego through such a thing could never be done by ordinary means. Or perhaps… no, that is fruitless speculation.”
+“Though I said a portion, it is still the ceding of one’s soul. It is nothing less than tearing what forms the very foundation of oneself into countless pieces and handing them out indiscriminately. Surely one could not keep one’s sense of self through that by ordinary means. Or perhaps… no, that is fruitless speculation.”
 
-Slowly shaking his head, Abel recounted the abnormality of Yorna’s *Soul Marriage Art*.
+Slowly shaking his head, Abel explained what made Yorna’s *Soul Marriage Art* so abnormal.
 
 Honestly, Subaru didn’t grasp the situation as clearly as Abel did, but he managed to understand that it was something very frightening.
 
@@ -118,9 +118,9 @@ And besides them—,
 
 “—Ah.”
 
-With the hem of his clothes pinched tightly, Subaru’s attention was captured by the owner of that small groaning voice.
+Subaru’s attention snapped to the one pinching his hem tightly and making that little groaning sound.
 
-Louis, her long golden hair tied back behind her head, had quietly followed along with Subaru and the others’ escape all the way here. —No, not just up to here.
+Louis, her long golden hair tied back behind her head, had quietly followed Subaru and the others all the way here as they fled—no, it hadn’t just been on the way here.
 
 Louis was surprisingly well-behaved, and hadn’t let out the loud cries he had been worried about. She didn’t draw the enemy’s attention that way, and did what was needed when the time called for it.
 
@@ -128,15 +128,15 @@ And—,
 
 “————”
 
-Even now, her pinching the hem of Subaru’s clothes seemed not to be an attempt to make Subaru do something about her own anxiety, but as though she were searching for a way to stay close to Subaru’s anxiety.
+Even now, the way she pinched Subaru’s hem made it seem as though she wasn’t trying to get him to do something about her own anxiety, but looking for some way to be there for him through his own anxiety.
 
 “You’re…”
 
 An awful person, a scary person, an unforgivable person.
 
-He had thought about that more than enough—far more than enough—all this time, and he did not doubt it.
+He had thought about that enough, more than enough, all this time, and he did not doubt it.
 
-The reason he hadn’t tried to abandon her on the spot when they were sent flying to the Vollachian Empire together was because that girl, Rem, had tried to take care of Louis.
+He hadn’t tried to abandon her on the spot when they’d been sent flying to the Vollachian Empire together. That was because that girl, Rem, had been trying to take care of Louis.
 
 Even now, not wanting Rem to hate him was the only reason he was staying with Louis.
 
@@ -144,13 +144,13 @@ And yet—.
 
 “—Still, doesn’t that make things crystal clear now?”
 
-Leaving aside the troubled Subaru, who couldn’t shake off Louis’s hand, Al suddenly declared that.
+Subaru was still agonizing over it, unable to shake off Louis’s hand, but Al paid him no mind and suddenly threw out that remark.
 
-Al’s gaze was directed at Abel; the *oni mask* and the cloth mask, the adult and the child, were facing each other. Looked down upon by Abel, Al pointed a thumb at his own chest,
+Al was looking at Abel, the *oni mask* and the cloth mask facing each other, adult and child. With Abel looking down at him, Al pointed a thumb at his own chest before he went on.
 
-“The guys who jumped us are under the influence of big sis Yorna’s *Soul Marriage Art*. Which means the one who had ‘em jump us is big sis Yorna too. Q.E.D., right?”
+“The guys who jumped us are under the influence of big sis Yorna’s *Soul Marriage Art*. Which means the one who had ’em jump us is big sis Yorna too. Q.E.D., right?”
 
-“—. That would be the answer reached by taking the current situation most directly at face value.”
+“—. That would be the most straightforward answer if we take the situation at face value.”
 
 “The way you put that rubs me the wrong way. If the guys coming after us are using big sis Yorna’s power, there ain’t any other option, is there?”
 
@@ -164,13 +164,13 @@ When Subaru timidly interjected, Al reacted in a rough voice. Seeing Subaru’s 
 
 “…Beatrice and I are in a contract, but it’s not like I’m connected to her every second of the day. No, we are connected, but I don’t know what she’s doing right this instant or anything, so…”
 
-“You’re saying they could be borrowing and running off with just the power, and going on a rampage behind her back?”
+“You’re saying they could just pocket the power they borrowed and go on a rampage behind her back?”
 
 Though Subaru felt some resistance to Al’s blunt way of putting it, he nodded.
 
 Even without clearly knowing the range or conditions of the *Soul Marriage Art*, that sort of mischief might be possible. If so, they wouldn’t know whether Yorna was really a bad person or not.
 
-“By any chance, should our enemy be Yorna Mishigure, we will have no move left to make other than fleeing the Demon City. We would not be able to continue the contest with Olbart, either.”
+“Should our enemy turn out to be Yorna Mishigure, we will have no move left to make other than fleeing the Demon City. Nor would we be able to continue the contest with Olbart.”
 
 “Since we’d end up being targeted by the whole damn city. I agree with you there, but…”
 
@@ -190,9 +190,9 @@ An answer like clouds parting to reveal clear skies—Subaru and Medium latched 
 
 However, the pair’s celebration was cut short by Abel and Al, whose faces remained hidden.
 
-At the cheering Subaru and Medium, Al dropped his shoulders in exasperation,
+At their excitement, Al’s shoulders sagged in dismay, and he said,
 
-“Well sure, if we could pull that off, we wouldn’t be having such a hard time. The whole point is that doing that is tough, y’know. Every last one of ‘em has received big sis Yorna’s power.”
+“Well sure, if we could pull that off, we wouldn’t be having such a hard time. The whole point is that doing that is tough, y’know. Every last one of ’em has received big sis Yorna’s power.”
 
 “Ah, right…”
 
@@ -200,15 +200,15 @@ At the cheering Subaru and Medium, Al dropped his shoulders in exasperation,
 
 Stomping her feet on the spot, Medium bitterly lamented their own lack of strength.
 
-Subaru felt the exact same frustration at her words. They were just one step short of the information needed to move this situation forward, and they had no means on hand to obtain it.
+Subaru felt the exact same frustration at her words. They were one step short of moving things forward. They lacked the information they needed, and they had no means at hand to get it.
 
-“Isn’t there something, anything…”
+“Something, isn’t there something…”
 
 Putting a hand to his mouth, Subaru tried desperately to recall everything that had happened up to this point.
 
-The various events and troubles that had occurred in this Demon City since arriving in Chaos Flame. Meeting Yorna and the fake Emperors in the Crimson Lapis Castle. The next morning, the sudden *infantilization*, the game of *hide-and-seek* proposed by the Wicked Elder, and the scary people lying in ambush—.
+The various events and troubles that had occurred in this Demon City since arriving in Chaos Flame. Meeting Yorna and the fake emperors in the Crimson Lapis Castle. The next morning, the sudden *infantilization*, the game of *hide-and-seek* proposed by the Wicked Elder, and the scary people lying in ambush—.
 
-While Taritta was holding them back for them, he had to find a way out somehow.
+While Taritta was buying them time by holding off their pursuers, he had to find a way out somehow.
 
 Otherwise, no matter how capable Taritta was, she would get caught by that huge crowd of people and put through something awful—,
 
@@ -216,15 +216,15 @@ Otherwise, no matter how capable Taritta was, she would get caught by that huge 
 
 “Subaru-chin?”
 
-In the midst of worrying over this and that, something strange caught in Subaru’s mind and made him blink. Noticing Subaru’s demeanor, Medium peered into his face.
+As Subaru worried over this and that, something odd snagged in his mind, and he blinked. Noticing Subaru’s demeanor, Medium peered into his face.
 
-However, he didn’t have the leeway to answer her call. Impatient that he needed to reel in whatever had just caught in his mind, his thoughts raced.
+However, he didn’t have the leeway to answer her call. What had just snagged in his mind? He had to reel it in, and he was growing frantic.
 
-What had caught his attention was Taritta, who was doing her best for them. —No, not Taritta herself, but the people facing Taritta, the hundred scary people who had targeted Subaru’s group.
+What had snagged in his mind was Taritta, who was doing her best for them. —No, not Taritta herself, but the people facing Taritta, the hundred scary people who had targeted Subaru’s group.
 
-He had watched from afar as those hundred people fought Taritta. There had been something strange about that. It was probably—,
+He had watched from afar as those hundred people fought Taritta. Something strange about it had snagged in his mind. It was probably—,
 
-“When you get right down to it! We don’t know if it’s really the *Soul Marriage Art*, or if big sis Yorna’s our enemy or not, or even if old man Olbart’s lying through his teeth!”
+“When you get right down to it! We don’t know if it’s really the *Soul Marriage Art*, or if big sis Yorna’s our enemy or not, or if old man Olbart’s lying to us!”
 
 “——Hk.”
 
@@ -234,7 +234,7 @@ Somehow, all composure had drained from Al’s demeanor. His original posture, l
 
 And carrying that irritation with him, Al stepped right up into Abel’s face,
 
-“What’re we gonna do, Abel-chan? I can’t stick with you at this rate. Just so we’re clear, I’ve got something that takes priority over putting you back on the throne, Abel-chan. So…”
+“What’re we gonna do, Abel-chan? I can’t stick with you at this rate. Just so we’re clear, I’ve got something that comes before getting Abel-chan back on the throne. So…”
 
 “I have no interest in your wishes. However, there is a way to make certain.”
 
@@ -242,19 +242,19 @@ And carrying that irritation with him, Al stepped right up into Abel’s face,
 
 “Whether the toughness of those people is due to the *Soul Marriage Art* or not.”
 
-Flinging those words at the pressing Al, Abel pointed outside the alleyway.
+Abel said it bluntly to Al, who was right up in his face, and pointed out of the alleyway.
 
 Beyond the gloom, the presence, footsteps, and voices of people passing by here and there reached them from the street. Even so, no one had noticed them and peered inside.
 
-It was simply the bustle of the street, existing right out there.
+Just the usual bustle out there, nothing more.
 
 “What’re you gonna do on the street…”
 
-“We select one passerby and inflict harm upon them at random. By doing so, we shall be able to ascertain whether Yorna Mishigure’s *Soul Marriage Art* encompasses everyone in the city, or not.”
+“We pick a passerby at random and harm them. By doing so, we shall be able to ascertain whether Yorna Mishigure’s *Soul Marriage Art* encompasses everyone in the city, or not.”
 
 “————”
 
-“If the wound heals, they are under the influence of the *Soul Marriage Art*. If they remain injured, or lose their life, they are outside the influence of the *Soul Marriage Art*—namely, we can rule out the conjecture that she is a user of the *Soul Marriage Art* as an error.”
+“If the wound heals, they are under the influence of the *Soul Marriage Art*. If they remain injured, or lose their life, they are outside the influence of the *Soul Marriage Art*—in other words, we would be able to dismiss as mistaken the conjecture that she wields the *Soul Marriage Art*.”
 
 Matter-of-factly, his finger still pointed toward the street, Abel continued.
 
@@ -262,15 +262,15 @@ At the sheer danger and absurdity of what he was saying, Subaru was struck speec
 
 No one would take such a ridiculous idea seriously—,
 
-“I see… But there’s also the pattern where someone’s excluded from being a resident, like us, right? What do we do if we pull one of those?”
+“I see… But there could be people like us who don’t count as residents, right? What do we do if we draw one of those?”
 
-“By looking at their footwear, one can distinguish between residents and outsiders. Of course, there is also the possibility that only those who surrounded the outside of the inn are under the influence of the *Soul Marriage Art*. In that case, it will serve as proof that Yorna Mishigure consciously made a move against us.”
+“By looking at their footwear, one can distinguish between residents and outsiders. Of course, there is also the possibility that only those who surrounded the outside of the inn are under the influence of the *Soul Marriage Art*. In that case, it would support the conclusion that Yorna Mishigure deliberately made a move against us.”
 
 Abel nodded as if to say that information would be gained either way, and Subaru could tell that Al had fallen silent because the idea warranted consideration.
 
-Wrapped up in complicated logic, it was a discussion that was hard for Subaru to follow. Even so, within that hard-to-follow talk, there was one thing he understood.
+The whole discussion was couched in complicated reasoning, and Subaru found it hard to follow. But for all that was hard to follow, there was one thing he understood.
 
-And that was that at this rate, someone was going to get hurt.
+At this rate, someone was going to be hurt.
 
 “Something like that—”
 
@@ -280,7 +280,7 @@ And that was that at this rate, someone was going to get hurt.
 
 When Subaru reflexively tried to snap at him, Abel looked down at him as if anticipating it.
 
-Feeling as though his thoughts had been read and called shallow, Subaru’s face grew hot. Even so, he couldn’t let himself be silenced. He didn’t want to shut up and back down.
+Abel had read his thoughts. Subaru felt as though he’d been called shallow, and his face grew hot. Even so, he couldn’t let himself be silenced. He didn’t want to shut up and back down.
 
 “W-without hurting anyone, there’s gotta be some other way…”
 
@@ -290,29 +290,29 @@ Feeling as though his thoughts had been read and called shallow, Subaru’s face
 
 “—You are singularly afraid of sacrifices being made.”
 
-The ruthless voice pierced through the heated Subaru as if slicing him apart.
+The cold, merciless voice pierced Subaru as he grew heated, as though it were slicing him apart.
 
 Feeling an ache as though he had truly been shot through, Subaru clenched his back teeth and looked down.
 
 Sacrifices—someone getting hurt, or dying.
 
-Not just among allies, even among enemies, it was better for there to be fewer deaths and injuries. He was being rebuked that thinking that way was because he was naive, green, and weak.
+Not just among allies, even among enemies, it was better for there to be fewer deaths and injuries. And now came the rebuke that he only thought that way because he was naive, green, and weak.
 
 “But why is that wrong?”
 
-“It is not a condemnation. It is merely a fact. If one wishes to push one’s desires through to the utmost, resourcefulness or strength is required. If those are lacking, one has no choice but to pare down the desired outcome and compromise. That was the process and result that occurred within the bloodless surrender of the fortress of which you spoke.”
+“It is not a condemnation. It is merely a fact. If one aims to get as much of what one wants as possible, resourcefulness or strength is required. If those are lacking, one has no choice but to pare down the desired outcome and compromise. That is how the bloodless surrender of the fortress you spoke of unfolded and how it ended.”
 
 “————”
 
-“If you wish for neither dead nor wounded, you need the power to draw that outcome to yourself. —If you desire that from the bottom of your heart, holding back is a contradiction.”
+“If you wish for neither dead nor wounded, you need the power to bring about that outcome. —If you desire that from the bottom of your heart, holding back is a contradiction.”
 
 Told that he was holding back, Subaru’s cheeks stiffened and he blinked.
 
-He did not understand the intent behind Abel’s words. Only that the dark eyes behind the *oni mask* were staring fixedly at Subaru, trying to probe the depths of Subaru’s true feelings within Subaru’s eyes, which housed an incomparably weaker light.
+He did not understand the intent behind Abel’s words. All he knew was that the black eyes behind the *oni mask* were fixed on him, searching the depths of Subaru’s eyes, with their incomparably weaker light, for his true feelings.
 
 He didn’t understand, didn’t understand, didn’t understand.
 
-He truly didn’t understand. What was Subaru holding back? No matter how hard he used his sluggish head to think, a way to manage things wouldn’t come out.
+He truly didn’t understand. What was Subaru holding back? No matter how hard he tried to make his sluggish brain work, he couldn’t come up with any way to do something about it.
 
 With short limbs and small lungs, he couldn’t leap and bound around well like Taritta. Even the whip he had brought had too thick a handle and was far too heavy for him to wield.
 
@@ -320,13 +320,13 @@ Even so, if he didn’t want to hurt anyone, then for that sake—,
 
 “—Then it’s fine if I’m the one who gets hurt, right?!”
 
-His head turning into a complete jumble, Subaru shouted that at Abel.
+With his thoughts in a complete jumble, Subaru yelled it at Abel.
 
 He understood his lack of strength and his lack of forethought completely. Because those had been problems Subaru had carried all along, even before his body had shrunk like this.
 
 Behind his tightly shut eyes, something hot welled up.
 
-Before it could distinctly turn into tears, Subaru turned his back and broke into a run.
+Before it could turn into actual tears, Subaru turned his back and broke into a run.
 
 “Bro!?”
 
@@ -340,9 +340,9 @@ He didn’t want to hurt anyone. He didn’t want to let anyone die.
 
 The strength and resourcefulness needed for that—Subaru lacked both. If something had to be traded away to fill that gap, it would be Subaru himself.
 
-He would make sure. He would bring back the information that could change this situation to the moment where he could undo it.
+He would make sure. He would bring back the information that could change the situation, back to a moment when he could still set things right.
 
-For that sake—,
+To do that—,
 
 “Come at me! I’m right here!”
 
@@ -354,15 +354,15 @@ The high-pitched child’s voice drowned out the noise of the street, drawing th
 
 Only after doing it did he regret having acted so rashly.
 
-The surrounding eyes looking at a child doing something foolish stirred up a sudden surge of shame and fear. Holding his breath right where he stood, Subaru wondered if he should just go back into the alleyway—,
+The looks from all around him, the kind people gave a child doing something foolish, made shame and fear swell up all at once. Holding his breath right where he stood, Subaru wondered if he should just go back into the alleyway—
 
 “Wait.”
 
 Just as he panicked and shuffled his foot against the ground, someone grabbed Subaru’s arm.
 
-His shoulders jumping as he turned around, Subaru saw that a short figure was holding his arm. A boy with short, curly hair in simple light clothes—no, his hair wasn’t cut short; the curls were just so tight that the tips rounded up and made it look short.
+Subaru’s shoulders jerked as he turned. The one holding his arm was a short figure, a boy in simple, light clothes with short, curly hair—no, his hair wasn’t cut short. The curls were just so tight that the tips curled in and made it look short.
 
-A boy who seemed roughly the same age as the current Subaru; Subaru’s eyes widened at his appearance, and just as he was about to open his mouth to ask why he had stopped him,
+The boy looked about the same age as Subaru did now. Subaru’s eyes widened at the sight, and he was just about to open his mouth to ask why the boy had stopped him,
 
 “Sorry.”
 
@@ -378,7 +378,7 @@ Out of nowhere, the boy had thrown Subaru. With a motion like swinging up the si
 
 Thinking that it was better than someone else getting hurt, he had charged out into the street full of bravado.
 
-And yet, not only had he immediately regretted it and tried to go back, he hadn’t even managed to run back before being thrown into the air and screaming.
+And yet he’d regretted it right away and tried to go back, and before he could even beat a retreat, he’d been hurled into the air and was screaming.
 
 *Why? How?* Questions bounced around inside his head, a sensation like his organs were being wrung out.
 
@@ -386,15 +386,15 @@ That the people fighting Taritta had had the exact same burning eyes as the boy.
 
 All of those things were beyond the comprehension of Subaru as he spun and fell into the blue sky.
 
-Spinning round and round with extraordinary momentum, it felt like a miracle that his body didn’t hit the surrounding buildings or decorations. Whether that boy had aimed it that way or not, he didn’t know that either.
+His body was spinning round and round with such incredible force that it seemed a miracle he didn’t hit any of the buildings or decorations around him. Whether that boy had aimed it that way or not, he didn’t know that either.
 
-Only that the obstacles streaking past the edges of his vision at tremendous speed were terrifying, and as he fell into the blue sky praying desperately not to hit them—even that suddenly stopped.
+He knew only that the obstacles streaking past the edges of his vision at tremendous speed terrified him, and he prayed desperately he wouldn’t hit them as he fell into the blue sky—and then even that came to an abrupt stop.
 
-Slowly, Subaru’s thrown body reached the apex of its height, and from there began plunging headfirst straight toward the ground.
+Slowly, Subaru’s thrown body reached the top of its arc, and now he began to plunge straight down, headfirst toward the ground.
 
 “Aaaaaah—!”
 
-The voice that had receded from the ground now echoed out as it hurtled back toward it.
+The voice that had receded from the ground now rang out as it drew closer to the ground again.
 
 He didn’t know how high up he had gone, but he had to break his fall. Yet he couldn’t recall how to break a fall on the spot. In the first place, when falling from an insanely high place, would breaking his fall even do anything? At this rate he would slam into the ground, his whole body would splatter apart, or his head would be crushed, or his neck would snap, and he would die—.
 
@@ -406,21 +406,21 @@ He didn’t know how high up he had gone, but he had to break his fall. Yet he c
 
 Immediately after, mingled with Subaru’s own scream, he heard familiar voices straining in desperation.
 
-Right on their heels came a chain of sounds—something taut being sliced through, and several long, thin objects toppling over—and without his even knowing what they were, Subaru’s body fell toward the ground—and before it hit, was caught.
+Right on their heels came the sound of something taut being sliced through, then of several long, thin objects toppling over. Still without knowing what any of it was, Subaru fell to the ground—or would have if something hadn’t caught him first.
 
 “W-waaah, waaaah… bwuh!”
 
-Caught by a soft sensation, though the momentum could not be completely stopped, Subaru’s body rolled across that softness at a considerable clip. Reaching the edge of that softness, his flung body tumbled onto the hard ground, a groan and the taste of dirt spreading inside his mouth.
+Something soft caught him but couldn’t stop him completely, and Subaru rolled across that softness at quite a clip. At the edge of that softness, he was flung onto the hard ground and went tumbling, his mouth filling with a groan and the taste of sand.
 
 His body hurt all over. However—,
 
 “I’m… alive…?”
 
-Having been spared from dying, Subaru let out a dumbfounded voice.
+Subaru had survived, and the words slipped out of him in a voice full of disbelief.
 
 Managing to push himself up, he finally understood what had happened. —Al and Medium, the two of them had saved Subaru with split-second judgment.
 
-In order to catch Subaru as he fell from the sky, the two had leapt at the tent of a street stall, severed the tent’s moorings, and pulled it taut into a makeshift cushion.
+In order to catch Subaru as he fell from the sky, the two had leapt at the tent of a street stall, cut the tent loose from its fastenings, and pulled it taut into a makeshift cushion.
 
 Thanks to that, Subaru had been spared from being slammed into the ground, and his life had been saved.
 
@@ -434,15 +434,15 @@ The two who had worked so hard to catch Subaru were not unscathed either.
 
 “A-Al! Medium-san!”
 
-In the field of vision of Subaru, who had pushed himself up, were the figures of the two lying collapsed on the street.
+Now that he’d pushed himself up, Subaru could see the two of them lying sprawled in the street.
 
 Naturally, Al and Medium, who were under the influence of the *infantilization*, could not perform as they usually did. Having stretched the tent out to catch the falling Subaru, they had been blown away by the impact.
 
 And the bad news continued still—,
 
-“I wanted it to end with that last one…”
+“I was hoping that would be the end of it…”
 
-Saying that, twisting his face in anguish, was the boy who had thrown Subaru.
+The speaker, his face twisted in anguish, was the boy who had thrown Subaru.
 
 Looking around at Subaru, and then at Al and Medium who were likewise collapsed on the ground, he covered his anguished face with his palm. —With the flame that could not be covered still dwelling in his right eye.
 
@@ -454,15 +454,15 @@ Looking around at Subaru, and then at Al and Medium who were likewise collapsed 
 
 Managing to raise his body, Subaru drew the boy’s attention toward himself.
 
-He had been single-mindedly trying to keep him from laying a hand on Al or Medium, yet the boy’s answer was outside Subaru’s imagination, far from his understanding.
+All Subaru had been trying to do was keep the boy from laying a hand on Al or Medium, yet the boy’s answer was outside Subaru’s imagination, far from his understanding.
 
 Even so, the boy’s desperation, and one other thing, shook Subaru’s heart.
 
 “You too…”
 
-It was the exact same thing that had caught in his mind when he was desperately racking his brain in the alleyway.
+It was the same thing that had snagged in his mind when he’d been desperately racking his brain in the alleyway.
 
-Taritta, who was fighting to let Subaru and the others escape, and the expressions of the people with one burning eye who had been facing her—,
+He thought of Taritta fighting to let him and the others get away, of the people who had been facing her, each with one eye ablaze, and of the looks on their faces—
 
 —It felt to him as though every one of them had worn the exact same pained expression as the boy.
 
@@ -482,8 +482,8 @@ With that as the last thing he thought, the hand of the boy with the burning eye
 
 “————”
 
-Grimacing, keeping his eyes wide open so as not to miss what the boy was doing, Subaru saw it.
+Grimacing, keeping his eyes open so as not to miss what the boy was doing, Subaru saw it.
 
 “Uuh—!!”
 
-The golden-haired girl who had stepped in front of Subaru, scattering a dull thud and red blood as she was sent flying round and round like a fallen leaf.
+The golden-haired girl had thrown herself between Subaru and the boy. With a dull thud and a spray of red blood, she went flying, spinning round and round like a leaf.
