@@ -14,7 +14,7 @@ In that instant, before Subaru could react in any way, Taritta took aim with her
 
 Her target was, of course, the uninvited visitor who had suddenly appeared in the room—Olbart Dunkelken. One of the Nine Divine Generals, and the old man who had slaughtered Subaru and all his companions barely ten seconds ago.
 
-Even without knowing that, his less than gentlemanly way of closing the distance had put everyone on high alert.
+Even without knowing that, they went on high alert at his less-than-gentlemanly way of closing the distance.
 
 But Olbart, with an arrow aimed at him from extremely close quarters in the same room, shrugged with an “Easy, now,” as if mocking their wariness.
 
@@ -26,7 +26,7 @@ But Olbart, with an arrow aimed at him from extremely close quarters in the same
 
 Taritta’s face reddened with anger as Olbart blithely sidestepped the hostility stabbing at him. But it was Abel, the man in the oni mask, who interrupted her, calling the old man’s name to get his attention.
 
-Olbart turned his gaze to the man who hid his face, who had called his name without showing any surprise at his arrival.
+Olbart turned his gaze to the man who had concealed his face and called him by name without so much as showing surprise at his arrival.
 
 And so began a painfully dry exchange, each man probing the other’s intentions—
 
@@ -34,17 +34,17 @@ And so began a painfully dry exchange, each man probing the other’s intentions
 
 Keeping Olbart and Abel’s conversation at the edge of his awareness, Subaru compared the unchanged scene around him against his memories.
 
-These were events from barely ten minutes ago, give or take.—He searched them for a way to break through his fate.
+All this had happened in just the last ten minutes or so.—He searched those events for a way to break through his fate.
 
-“Can you do it?”
+*Can you do it?*
 
 “—”
 
 A cold voice ambushed his thoughts as he searched for that opening.
 
-It was none other than Natsuki Subaru’s own whimper of weakness, born of impatience and frustration.
+It was none other than Natsuki Subaru’s own weakness finding a voice, born of impatience and frustration.
 
-“Can you do it? After that pathetic showing just now, when you got every last one of your friends killed?”
+*Can you do it? After that pathetic showing just now, when you got every last one of your friends killed?*
 
 The harder he tried to recall what had just happened, the more mercilessly the voice whispered to him.
 
@@ -52,7 +52,7 @@ Of Subaru’s oversights, his failures, his irreparable mistakes.
 
 The second chance given to him by *Return by Death* was not meant for undoing mistakes.
 
-Mistakes, once made, could never be undone. All Subaru was allowed was atonement that could never atone enough. That alone was the fruit of the Authority Natsuki Subaru possessed—
+Mistakes, once made, could never be undone. All Subaru was allowed was atonement that could never make full amends. After all, that alone was what came of the Authority Natsuki Subaru possessed—
 
 “—!”
 
@@ -60,9 +60,9 @@ Mistakes, once made, could never be undone. All Subaru was allowed was atonement
 
 “Wah-kyah! What, what, what?!”
 
-“Uuh?! Aah, uuh!”
+“Uuh!? Aah, uuh!”
 
-Trying to drive away the abuse being whispered for him to hear, he slapped both cheeks with all his might.
+Trying to drive away the abuse being whispered for him to hear, he slapped his cheeks with both hands, as hard as he could.
 
 The sharp crack rang through the room, and Olbart, Medium, and Louis cried out at Subaru’s sudden action. Al and Taritta were just as startled, though they did not make a sound.
 
@@ -88,9 +88,9 @@ At the very least, they could not tell him about Abel’s circumstances and brin
 
 The moment he learned Abel was the real emperor, Vincent Vollachia, he would bare his long-held ambition and come to take his life.—They could already consider him a potential enemy.
 
-And then—
+That left—
 
-“…That startled me, but nice work, bro. Even the *shinobi* chief hadn’t figured out who you were.”
+“…That startled me, but nice work, bro. Even the shinobi chief hadn’t figured out who you were.”
 
 “Ohh, impressive, impressive! I’d like the folks in my village to take a lesson from that disguise. How about teaching a class? We’d welcome you.”
 
@@ -104,11 +104,11 @@ But they were long past the point where that could warm or soften the mood. Suba
 
 —People’s faces were talkative, Olbart had said before committing his atrocity.
 
-Most likely, all these genial old-man mannerisms and casual remarks, and even his silent intrusion into the unguarded room to startle them, were techniques for drawing out their unguarded reactions.
+Most likely, the way he kept playing the genial old man with his easygoing words and gestures and the way he’d slipped without a sound into their unguarded room and startled them were both techniques for drawing out their unfiltered reactions.
 
 If the shinobi of this world were anything like the *ninja* Subaru knew, every part of Olbart’s behavior was a trap, a poison, a kind of ninjutsu.
 
-He would spare no means of achieving his ends.
+He would stop at nothing to achieve his ends.
 
 “But if you keep giving me the cold shoulder, well, I’m an old geezer who hasn’t got long left. Thinkin’ about the time I’ve got remaining might make me get a teeny bit rough.”
 
@@ -118,7 +118,7 @@ He would spare no means of achieving his ends.
 
 “Umm, what do you mean? What’re you trying to say, Grandpa?”
 
-Taritta and Medium pressed Olbart as he hunched his little body smaller still and muttered feelingly. At the questions from the two women, whose difference in height had been reversed, the old man twisted his cheeks into a smile.
+Taritta and Medium pressed Olbart as he hunched his little body smaller still and muttered feelingly. The two women’s relative heights had been reversed, and at their questions the old man’s cheeks twisted into a smile.
 
 Then, pointing a finger at Medium and at Al, who was moving to cut off his escape—
 
@@ -126,7 +126,7 @@ Then, pointing a finger at Medium and at Al, who was moving to cut off his escap
 
 “Old man…!”
 
-“Don’t get angry, don’t get angry, one-armed lad. You could even thank me, y’know? Would’ve been a problem if I’d gone and killed you before I could hear what you had to say, so I settled for shrinking you.”
+“Don’t get angry, don’t get angry, one-armed lad. You could even thank me, y’know? Would’ve been a problem if I’d gone and killed you by mistake and couldn’t hear what you had to say, so I settled for shrinking you.”
 
 With those words, Olbart halted Al, who had nearly advanced on him at that outrageous statement.
 
@@ -140,7 +140,7 @@ That they were still alive, though reduced in size, was nothing more than the ol
 
 Or so Subaru thought, but—
 
-“Well, there’s also the fact that I tried pretty hard to kill you, but every attempt got blocked, so I did it as a last resort. Right, lad?”
+“Well, I did make a pretty serious effort to kill you, but every attempt got blocked, so I did it out of desperation, too, y’know? Right, lad?”
 
 “…No idea what you’re talking about.”
 
@@ -156,7 +156,7 @@ It could hardly have been the answer he wanted, but Olbart nodded with a “That
 
 Subaru, meanwhile, did not understand what that exchange between them had meant.
 
-During that fierce back-and-forth in Crimson Lapis Castle’s keep, Al had been a one-man army, saving Subaru’s and Medium’s lives. Perhaps Olbart, who had faced Al there, had seen something that shone in his way of fighting.
+During that fierce back-and-forth in Crimson Lapis Castle’s keep, Al had been a one-man army, saving Subaru’s and Medium’s lives. Perhaps Olbart, who had faced Al there, had spotted something special in the way Al fought.
 
 But even if Olbart’s words were true, Al’s techniques, affected by *infantilization*, would not work against the shinobi.
 
@@ -172,13 +172,13 @@ Olbart idly toyed with his teacup in both hands. Taritta had an arrow nocked and
 
 An unbridgeable gulf of strength lay between Olbart and them.
 
-If they fought Olbart, total annihilation was inevitable.—No, perhaps if they focused entirely on fleeing, one or two might escape, but even that would mean walking a very, very fine thread.
+If they fought Olbart, total annihilation was inevitable.—No, perhaps if they focused entirely on fleeing, one or two might escape, but even that would be like trying to walk across the thinnest of threads.
 
 They had to get Olbart to leave peacefully, whatever it took. But there was no time to discuss how with his companions.
 
-“Why…?”
+“Why…”
 
-Why had he returned to this precise moment? He wanted to rail against what he could not change.
+Why had he returned to this precise moment? He wanted to bemoan what was out of his hands.
 
 He knew it was horribly arrogant and selfish to think that way when *Return by Death* had given him a second chance, but if only he could have returned to before Olbart’s arrival, he could at least have discussed it with the others.
 
@@ -192,7 +192,7 @@ The amount of time *Return by Death* rewound had always varied, but this was a s
 
 Perhaps there was even something wrong with the Authority Subaru possessed—
 
-“—That can wait.”
+“—That can wait for now.”
 
 He must not commit the folly of wasting what little time he had cursing how little time he had.
 
@@ -206,17 +206,17 @@ Subaru himself was never the only one who paid for Subaru’s stupidity.
 
 Forcing himself to change gears, Subaru had tried to address Olbart.
 
-To get through this, he would have to take care over every word and action. He wanted time to work out where to draw those lines; to put it plainly, he had spoken to buy time.
+To get through this, he would have to take care over every word and action. He wanted time to work out where to draw the line on what he could say or do, so, to put it plainly, he had spoken to buy time.
 
 But Abel interrupted, speaking over Subaru’s voice.
 
 His opening spoiled, Subaru stared at the oni mask in dismay, then realized the intent behind it. Abel, without so much as glancing his way, was taking over Subaru’s role.—In other words, he had drawn Olbart’s attention to give Subaru the time he needed.
 
-“Oh, right, right. Forgot we had to talk about that, too. Old folks just keep wandering off the subject. Hits me where it hurts, it does.”
+“Oh, right, right. Forgot we had to talk about that, too. Old folks just keep wandering off the subject. I’m feeling it right down to my bones, I am.”
 
-“You? Spare me your unamusing jokes. If you proclaim that age has weakened you, you ought to relinquish your rank of First General at once. That you have not done so makes your intentions clear.”
+“You? Spare me your unamusing jokes. If you proclaim that age has weakened you, you ought to relinquish your rank of First General at once. The fact that you have not done so tells me your mind is made up.”
 
-“Well, listen to you. Can you see what I’m thinking, when that mask looks like it keeps you from seeing to either side?”
+“Well, listen to you. That mask looks like it makes it hard to see to either side, and you can still see what I’m thinking?”
 
 “Of course.”
 
@@ -224,7 +224,7 @@ At Abel’s unhesitating nod, a shade of interest entered Olbart’s eyes.
 
 Abel was drawing out the conversation, and there was no longer any doubt that his real intention was to buy time, rather than expose Olbart’s true nature.
 
-Subaru did not know how he had realized that Subaru wanted time, but—
+Subaru had no idea how Abel had realized that Subaru wanted time, but—
 
 “No time to quibble.”
 
@@ -258,7 +258,7 @@ There was no telling what sort of winds raged in the shinobi’s heart, but Abel
 
 But that—
 
-“One-armed lad, don’t go making any funny moves. And you, girl with the bow, your breathing gives you right away.”
+“One-armed lad, don’t go making any funny moves. And you, girl with the bow, your breathing gives you away, plain as day.”
 
 —did not mean Olbart’s attention had wandered or that he had left himself open.
 
@@ -268,11 +268,11 @@ They had probably searched for the slightest opportunity the moment Olbart focus
 
 “—Tch, you got eyes in the back of your head?”
 
-“Let’s just call it a lack of training. Years of experience, that’s the difference. Mind you, from where I stand, most folks are still green. Can’t argue with an old man’s logic, eh?”
+“Let’s just call it a lack of training. It’s the years of practice that make the difference. The years. Mind you, from where I stand, most folks are still green. That’s an old man’s foolproof logic for you.”
 
 Olbart grinned at Al’s groan without taking his eyes off Abel.
 
-He could deal with Al and the others’ petty tricks without even looking at them.—Though he did not say it aloud, that was the unmistakable attitude of a transcendent.
+He could deal with Al and the others’ petty tricks without even looking at them.—Though he said none of this aloud, he had the unmistakable bearing of a transcendent who thought exactly that.
 
 And at present they had neither the strength nor the cards in their hand to overturn it.
 
@@ -280,13 +280,13 @@ And at present they had neither the strength nor the cards in their hand to over
 
 Subaru shook his head, telling Al not to make a move.
 
-Subaru did not fully understand Al’s strength or his tricks, but Al was probably a practitioner of techniques specialized in defense. The skill with which he had survived both the battle with Arakiya and yesterday’s fight in the castle keep, despite the enemy’s attacks driving him entirely onto the defensive, was something even Subaru had to call impressive.
+Subaru did not fully understand Al’s strength or his tricks, but Al probably used techniques meant specifically for fighting on the defensive. The skill with which he had survived both the battle with Arakiya and yesterday’s fight in the castle keep, despite the enemy’s attacks driving him entirely onto the defensive, was something even Subaru had to call impressive.
 
 But in his current *infantilized* state, he could not use it to its full extent, and would be killed.
 
 “Still, hearing you say I’m after the One nearly knocked me flat. What made you come out with something that far-fetched, masked lad?”
 
-“It is obvious. Your ambition is not so shallow that old age would cause it to dry up.—A shinobi reaches a realm that only a handful can attain, by tormenting body and mind to their very limits. And you are their chief… Not until the day of your death will you reach completion.”
+“It is obvious. Your ambition is not so shallow that old age would cause it to dry up.—The realm of the shinobi is one that only the handful who torment their bodies and minds to the very limit can reach. And you are their chief, no less… Not until the day of your death will you reach completion.”
 
 “Hmm.”
 
@@ -304,7 +304,7 @@ Ultimately, what Abel had identified was the *craving* Olbart harbored.
 
 As the means of satisfying that craving, Abel had guessed he meant to seize the seat of the One, the ultimate distinction among the Nine Divine Generals, in whose ranks Olbart himself stood.—But it was an understandable mistake.
 
-An old man with the rank of First General, subordinates to lead as chief of the shinobi, and the ties accumulated over his long, long life—how could anyone realize that his desire was to leave his name in history as the shinobi who murdered the emperor, even if it meant casting aside everything he had gained in that life?
+An old man with the rank of First General, subordinates to lead as chief of the shinobi, and the ties that bound him, accumulated over his long, long life—how could anyone realize that his desire was to leave his name in history as the shinobi who murdered the emperor, even if it meant casting aside everything he had gained in that life?
 
 Arrogant, insolent, and self-centered, Abel showed not the slightest consideration for others. Even so, he was the Vollachian emperor—as the one occupying the imperial throne, he prioritized preserving his own life.
 
@@ -330,7 +330,7 @@ But—
 
 “————”
 
-Olbart had not so much as glanced at Al and Taritta’s hostility, though they had the power to act on it. But at the words of Subaru, now a little child, his gaze reacted.
+Olbart had not so much as glanced at Al and Taritta, though they had the means to act on their hostility. Yet it was the words of Subaru, now a little child, that drew Olbart’s gaze.
 
 Still holding his teacup in one hand, the old man stroked his chin with the other, turning to look at Subaru.
 
@@ -360,25 +360,25 @@ And the very *darkness* that even Abel’s perception had failed to penetrate un
 
 Al’s voice had stiffened in disbelief, and Olbart agreed with him, but Subaru pressed the old man.
 
-Honestly, he knew pushing further meant leaping into a danger zone, but even so, he could not stop.
+Truth was, Subaru knew that taking another step meant leaping straight into dangerous territory, and he still couldn’t stop.
 
 While Abel had prolonged his conversation with Olbart, Subaru, too, had been turning things over in his head.
 
 Since Olbart’s ambition was to murder the emperor, they could neither reveal Abel’s identity nor tell him that Chisha was the false emperor. Inevitably, the cards they could use in negotiation had vanished.
 
-In that situation, the means Subaru had devised to keep Olbart’s hand from stripping away Abel’s mask was a tactic diametrically opposed to the usual *negotiation*—
+In that situation, the means Subaru had devised to keep Olbart’s hand from stripping away Abel’s mask was a tactic that turned the usual way of *negotiating* on its head—
 
 —Namely, revealing Olbart’s hand instead of their own.
 
 “Our goal’s just what we told you in the castle keep yesterday. We’re gonna drag Emperor Vincent Vollachia, the man currently on the throne, down from his seat. That should line up with what you’re after, too.”
 
-“Hold on, hold on. Don’t go making me out to be some notorious traitor all on your own. Can’t let my guard down around you for a moment, boy. You’ll scare me into needing the toilet again.”
+“Hold on, hold on. Don’t go making me out to be some notorious traitor on your own say-so. Can’t let my guard down around you for a moment, boy. You’ll scare me into having to piss more often.”
 
 “But you’re not really denying it or trying to stop us. Even though you’re one of the First Generals, serving directly under the emperor.”
 
 Subaru pushed forward, trying to draw in the possible future that had caught at his fingertips.
 
-Of course, Olbart had become no less threatening, no less dangerous. Subaru knew perfectly well that one wrong move would turn this place into a bloody massacre.
+Of course, Olbart had become no less threatening, no less dangerous. Subaru knew perfectly well that one wrong move would turn this place into the scene of a bloody massacre.
 
 But he was certain this was the sort of conversation they could have only here and now.
 
@@ -390,7 +390,7 @@ Without that certainty, Olbart would not lose his temper in the middle of negoti
 
 For even if he was a beast of ambition without a shred of responsibility or loyalty, he would play his role as one of the Nine Divine Generals to the end, faithfully obeying the false emperor’s order to *keep his hands off*.
 
-“Well, His Excellency had war declared right to his face, and he told me not to lay a hand on you. I ain’t like Cufman, who gets hot under the collar the instant His Excellency’s involved. And thinking about what comes after, making an enemy of that fox girl in this city wouldn’t be smart, either.”
+“Well, His Excellency had war declared right to his face, and he told me not to lay a hand on you. I ain’t like Kafma, who gets hot under the collar the instant His Excellency’s involved. And thinking about what comes after, making an enemy of that fox girl in this city wouldn’t be smart, either.”
 
 As expected, even when he heard Subaru’s almost abusive assertions, Olbart made no move to use force.
 
@@ -402,7 +402,7 @@ And—
 
 “Good grief, there’s no talking to you lot. If this is how it’s gonna be, I’ll just have to throw up my hands and say there’s no point in talking any more.”
 
-Amid the others’ half-believing doubt, Abel was the first to take in the incredible claim.
+The others were still torn between belief and doubt, but Abel was the first to accept the incredible claim.
 
 Pierced by his stare, Olbart tossed aside his excuses as though they were too much trouble. He had never had any reason to make a desperate effort to get along with Subaru and the others here.
 
@@ -412,7 +412,7 @@ Naturally, that attitude heightened the tension in Al and the other fighters, bu
 
 “Guh… That may be true, but…”
 
-His nonaggression would be void if they made a move against him. At Olbart’s warning, Taritta’s cheeks stiffened, and her narrow eyes swept over Subaru and Medium.
+He would stay his hand only so long as they stayed theirs. At Olbart’s warning, Taritta’s cheeks stiffened, and her narrow eyes swept over Subaru and Medium.
 
 Seeing that, Olbart nodded with an “Ah,” as though he understood.
 
@@ -450,11 +450,11 @@ Abel had placed his own life on the scales. At his words, Olbart scratched his h
 
 “I would be willing to reveal how to pass beyond those flames.”
 
-Olbart’s expression underwent a change wholly distinct from all his deception until then.
+Olbart’s expression changed, a clean break from all the pretense up to that point.
 
 The old man raised his eyebrows and stared at the oni-masked Abel with unmistakable surprise. Abel, for his part, rose from his chair and stood there boldly.
 
-“The Yang Sword’s flames…”
+“The Yang Sword’s… flames…”
 
 Subaru did not know exactly what that meant.
 
@@ -486,7 +486,7 @@ He drew his bushy eyebrows together and brought the now almost cold tea to his l
 
 “Huh?”
 
-At the unexpected question, Subaru let out a foolish sound.
+The question caught Subaru off guard, and a foolish sound slipped out.
 
 But Medium immediately nodded with a “That’s riiight.” With her shrunken body, she pointed out the window at the imposing sight of Crimson Lapis Castle and said—
 
@@ -496,11 +496,11 @@ But Medium immediately nodded with a “That’s riiight.” With her shrunken b
 
 “——?”
 
-Subaru tilted his head, awed by Medium’s nerve in casually calling even that Yorna “-chan.”
+Subaru tilted his head, taken aback by Medium’s nerve in adding “-chan” even to Yorna’s name as if it were nothing.
 
 Olbart, meanwhile, seemed similarly disarmed. Turning his gaze toward Crimson Lapis Castle, where Medium was pointing, he murmured, “Well, now.”
 
-“Setting aside whether I’d actually go after His Excellency’s life, I’ll be honest, I am curious how to get past the Yang Sword that protects the Vollachian emperor.”
+“Whether or not I’d actually go after His Excellency’s life is another matter, but I’ll be straight with you, I’m curious how to get past the Yang Sword that protects the Vollachian emperor.”
 
 “—! Then…”
 
@@ -514,7 +514,7 @@ As Subaru was about to lean forward, Olbart thrust a finger in front of his nose
 
 Subaru had not been able to follow the movement at all, and it left him frozen in place.
 
-Olbart proposed a contest, offering some sort of condition.
+Olbart had led with talk of a contest, and now he was offering some sort of condition.
 
 Subaru could not be sure whether it would take the form he wanted, one that would avert their slaughter and improve their deadlocked situation, but—
 
@@ -524,7 +524,7 @@ Subaru could not be sure whether it would take the form he wanted, one that woul
 
 “————”
 
-“And since you lot have something I’ve decided I want, shinobi arts will be coming after you from now on, without even taking time out to sleep.”
+“And just so you know, since you lot have something I’ve decided I want, shinobi arts will be coming after you from now on, without even taking time out to sleep.”
 
 Olbart delivered that coldly, as though it were the obvious answer.
 
@@ -552,4 +552,4 @@ Then he said to Subaru and the others as they braced themselves—
 
 “————”
 
-“I often play it with the youngsters in my village. Nice and simple, eh?”
+“I often make a contest of it with the youngsters in my village. Nice and simple, eh?”
