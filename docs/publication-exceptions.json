@@ -1026,24 +1026,34 @@
       "source_path": "raws_jp/arc_7/arc07_ch058b_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch058b_final.md",
       "source_sha256": "adbd0b518f19349137ecc3c0c002bcf9973a40c68d0a7612aacf7f240c8a1d2f",
-      "output_sha256": "19df328587e6cf057913b021117fe2410e35445e0d824daecf30146311ccc4fe",
+      "output_sha256": "78bab623c6f36c016dc4fc08cb3260588d51a3b191050e24e69fa81c8fcf6682",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch058b-repair",
         "baseline_sha256": "de2feb78efa5d2ee285f3a55c2cf4ff86af75b4814a738c99a258b0f679da17e",
         "authorization": "User resumed authorized ongoing Arc7 source repair/retranslation plan on November 11, 2026.",
         "applied_utc": "2026-11-11T20:46:53.879560+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch058b",
+        "baseline_sha256": "19df328587e6cf057913b021117fe2410e35445e0d824daecf30146311ccc4fe",
+        "applied_utc": "2026-11-28T18:42:57.321711+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch059_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch059_final.md",
       "source_sha256": "3ebc85e28efa0fe5ffd070d758e4b0dfa32de0a6b47a8a11ffa11b67423dc147",
-      "output_sha256": "f746acb1c5cc3c3b101dcfc5a0e78e0ed7c6b872f37457563dfd875b88412484",
+      "output_sha256": "363f001f2b8e3981ff7142540e5c937cdd030ff158d415d32425498856414c06",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch059-repair",
         "baseline_sha256": "36512051a9b28276a6444da166601a2bf36bcdb725fa286f7bf3419fcd2e880e",
         "authorization": "User resumed authorized ongoing Arc7 source repair/retranslation plan on November 11, 2026.",
         "applied_utc": "2026-11-11T20:53:31.499062+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch059",
+        "baseline_sha256": "f746acb1c5cc3c3b101dcfc5a0e78e0ed7c6b872f37457563dfd875b88412484",
+        "applied_utc": "2026-11-28T18:44:10.800210+00:00"
       }
     },
     {
