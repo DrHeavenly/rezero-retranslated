@@ -3,6 +3,7 @@ import { getArcs } from "@/lib/chapters";
 import Genko from "@/components/Genko";
 import { ContinueLink } from "@/components/ReadingProgress";
 import { formatAbout } from "@/lib/readingStats";
+import { arcProgress, libraryStatus } from "@/lib/libraryStatus";
 
 const NUMBER_WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
 const say = (n: number) => NUMBER_WORDS[n] ?? String(n);
@@ -27,7 +28,7 @@ export default function LibraryPage() {
       </section>
 
       <div className="shell">
-        <p className="so-far">Arc 7 is finished, Arc 8 is in progress.</p>
+        <p className="so-far">{libraryStatus(arcs)}</p>
       </div>
 
       <section className="shell arcs" aria-labelledby="arcs-title">
@@ -48,7 +49,7 @@ export default function LibraryPage() {
                     <p id={`arc-${arc.arc}-meta`}>
                       {arc.chapterCount === 0
                         ? "Not translated yet."
-                        : <>{arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase())} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}, {formatAbout(arcWords)}</>}
+                        : <>{arcProgress(arc, say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase()))}, {formatAbout(arcWords)}</>}
                     </p>
                   </div>
                 </Link>

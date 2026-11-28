@@ -5,7 +5,6 @@ import Genko from "@/components/Genko";
    manuscript paper beside it carries one plain word for the page in Japanese. */
 const MARKS: Record<string, string> = {
   if: "もしも", // "what if"
-  compare: "比較", // "comparison"
   missing: "白紙", // "a blank page"
 };
 

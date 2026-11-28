@@ -2,9 +2,9 @@
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
 import type { LastRead } from "@/lib/readingProgress";
+import { SITE_ORIGIN } from "@/lib/site";
 
 interface Passage { text: string; paragraph?: string }
-const PUBLIC_ORIGIN = "https://rezero-retranslated.vercel.app";
 
 /** Copies a report locally. There is no submission endpoint or repository link. */
 export default function PassageReport({ href, title, kindLabel, context }: LastRead) {
@@ -61,7 +61,7 @@ export default function PassageReport({ href, title, kindLabel, context }: LastR
     dialog.current?.showModal();
   }
 
-  const url = `${PUBLIC_ORIGIN}${href}${paragraph ? `#${paragraph}` : ""}`;
+  const url = `${SITE_ORIGIN}${href}${paragraph ? `#${paragraph}` : ""}`;
   const report = `${context}, ${kindLabel}: ${title}\n${url}\n\nPassage:\n${passage.trim()}\n\nIssue:\n${note.trim()}`;
 
   async function copyReport(event: FormEvent<HTMLFormElement>) {

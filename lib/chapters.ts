@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS } from "@/lib/arcs";
+import { arcFullTitle, arcName, arcNameJa, arcShortTitle, LIBRARY_ARCS, ONGOING_ARCS } from "@/lib/arcs";
 import { isPublishedFinal, publicationSourcePath } from "@/lib/publicationGate";
 import { countWords } from "@/lib/readingStats";
 
@@ -45,7 +45,13 @@ export interface ArcSummary {
   /** The arc's Japanese title, e.g. "狼の国" */
   nameJa?: string;
   chapterCount: number;
+  /** Main chapters in the arc's raws, including A/B variants. */
+  rawCount: number;
   /** Every main chapter in the arc's raws has a published translation. */
+  caughtUp: boolean;
+  /** The Japanese arc is still being serialized. */
+  ongoing: boolean;
+  /** Caught up with an arc whose Japanese has finished. */
   complete: boolean;
   entries: ChapterEntry[];
 }
@@ -260,6 +266,8 @@ export function getArcs(): ArcSummary[] {
     .map((arc) => {
       const entries = byArc.get(arc) ?? [];
       const raws = rawChapterCount(arc);
+      const caughtUp = raws > 0 && entries.filter((e) => e.kind === "chapter").length >= raws;
+      const ongoing = ONGOING_ARCS.has(arc);
       return {
         arc,
         arcSlug: entries[0]?.arcSlug ?? String(arc).padStart(2, "0"),
@@ -268,7 +276,10 @@ export function getArcs(): ArcSummary[] {
         name: arcName(arc),
         nameJa: arcNameJa(arc),
         chapterCount: entries.length,
-        complete: raws > 0 && entries.filter((e) => e.kind === "chapter").length >= raws,
+        rawCount: raws,
+        caughtUp,
+        ongoing,
+        complete: caughtUp && !ongoing,
         entries,
       };
     });

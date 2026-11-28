@@ -8,6 +8,7 @@ import Genko from "@/components/Genko";
 import ChapterToc from "@/components/ChapterToc";
 import { SOURCE_WORK_URL } from "@/lib/source";
 import { formatAbout, formatWords } from "@/lib/readingStats";
+import { arcProgress } from "@/lib/libraryStatus";
 
 export function generateStaticParams() {
   return getArcs().map((arc) => ({ arc: arc.arcSlug }));
@@ -20,7 +21,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { arc: arcParam } = await params;
   const arc = getArcBySlug(arcParam);
-  return { title: arc ? arc.title : "Arc" };
+  if (!arc) return { title: "Arc" };
+  const description = arc.chapterCount
+    ? `${arc.title}, from the Re:Zero web novel, in English. ${arcProgress(arc)}.`
+    : `${arc.title}, from the Re:Zero web novel. Not translated yet.`;
+  const url = `/arc/${arc.arcSlug}`;
+  return { title: arc.title, description, alternates: { canonical: url }, openGraph: { title: arc.title, description, url } };
 }
 
 export default async function ArcPage({ params }: { params: Promise<{ arc: string }> }) {
@@ -52,7 +58,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
             <h1>{arc.name ?? arc.shortTitle}</h1>
             <p className="arc-facts">
               {arc.chapterCount > 0
-                ? `${arc.complete ? `Complete in ${arc.chapterCount} chapters` : `${arc.chapterCount} ${arc.chapterCount === 1 ? "chapter" : "chapters"} so far`}. ${formatWords(words)}, ${formatAbout(words)} of reading.`
+                ? `${arcProgress(arc)}. ${formatWords(words)}, ${formatAbout(words)} of reading.`
                 : "Nothing from this arc is translated yet."}
             </p>
             <div className="hero-actions">

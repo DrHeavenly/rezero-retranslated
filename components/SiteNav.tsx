@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import SearchPalette from "@/components/SearchPalette";
 import type { SearchItem } from "@/lib/chapters";
 
-const tabs = [
+const TABS = [
   { href: "/", label: "Library" },
   { href: "/if", label: "IF routes" },
   { href: "/about", label: "About" },
@@ -17,7 +17,8 @@ function isActive(pathname: string, href: string) {
   return pathname === href || pathname.startsWith(`${href}/`);
 }
 
-export default function SiteNav({ index }: { index: SearchItem[] }) {
+/** `showIf` is false while no IF route is published, so the nav doesn't lead to an empty page. */
+export default function SiteNav({ index, showIf }: { index: SearchItem[]; showIf: boolean }) {
   const pathname = usePathname();
   const [searchOpen, setSearchOpen] = useState(false);
 
@@ -39,6 +40,7 @@ export default function SiteNav({ index }: { index: SearchItem[] }) {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, [index.length]);
 
+  const tabs = showIf ? TABS : TABS.filter((tab) => tab.href !== "/if");
   const links = tabs.map(({ href, label }) => (
     <Link key={href} href={href} className="nav-link" aria-current={isActive(pathname, href) ? "page" : undefined}>{label}</Link>
   ));

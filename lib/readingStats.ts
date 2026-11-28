@@ -52,3 +52,21 @@ export function formatAbout(words: number): string {
   const hours = Math.round(minutes / 60);
   return hours === 1 ? "about an hour" : `about ${hours} hours`;
 }
+
+/**
+ * The opening of a chapter as plain text, cut at a word boundary near `max`
+ * characters, for meta descriptions and link previews.
+ */
+export function excerpt(markdown: string, max = 160): string {
+  const text = markdown
+    .split(/\n\s*\n/)
+    .map((block) => block.replace(/<[^>]+>/g, "").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/[*_`#>~]|\\/g, "").replace(/\s+/g, " ").trim())
+    // Skip scene breaks and wordless lines such as “————”.
+    .filter((block) => /\p{L}/u.test(block))
+    .join(" ")
+    .replace(/^[—–\s]+/, "");
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max + 1);
+  const space = cut.lastIndexOf(" ");
+  return `${cut.slice(0, space > max * 0.6 ? space : max).replace(/[,;:—–\s]+$/, "")}…`;
+}

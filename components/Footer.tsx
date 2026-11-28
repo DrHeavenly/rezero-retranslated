@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { SOURCE_WORK_URL } from "@/lib/source";
+import { getIfStories } from "@/lib/ifStories";
 
 export default function Footer() {
   return (
@@ -9,7 +10,7 @@ export default function Footer() {
         <nav aria-label="Footer">
           <ul>
             <li><Link href="/">Library</Link></li>
-            <li><Link href="/if">IF routes</Link></li>
+            {getIfStories().length > 0 && <li><Link href="/if">IF routes</Link></li>}
             <li><Link href="/about">About</Link></li>
             <li><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">The Japanese original<span className="sr-only"> (opens in a new tab)</span></a></li>
           </ul>

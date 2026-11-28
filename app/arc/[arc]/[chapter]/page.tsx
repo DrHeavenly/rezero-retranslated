@@ -12,7 +12,7 @@ import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
 import ReadingPositionRecorder from "@/components/ReadingPosition";
 import PassageReport from "@/components/PassageReport";
 import Genko from "@/components/Genko";
-import { formatMinutes } from "@/lib/readingStats";
+import { excerpt, formatMinutes } from "@/lib/readingStats";
 
 export function generateStaticParams() {
   return getAllChapters().map((entry) => ({ arc: entry.arcSlug, chapter: entry.slug }));
@@ -25,7 +25,19 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { arc, chapter } = await params;
   const entry = getChapter(arc, chapter);
-  return { title: entry ? entry.heading : "Chapter" };
+  if (!entry) return { title: "Chapter" };
+  const description = excerpt(entry.body);
+  const url = `/arc/${entry.arcSlug}/${entry.slug}`;
+  const title = `${entry.title} (${arcShortTitle(entry.arc)}, ${entry.kindLabel})`;
+  const image = { url: `/arc/${entry.arcSlug}/opengraph-image`, width: 1200, height: 630, alt: `${arcFullTitle(entry.arc)}, with its Japanese title on manuscript paper` };
+  return {
+    title,
+    description,
+    alternates: { canonical: url },
+    // Setting openGraph here drops the arc's inherited image, so name it again.
+    openGraph: { title, description, url, type: "article", images: [image] },
+    twitter: { images: [image] },
+  };
 }
 
 export default async function ChapterPage({

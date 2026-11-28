@@ -1,6 +1,12 @@
 /** Canonical project arc titles and the library sections opened for this edition. */
 export const LIBRARY_ARCS = [7, 8, 9, 10] as const;
 
+/**
+ * Arcs still being serialized on Syosetu. Translating every raw on disk makes
+ * such an arc caught up, not complete. Remove an arc once its last chapter is out.
+ */
+export const ONGOING_ARCS: ReadonlySet<number> = new Set([10]);
+
 const ARC_NAMES: Record<number, string> = {
   1: "The Tumultuous First Day", // 怒涛の一日目
   2: "The Turbulent Week", // 激動の一週間

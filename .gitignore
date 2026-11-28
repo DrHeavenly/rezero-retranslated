@@ -47,3 +47,6 @@ __pycache__/
 
 # One local brief for the next session; see the handoff skill.
 /handoff.md
+
+# Playwright output
+/test-results/
