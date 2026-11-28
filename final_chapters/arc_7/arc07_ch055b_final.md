@@ -1,40 +1,40 @@
 # Chapter 55B — Walled City Rhapsody
 
-—Time turns back slightly before the raid of the winged beings.
+—Time turns back a little, to just before the winged beings attacked.
 
-“Uuh~, I messed up again… I really am no good at all…”
+“Uuh~, I have failed again… I really am no good at all…”
 
 Slowly shaking his head crowned with wavy peach-colored hair, a single boy walked down the street.
 
-Baring his white legs in short-hemmed trousers was the boy who had come out of the largest mansion in the city—Schult. Wearing a glum face, Schult let out a sigh, clenching and opening his slender, soft hands that lacked any sturdiness at all.
+The boy who had come out of the city’s largest mansion, his pale legs showing below his short trousers—that was Schult. Wearing a glum face, Schult let out a sigh, clenching and opening his slender, soft hands that lacked any sturdiness at all.
 
 Though still young, Schult had already decided upon a single lifelong mistress for himself.
 
-Born in a poor village, Schult had been cast out of his home as one less mouth to feed under the heavy tax levy that year, and ought to have starved to death by the roadside. Gnawing on mud from hunger and thirst, when that had nearly become the final meal of his life, what had saved Schult was a dazzling sun passing by—.
+Born in a poor village, Schult had been cast out of his home as one less mouth to feed under the heavy tax levy that year, and ought to have starved to death by the roadside. Hungry and thirsty, he had gnawed on mud, and it would have been the last meal of his life if he hadn’t been saved by a dazzling sun that happened to pass that way—
 
-Saved by that way of life that seemed ready to scorch the entire world to ash, the current Schult existed today.
+It was that way of life, as though it might burn the whole world to ash, that had saved Schult and made him who he was today.
 
 For that very reason, Schult truly wished from the bottom of his heart to dedicate everything he possessed now, and everything he would ever come to possess, to serving the mistress to whom he owed such a great debt.
 
-And yet—,
+And yet—
 
 “Not being able to be of any use at all makes me hate myself…”
 
 Letting out a deep sigh—exhaling even that sigh more weakly than an average person due to his lung capacity—Schult felt his head, chest, and heart ache all together at his own inadequacy.
 
-Just a short while ago as well, he had rushed about trying to fulfill the role ordered by his precious mistress, only to fail.
+Just a short while ago as well, he had rushed about trying to fulfill the duty his beloved mistress had assigned him, only to fail.
 
 Even though it was the simple task of drawing hot water in the bathhouse, between letting the water overflow and mishandling the magic ore used to heat the bath, it had turned into complete chaos.
 
-Having caused trouble for Rem, who had only served Priscilla for a few days and had a bad leg on top of that, this time around he was thoroughly disgusted with his own patheticness.
+Having caused trouble for Rem, who had only recently entered Priscilla’s service and had a bad leg on top of that, this time he was utterly fed up with how useless he was.
 
 “Both Priscilla-sama and Al-sama tell me that I do not need to be in a hurry to change, however…”
 
-He was happy about the feelings behind gentle Priscilla and broad-minded Al comforting him like that.
+The warmth behind those words of comfort from kind Priscilla and broad-minded Al made him happy.
 
 Yet Schult hated himself for being unable to give anything back to the two of them. On that point, he felt that Heinkel, who interacted with Schult from a different perspective than those two, understood how he felt.
 
-Heinkel was also the one who had told him that the way of practicing the sword he had been taught by Al was unsuited to Schult, and had taught him a different way to do it. Thanks to that, he felt as though the spot on his arm where a bicep would be had grown just a tiny bit firmer than before.
+Heinkel was also the one who had told him that the way of practicing the sword he had been taught by Al was unsuited to Schult, and had taught him a different way to do it. Thanks to that, he felt as though the spot on his arm where his biceps would bulge had grown just a tiny bit firmer than before.
 
 “Rather than Al-sama’s method of taking ten whole days off after practicing swings for a single day, Heinkel-sama’s method of continuing every day suited me much better. Because I do not want to disappoint Al-sama, I cannot tell Al-sama that, however…”
 
@@ -46,31 +46,31 @@ Right about now, in the bathhouse where the hot water had been drawn anew, Rem w
 
 “She is just like Yae-sama. …I wonder if Yae-sama is doing well…”
 
-Suddenly surfacing in Schult’s mind was a cheerful, bright maid named Yae Tenzen, who had previously worked under Priscilla.
+Suddenly surfacing in Schult’s mind was a lively, cheerful maid named Yae Tenzen, who had previously worked under Priscilla.
 
 In charge of tending to Priscilla’s personal needs, always chatting happily with Al, and kind to Schult as well, she had been someone Schult liked very much.
 
-One day, however, apparently due to a misfortune in her family, she had suddenly quit her job at the mansion and returned to the countryside. Schult had not even had time to say goodbye, and had felt terribly lonely. According to Al, who had seen her off at the end, she had told him to give Schult her regards.
+One day, however, apparently because there had been a death in her family, she had suddenly quit her job at the mansion and returned to the countryside. Schult had not even had time to say goodbye, and had felt terribly lonely. According to Al, who had seen her off at the end, she had apparently asked him to give Schult her regards.
 
 Perhaps Rem would become Yae’s successor as Priscilla’s personal attendant.
 
-If the kind, hardworking Rem were to become that, Schult too would be very happy. She got along well with Priscilla, and surely Rem would enjoy it as well.
+If kind, hardworking Rem took Yae’s place, Schult would be very happy too. She got along well with Priscilla, and surely Rem would enjoy it as well.
 
-Above all—,
+Above all—
 
 “Because when we are together with Priscilla-sama, everyone is brimming with happiness.”
 
-None other than his own personal experience made Schult attest to the greatness of Priscilla’s existence.
+It was Schult’s own firsthand experience that made him say how much Priscilla’s presence meant.
 
-Perhaps because she was at an age with many worries, Rem too was often lost in melancholy thought. Surely the sun named Priscilla would dazzle and clear away even such a dark, troubled face.
+Perhaps because she was at an age with many worries, Rem too was often lost in melancholy thought. Surely the sun that was Priscilla would shine bright enough to lift the gloom from even that troubled face.
 
 “Ah, Shu came.”
 
-“Mumu! Indeed!”
+“Hmm! Indeed!”
 
 Holding such thoughts in his chest as he bobbed his head up and down, Schult stopped in his tracks. The reason was that he had heard a familiar voice and seen someone pointing at him right in front of him.
 
-Directly in front of Schult as he walked down the street, pointing this way, was a young girl with the tips of her black hair dyed peach-pink. Accompanying the girl beside her was a young man, who let out a bright “My, my!” upon noticing Schult and the girl spotting each other.
+Directly in front of Schult as he walked down the street, pointing this way, was a young girl with the tips of her black hair dyed peach-pink. The girl had a young man at her side. When he noticed that she and Schult had spotted each other, he exclaimed brightly, “My, my!”
 
 “Why, if it isn’t butler-kun standing there. That Princess-kun isn’t with you today, I see.”
 
@@ -96,7 +96,7 @@ Both of them were admirable people who had their own firm ground to stand upon.
 
 Putting his hands on his hips, Flop opened his mouth wide and burst into hearty laughter. Watching Flop’s bright attitude like that made Schult feel his own spirits brightening up as well.
 
-Just like Priscilla, Flop too was a sun-like person who brightened up everyone around him. Surely all sorts of colorful flowers bloomed in abundance around Flop.
+Just like Priscilla, Flop too was a sun-like person who brightened up everyone around him. Surely flowers would bloom in profusion around Flop, in all sorts of colors.
 
 “You are like the prince of a flower field.”
 
@@ -110,13 +110,13 @@ However, Utakata narrowed her round eyes and shook her head side to side, not lo
 
 “Uu had free time. Was getting bored playing with Fu too, so Uu’ll listen to Shu’s worry.”
 
-“So she says. Whoops, please don’t think of it as just killing boredom, if you please. Any worry is a grave matter to the person worrying over it. So I’ll listen to it properly, I tell you.”
+“So she says. Whoops, don’t take this as just a way to pass the time, if you please. Any worry is a grave matter to the person worrying over it. So I’ll listen to it properly, I tell you.”
 
 Thumping his not-particularly-sturdy chest like that, Flop led Schult and Utakata over to the side of the road, toward the curbstone of a flowerbed there.
 
-And so the three of them sat their backsides down on the curbstone and began to talk as they felt the breeze.
+And so the three of them settled their backsides on the curbstone and began to talk as they felt the breeze.
 
-Schult’s worry, as mentioned earlier, was the problem of his own inadequate self.
+As already mentioned, what worried Schult was his own inadequacy.
 
 For Priscilla’s sake, he wanted to become someone capable of doing much, much more, and yet.
 
@@ -126,13 +126,13 @@ For Priscilla’s sake, he wanted to become someone capable of doing much, much 
 
 “Phi-lo-so-phy… Is that what it is…”
 
-At the smiling Flop’s reply, Schult braced himself at the scent of an academic subject he had not studied.
+Flop’s smiling reply sounded like it might involve a subject Schult hadn’t studied, and he braced himself.
 
 Would he be unable to obtain an answer to his worry without understanding this “philosophy”? If so, he was fully prepared to study that philosophy as well.
 
 “Uu became Uu ’cause Ma gave birth to Uu.”
 
-“Ma? Who is…”
+“Ma, you say? Would that be…”
 
 “Uu’s mother! Was close friends with Ta. But she stabbed herself and died.”
 
@@ -146,7 +146,7 @@ Though her attitude showed she did not mind it, Schult, who had been told someth
 
 “Was harder on Ta than on Uu. Mi and everyone raised Uu, so Uu’s totally fine. Grew up like this.”
 
-“True enough, Miss Utakata has certainly grown up very splendidly indeed. Surely your mother is delighted about that as well.”
+“True enough, you’ve certainly grown up splendidly, Miss Utakata. Surely your mother is delighted about that as well.”
 
 “——? Ma’s dead, so she doesn’t get delighted. Fu’s saying weird stuff.”
 
@@ -162,13 +162,13 @@ At that reaction from Utakata, Flop quietly narrowed his blue eyes,
 
 “…Is that so.”
 
-Speaking the first half in his usual tone, Flop lowered the pitch of his voice just slightly for the second half. Lowering his eyes at that reply, Schult once again keenly felt how no-good he was.
+Flop spoke in his usual tone at first, but his voice grew just a little quieter in the second half. Lowering his eyes at that reply, Schult once again keenly felt how no-good he was.
 
 He had ended up asking something terribly insensitive to both Utakata and Flop.
 
 Even for Schult, if someone asked him about the family who had abandoned him, he would not be able to give an answer that made the asker very happy. He really ought to think things through more before asking.
 
-“No need to blame yourself like that, butler-kun. You can learn from here on out. In fact, that leads right into the continuation of my answer from a moment ago.”
+“No need to blame yourself like that, butler-kun. You can learn from here on out. In fact, that leads right into the rest of my answer from a moment ago.”
 
 “Your answer from a moment ago… the one about it being the same answer as Utakata-sama’s?”
 
@@ -176,7 +176,7 @@ Even for Schult, if someone asked him about the family who had abandoned him, he
 
 Spreading both arms wide, Flop laughed as though showing off his current self.
 
-Both that cheerful smile and that reassuring tone of voice were precious things connected to what made Flop who he was. Had those been cultivated through the influence of others as well?
+Both that cheerful smile and that reassuring tone of voice were important parts of what made Flop himself. Had those been cultivated through the influence of others as well?
 
 “Long ago, my sister and I lived in a truly dreadful environment. It was an institution that gathered and raised orphans, you see, but the meals were scarce, we weren’t paid a coin even when we worked, and the adults at that institution would immediately beat the children at the slightest provocation. A dreadful place, I tell you.”
 
@@ -188,11 +188,11 @@ Both that cheerful smile and that reassuring tone of voice were precious things 
 
 “Hahaha, that might have been one idea! However, that isn’t how it turned out.”
 
-To Flop’s harsh past, Schult too agreed with the fire-attack plan Utakata proposed. Yet Flop, who laughed at the pair’s answer, had already moved past that history.
+Hearing what Flop had been through, Schult was with Utakata on burning the place down. Yet Flop, who laughed at the pair’s answer, had already moved past that history.
 
 Just how on earth had he moved past that history—?
 
-“Well, it was through the help of an outsider. There was a benefactor who saved us, you see. Though that person is the family of my sister and me who has already passed away.”
+“Well, it was through the help of an outsider. There was a benefactor who saved us, you see. That was our family, my sister’s and mine, though they’ve already passed away.”
 
 “…You were saved by someone. That was truly wonderful.”
 
@@ -200,25 +200,25 @@ Just how on earth had he moved past that history—?
 
 “I understand. …Because I too was saved by Priscilla-sama.”
 
-Gently placing a hand against his own chest, he felt at his fingertips the fact that his body was no longer nothing but skin and bones. That was proof of what Schult had been given by Priscilla up to this very day.
+He laid a hand gently on his own chest and could feel with his fingertips that he was no longer all skin and protruding bones. That was proof of what Schult had been given by Priscilla up to this very day.
 
 The sturdier, stronger, livelier, and more admirable Schult became, the more he could prove that Priscilla’s action on that day had not been a mistake. It would keep Priscilla from having any regrets as well.
 
 At that shine in Schult’s red eyes, Flop gave a small laugh,
 
-“Broadly speaking, I held a very similar feeling myself. So I’m right in the middle of doing my best to fulfill a big goal of my own, too. The road is quite steep, but I intend to keep at it without giving up.”
+“By and large, I felt much the same way. So I’m right in the middle of doing my best to fulfill a big goal of my own, too. The road is quite steep, but I’d like to keep at it without giving up.”
 
-“I want you to never give up! Ah! However, I would like you to tell me a little more concretely. How are you doing your best, Flop-sama?”
+“I want you to never give up! Ah! However, I would like you to be a little more specific. How are you working toward your goal, Flop-sama?”
 
-“Mhm, let’s see. I gave it various thoughts, but… here, rather than myself, let’s talk about my younger sister. About my lively sister who’s taller than me and skilled in a fight.”
+“Mhm, let’s see. I’ve thought about it a few different ways, but… here, rather than myself, let’s talk about my younger sister. About my lively sister who’s taller than me and skilled in a fight.”
 
 “Ooh, indeed!”
 
 Flop holding his hand high up in the air was likely because the sister in question was just that tall of a person.
 
-While this was not the first time he had heard stories about his sister from Flop like this, Schult had never met her in person. Because when he had come to Guaral together with Heinkel to reunite with Priscilla, Flop’s sister had already set off for another place.
+Schult had heard Flop talk about his sister like this before, but he had never met her in person. By the time he and Heinkel arrived in Guaral to rejoin Priscilla, Flop’s sister had already set off for another place.
 
-In any case—,
+In any case—
 
 “Middy’s big and strong. Mi was impressed too.”
 
@@ -226,11 +226,11 @@ In any case—,
 
 “In order to grow strong… is that so! I respect that!”
 
-Surely she had striven positively, without losing her drive to improve, in order to grow strong.
+Surely she had worked to grow strong, keeping a positive outlook and never losing her drive to improve.
 
-Continuing to work hard without losing heart might be the secret to improving, Schult tried to take to heart. However, Flop shrugged his shoulders with a “Wait, wait.”
+Perhaps the secret to getting better was to keep working without losing heart. That was the lesson Schult was about to take away. However, Flop shrugged his shoulders with a “No, no.”
 
-“You’d think so, right? Hold your horses, though! The reason Medium grew strong was actually a slightly more negative reason, you see.”
+“You’d think so, right? But here’s the twist! Medium grew strong for a slightly more negative reason, you see.”
 
 “N-negative? What do you mean by that?”
 
@@ -240,13 +240,13 @@ Softening the corners of his eyes, Flop spoke thus as he looked back fondly on t
 
 Schult was bewildered by the gap between his calm manner of speaking and the content of what was being told. Even if she had stroked his injuries from being beaten, he could not see how that connected to being a catalyst for growing strong.
 
-“Being beaten is awful. However, when your younger sister was gently stroking those injuries, what were you doing, Flop-sama?”
+“I am so sorry you were beaten. However, when your younger sister was gently stroking those injuries, what were you doing, Flop-sama?”
 
-“Me? I was smiling. I was happy about Medium’s feelings, and if I didn’t smile, Medium, whom I had shielded, would have worried herself sick over it, after all.”
+“Me? I was smiling. I was touched that Medium cared, and if I didn’t smile, Medium, whom I had shielded, would have worried herself sick over it, after all.”
 
 “————”
 
-“So the very first time I couldn’t shield her completely and she got beaten by an adult herself, Medium was shocked from the bottom of her heart. When an injury from being beaten gets stroked, it hurts, you know. It doesn’t heal it, or make the pain go away. Most regrettably.”
+“So the very first time I couldn’t shield her completely and she got beaten by an adult herself, Medium was shocked to the core. When an injury from being beaten gets stroked, it hurts, you know. It doesn’t heal it, or make the pain go away. Most regrettably.”
 
 Slowly shaking his head side to side, Flop answered thus with a lonely look.
 
@@ -254,7 +254,7 @@ Hearing Flop’s answer, even the slow-witted Schult finally understood what he 
 
 “If hurting sucks, only thing to do is not get beat up. Middy thought that?”
 
-“Well, that’s how it is! Even if she is my own sister, it was a very simple and good answer. Thanks to that, Medium grew strong for us, making our travels as brother and sister safe!”
+“Well, that’s how it is! I may be her brother, but I think that was a very simple, good answer. Thanks to that, Medium grew strong for us, making our travels as brother and sister safe!”
 
 The sight of Flop laughing exaggeratedly like that looked slightly different to Schult now.
 
@@ -266,7 +266,7 @@ Rather than merely bright, he looked proud. Surely, from the bottom of his heart
 
 As Schult clenched his small fists tight, Flop gave him his stamp of approval with a smile.
 
-Listening to that exchange between the pair, Utakata looked at Schult with a “Shu?”,
+Listening to that exchange between the pair, Utakata looked at Schult and said, “Shu?”
 
 “If Shu wants to get strong, practice together with Uu? Bow practice.”
 
@@ -282,9 +282,9 @@ Showing Schult the bow slung across her back, she said,
 
 “I would like to meet that Ta-sama as well. Why do you want to become a master of the bow and arrow, Utakata-sama?”
 
-“Ma said so. So Uu can kill a traveler with a bow and arrow.”
+“Ma said so. A traveler, so Uu can kill one with a bow and arrow.”
 
-“I see. …What!?”
+“I see. …Do I!?”
 
 Given an answer far more extreme than he had expected, Schult’s comprehension lagged for a moment.
 
@@ -298,9 +298,9 @@ It had sounded like she said *to kill a traveler*, yet what on earth did that me
 
 “Fu?”
 
-Suddenly, Flop’s expression changed, a sharp voice calling out to Schult and Utakata. As Schult’s shoulders jumped at that intensity, Flop’s arm gripped his shoulder tight.
+Suddenly, Flop’s expression changed, a sharp voice calling out to Schult and Utakata. Schult’s shoulder jerked at the force of his voice, and Flop grabbed it tight.
 
-And pulling Schult and Utakata—who were sitting on the curbstone—close to him, Flop shouted:
+And drawing Schult and Utakata close to him where they sat on the curbstone, Flop shouted:
 
 “The sky is looking dangerous! Let’s hurry and run!”
 
@@ -312,15 +312,15 @@ Present there were the de facto commanders of the military forces stationed in t
 
 Originally dispatched to the city, and having joined the banner of Priscilla—or to be precise, the man named Abel—upon the capture of the walled city, were Second General Zikr Osman and his subordinates.
 
-And though fewer in number than the Imperial soldiers, possessing individual strength never to be underestimated were the jungle hunting tribe, the People of Shudraq, and the acting chieftain leading them, Mizelda.
+Fewer in number than the Imperial soldiers, but with no one among them to be taken lightly, were the jungle hunters known as the People of Shudraq, and with them was their acting chieftain, Mizelda.
 
 When Heinkel had made his way over to City Hall, those two had already been sitting face-to-face right in the middle of discussing what lay ahead.
 
 As for Priscilla’s prophecy-like talk of an omen, while Heinkel did not think she possessed the power to foresee the future, he knew better than to underestimate the insight possessed by transcendent beings like her.
 
-Not limited to Priscilla, those who bore special power or destiny had a different eye level from ordinary people.
+And it wasn’t just Priscilla. People who bore a special power or destiny had a different eye level from ordinary people.
 
-A difference in eye level meant a difference in the scenery they could see. Ordinary people—no, mediocre people—could never see eye to eye with those who could see further into the distance, perceiving things invisible to ordinary people.
+A difference in eye level meant a difference in the view. Ordinary people—no, mediocre people—could never see eye to eye with those who could see further into the distance, perceiving things invisible to ordinary people.
 
 Heinkel had learned that lesson the hard way over his forty-some years of life.
 
@@ -328,29 +328,29 @@ Therefore, he did not reject what she said out of hand simply because he himself
 
 That was the reason he had not brushed Priscilla’s words aside and had made his way over to City Hall.
 
-And then—,
+And then—
 
 “————”
 
-Outside the window, the first to notice the abnormality had been Mizelda, who gave a snort and wore the face of someone whose intuition had been pricked.
+Mizelda was the first to notice something amiss outside the window. She gave a snort and looked as if she’d sensed something.
 
 The former chieftain of the Shudraq, who had apparently lost one of her legs during the battle to capture the walled city. Having lost her right leg below the knee, she had attached a rod like the tip of a staff to serve as a substitute leg.
 
 Because the sound of the staff tapping rang out with every step she took, that same sound echoed when she spun around like that.
 
-The instant the striking beauty of Mizelda’s strong-eyed profile tensed, Heinkel and Zikr, who were present, instantaneously sensed the abnormality and looked in the exact same direction.
+The moment Mizelda’s beautiful profile tightened, her gaze piercing, Heinkel and Zikr immediately knew something was wrong and looked the same way.
 
 And seeing the flock of black dots surging in from the distant sky, Zikr murmured:
 
-“—A flock of flying dragons.”
+“—Flying dragons, a whole flock.”
 
-“—Hk! Zikr! Alert the men! I shall mobilize the Shudraq!”
+“—Hk! Zikr! Alert the soldiers! I’ll mobilize the Shudraq!”
 
 Immediately after, grasping the danger of the situation, Mizelda slapped Zikr’s round shoulder aside and kicked hard off the floor with tremendous momentum, bolting from the rooftop of City Hall.
 
 Even so, she had only recently lost one of her legs. Rather than leaping out the window, she bounded down the stairs in a great hurry to head outside.
 
-Swept up in her momentum, Zikr too sharpened his usually gormless features,
+Swept up in her momentum, Zikr let his usually blank look sharpen, then called out.
 
 “Ring the bells! Enemy attack! Coming from the sky!”
 
@@ -360,15 +360,15 @@ After taking in all of their reactions, Heinkel too rested a hand on the sword a
 
 “Heinkel-dono! What of Priscilla-dono…”
 
-“Miss Priscilla’s at the mansion. She read that something was gonna happen. She’ll start moving soon enough.”
+“Miss Priscilla’s at the mansion. She reckoned something was gonna happen. She’ll start moving soon enough.”
 
 Answering Zikr as the man turned back, Heinkel fixed his eyes on the enemy silhouettes in the sky.
 
-Having visibly grown darker and larger in a matter of mere tens of seconds, they were closing in on the city at tremendous speed. There was no longer a single moment to spare.
+Having grown visibly darker and larger in only a few dozen seconds, they were closing in on the city at tremendous speed. There was no longer a single moment to spare.
 
 “Assuming it’s an enemy attack, any idea who the attacker is?”
 
-“——. That number of flying dragons is far from ordinary. Even the imperial capital could not mobilize flying dragon riders on that scale… That being the case, there is only one possibility.”
+“——. That number of flying dragons is far from ordinary. As for a force that could mobilize that many flying dragon riders, even in the imperial capital… That being the case, there is only one possibility.”
 
 “I’m asking you what that possibility is!”
 
@@ -388,37 +388,37 @@ Even regarding the supreme military strength possessed by the Empire, the Nine D
 
 Every last one of them was reportedly a peerless warrior worth a thousand men who possessed extraordinary strength, and in the Kingdom, the only ones who could trade blows with them head-on were its supreme military forces, starting with Commander Marcos of the Royal Guard.
 
-Aside from them, of course, there was the Kingdom’s strongest, the Sword Saint, however—,
+And of course there was the strongest in the Kingdom, the Sword Saint, but—
 
-“Word is they’ve got an outrageous bastard who can go toe-to-toe with Reinhard, ain’t they…”
+“Word is they’ve got some freak who can go toe-to-toe with Reinhard, don’t they…”
 
 He had heard that the strongest swordsman of the Vollachian Empire was a powerhouse who did not fall short of Reinhard.
 
-Naturally, there were likely differences in strength even among the Nine Divine Generals, yet having an existence who shared the same title as a monster like that come attacking was nothing short of a nightmare to Heinkel.
+Naturally, there were likely differences in strength even among the Nine Divine Generals, yet coming under attack by someone who shared a title with a monster like that was nothing short of a nightmare to Heinkel.
 
 To begin with, Heinkel had never had the slightest intention of coming to the Empire.
 
 Priscilla had arbitrarily decided to head for Vollachia on her own, and he had simply been dragged along into tagging after her. He had zero interest in the survival of this walled city, either.
 
-However—,
+However—
 
 “I can’t afford to ruin Miss Priscilla’s mood… Even if Miss Priscilla becomes king, it won’t mean a damn thing if I’ve been chased away.”
 
 Capricious and ultimately impossible to read was Priscilla.
 
-By whatever whim of the wind, she was keeping Heinkel on hand right now, yet unless he demonstrated his usefulness, he risked being tossed out empty-handed.
+By some whim of hers, she was keeping Heinkel around for now, but unless he demonstrated his usefulness, he risked being tossed out empty-handed.
 
 That alone must never happen. Because by now, it was fair to say Priscilla was the sole person holding the thread to which Heinkel clung.
 
 “Got no time to stand around jabbering. We’re driving off the flock of flying dragons. Zikr, you stay here and direct the whole force!”
 
-“That is my intention, however, what will you do, Heinkel-dono?”
+“That is my intention, but what will you do, Heinkel-dono?”
 
 “—I’ll do as I please.”
 
 Unlike Zikr and Mizelda, Heinkel had neither soldiers nor comrades to lead.
 
-Even supposing he did, Heinkel’s title as Vice-Commander of the Royal Guard was purely ornamental. He had learned the basics of troop command only in the distant past, and in the first place, no one would listen to Heinkel’s orders anyway.
+Even supposing he did, Heinkel’s title as Vice-Commander of the Royal Guard was purely ornamental. He hadn’t touched the basics of troop command since learning them ages ago, and in the first place, no one would listen to Heinkel’s orders anyway.
 
 So from the very beginning, there was only one thing Heinkel could do.
 
@@ -426,43 +426,43 @@ So from the very beginning, there was only one thing Heinkel could do.
 
 Immediately after making that decision, without waiting for Zikr’s reply, Heinkel dashed out onto the balcony of City Hall and leapt down into the city below.
 
-Hooking the tips of his toes onto the roof of a tall building, he kicked off the rooftop and ran, leaping to the next building. Repeating his leaps as the wind whipped past him, his destination was the top of the ramparts surrounding the city.
+Hooking the tips of his toes onto the roof of a tall building, he kicked off the rooftop and ran, leaping to the next building. He kept leaping from roof to roof with the wind whipping past him, heading for the top of the ramparts that ringed the city.
 
-Vaulting atop the rampart towering toward the western sky from which the flock of flying dragons was approaching, he steadied his breathing.
+The flock of flying dragons was approaching out of the western sky. He vaulted onto the high rampart facing that way and steadied his breathing.
 
-Already, alarm bells alerting the city to the enemy attack were clanging across the streets, mingling the panic of the people everywhere with the bellowed orders of guards calming them and urging them to evacuate.
+Already the alarm bells were clanging to warn the city of the attack. All over town the people’s panic mingled with the bellowed orders of guards trying to calm them and get them to evacuate.
 
 “…Aah, dammit.”
 
 The smell of the air distinctly changed, and the taste of saliva on his tongue turned bitter.
 
-As the scent of the battlefield, of blood and steel, drew nearer, Heinkel was forced to hear the auditory hallucination of a shrill, high-pitched ringing deep inside his ears.
+As battle closed in, a gathering presence of blood and steel, Heinkel had to endure a shrill phantom ringing deep in his ears.
 
 Aside from Heinkel, Imperial soldiers came rushing to the western city wall as well.
 
 If Zikr’s conjecture was correct, the one attacking was one of the Nine Divine Generals. With what resolve were they going to stand against an opponent who held the rank of a First General of the Empire?
 
-Standing in a position where they gathered beneath the exact same banner, did they feel no sense of incongruity about it? Or was simply being able to fight good enough for them? If they could fight and die, were they satisfied with that?
+They and their enemy were supposed to rally under the same banner. Didn’t that strike them as strange? Or was simply being able to fight good enough for them? If they could fight and die, were they satisfied with that?
 
-“Dammit, dammit, dammit, every last one of you bastards…Hk.”
+“Fuck, fuck, fuck, every last fucking one of you…Hk.”
 
 Simmering up from deep within his chest, a thick, murky-black heat flowed throughout his entire body.
 
-Starting from his heart, circulating through his viscera and lower abdomen, and traveling out to the tips of his limbs and fingertips—savoring that dark-colored heat, Heinkel ground his teeth until they creaked.
+As he tasted that dark heat rising from his heart, coursing through his viscera and lower abdomen, and spreading to the ends of his limbs, all the way to his fingertips, Heinkel clenched his teeth until they creaked.
 
 Slowly, his hand reached for the sword hanging at his hip—the blade bearing the name of Astrea—and Heinkel gripped the hilt tight.
 
-And then—,
+And then—
 
 “—Drop dead, every last one of you bastards!!”
 
-Howling as if spitting out unendurable rage, Heinkel’s sword flashed in a single sweep, and the thick neck of a flying dragon gliding in to tear into him sprayed blood as it went flying cleanly through the air.
+Heinkel howled as if to spit out his unbearable rage, his sword flashing in a single sweep. The thick neck of a flying dragon gliding in to sink its teeth into him went hurtling through the air in a spray of blood.
 
 ***
 
 Clanging alarm bells and the shrieks of people fleeing in panic overlapped in an exquisitely ghastly chorus, turning the walled city of Guaral into a battlefield ruled by pandemonium.
 
-Surging in en masse from the western sky, the imposing sight of the army of flying dragons—numbering no fewer than several hundred—shattered the hearts of the residents who had taken comfort in the four sides of the city being protected by city walls.
+An army of flying dragons surged in en masse from the western sky. The imposing sight of no fewer than several hundred dragons crushed the spirits of the residents, who’d taken comfort in having walls on all four sides of the city.
 
 If there was a weakness in the absolute city walls that withstood even the destructive power of powerful magic-stone cannons, it was nothing other than the existence of a threat capable of clearing even those great walls.
 
@@ -474,19 +474,19 @@ Truly, it was no exaggeration to say that on this day, the walled city had been 
 
 Avoiding the main street where screams echoed, Flop peered out from an alleyway and furrowed his brows.
 
-Mere minutes after spotting the flying dragons in the distant sky, the situation had tumbled downhill, and the walled city had forgotten its brief peace, transformed once again into the same battlefield as ten days ago.
+The situation had gone rapidly downhill in the few minutes since they’d spotted the flying dragons in the distant sky. The walled city had forgotten its brief peace and once more become the battlefield it had been ten days before.
 
 However, the change this time was far worse than that of ten days ago.
 
-After all—,
+After all—
 
-“Husband-kun tried to keep casualties as low as possible, but… it looks like our opponent this time doesn’t have that kind of consideration.”
+“Husband-kun tried to keep the harm to a minimum, but… it looks like our opponent this time doesn’t have that kind of consideration.”
 
 Using the bold measure of dressing as a woman, Subaru had aimed for the *bloodless surrender* of the city.
 
-Although that goal had ended in failure due to unexpected intruders, even so, had any plan other than Subaru’s been adopted, the amount of blood spilled would have been incomparably greater.
+That goal went unmet when someone barged in unexpectedly. Still, if they’d gone ahead with any plan other than Subaru’s, surely incomparably more blood would have been spilled.
 
-Flop considered the fact that the sentiments of the walled city’s residents and the stationed Imperial soldiers had not deteriorated to an extreme degree to be the fruit of that consideration of Subaru’s as well.
+Flop also thought it was Subaru’s consideration that had kept the mood among the walled city’s residents and the Imperial soldiers stationed there from growing truly bitter.
 
 However, it seemed the enemy this time had no such gentlemanly thoughts whatsoever.
 
@@ -500,13 +500,13 @@ Small wonder. That was how fierce and effective the attacks of the enemy command
 
 What they were doing was simple and plain, a primitive attack consisting of nothing more than that.
 
-Yet when merely being hit by a rock the size of a human head would cause a grave injury, the boulders being dropped for some time now had all been massive rocks one or two armfuls wide.
+Yet when merely being hit by a rock the size of a human head would cause a grave injury, the boulders being dropped for some time now had all been huge rocks that would fill a person’s arms once or twice over.
 
-Their destructive power smashed stone buildings and gouged great craters into the ground of the streets. Naturally, if a person was hit, it resulted in a tragedy too gruesome to look upon twice.
+Their destructive power smashed stone buildings and gouged great craters into the ground of the streets. Naturally, if a person was hit, it would be a scene too gruesome for a second look.
 
 Flop and the children had hurriedly fled into an alleyway, yet there was no guarantee that this was a safe zone.
 
-If there was a safe zone anywhere, it lay in either fleeing underground or heading toward someone of sheer martial strength.
+If they could get anywhere safe, it would mean either taking refuge underground or finding someone strong enough to protect them by sheer fighting ability.
 
 “Mi and the others are in the big building in the middle.”
 
@@ -514,17 +514,17 @@ If there was a safe zone anywhere, it lay in either fleeing underground or headi
 
 “Why yes, just so. Both of you are very clever, and I’m of the exact same opinion. The problem is that where we are right now is right about halfway between both of those places!”
 
-Those who possessed reliable defensive strength for the city, such as Mizelda and Zikr.
+Mizelda, Zikr, and the others with dependable forces to defend the city.
 
-And though strictly individual fighting strength, the capability of Priscilla, who had not fallen short even against one of the Nine Divine Generals.
+Then there was Priscilla, whose fighting strength was hers alone but who had proven a match even for one of the Nine Divine Generals.
 
 Which way they ought to hurry toward was a thorny question for Flop as well.
 
-And even as he agonized over it—,
+And even as he agonized over it—
 
 “H-help… Uwaaaaah!!”
 
-Right in front of Flop and the others’ alleyway, a figure fleeing in panic down the street let out a scream and vanished. —No, he had not vanished. A shadow flying at breakneck speed had snatched the man’s body away, carrying him straight up into the sky in a single swoop.
+Just beyond the mouth of the alley where Flop and the others were hiding, a figure fleeing in panic down the street let out a scream and vanished. —No, he had not vanished. A shadow flying at breakneck speed had snatched the man’s body away, carrying him straight up into the sky in a single swoop.
 
 Apparently, there was a division of roles among the attacking flying dragons as well, split between a unit dropping massive boulders like earlier and a unit carrying out direct attacks.
 
@@ -532,11 +532,11 @@ Or perhaps there was the possibility of flying dragons bearing still other roles
 
 “T-that person just now…Hk.”
 
-“I’d like to help him, but it was impossible! And we can’t carelessly step out, either. If we get caught by the claws and fangs of the flying dragons, all three of us will get carried off into the sky together.”
+“I want to help him, but there was no way I could! And we can’t carelessly step out, either. If we get caught by the claws and fangs of the flying dragons, all three of us will get carried off into the sky together.”
 
 “Got Uu’s bow! With this, Uu’ll shoot down the flying dragons too!”
 
-In his arms, Utakata blustered thus, showing her bow and arrows. Had the ones here been Holly or Kuna, adult Shudraq, Flop too would have given that some thought.
+In his arms, Utakata blustered thus, showing her bow and arrows. If it had been an adult Shudraq like Holly or Kuna, Flop would have given the idea some thought too.
 
 Having accompanied Utakata in her bow practice before, however, Flop knew that her skill was no match for this battlefield.
 
@@ -544,15 +544,15 @@ Having accompanied Utakata in her bow practice before, however, Flop knew that h
 
 Squeezing his eyes shut, Flop thought of the benefactor who had saved him and his sister from rock bottom.
 
-With a gruff, rough-around-the-edges attitude, that benefactor had nonetheless repeated that principle over and over and never bent it. So Flop too wanted to be an *adult* worthy of that.
+For all that benefactor’s bluntness and rough manners, they’d repeated that principle until they were blue in the face and never once wavered from it. So Flop too wanted to be an *adult* worthy of that.
 
-They could not stay hiding here holding their breath forever. Whichever way he sent them—toward City Hall or toward the mansion—some sort of countermeasure was needed.
+They could not stay here forever, hiding and barely daring to breathe. Whichever way he sent them—toward City Hall or toward the mansion—some sort of countermeasure was needed.
 
-In order to let both Schult and Utakata escape safely—.
+In order to let both Schult and Utakata escape safely—
 
 “—Both of you, please listen to me. From here on, I’m going to—”
 
-Holding his breath slightly, Flop moved to convey his plan to the two of them with resolve.
+Flop held his breath briefly as he steeled himself to tell the two of them his plan.
 
 Right at that instant, as the two young children looked at Flop at his words:
 
@@ -560,19 +560,19 @@ Right at that instant, as the two young children looked at Flop at his words:
 
 “——Hkk!”
 
-Along with a blood-vomiting roar, something massive plummeted from the sky onto the street. Slammed into the ground with roars and shrieks intertwined was a flying dragon bleeding murky-black blood from its entire body.
+With a roar like someone coughing up blood, something massive plummeted from the sky onto the street. Slammed into the ground with roars and shrieks intertwined was a flying dragon bleeding murky-black blood from its entire body.
 
 Measuring some three to four meters across with its wings spread wide, the great flying dragon flapped its wings—broken from the impact of the fall—and desperately tried to flee from the spot.
 
-Right into that—,
+Just then—
 
 “Don’t you run! Don’t you dare run, you bastard!”
 
-Plummeting to the ground together with the flying dragon, a figure rolled vigorously across the street and leapt onto its back. Then, thrusting a sword into the writhing flying dragon, he skewered its heart from behind.
+Plummeting to the ground together with the flying dragon, a figure went tumbling across the street and sprang onto its back. Then, thrusting a sword into the writhing flying dragon, he skewered its heart from behind.
 
 The flying dragon’s shriek stretched out long, and shedding tears of blood, the dragon collapsed on the spot.
 
-Having made sure the flying dragon had breathed its last—,
+Having made sure the flying dragon had breathed its last—
 
 “Son of a… bitch…”
 
@@ -582,7 +582,7 @@ Heaving his shoulders up and down, a red-haired man climbed down from the back o
 
 “Huh?”
 
-Called out to by Schult’s high-pitched voice, the red-haired man turned around with a foul attitude. Instantly, at the sight of the man dyed bright red from head to toe, Schult’s throat rasped and seized up.
+Called out to by Schult’s high-pitched voice, the red-haired man turned with a surly look. Instantly, at the sight of the man dyed bright red from head to toe, Schult’s throat rasped and seized up.
 
 Then, widening his eyes, Schult slipped out of Flop’s arms and ran over to the man. Looking at Schult, the man wiped his blood-drenched face with his sleeve,
 
@@ -592,17 +592,17 @@ Then, widening his eyes, Schult slipped out of Flop’s arms and ran over to the
 
 “Injured? Aah, if you mean this blood, it’s splatter from them. Even if I am hurt, it’s no more than a scratch.”
 
-“R-really? Really and truly…?”
+“R-really? Is that really true…?”
 
-Blinking in panic, Schult patted the blood-drenched man’s body all over with his hands to check. At that attitude paying no mind to his own hands and clothes getting dirty, the man looking down at him let out a sigh.
+Wide-eyed and flustered, Schult patted the blood-drenched man all over to check for himself. The man looked down and sighed as Schult carried on without a thought for the blood getting on his hands and clothes.
 
-At that exchange between the pair, Flop exhaled the breath he had been holding for his resolve a moment ago,
+At that exchange between the pair, Flop let out the breath he’d been holding since he made up his mind a moment ago,
 
-“No need to worry, butler-kun. It looks like he isn’t just putting on a tough front, and really isn’t injured, after all.”
+“I don’t think you need to worry, butler-kun. He doesn’t seem to be putting on a tough front. It looks like he really is unhurt.”
 
 “You’re… that hard-to-figure-out guy, huh. Were you looking after these squirts?”
 
-“Calling me hard to figure out stings a little, but that’s right indeed! Even so, I was only running around with butler-kun and Miss Utakata in tow, you see. Having you show up is a huge relief.”
+“Calling me hard to figure out stings a little, but that’s right indeed! Mind you, all I did was run from place to place with butler-kun and Miss Utakata in tow, trying to stay out of danger. It’s a relief you showed up.”
 
 When Flop directed a smile at him like that, the blood-drenched man—Heinkel—averted his gaze.
 
@@ -620,45 +620,45 @@ The tremendous amount of blood dyeing his body red could hardly be splatter from
 
 “Spi-ces…?”
 
-As Flop cut into the conversation between Schult and Heinkel, Utakata tilted her head at the questionable point in what he said. Looking over, Heinkel too was turning the exact same suspicious eyes toward Flop.
+As Flop cut into the conversation between Schult and Heinkel, Utakata tilted her head at the part she didn’t understand. One look at Heinkel showed he was giving Flop the same dubious stare.
 
-If one was not very familiar with the ecology of flying dragons, small wonder it did not immediately click.
+Of course, if one was not very familiar with the ecology of flying dragons, it might take a moment to see the connection.
 
 “Flying dragons have a very keen sense of smell, you see. They can sniff out the scent of blood even from a considerable distance away. On the flip side, they’re creatures that struggle with strong, pungent odors. So if we sprinkle peppa all over ourselves, we might just be able to avoid getting caught.”
 
-“…You know a lot about ‘em.”
+“…You know a lot about ’em.”
 
 “Even if I don’t look it, I’m a peddler who travels all over the land! Plus, when it comes to flying dragons, I happened to have an acquaintance who knew them inside and out. Quite possibly the most knowledgeable person in the entire Empire!”
 
 Even so, because he had mostly heard stories about the good sides of flying dragons from that person, he had never imagined he would end up facing flying dragons as a threat like this.
 
-At the very least, so long as the knowledge he had picked up was no lie, the strategy of covering themselves in spices to escape the flying dragons was worth a shot.
+At the very least, if the knowledge he’d picked up didn’t let him down, covering themselves in spices to escape the flying dragons wasn’t out of the question.
 
-While managing to link up with Heinkel, who could fight, was a stroke of fortune for Flop and the two children, it could not unconditionally be called a stroke of fortune for the battle over this walled city.
+After all, finding Heinkel, who could fight, was a stroke of luck for Flop and the two children. It was harder to say whether it was a stroke of luck for the battle over the walled city.
 
 “I can’t say for sure that using Redhead-san as our bodyguard is the right move.”
 
 Capable of trading blows with flying dragons single-handedly, Heinkel was a precious fighting asset for a city being attacked by countless flying dragons.
 
-However the battle turned out from here on, he would surely be one of the factors swaying the tide of victory or defeat. Keeping someone like him lined up beside three non-combatants was no good.
+However the battle turned out from here on, he would likely be one of the factors that tipped the balance between victory and defeat. It would be a mistake to keep him with the three of them, all noncombatants.
 
-Therefore—,
+Therefore—
 
 “We’re thinking of aiming for a basement while evading the eyes and noses of the flying dragons. Could I ask you to accompany us just as far as a nearby restaurant or warehouse, Redhead-san? There, we’ll put up a smokescreen… or rather, a nose-screen, I suppose. Once we do that, we can manage on our own the rest of the way.”
 
 “Flop-sama…”
 
-Apparently not having had the option of splitting up in his head at all, Schult made a startled face at Flop’s proposal. In place of Schult’s surprise, however, Utakata nodded,
+Apparently it had never occurred to Schult that they might split up. He looked startled at Flop’s suggestion, but Utakata nodded in his place and spoke up.
 
 “Uu’s got the same thought as Fu. Uu and Fu will protect Shu. No need to worry.”
 
-“Utakata-sama too… is that so?”
+“Utakata-sama too… is that right?”
 
 As Utakata nodded her head up and down, Schult lowered his round eyes. A few seconds later, he raised his face with an expression of resolve and looked at Heinkel.
 
 “Understood. I too shall do my best together with Flop-sama and Utakata-sama. So please be careful not to get injured, Heinkel-sama…”
 
-“—Quit getting all worked up amongst yourselves since a minute ago. Why the hell should I do whatever you lot tell me to?”
+“—You lot have been getting carried away making plans on your own this whole time. Cut it out. Why the hell should I do whatever you lot tell me to?”
 
 “Eeeh!?”
 
@@ -666,7 +666,7 @@ Making Schult’s resolve all in vain, however, Heinkel scowled and spat that ou
 
 Wiping the gore off his sword with his own cloak, he jerked his chin to indicate their surroundings,
 
-“Just so we’re clear, I got zero obligation to this city. Failing to protect this squirt is way more likely to ruin Miss Priscilla’s mood than that. Count me out of that.”
+“Just so we’re clear, I got zero obligation to this city. Failing to protect this squirt is way more likely to ruin Miss Priscilla’s mood than failing to protect the city. I’m not risking that.”
 
 “W-wait, wait, wait, Redhead-san! Please wait a second! Are you saying that protecting that Princess-kun’s mood is more important to you than protecting the town? That’s…”
 
@@ -674,13 +674,13 @@ Wiping the gore off his sword with his own cloak, he jerked his chin to indicate
 
 “————”
 
-Answered in clear, definitive words, Flop involuntarily blanched. Staring at Flop’s face, Heinkel’s blue eyes glinted fiercely amidst his red-stained features,
+The answer was so clear and definitive that Flop couldn’t help being taken aback. Heinkel stared at Flop, his blue eyes glinting fiercely in his bloodstained face,
 
 “I got something more important to me than this town, and more important than anybody else’s life. Not this squirt, mind you. There’s something I gotta have Miss Priscilla—who dotes on this squirt—hand over to me. To get my hands on that, what do I care who or how many people die?”
 
 “Redhead-san…”
 
-“In the first place, neither I nor you lot are such grand human beings. Know your place. There’s a limit to what you can do. Don’t go trying to reach outside of it. You’ll only make fools of yourselves.”
+“In the first place, neither I nor you lot are such grand human beings. Know your place. There’s a limit to what you can do. Don’t try to reach past it. You’ll only get burned for your trouble.”
 
 “————”
 
@@ -688,40 +688,40 @@ Answered in clear, definitive words, Flop involuntarily blanched. Staring at Flo
 
 Spitting the words out, Heinkel’s hand reached for Schult’s shoulder.
 
-As Schult’s slender, small shoulder was gripped by his hand, the young boy turned tear-filled eyes toward Heinkel. The fear filling those eyes was—,
+Heinkel gripped Schult’s small, slender shoulder, and the young boy looked up at him with tears in his eyes. The fear filling those eyes was—
 
 “Heinkel-sama, you look like you are in pain.”
 
 —No, rather than fear, it was something that ought to be called compassion.
 
-Faced with the earnest gaze of the young boy, Heinkel’s cheeks stiffened slightly. Yet it was not enough to move his firmly decided heart.
+Heinkel’s cheeks tightened slightly when the young boy looked at him so earnestly. His mind was made up, and that gaze did nothing to sway him.
 
 “I’m taking this squirt to Miss Priscilla’s side. If you lot wanna tag along, do as you please. Just don’t go getting the wrong idea that I’m gonna protect you.”
 
-Saying that, while still gripping Schult, Heinkel turned his back on Flop and Utakata. With those very feet, he intended to step out into the street and head for the mansion where Priscilla was.
+Saying that, while still gripping Schult, Heinkel turned his back on Flop and Utakata. He stepped out into the street, meaning to make for the mansion where Priscilla was.
 
-As Flop too hesitated over whether they ought to follow his advice and tag along—,
+As Flop too hesitated over whether they ought to follow his advice and tag along—
 
 “—So you are the one killing the dragons.”
 
-—In a split second, simultaneously with that single voice, a plummeting shadow landed on the ground with a ferocious roar.
+—In a split second, a shadow fell with that single utterance and landed with a tremendous crash.
 
 “————”
 
-As thick clouds of dust billowed up, the sudden intruder gouged a great crater into the ground.
+Thick clouds of dust billowed up around the sudden intruder, who had opened a great crater in the ground.
 
-Blocking the way down the street directly before the eyes of Heinkel as he moved to take Schult along was a small figure standing with her short arms folded.
+Right in front of Heinkel as he moved to take Schult with him, standing as though to block the street, short arms folded, was a small figure.
 
-—At first glance, comprehension lagged as to what it even was.
+—At first glance, it took a moment to grasp just what it was.
 
-After all, what had just happened and the impression received from that figure simply failed to overlap.
+After all, nothing about the figure seemed to fit with what had just happened.
 
-Small in stature with adorable features, flawless white skin, and sky-blue attire adorning her that likewise brought out her loveliness. Her outward appearance did not seem all that different from Schult or Utakata, making it impossible to believe she had just appeared with an impact that shattered the ground.
+The figure was small, with an adorable face, white skin without a single mark, and a sky-blue outfit that made it look all the more delicate. It looked much like Schult or Utakata, hardly like someone who’d just arrived with enough force to shatter the ground.
 
-However, what had happened was everything, and no one could deny it.
+But what had happened spoke for itself, and no one could deny it.
 
-Narrowing her golden eyes, the figure who had appeared glared down at the four of them standing in the street and nodded.
+The figure narrowed those golden eyes, looked down disdainfully at Flop and the other three standing in the street, and nodded.
 
-And then—,
+And then—
 
-“Pay for making the dragons bleed by shedding your own blood until not a drop remains. —Fools.”
+“For making the dragons shed blood, pay by shedding your own until you’ve shed every drop. —Fools.”
