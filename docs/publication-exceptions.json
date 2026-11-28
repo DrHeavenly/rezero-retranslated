@@ -844,12 +844,17 @@
       "source_path": "raws_jp/arc_7/arc07_ch051_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch051_final.md",
       "source_sha256": "68f0963bb560fa548c63b36efea272bdbf848b5e3fe972120e546924140a27da",
-      "output_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+      "output_sha256": "2e1eb147960de216dcea0ff0f0862398ddc46e5ef9e7c9ad73ba427f190303f6",
       "last_repair": {
         "run": "translations/work/Q20261114-arc07_ch051-repair",
         "baseline_sha256": "d26a3f9798e268dea1242f1f0a47f8e4cc91d5d03db51fef58f959c36449c9d3",
         "authorization": "User: Read handoff and resume plan. Resume the remaining Arc 7 main identities including B variants, with separate fresh complete-source reviews.",
         "applied_utc": "2026-11-14T19:39:51.043913+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch051",
+        "baseline_sha256": "e85ca86a70e544d8d1dd708be92a35c0fcbfc41a48f6c898d77d67608b1adfd5",
+        "applied_utc": "2026-11-28T05:29:12.771087+00:00"
       }
     },
     {
