@@ -294,9 +294,9 @@ html[data-reading] .read-progress { opacity: .8; }
 .tool-switch[aria-checked="true"] .track { background: var(--ink); border-color: var(--ink); }
 .tool-switch[aria-checked="true"] .thumb { transform: translateX(16px); background: var(--paper); }
 .tool-switch:hover { color: var(--ink); }
-/* Name Reveal: labels are always in the HTML and only shown on request. */
+/* Dialogue Attribution: labels are always in the HTML and only shown on request. */
 .speaker { display: none; color: var(--soft); }
-html[data-name-reveal] .speaker { display: inline; }
+html[data-dialogue-attribution] .speaker { display: inline; }
 
 .prose-body, .prose-body p, .prose-body blockquote { overflow-wrap: anywhere; word-break: normal; }
 .prose-body { font-size: calc(1.25rem * var(--text-zoom)); line-height: 1.72; color: var(--body); }

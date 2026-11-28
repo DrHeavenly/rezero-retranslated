@@ -24,14 +24,14 @@ export const metadata: Metadata = {
 };
 
 /* Applies saved reading preferences before the first paint: text size, theme
-   (with the browser chrome colour to match) and Name Reveal. Keep the theme
+   (with the browser chrome colour to match) and Dialogue Attribution. Keep the theme
    colours in step with THEME_COLOR in lib/readingPrefs.ts. */
 const PREPAINT =
   "try{var d=document.documentElement,s=localStorage,z=parseFloat(s.getItem('rezero-text-zoom'));" +
   "if(z>0)d.style.setProperty('--text-zoom',String(Math.min(1.5,Math.max(0.5,z))));" +
   "var t=s.getItem('rezero-theme'),c={light:'#f6f4ee',sepia:'#f1e7d3'}[t];" +
   "if(c){d.dataset.theme=t;var m=document.querySelector('meta[name=\"theme-color\"]');if(m)m.content=c}" +
-  "if(s.getItem('rezero-dialogue-assist')==='true')d.setAttribute('data-name-reveal','')}catch(e){}";
+  "if(s.getItem('rezero-dialogue-assist')==='true')d.setAttribute('data-dialogue-attribution','')}catch(e){}";
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

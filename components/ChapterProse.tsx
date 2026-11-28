@@ -2,8 +2,8 @@ import ReactMarkdown, { type Components } from "react-markdown";
 import { Ornament } from "@/components/art/Sigil";
 import { paragraphKey, type SpeakerLabels } from "@/lib/dialogueAssist";
 
-/* Rendered on the server. Name Reveal labels are always in the HTML and shown
-   or hidden by CSS from `data-name-reveal` on <html>, which a pre-paint script
+/* Rendered on the server. Dialogue Attribution labels are always in the HTML and shown
+   or hidden by CSS from `data-dialogue-attribution` on <html>, which a pre-paint script
    in the root layout sets, so the toggle needs no client rendering. */
 
 type MarkdownNode = {

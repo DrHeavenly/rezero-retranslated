@@ -7,10 +7,10 @@ import {
   TEXT_ZOOM_MAX,
   TEXT_ZOOM_MIN,
   TEXT_ZOOM_STEP,
-  setNameReveal,
+  setDialogueAttribution,
   setTextZoom,
   setTheme,
-  useNameReveal,
+  useDialogueAttribution,
   useTextZoom,
   useTheme,
 } from "@/lib/readingPrefs";
@@ -22,7 +22,7 @@ import {
 
 export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
   const id = useId();
-  const reveal = useNameReveal();
+  const attribution = useDialogueAttribution();
   const zoom = useTextZoom();
   const theme = useTheme();
   const [mounted, setMounted] = useState(false);
@@ -36,8 +36,8 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
   }, [zoom]);
 
   useEffect(() => {
-    document.documentElement.toggleAttribute("data-name-reveal", reveal);
-  }, [reveal]);
+    document.documentElement.toggleAttribute("data-dialogue-attribution", attribution);
+  }, [attribution]);
 
   useEffect(() => {
     const html = document.documentElement;
@@ -92,7 +92,7 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
         </div>
         {hasSpeakerMap && (
           <div className="aa-row">
-            <Switch label="Name Reveal" enabled={reveal} disabled={!mounted} onToggle={() => setNameReveal(!reveal)} />
+            <Switch label="Dialogue Attribution" enabled={attribution} disabled={!mounted} onToggle={() => setDialogueAttribution(!attribution)} />
           </div>
         )}
       </div>

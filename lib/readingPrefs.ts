@@ -56,7 +56,7 @@ export function clampTextZoom(value: number) {
 }
 
 // Stored under the original Dialogue Assist key, so the reader's choice carries over.
-const nameReveal = createPreference("rezero-dialogue-assist", (raw) => raw === "true", false);
+const dialogueAttribution = createPreference("rezero-dialogue-assist", (raw) => raw === "true", false);
 
 export type Theme = "dark" | "light" | "sepia";
 export const THEMES: { value: Theme; label: string }[] = [
@@ -71,8 +71,8 @@ const textZoom = createPreference(
   1,
 );
 
-export const useNameReveal = nameReveal.useValue;
-export const setNameReveal = nameReveal.setValue;
+export const useDialogueAttribution = dialogueAttribution.useValue;
+export const setDialogueAttribution = dialogueAttribution.setValue;
 
 export const useTheme = theme.useValue;
 export const setTheme = theme.setValue;

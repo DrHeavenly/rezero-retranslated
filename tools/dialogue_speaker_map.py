@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate presentation-only speaker maps for Name Reveal.
+"""Build and validate presentation-only speaker maps for Dialogue Attribution.
 
 The maps never alter chapter Markdown. Each label is pinned to its own dialogue
 paragraph by a key derived from that paragraph's text (`paragraph_key`, which
@@ -187,7 +187,7 @@ def main() -> int:
     if args.final:
         return 0 if validate(resolve(args.final)) else 1
     # Every map on disk, against the final it names. Finals without a map are
-    # fine: the site simply offers no Name Reveal for them.
+    # fine: the site simply offers no Dialogue Attribution for them.
     ok = True
     maps = sorted((ROOT / "dialogue_speakers").rglob("*.json"))
     for path in maps:

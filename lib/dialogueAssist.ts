@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 /**
- * Name Reveal speaker maps (dialogue_speakers/), written by
+ * Dialogue Attribution speaker maps (dialogue_speakers/), written by
  * tools/dialogue_speaker_map.py. Each label is pinned to the text of its own
  * dialogue paragraph rather than to the whole final, so an edit to one
  * paragraph drops only that paragraph's label.
@@ -28,14 +28,14 @@ function mapPath(finalPath: string): string {
   if (parts[0] === "final_if_routes") {
     return path.join(REPO_ROOT, "dialogue_speakers", "if", `${parsed.name}.json`);
   }
-  throw new Error(`Name Reveal does not support final path: ${finalPath}`);
+  throw new Error(`Dialogue Attribution does not support final path: ${finalPath}`);
 }
 
 /**
  * A dialogue paragraph's identity: the first 16 hex digits of the SHA-256 of its
  * Markdown with blockquote and list markers removed and whitespace collapsed.
  * Must match `paragraph_key` in tools/dialogue_speaker_map.py; the vectors in
- * `test_name_reveal_paragraph_key` (tools/test_instruments.py) hold for both:
+ * `test_dialogue_attribution_paragraph_key` (tools/test_instruments.py) hold for both:
  * "> “Hi,”   said\n> Subaru." → 7243c171d682b26c, "- “Hello.”" → b3bc106680420269.
  */
 export function paragraphKey(source: string): string {

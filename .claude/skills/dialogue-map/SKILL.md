@@ -1,9 +1,9 @@
 ---
 name: dialogue-map
-description: Build or rebuild the presentation-layer Name Reveal speaker maps in dialogue_speakers/ for a finished chapter, via tools/dialogue_speaker_map.py. Use ONLY when the user explicitly asks ("build the speaker map", "run Name Reveal", "the map is stale"). Never as part of producing, gating or finishing a translation.
+description: Build or rebuild the presentation-layer Dialogue Attribution speaker maps in dialogue_speakers/ for a finished chapter, via tools/dialogue_speaker_map.py. Use ONLY when the user explicitly asks ("build the speaker map", "run Dialogue Attribution", "the map is stale"). Never as part of producing, gating or finishing a translation.
 ---
 
-# Name Reveal speaker maps
+# Dialogue Attribution speaker maps
 
 **Not a pipeline stage.** Speaker maps are presentation metadata added *after* the user has
 finished editing a final, on explicit request — never by a translator, and never as part of
@@ -16,7 +16,7 @@ python3 tools/dialogue_speaker_map.py --help
 ## What a map is
 
 One label for every standalone dialogue paragraph (a paragraph that opens with a quotation
-mark). With Name Reveal on, the reader shows `Label: “…”`. The map never alters the chapter
+mark). With Dialogue Attribution on, the reader shows `Label: “…”`. The map never alters the chapter
 Markdown.
 
 Each label is pinned to its own paragraph by a key derived from that paragraph's text. An edit
