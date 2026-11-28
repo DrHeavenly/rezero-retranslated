@@ -4,7 +4,7 @@
 
 Up until then, Taritta had lived a life completely unrelated to anything like a *heavenly command*.
 
-Needless to say, she had been completely ignorant of the existences called Stargazers as well.
+Needless to say, she had been completely ignorant of those known as Stargazers, too.
 
 —When told of a *heavenly command*, what sort of thing would a person picture in their mind?
 
@@ -16,23 +16,23 @@ The People of Shudraq, too, had an understanding of such unavoidable events.
 
 Put plainly, *death* could be called the most inescapable fate of all.
 
-Old age, illness, hunger, and wounds—everything surrounding *death* was an inescapable curtain of fate that visited without fail.
+Old age, illness, hunger, and wounds—these things surrounding *death* were hard to escape, and they were the curtain that fate would unfailingly bring down.
 
 No matter who one was, one could not defy fate. Nor did they believe one ought to defy it.
 
 When one of their kin died, they prayed and sang that her soul would be welcomed into peace.
 
-Singing and holding a feast to send them off was the way of the Shudraq, and the values Taritta believed in.
+Singing and holding a feast to send them off was the Shudraq way, and it was what Taritta believed in.
 
-Her elder sister Mizelda was an outstanding Shudraq even among the Shudraq. Though not to the extent of her sister, Taritta too inherited the blood of the lineage that had succeeded the Chieftain’s seat for generations.
+Her elder sister Mizelda was an outstanding Shudraq even among the Shudraq. Taritta was less distinguished than her sister, but she too carried the blood of the family that had held the chieftainship for generations.
 
 To Taritta, being a Shudraq was an unquestionable truth.
 
 Following the teachings of the Shudraq was something natural that left no room for doubt.
 
-By nature, Taritta was not good at thinking through complicated matters. She never even dreamed of going out of her way to fret over things and multiply her own worries by herself.
+By nature, Taritta was not good at thinking things through. She never even dreamed of going out of her way to brood over things and make more worries for herself.
 
-She had thought her life would follow behind her elder sister, remaining from beginning to end alongside her kin who shared the blood flowing through her veins and the path of the People of Shudraq.
+She had thought her life would follow behind her elder sister, remaining from beginning to end alongside her kin, the People of Shudraq, who shared both the blood in her veins and the path she walked.
 
 That such was her fate, and her destiny—
 
@@ -42,7 +42,7 @@ That such was her fate, and her destiny—
 
 ***
 
-“—So it is something separate from the ruin of the Empire, from that Great Disaster.”
+“—The ruin of the Empire. So this is something distinct from that Great Disaster?”
 
 Before Taritta, whose resolve was shaken and whose footing felt unsteady, the man in the *oni mask* fixed his gaze straight ahead.
 
@@ -52,7 +52,7 @@ At the writhing pitch blackness visible from afar, which instinct understood at 
 
 Declaring flatly to a rampaging force of that magnitude that it was uninvited, Abel stepped forward.
 
-Instantly, right beside him, little Medium raised her voice: “Wait, wait!” Grabbing the hem of Abel’s clothes, she used her whole body to hold his movement back,
+Instantly, right beside him, little Medium raised her voice: “Wait, wait!” Grabbing the hem of Abel’s clothes, she put her whole body into holding him back,
 
 “You suddenly got all fired up, didn’t you!? Still, it’s too dangerous for you, Abel-chin!”
 
@@ -66,11 +66,11 @@ Tilting his chin, Abel indicated the Great Disaster and posed that to Medium. To
 
 Looking back and forth between Abel and the Great Disaster, she said,
 
-“I don’t get it at all! Acting all cryptic is your bad habit, Abel-chin!”
+“I don’t get it at all! Playing all coy is your bad habit, Abel-chin!”
 
 “Are you pinning the sluggishness of your own wits on me?”
 
-“Thaaat’s what I’m saying! If I’m not convinced, I’m gonna get in your way! You’re getting in your own way by yourself, Abel-chin! If you’re smart, you know that, right!?”
+“Thaaat’s what I’m saying! If I’m not convinced, I’m gonna get in your way! You’re the one getting in your own way, Abel-chin! If you’re smart, you know that, right!?”
 
 “————”
 
@@ -78,21 +78,21 @@ Stomping her feet and puffing out her cheeks, Medium refused to let go of Abel�
 
 Medium’s remark was defiant to a fault, yet perhaps thinking it a waste of time to argue with her over it, Abel let out a small sigh,
 
-“In order to stop that Great Disaster, that girl, Yorna Mishigure, Cufman Iluluks, and the residents of the Demon City are fighting hard, yet have you not noticed?”
+“In order to stop that Great Disaster, that girl, Yorna Mishigure, Kafma Irulux, and the residents of the Demon City are fighting hard, yet have you not noticed?”
 
 “Mmm~, is this your bad habit again?”
 
-“—. That thing possesses a will. A crystal-clear human will.”
+“—. That thing possesses a will. A human will, plain as day.”
 
-As Abel spoke thus, Medium tilted her head with an “A will?”
+At Abel’s words, Medium tilted her head. “A will?”
 
-At Medium’s question, Taritta, standing stiffly behind them, furrowed her brows as well. To say that that Great Disaster, which looked like the very end of the world given form, possessed a will—
+At Medium’s question, Taritta, standing stiffly behind them, furrowed her brows as well. How could that Great Disaster, which looked like the very end of the world given form, possess a will?
 
 And on top of that, Abel had called it a *human* will. Where in that thing could anything of the sort possibly exist?
 
 In the first place, the very idea of viewing that thing as a living creature hadn’t even crossed her mind.
 
-Squirming and writhing with its entire mass as it shaved the world away, its figure was simply the end itself.
+Its whole mass wobbled and writhed as it shaved away the world. The sight was simply the end itself.
 
 What on earth had Abel seen to judge that it possessed a will?
 
@@ -110,39 +110,39 @@ Medium had no inkling of what he meant, while Taritta felt a faint sense of some
 
 From that fearsome pitch blackness, something like a faint attachment.
 
-“In all likelihood, the will of the one struggling inside its belly is being reflected. Seeking salvation, that person continues to stretch out their hands indiscriminately. Look.”
+“In all likelihood, the will of the one struggling inside its belly is being reflected. It keeps reaching out from one to the next, seeking salvation. Look.”
 
-Before the breathless Taritta, this time Abel stretched out his own hand to point at the Great Disaster.
+Taritta caught her breath. This time, Abel reached out his own hand in front of her, pointing to the Great Disaster.
 
 Drawn in by that gesture, Taritta and Medium turned their eyes toward it, widened them, and understood Abel’s observation.
 
-Seated at the center of the Demon City in place of the collapsed Crimson Lapis Castle, scattering merciless destruction and ruin all around as it expanded, the Great Disaster—stretching out pitch-black shadows, sweeping them wide, and seeking to take everything into the end within itself—was aiming not at buildings or the earth, but at human beings.
+Seated at the center of the Demon City in place of the collapsed Crimson Lapis Castle, scattering merciless destruction and ruin all around as it expanded, the Great Disaster—stretching out pitch-black shadows, sweeping them wide, and seeking to engulf everything within itself, within the end—was aiming not at buildings or the earth, but at human beings.
 
 And what was more—
 
 “—Is it aiming almost only at Louis-chan and Yorna-chan?”
 
-Taritta held the exact same impression as Medium’s raspy murmur.
+Medium’s voice was hoarse as she murmured it. Taritta had the same impression.
 
 Watching the fierce battle with the Great Disaster from afar, one could immediately tell there was a bias in what the shadow was aiming at.
 
-Targeted most of all were the two of them: Yorna, waging a grand melee left and right, and Louis, evading the shadows she drew onto herself with instantaneous movement.
+Targeted most of all were the two of them: Yorna, fighting fiercely to her right and left, and Louis, evading the shadows she drew onto herself with instantaneous movement.
 
-While Taritta’s eyes went wide at Louis’s tremendous movements as well, the offensive and defensive might of Yorna wielding destructive power was proof of an extraordinary powerhouse among the Nine Divine Generals.
+While Taritta’s eyes went wide at Louis’s tremendous movements as well, the offensive and defensive might of Yorna wielding destructive power was proof that she was one of those extraordinary fighters, the Nine Divine Generals.
 
-Even so, the thorny-vine user—the man of the insect-cage folk—who was displaying suppressive power rivaling Yorna’s and repeatedly keeping the damage caused by the Great Disaster to a minimum, was surely no slouch in strength either. And yet, including the residents of the Demon City hurling buildings at it, the only attacks flying toward them were akin to stray arrows.
+Even so, there was the thorny-vine user, the man of the insect-cage folk. With suppressive power rivaling Yorna’s, he repeatedly kept the damage from the Great Disaster to a minimum, and could hardly be her inferior in strength. And yet the only attacks flying toward him or the residents of the Demon City who were hurling buildings at it were like stray arrows.
 
 “If Louis-chan is getting targeted too, then it’s not going in order of who’s strongest, right?”
 
-“If one asks solely in terms of strength, Cufman Iluluks is hardly far inferior. However, viewed from a bird’s-eye perspective, the principle is self-evident. That thing possesses a will. In that case, my moving makes logical sense.”
+“If one asks solely in terms of strength, Kafma Irulux is hardly far inferior. However, viewed from a bird’s-eye perspective, the principle is self-evident. That thing possesses a will. In that case, my moving makes logical sense.”
 
 “H-how can you say such a thing…?”
 
 “That goes without saying. There is no way that thing views me favorably. If it is stretching out its hands in order to cling to someone, I would not even make the list of candidates.”
 
-At Abel’s matter-of-fact manner of speaking, Taritta felt something baffling.
+Something about Abel’s matter-of-fact tone puzzled Taritta.
 
-She understood Abel’s thinking in defining that Great Disaster as an entity possessing a will. Yet even taking that into account, being able to see through to the criteria by which that Great Disaster judged its targets was strange.
+She understood Abel’s thinking in defining that Great Disaster as an entity possessing a will. Yet even taking that into account, for Abel to see how that Great Disaster chose its targets was strange.
 
 Almost as though Abel knew whose will was at work in that Great Disaster.
 
@@ -152,11 +152,11 @@ Almost as though Abel knew whose will was at work in that Great Disaster.
 
 “Eh!?”
 
-As if pushing Taritta’s doubt and Medium’s incomprehension out from behind, Abel fixed his gaze on the Great Disaster and declared that flatly to the two of them.
+As though nudging Taritta’s suspicions and Medium’s bewilderment along from behind, Abel fixed his gaze on the Great Disaster and declared that flatly to the two of them.
 
 Looking at the pair as they stared with wide, transfixed eyes, Abel gave a deep nod,
 
-“That thing overflowed from within Natsuki Subaru. In that case, it is no wonder if his will has intervened in it. From the outset, I had thought him a man of many secrets, yet to think it went this far.”
+“That thing overflowed from within Natsuki Subaru. In that case, it would hardly be surprising if his will were at work in it. From the outset, I had thought him a man of many secrets, yet to think it went this far.”
 
 “W-wait a second, Abel-chin… Are you saying that thing—that thing is Subaru-chin!?”
 
@@ -172,11 +172,11 @@ Looking down at her small figure, Abel narrowed his dark eyes behind his *oni ma
 
 “No! That’s wrong, that’s not what I mean! Not that… Subaru-chin is crying for help, isn’t he? I’m asking how you can stay so unfazed when he is!”
 
-“—If we stay close to that fellow’s suffering, will the crisis right in front of our eyes be brought under control? Unfortunately, reality is neither so flexible nor so full of brotherly love.”
+“—If we sympathize with that thing’s suffering, will the crisis right in front of our eyes be brought under control? Unfortunately, reality is neither so flexible nor so full of brotherly love.”
 
 Medium’s earnest words could not shake Abel’s heart of steel.
 
-That was because he was cold, unable to understand the human heart—no, a human who did not place weight on the human heart, and at the same time a human who could compartmentalize what must be prioritized.
+That was because he was cold, unable to understand the human heart—no, a human who did not place weight on the human heart, and at the same time a human who could still sort out what had to come first.
 
 The very quality that one who stands above others—a ruler or a leader—must possess.
 
@@ -184,31 +184,31 @@ From Taritta, who must ascend to the Chieftain’s seat, the exact same thing wo
 
 However—
 
-“I… cannot…”
+“As for me…”
 
-She could harbor neither a way of thinking nor a decisiveness like Abel’s.
+She could neither think the way Abel did nor muster his decisiveness.
 
-Much less raise her voice head-on like Medium to say she hated what she hated.
+Much less speak up as directly as Medium and say she didn’t like something when she didn’t like it.
 
 “Even the time spent arguing here is a waste. I am going. I must speak with Yorna Mishigure.”
 
 “…With Yorna-chan? But how?”
 
-Making clear he would entertain no further questions, Abel moved to step forward. Yet cutting into his words, Medium’s gaze eloquently told of the difficulty of that advance.
+Making clear he would entertain no further questions, Abel moved to step forward. Yet as Medium cut in, her gaze showed all too clearly how hard it would be to go forward.
 
-Beyond where Abel declared he was heading, if he wished to speak with Yorna, what awaited him was the very front line against that wildly rampaging Great Disaster.
+Abel had announced where he was headed, but if he wanted to speak with Yorna, what awaited him was the very front line against that wildly rampaging Great Disaster.
 
 A battlefield where, even for transcendent beings, a split-second judgment meant the difference between life and death.
 
-If Abel strolled out into a place like that, it was plain to see he would only be endangering his own life. Without even reaching a single move that could change the tide of the battle—.
+If Abel strolled out into a place like that, it was plain to see he would only be endangering his own life. He wouldn’t even get to make a single move that could change the tide of the battle—.
 
 “————”
 
 A single move that could change the tide of the battle—as Taritta thought that, her entire body froze solid.
 
-Perhaps the only one who held that as an option was Taritta herself. The means of quelling that Great Disaster scattering horrific ruin belonged to Taritta alone.
+Perhaps the only one who held that as an option was Taritta herself. The means to quell that Great Disaster, scattering horrific ruin, lay with Taritta alone.
 
-To Taritta alone, who knew the heavenly command handed down to repel the Great Disaster—
+Only Taritta, who knew the heavenly command handed down to repel the Great Disaster—
 
 “—I’m going out in front too!”
 
@@ -216,7 +216,7 @@ To Taritta alone, who knew the heavenly command handed down to repel the Great D
 
 Right before a momentous decision, Taritta trembled.
 
-Beside that Taritta, at Medium declaring that flatly, Abel mingled doubt into his voice. His dark eyes flickered as if peering into the heart of the young girl holding him back,
+Medium made her declaration beside Taritta, and Abel answered her with doubt in his voice. His dark eyes flickered as if peering into the heart of the young girl holding him back,
 
 “What are you thinking? In the first place, were you listening to what I said? The basis for my stepping forward is that that thing does not view me favorably. If you come along there…”
 
@@ -230,13 +230,13 @@ Beside that Taritta, at Medium declaring that flatly, Abel mingled doubt into hi
 
 “You might get targeted even *less*! Right!?”
 
-Stepping firmly forward, Medium emphasized her volunteering.
+Stepping firmly forward, Medium pressed her case for taking the role herself.
 
 For an instant, Taritta could tell that Abel was seriously considering Medium’s proposal. Just as she said, if the aim of the Great Disaster reflected Subaru’s will, the likelihood of Medium being targeted was high.
 
 Yet what was worrying was Medium herself, who had shrunk and whose movements were hampered.
 
-Even if she volunteered for the role of drawing the attention of the Great Disaster, there was plenty of possibility that she would be swallowed by the shadow before barely fulfilling that role at all. And if that happened, it would cause mental agitation among those around them as well.
+Even if she volunteered for the role of drawing the attention of the Great Disaster, there was every chance the shadow would swallow her before she could do much of anything in that role. And if that happened, it would shake the people around her as well.
 
 Taritta herself, for one, couldn’t imagine staying calm if Medium were lost.
 
@@ -248,25 +248,25 @@ Lively, spirited, and approaching her without a shred of reserve, Medium was som
 
 “Abel-chin!”
 
-“I considered it for a moment, yet in that state you could not satisfactorily fulfill the role of a decoy either. The impact your death would have on those around us would become a greater cause for concern. I cannot embark on such a gamble.”
+“I considered it for a moment, yet in that state you could not satisfactorily fulfill the role of a decoy either. The impact your death would have on those around us could well be a greater cause for concern. I cannot embark on such a gamble.”
 
 Beside the hesitating Taritta, out of the exact same concern, Abel rejected Medium’s proposal.
 
-However, the eyes of Medium as she bit her lip were unconvinced. At this rate, she looked ready to ignore Abel’s opinion, dash out onto the battlefield, and shout at the top of her lungs toward the Great Disaster.
+However, Medium ground her teeth, unconvinced, and it showed in her eyes. At this rate, she looked ready to ignore Abel’s opinion, dash out onto the battlefield, and shout at the top of her lungs toward the Great Disaster.
 
 Into that precarious scene—
 
 “—In that case, I’ll protect Miss Medium. Then you got no complaints, right?”
 
-Stepping firmly across the rubble, the voice of a newly arrived figure cut in.
+A figure stepped firmly across the rubble. The newcomer’s voice cut in.
 
 At that familiar voice, Taritta and the other two each turned in their own way to look at the newcomer.
 
-A *qinglongdao* hanging from his thick right arm, his face covered with clumsy rags—a suspicious-looking getup. Though she had never felt him to be much of a powerhouse before, for whatever reason, at this very moment and in this very place, he was brimming with a fighting spirit that captivated the eye—the man standing right there, Al.
+A broadsword hanging from his thick right arm, his face covered with clumsy rags—a suspicious-looking getup. Though she had never felt him to be much of a powerhouse before, for whatever reason, at this very moment and in this very place, he was brimming with a fighting spirit that captivated the eye—the man standing right there, Al.
 
 “Al-chin!? You got big again… Did you manage to turn back to normal!?”
 
-“Happened to run right into the old geezer after he came back. Didn’t have time to go back to the inn to grab my helmet, so overlook how awkward I look for a while.”
+“Happened to run right into the old geezer after he came back. Didn’t have time to go back to the inn to grab my helmet, so cut me some slack on this lousy getup for a while.”
 
 “You look totally cool! Still, if the old man is there…”
 
@@ -278,13 +278,13 @@ At Medium’s demeanor, however, Al added a brief “My bad,”
 
 “My bad, but I couldn’t bring the old geezer along. Said he’s gonna play it smart.”
 
-“Ugh~, I see. Yeah, got it! Still, I’m glad at least you managed to turn back, Al-chin! Has the scary feeling settled down now?”
+“Ugh~, I see. Yeah, got it! Still, I’m glad at least you managed to get back to normal, Al-chin! Are you still feeling scared?”
 
-“…The scary feeling is probably never gonna settle down for the rest of my life.”
+“…I’m probably never gonna stop feeling scared, long as I live.”
 
 Having had her hope taken away, Medium lowered her eyes for just an instant before immediately switching gears. Receiving her words, Al lowered the tone of his voice and shook his head side to side.
 
-Unmistakable terror and anxiety seeped through the tone of his voice. Confronted with that Great Disaster, anyone would harbor instinctive fear. No one could blame him for it.
+Terror and anxiety he couldn’t hide seeped through the tone of his voice. Confronted with that Great Disaster, anyone would harbor instinctive fear. No one could blame him for it.
 
 Yet even while harboring that unvarnished fear, Al said,
 
@@ -292,13 +292,13 @@ Yet even while harboring that unvarnished fear, Al said,
 
 “Al-chin…”
 
-At Al’s resolve as he raised the *qinglongdao* in his grip, Medium wore a deeply moved expression.
+At Al’s resolve as he raised the broadsword in his grip, Medium wore a deeply moved expression.
 
-Into the conversation between the two of them cut a small “Hmph” of a snort,
+A quiet snort of “Hmph” cut into their conversation,
 
-“From that unsightly display of trembling and cowering, you certainly talk big now. That Olbart Dunkelken ought not to possess any talent for inspiring others.”
+“After that unsightly display of trembling and cowering, you certainly talk big now. That Olbart Dunkelken ought not to possess any talent for inspiring others.”
 
-“You got that right. All that old geezer did was say things that pissed me off. Not that that’s why I got my ass back up, though.”
+“You got that right. All that old geezer did was say things that pissed me off. It ain’t like I got back up thinking, ‘I’ll show him,’ though.”
 
 “Then what made you stand? How do you intend to convince me that it is fine to include you, who became unable to move like that, in my plans from here on out?”
 
@@ -306,7 +306,7 @@ Into the conversation between the two of them cut a small “Hmph” of a snort,
 
 With his hem still held by Medium, the halted Abel posed that question to Al.
 
-The cold, piercing eyes behind his *oni mask* were surely still continuing their calculations for the victory that must be seized. In order to join in that, how would Al persuade Abel?
+From the cold look in Abel’s eyes behind his *oni mask*, he was surely still working out how to seize the victory he needed. In order to join in that, how would Al persuade Abel?
 
 To Taritta, who found it hard even to breathe when Abel’s gaze was turned on her, it was unimaginable.
 
@@ -318,19 +318,19 @@ Receiving the gazes of all three of them—Taritta, Abel, and Medium—Al said�
 
 “My only master is that ero-cute Princess of mine. And the only reason I tagged along like this was to lend bro a hand… Which means that’s what I’m gonna do. As for how I move, you can go ahead and factor it into your equations or whatever on your own, Abel-chan.”
 
-Declaring that with a defiant attitude, Al rested the *qinglongdao* on his shoulder. That refreshingly clear-cut stance made Abel’s expression behind his *oni mask* stiffen faintly.
+Declaring that with a defiant attitude, Al rested the broadsword on his shoulder. That refreshingly clear-cut stance made Abel’s expression behind his *oni mask* stiffen faintly.
 
 Yet even if it was an answer that went against his wishes, Abel had neither the strength to drive Al away nor a relationship deep enough to hold him back. Truly, it was just as Al intended.
 
 Regardless, Abel had no choice but to put his plan together treating Al’s presence as a given.
 
-“A clown who becomes all the more troublesome the moment he regains his sanity. How will you challenge it?”
+“The more of your wits you regain, the more troublesome a clown you become. How will you challenge it?”
 
 “Trade secret. —Well, I won’t let Miss Medium die. And I’ll protect you on the side too, Abel-chan, so don’t you worry.”
 
 “Al-chin…”
 
-Right before the rampage of the Great Disaster, Al’s answer was overwhelmingly powerful.
+With the Great Disaster rampaging right before them, Al answered with astonishing resolve.
 
 Medium’s eyes going wide at those words was a manifestation of her surprise and respect that Al had bounced back from the *unsightly display* Abel had spoken of.
 
@@ -340,7 +340,7 @@ And so, giving a big nod with the full might of her small body, Medium said,
 
 “—. From the outset, I have not factored the existence of the two of you into my plans.”
 
-“Mighty obliged. Just seeing the words uncalculated fighting force makes me feel like I’m getting special treatment and pumps my spirits right up.”
+“Mighty obliged. Just seeing the phrase ‘fighting force you didn’t factor in’ makes me feel like I’m getting special treatment and gets me all fired up.”
 
 Shrugging his shoulders at Abel’s reply, Al stepped forward, and Medium lined up beside him. With that, Medium finally let go of Abel’s sleeve.
 
@@ -352,9 +352,9 @@ And then—
 
 “Ah…”
 
-“If you wish to aim at my back, do as you please. However, bear this in mind: —Whether to obey the heavenly command or not is, in the end, something you have no choice but to choose for yourself.”
+“If you wish to aim at my back, do as you please. However, bear this in mind. —As for whether to obey the heavenly command, in the end you have no choice but to decide for yourself.”
 
-Without looking back toward Taritta, letting her hear only that over his shoulder, Abel’s feet advanced toward the battlefield.
+Without looking back at Taritta, Abel said only that over his shoulder and went on toward the battlefield.
 
 Facing the same direction as him, Medium and Al looked set to accompany that advance as well.
 
@@ -364,9 +364,9 @@ Taritta alone could move neither forward nor backward, left only to watch the ba
 
 The words Abel had just spoken to her echoed inside her head over and over again like a self-admonition. If she nocked an arrow to the bow in her hand and shot Abel in the back, things would be simple.
 
-Yet if she could simply leap into what was simple, Taritta wouldn’t be agonizing like this.
+Yet if she could leap that easily into doing the simple thing, Taritta wouldn’t be agonizing like this.
 
-“Whether to obey the heavenly command, or defy it… I… I…”
+“Whether to obey the heavenly command, or defy it… I. I…”
 
 Biting her lip hard, Taritta looked down while holding back the heat slowly welling up inside her.
 
@@ -384,7 +384,7 @@ As Yorna fiercely held back the surging pitch-black darkness, a gale raged insid
 
 Swinging her *kiseru* pipe, she used the resulting purple smoke as a wall to block the attacks of the Great Disaster and curb its expansion.
 
-In the intervals between, she fired parts of the city like cannonballs, dealing even a single fragment’s worth of damage to the Great Disaster.
+In the intervals between, she fired parts of the city like cannonballs, doing what damage she could to the Great Disaster, even if it was only a scratch.
 
 Repeating those actions over and over while dealing with the reaching shadows that could claim her life if they so much as grazed her, she poured her mind and body into every countermeasure possible.
 
@@ -396,7 +396,7 @@ Against the faintheartedness creeping into her chest, Yorna twisted her beautifu
 
 Whether it was effective or not, she had no intention of taking back the defiant words she had flung at Abel. This city belonged to Yorna, and those who lived in the city were under Yorna’s protection.
 
-The last bastion for those with nowhere else to go—losing that was out of the—
+The last bastion for those with nowhere else to go. She could not lose that—
 
 “Uuh-aaah-uuuuh!!”
 
@@ -404,7 +404,7 @@ The last bastion for those with nowhere else to go—losing that was out of the�
 
 Suddenly, a massive torrent of black filth rained down straight toward Yorna. Before Yorna could deal with it, a small shadow appearing in a sideways leap tackled her by the waist, and an instant after a blink, the world changed.
 
-For a moment, she felt a dizzying lurch in her head, yet seeing the earth several meters to the side gouged away by rampaging violence immediately afterward, Yorna understood that she had been protected.
+Her head seemed to lurch for an instant. Then she saw the rampaging force gouge away the ground several meters to the side and realized she had been saved.
 
 The one who had pulled that off was the blue-eyed girl with her golden hair tied back—Louis.
 
@@ -416,25 +416,25 @@ However, what she was looking at was not the Great Disaster itself, but the one 
 
 “Uah-uh…!”
 
-Giving a short reply to Yorna’s words, Louis’s figure bounced like a handball once more, heading straight toward the Great Disaster.
+Giving a short reply to Yorna’s words, Louis bounced like a little ball once more, heading straight toward the Great Disaster.
 
-Then, around the upper part of the Great Disaster—though the amorphous, squirming Great Disaster had no head, around the part that would correspond to its head if it had one—Louis bounced about, drawing its attention.
+Then Louis went up near the top of the Great Disaster—the shapeless, wobbling Great Disaster had no head, but she bounced around where its head would have been, drawing its attention.
 
-Aiming at Louis’s small body, nearly a hundred arms of shadow were unleashed one after another, and Louis’s contribution in evading every last one of them to prevent the spread of damage was immeasurable.
+Nearly a hundred arms of shadow shot one after another toward Louis’s small body, and Louis’s contribution in evading every last one of them to prevent the spread of damage was immeasurable.
 
-Without her here, Yorna couldn’t possibly imagine that she and the residents of the Demon City alone could have held the Great Disaster back. Which sent a chill down her spine.
+Without her here, Yorna couldn’t possibly imagine that she and the residents of the Demon City alone could have held the Great Disaster back. The thought sent a chill down her spine.
 
 “Use it, girl!”
 
 “Ah-uh!”
 
-Assisting Louis’s breakthrough power was Cufman, using the thorny vines extending from both of his arms.
+The one helping Louis break through was Kafma, who used the thorny vines that extended from both his arms.
 
-Providing his thorny vines, which boasted tremendous suppressive power, as footholds, he deftly aided Louis’s evasive maneuvers. Of course, the thorny vines that failed to pull back in time were swallowed by the Great Disaster, yet that seemed to have no ill effect on Cufman himself; just as one would expect from his earnest appearance, his steady, veteran performance continued.
+Providing his thorny vines, which boasted tremendous suppressive power, as footholds, he deftly aided Louis’s evasive maneuvers. Of course, the thorny vines that failed to pull back in time were swallowed by the Great Disaster, yet that seemed to have no ill effect on Kafma himself; just as one would expect from his earnest appearance, his steady, veteran performance continued.
 
-Hidden behind the offense and defense of Louis, Cufman, and Yorna, the residents of the Demon City continued their modest resistance against the Great Disaster. Those who had lit a flame in one eye were under the influence of Yorna’s *Soul Marriage Art*, having their strength bolstered from the ground up.
+Hidden behind the offense and defense of Louis, Kafma, and Yorna, the residents of the Demon City continued their modest resistance against the Great Disaster. Those with a flame burning in one eye were under the influence of Yorna’s *Soul Marriage Art*, having their strength bolstered from the ground up.
 
-Yet bolstering strength had individual differences and limits.
+Yet the boost varied from person to person, and it had its limits.
 
 All the more so because Yorna’s *Soul Marriage Art* had the nature of favoring those who were weaker.
 
@@ -452,11 +452,11 @@ Despite that, the exhaustion of Yorna and the others was beyond what could be ig
 
 That was what it meant to be in a killing ground, where one’s nerves must remain constantly on edge against fatal wounds.
 
-And that was likely the difference between those called true warriors, and Yorna Mishigure—a woman who had merely happened to be granted power.
+And that was likely the difference between those called true warriors and Yorna Mishigure—a woman who had merely happened to be granted power.
 
-She was not an existence blessed enough to charge without forethought into a Great Disaster that true warriors might manage to wear down completely, and wrest victory from it.
+True warriors might be able to wear the Great Disaster down completely, but she was not so gifted that she could charge at it without a thought and wrest victory from it.
 
-Being aware of that very fact was the strength of Yorna Mishigure, ruler of the Demon City.
+Being aware of that very fact was itself a strength of Yorna Mishigure, ruler of the Demon City.
 
 And then—
 
@@ -466,7 +466,7 @@ Onto a battlefield that looked to be a losing war of attrition, new fighting str
 
 Charging in with a momentum truly worthy of the phrase “thrown in” was a small-statured girl rushing forward with a machete readied in her hands.
 
-True to her lively atmosphere, the girl’s charge with her long braids dancing guided the awareness of everyone on the battlefield, Yorna included, straight into bewilderment.
+Full of her usual energy, the girl charged in with her long braids dancing, leaving everyone on the battlefield, Yorna included, bewildered.
 
 Which was only natural. What could possibly come of a single young girl joining the battlefield? She looked like nothing more than a girl exercising reckless bravado whose bravery would be her own undoing.
 
@@ -474,17 +474,17 @@ Moreover, she was not the only strange intruder.
 
 “Let’s go, Miss Medium! Here’s our grand entrance into the fray!”
 
-Howling that as he landed behind the girl was a masked man carrying a *qinglongdao* on his shoulder.
+Howling that as he landed behind the girl was a masked man carrying a broadsword on his shoulder.
 
-He was one of the envoys who had visited the castle keep yesterday, yet unlike back then, he was hiding his face behind a cloth mask rather than a helmet, and on top of that, the way he held his *qinglongdao* was bizarre.
+He was one of the envoys who had visited the castle keep yesterday, yet unlike back then, he was hiding his face behind a cloth mask rather than a helmet, and on top of that, the way he held his broadsword was bizarre.
 
-For whatever reason, he was running forward in a dangerous posture with the blade of that *qinglongdao* pressed against his own neck.
+For whatever reason, he was running forward in a dangerous posture with the blade of that broadsword pressed against his own neck.
 
 At that rate, by some mistake, he looked ready to accidentally lop his own head clean off.
 
-In any case, at the intrusion of the pair evoking nothing but bewilderment, the air of the battlefield froze slightly.
+In any case, as the pair burst in, sparking only bewilderment, the air of the battlefield froze slightly.
 
-However, that freeze only affected the defending side dividing their attention across this melee. —Possessing no real will to speak of, the Great Disaster felt no surprise toward the intruders.
+However, that freeze affected only the defenders, who were giving some of their attention to the melee. —Possessing no real will to speak of, the Great Disaster felt no surprise at the intrusion.
 
 Even so, perhaps because even the Great Disaster felt annoyance, it was a strange turn of events when the majority of the unleashed shadows headed not toward Yorna or Louis, but toward the charging girl.
 
@@ -498,15 +498,15 @@ The masked man shouted, and matching his call, the girl let out a bouncy cry.
 
 Doing just as the man told her, the girl leapt to the right, stepped off a fragment of rubble, and leapt forward. The moment the girl’s feet reached the rubble ahead, she used the strength of her toes to leap high upward.
 
-Along the positions the girl had just moved through, the shadows stroked, gouged, and enveloped the air in order.
+The shadows brushed, gouged, and engulfed each spot the girl had just passed through, one after another.
 
-Yet the girl barely managed to dodge all of them, winning her safety.
+Yet the girl just managed to dodge every one and came through unscathed.
 
 “That is…”
 
 It was a sight Yorna had witnessed at the castle keep yesterday as well, when the envoys who had taken up the match Yorna proposed were targeted and attacked by the group commanded by the Emperor—no, by the one disguised as the Emperor.
 
-Against Cufman’s thorny vines and Olbart’s attacks too, that masked man had instructed his allies on how to defend themselves and escaped the crisis. A man who otherwise looked to possess no particularly outstanding abilities.
+Against Kafma’s thorny vines and Olbart’s attacks too, that masked man had instructed his allies on how to defend themselves and escaped the crisis. A man who otherwise looked to possess no particularly outstanding abilities.
 
 Did he have terrifyingly sharp intuition, or was there a reason beyond that?
 
@@ -516,7 +516,7 @@ Even so, the situation had changed.
 
 “Al-chin! What’s next!?”
 
-“Don’t rush me, this takes nerves! Hey, tattooed bro over there, lend a hand! I’ll call the shots! Get in the way of that thing’s movements!”
+“Don’t rush me, this takes some serious concentration! Hey, tattooed bro over there, lend a hand! I’ll call the shots! Get in the way of that thing’s movements!”
 
 “I refuse! Why should I obey a suspicious fellow like you…”
 
@@ -524,27 +524,27 @@ Even so, the situation had changed.
 
 “Hm!?”
 
-Prompted by the girl, the masked man raising his voice—the man called Al—called out to Cufman.
+Prompted by the girl, the masked man raising his voice—the man called Al—called out to Kafma.
 
-Naturally, Cufman tried to refuse to obey someone of unknown ability, yet the pitch-black shadow surging toward him in answer to Al’s shout proved that now was no time to be arguing.
+Naturally, Kafma tried to refuse to obey someone of unknown ability, yet the pitch-black shadow surging toward him in answer to Al’s shout proved that now was no time to be arguing.
 
-Ducking in a split second and raising his hands overhead, thorny vines spread wide from Cufman’s arms, and the great wave of shadow altered its trajectory as though flowing over the top of the vines.
+Kafma ducked in a split second and raised his hands overhead. Thorny vines spread wide from his arms, and the great wave of shadow altered its trajectory as though flowing over the top of the vines.
 
-Of course, the thorny vines could not withstand the shadow that shaved everything away, yet the single second bought by them saved Cufman’s life.
+Of course, the thorny vines could not withstand the shadow that shaved everything away, yet the single second bought by them saved Kafma’s life.
 
-Diving into a gap and escaping harm, Cufman glared at Al with a “You…!”
+Diving into a gap and escaping harm, Kafma glared at Al with a “You…!”
 
 “Can you read the movements of that Great Disaster?”
 
 “Got a bit of a history with it, y’see. Feel like listening to what I say now?”
 
-“—. If it is to reduce casualties, it cannot be helped. However, if you are spouting random guesses, I shall not forgive it!”
+“—. If it is to limit the damage, it cannot be helped. However, if you are just making this up, I shall not forgive it!”
 
 “More flexible than I figured—that’s a big help.”
 
-When Cufman honestly acknowledged the advantage, Al gave a wry smile and stepped forward.
+When Kafma honestly acknowledged the advantage, Al gave a wry smile and stepped forward.
 
-Then, instructing the girl and Cufman once more while keeping the *qinglongdao* pressed against his own neck, he began commanding the front line against the Great Disaster.
+Then, instructing the girl and Kafma once more while keeping the broadsword pressed against his own neck, he began commanding the front line against the Great Disaster.
 
 Beside that battle—
 
@@ -552,11 +552,11 @@ Beside that battle—
 
 “You are…”
 
-As Yorna moved to join Al and the girl, who had unexpectedly become a fighting force, she turned her awareness toward the *oni mask*—Abel—who had appeared stepping across the rubble.
+As Yorna moved to join Al and the girl, who had unexpectedly become a fighting force, she turned her attention to the *oni mask*—to Abel, who came stepping across the rubble.
 
-Only a few minutes had passed since their parting earlier, yet he was not a man cute enough to have changed his mind in that time.
+Only a few minutes had passed since their parting earlier, yet he was hardly so agreeable a man as to have changed his mind in that time.
 
-In the first place, an unease lay between them that made her feel the rift between Yorna and him might not be something simple enough to be wiped away by the passage of time.
+In the first place, Yorna felt an unease between them, as though the rift might run too deep for the mere passage of time to wipe it away.
 
 As if reinforcing that thought of Yorna’s—
 
@@ -568,7 +568,7 @@ Naturally, the word “cooled” did not suit a head heated with fighting spirit
 
 Thinking that arguing back and forth would only be meaningless, Yorna turned her back on the cold-blooded Emperor.
 
-“You said that this is the final land for those who have lost anywhere to go and anyone to turn to, did you not?”
+“You said that this is the last place for those left with nowhere to go and no one to turn to, did you not?”
 
 “————”
 
@@ -578,7 +578,7 @@ Thinking that arguing back and forth would only be meaningless, Yorna turned her
 
 At an observation she could not ignore, Yorna’s feet stopped as she was about to return to the battlefield.
 
-When it came to this Demon City of Chaosflame, it was impossible for Yorna to be laboring under a misconception. This was Yorna’s city, and every last resident was Yorna’s beloved child.
+When it came to this Demon City of Chaos Flame, it was impossible for Yorna to be laboring under a misconception. This was Yorna’s city, and every last resident was Yorna’s beloved child.
 
 Toward them, what mistaken perception could Yorna possibly—.
 
@@ -588,11 +588,11 @@ Toward them, what mistaken perception could Yorna possibly—.
 
 “————”
 
-“From the outset, the Demon City was a city built upon barren land and the wreckage of war. While what was erected as a symbol was the Crimson Lapis Castle, the true symbol always resided in the castle keep. Namely, you.”
+“From the outset, the Demon City was a city built upon desolate land and the wreckage of war. While what was erected as a symbol was the Crimson Lapis Castle, the true symbol always resided in the castle keep. Namely, you.”
 
 Once more, Abel fixed his gaze squarely on Yorna and declared thus.
 
-Her eardrums struck by the strength and true intent of those words, Yorna stiffened her cheeks.
+The force and true intent of those words struck Yorna’s ears, and her cheeks tightened.
 
 She understood the logic. Yet that was mere idealism.
 
@@ -608,9 +608,9 @@ While a city could provide those things, Yorna alone could not supply all of the
 
 “Do you take all who stand beneath your banner for suckling infants? Babies who, when they fuss, merely wait to be coddled and given milk? —That differs from my view.”
 
-At Abel’s figure as he answered thus, Yorna quietly held her breath.
+At the sight of Abel giving that answer, Yorna quietly caught her breath.
 
-Immediately after, a violent roar erupted behind them, and fragments of rubble caught up in the rampage of the Great Disaster came flying toward Yorna and Abel. One of those fragments impacted right beside the standing Abel; the shockwave battered the man’s slender frame and ripped the *oni mask* from his face.
+Immediately after, a violent roar erupted behind them, and fragments of rubble caught up in the rampage of the Great Disaster came flying toward Yorna and Abel. One of those fragments struck right beside Abel, who stood rooted to the spot. The shockwave battered the man’s slender frame and ripped the *oni mask* from his face.
 
 “—Hk.”
 
@@ -618,19 +618,19 @@ His pale face laid bare, blood trickled down his forehead where a fragment had f
 
 And with his bare face exposed, Abel—no, Vincent Vollachia—glared at Yorna,
 
-“The common folk are foolish. Unless it hurts, they forget to resist, and without an enemy, they do not even arm themselves. Without calamity, they do not know how to unite, and out of excessive fear of death, they avert their eyes from the thing itself.”
+“The common folk are foolish. Unless it hurts, they forget to resist, and without an enemy, they do not even armor themselves. Without calamity, they do not know how to unite, and out of excessive fear of death, they avert their eyes from the thing itself.”
 
 “————”
 
-“However, that weak, shortsighted foolishness is what makes them who they are. The Empire binds the common folk with the code of iron and blood, while in the Demon City, your way of being has guided the way of being of its residents. Therefore,”
+“However, that weak, shortsighted foolishness is what makes them who they are. The Empire binds the common folk with the code of iron and blood, while in the Demon City, the way you are has set the bounds for the way its residents live. Therefore,”
 
-Cutting off his words there, Abel turned his gaze into the distance. Drawn to look that way as well, there stood the figures of the residents with Yorna’s love lit in their eyes, defying the Great Disaster.
+Cutting off his words there, Abel turned his gaze into the distance. Drawn to follow his gaze, Yorna saw the residents there, her love alight in their eyes as they defied the Great Disaster.
 
-Their figures continuing to fight bravely on in order to protect this city.
+The sight of them fighting bravely on to protect this city.
 
 No—
 
-“For your sake, those ones will endure both hunger and rain. And they will choose to wish alongside you for the day when the sun rises again and their bellies are filled.”
+“If it were for your sake, they would endure both hunger and rain. And they will choose to hope with you for the day when the sun rises again and their bellies are filled.”
 
 Therefore—
 
@@ -638,11 +638,11 @@ Therefore—
 
 “—Ah.”
 
-“Or will you lament that you cannot do so? For a wish that, no matter how you struggle, will never overlap with your own desire.”
+“Or will you lament that you cannot do so? Over a wish that, however much you struggle, will never coincide with your own desire?”
 
 As he spoke, Abel wiped the blood trickling from his forehead with his sleeve and placed the *oni mask* back over his face.
 
-Once again, his expression hid behind recognition inhibition, yet the words spoken moments ago pierced deep into the bottom of Yorna’s chest, lodging there like a thorn that refused to come out.
+Once again, his expression hid behind recognition inhibition, yet the words spoken moments ago pierced to the very depths of Yorna’s heart and lodged there, a thorn that would not come out.
 
 From the moment she read his personal letter, she had known that Abel knew of Yorna’s desire.
 
@@ -660,7 +660,7 @@ Tilting his chin at Yorna’s question, Abel replied in displeasure. What his ge
 
 Namely, the ruins of the Crimson Lapis Castle where the Great Disaster had appeared—
 
-“We shall do with the Demon City the exact same thing you did when it swallowed the castle. —Even if the swallowed castle was not enough to blow it away, if it is the Demon City you loved, it will be a different story.”
+“We shall do with the Demon City what was done when it swallowed the castle. —Even if the swallowed castle was not enough to blow it away, with the Demon City you loved, it should be a different story.”
 
 ***
 
@@ -668,7 +668,7 @@ Namely, the ruins of the Crimson Lapis Castle where the Great Disaster had appea
 
 Far off, the hem of his attire fluttering in the wind, sharp dark eyes gazed out at the Great Disaster destroying the city.
 
-Yorna’s measures to curb the spread of damage as much as possible appeared to be showing results thanks to the contributions of Cufman, the residents of the city, and the unexpected fighting forces.
+Yorna’s measures to curb the spread of damage as much as possible appeared to be showing results thanks to the contributions of Kafma, the residents of the city, and the unexpected fighting forces.
 
 However, even that would not last long.
 
@@ -682,15 +682,15 @@ However—
 
 “—So it is a calamity distinct from the Great Disaster that will destroy the Empire.”
 
-“Indeed, indeed. Man oh man, you’ve got me there. For something on this scale to happen was completely unexpected; Myself, I feel like forgetting my position and complaining to the stars.”
+“Indeed, indeed. Well now, this has me beat. I never expected anything on this scale. Myself, I feel like forgetting my position and complaining to the stars.”
 
 Beside the man standing in a high place with his arms folded—Vincent—crouched the blue-robed Stargazer, looking out at the exact same sight.
 
-Having joined them along the way without warning, toward that raging Great Disaster, this man had stuck stubbornly to shirking all responsibility: “A-n-y-w-a-y, it’s outside my department!”
+Having joined them along the way without warning, this man doggedly kept trying to dodge responsibility for that raging Great Disaster, insisting, “A-n-y-w-a-y, it’s outside my department!”
 
 Yet not telling lies about what he had seen was one of this Stargazer’s few redeeming qualities.
 
-So long as a Stargazer like him declared it so boldly, that calamity and the ruin of the Empire foreseen by the Stargazer must be two separate problems.
+With this Stargazer insisting on it so boldly, that calamity and the ruin of the Empire foreseen by the Stargazer were probably two separate problems.
 
 In other words—
 
@@ -698,13 +698,13 @@ In other words—
 
 “Oh my, Elder Olbart.”
 
-Behind Vincent as he narrowed his eyes in thought, an old man appeared with a light presence. Having his name called first by the Stargazer, the old man—Olbart—nodded with a “Yeah, yeah.”
+Behind Vincent as he narrowed his eyes in thought, an old man appeared, his presence barely perceptible. Having his name called first by the Stargazer, the old man—Olbart—nodded with a “Yeah, yeah.”
 
 Glancing sidelong at Olbart as he lined up beside him, Vincent furrowed his brows.
 
 “Where did you lose your right arm?”
 
-“Sharp-eyed as ever, Your Excellency. Truth is, I slipped my right hand inside Your Excellency’s robe… is a story that’d get a laugh, buuut it got swallowed up by that huge shadow over there.”
+“Sharp-eyed as ever, Your Excellency. Truth is, I tucked my right hand inside Your Excellency’s robe… That’d get a laugh, but that huge shadow over there went and swallowed it up.”
 
 “I seee. That sounds like quite a painful experience.”
 
@@ -724,10 +724,10 @@ As for what remained—
 
 “It is of no consequence.”
 
-To the words of Olbart tilting his head, Vincent quietly gave that reply.
+Vincent replied quietly to Olbart, who had tilted his head as he spoke.
 
-Conveying the plan to Yorna and persuading her was the other side’s role. In exchange, for Vincent’s part, he understood full well the role he himself ought to fulfill.
+Conveying the plan to Yorna and persuading her was the other side’s role. Vincent, for his part, knew full well the role he himself ought to fulfill.
 
 Therefore—
 
-“The measures have been taken. —The measures that ought to be taken as Emperor of Vollachia, Vincent Vollachia.”
+“I have taken the measures. —The measures it fell to me to take as Emperor of Vollachia, Vincent Vollachia.”
