@@ -2,11 +2,11 @@
 
 —Using the *Soul Marriage Art* on the castle, channeling her Od even into inanimate objects.
 
-That must be the reality behind Yorna’s outrageous phenomenon of using spiraling roof tiles as footholds.
+That must be how Yorna was doing something so outrageous as using spiraling roof tiles for footholds.
 
 Abel had said that her *Soul Marriage Art* being cast on at least the hundred people who had pursued Subaru and the others was abnormal enough on its own, yet it went far beyond that.
 
-If she was sharing a portion of her Od even with her own castle and her *kiseru* pipe—
+If she was sharing a portion of her Od even with her own castle and her *kiseru* pipe.
 
 “Something like that sounds super bad for your health…!”
 
@@ -14,19 +14,19 @@ In the first place, the very act of handing mana over to someone else was fairly
 
 Indeed, Subaru, who regularly exchanged mana with Beatrice through their contractual relationship, knew in his bones just how taxing that was.
 
-Out on the sand sea to reach the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out.
+Out on the sand sea on the way to the watchtower, even though it had been necessary, Beatrice had taken so much mana from him that he had been left completely wiped out.
 
-And that had been trouble caused by being connected via Od to Beatrice alone—whereas in Yorna’s case, by simple math, that risk was more than a hundred times greater.
+And that had been trouble caused by being connected via Od to Beatrice alone—that risk, in Yorna’s case, was at least a hundred times as high by simple math.
 
 On top of that, she possessed the strength to wage an outrageous battle all by herself.
 
 Even if someone told him she was actually wiped out from sharing her power with everyone, since she had just split a castle in two with an axe kick, there was no way he could possibly believe it.
 
-“Hahaa, what a strange technique you’re using there. Sheesh, no matter how long you live, unknown tricks keep popping up one after another—really gives an old man a headache.”
+“Hahaa, what a strange technique you’re using there. Sheesh, no matter how long I live, tricks I’ve never seen keep popping up one after another. Really gives an old man a headache.”
 
-“Since that is the very soil of this land, lamenting it will do no good. From my perspective, Elder Olbart’s techniques are more than troublesome enough… Best to blot them out right here.”
+“That is the soil such arts spring from, so lamenting it will do no good. From my perspective, Elder Olbart’s techniques are more than troublesome enough… I had best do away with the nuisance now.”
 
-“Ka-ka-kakka! I ain’t gonna be blotted out that easily… Whoa!?”
+“Ka-ka-kakka! I ain’t that easy to do away with… Whoa!?”
 
 Laughing with his mouth wide open, Olbart reacted to the hostility an instant later and leapt backward.
 
@@ -40,11 +40,11 @@ With a *boom, boom, boom*, shockwaves chased after Olbart as he somersaulted bac
 
 “Elder Olbart is persistent as well.”
 
-“Talking like you’re swatting at a gnat—you sure don’t know how to treat your elders, girl. Even so—”
+“That’s what you’d say about a gnat. You sure don’t know how to treat your elders, girl. Even so—”
 
-Cutting off his words there, the backflipping Olbart twisted his body in midair. Just like that, as Olbart turned to look behind him while upside down, the roof rising up in undulating waves rushed to intercept him.
+Cutting off his words there, the backflipping Olbart twisted his body in midair. As Olbart turned to look behind him, still upside down, the roof rose in waves to intercept him.
 
-Chased from the front by shockwaves and pincered from behind by surging waves of roof tiles—the sight of the castle keep undulating like the open ocean made Subaru doubt his own eyes as he stared directly at it.
+Shockwaves pursued Olbart from the front and a surge of roof tiles closed in from behind, catching him between them—the sight of the castle keep undulating like the open ocean made Subaru doubt his own eyes as he stared directly at it.
 
 Yet what happened right after made him doubt his eyes just the same.
 
@@ -54,19 +54,19 @@ Seeing the roof tiles surging toward him like towering waves, Olbart kicked off 
 
 Even if they looked like waves, they were surging waves that had lost none of the hardness or weight of roof tiles.
 
-Diving in headfirst would result in a tragedy where his whole body was battered, his bones broken, and his head smashed to a pulp. Involuntarily, Subaru covered the face of Louis as she clung to him, hearing her protesting voice cry, “Uuh!”
+If he went in headfirst, it’d be a horror show. He’d get battered all over, his bones would break, and his head would be smashed to a pulp. Involuntarily, Subaru covered the face of Louis as she clung to him, hearing her protesting voice cry, “Uuh!”
 
 However, that gruesome outcome did not occur.
 
-“An application of the technique for diving underground—pulling that off on the fly makes me pretty amazing, don’tcha think?”
+“I adapted my trick for diving underground on the fly. Ain’t I something?”
 
-At the moment of collision, Olbart plunged silently into the surging wave of tiles as though diving into water, and burst right out the back of the oncoming wave of roof. Scraping his heels across the roof where the tiles had been stripped bare, Olbart flashed his white teeth in a cunning grin, acting as though he had plenty of room to spare.
+At the moment of collision, Olbart plunged silently into the surging wave of tiles as though diving into water, and burst right out the back of the oncoming wave of roof tiles. Scraping his heels across the roof where the tiles had been stripped bare, Olbart flashed his white teeth in a cunning grin, acting as though he had it all under control.
 
-In fact, Olbart had not yet shown the bottom of his true strength.
+In fact, Olbart had yet to show the full extent of his strength.
 
 Meanwhile, although Yorna might have exposed the terrifying nature of her *Soul Marriage Art*,
 
-“While fleeing about like that, can Elder Olbart fulfill his aim, I wonder?”
+“Can Elder Olbart accomplish what he came for while he is so busy fleeing?”
 
 Looking down leisurely at the eccentric old man from the sky, she didn’t have a single scratch on her yet either.
 
@@ -76,49 +76,49 @@ Still, Subaru had a hunch that even if the fight continued at this pace, neither
 
 And it seemed Subaru and Louis watching from the sidelines weren’t the only ones who had that impression.
 
-“Good grief, you sure say things that make an old man’s ears ache. Even so, if the Third gets stubbornly stalled out by the Seventh, I couldn’t complain even if His Excellency chewed me out for it.”
+“Good grief, that’s a hard truth for an old man to hear. Even so, if the Seventh holds out long enough to stall the Third, I couldn’t complain even if His Excellency chewed me out for it.”
 
 “Then what will you do?”
 
 “Let’s see now. Well, it ain’t like I was just running around absentmindedly either…”
 
-As Yorna furrowed her shapely brows and asked that, Olbart stroked his chin. While stroking it, the eccentric old man twisted his cheeks and flicked his gaze in another direction.
+As Yorna furrowed her shapely brows and asked that, Olbart stroked his chin. As he stroked it, the eccentric old man’s mouth twisted, and he flicked his gaze in another direction.
 
-Turning those fiercely gleaming yellow eyes toward the two children watching the fight from the sidelines—,
+Turning those fiercely gleaming yellow eyes toward the two children watching the fight from the sidelines—
 
 “—Hk.”
 
 “Elder!!”
 
-Olbart’s gaze sharpened in an instant, and Subaru shrank back.
+Olbart’s gaze sharpened in an instant, and Subaru drew in on himself.
 
-Immediately after, raising her brows, Yorna kicked off the tiles and lunged fiercely at Olbart. Once again, just like her opening move, Yorna’s devastating strike rained down upon Olbart.
+Immediately after, her brows rising in anger, Yorna kicked off the tiles and lunged fiercely at Olbart. Once again, just like her opening move, Yorna’s devastating strike rained down upon Olbart.
 
-However—,
+However—
 
-“Being like that is why no matter how many times you rebel, you never once reach His Excellency.”
+“That’s why, for all those times you’ve rebelled, you’ve never once gotten to His Excellency.”
 
 Spitting that out, Olbart kicked up a leg incomparably shorter than Yorna’s. Yet the sole of his shoe collided head-on with Yorna’s thick-soled heel, the shockwave sending both of their long hair flying wide.
 
-Yorna ground her teeth, Olbart clenched his jaws, and a second later both of their bodies were blown far back in opposite directions—Yorna and Olbart, front and back respectively.
+Yorna ground her teeth, Olbart clenched his jaws, and a second later they were both sent flying a long way in opposite directions. Yorna forward and Olbart backward.
 
-And the moment he saw a wide distance open up between them, Olbart thrust his left and right arms into both of his sleeves and yanked them out. —Held between his drawn fingers were four round, black lumps in each hand.
+And the moment he saw a wide distance open up between them, Olbart thrust both arms into his sleeves and yanked them out. —Between the fingers of each hand were four round, black lumps.
 
 “Ration pills!?”
 
-“Looks like ‘em, right? Still, if you ate these, you’d be in for a world of hurt. —After all, they’re packed tight with crushed fire magic stones.”
+“Looks like ’em, right? Still, if you ate these, you’d be in for a world of hurt. —After all, they’re packed tight with crushed fire magic stones.”
 
 Hearing Subaru’s shriek, Olbart cackled and swung both arms wide.
 
-If his words were to be believed, the true identity of those black balls was bombs. Were they aimed at Yorna, who had been knocked back by the impact and left wide open—no, they were not.
+If his words were to be believed, those black balls were really bombs. They were headed for Yorna, knocked away by the impact and left wide open—no, that wasn’t it.
 
-“In your last rebellion, the folks you fought were who they were, right? Since those guys wouldn’t have pulled something like this, it’s a fresh change of pace, ain’t it?”
+“In your last rebellion, well, we know the sort of folks you fought, right? I doubt they’d have pulled anything like this, so this’ll be new to you, won’t it?”
 
-Twisting his cheeks like that, Olbart hurled the bombs from atop the roof out into the wide-open sky.
+With that twist of his mouth, Olbart hurled the bombs from atop the roof out into the wide-open sky.
 
 It didn’t look like a throw aimed at anything in particular, and that was unmistakably the point. —To Olbart, it was enough so long as the bombs simply fell where people were.
 
-With just that alone—,
+That alone—
 
 “From what I hear, the folks in your town are mighty sturdy, buuut… are they sturdier than the folks back in my village, I wonder?”
 
@@ -128,15 +128,15 @@ Though the size of the bombs was small, the power hidden within them was a compl
 
 Nor did Subaru know how many people in the city were under Yorna’s *Soul Marriage Art*. In other words, leaving those bombs alone was far too reckless.
 
-Yorna made the exact same judgment in an instant. Therefore—,
+Yorna made the exact same judgment in an instant. Therefore—
 
 “Ha, aaaaaaaaah!!”
 
 Planting her feet hard enough to shatter the roof, Yorna swung her arm back wide. Gripped in that hand was the *kiseru* that had also been used to attack Olbart.
 
-The arm gripping the *kiseru* swung all the way through, and at the exact same time, the smoke overflowing from the tip of the *kiseru* traced the exact same trajectory, the mass-bearing purple smoke flashing across the sky of Chaos Flame like a horizontal slash.
+The arm gripping the *kiseru* swung all the way through, and at the same instant, smoke poured from the tip of the *kiseru*, tracing the same path, and the purple smoke with mass of its own flashed across the sky of Chaos Flame like a horizontal slash.
 
-—That mass-bearing purple smoke caught every last one of the scattered bombs.
+—That purple smoke with mass of its own caught every last one of the scattered bombs.
 
 Immediately after, a chain of tremendous explosions rang out, the thunderous roar and shockwave dyeing the sky above the castle. One of the explosions went off right beside Subaru and Louis, dazzling his eyes and leaving him unable to stay on his feet.
 
@@ -144,17 +144,17 @@ Immediately after, a chain of tremendous explosions rang out, the thunderous roa
 
 He felt like he had seen on TV or in a book that when an explosion happens, you should cover your ears and open your mouth.
 
-As a result of failing to do either, Subaru’s body took heavy damage. His head rattled, and his field of vision was dyed bright red. That was just how beyond the pale Olbart’s bombs were.
+As a result of failing to do either, Subaru’s body took heavy damage. His head rattled, and his field of vision was dyed bright red. That was how absurdly powerful Olbart’s bombs were.
 
 To be carrying around multiple bombs like that, Olbart had to be out of his mind.
 
-And trying to scatter them mercilessly across the city was clearly—.
+And trying to scatter them mercilessly across the city was clearly—
 
 “Uah-uh!”
 
 A cry rang out, and Subaru’s shoulder was shaken by a small hand.
 
-Looking over, reflected in his bright red, blurry field of vision was a frantic-looking Louis. Her mouth trembling violently, tears were welling up in Louis’s blue eyes.
+He looked over, and through the bright red blur he could make out Louis, frantic. Her mouth shook violently, and tears welled up in her blue eyes.
 
 Seeing that right before his eyes, Subaru tried to answer, “I’m okay,”
 
@@ -164,27 +164,27 @@ Seeing that right before his eyes, Subaru tried to answer, “I’m okay,”
 
 “————”
 
-Busy dealing with the thrown bombs, Yorna was in the posture of having swung her *kiseru* all the way through. Appearing right behind her, Olbart had drawn his arm back to unleash a knife-hand strike.
+Busy dealing with the thrown bombs, Yorna was still at the end of her swing with the *kiseru*. Appearing right behind her, Olbart had drawn his arm back to unleash a knife-hand strike.
 
-His aim was the center of Yorna’s back—a spot where, in a manga, a single blow would pierce straight through the heart.
+His aim was the center of Yorna’s back, a spot where, in a manga, a single blow would go straight through her, heart and all.
 
-He didn’t know if something like a manga would really happen. Still, in the fight up to now, he had seen more than enough that both Yorna and Olbart were superhumans with manga-like powers.
+He didn’t know if something out of a manga could really happen. But he’d seen enough of this fight to know that Yorna and Olbart were both superhuman, with powers straight out of a manga.
 
-At this rate, Yorna was going to die. So—,
+At this rate, Yorna was going to die. So—
 
 “Louis—!”
 
 Grabbing Louis’s hand resting on his shoulder, Subaru pointed toward Yorna and Olbart.
 
-The procedure he had thoroughly explained to her before entering the castle was put into action; Louis widened her big round eyes—and the next instant, Subaru’s vision flashed, and teleportation occurred.
+The procedure he’d made sure Louis understood before entering the castle was set in motion, and her big round eyes went wide—and the next instant, Subaru’s vision flashed, and teleportation occurred.
 
-And then—,
+And then—
 
 “Ah.”
 
 Before he could even catch a breath, Subaru let out a dazed voice.
 
-The reason was simple: even his bright-red, blurry vision had been stolen away by a sudden lukewarm sensation. He could tell by feel that it was caused by some liquid suddenly splashed across his face.
+The reason was simple. A sudden lukewarm sensation had robbed him even of that bright red blur he’d been seeing. He could tell from the feel of it that some liquid had splashed across his face all at once.
 
 Trying to wipe that sensation away with his arm, he noticed something felt wrong.
 
@@ -192,9 +192,9 @@ Louis’s arm in his grip was far too light.
 
 “What the heck was that just now? You two were supposed to be slumped over back thataway, right?”
 
-At Olbart’s puzzled voice, Subaru raised his stunned face. Within his field of vision stood the figure of the eccentric old man tilting his head, right in the middle of shaking his hand with a *flick-flick*.
+At Olbart’s puzzled voice, Subaru looked up, stunned. He saw the eccentric old man with his head tilted, shaking his hand vigorously.
 
-Within his red vision, shaking an arm that was redder still, with a *flick-flick*.
+In that red field of vision, he shook an arm redder still, vigorously.
 
 “Louis…?”
 
@@ -204,19 +204,19 @@ He thought they had to get away from this place right this instant. They might e
 
 He would endure it, so they had to get away from here right now.
 
-Therefore—,
+Therefore—
 
 “Louis! If we don’t hurry…”
 
-“Nah, asking the impossible of her is just pitiful. There ain’t anything left from the neck up anymore, y’know?”
+“Nah, don’t go asking the impossible of the poor girl. There ain’t anything left from the neck up anymore, y’know?”
 
 “—Eh?”
 
 Addressed with those nonchalant words, Subaru couldn’t understand what they meant.
 
-Having become small, his brain had become childish, and maybe that was why he couldn’t understand. Told something he couldn’t understand, his small brain refused to comprehend it, and so—
+He’d gotten smaller, and his brain had gotten younger, and maybe that was why he couldn’t understand. He’d heard something he couldn’t understand, and his small brain refused to comprehend it, and so.
 
-And so, even if he was told there was nothing left from the neck up—
+And so, even if he was told there was nothing left from the neck up.
 
 “How dare you… do such a thing!!”
 
@@ -224,7 +224,7 @@ Immediately after, along with a roar of fury, something tore past right over Sub
 
 Yet Olbart paid no heed whatsoever to a strike of such tremendous power,
 
-“Ooh, scary, scary. Still, you oughta thank ‘em, fox girl.”
+“Ooh, scary, scary. Still, you oughta thank ’em, fox girl.”
 
 “What did you say!?”
 
@@ -236,23 +236,23 @@ Wagging a raised finger, Olbart continued in an easygoing tone.
 
 Yorna’s breath hitched, and Subaru felt her attention shift away from the eccentric old man and turn toward Subaru. However, all Subaru could manage was to slump down right where he was and pull Louis’s light arm close.
 
-“Lou… is…”
+“Lou-is…”
 
 His vision was red, and he couldn’t see Louis’s figure properly.
 
-Whether this was an abnormality in Subaru’s eyes, or because Louis’s figure had turned bright red, he couldn’t even tell the difference.
+He couldn’t even tell whether something was wrong with his eyes or Louis herself had turned bright red.
 
 There was only one thing he could say. —Louis was dead.
 
 Even though Subaru hadn’t come up with a single answer for what to do with her, or what he ought to do.
 
-Having acted just as Subaru told her to, as a result, she had died.
+She had done exactly what Subaru told her, and she’d died because of it.
 
 Subaru had gotten her killed.
 
 “Little one! Little one, look at me!”
 
-With a firm tug, Subaru’s lowered face was held by both cheeks and lifted up.
+Hands took hold of Subaru’s lowered face by both cheeks and jerked it up.
 
 Right in front of him, in his red field of vision, was the face of a beautiful woman. The reason he couldn’t tell at a glance that it was Yorna was that the expression on Yorna’s face was stricken with grief.
 
@@ -270,13 +270,13 @@ Down on his knees, Subaru’s face was in a horrific state.
 
 His left eyeball had burst bright red, and his right eyeball had spilled out of its socket, trailing a string behind it. Because he hadn’t been able to cushion the impact of the explosion at all, his eyeballs had been forced out.
 
-It looked just like cheap special effects from a B-grade zombie movie, which was a little funny.
+It looked just like special effects in a lousy zombie movie, which was a little funny.
 
 “Hifu.”
 
 Realizing his own state, Subaru let out a breath as the vision remaining in his left eye alone wavered. Yet Yorna’s hands would not allow him to collapse.
 
-Her lips trembling, Yorna gazed at Subaru’s face with a “Little one… hk,”
+Yorna’s lips trembled as she said, “Little one… hk,” and looked Subaru in the face.
 
 “—Love me. Right this instant.”
 
@@ -288,7 +288,7 @@ He thought Yorna was a good person, and she was beautiful, but even so.
 
 “Little one! If you love me, even those wounds…”
 
-“Ka-ka-kakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, buuut ain’t love something that doesn’t sprout that easily?”
+“Ka-ka-kakka! Whoa, whoa, what an outrageous thing to ask, girl, really. I wouldn’t know a thing about it, but love doesn’t sprout that easy, does it?”
 
 “Be silent!”
 
@@ -298,39 +298,39 @@ Watching that from up close, Subaru took ragged breath after ragged breath, begi
 
 Even if one eyeball had burst and the other had popped out, it wasn’t a fatal injury.
 
-Unlike Louis, he still had his head from the neck up, too. Which meant right after this, something painful enough to die from was going to happen. He would surely wail and scream, causing Yorna a terrible amount of trouble.
+Unlike Louis, he still had everything from the neck up, too. Which meant what came next was going to hurt like he was dying. He would surely wail and scream, causing Yorna a terrible amount of trouble.
 
-Causing anyone any more trouble than this was—,
+Causing anyone any more trouble than this was—
 
 “Little one.”
 
-Called out to with a single word, Subaru’s consciousness lifted slightly.
+At that one word spoken to him, Subaru’s mind surfaced a little.
 
 As if seizing that momentary opening, Yorna’s serious face drew close.
 
 “————”
 
-Yorna’s lips overlapped with Subaru’s lips.
+Yorna’s lips met Subaru’s.
 
 A soft sensation pressed against his face, and he felt her breathing right up close. It took him a moment to realize that he had been kissed.
 
-Partly because he was small, and in the first place he didn’t have much experience. His scarce memories of it felt very far away, and he thought those had been deeply moving, whereas this was—.
+Partly because he was small, and in the first place he didn’t have much experience. His scarce memories of it felt very far away, and he thought he’d been ever so moved at the time, whereas this was—
 
 “My lips do not come cheap. With this…”
 
 As the kiss ended and Yorna drew her face back, her words broke off as though clinging to hope. Yet even Subaru vaguely understood what words were supposed to follow after that.
 
-She had wanted to say this: —*With this, can you love me?*
+This was what she had wanted to say. —*With this, can you love me?*
 
 If Subaru loved Yorna, the situation would change.
 
-Surely that was the source of Yorna’s power, or rather, the cause of her strength.
+Surely that was the source of Yorna’s power, or rather, something like the reason she was so strong.
 
-Even so—,
+Even so—
 
-“There’s a girl… I already love…”
+“There’s a girl I like, so…”
 
-Beyond his bright-red vision, the face of the girl he loved in a faraway place surfaced.
+Beyond his bright-red vision, the face of the faraway girl he liked surfaced.
 
 Whenever he saw that smiling girl, his heart raced. That was why Subaru could not love Yorna.
 
@@ -346,15 +346,15 @@ Yorna’s face, which had been right in front of his eyes, vanished, and what he
 
 Just like Louis’s teleportation, a rapidly switching field of vision—no, it was different from Louis’s.
 
-With Louis’s teleportation, the world projected something different in a single, much more vivid instant.
+With Louis’s teleportation, the view of the world would change in a flash, much more cleanly than this.
 
 Yet what had just happened to Subaru was something much rougher and cruder. His vision was spinning round and round, unbroken unlike teleportation, and what he saw remained connected in one continuous space.
 
-Directly below him were the figures of the kneeling Yorna, and Olbart standing in front of Yorna. Beside Yorna lay the body of a fallen girl, which was probably Louis.
+Directly below him he saw Yorna kneeling, with Olbart standing in front of her. Beside Yorna lay the body of a fallen girl, which was probably Louis.
 
-And one other thing: between Yorna and Olbart, something—someone—was standing.
+And one other thing, between Yorna and Olbart, something, someone, was standing.
 
-That was—,
+That was—
 
 “—Ah.”
 
@@ -364,15 +364,15 @@ That was—,
 
 “Elder—!!”
 
-With a blood-curdling scream, Yorna’s body lunged at Olbart. Olbart parried her head-on, the two bodies collided, and the Crimson Lapis Castle shook violently.
+With a scream as though she were spitting blood, Yorna hurled herself at Olbart. Olbart parried her head-on, the two bodies collided, and the Crimson Lapis Castle shook violently.
 
-It shook, cracked, shattered, destruction spreading and spreading all over again—and what became of it after that?
+It shook, cracked, shattered, and once again the destruction spread and spread. What happened after that?
 
 From that point on, Subaru did not know.
 
-He didn’t know anything anymore. Without knowing, Subaru’s head bounced across the roof—,
+He didn’t know, not anymore, not a thing. He still didn’t know as his head bounced across the roof—
 
-Bounced—.
+Bounced—
 
 ***
 
@@ -382,41 +382,41 @@ Bounced—.
 
 A space where there was nothing, floating, without limbs, incomprehensible, with neither sky nor ground, drifting, without swaying, resisting, tasting, or trembling.
 
-As though he had known it many times before, and as though seeing it for the very first time,
+As though he’d seen it time and again, and as though he were seeing it for the very first time,
 
 As though slowly receding into the distance, and as though endlessly drawing closer.
 
 In a space ruled by such pitch blackness that it felt like eternal darkness, it echoed.
 
-Echoing—sobbing, someone’s crying voice, a voice striking a chest that did not exist.
+Echoing, sobbing, someone’s crying voice, a voice striking a chest that did not exist.
 
 *“I love you.”*
 
 They were words of love.
 
-A voice appealing with affection, begging for affection, pleading for affection, yielding affection, loving affection itself.
+It was a voice professing love, begging for love, asking insistently for love, yielding love, loving love itself.
 
 *“I love you. I love you. I love you.”*
 
-Affection layered upon affection—words that by rights ought to hold all sorts of emotions within them.
+Love layered upon love, words that by rights ought to hold all sorts of emotions within them.
 
-Happiness, anger, sadness, joy—a swirl of such emotions.
+Happy, angry, sad, glad, all those feelings swirled together.
 
-And yet, the affection nearly filling this place, this eternal darkness, to the brim held only a single one.
+And yet, the love that all but filled this place, this eternal darkness, held only one.
 
 *“I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you. I love you—”*
 
-Into every bit of that emotion, into all of that swirling affection, only *sadness* was packed tight.
+Into every bit of that emotion, into all of that swirling love, only *sad* was packed tight.
 
-Sadness, sad, sorrow, sadly grieving, making affection sob.
+Sadness, sad, being sad, grieving sadly, all of it made love sob.
 
 The sobbing did not stop.
 
-A sobbing that made one want to die just from hearing it did not stop.
+The sobbing that made one want to die just from hearing it did not stop.
 
-Grieving affection, affection is sad, affection is sorrow, affection itself grieving sadly.
+Grieving over love, love is sad, love is sadness, love itself grieving sadly.
 
-While sobbing, the loving affection grieved its sadness, and at the very end, concluded:
+While sobbing, love that loved grieved its grief, and in the end came to these words.
 
 *“—Where are you?”*
 
@@ -426,7 +426,7 @@ While sobbing, the loving affection grieved its sadness, and at the very end, co
 
 “—Scoundrel!”
 
- His spinning red vision flipped in an instant, and what struck his eardrums were urgent voices.
+His spinning red vision flipped in an instant, and what struck his eardrums were urgent voices.
 
 One belonged to an old man, the other to a woman—Olbart and Yorna respectively, he knew.
 
@@ -436,11 +436,11 @@ He knew, and that was as far as he knew.
 
 “Ha, aaaaaaaaah!!”
 
-Immediately after he let out a stunned voice, a heavy *boom* rang out as Yorna’s foot stomped hard enough to shatter the castle roof. Swung back at the exact same time was the golden *kiseru* held in her hand.
+Immediately after he let out a stunned voice, a heavy *boom* rang out as Yorna stomped so hard she shattered the castle roof beneath her foot. Swung back at the exact same time was the golden *kiseru* held in her hand.
 
 Swept out in a wide, single horizontal arc, the strike of the *kiseru* carried tremendous speed and destructive power, spreading purple smoke wide across the sky of Chaos Flame.
 
-Subaru knew what that was being done for, and what was about to happen.
+Subaru knew why she was doing that, and what was about to happen.
 
 He knew, yet before the knowledge he knew could catch up with reality, it happened.
 
@@ -450,9 +450,9 @@ He knew, yet before the knowledge he knew could catch up with reality, it happen
 
 Bathed from head to toe in the exact same impact as just a minute ago, Subaru’s field of vision was dyed bright red.
 
-He felt as though he heard a small sound like something popping, and that immediately connected to his reddened vision. With an audible pop, his eyeball had ruptured. And because of that, his vision had turned red.
+He felt as though he heard a small sound like something popping, and he immediately connected it with his vision turning red. With an audible pop, his eyeball had ruptured. And because of that, his vision had turned red.
 
-Then the reason the other half of his vision had gone dark was—,
+Then the reason the other half of his vision had gone dark was—
 
 “Ah, gih, gyaaaaaaaaah—!!”
 
@@ -466,13 +466,13 @@ Yet when he understood from the very start what had happened, that pain could no
 
 “Uah-uh! Uah-uh-uh!”
 
-Toppling onto his back right where he was, a small body clung to the screaming, sobbing Subaru.
+Subaru toppled onto his back right where he was, and a small body clung to him as he sobbed and screamed.
 
-His name was being called. He didn’t understand. His ears were ringing shrilly too, and his own voice was loud. Through the pain, he could hear the *thump-thump* of rushing blood. He couldn’t even tell whether that blood was flowing inside his body or outside it. It hurt, anyway it hurt. It hurt, hurt, hurt, hurt, hurt.
+His name was being called. He didn’t understand. His ears were ringing shrilly too, and his own voice was loud. The pain, the *thump-thump* of blood rushing, he could hear it. He couldn’t even tell whether that blood was flowing inside his body or outside it. It hurt, it just hurt. It hurt hurt hurt hurt, hurt.
 
-Somebody, help me. I don’t want it to hurt. I hate it hurting. I hate it hurting.
+Somebody, help me. I don’t wanna feel this pain. I don’t want to feel this pain. The pain, I don’t want it.
 
-It hurts, it hurts so much, it hurts so much it hurts, hurts, so it hurts, hurts, hurts, hurts, hurts—.
+It hurts, it hurts so much, it hurts so much it hurts hurts so it hurts so much it hurts hurts hurts hurts hurts—
 
 “Little—”
 
@@ -486,41 +486,41 @@ Right beside him, a hand was pinning down Subaru as he tried to thrash around, a
 
 No, what hurt was his face. His eyes and ears. So if only somewhere else hurt more, if only this pain would go somewhere else instead.
 
-“Uah-uh! Ah-uah—”
+“Uah-uh! Ah-uh-aah—”
 
-With a *thud-thud*, he banged his head against the ground. A strong force pulled him up. Put into a full nelson from behind, he couldn’t move. It hurt, hurting was scary. I hate it, I’m scared, I’m gonna die.
+With a *thud-thud*, he banged his head against the ground. A strong force pulled him up. Held in a full nelson from behind, he couldn’t move. It hurt, hurting was scary. I hate it I’m scared I’m gonna die.
 
 “Guh… hk.”
 
-“Gaaah, are you serious, fox girl? Not dying from that just now—what kind of body do you have? Don’t tell me that’s what Cecilus meant when he said he couldn’t cut your head off, too?”
+“Gaaah, are you serious, fox girl? You lived through that? What kind of body you got? Don’t tell me that’s why Cecilus said he couldn’t cut your head off either?”
 
-“…I have no reason to reveal a maiden’s secret to a coward who lays hands on children.”
+“…As though I would reveal a maiden’s secret to a brute who kills children.”
 
 Off in the distance, someone was arguing. Caught between his own voice and the voice trying to hold him back, he couldn’t hear any of it. He didn’t understand. The hurting was at fault for everything.
 
 Yes, at fault for everything. The red and the hurting were at fault for everything. Everything was their fault.
 
-“It’s its fault…! Its, that thing’s, that thing’s to blaaame! Not me! It’s not me, ugh, giiiiiih!”
+“It’s its fault…! Its fault, that thing, that thing’s to blaaame! It’s not me! It’s not me, but, uh, giiiiiih!”
 
 “Uuh—!!”
 
 Flailing and struggling, Subaru tried to shove everything off onto something else. If he shoved it off and escaped from this, what would he do once he escaped?
 
-He would think about that after escaping. He would think about it after escaping, so, so—
+He would think about that after escaping. He would think about it after escaping, so, so.
 
-“All that high-pitched bawling—a kid’s crying is unbearable to listen to. —Shut your trap.”
+“That high-pitched bawling kids do is unbearable to listen to. —Shut your trap.”
 
 “Wait—!”
 
 A woman’s desperate voice, and a raspy, offhand voice.
 
-After he heard that, something approached with a rasping sound. From behind his head, the someone holding him in a full nelson hugged Subaru tight.
+After he heard that, something approached with a rasping sound. From behind his head, whoever was holding him in a full nelson hugged Subaru tight.
 
 Yet hugging him tight didn’t do a single thing.
 
 Because once again, a bright-red, scorching light swelled up and swallowed Subaru and Louis whole.
 
-Swallowed them up, made the pain vanish, and then—.
+It swallowed them up, and the pain vanished, and then—
 
 “From what I hear, the folks in your town are mighty sturdy, buuut… are they sturdier than the folks back in my village, I wonder?”
 
@@ -532,7 +532,7 @@ In an instant, the voices he had just heard rang out all over again, and his min
 
 Everything was abruptly cut off with a snap, and immediately after, playback began.
 
-Other colors returned to his vision that had been bright red, his deafened ears felt the sound of the wind, he felt the soft warmth of the girl’s body right beside him, and then—,
+Other colors came back into his vision where there’d been only bright red, his deafened ears felt the sound of the wind, he felt the warmth of the girl’s soft body right beside him, and then—
 
 “Ha, aaaaaaaaah!!”
 
@@ -548,7 +548,7 @@ Covering his face, tasting the pain of his ruptured eyeball and his popped-out e
 
 “Uah-uh! Uah-ah-uh!”
 
-Onto his fallen body, someone’s tearful voice flung itself.
+Onto his fallen body, someone’s voice on the verge of tears flung itself.
 
 Feeling that, listening to a world taut with a shrill ringing sound, lamenting the pain and agony, Subaru’s head was painted over with tears, terror, and *“Why?”*
 
@@ -560,9 +560,9 @@ Even knowing that, Subaru repeated *“Why?”* inside his head over and over.
 
 —This is different.
 
-Vaguely, that sensation echoed inside his head, nearly pushed aside by the pain and the redness. Yet this was an absolute sensation he must never let go of.
+Vaguely, that feeling rang out inside his head, nearly pushed aside by the pain and the redness. Yet this was a feeling he was sure of, one he must never let go of.
 
-His eyeball ruptured, his eyeball popped out, his eardrums burst, it hurt so much he wanted to cry, knowing he was about to die a horrible death again right after this, wishing it would just hurry up and pull him away from the pain—dribbling tears, snot, drool, and urine, inside his desperate head, he thought this:
+His eyeball ruptured, his eyeball popped out, his eardrums burst, it hurt so much he wanted to cry, knowing he was about to die a horrible death again right after this, wishing it would just hurry up and pull him away from the pain, with tears and snot and drool, and piss running unchecked, in his desperation he thought this.
 
 “Thih ih, dih… hk.”
 
@@ -578,13 +578,13 @@ Different, different, different, different, different.
 
 Different, different, different, different, different, different, different, different, different, different.
 
-Different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different—.
+Different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different, different—
 
 “Thih ih… hk!”
 
 Before the pain could fill the inside of his head completely, he thought of what he must never, ever forget.
 
-Throwing Subaru into this world of red and pain over and over again—this, this was—,
+Over and over, it threw Subaru into this world of red and pain. This, this was—
 
 “Different… hk!”
 
