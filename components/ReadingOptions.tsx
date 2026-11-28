@@ -1,78 +1,107 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import {
+  THEMES,
+  THEME_COLOR,
   TEXT_ZOOM_MAX,
   TEXT_ZOOM_MIN,
   TEXT_ZOOM_STEP,
-  setDialogueAssist,
+  setNameReveal,
   setTextZoom,
-  useDialogueAssist,
+  setTheme,
+  useNameReveal,
   useTextZoom,
+  useTheme,
 } from "@/lib/readingPrefs";
 
-/* Reading settings, as one quiet line under the chapter title. Both are
-   presentation only: neither touches the text. */
+/* Reading settings behind one small "Aa" button beside the breadcrumb, so the
+   prose starts on the first screen. All of them are presentation only. The
+   pre-paint script in the root layout applies the saved values before the
+   first frame; these effects keep <html> in step when they change. */
 
 export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
-  const dialogue = useDialogueAssist();
+  const id = useId();
+  const reveal = useNameReveal();
   const zoom = useTextZoom();
+  const theme = useTheme();
   const [mounted, setMounted] = useState(false);
+  const [open, setOpen] = useState(false);
+  const root = useRef<HTMLDivElement>(null);
 
   useEffect(() => setMounted(true), []);
 
-  // Text size multiplies into the prose from the document element, which is
-  // also where the pre-paint script in the root layout sets it — so the
-  // chapter is already at the reader's size on the first frame.
   useEffect(() => {
     document.documentElement.style.setProperty("--text-zoom", String(zoom));
   }, [zoom]);
 
-  return (
-    <div className="reading-tools" role="group" aria-label="Reading settings">
-      <span className="tool">
-        Text size
-        <Step
-          direction={-1}
-          label="Smaller text"
-          disabled={!mounted || zoom <= TEXT_ZOOM_MIN}
-          onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)}
-        />
-        <span aria-live="polite" className="tool-value">
-          {mounted ? `${Math.round(zoom * 100)}%` : "100%"}
-        </span>
-        <Step
-          direction={1}
-          label="Larger text"
-          disabled={!mounted || zoom >= TEXT_ZOOM_MAX}
-          onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)}
-        />
-      </span>
+  useEffect(() => {
+    document.documentElement.toggleAttribute("data-name-reveal", reveal);
+  }, [reveal]);
 
-      {hasSpeakerMap && (
-        <Switch
-          label="Show who's speaking"
-          enabled={dialogue}
-          disabled={!mounted}
-          onToggle={() => setDialogueAssist(!dialogue)}
-        />
-      )}
+  useEffect(() => {
+    const html = document.documentElement;
+    if (theme === "dark") delete html.dataset.theme;
+    else html.dataset.theme = theme;
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLOR[theme]);
+  }, [theme]);
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointer = (event: PointerEvent) => {
+      if (!root.current?.contains(event.target as Node)) setOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        root.current?.querySelector<HTMLButtonElement>(".aa-trigger")?.focus();
+      }
+    };
+    document.addEventListener("pointerdown", onPointer);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onPointer);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+
+  return (
+    <div className="aa" ref={root}>
+      <button type="button" className="aa-trigger" aria-expanded={open} aria-controls={`${id}-panel`} onClick={() => setOpen(!open)}>
+        <span aria-hidden="true">Aa</span>
+        <span className="sr-only">Reading settings</span>
+      </button>
+      <div id={`${id}-panel`} className="aa-panel" role="group" aria-label="Reading settings" hidden={!open}>
+        <div className="aa-row">
+          <span>Text size</span>
+          <span className="tool">
+            <Step direction={-1} label="Smaller text" disabled={!mounted || zoom <= TEXT_ZOOM_MIN} onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)} />
+            <span aria-live="polite" className="tool-value">{mounted ? `${Math.round(zoom * 100)}%` : "100%"}</span>
+            <Step direction={1} label="Larger text" disabled={!mounted || zoom >= TEXT_ZOOM_MAX} onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)} />
+          </span>
+        </div>
+        <div className="aa-row">
+          <span id={`${id}-theme`}>Theme</span>
+          <span className="aa-segments" role="radiogroup" aria-labelledby={`${id}-theme`}>
+            {THEMES.map((option) => (
+              <button key={option.value} type="button" role="radio" aria-checked={mounted && theme === option.value} onClick={() => setTheme(option.value)}>
+                {option.label}
+              </button>
+            ))}
+          </span>
+        </div>
+        {hasSpeakerMap && (
+          <div className="aa-row">
+            <Switch label="Name Reveal" enabled={reveal} disabled={!mounted} onToggle={() => setNameReveal(!reveal)} />
+          </div>
+        )}
+      </div>
     </div>
   );
 }
 
 /* One step of the text size: goes dim rather than disappearing at either limit. */
-function Step({
-  direction,
-  label,
-  disabled,
-  onPress,
-}: {
-  direction: -1 | 1;
-  label: string;
-  disabled: boolean;
-  onPress: () => void;
-}) {
+function Step({ direction, label, disabled, onPress }: { direction: -1 | 1; label: string; disabled: boolean; onPress: () => void }) {
   return (
     <button type="button" aria-label={label} disabled={disabled} onClick={onPress} className="tool-step">
       <span aria-hidden="true">{direction === 1 ? "+" : "−"}</span>
@@ -80,17 +109,7 @@ function Step({
   );
 }
 
-function Switch({
-  label,
-  enabled,
-  disabled,
-  onToggle,
-}: {
-  label: string;
-  enabled: boolean;
-  disabled: boolean;
-  onToggle: () => void;
-}) {
+function Switch({ label, enabled, disabled, onToggle }: { label: string; enabled: boolean; disabled: boolean; onToggle: () => void }) {
   return (
     <button
       type="button"
@@ -99,10 +118,10 @@ function Switch({
       disabled={disabled}
       onClick={onToggle}
       className="tool-switch"
-      title="Adds speaker names before lines of dialogue. The translation itself doesn't change."
+      title="Shows who is speaking before each line of dialogue. The translation itself doesn't change."
     >
-      <span aria-hidden="true" className="track"><span className="thumb" /></span>
       <span>{label}</span>
+      <span aria-hidden="true" className="track"><span className="thumb" /></span>
     </button>
   );
 }

@@ -1,9 +1,15 @@
 #!/usr/bin/env python3
-"""Build and validate presentation-only speaker maps for Dialogue Assist.
+"""Build and validate presentation-only speaker maps for Name Reveal.
 
-The maps never alter chapter Markdown. Each one is tied to the exact SHA-256 of
-its final and contains one label for every standalone dialogue paragraph, in
-document order.
+The maps never alter chapter Markdown. Each label is pinned to its own dialogue
+paragraph by a key derived from that paragraph's text (`paragraph_key`, which
+must match `paragraphKey` in lib/dialogueAssist.ts), so an edit to one paragraph
+drops only that paragraph's label. A second identical dialogue paragraph gets
+the key suffix `~2`, a third `~3`, and so on.
+
+Workflow: `packet` prints the numbered dialogue with context; write a JSON array
+with one label per numbered line, in order; `write` turns it into the keyed map;
+`validate` checks it against the current final.
 """
 
 from __future__ import annotations
@@ -50,8 +56,22 @@ def dialogue_paragraphs(final_path: Path) -> list[tuple[int, str]]:
     return [(index, para) for index, para in enumerate(paragraphs(body)) if is_dialogue(para)]
 
 
-def digest(final_path: Path) -> str:
-    return hashlib.sha256(final_path.read_bytes()).hexdigest()
+def paragraph_key(paragraph: str) -> str:
+    """First 16 hex of the SHA-256 of the paragraph, markers removed and whitespace collapsed."""
+    lines = [re.sub(r"^[-*+]\s+", "", re.sub(r"^\s*(?:>\s?)*", "", line)) for line in paragraph.split("\n")]
+    normalized = re.sub(r"\s+", " ", " ".join(lines)).strip()
+    return hashlib.sha256(normalized.encode("utf-8")).hexdigest()[:16]
+
+
+def dialogue_keys(final_path: Path) -> list[str]:
+    """One key per dialogue paragraph, in document order, with ~n for repeats."""
+    seen: dict[str, int] = {}
+    keys = []
+    for _, para in dialogue_paragraphs(final_path):
+        key = paragraph_key(para)
+        seen[key] = seen.get(key, 0) + 1
+        keys.append(key if seen[key] == 1 else f"{key}~{seen[key]}")
+    return keys
 
 
 def map_path(final_path: Path) -> Path:
@@ -65,18 +85,46 @@ def map_path(final_path: Path) -> Path:
 
 def packet(final_path: Path) -> None:
     items = dialogue_paragraphs(final_path)
+    keys = dialogue_keys(final_path)
     all_paras = paragraphs(body_text(final_path.read_text(encoding="utf-8")))
     print(f"FINAL\t{final_path.resolve().relative_to(ROOT)}")
-    print(f"SHA256\t{digest(final_path)}")
     print(f"DIALOGUE_COUNT\t{len(items)}")
-    for number, (para_index, para) in enumerate(items, 1):
+    for number, ((para_index, para), key) in enumerate(zip(items, keys), 1):
         previous = all_paras[para_index - 1] if para_index else ""
         following = all_paras[para_index + 1] if para_index + 1 < len(all_paras) else ""
         compact = lambda value: re.sub(r"\s+", " ", value)
-        print(f"\nD{number:04d}\tparagraph={para_index + 1}")
+        print(f"\nD{number:04d}\tparagraph={para_index + 1}\tkey={key}")
         print(f"PREV\t{compact(previous)}")
         print(f"LINE\t{compact(para)}")
         print(f"NEXT\t{compact(following)}")
+
+
+def label_problem(speaker: object) -> str | None:
+    if not isinstance(speaker, str) or not speaker.strip():
+        return "is empty or not a string"
+    if speaker != speaker.strip() or speaker.endswith(":"):
+        return "must be a bare, trimmed label"
+    return None
+
+
+def write(final_path: Path, speakers_path: Path) -> int:
+    """Write the keyed map from a JSON array of labels in packet order."""
+    speakers = json.loads(speakers_path.read_text(encoding="utf-8"))
+    keys = dialogue_keys(final_path)
+    if not isinstance(speakers, list) or len(speakers) != len(keys):
+        count = len(speakers) if isinstance(speakers, list) else "no"
+        print(f"FAIL: {count} labels for {len(keys)} dialogue paragraphs")
+        return 1
+    problems = [f"D{i:04d} {problem}" for i, s in enumerate(speakers, 1) if (problem := label_problem(s))]
+    if problems:
+        print(f"FAIL: {'; '.join(problems)}")
+        return 1
+    destination = map_path(final_path)
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    data = {"schema": 2, "final": final_path.resolve().relative_to(ROOT).as_posix(), "labels": dict(zip(keys, speakers))}
+    destination.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"WROTE {destination.relative_to(ROOT)}: {len(keys)} labels")
+    return 0
 
 
 def validate(final_path: Path, quiet: bool = False) -> bool:
@@ -92,56 +140,65 @@ def validate(final_path: Path, quiet: bool = False) -> bool:
         problems.append(f"invalid JSON: {exc}")
         data = {}
 
-    speakers = data.get("speakers")
-    expected_count = len(dialogue_paragraphs(final_path))
-    if data.get("final") != relative:
+    labels = data.get("labels")
+    keys = dialogue_keys(final_path)
+    if data and data.get("schema") != 2:
+        problems.append("schema must be 2 (rebuild maps made for whole-file pins)")
+    if data and data.get("final") != relative:
         problems.append(f"final path must be {relative!r}")
-    if data.get("sha256") != digest(final_path):
-        problems.append("final hash is stale or missing")
-    if not isinstance(speakers, list):
-        problems.append("speakers must be an array")
-    else:
-        if len(speakers) != expected_count:
-            problems.append(f"speaker count {len(speakers)} != dialogue count {expected_count}")
-        for index, speaker in enumerate(speakers, 1):
-            if not isinstance(speaker, str) or not speaker.strip():
-                problems.append(f"D{index:04d} has an empty/non-string speaker")
-            elif speaker != speaker.strip() or speaker.endswith(":"):
-                problems.append(f"D{index:04d} must be a bare, trimmed label")
+    if data and not isinstance(labels, dict):
+        problems.append("labels must be an object")
+    elif isinstance(labels, dict):
+        for key, speaker in labels.items():
+            if (problem := label_problem(speaker)):
+                problems.append(f"{key} {problem}")
+        stale = [key for key in labels if key not in set(keys)]
+        unlabelled = [key for key in keys if key not in labels]
+        if stale or unlabelled:
+            problems.append(f"{len(stale)} stale and {len(unlabelled)} unlabelled dialogue paragraphs; relabel the edited lines")
 
     if problems:
         print(f"FAIL {relative}: {'; '.join(problems)}")
         return False
     if not quiet:
-        print(f"OK   {relative}: {expected_count} dialogue labels")
+        print(f"OK   {relative}: {len(keys)} dialogue labels")
     return True
-
-
-def accepted_finals() -> list[Path]:
-    from acceptance import accepted
-    return sorted(p for folder in [ROOT / "final_chapters", ROOT / "final_if_routes"]
-                  for p in folder.rglob("*_final.md") if accepted(p))
 
 
 def main() -> int:
     parser = argparse.ArgumentParser()
     sub = parser.add_subparsers(dest="command", required=True)
-    packet_parser = sub.add_parser("packet", help="print numbered dialogue with local context")
+    packet_parser = sub.add_parser("packet", help="print numbered dialogue with local context and keys")
     packet_parser.add_argument("final", type=Path)
-    validate_parser = sub.add_parser("validate", help="validate one map, or every accepted final")
+    write_parser = sub.add_parser("write", help="write the keyed map from a JSON array of labels in packet order")
+    write_parser.add_argument("final", type=Path)
+    write_parser.add_argument("speakers", type=Path)
+    validate_parser = sub.add_parser("validate", help="validate one final's map, or every map on disk")
     validate_parser.add_argument("final", nargs="?", type=Path)
     args = parser.parse_args()
+    resolve = lambda path: path if path.is_absolute() else (ROOT / path).resolve()
 
     if args.command == "packet":
-        packet((ROOT / args.final).resolve() if not args.final.is_absolute() else args.final)
+        packet(resolve(args.final))
         return 0
+    if args.command == "write":
+        return write(resolve(args.final), args.speakers)
 
-    paths = [args.final] if args.final else accepted_finals()
-    resolved = [(ROOT / path).resolve() if not path.is_absolute() else path for path in paths]
+    if args.final:
+        return 0 if validate(resolve(args.final)) else 1
+    # Every map on disk, against the final it names. Finals without a map are
+    # fine: the site simply offers no Name Reveal for them.
     ok = True
-    for path in resolved:
-        if not validate(path):
+    maps = sorted((ROOT / "dialogue_speakers").rglob("*.json"))
+    for path in maps:
+        try:
+            final = ROOT / json.loads(path.read_text(encoding="utf-8"))["final"]
+        except (OSError, ValueError, KeyError, TypeError):
+            print(f"FAIL {path.relative_to(ROOT)}: unreadable map")
             ok = False
+            continue
+        ok = validate(final) and ok
+    print(f"{len(maps)} maps checked")
     return 0 if ok else 1
 
 

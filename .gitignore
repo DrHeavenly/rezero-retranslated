@@ -50,3 +50,6 @@ __pycache__/
 
 # Playwright output
 /test-results/
+
+# Pagefind index, written by npm run build
+/public/pagefind/

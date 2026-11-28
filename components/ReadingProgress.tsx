@@ -77,3 +77,22 @@ export function ContinueLink() {
     </a>
   );
 }
+
+/**
+ * Above an arc's chapter list: the chapter the reader is on, linked to its row.
+ * That is the last chapter they opened if it is in this arc, or else the
+ * furthest one in this arc they have finished. Nothing shows for a new reader.
+ */
+export function TocJump({ rows }: { rows: { href: string; anchor: string; label: string }[] }) {
+  const last = useLastRead();
+  const read = useReadSet();
+  const current = rows.find((row) => row.href === last?.href);
+  const furthest = current ? undefined : rows.findLast((row) => read.has(row.href));
+  const row = current ?? furthest;
+  if (!row) return null;
+  return (
+    <p className="toc-jump">
+      {current ? "Last read" : "Furthest read"}: <a href={`#${row.anchor}`}>{row.label}</a>
+    </p>
+  );
+}

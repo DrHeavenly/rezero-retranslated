@@ -3,6 +3,22 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { SearchItem } from "@/lib/chapters";
+import { searchText, type TextHit } from "@/lib/fullTextSearch";
+
+// The title index is a static file (app/search-index.json), fetched once on first open.
+let titleIndex: Promise<SearchItem[]> | null = null;
+function loadTitleIndex(): Promise<SearchItem[]> {
+  titleIndex ??= fetch("/search-index.json")
+    .then((response) => (response.ok ? response.json() : []))
+    .catch(() => {
+      titleIndex = null;
+      return [];
+    });
+  return titleIndex;
+}
+
+type Option = { kind: "title"; item: SearchItem } | { kind: "text"; hit: TextHit };
+const optionHref = (option: Option) => (option.kind === "title" ? option.item.href : option.hit.href);
 
 function scoreItem(item: SearchItem, query: string): number {
   const q = query.trim().toLowerCase();
@@ -37,25 +53,51 @@ function scoreItem(item: SearchItem, query: string): number {
   return -1;
 }
 
-/** Command-palette search over every published chapter and IF route. */
-export default function SearchPalette({ index, onClose }: { index: SearchItem[]; onClose: () => void }) {
+/** Command-palette search: chapter titles and numbers first, then matches in the text. */
+export default function SearchPalette({ onClose }: { onClose: () => void }) {
   const router = useRouter();
+  const [index, setIndex] = useState<SearchItem[]>([]);
   const [query, setQuery] = useState("");
+  const [textHits, setTextHits] = useState<{ query: string; hits: TextHit[] }>({ query: "", hits: [] });
   const [activeIdx, setActiveIdx] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
-  const typed = query.trim().length > 0;
+  const trimmed = query.trim();
+  const typed = trimmed.length > 0;
 
-  const results = useMemo(() => {
+  useEffect(() => {
+    let live = true;
+    loadTitleIndex().then((items) => { if (live) setIndex(items); });
+    return () => { live = false; };
+  }, []);
+
+  const titles = useMemo(() => {
     // Before anything is typed, offer the start of the library to browse.
     if (!typed) return index.slice(0, 8);
     return index
       .map((item) => ({ item, score: scoreItem(item, query) }))
       .filter((r) => r.score > -1)
       .sort((a, b) => b.score - a.score)
-      .slice(0, 10)
+      .slice(0, 6)
       .map((r) => r.item);
   }, [index, query, typed]);
+
+  // Full-text matches, for queries long enough to mean something.
+  useEffect(() => {
+    if (trimmed.length < 3) return;
+    let live = true;
+    const timer = setTimeout(() => {
+      searchText(trimmed).then((hits) => { if (live) setTextHits({ query: trimmed, hits }); });
+    }, 160);
+    return () => { live = false; clearTimeout(timer); };
+  }, [trimmed]);
+  const hits = trimmed.length >= 3 && textHits.query === trimmed ? textHits.hits : [];
+  const searching = trimmed.length >= 3 && textHits.query !== trimmed;
+
+  const options: Option[] = useMemo(() => [
+    ...titles.map((item) => ({ kind: "title" as const, item })),
+    ...hits.map((hit) => ({ kind: "text" as const, hit })),
+  ], [titles, hits]);
 
   useEffect(() => {
     inputRef.current?.focus();
@@ -68,10 +110,13 @@ export default function SearchPalette({ index, onClose }: { index: SearchItem[];
     listRef.current?.querySelector(`#search-option-${activeIdx}`)?.scrollIntoView({ block: "nearest" });
   }, [activeIdx]);
 
-  function goTo(item: SearchItem) {
+  function goTo(option: Option) {
     onClose();
-    router.push(item.href);
+    router.push(optionHref(option));
   }
+
+  const titleCount = options.filter((o) => o.kind === "title").length;
+  const empty = typed && options.length === 0 && !searching;
 
   return (
     <div className="palette-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
@@ -84,57 +129,69 @@ export default function SearchPalette({ index, onClose }: { index: SearchItem[];
             value={query}
             onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }}
             onKeyDown={(e) => {
-              if (e.key === "ArrowDown" && results.length) {
+              if (e.key === "ArrowDown" && options.length) {
                 e.preventDefault();
-                setActiveIdx((i) => (i + 1) % results.length);
-              } else if (e.key === "ArrowUp" && results.length) {
+                setActiveIdx((i) => (i + 1) % options.length);
+              } else if (e.key === "ArrowUp" && options.length) {
                 e.preventDefault();
-                setActiveIdx((i) => (i - 1 + results.length) % results.length);
-              } else if (e.key === "Enter" && results[activeIdx]) {
-                goTo(results[activeIdx]);
+                setActiveIdx((i) => (i - 1 + options.length) % options.length);
+              } else if (e.key === "Enter" && options[activeIdx]) {
+                goTo(options[activeIdx]);
               } else if (e.key === "Escape") {
                 onClose();
               } else if (e.key === "Tab") {
                 e.preventDefault();
               }
             }}
-            placeholder="Chapter title, or a number like 7-3"
+            placeholder="A title, a number like 7-3, or words from the text"
             aria-label="Search chapters"
             role="combobox"
-            aria-expanded={results.length > 0}
+            aria-expanded={options.length > 0}
             aria-controls="search-results"
             aria-autocomplete="list"
-            aria-activedescendant={results.length ? `search-option-${activeIdx}` : undefined}
+            aria-activedescendant={options.length ? `search-option-${activeIdx}` : undefined}
             autoComplete="off"
             spellCheck={false}
           />
         </div>
         <div className="palette-list" ref={listRef}>
-          {results.length === 0 ? (
-            <p className="palette-empty">No chapter titles match “{query.trim()}”. Try part of a title, or an arc and chapter number like 7-3.</p>
+          {empty ? (
+            <p className="palette-empty">Nothing matches “{trimmed}”.</p>
           ) : (
-            <>
-              <p className="palette-group">{typed ? `${results.length} ${results.length === 1 ? "match" : "matches"}` : "Start of the library"}</p>
-              <div id="search-results" role="listbox" aria-label="Search results">
-                {results.map((item, i) => (
+            <div id="search-results" role="listbox" aria-label="Search results">
+              {options.map((option, i) => (
+                <div key={`${option.kind}:${optionHref(option)}`} role="presentation">
+                  {i === 0 && option.kind === "title" && <p className="palette-group" role="presentation">{typed ? "Chapters" : "Start of the library"}</p>}
+                  {i === titleCount && option.kind === "text" && <p className="palette-group" role="presentation">In the text</p>}
                   <button
-                    key={item.href}
                     type="button"
                     id={`search-option-${i}`}
                     role="option"
                     aria-selected={i === activeIdx}
                     tabIndex={-1}
-                    onClick={() => goTo(item)}
+                    onClick={() => goTo(option)}
                     onMouseMove={() => setActiveIdx(i)}
                     className="palette-option"
                   >
-                    <span className="opt-title">{item.title}</span>
-                    {item.titleJa ? <span className="opt-ja" lang="ja">{item.titleJa}</span> : <span />}
-                    <span className="opt-context">{item.context}</span>
+                    {option.kind === "title" ? (
+                      <>
+                        <span className="opt-title">{option.item.title}</span>
+                        {option.item.titleJa ? <span className="opt-ja" lang="ja">{option.item.titleJa}</span> : <span />}
+                        <span className="opt-context">{option.item.context}</span>
+                      </>
+                    ) : (
+                      <>
+                        <span className="opt-title">{option.hit.title}</span>
+                        <span className="opt-context-side">{option.hit.context}</span>
+                        {/* Pagefind escapes the text; the only markup is <mark>. */}
+                        <span className="opt-excerpt" dangerouslySetInnerHTML={{ __html: option.hit.excerpt }} />
+                      </>
+                    )}
                   </button>
-                ))}
-              </div>
-            </>
+                </div>
+              ))}
+              {searching && <p className="palette-group" role="presentation">Searching the text…</p>}
+            </div>
           )}
         </div>
         <p className="palette-foot" aria-hidden="true">Arrow keys to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close.</p>

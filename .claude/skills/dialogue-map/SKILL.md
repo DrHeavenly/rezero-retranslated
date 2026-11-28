@@ -1,9 +1,9 @@
 ---
 name: dialogue-map
-description: Build or rebuild the presentation-layer speaker maps in dialogue_speakers/ for a finished chapter, via tools/dialogue_speaker_map.py. Use ONLY when the user explicitly asks ("build the speaker map", "run dialogue assist", "the map is stale"). Never as part of producing, gating or finishing a translation.
+description: Build or rebuild the presentation-layer Name Reveal speaker maps in dialogue_speakers/ for a finished chapter, via tools/dialogue_speaker_map.py. Use ONLY when the user explicitly asks ("build the speaker map", "run Name Reveal", "the map is stale"). Never as part of producing, gating or finishing a translation.
 ---
 
-# Dialogue Assist speaker maps
+# Name Reveal speaker maps
 
 **Not a pipeline stage.** Speaker maps are presentation metadata added *after* the user has
 finished editing a final, on explicit request — never by a translator, and never as part of
@@ -15,26 +15,38 @@ python3 tools/dialogue_speaker_map.py --help
 
 ## What a map is
 
-One label for every standalone dialogue paragraph, in document order, pinned to the exact
-SHA-256 of its final. The map never alters the chapter Markdown.
+One label for every standalone dialogue paragraph (a paragraph that opens with a quotation
+mark). With Name Reveal on, the reader shows `Label: “…”`. The map never alters the chapter
+Markdown.
 
-The pin means **any later change to the prose makes the map stale by design.** That is the
-intended behaviour: the map is rebuilt after an edit, not defended during one.
+Each label is pinned to its own paragraph by a key derived from that paragraph's text. An edit
+to a final drops only the labels of the paragraphs it changed; the rest keep working. `validate`
+reports those as stale and unlabelled lines, and they are relabelled, not patched by hand.
 
-## The rule that matters
+Known limitation: labels attach only to paragraphs that start with a quote. Mid-paragraph
+dialogue and paragraphs with two speakers get no label.
 
-**No agent may alter a final to make it easier to map.** Withheld and deliberately unplaced
-speakers stay withheld in the text  — the labels live outside the prose
-precisely so the prose does not have to carry them. If a line is genuinely unattributable from
-the text, that is the correct answer to record, not a defect in the final to repair.
+## Labelling rules
+
+1. **Label with the name the narration uses at that point in the story.** If the narration calls
+   a character by an alias, a false name or a description ("the boy", "the masked man"), use that
+   name, not the identity revealed later. Labels never spoil what the text has not yet revealed.
+2. **`???` where the original withholds the speaker.** If the text deliberately leaves a voice
+   unplaced, the label is `???`, even if the speaker is obvious from later chapters.
+3. **Use the glossary spelling** (`GLOSSARY.md`, `glossary/`) and the shortest unambiguous form the
+   narration uses (`Subaru`, not `Natsuki Subaru`), consistently within a chapter.
+4. **Several voices at once** (a crowd, a chorus, two characters in unison) get a plain group
+   label as the narration frames it, such as `Soldiers` or `Both`.
+5. **No agent may alter a final to make it easier to map.** Withheld and deliberately unplaced
+   speakers stay withheld in the text — the labels live outside the prose precisely so the prose
+   does not have to carry them. If a line is genuinely unattributable from the text, `???` is the
+   correct answer, not a defect in the final to repair.
 
 ## Procedure
 
 1. Confirm the user asked for this chapter, and that they are done editing it.
-2. Build the map for the final; the tool computes and stores the SHA itself.
-3. Validate it — the tool re-derives the paragraph list the data layer will see (first non-empty
-   H1 removed) and refuses a map whose length or pin disagrees.
-4. Report: chapter, labelled paragraphs n/n, any paragraph left deliberately unattributed and
-   the reason. Do not quote the prose.
-
-A stale map (pin mismatch) is rebuilt, not patched.
+2. `packet <final>` prints each dialogue paragraph (D0001…) with the lines around it.
+3. Write a JSON array with one label per D-number, in order, to a scratch file.
+4. `write <final> <labels.json>` builds the keyed map in `dialogue_speakers/`.
+5. `validate <final>` confirms every dialogue paragraph has a label and none are stale.
+6. Report: chapter, labelled paragraphs n/n, how many are `???` and why. Do not quote the prose.

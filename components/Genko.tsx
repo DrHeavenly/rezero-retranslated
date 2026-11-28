@@ -29,7 +29,7 @@ export default function Genko({
   style,
 }: {
   text: string;
-  /** Squares per column. Defaults to one column holding the whole text. */
+  /** Most squares per column; columns are balanced to fit. Defaults to one column. */
   rows?: number;
   /** Square size in px. */
   cell?: number;
@@ -44,7 +44,10 @@ export default function Genko({
   if (!/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text)) return null;
 
   const all = cells(text);
-  const perColumn = rows ?? all.length;
+  // `rows` is the most squares a column may hold. Columns are balanced so the
+  // paper fits the text: at most one blank square per extra column.
+  const columnCount = Math.ceil(all.length / Math.max(1, rows ?? all.length));
+  const perColumn = Math.ceil(all.length / columnCount);
   const columns: string[][] = [];
   for (let i = 0; i < all.length; i += perColumn) columns.push(all.slice(i, i + perColumn));
   // Pad the last column so the paper stays a rectangle.

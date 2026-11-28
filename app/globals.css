@@ -1,9 +1,5 @@
 @import "tailwindcss";
 
-@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 200 900; font-display: swap; src: url("/fonts/source-serif-4-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 200 900; font-display: swap; src: url("/fonts/source-serif-4-latin-italic.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: "Source Serif 4"; font-style: normal; font-weight: 200 900; font-display: swap; src: url("/fonts/source-serif-4-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-@font-face { font-family: "Source Serif 4"; font-style: italic; font-weight: 200 900; font-display: swap; src: url("/fonts/source-serif-4-latin-ext-italic.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
 /*
  * Re:Zero Re:Translated — "Genkō".
@@ -13,15 +9,16 @@
  * is the one bold thing: it appears only where it holds real source text — the
  * novel's title, an arc's title. Everything around it stays quiet.
  *
- * An indigo ground with pale ink. Manuscript red is
- * reserved for the grid and for "you are here". English is set in Literata, a
- * face drawn for reading books on screens; Japanese in Shippori Mincho.
+ * An indigo ground with pale ink, with light and sepia themes for readers who
+ * want them. Manuscript red is reserved for the grid and for "you are here".
+ * English is set in Literata, a face drawn for reading books on screens;
+ * Japanese in Shippori Mincho. Both are self-hosted by next/font (app/layout.tsx).
  */
 
 @theme {
-  --font-serif: "Literata", "Source Serif 4", Georgia, serif;
-  --font-sans: "Literata", "Source Serif 4", Georgia, serif;
-  --font-ja: "Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-serif: var(--font-literata), Georgia, serif;
+  --font-sans: var(--font-literata), Georgia, serif;
+  --font-ja: var(--font-shippori), "Hiragino Mincho ProN", "Yu Mincho", serif;
   --color-paper: var(--paper);
   --color-raised: var(--sheet);
   --color-sunken: var(--well);
@@ -64,6 +61,48 @@
 [data-arc="9"] { --arc: #b0c2f5; }
 [data-arc="10"] { --arc: #e2c283; }
 
+/* Light and sepia: the same roles, inked dark on paper. Arc title pages keep
+   their own deep grounds in every theme. THEME_COLOR in lib/readingPrefs.ts
+   mirrors --paper for the browser chrome. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f6f4ee;
+  --sheet: #ffffff;
+  --well: #ebe8df;
+  --ink: #1b1f2e;
+  --body: #2b3040;
+  --soft: #575d6e;
+  --faint: #656b7b;
+  --shu: #b3432d;
+  --shu-wash: rgba(179, 67, 45, .09);
+  --grid: rgba(179, 67, 45, .34);
+  --ai: #2f4fa8;
+  --rule: rgba(27, 31, 46, .12);
+  --rule-strong: rgba(27, 31, 46, .24);
+  --on-ink: #f6f4ee;
+}
+:root[data-theme="sepia"] {
+  color-scheme: light;
+  --paper: #f1e7d3;
+  --sheet: #f8f0df;
+  --well: #e6d9bf;
+  --ink: #2e2418;
+  --body: #3b2f22;
+  --soft: #65543f;
+  --faint: #716049;
+  --shu: #a3402a;
+  --shu-wash: rgba(163, 64, 42, .09);
+  --grid: rgba(163, 64, 42, .34);
+  --ai: #3b5394;
+  --rule: rgba(46, 36, 24, .13);
+  --rule-strong: rgba(46, 36, 24, .26);
+  --on-ink: #f1e7d3;
+}
+:root[data-theme] [data-arc="7"] { --arc: #3d7449; }
+:root[data-theme] [data-arc="8"] { --arc: #a3443a; }
+:root[data-theme] [data-arc="9"] { --arc: #3b53a3; }
+:root[data-theme] [data-arc="10"] { --arc: #85601c; }
+
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-h) + 24px); -webkit-text-size-adjust: 100%; }
@@ -102,7 +141,13 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 @keyframes ink-in { from { opacity: 0; filter: blur(4px); } }
 
 /* ---------- Header ---------- */
-.site-header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--rule); }
+/* Opaque, so prose never shows through. In the reader it slides away while
+   scrolling down and returns on the way up, carrying a hairline of how far
+   through the chapter the reader is (components/ReaderChrome.tsx). */
+.site-header { position: sticky; top: 0; z-index: 40; background: var(--paper); border-bottom: 1px solid var(--rule); transition: transform .22s ease; }
+html[data-header-hidden] .site-header { transform: translateY(calc(-100% - 1px)); }
+.read-progress { position: absolute; left: 0; bottom: -1px; height: 1px; width: 100%; background: var(--shu); transform-origin: left; transform: scaleX(var(--read-progress, 0)); opacity: 0; transition: opacity .2s; pointer-events: none; }
+html[data-reading] .read-progress { opacity: .8; }
 .header-inner { display: flex; align-items: center; gap: 32px; height: var(--header-h); }
 .wordmark { display: inline-flex; align-items: center; gap: 12px; color: var(--ink); }
 .wordmark-seal { display: grid; place-items: center; width: 34px; height: 34px; border: 1.5px solid var(--shu); color: var(--shu); font-family: var(--font-ja); font-size: 20px; line-height: 1; }
@@ -137,6 +182,9 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .palette-option .opt-title { font-size: 18px; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .palette-option .opt-ja { font-family: var(--font-ja); font-size: 15px; color: var(--soft); white-space: nowrap; }
 .palette-option .opt-context { grid-column: 1 / -1; font-size: 14px; color: var(--soft); }
+.palette-option .opt-context-side { font-size: 14px; color: var(--soft); white-space: nowrap; }
+.palette-option .opt-excerpt { grid-column: 1 / -1; margin-top: 4px; font-size: 15px; line-height: 1.5; color: var(--body); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.palette-option .opt-excerpt mark { background: none; color: var(--ink); font-weight: 600; box-shadow: inset 0 -2px 0 var(--shu); }
 .palette-empty { padding: 28px 16px; color: var(--soft); }
 .palette-foot { padding: 12px 20px; border-top: 1px solid var(--rule); font-size: 14px; color: var(--soft); }
 .palette-foot kbd { font-family: var(--font-serif); font-size: 13px; padding: 0 6px; border: 1px solid var(--rule-strong); border-radius: 4px; }
@@ -182,6 +230,10 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .toc-branch-head::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
 .toc-branch-head h3 { font-size: 15px; font-weight: 400; color: var(--soft); white-space: nowrap; }
 .read-mark { color: var(--arc, var(--shu)); }
+.toc-jump { margin: -8px 0 16px; font-size: 16px; color: var(--soft); }
+.toc-jump a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: .2em; }
+.toc-jump a:hover { text-decoration-color: currentColor; }
+.toc li:target > .toc-row { animation: target-fade 2.4s ease-out; }
 
 /* ---------- Arc page ---------- */
 .arc-title-page { background: var(--ground); color: var(--on); --grid: color-mix(in srgb, var(--on) 30%, transparent); }
@@ -212,29 +264,47 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .reader-crumb { font-size: 16px; color: var(--soft); }
 .reader-crumb a { color: var(--arc, var(--soft)); }
 .reader-crumb a:hover { text-decoration: underline; text-underline-offset: .2em; }
-.reader-title { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 32px; margin-top: 40px; padding-bottom: 32px; border-bottom: 1px solid var(--rule-strong); }
+.reader-title { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 32px; margin-top: 32px; padding-bottom: 32px; margin-bottom: 56px; border-bottom: 1px solid var(--rule-strong); }
 .reader-title h1 { font-size: clamp(44px, 6vw, 76px); line-height: 1; letter-spacing: -.03em; font-weight: 600; }
 .reader-title .genko { --line: color-mix(in srgb, var(--arc, var(--shu)) 40%, transparent); --genko-ink: var(--arc, var(--ink)); }
 .reader-facts { margin-top: 14px; font-size: 17px; color: var(--soft); }
 .reader-blurb { margin-top: 20px; font-size: 19px; line-height: 1.6; color: var(--soft); font-style: italic; }
 
-.reading-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding: 14px 0; margin-bottom: 56px; border-bottom: 1px solid var(--rule); font-size: 15px; color: var(--soft); }
+.reader-crumb-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.aa { position: relative; flex-shrink: 0; }
+.aa-trigger { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--rule-strong); border-radius: 6px; background: transparent; color: var(--soft); font-size: 17px; letter-spacing: -.02em; }
+.aa-trigger:hover, .aa-trigger[aria-expanded="true"] { color: var(--ink); border-color: var(--ink); }
+.aa-panel { position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; display: grid; gap: 4px; width: 280px; padding: 10px 16px; border: 1px solid var(--rule-strong); border-radius: 8px; background: var(--sheet); box-shadow: 0 18px 50px -20px rgba(10, 12, 25, .45); font-size: 15px; color: var(--soft); }
+.aa-panel[hidden] { display: none; }
+.aa-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; }
+.aa-row + .aa-row { border-top: 1px solid var(--rule); }
+.aa-segments { display: inline-flex; border: 1px solid var(--rule-strong); border-radius: 6px; overflow: hidden; }
+.aa-segments button { min-height: 36px; padding: 0 10px; border: 0; background: transparent; color: var(--soft); font-size: 14px; }
+.aa-segments button + button { border-left: 1px solid var(--rule-strong); }
+.aa-segments button:hover { color: var(--ink); }
+.aa-segments button[aria-checked="true"] { background: var(--ink); color: var(--paper); }
 .tool { display: inline-flex; align-items: center; gap: 10px; }
 .tool-step { display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 6px; background: transparent; color: var(--ink); font-size: 20px; line-height: 1; }
 .tool-step:hover { background: var(--shu-wash); }
 .tool-step:disabled { opacity: .3; pointer-events: none; }
 .tool-value { min-width: 3.4em; text-align: center; color: var(--ink); font-variant-numeric: tabular-nums; }
-.tool-switch { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; border: 0; background: transparent; color: var(--soft); padding: 0; }
+.tool-switch { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 44px; border: 0; background: transparent; color: inherit; padding: 0; }
 .tool-switch .track { position: relative; width: 38px; height: 22px; border-radius: 11px; background: var(--well); border: 1px solid var(--rule-strong); transition: background-color .15s; }
 .tool-switch .thumb { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--soft); transition: transform .18s, background-color .15s; }
 .tool-switch[aria-checked="true"] .track { background: var(--ink); border-color: var(--ink); }
 .tool-switch[aria-checked="true"] .thumb { transform: translateX(16px); background: var(--paper); }
 .tool-switch:hover { color: var(--ink); }
+/* Name Reveal: labels are always in the HTML and only shown on request. */
+.speaker { display: none; color: var(--soft); }
+html[data-name-reveal] .speaker { display: inline; }
 
 .prose-body, .prose-body p, .prose-body blockquote { overflow-wrap: anywhere; word-break: normal; }
 .prose-body { font-size: calc(1.25rem * var(--text-zoom)); line-height: 1.72; color: var(--body); }
 .prose-body p { margin: 0 0 1.15em; hanging-punctuation: first last; }
 .prose-body p:last-child { margin-bottom: 0; }
+/* A paragraph reached from a search result is marked briefly, then fades. */
+.prose-body p:target { animation: target-fade 2.4s ease-out; }
+@keyframes target-fade { from { background: var(--shu-wash); box-shadow: -12px 0 0 var(--shu-wash), 12px 0 0 var(--shu-wash); } }
 
 .chapter-end { margin-top: 80px; }
 .end-line { display: flex; align-items: center; gap: 16px; font-size: 17px; color: var(--soft); }
@@ -277,25 +347,6 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
 .page-lede { margin-top: 24px; max-width: 36em; font-size: 21px; line-height: 1.6; color: var(--body); }
 .page section { margin-top: 80px; }
 .page h2 { font-size: 32px; letter-spacing: -.015em; }
-.steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 32px; }
-.steps li { counter-increment: step; padding-top: 20px; border-top: 2px solid var(--ink); }
-.steps li::before { content: counter(step); display: block; font-size: 44px; line-height: 1; font-weight: 600; color: var(--shu); }
-.steps h3 { margin-top: 16px; font-size: 22px; }
-.steps p { margin-top: 10px; font-size: 17px; line-height: 1.6; color: var(--soft); }
-.keeps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 28px; }
-.keeps h3 { font-size: 21px; }
-.keeps p { margin-top: 8px; font-size: 17px; line-height: 1.6; color: var(--soft); }
-.faq { max-width: 46rem; margin-top: 20px; border-top: 1px solid var(--rule-strong); }
-.faq details { border-bottom: 1px solid var(--rule); }
-.faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 64px; cursor: pointer; list-style: none; font-size: 20px; color: var(--ink); }
-.faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: "+"; font-size: 26px; font-weight: 300; color: var(--soft); transition: transform .2s; }
-.faq details[open] summary::after { transform: rotate(45deg); }
-.faq details > p { padding: 0 40px 22px 0; font-size: 17px; line-height: 1.65; color: var(--soft); }
-.faq a { color: var(--ai); text-decoration: underline; text-underline-offset: .2em; }
-.who { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding: 28px 0; border-block: 1px solid var(--rule-strong); }
-.who p { font-size: 19px; color: var(--body); }
-.who strong { font-weight: 600; color: var(--ink); }
 
 .empty { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 64px; min-height: calc(100dvh - var(--header-h) - 320px); padding: 80px 0; }
 .empty h1 { font-size: clamp(40px, 5vw, 64px); line-height: 1.05; letter-spacing: -.03em; font-weight: 600; }
@@ -325,9 +376,8 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
   .header-actions { margin-left: auto; }
   .search-trigger .search-text, .search-trigger kbd { display: none; }
   .search-trigger { width: 44px; padding: 0; justify-content: center; }
-  .mobile-nav { display: flex; border-top: 1px solid var(--rule); }
+  .mobile-nav { display: flex; border-bottom: 1px solid var(--rule); }
   .mobile-nav .nav-link { flex: 1; justify-content: center; min-height: 44px; font-size: 15px; }
-  html { scroll-padding-top: 136px; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding: 48px 0 56px; }
   .hero-genko { justify-self: start; order: -1; }
   .arc-head { grid-template-columns: 1fr; }
@@ -335,7 +385,6 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
   .arc-title-inner { grid-template-columns: 1fr; gap: 32px; min-height: 0; padding-bottom: 48px; }
   .arc-title-inner .genko { order: -1; justify-self: start; }
   .arc-title-page .arc-num { margin-top: 0; }
-  .steps, .keeps { grid-template-columns: 1fr; gap: 28px; }
   .empty { grid-template-columns: 1fr; gap: 32px; }
   .footer-inner { grid-template-columns: 1fr; }
 }
@@ -352,8 +401,11 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
   .toc-side { grid-column: 2; }
   .toc-title { font-size: 19px; }
   .toc-branch-head { padding-inline: 4px; }
-  .reader-title { grid-template-columns: 1fr; }
-  .reader-title .genko { order: -1; justify-self: start; }
+  .reader-head { padding-top: 28px; }
+  .reader-crumb { font-size: 15px; }
+  .reader-title { gap: 16px; margin-top: 20px; padding-bottom: 24px; margin-bottom: 36px; }
+  .reader-title h1 { font-size: 38px; }
+  .reader-title .genko { --cell: 24px !important; align-self: start; }
   .next-chapter { padding: 22px; }
   .next-chapter strong { font-size: 26px; }
   .route-row { grid-template-columns: 1fr; }
@@ -362,12 +414,3 @@ ol, ul { margin: 0; padding: 0; list-style: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
-
-/* ---------- About ---------- */
-.about-status { margin-top: 20px; max-width: 36em; font-size: 17px; color: var(--soft); }
-.about section p, .about section li { max-width: 36em; margin-top: 16px; font-size: 18px; line-height: 1.65; }
-.about section ul { margin-top: 8px; }
-.about section li { padding-left: 1.1em; text-indent: -1.1em; }
-.about section li::before { content: "—"; display: inline-block; width: 1.1em; text-indent: 0; color: var(--faint); }
-.about a { text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px; }
-.about a:hover { text-decoration-color: var(--shu); }

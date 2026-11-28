@@ -304,6 +304,11 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
         self.final_review(run,EN.replace('Subaru.','then Subaru'))
         self.final_check(run,EN.replace('Subaru.','then Subaru'),[{'block':1,'decision':'keep'}])
         reasons={w['reason'] for w in tr.check(run)['surface_warnings']};self.assertEqual(reasons,{'starts lowercase','no closing punctuation'})
+    def test_name_reveal_paragraph_key(self):
+        # Same vectors as paragraphKey in lib/dialogueAssist.ts; the site matches labels by these keys.
+        import dialogue_speaker_map as dsm
+        self.assertEqual(dsm.paragraph_key('> \u201cHi,\u201d   said\n> Subaru.'),'7243c171d682b26c')
+        self.assertEqual(dsm.paragraph_key('- \u201cHello.\u201d'),'b3bc106680420269')
     def test_skill_symlink(self):self.assertEqual((PROJECT/'.agents/skills').resolve(),(PROJECT/'.claude/skills').resolve())
 
 if __name__=='__main__':unittest.main(verbosity=2)

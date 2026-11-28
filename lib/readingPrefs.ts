@@ -55,15 +55,30 @@ export function clampTextZoom(value: number) {
   return Math.min(TEXT_ZOOM_MAX, Math.max(TEXT_ZOOM_MIN, stepped));
 }
 
-const dialogueAssist = createPreference("rezero-dialogue-assist", (raw) => raw === "true", false);
+// Stored under the original Dialogue Assist key, so the reader's choice carries over.
+const nameReveal = createPreference("rezero-dialogue-assist", (raw) => raw === "true", false);
+
+export type Theme = "dark" | "light" | "sepia";
+export const THEMES: { value: Theme; label: string }[] = [
+  { value: "dark", label: "Dark" },
+  { value: "light", label: "Light" },
+  { value: "sepia", label: "Sepia" },
+];
+const theme = createPreference<Theme>("rezero-theme", (raw) => (raw === "light" || raw === "sepia" ? raw : "dark"), "dark");
 const textZoom = createPreference(
   "rezero-text-zoom",
   (raw) => (raw === null ? 1 : clampTextZoom(Number.parseFloat(raw))),
   1,
 );
 
-export const useDialogueAssist = dialogueAssist.useValue;
-export const setDialogueAssist = dialogueAssist.setValue;
+export const useNameReveal = nameReveal.useValue;
+export const setNameReveal = nameReveal.setValue;
+
+export const useTheme = theme.useValue;
+export const setTheme = theme.setValue;
+
+/** Browser chrome colour for each theme; keep in step with --paper in globals.css. */
+export const THEME_COLOR: Record<Theme, string> = { dark: "#141826", light: "#f6f4ee", sepia: "#f1e7d3" };
 
 export const useTextZoom = textZoom.useValue;
 export const setTextZoom = (value: number) => textZoom.setValue(clampTextZoom(value));

@@ -40,7 +40,7 @@ export default function LibraryPage() {
             return (
               <li key={arc.arc}>
                 <Link href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className={`arc-block${arc.chapterCount === 0 ? " arc-pending" : ""}`} data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
-                  {arc.nameJa && <Genko text={arc.nameJa.split("・").reduce((a, b) => (Array.from(b).length > Array.from(a).length ? b : a))} rows={7} cell={24} />}
+                  {arc.nameJa && <Genko text={arc.nameJa} rows={7} cell={24} />}
                   <div className="arc-head">
                     <h3 id={`arc-${arc.arc}-title`}>
                       <span className="arc-num">Arc {arc.arc}</span>

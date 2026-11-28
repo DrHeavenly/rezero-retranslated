@@ -8,6 +8,7 @@ import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
+import ReaderChrome from "@/components/ReaderChrome";
 import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
 import ReadingPositionRecorder from "@/components/ReadingPosition";
 import PassageReport from "@/components/PassageReport";
@@ -62,9 +63,13 @@ export default async function ChapterPage({
     <main className="reader" data-arc={entry.arc}>
       <VisitRecorder href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
       <ReadingPositionRecorder key={href} href={href} title={entry.title} kindLabel={entry.kindLabel} context={arcShortTitle(entry.arc)} />
+      <ReaderChrome key={href} />
       <div className="measure">
         <header className="reader-head">
-          <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
+          <div className="reader-crumb-row">
+            <p className="reader-crumb"><Link href={`/arc/${entry.arcSlug}`}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
+            <ReadingOptions hasSpeakerMap={Object.keys(speakers).length > 0} />
+          </div>
           <div className="reader-title">
             <div>
               <h1>{entry.title}</h1>
@@ -74,9 +79,7 @@ export default async function ChapterPage({
           </div>
         </header>
 
-        <ReadingOptions hasSpeakerMap={speakers.length > 0} />
-
-        <ChapterProse markdown={entry.body} speakers={speakers} />
+        <ChapterProse markdown={entry.body} speakers={speakers} search={{ title: entry.title, context: `${arcShortTitle(entry.arc)}, ${entry.kindLabel}` }} />
 
         <footer className="chapter-end">
           <p className="end-line">End of {entry.kindLabel}</p>

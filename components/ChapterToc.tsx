@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ChapterEntry } from "@/lib/chapters";
 import { formatMinutes } from "@/lib/readingStats";
-import { ReadMark } from "@/components/ReadingProgress";
+import { ReadMark, TocJump } from "@/components/ReadingProgress";
 
 function chapterNumber(entry: ChapterEntry): string {
   const suffix = entry.slug.match(/\d+([a-z])$/i)?.[1].toUpperCase() ?? "";
@@ -12,7 +12,7 @@ function ChapterRow({ entry }: { entry: ChapterEntry }) {
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
   const interlude = entry.kind === "interlude";
   return (
-    <li>
+    <li id={`toc-${entry.slug}`}>
       <Link className="toc-row" href={href}>
         <span className="toc-num">{interlude ? "" : chapterNumber(entry)}</span>
         <span className="toc-titles">
@@ -35,7 +35,10 @@ export default function ChapterToc({ entries }: { entries: ChapterEntry[] }) {
     else groups.push({ isB, entries: [entry] });
   }
 
+  const rows = entries.map((entry) => ({ href: `/arc/${entry.arcSlug}/${entry.slug}`, anchor: `toc-${entry.slug}`, label: `${entry.kindLabel}: ${entry.title}` }));
   return (
+    <>
+    <TocJump rows={rows} />
     <ol className="toc">
       {groups.map((group) => {
         const first = group.entries[0];
@@ -53,5 +56,6 @@ export default function ChapterToc({ entries }: { entries: ChapterEntry[] }) {
         );
       })}
     </ol>
+    </>
   );
 }

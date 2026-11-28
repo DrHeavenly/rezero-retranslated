@@ -9,6 +9,7 @@ import IfSigil from "@/components/art/IfSigil";
 import { ifAccent } from "@/lib/palette";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReadingOptions from "@/components/ReadingOptions";
+import ReaderChrome from "@/components/ReaderChrome";
 import { ChapterCompletion, VisitRecorder } from "@/components/ReadingProgress";
 import ReadingPositionRecorder from "@/components/ReadingPosition";
 import PassageReport from "@/components/PassageReport";
@@ -40,9 +41,13 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
     <main className="reader">
       <VisitRecorder href={href} title={story.title} kindLabel={story.label} context="IF routes" />
       <ReadingPositionRecorder key={href} href={href} title={story.title} kindLabel={story.label} context="IF routes" />
+      <ReaderChrome key={href} />
       <div className="measure">
         <header className="reader-head">
-          <p className="reader-crumb"><Link href="/if">IF routes</Link>, {story.label}</p>
+          <div className="reader-crumb-row">
+            <p className="reader-crumb"><Link href="/if">IF routes</Link>, {story.label}</p>
+            <ReadingOptions hasSpeakerMap={Object.keys(speakers).length > 0} />
+          </div>
           <div className="reader-title">
             <div>
               <h1>{story.title}</h1>
@@ -52,9 +57,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
           </div>
         </header>
 
-        <ReadingOptions hasSpeakerMap={speakers.length > 0} />
-
-        <ChapterProse markdown={story.body} speakers={speakers} />
+        <ChapterProse markdown={story.body} speakers={speakers} search={{ title: story.title, context: `IF route, ${story.label}` }} />
 
         <footer className="chapter-end">
           <p className="end-line">End of {story.label}</p>

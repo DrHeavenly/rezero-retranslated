@@ -42,8 +42,10 @@ const LATIN = /^[A-Za-z0-9:：!?]+$/;
 
 export function OgGenko({ text, rows, cell, ink, line }: { text: string; rows: number; cell: number; ink: string; line: string }) {
   const all = text.match(/[A-Za-z0-9:：!?]+|./gu) ?? [];
+  // Balanced like components/Genko.tsx: `rows` is a maximum.
+  const perColumn = Math.ceil(all.length / Math.ceil(all.length / Math.max(1, rows)));
   const columns: string[][] = [];
-  for (let i = 0; i < all.length; i += rows) columns.push(all.slice(i, i + rows));
+  for (let i = 0; i < all.length; i += perColumn) columns.push(all.slice(i, i + perColumn));
   return (
     <div style={{ display: "flex", flexDirection: "row-reverse", gap: cell * 0.2, padding: cell * 0.2, border: `2px solid ${line}` }}>
       {columns.map((column, c) => (
