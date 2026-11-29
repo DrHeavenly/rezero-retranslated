@@ -1162,24 +1162,34 @@
       "source_path": "raws_jp/arc_7/arc07_ch065_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch065_final.md",
       "source_sha256": "2826738123cf07eb22079f4ccc2ec95c69fb363ff2103f09b7071b88c2852d77",
-      "output_sha256": "327d14471fe6475c7f58910c29fd5b4ffa39f0b8043eba6319911d3ecb6a7de9",
+      "output_sha256": "9291a4350c27ae092bcfa5f6e210e98ac20ca63505f5df021aaefd25e33d03d3",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch065-repair",
         "baseline_sha256": "c4a765edb5d7cc73e844026e3de34ce78bce50d176f44a822f300d3036c76188",
         "authorization": "User resumed authorized ongoing Arc7 source repair/retranslation plan on November 11, 2026.",
         "applied_utc": "2026-11-11T21:07:29.074309+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch065",
+        "baseline_sha256": "327d14471fe6475c7f58910c29fd5b4ffa39f0b8043eba6319911d3ecb6a7de9",
+        "applied_utc": "2026-11-29T00:40:48.622928+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch066_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch066_final.md",
       "source_sha256": "967602c93254a550ea6735ed558c2b075d8ba071bc91b134b9c78ba67d56ce1f",
-      "output_sha256": "afc7a47c7b7782b133cce4b9459efa917c3800ea9d0eb6d706b66d358ae3f76d",
+      "output_sha256": "9b114437f35e4dec338b7c70e00f964089e5af87d79c695547ae17d7330e3a82",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch066-repair",
         "baseline_sha256": "0b02c601a15751b1731876fa319d704eb67ad474e8d9752c672e8133832306c4",
         "authorization": "User resumed authorized ongoing Arc7 source repair/retranslation plan on November 11, 2026.",
         "applied_utc": "2026-11-11T21:07:29.091737+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch066",
+        "baseline_sha256": "afc7a47c7b7782b133cce4b9459efa917c3800ea9d0eb6d706b66d358ae3f76d",
+        "applied_utc": "2026-11-29T00:39:57.392780+00:00"
       }
     },
     {

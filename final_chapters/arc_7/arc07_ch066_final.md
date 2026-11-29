@@ -2,7 +2,7 @@
 
 —Life on the Gladiator Island of Ginunhive was not half bad for Subaru.
 
-Apparently, how Subaru had fought in the *Sparka* had gone over well with the gladiators honing their skills against one another on the Gladiator Island, and everywhere he went, he received the same warm welcome as in the great hall.
+Apparently, how Subaru had fought in the *Sparka* had gone over well with the gladiators who fought fiercely against one another on the Gladiator Island, and everywhere he went, he received the same warm welcome as in the great hall.
 
 Even in an environment where they were forced to fight, the ways of the Vollachian Empire did not change.
 
@@ -12,25 +12,25 @@ Because of that, the principle of valuing the strong seemed to be the exact same
 
 That seemed to be the general assessment of Subaru.
 
-Watching Subaru—a child whom they could twist in half with one hand if they felt like it—put up a good fight against the gladiator beast lion must have been thoroughly entertaining to them.
+Watching Subaru—a child who looked easy enough to snap with one hand if they felt like it—put up a good fight against the gladiator beast lion must have been thoroughly entertaining to them.
 
 Unlike Fake Cecilus, who was around the same age, the fact that Subaru acted like a normal child for his age might have helped that impression along as well. That was just how bad Fake Cecilus’s reputation was.
 
-“Since I’m just living as myself, to be honest I don’t really care what the people around me think of me! At the end of the day, once everyone sees the results, they won’t be able to complain anyway. Ah, by that I mean for emotional reasons rather than physical ones!”
+“I’m only living as myself, so I suppose the honest answer is that it makes no difference what people around me think. At the end of the day, once everyone sees the results, they won’t be able to complain anyway. Ah, by that I mean for emotional reasons rather than physical ones!”
 
 When Subaru casually brought up his reputation around the island, that was his reaction.
 
 Though Subaru had vaguely gotten that impression already, Fake Cecilus had zero intention of bending himself, nor the slightest consideration for getting along and going with the flow around others.
 
-Possessing an unyielding will that refused to bend, along with the strength to carry it through—that was what allowed Fake Cecilus to affirm his own outrageous ego.
+He had the iron will to stay true to himself and the strength to see it through—that was what vindicated Fake Cecilus’s brazen ego.
 
 And under the rules of both the Gladiator Island and the Empire, that was deemed to be in the right.
 
-“However, being disliked because of that cannot be called a good trend. Just as with a *unit*, none of us can survive this island alone.”
+“However, being disliked because of that cannot be called a good trend. After all, as a *unit* shows, none of us can survive this island alone.”
 
 “Which just goes to show he’s got the strength to survive it alone… That brat’s arrogant behavior is built on the confidence that he can force it through…”
 
-“Keh, pisses me off, though it ain’t got nothing to do with us anyway. When it comes to creepy brats, having two of ’em on our side is more than enough already.”
+“Keh, pisses me off, though it ain’t got nothing to do with us anyway. When it comes to creepy brats, two on our side is plenty already.”
 
 Such were the impressions the comrades of Subaru’s *unit* held toward Fake Cecilus.
 
@@ -54,23 +54,23 @@ Inside the communal room assigned to gladiators—a space better described as a 
 
 “Our original course of action…?”
 
-“—Hk, your plan to leave this island and return to Chaosflame.”
+“—Hk, your plan to leave this island and return to Chaos Flame.”
 
-When Subaru let out a blank-sounding voice for a split second, Tanza’s voice hardened.
+When Subaru sounded, for a moment, as though he had no idea what she meant, Tanza’s voice hardened.
 
 Averting her gaze from Subaru, the girl prefaced her words with an “Excuse me,”
 
-“If possible, I intended to follow your lead, Schwarz-sama. However, if you are not going to move proactively, then that is another matter. I must return to Lady Yorna’s side.”
+“If possible, I intended to follow your lead, Schwarz-sama. However, if you are not going to take the initiative, then that is another matter. I must return to Lady Yorna’s side.”
 
 “————”
 
-“Even now, I know nothing of what became of Chaosflame afterward. While I can tell from the fact that her favor upon me remains intact that Lady Yorna is safe…”
+“Even now, I know nothing of what became of Chaos Flame afterward. The only thing I know is that Lady Yorna is safe, since I still have her favor, but…”
 
 As she spoke, Tanza touched her own right eye.
 
 What that gesture signified was the exact same change in the residents that Subaru had witnessed in the Demon City—how those under the influence of Yorna’s *Soul Marriage Art* had eyes that burned with a glowing light.
 
-Lopping off the lion’s head in a single breath probably hadn’t been Tanza’s own original strength, either. It meant the power of the favor granted to her by Yorna was still alive and well within her.
+It probably wasn’t Tanza’s own strength that had let her take the lion’s head off in one go, either. It meant the power of the favor granted to her by Yorna was still alive and well within her.
 
 “Which means Yorna-san is safe and sound, right?”
 
@@ -92,15 +92,15 @@ So he understood Tanza’s desire to return to Yorna’s side this very instant,
 
 “Indeed. Over these past two days, just when I thought you were walking around the island searching for a way to escape, you have been making idle chatter with the members of your *unit* and laughing with the other gladiators…”
 
-Counting on her fingers, Tanza listed off Subaru’s actions over the past two days.
+Counting on her fingers, Tanza ticked off her complaints about what Subaru had done over the past two days.
 
-True enough, what Subaru had been doing over the last two days wasn’t searching for secret passages or figuring out how to operate the sole drawbridge connecting the island to the outside, but spending all his time talking with people.
+True enough, what Subaru had been doing over the last two days wasn’t searching for secret passages or figuring out how to operate the sole drawbridge said to connect the island to the outside, but spending all his time talking with people.
 
 At times he hung out with Weitz and the others from his *unit*, and at other times he prioritized picking up all sorts of island rules and interesting stories from veterans who had been on the Gladiator Island for a long time.
 
-In Tanza’s eyes, that must have looked terribly leisurely, perhaps even making it look as though Subaru was getting ready to bury his bones on this island.
+In Tanza’s eyes, that must have looked terribly leisurely, perhaps even making it look as though Subaru was getting ready to spend the rest of his life on this island.
 
-Yet if that was what she thought—,
+Yet if that was what she thought—
 
 “You’ve got that completely wrong, Tanza. Just as much as you wanna see Yorna-san, I’ve got people I wanna see too. No matter what, I have to get back to them.”
 
@@ -112,7 +112,7 @@ Yet if that was what she thought—,
 
 When Subaru answered that he had people he wanted to see both here and there, Tanza fell silent.
 
-Maybe she thought that compared to Subaru, who had multiple people in mind, her own feelings of treasuring Yorna alone were much bigger, though she didn’t say it out loud.
+Maybe she figured her feelings for Yorna alone ran deeper than his did for all those people, or something along those lines. She didn’t say it out loud.
 
 That alone was more than enough to show how earnest she was. And if the one who had taught her all sorts of things was Yorna, it made him admire how dedicated an educator Yorna was, too.
 
@@ -120,13 +120,13 @@ That alone was more than enough to show how earnest she was. And if the one who 
 
 “—? What do you mean by…”
 
-Right at the instant Tanza tilted her head at Subaru’s words:
+It happened just as Tanza tilted her head at Subaru’s words.
 
 “—Bassu! The drawbridge is going up! Newcomers are arriving!”
 
 Raising a boisterous shout as he came sprinting down the hallway, Fake Cecilus poked his head in. While Tanza’s shoulders jumped at his momentum and loud voice, Subaru’s reaction was the complete opposite.
 
-Springing to his feet on the spot with a “They’re here!”,
+“They’re here!” Subaru sprang to his feet.
 
 “That’s earlier than I heard—do they show up at a pace like this?”
 
@@ -134,23 +134,23 @@ Springing to his feet on the spot with a “They’re here!”,
 
 “Right, that’s how it went.”
 
-Just as the shrugging Fake Cecilus said, the holding of the previous *Sparka* had been an irregular event.
+Just as Fake Cecilus said with a shrug, the way the last *Sparka* had been arranged was an exception.
 
-Originally, the gladiator candidates who had been scheduled to enter the Gladiator Island alongside Weitz and the others had plotted a mass escape right before entering the island, only to fail and overturn their carriage. Every single one of those who fled from the drawbridge into the lake had apparently ended up as food for the aquatic Witchbeasts.
+Originally, the gladiator candidates who had been scheduled to enter the Gladiator Island alongside Weitz and the others had plotted a mass escape right before entering the island, but they failed, and the carriage overturned. Every single one of those who fled from the drawbridge into the lake had apparently ended up as food for the aquatic Witchbeasts.
 
-As a result, holding the *Sparka* for the short-handed Weitz and the others had been postponed, shelved until enough heads could be replenished to form a *unit*, however—,
+That was why the *Sparka* for Weitz and the others, who were shorthanded, had apparently been postponed, shelved until enough people could be brought in to form a *unit*. But then—
 
 “Then me and Tanza showed up right on cue, so Weitz and the guys must’ve been super bummed out.”
 
 Because their numbers were replenished, they had been forced to do the *Sparka*, and to top it off, the ones added were Subaru and Tanza—with Tanza fast asleep, no less.
 
-In practice, it had been a four-person *Sparka*, including a single nasty-eyed child.
+In practice, it had been a four-person *Sparka*, with just one nasty-eyed kid added to the original three.
 
 All three of them had surely thought it was the unluckiest day of their lives.
 
 “Even though it actually turned out to be the luckiest day of their lives.”
 
-“Oh my, quite the confident and fine expression you’ve got there! So then, so then, what’ll you do, Bassu?”
+“Oh my, that’s a fine look on your face. Quite confident, too! So then, so then, what’ll you do, Bassu?”
 
 “Yeah, I’m going to see the drawbridge. Though I’d like to talk to the people coming in from outside, too.”
 
@@ -160,21 +160,21 @@ All three of them had surely thought it was the unluckiest day of their lives.
 
 As Subaru put a hand to his chin and answered like that, Fake Cecilus perked an eyebrow straight up.
 
-It was an easy-to-read reaction showing he had taken an interest in—or perhaps a liking to—Subaru’s answer. A personality type utterly incapable of keeping secrets, yet an opponent around whom letting your guard down was strictly forbidden.
+It was an easy-to-read reaction showing he had found Subaru’s answer interesting, or maybe even liked it. A personality type utterly incapable of keeping secrets, yet an opponent around whom letting your guard down was strictly forbidden.
 
-In this world, there were plenty of people out there who could kill someone even while liking them a whole lot.
+In this world, you came across people here and there who could kill someone even while liking them a whole lot.
 
 Given Fake Cecilus’s personality as rumored around the island, treating him like a live bomb was just about right.
 
 Of course, acting too skittish around him would probably only shorten his fuse, so finding just the right balance there was the smart move.
 
-In any case—,
+In any case—
 
-“Looks like we’re finally gonna get some progress. What’ll you do, Tanza?”
+“Looks like we’re finally gonna get somewhere. What’ll you do, Tanza?”
 
 “No, um, what do you mean? Are you plotting something with Segmunt-sama?”
 
-“Plotting? Perish the thought! I haven’t been told a thing about what Bassu is thinking, and even if I were told, I couldn’t say anything impressive anyway. I was simply asked to let him know if the drawbridge looked like it was going to go up. Everything from here on out is inside Bassu’s head!”
+“Plotting? Perish the thought! I haven’t been told a thing about what Bassu is thinking, and even if I were told, I wouldn’t have anything particularly insightful to say anyway. I was simply asked to let him know if the drawbridge looked like it was going to go up. Everything from here on out is inside Bassu’s head!”
 
 “…Schwarz-sama?”
 
@@ -184,17 +184,17 @@ Even if he had been trying to move fairly cautiously, mind you.
 
 “For now, let’s talk while we head over to see the drawbridge. Missing the chance to see it would be way too stupid.”
 
-Bringing along a Tanza who looked like she had something to say and a cheerful Fake Cecilus, Subaru left the communal room and headed toward the upper level of the island from where the drawbridge could be seen. Within the island, gladiators were permitted a great deal of freedom of movement; aside from those whose daily behavior was exceptionally malicious, their movements were unrestricted outside of lights-out and deathmatches.
+Bringing along a Tanza who looked like she had something to say and a cheerful Fake Cecilus, Subaru left the communal room and headed toward the upper level of the island from where the drawbridge could be seen. The gladiators had quite a bit of freedom on the island. Unless you were especially badly behaved on a regular basis, the only restrictions were at lights-out and during deathmatches.
 
-While there were set hours for bathing and meals that they had to follow, it was a world of difference from the slave life or prison inmate life he had imagined.
+While there were set hours for bathing and meals they apparently had to observe, it was a world of difference from the slave life or prison inmate life he had imagined.
 
-At the center of the Gladiator Island sat the gladiator arena, which served as an event stage where outside spectators were brought in to hold grand spectacles. Because of that, since the gladiator arena and its immediate surroundings were areas seen by outsiders, they were decorated to be quite flashy and eye-catching.
+At the center of the Gladiator Island sat the gladiator arena, where grand spectacles were staged before spectators brought in from outside. Since outsiders would see the arena and the area around it, both had been decked out to look quite flashy and catch the eye.
 
 Meanwhile, the remaining spaces where the gladiators lived and spent their free time were austere; outside of the minimum facilities necessary for daily living, the whole place felt uniformly *gray*.
 
 “Still, there’s an infirmary, and there’s even a library, right?”
 
-“Apparently, books began being brought in after Governor Gustav became the island master. Surprisingly enough, I hear they serve as companions during everyone’s hours of rest.”
+“Apparently, books began being brought in after Governor Gustav became the island master. Surprisingly enough, I hear they keep everyone company when they have time to rest.”
 
 “Yeah, there were tons of books in there. Sure wish I could read them too, though.”
 
@@ -202,13 +202,13 @@ Nodding along to what Tanza said, Subaru scratched his temple with a finger.
 
 Although he was supposed to have studied the writing of this world, apparently it had been promptly evicted from his shrunken brain, leaving him able to read it only in a hazy, blurry way.
 
-Since he dimly remembered parts of it, it wasn’t impossible to decipher if he tried hard, yet reading a single page required using his head like a treasure hunt.
+Since he dimly remembered parts of it, it wasn’t impossible to decipher if he tried hard, yet he had to go on a treasure hunt in his head just to get through one page.
 
 “If Nee-sama found out about this, she’d chew me out something fierce…”
 
-One way or another, the one who had helped Subaru the most with studying letters had been Nee-sama—Ram. So if she found out about Subaru’s current pathetic state, she would surely be furious.
+When all was said and done, the one who’d spent the most time helping Subaru learn his letters was Nee-sama—Ram. So if she found out about Subaru’s current pathetic state, she would surely be furious.
 
-And even without that, he had left Rem all alone. Once she found out about that too, Ram would surely be angry. And Subaru himself wanted her to get angry at him for it.
+And even without that, he had left Rem all alone. If she found out about that too, Ram would surely be angry. And Subaru himself wanted her to get angry at him for it.
 
 “Schwarz-sama?”
 
@@ -216,9 +216,9 @@ And even without that, he had left Rem all alone. Once she found out about that 
 
 “…Yes, I am aware of that.”
 
-The setting for operating a gladiator arena built atop an isolated island in the middle of a lake.
+The setup for running a gladiator arena built on an isolated island in the middle of a lake.
 
-Extending halfway from the island side and halfway from the lakeshore side, the drawbridge couldn’t be crossed unless both halves were connected—and the troublesome part was that under normal circumstances, it was kept raised so no one could cross.
+Half the drawbridge came from the island side and half from the shore. Unless the two halves met, there was no crossing it. The trouble was, as Subaru understood it, they normally kept the bridge raised so no one could cross.
 
 “That’s why I keep telling you, normally it’s lowered! It goes *up* when it connects!”
 
@@ -226,7 +226,7 @@ Extending halfway from the island side and halfway from the lakeshore side, the 
 
 Though Fake Cecilus spoke in a tone like someone reasoning with a stubborn child, inside Subaru’s head, the mental image of a drawbridge was unavoidably a single bridge split in two down the middle, with each side raising its half up to pull it back.
 
-Naturally, going by that mental image, connecting a drawbridge meant *lowering* it.
+Naturally, going by that mental image, a drawbridge was something you *lowered* to connect. Or so you’d think.
 
 “And so, Schwarz-sama, what is the second wall…?”
 
@@ -236,11 +236,11 @@ Brushing aside the mental diagram inside Subaru’s head with a wave of her hand
 
 “————”
 
-Drooping the outer corners of her round eyebrows, Tanza’s expression turned grim.
+The outer corners of Tanza’s round brows dipped, and her expression turned grim.
 
 Naturally, it was a problem she understood without even needing to be told—the Curse Rule.
 
-A curse mark given to every gladiator on the Gladiator Island, which activated upon anyone who broke the Curse Rule and claimed their life. That was the single biggest reason Gustav continued to reign as Governor and absolute ruler over this Gladiator Island.
+Every gladiator on the Gladiator Island bore a curse mark. If anyone broke the Curse Rule, he’d been told, the mark would activate and take that person’s life. That was the single biggest reason Gustav continued to reign as Governor and absolute ruler over this Gladiator Island.
 
 No one could defy Gustav, and defying him meant losing one’s life.
 
@@ -250,7 +250,7 @@ Both how to dispel it and the exact details of the Curse Rule were known only to
 
 “What’s scary about it is not knowing the detailed rules. Even when you’re just living normally, you might accidentally violate something and die without even realizing it.”
 
-“Well, back when Gustav-san first became Governor, it seems people had anxieties like that too, buuut lately that anxiety has faded quite a bit! Since Gustav-san doesn’t want to reduce the number of gladiators needlessly either, he clearly states the things you absolutely mustn’t do, so it’s reassuring, isn’t it?”
+“Well, back when Gustav-san first became Governor, it seems people had anxieties like that too, buuut lately that anxiety has faded quite a bit! Since Gustav-san doesn’t seem to want to reduce the number of gladiators needlessly either, he clearly states the things you absolutely mustn’t do, so it’s reassuring, isn’t it?”
 
 “Clearly states… Stuff like don’t defy the guards, no fighting among gladiators outside of deathmatches, and don’t run away from this island without permission, right?”
 
@@ -266,13 +266,13 @@ Even so, it was a fact that it clashed head-on with the objective of Subaru and 
 
 “Yes, indeed there is! In that case, the famous one is winning a reward at the grand spectacle held once a year, where His Excellency the Emperor is invited to watch imperial deathmatches in person. Outside of that occasion, I hear there’s also a method where a spectator at a spectacle pays a huge sum of money to buy a gladiator out. Which is why gladiators need to look dashing, flamboyant, and dazzling!”
 
-“…Kinda gives off the exact gladiator vibe I pictured.”
+“…Kinda gives off the gladiator vibe I pictured.”
 
 It sounded close to the image of gladiators in places like the Roman Empire.
 
-Though he didn’t know the history in great detail, in terms of the nuance of slaves forced to take up swords and fight, it was pretty much the exact same position as the word “gladiator” here.
+He didn’t know the details, but the word brought to mind slaves forced to take up swords and fight. The name for the gladiators here literally meant *sword slaves*, which suggested much the same lot in life.
 
-He had also heard that among famous gladiators, there had been figures who banded together with other gladiators to stage a rebellion, however—,
+He’d also heard that some famous gladiators had joined forces with their fellow gladiators and started a rebellion. But—
 
 “Since what we wanna do isn’t a rebellion but an escape, it’s closer to a great escape from a prison.”
 
@@ -282,7 +282,7 @@ However, Subaru’s knowledge from watching movies and manga like that was fairl
 
 “Either way, to get off the island, we have to do something about both the drawbridge and the Curse Rule. And for that, observing the drawbridge is an absolute must—got it?”
 
-“…Understood. Even so, that still does not explain why you spent the time until the drawbridge moved so leisurely, Schwarz-sama.”
+“…Understood. Even so, that still does not explain why you have been taking things so leisurely while waiting for the drawbridge to move, Schwarz-sama.”
 
 “You really hold a grudge, huh…”
 
@@ -290,7 +290,7 @@ Told that by a flat-eyed Tanza, Subaru scratched his head with a troubled look.
 
 While they were having that conversation, the three of them arrived at the high vantage point they were aiming for. Halfway up the slope that rose like a mountain toward the center of the isolated island sat a balcony built at a spot overlooking half the lake.
 
-More like a lookout platform than a terrace, there were already a few others gathered there ahead of Subaru and his two companions. Apparently, other gladiators had come to gawk as well.
+It was more of a lookout platform than a terrace, and a few others had already beaten Subaru and his two companions there. Apparently, other gladiators had come to gawk as well.
 
 Among that line of onlookers, a figure who happened to glance back waved a hand at Subaru’s group.
 
@@ -320,7 +320,7 @@ Resting his elbows on the railing and glaring down at the lake below,
 
 “Nothing wrong with it, buuut for what reason? If you came to see whether the next batch looks like they’ll survive the *Sparka* just ’cause you survived it yourself, that’s pretty nasty.”
 
-“Like hell I’d do something that nasty! …Though I’m sure there’s plenty of bastards here who do.”
+“Like hell I’d do something that nasty! …Though I bet there’s a bastard or two here who would.”
 
 Insisting he wasn’t like that, Hiain denied Subaru’s suspicion.
 
@@ -332,7 +332,7 @@ For now, Subaru decided to take his word for it. Subaru understood well enough t
 
 “You wanna see the bridge? What’re you, a brat… Oh right, you *are* a brat!”
 
-“Yeah, I am—keep your voice down.”
+“Well, yeah. Man, you’re loud.”
 
 Perhaps to cover up his own embarrassment, Hiain’s voice was unnecessarily loud, making Subaru twist his lips. Lining up beside him, Subaru gazed down at the lake below.
 
@@ -344,11 +344,11 @@ For whatever reason, the clouds around here never seemed to clear, leaving the s
 
 “That’s surprising. I figured you’d love sunny days, Ceci… Wait, since you call yourself Lightning, I guess having clouds around doesn’t bother you.”
 
-“I see, I never really thought about it, buuut now that you mention it!”
+“I see, I’d never given it any thought, but now that you mention it!”
 
 Shrugging at Fake Cecilus as the boy put a hand to his mouth and lit up at the unexpected discovery, Subaru and the others lined up along the railing and waited for the drawbridge in question to connect.
 
-And before much time had passed—,
+And before much time had passed—
 
 “O-oooh—!”
 
@@ -356,23 +356,23 @@ At first, the rattling sound of gears and mechanical parts moving echoed from so
 
 While Subaru figured it used a mechanism similar to the iron grating that had sprung up in the gladiator arena, the scale of the drawbridge was on an entirely different level. Above all, since it had to form a bridge of tremendous length, it must have been turning massive gears to match, or else a huge number of them.
 
-Right before Subaru’s eyes, the drawbridge slowly *rose*—.
+Right before Subaru’s eyes, the drawbridge slowly *rose*—
 
 “————”
 
 Slowly, slowly revealing itself was the drawbridge that had been sunk deep beneath the waters of the lake.
 
-Just as Fake Cecilus had corrected him time and time again, moved in sync with a mechanism of rotating gears, it revealed itself by *rising* up out of the lake.
+It worked just as Fake Cecilus had kept telling him. The turning gears moved the bridge, and it came into view by *rising* out of the lake.
 
 Rather than lowering a raised drawbridge, they *raised* a submerged drawbridge.
 
-Strictly speaking, rather than a single solid bridge rising up, it appeared to be a mechanism where multiple linked bridge sections surfaced from the bottom of the lake to form a single bridge. Once the divided sections rose horizontally to the surface, they locked together into one, draining off massive volumes of water as the bridge completed itself.
+Strictly speaking, rather than a single solid bridge rising up, it appeared to be a mechanism where multiple linked bridge sections surfaced from the bottom of the lake to form a single bridge. Once the separate sections rose while staying level, they locked together into one, draining off massive volumes of water as the bridge completed itself.
 
 The exact same mechanism was operating on the shore side as well, raising the drawbridge from the far bank. Joining together into one, the two raised drawbridges temporarily freed the Gladiator Island from its isolation.
 
 “What’s moving that bridge…”
 
-“Technically, since there’s a tower that controls the drawbridge, it’s operated from inside there, I think! Since I’ve never actually gone inside it myself, I don’t know what’s waiting in there, though.”
+“Well, there’s a tower that controls the drawbridge, so I suppose they operate it from in there. Since I’ve never actually gone inside it myself, I don’t know what’s waiting in there, though.”
 
 “—Inside the control tower.”
 
@@ -386,7 +386,7 @@ Beside the pondering Subaru, Tanza murmured as she watched the far shore.
 
 Pulling a single carriage, a massive black gale horse slowly crossed over the drawbridge. Outfitted in armor like a warhorse, the gale horse looked quite tough at a glance.
 
-Surrounding that carriage were soldiers mounted on smaller gale horses guarding it. Mindful of how the carriage had overturned last time, security had apparently been tightened.
+Surrounding that carriage were soldiers mounted on smaller gale horses guarding it. Apparently they’d tightened security because the carriage had overturned last time.
 
 “Oh my, there’s Gustav-san. Looks like he’s greeting them in person!”
 
@@ -400,19 +400,19 @@ Given the distance, he couldn’t say for sure, yet the length of the drawbridge
 
 Even with a mechanism that divided the weight, a drawbridge of this sheer length defied imagination. Even if magic or specialized magical tools of that sort were used in its foundation, it was a remarkable piece of work.
 
-As he was checking the state of the drawbridge he had come to see—,
+As he was checking the state of the drawbridge he had come to see—
 
 “Ah—hk!?”
 
 Letting out a cracking gasp like that was Hiain, who had been gazing down at the drawbridge alongside Subaru and the others.
 
-—No, what he was looking at wasn’t the drawbridge, but the carriage crossing over it. Having finished crossing the drawbridge, the carriage pulled by the massive gale horse came to a halt, and the people riding inside were unloaded.
+—No, what he was looking at wasn’t the drawbridge, but the carriage crossing over it. The carriage drawn by the massive gale horse finished crossing the bridge, and the people inside were made to get out.
 
 People being handed over to Gustav as gladiators—or more accurately, as gladiator candidates. Looking at their faces, Hiain’s eyes flew wide open.
 
 “Those… stupid bastards… They got caught…!”
 
-Covering his face with both hands, Hiain glared down through the gaps between his large webbed fingers.
+Covering his face with both hands, Hiain glared down through the gaps between his heavily webbed fingers.
 
 Looking at the new arrivals, Subaru understood the meaning of his words. Every single one of those brought in was a lizardkin just like Hiain—though judging by the different colors of their scales, their specific sub-races looked slightly different, broadly speaking they all fell into that same category.
 
@@ -426,7 +426,7 @@ During the *Sparka*, when Subaru had started over again and again, doing his bes
 
 Forced to act as bait because of his ability to change the color of his scales and camouflage himself, he had been used as a sacrificial pawn to buy time for his comrades to escape from slave traders—so he had told Subaru.
 
-In other words, judging from Hiain’s reaction, those guys down there were—,
+In other words, judging from Hiain’s reaction, those guys down there were—
 
 “The guys who used you as bait, Hiain?”
 
@@ -434,11 +434,11 @@ In other words, judging from Hiain’s reaction, those guys down there were—,
 
 “Hiain-sama…”
 
-As Hiain’s expression twisted at Subaru’s words, Tanza looked at him with concern. While Tanza probably didn’t hold any special fondness for him either, she surely felt some sympathy for someone she had exchanged words with.
+As Hiain’s expression twisted at Subaru’s words, Tanza looked at him with concern. Tanza probably didn’t like him much either, but he was someone she’d spoken to, and she seemed to feel for him all the same.
 
 At the gazes of the boy and girl, however, Hiain snorted with a “Heh.”
 
-“S-serves ’em right! Using somebody else as a scapegoat is why they ended up looking like fools themselves! Putting me through hell only to wind up like that… How freaking stupid!”
+“S-serves ’em right! Use somebody else for your own ends and you’re the one who gets screwed! Putting me through hell only to wind up like that… How freaking stupid!”
 
 “Hmm.”
 
@@ -450,7 +450,7 @@ When Fake Cecilus closed one eye at Hiain as the lizardkin twisted his mouth and
 
 “Fodder character, you say…?”
 
-“What else could one call it? This is something I’ve wondered about for a long time now, buuut why do people who look every inch like minor extras all band together to blurt out lines that sound just like that? You’d think taking a look at even a single picture-story would make it obvious how foolish that is.”
+“What else could one call it? I’ve wondered about this for a long time. Why do people who look every inch like extras all go and blurt out lines that sound the part? You’d think taking a look at even a single picture-story would make it obvious how foolish that is.”
 
 Right in front of the trembling-voiced Hiain, Fake Cecilus clapped his hands together high in the air.
 
@@ -460,25 +460,25 @@ Letting out a dry *pop*, Fake Cecilus drew the attention of everyone around them
 
 “Wh-what the hell are you babbling about…?”
 
-“Weak people say weak-sounding things! Strong people say strong-sounding things! Star actors say cool things, and minor extras who aren’t mumble under their breath in hard-to-hear voices! Aah, how truly bizarre and mysterious—don’t you think so?”
+“Weak people say weak-sounding things! Strong people say strong-sounding things! Star actors say cool things, and the extras mumble so you can barely hear them! Aah, how truly bizarre! I find it baffling. Don’t you?”
 
 “————”
 
-“Why does everyone trip over themselves to step down into the role of a minor extra of their own accord? Even though everyone is supposed to be an actor who needs to live through their own life! Of course, the leading actor can only ever be me!”
+“Why does everyone trip over themselves to step down into the role of a minor extra of their own accord? Everyone’s an actor who has to see their own life through, after all! Of course, the leading actor can only ever be me!”
 
-Keeping everyone’s gazes gathered upon himself, Fake Cecilus tapped a light rhythm beneath his *zori*-clad feet, focusing not only their gazes but their auditory attention squarely onto himself.
+Keeping every eye on him, Fake Cecilus gave a light tap with his *zori*, and now he had every ear as well.
 
-And then—,
+And then—
 
 “Before saying something out loud, why not think it over carefully first? Ask yourself: *Doesn’t this line sound awfully like some small fry who’s about to die right away?*”
 
 “—Hk.”
 
-As Fake Cecilus shoved his face right up close and peered up at him from directly below, Hiain’s throat gulped audibly.
+As Fake Cecilus shoved his face right up close and peered up at him from directly below, Hiain swallowed audibly.
 
 Keeping his smile at Hiain’s reaction, Fake Cecilus smoothly drew back a step. Even so, Hiain seemed terrified by Fake Cecilus’s eyes, finding himself breathing raggedly before he knew it.
 
-Hiain turned his back as though fleeing from Fake Cecilus—,
+Hiain turned his back as though fleeing from Fake Cecilus—
 
 “Hiain.”
 
@@ -486,7 +486,7 @@ Hiain turned his back as though fleeing from Fake Cecilus—,
 
 “What about the people down there? Weren’t they your comrades?”
 
-Calling out to stop Hiain as he tried to walk away, Subaru asked him that. At Subaru’s words, Hiain blew out a breath with a “Hah!”,
+Calling out to stop Hiain as he tried to walk away, Subaru asked him that. At that, Hiain let out a sharp “Hah!”
 
 “I just told you, didn’t I!? Those bastards used me as bait, and then screwed up afterward anyway! What the hell do I care about a bunch of idiots like them!?”
 
@@ -500,41 +500,41 @@ To the dumbfounded Hiain, Subaru continued with an “And besides that,”
 
 “————”
 
-“Thinking that the final face they showed you is everything there is to them is way too lonely.”
+“It’s too lonely, thinking that the last face someone showed you is all there is to them.”
 
 People often said that a person’s true nature came out in extreme situations.
 
 What a load of nonsense, Subaru thought, wanting to tell that kind of logic to screw off.
 
-When placed in an extraordinary, hopeless situation, writing off the entirety of who a person was based on a single action they ended up taking there was an utterly ridiculous notion.
+When someone was thrown into an extraordinary, hopeless situation, deciding who they were, through and through, from what they ended up doing there was ridiculous.
 
-If that were true, did that mean what Hiain, Weitz, and Idra had done during the *Sparka* was their true nature?
+If that were true, did what Hiain ended up doing in the *Sparka*, what Weitz ended up doing, what Idra ended up doing, show who they really were?
 
-Would you write off being cowardly, backstabbing, and fraudulent as everything there was to who they were?
+A coward, a backstabber, a con man. Would you decide that was all any of them was?
 
 Wasn’t the reason all of them had kept their lives like this precisely because there had been a moment where, without running away, without double-crossing, and without deceiving, they had cooperated with Subaru?
 
-And so—,
+And so—
 
 “If you try talking to them, you might hear a different side of the story.”
 
 Even the people Subaru loved dearly right now hadn’t been people he loved right from the very start.
 
-He had seen unpleasant sides of their faces, too. Even so, Subaru had wanted to keep liking all of them. And he didn’t think that was something special limited only to Subaru.
+He’d seen them show an unpleasant face, too. Even so, Subaru had wanted to keep liking all of them. And he didn’t think that was something special limited only to Subaru.
 
 “…What a creepy brat. Running your mouth like you know every damn thing.”
 
 At Subaru’s appeal, Hiain muttered that with venom in his voice.
 
-From his perspective, having Subaru bring up stories he had no memory of ever telling him must have felt deeply unsettling. Even so, wearing an expression where something else took precedence over that creepiness,
+From his perspective, having Subaru bring up stories he had no memory of ever telling him must have felt deeply unsettling. Even so, when Hiain spoke, there was something on his face that outweighed how creeped out he was.
 
 “Those guys can’t get past the *Sparka*. So it’s hopeless anyway.”
 
-Leaving only those words behind, Hiain walked away from the lookout platform without stopping his feet this time.
+Leaving only those words behind, Hiain walked away from the lookout platform and this time he didn’t stop.
 
-Still, did he realize it himself? That his answer just now wasn’t how he truly felt, but nothing more than an excuse that he couldn’t do anything because the situation was a dead end.
+Still, did he realize it himself? That his answer just now wasn’t how he truly felt, but just an excuse for why he couldn’t act in a situation with no way forward.
 
-And that if that situation changed, that excuse wouldn’t fly anymore—.
+And that if that situation changed, that excuse wouldn’t fly anymore—
 
 “Schwarz-sama, while I do feel sorry for Hiain-sama and his acquaintances…”
 
@@ -548,7 +548,7 @@ Subaru, too, had things he treasured and things he wanted to prioritize.
 
 There was no need to even compare Hiain against the people Subaru had met up until now.
 
-Even so—,
+Even so—
 
 “—Bassu, that’s what they call a thorny path, you know.”
 
@@ -558,7 +558,7 @@ To Subaru, who was battling a sensation boiling hot deep inside his chest, Fake 
 
 Right in front of Subaru as he turned around, Fake Cecilus hopped lightly onto the top of the railing with a “Hup.” Though it was a heart-stopping sight to watch, he deftly kept his balance atop the narrow railing,
 
-“Within the situation you’re placed in, no matter how many times you pick the best possible choice, being able to make everything go your way is rare. Any existence that obtains all of that possesses a prerequisite qualification. The qualification of being the chosen leading actor! If someone who isn’t wishes for something beyond their station—”
+“Whatever situation you find yourself in, however often you make the best choice you can, it’s rare for everything to go your way. Anyone who does get it all has to qualify first. They have to be the chosen leading actor! If someone who isn’t wishes for something beyond their station—”
 
 “If they wish for it?”
 
@@ -568,13 +568,13 @@ As he spoke, Fake Cecilus’s body leaned precariously out over the far side of 
 
 Faster than she could, however, Fake Cecilus bent his knees and killed his falling momentum. Crouching down atop the railing like that, Fake Cecilus brought his face level with Subaru standing before it,
 
-“Which is why writing things off makes moving forward way easier.”
+“Which is why it’s far easier to move forward if you make your peace with things.”
 
-“…Writing things off?”
+“…Make your peace with things?”
 
-“Yes, indeed. Accepting that fate cannot be changed, and taking whatever lies before your eyes as completely natural. If you cannot get through something by your own strength, you will inevitably get stuck further down the road anyway. You simply write it off as the fact that one’s own path can only be carved open by oneself.”
+“Yes, indeed. You accept that fate cannot be changed and take what lies before you as only natural. If you cannot get through something by your own strength, you will inevitably get stuck further down the road anyway. You make your peace with the fact that only you can carve out your own path.”
 
-Still crouching atop the railing without wobbling a millimeter, Fake Cecilus declared that. Taking those words head-on, the rumors about Fake Cecilus resurfaced in Subaru’s mind.
+Still crouched deftly atop the railing, without so much as a twitch, Fake Cecilus declared that. Taking those words head-on, the rumors about Fake Cecilus resurfaced in Subaru’s mind.
 
 How in the *Sparka* he had participated in, he hadn’t lifted a finger until all of his allies were wiped out.
 
@@ -586,9 +586,9 @@ And how the moment he was left alone, he had killed the gladiator beast, subsequ
 
 Subaru understood his intent. And he couldn’t say he didn’t understand the logic, either.
 
-Yet that was logic Fake Cecilus could only spout because he himself was strong enough to cut his way through any problem alone. It was terribly harsh, and devoid of kindness.
+Yet Fake Cecilus could afford to talk like that because he was strong enough to cut his way through problems on his own. It was terribly harsh, and devoid of kindness.
 
-“Besides, even if you say that, Ceci, sometimes meeting someone changes a person, doesn’t it? And once they change, that person might be able to overcome the next obstacle on their own. And besides—”
+“Besides, even if you say that, Ceci, sometimes meeting someone changes a person, doesn’t it? And once they change, that person might get past the next obstacle. And besides…”
 
 “And besides?”
 
@@ -596,17 +596,17 @@ Standing on one foot atop the railing, Fake Cecilus rested an elbow on his bent 
 
 As an ordinary person who couldn’t live alone, speaking to this superhuman who could get through anything by himself:
 
-“You tell me to write things off, Ceci, buuut this feeling of not being able to write things off is what matters.”
+“You tell me to make my peace with things, Ceci, but this feeling that I can’t just make my peace with it is what matters.”
 
 “————”
 
-“This feeling of not being able to write things off is what becomes the driving force to save someone. Even if you call it the naive selfishness of a green brat, that’s how it is.”
+“This feeling that I can’t just make my peace with it is what drives you to save someone. Even if you call it the naive selfishness of a green brat, that’s how it is.”
 
 Yes, that was what Subaru wanted to believe.
 
 The size of his body had nothing to do with this. Whether Natsuki Subaru was big or small, this was what he thought.
 
-What he believed in. A green logic that refused to write things off with cleverness that played at being grown-up.
+He had to believe. He had to believe in that naive logic of refusing to make his peace with things out of some show of grown-up cleverness.
 
 “Ahah.”
 
@@ -616,7 +616,7 @@ From a faint smile into a satisfied, hearty laugh.
 
 Catching that out of the corner of his eye, Subaru started walking, having decided what he needed to do.
 
-“Schwarz-sama!? Segmunt-sama, what did you…”
+“Schwarz-sama!? Segmunt-sama, what are you…”
 
 “Aah, I like that, Bassu! It fits right in with my own logic, too. Cool people say cool things, and strong people say strong-sounding things. Every role begins with saying lines worthy of the part! That enthusiasm is truly that of a rebel against fate!”
 
@@ -626,15 +626,15 @@ While Tanza snapped at Fake Cecilus as he cackled atop the railing, Subaru could
 
 He had two places to head to; while one only required dropping by, the other would require a bit of argument, persuasion, or else picking a fight on a pretext.
 
-Leaving the specifics of that to prepare along the way—.
+He’d see about arranging that in due course—
 
 “Old Man Null!”
 
-Hurrying back inside the island at a brisk clip, Subaru broke into a run toward the infirmary. Flinging the door roughly open, he startled the hunched back of the man nodding off inside.
+Hurrying back inside the island at a brisk clip, Subaru broke into a run toward the infirmary. He wrenched the door open. Inside, the man dozing with his back to the door, his head bobbing, jerked in alarm.
 
 With a scrawny frame and a long, untrimmed beard giving him the look of a cotton swab, the old man holed up in the infirmary working as a medic was Old Man Null.
 
-Shaking his head, Null blinked his eyes repeatedly at Subaru as the boy barged in. Prefacing his words with a “Sorry, sorry” toward him, Subaru asked,
+Null shook his head and blinked rapidly at Subaru as the boy came bursting in. Prefacing his words with a “Sorry, sorry” toward him, Subaru asked,
 
 “—Is that thing I asked you for ready?”
 
@@ -646,23 +646,23 @@ Having Weitz extend such a tactless invitation made Hiain seethe with resentment
 
 Because they had been grouped into the same *unit*, they had no choice but to spend a lot of time together, yet from the start, Hiain simply didn’t get along with Weitz.
 
-And he knew full well that came down to the terrible compatibility between himself—who lashed out on impulse—and Weitz, who actually had real guts; Hiain always started things by shooting his mouth off until he couldn’t back down.
+And he knew exactly why someone like him, who lashed out on impulse, was such a bad match for someone like Weitz, who actually had guts—he was the one who couldn’t back down, yet he was always the first to mouth off.
 
 Even knowing that, he simply couldn’t cure himself of the habit.
 
-Because of that, he had gone through no end of miserable experiences up until now. Winding up sent to Ginunhive as a gladiator had been caused by this mouth of his bringing disaster upon him, too.
+Because of that, he had gone through no end of miserable experiences up until now. That mouth of his had gotten him sent to Ginunhive as a gladiator, too.
 
 It was a fact that he had been used as a sacrificial pawn to let the guys he had been traveling with escape from slave traders. Yet in the first place, the reason the slave traders had singled them out at all was because of a slip of Hiain’s tongue.
 
-Even if he had been irritated over not being able to find decent day-labor work, he had gotten into a dispute at a tavern with guys who were clearly giving off dangerous signs, and they had held a grudge over it.
+Granted, he’d been irritated that he couldn’t find decent work, even as a day laborer, but he’d gotten into it at a tavern with guys who practically screamed trouble, and they’d held a grudge.
 
-After days of being hounded like harassment, when the thugs finally resorted to direct violence, his comrades had made their decision in order to protect themselves.
+After days of being hounded, when the thugs finally resorted to direct violence, his comrades had made their decision in order to protect themselves.
 
 “I know that already, dammit…”
 
-Despite being a coward, he had lost his temper and snapped at them, inviting trouble because of it, and even so, right up until the very end, his comrades hadn’t tried to abandon Hiain.
+Despite being a coward, he had impulsively snapped at them, inviting trouble because of it, and even so, right up until the very end, his comrades hadn’t tried to abandon Hiain.
 
-Hating how he kept leeching off their goodwill like that, he had tried to act cool and said, *“If things get hopeless, ditch me.”* Even as he said it, deep down he had figured they wouldn’t have the guts to actually abandon him.
+Hating how he kept leeching off their goodwill like that, he’d tried to sound brave. “If things get hopeless, ditch me.” Even as he said it, deep down he had figured they wouldn’t have the guts to actually abandon him.
 
 Assuming that when push came to shove, they wouldn’t have the courage to cut a comrade loose—that they were cowards just like him—he had taken advantage of them.
 
@@ -672,25 +672,25 @@ Kicking up a fuss about being abandoned, used as bait, and treated as a sacrific
 
 Even Hiain himself knew how utterly foolish it was.
 
-Yet unless he talked like that, he couldn’t protect his own heart. He had wanted to convince himself that he hadn’t done anything wrong, and that he had run into a terrible time only because the other guys were at fault.
+Yet unless he talked like that, he couldn’t protect his own heart. He had wanted to convince himself that he hadn’t done anything wrong, and that he’d suffered because they were the ones in the wrong.
 
-By cursing his comrades like that, he had at least wanted to curse the ones who got away safe and justify himself.
+At least he wanted to curse his comrades like that, to curse them for getting away safe, so he could tell himself he was in the right.
 
 “And yet, why the hell did you bastards get caught too… hk!”
 
 After he had gone through the trouble of getting caught like this and thrown into a hopeless situation for them, why had they gotten caught too? Robbed of his justification to curse them, Hiain was now just a nasty piece of work.
 
-Reduced to just a nasty piece of work, all he could do was watch helplessly as his comrades died.
+Reduced to just a nasty piece of work, he could only watch his comrades die, helpless to stop it.
 
 “Apparently, a *unit* has been formed entirely out of the personnel brought in this time. Unlike with us, to be thrown right in immediately upon arrival…”
 
 Looking down at the gladiator arena from the spectator seating, Idra folded his arms, his voice trembling.
 
-Though he tried to hide the tremor in his voice, he couldn’t conceal it. While Idra put on a brave front too, deep down at his root, he was nearly as much of a coward as Hiain.
+Though he tried to hide the tremor in his voice, he couldn’t conceal it. While Idra put on a brave front too, deep down he was about as much of a coward as Hiain.
 
-Even so, Idra had the backbone to at least keep up the act. Hiain didn’t even have that. It was miserable.
+Even so, Idra had the backbone to at least keep up the act. Hiain didn’t even have that. He felt wretched.
 
-“—From this point onward, we shall begin the *Sparka*!!”
+“—We shall now begin the *Sparka*!!”
 
 Once the spectator seating had filled haphazardly with gladiators, Governor Gustav’s booming voice echoed out across the venue.
 
@@ -698,7 +698,7 @@ Though they hadn’t had the leeway to notice during their own *Sparka*, in one 
 
 Looking down over the venue from there, Gustav spread his four arms wide.
 
-That instant, directly beneath Gustav, the passage leading into the depths of the gladiator arena opened, and from beyond the passage closed off by an iron grating, a gladiator beast slowly revealed itself.
+That instant, directly beneath Gustav, the passage leading into the depths of the gladiator arena opened, and from deep within the passage that had been barred by an iron grating, a gladiator beast slowly revealed itself.
 
 Unlike the Witchbeast Hiain and the others had fought, it was a huge, huge rat with bird wings growing from both of its arms and soft-looking fur covering its entire body.
 
@@ -710,19 +710,19 @@ In other words, facing a different gladiator beast did not mean the difficulty o
 
 As the low growls of the gladiator beast echoed out, just as Weitz said, the grating of the nearer passage rose open, and out stepped the participants of this *Sparka*—the five lizardkin.
 
-Trembling down to their scales with anxiety and tension, every single one of their faces was familiar to him.
+Their scales were quivering with anxiety and tension, and he knew every last face.
 
 His last faint hope that he had mistaken them because they were far away was crushed.
 
 Hanging his head low, Hiain realized that he had nowhere left to run.
 
-By some twist of fate, the cowardly Hiain had survived the *Sparka*.
+By some twist of fate, Hiain, coward that he was, had gone and survived the *Sparka*.
 
-While his comrades, brought to the exact same place as Hiain, would surely fail to survive the *Sparka* and lose their lives—just what kind of curse was this?
+While his comrades, brought to the exact same place as Hiain, would probably fail to survive the *Sparka* and lose their lives—just what kind of curse was this?
 
 Had they run into a fate like this as a result of Hiain cursing them?
 
-If so, the effect of Hiain’s curse was really something else. At this rate, he might as well curse everyone on this island besides himself—no, curse and curse and curse every last person in this entire Empire.
+If so, the effect of Hiain’s curse was really something else. He’d gladly curse everyone on the island except himself—no, he’d curse and curse and curse every last person in the Empire.
 
 “…Impossible.”
 
@@ -730,15 +730,15 @@ If so, the effect of Hiain’s curse was really something else. At this rate, he
 
 For starters, if he was going to curse someone, he ought to start with the slave traders who had dumped him and his comrades here.
 
-Running off into such pointless escapism, Hiain was snapped back to his senses by Idra’s stunned murmur.
+Hiain had been retreating into this pointless fantasy when Idra’s stunned murmur brought him back to his senses.
 
 Whatever had happened, Idra’s eyes were wide open, staring down at the gladiator arena in shock. And it wasn’t just Idra, either, nor just Weitz beside him—no, not just the two of them.
 
-—Across the venue, a massive commotion of shock rippled through the crowd of gladiators in the spectator seating.
+—Across the venue, a startled clamor rose from the crowd of gladiators in the stands.
 
-The reason why was obvious, and looking down at the gladiator arena, Hiain’s face turned into the exact same expression as everyone around him.
+The reason why was obvious, and when Hiain looked down at the gladiator arena, the same look came over his face.
 
-Because right beside the five lizardkin stood the silhouette of a sixth person who had no business being there—.
+Because right beside the five lizardkin stood the silhouette of a sixth person who had no business being there—
 
 “Wh-wh-wh-what the hell are you doing down there, Schwarz—!?”
 
@@ -746,8 +746,8 @@ His throat trembling, Hiain shouted the name of the black-haired boy who should 
 
 Hearing Hiain’s pathetic shriek, the boy who had parted ways with him up on the lookout platform just a short while ago after tossing cheeky words at him spun around to face the stands.
 
-And standing amidst the lizardkin trembling before the life-or-death *Sparka*, he pointed a finger straight up at Hiain’s face in the spectator seating and declared it aloud.
+And standing amidst the lizardkin trembling before the life-or-death *Sparka*, he jabbed a finger straight up at Hiain’s face in the stands and came right out with it.
 
-Asked what the hell he was doing down there—.
+Asked what the hell he was doing down there—
 
-“—Being the strongest reinforcements,” he said.
+“—The strongest reinforcements,” he said.
