@@ -70,7 +70,7 @@ Read the relevant note before translating a character's lines. Voice notes descr
 - **Petelgeuse** — shrieking, archaic, over-Latinate; clause-chains breaking into hammered single words; near-synonym triads; degenerating repetition under stress; *diligence*, *sloth*, "the Witch's love," "gospel," "vessel." Carry emphasis from the raw's own typography and punctuation rather than applying a standing italic treatment.
 - **Regulus** — aggrieved, hectoring, self-congratulating; stacked "?!"; moral vocabulary inverted; recites his own modesty; wives by number. He is never being ironic.
 - **Reinhard** — measured, uncontracted, courteous even to a mass murderer; flat declaratives as death sentences. When his composure cracks it shows in *what* he says, never in looser diction.
-- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru, liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
+- **Cecilus** — chatty, theatrical, cheerfully rude; stage metaphors, "boss" for Subaru (ボス; the earlier botched nickname バッスー, Arc 7 ch061–075, stays **"Bassu"**), liberal "-san"/"-dono," the mispronunciation **"ocyan"** for *ocean* (never corrected), "Mayonnaise is scary." Never make him sound sinister.
 - **Halibel** — laconic, dry, worldly, and relaxed. Carry the raw's dialectal ease without assigning him a fixed English regional accent or adding eye dialect; preserve "Su-san" and "Ce-san" where used. **⚠ Needs a closed `Devices:` list — propose one when you next translate him.** Same prohibition-without-substitute shape as Garfiel; unaudited, same risk predicted.
 
 ## Special source choices
