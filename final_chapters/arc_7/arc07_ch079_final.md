@@ -1,28 +1,28 @@
-# Chapter 79 — Crimson Laughter
+# Chapter 79 — Crimson Roar of Laughter
 
-—Appearing out of nowhere, Priscilla stirred up a massive whirlwind with her words.
+—Appearing out of nowhere, Priscilla raised a great whirlwind through the sheer force of her words.
 
 “————”
 
-In that instant, a heavy silence and blank void ruled the great hall, giving everyone the illusion that time itself had frozen still.
+In that instant, a palpable silence and emptiness took hold of the great hall, making everyone feel as though time had stopped.
 
-While her words were impossible to mishear, no one could quite wrap their heads around what they meant. An impression of being unable to extract the right meaning from the sounds that had reached their ears.
+While her words were impossible to mishear, no one could quite wrap their heads around what they meant. It felt as though they couldn’t draw the right meaning from the sounds.
 
-A stretch of silence where everyone’s brains scrambled to find the words meant by the sound “Honored Mother.”
+For a moment, everyone seemed to grope for the word that went with the sound “Haha-ue.”
 
 However—,
 
 “—? Yorna is Priscilla’s mother?”
 
-The instant Emilia tilted her head in wonder and spoke the different sound “Mother,” “Honored Mother” and “Mother” clicked together and took on their actual meanings.
+Emilia tilted her head in puzzlement. The instant that other sound, “Kaa-sama,” popped out of her mouth, “Haha-ue” and “Kaa-sama” clicked together and took shape as “Honored Mother” and “Mother.”
 
 Tamping down the fluttering confusion inside his own head, Otto looked back and forth between the two women commanding everyone’s attention—Priscilla and Yorna. Yorna standing frozen with her eyes wide, and Priscilla gazing back at her without batting an eye.
 
 Both their hair color and eye color were different, and to begin with, the two of them belonged to different races altogether.
 
-Of course, in the case of mixed blood, which parent’s traits showed more strongly varied from person to person, yet Priscilla and Yorna shared zero outward physical resemblances.
+Of course, in the case of mixed blood, which parent’s traits showed more strongly varied from person to person, yet none of Priscilla’s outward features bore any resemblance to Yorna’s.
 
-If pressed to name one, both of them possessed a sultry, breathtaking beauty—,
+If pressed to name one, both of them possessed a sultry beauty—,
 
 “If we started treating people as family over that much, the whole world would be full of giant families.”
 
@@ -34,29 +34,29 @@ Even so, hearing of a connection between Priscilla and Yorna did make a few thin
 
 Reading the thought behind his stare, Priscilla shot Otto a warning glance that made him catch his breath. Leaving the chastened Otto aside, Priscilla turned her gaze toward Emilia,
 
-“Half-devil, it is just as you said. To think she had become one of the Nine Divine Generals. Although I thought as much even in my childhood, what a bizarre way of being she has.”
+“Half-devil, it is just as you said. To think she had become one of the Nine Divine Generals. I have thought her strange since I was a child, but what a peculiar way to exist.”
 
-“Is that so? That really surprised me. Still, now that you mention it, the two of you might look a lot alike after all.”
+“Yes, that surprised me. Still, now that you mention it, the two of you might look a lot alike after all.”
 
-Resting the tip of her chin atop the fan in her hand, Priscilla spoke, and Emilia nodded at her answer.
+Priscilla rested the tip of her chin on the fan in her hand, and Emilia nodded at Priscilla’s answer.
 
 Although it bothered Otto that Emilia had arrived at the exact opposite conclusion regarding their physical resemblance right after he had inwardly ruled it out, he set that aside for the moment.
 
 The real issue was—,
 
-“—Hold on a moment.”
+“—Pray wait a moment.”
 
-Hit with an unexpected claim by Priscilla’s words, Yorna herself called for a halt. Closing her eyes for a beat, she wiped the previous shock clean from her expression,
+Yorna herself called for a halt at Priscilla’s unexpected claim about her. She closed her eyes for a beat and wiped the agitation from her face.
 
-“While you startled me a little, that is a rather unacceptable claim to make. By what reason could I possibly be your mother…”
+“I was a little surprised, I grant you, but that is hardly a proper thing to say. Why ever would you call me your mother…”
 
 “Cease such tedious evasions. If you intend to deceive me, you would have to alter the very nature of your soul first. No matter how your outward form may change, my crimson eyes cannot be deceived.”
 
 “—Hk.”
 
-Yorna’s expression, which had put on a facade of calm, stiffened once more at Priscilla’s unyielding reply.
+Yorna’s expression, composed only for show, stiffened once more at Priscilla’s unyielding reply.
 
-Because Priscilla’s words were abstract and she had zero intention of meeting anyone else halfway, her exact meaning was hard to follow, yet it apparently struck a fatal chord within Yorna.
+Because Priscilla’s words were abstract and she had zero intention of meeting anyone else halfway, her exact meaning was hard to follow, yet they seemed to have struck Yorna a devastating blow.
 
 Beneath Priscilla’s piercing gaze and razor-sharp tongue, Yorna was visibly shaken.
 
@@ -66,9 +66,9 @@ However, Yorna was not the only one in the hall who betrayed strong shock at thi
 
 Plain and clear, a murmur of astonishment at the scene before his eyes slipped out.
 
-Faint though it was—so faint one could easily have missed it—considering who had uttered it, Otto did not miss that single breath from behind the *oni mask*.
+It was faint, so faint Otto might have missed it. But given who had made it, he did not miss that single sound that had slipped out from behind the *oni mask*.
 
-A single word from Abel, a man who had given the impression of being not merely calm, but coldly detached from ever being rattled.
+That single word had come from a man who had always struck Otto as more cold than calm, a man who seemed utterly unshakable. It had come from Abel.
 
 Hiding that brief flicker of shock behind his mask, he called out, “Priscilla,”
 
@@ -84,9 +84,9 @@ Hiding that brief flicker of shock behind his mask, he called out, “Priscilla,
 
 Having answered Abel’s question matter-of-factly, Priscilla glared at the interjecting Emilia to silence her.
 
-Either way, it was an exchange that left behind both the Kingdom group including Otto and those among the imperial group who didn’t know the backstory. As someone backing a fellow Royal Selection candidate, Otto was certainly curious about anything stepping into Priscilla’s personal history—,
+Either way, it was an exchange that left behind both the Kingdom group including Otto and those among the imperial group who didn’t know the backstory. With his camp backing another Royal Selection candidate, Otto, too, had some interest in a conversation that went so far into Priscilla’s private affairs, but—
 
-“—Save the surprise family reunion talk for later! Right now, dealing with this brat comes first, don’t it!?”
+“—Save the damn surprise reunion talk for later! Right now, dealin’ with this brat comes first, don’t it!?”
 
 Refusing to be swallowed up by the shift in atmosphere, Garfiel bared his fangs and growled.
 
@@ -102,11 +102,11 @@ Needless to say, Otto’s own conclusion that Louis ought to be restrained and s
 
 Sharing Otto’s view, Garfiel clicked his fangs at that interjection.
 
-The one who had cut in was Al, who had come up to the top floor alongside Priscilla. Looking as eccentric as ever, he scratched the back of his neck with his single arm in a somewhat reluctant manner,
+The one who had cut in was Al, who had come up to the top floor alongside Priscilla. As eccentric-looking as ever, he seemed a little reluctant as he scratched the back of his neck with his one arm and said,
 
 “First off, lemme apologize to the little lady ahead of time. —Even after traveling all the way out to the sticks of Chaos Flame together, sorry I couldn’t bring bro back with us.”
 
-“Al… no, thank you for apologizing. Still, I’m not the only one disappointed that we couldn’t see Subaru, and Beatrice is the one hurting most of all.”
+“Al… no, thank you for apologizing. Still, I’m not the only one disappointed that we couldn’t see Subaru, and Beatrice is the most disappointed of all.”
 
 “Aah, in that case, chalk that up as an apology to the little kid there and the rest of your crew, too.”
 
@@ -114,15 +114,15 @@ Voicing an apology over the absent Subaru, Al bowed his head.
 
 Setting aside Al’s usual flippant attitude, the remorse behind that apology seemed genuine enough. However, a sincere apology didn’t automatically translate into forgiveness or a favorable impression.
 
-“If anything, an easy apology only gives the other side more room to take advantage of you. In fact, if you genuinely feel sorry, I would much rather you stayed out of this discussion altogether.”
+“If anything, apologizing too readily only gives the other side more room to take advantage of you. In fact, if you genuinely feel sorry, I would much rather you stayed out of this discussion altogether.”
 
-“Harsh, man. Still, like I just said, doing anything rough to this little pipsqueak is something bro… Natsuki Subaru wouldn’t want.”
+“Harsh, man. Still, like I just said, doing anything to this little pipsqueak is something bro… Natsuki Subaru wouldn’t want.”
 
 “Yeah, and I’m askin’ why the hell that is! Keep spoutin’ nonsense and…”
 
 “—Because I tried killing that pipsqueak myself, and bro stepped in to stop me.”
 
-Garfiel’s heated outburst was stopped cold by Al’s dry statement. As Otto and the others caught their breaths, Al shrugged his shoulders and jerked his chin toward Louis,
+Garfiel’s heated outburst was stopped cold by Al’s dry statement. At the sharp intake of breath from Otto and the others, Al shrugged his shoulders and jerked his chin toward Louis,
 
 “Look at how you guys are reacting. Only natural that I figured we oughta kill her too, right? And yet…”
 
@@ -130,7 +130,7 @@ Garfiel’s heated outburst was stopped cold by Al’s dry statement. As Otto an
 
 “Honestly, I couldn’t believe my ears. At first, I just figured he was dragging along some random kid I didn’t know, and then it turns out her true identity is a Sin Archbishop. And there he goes putting his own body on the line to protect her. Here I thought I had a handle on how out-there bro’s thinking can get, but that blew right past anything I imagined.”
 
-As he spoke, Al’s gaze through his helmet visor pierced straight at Louis. Beneath that stare, Louis let out a small groan of “Uuh…”, yet instead of hiding behind Medium and the others, she stared squarely back at him.
+As he spoke, Al shot Louis a piercing look from behind his helmet. Beneath that stare, Louis groaned a quiet “Uuh…” but instead of hiding behind Medium and the others, she stared squarely back at him.
 
 The light dwelling within her blue eyes was neither servile nor feeble.
 
@@ -140,11 +140,11 @@ Watching how she acted, Otto weighed Al’s testimony carefully.
 
 To anyone in their camp who knew Subaru well, it was easy to nod and believe that Al wasn’t just making things up. Otto himself figured the reason Subaru hadn’t been able to lay a hand on Louis came down to his *softness*.
 
-And that *softness* possessed by both Subaru and Emilia was at once their greatest weakness and their greatest strength.
+And that *softness* possessed by both Subaru and Emilia was at once a weakness and a strength.
 
 Hard to manage as it could be at times, because it was something that could never be recovered once cast aside, Otto never once wished for them to lose it.
 
-“Making the hard calls without letting that *softness* get in the way is what those of us around them are here for.”
+“Making those decisions without that *softness* coming into play is what those of us around them are here for.”
 
 “I hear ya, brother. Still, that’s gonna be tough to pull off now. After all, we’re having this talk right in front of this whole crowd. There’s no putting the genie back in the bottle.”
 
@@ -152,9 +152,9 @@ Hard to manage as it could be at times, because it was something that could neve
 
 Pressing the sole of her shoe firmly against the floor, Frederica called out to Otto’s profile. What made her beautiful eyes waver was concern and anxiety over starting a fight right here and now.
 
-Otto, too, felt that bringing up Louis’s true identity in this setting had been a misstep. —No, once you went down that road, the real problem was that Louis had already been accepted as a companion by the people here.
+Otto, too, felt that bringing up Louis’s true identity in this setting had been a misstep. —No, once you went down that road, the real problem was that the people involved had already accepted Louis.
 
-The conclusion spoken by Taritta and Mizelda already held sway in this fortified city.
+Taritta and Mizelda’s conclusion had been allowed to stand in the fortified city.
 
 Which meant—,
 
@@ -162,13 +162,13 @@ Which meant—,
 
 “Course, if she’d tried pulling anything funny, even I wouldn’t have shown her any mercy. But…”
 
-“Louis-chan was trying to protect Subaru-chin the whole time! And while she was with us, she didn’t do a single bad thing even once. She won’t do anything bad from now on, either!”
+“Louis-chan was trying to protect Subaru-chin the whole time. And while she was with us, she didn’t do a single bad thing even once. She won’t do anything bad from now on, either!”
 
 Picking up where Al left off, Medium raised a desperate voice in Louis’s defense.
 
-Her argument was pure wishful thinking; how Louis had behaved up to now couldn’t possibly guarantee how Louis would behave in the future. And that was the single biggest crux of this entire problem.
+Her argument was wishful thinking. How Louis had behaved so far was no guarantee of how Louis would behave in the future. But that was precisely the crux of the problem.
 
-“Since I watched the Master do it before, I might be able to place a curse mark of oath on her…”
+“Since I watched the Master do it before, I might be able to put an oath-binding curse mark on her…”
 
 “—. Let’s not do that. Although for a split second, I did wonder if that might be an option.”
 
@@ -176,21 +176,21 @@ When Petra hesitantly offered that suggestion, Otto shot the idea down.
 
 The *curse mark* Petra spoke of was a shackle placed upon the soul to force a target to keep a sworn pact. It was the very mark Roswaal bore upon his own body, one that would claim his life if he ever broke its terms.
 
-In the wake of the damage caused at the Sanctuary and the old Roswaal manor, Roswaal—the mastermind behind it—had carved that mark into himself as proof of his surrender to their camp.
+In the wake of the damage caused at the Sanctuary and the old Roswaal Manor, Roswaal—the mastermind behind it—had carved that mark into himself as proof of his surrender to their camp.
 
 Just as its name implied, a curse mark was unequivocally a *curse*.
 
 Superstitious though it might sound, it was said that any curse eventually rebounded upon its user. If one kept binding others with curses out of convenience, sooner or later those fetters would scorch one’s own soul as well.
 
-Otto had zero intention of letting Petra shoulder such dark karma, and even assuming they went through with it and carved a curse mark to bind Louis’s actions, it wouldn’t serve as anything more than thin insurance anyway.
+Otto had no intention of burdening Petra with such karma, and even if they went through with it and managed to carve a curse mark to bind Louis’s actions, it would only serve as insurance.
 
-“Because we don’t know the full picture of her abilities well enough to know what terms we would even need to bind to buy our safety.”
+“Because we don’t know the full picture well enough to say what we’d have to bind to buy ourselves some peace of mind.”
 
 The full scope of a Sin Archbishop’s Authority was unknown to anyone.
 
 So long as there was no telling what hidden trump card she might pull out, ultimately, no matter what terms they bound her with, Otto could never let his guard down around Louis. Short of taking her life, at least.
 
-And if so, their vigilance would stay much sharper without relying on a curse mark that might lull them into a false sense of security.
+And if so, it would be easier to stay consistently on guard without a curse mark that might lull them into a false sense of security.
 
 “Frustrating though it is, that is my conclusion.”
 
@@ -198,19 +198,19 @@ And if so, their vigilance would stay much sharper without relying on a curse ma
 
 Hearing Otto’s conclusion, Garfiel raised his voice in a near-shriek.
 
-Otto could completely understand how bitter it felt to have an argument where you were 100 percent in the right forcibly shut down by the room. Otto wanted to sympathize with his younger brother-in-arms’ frustration, too.
+Otto understood the bitterness of being absolutely sure you were right and feeling the room was about to shut you down by force. He wanted to take his younger brother-in-arms’ anguish into account, too.
 
-“Even so, arguing the point any further here won’t win us their agreement. With vital information still left to hear, we need to avoid a complete falling-out with everyone here.”
+“Even so, arguing the point here won’t win us their agreement. There are still things we need to hear, so I’d like to avoid a falling-out with everyone here, too.”
 
 “And therefore, if you are to resort to force, it shall be after you have heard everything out, is it? How shrewd of you.”
 
 “While we have no intention of doing anything so violent, I shall take that remark itself as a compliment, Priscilla-sama.”
 
-To Priscilla, who had seen right through to the back of Otto’s mind, he put on at least that much of a brave front.
+Priscilla had guessed exactly what was on Otto’s mind, but he put on at least that much of a brave front in reply.
 
 Regardless, frustrating as it was, what he had just told Garfiel was the plain reality of their situation.
 
-Between Abel, who held commanding influence in this city, and the People of Shudraq, who had taken an unyielding stance on how Louis was treated—there was no way to talk them out of their position.
+Abel, who held considerable sway in the city, and the People of Shudraq, who had taken an unyielding stance on how to treat Louis—there was no way to shake their positions.
 
 Beyond the fact that she was a Sin Archbishop, Otto’s side had no concrete evidence here to justify eliminating Louis.
 
@@ -236,11 +236,11 @@ And the two girls snuggled close together like sisters looked back to meet her g
 
 “…Yep, I understand.”
 
-“Even so, you haven’t seen Louis do anything dangerous or bad. And Louis, with you, and with Subaru, too…?”
+“But you haven’t seen Louis do anything dangerous or bad. And Louis, for both you and Subaru?”
 
-“Yep, she tried to protect us. Really and truly, it’s not a lie! Abel-chin, Al-chin, Taritta-chan, and Yorna-chan all know it’s true, right?”
+“Yep, she tried to protect us. Really, it’s not a lie. Abel-chin, Al-chin, Taritta-chan, and Yorna-chan all know it’s true, right?”
 
-Looked at squarely by Emilia, Medium earnestly chose her words. And as she spoke, she looked toward the companions who had returned from the demon city with her for backup.
+Under Emilia’s steady gaze, Medium did her best to choose her words. As she chose them, she turned for agreement to the others who had come back from the demon city with her.
 
 While Abel and Yorna—neither of whom had fully recovered from their exchange with Priscilla a moment ago—were slow to react, Al shrugged his shoulders and Taritta gave a firm nod.
 
@@ -250,55 +250,55 @@ While Abel and Yorna—neither of whom had fully recovered from their exchange w
 
 “…Betty is not very fond of that epithet, in fact. Mind your tongue, I suppose.”
 
-Beatrice’s low, displeased voice had relaxed its previous hostility ever so slightly. When it came to how to handle Louis, Beatrice had apparently decided to leave the call in Emilia’s hands.
+Beatrice’s low, displeased voice betrayed a slight easing of the readiness to fight she’d shown a moment before. When it came to how to handle Louis, Beatrice had apparently decided to leave the call in Emilia’s hands.
 
 Even arriving at the same practical conclusion as Otto and Beatrice, Emilia shaped it into something gentle.
 
 “So,” Emilia said, turning her eyes toward Louis,
 
-“You were worrying about Subaru. I can’t believe that was a lie. So just like this girl who is trying so hard to believe in you, I want to believe in you, too.”
+“You were worrying about Subaru. I can’t believe that was a lie. So just like this girl who’s putting her whole heart into believing in you, I want to believe in you, too.”
 
 “—Hk, Emilia-sama, that’s—”
 
 “Garfiel, you bit at us reaaally hard right at the beginning, too, didn’t you? Yet now you’re great friends with all of us, aren’t you?”
 
-Emilia’s argument played a little dirty, since Garfiel’s and Louis’s positions and circumstances were completely different. Even so, when Emilia said it so earnestly, it was undeniably hard to argue back against.
+Emilia’s argument played a little dirty, since Garfiel’s and Louis’s positions and circumstances were different. Even so, when Emilia put it that firmly, it was undeniably hard to argue back.
 
-Helped along by the situation around them, Garfiel stiffened his cheeks with a pained look. Offering Garfiel a quiet “I’m sorry” at his reaction, Emilia went on,
+With the situation making it even harder to argue back, Garfiel’s cheeks tightened with strain. Seeing his reaction, Emilia offered a quiet “I’m sorry” before going on.
 
-“It might be something difficult. Still, instead of jumping straight into a fight with a ‘hup!’ right from the start, if we can talk things over properly, I think starting from there is the best way. Of course, there are times when we don’t have a choice and have to clash right away, but…”
+“It might be hard. Still, instead of going ‘hup!’ and taking a swing right away, if we can talk things over properly, I think starting from there is the best way. Of course, there are times when we don’t have a choice and have to clash right away, but…”
 
 “————”
 
-“I’d like it if we could get along with everyone here. And to do that, I want to properly convey that we want to get along. Which means we have to open our tightly clenched fists first.”
+“I’d like to get along with everyone here. And to do that, I want to tell them plainly that I want to get along. So we have to open our tightly clenched fists first.”
 
 Saying that, Emilia looked down at Beatrice in her arms. Meeting her gaze, Beatrice’s eyes widened slightly before she gave a small nod.
 
 Seeing Beatrice nod, Emilia slowly stepped forward.
 
-Passing right in front of Yorna and beside Garfiel locked in a glare with her, Emilia stopped before the small Medium shielding the small Louis behind her back.
+She passed right in front of Yorna and beside Garfiel, the two locked in a glare, and stopped before little Medium, who was shielding little Louis behind her.
 
 And then—,
 
-“This is a reaaally roundabout way of putting it, but… I trust Zikr-san, Mizelda-san, and everyone who treated Subaru and Rem so well, and I want to trust Medium-chan and the others whom they trust. So I want you to let me trust you, whom Medium-chan trusts.”
+“This is a reaaally roundabout way of putting it, but… I trust Zikr-san, Mizelda-san, and everyone who treated Subaru and Rem so well, and I want to trust Medium-chan and the others they trust. So, since Medium-chan trusts you, I want you to let me trust you, too.”
 
 “…Ah, uuh.”
 
-“Not for our sake, but for the sake of these girls who are treating you so kindly—because having someone who believes in you is a reaaally happy thing.”
+“Do it for the ones who’ve been so good to you, not for us, because having someone believe in you is a reaaally happy thing.”
 
 As she spoke, Emilia gently held her right hand out toward Louis.
 
-Still cradling Beatrice with her left arm, Emilia lowered her hips to bring herself down to Louis’s eye level. At Emilia’s gesture, Medium—who had been standing guard in front of Louis—glanced back over her shoulder,
+Still cradling Beatrice with her left arm, Emilia crouched down toward Louis. At that, Medium, who had been trying to protect Louis, turned to look back.
 
 “Louis-chan.”
 
-She called her name softly.
+She called to her.
 
-Whether prompted by that call, or because Emilia’s words had worked some sort of meaning even upon a Sin Archbishop who possessed no human heart, Louis hesitantly reached out a hand.
+Whether prompted by that call, or because Emilia’s words had somehow gotten through even to a Sin Archbishop who possessed no human heart, Louis hesitantly reached out a hand.
 
-Atop Emilia’s offered right hand, Louis placed her own small right hand.
+Atop Emilia’s offered right hand, Louis placed her own right hand.
 
-For a split second, Otto tensed at the fear that an Authority might be unleashed upon Emilia through that touch, before immediately chiding himself that he ought to be ashamed of harboring such a petty suspicion right now.
+For an instant, Otto worried that an Authority might be used on Emilia through that touch, then knew he ought to utterly despise himself for worrying about it.
 
 Either way—,
 
@@ -306,15 +306,15 @@ Either way—,
 
 “Mhm, I’m worried about Subaru, too.”
 
-Clasping hands together, the smile Emilia gave as she answered became the final verdict for both Otto and the entire Emilia camp. Strictly speaking, a verdict of *placing the matter on hold*.
+Emilia answered with a smile as their hands clasped, and that smile became the verdict for both Otto and the Emilia camp. All it meant was that the matter was *on hold*.
 
-—Even so, when it came to landing on the exact same compromise, how Emilia landed it and how Otto would have landed it were worlds apart, making Otto feel proud of Emilia all over again.
+—But even with the same compromise, it had landed differently coming from Emilia than it would have coming from Otto, and he was proud of her for it.
 
 ***
 
 “—My amazing self ain’t takin’ my eyes off ya for a second, got that!?”
 
-Regarding how to handle Louis, placing the matter *on hold* had been settled for the time being.
+For now, the decision on what to do with Louis was to put the matter *on hold*.
 
 Having insisted right up to the end that he couldn’t stomach it, Garfiel barked that warning straight at the girl who had just shaken hands with Emilia.
 
@@ -324,13 +324,13 @@ Since Garfiel’s misgivings and vigilance were only natural, Otto didn’t step
 
 Otto’s dry, pragmatic mind arrived at that assessment.
 
-Even after witnessing such a moving, historic exchange between Emilia and Louis. At the same time, however, even knowing how out of character it was for him, another thought crossed Otto’s mind:
+That was Otto’s conclusion even if the exchange between Emilia and Louis had been moving and historic. At the same time, however, something else crossed his mind, out of character though he knew it was.
 
 —Subjugating the White Whale and the Great Rabbit, and defeating the Sin Archbishops of *Sloth* and *Greed*, had all been beyond imagination once, too.
 
 And the one who had made the unimaginable happen time and time again over the past year and a bit was Natsuki Subaru.
 
-While the world at large viewed those feats as the achievements of the Emilia camp, everyone inside the camp knew full well that Subaru’s contributions had been the driving force behind them all. Which made it impossible not to wonder about the possibility here, too.
+While the world at large viewed those feats as the achievements of the Emilia camp, everyone inside the camp knew full well just how much of the credit was Subaru’s. So Otto couldn’t help wondering about the possibility here, too.
 
 Whether Natsuki Subaru had gone and pulled off something outrageous yet again.
 
@@ -338,11 +338,11 @@ Whether Natsuki Subaru had gone and pulled off something outrageous yet again.
 
 Thinking about how the people around them would evaluate Subaru if that actually turned out to be true left Otto with a heavy heart.
 
-He really wished other people would hurry up and learn what Subaru’s actual personality was like—.
+He thought it was high time other people learned what Subaru was really like as a person, but—
 
 “Now that the discussion has settled down for a moment, may I have a word?”
 
-Saying that, into the great hall where the tense atmosphere had eased slightly, Zikr raised a hand and spoke up.
+With that, Zikr raised a hand and began to speak, now that the tension in the great hall had eased.
 
 Drawing everyone’s eyes to himself, he prefaced his words with a polite “If I may be so bold,”
 
@@ -352,11 +352,11 @@ Drawing everyone’s eyes to himself, he prefaced his words with a polite “If 
 
 “Yes, sir.”
 
-Having the floor turned back to him, the silent Abel gave a nod.
+With the discussion now turning to him, Abel, who had kept silent, gave a nod.
 
 Although he hadn’t interjected during the dispute over Louis, he seemed to have sorted out his previous shock for the time being. Looking toward Zikr at his call, his dark eyes prompted him to continue.
 
-“I have understood that First General Yorna’s cooperation has been secured, and that because of the collapse of the demon city of Chaos Flame… misfortune befell Miss Natsumi. Building upon that, what I wish to ask about is the rumor that has spread over the past several days—”
+“I understand that First General Yorna’s cooperation was secured and that the demon city of Chaos Flame collapsed… and that Miss Natsumi was placed in peril as a result. With that established, what I wish to ask about is the rumor that has spread over the past several days—”
 
 “—The rumor.”
 
@@ -364,13 +364,13 @@ Although he hadn’t interjected during the dispute over Louis, he seemed to hav
 
 Bowing his head respectfully, Zikr stated that to Abel.
 
-That rumor—the rumor hinting at the existence of a child of Emperor Vincent Vollachia spreading far and wide—had reached Otto’s ears as well.
+That rumor—a rumor hinting that Emperor Vincent Vollachia had a child—had been spreading, and word of it had reached Otto, too.
 
-Specifically, the story that the Emperor’s son had raised the banner of revolt against the Emperor as the figurehead of the rebel army—namely, the very force gathered here in this fortified city of Guaral.
+The story went further. The Emperor’s son, as the figurehead of the rebel army—that is, the force gathered here in the fortified city of Guaral—had supposedly raised the banner of revolt against the Emperor.
 
 Although Otto certainly didn’t recall spotting anyone fitting that description inside this city.
 
-“According to reports, that rumor flowed out from the eastern lands. It has already spread across every region of the Empire, and as for its source…”
+“According to reports, that rumor flowed out from the eastern lands. It has already spread to places all over the Empire, and as for its source…”
 
 “Just as you surmise, I had it spread from the demon city. —Threatening the throne requires strength. And strength gathers beneath a righteous cause.”
 
@@ -380,11 +380,11 @@ While that answer made sense on its own, the endeavor of threatening the Emperor
 
 For Otto, his primary focus had been figuring out how to rein in Emilia if she declared that she couldn’t abandon people she had gotten to know.
 
-And because his mind had been preoccupied with that, he had been slow to notice a connection he ordinarily would have spotted right away.
+That, he supposed, was why he’d been slow to notice a possibility he would normally have spotted.
 
 And so—,
 
-“…A black-haired Crown Prince.”
+“…A black-haired… Crown Prince.”
 
 Murmuring that aloud as she pondered was Petra.
 
@@ -392,7 +392,7 @@ Carving a tiny furrow between the brows of her cute face, she was thinking hard 
 
 Which was—,
 
-“Um, going by what Medium-san and the others told us earlier, Subaru has been turned small, hasn’t he? Right around the same size as me or Beatrice-chan.”
+“Um, going by what Medium-san and the others told us earlier, Subaru’s gotten smaller, hasn’t he? Right around the same size as me or Beatrice-chan.”
 
 “So they said. While it is rather hard to picture, since we are talking about Subaru-sama, the possibility of him getting caught up in something like that… ah.”
 
@@ -404,9 +404,9 @@ Along with the damnable realization of just how completely off the mark his own 
 
 “Could it be that this rumored child of the Emperor is actually Subaru?”
 
-In place of Otto, who was inwardly cursing that exact possibility, Petra cut straight to the heart of it head-on.
+In place of Otto, who was inwardly cursing that exact possibility, Petra tackled the question head-on.
 
-The girl’s eyes fixed squarely on Abel, and the dark pupils behind the *oni mask* met her gaze. Without flinching an inch, Abel quietly tucked his chin in at Petra’s question,
+The girl kept her eyes fixed on Abel, and the dark eyes behind the *oni mask* met her gaze. Without so much as a flinch, Abel quietly dipped his chin in answer to Petra’s probing.
 
 “That is so.”
 
@@ -420,17 +420,17 @@ Faster than Petra could react, however,
 
 A laugh of genuine, unbridled amusement echoed throughout the hall.
 
-Laughter that paid zero heed to the gravity of the room shattered the atmosphere of the great hall. Yet the reason no one could immediately snap at that outburst was because the booming laugh belonged to Priscilla.
+Laughter that paid no heed to the situation shattered the atmosphere of the great hall. Yet the reason no one could immediately speak up at such an outrageous outburst was that the roar of laughter was Priscilla’s.
 
 Holding her fan over her mouth so as not to show her teeth as she laughed,
 
-“Of all things, turning that mundane fool into the Crown Prince is laughable beyond belief! Aah, Abel, do you intend to make me laugh myself to death? Your methods have certainly changed a great deal, have they not!”
+“Of all things, calling that common fool the Crown Prince is laughable beyond belief! Aah, Abel, do you intend to make me laugh myself to death? Your methods have certainly changed a great deal, have they not?”
 
 “Princess?”
 
-“What is it, you too should laugh, Al! No, wait—you were an accomplice to this scheme yourself, were you not? In that case, well done making me laugh this hard. As the work of a jester, I must call it splendid indeed.”
+“What is it? You laugh too, Al! No, wait, you had a hand in this scheme yourself, did you not? In that case, well done making me laugh this hard. As the work of a jester, I must call it splendid indeed.”
 
-Turning toward the startled Al, Priscilla lowered the corners of her eyes as she praised him. The sheer unexpectedness of Priscilla’s reaction drained the rising heat right out of the great hall.
+Turning toward the startled Al, Priscilla praised him, her eyes crinkling in amusement. Her unexpected reaction drained that momentary heat from the great hall.
 
 Naturally, that didn’t clear up everyone’s confusion, however.
 
@@ -448,13 +448,13 @@ Completely lost, Emilia’s eyes practically spun in circles.
 
 Her confusion was only natural. Simply put, the infantilization that had befallen Subaru and the goals of Abel’s faction had meshed together all too conveniently.
 
-“To be precise, saying they took advantage of his condition to frame it that way would be more accurate, I believe.”
+“I think it would be more accurate to say they took advantage of his condition to make the two fit.”
 
-Otto agreed completely with how Frederica phrased it: this was opportunistic exploitation of the situation at its finest.
+Otto agreed with Frederica. They had made effective use of the situation.
 
-In staging their rebellion, Abel’s faction had needed a plausible rallying cause. And as a figurehead to carry on their palanquin, nothing carried greater persuasive weight than a child of the Emperor himself.
+In staging their rebellion, Abel’s faction had needed a plausible rallying cause. And they could hoist no more convincing figurehead on their palanquin than a child of the Emperor himself.
 
-Normally, holding up a nonexistent figurehead would be a double-edged sword, of course.
+Of course, holding up a nonexistent figurehead could prove to be a double-edged sword.
 
 “Since Natsuki-san actually exists in the flesh, I suppose even a double-edged sword depends on how you wield it.”
 
@@ -464,27 +464,27 @@ Normally, holding up a nonexistent figurehead would be a double-edged sword, of 
 
 Ordinarily, bristling with anger over Subaru’s predicament being exploited like this would have been the proper reaction for Otto and his camp.
 
-Yet while he wasn’t lying when he said it galled him, there was no denying that the narrative Abel had engineered carried a very real benefit for Subaru as well.
+Yet while he wasn’t lying when he said it galled him, he had to concede there was some value in what Abel had set in motion.
 
-And that benefit was—,
+The reason was—,
 
-“—It greatly reduces the likelihood of the missing Subaru-sama having his life taken.”
+“—It greatly reduces the chances that Subaru-sama, whose whereabouts are still unknown, will lose his life.”
 
 “…Precisely.”
 
-At Frederica’s realization, Otto nodded with a bitter expression.
+At Frederica’s realization, Otto nodded, unhappy to agree.
 
 Lagging behind Otto and Frederica’s realization, Emilia and Garfiel tilted their heads with bewildered looks on their faces and asked, “What do you mean?”
 
 “I don’t follow what you’re talking about at all…”
 
-“I get that Cap’n got slapped with some weird title. But if he’s been painted as the top boss of a rebellion, don’t that make things way more dangerous for him instead!?”
+“I get that Cap’n got slapped with some weird title. But if they’ve made him the cap’n of a damn rebellion, ain’t he in even more danger!?”
 
-“No—while it will certainly draw attention to him, the danger to his life diminishes to a greater or lesser degree. Because the value of this *Crown Prince* only works while he is alive.”
+“No, it will draw attention to him, but the danger to his life goes down to a greater or lesser extent. This *Crown Prince* is only of use as long as he is alive.”
 
-A *Crown Prince* who served as a dangerous threat to the reign of Vincent Vollachia.
+The *Crown Prince* was a subversive figure who threatened Vincent Vollachia’s reign.
 
-Serving as the rallying cause of the rebel army, such a figure held immense utility to both allies and enemies of the current Emperor alike. Needless to say for those siding with the rebellion, even for the imperial faction’s side, keeping him alive offered far more uses than killing him on the spot.
+As the rebel army’s rallying cause, he could be of use to allies and enemies of the current Emperor alike. It went without saying for those siding with the rebellion, but even the Emperor’s side had more ways to use him alive.
 
 Whether executing him to break the rebel army’s momentum or winning him over to strip the rebellion of its righteous cause, both required having a living *Crown Prince* in hand.
 
@@ -500,6 +500,6 @@ Whether he wanted it or not, Subaru had been hoisted atop the highest palanquin 
 
 And because of that—,
 
-“—Well now, can you help laughing at that?”
+“—Well now, you can’t help laughing, can you?”
 
-Otto finally understood the reason Priscilla—who had seen that far ahead from the very first instant—was laughing so wickedly.
+Otto finally understood the reason Priscilla—who had already worked out the answer—was laughing so wickedly.
