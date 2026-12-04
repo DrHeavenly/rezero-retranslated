@@ -1576,12 +1576,17 @@
       "source_path": "raws_jp/arc_7/arc07_ch090_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch090_final.md",
       "source_sha256": "b0ec5ab58e9bb5073e3d9d688bd21f1e00c31f4b446325b2ea400de453c47e4a",
-      "output_sha256": "f37225c5ef16de4e6d34e003073b50afe265bebface3800ba0ec640f2199136c",
+      "output_sha256": "6ba1def23adde1dcf73b99e30eaaef18c258bab040dabf91aa881683ee120b64",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch090-repair",
         "baseline_sha256": "6d026bd0f097df4edfd11e96d14e9ffa90c0e0e3cbde0bde0d063aa965b28fe3",
         "authorization": "User: Resume plan. Authorized ongoing main Arc 7 source repair/retranslation resumed November 11, 2026.",
         "applied_utc": "2026-11-12T03:12:40.901956+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch090",
+        "baseline_sha256": "f37225c5ef16de4e6d34e003073b50afe265bebface3800ba0ec640f2199136c",
+        "applied_utc": "2026-12-04T22:08:27.820266+00:00"
       }
     },
     {
