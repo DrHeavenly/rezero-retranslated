@@ -1451,36 +1451,51 @@
       "source_path": "raws_jp/arc_7/arc07_ch082_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch082_final.md",
       "source_sha256": "d72b0a9112ee857e107cff510d666784e56d27f581c33af4fec710150b0fb482",
-      "output_sha256": "f2fae7ec3b2c2270bb16170b69e02bbec1e3a6a207789c627df00400551f44e5",
+      "output_sha256": "40150f2b5cd1784e858abcfa96529e82b2e1e551613145287d237fa3d2057fd5",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch082-repair",
         "baseline_sha256": "9a5fb33587d9417e20ea19b5fad59f4e0e0494fec7808181c14fb3639de2d06a",
         "authorization": "User: Resume plan. Resumed authorized ongoing main Arc 7 source repair/retranslation on November 11, 2026.",
         "applied_utc": "2026-11-12T02:49:42.316752+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch082",
+        "baseline_sha256": "f2fae7ec3b2c2270bb16170b69e02bbec1e3a6a207789c627df00400551f44e5",
+        "applied_utc": "2026-12-04T21:43:15.098673+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch083_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch083_final.md",
       "source_sha256": "a034299014fdf0506c20bdf99b15abdc5766359965bc75fb823e76cf2ffd212d",
-      "output_sha256": "b3cbb0c8a8ceb36329adfa66252bfc1fae54c3547873ddc35d5f2148a12378bc",
+      "output_sha256": "fda009c822a172ec2b6eef96b2f66f34895f0e66f47f40cf8a1c3e30850f7ed2",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch083-repair",
         "baseline_sha256": "2252b3945e43768d01e39a0d8a1abf295339712ae8879d621599d8a41369ba8e",
         "authorization": "User: Resume plan. Resumed authorized ongoing main Arc 7 source repair/retranslation on November 11, 2026.",
         "applied_utc": "2026-11-12T02:47:21.801505+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch083",
+        "baseline_sha256": "b3cbb0c8a8ceb36329adfa66252bfc1fae54c3547873ddc35d5f2148a12378bc",
+        "applied_utc": "2026-12-04T21:43:49.951828+00:00"
       }
     },
     {
       "source_path": "raws_jp/arc_7/arc07_ch084_jp.md",
       "final_path": "final_chapters/arc_7/arc07_ch084_final.md",
       "source_sha256": "8340e383334ec420145b47c5571a6b3bf72890ca48a42c3cf16b88d4b6412c9f",
-      "output_sha256": "319c5d6550a4075242fca13b139875d08ac97c1b300fd3758492edd8db2131a7",
+      "output_sha256": "7d119f913a33adcdcc8ce777ab36169c36d72d00c2ccfecf440d8e68c1e4360f",
       "last_repair": {
         "run": "translations/work/Q20261111-arc07_ch084-repair",
         "baseline_sha256": "f2aa9a6c29affc44e8f782fd9fc80a412f0455ebfd6c2a3f6c37721f8b61a85b",
         "authorization": "User: Resume plan. Resumed authorized ongoing main Arc 7 source repair/retranslation on November 11, 2026.",
         "applied_utc": "2026-11-12T02:48:16.859932+00:00"
+      },
+      "last_final_pass": {
+        "run": "translations/work/F-arc07_ch084",
+        "baseline_sha256": "319c5d6550a4075242fca13b139875d08ac97c1b300fd3758492edd8db2131a7",
+        "applied_utc": "2026-12-04T21:44:43.035314+00:00"
       }
     },
     {
