@@ -3,22 +3,22 @@
   "kind": "production",
   "policy": "compact-source-review-v1",
   "revoked": false,
-  "accepted_utc": "2026-11-11T05:13:56.692950+00:00",
+  "accepted_utc": "2026-12-04T21:56:49.633786+00:00",
   "source_path": "raws_jp/arc_7/arc07_ch086_jp.md",
   "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
   "final_path": "final_chapters/arc_7/arc07_ch086_final.md",
-  "output_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
-  "reference_sha256": "10ef28bfe46ba868f1c4259f8e53e4c24a165bebd65dc9d33438eccee4fff77a",
+  "output_sha256": "59662f8e6248e197386e0d95953d8880e7016ae24ea76660d93f72ed6dca696a",
+  "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
   "profile_sha256": {
-    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
-    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
     "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
   },
   "evidence": {
-    "run": "translations/work/Q20261110-arc07_ch086-fresh",
+    "run": "translations/work/F-arc07_ch086",
     "review_scope": "complete-source-review",
     "checks": "passed",
-    "check_record_sha256": "2bb68ed022d606c34494cea49763eb91276f8d4fa5ff85b4f02b5c2240f59edb",
+    "check_record_sha256": "07b32d2575243615937e08e2e03a04b091803ef76b613adb22e8271082bbe4df",
     "writer": {
       "role": "writer",
       "agent": "/root/q086_writer",
@@ -33,16 +33,45 @@
     },
     "reviewer": {
       "role": "reviewer",
-      "agent": "/root/q086_review",
-      "model": "gpt-6.1-sol",
+      "agent": "codex-task-509425e2",
+      "model": "gpt-6.2-sol",
       "effort": "high",
-      "scope": "complete-source-review",
-      "completed_utc": "2026-11-11T05:12:48.707212+00:00",
+      "completed_utc": "2026-12-04T21:52:33.922599+00:00",
       "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
-      "reference_sha256": "10ef28bfe46ba868f1c4259f8e53e4c24a165bebd65dc9d33438eccee4fff77a",
-      "output_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
+      "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
+      "draft_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
       "unresolved_material_issues": 0,
-      "draft_sha256": "9dd806ba4dceb3d4151365fe6c6f738419de8f92fb9d420ec9795c98fc0da21f"
+      "scope": "complete-final-pass-review",
+      "output_sha256": "4f892cb21e51cd26e2d60350c4d6c369ea60100dc9f6ba676aacff16749cb0ff",
+      "report_sha256": "ccaab3684d05c0d70d76cdc0bd160a0b87481dbdee374add0087a09a9c3b3777",
+      "changes_reported": 82,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "codex-task-1b300684",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "completed_utc": "2026-12-04T21:56:49.509549+00:00",
+      "source_sha256": "b0d352e6db9470a49e9f69dad028214f3e44ae4f5791ea33e3f433514556a259",
+      "reference_sha256": "f7e1aaa275b745440ae2d8d27ae9c164a53e672e1d0455202366f4df29d1e337",
+      "draft_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "4f892cb21e51cd26e2d60350c4d6c369ea60100dc9f6ba676aacff16749cb0ff",
+      "output_sha256": "59662f8e6248e197386e0d95953d8880e7016ae24ea76660d93f72ed6dca696a",
+      "report_sha256": "b28ee7be6c5448d2e339f2eb27209a55e712f278b349b00f72024bf14fa70e66",
+      "changed_blocks": 75,
+      "decisions": {
+        "keep": 53,
+        "amend": 22,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "2af72006b4c879600efc277063be95ed81dc75d7eb9a0669c6be4ef7df3bf304",
+      "prior_receipt_sha256": "b9539ca60df7407a5356ef8e9753bd809ea39f6ced2d88de7863fd8a6631cdc5",
+      "prior_run": "translations/work/Q20261110-arc07_ch086-fresh"
     }
   }
 }

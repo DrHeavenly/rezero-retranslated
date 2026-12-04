@@ -4,33 +4,33 @@
 
 At the center of his valiant face, his large blue eye was clear, its gaze fixed on the future without a trace of doubt.
 
-As their name suggests, the one-eyed folk are a race with only a single eye. Considering that most races possess two, there are almost no respects in which having one eye affords an advantage in survival.
+As their name suggests, the one-eyed folk are a race with only a single eye. Given that most races have two eyes, having only one offers almost no advantage in survival.
 
 Does that make the one-eyed folk a pitiful race, less capable of surviving?
 
-—On that score, the answer can be an unequivocal no.
+—On that score, the answer is an unequivocal no.
 
 In exchange for the disadvantage of losing much of their ability to survive if their sole eye was destroyed, the one-eyed folk acquired many peculiar abilities in that single eyeball.
 
-The ability to see far beyond the range of other races was only the beginning. Though it varied from individual to individual, many could see the concentration of mana or sources of heat, or were extraordinarily good at tracking moving objects.
+The ability to see far beyond the range of other races is only the baseline. Though abilities vary from one individual to the next, many can see the concentration of mana or sources of heat, or are extraordinarily good at tracking moving objects.
 
-The magic-eyed folk were another race with peculiar abilities in their eyes, but unlike them, who were often born with frail bodies in exchange for their unusual powers, the one-eyed folk were physically robust as well.
+The magic-eyed folk also have peculiar abilities in their eyes and are often born with frail bodies in exchange for their unusual powers. The one-eyed folk, by contrast, are physically robust as well.
 
-In a sense, in battle, the *eye* took precedence over every other faculty.
+In a sense, the *eye* surpasses every other faculty in battle.
 
-It went without saying that, in everyday life, information gained through sight accounted for the greater part of perception. That became still more pronounced on a battlefield, where it bore more directly on survival.
+It goes without saying that in everyday life, information gained through sight accounts for most of what we perceive. That is even more pronounced on the battlefield, where it bears more directly on survival.
 
-Thus, the one-eyed folk could be called a superior race, fertile ground for producing excellent warriors.
+Thus, the one-eyed folk might be called a superior race, with fertile ground for producing excellent warriors.
 
 But let us return to Izmail the Great Eye.
 
-Twenty-one years of age, Izmail was a fighter who wielded an enormous battle-ax with his well-honed body. As mentioned, a single blue eye blinked at the center of his face. Other one-eyed folk shivered at its exquisite beauty, while those of other races shuddered at its intimidating presence.
+At twenty-one, Izmail was a fighter who swung an enormous battle-ax with the strength of a well-trained body. As mentioned, a single blue eye sparkled at the center of his face. Other one-eyed folk shivered at its exquisite beauty, while those of other races shuddered at its intimidating presence.
 
-Among the one-eyed folk, beauty was often judged by the size and shape of the eye, and the color and radiance of its iris. In every respect, Izmail’s eye was of the highest quality.
+Among the one-eyed folk, beauty was often judged by the size of the eye and the grace of its shape, and the color and radiance of its iris. In every respect, Izmail’s eye was of the highest quality.
 
 With that beautiful, large blue eye, he had been expected from the moment of his birth to follow a path apart from the ordinary. Fondly called the Great Eye from early childhood, he became the boy, the young man, and the warrior his people had hoped for.
 
-The Great Eye, who wielded a battle-ax larger than himself and swept battlefields clear with mighty strokes—had he lived in an age when war raged throughout the Vollachian Empire, his name would surely have resounded not only among his people, but across the whole land.
+The Great Eye, who wielded a battle-ax taller than he was and swept battlefields clear with mighty strokes—had he lived in an age when war raged throughout the Vollachian Empire, his name would surely have resounded not only among his people, but across the whole land.
 
 Yet the times did not wait for him to grow, and plunged into the tepid waters of stagnation and laxity.
 
@@ -42,13 +42,13 @@ The flame of rebellion kindled in the east eventually spread throughout Vollachi
 
 With this battle-ax, he would achieve feats no one else could imitate.
 
-That was Izmail’s pride, a promised future in which none of his people doubted. The Empire had warriors called the Nine Divine Generals, the very pinnacle of martial strength, but if the same chance that had favored them came his way, he could astonish every last one of them.
+That was Izmail’s pride, a promised future all his people believed in without question. The Empire had warriors called the Nine Divine Generals, the very pinnacle of martial strength, but if fortune gave him a chance as it had given them, he could leave every last one of them dumbstruck.
 
 Thus, when Izmail the Great Eye raised his voice and declared that the Emperor must be slain, not a single member of his tribe opposed him, and they readily helped search for a black-haired child.
 
 Just as signs of rebellion had spread throughout the Empire, so had word of the *black-haired crown prince*—what mattered was not whether he actually existed, but that they had gained a token with which to assert their legitimacy.
 
-Put simply, procuring a black-haired boy was the qualification for joining the great upheaval that had begun in the Vollachian Empire. Those who failed to recognize the opportunity forfeited their just cause for taking part then and there.
+Put simply, procuring a black-haired boy was the qualification for joining the great upheaval that had begun in the Vollachian Empire. Anyone who failed to recognize the opportunity immediately weakened their claim to a just cause for taking part.
 
 To sit back and watch this struggle for supremacy from the sidelines went against the imperial way.
 
@@ -62,9 +62,9 @@ To that end—
 
 “—I shall be the one to claim supremacy over this Vollachian Empire!!”
 
-Setting his toes against a handhold in the high, high stone wall, Izmail’s body rose into the sky.
+On the high, high stone wall, Izmail set his toes in a foothold and rose into the sky.
 
-To those outside, an insurmountable obstacle; to those within, an absolute barrier that would admit no hostile force whatsoever—he easily scaled the wall they must have regarded that way and planted his feet upon it.
+To those outside, the wall was insurmountable, and to those within, it was an absolute barrier through which nothing hostile could pass. Or so they must have thought. Izmail scaled it easily and set foot atop it.
 
 At the sight of Izmail landing atop the rampart, the soldiers stationed there with bows at the ready fell into confusion. They hurried to draw the swords at their hips, but they were too slow.
 
@@ -74,17 +74,17 @@ He grasped the haft of the battle-ax on his back. The muscles of his right arm s
 
 The enormous blade cut soundlessly through the air, obliterating the upper halves of five soldiers in its path at once. Their lower halves slowly crumpled, nothing left above the waist. Blood gushed in torrents, and the soldiers around them screamed.
 
-His ears caught the intense alarm in those cries, and the slight fear mingled with it.
+His ears caught the deep wariness in those cries and the faint fear mingled with it.
 
 “How unseemly.”
 
-Warriors who felt alertness and tension were one thing, but those driven by cowardice inspired only disappointment. Izmail blinked his blue eye once and changed the world he saw.
+Wariness and tension in a warrior were one thing, but with those driven by cowardice, disappointment won out. Izmail blinked his blue eye once and changed the world he saw.
 
-In an instant, bright colors vanished from the vivid world, and his vision filled with darkness.—No, not darkness alone. Red, yellow, and blue lights emerged within it. They were the emotions of living creatures, perceived as colors by the special ability of Izmail’s eye.
+In an instant, bright colors vanished from the vivid world, and his vision filled with dark hues.—No, not just dark hues. Red, yellow, and blue lights surfaced in the gloom. They were the emotions of living creatures, perceived as colors by the special ability of Izmail’s eye.
 
 With this power, Izmail could glimpse whether an enemy had the will to fight, what sorts of techniques they had mastered—their history as a warrior.
 
-Looking through that color-drained field of vision, Izmail chose his enemies.
+With the color drained from his sight, Izmail chose his enemies.
 
 Namely—
 
@@ -108,9 +108,9 @@ That was Izmail’s desire. But it was—
 
 “No cheap honor to be won by tormenting such feeble troops!”
 
-Feeling betrayed by what he had believed in, Izmail’s angry cries sounded almost like lamentation.
+Izmail felt betrayed by what he had believed in, and his angry cry could even be heard as a wail of grief.
 
-Even so, the battle-ax honed by his tireless training aimed unerringly for his enemies’ lives. With each step, another life ended, and the Great Eye’s disappointment deepened.
+Even so, the battle-ax honed by his tireless training aimed unerringly for his enemies’ lives. Step after step, he pressed in, taking a life with each, and the Great Eye’s disappointment deepened.
 
 Following Izmail, other warriors of the one-eyed folk reached the rampart one after another. They, too, used their weapons to drive fleeing soldiers before them, strike them down, and take their lives.
 
@@ -120,9 +120,9 @@ He had wanted to feel pride in that. He had wanted to show the world that the on
 
 “W-wait! Stop, stop…!”
 
-As Izmail was about to sink into sorrow, a man being chased fell before his eye.
+As Izmail began to sink into grief, a man being chased fell right in front of him.
 
-Fleeing in panic from the warriors, the man had stumbled before the very last person he should have approached. His cringing face turned toward Izmail, and a frightened squeak quivered in his throat.
+Fleeing in panic from the warriors, the man had stumbled before the very last person he should have approached. He caught sight of Izmail, his expression abject, and let out a quavering “eek.”
 
 He thrust out both hands and shook his head frantically at Izmail, scooting backward on his backside.
 
@@ -146,11 +146,11 @@ The blood-soaked blade glinted dully, and despair filled the soldier’s eyes.
 
 His arm stopped just before the descending battle-ax could split the man’s life along with his skull. The ax came to a perfect halt a hair’s breadth from his scalp, and the man went limp with a thin, whistling breath.
 
-But Izmail had not spared him on a whim. It was what he had just said that stopped him.
+But Izmail had not spared him on a whim. It was that one thing the man had just said that stopped him.
 
 “What do you mean, you are no soldier? You are plainly wearing a soldier’s equipment—”
 
-“They made me put it on! Put this on, take a bow, and fight! If we did that…”
+“They made me put it on! ‘Put this on, take up a bow, and fight!’ If we did that…”
 
 “If you did?”
 
@@ -166,7 +166,7 @@ The face of someone lying, trying to deceive him, would show a corresponding fli
 
 Absorbing what he had just seen, Izmail looked around the rampart.
 
-The imperial soldiers atop the wall were in utter rout, pursued by the one-eyed folk who had climbed up there. Every one of them harbored a cowardice so appalling he wanted to avert his eye, but even so, they were offering far too little resistance.
+The imperial soldiers atop the wall were in utter rout, pursued by the one-eyed folk who had scaled it—every last soldier so cowardly he wanted to cover his eye, and yet they were putting up far too little resistance even for cowards.
 
 The garrison troops he had crossed weapons with on his way to attack the imperial capital had put up a better fight. Izmail had been dismayed to think that the regular soldiers entrusted with defending the imperial capital could perform so poorly.
 
@@ -176,7 +176,7 @@ If so, to what end—?
 
 “————”
 
-His thoughts reaching that point, Izmail suddenly realized.
+That was as far as Izmail got before it struck him.
 
 If his reasoning was correct, the only people now atop the rampart were the warriors of the one-eyed folk gathered around him, and the criminals being forced to fight them.
 
@@ -186,7 +186,7 @@ In other words—
 
 Suddenly, amid the shouts and screams echoing through the air, a quiet voice struck Izmail’s eardrum.
 
-It should have been too soft to hear. The fact that he had heard it sent alarm tearing through his whole body. It was something that happened on battlefields on rare occasions—the sort of phenomenon in which the powerful lent power even to their voices.
+It should have been too soft to hear. The fact that he had heard it sent alarm tearing through his whole body. It was something that happened on battlefields on rare occasions—the sort of phenomenon in which the power of the strong could inhabit even their voices.
 
 A voice that sounded oddly vacant, even lacking in seriousness, had reached the Great Eye’s ears.
 
@@ -194,11 +194,11 @@ A voice that sounded oddly vacant, even lacking in seriousness, had reached the 
 
 Opening his large, single eye wide, Izmail looked up at the sky above the imperial capital.
 
-Within the ramparts, above the city’s orderly ranks of buildings protected by the sturdy walls, a brown-skinned woman floated in the sky, her legs turned to flame.
+Within the ramparts, above the city’s orderly ranks of buildings protected by the sturdy walls, a brown-skinned woman floated in the sky, her legs turning to flame.
 
 A woman with one eye covered by an eyepatch, her blood-red eye turned toward him—
 
-“O-oh, ooooooh—!!”
+“Oh, ohh, ohhhh—!!”
 
 The instant he saw her, Izmail roared and kicked off from the rampart into the air.
 
@@ -216,15 +216,15 @@ At the woman’s single word, a light filled his vision with white and swallowed
 
 “Kh, uh, hah…!”
 
-Coughing, he raised his body, tormented by the sensation of his whole body burning and blistering.
+Coughing, he sat up, tormented by the feeling that his whole body was burning and blistering.
 
-His scorched throat hurt. Instinctively reaching toward it, he felt his charred skin, his fingers, crumble away. Seeing the extent of the damage, he realized it was a miracle he had survived.
+His scorched throat hurt. He reached for it instinctively. His charred skin crumbled away, and his fingers fell off. Seeing the extent of the damage, he realized it was a miracle he had survived.
 
 —No, it was no miracle.
 
 He had instantly used his battle-ax as a shield, protecting himself from the onrushing flames. It was simply that the heat had been so searing it seemed to blot out absolutely everything, leaving him in this state despite that defense.
 
-Still, Izmail understood that he was probably the only one to have barely escaped with his life.
+Still, Izmail understood that he had barely escaped with his life and was probably the only survivor.
 
 “————”
 
@@ -236,7 +236,7 @@ Since he alone had survived that suffering, their deaths must have been cruel in
 
 And cruelest of all was—
 
-“—Huh, someone survived? Lucky… No, unlucky? You’re an unlucky one.”
+“—Huh, someone survived? Lucky… No, bad luck? You’ve got it bad, huh.”
 
 Amid the devastation and the thick stench of scorched plants and human flesh, a man appeared, treading across ground littered with charcoal.
 
@@ -250,9 +250,9 @@ This was the man responsible for carrying out that brutal plan, the one who had 
 
 Izmail caught his breath at the man’s tone. He was neither mocking nor joking; he believed that from the bottom of his heart. At once, Izmail changed the vision in his single eye and stared, trying to see through the man.
 
-But what he saw left him aghast.—He was blue.
+But what he saw left him aghast.—The man was blue.
 
-Those with a strong will to fight turned red; tension turned yellow when anxiety was pronounced, while fear, fright, and other feelings that shied away from battle turned blue.
+Those with a strong will to fight turned red. Those who were tense turned yellow if their anxiety was strong, and those who shrank from battle out of fright, fear, or the like turned blue.
 
 Despite having neatly trapped Izmail and his comrades and wiped them out in one stroke, he was blue.
 
@@ -264,9 +264,9 @@ Responding to what his eye showed him and what his instincts cried out, Izmail s
 
 The flames had burned his internal organs, and his left arm had been incinerated from the shoulder down. Wounded over every inch of his body, he moved incomparably slower than he would have at his best. Even so, the battle-ax lying beside him, melted and misshapen as it was, would suffice to bludgeon this man to death.
 
-He summoned his strength. Hearing his scorched arm creak and his flesh crush, he drew back his battle-ax to strike straight at the man.
+He gathered his strength, hearing his scorched arm creak and his flesh buckle as he drew back his battle-ax to strike straight at the man.
 
-“I agree about not being able to let you live. And there’s something I’ve been thinking for a while.”
+“I agree. I can’t let you live either. And there’s something I’ve been thinking for a while.”
 
 “—!?”
 
@@ -274,31 +274,31 @@ He summoned his strength. Hearing his scorched arm creak and his flesh crush, he
 
 The man threw a little packet from his belt right in front of the charging Izmail. It opened in midair, scattering the black powder inside.
 
-Some kind of spice, used to blind him—he had no way to avoid it. His right arm, gripping the battle-ax, could not brush it aside, to say nothing of his missing left arm. The black powder covered his vision.
+Some kind of spice, used to blind him—he had no way to avoid it. His right arm, gripping the battle-ax, could not brush it aside, to say nothing of his missing left arm. The black powder blotted out his view.
 
 With a groan, he broke off his attack with the battle-ax and leaped backward.
 
 The excellent vision of the one-eyed folk came with a weakness, and it had been deftly exploited. But he would not stand for being underestimated. Targeting their eye was standard practice, and so the one-eyed folk had a countermeasure.
 
-Their large eye could secrete a great quantity of tears in an instant, flushing away anything that had entered—
+Their large eye could secrete a flood of tears in an instant, and anything that had gotten in could be—
 
-“—Oh.”
+“—oh.”
 
-Izmail stimulated his tear gland to make it secrete, but he never opened his eye again.
+Izmail stimulated his tear gland to bring on the tears, but he never opened his eye again.
 
 For in the next instant, a shell from a magic-stone cannon struck his body while his eye was closed, blowing him away, Great Eye and all.
 
 ***
 
-Watching the one-eyed man take a cannon shell before his eyes and be blown to pieces, Todd breathed out.
+Watching the cannon shell strike the one-eyed man right in front of him and blow him to pieces, Todd let out a sigh.
 
-He had walked right into the trap, saving Todd any trouble, but he had been a master Todd could not have been sure he had any chance of beating in a fair fight.
+The man had walked right into the trap, sparing Todd any trouble, but he had been so skilled that Todd couldn’t tell whether he’d have had a chance in a fair fight.
 
 “Always pays to have insurance.”
 
 Looking at the remains of the one-eyed man and the shell crater that had gouged out the ground around them, Todd raised a clenched fist toward the sky, signaling the gunner on the rampart that there was no need for another shot.
 
-Let the enemy vanguard climb onto the wall, then hold them there with people whose deaths did not matter. After that, use overwhelming firepower to roast the lot of them together. It was a simple plan.
+Let the enemy vanguard climb onto the wall, then hold them there with people whose deaths did not matter. After that, roast the lot of them together with overwhelming firepower, wiping them out in one sweep. It was a simple plan.
 
 But it had worked wonders.
 
@@ -324,13 +324,13 @@ She intended to attack the forces who had been meant to strike in time with the 
 
 —Purple thorns ran wild, sweeping away a great army of centaurs, half human and half horse, as they tried to advance.
 
-—An immense winged blade tore through the sky, chewing up the blade-metal folk, who used parts of their own bodies as weapons.
+—An impossibly large winged blade tore through the sky, chewing up the blade-metal folk, who used parts of their own bodies as weapons.
 
-—The fists of stone figures rising from the earth struck down the pitiful winged folk, whose wings could not fly.
+—The fists of stone figures rising from the earth struck down the pitiful winged folk, whose wings could not carry them aloft.
 
-—A band of deviants who had perfected the art of slaughter massacred the light-folk, who had shining stones embedded in their foreheads.
+—A band of deviants who had perfected the art of slaughter massacred every last one of the light-folk, who had shining stones embedded in their foreheads.
 
-“We’re a pretty good match when it comes to monsters.”
+“We’re a match for them when it comes to being monsters.”
 
 —One with nature itself, she burned the one-eyed folk to ashes in crimson flames as easily as breathing.
 
@@ -344,13 +344,13 @@ It would be best if he never needed that last plan, but the course of a battle w
 
 For that matter, the very fact that the rebels had reached the imperial capital and this siege had begun went beyond anything Todd had imagined before the civil war started in earnest.
 
-“Thanks to that, I’ve made it back to the imperial capital and still haven’t seen Kachua… Just how long do they have to keep getting in the way of me and Kachua seeing each other before they’re satisfied?”
+“Thanks to that, I’ve made it back to the imperial capital and still haven’t seen Kachua. …Just how long do they have to keep getting in the way of my date with Kachua before they’re satisfied?”
 
-Unable to say who was to blame or whom to address—or only the world itself, if pressed—Todd voiced his complaint, looked up at the sky thick with the scent of death, and kicked off across the scorched ground.
+Unable to say who was to blame or who his complaint was meant for, Todd voiced it to the world itself, if he had to name anyone, as he looked up at the sky thick with the scent of death and kicked off across the scorched ground.
 
 More and more, more and more, more and more and more and more people would die.
 
-Just how many more had to die before someone who mattered would lay down their weapon?
+Just how many more had to die before someone who could decide the outcome would lay down their weapon?
 
 “Give it a rest already, you fight-hungry lunatics.”
 
@@ -358,77 +358,77 @@ Just how many more had to die before someone who mattered would lay down their w
 
 “—Regrettably, you are not strong enough! I shall never let you pass this point!!”
 
-He stood firmly atop the rampart, spreading both arms as his entire body writhed.
+He planted himself atop the rampart, spread both arms, and made his whole body writhe.
 
-Immediately, the insides of Second General Cufman Iluluks pulsed. Purple thorns burst from his arms with tremendous force, hurtling toward the herd of centaurs charging furiously across the farmland—creatures with human upper bodies and equine lower bodies. They swept their legs from under them, pierced their torsos, and sank them into the earth.
+Immediately, the insides of Second General Kafma Irulux pulsed. Purple thorns burst from his arms with tremendous force, hurtling toward the herd of centaurs charging furiously across the farmland—creatures with human upper bodies and equine lower bodies. The thorns swept the centaurs’ legs out from under them, pierced their torsos, and drove them into the earth.
 
 Brave warriors slipped through the assault of thorns and pressed closer to the walls, drawing back their spears and throwing them.
 
-The strength and momentum of a horse’s legs passed into their upper bodies, giving the hurled javelins a power to rival a magic-stone cannon. Unlike the cannons, which cost vast sums to procure in numbers, a centaur’s javelin needed only a spear and room for a running start to deliver more than enough destructive force.
+The strength and momentum of a horse’s legs passed into their upper bodies, giving the hurled javelins a power to rival a magic-stone cannon. Whereas it cost vast sums to procure cannons in numbers, a centaur needed only a spear and room for a running start to throw it with more than enough destructive force.
 
-These were the defensive walls protecting the imperial capital. Inscribed with a Divine Protection of Earth, they would not collapse under any ordinary attack. Yet if hundreds of javelins of such power struck them, the damage might reach the city within.
+These were the defensive walls protecting the imperial capital. Inscribed with the Divine Protection of Earth, they would not collapse under any ordinary attack. Yet if hundreds of javelins of such power struck them, the damage might reach the city within.
 
 However—
 
 “It was your misfortune to choose the vertex I protect.”
 
-Declaring that, Cufman spread his thorn-spewing arms to either side. The thorns swept sideways across the battlefield with the motion, finishing off the centaur warriors who had fallen.
+Declaring that, Kafma spread his thorn-spewing arms to either side. The thorns swept sideways across the battlefield with the motion, finishing off the centaur warriors who had fallen.
 
 But the javelins and the brave warriors who had thrown them escaped the thorns’ follow-up attack.
 
-Thus, rather than his thorns, Cufman roused another of the *insects* that had entered his body.
+Thus, rather than his thorns, Kafma roused another of the *insects* that had entered his body.
 
 “—Kh.”
 
-With pain and the creaking of bones, Cufman’s lightly armored chest split open from within. White ribs opened outward from inside his body, their sharp tips trembling as they pointed down below.
+With pain and the creaking of bones, Kafma’s lightly armored chest split open from within. White ribs opened outward from inside his body, their sharp tips trembling as they pointed down below.
 
-The ranks of charging centaur warriors were lined up in the sights between the ribs of Cufman’s open chest. The enemy braced themselves for what might happen.
+The ranks of charging centaur warriors were targeted through the gap between the ribs of Kafma’s open chest. The enemy braced themselves for what might happen.
 
 But bracing themselves would do them no good.
 
-—An instant later, Cufman’s whole body jerked violently, and the recoil sent his tall frame sliding backward. His planted heels scraped the rampart as he endured the pain tearing through his body and looked ahead.
+—An instant later, Kafma’s whole body jerked violently, and the recoil sent his tall frame sliding backward. His planted heels scored the rampart as he endured the pain tearing through his body and looked ahead.
 
 Below him, a broad swath of ground along the line of fire his ribs had sighted was gouged away, swallowing and obliterating all the centaurs who should have been in its path.
 
-Like the thorns, this new *insect* was well suited to dealing with many enemies at once. He had been kept on tenterhooks, fearing it might turn into a pupa at the very moment he needed it, yet again.
+Like the thorns, this new *insect* was well suited to dealing with many enemies at once—he had been on tenterhooks, fearing it was about to turn into a pupa again just when he needed it.
 
-“…But I got it ready in time. So long as I am here, I will not let the defenses of the imperial capital be breached.”
+“…But I readied it in time. So long as I am here, I will not let the defenses of the imperial capital be breached.”
 
-Relieved, he firmly stroked his chest, which had repelled the centaurs, and his ribs folded back into its open cavity.
+In relief, he ran a firm hand down the chest that had repelled the centaurs, and his ribs folded back into its open cavity.
 
-His new *insect* was powerful, but the recoil was correspondingly great. It robbed him of enormous physical and mental strength, a double-edged sword that must never be fired in rapid succession.
+His new *insect* was powerful, but the recoil was correspondingly great. It drained a great deal of his strength, both physical and mental, and it was a double-edged sword that must never be fired in rapid succession.
 
 But it had been a challenge worth undertaking, even if it meant reaching for such a perilous thing.
 
-“Rebels who so readily trample the peace His Excellency’s skill has brought about.”
+“You wretched rebels trample so readily on the peace His Excellency’s skill has brought about.”
 
 As one of the Generals, he had watched Emperor Vincent Vollachia’s reign from close at hand.
 
 As a man of the rare insect-cage folk, who were only ever shunned, he had lived in the world Emperor Vincent Vollachia had created.
 
-As the individual named Cufman Iluluks, he had witnessed the magnitude of Emperor Vincent Vollachia’s great achievements.
+As the individual named Kafma Irulux, he had witnessed the magnitude of Emperor Vincent Vollachia’s great achievements.
 
 Why must blades be turned against Vincent Vollachia?
 
-Who else could perform feats of rule to equal those of the man who sought to change the nature of this Empire, and who was, in truth, continuing to change it?
+Who else could match what he had achieved as ruler, this man who sought to change the very nature of the Empire and who was, in fact, changing it still?
 
 Therefore—
 
 “I cannot allow the likes of you to go before His Excellency the Emperor.”
 
-“—That’s some damn resolve ya got there. I don’t hate it.”
+“—That’s some damn resolve ya got there, huh? I don’t hate it.”
 
-A figure had dodged both the thorns and the white bombardment, kicked off from the farmland, and leaped onto the rampart. Looking down at the short newcomer, Cufman narrowed his slender eyes.
+A figure had dodged both the thorns and the white bombardment, kicked off from the farmland, and leaped onto the rampart. Looking down at the short newcomer, Kafma narrowed his slender eyes.
 
 A new opponent, with the skill to reach a place the centaur champions had failed to reach.—Put simply, a formidable enemy.
 
 He had never been good at holding back. Nor was he good at going easy on someone or playing around.
 
-But Cufman judged that this was an opponent against whom he would have not the slightest leeway for such things.
+But Kafma judged that against this opponent, he was unlikely to have the slightest room for any of that.
 
-“I am Cufman Iluluks, Second General of the Vollachian Empire.”
+“I am Kafma Irulux, Second General of the Vollachian Empire.”
 
-As Cufman gave his name, six transparent wings burst from his back, tearing through his cloak from within. At the sight of that readiness for battle—no, it was less his readiness for battle than the introduction.
+As Kafma gave his name, six transparent wings burst from his back, tearing through his cloak from within. It was in response to the sight of him poised for battle—no, more in response to his introduction than to his readiness for battle.
 
 It was only natural for one warrior facing another to give his name. Of course, it was true that no small number of people on a battlefield disregarded that custom—
 
@@ -436,10 +436,10 @@ It was only natural for one warrior facing another to give his name. Of course, 
 
 “————”
 
-“I’m Garfiel Tinsel, the Gorgeous Tiger.—Truth is, they told me not to give my damn name, but there’re times ya just can’t help it.”
+“You’re lookin’ at the Gorgeous Tiger, Garfiel Tinsel.—Truth is, they told me not to give my name, but sometimes ya just gotta.”
 
 With that, the man wearing a ferocious grin—Garfiel—brought the beautiful gauntlets on his arms together before his chest, making them ring brightly.
 
-Cufman had been entrusted with protecting the walls of the imperial capital, prepared to hold out for however many days it took.
+Kafma had been entrusted with protecting the walls of the imperial capital, prepared to hold out for however many days it took.
 
-—The strongest man among the Empire’s Second Generals made no mistake: on the very first day of battle, his great contest had arrived.
+—On the very first day of battle, a crucial fight had come, and the strongest of the Empire’s Second Generals made no mistake about it.
