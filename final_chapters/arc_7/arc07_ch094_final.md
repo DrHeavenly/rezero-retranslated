@@ -1,24 +1,24 @@
-# Chapter 94 — Resolution for Whose Sake
+# Chapter 94 — Resolve for Whose Sake
 
-—A roar like distant thunder was shaking the consciousness of Beatrice as she kept her eyelids closed.
+—A roar like distant thunder was jolting Beatrice’s consciousness as she kept her eyes shut.
 
 “…What an unpleasant sound, I suppose.”
 
-Behind the eyelids of the girl murmuring softly under her breath, memories of having heard a similar sound many times before came back to life.
+As the girl murmured to herself, the memory of hearing a sound like it many times before came back to her.
 
-Four hundred years ago in the distant past, during the age of the Witches when the fires of war never ceased, it had been no rare thing for nations to clash against one another, and for multitudes of human beings to cross weapons and rob each other of their lives.
+Four hundred years ago, in the now distant age of the Witches when the fires of war never ceased, it had been no rare thing for nations to clash against one another, and for multitudes of humans to strike weapon against weapon and take one another’s lives.
 
-Beatrice did not know the battlefield deeply.
+Beatrice knew little of battlefields firsthand.
 
 The place where she had been born and raised was the manor of her mother, Echidna, which had lain in a land divorced from the quarrels of human beings. Even so, the battles far below had felt noisy to her.
 
-Time had passed, and she had spent four hundred years cradling the tome entrusted to her; while the outside world had grown rowdy from time to time during those years, it had remained far removed from the frenzy of those days.
+Time had passed, and she had spent four hundred years holding the tome entrusted to her. The world outside had grown noisy from time to time in those years, but it had moved away from the frenzy of those days.
 
 And now, something close to the frenzy she had kept at arm’s length back then lay right at her doorstep.
 
 —That was the clash of countless lives surrounding the imperial capital.
 
-“Uuu~, I am worried, sir. I am anxious, sir.”
+“Ohhh, I am worried, sir. I am anxious, sir.”
 
 “Uu understands how Shu feels. Should Uu and the others go out after all?”
 
@@ -26,19 +26,19 @@ And now, something close to the frenzy she had kept at arm’s length back then 
 
 “Th-that is no good, sir! Our job is to stand by! To stand by, sir!”
 
-Into the ears of Beatrice as she kept her eyes closed and strove to conserve energy, that exchange came flying in.
+This exchange came tumbling into Beatrice’s ears as she kept her eyes closed and tried to save her strength.
 
-What she heard were the voices of children she had grown thoroughly used to hearing over the past few days—belonging to Schult, Utakata, and Louis Arneb.
+They were children’s voices she’d grown thoroughly accustomed to over the past few days—Schult’s, Utakata’s, and Louis Arneb’s.
 
-Along with Beatrice, the young children were standing by inside an encampment tent pitched at the rear of the main camp—while guarding the rear of the main camp overlooking the battlefield from a low hill sounded fine on paper, Beatrice, at the very least, was well aware that it was no more than a pretext where nothing was actually expected of them.
+The young children were standing by with Beatrice in a tent pitched at the rear of the main camp—guarding the rear of the camp that overlooked the battlefield from a low hill sounded fine, but Beatrice, at least, knew that was just the official line. No one actually expected them to guard it.
 
 Ordinarily, it would have been wise to leave the children behind in the fortified city like the noncombatants they were.
 
-In fact, among the residents who had migrated from the Demon City together with Yorna Mishigure, the noncombatants unable to endure battle had left the front lines and were cooperating by placing their weight behind logistics.
+In fact, among the residents who had migrated from the Demon City together with Yorna Mishigure, the noncombatants unable to endure battle had left the front lines and were helping mainly with logistics.
 
 The reason the children had not ended up doing the same lay with their guardians.
 
-“Were it a minor skirmish that would be one thing, yet when it comes to a grand stage, keeping him at a distance would be all the more pitiable. The edge of the battlefield will suffice. Wherever he may be, my brilliance is not something that can be overlooked.”
+“Were this a mere skirmish, that would be one thing. On a stage this grand, it would be the greater pity to keep him away. The edge of the battlefield will suffice, for wherever he may be, my brilliance is not something that can be overlooked.”
 
 “Utakata too is one of us Shudraq. A coward who turns their back on a battlefield, on a hunting ground, is unworthy of the People of Shudraq. Naturally, we bring her to the battlefield.”
 
@@ -46,7 +46,7 @@ Those had been the remarks of Schult’s and Utakata’s respective guardians, a
 
 While both remarks had likely stemmed from differing ethics and convictions, so long as the parties involved were satisfied for the time being, Beatrice had no right to butt in either.
 
-Truthfully, as a Great Spirit, Beatrice did not think fondly of the situation in which she was being lumped together in a single set with these children. That said, because everyone in the camp had their own respective roles, it stood to reason that Beatrice, who had heavy restrictions on her actions, was entrusted with this place.
+To be honest, as a Great Spirit, Beatrice did not take kindly to being lumped in with these children. That said, because everyone in the camp had their own respective roles, it stood to reason that Beatrice, who had heavy restrictions on her actions, was entrusted with this place.
 
 And that entrusted role was—
 
@@ -58,17 +58,17 @@ Louis, who had been ordered to stand by inside the tent just like Schult and the
 
 Her treatment alone was clearly different from that of the other young children.
 
-While part of it was that she lacked an obvious guardian unlike Schult and Utakata, the biggest focal point lay in the fact that they could not take their eyes off her.
+While part of it was that she lacked an obvious guardian unlike Schult and Utakata, the main point was that they *couldn’t let her out of their sight*.
 
-Naturally—she was a Sin Archbishop. No matter what those who had become acquainted with her in the Empire might say with one voice, her dangerousness would never fade in the slightest.
+Of course they couldn’t. She was a Sin Archbishop. No matter what the people who had met her in the Empire might all have to say, she would never be any less dangerous.
 
 Therefore, unlike the other children, leaving Louis behind had never been an option.
 
-“As things stand, the bomb whose movements are hardest to predict is her. Beatrice-chan, I do not wish to place too much of a burden on you, but please keep a sharp eye on her. Since we cannot speak of this to Emilia-sama or Garfiel, let us at least remain calm between ourselves.”
+“As things stand, the bomb whose movements are hardest to predict is her. Beatrice-chan, I do not wish to place too much of a burden on you, but please keep a sharp eye on her. Since we cannot speak of this to Emilia-sama or Garfiel, let us at least keep our heads.”
 
 That had been Otto’s remark before they intervened in the great upheaval in earnest.
 
-Otto might have warned her so that Beatrice, forced to stand by on the grounds of conserving energy, would not feel dejected by the helplessness of having no role, yet it had also been an unsettling remark from someone failing to watch his own footing.
+Otto might have been trying to keep Beatrice from feeling down over the helplessness of having no role when all she could do was stand by and conserve her strength. Yet it was also an unsettling remark from someone who could not see where he himself stood.
 
 That he believed himself to be calm while wearing a look like that on his face was unsettling.—Since Petra and Frederica had harbored the exact same concern, she figured the two of them had probably done something about him, though.
 
@@ -78,19 +78,19 @@ In any case—
 
 “Be, are you awake?”
 
-“Betty has been awake this whole time, in fact. …Also, being called that is unpleasant, I suppose. It somehow makes me feel as though someone is sticking their tongue out at me with an ‘akkan-be,’ in fact.”
+“I have been awake all along, in fact. …Also, being called that is unpleasant, I suppose. It somehow makes me feel as though someone is sticking their tongue out at me with an ‘akkan-be,’ in fact.”
 
-Inside the tent, there was neither a bed to lie down on nor Emilia’s or Petra’s lap to borrow. And so, to Beatrice, who had been sitting on a makeshift chair with her eyes closed, Utakata pursed her lips.
+Inside the tent, there was neither a bed to lie down on nor Emilia’s or Petra’s lap to borrow. So Beatrice had been sitting on a makeshift chair with her eyes closed. Utakata stuck out her lower lip at her.
 
 Cracking her eyes slightly open at that reaction, she surveyed the restless state of the three inside the tent.
 
-Schult looked anxious, Utakata did not know what to do with her excess fighting spirit, and Louis—who knew what she was thinking—was stamping her feet impatiently and making her shoulders jump at every single sound of battle.
+Schult looked anxious, Utakata did not know what to do with her excess fighting spirit, and Louis—who knew what she was thinking—was stepping in place as if impatient, her shoulders jumping at every single sound of battle.
 
 “————”
 
 Looking solely at those gestures, there was nothing suspicious to be found in Louis’s demeanor.
 
-She looked simply like a child reacting hypersensitively to the changes around her—making one nearly slip into regarding her as an ordinary child, just like the other carefree fools who did not know the threat of *Gluttony*.
+She looked simply like a child reacting hypersensitively to the changes around her—Beatrice could almost slip and take her for an ordinary child, just as those other carefree fools did, ignorant as they were of the threat *Gluttony* posed.
 
 However, Beatrice could not afford to do that.
 
@@ -98,7 +98,7 @@ However, Beatrice could not afford to do that.
 
 The reason Emilia and the others had intervened in a great upheaval they had no obligation to enter, challenging a battle where their lives were on the line, was that there was a high possibility their companions Subaru and Rem were there.
 
-And if she could not stand shoulder to shoulder with them to fight together, Beatrice at the very least had to whittle away any room for distraction—any cause for anxiety at their backs—by keeping watch over Louis.
+And if she could not fight alongside them, Beatrice at least had to make sure they had less to fear at their backs, keeping watch on Louis so they’d have one less reason to lose focus.
 
 Just as Beatrice was bracing her focus amid shallow breaths—
 
@@ -116,11 +116,11 @@ Of course, since there was a possibility the Authority might activate so long as
 
 If Louis showed the slightest sign of eating Beatrice’s *name*, then at that moment—
 
-“Be, your face is scary. Do you still hate Lu?”
+“Be, your face is scary. Do you still dislike Lu?”
 
 “What a rude thing to say about Betty’s adorable face, I suppose. Besides, it is not that Betty dislikes this girl, in fact. …Betty finds her detestable, I suppose.”
 
-At the sight of Beatrice glaring at Louis, Utakata pulled the corners of both her own eyes upward with her fingers. Even as she protested that she was not making such an uncute face, Beatrice’s true feelings slipped out at the end.
+At the sight of Beatrice glaring at Louis, Utakata pulled the corners of both her own eyes upward with her fingers. Beatrice protested that she was making no such unlovely face, only for her true feelings to slip out at the end.
 
 Yes, she found Louis detestable.
 
@@ -128,7 +128,7 @@ Not only Louis, but the Sin Archbishops of *Gluttony*.—Everything and anything
 
 “It is a bitter regret, in fact.”
 
-To the Emilia camp, and above all to Subaru, the greatest victim of *Gluttony* was none other than Rem. Watching Subaru suffer over that girl who continued to sleep on and on, Beatrice had endlessly regretted the days before she contracted with him, when she had been indifferent to everything around her.
+To the Emilia camp, and above all to Subaru, the greatest victim of *Gluttony* was none other than Rem. Watching Subaru suffer over that girl who continued to sleep on and on, Beatrice had never stopped regretting the days before she contracted with him, when she had been indifferent to everything around her.
 
 What if, she thought to herself.
 
@@ -136,7 +136,7 @@ What if Beatrice had opened her heart sooner and shown a willingness to cooperat
 
 That was why she had resolved never to let Subaru suffer like that a second time, and resolved to stay by his side forever—and yet here she was.
 
-Not only had she been separated from Subaru, because she was forced to conserve energy, she could not even lend her strength satisfactorily to Emilia and the others.—Her very reason for existing was in tatters.
+As if being separated from Subaru were not enough, she had to conserve her strength and could not even lend Emilia and the others as much of it as she would have liked.—Her very reason for existing was in tatters.
 
 “B-Beatrice-chan, speaking like that makes Louis-sama…”
 
@@ -146,7 +146,7 @@ Not only had she been separated from Subaru, because she was forced to conserve 
 
 Sensing the dangerous atmosphere, Schult had interjected, and Beatrice fixed him with a sharp glare.
 
-How did Beatrice look in the eyes of Schult, whose attitude did not change even as he cowered? Don’t tell her that because she was always sleepy, he thought of her as a little girl too?
+How did Beatrice look in the eyes of Schult, whose attitude did not change even as he cowered? Surely he didn’t think she was a little girl just because she was always sleepy?
 
 “In any case, do not tire Betty out, I suppose. Being left behind here is itself meant to keep Betty and the rest of you from doing anything unnecessary, in fact. Even if it is galling to do just as they intended…”
 
@@ -164,9 +164,9 @@ Deciding she might as well keep it that way, she held onto Louis’s hand withou
 
 “Mm…”
 
-As she was dealing with the restless children, a calm voice suddenly sounded at the tent entrance. Looking over, she saw a man with plump cheeks and curly hair peering into the tent—Zikr Osman.
+As she was dealing with the restless children, a calm voice suddenly sounded at the tent entrance. She looked over and saw that the plump, curly-haired man peering into the tent was Zikr Osman.
 
-At the appearance of the man who was supposed to be taking command alongside Abel at the main camp, Beatrice knitted her brows.
+At the appearance of the man who was supposed to be in command alongside Abel at the main camp, Beatrice knitted her brows.
 
 “Zu! You came here even though you are busy! It is Uu and the others’ turn!”
 
@@ -178,11 +178,11 @@ At the appearance of the man who was supposed to be taking command alongside Abe
 
 At the words of Zikr with his intelligent round eyes, Schult tilted his head with wide, round eyes of his own. Nodding with a “Yes” at that reaction, Zikr gestured with his hand toward the battlefield behind him.
 
-“Currently, we are devoting our forces to breaking through the ramparts, yet once an opening is made at the apex, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”
+“Currently, we are committing some of our forces to breaking through the ramparts, yet once a breach opens at the top, we will be storming into the Crystal Palace of the imperial capital. When that happens, the commanders must also step out onto the front lines.”
 
 “Abel hardly looks capable of fighting, in fact. Concentrating on issuing instructions from the rear would be much safer, I suppose.”
 
-“Just as you say… However, the soldiers will not follow someone who does that. Even supposing we manage to unseat His Excellency the Emperor, no one would acknowledge him sitting upon the throne.”
+“Just as you say… However, the soldiers will not follow someone who does that. Even supposing we manage to unseat His Excellency the Emperor, no one would accept Abel taking the throne.”
 
 “——. What a troublesome national character, in fact.”
 
@@ -192,7 +192,7 @@ Yet when it came to seizing the country, it seemed that principle applied even t
 
 “Yes, it is troublesome. However, this is our homeland, after all.”
 
-Slowly shaking his head, a faint, wry smile floated onto Zikr’s lips.
+Zikr shook his head slowly, a faint, wry smile coming to his lips.
 
 What sort of emotion was mingled into that smile was difficult for Beatrice to discern. While he probably did not accept it gladly, neither did he seem entirely negative toward it.
 
@@ -214,13 +214,13 @@ Under the gazes of those children, Zikr raised his brows slightly, and then spok
 
 “Ah, so that is what you mean.”
 
-Right before sallying forth ought to have been the timing when he wanted to heighten his concentration all the more.
+Just before taking the field, surely he would want to focus all the more.
 
-Despite that, Zikr had shown his face at the tent of the children, who did not even serve as fighting strength and were left behind on this battlefield.
+Despite that, Zikr had come to see the children in their tent, though they were of no use in a fight and had been left on the sidelines here.
 
 Asked the reason why, Zikr laughed bashfully.
 
-“The main camp is an all-male household, and the women of Shudraq are all out on the front lines. If I am to receive words of encouragement before sallying forth, receiving them from women makes the heart leap all the more, after all.”
+“The main camp is all men, and the Shudraq women are at the front as well. If I am to be cheered on before taking the field, it does make my heart leap more to hear it from women.”
 
 “…Huh?”
 
@@ -232,19 +232,19 @@ Then, turning back toward the dumbfounded Beatrice, Utakata spoke.
 
 “Give up. Zu has been like this from the start.”
 
-“Th-thinking he was the sole sensible person around was a huge mistake on Betty’s part, I suppose…”
+“Th-thinking he was the sole sensible person around was a huge mistake, I suppose…”
 
 There had been signs. For some reason he was called a *coward*, and far from trying to argue back, he actually acted proud of it. She had simply kept her mouth shut because she had no reason to get deeply involved with him.
 
 As a result, she had ended up being treated to a display of Zikr’s eccentricity at the eleventh hour like this—
 
-“Moreover, there is also the calculation that if I bear firmly in mind what lies behind my back, I will be spared from hesitating.”
+“I also thought that if I kept in mind what lay behind me, I could probably act without hesitation.”
 
 “——. Do you have a family, in fact?”
 
-“A mother and numerous sisters. Then again, the moment I sided with this camp like this, their position must have worsened considerably. What an undutiful family member I am.”
+“A mother and numerous sisters. Then again, the moment I sided with this camp like this, their position must have worsened considerably. Some dutiful son and brother I am.”
 
-Originally, Zikr had been a General on the Empire’s side as a Second General. Now that he had defected, it was only natural that blame would fall upon his family as well.
+Zikr had originally been one of the Empire’s Generals, holding the rank of Second General. Now that he had defected, it was only natural that blame would fall upon his family as well.
 
 Prepared for that very consequence, Zikr had found meaning in siding with this camp. While Beatrice wondered whether that Abel was really worth staking so much on, the reason was not something an outsider could understand.
 
@@ -258,7 +258,7 @@ Still, it bothered her.
 
 While that might suffice for a common foot soldier—and the terrifying thing about the Vollachian Empire was that many of its warriors held that mindset—a General, and Zikr all the more so, must have been different.
 
-At that perception of Beatrice’s, Zikr brought his thick brows together slightly in thought.
+At Beatrice’s assessment, Zikr drew his thick brows together slightly in thought.
 
 “Needless to say, for the tomorrow of the Vollachian Empire in which I place my faith and to which I dedicate my loyalty.”
 
@@ -274,7 +274,7 @@ As he spoke, Zikr drew the sword at his waist and held it out to Beatrice.
 
 Narrowing her eyes and looking down at the offered blade, Beatrice let out a sigh.
 
-“Betty will tell you right now, she does not know the proper etiquette very well, I suppose.”
+“Fair warning, I know little of the proper etiquette, I suppose.”
 
 “In matters like this, it is the feeling that counts. So long as the hearts of the giver and the receiver connect, the etiquette is unimportant.”
 
@@ -282,11 +282,11 @@ Narrowing her eyes and looking down at the offered blade, Beatrice let out a sig
 
 Murmuring so, Beatrice accepted the sword. Before Beatrice, Zikr reverently bowed his head and dropped to one knee.
 
-At his dead-serious demeanor, Beatrice recalled a ceremony from some time ago—when Subaru had been knighted by Emilia’s hand—and followed its example.
+Seeing how earnest he was, Beatrice recalled a ceremony from some time ago—when Subaru had been knighted by Emilia’s hand—and followed its example.
 
 With the sword she had received, she tapped the kneeling Zikr’s left and right shoulders once each.
 
-“See that you do a proper job out there, I suppose. For the sake of none other than your own wish.”
+“See that you do a proper job out there, I suppose. For the sake of what you yourself wish for.”
 
 “As you will it.”
 
@@ -304,9 +304,9 @@ Beside Schult, who winced as though in pain himself, Utakata gently pressed her 
 
 “I am deeply grateful.”
 
-“U-um, since I cannot think of anything like Beatrice-chan or Utakata-sama, I shall cheer for you, sir! Hip, hip, hooray! Zikr-sama! Sir!”
+“U-um, since I cannot think of anything like Beatrice-chan or Utakata-sama, I shall cheer for you, sir! Go! Go! Zikr-sama! Sir!”
 
-Following Utakata’s action, Schult too raised his voice loud to send Zikr a cheer. Accepting it with a warm smile, Zikr stood up on the spot.
+After Utakata’s send-off, Schult chimed in with a loud cheer for Zikr. Zikr took it with a small smile and rose to his feet then and there.
 
 Just then—
 
@@ -314,21 +314,21 @@ Just then—
 
 “Ah-uh, uuh-uh.”
 
-Slipping smoothly out of Beatrice’s hand, Louis clung to the waist of Zikr as he stood up. Surprised by the girl’s embrace, Zikr then lowered the corners of his brows warmly and patted her shoulder.
+Louis slipped free of Beatrice’s hand and threw her arms around Zikr’s waist once he was on his feet. The girl’s embrace took Zikr by surprise. Then his brows softened, and he patted her shoulder.
 
-Even to Beatrice’s eyes, Louis’s action was an expression of positive emotion toward Zikr. The reason she had not immediately restrained her was that there had been no unsettling sign about her.
+Even to Beatrice’s eyes, Louis’s action was an expression of positive emotion toward Zikr. The reason Beatrice hadn’t reacted in time to stop her was that there had been no unsettling sign about her.
 
 “Zikr Osman, sallying forth.—Please, stay well.”
 
 “May martial fortune be with you! Sir!”
 
-Undoing Louis’s embrace, Zikr stepped out of the tent with a bright, clear expression on his face. Schult waved his hand wide at his departing back, and Utakata narrowed her eyes as she saw him off as well.
+Undoing Louis’s embrace, Zikr stepped out of the tent with a bright, clear expression on his face. Schult gave him a broad wave as he walked away, and Utakata narrowed her eyes as she saw him off as well.
 
-Watching that small back recede into the distance, Beatrice understood that Zikr was heading onto the battlefield with strong, death-defying resolve.—Indeed, it reminded her of four hundred years ago.
+Watching that small back recede into the distance, Beatrice understood that Zikr was heading onto the battlefield with firm resolve, with the resolve of a man prepared to die.—Indeed, it reminded her of four hundred years ago.
 
 War had been an event in distant places.
 
-However, visitors had frequently come to her mother’s manor, and every last one of them had sought the knowledge and cooperation of the Witch. All of them harboring a fierce wish to turn a dire situation for the better.
+However, visitors had frequently come to her mother’s manor, and every last one of them had sought the Witch’s knowledge, her help. All of them harboring a fierce wish to turn a dire situation for the better.
 
 Yet no matter what advice one received from the wise, the one who had to make it a reality was oneself.
 
@@ -340,7 +340,7 @@ Seeing a future in her mother’s advice, many had turned their backs on the man
 
 Having seen the departing Zikr off, Beatrice called out to Louis.
 
-Turning around, Louis widened the round eyes set in her childish features even wider and stared fixedly back at Beatrice. She was thinking of nothing—no, that was a mistake.
+Louis turned, the round eyes in her young face growing rounder still as she stared back at Beatrice. She was thinking of nothing—no, that was a mistake.
 
 Simply looking at a face that appeared to be plotting nothing at all, Beatrice asked her question.
 
@@ -350,15 +350,15 @@ Simply looking at a face that appeared to be plotting nothing at all, Beatrice a
 
 “—Hk!?”
 
-Struck in the chest by the follow-through of the twin ice swords, the wide-eyed Madelline flew far backward.
+The sweep of the twin ice swords caught Madelline in the chest and sent her flying a long way back, her eyes widening.
 
-Running in pursuit of her, Emilia called out a “Thank you!” to the existence that had halted Madelline’s movements—the ice statue of Natsuki Subaru crafted of ice.
+Emilia ran after her, calling out “Thank you!” to the one who had stopped Madelline for her—the statue of Natsuki Subaru, made of ice.
 
 —Fighting alongside seven ice soldiers was a desperate tactic Emilia had come up with when taking Volcanica’s Examinations at the Pleiades Watchtower.
 
 On her own, she might not have enough hands.
 
-The result of that vague anxiety and lack of time combining with her confidence that “When it comes to Subaru, I watch him closely!” were these ice soldiers.
+Out of that vague worry, a shortage of time, and the confidence to say, “If there’s one person I watch closely, it’s Subaru!” came these ice soldiers.
 
 She intended to have Subaru give them an official name once she properly showed them off to him.
 
@@ -376,27 +376,27 @@ Even without her winged blade, Madelline’s dragon claws and monstrous strength
 
 Emilia’s firmly compacted ice, while perhaps not as hard as iron, had the hardness of a sturdy boulder. If one carelessly struck it barehanded, it was hard enough to break the hand instead.
 
-And yet Madelline easily smashed it apart merely by hooking her fingers into it.
+And Madelline broke it easily, so easily, just by hooking her fingers into it.
 
 “I’m sorry.”
 
-Whenever a soldier modeled after Subaru was broken, Emilia could hear Beatrice’s shriek inside her own head.
+As the soldiers she’d modeled on Subaru shattered, Emilia heard Beatrice scream in her head.
 
 Apologizing to the Beatrice inside her head, Emilia stayed on guard against Madelline’s counterattack. While staying on guard, rather than falling back, she chose to step even further forward.
 
 “Hiyah! Yaaah! Teryaaah!”
 
-Flashing her twin ice swords, she pressed a follow-up attack against Madelline before she could kill the momentum of the first blow. However, striking both shoulders of Madelline as she threw her arms wide, it was the twin swords that shattered instead.
+Flashing her twin ice swords, Emilia pressed a follow-up attack while Madelline had yet to check the momentum of the first blow. But when the twin swords struck both of Madelline’s shoulders as she spread her arms, the swords were what shattered.
 
-The tough skin of the dragonkin did not flinch in the slightest against slashes from ice swords. It had to be a much heavier attack.
+The dragonkin’s tough skin didn’t give in the slightest under the blows from the ice swords. She needed a heavier blow.
 
 “With this!”
 
 The shattered twin swords turned into shards of ice, and created in their stead was a great warhammer of ice.
 
-Right before Emilia’s eyes as she swung it overhead, two kneeling ice soldiers locked their arms together to form a foothold, launching Emilia high into the air as she stepped off them. Gaining acceleration just like that, with enough momentum to spin her own body vertically, Emilia slammed that ice warhammer straight down into Madelline.
+Right before Emilia’s eyes as she swung it overhead, two kneeling ice soldiers locked their arms together to form a foothold, springing Emilia up into the air as she stepped onto it. Gaining acceleration just like that, with enough momentum to spin her own body vertically, Emilia slammed that ice warhammer straight down into Madelline.
 
-“—Hk!”
+“—Hk”
 
 Caught out of a defensive stance, Madelline took Emilia’s blow squarely on the head. Landing in front of Madelline as the impact forced her head down, Emilia poured strength into her arms to unleash a second strike riding the rebound—
 
@@ -404,7 +404,7 @@ Caught out of a defensive stance, Madelline took Emilia’s blow squarely on the
 
 The instant she gripped it tight, the haft of the ice warhammer shattered.—No, not just the haft; the entire thing broke apart.
 
-The ice warhammer that had struck Madelline’s head had been unable to withstand her opponent’s hardness. Emilia widening her eyes at that fact and the claw-tips below her springing upward happened at the exact same instant.
+The ice warhammer that had struck Madelline’s head was what had failed to withstand the hardness of its target. At the very instant Emilia’s eyes widened at that, the tips of Madelline’s claws shot up from below.
 
 At the edge of her vision, the split second the claw-tips moved, she wedged a small ice shield into their trajectory.
 
@@ -412,7 +412,7 @@ At the edge of her vision, the split second the claw-tips moved, she wedged a sm
 
 However, the ice shield shattered without lasting even a split second, and a pained cry escaped her.
 
-Tilting her body with the split second she had bought, the claw-tips passed right beside her head, and the impact that faintly grazed her silver hair shook Emilia’s vision wide and hard.
+Emilia used the split second she’d bought to tilt her body. The claw tips flashed past the side of her head, barely brushing her silver hair, and the impact made her whole field of vision jolt violently.
 
 What was more, the attack did not end there.
 
@@ -420,31 +420,31 @@ What was more, the attack did not end there.
 
 The roaring Madelline swung her claws upward. The resulting wind of destruction ripped up the ground itself.
 
-Though Emilia reflexively leaped backward to dodge the claws, bathed in the wind that followed a beat later, her body was knocked flying in grand payback. Swallowed up by the wave of the ripped-up earth, Emilia’s body bounced and bounced across the ground as she was blown away.
+Emilia leaped backward just in time to dodge the claws, but the wind that rose a beat later caught her full on and sent her flying, as if to pay her back. Swallowed up by the wave of heaving earth, Emilia bounced off the ground, bounced again, and was blown away.
 
 “—Rrrrrrgh!!”
 
-Right onto her, Madelline—her eyes looking just like those of a dragon or a serpent—caught up and swung her winged blade high. As it came plunging down, it accelerated toward Emilia’s waist.
+Madelline caught up to her there, eyes just like a dragon’s or a snake’s, and swung her winged blade high. As it came plunging down, it accelerated toward Emilia’s waist.
 
-For an instant, Emilia tensed her stomach to try her hardest to endure it, yet immediately judged that it was something she must not let hit her—and reaching out her hand, she grasped a cold, hard sensation.
+For an instant, Emilia tensed her stomach to try her hardest to endure it, yet immediately judged that it was something she must not let hit her—and reaching out, she closed her hand tight on something cold and hard.
 
 “————”
 
-With a powerful tug on her arm, Emilia’s pulled-up body escaped the path of the winged blade.
+A strong tug on Emilia’s arm yanked her up and out of the winged blade’s path.
 
 The one who had done that was an ice soldier who had caught up to the blown-away Emilia at a full sprint, pulling her arm while diving into a forward roll.
 
-Forcibly yanking Emilia up, the ice soldier hurled her away in one motion. In the field of vision of Emilia as her body flipped over and flew through the air, the ice soldier was swallowed up by the winged-blade attack she had dodged and shattered—
+Forcibly yanking Emilia up, the ice soldier hurled her away in one motion. As Emilia flipped and flew through the air, she saw the winged blade’s strike, the one she’d just escaped, swallow up the ice soldier and shatter him—
 
 “Subaru—!!”
 
 Though it was not Subaru, Emilia cried out feeling as though Subaru had been struck down.
 
-Furthermore, catching up to Emilia while she was still flying through the air, a different ice soldier from the shattered one threw her along to the next ice soldier, who caught her and threw her along in turn, letting her escape from the dragonkin.
+While Emilia was still in the air, another ice soldier caught up and tossed her to the next. Catch, toss, and away from the dragonkin she went.
 
-“Quit! Messing around already, mind!!”
+“Enough! Quit messing around, mind!!”
 
-With a flash of an angry bellow, the earth where the flushed-faced Madelline stomped her foot shattered, and from her braced hand, the winged blade flew forth with ferocious momentum.
+A furious shout cut through the air. The ground shattered where Madelline, red in the face, planted her foot, and she braced herself and hurled the winged blade with tremendous force, sending it hurtling away.
 
 Spinning at tremendous speed, the winged blade looked like nothing so much as a solid disc from the sheer velocity of its rotation. A disc of death reaping everything in its path clad itself in a raging gale and closed in upon Emilia.
 
@@ -458,13 +458,13 @@ Lining up in single file, they wedged themselves between the flying disc and the
 
 Yet right before shattering, every single Subaru had dealt the strongest blow he possibly could to the winged blade.
 
-While the danger of the winged blade showed no change discernible to an ordinary eye, its rotation had weakened by the tiniest fraction—just enough to feel it, just a little bit. It felt like it had weakened.
+While the danger of the winged blade showed no change discernible to an ordinary eye, the blade’s spin had slowed a fraction, a hair, just a teeny bit. It felt like it had slowed.
 
-“No! It weakened!!”
+“No! It slowed!!”
 
 When she declared it in a loud voice, it really looked as though it had.
 
-Using the reprieve the ice Subarus had bought for her, Emilia equipped large, thick-soled ice boots onto both of her feet, planted both hands on the ground with her flying body, and lined both feet up with the winged blade.
+Using the reprieve the ice Subarus had bought for her, Emilia donned big, thick-soled ice boots on both feet, planted both hands on the ground while she was still flying, and lined up both feet with the winged blade.
 
 Emilia knew it.—That her legs were just a little bit stronger than her arms.
 
@@ -472,13 +472,13 @@ Emilia knew it.—That her legs were just a little bit stronger than her arms.
 
 Clenching her teeth hard, so hard, Emilia straightened her bent knees with all her might.
 
-From the directly striking winged blade, a tremendous impact coursed through her entire body, making the bones throughout Emilia’s frame creak and groan. She endured it with everything she had, endured, endured, and endured all the way through.
+The winged blade hit head-on, sending a tremendous shock through Emilia’s whole body and making every bone in it creak and groan. She endured it with everything she had, endured, endured, and endured all the way through.
 
-Even as her nearly deflected legs extended to the limit and cracks ran throughout the entirety of her ice boots, Emilia’s kick launched the winged blade high into the sky.
+Even as her legs, nearly knocked back by the blade, extended all the way and cracks ran throughout the entirety of her ice boots, Emilia’s kick launched the winged blade high into the sky.
 
 “Wha!?”
 
-Perhaps having it stopped had been outside her expectations; Madelline raised a cry of surprise. In time with that, Emilia leaped up with her raised body and reached her hands out toward the kicked-up winged blade.
+Maybe she hadn’t expected Emilia to stop it. As Madelline cried out in surprise, Emilia sprang from her newly upright position and reached for the winged blade she’d kicked up.
 
 Gripping the edge of the winged blade tightly, she poured strength into her arms.
 
@@ -486,7 +486,7 @@ Gripping the edge of the winged blade tightly, she poured strength into her arms
 
 While the winged blade was much heavier than it looked, Emilia was plenty strong in her own right.
 
-Judging that one arm would be tough, she switched to holding it with both arms and twisted her body. From there, with every ounce of strength she had, she hurled the winged blade with a “Hiyah!” at the top of her lungs.
+Judging that one arm would be tough, she switched to holding it with both arms and twisted her body. From there, with every ounce of strength she had, she flung the winged blade as hard as she could and cried, “Hiyah!”
 
 “—Hk!”
 
@@ -498,11 +498,11 @@ It flew, and flew, and flew—flying super far off in a completely wrong directi
 
 “Um.”
 
-“…Just what do you think you’re doing, mind.”
+“…You… what… do you think you’re doing, mind?”
 
 “I messed up…”
 
-She had tried to give her payback for earlier, yet she had not been able to handle it well at all, and the winged blade had gone flying way off into the distance. Enraged by that, veins visibly bulged on Madelline’s forehead before Emilia’s eyes.
+Emilia had tried to pay Madelline back for earlier, yet she had not been able to handle the winged blade well at all, and it had gone flying way off into the distance. Madelline was furious at that. Blue veins sprang up on her forehead right before Emilia’s eyes.
 
 Just like that, her cheek twitching, Madelline stepped out to chase after the winged blade that had flown away.
 
@@ -522,15 +522,15 @@ Though she had not aimed for that outcome, she figured the current state of havi
 
 “————”
 
-“If you surrender, I will properly accept it. No, it would actually be a reaaally big help if you did. What will you do? Keep going?”
+“If you surrender, I will honor that. No, it’d actually be a reaaally big help if you did. What will you do? Keep going?”
 
-To the back of Madelline as she stood facing the wall of ice with her head bowed, Emilia asked her question.
+Madelline stood with her head bowed, facing the wall of ice. Emilia put the question to her back.
 
 If Madelline, having lost her weapon, would surrender to her, that would be the absolute best outcome. So that Madelline would feel the odds were against her, Emilia once again created around herself the ice Natsuki Subarus that had been wiped out earlier, having them stand with folded arms.
 
 Eight against one, and this time without her weapon—Madelline ought to be at a huge disadvantage.
 
-Thinking this ought to do it, Emilia braced her spirit.
+That ought to do it, Emilia thought, her spirits rising.
 
 Yet—
 
@@ -560,7 +560,7 @@ The people she had just spoken of who were getting in her way.
 
 Emilia, of course, knew that she herself stood in a position opposed to her. Did the healer and the old geezer she mentioned also refer to enemies of hers?
 
-Madelline, who was a dragonkin, an ally of the Empire, and rampaging wildly in hostility against Emilia and the others.
+A dragonkin and an ally of the Empire, Madelline was running wild, fighting Emilia and the others.
 
 “Madelline, what are you fighting for?”
 
@@ -568,15 +568,15 @@ Madelline, who was a dragonkin, an ally of the Empire, and rampaging wildly in h
 
 At the question, Madelline slowly tilted her head.
 
-Tipping her two black horns at an angle, golden eyes looked back at Emilia over Madelline’s shoulder. Even as a chilling sensation like the blood draining from her veins ran through her, Emilia did not avert her face.
+Madelline’s two black horns slanted as her golden eyes looked over her shoulder at Emilia. Even as a chilling sensation like the blood draining from her veins ran through her, Emilia did not avert her face.
 
 Resisting the instinct that made her want to look away, Emilia stared steadily back at Madelline.
 
 Come to think of it, she ought to have spoken to her like this much sooner, right from the very start.
 
-Both last time and this time, swept along by how brimming with eagerness to fight the confronting Madelline had been, Emilia had launched straight into an attack right off the bat, yet—
+Both last time and this time, Madelline had stood in her way, positively raring for a fight, and Emilia had gotten swept up in that and gone straight on the attack, but—
 
-“It’s true that I think talking things over is the absolute best way if we can talk. Madelline, why are you fighting? And for whose sake?”
+“If we can talk things over, I really do think talking things over is best. Madelline, why are you fighting? And for whose sake?”
 
 “…Why should I—”
 
@@ -588,7 +588,7 @@ Were she to retort like that, Emilia would be in a very painful spot. Sadly, Emi
 
 If she refused dialogue, and if she swung her claws as a result of refusing, then Emilia too would have to take up her weapons of ice and face Madelline after all.
 
-Just as Emilia stiffened her cheeks with that thought—
+Just as Emilia’s cheeks tensed at the thought—
 
 “Why do you defy me, then? Defying this dragon, you don’t stand a chance of winning, mind.”
 
@@ -598,7 +598,7 @@ Just as Emilia stiffened her cheeks with that thought—
 
 That was a question from Madelline’s side.
 
-A response to words that ought to have been brushed aside by saying she neither knew nor cared about Emilia’s circumstances.
+It was an answer to words Madelline could easily have brushed aside by saying she neither knew nor cared about Emilia’s circumstances.
 
 Asked that question in return, Emilia admonished herself for her own slow wits.
 
@@ -616,19 +616,19 @@ Saying so, Emilia touched the shoulder of the ice soldier right beside her—the
 
 Yet no matter how skillfully she modeled his likeness, she could not recreate Subaru’s reliability.
 
-His positive words, his reliable attitude, the kindness that always cheered her up, everything.
+His positive words, his reliable attitude, the kindness with which he made things fun for her, everything.
 
 Because the Natsuki Subaru-ness of Natsuki Subaru, which warmed Emilia’s chest just by picturing him in her mind, was something only the person himself could possess.
 
-“He is someone reaaally precious to me. Because so many people are waiting for that person and the girl who should be with him to come home, I am here. For that sake, I can work my absolute hardest.”
+“He’s someone reaaally precious to me. That person, and the girl who should be with that person—so many people are waiting for them to come home. That’s why I’m here. For that, I can give it everything I’ve got.”
 
 “————”
 
-“That is the reason I am fighting. What about you, Madelline?”
+“That’s why I’m fighting. What about you, Madelline?”
 
 Perhaps there was someone she wanted to protect, or something she wanted to protect.
 
-If so, could they not exchange a promise with each other to treasure that and never harm it, and stop fighting?
+If so, couldn’t they promise each other that they’d take care of the people and things the other held dear, that they’d never do them any harm, and then stop fighting?
 
 Would that not open a path to reach Subaru and Rem, the two she wanted to bring back?
 
@@ -638,7 +638,7 @@ Such hopes and wishes that Emilia harbored—
 
 “…Whose name is that?”
 
-“The name of the man who was supposed to become this dragon’s husband.—He is the entirety of this dragon’s reason for fighting, mind.”
+“The name of the man who was supposed to become this dragon’s… husband.—That’s this dragon’s reason for fighting… all of it, mind.”
 
 —were betrayed by Madelline, who fought for the sake of something already lost.
 
@@ -646,19 +646,19 @@ Such hopes and wishes that Emilia harbored—
 
 Hearing that voice in which all emotion had died, Emilia caught her breath.
 
-Unable to find words she could say to her on the spot, and not at a distance where she could immediately reach out a hand either, Emilia did not make it in time.
+Emilia couldn’t think of anything to say to comfort her right away, and she wasn’t close enough to reach out to her right away. She was too late.
 
 Therefore—
 
-“—To kill the man who killed Balleroy. That is this dragon’s cherished wish.”
+“—I will kill the man who killed Balleroy. That is this dragon’s long-cherished wish.”
 
 With a violent sound, Madelline crushed the wall of ice in her grip.
 
-Quite literally, there was no way to describe it other than crushing it in her grip. The hand pressed against the wall clenched into a fist, and the fracturing born from it spread throughout the entire ice wall, shattering it all at once.
+Quite literally, there was no way to describe it other than crushing it in her grip. The hand pressed against the wall clenched into a fist, and the fractures that sprang from her grip spread through the entire wall of ice, which shattered all at once.
 
-Envisioning Madelline retrieving the winged blade beyond it and coming at her once more, Emilia bit down on her bitter feelings and stepped forward together with her ice soldiers toward Madelline.
+Envisioning Madelline retrieving the winged blade beyond it and coming at her once more, Emilia felt the full bitterness of it as she and the ice soldiers headed toward Madelline.
 
-Stepping out to catch up to the dragonkin girl who had lost someone precious to her and was desperate to fill the hole gaping in her chest—it happened in that very split second.
+Emilia stepped out to catch up to the dragonkin girl who had lost someone precious to her and was desperate to fill the hole the loss had left in her heart, and it happened in that very instant.
 
 “Mezoreiaaaaa—!!”
 
@@ -674,7 +674,7 @@ Her lips had spun that sound once before, and when it had been spun back then—
 
 Pouring white light had swept across the fortified city in a single breath, altering the very terrain.
 
-Back then, because Priscilla had been with her, Emilia and she had somehow managed to block it together. If the exact same thing happened now, could Emilia hold her own against it all by herself?
+Back then Priscilla had been with her, so the two of them had somehow managed to block it. If the exact same thing happened now, could Emilia hold her own against it all by herself?
 
 That would be very difficult. Right above the head of the anxious Emilia, however, the same thing did not happen.
 
@@ -682,6 +682,6 @@ Yet she could not rejoice that the same thing had not happened, either.
 
 Because—
 
-“—I am Mezoreia. Answering the voice of my beloved child, I shall become the wind from the heavens.”
+“—I am Mezoreia. Heeding the voice of my beloved child, I shall become the wind from the heavens.”
 
-Beating both white wings, a colossal frame clad in clouds across its massive body—the Cloud Dragon Mezoreia, summoned by Madelline Eschart, descended into the sky above the imperial capital.
+With both white wings beating and clouds wrapped around its vast body, the colossal figure—the Cloud Dragon Mezoreia, summoned by Madelline Eschart—swooped down into the sky above the imperial capital.
