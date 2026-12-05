@@ -2,15 +2,15 @@
 
 —The senility of the “Cloud Dragon” Mezoreia.
 
-That astonishing fact that had come to light had driven Emilia into a terribly difficult predicament.
+That astonishing revelation had put Emilia in an awfully tight spot.
 
-“Back with Volcanica, the goal wasn’t to defeat him, but to finish the Examinations, so I could do my best, though…”
+“With Volcanica, I wasn’t trying to beat him. I just had to finish the Examinations, so I could give it my best, but…”
 
-The scene with the “Divine Dragon” Volcanica, whom she had encountered on the first floor at the topmost tier of the Pleiades Watchtower, had been settled by touching the stone monument at the very top of the top of the tower.
+The encounter with the “Divine Dragon” Volcanica on the Pleiades Watchtower’s uppermost floor, the first floor, had ended when Emilia touched the stone monument at the very top of the tower’s top.
 
 While Emilia herself still lacked confidence as to whether that had truly been the right way to settle Volcanica’s Examinations, the Dragon who had lived since ancient times had given Emilia one of his claws as proof.
 
-And so, she had accepted that for the time being, she had been acknowledged.
+So for now, she was satisfied he’d at least acknowledged her.
 
 That said, even her battle with Volcanica had fundamentally been a one-sided defensive struggle, and partly because she had held no intention of defeating him, it had not been a proper fight at all.
 
@@ -18,13 +18,13 @@ And that situation itself remained the exact same even when her opponent changed
 
 Rather—
 
-“With no way out other than defeating him, Mezoreia leaves me at an even bigger loss—!”
+“Beating him’s the only way out, so I’m even more stuck with Mezoreia—!”
 
 As she spoke, Emilia leaped high into the air on the spot, closing in upon the white Dragon floating in midair.
 
 Swaying its long whiskers and never showing what was reflected in its white eyes, the Dragon mercilessly swung its arm at the tiny figure flying toward it, slamming its dragon claws down.
 
-It was a casual, offhand blow, yet one more than enough to make her life burst apart on impact if it connected.
+It was a casual swipe, but if it landed, it could rip the life right out of her.
 
 A Dragon’s claws were far sharper than any ordinary sword, capable of slicing Emilia’s body cleanly in two with ease.
 
@@ -32,17 +32,17 @@ A Dragon’s claws were far sharper than any ordinary sword, capable of slicing 
 
 However, Emilia evaded it by leaping once more in midair.
 
-Serving as Emilia’s foothold in midair was one of the ice soldiers that had leaped up alongside her; using both arms it raised aloft as a stepping stone, Emilia sprang higher.
+One of the ice soldiers had jumped with Emilia and served as her foothold in midair. She sprang off both of its upraised arms.
 
-Naturally, the ice soldier left behind fell prey to the Dragon’s blow and was shattered to smithereens, though.
+Of course, the ice soldier that couldn’t get away in time fell prey to the Dragon’s blow and was shattered to pieces, though.
 
 “Hiyah, yaaah!!”
 
-Holding that sacrifice in her chest, Emilia’s long leg kicked Mezoreia squarely across the face.
+With that sacrifice in her heart, Emilia swung her long leg and kicked Mezoreia square in the face.
 
-Worn upon the foot with which Emilia unleashed her kick was an armament of ice, its pointed tip enlarged into a spiky, vicious weapon.
+The foot she kicked with was fitted with ice armor, its point enlarged into a spiky, vicious weapon.
 
-Telling herself she could not pull her punch since it was a kick, she delivered an earnest kick without mercy or restraint—and that outrageously fierce blow knocked the side of the defenseless Mezoreia’s face with a resounding crack.
+How could she pull a punch when she was kicking? She put everything into the kick, holding nothing back and showing no mercy—and that outrageously savage blow caught the unguarded Mezoreia hard across the side of the face.
 
 However—
 
@@ -50,25 +50,25 @@ However—
 
 Even after being kicked squarely in the face, Mezoreia’s giant frame did not waver in the slightest.
 
-However, it seemed to have found it annoying. At the sensation of hostility prickling against her skin, Emilia swung her upper body wide to flip over in midair, borrowing the hand of another ice soldier to evade the thrust of the Dragon’s claws.
+It did seem to have annoyed him, though. Feeling his hostility prickle against her skin, Emilia swung her upper body around sharply, flipping in midair and enlisting another ice soldier’s help to dodge the thrust of the Dragon’s claws.
 
-Trailing a beat behind the shattered one, an ice soldier that had leaped even higher extended both legs from directly overhead. Matching the soles of her own boots against the soles of its ice boots, Emilia’s body was kicked straight down toward the ground.
+An ice soldier that had leaped higher a beat behind the shattered one extended both legs from directly above. Emilia pressed the soles of her boots against its icy soles, and the soldier kicked her down toward the ground.
 
-Picking up the sound of shattering ice in her eardrums, Emilia planted a hand on the white ground as she landed, looking up at the majestic figure of the cloud-clad Dragon floating unhurriedly overhead.
+With the sound of shattering ice in her ears, Emilia landed with one hand on the white ground and looked up at the majestic cloud-clad Dragon floating serenely overhead.
 
-“—I am Mezoreia. Answering the voice of my beloved child, I shall become the wind from the heavens.”
+“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”
 
 “Honestly… that’s all he ever says…!”
 
-Despite having had his own face kicked and shattering two ice soldiers with his claws, neither Mezoreia’s words nor his demeanor had changed a single bit since the moment he first descended onto the battlefield.
+He’d taken a kick to the face and shattered two ice soldiers with his claws, yet Mezoreia’s words and demeanor hadn’t changed one bit since he first descended onto the battlefield.
 
 “————”
 
 He must have regarded Emilia as an enemy.
 
-Precisely because he did, whenever Emilia drew near he swung his claws, beat his wings, and turned that unfocused white glint in his eyes toward her.
+That would explain why, whenever Emilia drew near, he swung his claws, beat his wings, and turned that unfocused white gaze on her.
 
-However, no conversation could hold together. Even searching for a way to settle things like back with Volcanica was a tall order.
+But she couldn’t get a conversation going. It was hard even to look for a way to settle things as she had with Volcanica.
 
 What looked like it might serve as a clue was—
 
@@ -76,57 +76,57 @@ What looked like it might serve as a clue was—
 
 “Shut up, mind! Don’t talk to this dragon so familiarly, mind!!”
 
-Ahead of her as she turned around, her sole ray of hope violently brushed Emilia’s outstretched hand aside.
+Emilia turned, only for her one hope to violently swat her outstretched hand away.
 
-Against the monstrous arm swung wildly even after losing her winged blade, Emilia leaped back to evade, her silver hair tossing in the wind. Chasing hard after her, the petite figure—Madelline Eschart—exhaled white breaths as she made her golden eyes gleam brightly, stomping the earth apart and brandishing arms of destruction.
+Emilia sprang backward, her silver hair flying wildly as she dodged the swing of that monstrous arm, still lashing out even with the winged blade gone. The small figure hot on her heels—Madelline Eschart—let out puffs of white breath, her golden eyes blazing as she cracked the ground underfoot and raised that ruinous arm to strike.
 
-Dodging them by the skin of her teeth, Emilia clenched her back teeth hard.
+Emilia dodged the blow at the last instant, clenching her back teeth.
 
-While her strategy of steadily dropping the temperature had fulfilled the role of keeping other people away from this battlefield where Madelline and Mezoreia were rampaging, accomplishing anything beyond that with it was difficult.
+The plan to bring the temperature down fast had kept everyone else away from the battlefield where Madelline and Mezoreia were rampaging, but it was hard to make it do any more than that.
 
 “Human, human, human…!!”
 
-With eyes dyed in madness, Madelline’s small body was wreathed in white steam. Though it looked like a matching set with Mezoreia clad in clouds, its nature was completely different.
+Madness filled Madelline’s eyes, and white steam wreathed her small body. She looked as though she matched Mezoreia in his mantle of clouds, but what surrounded her was something else.
 
 Madelline’s body temperature had risen to an outrageous degree, and the falling snow melted and vanished the instant it touched her—no, before it even touched Madelline at all.
 
-The exact same thing was happening around Mezoreia as well, meaning her *Copycat Puck* strategy was not working well against the two of them.
+The same thing was happening around Mezoreia, too. Her *Copycat Puck* strategy wasn’t working well on either of them.
 
 In that case—
 
 “Icicle Line—!”
 
-Leaving the wall of ice partitioning off the battlefield intact, Emilia shifted the direction of her cold air’s deployment. Rather than cutting short a strategy that wasn’t working to conserve her strength—
+Emilia left the wall of ice dividing the battlefield in place and changed how she directed the cold. Was she calling off a strategy that wasn’t working to save her strength? No.
 
-If the range was too wide to inflict as much effect on Madelline and Mezoreia as she had hoped—
+If the cold was spread too wide to affect Madelline and Mezoreia as much as she’d hoped…
 
 “I’ll try slamming all of this cold straight into you!”
 
-Drawing invisible white lines on all four sides around the approaching Madelline straight ahead, Emilia concentrated the cold air she had spread across the entire battlefield of the second apex into a single focal point.
+With Madelline bearing down on her from the front, Emilia drew invisible white lines on all four sides of the dragonkin and concentrated all the cold she’d spread over the second apex’s battlefield in one place.
 
-Not merely chilly or cold, true extreme cold wrapped around Madelline’s small frame, dragging the body temperature of the dragonkin—who had been turning snow into steam—straight down below freezing at a single stroke.
+This was more than a chill, more than cold. True, bitter cold enveloped Madelline’s small body and drove the temperature of the dragonkin who’d been turning snow to steam below freezing in an instant.
 
 “—Guh!?”
 
-Even Madelline had her entire body frozen stiff by that unexpected barrier of extreme cold.
+Even Madelline froze stiff from head to toe in that unexpected barrier of bitter cold.
 
-Right before her eyes, watching the wide-eyed Madelline be dyed solid white, Emilia cast aside any half-baked pity and poured all her strength into freezing her solid, even if only temporarily.
+Emilia watched Madelline’s eyes go wide and her body turn white right in front of her. Even so, she cast aside any impulse to go easy on her and put all her strength into encasing Madelline in ice, if only for a little while.
 
 “Please…!”
 
-While directing her power into freezing Madelline, what Emilia prayed for was Mezoreia’s inaction.
+As she poured her power into freezing Madelline, Emilia’s prayer was about what Mezoreia would do.
 
-If the cloud-clad “Cloud Dragon” joined in and turned this into a melee, Emilia would have no choice but to break off her attack. Yet at the edge of her vision where she glanced briefly, Mezoreia floating in the sky wore a vague, vacant expression, showing no sign of cutting into Madelline’s predicament.
+If the cloud-clad “Cloud Dragon” joined in and turned this into a melee, Emilia would have to break off her attack. But she caught a glimpse of Mezoreia floating in the sky at the edge of her vision, looking vacant and showing no sign of intervening to help Madelline.
 
 “It’s strange, but—”
 
 In this situation, having Mezoreia stay still was a huge help.
 
-When Mezoreia had appeared from the sky in answer to Madelline’s voice, Emilia had braced herself to be driven into a much more hopeless corner.
+When Mezoreia appeared from the sky at Madelline’s call, Emilia had prepared herself to be driven into an even more hopeless corner.
 
-Yet once the lid was lifted, Madelline and Mezoreia did not cooperate with each other in the slightest: while one attacked, the other rested, and once the first finished resting, the other began resting in turn, repeating over and over.
+As it turned out, Madelline and Mezoreia didn’t work together at all. While one attacked, the other rested, and as soon as the one resting was done, the other took a rest. Over and over.
 
-From Emilia’s perspective, it was a situation where she was continuing a one-on-one fight while trading off opponents in turns.
+From Emilia’s side, it was one-on-one the whole time, with a different opponent each turn.
 
 Needless to say, even so, Emilia’s stamina was steadily being whittled away, and she could not think of either Madelline or Mezoreia as an opponent who could be easily handled just because it was one-on-one.
 
@@ -134,35 +134,35 @@ Even so—
 
 “Y… you…!”
 
-“I’m sorry, Madelline. I think it would be much better to talk things over with you properly. However, if you won’t lend me an ear, right now I have no choice but to make you stay quiet!”
+“I’m sorry, Madelline. I think it’d be better to have a proper talk with you. But if you won’t hear me out, all I can do for now is make you stay still!”
 
 “Guh—!”
 
-Making her entire body creak violently, Madelline bared her sharp fangs with blazing eyes.
+Madelline’s whole body creaked violently as she bared her sharp fangs, her eyes blazing.
 
-Yet once the insides of her body were chilled all the way to the very core of her core, even for a remarkably tough and lively dragonkin, being robbed of her freedom of movement was unavoidable.
+But once the cold reached all the way inside her, to the very core of her core, even a dragonkin as tough and full of life as Madelline couldn’t help losing the ability to move.
 
 “————”
 
-Freezing blood and flesh, bone and skin all solid white alike, Emilia encased Madelline in ice.
+Emilia froze blood and flesh, bone and skin all white as she encased Madelline in ice.
 
-It was a settlement reached right before her forcefully outstretched hand could reach Emilia’s chest. Keeping both hands pointed toward Madelline, Emilia stared fixedly at the immobilized girl and exhaled a long breath.
+It was over just before the hand Madelline had thrust out could reach Emilia’s chest. Both hands still pointed at Madelline, Emilia stared at the motionless girl and let out a long breath.
 
 “That was close…”
 
-Stroking her chest in relief, Emilia lowered the corners of her brows at the girl dyed solid white.
+Relieved, Emilia looked at the girl who’d turned white, the corners of her brows drooping.
 
 Winning or losing—she could not bring herself to feel happy or frustrated over such things here. Above all, this was not over yet.
 
 “Mezoreia! You might not understand what I’m saying, but please stop fighting! If we really can’t talk things over, please go home for today!”
 
-While she had considered the possibility that Mezoreia might fly into a tremendous rage the instant Madelline was defeated, there was no movement from Mezoreia’s side, and Emilia felt a tiny bit relieved. However, unable to let that relief show on the outside, Emilia glared up at Mezoreia with a firm, resolute face.
+Emilia had thought Mezoreia might fly into a terrible rage the moment Madelline fell. He hadn’t moved, and she felt a little relieved. She couldn’t let that relief show, though. She set her face and glared up at him.
 
 Acting as though she still had plenty of strength left in reserve.
 
 To tell the honest truth, however, Emilia actually did not have much strength left in reserve at all.
 
-Although she had succeeded in encasing Madelline in ice, in order to maintain that icy prison, she had to keep chilling Madelline continuously. And she had to keep expending her power on that as well.
+She’d managed to encase Madelline in ice, but to keep her frozen she had to keep chilling her. That meant she had to keep spending her strength on it, too.
 
 Because of that, holding Madelline down while fighting Mezoreia at the same time was very difficult.
 
@@ -172,29 +172,29 @@ Therefore—
 
 “If you still intend to keep going, I have a plan of my own, you know.”
 
-Glaring up with sharp, resolute eyes, Emilia declared so to Mezoreia.—It was a lie.
+Emilia gave Mezoreia a steely glare and made her declaration.—It was a lie.
 
 Though she glared at Mezoreia with brimming confidence as she said it, having a plan was a huge fib on Emilia’s part. She hoped that if she insisted she did, perhaps Mezoreia would think Emilia was dangerous and back down.
 
-Following the example of Subaru and Otto, it was a rare bluff for Emilia.
+It was a rare bluff from Emilia, taking a page from Subaru and Otto.
 
-“—I am Mezoreia. Answering the voice of my beloved child, I shall become the wind from the heavens.”
+“—I am Mezoreia. My beloved child’s voice I heed, and I shall become the wind from the heavens.”
 
-In response to that, a low, thick voice returned that exact same answer from Mezoreia’s mouth.
+That was the answer that came back from Mezoreia in a low, full voice.
 
 Whether he could even see what stood right before his eyes or not, Emilia’s spirit nearly faltered before Mezoreia’s elusive demeanor, yet refusing to lose heart, she did not lessen the severity of her gaze.
 
 Thereupon—
 
-“—I am Mezoreia. Answering the voice of my beloved child”
+“—I am Mezoreia. My beloved child’s voice”
 
 “…Huh?”
 
-“My beloved child’s voice… the voice… answering…”
+“My beloved child’s… voice… voice, I heed…”
 
-Mezoreia’s words, which he had done nothing but repeat over and over no matter what she said to him, broke off halfway through, faltering haltingly until the continuation suddenly failed to come out altogether.
+Mezoreia had done nothing but repeat those words over and over, no matter what Emilia said. Now he broke off halfway through, stumbled over the words, and suddenly couldn’t go on.
 
-And that was not all. Having sat enthroned with unhurried majesty in the snow-falling sky, Mezoreia grimaced as though in pain and began shaking his massive head from side to side.
+And that wasn’t all. Mezoreia, who’d been sitting enthroned and serene in the snowy sky, grimaced as if in pain and began shaking his massive head from side to side.
 
 “What’s wrong all of a sudden? Does your head hurt?”
 
@@ -206,7 +206,7 @@ Directly above Emilia as she harbored that anxiety, Mezoreia’s movements abrup
 
 “————”
 
-Having shaken its head in apparent anguish, the Dragon suddenly looked down below with a quiet expression on its face. Under the gaze of those white eyes set in a visage with long whiskers, Emilia leaked a small “Ah” of breath.
+The Dragon had been shaking its head as if in pain. Suddenly it looked down, its face quiet. Under the gaze of those white eyes in that long-whiskered face, a little “Ah” escaped Emilia’s lips.
 
 Because right now, for the very first time, she felt that she had truly been *seen* by Mezoreia’s eyes.
 
@@ -214,17 +214,17 @@ In other words, that was proof that will and intelligence had taken up residence
 
 “Finally, we can talk—”
 
-“I already told you, human.”
+“I told you already, human.”
 
 “Huh?”
 
-Making that low voice echo as though the sky itself had growled, the Dragon turned its face squarely toward Emilia. Pierced by the glint of those eyes, however, Emilia stiffened her body from a shock entirely different from fear.
+The Dragon turned its face toward Emilia, its low voice rumbling as though the sky itself had growled. Its gaze pierced her, yet she went rigid with a shock that came from something else.
 
 It was not surprise at being looked at by something far mightier than herself.
 
-It was because the fierce emotion housed within that voice was the spitting image of—no, the exact same thing as—what had been directed at her until mere moments ago.
+That was because the fury in that voice seemed identical to the fury that had been directed at her mere moments ago—no, it was the very same fury.
 
-Yes, as if to substantiate the surprise of the stiffening Emilia, the Dragon continued:
+Yes, as if to confirm what had made Emilia go rigid with surprise, the Dragon went on.
 
 “This dragon has no words to speak with you, mind.”
 
@@ -232,67 +232,67 @@ Yes, as if to substantiate the surprise of the stiffening Emilia, the Dragon con
 
 Witnessing something hard to believe, Emilia involuntarily froze in her tracks.
 
-Toward that frozen Emilia, the Dragon opened its maw wide. And just like that, it simply exhaled a breath.—Turning into white light and dyeing the entire world solid white was the true essence of the “Cloud Dragon.”
+The Dragon opened its mouth toward her. All it did was breathe out.—The breath turned to white light and dyed the world white. That was the “Cloud Dragon” in its element.
 
-The terror of when unmistakable willpower inhabited the power of a Dragon rained mercilessly down upon Emilia.
+The terror of a Dragon’s power with unmistakable intent behind it rained down on Emilia without mercy.
 
 ***
 
-The influence of the battalion that had intervened in the battlefield from the west rippled out to every sector.
+The battalion had joined the fighting from the west, and its presence sent ripples through the various sectors.
 
 Needless to say, the ones who received the greatest impact from that battalion were the garrison of the fourth apex, who suffered casualties all at once after having taken virtually none up to that point, and were driven to the brink of collapse.
 
-However, even if not a direct impact, the sector that received an even greater influence from the changes before and after the Pleiades Battalion’s entry into the war could be said to be the third apex.
+Indirectly, though, you could say the third apex felt the change brought about by the Pleiades Battalion’s entry even more keenly.
 
 Originally, in order to make the “Magic Crystal Cannon”—one of the trump cards of the imperial capital Lupugana—fire to no purpose, the forces sent into the third apex had been meant to serve as sacrificial pawns.
 
-Having heard the strategy from Abel, Zikr had prepared himself to become a sacrifice as well. While a portion of their forces—the “People of Shudraq”—had escaped the line of fire of the Magic Crystal Cannon through his maneuvering, compared to the casualties that ought to have been inflicted at the third apex, even that was no more than a trivial difference.
+Abel had told Zikr the plan, and Zikr had steeled himself to be sacrificed, too. He’d arranged for some of their forces—the “People of Shudraq”—to get out of the Magic Crystal Cannon’s line of fire, but compared with the losses expected at the third apex, the difference was negligible.
 
-In any case, the fighting strength at the third apex had been expected to be lost in advance.
+In any case, the forces at the third apex had been expected to be lost from the start.
 
-The moment those forces survived without being lost, the underlying premise of Abel’s calculations—which had initially factored in a painful defeat for the insurgents there—was thrown out of order. Even so, the fact that their fighting strength remained intact could hardly be a bad thing. Immediately correcting for the miscalculation, Abel multiplied his original scheme by the actual state of affairs on the ground.
+Their survival upended the premise of Abel’s calculations, which had accounted for a painful defeat for the insurgents there. Still, having those forces left could hardly be a bad thing. He immediately corrected for the miscalculation and factored the situation on the ground into his original plan.
 
 As a result—
 
 “—So that is High Countess Serina Dracroy’s flying dragon corps.”
 
-In the midst of the melee against the dolls of stone blocks, swinging his saber, Zikr murmured atop his beloved mare Lady.
+In the thick of the melee with the stone-block dolls, Zikr murmured from the back of his beloved mount Leidi as he swung his saber.
 
-Where his round eyes were turned was toward the azure sky robbed of half its color by white and red—a clash between wings darting across a battlefield distinct from the ground below, baring their fangs at one another.
+His round eyes were on the blue vault of sky, half its color stolen by white and red—a clash of wings darting across a battlefield apart from the one below, fangs bared at one another.
 
 On one side was the flock of wild flying dragons obeying the orders of the “Flying Dragon General” Madelline Eschart, laying bare their ferocious savagery as they rampaged across the sky.
 
-And countering them was a corps of flying dragons and flying dragon riders soaring through the sky with their partners astride their wing-beating backs, sheathing the blade of their ferocity within a scabbard of mutual trust.
+Opposing them was a corps of flying dragons and their riders, the dragons beating their wings with their partners on their backs as they flew, the blade of their ferocity sheathed in a scabbard of trust.
 
 While the ones overwhelmingly superior in numbers were the wild flying dragons carrying no riders, when it came to which side was displaying greater prowess in aerial combat, it was unmistakably the flying dragon riders.
 
-Whereas the stray flying dragons surrendered themselves to their overflowing wild instincts and swung their claws and fangs with brute violence, the handling of the flying dragon riders was vivid and refined by comparison. Dodging fangs with nimble maneuvers that made one forget they were in midair, the flying dragon riders pierced the wings of the stray flying dragons with their weapons one after another, sending them plummeting from the sky.
+The wild flying dragons gave themselves over to the wild instincts welling up in them, lashing out violently with claws and fangs. The riders’ response, by comparison, was deft and polished. They dodged fangs so nimbly it was easy to forget they were in midair, piercing the wild dragons’ wings with their weapons and bringing them down one after another.
 
 “To think there is such a difference…”
 
-Even for Zikr, who was a Second General of the Empire and was acquainted with “Generals” who rode flying dragons, if anything, what fell outside his common sense was the flock of wild flying dragons led by Madelline.
+For Zikr, a Second General of the Empire who knew “Generals” who rode flying dragons, it was Madelline’s flock of wild dragons that struck him as out of the ordinary, if anything.
 
 Even so, the violence of sheer numbers was difficult to overcome, and having been thoroughly overwhelmed by that volume in the fortified city had left a deep thorn in his heart. Now, that perception was overturned once more.
 
 Witnessing with his own eyes, for better or worse, the unshakeable prowess of the Empire’s traditional *flying dragon taming*.
 
-“Now that His Excellency’s scheme has borne fruit, I too must follow through.”
+“Now that His Excellency’s plan has worked, I must follow his lead as well.”
 
 Once Abel played his hand, committing High Countess Dracroy’s flying dragon corps and weakening the air superiority of the flock of flying dragons dominating the sky, Zikr too secured the leeway to survey his surroundings.
 
-Though he had charged in at the very head of the vanguard for the sake of morale, once a battle turned into a chaotic melee, Zikr could never be called capable as an individual combatant. Issuing timely formation orders, he pressed deeper into the enemy’s bosom.
+He’d charged at the head of the vanguard to raise morale, but once a battle dissolved into a melee, Zikr could hardly be called an able fighter in his own right. He called out orders to shift formation as needed and pressed deeper into the enemy ranks.
 
-Straight toward the bosom of First General Moguro Hagane, unified with the rampart, whose menace still showed not the slightest sign of waning.
+Right into the reach of First General Moguro Hagane, who had fused with the rampart and was still every bit as dangerous.
 
 “I only hope Miss Beatrice is safe and sound…”
 
-Occupying a corner of Zikr’s thoughts as he raised his saber aloft was that dress-clad girl with pale hair worn in lavish twin drills—Beatrice, who was in all likelihood the savior of his life.
+As Zikr raised his saber, part of his mind was still on that girl in the dress, her pale hair arranged in lavish curls—Beatrice, who had most likely saved his life.
 
-The instant that “Magic Crystal Cannon” had been unleashed, in the field of vision of Zikr as he braced himself for death, he had seen the figure of a girl throwing herself out in front of the surging light and doing something to make it vanish.
+The instant that “Magic Crystal Cannon” fired, Zikr had braced himself for death. He’d seen a girl throw herself in front of the onrushing light and somehow deal with it.
 
 Small to begin with, up in the high sky Beatrice had looked no larger than a pebble. Even so, Zikr was convinced beyond a shadow of a doubt that that figure had been Beatrice.
 
-Never once mistaking a woman he had caught within his eyes—that was Zikr’s special ability.
+Once he’d set eyes on a woman, he’d never mistake her for anyone else. That was Zikr’s special ability.
 
 Therefore, Zikr could state it unequivocally: the one who had done something about the blow of the Magic Crystal Cannon was Beatrice.
 
@@ -300,53 +300,53 @@ The problem was that he was equally convinced that such a feat could hardly have
 
 “Please, be safe—!!”
 
-In his heart of hearts, he wanted to proclaim at the top of his lungs that Beatrice, who had rewritten their desperate predicament, deserved the highest medal of distinction, and appeal that her person had to be secured safely at all costs.
+What he really wanted was to proclaim at the top of his lungs that Beatrice, who had turned their desperate situation around, deserved the highest commendation, and insist that they get her to safety at any cost.
 
 Yet in the midst of battle, having been spared from dying when he ought to have died, Zikr had a duty he had to fulfill as a “General.”
 
 Therefore, the only thing Zikr could do was pray.
 
-—Praying that what little good fortune remained to him would all rain down upon that girl.
+—May what little good fortune he had left rain down, every last bit of it, upon that girl.
 
-Meanwhile, just like Zikr praying on the front lines for the safety of their benefactor, the instant that “Magic Crystal Cannon” had unnaturally vanished into thin air, Taritta too had witnessed who had accomplished it.
+Meanwhile, like Zikr, who was praying on the front lines for their benefactor’s safety, Taritta had seen who was responsible when that shot from the “Magic Crystal Cannon” vanished so unnaturally.
 
-“Fortunately, having been told to fall back allowed us to overlook the entire battlefield, though…”
+“It was lucky that being told to fall back gave us a clear view of the battlefield, though…”
 
-Rallying the insurgents who had taken a heavy blow and somehow regrouped, when Zikr had moved to launch an all-out charge at their head, he had ordered the “People of Shudraq” to provide support from the rear.
+The insurgents had taken a heavy blow and somehow regrouped. Zikr was about to lead them in an all-out charge when he ordered the “People of Shudraq” to support them from the rear.
 
-While Mizelda had naturally voiced her dissatisfaction at the decision to exclude the Shudraq from the general assault, Taritta had accepted it, figuring that since it came from Zikr, there must be a thought behind the instruction.
+Mizelda, of course, objected to leaving the Shudraq out of the general assault. Taritta accepted the order, figuring Zikr must have had a reason to give it.
 
 Little had they dreamed—
 
-“To think he tried to save us alone. The Shudraq have been sorely underestimated.”
+“To think he meant to save us, at least. The Shudraq have been sorely underestimated.”
 
 “Sister…”
 
-Looking back on the events that had unfolded, the view of Mizelda, mingling anger into her voice like that, was right on the mark.
+Looking back at what had happened, Mizelda had read the situation correctly, anger in her voice and all.
 
-The Crystal Palace of the imperial capital was originally the castle in which Abel had lived. It was hard to imagine Abel had been unaware of the “Magic Crystal Cannon” equipped within it, and that explained Zikr’s unnatural instruction completely.
+The Crystal Palace in the imperial capital was where Abel had once lived. It was hard to imagine he hadn’t known about the “Magic Crystal Cannon” housed there, and that made sense of Zikr’s strange order.
 
 In all likelihood, making the Shudraq fall back had been Zikr’s own unilateral decision.
 
-Zikr resolving to become a sacrificial pawn, and the Shudraq kept at a distance from being dragged down with him—while Mizelda called it being underestimated, that was not quite accurate either.
+Zikr had steeled himself to be sacrificed, and he’d kept the Shudraq from being dragged down with him—Mizelda might call that being underestimated, but that wasn’t quite right either.
 
 It had been a decision born of Zikr’s own brand of consideration for them.
 
 However—
 
-“—I feel the exact same way as Sister. Zikr’s consideration does not make me happy.”
+“—I feel the same as you do, Sister. I’m not pleased by Zikr’s concern.”
 
 Taritta, too, arrived at the exact same conclusion as the bellicose Mizelda.
 
-They knew of Zikr’s posture—called the “Womanizer”—of paying more than a certain measure of respect toward women, and Taritta and her people had no right to tell him how he ought to live his life.
+They knew how Zikr, the so-called “Womanizer,” made a point of showing women a good measure of respect. Taritta and the others had no right to tell him how to conduct himself.
 
 However, neither did Taritta and her people have any obligation to let anyone tell them how they ought to live as the “People of Shudraq.”
 
-Therefore, gripping her bow with fierce strength, Taritta spoke.
+So Taritta gripped her bow tight and said:
 
-“Let us deliver that complaint directly to Zikr in person.”
+“Let’s take that complaint straight to Zikr.”
 
-“Hmph, a fine answer. Leaving Zikr and Jamal to steal all the good parts like that would gall me to no end, after all.—Did you hear that, my kin!!”
+“Heh. Good answer. It would gall me to stand by and let Zikr and Jamal steal all the glory.—Did you hear that, my kin?!”
 
 Deftly planting her prosthetic leg into the earth and raising her great cleaver high, Mizelda called out to her companions.
 
@@ -354,31 +354,31 @@ Every single one of the lined-up Shudraq answered Mizelda’s words and Taritta�
 
 And just as the band of Shudraq was about to storm in high spirits onto the very front line of the battle for the third apex guarded by Moguro Hagane—
 
-“—It appears this is a group brimming with motivation.”
+“—This group certainly seems eager.”
 
 A cold, dry voice sounded behind them, making Taritta and Mizelda whip their heads around.
 
-Reflexively, Taritta nocked an arrow to her bow and also dropped her stance low on guard. That was how abrupt the newcomer’s appearance had been—someone skilled enough to make even the “People of Shudraq” heighten their vigilance to the limit.
+Taritta instantly nocked an arrow and dropped into a low guard. The newcomer had appeared that suddenly, the sort of person who could make even the “People of Shudraq” more wary.
 
-However, the vigilance of Taritta and the others melted away like ice the moment they laid eyes upon the figure of the person who had appeared.
+But Taritta and the others’ wariness melted away like ice as soon as they saw who had appeared.
 
 Treading the grass with unhurried steps and approaching from behind the band of Shudraq was a girl with pink hair swaying in the wind—and a girl wearing a familiar face, at that.
 
 —No, that was not quite accurate either. Because the owner of that face whom Taritta and the others knew, and the girl who had just appeared before them, were two different people.
 
-“—? You are turning rather strange eyes toward me. Are you wondering where I came from? If so, I merely jumped down from a flying dragon.”
+“—? You’re giving me a strange look. Wondering where I came from? I just jumped down from a flying dragon.”
 
-“N-no, what surprised us is something different from that.”
+“N-no, that isn’t what surprised us.”
 
-“In that case, what is it you mean to say?”
+“Then what is it?”
 
 “—Because your face is the spitting image of a girl we know.”
 
-Under the gazes of the Shudraq directed at her, the pink-haired girl tilted her head slightly. When Mizelda answered the girl’s question like that, she widened her pale-pink eyes ever so slightly.
+The pink-haired girl tipped her head slightly under the Shudraq’s gaze. When Mizelda answered her question, her pale-pink eyes widened a little.
 
 Then, letting out a short breath with an “I see,” she spoke.
 
-“Did you get along well with that girl who has the same face as mine?”
+“Did you get along with that girl, the one with my face?”
 
 “At the very least, we were fond of her.”
 
@@ -386,7 +386,7 @@ To the question of those pale-pink eyes, Mizelda nodded solemnly in reply.
 
 Though she had said “we” as a representative of them all, Taritta had no objection to that whatsoever. Moreover, every last one of the Shudraq had a good idea of the true identity of the girl standing before their eyes.
 
-Because Natsuki Subaru had told them.—That she had an older twin sister.
+They’d been told. By Natsuki Subaru.—She had an older twin sister.
 
 After murmuring “I see” a second time in the exact same way, that older twin sister wearing the exact same face as the girl Taritta and the others knew spoke:
 
@@ -396,61 +396,61 @@ As she spoke and stepped forward, a path opened up for her—for Ram—and appro
 
 Gazed at by those pale-pink eyes, Taritta nodded.
 
-“Yes, I hope so too. Do you know the situation?”
+“Yes, I hope so. The situation?”
 
-“I have a general grasp of it. Including the fact that there is not a single cowardly woman shrinking back here right now.”
+“I have the gist. I can see there isn’t a woman here who’s shrinking from the fight.”
 
-Surveying the faces of the Shudraq in a sweeping glance, Ram declared quietly.
+Ram spoke quietly, sweeping her gaze over the faces of the Shudraq.
 
 She had seen right through why the “People of Shudraq” had been placed at a distance from the battle for the third apex unfolding up ahead.
 
 Having seen through it, and fully aware that such consideration lay behind it, she spoke:
 
-“Men will go on and on saying things like, ‘I am wooooorried for your safety,’ or ‘Do stay back for meeee,’ but let us teach them a lesson.—That it is none of their business.”
+“Men go on with their ‘I’m woooorried about you’ and ‘Do stand baaack for me,’ but let’s teach them a lesson.—It’s none of their business.”
 
 “I agree completely.”
 
-Beside Ram as she declared so with her wand gripped in hand, Taritta nodded deeply in turn.
+As Ram finished, her wand in hand, Taritta gave another deep nod beside her.
 
-Consideration, concern, and solicitude alike were all unwelcome favors to the Shudraq standing upon a battlefield. Rather, they had to teach the men what happened when they left the Shudraq out.
+Consideration, thoughtfulness and concern were all unwelcome favors to the Shudraq on the battlefield. The men needed to be shown what the Shudraq they’d left out were made of.
 
 When Ram, whose words had carried quite a bit of personal feeling behind them, faced forward, Taritta too turned to face the same direction. Thereupon, lined up on the opposite side with Ram between them, Mizelda wore a wild grin.
 
 And then—
 
-“Though this is the first time we meet, I am convinced.—Just like Rem, you too are a warrior.”
+“First time we’ve met, and I’m sure of it.—You’re a warrior, just like Rem.”
 
 ***
 
-With a heavy *thud* that reverberated straight to his core, a lead weight was hooked onto his internal organs.
+A heavy *thud* shook him to his core, as if someone had hooked a weight onto his innards.
 
-Repeated once, twice, three times, four times, that extraordinary sensation felt as though shackles were multiplying across his body.
+That unnatural sensation came once, twice, three times, four. It felt as though more shackles were being clapped on him each time.
 
 Handcuffs, leg irons, things hindering his movements raining down upon him one after another—surrendering to a violent impulse, he tried to shake them off and trample right over them.
 
 However—
 
-“Your approach is way too straightforward, y’know. That might’ve worked fine against Cufman, sure, but I don’t play along head-on on the other fella’s home turf.”
+“You’re way too straightforward about it, y’know. Maybe that was enough to do as you pleased with Kafma, but I ain’t about to go head-on with a fella on his own terms.”
 
-“Kah—”
+“Kah.”
 
 Out ahead of his five outstretched fingers, the face of the old man sinking into the ground vanished, leaving only a jeer behind.
 
-Immediately after widening his eyes, sensing a presence behind him, he drove a thunderous backfist straight back. While tremendous resistance pulverized the target’s spine, the sensation rebounding into his fist told him it was something other than the old man.
+His eyes went wide. Sensing something behind him a moment later, he drove a crushing backfist into it. He felt the tremendous impact of the blow as it pulverized his target’s spine, but the shock that traveled back into his fist told him it wasn’t the old man.
 
 Looking closely, it was one of the corpses lying on the battlefield that the old man had hurled up from the ground into which he had sunk. By the time he realized he had fallen hook, line, and sinker into a trap, it was already too late.
 
 “See there, fallin’ for it all over again.”
 
-His shoulder, on a body twisted around by his own backfist, was tapped from behind. Namely, the eerie old man—Olbart—had not moved from the underground spot where he had dived, having simply hopped straight back up on the spot.
+The backfist had spun him around, and someone tapped his shoulder from behind. So the eerie old man—Olbart—had simply jumped back up from the very spot where he’d gone underground.
 
-Lightly touching his shoulder, the petite old man flashed his neat row of teeth and slipped backward out of reach.
+The diminutive old man touched his shoulder with a deft motion, flashed his even teeth, and slipped back out of reach.
 
 He had only been touched. Neither punched nor slashed. Had the old man just been playing around? Mocking him?—No, Olbart would never do something devoid of meaning. There had to be a meaning, a meaning, a meaning, a meaning—
 
 “—Gzaaah!?”
 
-The instant his thoughts grew white-hot, a heat surpassing them erupted upon the right shoulder that had been touched.
+The moment his thoughts went white-hot, a still fiercer heat flared in his right shoulder, where he’d been touched.
 
 Looking down, Olbart’s handprint had risen up in a thick, bright red stain upon the shoulder he had touched. Oozing blood and spurting smoke, the handprint sought to scorch through skin, flesh, and bone alike.
 
@@ -458,11 +458,11 @@ Judging it to be poison, he did not hesitate for a split second.
 
 Opening his jaws wide, Garfiel sank his fangs straight into his own shoulder where that red handprint was carved, biting and tearing away the poison eating into him together with the flesh of his shoulder. The taste of his own poison-tainted blood and flesh was foul beyond words, and the bone grazed by his fangs sent out a ferocious jolt of pain.
 
-Yet even that pain lasted only an instant. The deeply gouged wound on his shoulder spurted steam of blood, and flesh swelling up with tremendous momentum began repairing the wound—
+Even that pain lasted only an instant. Bloody vapor jetted from the deep gouge in his shoulder, and the flesh swelled up at a staggering rate to close the wound—
 
 “That was the best move you could’ve made, sure, but talk about reckless, y’know.”
 
-Exhaling a heavy breath, Garfiel’s snout took a direct hit from Olbart’s kick dead-on from the front.
+As Garfiel let out a heavy breath, Olbart’s kick came head-on and caught him square in the snout.
 
 Having his neck snapped upward by leg strength unthinkable for a diminutive old man and his nose broken with a crunch, Garfiel lurched violently backward and was blown flying through the air. Tumbling head over heels across the rough earth just like that, he flipped over and sprawled out flat on his back with arms and legs spread wide.
 
@@ -470,33 +470,33 @@ Had it not been for Garfiel’s robust neck, it was a kick that might well have 
 
 Yet his head and torso remained connected. Slowly lifting a hand and placing it against his broken nose, he snapped it back into place in a single breath. A hard crack echoed out, clearing the passage for his nosebleed.
 
-“…Good grief, bein’ hard to kill is a weapon all on its own, ain’t it? Not talkin’ in the sentimental sense, mind, I mean in the physical sense. You’re way too much of a pain in the neck, youngster.”
+“…Good grief. Bein’ hard to kill is a weapon all by itself, ain’t it? I’m talkin’ about your body here, not anybody’s feelings. You’re way too much trouble, you know that?”
 
 Gazing down at that painful sight, Olbart sighed in exasperation.
 
-Waving his left hand loosely in the air, just how many times did this make that this eerie old man had dealt a merciless attack to Garfiel?
+Olbart gave a loose wave of his left hand. How many times had the eerie old man dealt Garfiel a merciless blow by now?
 
 At the very least, it was a count that the fingers on the remaining hand of the one-armed old man were not enough to tally.
 
 “—Shut the hell up, old man. I ain’t done yet.”
 
-Spurting thick steam of blood from his shoulder, Garfiel slowly rose back to his feet.
+Garfiel slowly stood up again, bloody vapor jetting from his shoulder.
 
-Countless wounds were carved across his bare upper body, and he was clashing with one of the strongest in the Empire before the lingering heat of his fierce battle with Cufman Iluluks had even cooled, yet there was not a shadow of a cloud over his fighting spirit.
+Countless wounds marked his bare upper body. He was already clashing with one of the strongest fighters in the Empire while the heat of his fierce battle with Kafma Irulux still lingered, yet his fighting spirit hadn’t dimmed in the slightest.
 
-Measured against the way of the Empire, it was a bravery that many officers and soldiers would hail as splendid and admirable, yet regrettably, the eerie old man facing him was utterly divorced from such warrior values through and through.
+Even by imperial standards, plenty of officers and soldiers would have hailed such courage as splendid, worthy of admiration. Unfortunately, the eerie old man he was up against had absolutely nothing to do with such warrior values.
 
-With a look in his eyes utterly devoid of praise, Olbart shrugged his shoulders.
+With a look that had absolutely nothing to do with admiration, Olbart shrugged.
 
-“Can’t really afford to keep messin’ around with just you forever, y’know. Seems like things are gettin’ mighty dicey over by the wall I left behind. Sounds like some troublesome fellas have popped up over there, so things’ll get bad if I don’t head back.”
+“Can’t keep fussin’ over you alone for too long, y’know. Seems like things are gettin’ dicey over by that wall I came through. Looks like a troublesome bunch has turned up. I’d better get back before it gets ugly.”
 
-“Troublesome fellas, you say…?”
+“A troublesome bunch, huh…?”
 
-“Prick up your ears and you oughta hear ‘em too, right? Don’t tell me your hearing’s worse than an old geezer like me?”
+“Prick up your ears and you oughta hear ’em too, right? Don’t tell me your hearing’s worse than mine, old geezer that I am?”
 
-Told so by Olbart as the old man cupped a hand to his ear, Garfiel realized how narrow his own field of vision had grown. Galling though it was, when he strained his ears, he understood the true nature of what Olbart was talking about.
+Olbart cupped a hand to his ear, and Garfiel realized how narrow his own focus had become. Galling as it was, he listened hard and realized what Olbart had been hearing.
 
-Unmistakably, the footsteps of a multitude—and a multitude concealing extraordinary power, at that—were shaking the earth, transmitting through both his eardrums and the soles of his feet as they sought to repaint the atmosphere of this battlefield.
+Sure enough, the tread of a great many people, a great many who harbored power far beyond the ordinary, was shaking the earth, on the verge of changing the very atmosphere of the battlefield. Garfiel could hear it and feel it through the soles of his feet.
 
 “Wait, are you serious? Leaving yourself wide open in front of me is way too gutsy, ain’t it?”
 
@@ -506,7 +506,7 @@ A thunderous roar and red light spread out accompanied by scorching heat, displa
 
 “That oughta do a little—”
 
-It happened immediately after Olbart narrowed his eyes at the burning flames.
+It happened just after Olbart peered into the flames.
 
 “Gah, aaaaaahhh—!!”
 
@@ -514,31 +514,31 @@ The instant he was swallowed up by the explosive flames, Garfiel charged straigh
 
 He had figured that if he showed an opening, Olbart would make a move. While he had not known what the old man would spring on him, he had won the gamble.
 
-Toward Olbart, who had had his own attack turned into a smokescreen against him, both of Garfiel’s arms closed in—
+Olbart’s own attack had screened Garfiel from view, and now both of Garfiel’s arms were closing in on him—
 
 “Still green, youngster.”
 
-Both outstretched arms were crushed out of shape, and the jaw of the wide-eyed Garfiel was kicked straight upward from directly below. The foot of the leaping Olbart stomped squarely onto that knocked-upward face.
+Garfiel’s outstretched arms buckled, his eyes bulged, and a kick from directly beneath sent his jaw snapping upward. Olbart jumped and planted a foot on Garfiel’s upturned face.
 
 Standing on one foot atop Garfiel’s upturned face, keeping that exact posture, the eerie old man gazed out into the distance as though making sport of him.
 
-“Once the soldiers Cufman pulled back come out, they oughta be plenty to guard this spot. …So long as you’re out of the picture, nobody’s gonna break through here anyway.”
+“Once the soldiers Kafma pulled back come out, they oughta be enough to hold this spot. …So long as you’re out of the picture, I don’t see anyone gettin’ through here.”
 
-That was a declaration of intent that Olbart had lost any intention of continuing this fight in person.
+Olbart was making it clear he had no intention of carrying on with this fight.
 
-His eyes bloodshot, Garfiel swung up both arms—broken at the elbows—trying to crush Olbart’s diminutive frame standing atop his face. Yet leaping at the last fraction of a second, Olbart dodged both arms, and as the eerie old man flipped in midair, his trailing right sleeve flashed.
+His eyes bloodshot, Garfiel swung both arms up, broken at the elbows as they were, to crush the diminutive Olbart standing on his face. Olbart leaped at the last instant, dodging both arms. As the eerie old man flipped in midair, his trailing right sleeve flashed.
 
 “Even someone like you is gonna die if your head goes flyin’, right?”
 
-A cold death sentence—feeling a chill stroke down his spine at the sensation of it closing in as a bare blade, Garfiel poured strength into the muscles of his neck while trying to leap away from the spot—
+A cold death sentence seemed to close in on him in the form of a naked blade, brushing a chill down his spine. He tensed the muscles in his neck even as he tried to spring away—
 
 “—Your chest.”
 
 In a split second, guided by the voice that reached his ears, he brought both fists together before his chest without thinking.
 
-A raspy voice groaned a faint “Nuh” in an unbroken chain with the destructive sound of shattering steel.
+A faint, raspy “Ngh” and the crack of shattering steel came one right after the other.
 
-What the fists brought together before his chest had shattered was a thrust-out blade—Olbart’s lunge unleashed straight ahead of Garfiel to pierce his heart, a hidden blade serving in place of his missing right arm.
+The fists he’d brought together in front of his chest had shattered a blade thrust straight at him—Olbart had aimed for his heart with the hidden blade that took the place of his missing right arm.
 
 With the tip of that blade buried shallowly in his chest, Garfiel’s body skidded backward.
 
@@ -550,13 +550,13 @@ Even knowing that full well—
 
 “…Son of a bitch.”
 
-“Oh my, cursing at me is rather unexpeeeeected. I had thought I would at least hear a word of gratitude.”
+“Oh my, I do take offeeeense at being cursed at. I had thought I’d hear a word of thanks at the very least.”
 
 As Garfiel clicked his tongue, his back was supported by someone standing right behind him.
 
-Leaning his weight back onto him out of spite, the sensation of a wry smile came through from the hand of the person supporting him. Finding that even more infuriating, Garfiel wrinkled his snout.
+Garfiel went ahead and leaned his weight back on him out of spite. Through the hand supporting him he could practically feel the man’s wry smile. That rankled even more, and Garfiel wrinkled his snout.
 
-While Garfiel was generally not very good at hating people, the Olbart before his eyes belonged to the category of people he hated. Yet the person he hated most of all was, without a doubt, this man standing behind his back.
+Garfiel had a hard time hating people in general, but Olbart, right there in front of him, was the kind he hated. And the one he hated most of all was without a doubt the man behind him.
 
 Sandwiched front and back between people he hated—for Garfiel, it was the worst possible situation.
 
@@ -570,45 +570,45 @@ Poked right where it hurt, Garfiel’s throat let out a weak groan.
 
 At Garfiel’s reaction, the man behind him let out a dry chuckle. Toward Garfiel and his companion exchanging words like that, Olbart, whose hidden blade had been shattered, spoke from a short distance away.
 
-“Just so you know, I already told everyone that anyone who crosses that line on the ground over there loses their life, y’hear?”
+“Just so you know, I said anyone who comes to this side of that line on the ground is dead, y’hear?”
 
-“My apologies for that, old sir. I failed to hear that particular warning of yours. After all, I came from the sky.”
+“My apologies, venerable sir. I didn’t hear that warning of yours. You see, I came from the sky.”
 
 “From the sky, huh.”
 
 Glancing briefly up at the sky, Olbart closed one eye.
 
-Even that listless-looking posture was nothing more than part of the bag of tricks this eerie old man used to wrap opponents around his finger. Restraining himself from carelessly bolting forward, Garfiel exhaled a breath.
+Even that seemingly listless pose was just another trick the eerie old man used to make his opponents dance to his tune. Garfiel stopped himself from rushing in without thinking and exhaled.
 
 Pulling out the tip of the blade stuck in his chest and closing up the wound, he spoke.
 
-“The fact that you’re here means…”
+“So with ya here, that means…”
 
 “Ram is on another battlefield. Even when I told her to stay back, she refused to listen.”
 
-“…Well, duh. And the fact that you went out of your way to show your face out here means—”
+“…Damn right she wouldn’t. But if you went outta your way to show up here, that means…”
 
-“Needless to say, I intend to be of some use myself. Fortunately, perhaps—”
+“Of course I intend to make myself at least a little useful. I suppose that’s fortunate.”
 
-Speaking so as he lined up beside him rather than behind him, staring fixedly alongside Garfiel at the troublesome “Wicked Elder,” was a man baring an unfamiliar bare face rather than his familiar painted one—Roswaal L. Mathers, keeping his true identity concealed as he closed one eye, leaving his blue eye open.
+As he spoke, the man moved from behind Garfiel to stand at his side and stare down the troublesome “Wicked Elder” with him. In place of the familiar painted face was an unfamiliar face bare of makeup—Roswaal L. Mathers. With his identity still concealed, he closed one eye, leaving the blue one open.
 
-“—Because I too have fought *shinobi* to the death once before.”
+“—Because I’ve fought *shinobi* to the death before, too.”
 
-Deepening a smile every bit as vicious as the enemy’s, he declared so.
+His smile deepened, every bit as wicked as his enemy’s, as he made that declaration.
 
 ***
 
-—The instant the light inhabited by willpower was unleashed, Emilia envisioned her own *death*.
+—The instant that light, a Dragon’s power with a will behind it, was unleashed, Emilia saw a vision of her own *death*.
 
 Strong-willed, she knew she must never lose hope under any circumstances.
 
-For Emilia, who was putting strength into her belly with that resolve, it came as a profound shock.
+Emilia had tightened her stomach with that very resolve, so the vision came as a shock.
 
 “—Ah.”
 
 Inside her head, a tiny Emilia was screaming that she had to move right this second.
 
-Yet whether to move right or left, her body refused to react. Even though normally she moved before even thinking about it, right now she could not do that.
+Right or left? Her body wouldn’t respond either way. Usually she moved without thinking, but this time she couldn’t.
 
 The reason was that her heart—distinct from her head—had sensed in a split second that there was nowhere to escape to the right or the left, nor to the front or the back.
 
@@ -618,17 +618,17 @@ Therefore, rather than running away, Emilia chose to block—no, to parry it asi
 
 Creating a thick wall of ice in front of herself, she tilted it at an angle to make the light slide up over it. Not thinking about whether she could or could not do it, but resolving that she *had* to do it.
 
-When the Dragon’s breath had been unleashed from the sky of Guaral, Emilia had reflexively chosen the exact same defense. Back then, however, Priscilla had been with her, and because Priscilla had sliced apart the light Emilia had weakened even slightly with the red treasured sword in her hand, they had managed to pull through.
+Emilia had instinctively chosen the same defense when the Dragon’s breath came down from the skies over Guaral. But she’d had Priscilla there to help her then. Emilia had weakened the light a little, and Priscilla had cut it away with the red treasured sword in her hand. That was how they’d managed to pull through.
 
 This time, Priscilla was not here. Emilia was all alone.
 
 She did not know whether she could pull off the exact same thing. Even so, she had to do the exact same thing.
 
-“Both me, and the people behind me—”
+“Me, and the people behind me, too—”
 
-It was obvious at a single glance that the unleashed light carried far too much destructive power to merely blow Emilia alone away.
+One look at that light was enough to tell her it had far more power than it would take to blow her away alone.
 
-Moments ago, a similar light had been unleashed off in the distance, and this was much the same as that. Surely, the light would sweep across the battlefield and ruin everything in its path.
+A light like it had been unleashed in the distance a moment ago. This was much the same. It would surely sweep across the battlefield and ruin everything.
 
 Therefore—
 
@@ -638,13 +638,13 @@ Bracing her legs and creating a wall of ice in front of her body, she gripped an
 
 The reason she created a sword of ice was that Priscilla had sliced the breath apart with her treasured sword. While this ice sword did not possess the same power as that treasured sword, it was for good luck.
 
-And that braced stance into which Emilia poured her everything—
+And there she stood, braced with everything she had—
 
 “Disappear, mind, human—”
 
 The breath was unleashed, white light rained down, and it closed in upon Emilia.
 
-That the voice had been uttered from Mezoreia’s throat, and the true identity of the wrath housed within the eyes directed at her—for this single instant, she put all of that out of her mind. Putting it out of her mind, she braced herself.
+The fact that the voice came from Mezoreia’s throat, the identity behind the rage in the eyes fixed on her—for this one instant she forgot all of it. She forgot, and braced herself.
 
 And at the very instant the breath annihilated the wall of ice and moved to swallow Emilia whole as well—
 
@@ -652,15 +652,15 @@ And at the very instant the breath annihilated the wall of ice and moved to swal
 
 Trying to meet the light with her ice sword, Emilia widened her eyes.
 
-Rather than catching Emilia squarely, the unleashed light veered slightly off to the side by a hair’s breadth. Even so, an immense shockwave erupted, nearly tearing Emilia’s silver hair and garments to shreds.
+The light that had been unleashed was about to catch Emilia—or it would have, if it hadn’t veered just a hair to one side. Even so, an immense shock wave almost tore her silver hair and clothes to shreds.
 
 Bracing her legs and enduring the blast, Emilia looked up at Mezoreia to see what had happened.
 
 Having unleashed its breath, Mezoreia’s head was tilted diagonally upward.
 
-It was not that the Dragon had had second thoughts at the last moment. The direction of its neck had been forcibly wrenched aside.—By the impact of a weapon that had slammed into its face from the side: the winged blade.
+The Dragon hadn’t thought better of it at the last instant. Its head had been wrenched aside.—The impact had come from a weapon that slammed into its face from the side, the winged blade.
 
-“That should be the one I threw way over there earlier…”
+“That should be the one I threw way over there…”
 
 It was Madelline’s favored weapon, the winged blade that Emilia had tried to throw back at her only to accidentally hurl far off into the distance.
 
@@ -668,42 +668,42 @@ And now it had slammed squarely into Mezoreia’s face. Thinking “No way,” E
 
 “Don’t tell me the one I threw earlier only just now came back?”
 
-“Hahahaha! Now that is a wonderfully dreamy and splendid imagination you’ve got there! Regrettably, however, that isn’t it! Since it was sticking out of the ground over there, I simply kicked it flying over here!”
+“Hahahahaha! What a wonderful guess, so full of imagination! A shame it’s wrong! It was stuck in the ground over there, so I just kicked it over here!”
 
 “Kyaaah!?”
 
-Having imagined a miraculous coincidence, Emilia was thoroughly startled by that cheerful, fast-talking voice right beside her.
+Emilia had imagined a miraculous coincidence, and the breezy voice gave her a terrible start.
 
 Hurriedly turning around, Emilia saw the owner of the voice crouching right beside her, staring intently at the ice sword held in Emilia’s hand.
 
-“This is quite a beautifully crafted piece, truly splendid! I always figure that if I’m going to carry a blade around anyway, I want a suitably famous sword, and going by looks alone, I’d almost want to line this one up as a candidate!”
+“My, this is beautifully made! Splendid work. If I’m going to carry a sword, I figure it ought to be a renowned blade worthy of me. On looks alone, I’d be tempted to put this one in the running!”
 
 “Um, thank you?”
 
-“No, no, if we’re saying that, let me be the one to say thank you instead!”
+“No, no, if anyone ought to say thank you, let it be me!”
 
 Never expecting to be complimented in a situation like this, Emilia had reflexively said thank you, and the owner of the voice—a boy with blue hair tied back behind his head—laughed brightly.
 
 Straightening his bent knees, he stood up on the spot.
 
-“White and red lights dividing the blue sky in two! Wondering which way I ought to head as I rushed over, what awaited me here were a massive Dragon and a beautiful lady! As expected of me! Don’t you think my luck of the draw is way too strong!?”
+“White and red light splitting the blue sky! I was torn over which way to go, but I rushed over, and what should be waiting for me but a great big Dragon and a beautiful lady! That’s me for you! Wouldn’t you say my luck is way too strong?!”
 
 “Um?”
 
-“Don’t you think it’s way too strong!?”
+“Wouldn’t you say it’s way too strong?!”
 
-Asked a second time by sparkling eyes, Emilia was made to feel that she had to give an answer, and replied, “I think it’s reaaally strong.”
+He asked again, eyes sparkling, and Emilia felt she had to answer. “I think it’s reaaally strong,” she said.
 
-At Emilia’s answer, the boy deepened his grin in complete satisfaction.
+At Emilia’s answer, the boy grinned even wider, looking pleased.
 
 “Right!?”
 
 And with that, from beside Emilia, he took a single step forward into the “Cloud Dragon’s” field of vision.
 
-Moving to stop him because it was dangerous, Emilia hesitated over the words. An overwhelming sense of pressure. Yet it did not come from the colossal Dragon—it came from the small back standing right in front of her.
+Emilia was about to warn him that it was dangerous, then hesitated. A sense of pressure. That wasn’t coming from the colossal Dragon. It was coming from the small back right in front of her.
 
 Brought forth by that incongruously cheerful boy—
 
-“The grand stage has finally come around! Step right up and behold, ladies and gentlemen! The grand spotlight of the ‘Blue Lightning’ Cecilus Segmunt—blinking is strictly prohibited, and if you miss it, you’ll regret it for the rest of your life—!!”
+“At last, my turn on the grand stage! Step right up and behold, ladies and gentlemen! It’s the ‘Blue Lightning’ Cecilus Segmunt’s moment in the spotlight. No blinking allowed! Miss it and you’ll regret it for the rest of your life—!!”
 
-Not backing down a single step even before a transcendent Dragon, the boy—Cecilus Segmunt—proclaimed so with majestic, ear-splitting fanfare.
+Facing a transcendent Dragon without giving an inch, the boy—Cecilus Segmunt—made his declaration, majestic and obnoxiously loud.

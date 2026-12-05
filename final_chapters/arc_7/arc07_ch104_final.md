@@ -1,10 +1,10 @@
-# Chapter 104 — Chaos at the Apexes (Part 1)
+# Chapter 104 — Chaos at the Summit (Part 1)
 
-—At the sound of the Great Disaster, Abel narrowed his black eyes behind his *oni* mask.
+—The Great Disaster. At the sound of those words, Abel narrowed his black eyes behind his *oni* mask.
 
-The expression of the man who had spoken those words, Ubilluk, brimmed with a gentle smile that revealed nothing of the depths of his heart.
+Ubilluk, the very man who had spoken those words, wore a gentle smile that revealed nothing of what lay deep in his heart.
 
-He was a mild-mannered, affable man who treated everyone without distinction. That posture and way of being had not changed since the very first time he had appeared before Abel.
+He was a mild-mannered, affable man who treated everyone without distinction. That attitude and way of carrying himself had not changed since the very first time he had appeared before Abel.
 
 Not one bit since the time he had shown up in the audience chamber without a shred of deference or a single collaborator.
 
@@ -14,11 +14,11 @@ Almost as though—
 
 “—Even facing me here like this is nothing more to you than an event you foresaw long ago?”
 
-“Oh my, no, no. That would be giving me far too much credit. Myself, I am reeeally not that grand an existence, I tell you.”
+“Oh my, no, no. That would be giving me far too much credit. Myself, I am reeeally not that important, I tell you.”
 
 “If you can mouth nothing but drivel, I will not hesitate to slice out that tongue of yours.”
 
-“Goodness gracious, how terrifying, how terrifying. As ever, you make my stomach twist right up in knots.”
+“Oh deaar, how terrifying, how terrifying. As ever, you make my stomach twist right up in knots.”
 
 Shrugging his slender shoulders, Ubilluk played innocent without a shred of tension. When Abel snorted at that attitude, Serina, standing beside him, murmured, “I do not understand.”
 
@@ -26,13 +26,13 @@ Looking back and forth between Ubilluk, who held both hands raised, and Abel in 
 
 “That is a familiar face. That one is the *Stargazer* who comes and goes from the Crystal Palace… one of the jesters His Excellency the Emperor keeps by his side, no doubt. Are you acquainted with him?”
 
-“Regrettably, yes.”
+“Yes, intolerable as that is.”
 
-“Hmm. …I had no intention of making waves until the matter was settled, yet perhaps I ought to press you for answers here? Just who is the person hiding their true face behind that *oni* mask of yours?”
+“Hmm. …I had no intention of making waves until the matter was settled, yet perhaps I ought to press you for answers here? Just who are you, beneath that *oni* mask that hides your real face?”
 
-Harboring an intelligent gleam in her long, narrow eyes, Serina voiced her doubts regarding Abel’s identity.
+An intelligent gleam in her long, narrow eyes, Serina wondered who Abel really was.
 
-Naturally, she must have held major questions on that point from the start. In this great civil war shaking the Empire, the figure who had smoothly settled into the seat of commander of the rebel army—including the fact that he hid his bare face—was a close match for Ubilluk when it came to having an inscrutable mind.
+Surely she had wondered a great deal about that from the start. This man had landed so neatly in command of the rebels in the great civil war shaking the Empire—and with even his face concealed, he was probably every bit as hard to read as Ubilluk.
 
 However—
 
@@ -44,25 +44,25 @@ However—
 
 “Oh? Advice for me, is it?”
 
-Slowly, at Abel’s words, Serina’s eyes narrowed bellicosely.
+At Abel’s words, Serina’s eyes slowly narrowed, her look turning combative.
 
-With that fierce posture, the one who made the moniker of the Scorching Lord her own was Serina Dracroy—she stood here today precisely because she had burned away every last piece of insult and mockery ever flung her way.
+With that fierceness, Serina Dracroy made the name Scorching Lord her own—she stood here today precisely because she had burned away every last insult and taunt ever flung her way.
 
 Abel’s reply carried more than enough heat to clash squarely with her creed.
 
-“Wait, wait, waaait a second! Let us calm down! What is with the atmosphere getting so prickly when all I did was show my face like this?!”
+“Wait, wait, waaait! Let us calm down! What is with the atmosphere getting so prickly when all I did was show my face like this?!”
 
 “If you simply watch in silence, you might become the hero of the hour in this battle without lifting a finger.”
 
-“Myself, I reeeally do not wish for anything of the sort, you see. Having either of the two of you, or both of you, fall right here—and with me as the trigger, at that—would be waaay more than I could bear.”
+“Myself, I have no wish for anything of the sort, you see. Having either of the two of you, or both of you, fall right here—and with me as the trigger, at that—would be waaay more than I could bear.”
 
 “—I do not understand.”
 
-Stretching his hands out toward the two as the mood between them grew explosive, Ubilluk injected a relatively hurried note into his voice. At Ubilluk’s reaction, Serina returned once more to the same question.
+Stretching his hands out toward the two as things grew hostile between them, Ubilluk sounded more hurried than usual. At Ubilluk’s reaction, Serina returned once more to the same question.
 
 Toying with the hilt of the sword at her waist, she closed one eye.
 
-“If you are an attendant serving at the side of His Excellency Emperor Vincent Vollachia, then your proper duty should be to attack me and this man who command the rebels. Left alone, this man would have died. Would that not be a welcome outcome for you?”
+“If you have the high honor of attending His Excellency Emperor Vincent Vollachia, then surely your duty is to attack the two of us as commanders of the rebels. Left alone, this man would have died. Would that not be a welcome outcome for you?”
 
 “Do not kill me off on your own whim. There is also a path where you are the one who dies.”
 
@@ -70,15 +70,15 @@ Toying with the hilt of the sword at her waist, she closed one eye.
 
 “————”
 
-Seeing Serina insist on steering the conversation herself, Abel refrained from interjecting for the moment. When Serina looked back at Ubilluk anew, he put on a blank, wide-eyed look.
+Seeing Serina insist on steering the conversation herself, Abel refrained from interjecting for the moment. When Serina looked back at Ubilluk anew, his expression went blank and wide-eyed, and he said,
 
-“Necessary though it may be, watching from the sidelines made for a raaather fascinating and flavorful scene. Whoa, whoa, please do not make such a scary face. Myself, I am completely unarmed, you know.”
+“Necessary though it may have been, from the sidelines it was a raaather fascinating scene with a great deal to savor. Whoa, whoa, please do not make such a scary face. Myself, I am completely unarmed, you know.”
 
 “Being unarmed is no reason for me to drop my guard. Give me a reason to take my hand off my sword hilt, and quickly. As you surely know, I do not hesitate to cut down even an unresisting opponent.”
 
 “—You cannot cut me down. Not you.”
 
-Gradually hardening her tone until her final words became an outright threat, Serina was flatly denied in a single phrase by Ubilluk, who had worn a thoroughly troubled look until an instant before.
+Serina’s tone had grown steadily harder until her words had become an outright threat. Ubilluk, who had looked thoroughly troubled until an instant before, denied it with just one phrase.
 
 At the moment he spoke those words, all color drained from Ubilluk’s expression.
 
@@ -100,31 +100,31 @@ An utter lack of substance, as though she were not facing anyone at all despite 
 
 Never changing toward anyone meant never knowing whose wrath he might incur.
 
-Stranger to tact or flexibility, Ubilluk had stepped on countless toes in this Vollachia Empire, provoking the anger of numerous people and at times having blades turned against him.
+With no idea how to adapt to the occasion, Ubilluk had struck many a nerve in this Vollachia Empire, provoking the anger of numerous people and at times having blades turned against him.
 
 And yet, the reason Ubilluk had survived up to today was—
 
 “It is the will of the stars, you see. ‘Oh, Ubilluk… it is still too early, faaar too early for you to die,’ they say.”
 
-Pressing his hands together before his chest, Ubilluk’s flippant phrasing made Serina’s cheeks stiffen.
+Ubilluk pressed his hands together before his chest, and his flippant words made Serina’s cheeks tense.
 
-Whether that was fact or fiction was pointless to put on the table for debate. In fact, Ubilluk’s appearance here—no, from the very first time he had appeared in the Crystal Palace, it had been that way.
+There was no point debating whether that was true. In fact, Ubilluk had appeared here—no, it had been that way ever since he first appeared in the Crystal Palace.
 
 Ubilluk would not die.
 
-Almost as if to declare that his life was placed under the protection of, and guaranteed by, the stars of which he spoke—the *Spectators* who mocked this entire world.
+Almost as if to say that his life was sheltered and guaranteed by the stars he spoke of—the *Spectators* who mocked this entire world.
 
 “————”
 
-In his heart as he thought that, feeling the assertion of the heat he had tamped down, Abel exhaled.
+As Abel thought this, he felt the heat he had tamped down assert itself, and exhaled.
 
 Abel’s personal thoughts regarding Ubilluk and other *Stargazers* were a trivial matter. What mattered was that Ubilluk had appeared before Abel’s eyes like this.
 
-The reason this jester, who tangled the *stars* into every conceivable situation, had appeared before Abel was—
+The reason this jester, who worked the *stars* into every situation, had appeared before Abel was—
 
-“The stage from which you once stepped down—though ‘were dragged down’ might be more accurate—do you have any intention of climbing back up onto it once more?”
+“The stage from which you once stepped down—though I suppooose it would be more accurate to say you were made to step down—do you have any intention of climbing back up onto it once more?”
 
-Ignoring Serina, Ubilluk’s gaze turned squarely toward Abel.
+Ignoring Serina, Ubilluk turned his gaze toward Abel.
 
 Unable to grasp the meaning of those words, Serina knitted her shapely brows. However, Abel had no intention of kindly and patiently explaining it to her.
 
@@ -144,21 +144,21 @@ Much less had he ever forgotten the role he was meant to fulfill, or thought of 
 
 “You would not understand, *Stargazer*. Not you, who have never once climbed onto the stage.”
 
-“—Words that sting, I suppooose?”
+“—. Words that sting, I suppooose?”
 
 “Even that much is beyond your comprehension.”
 
-Lining up plausible words and expressions, Ubilluk tried to match Abel’s wavelength. Yet in Ubilluk’s emotionless words, there was no ring of having grasped Abel’s true meaning.
+With the sort of words and looks that seemed to fit, Ubilluk tried to play along with Abel. Yet there was nothing in those emotionless words to suggest he had grasped what Abel truly meant.
 
-And Abel had already written that off as Ubilluk’s limit.
+And Abel had already given up expecting any more than that from Ubilluk.
 
 Therefore—
 
 “The time is near. That is why you came here as well, no doubt.”
 
-“…That is true, though how did you know I was coming?”
+“…That is true, but did you know I was coming?”
 
-“Spare me the drivel. I am not like you. Even if I make conjectures a second ahead, I do not claim certainty.—Though blind faith might be the more apt term for yours.”
+“Spare me the drivel. I am not like you. I may guess what will happen a second from now, but I do not take it for certain.—Though blind faith might be the more apt term in your case.”
 
 “————”
 
@@ -166,11 +166,11 @@ At Abel’s manner of speaking, Ubilluk’s expression shifted ever so slightly.
 
 The faint tremor of his brow stemmed from a negative emotion he rarely showed. Whether anger or displeasure, in either case it was unmistakably a rare reaction.
 
-Unfortunately, Abel held no cheap spite inside him that would be satisfied by something so small.
+Unfortunately, there was no petty resentment in Abel that such a reaction would have soothed.
 
-“So what shall we do with him? Nominally, he is still His Excellency’s attendant. Shall we lop off his head and send it back to the palace?”
+“So what shall we do with him? He is still His Excellency’s attendant, at any rate. Shall we try sending his severed head to His Excellency?”
 
-“That would not trouble the Emperor. Perhaps it might cause him mild displeasure at having been denied the chance to order the execution himself, yet nothing more. More importantly…”
+“That would not trouble the Emperor. He might be displeased, thinking that if it was going to be done anyway, he would have preferred to give the order himself, but that would be all. More importantly…”
 
 “More importantly?”
 
@@ -180,37 +180,37 @@ Casting a sidelong glance at her as her wavy brown hair swayed atop her shoulder
 
 And then he declared,
 
-“I shall entrust a major role to you. —A role on this battlefield that none other than you can fulfill.”
+“I shall entrust a major role to you.—A role on this battlefield that none other than you can fulfill.”
 
 ***
 
 Kicking up the accumulating white snow, a shadow raced freely across the battlefield.
 
-The fact that the thinly iced ground was slippery all over, that the temperature, past cold and approaching an extreme chill, felt like it was slicing the skin, that the enemy was a formidable foe whose mere downward gaze froze one’s instincts—kicking aside every last one of those circumstances, he raced across the field at lightning speed.
+So the thin ice made the ground slippery here and there, and the air, past ordinary cold and verging on a brutal chill, felt like it could slice through skin, and the enemy was so formidable that its downward gaze alone could paralyze your very instincts—he kicked every last one of those things aside and, at lightning speed, raced across the field.
 
 *“You, you, you—”*
 
-“Ahahahaha! Like I just told you, my name isn’t ‘you,’ it’s Cecilus Segmunt! Having you call it out loud and clear echoes across the whole battlefield, so I welcome it with open arms…”
+“Ahahahaha! Like I just told you, my name isn’t ‘you,’ it’s Cecilus Segmunt! If you call it out loud and clear, it’ll ring across the whole battlefield, so I welcome it with open arms…”
 
 *“Cecilus Segmunt—!!”*
 
 “Yes, that’s the one!”
 
-Leaving an afterimage behind as his smile blurred, in the very next instant the underside of his *zori* slammed into the side of the Cloud Dragon’s face.
+His smile blurred, leaving an afterimage, and in the very next instant the sole of his *zori* slammed into the side of the Cloud Dragon’s face.
 
-With a bursting crack, its head was knocked flamboyantly aside, and Mezoreia’s massive frame lurched violently in midair. Emilia was astonished that the one pulling this off was a boy much shorter than herself.
+With a bursting crack, its head snapped spectacularly aside, and Mezoreia’s massive frame lurched violently in midair. Emilia was astonished that the one pulling this off was a boy much shorter than herself.
 
 “That kid is amazing…”
 
 Not only had he stopped the dragon’s breath right before it could sweep the battlefield clean, but no sooner had he proudly announced his own name than the boy had launched into an unyielding battle against a dragon.
 
-Emilia’s eyes were completely captivated by the blue-haired child who had given his name as Cecilus.
+The blue-haired child who had given his name as Cecilus had stolen Emilia’s gaze.
 
 Just as though she were witnessing the very *grand stage* that the boy had so proudly spoken of.
 
 “————”
 
-Within Emilia’s field of vision, Cecilus’s body darted in and out like a dream or an illusion. At mind-boggling speed, from one edge of Emilia’s sight to the other, up and down, Cecilus zipped back and forth repeatedly.
+Within Emilia’s field of vision, Cecilus’s body darted in and out like a dream or an illusion. At mind-boggling speed, from one edge of Emilia’s sight to the other, up and down, Cecilus kept darting in and out.
 
 He was so fast her eyes could not keep up, making Emilia feel as though her eyeballs were about to spin in circles.
 
@@ -222,9 +222,9 @@ Flapping its wings in midair, the Cloud Dragon swung its claws and tail around w
 
 They were aimed at Cecilus, who was using the ice walls Emilia had created—built to keep Mezoreia from leaving the battlefield—as footholds to leap about energetically.
 
-However, every spot the dragon’s attacks struck was somewhere Cecilus had already passed through long ago, not even grazing the real article.
+But every blow struck where Cecilus had long since passed. The dragon never even grazed the real Cecilus.
 
-On the contrary, Cecilus hopped right onto the tail smashing into the wall, sprinted straight up onto Mezoreia’s back in a single bound, and—
+On the contrary, Cecilus hopped right onto the tail smashing into the wall, sprinted straight up onto Mezoreia’s back in one go, and—
 
 “Take that, and that, and that, and that, and that!”
 
@@ -234,25 +234,25 @@ With a flurry of kicks so fast it looked as though he had sprouted many extra le
 
 Flapping its wings frantically, Mezoreia flipped over in midair and slammed into the earth.
 
-Amid a tremendous roar and earth-shaking tremor, the snow-crusted ground was torn up and sent flying; buffeted by the freezing wind, Emilia struggled to keep from being overwhelmed by the sheer spectacle.
+Amid a tremendous roar and earth-shaking tremor, the snow-crusted ground was torn up and sent flying; buffeted by the cold wind, Emilia struggled to keep from being overwhelmed by the sheer spectacle.
 
 Even so, she recognized that this was an incredibly lucky chance she could not afford to miss.
 
-“At this rate, I’ll finish Mezoreia off right here…”
+“I’ll beat Mezoreia while I have the chance, and then…”
 
 “Whoops, I can’t let you do that. I’m calling a time-out on that move.”
 
 “Eh?”
 
-Feeling it was a little unfair, Emilia had nevertheless gathered mana around herself and moved to drop a massive block of ice right on top of the fallen Mezoreia.
+Feeling it was a little unfair, Emilia nevertheless built up mana around herself and moved to drop a large block of ice on the fallen Mezoreia from above.
 
 However, startled when Cecilus slid right in front of her eyes and pointed a finger at the tip of her nose, she froze in her tracks.
 
-As Emilia blinked in surprise, Cecilus gave the tip of her nose a light tap with his finger.
+As Emilia blinked in surprise, Cecilus gave the tip of her nose a light tap with his finger and said,
 
 “Listen, okay? Right now, the flow of the scene is that I just saved you by a hair’s breadth when you were in danger, isn’t it? And now my one-on-one duel with the dragon has begun… You know what you’re supposed to do here, right? That’s right—believe in my victory and pray earnestly! That’s the role of the princess!”
 
-“Umm… but I’m not a princess, you know? Though it’s not like I’m completely unrelated to royalty.”
+“Umm… but I’m not a princess, you know? Though it’s not like I have no connection to a king.”
 
 “‘Princess’ is just what you call a figure of speech! To be precise, you’re the flower of the story who falls head over heels in love with me, the hero who came to your rescue! Don’t you think it’s a role that suits a beauty like you to a tee?”
 
@@ -260,11 +260,11 @@ As Emilia blinked in surprise, Cecilus gave the tip of her nose a light tap with
 
 “Oh, is that so? Well, can’t be helped then! Please go right ahead with what you were doing.”
 
-Even as he rattled on at breakneck speed, Emilia did not miss the part she could not let slide. Because of that, Cecilus understood right away and stepped back for her.
+Even with him rattling on at breakneck speed, Emilia did not miss the part she could not afford to miss. Because of that, Cecilus understood right away and stepped back for her.
 
-Since he stepped back, Emilia did not hold back either, raising her hands toward Mezoreia anew.
+Since he stepped back, Emilia did not hold back either, extending a hand toward Mezoreia once more,
 
-“Hyaaah!”
+“Yah!”
 
 With that cry, a colossal block of ice plummeted straight down from the sky toward Mezoreia lying on the ground.
 
@@ -278,65 +278,65 @@ The very next instant, a violent gale erupted where Emilia and Cecilus had just 
 
 Had they been a single step slower in vacating that spot, they would have been killed.
 
-“Sure enough, when the opponent’s a dragon, things don’t go straightforwardly and the highlight reel moments come ticking in second by second! Lately I’ve been stuck fighting nothing but jobbers and building up frustration, so this hits the spot!”
+“Sure enough, when the opponent’s a dragon, it’s no easy fight and the show has a new highlight every second! Lately I’ve been stuck fighting nothing but jobbers and building up frustration, so this hits the spot!”
 
 “Th-thank you for saving me.”
 
-“No, no, don’t mention it! Even if you’re a beauty who already has a sweetheart, all that means is I change how I put on the show! Please be sure to invite me to the wedding banquet!”
+“No, no, don’t mention it! Even if you’re a beauty who’s already in love with someone, all that means is I change how I put on the show! Please be sure to invite me to the wedding!”
 
 Having scooped her up and saved her by a hair’s breadth, Cecilus beamed at Emilia’s thanks.
 
-Strictly speaking, he was not her sweetheart yet, but someone she might come to love, though she had no room to explain those fine details right now. What mattered was—
+Strictly speaking, she wasn’t in love with him yet. He was someone she might come to love, but she had no time right now to explain the finer points. What mattered was—
 
-“Use these, Cecilus!”
+“Use them, Cecilus!”
 
-“Use them? Even if you tell me that, what am I supposed to use… Ohh!”
+“Use them? You say that, but what exactly am I supposed to use… Ohh!”
 
-When Emilia, set back down on the ground, pressed her hands to the earth, Cecilus—who had begun to tilt his head—lit up with sparkling eyes. In his field of vision, rising up from the ground were swords, spears, axes, and all manner of weapons made of ice.
+When Emilia, set back down on the ground, pressed her hands to the earth, Cecilus started to tilt his head, then his eyes lit up. Up from the ground before his eyes rose swords, spears, axes, and all manner of weapons made of ice.
 
-Ice Brand Arts, which crafted weapons out of ice, deployed rows of standing weapons stretching out in front of Cecilus all the way along the path to Mezoreia.
+Ice Brand Arts crafted weapons out of ice and set them upright in rows before Cecilus, all the way to Mezoreia.
 
-“Now this is quite a magnificent sight! Very nice, super cool! If I’m being honest, I only like holding famed swords or fiend swords of a quality worthy of me in my hands, buuut…”
+“Now this is quite a magnificent sight! Niiice, now that’s cool! If I’m being honest, I only want to wield fine blades worthy of me, famed swords or fiend swords and the like, but…”
 
 “Then… is it no good?”
 
 “No, that was just a personal house rule I never even told anyone about, so let’s quietly amend it on the spot! Right here and now, swinging weapons around like crazy against a dragon is way flashier anyway!”
 
-As he spoke, Cecilus stretched the arms of his small frame out as far as they could go and yanked two ice swords from the ground to his left and right. Right after he did, Emilia went “Ah” as she realized a mistake.
+As he spoke, Cecilus stretched his arms as wide as his small frame would let him and yanked two ice swords out of the ground, one on either side. Right after he did, Emilia went “Ah” as she realized a mistake.
 
-Emilia had made the ice swords. That meant Emilia did not feel their coldness, yet for Cecilus, who had not made them, they might be far too freezing to hold.
+Emilia had made the ice swords. That meant Emilia did not feel their coldness, yet for Cecilus, who had not made them, they might be too cold to hold.
 
 “Come to think of it, Priscilla didn’t say they were cold either, though…”
 
-“Rest assured! An inconvenience of that level can be compensated for with the Flow Method, so both I and the folks in the battalion are A-okay! Well, in my case getting caught up in that thing of the Boss and the others throws off my rhythm, so I’m managing on my own, which makes it a fact that I’m extra special!”
+“Rest assured! The Flow Method makes up for that sort of bother, so the folks in the battalion and I are just fine! Well, getting caught up in that thing the boss and the others do throws off my rhythm, so I manage on my own, which does make me extra special!”
 
-“Special…”
+“Spe-cial…”
 
 Hearing one unfamiliar word after another trotted out, Emilia could not help repeating it under her breath.
 
-This feeling—an unnaturalness just like when she was talking with Subaru—and right when her thoughts reached that point, Emilia had a sudden “Could it be?” realization.
+That odd feeling was just like the one she got talking to Subaru—and just as the thought came to her, something clicked. Could it be?
 
 “Hey, Cecilus! Didn’t you learn those words of yours from Subaru?”
 
-“Subaru-san, you say? No, sorry to disappoint, but that’s not it! The one who taught me this kind of vocabulary is the Boss, and the Boss’s name wasn’t Subaru-san!”
+“Subaru-san, you say? No, I’m sorry, but that’s not it. The one who taught me words like that was the boss, and the boss’s name wasn’t Subaru-san.”
 
 “I see, so I was wrong… Looks like I jumped to conclusions.”
 
-Having leaned in so eagerly, Emilia wilted at Cecilus’s answer. Refusing to stay discouraged, however, Emilia immediately patted both her cheeks to psyche herself back up.
+Having leaned in so eagerly, Emilia wilted at Cecilus’s answer. Refusing to stay discouraged, however, Emilia immediately slapped her cheeks to psyche herself back up.
 
-Then, taking up an ice spear just like Cecilus, she said,
+Then she followed Cecilus’s example, taking up an ice spear, and said,
 
 “Switching gears… let’s fight Mezoreia together!”
 
-“That gear-switching of yours is truly splendid! Come to think of it, I haven’t even asked your name yet.”
+“I really like the way you switched gears. Come to think of it, I haven’t even asked your name yet.”
 
 “Me? I’m Emilia… I mean, Emily! Emily!”
 
-“I see, looks like you’ve got some circumstances of your own! Well, in a place like this I think it’s best not to ask boorish questions, so I’ll play along, Emily-san. Right off the bat, though, mind if I ask one little favor?”
+“I see you have your reasons! Well, in a place like this I think it’s best to leave the tactless questions unasked, so I’ll leave it at that, Emily-san. Right off the bat, though, mind if I ask one little favor?”
 
 “A favor? From me?”
 
-“Yes. —While I’m keeping that dragon busy, could I trouble you to move *that* out of the way?”
+“Yes.—While I’m keeping that dragon busy, could I trouble you to move *that* out of the way?”
 
 Having exchanged names with Emilia, Cecilus lowered his voice to make a request. What he pointed at as he said so was a patch of ground a short distance away from where Mezoreia had fallen.
 
@@ -348,31 +348,31 @@ And then—
 
 Leaving those words behind, Cecilus kicked off the ground without waiting for Emilia’s reply.
 
-Sending snow flying, Cecilus’s body, gripping twin ice swords, sprinted straight toward the dragon. Facing that charging miniature threat, Mezoreia’s scales immediately sensed the danger as well.
+Snow went flying as Cecilus, gripping twin ice swords, sprinted straight at the dragon. The little threat came hurtling in, and Mezoreia felt the danger in its very scales at once.
 
 *“Do not get cocky, mind—!”*
 
-Raising a bone-rattling roar of rage, Mezoreia sank its claws into the block of ice pinning down its torso. In a split second, the hill-sized block of ice could not hold out for even a full second; cracks raced across its entire mass with ferocious momentum before it shattered all at once.
+Raising a bone-rattling roar of rage, Mezoreia sank its claws into the block of ice threatening to crush its torso. The hill-sized block of ice could not hold out for even a second. In an instant, cracks tore through the whole mass and it shattered all at once.
 
-Freed from the weight of the ice block, Mezoreia immediately twisted its body to crouch against the ground and unleash an attack at the lunging Cecilus—
+Freed from the weight of the ice block, Mezoreia immediately turned over and flattened itself against the ground, about to unleash an attack at the lunging Cecilus—
 
-“Eiyaaah!!”
+“Hyaaah!!”
 
-Thrown after a big windup by Emilia, an ice spear scored a direct hit right on Mezoreia’s snout.
+Mezoreia took a hit square on the snout from the spear Emilia had drawn back and hurled.
 
-Unable to sink its sharp tip even a fraction of an inch into Mezoreia’s scales, the ice spear nonetheless knocked the dragon’s head back with a solid impact, delaying its attack against Cecilus.
+Unable to sink its sharp tip into Mezoreia’s scales in the slightest, the ice spear nonetheless knocked the dragon’s head back with a solid impact, delaying its attack against Cecilus.
 
-Into that opening, Cecilus dove at virtually the exact same speed as the thrown spear.
+Into that opening, Cecilus dove at nearly the same speed as the thrown spear.
 
-“Blinking strictly prohibited, don’t miss a second, tips and applause of all kinds welcome!”
+“Blinking strictly prohibited, don’t miss a thing, tips and applause and anything else welcome!”
 
-Rattling off lighthearted banter, Cecilus’s twin ice swords flashed forth like streaks of white light.
+As Cecilus reeled off his lighthearted banter, his twin ice swords streaked out in flashes of white light.
 
-Piercing scales with brisk, ringing notes and knocking the dragon left and right, the sword dance stole the Cloud Dragon’s eyes, stole its freedom, and stole its chance to counterattack.
+As blows punched through its scales with brisk, ringing notes and knocked it left and right, the sword dance stole the Cloud Dragon’s gaze, stole its freedom, and stole its chance to counterattack.
 
 Even though he was still so small, Cecilus’s skill was outrageous.
 
-Emilia had thought she was fairly capable herself when it came to moving her body and handling weapons, yet he had reached an incomparable dimension. Perhaps he held the potential to grow just as absurdly strong and wild as Reid, whom they had run into at the Pleiades Watchtower.
+Emilia had thought she was fairly capable herself when it came to moving her body and handling weapons, yet his skill was on a level hers could not touch. Perhaps he had it in him to become as wild and as strong as Reid, whom they had run into at the Pleiades Watchtower.
 
 “Just don’t turn out mean like Reid, okay?”
 
@@ -380,10 +380,10 @@ Sword skill aside, Reid had been super mean, so she hoped his personality would 
 
 Holding that wish in her heart, Emilia cast a sidelong glance at Cecilus drawing Mezoreia’s attention and hurried over to a spot a short distance away from their clash.
 
-What Cecilus had just asked of Emilia was drawing closer and closer.
+The favor Cecilus had just asked of Emilia was getting closer and closer.
 
-At the spot Emilia rushed over to, who should be there but—
+And there, where Emilia came rushing up, was—
 
 “—Madelline! This is no time to be sleeping! Wake up and talk Mezoreia down!”
 
-Lifting up the body of Madelline Eschart, who lay buried in the snow without twitching an inch, Emilia called out to her with all her might.
+Emilia lifted Madelline Eschart upright in her arms from where she lay buried in the snow without so much as a twitch, and called out to her desperately.
