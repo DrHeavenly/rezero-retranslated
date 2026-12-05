@@ -1,8 +1,8 @@
-# Chapter 93 — “An Army of Stone”
+# Chapter 93 — An Army of Stone
 
 An arrow pierced a head devoid of eyes, nose, or ears, and the doll crafted of stone lurched backward violently.
 
-However, perhaps because a head lacking human-like features could not serve as a human-like vital spot either, whether shot through by an arrow or missing a chunk of its head, the marching enemy’s stride showed not a trace of hesitation.
+But perhaps a head without human features could not be a weak point the way a human head was. Whether an arrow pierced it or a chunk broke off, the enemy marched on without a trace of hesitation.
 
 “If smashin’ their heads ain’t enough… Holly!”
 
@@ -10,15 +10,15 @@ However, perhaps because a head lacking human-like features could not serve as a
 
 Stone dolls came swarming in one after another with outstretched hands.
 
-Something no different in size from a human closing in with inhuman movements stirred up a visceral sense of revulsion. Pouring that revulsion into the fingers drawing back the bowstring, the strongbow loosed a sound like a clap of thunder.
+Something no different in size from a human closing in with inhuman movements stirred up a visceral sense of revulsion. She channeled that revulsion into the fingers drawing the bowstring taut, and the strongbow cracked like thunder.
 
 Three arrows were loosed simultaneously, striking the torso of a stone doll squarely; neither sticking in nor piercing through, the arrows smashed the torso to smithereens and brought the doll’s movements to a halt.
 
-Once its limbs and torso were blown apart, even a stone doll could not start moving again.
+Once its body and limbs came apart, even a stone doll could not start moving again.
 
 However—
 
-“There’s way too many of ‘em to go aimin’ at ‘em one by one!”
+“There’s way too many of ’em to go aimin’ at ’em one by one!”
 
 Looking up in an effort to somehow reach the target rampart—the third apex that had been called the opening in the enemy’s formation—Kuna felt a sense of despair at the sheer number and nature of the enemy soldiers deployed there.
 
@@ -30,11 +30,11 @@ In any case—
 
 “They’re just like ants swarming around tree saaap! There’s no way we can beat all of theeem!”
 
-“Like this is the time to be whinin’! Shoot, shoot, shoot ‘em all down! Anything you fire’ll hit!”
+“Like this is the time to be whinin’! Shoot, shoot, keep shootin’! Anything you fire’ll hit!”
 
 “Waaah! Kuna, you’re so haaarsh!”
 
-Raising a voice like a shriek, Holly pulled arrows from the quiver on Kuna’s back, nocking them to her strongbow one after another and blasting them off. Two to three stone dolls were destroyed with every shot, yet it could not come close to keeping up with the enemy’s numbers.
+With a cry close to a shriek, Holly pulled arrows from the quiver on Kuna’s back, nocking them to her strongbow one after another and blasting them off. Two to three stone dolls were destroyed with every shot, yet even at that rate she could not come close to keeping up with their numbers.
 
 —Because the number of stone dolls ran from the hundreds into the thousands, too many to count.
 
@@ -42,19 +42,19 @@ Raising a voice like a shriek, Holly pulled arrows from the quiver on Kuna’s b
 
 Clicking her tongue as she put distance between herself and the enemy, Kuna cursed Abel, who had issued the order.
 
-Though she knew of him only by rumor, Moguro Hagane was a special demi-human called a *steel-folk*. Unlike the blade-metal folk whose bodies were partially metallized, he was an existence said to have an entire body made of minerals.
+Though she knew of him only by rumor, Moguro Hagane was an unusual demi-human of the kind known as *steel-folk*. Unlike the blade-metal folk, whose bodies were only partly converted to metal, he was said to be made entirely of minerals.
 
 If so, did that mean the countless stone dolls before their eyes were all steel-folk as well?
 
-“None of them look like they’re aliiive! They really look just like dooolls!”
+“Not one of them, not a single one, looks aliiive! They really look just like dooolls!”
 
 “I’m with you on that! What kind of trick’s keepin’ these things movin’!?”
 
-Maintaining a moderate distance, she glared across the surroundings at the horde of stone dolls. Helped along by the fact that they had no eyes, nothing resembling self-awareness could be felt from the stone dolls.
+Maintaining a moderate distance, she glared across the surroundings at the horde of stone dolls. The lack of eyes only added to the impression that the stone dolls had nothing resembling self-awareness.
 
 They simply surrounded anything that drew near, pummeling it with their hard limbs and monstrous strength to bludgeon it to death. The deaths of those who failed to outrun them, were caught, and were exposed to the violence of sheer numbers were gruesome.
 
-The insurgents who had challenged this third apex and been trampled flat by the horde of stone dolls had quite literally had their corpses stepped over, likely retaining nothing of their original form on the other side of the ranks. And even for Kuna and Holly, that was not something they could laugh off as someone else’s problem.
+The insurgents who had challenged this third apex had been crushed underfoot, and the horde of stone dolls had quite literally marched over their corpses. Beyond the ranks, their bodies probably no longer held any trace of their original shape. And even for Kuna and Holly, that was not something they could laugh off as someone else’s problem.
 
 At this rate, they would be trampled under by an enemy relying on sheer numbers and rendered unable to put up a fight.
 
@@ -66,21 +66,21 @@ Before that happened—
 
 “Huhh?”
 
-Kicking off the grass of the farmland turned into a battlefield, the two of them were forced to shoot while on the run. When Kuna turned around at the voice Holly raised in the midst of that, an astonishing sight leaped into her field of vision.
+The two tore across the grass of the farmland turned battlefield, forced to shoot as they fled. When Holly called out and Kuna turned to look, an astonishing sight leaped into her field of vision.
 
-A figure stood stock-still on the battlefield as stone dolls surged upon them, slamming down arms made of stone blocks. Just when it seemed the person bathed in the blow would be knocked down to lie in a pool of blood—
+A figure stood stock-still on the battlefield as stone dolls surged upon them, slamming down arms made of stone blocks. Just when it seemed the blow they had taken would send them sprawling in a pool of blood—
 
-“—Dolls made of stone, do not get in my way!!”
+“—You dolls made of stone, stay out of my way!!”
 
 The one who roared so was Mizelda, her ferocious beauty twisted in rage.
 
-Bellowing an angry roar, she swung the clubs gripped in both arms, smashing apart the heads and upper bodies of the lunging stone dolls to turn the tables on them.
+With a furious bellow, she swung both clubs, one in each hand, smashing heads, smashing upper bodies as she struck down the stone dolls that lunged at her.
 
-—No, she was not the only one who had chosen to attack rather than flee against the stone dolls.
+—No, she was not the only one who had chosen to attack the stone dolls instead of running from them.
 
 “Outta my way, outta my way, outta my way! You disgraces to the Empire who don’t even know the majesty of His Excellency the Emperor you oughta revere—quit standin’ in my way!”
 
-A slash unleashed alongside a gravelly voice vividly severed a stone doll’s head from its torso, splitting the flying head vertically in midair to boot. If that was not enough, he sliced the torso diagonally, sheared the arms off at the shoulders, kicked it down the moment he saw it stop moving, and moved on to the next.
+A slash unleashed alongside a gravelly voice deftly severed a stone doll’s head from its torso, splitting the flying head vertically in midair to boot. If that was not enough, he sliced the torso diagonally, sheared the arms off at the shoulders, kicked it down the moment he saw it stop moving, and moved on to the next.
 
 The rough-looking man wearing an eyepatch was also diving straight into the stone dolls just like Mizelda.
 
@@ -92,13 +92,13 @@ Yet what truly left Kuna and Holly dumbstruck was neither of the two.
 
 A mighty sword howled, and the stone dolls swept aside were blown away with a thunderous roar.
 
-It was a rough, violent slash that could hardly be called vivid. Yet when dealing with stone dolls that required outright destruction to be stopped in their tracks, it could be called swordsmanship that made more sense than anything else.
+It was a rough, violent slash that could hardly be called deft. Yet for stopping stone dolls that had to be destroyed outright, there was no more practical way to use a sword.
 
-Wielding it to bury the surging horde of stone dolls was a red-haired swordsman—a man whom they knew only as an attendant of the haughty, overbearing Priscilla: Heinkel.
+Wielding it to put down the surging horde of stone dolls was a red-haired swordsman—a man whom they knew only as an attendant of the haughty, overbearing Priscilla: Heinkel.
 
 The sight of the ghost-like man, who had joined the battle line before anyone knew it, cutting down voiceless stone dolls one after another lacked any sense of reality, like a nightmare seen on a restless night.
 
-Looking solely at the events unfolding, despite it being a turn of events Kuna and the others ought to welcome, negative thoughts swirled around him that left them unsure whether they ought to gladly welcome it.
+Taken by itself, this was a turn Kuna and the others ought to welcome. Yet dark thoughts swirled, and it was hard to know whether they could welcome it gladly.
 
 Surely, the reason lay in the expression—the look on Heinkel’s face as he swung his sword.
 
@@ -110,57 +110,57 @@ While she could understand why Holly put it that way, to Kuna’s eyes it looked
 
 From time to time, there were warriors who headed onto the battlefield seeking a place to die.
 
-Even in Shudraq, those who did not have long left to live sometimes took up a bow and chose their end under the pretext of challenging great game lurking deep in the forest.
+Even in Shudraq, people who had grown old and had little time left to live sometimes took up a bow and chose their end under the pretext of challenging great game lurking deep in the forest.
 
 While it was an ending Kuna probably would not choose for herself, she could understand that way of thinking.
 
-However, what Heinkel had was different from that of a warrior seeking a place to die.
+But what Kuna saw in Heinkel was different from what she would expect in a warrior seeking a place to die.
 
-In the figure of a man who wanted to die yet feared death, fiercely resisting death all the while, nothing but sheer, painful pathos mounted. Even though she knew his presence was holding up the battle line to their advantage, Kuna wished he would collapse and die right this instant.
+It only grew more painful to watch him want to die and yet fear death, all the while fighting death furiously. Even though she knew his presence was holding up the battle line to their advantage, Kuna wished he would collapse and die right this instant.
 
-He was a man swinging a sword wrapped in such dark gloom that it made those around him feel that way.
+He swung a sword so steeped in gloom that he made those around him feel that way.
 
 “Kuna! Holly!”
 
 Leaving Kuna’s and Holly’s impressions aside, the air of the battlefield continued to shift.
 
-Calling out the names of the two of them and racing across the grassland as though flying came Taritta. Carrying a quiver on her back and having returned to attire befitting the People of Shudraq, she came up in front of the two.
+Calling their names and racing across the grassland as though flying came Taritta. Carrying a quiver on her back and having returned to attire befitting the People of Shudraq, she came up in front of the two.
 
-“Stopping your feet is dangerous. Follow the path Sister and Jamal have opened—”
+“It is dangerous to stop moving. Follow the path Sister and Jamal have opened—”
 
-“Don’t gotta tell me twice, Chieftain. …Just got our eyes caught for a second, is all.”
+“I know that without you tellin’ me, Chieftain. …Just got a little caught up watchin’, is all.”
 
 “By Heinkel, is it?”
 
-Narrowing her eyes, Taritta guessed Kuna’s awkward unease right on the mark.
+Taritta narrowed her eyes and put her finger on exactly what was troubling the embarrassed Kuna.
 
 Mizelda’s younger sister, who had succeeded to the seat of Chieftain of the People of Shudraq—the Taritta of before had been a withdrawn, indecisive girl whose timidity stood out more than caution.
 
-However, it seemed her experience accompanying the journey to the Demon City Chaosflame as a condition for succeeding as Chieftain had been huge; her timidity had receded into the background, and she had come to acquire a supple strength.
+However, it seemed that going along on the journey to the Demon City Chaos Flame, a condition of succeeding as Chieftain, had made a great difference. Her timidity had receded, and she had gained a supple strength.
 
-Her observation just now must have gone hand in hand with that.
+Her perceptiveness just now was probably part of that change, too.
 
 “Chieftain, don’t you find him eeerie?”
 
-“I think ‘eerie’ is a bit too direct, though… So long as it is a fact that he is fighting desperately and serves as fighting strength, I have no objection to fighting alongside him.”
+“I think ‘eerie’ is a bit too direct, though… As long as he truly is fighting desperately and is an asset in battle, I have no objection to fighting alongside him.”
 
 “Ain’t that a dignified answer. …I’m fine with that too.”
 
 Even if there were parts she could not quite sort out, there was no need to sort them out right this second.
 
-From the start, setting everyday life aside, Taritta had always been good at switching her mindset during a hunt. Now, as Chieftain, she was able to make that switch cleanly in any situation.
+Whatever she was like in everyday life, Taritta had always been good at shifting her mindset on a hunt. Now, as Chieftain, she was able to make that switch cleanly in any situation.
 
-As Kuna evaluated her so, Taritta glanced at the quiver on Kuna’s back.
+As Kuna made that assessment, Taritta glanced at the quiver on Kuna’s back.
 
-“Your arrows have decreased quite a bit. When you see an opening, recover the fallen arrows. It is better not to use too many arrows on a single one.”
+“You have far fewer arrows now. When you see an opening, recover the fallen arrows. It is better not to use too many arrows on a single one.”
 
 “In theory, sure, but…”
 
-“They just won’t die in one shoooot!”
+“They just won’t die from one hiiit!”
 
 “There is a knack to bringing them down in a single shot. You aim for the heart.—Like this.”
 
-In front of the struggling pair, Taritta nocked arrows to her own bow and loosed three shots in rapid succession. In the distance, arrows pierced the back, the head, and the thigh of three stone dolls closing in on Mizelda’s back, shooting them dead on the spot.
+In front of the struggling pair, Taritta nocked arrows to her own bow and loosed three shots in rapid succession. Farther off, three stone dolls were closing in behind Mizelda. To show the pair how it was done, she pierced one in the back, one in the head, one in the thigh, killing all three.
 
 “Wait, wait, wait! Why the hell’d they die in one shot!? Their hearts?”
 
@@ -168,25 +168,25 @@ In front of the struggling pair, Taritta nocked arrows to her own bow and loosed
 
 “I-is that so? I think if you look closely, you can tell the spot that looks important, though…”
 
-Pressed close by Kuna and Holly, Taritta lowered the corners of her brows with a troubled look.
+As Kuna and Holly crowded her, Taritta looked at a loss, her brows drooping.
 
-Judging by her demeanor, she really was not doing anything more than looking closely. Though their personalities were polar opposites, making it hard to tell, Taritta—who decided things by intuition and feel—really was Mizelda’s younger sister through and through.
+Judging by her demeanor, it seemed she really was doing nothing more than looking closely. Though their personalities were polar opposites, making it hard to tell, Taritta—who decided things by intuition and feel—really was Mizelda’s younger sister through and through.
 
-As one of the People of Shudraq, the sheer purity of the Chieftain sisters actually made Kuna feel proud.
+As one of the People of Shudraq herself, Kuna felt downright proud of how thoroughly Shudraq the Chieftain sisters were.
 
-“That ain’t any help at all, so we’re gonna do things our own way. Pick up arrows, and if we run short, use clubs or whatever else. And kill the enemy dead.”
+“That ain’t any help at all, so we’re gonna do things our own way. We’ll pick up arrows, and if we run short, we’ll use clubs or whatever else. And we’ll kill the enemy dead.”
 
 “We’re gonna put an end to playing with dooolls!”
 
-“I think that spirit is good. However, the real threat, the Nine Divine General, ought to come out somewhere. …Just as it was with Yorna, the Nine Divine Generals are beyond the norm. Exercise the utmost caution.”
+“I think that spirit is good. However, the real threat, one of the Nine Divine Generals, should appear at some point. …Just as it was with Yorna, the Nine Divine Generals are on a different level. Be very careful.”
 
 “Shouldn’t you be tellin’ that to Mizelda instead?”
 
-At the opinion of the grave-faced Taritta, Kuna jerked her chin toward Mizelda rampaging on the front line.
+Taritta looked grave as she spoke. In answer, Kuna jerked her chin toward Mizelda, who was rampaging at the very front.
 
-Having replaced one leg with a prosthetic, the former Chieftain had yielded her position to her younger sister and was rampaging around lightly unburdened; at that rate, if a Nine Divine General appeared from the enemy camp, she was guaranteed to be the very first to clash with them.
+Having replaced one leg with a prosthetic, the former Chieftain had yielded her position to her younger sister and was rampaging about, unburdened. At this rate, if one of the Nine Divine Generals emerged from the enemy ranks, she was sure to be the first to clash with them.
 
-Even missing a leg, if it was Mizelda, she would put up a good fight against any big shot—
+Even with a leg missing, Mizelda would give any big shot a good fight—
 
 “Sister, please do not push too far ahead! On your own, you will die!”
 
@@ -200,39 +200,39 @@ Taritta really had stopped hiding behind her older sister’s back.
 
 “Back when that stuff with Mariuli happened, it was too painful to even watch, though…”
 
-“Seeing Taritta become so admirable makes us so glaaad.”
+“It makes us happy too, seeing what a fine person Taritta’s becooome.”
 
 “Is this the time to be saying that!? Both of you, please fight as well!!”
 
-As Holly bashed the stone dolls surrounding them with her bow and Kuna smashed them with a short hand-axe while talking, Taritta sharpened her voice and declared so.
+As the stone dolls closed in around them, Holly bashed them with her bow and Kuna smashed them with a short hand-axe, both talking all the while. Taritta snapped back at them.
 
 At the instructions of their reliable Chieftain, Kuna and Holly nodded to each other and obeyed without hesitation.
 
-An ancient covenant—a promise once exchanged between the Emperor of Vollachia and the People of Shudraq, now distant to Kuna and the others living in the present day, and one no one could blame them for forgetting.
+An ancient covenant—a promise once exchanged between a past Emperor of Vollachia and the People of Shudraq, now distant to Kuna and the others living in the present day, and one no one could blame them for forgetting.
 
 Yet the battle that had begun in order to fulfill it had now unmistakably become, for Kuna and Holly as well, a battle they had to win as the People of Shudraq.
 
 ***
 
-A doll of stone blocks charged straight ahead.
+A doll of stone blocks came charging straight at him.
 
-It had neither a face, nor hostility, nor killing intent. Swinging his sword at such an opponent while cursing the puppeteer who had callously chosen a human shape, Heinkel Astrea faced the battlefield.
+It had no face, no hostility, no killing intent. Swinging his sword at such an opponent while cursing the puppeteer who had callously chosen a human shape, Heinkel Astrea went into battle.
 
 Why was he swinging a sword upon the soil of the Empire?
 
-Why, after exposing such disgrace, was he still able to grip a sword?
+Why, after making such a disgrace of himself, was he still able to grip a sword?
 
-Why, in a land where the person to whom he had to show himself being useful was absent, was he—
+Why, in a place where the person he had to prove himself useful to was absent, was he—
 
 “—Hk!”
 
-Slashing upward through an outstretched arm at the elbow, the aftermath of his slash blew the opponent’s upper body away.
+He slashed up through the reaching arm at the elbow, and the force of the cut blew away the doll’s upper body.
 
-His opponents were dolls of stone; so long as merely lopping off a head or an arm could not whittle down their combat strength, what was needed was not well-mannered swordsmanship, but a barbarian-like blow that drove the opponent into immobility.
+His opponents were dolls of stone. Since merely lopping off a head or an arm did nothing to diminish their fighting power, what he needed, more than well-mannered swordsmanship, was a blow fit for a barbarian, one that would leave the opponent unable to move.
 
 Changing his grip on the sword in his hand, he chose a stance with both feet planted wide.
 
-Roughly swinging through with the sword held low at his hip, the stone dolls in his path were scattered with comical flashiness. It was not funny. There was nothing funny about any of this.
+He swung hard from where he held the sword low at his hip, sweeping the stone dolls in its path aside in comically spectacular fashion. It was not funny. There was nothing funny about any of this.
 
 He could not remember a single time when swinging a sword had been fun.
 
@@ -242,21 +242,21 @@ To him, a sword had always been nothing more than a shackle far heavier than it 
 
 Spitting out a curse, he struck down an enemy that entered the reach of his sword in a single blow.
 
-Filling his head completely were nothing but questions beginning with “Why”; blowing them away as they threatened to obstruct his vision, he swung his sword. Swung. Swung and swung and swung and swung it wildly—
+His head was full of questions, all beginning with “Why.” He blew them away before they could cloud his vision and swung his sword. Swung. Swung swung swung swung, swung it wildly—
 
 “Damn it all.”
 
 In sword training, he had often been taught to empty his mind.
 
-That by heightening one’s concentration, emptying one’s mind, and becoming one with the sword, one’s technique would be honed to a razor’s edge.—No matter how many times he had been told that, it had been a teaching whose meaning he could never understand.
+That by heightening one’s concentration, emptying one’s mind, and becoming one with the sword, one’s technique would be honed to a razor’s edge.—No matter how many times they told him, he could never understand what they meant.
 
 “Damn it all.”
 
-When told not to think, if he tried to put that into practice, because he was thinking about “not thinking,” there was no way he could ever empty his mind.
+The moment he tried to do as he was told and not think, he was thinking about “not thinking,” so there was no way he could ever empty his mind.
 
 Just how on earth was a human being supposed to concentrate completely on nothing but the sword?
 
-So long as one was alive, one’s belly grew hungry. One breathed, too. Somewhere on one’s body would itch, and drowsiness would come over one as well. Worries never ran dry, and in a corner of his head, thoughts of his family were always present. Far from anxiety about tomorrow, even anxiety about ten seconds from now never ran dry, and far from ten seconds ago, he fretted endlessly over yesterday’s failures and the failures before that. Piling up, endlessly, endlessly, his thoughts never ran dry.
+As long as you were alive, you got hungry. You breathed, too. Some part of you might itch, or you might be overcome by drowsiness. There was no end to his worries, and his family was always in the back of his mind. Never mind tomorrow, there was no end of things to worry about even ten seconds from now, and never mind ten seconds ago, he was still fretting over yesterday’s failures and the ones before that. They piled up, on and on, on and on, and there was no end to his thoughts.
 
 Just how was anyone supposed to empty their mind?
 
@@ -272,49 +272,49 @@ As if to sweep them all away together, Heinkel recklessly swung his sword, turni
 
 Just how much value was there in an act like this?
 
-Failing to do what needed to be done when it needed to be done, making the very person whose favor he wanted to win clean up his mess, and in the end having his life saved and incurring an unpayable debt to someone else.
+Failing to do what needed to be done when it needed to be done, making the very person whose favor he wanted to win clean up his mess, and in the end having his life saved and incurring a debt to someone else that would be hard to repay.
 
 By repeating an act like this, what could he possibly repay, and by how much?
 
-“Unfortunately, I ain’t got a clue what kinda baggage you’re carryin’, pops.”
+“Sorry to say, but I ain’t got a clue what kinda baggage you’re carryin’, pops.”
 
 Inside his head, heard mingling with his own curses, was someone else’s voice.
 
 He had heard that still-young—one could even call it green—voice when he had been dead drunk up on the watchtower, hadn’t he? Even though he had shut himself away as a declaration that he did not want to talk to anyone, it was the voice of a boy who had barged right in with zero tact.
 
-“I don’t even know how badly you screwed up, either. But when it comes to screwin’ up, I’ve got plenty of experience myself.”
+“I don’t even know how badly you screwed up, either. But when it comes to screwin’ up, I’ve got experience myself.”
 
-Even after Heinkel had brushed him off once by saying whatever came to mind, the boy had kept showing his face from time to time.
+Even after Heinkel had brushed him off once with an offhand remark, the boy had kept showing his face from time to time.
 
-And despite wearing the face of someone harboring his own doubts, the boy had tried to butt into Heinkel’s troubles as though he were a grown man.
+And despite wearing the face of someone harboring his own doubts, the boy kept trying to butt into Heinkel’s troubles as though he were a grown man.
 
 And with terribly childish, cheap, green idealism that made one want to snort with laughter, at that.
 
-“Cleanin’ up a mess you made yourself is somethin’ only you can do. So if there’s anythin’ you can do, pops—”
+“When you go and screw up, you’re the only one who can make it right. So if there’s anythin’ you can do, pops—”
 
 “Shut the hell up, you damn brat!!”
 
 Whether it was encouragement or comfort, pity or sympathy, whatever it was, he could not care less.
 
-Everything directed at him was a nuisance, and there was nothing he wanted from them. There was not a single thing he wanted from strangers. There was nothing he wanted. There was only someone from whom he wanted it given.
+Everything directed at him was a nuisance, and there was nothing he wanted. There was not a single thing he wanted from other people. There was nothing he wanted. There was just the one person he wished would give him something.
 
 Receiving it from that person was what had value. Everything other than what he could receive from that person was nothing more than a dead weight he dragged along as he walked.
 
 “—Hk!”
 
-Slamming a sword strike into the eerie stone dolls creeping up in silence before his eyes, he sliced two of them cleanly in half vertically together. Smashing the face of one lunging from the side—perhaps intending to exploit the opening of his wide swing—with the tip of his scabbard, he skewered and killed the next one behind it with his drawn-back beloved sword, Astrea.
+Slamming a sword strike into the eerie stone dolls creeping up in silence before his eyes, he hacked two of them in half lengthwise in a single blow. Smashing the face of one lunging from the side—perhaps intending to exploit the opening of his wide swing—with the tip of his scabbard, he skewered and killed the next one behind it with his drawn-back beloved sword, Astrea.
 
 Faceless opponents, movements merely programmed into them—against this sort of crowd, he could cut down as many as he pleased.
 
-So long as his breath held out, they could bring ten or twenty at a time. Yet what meaning was there in it?
+So long as his breath held out, let them bring ten or twenty. Yet what meaning was there in it?
 
-In this sort of point-scoring that was not even being shown to the person who needed to see it, what—
+He was scoring points without even showing the person who needed to see it. What could that possibly—
 
 “—If there’s anythin’ you can do, pops, it’s makin’ up for it with your own sword.”
 
 “Son of a bitch…!”
 
-That he was still clinging to a flickering ember that might or might not even be there was laughable.
+That he was still clinging to a dying flame that might already have gone out was laughable.
 
 Once he started down that train of thought, he ran headlong into the question of why he was even still alive.
 
@@ -324,33 +324,33 @@ What did he want to prove with this sword? What did he want to obtain? What did 
 
 Once sheer numbers became the main threat, those around him also began to overcome the enemy, one after another.
 
-Standing out at the fore were Heinkel, the hunting-tribe woman wielding clubs in her hands, and the eye-patched twin-sword user wielding fluid swordsmanship ill-suited to his face. Yet the hunting-tribe warriors who mainly used bows boldly pushed up the battle line under their Chieftain’s orders, and the other insurgents who had once fallen back were each regaining their momentum as well.
+Standing out at the fore were Heinkel, the hunting-tribe woman wielding clubs in her hands, and the man in the eyepatch, whose graceful work with two swords was at odds with his face. Yet the hunting-tribe warriors who mainly used bows boldly pushed up the battle line, spurred on in part by their Chieftain’s orders, and the other insurgents who had once fallen back were each regaining their momentum as well.
 
 It certainly lived up to having been singled out as the opening in the enemy’s defensive net.
 
 Compared to the other four apexes, the defensive strength of this apex alone was clearly lower. That Heinkel was able to cut his way in was proof of that.
 
-If even a single one—yes, if even a single genuine powerhouse were sitting squarely in place here, there was no way Heinkel could be running at the very front like this.
+If even one person, yes, if even one truly formidable fighter were holding this ground, there was no way Heinkel could be running at the very front like this.
 
-“Follow that man’s back—!”
+“Follow in that man’s wake—!”
 
-“Don’t let the red-haired man take all the credit! Follow after him!”
+“Don’t let the red-haired man take all the credit! Let’s follow him too!”
 
 “Not bad swordsmanship. If you shaved that beard, you would have a much more presentable face.”
 
-Falling behind Heinkel as he ran at the head of the pack, for a crowd of people to be raising their voices after him was unthinkable.
+It was unthinkable that Heinkel would be running in front with a whole crowd shouting as they fell behind him.
 
-Because he had no leisure to have his heart stolen by a fleeting illusion.
+Because he had no time to let a fleeting illusion carry him away.
 
-“Damn it… Come on, bring more! At this rate, it won’t even count as scoring points—”
+“Damn it… Come on, more of you, come on! At this rate, even scoring points—”
 
-Telling himself it would not suffice, he raised his face to take in the situation before his eyes more harshly and realistically.
+It wouldn’t even count as that, he thought as he looked up, trying to take a harsher, more realistic view of what lay before him.
 
 Blowing away the ranks of stone dolls lined up straight ahead with a single horizontal slash, he poured strength into his knees to leap onto the rampart looming right before his eyes.
 
-If he clung straight onto the rampart and swept away the enemies atop the wall, that would mean the capture of the third apex—without having clearly struck down some enemy general, would that still count as having contributed?
+If he got a grip on the rampart now and swept away the enemies atop the wall, that would mean the capture of the third apex—could he count that as a contribution without a clear-cut feat like striking down an enemy general?
 
-And would that connect a spider’s thread toward making up for his blunder in that fortified city, and toward what Heinkel desired from Priscilla?
+And would that make up for his blunder in that fortified city, giving him a spider’s thread that led to what he wanted from Priscilla?
 
 If only by a little, if only by the slightest fraction—
 
@@ -358,11 +358,11 @@ If only by a little, if only by the slightest fraction—
 
 “————”
 
-In the very instant he tried to recklessly clamber onto the rampart, a voice struck Heinkel.
+And just as he lunged recklessly to grab the rampart, a voice struck Heinkel.
 
-Feeling his lungs constrict, a raspy breath leaked from his throat. He had neither been attacked, nor had an attack of his been blocked; he had merely been spoken to.
+His lungs seemed to seize, and a rasp of breath escaped his throat. He had neither been attacked, nor had an attack of his been blocked; he had merely been spoken to.
 
-By that alone, Heinkel’s entire body froze stiff.
+That alone made Heinkel freeze from head to toe.
 
 All the various thoughts that had crossed his mind until a moment ago—about emptying his mind, about his own desires, about making up for his blunders—were painted over in solid white and vanished from sight.
 
@@ -370,9 +370,9 @@ All he knew was that he had run straight into it.—A threat against which he wa
 
 And that was—
 
-“Killed me, the most. Therefore, I too, kill, you.”
+“Killed me, the most. So, I too, will kill, you.”
 
-A voice devoid of emotion echoed out, and right before Heinkel’s eyes, a change occurred in the tall, thick rampart.
+A voice that betrayed no emotion echoed out, and right before Heinkel’s eyes, a change occurred in the tall, thick rampart.
 
 Not in the stone dolls lined up atop the wall.
 
@@ -382,7 +382,7 @@ In the apex of the star-shaped rampart—in that thick wall itself, called the t
 
 “—Ah.”
 
-In the field of vision of Heinkel as a breath escaped him, across the rampart stretching wide to the left and right, countless *lights* were born.—No, whether they ought to be called *lights* was a matter where opinions would differ.
+As that breath escaped Heinkel, countless *lights* sprang into being across the rampart that filled his vision from left to right.—No, opinions might differ on whether to call them *lights*.
 
 The *lights* born upon the rampart were fist-sized, brightly shining green spheres, appearing at first glance to be harmless things that posed no danger.
 
@@ -392,28 +392,28 @@ Upon a wall where nothing had been, countless spherical *lights* suddenly sprout
 
 Terrified, he felt as though all of those *lights* had glared at him in unison.
 
-“Hii—”
+“Hih.”
 
-In that instant, Heinkel’s entire body shrank back, the strength gripping his sword slackened—
+In that instant, Heinkel froze from head to toe, and his grip on the sword slackened—
 
 “You will go flying.”
 
-In a split second, contrary to the monotone voice, clad in an unbelievable roar and a raging gale, a colossal stone fist caught the leaping Heinkel and launched him skyward.
+In a split second, wreathed in an unbelievable roar and a raging gale quite at odds with the flat voice, a colossal stone fist caught the leaping Heinkel and launched him skyward.
 
-“Kah—”
+“Kah.”
 
 Struck evenly across his entire body from head to toe, Heinkel was blown helplessly into the sky.
 
-Suffering a beating best described as being swept aside—just like what he himself had been doing to the stone dolls until moments ago—Heinkel, spraying blood as he flew through the air, saw it.
+Swept aside was the best way to describe what had happened to him—just what he himself had been doing to the stone dolls until moments ago. Heinkel, spraying blood as he flew through the air, saw it.
 
-Amid his spinning vision, the state of the ground below transformed completely. It was not the result of the blown-away Heinkel’s consciousness growing hazy, but an unmistakable change from which one could not avert one’s eyes—
+Amid his spinning vision, the state of the ground below transformed completely. What he saw was no trick of his mind growing hazy in midair, but a real change from which he could scarcely avert his eyes—
 
 “—Number Eight of the Nine Divine Generals, Moguro Hagane.”
 
-The etiquette of a warrior upon the battlefield, a grand declaration of his own name—yet the scale of it differed far too much from the norm.
+The etiquette of a warrior upon the battlefield, a grand entrance with a declaration of his own name—yet the scale of it differed far too much from the norm.
 
 “————”
 
 The star-shaped rampart they were supposed to capture—the third apex itself—moved.
 
-That very rampart was the mighty existence who had given his name as Moguro Hagane, one of the Nine Divine Generals.
+That very rampart was the mighty being who had introduced himself as Moguro Hagane, one of the Nine Divine Generals.
