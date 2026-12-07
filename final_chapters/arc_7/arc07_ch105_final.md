@@ -1,6 +1,6 @@
 # Chapter 105 — Chaos at the Apexes (Middle Part)
 
-Pressing his fists against the ground, Garfiel forced his trembling knees to work as he pushed himself upright.
+Pressing his fists against the ground, he forced his knees to work even as they threatened to shake, and got to his feet.
 
 Heavy and dull, the blows reverberated to the very core of his body, his internal organs screaming as though they had been churned up.
 
@@ -10,7 +10,7 @@ Odious though his attitude was and detestable though his nature might be, the en
 
 Perfected at the end of training beyond human comprehension, those techniques mercilessly toyed with the straightforward Garfiel.
 
-Even so, he could not afford to stay crouched on the ground using lack of experience or years under his belt as an excuse.
+Even so, he could not afford to stay crouched on the ground using inexperience or too few years of training as an excuse.
 
 For Garfiel, who could not pull off anything clever, the only thing demanded of him was victory. He could choose no other answer, and above all—
 
@@ -18,17 +18,17 @@ For Garfiel, who could not pull off anything clever, the only thing demanded of 
 
 Grinding his clenched teeth, Garfiel raised his face and growled low in his throat.
 
-Keeping his gaze fixed straight ahead, his awareness was directed not at the unmistakable enemy before him, but at the man standing beside him—his personal *enemy*.
+He kept his gaze fixed straight ahead, yet his attention was directed not at the unmistakable enemy before him, but at the man standing beside him—his personal *enemy*.
 
-“Good grief. Your competitive spirit is a virtue, yet in a place like this, surely it makes more sense to direct it at that old gentleman over there rather than at me, no?”
+“Good grief. Your competitive spirit is a virtue, yet surely the right thing here would be to direct it at that old gentleman over there instead of me?”
 
-“Talk about *Kagrikon shelving his own sins*. Don’t you go preachin’ to me about what makes sense. You’re the one who pulled senseless crap way before I ever did.”
+“Talk about *Kagrikon shelving his own sins*. Don’t ya go preachin’ to me about what’s right. Ya were pullin’ crap that wasn’t right long before I ever did.”
 
 “That was already a year and a half ago now… though if we include the things you do not know about, I readily admit it goes far beyond that.”
 
-Shrugging his slender shoulders, the man who came back with an unshakeable reply—Roswaal.
+The man who shrugged his slender shoulders and had a comeback ready—Roswaal.
 
-Having washed off his makeup and shed his absurd jester’s outfit, his figure maintained the air of a proper nobleman, even if only to conceal his identity.
+With his makeup washed off and his absurd jester’s outfit discarded, he still had the air of a proper nobleman, even if it was all to conceal his identity.
 
 No matter how twisted his roots were, it was a masterful disguise that gave no hint of it.
 
@@ -42,19 +42,19 @@ Meanwhile—
 
 The one who murmured that was an old man with a build so small he could be mistaken for a dwarf.
 
-Swinging the empty right sleeve where his arm was missing from the wrist down, his thoroughly genial-looking face gave zero hint of just how terrifying an entity this old man truly was.
+He swung the sleeve of his right arm, which ended at the wrist. His face was the very picture of a kindly old man and gave no hint of how terrifying he really was.
 
 Garfiel had learned the hard way that even that was part of a shinobi’s art.
 
 His gestures, his words and actions, and even his frail outward appearance were all tools for bringing death to his opponent—turning every last bit of one’s existence into a lethal weapon for taking down the target was what it meant to be a shinobi.
 
-That monstrous old chief of the shinobi was glaring at Garfiel and the others—no, at Roswaal. Rather than rebuking the rudeness of interrupting a one-on-one battlefield, his interest lay elsewhere.
+That monstrous old chief of the shinobi was glaring at Garfiel and the others—no, at Roswaal. He let the rudeness of cutting into a duel pass without rebuke. His interest lay elsewhere.
 
 —In the boast that Roswaal had experience fighting shinobi before.
 
 “When ya cross blades with a shinobi, rule of thumb is you don’t walk away alive, y’know? If one fails to kill ya and gets the tables turned on ’em, word goes back to the village, and the rule is we keep sendin’ the next one till the target’s dead. So how come you’re still breathin’, pal?”
 
-“The circumstances around that are a bit complicated, you see. Apparently, the shinobi I met were carrying some circumstances of their own. I am not sure if it is the proper term, but they were what you might call rogue shinobi.”
+“That is a little complicated, you see. Apparently, the shinobi I met had complications of their own. I am not sure if it is the proper term, but they were what you might call rogue shinobi.”
 
 “Rogue shinobi…”
 
@@ -64,9 +64,9 @@ The term Roswaal had used rang no bells for Garfiel either. In the first place, 
 
 Naturally, no one knew the truth of their inner workings. Even a term like rogue shinobi was complete news to him.
 
-“Shinobi who deserted the village—we haven’t turned out any of those for a good while now, though?”
+“Shinobi who deserted the village—we haven’t had any of those for a good while now, though?”
 
-Without denying the unfamiliar term, however, Olbart touched frankly upon its substance alone.
+Yet Olbart took no issue with the unfamiliar term and spoke plainly about the matter itself.
 
 He spoke as though he had a complete grasp of the village’s affairs, the shinobi’s affairs, and everything else, and in fact he probably did. Not out of duty, but as a way of surviving, he kept a tight grasp on everything within his reach.
 
@@ -90,21 +90,21 @@ Pulling a crazy prank like that on Olbart at a critical juncture like this—
 
 “If we’re talkin’ folks who deserted the village forty or fifty years back and are still kickin’, those brothers are just about the only ones. All the others have been disposed of, so there ain’t any other candidates.”
 
-To a story Garfiel had written off as a prank, Olbart continued to play along patiently. Beside Garfiel, whose eyes went wide at that, Roswaal closed one eye.
+Olbart patiently kept playing along with what Garfiel had written off as a prank. Beside Garfiel, whose eyes went wide at that, Roswaal closed one eye.
 
 His yellow eye gleaming bewitchingly, he looked back at Olbart.
 
 “Now then, I wonder if I am under any obligation to answer whether you hit the mark?”
 
-“Nah, you ain’t. Leavin’ a little hook in your opponent’s mind works wonders in a razor-thin fight to the death… You might just have a knack for bein’ a shinobi yourself.”
+“Nah, you ain’t. Leavin’ a naggin’ question in your opponent’s mind can help in a razor-close fight to the death… You might just have a knack for bein’ a shinobi yourself.”
 
-“I appreciate the compliment, yet I shall decline. Both the talent I desire and the path I wish to walk were decided much longer than forty years ago.”
+“I appreciate the compliment, yet I shall decline. Both the talent I desire and the path I wish to walk were settled well over forty years ago.”
 
-“Ka-ka-kakka! Is that right, is that right! —Well then, can’t be helped, y’know.”
+“Ka-ka-kakka! Is that right, is that right?—Well then, can’t be helped, y’know.”
 
 Shaking his head, Roswaal brushed aside Olbart’s praise.
 
-Laughing with an attitude that paid the rebuff little mind, Olbart’s figure blurred the very next instant. It blurred, and in the space of a blink the distance between them vanished. The monstrous old man’s leg snapped up, lunging straight for his target’s neck.
+Olbart laughed as though he hardly cared, and the very next instant his figure blurred. It blurred, and in the space of a blink the distance between them vanished. The monstrous old man’s leg snapped up, lunging straight for his target’s neck.
 
 And that target—
 
@@ -112,15 +112,15 @@ And that target—
 
 Feeling a faint breeze against his neck, Garfiel held his breath.
 
-Right at the nape of his neck, barely a hair’s breadth from touching his skin, a lethal impact was deflected away. Olbart’s unleashed kick had been stopped in the nick of time.
+Right at his neck, so close it might have touched the skin, a lethal impact was deflected. Olbart’s unleashed kick had been stopped in the nick of time.
 
 “After the flow of that conversation just now, to think you would aim for him rather than me.”
 
 “You whittle down the enemies. Startin’ from whichever one’s easiest to whittle down. Standard tactics, ain’t it?”
 
-Possessing leg strength and sharpness unimaginable from his diminutive frame, had Olbart’s kick landed squarely, even Garfiel’s tempered neck would not have come away unscathed.
+Olbart’s kick had a strength and sharpness no one would have imagined from his diminutive frame. Had it landed squarely, even Garfiel’s well-trained neck would not have come away unscathed.
 
-What had kept that reckless contest of toughness from becoming reality was a distinctively shaped dagger that had wedged itself between his neck and the kicking foot—no, a weapon possessing a striking prong rather than a cutting blade.
+What had kept that reckless contest of toughness from becoming reality was a distinctively shaped dagger that had wedged itself between his neck and the kicking foot—no, a weapon with a prong for striking and thrusting in place of a blade.
 
 Called a *sai*, it was an obscure weapon said to be used in the western nation of Kararagi, and it was the first time Garfiel had ever laid eyes on one.
 
@@ -130,13 +130,13 @@ Along with the humiliating fact that its owner was Roswaal, making this the seco
 
 “O-ooooooooh!”
 
-The instant humiliation scorched his body, Garfiel’s right arm killed the wind and uppercutted skyward.
+The instant humiliation scorched him, Garfiel’s right arm shot upward in an uppercut that killed the wind.
 
-His target, naturally, was the monstrous old man lingering in midair with his stopped kicking leg as a pivot. In midair with nowhere to run, Garfiel aimed to punch straight through his torso and render him unable to fight.
+His target, naturally, was the monstrous old man lingering in midair with his stopped kicking leg as a pivot. With nowhere for the old man to escape, Garfiel aimed to punch straight through his torso and put him out of the fight.
 
 “Whoopsie-daisy.”
 
-Right before the mighty arm could slam home, however, Olbart twisted with eerily deft body movement, springing diagonally downward using only the tip of his toe hooked against Roswaal’s sai.
+Right before the mighty arm could slam home, however, Olbart twisted his body with eerie deftness, springing diagonally downward using only the tip of his toe hooked against Roswaal’s sai.
 
 Ducking under the unleashed fist, Olbart opened up distance in a low, ground-hugging crouch. Immediately, Garfiel started to step in to press the attack—
 
@@ -144,25 +144,25 @@ Ducking under the unleashed fist, Olbart opened up distance in a low, ground-hug
 
 “Gauh!”
 
-His body, set to lunge forward, was yanked back by the waist from behind, taking the wind right out of his sails.
+He was about to lunge when a pull from behind caught him at the waist and stopped him short.
 
-Looking back, Roswaal had hooked the tip of his sai into the waistband of Garfiel’s clothes. Just as Garfiel moved to snap at him over what he thought he was doing, the intent became clear.
+Garfiel looked back. Roswaal had hooked the tip of his sai into Garfiel’s waistband. Just as Garfiel was about to snap at him and ask what he was playing at, the intent became clear.
 
-Grazing the very tip of Garfiel’s nose, a spinning black blade sliced horizontally past.
+What made it clear was the spinning black blade that grazed the very tip of Garfiel’s nose as it sliced across his path.
 
 “—Hk.”
 
-“A throwing blade he tossed backhanded into your blind spot the instant he disengaged. It is a minor trick of putting spin on the blade to make it curve, yet shinobi are a treasure trove of techniques of this sort. Especially when the opponent stands at the very pinnacle of that path.”
+“A throwing blade he tossed backhanded into your blind spot the instant he disengaged. It is a minor trick of putting spin on the blade to make it curve, yet shinobi are a treasure trove of techniques of this sort. All the more so when our opponent stands at the very apex of that discipline.”
 
-“Actin’ all high and mighty over bein’ at the top of some narrow little field’ll just get ya pointed and laughed at, y’know. Bein’ the pinnacle of shinobi ain’t somethin’ to brag about.”
+“Actin’ all high and mighty over bein’ at the top of some narrow little field’ll just get people pointin’ and laughin’ at ya, y’know. Bein’ at the apex of the shinobi world ain’t somethin’ to brag about.”
 
 Paying no mind to his missed attack, Olbart closed one eye and watched them without dropping his guard.
 
-Left out of the exchange between the two of them, Garfiel bit down on his teeth in humiliation yet again. Not just once, nor twice, but three times in a row now, his life had been saved by Roswaal.
+Left out of the exchange between the two of them, Garfiel gritted his teeth in humiliation yet again. Not just once, nor twice, but three times in a row now, his life had been saved by Roswaal.
 
-In his battle with Cufman, he had felt the tangible sense of having climbed over a wall.
+In his battle with Kafma, he’d had the distinct feeling of making it over a wall.
 
-And yet, against a bastard who trampled all over that battle with Cufman, he was completely helpless. At this rate, Garfiel would not be able to face either himself or Cufman, who had lost to him—
+And yet, against a bastard who trampled all over that battle with Kafma, he was completely helpless. At this rate, Garfiel would not be able to face either himself or Kafma, who had lost to him—
 
 “—Garfiel, do not mistake one kind of strength for another.”
 
@@ -172,13 +172,13 @@ And yet, against a bastard who trampled all over that battle with Cufman, he was
 
 Speaking to Garfiel, whose fists were clenched tight, Roswaal drew a second sai.
 
-Holding the short striking weapons in both hands, his figure bore no trace of the Court Magician Roswaal whom Garfiel knew, striving instead to maintain the guise of a mere warrior.
+With a short striking weapon ready in each hand, Roswaal bore no trace of the Court Magician Garfiel knew. He was doing his best to pass for a mere warrior.
 
 After a brief moment of confusion, Garfiel belatedly understood the intent behind that as well.
 
 Even in this situation, Roswaal had to abide by the restriction forbidding him from using magic.
 
-If he used magic, there was a risk that Roswaal’s true identity would be exposed from it. Should that happen, this could easily escalate from an internal civil war of the Empire into a war between the Kingdom and the Empire.
+If Roswaal used magic, it might give away his true identity. And if that happened, the Empire’s civil war could turn into a war between the Kingdom and the Empire.
 
 In other words—
 
@@ -186,7 +186,7 @@ In other words—
 
 “————”
 
-“It is certainly true that the matchup is a bad one. Because you are straightforward and honest, after all. That being the case, I shall maneuver to fill in what is lacking. Because I…”
+“It is certainly a bad matchup. You are straightforward and honest, after all. So I shall fight in a way that makes up the difference. I…”
 
 “—Have got a rotten personality.”
 
@@ -198,17 +198,17 @@ Snatching the tail end of the man’s sentence and finishing it for him, Garfiel
 
 Snapping that back at the winking Roswaal, Garfiel wiped his mouth with the back of his hand.
 
-Roughly wiping away the blood that had been left flowing from where he had been struck, he let out a deep breath. From the rumbling sky came the presences of scorching heat and bitter frost, twin threats neither inferior to the other.
+He gave the blood still running from where he’d been struck a hard swipe, then breathed out deeply. From the rumbling sky he could sense scorching heat and bitter cold, two equally formidable threats.
 
 Merely picturing those prickly, skin-crawling forces being turned upon his comrades was enough to make his whole body go numb.
 
 However—
 
-“Right now…”
+“Just for now…”
 
 Unless he focused everything on this enemy right in front of his eyes, there would be no next time, nor any time after that.
 
-“…Now it’s a real two-on-one. Things just got a whole lot more troublesome, y’know.”
+“…That makes it two-on-one. Things just got a whole lot more troublesome, y’know.”
 
 Watching Garfiel take a deep breath, Olbart let out a sigh. At the old man’s words, Garfiel knitted his brows with a “Huuuh?”
 
@@ -216,11 +216,11 @@ What kind of nonsense was he spouting now? Infuriating though it was, if he was 
 
 “Just havin’ two opponents standin’ there don’t make it a two-on-one, y’know.”
 
-Answering the doubt Garfiel harbored, Olbart tilted his head.
+Olbart tilted his head as he answered Garfiel’s unspoken question.
 
 The monstrous old man pinched his long white eyebrows between his fingers.
 
-“Only when the two of ’em actually work together does it become a two-on-one… Up till a second ago, it was just two cheeky youngsters standin’ around, so now it’s gotten troublesome is what I’m sayin’.”
+“Only when the two of ’em actually work together does it become a two-on-one… Up till a second ago, there were just two cheeky youngsters standin’ there. Now it’s gotten troublesome, is what I’m sayin’.”
 
 “Then, realizing your disadvantage, how about surrendering?”
 
@@ -230,27 +230,27 @@ The monstrous old man pinched his long white eyebrows between his fingers.
 
 Flicking his pinched white eyebrow with a finger, Olbart bared his teeth.
 
-Contrary to his grin, the diminutive old man let a tremendous fighting spirit overflow from his entire frame.
+The diminutive old man was still grinning even as an overwhelming fighting spirit poured from him, head to toe.
 
 “—Even in a two-on-one, I ain’t got the slightest intention of losin’, y’know.”
 
 In an instant, the old man’s smile blurred, and once again his figure vanished from sight.
 
-Not only left and right, but in the case of this “Wicked Elder,” both the sky above and the earth below entered the list of options. Straining his nerves against that array of possibilities, Garfiel braced himself—
+The “Wicked Elder” could come from right or left, from the sky above or from beneath the ground. Garfiel’s nerves went taut as he weighed the possibilities—
 
 “—Between your legs.”
 
-Prompted by the voice he heard, Garfiel drew half his body back.
+Prompted by the voice he heard, Garfiel pulled one side of his body back.
 
 In a split second, his eyes met those of the monstrous old man rising up from beneath the dirt.
 
-“O-raaaaaaaaah!!”
+“O-aaaaaaaah!!”
 
 As Garfiel brought down a blow with all his might, Olbart snapped his knee upward.
 
-Aiming to smash straight through that withered-tree-like knee of the old man’s, Garfiel’s fist slammed home.
+Garfiel drove his fist in, aiming to smash right through the old man’s knee, withered as deadwood.
 
-A shockwave coursed through the earth, cracking it open as ferocious destruction propagated outward.
+A shockwave coursed through the earth, cracking it open as the devastation spread.
 
 The first direct hit—and in the truest sense, the fight to the death against the shinobi had begun.
 
@@ -260,7 +260,7 @@ The first direct hit—and in the truest sense, the fight to the death against t
 
 There was a certain trope to that effect, and Subaru hated it.
 
-Strictly speaking, it was more accurate to say that in the process of being summoned to another world and experiencing all sorts of things here, he had come to think, *Screw that.*
+Strictly speaking, it was more accurate to say that in the process of being flung into another world and experiencing all sorts of things here, he had come to think, *Screw that.*
 
 “If this were inside a game or a manga or a story, maybe that’d be fine, but…”
 
@@ -270,25 +270,25 @@ From the perspective of Subaru, who was actually living in this turbulent world,
 
 Having the hero show up at top speed and yank out the root of the problem right off the bat was the absolute best.
 
-Even if someone complained that it made for a boring story, this was not a story, so that was completely fine. Debating whether something was fun or not could wait until after they had some breathing room in their hearts.
+Even if someone complained that it made for a boring story, this was not a story, so that was completely fine. Debating whether something was fun or not could wait until they had the headspace for it.
 
 “And yet, for us to be the very last ones to arrive is just pathetic!”
 
 Rocking atop the back of a bright red Gale Horse, Subaru glared straight ahead in frustration.
 
-The siege and defense surrounding the imperial capital that would decide the fate of the Empire. He could not say for sure whom he ought to complain to, so for the time being, Subaru burned with anger at his own sluggishness.
+The fighting around the besieged imperial capital would decide the fate of the Empire. He could not say for sure whom he ought to complain to, so for the time being, Subaru burned with anger at his own sluggishness.
 
-Even though he had always hated that trope so much, he had gone and pulled the exact same stunt as a late-arriving hero.
+He’d kept thinking, *I hate it, I hate it*, only to go and do exactly what a late-arriving hero does.
 
 To top it all off—
 
 “Getting all fired up to rack up the biggest achievements of anyone here is the exact same thing a chronically late hero does, isn’t it?!”
 
-The reason a late-arriving hero always fought the hardest was surely because the hero himself bitterly regretted having been late.
+The late-arriving hero was the one who made the biggest difference, and surely that was because the hero himself bitterly regretted being late.
 
 Because the hero felt all too keenly that while he was delayed, his comrades, the people he needed to protect, and the ones he could not bear to lose had been going through painful, agonizing straits. That had to be why.
 
-For the very first time, Subaru understood the reason behind the fierce fighting of heroes who failed to make it to the battlefield from the start. —They were blaming themselves, too.
+For the very first time, Subaru understood why heroes who missed the start of a battle fought so fiercely once they arrived.—They were blaming themselves, too.
 
 “Let’s do this, Beatrice!”
 
@@ -316,21 +316,21 @@ It was his way of spiting the Empire that forced people to fight, to kill each o
 
 Shaking the earth, Gustav Morello rampaged with his extraordinary, massive frame.
 
-Entrusted with the governorship of the “Gladiator Island” and serving as an indispensable brain in this Pleiades Battalion as well, he swung his four thick, brawny arms, keeping the approaching Imperial soldiers at bay and demonstrating tremendous combat power.
+Entrusted with the governorship of the Gladiator Island and serving as an indispensable adviser to the Pleiades Battalion as well, he swung his four thick, brawny arms, keeping the approaching Imperial soldiers at bay and demonstrating tremendous combat power.
 
-As soldiers punched by Gustav’s mighty arms went flying effortlessly overhead, Subaru took in the sight of the city wall looming before them—the fourth apex of the star-shaped walls ringing the metropolis.
+As soldiers sent flying with ease by Gustav’s mighty punches sailed over his head, Subaru took in the sight of the city wall looming before them—the fourth apex of the star-shaped wall ringing the metropolis.
 
 Capturing each of the apexes was the condition for winning the upper hand in this siege, and yet—
 
 “What do you think, Gustav-san?! Should we attack, or should we attack even harder?!”
 
-“This officer does not make the decisions. I merely present the conceivable merits and demerits. —Entering the imperial capital and reaching the Crystal Palace will hasten the conclusion. Circling around to reinforce the other apexes will reduce casualties among friend and foe alike through the strength of this officer and his comrades. That is all.”
+“This officer does not make the decisions. I merely present the conceivable advantages and disadvantages.—If we enter the imperial capital and reach the Crystal Palace, we can bring this to an end sooner. If we circle around to reinforce the other apexes, this officer and his comrades can reduce casualties on both sides. That is all.”
 
 “What a dilemma! What a dilemma, though…”
 
 While Gustav’s unshakeable composure even in the middle of battle was reassuring, his refusal to help make the final call at moments like this felt exasperating too.
 
-However, while presenting the possibilities, he never forced what ought to be chosen.
+Still, Gustav would present the possibilities without ever imposing a choice.
 
 Precisely because Gustav had consistently maintained that line, the Pleiades Battalion had stayed united until now without fracturing.
 
@@ -338,15 +338,15 @@ And if there was one more reason for the battalion’s unity alongside Gustav’
 
 “Gustav-san! Take Hiain with the banner and half our people to go reinforce the other battles! Weitz! Split the other half in two and hold this spot! Counting on you!”
 
-It was for Subaru, entrusted with the decision here, to exercise it decisively.
+It was that, when the decision was entrusted to him, Subaru followed through and made the call decisively.
 
 “—This officer understands.”
 
 “Leave it to me, brother! Consider us all in the same boat!”
 
-“Of course we’re in the same boat, lizard…! Since it’s your request, I’ll listen too…”
+“Of course we’re in the same boat, lizard…! You’re the one asking, so I’ll go along too…”
 
-Hearing Subaru’s decision, replies came back one after another from those he had named.
+The people Subaru had named heard his decision and answered one after another.
 
 A greedy decision to take both of the options Gustav had presented. And they had to pull it off by dividing their forces across each battlefield, no less—
 
@@ -354,19 +354,19 @@ A greedy decision to take both of the options Gustav had presented. And they had
 
 At Subaru’s declaration, he could feel the morale of everyone in the battalion surging even higher.
 
-That was what made them the comrades who had fought together out of that hellish island and made it all the way to this land.
+That was what made them the comrades who had fought alongside him all the way here from that hellish island.
 
 “Schwarz, what shall we do?!”
 
 “Isn’t it obvious?! We’re making a grand entry straight past the wall just like this!”
 
-Gripping the reins of the Gale Horse and riding alongside Subaru, Idra called out the question.
+Gripping the reins of the Gale Horse and riding with Subaru, Idra called out the question.
 
 Giving a spirited reply to a question whose answer went without saying, Subaru pointed at the city wall before their eyes. Then, staring squarely at that imposing wall, he opened his mouth:
 
 “Wreck it, Tanza! We’re counting on you!”
 
-“—Schwarz-sama is always so glib.”
+“—Schwarz-sama is quite the smooth talker.”
 
 Answering Subaru’s call, a petite shadow darted nimbly out from right beside them.
 
@@ -378,15 +378,15 @@ Because she was none other than—the Pleiades Battalion’s strongest attacker.
 
 Flying like a bullet, Tanza spun in midair, and her wooden-clog-clad foot slammed straight into the city wall.
 
-One beat later, smashing the impregnable city wall apart, Tanza’s figure burst straight through to the other side. The shockwave spawned fissures, sending cracks racing across the entirety of the fourth apex of the city wall.
+One beat later, Tanza smashed through the sturdy city wall and burst out the other side. The shockwave spawned fissures, sending cracks racing across the entirety of the fourth apex of the city wall.
 
 “Follow up, follow up, follow up, follow uuuup—!!”
 
 ““Ooooooh—!!””
 
-Into the point where Tanza had hammered home that first blow, the momentum of the Pleiades Battalion crashed headlong at Subaru’s command.
+At Subaru’s command, the full momentum of the Pleiades Battalion crashed into the very spot where Tanza had hammered home the first blow.
 
-Rather than the attacks of individual battalion members, it was a single blow struck by the living organism known as the Pleiades Battalion, and even the famously impregnable city wall of the imperial capital Lupugana stood no chance against it.
+It was no longer a matter of individual battalion members attacking. The Pleiades Battalion had struck a single blow as one living creature, and even the famously stout city wall of the imperial capital Lupugana stood no chance against it.
 
 “————”
 
@@ -398,9 +398,9 @@ Witnessing that overwhelming sight, Subaru pumped his fist, while in his arms Be
 
 “—That is the Pleiades Battalion.”
 
-Answering the astounded Beatrice’s murmur, Tanza fluttered down from amid the cloud of dust.
+Answering Beatrice’s shaken murmur, Tanza fluttered down from amid the cloud of dust.
 
-Brushing off the dirt and dust staining her kimono, she was a girl whose expression rarely moved, yet just this once she looked ever so slightly proud of herself.
+She was brushing off the dirt that had soiled her kimono. Her expression scarcely ever changed, but just this once she looked ever so slightly proud.
 
 Even though she rarely showed much camaraderie, she was fully aware of herself as a member of the Pleiades Battalion. Otherwise, she could never have received the boost of their *All-for-One Solidarity Power*.
 
@@ -414,13 +414,13 @@ However, Tanza’s attitude did not seem to sit well with Beatrice.
 
 “Uuh! Aah, uuh!”
 
-Looking down at the prim and proper Tanza, Beatrice turned red in the face atop the horse. Right on cue, as if taking Beatrice’s side, Louis clinging to Subaru’s back started kicking up a fuss too.
+Looking down at the primly aloof Tanza, Beatrice turned red in the face atop the horse. Then Louis, still clinging to Subaru’s back, started kicking up a fuss too, as if taking Beatrice’s side.
 
 At the girls’ uproar, Subaru raised his voice with a “Wait, wait, calm down!”
 
-“Don’t fight! We’re a team! Comrades! A single ‘unit’!”
+“Don’t fight! We’re a team! Comrades! A single *unit*!”
 
-“A… unit…?”
+“Unit…?”
 
 “I understand, Schwarz-sama.”
 
@@ -450,7 +450,7 @@ What had happened was simple and clear: from the spot where the Gale Horse had b
 
 “Wh-what the…? *Urp.*”
 
-His head spinning from the sudden teleportation, Idra, gripping the reins, felt his insides churned up and involuntarily gagged. Something Subaru felt he had experienced himself before, it was the supernatural ability possessed by Louis on his back.
+His head spinning from the sudden teleportation, Idra, gripping the reins, felt his insides churn and involuntarily gagged. Subaru had a feeling he had been through this himself before. Louis, who was clinging to his back, had teleported them with her supernatural power.
 
 And then—
 
@@ -458,9 +458,9 @@ And then—
 
 “Wha—?! Gh… gah?!”
 
-With a short incantation, Beatrice dropped a black cloud over the Imperial soldier, and Tanza’s low sweeping kick spectacularly reaped the frozen soldier’s legs out from under him, slamming him into the ground and knocking him out cold.
+With a short incantation, Beatrice dropped a cloud over the Imperial soldier, and Tanza swept the frozen man’s legs clean out from under him with a powerful low kick, slamming him into the ground and knocking him out cold.
 
-Pulling off that split-second coordination, the two girls exchanged glances between horseback and the ground below.
+Pulling off that split-second coordination, the two girls exchanged glances, one on horseback and the other on the ground.
 
 “That was splendidly done.”
 
@@ -468,7 +468,7 @@ Pulling off that split-second coordination, the two girls exchanged glances betw
 
 And just like that, the prickly atmosphere from moments ago did a complete turnaround as the two acknowledged each other.
 
-“Well, little girls hitting it off is a great thing. …Wait, Louis! Don’t pull that out of nowhere—you nearly turned Idra’s stomach inside out! Though it saved our skins!”
+“Well, little girls hitting it off is a good thing. …Wait, Louis! Don’t pull that out of nowhere—you turned Idra’s guts inside out! Though it did save us!”
 
 “Aah, uh!”
 
@@ -476,13 +476,13 @@ And just like that, the prickly atmosphere from moments ago did a complete turna
 
 “I-I will endeavor to endure…”
 
-With Louis’s power of teleportation, they could avoid at least one unexpected crisis when the unexpected struck.
+With Louis’s teleportation, they could probably dodge one unexpected snag when the unexpected struck.
 
 If necessary, no matter how close Idra came to throwing up, Subaru intended to have her use it without hesitation.
 
 “In the first place, I’m pretty sure even I couldn’t stomach it two or three times in a row… Gustav-san! Hiain! Weitz!”
 
-At the regrouped Subaru’s call, the faces standing before the breached city wall looked back. Looking each and every one of those familiar faces squarely in the eye, he shouted,
+Subaru pulled himself together and called out, and the people gathered before the breached city wall looked back. Looking each and every one of those familiar faces squarely in the eye, he shouted,
 
 “I’m counting on you guys!”
 
@@ -496,17 +496,17 @@ Entrusting their respective posts to those reliable comrades—Gustav’s group 
 
 Riding the Gale Horse with his arms around Subaru, Idra answered that reverse headbutt:
 
-“Then let us storm inside. It appears we are the very first to breach the city.”
+“Then let us storm inside. It appears we are the first to enter the city.”
 
 Laughing bravely, Idra spurred the Gale Horse onward, vaulting over the rubble of the city wall and entering the urban district. Rocking atop the same horse, Subaru too rode into the imperial capital Lupugana.
 
 Hidden inside the high city walls, the streetscape of the imperial capital—whose full picture could not be seen from outside—was a meticulous layout of buildings standing in orderly, disciplined rows.
 
-“The city’s representative would have to be a serious neat freak for it to turn out like this.”
+“Whoever runs this city would have to be a serious neat freak for it to turn out like this.”
 
 Had the person in question heard that, he might have countered that he could hardly be held responsible for the construction of a city built hundreds of years ago, though such an exchange was impossible.
 
-Offering unilateral impressions like that, the Pleiades Battalion surged into the imperial capital like an avalanche.
+And so, as Subaru voiced his one-sided impression, the Pleiades Battalion poured into the imperial capital like an avalanche.
 
 Their target was—
 
@@ -516,49 +516,49 @@ Their target was—
 
 “Uah-uh! Ah-uh, ah-ah, uuh!”
 
-“Isn’t it obvious?! Next stop, the Crystal Palace of the imperial capital! We’re gonna walk right up in front of His Excellency the Emperor lounging at the very top and give him a big ‘Hello there!’”
+“Isn’t it obvious?! Next stop, the Crystal Palace of the imperial capital! We’re gonna walk right up in front of His Excellency the Emperor sitting all high and mighty up top and give him a big ‘Hello there!’”
 
 Asked by all the girls at once, Subaru answered them all together.
 
 As Beatrice, Tanza, and Louis all nodded back at Subaru’s answer, Idra—stuck watching it all from up close—was the only one to quietly murmur,
 
-“Bringing four children along to a battlefield… Truly, it seems I had no talent as a warrior after all.”
+“Bringing four children along to a battlefield… It seems I had no talent as a warrior after all.”
 
 An impression thoroughly befitting a miller’s son.
 
 ***
 
-—At the exact same hour that the Pleiades Battalion led by Natsuki Subaru smashed through the city wall and finally claimed the honor of being the first to enter the imperial capital Lupugana:
+—At the very moment the Pleiades Battalion led by Natsuki Subaru smashed through the city wall and finally became the first to enter the imperial capital Lupugana.
 
-“To think they would cling on stubbornly this far.”
+“I had not thought they would be so dogged as to press on this far.”
 
-The Crystal Palace, which every last member of the rebel host besieging the imperial capital and scheming to overturn the Empire’s way of being from its foundations had set as their destination, burning their lives to reach it.
+A rebel host was besieging the imperial capital, intent on upending the very order of the Empire—all of them burning their lives away to reach the destination each had chosen, the Crystal Palace.
 
-Within that castle, in the highest chamber where imperial majesty manifested most strongly: the throne room. On the wall behind hung the national banner depicting a wolf pierced by swords, and in that hall carpeted in blood-red stood the throne where all the authority of this Empire converged, and the figure of the Emperor seated upon it.
+The highest chamber of the palace, where imperial majesty made itself felt most keenly, was the throne room. On the back wall hung the national banner depicting a wolf pierced by a sword, and in that room carpeted in blood-red stood the throne in which all the Empire’s authority was vested, with the Emperor seated upon it.
 
-Young, sagacious, and possessing the ruthless beauty of a honed blade, the Emperor did not change his expression in the slightest even as a host of rebels pointing swords at his throat surged toward the capital in droves.
+Young, sagacious, and possessing the ruthless beauty of a honed blade, the Emperor refused to let his expression change in the slightest, even as rebels came surging in droves with swords aimed at his throat.
 
-Even though, just as his own spoken words acknowledged, the situation had exceeded expectations.
+Even though, as he himself had said, the situation had exceeded expectations.
 
 Then again—
 
-“To which layer of the tenfold, twentyfold webs you spun does that remark refer?”
+“How far into those threads you have spun, ten layers deep, twenty deep, does that remark reach?”
 
 “————”
 
 Within the throne room, those were words far too insolent to be addressed to the Emperor seated upon the throne.
 
-Yet neither the figure of a loyal retainer to rebuke them nor soldiers to lop off the head of the insolent intruder stood present; only the unreserved footsteps of the trespasser treading across the carpet echoed through the hall.
+Yet there was no loyal retainer to rebuke those words, no soldier to strike off the offender’s head, and the intruder’s brazen footfalls on the carpet rang through the chamber.
 
 And in that throne room devoid of those who ought to have been there, there was one further inexplicable detail.
 
-A fact that would have made anyone else present knit their brows. —No, perhaps they would not even have been able to knit their brows.
+A fact that would have made anyone else present knit their brows.—No, perhaps they would not even have been able to knit their brows.
 
-Because recognizing that fact required sufficient grounds to step past an inhibited perception.
+Because one needed reason enough to press past the obstruction to one’s perception before the fact could register at all.
 
-Long ago, a royal gift bestowed by an Emperor of antiquity upon a tribe with whom he had forged ties of friendship.
+Long ago, an imperial gift bestowed by an Emperor of antiquity upon a tribe with whom he had forged ties of friendship.
 
-Modeled after the *Oni Clan* created to slay the most terrifying existence in this world, that mask caused onlookers to avert their eyes in awe from the truth hidden behind it.
+Modeled after the *Oni Clan* created to slay the most terrifying being in this world, that mask caused onlookers to avert their eyes in fearful awe from the truth hidden behind it.
 
 Consequently, one could not easily notice that the timbre of the *oni*-masked figure’s voice was identical to that of the Emperor.
 
@@ -566,6 +566,6 @@ Thus, possessing the exact same voice as the Emperor, a lone figure who strode b
 
 And that was—
 
-“Surprisingly, it stirs no particular emotion in me. —Even looking up from below like this at the throne from which I was driven.”
+“Surprisingly, it stirs no particular emotion in me.—Even looking up from below like this at the throne from which I was driven.”
 
 It was the composed, triumphal return of the rightful Emperor, come back to the throne he had once been forced to leave behind.
