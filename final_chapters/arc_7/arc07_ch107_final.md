@@ -1,6 +1,6 @@
 # Chapter 107 — Chisha Gold
 
-Even through the oni mask, he could see the slight stiffening of the cheek as its wearer was shoved aside.
+Even through the oni mask, he could see the slight stiffening of the cheek as its wearer was shoved away.
 
 Surely it was an expression whose true meaning most people would mistake. Because he was far too wise, the Emperor often omitted words that ought not to have been omitted, and even his facial expressions were sparing of speech.
 
@@ -26,13 +26,13 @@ True precocity meant the boy before his eyes, whereas his own had been nothing m
 
 “————”
 
-After posing the question, the boy stared fixed at him with those black eyes of his.
+After posing the question, the boy held him in the steady gaze of those black eyes.
 
 Both the black hair that looked as though it had been cut out of shadow and the black eyes were physical traits that could hardly be called common even in the Vollachia Empire, home to so many diverse races. Though his eye color differed, Chesha too had been born with black hair and was often teased over it, so he could sympathize.
 
 Or rather, presuming to sympathize would surely be the height of insolence.
 
-Compared to the qualities possessed by the boy before his eyes, the peculiarity of physical traits was a trivial matter. Having been born into a station so far removed from the ordinary that any shared outward feature ceased to matter at all, even the boy’s consummately precocious way of being had ample backing behind it.
+Compared to the qualities possessed by the boy before his eyes, the peculiarity of physical traits was a trivial matter. The boy had been born into a station so far removed from the ordinary that any resemblance was beside the point, and there was good reason even for the boy’s way of being, precocious to the extreme.
 
 A special station where he was required to be that way, and could not survive unless he was.
 
@@ -44,7 +44,7 @@ That was his name, and the title attached to it was the station into which he ha
 
 The black-haired boy—Vincent—was a biological son of Drizen Vollachia, the Emperor who ruled this Vollachia Empire, an existence granted a share in the possibility of one day standing at the pinnacle of the Empire.
 
-Granted, he had more than twenty brothers and sisters who had been given the exact same qualification, yet that could never dilute the noble blood of the boy before his eyes.
+Granted, he had at least twenty brothers and sisters who had been given the exact same qualification, yet that could never dilute the noble blood of the boy before his eyes.
 
 In any event—
 
@@ -58,7 +58,7 @@ He had come across a dragon carriage stranded along the highway with its wheel s
 
 By sheer coincidence, that had been the dragon carriage of the lord of this Abellux territory, and riding inside had been Vincent Abellux, renowned for having seized real power through the Miracle of Abellux.
 
-Incidentally, the Miracle of Abellux was a rebellion staged by a retainer who had served the ruling Abellux family for many years; despite a brilliant strategy involving collusion with other houses, the rebels had been defeated under the command of an eleven-year-old boy, resulting in the extermination of the traitor’s entire clan and followers.
+Incidentally, the Miracle of Abellux was a rebellion staged by a retainer who had served the ruling Abellux family for many years; despite a brilliant strategy involving collusion with other houses, the rebels had been defeated by forces led by an eleven-year-old boy, resulting in the extermination of the traitor’s entire clan and followers.
 
 Until then, though he was one of the imperial princes, Vincent’s name had drawn little notice; yet he had immediately rallied his panicked household retainers and soldiers, wielded extraordinary skill, and won the day.
 
@@ -68,13 +68,13 @@ As those facts and rumors spread, the boy had grown into a larger-than-life figu
 
 Assuming he would never have anything to do with the prince, Chesha too had merely heard the rumors as one ordinary Imperial citizen among many—yet by some strange twist of fate, the very subject of those rumors was sitting right in front of his eyes.
 
-And then the question had been tossed at him: whether he could die for the prince’s sake.
+And then the question had been put to him—could he die for the prince’s sake?
 
 “————”
 
 The true intent behind that question was unclear to Chesha.
 
-In the first place, the reason he had been invited aboard the dragon carriage like this was as thanks for helping free the stuck wheel, and to be invited back to the mansion.
+He had been brought aboard in the first place because they had invited him back to the mansion to thank him for helping free the stuck wheel.
 
 Naturally, Chesha had no right of refusal. Even if he disliked the idea inwardly, there was zero room to decline.
 
@@ -82,7 +82,7 @@ Resigning himself to it being a brief affair, he had stepped into the dragon car
 
 Directed at someone who had merely lent a hand along the dragon carriage’s journey, those were hardly appropriate words. Yet the other party was a natural-born imperial prince who had spent his entire life being waited upon hand and foot.
 
-Despite that, he had recently suffered the betrayal of his own retainer and annihilated the traitor’s entire clan in his wrath. It was more than enough experience for a twelve-year-old boy to develop an extreme distrust of humanity.
+Despite that, he had recently suffered the betrayal of his own retainer and annihilated the traitor’s entire clan and followers in his wrath. It was enough for a twelve-year-old boy to develop an extreme distrust of humanity.
 
 Perhaps he could not rest easy without confirming the loyalty of even a passing stranger.
 
@@ -90,7 +90,7 @@ The silence had already stretched past a dozen seconds, which by this point was 
 
 The boy before him was not merely a social superior, but quite literally someone dwelling above the clouds. In the first place, it was a question where both what he ought to answer and what the prince wanted him to answer were painfully obvious.
 
-Naturally, the desired answer was a single word: *“I can.”*
+Naturally, the desired reply was a simple *“I can.”*
 
 As one of the subjects living in this Empire, seeking to avoid incurring the wrath of a prince who held the potential to become a future tyrant, this was the moment where Chesha too ought to swear absolute loyalty and eternal servitude.
 
@@ -110,7 +110,7 @@ To top it all off, he had given the absolute worst possible reply to the absolut
 
 Destroying oneself through one’s own foolishness—it was one of the stupidest ways to die imaginable.
 
-Even so, being asked from on high whether he could die for the boy’s sake, and returning the desired answer just as desired like some shameless sycophant, was something he simply could not bring himself to do.
+Even so, when the boy asked in that high-handed way whether Chesha could die for his sake, Chesha simply could not bring himself to give the answer the boy wanted, just as he wanted it, and pretend he meant it.
 
 If his spirit broke and his pride in who he was died, then even if he kept his life, he might as well be dead.
 
@@ -120,7 +120,7 @@ Therefore, he had no regrets about this answer either.
 
 If anything, he felt a little sorry for having talked back almost as if venting his own frustrations on this boy who had developed a distrust of humanity for such sympathetic reasons.
 
-Though even that guilt would surely vanish once his head was lopped off in anger a moment from now—
+But even that guilt would probably vanish if the boy lopped off his head in a fit of anger a moment from now—
 
 “That will do. Henceforth, serve me with that exact mindset.”
 
@@ -128,7 +128,7 @@ Though even that guilt would surely vanish once his head was lopped off in anger
 
 “If you intend that as a reply, do not raise the pitch at the end. It sounds as though you are attaching a question mark.”
 
-“You did not mishear it that way; I unerringly intended for it to be heard that way. …Are you not going to have this one executed?”
+“You did not mishear me. I made quite sure it sounded that way. …Are you not going to have this one executed?”
 
 “Someone I just conscripted moments ago? What would be the point?”
 
@@ -140,7 +140,7 @@ For some reason, it seemed Vincent was willing to overlook Chesha’s earlier ru
 
 On the contrary, it appeared he was actually thinking of taking Chesha into his service as a retainer.
 
-“No, I still do not understand the meaning of this. Does Your Highness enjoy telling such tasteless jokes to those whose lives you are about to take?”
+“No, I still do not understand what you mean? Does Your Highness enjoy telling such tasteless jokes to those whose lives you are about to take?”
 
 “Why is it that you are so dead set on being killed by me? That is far more inexplicable.”
 
@@ -160,13 +160,13 @@ Toward Chesha, who had plunged into a state of mind that could easily be taken f
 
 “Even tearing to pieces the vanguard unit of the retainer who first showed signs of rebellion, and lining every last one of them up along the highway?”
 
-“If it is a life that must die, then that life ought to demonstrate its maximum possible effect.—A person must die efficiently.”
+“If it is a life that must die, then that life ought to count for as much as possible.—A person must die efficiently.”
 
-Resting his chin on his hand inside the cabin of the dragon carriage, Vincent answered evenly. At that ferocious way of thinking and the power to carry it out, Chesha quietly swallowed his words.
+Resting his chin on his hand inside the cabin of the dragon carriage, Vincent answered. At that ferocious way of thinking and the power to carry it out, Chesha quietly swallowed his words.
 
 What Chesha had brought up was the first and greatest decisive blow by which Vincent had suppressed his retainer’s rebellion—the gruesome deaths of the enemy’s advance unit, and the brutal treatment of their corpses.
 
-Torn apart while still alive, their agonized remains had been lined up across the battlefield; as rumors spread that every last captive would meet the exact same fate, the other retainers who had been set to collude with the risen traitor tore up the secret pacts they had made in advance and maintained a watchful neutrality.
+The anguished bodies of those torn apart alive had been laid out across the battlefield. As rumors spread that every last captive would meet the exact same fate, the other retainers who had been set to collude with the rebel retainer tore up the secret pacts they had made in advance and maintained a watchful neutrality.
 
 Left as the sole party with no avenue of retreat, the initial traitor had challenged Vincent, who wielded those bloodstained stratagems, and died tasting the exact same hell as the other soldiers. Along with his entire clan and followers.
 
@@ -178,9 +178,9 @@ Naturally, once word of that deed spread, Vincent Abellux had come to be perceiv
 
 “Well, well, my word…”
 
-More and more, he marveled at a way of thinking unimaginable for a twelve-year-old.
+The more he heard, the more Vincent’s thinking left him nothing to do but marvel. It was hard to believe he was twelve.
 
-At the same time, Chesha felt that even if Vincent forgave his rudeness, he himself would never be able to fulfill the role the boy desired of him.
+At the same time, Chesha felt that even if Vincent forgave his rudeness, he himself would probably be unable to fulfill the role the boy desired of him.
 
 “And what do you think I desire of you?”
 
@@ -202,15 +202,15 @@ It was a deeply provocative phrasing, the sort that made him want to praise hims
 
 Upon hearing it, however, Vincent did not let his expression waver a fraction of an inch.
 
-“Indeed. In the days ahead, I shall get stuck in ditches time and time again. Avoiding all of them is impossible. Yet if I remain fallen in a ditch unable to climb out, all that awaits is death. A means of pulling myself out of whatever ditch I fall into will be needed any number of times.”
+“Indeed. In the days ahead, I shall get stuck in ditches time and time again. Avoiding all of them is impossible. Yet if I fall into a ditch and cannot climb out, all that awaits is death. A means of pulling myself out of whatever ditch I fall into will be needed any number of times.”
 
 “…I wish to ask whether we were not supposed to be speaking of carriage wheels; such is the case.”
 
 “From the very beginning, I have had no intention of disguising the main point of our conversation.”
 
-Feeling a chill different from having his life threatened at the realization that they were talking about something monumental, Chesha finally gained the tangible sense that he was conversing with an existence beyond all normal scale.
+The sheer enormity of what he was hearing sent a chill through Chesha, different from the one he felt when his life was threatened. It finally sank in that he was talking to someone far outside the bounds of the ordinary.
 
-Along with the sense that, for whatever reason, this out-of-scale boy rated him extraordinarily highly.
+Along with the sense that, for whatever reason, this boy so far outside the ordinary rated him extraordinarily highly.
 
 Because even after he had taken such a rude attitude, spoken with such an impudent tongue, and traded such brash remarks, the prince still had no intention of taking his life.
 
@@ -220,7 +220,7 @@ In any event, it was a turn of events he never could have imagined when he woke 
 
 “————”
 
-Resting his chin on his hand, Vincent closed one eye at the fallen-silent Chesha’s demeanor.
+Resting his chin on his hand, Vincent closed one eye at Chesha’s silence.
 
 It was an irritating attitude that somehow looked as though he were basking in the satisfaction of having talked Chesha into a corner. Deciding that any further resistance was futile, Chesha looked back at the boy resentfully—and suddenly noticed something.
 
@@ -248,13 +248,13 @@ This precocious boy, who freely wielded stratagems that put adults to shame and 
 
 That was the new name given to Chesha Trim when he was taken into Vincent’s service and welcomed into the Abellux mansion.
 
-“Because I have family back in my home village, if this one’s name were to become widely known, unnecessary trouble might arise for them. Though it would be a different story if Your Highness were to slaughter everyone who might be a cause for concern…”
+“Because I have family back in my home village, if this one’s name were to become widely known, it might cause needless trouble. Though it would be a different story if Your Highness were to slaughter everyone who might be a cause for concern…”
 
 “It seems you are determined to make me out to be bloodthirsty no matter what. Do not tell me it is your doing that I am being called the Blood-Stained Prince on the streets?”
 
 “Now then, I had understood that utilizing fear was part of our strategy; such is the case. From what I hear, parents even bring your name up to discipline their children, I should say, warning them that the Blood-Stained Prince will appear if they do not behave.”
 
-“And what happens if I appear? I do nothing of the sort.”
+“And what happens if I appear? I would do nothing.”
 
 “Why, would they not be forcibly pressed into service just like this one? Oh, how terrifying.”
 
@@ -268,7 +268,7 @@ Through working alongside him, Chisha came to understand that to Vincent, all of
 
 As he had explained, he had changed his name to Chisha Gold out of concern that people in his home village who resented Chesha Trim’s rise in the world might bring trouble down upon the family he had left behind.
 
-Then again, even if something were done to his family, he felt no particular urge to rush to their rescue.
+Then again, even if something were done to his family, he could not imagine wanting to go to their rescue.
 
 Cold-hearted though it might seem, that was the distance between himself and his family, and the utmost consideration he could show toward a family that had failed to protect him when it mattered most.
 
@@ -286,23 +286,23 @@ A life distanced from things like farm work and hunting—tasks for which he was
 
 However—
 
-“Here is the next ditch, Chisha. Show me your usefulness.”
+“Here is the next ditch, Chisha. Show me you can be of use.”
 
 Saying that, Vincent would bring in conundrums on a whole different scale from a dragon carriage’s wheel and drag him into endless debates until a solution was found, which put Chisha through the wringer.
 
 What was truly terrifying about Vincent was his drive and capacity for action.
 
-Despite having the exact same number of eyes and the exact same number of heads as anyone else, however Vincent saw and grasped the world, he tackled every manner of problem simultaneously in parallel.
+He had the same number of eyes and the same number of heads as anyone else, but how did the world look to Vincent, and how did he make sense of it? He tackled every manner of problem at once.
 
 Even if being called upon to resolve every issue within the territory was a lord’s duty, as a workload demanded of a twelve-year-old boy it was nothing short of brutal, and the absence of any reliable adult to lean on was downright pitiful.
 
 Yet any such outside impression evaporated before the reality of Vincent in action.
 
-And Chisha, dragged along for the ride and required to command knowledge across every conceivable field, had no time to stop his feet either.
+And Chisha, dragged along for the ride and required to command knowledge across every conceivable field, had no time to pause either.
 
 No sooner was one problem settled than the next immediately appeared. Even in the middle of tackling one issue, another would be piled on top; as they racked their brains over multiple difficult problems in parallel, the Abellux territory steadily transformed.
 
-As living conditions improved, the attitude of the populace, which had initially been dominated by fear, shifted toward awe.
+As their living conditions changed, the people of the territory began to look on him with awe where they had mostly felt fear.
 
 Fear turned to reverence, and submission turned to devotion—and Vincent possessed every qualification to receive them.
 
@@ -326,7 +326,7 @@ If anything, rather than being a meritocrat, he was—
 
 “—Each person need only fulfill the duty suited to the measure of their vessel.”
 
-He simply wished for everyone to live with all their might, without slackening.
+He wished for everyone to give life everything they had, without ever slacking.
 
 Once Chisha understood that, both his impression of the boy named Vincent Abellux and the background behind his almost fastidious perfectionism naturally began to look quite different.
 
@@ -350,7 +350,7 @@ Whether to call it fortunate or a credit to Vincent’s eye for talent, Chisha a
 
 Even so, it was a path he had been swept into bit by bit.
 
-As both the good and bad sides of this position gradually came into relief, he had his own thoughts on how the scales tipped regarding which side ought to carry greater weight.
+As both the good and bad sides of this position gradually came into relief, the scales wavered as Chisha considered which side should carry more weight.
 
 It was right around the time Chisha was in that frame of mind that Vincent, for the very first time, laid bare something unrelated to work—something resembling his innermost thoughts.
 
@@ -374,19 +374,19 @@ Only the last one standing became Emperor.
 
 Otherwise, the proof of the Emperor reigning over Vollachia—the Yang Sword—could not be obtained.
 
-“According to one account, there are tales that one can survive by renouncing the right of succession to the throne, however.”
+“I have heard one account that suggests a person might survive by renouncing the right to inherit the throne, however.”
 
 “That is a deception. It is nothing more than sweet talk meant to weed out early on those who possess the right of imperial succession yet lack the spine to fight their way through the ceremony. Therefore, your doubt is correct.”
 
 “By rights, banishment from the imperial family of Vollachia is an impossibility.”
 
-“Yet Stride Vollachia was met with that impossible punishment. And in doing so, he stepped outside the position of being a factor in the ceremony. Though seeing as the Imperial Selection Ceremony proceeded without a hitch afterward, it appears that fellow did not escape death either.”
+“Yet Stride Vollachia suffered that impossible punishment. It removed him from the ranks of those with a part in the ceremony. Though seeing as the Imperial Selection Ceremony proceeded without a hitch afterward, it appears that fellow did not escape death either.”
 
-In Vincent’s gaze, colder than usual, the color of contempt toward the royal in question ran thick.
+Vincent’s gaze was even colder than usual, heavy with contempt for the royal in question.
 
-Driven from his station in the Vollachian imperial family and having had his very existence wiped from history, Stride Vollachia was surely the exact sort of figure to provoke Vincent’s wrath.
+Driven from his station in the Vollachian imperial family and having had his very existence wiped from history, Stride Vollachia—he would surely provoke Vincent’s wrath.
 
-Toward those who failed to fully carry out the role they were meant to fulfill and the abilities they had been given, he showed no mercy.
+He showed no mercy to those who fell short of carrying out their appointed role or failed to put their given abilities to full use.
 
 “…However, if he is an existence no one is supposed to know of, how did he come to your knowledge, Master Vincent? Did you hear of him from someone of high station and a loose tongue?”
 
@@ -394,11 +394,11 @@ Toward those who failed to fully carry out the role they were meant to fulfill a
 
 “Journals?”
 
-“The journals of Stride Vollachia. I found them hidden away in the archives of the Crystal Palace. Though they are an unreadable piece of rubbish filled with the ravings of a madman.”
+“The journals of Stride Vollachia. I found them hidden away in the archives of the Crystal Palace. Though they are an intolerable read, full of nonsensical ravings.”
 
 As if feeling a profound revulsion, Vincent twisted his lips bitterly.
 
-Vincent was someone who received most phenomena with broad-minded composure, digesting them thoroughly before passing judgment. For better or worse, the flow of his thoughts up to that point was so fast that to outsiders it looked like snap decisions, making it rare indeed for Vincent to display such raw negative emotion.
+Vincent was someone who received most phenomena with broad-minded composure, digesting them thoroughly before passing judgment. For better or worse, his thoughts moved so fast that to outsiders it looked like snap decisions, but it was rare indeed for Vincent to let negative feelings show so openly.
 
 “What was written in them? Might this one be permitted to take a look as well?”
 
@@ -428,7 +428,7 @@ If someone’s ability was exceptional and the person themselves had the resolve
 
 Even as Vincent’s policy of disregarding birth and social standing invited backlash, the governance of the Abellux territory continued on an upward trajectory with each passing year.
 
-That said, the gap between having an education and lacking one was vast, so even while disregarding social standing, gathering capable civil officials from among the common folk remained difficult, and Chisha’s headaches refused to decrease.
+That said, the gap between having an education and lacking one was vast, so even while disregarding social standing, gathering capable civil officials from among the common folk remained difficult, and Chisha’s troubles showed little sign of easing.
 
 However—
 
@@ -452,7 +452,7 @@ Yet he had never dreamed he would cross paths like this with someone beyond all 
 
 “When it comes to that, I wonder all the more what Master Vincent… what His Excellency desires of this one.”
 
-“Oh, pondering something deep again, are we, Chisha? Then allow me to give you the answer! That sort of thing, you see—is what you call foreshadowing!”
+“Oh, thinking something over again, are we, Chisha? Then allow me to give you the answer. That sort of thing, you see—that’s called foreshadowing!”
 
 When Cecilus pointed a finger straight at him with a dramatic snap and declared that, Chisha’s eyes went wide.
 
@@ -460,25 +460,25 @@ Seeing Chisha’s reaction, Cecilus drew back his pointed finger.
 
 “Don’t tell me you don’t know what foreshadowing is? Well you see, foreshadowing is when important information in a story is scattered around in advance without anyone realizing it…”
 
-“I am well aware of the definition of the word foreshadowing. However, this one’s face is expressing incomprehension of the intent behind bringing it up here; such is the case.”
+“I am well aware of the definition of the word foreshadowing. But this very face is the one this one makes when he cannot fathom why you would bring it up here. Such is the case.”
 
 “Ah, is that what it was! Then that’s simple! Like I just said, worrying that everything under the sun has to have some deep meaning is what Your Excellency and Chisha have in common!”
 
-Laughing happily, Cecilus clapped his hands together in front of his chest. Opening his clapped hands wide, he spun around on the spot, gesturing to everything surrounding him.
+Laughing happily, Cecilus clapped his hands together in front of his chest. Spreading his hands again, he spun around on the spot, gesturing to everything surrounding him.
 
 “If everything really does have a meaning behind it! Then anything that can’t be figured out right this instant is all foreshadowing to be used in future developments down the line! How thrilling is that?!”
 
-“Unaccounted-for flows of funds and hoards of wealth with unknown owners are not foreshadowing for the future, I believe, but evidence of rampant corruption and bribery.”
+“Flows of funds whose use cannot be accounted for and hoards of wealth with unknown owners are not foreshadowing for the future, I believe, but evidence of rampant corruption and bribery.”
 
-“Those are things where you *can* figure out the answer right now, aren’t they?! I’m talking about the ones where you can’t! You’re smart, Chisha, so please listen properly!”
+“Those! Those are things you *can* figure out right now, aren’t they?! I’m talking about the ones where you can’t! You’re smart, Chisha, so please listen properly!”
 
 “————”
 
-Stopping his spinning feet on a dime, Cecilus knitted his brows angrily and protested.
+Cecilus stopped spinning on a dime and protested to Chisha with a fierce frown.
 
 While harboring a baffled feeling over why he was the one getting scolded, Chisha nonetheless felt himself saved—just a little, a very tiny bit—by Cecilus’s way of thinking.
 
-Even as he was heavily relied upon by Vincent and worked tirelessly to meet his demands, in one corner of Chisha’s mind there had always lingered the doubt of why he had been elevated to this position.
+Even as he was heavily relied upon by Vincent and worked tirelessly to meet his demands, in one corner of Chisha’s mind there had always lingered the question of why he had been taken into Vincent’s service at all.
 
 Even after several years had passed and he had come to know Vincent’s character, he could not unravel that mystery.
 
@@ -522,35 +522,35 @@ To borrow the boy’s own phrasing—
 
 “That will do nicely.”
 
-As the slender child puffed out his thin chest with a thump and spouted grand boasts, Chisha did not laugh at him.
+As the slender child thrust out his thin chest and spouted grand boasts, Chisha did not laugh at him.
 
 Following Vincent’s assessment and his own, he would grant Cecilus Segmunt the rightful place suited to the measure of his vessel.
 
 And on top of that—
 
-“—It appears this one too must await the day when I function as foreshadowing.”
+“—It appears this one too must await the day when he serves as foreshadowing.”
 
 Mindful of the role spoken of by his much younger friend, Chisha murmured softly.
 
-As it happened, that took place a mere half year before the start of the Imperial Selection Ceremony in which Vincent Abellux would enter the fray.
+As it happened, that took place only about half a year before the start of the Imperial Selection Ceremony in which Vincent Abellux would enter the fray.
 
 ***
 
 The death of the late Emperor Drizen Vollachia, and the commencement of the Imperial Selection Ceremony triggered by his passing.
 
-Because of his impossible-to-hide brilliance, Vincent Abellux was targeted as a bitter rival by his other brothers and sisters, and for a time was exposed to an encirclement of concentrated attacks.
+Because of his impossible-to-hide brilliance, Vincent Abellux was targeted as a bitter rival by his other brothers and sisters, and for a time found himself surrounded and under concentrated attack.
 
-When the dust settled, however, just as the initial predictions had suggested, Vincent fought his way through the Imperial Selection Ceremony with overwhelming strength, living up to every expectation placed upon him and every evaluation he had built.
+When the dust settled, however, just as the initial predictions had suggested, Vincent fought his way through the Imperial Selection Ceremony with overwhelming strength, living up to the expectations others had placed on him and the reputation he had built.
 
-Having slaughtered all of his brothers and sisters and donned the blood-crowned diadem of the Vollachia Empire, Vincent Abellux—no, the seventy-seventh Emperor, Vincent Vollachia—was born.
+Having slaughtered all of his brothers and sisters and donned the Vollachia Empire’s crown of blood, Vincent Abellux—no, the seventy-seventh Emperor, Vincent Vollachia—was born.
 
-At one edge of the bloodstained path Vincent walked and the great river of blood Vincent built lay the contributions of Chisha and Cecilus, who had moved as his subordinates.
+On the bloodstained road Vincent had walked and in the great river of blood Vincent had made, there was surely some trace of the work of Chisha and Cecilus, who had acted as his subordinates.
 
-Within that Imperial Selection Ceremony, however, offering counsels for Vincent’s victory had been something distinct from the true role demanded of Chisha—pulling the wheel out of the ditch.
+Within that Imperial Selection Ceremony, however, advising Vincent on how to win had been something distinct from the true role demanded of Chisha—pulling the wheel out of the ditch.
 
 During that war, the moment when that role was demanded of Chisha came at the very final move—
 
-“—It appears your younger sister has safely escaped. Fierce and uninhibited though her nature may be, she will surely understand her own position. For the time being, the matter is settled.”
+“—It appears your younger sister has safely escaped. Fierce and uninhibited though her nature may be, I trust she understands the position she is in. For now, I believe the matter is settled.”
 
 An office—and a chamber inside the Crystal Palace of the imperial capital Lupugana, at that.
 
@@ -564,7 +564,7 @@ In moments when he was not a prince, he had occasionally let his lips relax into
 
 He had become Emperor. And he would never permit the Emperor a single moment of not being Emperor.
 
-—No, there had been one sole exception with whom he could share a moment of not being so.
+—No, there was just one person with whom he could share a moment when he was not the Emperor.
 
 “When you asked for a way to keep Lady Priska alive, this one doubted his own ears.”
 
@@ -572,7 +572,7 @@ On the premise that no one else was eavesdropping, Chisha gave voice to the grea
 
 Simultaneously with the conclusion of the Imperial Selection Ceremony, the birth of the new Emperor had been proclaimed.
 
-In truth, however, in a ceremony where the royals possessing the right of succession had to be whittled down to the very last survivor, its completion had not been fulfilled.—Two survivors remained at the end.
+In truth, however, the ceremony could end only when a single royal with a right to the throne survived, and that condition had yet to be met.—The last two were still alive.
 
 Vincent Abellux, and Priska Benedict.
 
@@ -582,7 +582,7 @@ In fact, she had quaffed poison, yet she had not lost her life.
 
 She had drunk the poison not from a cup, but in order to save an attendant who, out of excessive worry for her mistress, had clung to the possibility of sparing her life.
 
-The poison had stopped Priska’s heart once, bringing everything to an end during the interval before it began beating anew.
+The poison had stopped Priska’s heart once and brought everything to an end in the interval before it began beating again.
 
 The Imperial Selection Ceremony ended, and Priska Benedict was buried beneath a gravestone.
 
@@ -600,11 +600,11 @@ Therefore—
 
 “————”
 
-The silent Emperor, Vincent’s innermost thoughts could not be fathomed, yet his actions were crystal clear.
+The Emperor, Vincent, kept silent. Chisha could not fathom what was in his heart, but his actions were clear.
 
 From the start, among his many brothers and sisters, Priska had been special to Vincent. In terms of sheer brilliance, Priska had shone with particular splendor even in Chisha’s eyes, yet the reason Vincent had looked out for his much younger sister was surely not her talent alone.
 
-Even Priska, who was the very picture of haughty arrogance, had paid respect to Vincent and treated him properly as a brother sharing her blood.
+Even Priska, who was the very picture of haughty arrogance, seemed to hold Vincent in esteem and to treat him with the regard due her own older brother, bound to her by blood.
 
 What refused to permit coexistence even when two siblings acknowledged each other and drew close like that was the Imperial Selection Ceremony, the fate of the imperial family of Vollachia—and it had been broken by Vincent’s own hand.
 
@@ -614,7 +614,7 @@ Demonstrating his abilities in full within whatever station and role he was give
 
 From the day they met down to this very day, Vincent had never once bent that way of being. How could his decision to keep Priska alive possibly be called a manifestation of rationality?
 
-An outrageous act that, if her survival were ever discovered, would imperil his own position and risk costing him the foundation of the Imperial citizenry’s trust that the Emperor had built across the Vollachia Empire.
+An outrageous act that, if her survival were ever discovered, would put Vincent himself in danger and might cost him the trust the Emperor had built among his people, the foundation of his rule in Vollachia.
 
 As Emperor of Vollachia, what possible justification could excuse it?
 
@@ -628,7 +628,7 @@ And so Priska Benedict had been kept alive, and Vincent had donned a false crown
 
 To Chisha, that was deeply gratifying.
 
-Not the fact that Priska had been spared, but the fact that Vincent had wished to keep Priska alive, and had turned to Chisha for the means to overcome the obstacle in the way—the means to pull the wheel out of the ditch.
+What pleased Chisha was not that Priska had been spared, but that Vincent had wanted her to live and had turned to him for a way past the obstacle—a way to pull the stuck wheel out of the ditch.
 
 “Foreshadowing, was it?”
 
@@ -640,17 +640,17 @@ Perhaps their positions and actions were stepping stones toward just such a futu
 
 “Well, admitting that Cecilus’s talk hit the mark is deeply galling, and if I told him to his face it is painfully obvious it would go straight to his head, so I shall never tell him for all eternity.”
 
-“You have always been that way, yet lately you seem particularly lost in thought. Now that the color has drained from you, have you also dropped everything you cultivated while attending me by the roots?”
+“You have always been that way, yet lately you seem particularly lost in thought. Has everything you cultivated in my service fallen away along with your color, roots and all?”
 
-“Surprisingly enough, ever since wandering back from the brink of death, I have been in rather fine form.”
+“Surprisingly enough, ever since wandering on the brink of death, I have been in rather fine form.”
 
 Knowing full well it was disrespectful, Chisha shrugged his shoulders before Vincent. So long as it was not done in front of a crowd, the Emperor in his new station did not rebuke him for it.
 
 Vincent now referred to himself in the imperial register, and Chisha’s reflection in his black eyes had, just as pointed out, become something completely drained of color and pure white.
 
-During the Imperial Selection Ceremony, when an enemy he faced had nearly taken his life, Chisha’s black hair had completely lost its pigment as he wandered back from the brink of death, turning snow-white.
+During the Imperial Selection Ceremony, when an enemy he faced had nearly taken his life, Chisha’s black hair had completely lost its pigment when he returned after wandering on the brink of death, turning snow-white.
 
-Ever since, he had unified his wardrobe—which he had previously worn in black for no particular reason—in the exact opposite color of white. He had even repainted his favored iron fan, thorough enough to dress himself in white from head to toe.
+Ever since, he had dressed entirely in white, the exact opposite of the black he had worn for no particular reason. He had been so thorough in making himself white from head to toe that he had even repainted his favorite iron fan.
 
 Of course, he had not done so out of mere whimsy.
 
@@ -682,7 +682,7 @@ Judging by that, it seemed Chisha Gold’s standing and the role demanded of him
 
 Already, the radiance of the Yang Sword, the absolute symbol of the Vollachia Empire, had been betrayed.
 
-Now that the Imperial Selection Ceremony, which had continued unbroken since the founding of the nation, had reached its conclusion in a form unlike any before it, everything continuing onward from that point would surely change its way of being in a major way as well.
+Now that the Imperial Selection Ceremony, which had continued unbroken since the founding of the nation, had ended in a way it never had before, everything that followed would surely take a very different shape as well.
 
 And the one walking that path was Vincent, who had prioritized his own wish and chosen to save his little sister.
 
@@ -698,11 +698,11 @@ Because he was all too aware that it was the bad influence of his friend, Cecilu
 
 The revival of the old Nine Divine Generals system, and the resetting of the ranks of the Imperial nobility.
 
-Those who had grown hollowed-out and held high rank on the basis of pedigree alone were swept clean away, thoroughly enforcing both at home and abroad the true nature of the Vollachia Empire that flew the national banner of the *wolf pierced by a sword*.
+Vincent swept away those whose high positions had become empty formalities propped up by history alone, and made sure the Vollachia Empire, under its banner of the *wolf pierced by a sword*, upheld its defining principles at home and abroad.
 
 Uprooting the way of the previous Emperors, who had mindlessly believed the unwritten law that the strong were absolutely right and left the country to fall into ruin, he brought to light the original ideal of why the strong were meant to be revered.
 
-Those who rested on their laurels atop bloodlines and family names were stripped of their perches, while those who had waited with bated breath for their chance to come were granted the opportunity to challenge the heights.
+Those who coasted on bloodlines and family standing lost the privileges they depended on, while those who had kept watching and waiting for their chance were given an opening to make their bid.
 
 Seen from the outside, Vincent Vollachia’s reign might have appeared no different from the history of the Empire up to that point.
 
@@ -724,31 +724,31 @@ Then again—
 
 “This one’s being the Four makes the chair feel rather uncomfortable to sit in; such is the case. As you well know, Cecilus, this one is…”
 
-“Hopeless when it comes to muscle! Well, well, I won’t say I understand how you feel at all, because I don’t, but I guess that’s just how rankings are decided in the world His Excellency rules! Mixing different criteria together makes my head hurt trying to figure out what’s what, though personally I’m pretty in favor of it!”
+“Hopeless when it comes to muscle! Well, well, I won’t say I’ll try to understand how you feel, or that I do understand how you feel, no, not at all, but I suppose that’s how rankings are decided in the world His Excellency rules. Mixing different criteria together makes my head hurt trying to figure out what’s what, though I’m fairly in favor of it!”
 
 “And why is that? Aside from the fact that you yourself are the unshakable One.”
 
-“You beat me to the punch! That’s the single biggest reason! Buuut that’s not the only reason, you know. I think putting you right there changes how people look at things, Chisha.”
+“You beat me to the punch! That’s the single biggest reason! But that’s not the only reason, you know. I think putting you right there changes how people look at things, Chisha.”
 
 “How people look at things… May I take that to mean how people look at ways of fighting?”
 
-“More or less! Sure, if you and I went toe-to-toe, you’d die in the blink of an eye, Chisha, but what if we started from a situation where you had a thousand subordinates under your command? It might take me a whole thousand seconds!”
+“More or less! Sure, if you and I went toe-to-toe, you’d die in the blink of an eye, Chisha, but what if you started out with a thousand people under your command? It might take me a whole thousand seconds!”
 
-“It would not take you nearly that long. However, I understand what you are getting at. While this one buys a thousand seconds…”
+“Surely it would not take you that long. However, I understand what you are getting at. While this one buys a thousand seconds…”
 
-“His Excellency or somebody else just has to accomplish the real objective! After all, as the star actor of this world, my single biggest flaw is that there’s only one of me in the world!”
+“His Excellency or somebody else just has to accomplish the objective! After all, as the star actor of this world, my single biggest flaw is that there’s only one of me in the world!”
 
 Some people never changed their fundamental nature in the slightest, even after gaining high station and even as the Empire’s way of being transformed.
 
 Yet Cecilus possessed that original ideal from the most ancient of times—the reason why “the strong” had earned universal respect from everyone in the Vollachia Empire.
 
-Everyone across the Empire knew full well that the boy himself had no personal following, did not have a personality universally liked by all, and did not have the back of a role model for anyone to follow.
+Everyone across the Empire knew full well that the boy enjoyed no personal popularity, had no personality that could win everyone over, and was hardly someone anyone would look up to as an example.
 
 Even so, if asked who was the strongest in the Empire, anyone could puff out their chest with pride as though boasting of themselves.
 
 Declaring that Cecilus Segmunt was the strongest existence in the Empire.
 
-The fact that people believed Chisha could buy a thousand seconds against that very Cecilus if he gathered men together was also the reason why Chisha did not have to stubbornly decline the rank of the Four among the Nine Divine Generals.
+People believed that if Chisha gathered enough men, he could buy a thousand seconds against that very Cecilus. That was one reason he could accept the seat of the Four among the Nine Divine Generals instead of refusing it outright.
 
 Thus, even while considering it an overestimation, Chisha accepted that station and role. And for the most part, things ran smoothly that way.
 
@@ -770,27 +770,27 @@ At the words of the Stargazer Ubilluk, Chisha, sitting in attendance, knitted hi
 
 “…The Great Disaster?”
 
-It was an unfamiliar phrase, and at the same time one that inspired zero good premonitions.
+The name had an unfamiliar ring to it, and that ring boded nothing good.
 
-Enough to be called a great calamity, it was easy to guess that it was no ordinary disaster. What rubbed Chisha the wrong way, however, was the single phrase Ubilluk had tacked onto the end of it.
+If it warranted being called a great calamity, he could guess it was no ordinary disaster. What rubbed Chisha the wrong way, however, was the single phrase Ubilluk had tacked onto the end of it.
 
 Why had this man added *“I am truly sorry”* toward Vincent?
 
-“Ubilluk-dono, this one does not doubt the credibility of your *Stargazing*. Time and again until now, you have accurately foretold rebellions, natural disasters, and potential crises within our borders in advance. Because there are no few instances where damage was kept to a minimum thanks to your prophecies, Ubilluk-dono.”
+“Ubilluk-dono, this one does not doubt the credibility of your *Stargazing*. Time and again you have correctly foretold rebellions, disasters, and other things that might happen within our borders. Your prophecies have helped limit the damage on no few occasions, Ubilluk-dono.”
 
 “You honor me, First General Chisha. Hooowever, allow me just one little correction. Myself, I do not make prophecies. I merely pass along the whispers of the stars. The credit does not belong to me.”
 
 “…I shall respect your view on the matter, Ubilluk-dono; such is the case. Naturally, we will need to prepare countermeasures for this Great Disaster as well, so may I ask what is expected to occur?”
 
-Doing a complete turnaround from his solemn expression an instant earlier, Ubilluk’s face shaped a smile as he answered Chisha.
+Ubilluk’s solemn expression gave way in an instant to a smile as he answered Chisha.
 
-Suspicious of Ubilluk, whose expressions were so rich and varied yet gave off zero sense of a heart behind them, Chisha posed the question that needed asking.
+Ubilluk was expressive enough, yet Chisha could sense no feeling behind those expressions. Suspicious though he was, he posed the question that needed asking.
 
 The role of Ubilluk, who called himself a Stargazer, was close to that of a shaman or diviner.
 
 However, the accuracy of Ubilluk’s predictions was extraordinarily high, setting him completely apart from shamans whose craft felt mostly like theatrical performance meant to boost morale.
 
-On the flip side—however much it had to do with Ubilluk’s own personality—his habit of speaking in roundabout ways and leaving many details vague was an undeniable flaw.
+On the flip side—though Chisha could not say how much it owed to Ubilluk’s personality—his habit of speaking in roundabout ways and leaving many details vague was an undeniable flaw.
 
 Even so, just as Chisha had actually stated, there were numerous cases—whether man-made or natural disasters—that had been settled without turning into major crises thanks to warnings originating from Ubilluk’s counsel.
 
@@ -800,7 +800,7 @@ For his part, Chisha had never been particularly enthusiastic about relying heav
 
 Appointing those who had served his brothers and sisters who died in the Imperial Selection Ceremony was the exact same. Exceptional though his ability might be, keeping Chancellor Berstetz Fondalfon at his side was sheer madness.
 
-Though in his own way, that Chancellor harbored a surprisingly strong loyalty to the Empire itself, making him someone who would never bare his fangs so long as Vincent continued to be Vincent.
+Then again, the Chancellor harbored a surprisingly strong loyalty to the Empire in his own way, and one could say there was no danger of his baring his fangs so long as Vincent continued to be Vincent.
 
 In any event—
 
@@ -816,7 +816,7 @@ Knitting his already furrowed brows even tighter, Chisha gave Ubilluk a chance t
 
 Receiving that prompt, Ubilluk prefaced his words with “Like I said,”
 
-“What is coming is ruin, First General Chisha. The Great Disaster is a move of destruction that will cause the Vollachia Empire to collapse. That which brings about a ruin where not even the light of the sun can reach. Hooowever…”
+“What is coming is ruin, First General Chisha. The Great Disaster is a devastating move that will bring down the Vollachia Empire. That which brings about a ruin where not even the light of the sun can reach. Hooowever…”
 
 “————”
 
@@ -830,13 +830,13 @@ Driving Ubilluk to the floor, he moved to smash the iron fan down into the man�
 
 “However, Your Excellency. This man knows what ought never to be known; such is the case. Surely Your Excellency did not speak of it to him?”
 
-“Fool. As if I would ever let my tongue slip before a jester. No doubt, if you asked him, he would claim he learned that from the stars as well.”
+“Fool. As if I would ever let my tongue slip before a jester. No doubt, you would claim you learned that from the stars as well.”
 
 “Tahaha, right on the money. Whoa, whoa. Myself, I was just about to die right now?”
 
 Poking with a finger at the iron fan that had halted a hair’s breadth from connecting, Ubilluk gave a half-smile.
 
-Looking down at him, Chisha debated for a moment whether he really ought not to dispose of the man right here, then let out a deep breath and took a large step back.
+Looking down at him, Chisha deliberated for a while over whether he really ought to finish the man off. Then he let out a deep breath and moved well back.
 
 “Allow me to apologize for the discourtesy; such is the case. That said, unless you refrain from careless remarks, I cannot guarantee that this one’s hand will stop next time, I should say.”
 
@@ -868,11 +868,11 @@ Without sparing him a glance, Chisha stared squarely at—no, glared at—Vincen
 
 Meeting Chisha’s sharp gaze, Vincent closed one eye.
 
-“Regarding the signs of the calamity, I already received a report from that fellow earlier. That the Great Disaster which will one day come is a disaster bringing ruin upon this Empire, according to the whispers of the Spectators.”
+“I had already received a report on the signs of calamity from that fellow as well. The Great Disaster would come one day and bring ruin upon this Empire. So the Spectators had whispered, he said.”
 
 “—Then why did you not share that with this one at the time… No.”
 
-Even as astonishment struck him at what Vincent had just revealed, Chisha’s tongue halted mid-protest. Inside the words Vincent had just spoken, he felt an indescribable chill.
+Chisha was stunned by the revelation, but he stopped himself mid-protest. Something in the words Vincent had just spoken sent an indescribable chill through him.
 
 Turning over what it was in his mind, Chisha widened his eyes slightly.
 
@@ -886,13 +886,13 @@ Vincent had just spoken that word here. And naturally, as though he had understo
 
 “Your Excellency, may I take it that those Spectators refer to the *stars* of which Ubilluk-dono speaks?”
 
-“…That is my understanding as well. That what Ubilluk speaks of is a sort of notice of things peered at by the Spectators.”
+“…That is my understanding as well. That fellow Ubilluk is passing along something like reports of what the Spectators have seen by peering in.”
 
 “—Then do you believe that Stride Vollachia was also a Stargazer?”
 
 “I view that possibility as high. However, in addition to using a different designation for himself than other Stargazers do, deciphering the contents of his journals makes clear that Stride Vollachia viewed the Spectators as enemies.”
 
-As these new facts were laid out one after another, Chisha’s dissatisfaction toward Vincent mounted.
+As Vincent reeled off these new facts, Chisha’s dissatisfaction toward Vincent mounted.
 
 Both before becoming Emperor and since ascending the throne, this man willingly shouldered a grueling workload, yet even in areas he did not share with Chisha, he had been carrying such troublesome burdens all along.
 
@@ -922,7 +922,7 @@ However, Chisha’s interest in the words that followed outweighed his anger tow
 
 And that was—
 
-“—It is a heavenly command that begins with the death of His Excellency Vincent Vollachia as its starting signal.”
+“—The death of His Excellency Vincent Vollachia. That is the signal that sets this heavenly command in motion.”
 
 ***
 
@@ -946,9 +946,9 @@ However—
 
 “I do not understand. Why did you keep this hidden even from this one?”
 
-“—To eliminate unnecessary and cumbersome ruminations.”
+“—To dispense with needless and cumbersome deliberation.”
 
-“Unnecessary and cumbersome…”
+“Needless and cumbersome…”
 
 “Had you known, you would have tried to think of ways to save me. Yet that is a meaningless line of thought.”
 
@@ -958,7 +958,7 @@ Even when what hung in the balance was his own life, Vincent refused to flinch b
 
 “Putting Your Excellency’s life first is only the natural course of things. Why call that meaningless?”
 
-“Recall the tales that the Stargazer has brought us until now while calling them heavenly command.”
+“Recall the tales that Stargazer has brought us so far, brazenly calling them heavenly command.”
 
 “The tales Ubilluk-dono has brought us…”
 
@@ -966,7 +966,7 @@ Prompted, Chisha cast his thoughts back.
 
 If the matter of the Great Disaster was the only thing Vincent had kept hidden from Chisha, then Chisha had a complete grasp of every other prophecy Ubilluk had brought them.
 
-Natural disasters and rebellions alike, every one of them had been advance word of signs that could have grown into a great conflagration, and they had proved useful. Thanks to them, damage had been kept to an absolute minimum—
+Natural disasters and rebellions alike, each account had given useful warning of an incipient crisis that could have grown into a conflagration. Thanks to them, damage had been kept to an absolute minimum—
 
 “—Every single one of those events still occurred, regardless of the scale of the damage.”
 
@@ -984,7 +984,7 @@ His reflexive counterproposal was denied by Vincent’s quiet words.
 
 Naturally, any idea Chisha could come up with on an emotional impulse was something Vincent had surely already put into practice.
 
-Until now, against the other prophecies unrelated to the Great Disaster that Ubilluk had brought, Vincent must have tried time and time again to see whether it was possible to prevent them before they happened.
+Vincent must already have tried, time and again, to see whether he could forestall events from Ubilluk’s other prophecies, the ones unrelated to the Great Disaster.
 
 All while fulfilling the role of Emperor in full, behind the scenes—
 
@@ -996,7 +996,7 @@ All while fulfilling the role of Emperor in full, behind the scenes—
 
 Suddenly, his own cold, sunken voice slipped into his brain, and Chisha found himself speaking those words.
 
-He had called it a question he wished to ask, yet his brain was numb. Completely numb. Either as a backlash from being overworked, or out of mental resistance refusing to work any further.
+He had called it a question he wished to ask, yet his brain went numb. It was numb. Either it was the backlash from being made to work too hard, or his mind itself was resisting the demand to work.
 
 Yet whichever the cause of the numbness, the question had already been voiced, and the Emperor had received it.
 
@@ -1008,7 +1008,7 @@ What the Emperor had chosen, Chisha could not deny.
 
 Therefore, what the Emperor had granted permission for, Chisha could not refuse either.
 
-And so, savoring the numbness in his own brain, Chisha voiced the question.
+And so, feeling the full numbness in his brain, Chisha voiced the question.
 
 “Since when has Your Excellency known of the signs of the Great Disaster?”
 
@@ -1020,15 +1020,15 @@ The journals that had once come up in conversation, yet which Chisha had never h
 
 “Your Excellency, everything you have done until now—”
 
-Meeting Chisha when he was still Chesha Trim, walking alongside him, cultivating time together, picking up Cecilus, stepping into the Imperial Selection Ceremony, defying his own way of being for the very first time to save Priska Benedict’s life, and blazing a new path as Emperor of the Vollachia Empire.
+Meeting Chisha when he was still Chesha Trim, walking alongside him, building their history together, picking up Cecilus, stepping into the Imperial Selection Ceremony, defying his own way of being for the very first time to save Priska Benedict’s life, and blazing a new path as Emperor of the Vollachia Empire.
 
 Every single step of Vincent Vollachia’s journey had been—
 
-“—After my death, the damage of the ruin wrought by the Great Disaster must be kept to an absolute minimum. For that sake were my reforms, for that sake were the Nine Divine Generals, and for that sake…”
+“—After my death, the damage from the ruin the Great Disaster brings must be kept to a minimum. My reforms were for that purpose, as were the Nine Divine Generals, and…”
 
 “————”
 
-“—Were you, Chisha Gold.”
+“—So were you, Chisha Gold.”
 
 ***
 
@@ -1036,17 +1036,17 @@ Every single step of Vincent Vollachia’s journey had been—
 
 Pressing his open iron fan against the man’s throat, Chisha threatened him in a low voice.
 
-Yet even as he was showered with Chisha’s ghastly hostility and pinned with his back against the wall, Ubilluk’s expression remained a troubled, carefree look that seemed oblivious to the gravity of his situation.
+Pinned with his back to the wall under the full force of Chisha’s chilling hostility, Ubilluk still looked faintly troubled, as unruffled as if he had no idea what situation he was in.
 
 Wearing that exact expression, Ubilluk addressed him as “First General Chisha,”
 
-“It was several days ago that you spoke with His Excellency the Emperor, so—Myself, I had assumed you had already come to terms with it inside yourself, First General Chisha…”
+“You spoke with His Excellency the Emperor several days ago. Myself, I had taken it for granted that you had come to terms with it by now, First General Chisha…”
 
 “It required several days for me to review whether there were any errors in the underlying premises; such is the case. Unfortunately, at present I have no way to refute His Excellency’s thinking head-on.”
 
 “I think you will find it is the exact same story even if you talk with me. Still, as expected of a First General who serves as His Excellency’s body double—the resemblance really is uncanny.”
 
-At Ubilluk speaking while pinned against the wall, Chisha formed a faintly dubious expression. Receiving Chisha’s reaction, Ubilluk shook his head.
+Still pinned to the wall, Ubilluk kept talking, drawing a faintly skeptical look from Chisha. Seeing that look, Ubilluk shook his head.
 
 “His Excellency also asked whether there was any way to bend heavenly command. Hooowever, the only answer I can give is the exact same one I gave him then: there is none.”
 
@@ -1056,9 +1056,9 @@ At Ubilluk speaking while pinned against the wall, Chisha formed a faintly dubio
 
 “————”
 
-“Fulfilling and bringing my heavenly command to fruition is far more important to me than my own ruin. Because my objective is to prevent the ruin that comes *after* the Great Disaster.”
+“What matters more to me than my own ruin is carrying out my heavenly command and seeing it fulfilled. Because my objective is to prevent the ruin that comes *after* the Great Disaster.”
 
-As he spoke, the dopey grin vanished from Ubilluk’s face.
+As he spoke, the smirk vanished from Ubilluk’s face.
 
 Catching Ubilluk’s expression up close as the affected emotions dropped away and all warmth drained from his features, Chisha gained the impression that he was facing Ubilluk’s true face for the very first time.
 
@@ -1068,7 +1068,7 @@ For an instant, he suspected it might be the work of some technique of Ubilluk�
 
 “—No, that is unnecessary. More importantly, unless this one’s ears deceived him, did you just say that your objective is to prevent the ruin *after* the Great Disaster, Ubilluk-dono?”
 
-“Yes, that is right. In that respect, His Excellency and I share the exact same goal, you see.”
+“Yes, that is right. In that respect, His Excellency and I share the exact same goal, you seee.”
 
 There was no hesitation in Ubilluk’s reply, and Chisha could sense that his statement was no lie.
 
@@ -1084,11 +1084,11 @@ Vincent and Ubilluk were moving toward the exact same objective.
 
 “In other words?”
 
-“Unless the Great Disaster occurs, my heavenly command cannot be fulfilled. Therefore, even if every last factor that could cause the Great Disaster were crushed, I myself would likely become the factor that triggers it.”
+“Unless the Great Disaster occurs, my heavenly command cannot be fulfilled. Therefore, even if every last factor that could cause the Great Disaster were crushed, I myself would prooobably become that factor.”
 
 It was a fanatical way of thinking that got the means and the ends completely backward.
 
-Catching his breath at the incomprehensible absurdity of it, Chisha dug the iron fan pressed against Ubilluk’s neck in even harder. Positioned right over a vital spot, putting force into it would slice his throat wide open.
+Catching his breath at the incomprehensible absurdity of it, Chisha dug the iron fan pressed against Ubilluk’s neck in even harder. The fan was right over a vital spot. If Chisha bore down, the fan would cut Ubilluk’s throat.
 
 Making sure Ubilluk himself felt that fact, Chisha sharpened his voice.
 
@@ -1106,15 +1106,15 @@ Chisha could sense with unmistakable clarity that this was neither a bluff nor a
 
 —In order to prevent the ruin wrought by the Great Disaster, he would make sure the Great Disaster happened without fail.
 
-Utterly absurd and unreasonable though the declaration was, it was an invitation to a war of attrition shielded behind inexhaustible lives, one against which even Vincent had no countermeasure.
+Utterly absurd and unreasonable though the declaration was, it was an invitation to a war of attrition in which an inexhaustible supply of lives served as a shield and even Vincent had no move to make.
 
-In fact, the possibility even surfaced that among the heavenly commands brought by Stargazers in the past, they themselves had served as the spark for several of them, playing a hand in making their own prophecies come true.
+It even occurred to Chisha that the Stargazers themselves might have supplied the spark for some of the heavenly commands they had brought before, helping to bring their own prophecies to pass.
 
 Yet if one tried to slaughter every Stargazer to verify that suspicion, eradicating beings whose conditions for appearing were unknown would require killing every single person who might possibly become one.
 
 And that would be no different from destroying the nation itself.
 
-“His Excellency is truly admirable, you know. Myself, I hold almost zero personal attachment to individuals, yet I take my hat off to His Excellency’s way of being. For someone who is not a Stargazer, becoming like that is no ordinary feat.”
+“His Excellency is truly admirable, you know. Myself, I almost never grow attached to anyone, yet I take my hat off to His Excellency’s way of being. For someone who is not a Stargazer, becoming like that ought to be impossible.”
 
 “…Hearing that Ubilluk-dono takes his hat off to him is a joke that fails to amuse, I should say.”
 
@@ -1122,7 +1122,7 @@ And that would be no different from destroying the nation itself.
 
 In the words Ubilluk murmured solemnly lay genuine admiration for Vincent.
 
-The Sword Wolf of which he spoke—the *wolf pierced by a sword* that served as Vollachia’s national crest—praised the way of being of a warrior who never flinched even while bearing wounds that threatened his very life.
+The Sword Wolf of which he spoke—the *wolf pierced by a sword* that served as Vollachia’s national crest—honored the spirit of a warrior who would never flinch, even with wounds that threatened his life.
 
 In that sense, just as Ubilluk said, Vincent’s way of being was the Sword Wolf itself.
 
@@ -1132,19 +1132,19 @@ In that sense, just as Ubilluk said, Vincent’s way of being was the Sword Wolf
 
 “I said there are plenty of replacements, yet there is a limit. Namely, the total number of human lives. Teaming up with First General Cecilus and giving it a try is certainly one option.”
 
-Just how much of that suggestion came from his true feelings made Ubilluk’s heart impossible to read all over again.
+How much of that suggestion did he really mean? Once again, Chisha could not read Ubilluk at all.
 
-The fact that Chisha had fleetingly thought for a split second that it might not be a bad idea was proof of just how shaky the ground beneath his own feet had become.
+He had caught himself thinking for an instant that it might be worth trying, which must have been proof of how shaky the ground under his feet had become.
 
 Just as Ubilluk suggested, if he confided this truth to Cecilus and guided the boy—who would likely be completely baffled by the details—he might very well be able to mow down the citizens of the Empire.
 
 —No, that too was impossible.
 
-Once Vincent caught wind of it, such an outrage would be stopped in its tracks. Cecilus was a friend, yet the order of priorities inside the boy was firmly set in stone.
+If Vincent caught wind of it, such an outrage would be stopped at once. Cecilus was a friend, yet the order of priorities inside the boy was firmly set in stone.
 
 To Cecilus, Vincent came before Chisha. And that was precisely why, even if the head on his shoulders could not be trusted a whit for thinking, Cecilus Segmunt was the One.
 
-“Still, the fact that the option of confiding in Cecilus never even crossed my mind amuses this one himself; such is the case.”
+“Still, it amuses this one to think that confiding in Cecilus never even crossed his mind, though the oversight is his own. Such is the case.”
 
 An out-of-place sentiment began to trace a faint, weak smile on Chisha’s lips.
 
@@ -1154,11 +1154,11 @@ In his mind’s eye, the image of Cecilus pouting his lips and lodging a fierce 
 
 All of a sudden, an exchange from a certain day came back to him with vivid clarity.
 
-*“Sure, if you and I went toe-to-toe, you’d die in the blink of an eye, Chisha, but what if we started from a situation where you had a thousand subordinates under your command? It might take me a whole thousand seconds!”*
+*“Sure, if you and I went toe-to-toe, you’d die in the blink of an eye, Chisha, but what if you started out with a thousand people under your command? It might take me a whole thousand seconds!”*
 
-*“It would not take you nearly that long. However, I understand what you are getting at. While this one buys a thousand seconds…”*
+*“Surely it would not take you that long. However, I understand what you are getting at. While this one buys a thousand seconds…”*
 
-*“His Excellency or somebody else just has to accomplish the real objective! After all, as the star actor of this world, my single biggest flaw is that there’s only one of me in the world!”*
+*“His Excellency or somebody else just has to accomplish the objective! After all, as the star actor of this world, my single biggest flaw is that there’s only one of me in the world!”*
 
 He remembered the laughing face of his friend spouting off whatever came into his head.
 
@@ -1170,19 +1170,19 @@ At the question, Ubilluk widened his eyes slightly.
 
 Then he tilted his head, regaining his usual carefree air as his solemnity faded.
 
-“It varies from time to time. Myself, I relatively often receive it in something like a dream.”
+“It varies from time to time. Myself, I quite often receive it in something like a dream.”
 
 “And was that also the case for the heavenly command concerning the Great Disaster that you conveyed to His Excellency?”
 
 At the follow-up question, Ubilluk wore a puzzled look as he nodded. Exhaling at that reply, Chisha slowly gave shape to what had risen in his mind.
 
-“If the heavenly command you received, Ubilluk-dono, was the moment His Excellency loses his life—”
+“If the heavenly command you received, Ubilluk-dono, showed you the moment of His Excellency’s death—”
 
-Drained pure white of all color, being nobody at all, he donned an uncertain self capable of being dyed in any color.
+With all his color drained to pure white, he donned an uncertain self that was no one at all and could be dyed any color.
 
 And what appeared there was—
 
-“—Which His Excellency was the Vincent Vollachia who died there, I should say?”
+“—The Vincent Vollachia who died there. Which of the two Excellencies was he, I should say?”
 
 ***
 
@@ -1192,7 +1192,7 @@ He had been told so by none other than Vincent Vollachia himself.
 
 When asked whether he could die for Vincent’s sake, and answering squarely to his face that he could not.
 
-He had been told to serve him keeping that exact mindset.
+He was to serve with that very mindset. That was what he had been told.
 
 Told so, obeying those words, and keeping that exact sentiment in his heart, Chisha had served Vincent ever since.
 
@@ -1202,13 +1202,13 @@ Even without absolute loyalty to Vincent, he had sworn a common-sense measure of
 
 Defying Vincent’s orders was out of the question.
 
-Therefore, Chisha’s choice was not for Vincent’s sake, but remained through and through the exact same feeling he had held at the very beginning, when he had chanced upon the imperial prince along that highway.
+Chisha’s choice, then, was not for Vincent’s sake. It came entirely from the same feeling he had had at the very beginning, when he chanced upon the prince on that highway.
 
-Back then, upon laying eyes on a dragon carriage that clearly carried an exalted personage at a single glance, the crowd of onlookers had steered clear of getting involved.
+Back then, the crowd had taken one look at the dragon carriage, known someone of exalted rank was riding in it, and steered clear of getting involved.
 
 Helping them out would be fine if it worked, yet failing and incurring their displeasure would put one’s life in danger.
 
-Even as he understood those bystanders’ thoughts as clearly as if holding them in his hand, Chisha had stepped up to the dragon carriage.
+Even though he could read the bystanders’ thoughts as plainly as anything, Chisha had stepped up to the dragon carriage.
 
 Not because he had wanted to do a good deed.
 
@@ -1216,7 +1216,7 @@ Simply because an opportunity had arrived to test out the arithmetic and scholar
 
 This time, too, was the exact same.
 
-A chance to outwit the thinking of that Vincent Vollachia, who spun his stratagems assuming everything unfolded within his expectations, would surely never come around a second time.
+A chance to outwit that Vincent Vollachia, who spun his schemes on the assumption that everything would go exactly as he expected, would probably never come again.
 
 What was more, from his earliest childhood, Vincent Vollachia had been preparing himself to solemnly accept that very moment.
 
@@ -1226,17 +1226,17 @@ When a challenge presented itself, his blood boiled; when he learned the enemy w
 
 Chisha Gold was a man of the Empire.
 
-With what feelings and thoughts Vincent Vollachia had intended to entrust the Empire after his death to Chisha—whom he had trained under his own wing into an existence capable of wielding the exact same strategic mind as himself—was unknown.
+What had Vincent Vollachia thought and felt when he decided to leave what came after his death in Chisha’s hands? He had trained Chisha to wield the same strategic ingenuity as he himself did.
 
 He did not know, and he had no desire to know.
 
-That blood-draining feeling when he had realized he had been left in the dark was more than enough for one lifetime.
+He had had enough of that feeling, the blood draining from his face the moment he understood that he hadn’t understood.
 
 *Taste the exact same feeling yourself*—that was all he had to say to Vincent.
 
 And then—
 
-“The ruin of the Great Disaster to be brought upon us… What Great Disaster? Laughable, I should say.”
+“The ruin the Great Disaster will bring upon us… Some Great Disaster. It is laughable, I should say.”
 
 Billed as a great calamity and apparently set to trample this Vollachia Empire underfoot and plunge it into collapse, the Great Disaster was, from Chisha’s perspective, a laughable joke.
 
@@ -1244,7 +1244,7 @@ What marked the beginning of that Great Disaster was the death of Vincent Vollac
 
 A Great Disaster that could not even begin unless Vincent died—did that not mean that so long as he remained alive, it could not destroy the Empire, making it a loser before the destruction even started?
 
-Going out of its way to avoid Vincent Vollachia, and calling itself ruin and the Great Disaster?
+It has to steer clear of Vincent Vollachia, and it calls itself ruin? The Great Disaster?
 
 —The seventy-seventh Emperor of the Sacred Vollachia Empire, Vincent Vollachia.
 
@@ -1256,11 +1256,11 @@ Mocking the Great Disaster that he himself would likely never lay eyes upon, he 
 
 “As if a cur trying to snatch a base victory could ever slay our Sword Wolf.—Do not underestimate the Vincent Vollachia whom this one supported and helped shape.”
 
-If you think you can kill him, try and kill him. If you claim you will take everything, go ahead and try.
+If you can kill him, try and kill him. If you mean to take what is ours, go on and take it.
 
 Never think that a foretold ruin can destroy our Emperor, or destroy our Empire.
 
-The reason he had pulled that stuck wheel out of the ditch on that long-ago day had been for this very moment.
+Pulling the stuck wheel out of the ditch that day had been for this very moment.
 
 All of it had been, in order to mock this ruin—
 
@@ -1270,13 +1270,13 @@ All of it had been, in order to mock this ruin—
 
 —White light illuminated the throne room with blinding brilliance, and immediately afterward, red blood sprayed profusely in all directions.
 
-Atop the red carpet, bathed in the spray of fresh blood, stood a slender man directly in front of him.
+On the red carpet, drenched in the spray of fresh blood, stood a slender man directly ahead.
 
 Wearing a joke of an *oni mask* over his face, the man widened the black eyes hidden behind the mask, freezing in astonishment at the event that had just unfolded before his eyes.
 
 Before that motionless man, the body that had spewed blood crumpled forward.
 
-Impaled from behind straight through its unguarded chest, its heart had been mercilessly destroyed, robbing it root and branch of every last margin needed to sustain life.
+Something had pierced the body from behind, right through its unguarded chest. It had mercilessly destroyed the heart, stripping away every last chance of keeping the body alive.
 
 “————”
 
