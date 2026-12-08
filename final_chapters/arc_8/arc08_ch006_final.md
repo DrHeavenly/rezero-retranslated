@@ -1,6 +1,6 @@
 # Chapter 6 — I Won’t Beg for Forgiveness
 
-Blood flowed from his gouged shoulder and thigh, fever burned in his ragged breaths, and the drained pallor of his face was proof that the countdown to his death was ticking down.
+Blood flowed from his gouged shoulder, from his thigh, and his ragged breaths came hot. The blood had drained from his face, proof that the countdown to his death was well underway.
 
 If he didn’t get treated right away and stop that countdown, his life was in danger.
 
@@ -8,11 +8,11 @@ Even so, a dose of healing magic would save him for sure. Those were wounds he c
 
 “So why…”
 
-Beside the blown-apart flour mill, amid smoldering scraps of timber sending up acrid smoke, in an imperial capital where the water level was slowly rising, Subaru stood face-to-face with his “enemy.”
+Beside the blown-apart flour mill, amid smoldering scraps of timber sending up acrid smoke, in the imperial capital where the water level was slowly rising, Subaru stood face-to-face with his *enemy*.
 
-Yes—with Todd Fang, whom he could no longer call anything else.
+Yes, the man Subaru could now only call his *enemy* was Todd Fang.
 
-—Subaru hadn’t wanted to call Todd his “enemy.”
+—Subaru hadn’t wanted to call Todd his *enemy*.
 
 Ever since the very first time they met, Todd had put him through hell. Time and again, Todd had tried to kill him, had actually taken his life, had carved death and terror into him, building a bitter history between them.
 
@@ -26,13 +26,13 @@ It wasn’t that Subaru had set out to undo Todd’s deeds.
 
 It was simply that whenever Subaru used Return by Death and fought to protect what mattered to him, the things Todd had done ended up wiped off the slate.
 
-Until the only reasons left to view Todd as an enemy existed solely inside Subaru’s own head.
+Little by little, the only reasons left to see Todd as an enemy were the ones Subaru carried within himself.
 
-And now, forced to evacuate an imperial capital beset by an unprecedented calamity, Todd had finally joined hands with Subaru and the others to protect his fiancée, showing every willingness to cooperate.
+And now, forced to evacuate the imperial capital beset by an unprecedented calamity, Todd had finally joined hands with Subaru and the others to protect his fiancée, showing he was willing to cooperate.
 
 In fact, without Todd’s help, how long would it have taken to find an effective countermeasure against the swarming zombies, and how many retries would it have cost to get everyone out alive?
 
-The same went for the battle against that one-eyed warrior—that zombie.
+The same went for the battle against that one-eyed warrior, that zombie.
 
 Defeating an enemy twisted into a monstrous aberration had required Todd’s cooperation too. Both of them had to know that if either one had been missing, neither would have survived.
 
@@ -44,7 +44,7 @@ And yet—
 
 “Why…!”
 
-“Don’t play innocent with me. You blocked that just now because you had an inkling all along. You didn’t react to bloodlust—you were on your guard the whole time, weren’t you?”
+“Don’t play innocent with me. You blocked that just now because you had an inkling too, pal. You didn’t react to bloodlust—you were on your guard the whole time, weren’t you?”
 
 As Subaru pleaded with a trembling voice, Todd closed his red, bloodshot right eye.
 
@@ -62,19 +62,19 @@ Still, he’d hoped Todd wouldn’t strike.
 
 He’d wished nothing would happen at all.
 
-If only nothing had—
+If things had gone that way—
 
-“My mistake, my mistake. Walked right into your little trap.”
+“My mistake, my mistake. Walked right into your trap, pal.”
 
 “That’s not it…”
 
-“I figured now was the time, with everyone else separated and the enemy dealt with… Quite the actor you are.”
+“Once I’d gotten you away from the others and we’d dealt with the enemy, I figured now was the time… Quite the actor you are.”
 
 “No…!”
 
-“Were you hoping that explosion earlier would blow me to bits along with it? If so, tough luck that your plan missed the mark.”
+“Were you hoping that explosion earlier would blow me to bits too? If so, tough luck that your plan missed the mark.”
 
-“No! I—I was genuinely trying to work with you…!”
+“No! I, I was genuinely trying to work with you…!”
 
 “—Don’t lie to me.”
 
@@ -84,13 +84,13 @@ With one eye still shut, Todd peered into Subaru’s eyes with a gaze devoid of 
 
 Todd had already finished sizing Subaru up. That was why they were here now.
 
-“Deep down, you had to know it too. You and I are never going to understand each other.”
+“Deep down, you had to know it too, pal. You and I are never going to understand each other.”
 
 “————”
 
-“I proactively doubt people, and you passively trust them. Dress it up in whatever words you want, our values don’t match.”
+“I make a point of doubting people, and you trust ’em grudgingly, pal. Dress it up in whatever words you want, our values don’t match.”
 
-Shifting his footing inch by inch, Todd kept wary watch on Subaru around the pivot of the floating axe. Subaru bit down hard on his lip too, glaring agonizingly at Todd past the suspended blade.
+Shifting his footing inch by inch around the floating axe, Todd kept a wary eye on Subaru. Subaru bit down hard on his lip in turn and glared at Todd across the axe, anguish in his eyes.
 
 Todd said they could never understand each other. Subaru kept thinking over whether that was truly the case.
 
@@ -98,11 +98,11 @@ Whether there really hadn’t been any way to make things work.
 
 “If you kill me here, how are you gonna deal with the zombies…”
 
-“Don’t be a sore loser. Once I’m out of the capital, I’ll manage one way or another. Thanks to cooperating with your lot, I got Kachua as far as the outer walls. After that, I’m better off without you.”
+“You just don’t know when to give up. Long as I get out of the imperial capital, I’ll manage one way or another. Thanks to working with you pals, I got Kachua as far as the city walls. After that, I’m better off without you, pal.”
 
 “Why?! I have zero intention of hurting Kachua-san! I had zero intention of fighting you either! So why?!”
 
-“—Yet you act like you get to choose whether to save Kachua or not, don’t you?”
+“—But you think you get to choose whether to save Kachua or not, don’t you, pal?”
 
 “Huh…?”
 
@@ -118,11 +118,11 @@ Even so, Subaru’s thoughts were dammed up short.
 
 —And Todd didn’t let that split second slip past.
 
-“—I won’t beg you for forgiveness.”
+“—From you, pal, I won’t beg for forgiveness.”
 
 Slipping straight into the opening while Subaru choked on his words, Todd dropped low and charged.
 
-Every cell in his body screamed as the distance between them closed, and Subaru reflexively commanded the Unseen Hand stretched into midair to hurl the seized axe at Todd.
+Every cell in his body screamed as he sensed Todd closing in, and Subaru reflexively tried to hurl the axe at Todd with a command to the Unseen Hand that held it in midair.
 
 However—
 
@@ -130,29 +130,29 @@ However—
 
 In an instant, a searing sensation piercing his right thigh dyed Subaru’s vision crimson.
 
-A knife was buried in Subaru’s right leg—right into his thigh.
+A knife was buried in Subaru’s right leg, deep in his thigh.
 
-It was the one Todd had been holding moments ago. Thrown in the instant Subaru’s thoughts froze right before the charge, and Subaru had taken it clean.
+It was the one Todd had been holding moments ago. Todd had thrown it in the instant Subaru’s thoughts froze, just before charging, and Subaru had taken the hit squarely.
 
 Then, with his focus shattered by pain, the Unseen Hand about to throw the axe stalled—Todd snatched the airborne weapon back and drove a front kick straight into Subaru’s chest.
 
 “Ogh—”
 
-With no way to brace himself on a stabbed leg, Subaru toppled backward with a strangled groan. The back of his head and his spine slammed hard against the ground, scattering his already fragmented thoughts even further.
+With no way to brace himself on a stabbed leg, Subaru toppled backward with a strangled groan. The back of his head and his back slammed hard against the ground, scattering his already fragmented thoughts even further.
 
-His leg, his chest, his head, his back—and the axe blade dropping straight toward his face—
+His leg, his chest, his head, his back, and then the axe blade dropping right in front of his eyes—
 
 “Aaaaaah!”
 
 Screaming blindly, he wedged the black hand into the path of the descending axe.
 
-Overworked, the Unseen Hand jutting from Subaru’s chest checked the axe inches from his nose, and he threw both of his own hands in as well to keep the trembling blade from dropping, fighting off lethal intent with three arms.
+Overworked, the Unseen Hand jutting from Subaru’s chest stopped the axe just short of his nose, and he threw both of his own hands in as well to keep the trembling blade from dropping, fighting off lethal intent with three arms.
 
 To force the deadlocked blade down, Todd gripped the axe and threw every ounce of strength behind it.
 
-His stabbed leg hurt. His kicked chest hurt. His slammed back hurt. His head hurt too. If that axe buried itself in his face, it was going to hurt a whole lot worse—enough to kill him.
+His stabbed leg hurt. His kicked chest hurt. His back hurt where he’d slammed it. His head hurt too. If that axe buried itself in his face, it was going to hurt a whole lot worse, hurt him to death.
 
-“Stubborn… bastard… Just die already…!”
+“So damn stub-born… Just die already…!”
 
 “No… no way in hell…!”
 
@@ -162,7 +162,7 @@ Subaru resisted with three arms including the Unseen Hand, yet with a child’s 
 
 To any onlooker, it was an utterly pathetic, comical brawl to the death.
 
-In the middle of the battle for the imperial capital Lupugana—where scores of soldiers and warriors clashed with honed skills and forged weapons—Subaru and Todd’s fight was graceless and ugly.
+At a critical moment in the battle for the imperial capital Lupugana, where scores of soldiers and warriors had pitted their honed skills and weapons against one another, Subaru and Todd’s fight was grimy and graceless.
 
 No trained techniques, no special weapons, no overwhelming trump cards.
 
@@ -170,13 +170,13 @@ By the standards of the Vollachia Empire, it was a life-or-death struggle on the
 
 “You don’t make a lick of sense! You walk around with eyes like you don’t care when you die, weigh other people’s lives on your own selfish scales, and then the second it comes to this, you fight back desperately. It’s creepy!”
 
-“D-don’t make crap up…! Like hell I don’t care when I die! I’ve never weighed anyone’s life on any scales either…! I don’t wanna die!”
+“D-don’t make crap up…! Like hell I’m fine with dying anytime! I’ve never weighed anyone’s life on any scales either…! I don’t wanna die!”
 
 “Die!”
 
 “Nooo!”
 
-Todd’s eyes, frozen solid with pitch-black murderous intent, threatened to ice over Subaru’s hammering heart. The axe blade creaked in deadlock between them, yet this savage test of strength couldn’t last forever.
+Todd’s eyes, frozen solid with pitch-black murderous intent, threatened to ice over Subaru’s heart, pounding like an alarm bell. The axe blade creaked in deadlock between them, yet this savage test of strength couldn’t last forever.
 
 Because—
 
@@ -190,49 +190,49 @@ It was the backlash from overusing the Authority of the Unseen Hand. It ate away
 
 Seeing Subaru’s ghastly expression and the bleeding, Todd grasped the toll of the Unseen Hand too. If this dragged on, Subaru would hit his limit first.
 
-Before that could happen, no matter what—was the very thought crossing Subaru’s mind at that moment.
+Whatever it took, he had to act before then—that was what he was thinking, right at that instant.
 
-“——?!”
+“—Hk?!”
 
 Locked in their struggle over the lethal axe, Subaru and Todd both had their attention snatched away for a split second by a thunderous roar.
 
-Far from where Subaru and Todd were, beyond the heart of the imperial capital—at the city’s innermost reaches, past the Crystal Palace—it was the death throe of the great reservoir damming back a massive volume of water, finally giving out under the strain.
+Subaru and Todd were away from the heart of the imperial capital, and the roar came from far beyond them—from the city’s innermost reaches, past the Crystal Palace. It was the death cry of the reservoir that held back an immense volume of water and had finally reached its limit.
 
-With a deafening crash, cracks spiderwebbed across the entire retaining wall, and both the force and volume of water pouring into the imperial capital surged exponentially. It was nothing short of a tidal wave crashing upon a world without oceans—raging billows that swept through the capital, shook the city to its foundations, and sent tremors rolling all the way to where Subaru and Todd were trying to kill each other.
+With a deafening crash, cracks spiderwebbed across the entire retaining wall, and both the force and volume of water pouring into the imperial capital surged all at once. It was nothing short of a tidal wave crashing upon a world without oceans—raging waves that swept across the imperial capital, carrying all before them, shook the city, and sent tremors rolling all the way to where Subaru and Todd were trying to kill each other.
 
 And then—
 
-“U-waaaah——!!”
+“U-waaaah—!!”
 
-“——!”
+“—Hk!”
 
 In the single heartbeat Todd’s focus flickered toward the roar, Subaru wrung out every last scrap of strength he had.
 
-Twisting his supine body—forgetting for this one second the pain of the knife buried in his leg—he threw himself sideways with everything he had, shunting the axe blade gripped by the Unseen Hand into the dirt beside his head.
+Still flat on his back, forgetting just for now the pain of the knife buried in his leg, he threw himself sideways with everything he had, shunting the axe blade gripped by the Unseen Hand into the dirt beside his head.
 
 Having thrown all his weight onto the axe, Todd couldn’t arrest his momentum either. The axe slammed into the ground right beside Subaru’s head, and Todd pitched forward onto the dirt.
 
-“Hah, hah… bwah—”
+“Hah, hah… pwah!”
 
-Riding the momentum, Subaru kept rolling sideways, putting distance between himself, Todd, and the axe.
+Riding the momentum, Subaru kept rolling sideways, putting distance between himself and both Todd and the axe.
 
-Agony shot through him every time the knife in his leg struck the ground, yet to get away from something he wanted far worse than freedom from pain, he bit through his tears and kept rolling.
+Agony shot through him every time the knife in his leg struck the ground, but there was something he wanted to get away from even more than the pain, so he kept rolling, crying as he fought through it.
 
 After what felt like ten or twenty rolls, Subaru’s body slammed into the rubble of a collapsed building and came to a jarring stop. Somehow propping himself up on his arms, blood streaming from a cut on his forehead, he pushed himself upright—and saw it.
 
 “…You really are a hateful bastard right to the end.”
 
-Kneeling on one knee, Todd muttered the words with pure venom. As he turned back toward Subaru across the gap, the blade of the axe was buried deep in his left shoulder.
+Up on his knees, Todd muttered the words with pure venom. As he turned back toward Subaru across the gap, the blade of the axe was buried deep in his left shoulder.
 
 “————”
 
 When Subaru had dodged the axe in sheer desperation, Todd had fallen straight onto his own blade instead.
 
-The edge had bitten deep, cleaving through his collarbone and gouging inward. It was a wound deep enough to have reached his heart, yet as Todd wiped his mouth and spat out blood, there wasn’t a shred of dying weakness in him.
+The edge had bitten deep, cleaving through his collarbone and gouging inward. The wound looked deep enough that it might even have reached his heart, yet as Todd wiped his mouth and spat out blood, there wasn’t a shred of dying weakness in him.
 
-He was way—yes, way too tough.
+He was way, yes, way too tough.
 
-Chewed up all over acting as bait for the zombies, caught in the blast of a dust explosion, and now with an axe buried in his own body—and he was acting like it was nothing.
+Chewed up all over acting as bait for the zombies, hurt in the blast of a dust explosion, and now with an axe buried in his own body—and he was acting like it was nothing.
 
 The reason behind Todd’s demeanor finally became clear before Subaru’s eyes.
 
@@ -242,9 +242,9 @@ It was—
 
 Gone were his breezy tone and composure; Todd’s voice carried unmistakable irritation.
 
-It was the voice of a man seething with fierce anger—at himself, and above all at the other person—for the blunder of letting something be seen that must never, ever have been exposed.
+It was the voice of a man seething with fierce anger—at himself, and above all at the other person—for the blunder of letting Subaru see something no one must ever see, something Todd had never wanted anyone to see.
 
-Letting that fury bleed through, Todd wrenched the axe roughly out of his shoulder. Torn open by the violent tug, the wound spurted blood once—and then immediately stopped bleeding.
+Letting that fury bleed through, Todd wrenched the axe roughly out of his shoulder. Torn open by the violent tug, the wound gave one hard spurt of blood—and then the bleeding stopped immediately.
 
 It was the regenerative power of a species evolved so injuries wouldn’t handicap them too severely in battle or on the hunt—a healing factor Subaru had witnessed countless times in this other world.
 
@@ -254,11 +254,11 @@ A demihuman. And not just any—
 
 “—You’re a demi-beast?”
 
-“Close. Half right, not the full answer.”
+“Close. That answer alone is still wrong.”
 
 Before a dumbfounded Subaru, Todd narrowed his eyes, confirming only half of the suspicion. As Subaru caught his breath, unable to fathom what he meant, Todd supplied the rest of the answer.
 
-Twisting his cheek into a cold, cruel grin, a blood-colored rage kindling in his eyes—
+His face twisting into a cold, cruel grin, a blood-colored rage kindling in his eyes—
 
 “—I’m a werewolf.”
 
@@ -274,17 +274,17 @@ And likewise, even in the Vollachia Empire, where myriad demihuman races live si
 
 In ancient times, the molemen and the wolfmen are said to have incurred an eternal, unforgivable sin for betraying the most beloved woman in the Vollachia Empire and driving her to her death.
 
-As a result, the molemen abandoned their homeland, burrowing underground to flee beyond the borders. And the wolfmen, who knew no way to flee, were hounded until nearly wiped out, hunted down to the last.
+As a result, the molemen abandoned their homeland, burrowing underground to flee beyond the borders. And the wolfmen, who knew no way to flee, were hounded to extinction, hunted down to the last.
 
-The Empire’s wrath extended even to foreign lands: should a moleman or a wolfman be discovered within another country, they were extradited across the border to the Empire for execution—the history commonly known as the moleman hunts and the wolfman hunts.
+The Empire’s wrath extended even to foreign lands: should a moleman or a wolfman be discovered within another country, they were sent across the border to the Empire and executed. —Such was the history of what were commonly called the mole hunts and the wolf hunts.
 
 In the present day, the molemen are said to put their innate talents to use living hidden beneath the earth away from prying eyes, while the surviving wolfmen conceal their heritage by passing themselves off as dogkin—leaving only a single individual in the entire world who openly proclaims himself a wolfman: the Admirer, Halibel, reputed to be the strongest in the Kararagi City-States.
 
 Ironically, the national crest flown by the very Empire that relentlessly hunted the wolfmen depicts a wolf pierced by a sword.
 
-While the sword wolf is the single most revered symbol in the Empire, a wolf that fled out of fear of being pierced by a blade is considered the most despicable creature imaginable.
+Nothing in the Empire deserves greater reverence than the Sword Wolf, and nothing deserves greater contempt than a wolf that fled for fear of being run through with a sword.
 
-For that reason, both full-blooded wolfmen and wolf demi-beasts carrying wolfman blood—*werewolves*—continue to bear an unforgivable curse in this world.
+For that reason, wolfmen and wolf demi-beasts carrying wolfman blood—*werewolves*—both continue to bear the curse of never being forgiven in this world.
 
 ***
 
@@ -292,13 +292,13 @@ For that reason, both full-blooded wolfmen and wolf demi-beasts carrying wolfman
 
 Spinning the axe he’d pulled from his shoulder in his hand, Todd made that declaration, leaving Subaru speechless.
 
-Learning the hidden secret of a man he’d clashed with so many times left Subaru unsure whether to feel positively or negatively about it—yet stronger than either was a sudden chill.
+Now that he knew this secret about Todd, whom he’d clashed with time and again, Subaru couldn’t tell whether to feel something positive or negative about it. What he felt most strongly was a shudder of dread.
 
 It was a visceral revulsion toward the very sound of the word *werewolf* ringing in his ears.
 
 —Subaru knew nothing of the history of the wolfmen’s persecution in this world.
 
-He didn’t know that wolfmen and molemen were reviled in the Empire, nor that the reason stemmed from the betrayal of a woman named Iris who lived in ancient times, nor that Iris was in truth Yorna Mishigure, nor that the emperor she loved was not Vincent Vollachia—he knew none of it.
+He didn’t know that wolfmen and molemen were reviled in the Empire, nor that the reason was that they had betrayed a woman named Iris in ancient times, nor that Iris was in truth Yorna Mishigure, nor that the emperor she loved was not Vincent Vollachia—he knew none of it.
 
 He knew none of the backstory at all.
 
@@ -308,21 +308,21 @@ Even without knowing a thing, Subaru’s soul understood—just how fundamentall
 
 Watching Subaru remain silent, Todd knitted his brows with the look of someone whose expectations had been thrown off.
 
-“Still, this lets you drop any weird hesitation, doesn’t it? Werewolves are meant to be strung up. That’s the curse running in my blood. You too—”
+“Still, now you can fight without any of that funny hesitation, can’t you? Werewolves are meant to be strung up. That’s the curse running in my blood. You too, pal—”
 
 “Why.”
 
 “Hm?”
 
-“Why does it come down to that. I…”
+“Why does it have to come to that? I… with you, I…”
 
-He couldn’t claim he’d never thought about wanting to kill Todd.
+He couldn’t say he’d never wanted to kill Todd.
 
-Yet that had nothing to do with what blood ran in Todd’s veins or where he came from—it was because Todd’s own actions were irreconcilable with Subaru’s, leaving them no choice but to collide.
+Yet that had nothing to do with what blood ran in Todd’s veins or where he came from—it was because what Todd himself had done put them at odds, leaving them no choice but to clash.
 
 And yet the way Todd put it just now—
 
-“Don’t talk like you became my ‘enemy’ because of your blood.”
+“Don’t talk like you became my *enemy* because of your blood.”
 
 “————”
 
@@ -334,27 +334,27 @@ White-hot pain from the knife lodged in his leg tore through his body at breakne
 
 “Turning out to be a werewolf without asking…!”
 
-“Hey now, ‘without asking’? That’s hardly something you get a say in…”
+“Hey now, ‘without asking’? That’s hardly for you to dictate, pal…”
 
 “Shut up! Why—why are you always like this?!”
 
-Nothing ever went the way Subaru wanted—whenever Subaru felt a plus, Todd pulled a minus; whenever Subaru stayed positive, Todd triggered a negative.
+Nothing ever went the way Subaru wanted. Whenever Subaru felt a plus, Todd did something on the minus side. Whenever Subaru felt positive, Todd went and caused a problem on the negative side.
 
-First he saves Kachua, lends a hand rescuing Rem and the others, teams up to take down a powerhouse zombie—and the next second he’s trying to kill Subaru, picking apart his mindset, and on top of everything else, he’s a werewolf.
+First he saves Kachua, lends a hand rescuing Rem and the others, and teams up to take down a powerhouse zombie, and the next thing Subaru knows, Todd’s trying to kill him and tearing into him for the way he thinks, and on top of everything else, he’s a werewolf.
 
 “Why the hell!”
 
-“Don’t go nitpicking how a guy was born. That’s just how it is. Maybe my mother slept with a dog. Come to think of it, there used to be a huge mutt living behind our house—think that was my old man?”
+“Don’t go nitpicking how a guy was born. That’s just how it is. Maybe my mother slept with a dog. Come to think of it, there was a huge mutt that’d been living behind our house for years. You think that was my old man?”
 
-“Like hell it was! You’re the one making a big deal out of your birth!”
+“That’s not the damn point! You’re the one nitpicking how you were born!”
 
 “————”
 
-“The reason I’m glaring at you like this right now is…!”
+“The reason I’m glaring back at you like this is…!”
 
 Subaru didn’t know what kind of life Todd had lived as a werewolf.
 
-He didn’t want to know either. If he knew, he felt like he’d end up looking for excuses to forgive Todd because of it. So he didn’t want to know. Subaru refused to forgive Todd on the grounds that he couldn’t help it.
+He didn’t even want to know. If he knew, he felt like he’d end up looking for excuses to forgive Todd because of it. That was why he didn’t want to know. Subaru didn’t want to forgive Todd on the grounds that he couldn’t help it.
 
 So—
 
@@ -372,23 +372,23 @@ Answering that silent prompt, Subaru declared:
 
 To Subaru’s quiet declaration, Todd offered no retort.
 
-Not that he stayed silent either—he laughed.
+He didn’t stay silent, though. —He laughed.
 
 “Ha, hahaha, ha-ha-ha-ha!”
 
-Raking his hair back with his free hand, Todd threw his mouth open and sneered with laughter. Caring nothing for the blood smearing across his hair and forehead, he roared with mirth.
+Raking his hair back with his free hand, Todd opened his mouth in a mocking laugh. Caring nothing for the blood smearing across his hair and forehead, he opened his mouth wide and roared with laughter.
 
 Then, after laughing his fill, he shook his head slowly from side to side.
 
-“You’re a monster. Way worse than that zombie.”
+“You’re a monster, pal. Way worse than that zombie.”
 
 He glared at Subaru with an emotion more unmistakable in his eyes than ever before.
 
-Hidden beneath that pitch-black murderous intent—glimpsed for the very first time—Subaru recognized what that emotion was. He’d seen it in the mirror countless times.
+That emotion hidden beneath the pitch-black murderous intent, flickering through for the first time—Subaru knew what it was. He’d seen it in the mirror time and again.
 
-It was fear—the fear of an incomprehensible thing that brings *death*.
+It was fear. —Fear of something beyond understanding, something that brought *death*.
 
-“What makes you nasty is that you don’t even realize it. You pick and choose lives. You decide on a whim who gets saved and who gets left to die. Anyone who sucks up to you and rolls over on their belly gets doted on, and anyone who doesn’t isn’t even worth your notice. Now, I don’t hesitate to flatter anyone or show my belly, but…”
+“What makes you nasty is that you don’t even realize it. You pick and choose which lives to keep, pal. You get to decide for yourself who you’ll save and who you’ll let die. You dote on anyone who sucks up to you and shows you their belly, and you don’t spare a thought for anyone who doesn’t. Me, I won’t hesitate to suck up to anyone or show them my belly, but…”
 
 “————”
 
@@ -404,13 +404,13 @@ Through the rips in his imperial soldier’s uniform, his wounds sealed shut as 
 
 It was the exact figure of the werewolf he had declared himself to be.
 
-Standing on two legs, wielding tools with two arms, and crushing the life out of prey with savage jaws—a transformation into such a creature, or rather, the unveiling of his true form.
+Standing on two legs, wielding tools with two arms, and crushing the life out of his opponent with savage fangs. He’d transformed into such a creature—no, he’d revealed his true form.
 
 “Die.”
 
 Putting that resolve into a single clipped word once more, Todd stepped toward Subaru.
 
-His stride was massive, his hind legs kicking off the earth with explosive speed. His aim was to hack Subaru down—determined not to leave alive an adversary he feared as an unfathomable terror, and who now knew his true identity.
+He took one enormous stride, his speed exploding as his hind legs kicked off the ground. He meant to hack Subaru down, determined not to leave alive an adversary he feared as an unfathomable terror and who now knew his true identity.
 
 Sensing that, Subaru’s own fighting spirit erupted.
 
@@ -420,7 +420,7 @@ At Subaru’s murmur, the werewolf Todd lunged forward with his axe raised high.
 
 Into the axe’s arc, Subaru shoved a chunk of rubble lifted by the black arm extending from his chest, knocking the weapon away to the far side before it could pass over Todd’s head.
 
-“——!”
+“—Hk!”
 
 Even without his axe, however, Todd now had another weapon—his fangs.
 
@@ -430,15 +430,15 @@ Instead, Subaru grabbed the knife buried in his leg with his own hands and yanke
 
 “G-gugyaaaah!!”
 
-Screaming at the unendurable agony, Subaru gripped the drawn knife in both hands and jammed it between the snapping jaws as Todd lunged to bite.
+Screaming at the kind of agony he’d never get used to, Subaru gripped the drawn knife in both hands and jammed it between the snapping jaws as Todd lunged to bite.
 
-The clamping fangs caught on the steel blade, and as Subaru was pinned back down, strings of drool spilled from the werewolf’s knife-clenched jaws, dripping heavily onto his cheeks.
+The knife stopped the sharp fangs from closing, and as Subaru was pinned back down, drool spilled from the werewolf’s mouth around the knife and fell in thick drops, wetting Subaru’s cheeks.
 
-“——Grgh!”
+“—Grgh!”
 
 “Aaaaaaah!!”
 
-Forced downward inch by inch, the fangs bore closer to Subaru’s throat.
+Todd kept bearing down on Subaru, his fangs drawing closer to Subaru’s throat.
 
 Straining desperately to hold them back, Subaru shouted through the pain.
 
@@ -446,33 +446,33 @@ Straining desperately to hold them back, Subaru shouted through the pain.
 
 On the verge of being slaughtered, with the tips of those fangs a hair’s breadth from gouging his neck, he screamed it.
 
-How absurd—the one about to have his life taken yelling that at the one trying to take it.
+The one about to have his life taken was yelling that at the one trying to take it, as if that made any sense.
 
 Even if he were overpowered right here, even if his throat were torn out and his life ended, no matter what point in this battle he got sent back to—
 
-He refused to write Todd off as someone who despaired of and hated the world for reasons Subaru knew nothing about—
+Todd, as someone who despaired of the world and hated it for reasons Subaru knew nothing about—
 
 That was the exact instant.
 
 “—That’s far enough.”
 
-Arriving like a sudden ambush, that voice rang out as if plucking directly at Subaru’s soul.
+Arriving like a sudden ambush, that voice rang out as if tearing at Subaru’s very soul.
 
-Between the beast’s snarling breaths, the incessant tremors underfoot, and the chaos still raging across every quarter of the imperial capital, the city was a cacophonous hell where every sound ran wild.
+Between the beast’s breathing, the tremors coming in quick succession, and the chaos that still raged across the imperial capital, the city was a cacophonous hell where every sound ran wild.
 
 Yet even in such a world, nothing could drown out that voice.
 
 As though Natsuki Subaru’s very existence were made to resonate with it.
 
-“Guh——”
+“Guh—”
 
-A split second later, Todd’s body—pinning Subaru down and straining to sink fangs into his life—was blasted away by a tremendous impact slamming into his flank.
+A split second later, as Todd pinned Subaru down and tried to sink his fangs in for the kill, a tremendous blow slammed into him from the side and sent him flying.
 
 “————”
 
 Before Subaru’s eyes, the werewolf Todd’s body went flying, and into his newly cleared field of vision came glittering, swirling shards of ice—and the hammer made of ice that had scattered them.
 
-An ice mallet as wide as an armful—Todd had been sent flying by a full-force swing from it.
+The ice mallet was so big it would take both arms to hold, and Todd had been sent flying by a full-force swing from it.
 
 And following through on that two-handed swing, her long silver hair dancing in the air, was a girl in white garments with an unimaginably lovely profile—
 
@@ -480,41 +480,41 @@ And following through on that two-handed swing, her long silver hair dancing in 
 
 The name flashed through his mind like lightning, and Subaru’s lips traced it unconsciously.
 
-The girl turned around—blinking amethyst eyes met Subaru’s dark ones. Captivated by the beauty of her gaze, Subaru involuntarily caught his breath—
+The girl turned around. —Her gleaming amethyst eyes met Subaru’s black ones. Their beauty transfixed him, and his breath just—
 
 “Hey there, kid, this way!”
 
 “Huh?”
 
-Whether he’d forgotten to breathe or gasped in awe, the moment was cut abruptly short.
+Whether he’d forgotten to breathe or drawn a sharp breath, the moment was forcibly cut short.
 
 Slender white fingers darted out with a strength unimaginable from their appearance, pulling Subaru in and scooping him up. Cradling the blood- and mud-caked Subaru without a second’s hesitation, the girl—Emilia—bent her knees with an “up we go,”
 
 “Hah!”
 
-—and leaped with a sharp shout, kicking off the wall of a nearby building to vault even higher. Landing atop the building’s roof, Emilia held Subaru in her arms while he stammered “Huh? Huh? Huh?”, completely thrown by it, before comprehension finally caught up.
+she leaped with that sharp shout, kicking off the wall of a nearby building to vault even higher. Landing atop the building’s roof, Emilia held Subaru in her arms while he stammered “Huh? Huh? Huh?”, completely thrown by it, before comprehension finally caught up.
 
-Below them, rushing down the street beneath the building Emilia had landed on, a muddy torrent roared past with terrifying force, swallowing everything in its path.
+He could see why for himself. Below the building where Emilia had landed with him, a muddy torrent was ripping down the street with terrifying force, sweeping everything away and swallowing it all.
 
 “That was close… We almost got swallowed up by the water there.”
 
 At the overwhelming sight, Emilia let out a breath of relief.
 
-Emilia’s reaction didn’t convey much urgency or grimness, yet the sight of the blasted ruins of the flour mill and the street where Todd had led the zombies around while preparations were made—all swallowed whole by the flash flood—carried a breathtaking sense of despair.
+Emilia’s reaction didn’t convey much urgency or grimness, but the site where the dust explosion had blown apart the flour mill and the street where Todd had dragged the zombies around until everything was ready were both being swallowed by the flash flood. The sight was one of overwhelming despair.
 
 A moment later, and just as Emilia said, Subaru would have been swept away in that flash flood too. Had that happened, there would have been no surviving it—
 
-“—Wait, what about him?!”
+“—Hk, what about him?!”
 
 Todd had been sent flying by Emilia’s blow right before biting Subaru to death.
 
-If he’d failed to escape in time, had he been swallowed by the flash flood as well? Caught in a current that violent, not even Todd could possibly survive.
+If he’d failed to escape in time, had he been swallowed by the flash flood as well? Caught in a current that violent, surely even Todd would have no way to survive.
 
-Forgetting the pain in his leg, Subaru whipped his gaze across the capital streets being devoured by the muddy torrent, searching for any sign of Todd—honestly not even knowing whether he wanted to find him or not.
+Forgetting the pain in his leg, Subaru whipped his gaze across the streets of the imperial capital being devoured by the muddy torrent, searching for any sign of Todd—honestly not even knowing whether he wanted to find him or not.
 
-“Hold on, calm down! Who are you looking for… Ah! Looking closer, you’re badly hurt! We need to treat this right away…”
+“Hold on, calm down! Who are you looking for… Ah! Now that I get a good look, you’re badly hurt! We need to treat this right away…”
 
-As Subaru strained his eyes, Emilia noticed the wound on his leg. About to set him down on the roof, she hurried instead to seat him along the edge.
+As Subaru peered about desperately, Emilia noticed the wound on his leg. She’d been about to set him down on the roof, but she hurriedly sat him down at the edge instead.
 
 “Stay right here! I’ll get someone who can use healing magic right away…”
 
@@ -522,7 +522,7 @@ As Subaru strained his eyes, Emilia noticed the wound on his leg. About to set h
 
 “You’re the one who needs to take proper care of your leg—”
 
-Emilia raised her brows as Subaru brushed off her coaxing and tried to stand. Yet her scolding broke off mid-sentence.
+Emilia frowned as Subaru brushed off her coaxing and tried to stand. Yet her scolding broke off mid-sentence.
 
 Her large amethyst eyes went wide, and Subaru could see the sight reflected in their lovely depths.
 
@@ -530,9 +530,9 @@ Behind Subaru where he sat on the roof’s edge, the werewolf had erupted upward
 
 “————”
 
-Either dragged down into the water in those jaws or having his cervical spine crushed without mercy—either way, it was a split second too fast even for Emilia right in front of him.
+He’d be dragged into the water with those jaws still locked on him, or Todd would bite down and crush the bones in his neck without mercy—either way, it was a split second too fast even for Emilia right in front of him.
 
-Todd’s sheer obsession had defied even the flash flood, lunging to bite Subaru’s life clean through.
+Todd’s sheer obsession had driven him to fight his way through even the flash flood, and now he was lunging to bite Subaru’s life clean through.
 
 In that instant—
 
@@ -544,7 +544,7 @@ Neither an exhausted Subaru nor Emilia, who had started to step away, could stop
 
 Instead, a girl with pale-blue eyes ablaze with anger threw herself into the fray.
 
-“touch him——!!”
+“touch him—!!”
 
 Unleashed alongside that roar was an axe swung with every ounce of her strength.
 
@@ -552,9 +552,9 @@ It was the very axe Subaru had knocked away when the werewolf charged—by some 
 
 “—Gah.”
 
-Biting right over the deep wound where the axe had previously lodged in his left shoulder, the second blow drove home. The impact checked the werewolf’s momentum, blasting his massive frame down into the muddy torrent.
+The second blow bit into his left shoulder, as if laid over the deep wound the axe had already left there. The impact checked the werewolf’s momentum, blasting his massive frame down into the muddy torrent.
 
-With a loud splash and a towering plume of water, this time for good, the werewolf—Todd Fang—sank beneath the surface.
+With a loud splash and a towering plume of water, this time the werewolf—Todd Fang—sank all the way to the bottom.
 
 “Hah, hah, hah…”
 
@@ -562,21 +562,21 @@ Her shoulders heaving with ragged breaths, the girl who had swung the axe pulled
 
 And so, the girl—Rem’s—pale-blue eyes and Subaru’s dark ones met straight on.
 
-“It seems you are safe, is it not.”
+“You are safe, it seems, are you not.”
 
 “…I’m not exactly ‘safe,’ though.”
 
 As the corners of Rem’s eyes softened in faint relief, Subaru gave that halting reply.
 
-Then he looked behind him, searching for any trace of Todd where Rem’s blow had sent him under—nowhere to be seen. This time there was no way he’d turn up. And even if he did, he was—
+Then he looked behind him, searching for any trace of Todd where Rem’s blow had sent him under. —He couldn’t find him. This time there was no chance of finding him. Even if Subaru did find him, Todd…
 
-“——”
+“—Hk”
 
 Frustration and bitterness welled up inside him, and Subaru pressed a hand to his chest.
 
-Subaru hadn’t reached an understanding with Todd on a single thing. Not the things he’d wanted Todd to understand, not the things Todd had decided didn’t need understanding—nothing.
+Subaru hadn’t reached an understanding with Todd on a single thing. Not the things he’d wanted Todd to understand, not the things Todd saw no need for Subaru to understand—nothing.
 
-It galled him. It galled him so badly he could barely stand it.
+It galled him. It galled him, galled him so much he could barely stand it.
 
 Holding onto that helpless frustration—
 
@@ -586,10 +586,10 @@ Holding onto that helpless frustration—
 
 “Huh?! This boy is Subaru?! He’s cute, though…?”
 
-Before Subaru as his strength drained away along the edge of the roof, the two who had saved him—Emilia and Rem—were raising their voices back and forth over him.
+Right in front of Subaru as he sagged at the edge of the roof, his strength draining away, the two who had saved him—Emilia and Rem—were raising their voices back and forth over him.
 
-Just how long had it been since he’d last seen the two of them standing right in front of him, trading words like this? That thought brushed across his mind—
+Just how long had it been since he’d last seen the two of them right in front of him, talking to each other like this? That thought brushed across his mind—
 
-“Todd, you giant idiot…”
+“Todd, you damn idiot…”
 
 With that lingering sense of frustration and defeat as his final thought, Subaru’s consciousness snapped cleanly off.
