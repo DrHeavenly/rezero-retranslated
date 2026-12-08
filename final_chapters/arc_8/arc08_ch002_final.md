@@ -2,9 +2,9 @@
 
 —Beatrice was at a loss over how to treat the girl called Louis.
 
-They had a history, having worked together to hurl the magic crystal cannon blast fired from the Crystal Palace far away across space.
+They had a history. Beatrice had enlisted Louis’s help in sending the Magic Crystal Cannon blast fired from the Crystal Palace far across space.
 
-Without Louis’s unfathomable teleportation ability, they could never have reached that spot in time. Had that happened, Zikr and a great many others would have perished on the battlefield.
+Without Louis’s unfathomable teleportation ability, the blast could never have reached that spot. In that case, Zikr and a great many others would have perished on the battlefield.
 
 That single deed could not wipe away the sin Louis bore as the Sin Archbishop of Gluttony.
 
@@ -20,47 +20,47 @@ Beatrice and Louis sat on that windhorse’s back with Subaru sandwiched between
 
 —Even to Beatrice’s eyes, the state of the imperial capital of Lupugana was a crucible of chaos.
 
-Beginning with the clash between the regular army and the rebel army, unruly flying dragons and organized flying dragons fought for control of the sky, a white world and a red world encroached upon the ordinary world wherever one looked, giants and dragons ran rampant, and at last the dead rose one after another to tear the city apart from within.
+First came the clash between the regular army and the rebel army. Then flying dragons with no one commanding them fought flying dragons under orders for control of the sky, a white world and a red world encroached upon the ordinary world wherever one looked, giants and dragons ran rampant, and at last the dead rose one after another to tear the city apart from within.
 
-Aloof and siding with no one, Beatrice had rarely been directly involved back then, yet this defied all common sense—an incongruous state of the world reminiscent of the age of turmoil four hundred years ago—
+Aloof and siding with no one, Beatrice had rarely been directly involved back then, but this disjointed state of the world defied common sense and reminded her of the age of turmoil four hundred years ago—
 
-“—‘Witch.’”
+“—Witch.”
 
 Whenever she thought back to that ancient era, the word slipped naturally from Beatrice’s lips.
 
-If there was one thing that symbolized that era four hundred years ago, it was unmistakably the “Witches.”
+If there was one thing that symbolized that era four hundred years ago, it was unmistakably the Witches.
 
-Echidna—Beatrice’s creator, whom she adored as her mother—was herself one of those called a “Witch.”
+Echidna—Beatrice’s creator, whom she adored as her mother—was herself one of those called a Witch.
 
-That age, in which several other “Witches” bearing the names of the Deadly Sins existed as well—that age in which everyone was desperate merely to survive—had been a dark period like a child’s nightmare made flesh.
+That age, in which several other Witches bearing the names of the Deadly Sins existed as well—that age in which everyone was desperate merely to survive—had been a dark period like a child’s nightmare made flesh.
 
-The imperial capital right now was its second coming.—Just what could have brought it on? Her chest tightened with urgency.
+That age had come again in the imperial capital.—Just what could have brought it on? Anxious impatience rose in her chest.
 
-Beside Beatrice as she harbored that impatience within her breast—
+All the while, Beatrice held that impatience in her chest—
 
 “—Hang in there, Rem!”
 
 Right behind her, she could hear Subaru’s voice, breathless and fired up.
 
-Louis let out a low, growling sound, and Subaru urged the windhorse toward where she was pointing, never doubting that the girl he was searching for—the one waiting for him—was ahead.
+Louis let out a low, growling sound, and Subaru urged the windhorse toward where she was pointing, never doubting that the girl he was waiting for, the one he was searching for, was ahead.
 
-When Beatrice actually started thinking about what sort of time Subaru must have spent with Louis while separated from her, an unbearable fog of unease settled in her chest, yet she could understand that trust.
+What could Subaru and Louis have gone through together while he and Beatrice were apart for him to trust Louis like that? Just starting to think seriously about it filled Beatrice’s chest with a nagging unease she could barely stand. Even so, she could understand that trust.
 
 Beatrice, too, did not doubt that Rem was in the direction Louis was pointing.
 
-Come to think of it, Louis had expended a vast amount of mana to erase the magic crystal cannon blast, then headed straight to Subaru to save Beatrice when she was on the verge of fading away. The girl possessed the power to pinpoint the whereabouts of someone she was looking for.
+Come to think of it, Louis had expended a vast amount of mana to erase the blast from the Magic Crystal Cannon, then headed straight to Subaru to save Beatrice when she was on the verge of fading away. The girl possessed the power to pinpoint the whereabouts of someone she was looking for.
 
 Whether it worked on anyone or only on people she knew remained unclear, however.
 
 “Huge mansion!”
 
-“What’s the plan, Schwartz?! The wall’s too high! Should we circle around to the front gate…”
+“What’s the plan, Schwarz?! The wall’s too high! Should we circle around to the front…”
 
 “No, we don’t have time to waste on that! Tanza!”
 
 That exchange took place after they had crossed street after street and drawn near their destination ahead.
 
-Hidden until now behind rows of buildings, it was a stately estate occupying a sprawling plot in the northern quarter of the imperial capital; from its surroundings alone, it was clearly the residence of someone of high standing.
+Hidden until now behind rows of buildings, it was a stately estate occupying a sprawling plot in the northern quarter of the imperial capital. Even from the surroundings, it was clearly the residence of someone of high standing in the imperial capital.
 
 Naturally, the outer wall enclosing the mansion was tall to ensure commensurate security.
 
@@ -70,11 +70,11 @@ However—
 
 So murmured the deer-kin girl, keeping her voice as devoid of emotion as her expressionless face while letting the faintest trace of displeasure bleed into her profile and her tone as she kicked off the ground.
 
-Charging straight into the wall ahead of her, the girl—Tanza—continued.
+Charging straight at the wall ahead of her, the girl, Tanza, continued.
 
-“I am not a tool for Schwartz-sama to break down walls with.”
+“I am not a tool for Schwarz-sama to break down walls with.”
 
-The instant she made that declaration, Tanza’s platform sole slammed squarely into the mansion wall—caving in, punching through, and collapsing a barrier that had likely been inscribed with earth-attribute Divine Protections to bolster its defenses.
+The instant she made that declaration, Tanza’s platform sole slammed squarely into the mansion wall—caving in, punching through, and collapsing a barrier that had likely been inscribed with earth-attribute Divine Protection and should have been stronger for it.
 
 Trailing a thunderous roar and a blast of wind, the girl’s small silhouette shot through to the other side of the wall. Diving headlong into the billowing plume of dust, the windhorse carrying Beatrice and the others bounded onto the estate grounds.
 
@@ -98,17 +98,17 @@ Before a tightly shut door, what came into view was a back clad in tattered impe
 
 “Minya!!”
 
-Dull-gray swords were raised high, aimed at the girl and her companion.
+Dull-gray swords rose to strike at the girl and her companion.
 
-The moment their eyes caught that, Beatrice and Subaru—hands clasped together—thrust out their free hands and chanted their magic—conjuring violet-blue arrows that pierced the backs of the pale-faced men and turned them into crystal.
+The moment they saw that, Beatrice and Subaru kept hold of each other’s hands, raised their free hands, and chanted their magic—violet-blue arrows sprang into being, struck the pale-faced men in the back, and turned them into crystal.
 
 “Gah”
 
-A choked gasp escaped them, yet they were granted no chance to act further.
+A groan of pain escaped them, but they were given no chance to do anything more.
 
-With the high-pitched crack of shattering ice, they burst apart, their forms crumbling to nothing.
+With a high-pitched sound like ice cracking, they burst apart, their forms crumbling to nothing.
 
-Then the windhorse pulled up right in front of the girl—whose eyes were wide with shock after escaping death by a hair’s breadth—and, taking his hand, Beatrice dismounted onto the ground alongside Subaru.
+Then the windhorse pulled up right in front of the girl, who had escaped death by a hair’s breadth and was staring wide-eyed in shock. Subaru drew Beatrice down by the hand, and they landed together.
 
 And there—
 
@@ -118,13 +118,13 @@ Winking one eye and flashing his teeth, Subaru delivered a grand, triumphant dec
 
 Feeling a surge of pride at his unchanging gallantry—rushing headlong to save someone even in a child’s body—Beatrice, still in his arms, looked at the girl before them.
 
-Bathing in Beatrice and Subaru’s gazes, the girl whose life they had just saved went wide-eyed.
+With Beatrice and Subaru’s eyes on her, the girl whose life they had just saved went wide-eyed.
 
 Her throat quivering with deep emotion and gratitude—
 
 “—Who are you?”
 
-—was not quite how it went; instead, she asked the question in a dubious voice with an altogether different mood.
+—except the voice she asked it in sounded altogether too puzzled for that.
 
 ***
 
@@ -136,11 +136,11 @@ Her throat quivering with deep emotion and gratitude—
 
 At Rem’s unexpectedly frosty brush-off, Subaru flailed his short arms in despair.
 
-Having fully expected that after feeling lonely and helpless and being rescued from mortal peril, they’d share a deeply moving reunion, this reaction was a total letdown.
+He’d been sure of a deeply moving reunion after she’d felt so alone and helpless and been rescued from mortal peril, so this reaction was a total letdown.
 
-Of course, Subaru had gone and shrunk behind Rem’s back without her knowing, so expecting her to celebrate without reservation was asking a bit much, admittedly.
+Of course, Subaru had gone and shrunk without Rem knowing a thing about it, so expecting her to celebrate without reservation was asking a bit much, admittedly.
 
-“Come to think of it, Louis already knew me like this, sure, but Beatrice accepted it right away pretty easily…”
+In that sense, Louis already knew me like this, sure, but it’s pretty amazing how fast Beatrice took it in stride…
 
 “It is not as though Betty thought nothing of it, I suppose. Simply that whether you have shrunk or not, you remain Betty’s partner all the same, you know. More importantly—”
 
@@ -148,17 +148,17 @@ Of course, Subaru had gone and shrunk behind Rem’s back without her knowing, s
 
 Let down from his arms onto the ground, Beatrice looked back and forth between Subaru and Rem. Then she narrowed her eyes, marked with their distinctive pattern, and said,
 
-“That attitude is completely different from what Betty heard from Subaru, I wonder. That girl… Rem was supposed to be kind to Subaru, you know. Was it all a lie, I wonder?”
+“That attitude is completely different from what Betty heard from Subaru, I wonder. That girl… Rem was supposed to have been kind to Subaru, you know. Was that a lie, I wonder?”
 
 “No, it wasn’t a lie! It’s just—right now, a bunch of stuff’s been forgotten!”
 
 “Forgotten…”
 
-Stemming from Rem’s cold shoulder, Beatrice was now harboring completely unnecessary suspicions.
+Now, thanks to Rem’s cold shoulder, Subaru had Beatrice suspecting him, which was the last thing he needed.
 
-Specifically, the suspicion that Subaru had fed everyone—who didn’t remember Rem while she was in her “Sleeping Beauty” state—a bunch of fabricated stories.
+She probably suspected that, with Rem in her *Sleeping Beauty* state, Subaru had fed everyone who didn’t remember her a bunch of made-up stories.
 
-What an outrageous misunderstanding! Lying about sleeping Rem’s personality would be outright blasphemy, and honestly, way too pathetic even for Subaru.
+What an outrageous misunderstanding! Lying about sleeping Rem’s personality would be outright blasphemy, and besides, that would just be too sad for Subaru.
 
 At Subaru’s defense, Beatrice turned silently back toward Rem.
 
@@ -168,7 +168,7 @@ At Subaru’s defense, Beatrice turned silently back toward Rem.
 
 “—I see, I suppose. That makes sense, you know.”
 
-“You seem satisfied over there, but who are you, then? I am grateful that you saved us, however…”
+“You seem to be satisfied with the explanation, but who are you two, then? I am grateful that you saved us, however…”
 
 From Rem’s response, Beatrice looked convinced that Subaru hadn’t been making things up. Meanwhile, Rem’s own doubts remained unresolved.
 
@@ -176,11 +176,11 @@ Even if Subaru and Beatrice had come to an understanding on their own, Rem’s q
 
 Subaru himself had mostly gotten used to his own body by now, yet Rem’s attitude made it abundantly clear that big Subaru and little Subaru were worlds apart.
 
-“Still, I’m me! Rem, anyway, just listen—”
+“Still, I’m me! Rem, anyway, just listen…”
 
-“Well, well! I wondered who on earth had come to our rescue, and it’s Husband-kun! If it isn’t Husband-kun! How splendid of you to rush to our aid!”
+“Good heavens?! I wondered who on earth had come to our rescue, and it’s husband-kun! If it isn’t husband-kun! How splendid of you to rush to our aid!”
 
-“Yeah, see, Flop-san recognizes me—wait, what?! Flop-san?!”
+“Yeah, see, Flop-san recognizes me… wait, what?! Flop-san?!”
 
 Just as Subaru was trying to untangle Rem’s confusion, a blond young man—Flop—popped out from behind her, catching Subaru completely off guard.
 
@@ -188,11 +188,11 @@ He’d come to rescue Rem, never dreaming Flop would be right there with her.
 
 “Why are you here? Does that mean you got kidnapped along with Rem?”
 
-“Oh, my! Coming to rescue the missus without knowing a thing—how blindly devoted of you! Still, you’ve got the gist of it right. More accurately, it’s because I suffered a fatal wound that the missus kindly came along to see me treated!”
+“Oh, my! Coming to rescue the missus without knowing a thing—how blindly devoted of you! Still, you’ve got the gist of it right. More accurately, it’s because I suffered a fatal wound that the missus kindly came along for my treatment!”
 
 “A fatal wound… whoa, you’re not kidding! That’s a nasty injury!”
 
-Flop looked as chipper as ever, yet despite his absurdly sunny disposition, the skin peeking through the gaps in his clothes was wrapped tightly in bandages, and his face looked noticeably drained of color.
+Flop looked as chipper as ever, yet despite his absurdly sunny disposition, the skin peeking through the gaps in his clothes was wrapped tightly in bandages, and his face looked a little drained of color.
 
 By Subaru’s hard-earned rules of thumb from the Gladiator Island, those were serious wounds—the kind where just staying on one’s feet was a struggle.
 
@@ -202,7 +202,7 @@ Saying he’d taken a fatal wound didn’t seem like an exaggeration at all.
 
 “Please wait. You are trying to move the conversation right along, but… Flop-san, why are you calling this boy that?”
 
-“Ah, perhaps these things are actually easier for a third party to notice? Just as the missus suspects, it’s Husband-kun! Though his baby face has grown a bit more pronounced!”
+“Ah, perhaps these things are actually easier for a third party to notice? Just as the missus suspects, it’s husband-kun! Though his baby face has grown a bit more pronounced!”
 
 “————”
 
@@ -210,17 +210,17 @@ At Flop’s words, Rem stared hard at Subaru once more.
 
 Met with the suspicion in her pale-blue eyes, Subaru angled his face so she could get a good look and flashed a toothy grin. The doubt in her eyes turned to exasperation, then swiftly into shock.
 
-“I knew you were a strange person—I truly did—but… not only can you cross-dress, you can even disguise yourself as a child?”
+“A strange person, I thought you were a strange person, but… can you not only dress up as a woman but even disguise yourself as a child?”
 
 “No! This state was totally out of my control! Right, Beatrice?”
 
-“Subaru, were you cross-dressing again behind Betty’s back, I wonder…?”
+“Subaru, were you cross-dressing again without Betty or the others knowing, I wonder…?”
 
 “Please don’t get hung up on that right now!”
 
 Flustered under the suspicious glares of both Rem and Beatrice, Subaru faltered. Beside their exchange, Flop raised a finger to his own handsome face.
 
-“Well, Husband-kun wasn’t the only one who dressed up as a woman—Chief-kun and I did too! If I do say so myself, it suited us quite well, and that look of yours is adorable as well!”
+“Well, husband-kun wasn’t the only one who dressed up as a woman—village-chief-kun and I did too! If I do say so myself, it suited us quite well, and that look of yours is adorable as well!”
 
 “That’s me in my all-in-on-charm era, after all. Anyway! I’m just glad we met up.”
 
@@ -228,7 +228,7 @@ Breathing a sigh of relief, Subaru smiled at both Rem and Flop. Flop nodded back
 
 “…You went out of your way to look for me?”
 
-“Well, of course. I mean, I didn’t know you’d been kidnapped until partway through, but the second I found out, personal feelings came surging out. And the reason I was sure you’d be here was—”
+“Well, of course. I mean, I didn’t know you’d been kidnapped until partway through, but the second I found out, my personal feelings came bursting out. And the reason I was sure you’d be here was…”
 
 “Uuh!”
 
@@ -238,13 +238,13 @@ Wedging herself between Subaru and Rem, Louis leaped straight at Rem. Letting ou
 
 Seeing that face up close, relief welled up in Rem’s eyes.
 
-“Louis-chan, you are safe, are you not. Because you went off after that person on your own, I was worried he might be treating you coldly.”
+“Louis-chan, you are safe, are you not. You went and followed that person on your own, so I was worried he might be treating you coldly.”
 
 “Aah-uh!”
 
 “Come on, I wouldn’t treat her so coldly that you’d have to worry like… actually, did I? Yeah, I did. Maybe I did. I’m reflecting on it now, though.”
 
-Subaru pouted at Rem as she spoke, stroking the head of Louis clinging to her.
+Subaru pouted at Rem, who was stroking Louis’s head as she spoke, the girl still clinging to her.
 
 In fact, if the last time Rem and Louis parted ways was when Subaru and the others headed for Chaos Flame, Subaru’s relationship with Louis back then had been rock bottom.
 
@@ -258,29 +258,29 @@ Still—
 
 “Uh!”
 
-Louis nodded with a beaming smile, and at that reaction, the question marks lingering over Rem finally unraveled.
+Louis nodded with a beaming smile, and at that reaction, Rem’s doubts finally came untangled.
 
 What might have been his biggest crisis since shrinking had gone over smoothly, leaving Subaru breathing a huge sigh of relief. Just then, gripping Subaru’s hand—
 
-“…Even though Betty thought she had accepted it, it is a jarring sight, you know. Seeing that girl and Rem getting along so warmly feels strange, I suppose.”
+“…Even though I thought I had accepted it, it is a jarring sight, you know. Seeing that girl and Rem getting along so warmly feels strange, I suppose.”
 
 At Beatrice’s murmur, Subaru gave a wry inward smile.
 
 Thinking back to when he was first flung into the Vollachian Empire—treated with hostility by a newly awakened Rem while stuck with Louis, whose motives were a complete mystery—Subaru agreed with her wholeheartedly.
 
-By whatever twist of fate, the Sin Archbishop of Gluttony—the very culprit who had turned Rem into “Sleeping Beauty”—was standing right here in the same place, sharing a friendly moment with her.
+By whatever twist of fate, the Sin Archbishop of Gluttony—the very culprit who had turned Rem into *Sleeping Beauty*—was right there with her, the two of them spending time together on friendly terms.
 
 “—I still haven’t figured out the proper answer to all that, though.”
 
-Rem’s memories still hadn’t returned. Louis’s true nature remained unknown as well.
+Rem’s memories still hadn’t returned. Louis’s background remained a mystery, too.
 
-Even so, he had reunited with Rem alive like this, and Louis was right within arm’s reach, showing them nothing but goodwill. That meant there had to be a way to find a solution.
+Even so, he and Rem had both lived to see each other again, and Louis was right within reach, showing them goodwill. Surely he could look for a solution now.
 
 Therefore—
 
-“—Schwartz-sama, I do not believe we have the leisure to stand around chatting pleasantly.”
+“—Schwarz-sama, I do not believe we have the leisure to stand around chatting pleasantly.”
 
-Into that reunion atmosphere stepped a girl who threw cold water on it in the best possible way and at the exact right moment.
+A girl stepped in and threw cold water on the reunion, in the best possible way and at just the right moment.
 
 At the timely intervention of Tanza, the perceptive little girl in a kimono, Subaru turned around with a “Good point,” taking in Idra as well, who was keeping watch over their surroundings from horseback.
 
@@ -290,9 +290,9 @@ At the timely intervention of Tanza, the perceptive little girl in a kimono, Sub
 
 “I have not seen anyone else either. What about you, Flop-san…?”
 
-“I can’t think of any other acquaintances brought here either—unless Medium somehow got careless and was kidnapped too! How about it, Husband-kun?”
+“I can’t think of any other acquaintances brought here either—unless Medium somehow went and got herself kidnapped too! How about it, husband-kun?”
 
-“She wasn’t kidnapped when I parted ways with her. …She’d shrunk, though.”
+“She hadn’t been kidnapped when we parted ways. …She’d shrunk, though.”
 
 “Hm? What was that? Did you say something?”
 
@@ -314,19 +314,19 @@ Nodding, Rem turned her gaze toward the tightly shut door right beside them.
 
 Subaru hadn’t checked properly since they’d had to take down the enemies in a split second, but come to think of it, Rem and Flop had apparently been trying to open this building up.
 
-“The ones inside are supposedly the ‘Black-Haired Crown Princes’ gathered from all over the empire.”
+“The ones inside are supposedly the Black-Haired Crown Princes gathered from all over the empire.”
 
-“‘Black-Haired Crown Princes’… impostors of Schwartz, then.”
+“Black-Haired Crown Princes… Schwarz impostors, then.”
 
 Flop answered Subaru’s unspoken question, and Idra grimaced at what he heard.
 
-His notion that they were impostors of Schwartz was shared by virtually everyone in the Pleiades Battalion—one of the massive lies Subaru was telling them.
+His notion that they were Schwarz impostors was shared by virtually everyone in the Pleiades Battalion—one of the massive lies Subaru was telling them.
 
-The “Black-Haired Crown Prince” rumored across the empire was said to be the illegitimate son of Emperor Vincent Vollachia, and every pretender who had made a name for himself across the provinces was merely a fake.
+The Black-Haired Crown Prince rumored across the empire was said to be the secret son of Emperor Vincent Vollachia, and everyone who had made a name for himself under that title across the provinces was merely a fake.
 
-The one true “Black-Haired Crown Prince” was none other than Natsuki Schwartz—
+The one true Black-Haired Crown Prince was none other than Natsuki Schwarz—
 
-“People hoisted up all over the place as figureheads to spark rebellion, eh? Frankly, I have no taste for such unscrupulous methods.”
+“People propped up all over the place as figureheads to give others a pretext for rebellion, eh? Frankly, I have no taste for such unscrupulous methods.”
 
 “Betty agrees with that bearded man, I suppose. She does not care for whoever came up with the idea either, you know.”
 
@@ -338,7 +338,7 @@ To be blunt, Idra’s words stung Subaru’s ears too. And Beatrice’s added re
 
 Honestly, it was hard to tell whether the fake crown princes were good guys or bad guys, yet—
 
-“Schwartz-sama, what will you do?”
+“Schwarz-sama, what will you do?”
 
 “What do you mean, what will I do? If they get left behind here, the zombies are guaranteed to get them sooner or later, so not saving them isn’t even an option.”
 
@@ -346,17 +346,17 @@ Honestly, it was hard to tell whether the fake crown princes were good guys or b
 
 So Subaru answered Tanza, who had lowered her voice to ask for his decision.
 
-Tanza’s eyes widened at that answer because she—and she alone—had been told back on the Gladiator Island that the “Black-Haired Crown Prince,” the imperial heir Subaru claimed to be, was a lie spread to sow confusion.
+Tanza’s eyes widened at that answer because she—and she alone—had been told back on the Gladiator Island that the Black-Haired Crown Prince—the imperial heir Subaru claimed to be—was a lie spread to sow confusion.
 
-A huge part of why his comrades in the Pleiades Battalion trusted Subaru and willingly marched straight into this battle for the imperial capital was their belief that Subaru was the “Black-Haired Crown Prince.”
+A huge part of why his comrades in the Pleiades Battalion trusted Subaru and willingly marched straight into this battle for the imperial capital was their belief that Subaru was the Black-Haired Crown Prince.
 
-If he let the imprisoned fake crown princes out, the odds of that lie unraveling would rise dramatically.
+If he let the imprisoned fake crown princes out, that lie would be more likely to unravel.
 
 “Still, that’s that, and this is this.”
 
 Fully aware of Tanza’s concern, Subaru refused to sacrifice human lives just to protect a lie.
 
-Naturally, he hoped this goodwill would get through to them and that the fake crown princes would quietly feel grateful toward Subaru and his group.
+Naturally, he hoped this goodwill would get through to them and that the fake crown princes would be grateful to Subaru and his group and leave it at that.
 
 “That is Betty’s Subaru for you, I suppose.”
 
@@ -364,7 +364,7 @@ Giving Subaru’s hand a tight squeeze, Beatrice looked proudly at Tanza. For a 
 
 With that, he faced the annex door.
 
-“Do you guys have the key to the entrance?”
+“Do you and the others have the key to the entrance, Rem?”
 
 “N-no, we did not know where the key was, so I was thinking of forcing it open.”
 
@@ -374,19 +374,19 @@ Rem with Louis still clinging to her waist, and Flop flexing a pitiful bicep. Sc
 
 “Mind playing master key again?”
 
-“…I do not know what a ‘mastah key’ is, but I understand what you mean. Schwartz-sama, let me state this once more—”
+“…I do not know what a ‘mastah key’ is, but I understand what you mean. Schwarz-sama, let me state this once more—”
 
 “Tanza isn’t a tool for prying open walls, right? Sorry.”
 
 When Subaru bowed his head earnestly, Tanza let out a deep, deep sigh.
 
-Yet she didn’t stop at sighing—compassionate as she was, Tanza ushered Subaru and Rem aside from the door with a “Please step back,” then gripped the massive padlock hanging on the door with both hands.
+Yet she didn’t stop at sighing—compassionate as she was, Tanza ushered Subaru and Rem aside from the door with a “Please move aside,” then gripped the massive padlock hanging on the door with both hands.
 
 Just like that, strength surged into Tanza’s slender hands, and the lock was twisted clean apart.
 
 It was a pretty shocking sight, though Subaru and Idra were used to it by now.
 
-Catching Rem and Flop going wide-eyed at Tanza’s unbelievable superhuman strength out of the corner of his eye, Subaru steadied his breath and slowly pushed open the annex door.
+Out of the corner of his eye, Subaru saw Rem and Flop gape at Tanza’s unbelievable, superhuman strength. He took a moment to steady his breathing and slowly pushed the annex door wide open.
 
 And then—
 
@@ -398,7 +398,7 @@ Careful not to put them on guard, Subaru called out into the annex—to the fake
 
 Turning toward Subaru’s call were the faces of fourteen or fifteen boys.
 
-Given that they were called the “Black-Haired Crown Prince,” counting backward from Emperor Vincent—Abel’s—age meant they naturally clustered right around Subaru’s current age.
+Given that they were called Black-Haired Crown Princes, it stood to reason that counting back from the age of the emperor, Vincent (Abel), would put most of them around Subaru’s current age.
 
 Even so, seeing children shut away from the world behind bars left a sick feeling in his stomach.
 
@@ -406,9 +406,9 @@ Even so, seeing children shut away from the world behind bars left a sick feelin
 
 Peering into the annex from the side, Tanza added her own assessment to Subaru’s impression.
 
-Just as she said, the space was cleaner than the bare minimum. The fake crown princes had clearly been fed properly too, as none of them looked severely emaciated.
+Just as she said, the space was cleaner than the bare minimum. The fake crown princes seemed to have been fed properly, too. None looked severely weakened.
 
-“They were likely hedging their bets in case the genuine crown prince happened to be among them.”
+“They likely made some provision in case the real crown prince happened to be among them.”
 
 “Or perhaps they simply had no taste for going out of their way to torment children, you know.”
 
@@ -416,23 +416,23 @@ Just as she said, the space was cleaner than the bare minimum. The fake crown pr
 
 As the commentary on the annex passed from Tanza to Beatrice and then to Rem, their remarks made Subaru think of the owner of this sprawling estate—likely some powerful figure in the imperial capital.
 
-Judging from the situation, rounding up so many candidates for the “Black-Haired Crown Prince” like this was a clear sign of rebellion against the impostor emperor, who knew full well there was no fake crown prince.
+Judging from the situation, rounding up so many candidates for the Black-Haired Crown Prince like this was a clear sign of rebellion against the impostor emperor, who knew full well there was no fake crown prince.
 
-“He’d know better than anyone that any son of his is a fake… wait a second. Could the impostor emperor actually not know? If Abel’s the type to sleep around—”
+“He’d know better than anyone that any son they turned up was a fake… wait a second. Could the impostor emperor actually not know? If Abel’s the type to fool around with women…”
 
-“It may not be my place to say, but it is hard to picture Abel-san having a side like that.”
+“It may not be my place to say, but it is hard to picture Abel-san having a side like that, is it not.”
 
 “Yeah, I agree. Pretty sure that guy thinks he’s the prettiest one around when he’s in drag.”
 
-Subaru reflected on the time he’d gone by Natsumi Schwartz, Abel by Bianca, and—for good measure—Flop by Flora.
+Subaru said this thinking back to the time he’d gone by Natsumi Schwarz, Abel by Bianca, and Flop, for good measure, by Flora.
 
 At any rate—
 
-“I’m opening the cells now. You can tell from the racket and the tremors that things have gotten pretty crazy outside. Set aside your grudges, and let’s all get out of here!”
+“I’m opening the cells now. You must’ve noticed from the racket and the tremors that things have gotten pretty lively outside. Let go of your grudges, and let’s all get out of here!”
 
 “…Get out of here? The cells are locked.”
 
-When one of the fake crown princes inside—varying in race and skin color—responded to his call, Subaru reacted with an inward “Oh.”
+Among the fake crown princes inside, with their different races and skin colors, one boy answered his call, and Subaru thought, “Oh.”
 
 Every single one of them had black hair and black eyes—physical traits rare in this other world that matched Subaru’s own—and feeling an unprompted kinship with them, he spoke.
 
@@ -442,7 +442,7 @@ Every single one of them had black hair and black eyes—physical traits rare in
 
 When Subaru jerked a thumb toward Tanza beside him, she gave a polite bow and held up the twisted-off padlock in her hands for the fake crown princes to see.
 
-Every face went pale with shock, their half-doubtful expressions vanishing on the spot. In their place, varying degrees of awe were directed at Tanza.
+The boys all looked startled, their half-doubtful expressions vanishing on the spot. They were looking at Tanza with varying degrees of awe now, though.
 
 “Looks like nobody’s gonna get in our way. Tanza can get them out of here, so… Rem!”
 
@@ -450,15 +450,15 @@ Every face went pale with shock, their half-doubtful expressions vanishing on th
 
 “Where’s that friend you met here that you mentioned earlier?”
 
-“—If you mean Kachua-san—”
+“—If you mean Kachua-san…”
 
-Resting a hand on Louis’s head, Rem tightened her expression and turned toward the yard outside the annex. Judging by Rem’s reaction, this Kachua person was probably in the main house.
+With her hand still on Louis’s head, Rem grew visibly serious and turned to look back outside the annex. Judging by Rem’s reaction, this Kachua person was probably in the main house.
 
-They’d managed to take down the three zombies outside the annex on these same grounds, yet more of them had surely gotten inside. They had to rescue the woman before those things found her.
+They’d managed to take down the three zombies outside the annex on these same grounds, yet more of them had probably gotten inside. They had to rescue the woman before those things found her.
 
 “What does this Kachua person look like?”
 
-“She has curly brown hair and deep, soulful eyes. And also…”
+“She has curly brown hair and eyes with a certain depth to them. And also…”
 
 “And also?”
 
@@ -466,15 +466,15 @@ They’d managed to take down the three zombies outside the annex on these same 
 
 “Her leg…”
 
-Subaru brought a hand to his chin at what Flop answered in Rem’s stead.
+Flop answered for Rem, and Subaru brought a hand to his chin at the news.
 
 Fortunately, they had the windhorse Subaru and the others had ridden in on, making it ideal for carrying someone with a bad leg. Bringing the fake crown princes along would slow down their overall pace considerably anyway, so that wouldn’t be an issue.
 
-“My only worry is that Tanza’s the only proper fighter we’ve got, though.”
+“I’m worried that Tanza’s the only proper fighter we’ve got, though.”
 
 “As Betty and Subaru are now, we will not fall behind that deer-kin girl, I suppose.”
 
-“I may not be on the level of Weitz or Gustav-dono, but I intend to fight as well.”
+“I may not be on the level of Weitz or Gustav-dono, but I believe I can fight as well.”
 
 To Subaru, who had been worried about their fighting strength, Beatrice and Idra gave reassuring answers.
 
@@ -486,13 +486,13 @@ Of course, Idra would have to hold the windhorse’s reins, so he couldn’t rel
 
 “—My bad, you’re right.”
 
-As Subaru tried to work through the logistics, Rem pleaded with an anxious look.
+As Subaru tried to work through the logistics, Rem pleaded, impatience showing on her face.
 
 He needed to remove the source of her worry as quickly as possible, so Subaru nodded back. For now, as long as Subaru and Beatrice were together, they had ways to deal with zombies.
 
 “Come along just in case, Tanza. And to put this Kachua person at ease, if either Rem or Flop-san could come too—”
 
-It would keep unnecessary panic from breaking out—just as Subaru started to say that, it happened.
+It would spare them needless confusion—just as Subaru started to say that, it happened.
 
 “—No need to worry about that. I already got Kachua out safely.”
 
@@ -504,7 +504,7 @@ It was because the voice he had just heard drove something ice-cold straight thr
 
 “—Subaru?”
 
-His whole body tensing involuntarily, Beatrice—still holding Subaru’s hand—sensed that something was wrong.
+Subaru’s whole body suddenly tensed in spite of himself, and Beatrice, still holding his hand, sensed that something was wrong.
 
 Yet Subaru couldn’t respond to Beatrice’s call; he hurried straight to the annex entrance and stepped out in front before Rem and Flop, standing there, could even turn around.
 
@@ -512,7 +512,7 @@ To confirm who it was.—And to keep him from getting anywhere near Rem.
 
 Standing there, the owner of that voice was—
 
-“Still, funny how fate throws people together. Though given the mess we’re in right now—”
+“Still, funny how fate throws people together. But here we are in the middle of all this, right?”
 
 “————”
 
@@ -520,4 +520,4 @@ Standing there, the owner of that voice was—
 
 Echoing Subaru’s own words from moments ago with a mocking lilt, the man shrugged his shoulders.
 
-—The most troublesome nemesis he had made in the entire empire: Todd Fang.
+—The man at the other end of the most troublesome tie he’d formed in the empire: Todd Fang.
