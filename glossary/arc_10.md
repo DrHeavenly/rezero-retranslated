@@ -22,6 +22,10 @@
 - **『荒れ地のホーシン』 → Hoshin of the Wastes** for the historical epithet. **リーファウス平原 → Liphas Plains**, following Arc 6.
 - **クーゲルシュライバー城 → Castle Kugelschreiber** for Echidna’s castle. Preserve the German name for the source’s ballpoint-pen wordplay.
 - **ベラリス → Bellaris**, **リボーン → Reborn**, **トルネル → Tornel**, and **ダンドン → Dandon** for the Beloved Children. **『薬指』 → Ring Finger** for the epithet, with **Bellaris of the Ring Finger** when the source supplies both.
+- **アストレア家 → House Astrea**, matching the accepted finals. **フェルト嬢 → Miss Felt** for formal 嬢 address to her.
+- **ダンドン・イスカール → Dandon Iscarl** and **アルバレスト・イスカール → Arbalest Iscarl** (the weapon word, as リボーン → Reborn). **『烙印』 → Brand** and **『道連れ』 → Shared Doom** for their epithets and abilities; with the name, **Dandon Iscarl of the Brand** and **Arbalest Iscarl of the Shared Doom**, as with Bellaris of the Ring Finger.
+- **『生ける屍』 → Living Corpse** for the state Dandon’s Brand imposes, and **『長男』 → Eldest Son** for Dandon’s role among the Beloved Children. Capella’s **アタクシ様 → yours truly**, following Chapter 43.
+- **ダグザ → Dagza** and **ダグザ廃坑 → Dagza Abandoned Mine**. **ゼオル・ザンドリック → Zeol Zandrick**. **長官 → Director** for the head of the Six Tongues. **王都商業組合代表 → Representative of the Capital Merchants’ Guild**.
 - **メルティ・プリスティス → Melty Pristis** and **メルティ → Melty**. Preserve the source’s use of the full or short name.
 - **『卑劣術師』 → Vile Sorcerer** for Black Hound’s epithet and **『執行者』 → Enforcer** for the operative title.
 - **『青』 → Blue** for the healer’s title. Use **Ferris the Blue** for **『青』のフェリス** and **Felix Argyle the Blue** for **『青』のフェリックス・アーガイル**, following Arc 9.
@@ -55,7 +59,7 @@
 - **魔法斬り → magic-cutting** for the spell-slicing technique. **片裁ち鋏 → half-shears** for the separated shears blade. **撃杖 → striking staff** for the weapon.
 - **『災厄の魔眼』 → Magic Eye of Calamity** for the historical title and **『魔女戦争』 → Witch War** for the historical conflict.
 - **『貪欲』の魔眼 → magic eye of *Voracity*** for the ability. Preserve the italics on the marked conceptual label.
-- **『制天球』 → Sky-Control Orb** for the device and **『球ハンドル』 → Orb-Wheel** for Subaru’s nickname for it.
+- **『制天球』 → Sky-Control Orb** for the device and **『球ハンドル』 → Orb-Wheel** for Subaru’s nickname for it. **操縦室 → control room** for the room that houses it, and **『操城室』 → castle-control room** for Subaru’s pun on that word.
 - **『裏の守護者』 → *shadow guardians*** for Felt’s marked term. **ミーニャ → Minya** for the spell, following the main glossary.
 - **『裏切りのメルティ作戦』 → Operation Melty’s Betrayal** for the named operation.
 - **インプロ → InPro** for Subaru’s shorthand for Invisible Providence. Preserve the source’s choice of short or full form.
