@@ -2,9 +2,9 @@
 
 —Priscilla and Yorna had not returned.
 
-That the astonishing news brought by Emilia’s own lips was no mishearing was clear from the fact that no one else in the room raised an objection.
+The astonishing news had come from Emilia’s own lips. It was clear Subaru hadn’t misheard her, since no one else in the room raised an objection.
 
-It was easy to imagine how huge a role Priscilla and Yorna had played during the battle for the Imperial Capital Lupugana, amidst the clash between the Empire’s regular forces and the rebels who had risen in revolt.
+It was easy to imagine how huge a role Priscilla and Yorna had played in the battle for Lupugana, the imperial capital, as the Empire’s regular forces clashed with the rebels who had risen in revolt.
 
 At the same time, a single realization made Subaru clench his fist tight.
 
@@ -22,7 +22,7 @@ He had intended to discuss their next course of action with Emilia, Abel, and th
 
 Looking out the window of the speeding dragon carriage at the scenery streaming past, thinking of the imperial capital receding behind them, Subaru appealed to Abel.
 
-He had not heard the detailed circumstances. Still, Priscilla, who had rushed to their aid during the crisis in the walled city, had quite literally flown there in all likelihood to protect Abel.
+He hadn’t heard the details. Still, when they were in a tight spot in the walled city, Priscilla had come rushing to their aid, quite literally flying there, probably to protect Abel.
 
 Even in their exchanges afterward, sharp as blades pointed at one another though they were, there had seemed to be a certain ease between two people who knew each other’s minds well.
 
@@ -38,11 +38,11 @@ Clad in golden armor with a scarred face, Goz Ralphon boomed with the volume of 
 
 “Considering the particulars of the situation in the imperial capital, His Excellency’s decision to abandon the city is entirely natural! Even the officers, soldiers, and common folk left behind will surely understand the rightness of His Excellency’s judgment!”
 
-“I’m not talking about whether it’s right or wrong! What I’m trying to say is—”
+“I’m not talking about whether it’s right or wrong! What I’m trying to say is…”
 
 “You—!”
 
-“Desist, Goz Ralphon. This one is of a nature that cannot remain silent.”
+“Desist, Goz Ralphon. That one is not the sort to hold his tongue.”
 
 Goz’s face flushed red at Subaru’s continued persistence, but Abel raised a hand to restrain him.
 
@@ -54,7 +54,7 @@ At Abel’s composed tone, Goz shut his half-opened mouth and bowed his head rev
 
 “Um, Subaru, it isn’t all bad news. …No, what I mean is, even in the bad news, there’s still hope.”
 
-Resting a hand on the shoulder of Subaru, who had stepped forward, was Emilia, the corners of her brows drooping.
+As Subaru started forward, a hand came to rest on his shoulder. It was Emilia’s, her brows drooping at the ends.
 
 Like Subaru, she was firmly on the side that worried deeply for Priscilla and Yorna’s safety. If she said there was hope, then there was hope for Subaru too.
 
@@ -64,17 +64,17 @@ Like Subaru, she was firmly on the side that worried deeply for Priscilla and Yo
 
 “Around them… Yeah, that’s true. I don’t know about Priscilla, though.”
 
-Yorna, who ruled Chaos Flame, the demon city, raised the strength of the entire city through an ability called *Soul Marriage*, linking her own soul to every single resident by a shared path.
+Yorna, who ruled Chaos Flame, the demon city, used an ability called *Soul Marriage Art* to link her own soul to every resident through a path, boosting the strength of the entire city.
 
-That same principle applied to Tanza as well; the reason she could display peerless strength despite looking like nothing more than an adorable deer girl was separate from the Pleiades Battalion’s group-wide enhancement.
+The same principle applied to Tanza. She might look like nothing more than an adorable deer girl, but the peerless strength she could muster came from a different source than the Pleiades Battalion’s group-wide boost.
 
 It seemed to be an extraordinarily potent support effect, persisting even on the Gladiator Island far removed from Chaos Flame, and during the battle for the imperial capital as well—
 
-“…Wait—Tanza’s buff still hasn’t worn off?”
+“…Could it be Tanza’s buff still hasn’t worn off?”
 
-“Not only hers, in fact—the effect on the lot who joined us from the demon city is still ongoing as well, I suppose.”
+“It’s more than just Tanza. The effect is still working on the lot who joined us from the demon city, I suppose.”
 
-“Naturally, that means the life of First General Yorna, the user of that secret art, is safe. That is why worrywart Emmy can stay calm without flailing around.”
+“That means First General Yorna, the one using that secret art, has to be alive. That is why worrywart Emmy can stay calm without flailing around.”
 
 “Right, that’s why I’m not flailing around. And it’s the exact same thing with Priscilla.”
 
@@ -84,7 +84,7 @@ Beatrice and Ram backed up Subaru’s guess. At Emilia’s remark immediately fo
 
 Taken at face value, that meant Priscilla was a user of the exact same ability as Yorna.
 
-“I dunno, it doesn’t sound like a very Priscilla-like ability, and first of all, Abel himself said *Soul Marriage* is ridiculously hard to use. Did he lie to me?”
+“But that doesn’t sound like Priscilla’s kind of power. More importantly, Abel, I could’ve sworn you said *Soul Marriage Art* was ridiculously hard to use. Did you lie to me?”
 
 “Fool. What would I gain by deceiving you? Not that I care any longer what you think of me, yet what reason would I have to provoke needless resentment here? Use your head.”
 
@@ -94,11 +94,11 @@ Even without what had happened this time, it was the sort of behavior that would
 
 When Subaru pointed that out, Goz’s face twisted in fury once more, though Berstetz, standing beside him, smoothed things over before it escalated into an incident.
 
-“Be that as it may, while I am not entirely unable to understand Natsuki-san’s impression of Priscilla-sama, she is indeed a user of that *Soul Marriage* ability. I saw it with my own eyes.”
+“In any case, I can’t say I don’t understand Natsuki-san’s impression of Priscilla-sama, but she does use this *Soul Marriage Art*, or whatever it’s called. I saw it with my own eyes too.”
 
-“Just as Otto-kun says, I confirmed it as well. Though unlike First General Yorna’s absurdly outsized usage, in her case it is limited to around her favorite little attendant.”
+“Just as Otto-kun says, I confirmed it as well. Though unlike First General Yorna’s absurdly outsized usage, in her case it’s limited to the likes of her favorite little attendant.”
 
-“Her favorite—Schult, huh. …Come to think of it, where’s Al?”
+“Her favorite, Schult, huh. …Come to think of it, where’s Al?”
 
 With Priscilla’s failure to return turning the conversation toward her camp, Subaru asked about the iron-helmeted man he had seen neither in this room nor anywhere inside the linked dragon carriage.
 
@@ -106,7 +106,7 @@ Neither master nor retainer ever admitted it, yet Al stood in something like the
 
 Flippant and easygoing though he was, his loyalty to Priscilla was genuine. Naturally, with Priscilla unaccounted for, Al would feel the heaviest sense of responsibility.
 
-“…That man stayed behind in the imperial capital instead of boarding the carriage. Just as Subaru suspected, he is likely moving to search for Priscilla, I suppose.”
+“…That man stayed behind in the imperial capital instead of boarding the carriage. Just as Subaru suspected, he’s probably looking for Priscilla, I suppose.”
 
 “That guy…! Don’t tell me, alone?!”
 
@@ -114,15 +114,15 @@ Flippant and easygoing though he was, his loyalty to Priscilla was genuine. Natu
 
 “Damn it, even so…!”
 
-Subaru had gotten his answer regarding the absent Al, yet it was a fact that carved a deep furrow between his brows.
+Subaru had his answer about Al’s absence, but it left a deep furrow between his brows.
 
 For all his attitude, Al was sharp-witted and specialized in survival far beyond his raw combat strength. Even so, there was no denying his baseline power fell a step short compared to true heavy hitters.
 
 Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even in the demon city, there had been plenty of moments where Subaru would have lost his life without him.
 
-“As for Priscilla-sama’s camp, Priscilla-sama herself at the top, her attendant Lord Al, and Lord Heinkel, who was accompanying them, are unaccounted for. Schult-kun is resting quietly in his room.”
+“As for Priscilla-sama’s camp, Priscilla-sama herself at the top, her attendant Al-dono, and Heinkel-dono, who was accompanying them, are unaccounted for. Schult-kun is resting quietly in his room.”
 
-“Heinkel… Why does that name give me such a nasty feeling…?”
+“Heinkel… Something about that name brings back a really nasty memory, but…”
 
 “A drunkard.”
 
@@ -132,11 +132,11 @@ Fully aware of that himself, Al had still cooperated earnestly with Subaru. Even
 
 Eyes bulging, Subaru dredged up a foul-tasting memory from the depths of his mind.
 
-Heinkel was the man who had ruined a peaceful gathering in Priestella, the Watergate City. Now that he thought about it, Heinkel had seemed to be traveling with Priscilla’s group, yet finding out he was in the Empire too came as a shock.
+Heinkel was the man who had shattered the almost companionable mood in Priestella, the Watergate City. Come to think of it, he had seemed to be with Priscilla and her people, but finding out he was in the Empire too came as a shock.
 
-Self-centered and selfish as he was, Subaru would have sworn he would never want to set foot in the Vollachia Empire.
+He was so self-centered and selfish that Subaru would have sworn Heinkel would never want to come to a place like the Vollachia Empire. And yet.
 
-“And that Heinkel-san is missing too…”
+“But that Heinkel-san is missing too…”
 
 “Unaccounted for just like Priscilla and the others… Damn it, I don’t even know how to feel about this.”
 
@@ -148,15 +148,15 @@ Still, the outcome of his having taken part in that battle left Subaru with mixe
 
 “————”
 
-A citizen of the Kingdom of Lugunica, and the father of the *Sword Saint*, Reinhard.
+A citizen of the Kingdom of Lugunica and the father of Reinhard, the Sword Saint—that was Heinkel.
 
-That such a man had been swept up in a war in the Vollachia Empire and might even have lost his life left a bitter taste in Subaru’s mouth, even without any warmth between them.
+That such a man had been swept up in a war in the Vollachia Empire and might even have lost his life left a bitter taste in Subaru’s mouth, even though he and Heinkel weren’t close.
 
 No matter what, Subaru had to return to the Kingdom with every single one of his precious comrades.
 
 Just as Subaru was steeling that resolve—
 
-“I have conveyed the situation regarding Priscilla-sama and Yorna-san. That being the case, before we begin our strategy meeting going forward, there is something I wish to state clearly from my side.”
+“The situation with Priscilla-sama and Yorna-san is as I’ve explained. Before we begin discussing what to do next, there is something I would like to make clear myself.”
 
 Breaking the heavy silence that had settled over the room was Otto.
 
@@ -180,9 +180,9 @@ Eyes wide at the statement Otto had just made without even glancing their way, S
 
 Yet Subaru and Emilia’s reaction was only natural.
 
-With the imperial capital reduced to such devastation and Priscilla and Yorna’s fates still unknown, making plans to go home was simply too much.
+With the imperial capital reduced to such devastation and Priscilla and Yorna’s fates still unknown, making plans to go home was just too…
 
-“You look as though you want to call us heartless, but Ram agrees with Otto’s plan as well. We recovered Rem, and Barusu with his stubby limbs along with her. That is more than enough of a result.”
+“You look as though you want to call us heartless, but Ram agrees with Otto’s plan as well. We recovered Rem, and we picked up stubby-limbed Barusu while we were at it. That’s enough.”
 
 “Ram…!”
 
@@ -190,7 +190,7 @@ With the imperial capital reduced to such devastation and Priscilla and Yorna’
 
 Speaking in place of Subaru and Emilia, who had been ordered to keep quiet, Ram voiced her full agreement with Otto.
 
-Returning a cool answer even to Emilia’s pleading gaze, Ram narrowed her eyes in her usual seated pose with her arms folded over her elbows.
+Even Emilia’s pleading gaze got a cool reply. Ram narrowed her eyes, still sitting in her usual pose, arms folded and hands cupping her elbows.
 
 That they had only made it this far without losing anyone by sheer luck—Ram’s assessment was completely right.
 
@@ -200,25 +200,25 @@ As a matter of fact, they had failed to bring back Priscilla or Yorna. There was
 
 “She is not my missus, though by and large, I am of the same opinion as the two of them.”
 
-Beside that exchange, the one who tossed the question to Roswaal was the beauty with the prominent pale scar across her face, who had been introduced as Serena.
+As they went back and forth, the beauty with the striking white scar on her face turned the question on Roswaal. She’d been introduced as Serina.
 
-Had Serena meant Ram by “the missus”? Denying that suspicion, Roswaal nevertheless aligned himself with Otto and Ram.
+Had Serina meant Ram by “the missus”? Denying that suspicion, Roswaal nevertheless aligned himself with Otto and Ram.
 
-“In truth, judging strictly by our objective, this can be called a complete success. His limbs have grown a trifle short, and the girl who ought to have been asleep has turned into quite the tomboy, yet it is an admirable outcome. Withdrawing to the Kingdom here would be the decision least likely to incur any loss for me.”
+“In truth, judging strictly by our objective, this can be called a complete success. His arms and legs have gotten a trifle shorter, and the girl who ought to have been asleep has turned into quite the tomboy, yet it is an admirable outcome. Withdrawing to the Kingdom here would be the decision least likely to incur any loss for me.”
 
 “If it is Barusu, who does not even have all his adult teeth in, the loss would be minimal.”
 
 “I’ve at least got all my teeth in…!”
 
-Taking full advantage of his inability to argue back, Ram tore Subaru’s stature to shreds. Still, sensing things were going badly, Subaru darted his eyes around the room.
+Taking advantage of Subaru’s lack of a rebuttal, Ram laid into him about his size. Still, he could tell this was going badly, and his gaze wandered around the room.
 
-Otto, Ram, and Roswaal were the three most practically shrewd minds in the Emilia Camp, giving them tremendous sway in strategy meetings.
+Otto, Ram, and Roswaal were among the most practically minded people in the Emilia Camp, which gave them a strong say in strategy meetings.
 
 Despite bearing the name of the Emilia Camp, it was entirely normal for Emilia’s—and her knight Subaru’s—opinions to get overruled. In fact, it happened more often than not.
 
 “Is Beako the only one on our side…?”
 
-“…Betty feels bad for Subaru, in fact, but Betty leans toward their side as well. Including the fact that Subaru shrank, getting any further involved with the Empire is far too dangerous, I suppose.”
+“…Sorry, Subaru, but if anything, Betty leans toward their side too, in fact. With Subaru shrinking and all, getting any further involved with the Empire is far too dangerous, I suppose.”
 
 “No way—even you?!”
 
@@ -232,17 +232,17 @@ Which meant—
 
 “…Just me and Emilia-tan.”
 
-Clasping her white hands tightly together, Emilia’s violet-blue eyes wavered. Swallowing hard at her quiet call, Subaru broke into a cold sweat at how overwhelmingly outgunned they were.
+Emilia clasped her white hands tight, her violet-blue eyes wavering. Swallowing hard at her quiet call, Subaru broke into a cold sweat at how overwhelmingly outgunned they were.
 
 If only the rest of their crew who weren’t in this room were here, things would’ve been different—
 
 “For the record, Petra-chan shares our opinion as well. Frederica-san leans toward returning home too, albeit reluctantly… Feel free to take only Garfiel with you.”
 
-“Just Emilia-tan, Garfiel, and me?! Give your jokes a rest!”
+“Just Emilia-tan, Garfiel, and me?! Give the jokes a rest!”
 
 “Ugh… somehow that feels reaaally unreliable…”
 
-Having his wishful thinking crushed by reality only underscored how shaky Subaru and Emilia’s position was.
+Reality crushed Subaru’s wishful thinking, making it even clearer how shaky his and Emilia’s position was.
 
 If this were a meeting settled by a brawl, having Emilia and Garfiel would give them an overwhelming advantage, but in any other kind of meeting, their lineup was a terrible match.
 
@@ -252,17 +252,17 @@ Snorting furiously at their back-and-forth was Goz.
 
 To him—who had already taken issue with Subaru’s attitude toward Abel moments ago—every single word and action from their camp probably felt like lèse-majesté against the emperor.
 
-Striding forward with heavy steps, Goz pinched Subaru by the scruff of his collar and hoisted him into the air. Quite literally lifted by two of the man’s thick fingers, Subaru let out a startled “Whoa!”
+Striding forward with heavy steps, Goz pinched the back of Subaru’s collar and hoisted him into the air. Subaru really was dangling from just two of the man’s thick fingers, and he let out a startled “Whoa!”
 
 “This is a matter of the Empire! If you claim to be citizens of the Kingdom rather than the Empire, then cross the border at once just as you have resolved! We have no need of your strength!”
 
-“W-Wait a second! Our side hasn’t even finished talking yet—”
+“W-Wait a second! We haven’t settled things on our side yet…”
 
 “Enough of your babbling—!!”
 
 With his feet dangling in midair, Subaru felt his head spin as he was battered by that tremendous volume.
 
-Even clapping both hands over his ears couldn’t block it—Goz’s voice was practically a weapon. Still, his argument was purely the pride of an imperial soldier, leaving Subaru no reason to obey it.
+Even clapping both hands over his ears couldn’t block it—Goz’s voice was practically a weapon. Still, that was Goz’s pride as an imperial soldier talking. It gave Subaru no reason to obey.
 
 And the same held true for the outsiders other than Subaru.
 
@@ -272,7 +272,7 @@ Stepping firmly forward with her hands on her hips was Emilia.
 
 She looked up at Goz, who was still holding Subaru pinched in his grip, conveying her resolute will. At her stance, Goz knitted his thick brows and glared down at Emilia with his scarred face.
 
-“I take it you hold the same opinion as this boy! However! The sword wolves of the Empire accept no charity! Your aid is unnecessary! Together with your companions, swiftly—”
+“I take it you hold the same opinion as this boy! However! The sword wolves of the Empire accept no charity! Your aid is unnecessary! You and your companions, at once…”
 
 “I have a reaaally big objection to that!”
 
@@ -280,31 +280,31 @@ She looked up at Goz, who was still holding Subaru pinched in his grip, conveyin
 
 “Saying you don’t need our help! Well! I don’t think that’s true at all!”
 
-“You’re letting him pull your voice up too loud, in fact.”
+“You’re getting louder right along with him, in fact.”
 
 Refusing to be outdone by Goz’s intensity, Emilia’s silver-bell voice grew louder and louder.
 
-Retaining all its beauty yet ringing less like a handbell and more like a temple bell, Emilia’s voice met Goz head-on, making his face twist.
+Still as beautiful as ever, Emilia’s voice now rang more like a great bell than a little one. Goz grimaced at the challenge it leveled straight at him.
 
 Pointing a finger straight at the grimacing Goz, Emilia pressed on.
 
-“Because! Even in the battle at the imperial capital, if Priscilla and the others and I hadn’t been there, everyone would’ve had a reaaally harder time!”
+“Because! Even in the battle at the imperial capital, if Priscilla and the others and I hadn’t been there, everyone would’ve had a reaaally tough time, much tougher than they did!”
 
 “—!”
 
-“We were tough to deal with, weren’t we, Berstetz-san?!”
+“Us! We were tough to deal with, weren’t we, Berstetz-san?!”
 
-Speaking at full volume, Emilia aimed the spearhead of the topic straight at Berstetz.
+Still speaking at full volume, Emilia trained her words on Berstetz.
 
 Unfazed by the sudden callout, the old man with thread-thin eyes said, “Indeed,” as he stroked the whiskers by his mouth.
 
-“Even to this servant, it was unexpected that the First Generals could not press through like that. If their contributions were behind it…”
+“Even this servant was surprised that the First Generals would fall that far short of pressing the attack home. If those ladies’ contributions were behind that…”
 
 “It feels strange to speak up from my position, yet that white light fired from the castle… the one who canceled it out was that girl in the dress right there.”
 
 “—Well, well.”
 
-Jerking her chin, Serena blurted out Beatrice’s achievement. Hearing that, Berstetz’s expression tightened slightly as he pieced together what had happened with that light.
+Serina jerked her chin and revealed what Beatrice had done. Hearing that, Berstetz’s expression tightened slightly as he pieced together what had happened with that light.
 
 Right before Subaru and the others reached the battlefield, that single blast could easily have decided the fight—hearing Beatrice credited for canceling it out made Subaru swell with pride as her partner.
 
@@ -314,13 +314,13 @@ Right before Subaru and the others reached the battlefield, that single blast co
 
 “Emmy, it’s about time you lowered your volume, I suppose.”
 
-Between the tag-team assault from Subaru and Emilia, plus Serena—and by extension Berstetz—lending covering fire, Goz’s lips trembled visibly.
+Between the tag-team assault from Subaru and Emilia, plus Serina—and, as it turned out, Berstetz too—lending covering fire, Goz’s lips trembled visibly.
 
-If it had just been Subaru and Emilia insisting on it, that would’ve been one thing, but having Serena and the others—who were sitting in on a top-level council—acknowledge it hit especially hard on a quintessential career soldier like Goz.
+If it had just been Subaru and Emilia insisting on it, that would’ve been one thing. But hearing it from Serina and the others at this high-level council seemed to carry particular weight with Goz, who had every air of a soldier who’d risen through the ranks.
 
 However—
 
-“…Granted, I shall acknowledge your contributions. Nevertheless! In the first place, you have not even reached an agreement among yourselves!”
+“…Granted, I shall acknowledge your contributions. Nevertheless! In the first place, you have not even reached an agreement among yourselves on the matter at hand!”
 
 “That’s…!”
 
@@ -328,7 +328,7 @@ However—
 
 Hit with a completely valid counterargument, Subaru and Emilia deflated on the spot.
 
-Even if they argued Goz down here, that only meant beating the easiest opponent; it wouldn’t automatically pass Subaru and Emilia’s proposal.
+Even if they argued Goz down here, that only meant beating an easy opponent; it wouldn’t automatically pass Subaru and Emilia’s proposal.
 
 What actually mattered was persuading the far more formidable members of their own camp.
 
@@ -338,23 +338,23 @@ The instant Subaru mentally re-locked onto his real opponents, one of those oppo
 
 Opening in a way that promised nothing good, Otto looked back and forth between the dangling Subaru and Goz, who was still holding him.
 
-“Just as First General Goz says, this is an internal matter of the Empire. Unlike being forced by necessity, actively intervening from here on would constitute interference in another nation’s domestic affairs… potentially an international incident.”
+“As First General Goz says, this is an internal matter of the Empire. Up to now, we had no choice. Getting actively involved from here on would be interference in another country’s domestic affairs… potentially an international incident.”
 
 “Guh…!”
 
-“First of all, why are you so desperate to intervene in the first place, Natsuki-san? No doubt it is out of gratitude or affection toward the people you have met in this Empire up to now, or something along those lines?”
+“To begin with, why are you so determined to intervene, Natsuki-san? No doubt it’s because you feel indebted to the people you’ve met here in the Empire, or you’ve grown attached to them, or something along those lines?”
 
-“Don’t say it like you’ve got me all figured out! What’s wrong with that anyway?!”
+“Don’t give me that ‘I know, I know’ tone! What’s wrong with that anyway?!”
 
 “Nothing is wrong with it, which is why I have another way to persuade you. —Namely, that we take every single person whom Natsuki-san cannot bear to abandon out of the Empire with us.”
 
-Otto, who solved problems through relentless logic, unleashed his philosophy at maximum power, leaving Subaru blinking in disbelief at the outrageous proposal he had just made. Perhaps equally stunned, Goz let his pinching fingers slip, dropping Subaru straight onto the floor.
+Otto always tackled problems by reasoning them through, and here was that approach at full power. Subaru blinked in disbelief at Otto’s outrageous proposal. Even Goz, perhaps just as startled, let Subaru slip through his fingers and fall to the floor.
 
 Naturally, Emilia was taken aback as well. Lending a hand to Subaru, who had landed flat on his rear, she looked toward Otto and said, “Otto-kun?”
 
 “What do you mean by that? You can’t possibly mean…”
 
-“With no hidden twist, I mean it quite literally. Given the circumstances, we can afford to be reckless enough to bring out anyone who volunteers to come. Fortunately, we have the authority to decide.”
+“With no hidden twist, I mean it quite literally. Given the circumstances, let’s take the risk of calling for volunteers and bringing whoever wants to come. Fortunately, we have the authority to decide.”
 
 Briefly, Otto’s gaze flicked toward Roswaal.
 
@@ -366,11 +366,11 @@ At Otto’s provocative remark, Roswaal closed one eye, leaving a single yellow 
 
 “Knowing childish Barusu, most of the people weighing on his mind must be those without the strength to fight. Even to the Empire, they are hardly people it would miss letting go.”
 
-Conducting negotiations on an astonishing scale, they hammered out the terms on their own while leaving Subaru and Emilia completely out of the loop.
+They negotiated on a staggering scale, settling the details among themselves without Subaru or Emilia.
 
-Between Roswaal’s overly grand self-preservation and Ram’s spot-on deduction of Subaru’s personality, he couldn’t find a single opening to cut in, and the discussion rolled right ahead while he floundered.
+Between Roswaal going to such lengths to protect his own interests and Ram seeing right through Subaru and making her guess, Subaru couldn’t find an opening to cut in. While he floundered, the discussion went right on.
 
-“What say you, Your Excellency? If it reduces the casualties among your own people even slightly, our proposal is not a bad offer, is it?”
+“What do you think, Your Excellency the Emperor? If it reduces the casualties among your own people even slightly, our proposal is not a bad offer, is it?”
 
 “—A thoroughly considered proposal. Not the sort that can be lightly dismissed.”
 
@@ -382,25 +382,25 @@ Imperialism and Otto were a terrible match—not in terms of ability, but person
 
 Just like Subaru, Otto probably hated the Empire too.
 
-On that much they agreed. The only difference was that Otto could properly sort out what mattered most.
+On that much they agreed. It was just that Otto knew how to weigh one priority against another.
 
 “Guh…”
 
-It felt as though the holes in the ship he meant to sail were being patched without his permission, rebuilding it into an entirely different vessel.
+It felt as if someone had taken it upon themselves to patch the holes in the ship he was meant to board and rebuild it into a different vessel altogether.
 
-That ship was unfurling its sails in a direction different from what Subaru wished, yet drifting steadily toward the far shore in order to protect the lives of those precious to him.
+The ship spread its sails in a direction Subaru hadn’t wanted to go. Yet it drifted on and on toward the far shore to protect the lives of those precious to him.
 
 He knew it had been thought through entirely for their sake.
 
-He knew that, and still—
+He knew that. Even so.
 
 “How about it, Natsuki-san? This is the utmost concession and consideration I can offer.”
 
-Rather than rejecting Subaru’s wishes out of hand, Otto had salvaged as much of them as possible while still securing their safety.
+Rather than rejecting Subaru’s position out of hand, Otto was taking as much of it into account as he could while still trying to keep everyone safe.
 
 Subaru had thought of him as a reliable guy, but when their opinions genuinely clashed, he was way too troublesome to deal with. He was the kind of guy Subaru should’ve plied with booze until he was dead drunk before this meeting ever started.
 
-Against Otto’s overwhelmingly armored logic, how was Subaru, armed with nothing more than a cypress stick, supposed to—
+Otto was armed to the teeth with logic, and what could Subaru do with nothing but a cypress stick—
 
 “—Hey, Abel, there’s something I want you to tell me.”
 
@@ -410,7 +410,7 @@ Suddenly, Emilia—who shared Subaru’s stance and ought to have felt just as f
 
 Catching sight of her profile, Subaru’s eyes widened.
 
-Unlike Subaru, who wore a bitter expression as he scrambled desperately for a breakthrough, neither Emilia’s eyes nor her profile showed a trace of defeat.
+Subaru was cornered and it showed in his frustrated expression as he searched for some way out. There was no sign of defeat in Emilia’s eyes or in her profile.
 
 At Emilia’s dignified, courageous call, Abel’s dark eyes turned to look at her.
 
@@ -432,19 +432,19 @@ And then—
 
 So Emilia told him.
 
-For a split second, Subaru failed to grasp the meaning of the words she had just handed him; the very next instant, his eyes flew wide and his cheeks stiffened.
+For a split second, Subaru failed to catch the meaning of the words she’d passed to him. The next instant his eyes flew wide and his cheeks stiffened.
 
-Then, hesitating for a fleeting moment over what to do with that stiffened expression—
+For an instant, he hesitated over what to do with the thought that had made his cheeks stiffen—
 
-“Subaru, Betty already stated her opinion, in fact. However—”
+“Subaru, Betty already told you what she thinks, in fact. But…”
 
 “Beatrice…”
 
 “Betty is always on Subaru’s side, I suppose.”
 
-Clasping Subaru’s hesitating hand, Beatrice pressed her body close beside him.
+As Subaru hesitated, Beatrice took his hand and nestled close beside him.
 
-Looking into the eyes of Beatrice—who was nearly the same height as him now and standing closer than ever—Subaru drew a deep breath and let it out.
+Beatrice was practically his height now, and her eyes held his from even closer than usual. Subaru took a deep breath, then let it out.
 
 Then, still bathed in Emilia’s expectant gaze, Subaru looked straight at Otto.
 
@@ -470,11 +470,11 @@ Cornered by pure logic, there was no way he could beat Otto, Ram, and Roswaal. I
 
 Namely, throwing an emotional tantrum head-on against cold reason.
 
-“Things are ridiculously bad right now! What happens if we pull out and the Empire goes totally to hell?! Just thinking about it makes my stomach close up!”
+“Things are ridiculously bad right now! What happens if we pull out and the Empire goes totally to hell?! Just thinking about it, I can’t even get food down!”
 
 “And what of the risks we ourselves bear? If we save fifty million strangers only for one of us to die or suffer an incurable wound in exchange, we will suffer far worse.”
 
-“I won’t let a single one of us die, and I won’t let anyone carry that kind of burden. That’s an absolute! With that as an absolute—building on top of that—listen to me!”
+“I won’t let a single one of us die, and I won’t let anyone carry that kind of burden. That’s an absolute! Then, with that settled as an absolute, we go from there. From there!”
 
 Subaru shot back at Otto, who was pressing him in a low, quiet voice, and then looked past Otto toward Roswaal, who still had one eye closed beside him.
 
@@ -484,27 +484,27 @@ Subaru shot back at Otto, who was pressing him in a low, quiet voice, and then l
 
 Roundabout though his phrasing was, Roswaal threw up both hands in surrender to Subaru’s argument.
 
-Even without knowing it was *Return by Death*, Roswaal knew of Subaru’s Authority—and precisely because he placed his hopes on that Authority, he could not afford to sour Subaru’s mood.
+Even without knowing it was *Return by Death*, Roswaal knew of Subaru’s Authority, and insofar as he pinned his hopes on that Authority, he could not afford to sour Subaru’s mood.
 
-Besides, if he let Roswaal talk him around here, what would become of their oath from the Sanctuary?
+Besides, if Subaru let Roswaal sweet-talk him into going along here, what would become of their oath from the Sanctuary?
 
 “Ram, please…”
 
 “…Emmy, do you not have at least some argument to persuade Ram?”
 
-“All I have is the feeling that I want to try my hardest and help everyone… so, please.”
+“All I want is to do my very best to help everyone… so please.”
 
-On the opposite front, Emilia was making an impossibly brute-force plea to Ram.
+Meanwhile, Emilia was trying to win Ram over through sheer force of pleading.
 
-Had Subaru tried the exact same thing, Ram would have slapped him senseless with a merciless verbal backhand, yet against Emilia’s way of pushing, she found herself unable to mount an effective counter.
+Had Subaru tried the exact same thing, Ram would have landed a merciless slap with her words. Faced with Emilia pressing her like this, she couldn’t find an effective reply.
 
 After a moment, Ram let out a tiny sigh.
 
-“All Ram cares about is bringing Rem home. However, looking at how Rem is now, she has grown quite close to people of the Empire… If we were to abandon them, it would tarnish the big-sisterly dignity Ram has only just begun to enjoy.”
+“All Ram cares about is bringing Rem home. However, looking at how Rem is now, she has grown quite close to people of the Empire… If we were to abandon them, it would tarnish the dignity Ram has only just come to feel as an older sister.”
 
 “Ram…!”
 
-“Stop that. You are suffocating me.”
+“Stop that. You’re being a nuisance.”
 
 Closing her eyes, Ram had found her own excuse to compromise, and Emilia threw her arms around her. Faced with Emilia’s overwhelming hug, Ram answered with a sour grimace.
 
@@ -522,17 +522,17 @@ However—
 
 “Whether two of you gang up on me or three, the answer is no.”
 
-When Subaru prompted Beatrice and Emilia—still hugging Ram—moved to chime in as well, Otto cut them off before they could even start.
+When Subaru prompted Beatrice, Emilia tried to join in as she held Ram, but Otto once again cut Emilia off before she could speak.
 
-Otto’s face was set in stone, wholly resolved not to be swayed by emotion; his stubbornness rivaled the sheer difficulty of dealing with Roswaal when gripped by mad obsession. Not that throwing that insult in Otto’s face would have made any dent on him right now.
+Otto’s face was set in stone, wholly resolved not to be swayed by emotion; his stubbornness rivaled the sheer difficulty of dealing with Roswaal when gripped by mad obsession. Otto wouldn’t even have been fazed if Subaru had insulted him by saying so right now.
 
-“It is nothing but taking risks with zero benefit in Natsuki-san’s idea. It does not even meet the basic conditions for a sob story. Ram-san and Dudley, please stop indulging the two of them.”
+“The plan the two of you are proposing, Natsuki-san, is all risk and no benefit. It doesn’t even qualify as an appeal to our sympathies. Ram-san, Dudley, please stop indulging the two of them.”
 
 “Oh dear, I seem to have been scolded.”
 
-“How impudent, for the likes of Otto.”
+“How cheeky of Otto to forget his place.”
 
-At Otto’s stern rebuke, Roswaal shrugged his shoulders and Ram knitted her brows. Having no objection to Otto’s point itself, however, neither of them talked back any further.
+At Otto’s stern rebuke, Roswaal shrugged his shoulders and Ram knitted her brows. Perhaps they had no objection to Otto’s point itself, because neither said another word in reply.
 
 In truth, unless they could breach the fortress that was Otto, they could not force the matter through.
 
@@ -544,27 +544,27 @@ Into that standoff—
 
 “————”
 
-Neither Subaru nor Emilia, it was Abel who cut in.
+The one who cut in was neither Subaru nor Emilia. It was Abel.
 
 At the emperor’s interruption, Otto’s gaze sharpened. Unlike Subaru’s casual banter, Otto turned a genuinely disrespectful glare back onto the emperor.
 
-“If there were a benefit, you say. Precisely what do you intend to do? Allow me to say upfront that no amount of reward could possibly make this worth the risk…”
+“If there were a benefit, yes. Precisely what do you intend to do? Allow me to say upfront that no amount of reward could possibly make this worth the risk…”
 
 “—I shall formally request cooperation from a Royal Selection candidate of the Kingdom of Lugunica.”
 
-“—!”
+“—”
 
 At Abel’s proposal, Otto’s expression stiffened and he swallowed hard.
 
-At the very same moment, an even greater shockwave tore through the expressions of the Imperial side than Subaru’s group. At those words, Serena laughed, and Berstetz’s thread-thin eyes opened slightly.
+At the same time, the shock on the faces of the Empire’s people was even greater than on Subaru’s side. At Abel’s words, Serina laughed, and Berstetz’s thread-thin eyes opened a fraction.
 
 And Goz, shock plastered across his face, flung both arms wide as though the world were ending.
 
 “Please wait, Your Excellency!! Requesting cooperation from the Kingdom… such a thing! There is no precedent for it in the Sacred Vollachia Empire!!”
 
-“What does precedent matter? By that logic, is there any precedent for a pathetic emperor having his capital seized by insolent curs and retreating with his tail between his legs like this? A trivial fixation.”
+“What does precedent matter? By that logic, is there any precedent for a pathetic emperor having the imperial capital seized by insolent curs and retreating with his tail between his legs like this? A trivial fixation.”
 
-“Even so! If we rely on another nation, both soldiers and citizens will lament that we lack strength, that we made a decision unworthy of sword wolves! Forgive my presumption, yet it will tarnish Your Excellency’s majesty!!”
+“Even so! If we rely on another nation, officers, soldiers, and citizens alike will lament that we lack strength, that we made a decision unworthy of sword wolves! Forgive my presumption, Your Excellency the Emperor, but it will tarnish your majesty!!”
 
 “Tarnish my majesty, you say… A trivial concern.”
 
@@ -576,25 +576,25 @@ Stated flatly, it left Goz staring wide-eyed in stunned silence. Looking straigh
 
 “Y-Your Excellency…”
 
-“Anything that stands as an obstacle to sinking those fangs in—all of it is an ‘enemy’ under the iron-and-blood law laid down by this Vincent Vollachia. Answer carefully, Goz Ralphon.”
+“Anything that could keep those fangs from sinking in—all of it is an ‘enemy’ under the iron-and-blood law laid down by this Vincent Vollachia. Answer carefully, Goz Ralphon.”
 
 “————”
 
 “—Are you my ‘enemy’?”
 
-Asked in that quiet voice, Goz’s entire body trembled.
+The quiet question set Goz trembling from head to toe.
 
 Bearing not a trace of his scuffle with Subaru in the bedroom earlier, Abel stood tall and projected the full authority of an emperor—and in that, there was genuine power.
 
 His gaze, his voice, his very presence carried a force that overwhelmed others, and Goz took it head-on, at point-blank range, all by himself.
 
-Then, after a moment’s deliberation that could not have lasted even five seconds—
+Then, after a moment’s deliberation that probably lasted less than five seconds—
 
 “Forgive my grave disrespect in wasting Your Excellency’s time! —I, Goz Ralphon, am the warhammer that shatters every obstacle standing before Your Excellency! Never! Never am I Your Excellency’s ‘enemy’!!”
 
 “Then all is well. I am counting on your efforts. Exert yourself all the more.”
 
-“Yes, sir!! …Huh?!”
+“Yes, sir!! …Yes, sir?!”
 
 Nodding at Goz’s thunderous reply, Abel answered that he expected great work from his vassal. After taking that in with fierce resolve, Goz let out a squawk as though struck by lightning.
 
@@ -602,9 +602,9 @@ Most likely, the cause of his shock was the extra line Abel had tacked onto the 
 
 “—I shall strive with all my might!!”
 
-Instantly bursting into a torrent of streaming tears, Goz wiped his face with one thick forearm and swore anew to Abel in a trembling voice.
+Tears welled at once and came pouring down Goz’s face. He wiped them away with his thick forearm and swore anew to Abel, his voice trembling.
 
-Leaving him be, Abel glanced briefly toward Serena and Berstetz.
+Leaving him be, Abel flicked a glance at Serina and Berstetz before addressing them.
 
 “Neither of you has any objections, I trust.”
 
@@ -614,13 +614,13 @@ Leaving him be, Abel glanced briefly toward Serena and Berstetz.
 
 “Hmph.”
 
-Snorting at the reactions of the smiling Serena and the once-again-squinting Berstetz, Abel stepped forward and came to a stop directly in front of Emilia.
+Snorting at the reactions of the smiling Serina and Berstetz, whose eyes had narrowed to threads again, Abel stepped forward and came to a stop directly in front of Emilia.
 
 Then, gazing at Emilia, who was blinking in surprise—
 
 “You heard what was said, Royal Selection candidate. The Vollachia Empire formally requests the cooperation of the Kingdom of Lugunica to bring this crisis to an end. —Lend us your strength.”
 
-“…Um, Abel. I really want to help you, too. But I reaaally don’t know the first thing about this Royal Selection candidate business.”
+“…Um, Abel. I really want to help you, too. But I reaaally don’t know anything about this Royal Selection candidate business. Nothing at all…”
 
 “Emilia-tan, no, no! This is the part where you’re allowed to spill the beans!”
 
@@ -628,7 +628,7 @@ Then, gazing at Emilia, who was blinking in surprise—
 
 At Abel’s offer, Emilia—who had looked genuinely pained a moment ago—opened her eyes wide.
 
-When Subaru and Beatrice both nodded enthusiastically back at her, Emilia looked to Ram, whom she was still hugging, just to be doubly sure.
+When Subaru and Beatrice both nodded back at her again and again, Emilia looked to Ram, whom she was still hugging, just to be doubly sure.
 
 Whereupon Ram shook off Emilia’s arms and gave her a firm push on the back instead.
 
@@ -638,35 +638,35 @@ Whereupon Ram shook off Emilia’s arms and gave her a firm push on the back ins
 
 Hearing “Emilia” spoken aloud from Ram’s lips, Emilia gasped in surprise, then let her eyes sparkle. Hiding her delight behind a quick blink, she turned back to face Abel properly.
 
-Giving a little “Ahem” to Abel, who waited with a faint furrow in his brow for her to reset, Emilia spoke.
+Abel waited for her to start over, a faint furrow in his brow, and Emilia cleared her throat with a little “Ahem.”
 
 “I’m Emilia—just plain Emilia. One of the Royal Selection candidates to decide the next ruler of the Kingdom of Lugunica. And right now, one person who wants to help an empire in danger.”
 
-“—This is a formal request. The Vollachia Empire does not seek aid from foreigners, much less from one bearing heavy responsibility. Therefore, should this fact become public, it will serve as a tailwind for you as well, competing for the throne in the Kingdom…”
+“—This is a formal request. The Vollachia Empire does not seek aid from foreigners, much less from one bearing heavy responsibility. Therefore, should this fact become public, it will give you a tailwind in your own bid for the Kingdom’s throne…”
 
 “Jeez! All of that stuff can wait till later! What I want to do right now is this!”
 
-Puffing out her cheeks at Abel as he started rattling off stiff, formal reasoning, Emilia held out what she wanted to show him: her own hand.
+As Abel started reeling off his stiff, formal reasoning, Emilia puffed out her cheeks at him. Still wearing that adorable pout, she showed him her hand.
 
 Slowly lowering her raised hand, Emilia extended it toward Abel.
 
 “Let us help your empire.”
 
-In the end, having the roles completely reversed on who was making the offer was pure Emilia. Looking down at Emilia’s outstretched hand, Abel glanced briefly toward Subaru.
+Trust Emilia to turn things around and end up making the offer herself. Looking down at Emilia’s outstretched hand, Abel glanced briefly toward Subaru.
 
 At the faint bewilderment surfacing in those dark eyes, Subaru grinned wickedly and gave a nod.
 
-“Go right ahead, Your Excellency. I’ll allow you to shake my Emilia-tan’s hand.”
+“Go right ahead, Your Excellency the Emperor. I’ll allow you to shake my Emilia-tan’s hand.”
 
 “I keep telling you, Subaru’s the one who’s mine!”
 
-As Emilia answered Subaru’s banter with a bashful flush, Abel closed one eye at their exchange and let out a sigh.
+Emilia answered Subaru’s banter with a bashful smile. At this exchange, Abel closed one eye and sighed.
 
 Then his hand slowly reached out and clasped Emilia’s outstretched hand.
 
 “—Very well. I shall allow you to lend me your strength.”
 
-That his phrasing too ended up thoroughly Abel-like was how the cooperative alliance between the two nations was sealed.
+And so, with Abel answering in his own inimitable fashion, the two nations agreed to work together.
 
 ***
 
@@ -676,9 +676,9 @@ That his phrasing too ended up thoroughly Abel-like was how the cooperative alli
 
 While Subaru, Emilia, Abel, and the Imperial side had gotten carried away and gone all the way to shaking hands, Otto—the very person who had started the conversation—had been left completely behind.
 
-Roswaal and Ram had found a point of compromise, whereas Subaru had plowed straight ahead while leaving the unconvinced Otto hanging, leaving him trembling in his boots.
+Roswaal and Ram had found a point of compromise, but Subaru had left Otto hanging and gone ahead without one. Now Subaru was trembling in his boots.
 
-Fully aware he had pulled something way beyond the pale, he couldn’t help bowing and scraping with polite speech and rubbing hands.
+He knew full well he’d gone way beyond the pale, so he couldn’t help asking what Otto thought in his politest voice, rubbing his hands together.
 
 “————”
 
@@ -688,7 +688,7 @@ Too scared to look Otto in the face, Subaru panicked at receiving silence for an
 
 “W-What do I do, Beako… Otto won’t even speak to me…”
 
-“Betty understands how you feel, I suppose. From Otto’s perspective, he must feel completely made a fool of, in fact. Having his whole plan smashed to pieces makes him look like nothing more than a clown, I suppose.”
+“I understand how you feel, I suppose. From Otto’s side, he must feel like he’s been made a complete fool of, in fact. His whole plan got smashed to pieces. He’s been made to look like a complete clown, I suppose.”
 
 “A clown? He doesn’t have to take after Roswaal quite that much…”
 
@@ -696,29 +696,29 @@ Too scared to look Otto in the face, Subaru panicked at receiving silence for an
 
 Flailing in a panic, Subaru scrambled to brainstorm a way out together with Beatrice.
 
-Somehow he had to make up for trampling all over Otto’s pride, but how?
+Somehow he had to make up for making Otto lose face, but how?
 
 “Shall I massage your shoulders or legs…?”
 
 “That’s the sort of apology you’d make to an angry parent, in fact…”
 
-“Because I can’t think of anything else! Otto, come on, please—eek!”
+“Because I can’t think of anything else! Otto, come on, please… eek!”
 
 In front of Subaru, who couldn’t come up with a single decent idea, Otto—who had been standing silently until then—abruptly pulled out a chair and plopped heavily down into it.
 
-Startled by the sudden movement, Subaru jumped back while still clinging to Beatrice. Surely he hadn’t sat down just so Subaru could rub his shoulders.
+Startled by the sudden movement, Subaru jumped back as he and Beatrice clung to each other. Surely he hadn’t sat down just so Subaru could rub his shoulders.
 
 Then, right in front of the panicking Subaru and Beatrice, Otto raised a hand to his forehead—
 
-“…Well, at least things landed right in the spot I was aiming for.”
+“…Well, things did settle on the compromise I wanted, after all.”
 
 “Huh…?”
 
-Letting out a long, deep breath, Otto began rubbing the corners of his eyes. Taking in what he had just said, Subaru blinked blankly after a beat of stunned silence.
+Otto let out a long, deep breath and began rubbing around his eyes. After a beat of stunned silence, Subaru blinked. Could it be?
 
-“Don’t tell me you knew from the start it’d turn out like—”
+“Don’t tell me you knew from the start it’d turn out like this…”
 
-“Not that I knew it would go this exact way, but I went in determined to push at least this far. I did not know how much of a concession Emperor Vincent would be willing to make. Still, since Natsuki-san and Emilia-sama were never going to bend on their stance anyway, I had to have a landing spot planned out.”
+“Not that I knew it would go this exact way, but I went in determined to push at least this far. I did not know how much of a concession Emperor Vincent would be willing to make. Still, since Natsuki-san and Emilia-sama were never going to bend on their stance anyway, I had to think ahead about what compromise we could reach.”
 
 “Ah, oh, uh, eh, ah, oh, uh…”
 
@@ -728,54 +728,54 @@ And both of them wore expressions saying they had pretty much grasped the whole 
 
 “You guys, you guys are terrifyiiiing—!!”
 
-“How hurtful! Really, it is only because Natsuki-san and Emilia-sama are so stubborn!”
+“I resent that! In the first place, this happened because you two are so stubborn, Natsuki-san!”
 
 “Gah, I can’t trust anyone except Beako and Emilia-tan anymore…! Plus Rem! Louis! Tanza, everyone in the battalion, Flop-san and the others, and Mizelda-san and the others—and that’s it!”
 
 “That’s still quite a lot of people, I suppose!”
 
-Squeezing Beatrice tight in a hug, Subaru could only shudder at the thoroughness of Otto and the brain-trust’s scheming. Maybe Abel had factored their intentions into his calculations to some extent too, yet even so—
+Squeezing Beatrice tight in a hug, Subaru could only shudder at how thoroughly Otto and the brains of the group had prepared. Maybe Abel had factored their intentions into his calculations to some extent too, yet even so—
 
-“Man, scary, scary—I seriously can’t handle that. I’m sticking to the emotional route from here on out.”
+“Man, scary, scary—I seriously can’t handle that. I’m gonna keep taking the emotional route.”
 
 “That is a nonsensical conclusion, yet Betty also thinks Subaru is better off staying true to his heart, in fact. You are more passionate that way, and Betty likes that, I suppose.”
 
 “Yeah, I love you too. Jeez, honestly—”
 
-At last, the shock of the earlier Otto-bomb began to fade, letting Subaru breathe a sigh of relief.
+At last, the impact of that earlier Otto shock began to wear off, and Subaru could breathe a little easier.
 
 Just as he was settling his nerves like that—
 
 —Suddenly, applause echoed through the room.
 
-“—Well now, that was a mighty entertaining show I just watched. Amazing, amazing—truly impressive stuff.”
+“—Well now, that was one entertaining show I just watched. Impressive, impressive. That was something.”
 
-At the sound of loud clapping, Subaru instinctively swept his gaze around to see who was applauding—and froze when he spotted an unfamiliar figure standing there.
+At the sound of loud clapping, Subaru instinctively swept his gaze around to see who was applauding, and his breath caught when he spotted a figure he didn’t recognize.
 
 In the corner of the room where no one had been a moment ago, a tall silhouette now stood. Clapping both hands together in applause, the figure had been watching their entire exchange.
 
 —Without letting a single person in the room sense his presence.
 
-“Who goes there?! How on earth did you get in here…?!”
+“Who goes there?! How on earth did you get in here…!!”
 
-“Ah, oops. Went and clapped even though nobody invited me, didn’t I? No good, no good—when I spot kids worth praising, praising ’em before I know it is just a bad habit of mine.”
+“Ah, oops. I went and clapped when nobody invited me, didn’t I? No good, no good. When I see kids I feel like praising, I go and praise them before I know it. Bad habit of mine.”
 
 In an instant, Goz stepped in front of Emilia and Abel to shield them, dropping into a combat stance.
 
-Before Goz, whose expression had turned downright demonic, the figure maintained a breezy, carefree demeanor, clamping a golden pipe pulled from his kimono between his teeth and smiling deftly.
+Before Goz, whose expression had turned downright demonic, the figure maintained a breezy, carefree demeanor. He drew a golden pipe from inside his robe, clamped it between his teeth, and grinned around it with no trouble at all.
 
 Utterly out of place, the figure stood out even more for his appearance.
 
-Standing nearly two meters tall and covered in black fur, his easygoing smile held a certain charm, combining with his shaggy, unkempt coat to give the impression of a gentle-natured black dogkin.
+Nearly two meters tall and covered in black fur, he wore an easy grin with a charm all its own. Together with his long, shaggy coat, it gave the impression of a gentle black dogkin.
 
 Dressed in a kimono with a pipe clenched in his teeth, having appeared out of nowhere inside a linked dragon carriage packed with the Empire’s key figures, he naturally drew every eye in the room.
 
-“Oh, my—looks like everyone’s real curious about me, huh?”
+“Oh, my. Looks like you’re all real curious about me, huh?”
 
 “Who are you? What are you doing here?”
 
-Scratching his head with one finger under all those stares, the dogkin faced Emilia, who spoke up from behind Goz’s broad back.
+The dogkin scratched his head with a finger under all those stares. From behind Goz, who was shielding her, Emilia put the questions to him.
 
 At her question, the dogkin tilted his head, curved his fang-lined mouth into a grin, and spoke.
 
-“I’m a guy called Halibel, though—mind if I say a quick hello?”
+“I go by Halibel. Mind if I say a quick hello?”
