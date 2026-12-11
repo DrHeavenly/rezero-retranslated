@@ -4,7 +4,7 @@
 
 At the call from the side, Vincent halted and turned around.
 
-By linking passenger cars together and operating them as a single long dragon carriage, the Divine Protection of Wind Evasion from multiple ground dragons could be applied across the entire linked dragon carriage—and standing at the coupling joint Vincent had just crossed was a familiar blue-haired girl, whom he chose to overlook.
+The passenger cars were coupled and treated as one long dragon carriage, so the Divine Protection of Wind Evasion from several ground dragons could cover the whole linked carriage—at the coupling he had just crossed, Vincent closed one eye at the sight of a familiar blue-haired girl standing there.
 
 Come to think of it, it had been quite some time since he last exchanged words with this girl.
 
@@ -12,13 +12,13 @@ Come to think of it, it had been quite some time since he last exchanged words w
 
 “Those people’s objective was not me…”
 
-“Enough. Do not waste my time with nonsense not even you truly believe. Time is precious—especially in our current circumstances. Surely you understand that.”
+“Enough. Do not waste my time with nonsense not even you truly believe. Time is precious. Especially in our current circumstances. Surely you understand that.”
 
 “————”
 
 At Vincent’s stern tone, the girl lowered her eyes and looked down.
 
-Yet she immediately grasped Vincent’s meaning—that time was limited—and raised her face.
+Yet she immediately took Vincent’s point that time was limited and looked up.
 
 “Are you going to see that person, Abel-san?”
 
@@ -28,17 +28,17 @@ She posed the exact same question a second time.
 
 To that question, Vincent replied without a flicker of expression.
 
-Abel was an assumed name, one he had merely used out of convenience while on the run. Borrowed from Abelux, his family name before ascending the imperial throne, it held no particular attachment for him.
+Abel was an assumed name, one he had merely used out of convenience while on the run. He had borrowed it from Abellux, his family name before ascending the imperial throne, and felt no attachment to it.
 
 Only, right now, the unpleasantness of being called by that name felt especially strong.
 
-“—Word arrived that he has awakened. I must confront him.”
+“—Word has come of that one’s awakening. I must confront him.”
 
 Pushing aside that distaste, Vincent answered the girl’s question.
 
-Regardless of what the girl might think, it would not alter Vincent’s course of action. From the outset, he had never imagined this girl possessed that degree of will or thought.
+Whatever the girl might be thinking, it would not alter Vincent’s course of action. From the outset, he had never imagined this girl possessed that degree of will or thought.
 
-Protected, swept along, agonizing, and taking a long time to arrive at the inevitable conclusion.
+Protected, swept along, agonizing, and taking a long time to arrive at the obvious conclusion.
 
 Just like so many others, she too was nothing more than one such ordinary person.
 
@@ -58,7 +58,7 @@ A light that had not dwelt there when they parted pierced straight toward Vincen
 
 “—I am Vincent Vollachia. There will not be a third time.”
 
-“I am sorry. However, since I have no memories, I do not know much about Emperor Vincent, Your Excellency. Therefore, there is nothing I can say to Your Excellency, but—”
+“I am sorry. But I have no memories, so I know very little about His Excellency Emperor Vincent. So there is nothing I can say to Your Excellency, but…”
 
 “————”
 
@@ -82,7 +82,7 @@ And so—
 
 Whether that stemmed from gratitude or exasperation was something the girl—Rem herself—did not seem to know.
 
-Only, sensing that it was not tied to negative sentiments like loathing or disgust, Vincent judged any further conversation unnecessary.
+Vincent could at least tell that her words did not come from any negative feeling like loathing or aversion, and he judged any further conversation unnecessary.
 
 He turned his back and resumed walking. Mid-stride, he spoke:
 
@@ -92,7 +92,7 @@ Leaving only those words behind, he ended his exchange with Rem.
 
 And then—
 
-“How eloquently will you speak, Natsuki Subaru? —O Stargazer of the Dragon Kingdom.”
+“Just how eloquently will you speak, Natsuki Subaru?—O Stargazer of the Dragonfriend Kingdom.”
 
 ***
 
@@ -102,19 +102,19 @@ Looking back on it, his relationship with this man defied all explanation.
 
 Their first meeting was when the guy was a suspicious bandaged man camping out in the forest. Back then, Subaru had been too desperate to find Rem and Louis, who’d gotten separated from him, to pry too deeply, but “suspicious character” didn’t even begin to cover it.
 
-Their next meeting was inside a cage at the Shudraq village, where there was no explaining how he could act so high and mighty while locked up as a prisoner. It would’ve been one thing if he’d had some way to escape, but considering they’d been forced to go through the Rite of Blood and Life right afterward, he couldn’t possibly have had a plan.
+Their next meeting was inside a cage at the Shudraq settlement, where there was no explaining how he could act so high and mighty while locked up as a prisoner. It would’ve been one thing if he’d had some way to escape, but considering they’d been forced to go through the Rite of Blood and Life right afterward, he must’ve had no plan at all.
 
-After that, while lending a hand to rescue Rem, he parted ways with them once—yet he displayed the sheer malice of not telling them the circumstances even though he knew Subaru and the others would have no choice but to come back.
+After that, Subaru had his help getting Rem back, but they parted ways for a time. The man knew Subaru and the others would have no choice but to come back, and he’d been rotten enough to keep the reason from them.
 
-Then, just when Subaru thought that, he cooperated completely with Subaru’s plan to capture the walled city of Guaral, marching straight into the enemy headquarters together disguised as the dancers Natsumi Schwartz, Bianca, and Flora.
+And then he turned around and cooperated completely with Subaru’s plan to capture the fortified city of Guaral, marching straight into the enemy headquarters together disguised as the dancers Natsumi Schwarz, Bianca, and Flora.
 
 He’d made Subaru suspect some unusual connection with Priscilla, been hit on by Yorna of all people, and in the demon city had declared without hesitation that Louis couldn’t be left alive, leading to their split.
 
-Even so, after escaping Ginunhive, the Gladiator Island, and hearing about the situation engulfing the entire Empire, Subaru hadn’t doubted for a second that this man was pulling the strings—the deposed Emperor himself.
+Even so, after escaping the Gladiator Island and hearing about the situation engulfing the entire Empire, Subaru hadn’t doubted for a second that this man was pulling the strings—the deposed Emperor himself.
 
-Having abandoned the imperial capital of Lupugana, he had taken command of the massive evacuation and retreat, once again wielding authority from the pinnacle of the Empire’s people as the renowned Wise Emperor—
+With the imperial capital of Lupugana abandoned and a massive evacuation and retreat underway, he had taken command and was once again directing affairs at the head of the Empire’s people, the renowned Wise Emperor—
 
-“What an honor to have Vincent Vollachia himself drop by for a sick visit. Since you’re here, mind peeling me an appa?”
+“What an honor to have Vincent Vollachia-san himself come by to see how I’m doing. Since you’re here, mind peeling me an appa?”
 
 “Do not jest. To begin with, I cannot peel fruit. And first of all, where is there an appa?”
 
@@ -130,9 +130,9 @@ Of course, the other guy had to be able to see it too.
 
 “Fool, do you seek to deceive me? An appa is a white fruit.”
 
-“Well, yeah, the inside’s white once you peel it… Wait a second—I feel like I’m having a flashback to having this exact same conversation way back in the distant past.”
+“Well, yeah, the inside’s white once you peel it… Hold on. I feel like this exact same conversation is coming back to me from way, way back.”
 
-It was a pretty hazy memory, yet he felt sure he’d had this very same exchange a long time ago.
+The memory was pretty hazy, but he felt like he’d had the very same exchange a long time ago.
 
 He couldn’t recall the finer details of who the other person had been back then, but he distinctly remembered having the exact same thought—that the upper class really was on another planet.
 
@@ -142,7 +142,7 @@ At any rate—
 
 As the opening volley of their first back-and-forth, it was a bit anticlimactic, yet it didn’t feel like a bad start, so Subaru said as much.
 
-At Subaru’s words, the man—Abel—reached toward the fruit basket and sliced an appa in half with the knife resting beside it. Naturally, the white cross-section inside was exposed.
+At Subaru’s words, the man—Abel—reached toward the fruit basket and sliced an appa in half with the knife resting beside it. Naturally, the cut revealed a white cross-section.
 
 “————”
 
@@ -150,9 +150,9 @@ Seeing the undeniable proof before his eyes, did he finally decide to accept the
 
 What still glistened within those black eyes was unmistakable hostility.
 
-“Don’t tell me you’re mad because you embarrassed yourself over the color of an appa. …Earlier, you called me something weird.”
+“Don’t tell me you’re mad because you were made to look foolish over the color of an appa. …About that weird thing you called me earlier.”
 
-“Stargazer of the Dragon Kingdom.”
+“Stargazer of the Dragonfriend Kingdom, I said.”
 
 “That’s the one.”
 
@@ -168,7 +168,7 @@ Like the Dragon Tablet, the prophetic slab of the Kingdom of Lugunica, they were
 
 “Then you basically just called me a Peeping Tom—do you even realize that?”
 
-In another age, that would’ve been an insult worthy of cutting someone down on the spot. Put in modern terms Subaru actually knew, it was grounds to sue for defamation in civil court.
+In another age, wouldn’t that have been the kind of insult that gave you the right to cut someone down on the spot? Put in modern terms Subaru actually knew, he was ready to take it to civil court for defamation.
 
 Yet at Subaru’s retort, Abel’s expression didn’t twitch in the slightest. With black eyes the same color as Subaru’s own yet vastly different in depth, he made it plain he had no intention of playing along.
 
@@ -186,13 +186,13 @@ Outside the windows of the moving dragon carriage, the night scenery drifted pas
 
 Part of that was probably due to the quiet construction of this passenger car itself, yet the fact that the carriage hadn’t come to a halt even once was also proof that no major trouble had broken out.
 
-And that was despite a massive movement of people—easily on the scale of a hundred thousand.
+And that was despite what must have been a massive movement of people, on the order of a hundred thousand.
 
 “I’m sure the Nine Divine Generals or whoever have plenty of pull to keep people together, but that alone wouldn’t make things run this smoothly. Guess you really were the real deal after all.”
 
 “————”
 
-“Honestly, when I first heard you’d been betrayed by your right-hand man and advisor and kicked off the throne, I seriously wondered if things were gonna be all right with you going back to being Emperor—but it was the right call.”
+“Honestly, when I first heard you’d been betrayed by your right-hand man and your advisor and kicked off the throne, I seriously wondered if things were gonna be all right with you going back to being Emperor, but even so, it was the right call.”
 
 Leadership, charisma—the so-called qualities of someone meant to stand above others.
 
@@ -202,37 +202,37 @@ The kind of trait seen in the royalty of various nations and the heads of all so
 
 In that sense, Abel—who had secured his footing in the middle of a crisis—clearly possessed the caliber to make those around him follow and look up to him.
 
-“It ticks me off that I was leaning more toward believing in you than doubting you, but having you as Emperor was definitely the right—”
+“It ticks me off that I was leaning more toward believing in you than doubting you, but having you as Emperor was the right call…”
 
 “—And that, too, went according to your designs?”
 
 “Huh?”
 
-Quiet, yet unmistakable emotion laced his voice. It sounded so utterly out of left field that Subaru’s brain refused to process it.
+The emotion in his voice was subdued but unmistakable. It struck Subaru as so utterly out of left field that his brain refused to process it.
 
-As a result, Subaru failed to dodge the hand lunging toward him; his forehead was shoved back, knocking him flat onto the bed. And before he could protest what was happening, he felt something sharp press against his throat.
+As a result, Subaru failed to dodge the hand reaching toward him, and the shove to his forehead knocked him back onto the bed. And before he could protest what was happening, he felt something sharp press against his throat.
 
 He realized immediately that it was the tip of the fruit knife that had sliced the appa moments ago.
 
-Even realizing it, he couldn’t grasp the intent—why Abel, gripping that knife, was directing such hostility at Subaru—no, the very same hatred that had laced his voice.
+Even now that he recognized the knife, he couldn’t grasp Abel’s intent. Why was Abel holding him at knifepoint like this, turning such hostility on him—no, the very same hatred he’d heard in his voice?
 
 “————”
 
-Close enough to feel each other’s breath, Subaru and Abel glared at one another.
+Right up close, close enough to feel each other’s breath, Subaru and Abel glared at one another.
 
 If Subaru carelessly raised his voice to call for help here, Abel would slit his throat with that knife without a second’s hesitation.
 
-Yet at the same time, the reason he didn’t do it right this second was that Abel had a reason not to.
+Yet at the same time, Abel had a reason for holding off right this second.
 
 “What’s… the big idea…!”
 
 “It is you who should be asked what you are thinking. Just how far into this chain of events did you foresee? Has everything up to this point unfolded according to the picture you drew?”
 
-“I’m telling you…! I don’t have a clue what you’re talking about! What could I possibly be scheming—”
+“I’m telling you…! I don’t have a clue what you’re talking about! What could I possibly be scheming…”
 
 “—Why did you leave me alive, and not Chisha?”
 
-A tone far sharper and deeper-cutting than the blade pressed to his throat silenced Subaru, while Abel’s hand gripping the knife trembled visibly.
+A tone far sharper and deeper-cutting than the blade pressed to his throat silenced Subaru and set Abel’s knife hand quivering.
 
 Clenching his teeth, Abel glared down at Subaru from point-blank range and spat those words.
 
@@ -248,7 +248,7 @@ They weren’t words Subaru could immediately make sense of.
 
 As though forcing the words out, Abel—no, Vincent—declared his name with bitter loathing.
 
-He acted almost as if he cursed bearing that name himself, and unable to fathom why, Subaru knitted his brows. Because think about it.
+He acted almost as if he cursed the very act of calling himself that, and Subaru knitted his brows, unable to fathom why. Because think about it.
 
 “Weren’t you fighting to take back that name and that crown…!”
 
@@ -268,7 +268,7 @@ He had said that Vincent Vollachia would fall, and the Great Disaster would begi
 
 And that he would leave behind the means to resist that Great Disaster.
 
-Not seek out—leave behind.
+Not seek out, but leave behind.
 
 Putting it like that made it sound as though—
 
@@ -276,11 +276,11 @@ Putting it like that made it sound as though—
 
 Feeling the cold point of death pressed against his throat, Subaru muttered under his breath.
 
-Before Subaru, who stood a hair’s breadth from *death*, Vincent’s black eyes wavered eerily. Beyond that pitch darkness, Subaru intuited the true nature of that vast, unmistakable void.
+Before Subaru, who might be a hair’s breadth from *death*, Vincent’s black eyes wavered eerily. Beyond that pitch darkness, Subaru intuited the true nature of that vast, unmistakable void.
 
 It was resignation, dressed up in the trappings of a will to resist.
 
-“Indeed. I made my own death part of the design—leaving behind a stratagem so that even should I fall, the Vollachia Empire would never perish.”
+“Indeed. I made my own death part of the design. Even should I fall, the Vollachia Empire must not perish, and so I left behind a stratagem…”
 
 And the moment Vincent himself confirmed that Subaru’s intuition was dead-on, Subaru’s mind flared red, and his temper detonated.
 
@@ -288,63 +288,63 @@ And the moment Vincent himself confirmed that Subaru’s intuition was dead-on, 
 
 Baring his teeth with blazing eyes, Subaru roared, glaring straight up at Vincent—no, at the spineless coward right in front of him. A sharp pain shot across his neck, yet that could wait until dead last.
 
-Right now, beating some sense into this smug coward came first by a mile.
+Right now, beating this smug coward down came first by a mile.
 
-“After dragging so many people around, making us cross one dangerous bridge after another, forcing us along on all those pointless detours—in the end, you were planning to die?! Don’t screw with me!”
+“You dragged that many people around, made us take that many risks, even dragged us along on that many needless detours, and in the end you were planning to die? Don’t screw with me!”
 
-“I am hardly jesting. Every step of the path you just named was a road walked because it was necessary. Even if its conclusion were my death, that is nothing beside a matter upon which the survival of the Empire hangs.”
+“Do you imagine I am jesting? Every stretch of road you spoke of, we took because it was necessary. Even if its conclusion were my death, that is nothing beside a matter upon which the survival of the Empire hangs.”
 
 “That’s not it! What I’m saying is, why the hell are you the very first one giving up on your own life?! Some massive disaster? I don’t give a damn! Just stay alive and fight it head-on!”
 
-“Do not prattle nonsense when you understand nothing. So long as I live, the Great Disaster cannot arrive. The stratagem rests upon that premise. That cannot be overturned—”
+“Do not prattle nonsense when you understand nothing. So long as I live, the Great Disaster cannot arrive. The stratagem rests upon that premise. It cannot be overturned—”
 
-“Who decided it can’t be overturned?! You’re smart, aren’t you?! Just trick this Great Disaster or whatever it is and lure it out, and then—”
+“Who decided it can’t be overturned?! You’re smart, so just trick the Great Disaster or whatever it is and lure it out, and then…”
 
-“—It was you Stargazers who declared it could not be overturned!”
+“—It was you Stargazers who told me it could not be overturned!”
 
 Against Subaru’s emotional tirade, Vincent had been answering with his own feelings locked down tight. Yet right here, right in front of Subaru, those emotions exploded.
 
 Just how unexpected an outburst was that for Vincent himself? It was such a torrent of emotion that had he not caught the blade of the knife he was holding to Subaru with his other hand, there was no telling where its tip would have plunged.
 
-Drip, drip—blood welled from Vincent’s left hand where he’d gripped the tip of the blade, spattering across the white sheets.
+Drip, drip, blood fell from Vincent’s left hand where he gripped the tip of the blade, leaving spots on the white sheets.
 
-Yet neither Subaru nor Vincent paid any mind to the falling drops of blood; their focus was locked onto each other’s eyes, and onto the very existence beyond them.
+Yet neither Subaru nor Vincent spared a thought for the falling drops of blood, each fixing his attention on the other’s eyes, on the very being behind them.
 
 Once again, Vincent had called Subaru a Stargazer.
 
 That was the exact reason Vincent Vollachia hated Natsuki Subaru, harbored hostility toward him, and had even turned a knife on him like this.
 
-And precisely because Subaru understood that much, one question refused to resolve.
+And precisely because Subaru understood that much, the question remained unanswered.
 
-“A Stargazer… declared it…?”
+“The Stargazers… told you that…?”
 
-“—Stargazers, who hear the voices of observers from beyond the heavens, outside the frame of this world. They speak of events yet to come, granting an opportunity to hold the damage to a minimum. Yet that is merely a question of the scale of the damage—never of preventing it beforehand.”
+“—Stargazers, who hear the voices of spectators from on high, outside the frame of this world. They speak of events that may come to pass, granting an opportunity to hold the damage to a minimum. But that is a question of the extent of the damage. It does not amount to forestalling the event itself.”
 
 Bitterly, in a voice suppressing as much emotion as he could manage, Vincent began to speak.
 
 What he described struck a familiar chord with Subaru too. If Stargazers truly foresaw the future, Subaru knew from firsthand experience that such things couldn’t be changed easily.
 
-Call it the pull of fate or the natural current of time—it tried to trace its predetermined shape as closely as possible, and attempts to avert an impending tragedy would buckle under its weight.
+Call it the pull of fate or the natural current of time—it tried to trace its predetermined shape as closely as possible, and anyone who tried to avert an impending tragedy would be brought to their knees.
 
-A Stargazer’s foresight worked along lines very close to Subaru’s own rule of thumb.
+A Stargazer’s foresight worked along lines very close to the rule Subaru had learned from experience.
 
-For instance, even if Subaru used Return by Death after a natural disaster and urged everyone to evacuate beforehand, he still couldn’t stop the natural disaster itself.
+For instance, if a natural disaster made Subaru Return by Death, he could urge everyone to evacuate in preparation for the natural disaster, but he couldn’t stop the natural disaster itself.
 
-Whether he could prevent it from destroying homes and buildings or taking every single human life, you couldn’t know without trying—but that it would be overwhelmingly difficult was beyond doubt.
+Whether he could prevent every bit of destruction to homes and buildings and save every life the disaster would otherwise claim, he wouldn’t know until he tried, but there was no doubt it would be difficult.
 
-“Countless times before, Stargazers have foretold crises threatening the Empire in advance. We dealt with those crises to the utmost of our ability, yet there are always those who cannot be saved. Therefore, a stratagem is required.”
+“Time and again, Stargazers have foretold crises threatening the Empire. We dealt with those crises to the utmost of our ability, yet there are always those who cannot be saved. Therefore, a stratagem is required.”
 
 “A stratagem…”
 
-“A stratagem to hold the damage to the barest minimum—to bring what is lost as close to zero as possible.”
+“A stratagem to keep the damage to a minimum, to bring what is lost as close to zero as possible.”
 
-—A calamity waiting in the future, what could be done so more people could survive it, what could be done so more people wouldn’t be left behind by it.
+—A calamity lying in wait in the future, what could be done so more people could make it through. What could be done so more people wouldn’t be left behind.
 
 If Vincent Vollachia had been racking his brains relentlessly to make that happen, then—
 
-“It was you Stargazers who whispered of my death. How dare you, of all people, speak of overturning my death? Are you toying with my person—with me…?!”
+“It was you Stargazers who whispered of my death. How can you, of all people, tell me to overturn my own death? Are you toying with my person… with me…?!”
 
-“W-wait, hold on! Since a minute ago, I’m telling you I’m not a Stargazer or—”
+“W-wait, hold on! I’ve been telling you this whole time, I’m no Stargazer…”
 
 “—You see what has not yet come to pass. Cease your deception, Natsuki Subaru.”
 
@@ -360,7 +360,7 @@ He understood why Vincent—no, Abel—had called Subaru a Stargazer.
 
 Abel had seen through Subaru’s Return by Death.
 
-More accurately, rather than seeing through Return by Death—the fact that Subaru turned back time by losing his life and brought back knowledge of the future—he had simply seen that Subaru possessed a way of knowing what lay ahead.
+To be precise, he hadn’t seen through Return by Death itself, the fact that Subaru went back in time by losing his life and brought back knowledge of the future—he’d seen that Subaru had a way of knowing what lay ahead.
 
 And he had interpreted that as being the same thing as the foresight of the Stargazers he knew.
 
@@ -370,23 +370,23 @@ Come to think of it, it was a misunderstanding that could easily happen.
 
 Of course it was. Subaru himself had just been finding common ground between the Stargazers Abel described and his own Return by Death, trying to piece it together and make sense of it.
 
-Knowing actual examples of Stargazers, if Abel saw Subaru achieve results far beyond his actual capabilities, it was no wonder at all that he saw a connection—no, an equivalence—between the two.
+Abel knew what real Stargazers could do. If he saw Subaru achieve results beyond his actual capabilities, it was no wonder he thought there was a connection—no, that Subaru’s power was the very same as theirs.
 
-Abel’s eye for things was sharp. His insight examined matters accurately.
+Abel’s eye was sharp. He had the insight to scrutinize things and judge them accurately.
 
 Under that keen eye, it hadn’t taken long for him to realize Subaru hadn’t survived every crisis he’d run into in the Empire on immature skill and sheer dumb luck alone.
 
-That was why—that was the whole reason.
+That was why, that was why.
 
 “That’s why you always actually tried to hear out my ideas.”
 
 If he interpreted Subaru’s suggestions as the result of seeing the future and picking the optimal move, he couldn’t dismiss them out of hand no matter how ridiculous they sounded.
 
-Refusing to let the Shudraq village be burned, cross-dressing to take the walled city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.
+Refusing to let the Shudraq settlement be burned, cross-dressing to take the walled city, the trek to the demon city of Chaos Flame, the negotiations with Yorna—all of it.
 
 Abel had always weighed Subaru’s proposals seriously and looked for ways to make them work.
 
-In doing so, Abel had tried to pull Subaru—whom he took for a Stargazer—onto the board where the Empire’s survival was being contested, turning him into another piece: one more means of fighting back after Abel himself was gone.
+In doing so, Abel had tried to draw Subaru, whom he took for a Stargazer, onto the board as well and make him a piece in the struggle for the Empire’s survival. —One more way to fight back once Abel himself was gone.
 
 And yet—
 
@@ -394,17 +394,17 @@ And yet—
 
 “————”
 
-“Natsuki Subaru, you are an ordinary man.”
+“Natsuki Subaru, you are an unremarkable man.”
 
 It was a voice drained of emotion in a different way than just moments before.
 
-He wasn’t holding his emotions down. When someone held emotion down, you could hear the living feeling groaning, straining to cry out.
+He wasn’t trying to hold his emotions down. When someone held emotion down, you could hear the living feeling groaning, straining to cry out.
 
 Yet nothing could be heard. Rather than being suppressed, his emotion had died.
 
 In that deadened voice, Abel aimed colorless words at Subaru.
 
-“Soft, green, young, still carrying a heavy measure of bitterness. Neither remarkably virtuous nor remarkably wicked. Left to your own devices, you would have accomplished nothing and died an ordinary man.”
+“Soft, green, young, still carrying a heavy measure of bitterness. You are neither remarkably virtuous nor capable of any remarkable wickedness. Had nothing come your way, you would have accomplished nothing and died an ordinary man.”
 
 Spoken matter-of-factly, the assessment of Subaru’s character left zero room to argue back.
 
@@ -412,15 +412,15 @@ Just as Abel’s spot-on judgment had it, Subaru could never become someone spec
 
 Still—
 
-“An ordinary, unremarkable man was granted opportunities far beyond his measure. You made full use of them and survived up to this very moment—all while remaining ordinary, remaining unremarkable, leaning strongly toward neither virtue nor wickedness.”
+“An unremarkable, ordinary man was granted a chance beyond his measure. You made full use of it and survived to this very day, this very moment. You remained unremarkable, remained ordinary, and never leaned strongly toward either virtue or wickedness.”
 
 “Abel…”
 
-“You are an ordinary man. …Then why?”
+“You are an unremarkable man. …Then why?”
 
-Hard, clenching his teeth tight, Abel stared at Subaru.
+Abel clenched his teeth tight, so tight, and stared at Subaru.
 
-Tearing away every shred of nobility, dignity, poise, and confidence, revealing the bare face beneath the Emperor’s mask, his voice shook.
+He cast off every shred of nobility, dignity, poise, and confidence from his expression, baring the face beneath the Emperor’s mask, and his voice shook.
 
 And with that shaking voice—with that trembling voice—he shouted:
 
@@ -428,15 +428,15 @@ And with that shaking voice—with that trembling voice—he shouted:
 
 “————”
 
-“You have neither ties nor obligation to this Empire. Protecting the handful of acquaintances you have made up to today should have been more than enough to satisfy you. Why did you save me?! Why would you ever think to save me, someone like oil and water to you…?!”
+“You have neither ties nor obligation to this Empire. Protecting just the handful of people you have come to know, doing just that, should have been enough to satisfy you. Why did you save me?! Why would you ever think of saving me when you and I are like oil and water…?!”
 
 “————”
 
 “Why…!”
 
-Hoarse with violent emotion, his voice spoke to the sheer weight of the question behind his “why.”
+Hoarse with violent emotion, Abel’s voice made clear just how much that “why” meant to him.
 
-Tighter and tighter, the blade of the knife he gripped bit deeper into his palm, the growing flow of blood painful to look at, and on instinct Subaru reached out to pry the knife free and stop the bleeding.
+He gripped the knife tighter and tighter, the blade biting deeper into his hand. The growing flow of blood was painful to look at, and on instinct Subaru tried to make him let go of the knife and stop the bleeding.
 
 However—
 
@@ -446,13 +446,13 @@ However—
 
 His hand was violently slapped aside, and in the next instant Subaru winced at a sharp sting in the hand he’d extended.
 
-Looking down, the knife in Abel’s swinging hand had sliced across Subaru’s hand, leaving blood dripping steadily from his palm too.
+Subaru looked down. When Abel swung, the knife in his grip had cut Subaru’s hand, and now blood was dripping from it, too, drop by drop.
 
-Between the two of them, facing each other, the sheets stained darker and darker as their blood dripped unchecked.
+Between them as they faced each other, their blood dripped unchecked, staining the sheets more and more.
 
 Ignoring the flowing blood, ignoring the stained sheets and floor—
 
-“…Reaching out your hand just now is the exact same thing. That is what makes your way of being the most incomprehensible to me—and the most irreconcilable with my own.”
+“…Reaching out your hand just now is the exact same thing. That is what I find most incomprehensible about the way you are, and what puts you most at odds with me.”
 
 “————”
 
@@ -462,45 +462,45 @@ Ignoring the flowing blood, ignoring the stained sheets and floor—
 
 At the glare of Abel’s blood-dripping figure and those words, Subaru caught his breath.
 
-Even the pain of his bleeding cut grew distant, his thoughts freezing solid—because what Abel had just said meant the exact same thing as the words that had tormented Subaru only moments ago.
+Even the pain of his bleeding cut grew distant. What froze Subaru’s thoughts was that Abel’s words meant exactly the same thing as the words that had tormented him so recently.
 
-“—But you think you get to choose whether to save Kachua or not, don’t you?”
+“—But you think you get to choose whether to save Kachua or not, don’t you, pal?”
 
 “————”
 
 Those were the words thrown at him right before he lost consciousness, before he woke back up.
 
-The blade of words aimed at him by Todd Fang—who had declared himself irreconcilable with Natsuki Subaru, branded him a monster beyond comprehension, and forced a clean break between them.
+The blade of words aimed at him by Todd Fang—who had declared that he and Natsuki Subaru could never see eye to eye, that Natsuki Subaru was a monster he couldn’t understand, and had been left no choice but to break with him.
 
-He, too, hadn’t labeled Subaru as having Return by Death or being a Stargazer, yet perhaps thanks to instincts honed living as a werewolf, he had seen right through Subaru’s abnormality and defined it in those very terms.
+He, too, hadn’t labeled Subaru as having Return by Death or being a Stargazer, yet perhaps it was an eye honed by living as a werewolf that let him see exactly what set Subaru apart and call him a monster for it.
 
 “You’re all over the place! You look like you wouldn’t care if you died at any second, you weigh other people’s lives on your own selfish scales, and then the moment things turn on you, you fight back desperately. It makes my skin crawl!”
 
-“—Tch.”
+“—Hk.”
 
-Todd’s cold stare and heatless voice overlapped with the man in front of him.
+Todd’s cold stare and his voice without a trace of heat overlapped with the stare and voice of Abel right in front of him.
 
 Abel’s eyes and voice burned with the heat of anger, yet the two overlapped all the same—no doubt because both were trying to sever ties with Subaru once and for all.
 
-A prelude to rejecting Natsuki Subaru, whose very way of existing couldn’t coexist with theirs, and removing him from their world.
+A prelude to rejecting Natsuki Subaru, whose very way of existing couldn’t coexist with theirs, and removing him from the world.
 
-“What makes it nasty is that you don’t even realize it. You’re picking and choosing lives. Deciding freely who gets saved and who gets left to die. Anyone who sucks up to you and shows their belly, you dote on, while anyone who doesn’t, you don’t spare a thought for. Me, I never hesitate to suck up to someone or show my belly, but…”
+“What makes it nasty is that you don’t even realize it. You’re picking and choosing lives, pal. You decide freely who to save and who to let die. Anyone who sucks up to you and shows their belly, you dote on, while anyone who doesn’t, you don’t spare a thought for. Me, I never hesitate to suck up to someone or show my belly, but…”
 
-“Like hell I’m gonna associate with someone who decides whether other people live or die on a whim.”
+“Like hell I’m gonna associate with someone who’s that fickle about deciding who lives and who dies, all depending on who he likes.”
 
 Todd had claimed it was Subaru’s mindset and attitude that drove Todd to such violence.
 
-Of course, Subaru wasn’t about to swallow that whole and decide he was the one in the wrong. He’d done what he believed was right in his own way. If he flipped his palm that easily, he wouldn’t be able to face the comrades who’d believed in him and followed him this far.
+Of course, Subaru wasn’t about to swallow that whole and decide he was the one in the wrong. He’d done what he believed was right in his own way. If he changed his tune that easily, he wouldn’t be able to face the comrades who’d believed in him and followed him this far.
 
 Yet at the same time, there was an undeniable kernel of truth in it.
 
-—Being told that Subaru was choosing who lived and who died.
+—Being told that Subaru was choosing who to keep alive and who to let die.
 
 Through the Authority of Return by Death, Subaru had changed the fates of people dear to him.
 
-People whose only path had been to lose their lives, wound one another, steal what mattered most from each other, and drift further away from ever understanding one another—he had twisted those fates and kept living.
+People who would have had no choice but to lose their lives, no choice but to wound one another, no choice but to steal what mattered most from each other, no choice but to push the chance to understand one another further away—he had twisted those fates and kept living.
 
-Because of Subaru’s decisions and actions, the number of people around him who died or fell into misery had undeniably shrunk.
+Because of Subaru’s decisions and actions, surely fewer people around him had lost their lives or fallen into misery.
 
 Yet Natsuki Subaru hadn’t managed to save every single person either.
 
@@ -512,25 +512,25 @@ Yet he hadn’t saved all of his *enemies* either. How on earth had Subaru been 
 
 Todd had feared it came down to Subaru’s own personal likes and dislikes.
 
-“No, that is not it, Natsuki Subaru. What drives you is not even personal liking or disliking for others.”
+“No, that is not it, Natsuki Subaru. It does not even come down to whether you like or dislike someone.”
 
 “…Huh?”
 
-As Subaru dwelt once more on the unbridgeable gulf between himself and Todd, Abel shook his head, cutting into his thoughts.
+As Subaru dwelt again on the gulf he and Todd had never bridged, Abel shook his head, and his words cut that train of thought short.
 
 Holding his breath, Subaru raised his head as Abel spoke:
 
-“Had you decided whom to save and whom to abandon based on subjective preference for someone’s character, that at least would have been comprehensible. Yet you save even those you despise—just as you did with me.”
+“Had you decided whom to save and whom not to based on whether you liked their character, that at least would have been comprehensible. Yet you save even those you despise. I am one of them.”
 
 “That’s not…”
 
 True—he tried to insist, yet the words died in Subaru’s throat.
 
-Whether Subaru hated Abel enough to abandon him at the eleventh hour wasn’t something he could answer without asking himself deeply, yet it was a fact that he had reached out to people he despised.
+Whether Subaru hated Abel enough to abandon him at the eleventh hour wasn’t something he could answer without looking deep within himself, yet it was a fact that he had reached out to people he despised.
 
-He hadn’t reached him—still, Subaru had tried to reach out even to Todd.
+His hand hadn’t reached him. Even so, Subaru had tried to reach out, even to Todd.
 
-He hadn’t had to let go—torn as he was, Subaru had stayed alongside Louis right up to today.
+He hadn’t had to let go. Torn as he was, Subaru had stayed alongside Louis right up to today.
 
 When told he reached out even to those he despised, he couldn’t deny that he’d done the exact thing.
 
@@ -542,7 +542,7 @@ Raising his gaze slowly, he saw that Abel had returned the knife to the fruit ba
 
 Seeing Subaru startled by both the sudden shift in demeanor and the words themselves, he continued:
 
-“From here on, the Empire enters battle against the Great Disaster. Though a crucial piece of the board I sought to set has changed, there are still ways to proceed. You have no place in it.”
+“From here on, the Empire enters battle against the Great Disaster. The board differs in one crucial respect from the one I meant to set, but there are still moves to make. You are not needed for them.”
 
 “Wha…”
 
@@ -550,21 +550,21 @@ Seeing Subaru startled by both the sudden shift in demeanor and the words themse
 
 Those words were aimed less at Subaru than at himself.
 
-The emotional exchange with Subaru here, the emotionless exchange that followed—Abel moved to unilaterally shut the door on the whole thing.
+The emotional exchange with Subaru here, the exchange with emotion stripped away, the whole exchange with both taken together—Abel moved to end it all unilaterally.
 
 It went far beyond merely acting out of character.
 
 The name Chisha—which had come up both when his emotions flared and when they went dead—rang a bell for Subaru too.
 
-Judging from the way Abel spoke, Chisha had likely lost his life during the battle for the imperial capital, and asking why Subaru hadn’t saved him had surely been Abel’s true, raw feeling.
+Chisha had apparently lost his life in the battle for the imperial capital. From the way Abel had spoken, the question he really wanted to ask must have been why Subaru hadn’t saved him.
 
-Sealing a lid over that true feeling, Abel was trying to act as though it had never existed and simply walk away.
+Abel was trying to put a lid on what he really felt, act as if he’d never felt it, and move on.
 
-“Make your preparations to return home. I will see to all arrangements necessary for you to cross the border. Everything that follows is the Empire’s—my imperial—concern.”
+“Make your preparations to return home. I will see to all arrangements necessary for you to cross the border. Everything that follows is the Empire’s—my concern as Emperor.”
 
 Changing the way he referred to himself like that was the mark of his resolve—sealing away his conduct as Abel and choosing to press forward as Emperor Vincent Vollachia.
 
-And just how much that meant to him, or what crushing weight had been entrusted to him to force that decision, Subaru had no way of knowing.
+And Subaru couldn’t understand how much that meant to him, or how heavy the burden he’d been entrusted with must have been to bring him to that decision.
 
 Natsuki Subaru couldn’t understand Vincent Vollachia.
 
@@ -572,11 +572,11 @@ Vincent Vollachia couldn’t understand Natsuki Subaru either.
 
 And so this barren moment would end with nothing more than the two of them shedding blood—
 
-“You’re a monster. Way worse than that zombie.”
+“You’re a monster, pal. Way worse than that zombie.”
 
-Being judged incomprehensible, unbridgeable, doomed to part ways—having it decided unilaterally, assumed unilaterally, ended unilaterally.
+He’d been told he couldn’t be understood, that the gulf couldn’t be bridged, that a break was inevitable. They had judged it all on their own say-so, decided it all on their own say-so, ended it all on their own say-so.
 
-Hadn’t you regretted letting things end like that once already, you massive idiot?
+Hadn’t you regretted it when someone else ended things for you like that, you massive idiot?
 
 “Hey, Abel.”
 
@@ -584,10 +584,10 @@ Turning his back, the Emperor made it clear with his bearing that the conversati
 
 Without a trace of warmth in his eyes or expression, the Emperor turned around—
 
-“Understand this. I am Vincent Vollachia, and a man named Abel is—”
+“Understand this. I am Vincent Vollachia, and this so-called Abel is—”
 
 “—Shut up and grit your teeth.”
 
 Using the bounce of the bed’s springs, Subaru launched himself straight at that smug, composed face.
 
-Right across that cheek—that arrogant cheek spouting nothing but self-serving nonsense, unilaterally ending everything and telling him to hurry up and get out; that infuriating cheek keeping every last true feeling bottled up inside; that cheek that had pissed him off and made his blood boil until he couldn’t take it anymore, the cheek he’d wanted to smash for so, so long—Subaru drove his small, blood-smeared fist.
+Right into that cheek, into that high-and-mighty cheek that ended everything on its own say-so and spouted nothing but self-serving crap about how Subaru needed to hurry up and get out, into that infuriating cheek with all his real feelings and everything else bottled up behind it, into the cheek that made him so damn mad, made his blood boil till he couldn’t stand it, the one he’d wanted to hit for so, so long, slammed Subaru’s small, blood-soaked fist.
