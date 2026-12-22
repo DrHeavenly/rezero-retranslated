@@ -3,7 +3,9 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import type { SearchItem } from "@/lib/chapters";
-import { searchText, type TextHit } from "@/lib/fullTextSearch";
+import { CloseIcon, SearchIcon } from "@/components/icons";
+import { searchText, warmTextSearch, type TextHit } from "@/lib/fullTextSearch";
+import { useLastRead } from "@/lib/readingProgress";
 
 // The title index is a static file (app/search-index.json), fetched once on first open.
 let titleIndex: Promise<SearchItem[]> | null = null;
@@ -15,6 +17,17 @@ function loadTitleIndex(): Promise<SearchItem[]> {
       return [];
     });
   return titleIndex;
+}
+
+/** Fetches the chapter titles, all that opening the palette needs. */
+export function warmTitles() {
+  loadTitleIndex();
+}
+
+/** Fetches everything a search needs before the palette opens. */
+export function warm() {
+  warmTitles();
+  warmTextSearch();
 }
 
 type Option = { kind: "title"; item: SearchItem } | { kind: "text"; hit: TextHit };
@@ -64,6 +77,9 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   const listRef = useRef<HTMLDivElement>(null);
   const trimmed = query.trim();
   const typed = trimmed.length > 0;
+  // Where the reader is in the library, or -1 for a first visit.
+  const last = useLastRead();
+  const place = index.findIndex((item) => item.href === last?.href);
 
   useEffect(() => {
     let live = true;
@@ -72,15 +88,19 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
   }, []);
 
   const titles = useMemo(() => {
-    // Before anything is typed, offer the start of the library to browse.
-    if (!typed) return index.slice(0, 8);
+    // Before anything is typed, offer the chapters from the reader's place on,
+    // or the last eight when the place is nearer the end than that.
+    if (!typed) {
+      const from = Math.max(0, Math.min(place, index.length - 8));
+      return index.slice(from, from + 8);
+    }
     return index
       .map((item) => ({ item, score: scoreItem(item, query) }))
       .filter((r) => r.score > -1)
       .sort((a, b) => b.score - a.score)
       .slice(0, 6)
       .map((r) => r.item);
-  }, [index, query, typed]);
+  }, [index, query, typed, place]);
 
   // Full-text matches, for queries long enough to mean something.
   useEffect(() => {
@@ -122,7 +142,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
     <div className="palette-backdrop" onMouseDown={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="palette" role="dialog" aria-modal="true" aria-label="Search chapters">
         <div className="palette-field">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.2-4.2" /></svg>
+          <SearchIcon />
           <input
             ref={inputRef}
             type="search"
@@ -143,7 +163,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
                 e.preventDefault();
               }
             }}
-            placeholder="A title, a number like 7-3, or words from the text"
+            placeholder="Title, number (7-3), or words from the text"
             aria-label="Search chapters"
             role="combobox"
             aria-expanded={options.length > 0}
@@ -153,6 +173,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
             autoComplete="off"
             spellCheck={false}
           />
+          <button type="button" className="icon-btn" tabIndex={-1} aria-label="Close search" onClick={onClose}><CloseIcon /></button>
         </div>
         <div className="palette-list" ref={listRef}>
           {empty ? (
@@ -161,7 +182,7 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
             <div id="search-results" role="listbox" aria-label="Search results">
               {options.map((option, i) => (
                 <div key={`${option.kind}:${optionHref(option)}`} role="presentation">
-                  {i === 0 && option.kind === "title" && <p className="palette-group" role="presentation">{typed ? "Chapters" : "Start of the library"}</p>}
+                  {i === 0 && option.kind === "title" && <p className="palette-group" role="presentation">{typed ? "Chapters" : place > 0 ? "Near where you are" : "Start of the library"}</p>}
                   {i === titleCount && option.kind === "text" && <p className="palette-group" role="presentation">In the text</p>}
                   <button
                     type="button"
@@ -176,13 +197,12 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
                     {option.kind === "title" ? (
                       <>
                         <span className="opt-title">{option.item.title}</span>
-                        {option.item.titleJa ? <span className="opt-ja" lang="ja">{option.item.titleJa}</span> : <span />}
                         <span className="opt-context">{option.item.context}</span>
                       </>
                     ) : (
                       <>
                         <span className="opt-title">{option.hit.title}</span>
-                        <span className="opt-context-side">{option.hit.context}</span>
+                        <span className="opt-context">{option.hit.context}</span>
                         {/* Pagefind escapes the text; the only markup is <mark>. */}
                         <span className="opt-excerpt" dangerouslySetInnerHTML={{ __html: option.hit.excerpt }} />
                       </>
@@ -194,7 +214,6 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
             </div>
           )}
         </div>
-        <p className="palette-foot" aria-hidden="true">Arrow keys to move, <kbd>Enter</kbd> to open, <kbd>Esc</kbd> to close.</p>
       </div>
     </div>
   );

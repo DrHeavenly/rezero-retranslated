@@ -162,7 +162,7 @@ function sourceTitle(finalPath: string): string | undefined {
   try {
     const sourcePath = publicationSourcePath(finalPath);
     if (!sourcePath) return undefined;
-    const raw = fs.readFileSync(path.join(REPO_ROOT, sourcePath), "utf-8");
+    const raw = fs.readFileSync(path.join(/*turbopackIgnore: true*/ REPO_ROOT, sourcePath), "utf-8");
     const first = raw.split(/\r?\n/).find((line) => line.trim()) ?? "";
     return first.match(/『(.+)』/)?.[1];
   } catch {
@@ -204,6 +204,8 @@ function parseFile(filePath: string): ChapterEntry {
   }
   while (bodyLines.length && bodyLines[0].trim() === "") bodyLines.shift();
 
+  // Titles are shown as plain text, so emphasis marks come off ("The *Sparka*").
+  heading = heading.replace(/\*/g, "");
   const split = splitHeading(heading);
   const titleJa = sourceTitle(filePath);
   const title = unquoteTitle(split.title, titleJa);

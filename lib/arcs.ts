@@ -20,6 +20,7 @@ const ARC_NAMES: Record<number, string> = {
   10: "The Land of the Lion King", // 獅子王の国
 };
 
+// Drawn on the covers in a font cut to these characters: after a change, run tools/build_fonts.mjs.
 const ARC_NAMES_JA: Record<number, string> = {
   1: "怒涛の一日目",
   2: "激動の一週間",

@@ -7,7 +7,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="shell page">
+    <main className="measure page">
       <h1>About</h1>
       <p className="page-lede">Re:Zero Re:Translated is an independent English translation of Tappei Nagatsuki’s web novel. It is an unofficial fan project, unaffiliated with the author or publishers.</p>
     </main>

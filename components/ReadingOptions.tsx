@@ -2,32 +2,38 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import {
+  FACES,
   THEMES,
   THEME_COLOR,
   TEXT_ZOOM_MAX,
   TEXT_ZOOM_MIN,
   TEXT_ZOOM_STEP,
+  keepPlace,
   setDialogueAttribution,
+  setFace,
   setTextZoom,
   setTheme,
   useDialogueAttribution,
+  useFace,
   useTextZoom,
   useTheme,
 } from "@/lib/readingPrefs";
 
-/* Reading settings behind one small "Aa" button beside the breadcrumb, so the
-   prose starts on the first screen. All of them are presentation only. The
-   pre-paint script in the root layout applies the saved values before the
-   first frame; these effects keep <html> in step when they change. */
+/* Reading settings behind the "Aa" button in the header, so they are one tap away
+   from any line of a chapter. All of them are presentation only. The pre-paint
+   script in the root layout applies the saved values before the first frame;
+   these effects keep <html> in step when they change. */
 
-export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMap?: boolean }) {
+export default function ReadingOptions() {
   const id = useId();
   const attribution = useDialogueAttribution();
   const zoom = useTextZoom();
   const theme = useTheme();
+  const face = useFace();
   const [mounted, setMounted] = useState(false);
   const [open, setOpen] = useState(false);
   const root = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
 
   useEffect(() => setMounted(true), []);
 
@@ -40,10 +46,17 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
   }, [attribution]);
 
   useEffect(() => {
+    if (face === "sans") document.documentElement.dataset.face = face;
+    else delete document.documentElement.dataset.face;
+  }, [face]);
+
+  useEffect(() => {
     const html = document.documentElement;
-    if (theme === "dark") delete html.dataset.theme;
+    if (theme === "auto") delete html.dataset.theme;
     else html.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", THEME_COLOR[theme]);
+    document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((meta) => {
+      meta.content = THEME_COLOR[theme !== "auto" ? theme : meta.media.includes("dark") ? "dark" : "light"];
+    });
   }, [theme]);
 
   useEffect(() => {
@@ -54,7 +67,7 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
         setOpen(false);
-        root.current?.querySelector<HTMLButtonElement>(".aa-trigger")?.focus();
+        trigger.current?.focus();
       }
     };
     document.addEventListener("pointerdown", onPointer);
@@ -67,61 +80,43 @@ export default function ReadingOptions({ hasSpeakerMap = false }: { hasSpeakerMa
 
   return (
     <div className="aa" ref={root}>
-      <button type="button" className="aa-trigger" aria-expanded={open} aria-controls={`${id}-panel`} onClick={() => setOpen(!open)}>
-        <span aria-hidden="true">Aa</span>
+      <button ref={trigger} type="button" className="icon-btn" aria-expanded={open} aria-controls={`${id}-panel`} onClick={() => setOpen(!open)}>
+        <span className="aa-glyph" aria-hidden="true">Aa</span>
         <span className="sr-only">Reading settings</span>
       </button>
       <div id={`${id}-panel`} className="aa-panel" role="group" aria-label="Reading settings" hidden={!open}>
+        <div className="themes" role="group" aria-label="Theme">
+          {THEMES.map((option) => (
+            <button key={option.value} type="button" aria-pressed={mounted && theme === option.value} onClick={() => setTheme(option.value)}>
+              <span className={`theme-chip chip-${option.value}`} aria-hidden="true">Aa</span>
+              {option.label}
+            </button>
+          ))}
+        </div>
         <div className="aa-row">
           <span>Text size</span>
-          <span className="tool">
-            <Step direction={-1} label="Smaller text" disabled={!mounted || zoom <= TEXT_ZOOM_MIN} onPress={() => setTextZoom(zoom - TEXT_ZOOM_STEP)} />
-            <span aria-live="polite" className="tool-value">{mounted ? `${Math.round(zoom * 100)}%` : "100%"}</span>
-            <Step direction={1} label="Larger text" disabled={!mounted || zoom >= TEXT_ZOOM_MAX} onPress={() => setTextZoom(zoom + TEXT_ZOOM_STEP)} />
+          <span className="segments">
+            <button type="button" aria-label="Smaller text" disabled={!mounted || zoom <= TEXT_ZOOM_MIN} onClick={() => keepPlace(() => setTextZoom(zoom - TEXT_ZOOM_STEP))}>−</button>
+            <span aria-live="polite" className="size-value">{mounted ? `${Math.round(zoom * 100)}%` : "100%"}</span>
+            <button type="button" aria-label="Larger text" disabled={!mounted || zoom >= TEXT_ZOOM_MAX} onClick={() => keepPlace(() => setTextZoom(zoom + TEXT_ZOOM_STEP))}>+</button>
           </span>
         </div>
         <div className="aa-row">
-          <span id={`${id}-theme`}>Theme</span>
-          <span className="aa-segments" role="radiogroup" aria-labelledby={`${id}-theme`}>
-            {THEMES.map((option) => (
-              <button key={option.value} type="button" role="radio" aria-checked={mounted && theme === option.value} onClick={() => setTheme(option.value)}>
+          <span id={`${id}-face`}>Typeface</span>
+          <span className="segments" role="group" aria-labelledby={`${id}-face`}>
+            {FACES.map((option) => (
+              <button key={option.value} type="button" aria-pressed={mounted && face === option.value} style={{ fontFamily: `var(--font-${option.value})` }} onClick={() => keepPlace(() => setFace(option.value))}>
                 {option.label}
               </button>
             ))}
           </span>
         </div>
-        {hasSpeakerMap && (
-          <div className="aa-row">
-            <Switch label="Dialogue Attribution" enabled={attribution} disabled={!mounted} onToggle={() => setDialogueAttribution(!attribution)} />
-          </div>
-        )}
+        {/* Shown only in a chapter that has a speaker map (see ReaderChrome). */}
+        <button type="button" role="switch" className="aa-switch" aria-checked={mounted && attribution} disabled={!mounted} onClick={() => keepPlace(() => setDialogueAttribution(!attribution))}>
+          Dialogue Attribution
+          <span className="track" aria-hidden="true"><span className="thumb" /></span>
+        </button>
       </div>
     </div>
-  );
-}
-
-/* One step of the text size: goes dim rather than disappearing at either limit. */
-function Step({ direction, label, disabled, onPress }: { direction: -1 | 1; label: string; disabled: boolean; onPress: () => void }) {
-  return (
-    <button type="button" aria-label={label} disabled={disabled} onClick={onPress} className="tool-step">
-      <span aria-hidden="true">{direction === 1 ? "+" : "−"}</span>
-    </button>
-  );
-}
-
-function Switch({ label, enabled, disabled, onToggle }: { label: string; enabled: boolean; disabled: boolean; onToggle: () => void }) {
-  return (
-    <button
-      type="button"
-      role="switch"
-      aria-checked={enabled}
-      disabled={disabled}
-      onClick={onToggle}
-      className="tool-switch"
-      title="Shows who is speaking before each line of dialogue. The translation itself doesn't change."
-    >
-      <span>{label}</span>
-      <span aria-hidden="true" className="track"><span className="thumb" /></span>
-    </button>
   );
 }

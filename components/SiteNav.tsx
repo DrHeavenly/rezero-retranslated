@@ -1,25 +1,29 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import SearchPalette from "@/components/SearchPalette";
+import ReadingOptions from "@/components/ReadingOptions";
+import { SearchIcon } from "@/components/icons";
 
-const TABS = [
-  { href: "/", label: "Library" },
-  { href: "/if", label: "IF routes" },
-  { href: "/about", label: "About" },
-];
-
-function isActive(pathname: string, href: string) {
-  if (href === "/") return pathname === "/" || pathname.startsWith("/arc/");
-  return pathname === href || pathname.startsWith(`${href}/`);
-}
+// Loaded on the first sign of a search, so other pages don't carry it.
+const loadPalette = () => import("@/components/SearchPalette");
+const SearchPalette = dynamic(loadPalette, { ssr: false });
+const warmSearch = () => { loadPalette().then((palette) => palette.warm()); };
 
 /** `showIf` is false while no IF route is published, so the nav doesn't lead to an empty page. */
 export default function SiteNav({ showIf }: { showIf: boolean }) {
   const pathname = usePathname();
   const [searchOpen, setSearchOpen] = useState(false);
+
+  // Once the page has settled, fetch the palette and its titles, so the keyboard
+  // shortcuts, which give no warning, open it at once too.
+  useEffect(() => {
+    if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    const timer = setTimeout(() => { loadPalette().then((palette) => palette.warmTitles(), () => {}); }, 2500);
+    return () => clearTimeout(timer);
+  }, []);
 
   // "/" and ⌘K/Ctrl-K open search from anywhere, so a reader deep in a chapter
   // can look one up without reaching for the mouse.
@@ -38,35 +42,25 @@ export default function SiteNav({ showIf }: { showIf: boolean }) {
     return () => document.removeEventListener("keydown", onKeyDown);
   }, []);
 
-  const tabs = showIf ? TABS : TABS.filter((tab) => tab.href !== "/if");
-  const links = tabs.map(({ href, label }) => (
-    <Link key={href} href={href} className="nav-link" aria-current={isActive(pathname, href) ? "page" : undefined}>{label}</Link>
-  ));
+  const current = (href: string) => (pathname === href || pathname.startsWith(`${href}/`) ? "page" : undefined);
 
   return (
-    <>
     <header className="site-header">
       <div className="shell header-inner">
-        <Link href="/" className="wordmark" aria-label="Re:Zero Re:Translated, home">
-          {/* 訳: "translation", in a single manuscript square. */}
-          <span className="wordmark-seal" lang="ja" aria-hidden="true">訳</span>
-          <span className="wordmark-name">Re:Zero <span>Re:Translated</span></span>
-        </Link>
-        <nav className="site-nav" aria-label="Main">{links}</nav>
-        <div className="header-actions">
-          <button type="button" className="search-trigger" onClick={() => setSearchOpen(true)} aria-label="Search chapters" aria-haspopup="dialog">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.2-4.2" /></svg>
-            <span className="search-text">Search</span>
-            <kbd aria-hidden="true">/</kbd>
-          </button>
-        </div>
+        <Link href="/" className="wordmark" aria-label="Re:Zero Re:Translated, home">Re:Zero <span>Re:Translated</span></Link>
+        {/* Filled by ReaderChrome once a chapter's prose begins. */}
+        <div id="header-place" className="header-place" />
+        <nav aria-label="Main">
+          {showIf && <Link href="/if" className="nav-link" aria-current={current("/if")}>IF routes</Link>}
+          <Link href="/about" className="nav-link nav-about" aria-current={current("/about")}>About</Link>
+        </nav>
+        <button type="button" className="icon-btn" onPointerEnter={warmSearch} onTouchStart={warmSearch} onFocus={warmSearch} onClick={() => setSearchOpen(true)} aria-label="Search chapters" aria-haspopup="dialog" title="Search (press /)">
+          <SearchIcon />
+        </button>
+        <ReadingOptions />
       </div>
-      <span className="read-progress" aria-hidden="true" />
+      <span className="read-progress" aria-hidden="true"><span /></span>
       {searchOpen && <SearchPalette onClose={() => setSearchOpen(false)} />}
     </header>
-    {/* Below the header rather than inside it, so on phones it scrolls away
-        instead of holding a second row of the screen while reading. */}
-    <nav className="mobile-nav" aria-label="Main">{links}</nav>
-    </>
   );
 }

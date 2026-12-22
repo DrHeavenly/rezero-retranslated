@@ -34,7 +34,16 @@ export default function ReadingPositionRecorder(entry: LastRead) {
       if (paused || window.location.pathname !== href || !prose.getClientRects().length || reader.hasAttribute("data-resuming") || document.visibilityState !== "visible") return;
       const line = readingLine();
       if (prose.getBoundingClientRect().top > line) return;
-      const paragraph = paragraphs.find((p) => p.getBoundingClientRect().bottom > line) ?? paragraphs.at(-1);
+      // The first paragraph ending below the line. They run down the page in order,
+      // so halve the search rather than measure every one on each scrolled frame.
+      let low = 0;
+      let high = paragraphs.length - 1;
+      while (low < high) {
+        const middle = (low + high) >> 1;
+        if (paragraphs[middle].getBoundingClientRect().bottom > line) high = middle;
+        else low = middle + 1;
+      }
+      const paragraph = paragraphs[low];
       if (!paragraph?.getClientRects().length) return;
       const rect = paragraph.getBoundingClientRect();
       pending = { paragraph: paragraph.id, offset: Math.max(0, Math.min(1, (line - rect.top) / Math.max(1, rect.height))) };

@@ -1,26 +1,30 @@
-import Link from "next/link";
 import type { ChapterEntry } from "@/lib/chapters";
 import { formatMinutes } from "@/lib/readingStats";
-import { ReadMark, TocJump } from "@/components/ReadingProgress";
+import IntentLink from "@/components/IntentLink";
+import { ReadMark } from "@/components/ReadingProgress";
+
+export const tocAnchor = (entry: ChapterEntry) => `toc-${entry.slug}`;
 
 function chapterNumber(entry: ChapterEntry): string {
   const suffix = entry.slug.match(/\d+([a-z])$/i)?.[1].toUpperCase() ?? "";
   return `${entry.number}${suffix}`;
 }
 
-function ChapterRow({ entry }: { entry: ChapterEntry }) {
+/** The first row of each ten (1, 11, 21, …), where the list takes a breath. */
+export function tenths(entries: ChapterEntry[]): ChapterEntry[] {
+  return entries.filter((entry) => entry.kind === "chapter" && entry.number % 10 === 1 && !/b$/i.test(entry.slug));
+}
+
+function ChapterRow({ entry, tenth }: { entry: ChapterEntry; tenth: boolean }) {
   const href = `/arc/${entry.arcSlug}/${entry.slug}`;
   const interlude = entry.kind === "interlude";
   return (
-    <li id={`toc-${entry.slug}`}>
-      <Link className="toc-row" href={href}>
+    <li id={tocAnchor(entry)} data-tenth={tenth ? "" : undefined}>
+      <IntentLink className="toc-row" href={href}>
         <span className="toc-num">{interlude ? "" : chapterNumber(entry)}</span>
-        <span className="toc-titles">
-          <span className="toc-title">{interlude ? `${entry.kindLabel}: ` : ""}{entry.title}</span>
-          {entry.titleJa && <span className="toc-ja" lang="ja">{entry.titleJa}</span>}
-        </span>
+        <span className="toc-title">{interlude ? `${entry.kindLabel}: ` : ""}{entry.title}</span>
         <span className="toc-side"><ReadMark href={href} /><span>{formatMinutes(entry.wordCount)}</span></span>
-      </Link>
+      </IntentLink>
     </li>
   );
 }
@@ -34,28 +38,22 @@ export default function ChapterToc({ entries }: { entries: ChapterEntry[] }) {
     if (previous?.isB === isB) previous.entries.push(entry);
     else groups.push({ isB, entries: [entry] });
   }
+  const starts = new Set(tenths(entries));
+  const rows = (list: ChapterEntry[]) => list.map((entry) => <ChapterRow key={entry.slug} entry={entry} tenth={starts.has(entry)} />);
 
-  const rows = entries.map((entry) => ({ href: `/arc/${entry.arcSlug}/${entry.slug}`, anchor: `toc-${entry.slug}`, label: `${entry.kindLabel}: ${entry.title}` }));
   return (
-    <>
-    <TocJump rows={rows} />
     <ol className="toc">
       {groups.map((group) => {
         const first = group.entries[0];
-        if (!group.isB) return group.entries.map((entry) => <ChapterRow key={entry.slug} entry={entry} />);
+        if (!group.isB) return rows(group.entries);
         const labelId = `b-chapters-${first.arcSlug}-${first.slug}`;
         return (
           <li key={first.slug} className="toc-branch">
-            <div className="toc-branch-head">
-              <h3 id={labelId}>B chapters</h3>
-            </div>
-            <ol aria-labelledby={labelId}>
-              {group.entries.map((entry) => <ChapterRow key={entry.slug} entry={entry} />)}
-            </ol>
+            <h3 id={labelId}>B chapters</h3>
+            <ol aria-labelledby={labelId}>{rows(group.entries)}</ol>
           </li>
         );
       })}
     </ol>
-    </>
   );
 }

@@ -58,13 +58,22 @@ export function clampTextZoom(value: number) {
 // Stored under the original Dialogue Assist key, so the reader's choice carries over.
 const dialogueAttribution = createPreference("rezero-dialogue-assist", (raw) => raw === "true", false);
 
-export type Theme = "dark" | "light" | "sepia";
+export type Theme = "auto" | "light" | "sepia" | "dark";
 export const THEMES: { value: Theme; label: string }[] = [
-  { value: "dark", label: "Dark" },
+  { value: "auto", label: "Auto" },
   { value: "light", label: "Light" },
   { value: "sepia", label: "Sepia" },
+  { value: "dark", label: "Dark" },
 ];
-const theme = createPreference<Theme>("rezero-theme", (raw) => (raw === "light" || raw === "sepia" ? raw : "dark"), "dark");
+const theme = createPreference<Theme>("rezero-theme", (raw) => (raw === "light" || raw === "sepia" || raw === "dark" ? raw : "auto"), "auto");
+
+export type Face = "serif" | "sans";
+export const FACES: { value: Face; label: string }[] = [
+  { value: "serif", label: "Serif" },
+  { value: "sans", label: "Sans" },
+];
+const face = createPreference<Face>("rezero-face", (raw) => (raw === "sans" ? "sans" : "serif"), "serif");
+
 const textZoom = createPreference(
   "rezero-text-zoom",
   (raw) => (raw === null ? 1 : clampTextZoom(Number.parseFloat(raw))),
@@ -77,8 +86,37 @@ export const setDialogueAttribution = dialogueAttribution.setValue;
 export const useTheme = theme.useValue;
 export const setTheme = theme.setValue;
 
+export const useFace = face.useValue;
+export const setFace = face.setValue;
+
 /** Browser chrome colour for each theme; keep in step with --paper in globals.css. */
-export const THEME_COLOR: Record<Theme, string> = { dark: "#141826", light: "#f6f4ee", sepia: "#f1e7d3" };
+export const THEME_COLOR: Record<Exclude<Theme, "auto">, string> = { light: "#f8f8fb", sepia: "#f4ecdb", dark: "#1d1c25" };
 
 export const useTextZoom = textZoom.useValue;
 export const setTextZoom = (value: number) => textZoom.setValue(clampTextZoom(value));
+
+/**
+ * Runs a change that reflows the chapter and puts the reader back on the same
+ * line of the same paragraph, again once any newly needed font has loaded.
+ */
+export function keepPlace(change: () => void) {
+  const line = (document.querySelector(".site-header")?.getBoundingClientRect().bottom ?? 0) + 24;
+  const paragraph = Array.from(document.querySelectorAll<HTMLElement>(".prose-body p[id]")).find((p) => p.getBoundingClientRect().bottom > line);
+  const before = paragraph?.getBoundingClientRect();
+  change();
+  // Above the prose there is no place to keep.
+  if (!paragraph || !before || before.top > line + window.innerHeight / 2) return;
+  const offset = (line - before.top) / Math.max(1, before.height);
+  let expected: number | undefined;
+  const settle = () => {
+    // The reader has scrolled since: leave them where they are.
+    if (expected !== undefined && Math.abs(window.scrollY - expected) > 80) return;
+    const rect = paragraph.getBoundingClientRect();
+    window.scrollTo({ top: window.scrollY + rect.top + offset * rect.height - line, behavior: "instant" });
+    expected = window.scrollY;
+  };
+  requestAnimationFrame(() => {
+    settle();
+    document.fonts?.ready.then(() => requestAnimationFrame(settle));
+  });
+}

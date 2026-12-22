@@ -1,6 +1,8 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef, type CSSProperties } from "react";
+import Link from "next/link";
+import { CheckIcon } from "@/components/icons";
 import { recordVisit, setCompleted, useLastRead, useReadSet, useReadingPosition, type LastRead } from "@/lib/readingProgress";
 
 /** Records the open chapter as the reader's place. Renders nothing. */
@@ -12,18 +14,20 @@ export function VisitRecorder(props: LastRead) {
   return null;
 }
 
-/** "Read" beside a chapter the reader has finished. */
+/** Beside a chapter: a check once it is finished, or a note that the reader is on it. */
 export function ReadMark({ href }: { href: string }) {
   const read = useReadSet();
-  if (!read.has(href)) return null;
-  return <span className="read-mark">Read</span>;
+  const last = useLastRead();
+  if (read.has(href)) return <span className="is-read"><CheckIcon /><span className="sr-only">Read</span></span>;
+  if (last?.href === href) return <span className="is-here">Reading</span>;
+  return null;
 }
 
 /** Reaching the end after scrolling completes a chapter; opening it never does. */
 export function ChapterCompletion({ href }: { href: string }) {
   const read = useReadSet();
   const completed = read.has(href);
-  const end = useRef<HTMLDivElement>(null);
+  const end = useRef<HTMLButtonElement>(null);
   const handled = useRef(false);
 
   useLayoutEffect(() => {
@@ -53,46 +57,68 @@ export function ChapterCompletion({ href }: { href: string }) {
   }, [href]);
 
   return (
-    <div ref={end} className="chapter-completion">
-      <button type="button" aria-pressed={completed} onClick={() => {
-        // An explicit choice lasts for this visit, even while still at the end.
-        handled.current = true;
-        setCompleted(href, !completed);
-      }}>
-        {completed ? "Read · Mark unread" : "Mark as read"}
-      </button>
-    </div>
+    <button ref={end} type="button" className="after-link" aria-pressed={completed} onClick={() => {
+      // An explicit choice lasts for this visit, even while still at the end.
+      handled.current = true;
+      setCompleted(href, !completed);
+    }}>
+      {completed ? <><CheckIcon />Marked as read</> : "Mark as read"}
+    </button>
   );
 }
 
-/** "Pick up where you left off", shown only once there is somewhere to return to. */
-export function ContinueLink() {
-  const last = useLastRead();
-  const position = useReadingPosition(last?.href);
-  if (!last) return null;
+function ContinueButton({ href, action, detail }: { href: string; action: string; detail: string }) {
+  const position = useReadingPosition(href);
+  // Next loads the chapter ahead of time; #resume asks it to restore the place.
   return (
-    <a href={`${last.href}${position ? "#resume" : ""}`} className="continue">
-      <span>Pick up where you left off</span>
-      <strong>{last.context}, {last.kindLabel}: {last.title}</strong>
-    </a>
+    <Link href={`${href}${position ? "#resume" : ""}`} className="continue">
+      <strong>{action}</strong>
+      <span>{detail}</span>
+    </Link>
   );
 }
+
+/** The homepage's one action: start the library, or pick up where the reader left off. */
+export function StartOrContinue({ href, label }: { href: string; label: string }) {
+  const last = useLastRead();
+  if (!last) return <Link className="btn start-first" href={href}>{label}</Link>;
+  return <ContinueButton href={last.href} action="Continue reading" detail={`${last.context}, ${last.kindLabel}: ${last.title}`} />;
+}
+
+export interface ArcRow { href: string; kindLabel: string; title: string }
 
 /**
- * Above an arc's chapter list: the chapter the reader is on, linked to its row.
- * That is the last chapter they opened if it is in this arc, or else the
- * furthest one in this arc they have finished. Nothing shows for a new reader.
+ * An arc's one action. The reader's place is the last chapter they opened, if it
+ * is in this arc, or else the furthest one here they have finished; once that
+ * chapter is read, the action moves on to the next.
  */
-export function TocJump({ rows }: { rows: { href: string; anchor: string; label: string }[] }) {
+export function ArcAction({ rows }: { rows: ArcRow[] }) {
   const last = useLastRead();
   const read = useReadSet();
-  const current = rows.find((row) => row.href === last?.href);
-  const furthest = current ? undefined : rows.findLast((row) => read.has(row.href));
-  const row = current ?? furthest;
-  if (!row) return null;
+  let at = rows.findIndex((row) => row.href === last?.href);
+  if (at < 0) at = rows.findLastIndex((row) => read.has(row.href));
+  if (at >= 0 && read.has(rows[at].href)) at = at + 1;
+  if (at < 0 || at >= rows.length) return <Link className="btn" href={rows[0].href}>Start with {rows[0].kindLabel}</Link>;
+  return <ContinueButton href={rows[at].href} action={`Continue with ${rows[at].kindLabel}`} detail={rows[at].title} />;
+}
+
+/** How much of an arc the reader has finished. Nothing shows until they have started. */
+export function ArcMeter({ hrefs }: { hrefs: string[] }) {
+  const read = useReadSet();
+  const done = hrefs.filter((href) => read.has(href)).length;
+  if (!done) return null;
   return (
-    <p className="toc-jump">
-      {current ? "Last read" : "Furthest read"}: <a href={`#${row.anchor}`}>{row.label}</a>
+    <p className="arc-read">
+      {done === hrefs.length ? "All chapters read" : `${done} of ${hrefs.length} read`}
+      <span className="meter" style={{ "--done": done / hrefs.length } as CSSProperties} />
     </p>
   );
+}
+
+/** The same count, in running text on the homepage. */
+export function ArcReadCount({ hrefs }: { hrefs: string[] }) {
+  const read = useReadSet();
+  const done = hrefs.filter((href) => read.has(href)).length;
+  if (!done) return null;
+  return <span className="volume-facts"><span className="is-read">{done === hrefs.length ? "All read" : `${done} read`}</span></span>;
 }

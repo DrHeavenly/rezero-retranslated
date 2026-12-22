@@ -21,7 +21,7 @@ export default function IfPage() {
   return (
     <main className="shell page">
       <h1>IF routes</h1>
-      <p className="page-lede">Side stories where one choice goes the other way and the story never comes back. They’re listed in the order they split from the main story.</p>
+      <p className="page-lede" style={{ maxWidth: "34em" }}>Side stories where one choice goes the other way and the story never comes back. They’re listed in the order they split from the main story.</p>
       <ol className="route-list">
         {stories.map((s) => (
           <li key={s.story}>

@@ -12,7 +12,7 @@ export default function Footer() {
             <li><Link href="/">Library</Link></li>
             {getIfStories().length > 0 && <li><Link href="/if">IF routes</Link></li>}
             <li><Link href="/about">About</Link></li>
-            <li><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">The Japanese original<span className="sr-only"> (opens in a new tab)</span></a></li>
+            <li><a href={SOURCE_WORK_URL} target="_blank" rel="noopener noreferrer">Japanese original<span className="sr-only"> (opens in a new tab)</span></a></li>
           </ul>
         </nav>
       </div>

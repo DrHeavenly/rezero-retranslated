@@ -1,23 +1,35 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { BackIcon } from "@/components/icons";
 
 /**
- * Reader-only behaviour for the site header: it slides away while the reader
- * scrolls down through the prose and comes back on any scroll up, and while it
- * is back it carries a hairline of how far through the chapter they are. Both
- * are driven by attributes on <html> (see `.site-header` in globals.css).
+ * Reader-only behaviour for the site header. Once the prose begins, the header
+ * names the chapter, links back to its place in the list and says how long is
+ * left; it slides away while the reader scrolls down and comes back on any
+ * scroll up. Driven by attributes on <html> (see `.site-header` in globals.css).
  */
-export default function ReaderChrome() {
+export default function ReaderChrome({ title, backHref, backLabel, minutes, hasSpeakers, nextHref }: { title: string; backHref: string; backLabel: string; minutes: number; hasSpeakers: boolean; nextHref?: string }) {
+  const router = useRouter();
   const marker = useRef<HTMLSpanElement>(null);
+  const [slot, setSlot] = useState<HTMLElement | null>(null);
+  const [left, setLeft] = useState(minutes);
+
   useEffect(() => {
     const html = document.documentElement;
     const header = document.querySelector<HTMLElement>(".site-header");
     // Next can keep an inactive page's DOM around, so find this page's prose from here.
     const prose = marker.current?.closest(".reader")?.querySelector<HTMLElement>(".prose-body");
     if (!header || !prose) return;
+    setSlot(document.getElementById("header-place"));
+    html.toggleAttribute("data-has-speakers", hasSpeakers);
+    const bar = header.querySelector<HTMLElement>(".read-progress > span");
     let lastY = window.scrollY;
     let frame = 0;
+    let nextLoaded = false;
 
     const update = () => {
       const y = window.scrollY;
@@ -25,12 +37,20 @@ export default function ReaderChrome() {
       lastY = y;
       const proseTop = prose.getBoundingClientRect().top + y;
       const past = y > proseTop - header.offsetHeight;
-      if (!past || header.contains(document.activeElement)) html.removeAttribute("data-header-hidden");
+      const held = header.contains(document.activeElement) || header.querySelector('[aria-expanded="true"]') !== null;
+      if (!past || held) html.removeAttribute("data-header-hidden");
       else if (dy > 2) html.setAttribute("data-header-hidden", "");
       else if (dy < -2) html.removeAttribute("data-header-hidden");
       html.toggleAttribute("data-reading", past);
       const span = Math.max(1, prose.offsetHeight - window.innerHeight);
-      html.style.setProperty("--read-progress", String(Math.min(1, Math.max(0, (y - proseTop + header.offsetHeight) / span))));
+      const progress = Math.min(1, Math.max(0, (y - proseTop + header.offsetHeight) / span));
+      if (bar) bar.style.transform = `scaleX(${progress})`;
+      // Halfway in, the reader will likely want the next chapter: have it ready.
+      if (nextHref && !nextLoaded && progress > 0.5) {
+        nextLoaded = true;
+        router.prefetch(nextHref);
+      }
+      setLeft(Math.ceil(minutes * (1 - progress)));
     };
     const onScroll = () => {
       cancelAnimationFrame(frame);
@@ -47,8 +67,21 @@ export default function ReaderChrome() {
       header.removeEventListener("focusin", onFocus);
       html.removeAttribute("data-header-hidden");
       html.removeAttribute("data-reading");
-      html.style.removeProperty("--read-progress");
+      html.removeAttribute("data-has-speakers");
     };
-  }, []);
-  return <span ref={marker} hidden />;
+  }, [minutes, hasSpeakers, nextHref, router]);
+
+  return (
+    <>
+      <span ref={marker} hidden />
+      {slot && createPortal(
+        <>
+          <Link className="place-back" href={backHref}><BackIcon />{backLabel}</Link>
+          <span className="place-title">{title}</span>
+          <span className="place-left">{left > 0 ? `${left} min left` : "Finished"}</span>
+        </>,
+        slot,
+      )}
+    </>
+  );
 }

@@ -41,6 +41,11 @@ function load(): Promise<Pagefind | null> {
   return pagefind;
 }
 
+/** Loads the engine ahead of the first query. */
+export function warmTextSearch() {
+  void load();
+}
+
 /** Up to `limit` chapters whose text matches, each linked to its best-matching paragraph. */
 export async function searchText(query: string, limit = 8): Promise<TextHit[]> {
   const engine = await load();

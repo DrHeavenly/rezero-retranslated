@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { CloseIcon } from "@/components/icons";
 import type { LastRead } from "@/lib/readingProgress";
 import { SITE_ORIGIN } from "@/lib/site";
 
@@ -77,13 +78,13 @@ export default function PassageReport({ href, title, kindLabel, context }: LastR
 
   return (
     <>
-      <button ref={trigger} type="button" className="passage-report-link" aria-haspopup="dialog" onPointerDown={(event) => event.preventDefault()} onClick={openReport}>Report a passage</button>
+      <button ref={trigger} type="button" className="after-link" aria-haspopup="dialog" onPointerDown={(event) => event.preventDefault()} onClick={openReport}>Report a passage</button>
       {selection && <button type="button" className="passage-report-selection" aria-haspopup="dialog" onPointerDown={(event) => event.preventDefault()} onClick={openReport}>Report passage</button>}
       <dialog ref={dialog} className="passage-dialog" aria-labelledby={`${id}-title`} onClick={(event) => { if (event.target === dialog.current) dialog.current.close(); }}>
         <form onSubmit={copyReport}>
           <div className="passage-dialog-head">
             <h2 id={`${id}-title`}>Report a passage</h2>
-            <button type="button" className="icon-btn" aria-label="Close report" onClick={() => dialog.current?.close()}>×</button>
+            <button type="button" className="icon-btn" aria-label="Close report" onClick={() => dialog.current?.close()}><CloseIcon /></button>
           </div>
           <div className="report-field">
             <label htmlFor={`${id}-passage`}>Passage</label>
@@ -94,7 +95,7 @@ export default function PassageReport({ href, title, kindLabel, context }: LastR
             <textarea id={`${id}-note`} value={note} onChange={(event) => { setNote(event.target.value); setStatus("idle"); }} />
           </div>
           <div className="passage-dialog-actions">
-            <button type="submit" className="btn btn-ink" disabled={status === "copying"}>{status === "copying" ? "Copying…" : "Copy report"}</button>
+            <button type="submit" className="btn" disabled={status === "copying"}>{status === "copying" ? "Copying…" : "Copy report"}</button>
             <span role="status">{status === "copied" ? "Copied" : status === "manual" ? "Copy the report below." : ""}</span>
           </div>
           {status === "manual" && <textarea ref={output} className="passage-report-output" aria-label="Report to copy" readOnly value={report} />}

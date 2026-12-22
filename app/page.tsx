@@ -1,12 +1,10 @@
 import Link from "next/link";
+import type { CSSProperties } from "react";
 import { getArcs } from "@/lib/chapters";
-import Genko from "@/components/Genko";
-import { ContinueLink } from "@/components/ReadingProgress";
+import ArcCover from "@/components/ArcCover";
+import { ArcReadCount, StartOrContinue } from "@/components/ReadingProgress";
 import { formatAbout } from "@/lib/readingStats";
-import { arcProgress, libraryStatus } from "@/lib/libraryStatus";
-
-const NUMBER_WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"];
-const say = (n: number) => NUMBER_WORDS[n] ?? String(n);
+import { libraryStatus } from "@/lib/libraryStatus";
 
 export default function LibraryPage() {
   const arcs = getArcs();
@@ -15,49 +13,31 @@ export default function LibraryPage() {
   return (
     <main>
       <section className="shell hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Re:Zero<span className="hero-subtitle">Starting Life in Another World</span></h1>
         <div>
-          <h1 id="hero-title">Re:Zero<span className="hero-subtitle">Starting Life in Another World</span></h1>
-          <p className="hero-lede">Tappei Nagatsuki’s web novel in a new English translation. Every chapter is translated from the Japanese and checked against it again before it goes up here.</p>
-          <div className="hero-actions">
-            {first && <Link className="btn btn-ink" href={`/arc/${first.arcSlug}/${first.slug}`}>Start with Arc {first.arc}</Link>}
-            <ContinueLink />
-          </div>
+          <p className="hero-lede">Tappei Nagatsuki’s web novel in a new English translation, made from the Japanese and checked against it. {libraryStatus(arcs).replace(/(Arcs?|Chapter) (?=\d)/g, "$1\u00a0")}</p>
+          {first && <div className="hero-action"><StartOrContinue href={`/arc/${first.arcSlug}/${first.slug}`} label={`Start with Arc ${first.arc}`} /></div>}
         </div>
-        {/* The title as it runs on Syosetu, on manuscript paper. */}
-        <Genko className="hero-genko" text="Re:ゼロから始める異世界生活" rows={7} cell={84} ink label="Re:ゼロから始める異世界生活, the novel's Japanese title" />
       </section>
 
-      <div className="shell">
-        <p className="so-far">{libraryStatus(arcs)}</p>
-      </div>
-
-      <section className="shell arcs" aria-labelledby="arcs-title">
-        <h2 id="arcs-title">The arcs</h2>
-
-        <ul className="arc-list">
-          {arcs.map((arc) => {
-            const arcWords = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
-            return (
-              <li key={arc.arc}>
-                <Link href={`/arc/${arc.arcSlug}`} id={`arc-${arc.arc}`} className={`arc-block${arc.chapterCount === 0 ? " arc-pending" : ""}`} data-arc={arc.arc} aria-labelledby={`arc-${arc.arc}-title`} aria-describedby={`arc-${arc.arc}-meta`}>
-                  {arc.nameJa && <Genko text={arc.nameJa} rows={7} cell={24} />}
-                  <div className="arc-head">
-                    <h3 id={`arc-${arc.arc}-title`}>
-                      <span className="arc-num">Arc {arc.arc}</span>
-                      {arc.name ?? arc.title}
-                    </h3>
-                    <p id={`arc-${arc.arc}-meta`}>
-                      {arc.chapterCount === 0
-                        ? "Not translated yet."
-                        : <>{arcProgress(arc, say(arc.chapterCount).replace(/^./, (c) => c.toUpperCase()))}, {formatAbout(arcWords)}</>}
-                    </p>
-                  </div>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+      <ul className="shell shelf" aria-label="Arcs">
+        {arcs.map((arc, i) => {
+          const words = arc.entries.reduce((sum, e) => sum + e.wordCount, 0);
+          return (
+            <li key={arc.arc} style={{ "--i": i } as CSSProperties}>
+              <Link href={`/arc/${arc.arcSlug}`} className="volume">
+                <ArcCover arc={arc.arc} nameJa={arc.nameJa} />
+                <span className="volume-text">
+                  <span className="volume-num">Arc {arc.arc}</span>
+                  <h2>{arc.name ?? arc.title}</h2>
+                  <span className="volume-facts">{arc.chapterCount === 0 ? "Not translated yet" : `${arc.chapterCount} chapters, ${formatAbout(words)}`}</span>
+                  <ArcReadCount hrefs={arc.entries.map((e) => `/arc/${e.arcSlug}/${e.slug}`)} />
+                </span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
     </main>
   );
 }

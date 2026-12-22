@@ -7,11 +7,10 @@
  * the point is that Arc 4 and Arc 6 are *distinguishable*, not that the library
  * turns into a rainbow.
  *
- * These values reach the artwork and stop there: `ArcSigil`, `IfSigil`, and the
- * banner a sigil sits on. Nothing structural reads them. The site's own surface
- * is achromatic (see the palette note in `app/globals.css`), which is what lets
- * ten arc colours exist without the chrome changing hue as you move between
- * them — the colour is on the object you look at, not on the page you read.
+ * These values reach the artwork and stop there: covers, sigils, and the panel
+ * that leads to the next chapter. The site's own surface stays quiet (see
+ * `app/globals.css`), so the colour is on the object you look at, not on the
+ * page you read.
  *
  * Every value is graded for the slate ground rather than the near-black one it
  * used to sit on: lifted in lightness, chroma left where it was, so the sigils
@@ -66,16 +65,16 @@ export function ifAccent(story: string): string {
 }
 
 /**
- * The deep ground each arc's title page is set on. Dark enough that the arc's
- * own pale colour reads on it as text, in either theme.
+ * Each arc's cover cloth, the ink its title is set in, and the colour of the
+ * body in its sky (components/ArcCover.tsx). `on` reads on `ground` as text.
  */
-const ARC_GROUNDS: Record<number, { ground: string; on: string }> = {
-  7: { ground: "#1d3326", on: "#d3e6d7" }, // the jungle at night
-  8: { ground: "#3b1618", on: "#f2d9c4" }, // imperial crimson
-  9: { ground: "#121b3a", on: "#d8e1ff" }, // the sky the nameless star sits in
-  10: { ground: "#33250f", on: "#f3e0b8" }, // lion gold, darkened to bronze
+const ARC_GROUNDS: Record<number, { ground: string; on: string; body: string }> = {
+  7: { ground: "#23402f", on: "#eef3e4", body: "#d5dfb4" }, // the jungle at night
+  8: { ground: "#7b2226", on: "#fbeadc", body: "#d45f3e" }, // imperial crimson
+  9: { ground: "#232f5c", on: "#e8ecff", body: "#ffffff" }, // the sky the nameless star sits in
+  10: { ground: "#d3a34c", on: "#33220a", body: "#fbeec4" }, // lion gold
 };
 
-export function arcGround(arc: number): { ground: string; on: string } {
-  return ARC_GROUNDS[arc] ?? { ground: "#24203a", on: "#e4ddff" };
+export function arcGround(arc: number): { ground: string; on: string; body: string } {
+  return ARC_GROUNDS[arc] ?? { ground: "#453c66", on: "#efeaff", body: "#c9bdf0" };
 }

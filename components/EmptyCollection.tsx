@@ -1,8 +1,8 @@
 import Link from "next/link";
-import Genko from "@/components/Genko";
+import { coverFont } from "@/components/ArcCover";
 
-/* An empty page says what belongs here and where to go instead. The square of
-   manuscript paper beside it carries one plain word for the page in Japanese. */
+/* An empty page says what belongs here and where to go instead, beside one plain
+   word for the page in Japanese. */
 const MARKS: Record<string, string> = {
   if: "もしも", // "what if"
   missing: "白紙", // "a blank page"
@@ -11,13 +11,11 @@ const MARKS: Record<string, string> = {
 export default function EmptyCollection({ mark, title, description }: { mark: keyof typeof MARKS; title: string; description: string }) {
   return (
     <main className="shell empty">
-      <Genko text={MARKS[mark]} cell={64} />
+      <span className={`empty-mark ${coverFont.className}`} lang="ja" aria-hidden="true">{MARKS[mark]}</span>
       <section>
         <h1>{title}</h1>
         <p>{description}</p>
-        <div className="hero-actions">
-          <Link href="/" className="btn btn-ink">Go to the library</Link>
-        </div>
+        <Link href="/" className="btn">Go to the library</Link>
       </section>
     </main>
   );
