@@ -1,12 +1,7 @@
 /**
- * Length figures shown at the top of a reading page.
- *
- * These replace the old scroll-progress bar: the useful thing it conveyed was
- * "how long is this?", and a reader is better served knowing that before they
- * start than watching a bar creep along while they read.
- *
- * Counted at build time from the markdown body, so scene-break rules (`***`)
- * and emphasis markers are stripped first — they are typesetting, not words.
+ * Length figures for the contents rows and the arc details. Counted at build
+ * time from the markdown body, so scene-break rules (`***`) and emphasis markers
+ * are stripped first: they are typesetting, not words.
  */
 
 /** Prose reading pace. Deliberately below the 250 wpm used for articles: this is novel prose meant to be read, not skimmed. */
@@ -31,21 +26,16 @@ export function formatWords(words: number): string {
   return `${words.toLocaleString("en-US")} words`;
 }
 
-/** "22 min read", or "1 hr 58 min read" once a piece runs past an hour. */
-export function formatReadingTime(words: number): string {
+/** "22 min", or "1 hr 58 min" once a piece runs past an hour. */
+export function formatMinutes(words: number): string {
   const minutes = readingMinutes(words);
-  if (minutes < 60) return `${minutes} min read`;
+  if (minutes < 60) return `${minutes} min`;
   const hours = Math.floor(minutes / 60);
   const rest = minutes % 60;
-  return rest === 0 ? `${hours} hr read` : `${hours} hr ${rest} min read`;
+  return rest === 0 ? `${hours} hr` : `${hours} hr ${rest} min`;
 }
 
-/** "22 min" — the reading time alone, for contents rows. */
-export function formatMinutes(words: number): string {
-  return formatReadingTime(words).replace(/ read$/, "");
-}
-
-/** "about 6 hours", "about 40 minutes": a rough figure for running prose. */
+/** "about 6 hours", "about 40 minutes". */
 export function formatAbout(words: number): string {
   const minutes = readingMinutes(words);
   if (minutes < 55) return `about ${minutes} minutes`;

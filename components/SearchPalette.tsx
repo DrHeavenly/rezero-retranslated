@@ -135,7 +135,6 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
     router.push(optionHref(option));
   }
 
-  const titleCount = options.filter((o) => o.kind === "title").length;
   const empty = typed && options.length === 0 && !searching;
 
   return (
@@ -182,8 +181,6 @@ export default function SearchPalette({ onClose }: { onClose: () => void }) {
             <div id="search-results" role="listbox" aria-label="Search results">
               {options.map((option, i) => (
                 <div key={`${option.kind}:${optionHref(option)}`} role="presentation">
-                  {i === 0 && option.kind === "title" && <p className="palette-group" role="presentation">{typed ? "Chapters" : place > 0 ? "Near where you are" : "Start of the library"}</p>}
-                  {i === titleCount && option.kind === "text" && <p className="palette-group" role="presentation">In the text</p>}
                   <button
                     type="button"
                     id={`search-option-${i}`}

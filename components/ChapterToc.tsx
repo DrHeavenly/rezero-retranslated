@@ -46,11 +46,9 @@ export default function ChapterToc({ entries }: { entries: ChapterEntry[] }) {
       {groups.map((group) => {
         const first = group.entries[0];
         if (!group.isB) return rows(group.entries);
-        const labelId = `b-chapters-${first.arcSlug}-${first.slug}`;
         return (
           <li key={first.slug} className="toc-branch">
-            <h3 id={labelId}>B chapters</h3>
-            <ol aria-labelledby={labelId}>{rows(group.entries)}</ol>
+            <ol aria-label="B chapters">{rows(group.entries)}</ol>
           </li>
         );
       })}

@@ -14,14 +14,14 @@ export default function IfPage() {
       <EmptyCollection
         mark="if"
         title="No IF routes yet."
-        description="IF routes are side stories where one choice goes the other way and the story never comes back. They’ll be listed here once they’re translated."
+        description="IF routes are side stories where one choice goes the other way and the story never comes back."
       />
     );
   }
   return (
     <main className="shell page">
       <h1>IF routes</h1>
-      <p className="page-lede" style={{ maxWidth: "34em" }}>Side stories where one choice goes the other way and the story never comes back. They’re listed in the order they split from the main story.</p>
+      <p className="page-lede" style={{ maxWidth: "34em" }}>Side stories where one choice goes the other way and the story never comes back.</p>
       <ol className="route-list">
         {stories.map((s) => (
           <li key={s.story}>

@@ -3,7 +3,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getIfStories, getIfStory } from "@/lib/ifStories";
 import ChapterProse from "@/components/ChapterProse";
-import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, ifSourceUrl } from "@/lib/source";
 import { readingMinutes } from "@/lib/readingStats";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
@@ -47,7 +46,7 @@ export default async function IfStoryPage({ params }: { params: Promise<{ story:
         <header className="reader-head">
           <p className="reader-crumb"><Link href="/if">IF routes</Link>, {story.label}</p>
           <h1>{story.title}</h1>
-          <StoryMeta blurb={story.blurb} wordCount={story.wordCount} />
+          {story.blurb && <p className="reader-blurb">{story.blurb}</p>}
         </header>
 
         <ChapterProse markdown={story.body} speakers={speakers} search={{ title: story.title, context: `IF route, ${story.label}` }} />

@@ -67,25 +67,20 @@ export function ChapterCompletion({ href }: { href: string }) {
   );
 }
 
-function ContinueButton({ href, action, detail }: { href: string; action: string; detail: string }) {
+function ContinueButton({ href, place }: { href: string; place: string }) {
   const position = useReadingPosition(href);
   // Next loads the chapter ahead of time; #resume asks it to restore the place.
-  return (
-    <Link href={`${href}${position ? "#resume" : ""}`} className="continue">
-      <strong>{action}</strong>
-      <span>{detail}</span>
-    </Link>
-  );
+  return <Link href={`${href}${position ? "#resume" : ""}`} className="btn">Continue {place}</Link>;
 }
 
 /** The homepage's one action: start the library, or pick up where the reader left off. */
 export function StartOrContinue({ href, label }: { href: string; label: string }) {
   const last = useLastRead();
   if (!last) return <Link className="btn start-first" href={href}>{label}</Link>;
-  return <ContinueButton href={last.href} action="Continue reading" detail={`${last.context}, ${last.kindLabel}: ${last.title}`} />;
+  return <ContinueButton href={last.href} place={last.href.startsWith("/if/") ? last.kindLabel : `${last.context}, ${last.kindLabel}`} />;
 }
 
-export interface ArcRow { href: string; kindLabel: string; title: string }
+export interface ArcRow { href: string; kindLabel: string }
 
 /**
  * An arc's one action. The reader's place is the last chapter they opened, if it
@@ -98,8 +93,8 @@ export function ArcAction({ rows }: { rows: ArcRow[] }) {
   let at = rows.findIndex((row) => row.href === last?.href);
   if (at < 0) at = rows.findLastIndex((row) => read.has(row.href));
   if (at >= 0 && read.has(rows[at].href)) at = at + 1;
-  if (at < 0 || at >= rows.length) return <Link className="btn" href={rows[0].href}>Start with {rows[0].kindLabel}</Link>;
-  return <ContinueButton href={rows[at].href} action={`Continue with ${rows[at].kindLabel}`} detail={rows[at].title} />;
+  if (at < 0 || at >= rows.length) return <Link className="btn" href={rows[0].href}>Start reading</Link>;
+  return <ContinueButton href={rows[at].href} place={rows[at].kindLabel} />;
 }
 
 /** How much of an arc the reader has finished. Nothing shows until they have started. */

@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import { getAllChapters, getArcs, getChapter, getAdjacentChapters } from "@/lib/chapters";
 import { arcFullTitle, arcShortTitle } from "@/lib/arcs";
 import ChapterProse from "@/components/ChapterProse";
-import StoryMeta from "@/components/StoryMeta";
 import { SOURCE_WORK_URL, chapterSourceUrl } from "@/lib/source";
 import { getDialogueSpeakers } from "@/lib/dialogueAssist";
 import ReaderChrome from "@/components/ReaderChrome";
@@ -17,7 +16,7 @@ import PassageReport from "@/components/PassageReport";
 import ArcBody from "@/components/ArcBody";
 import { tocAnchor } from "@/components/ChapterToc";
 import { arcGround } from "@/lib/palette";
-import { excerpt, formatMinutes, readingMinutes } from "@/lib/readingStats";
+import { excerpt, readingMinutes } from "@/lib/readingStats";
 
 // Every page is built ahead; any other address is a 404.
 export const dynamicParams = false;
@@ -76,10 +75,9 @@ export default async function ChapterPage({
       <ReaderChrome key={`chrome:${href}`} title={entry.title} backHref={inList} backLabel={arcShortTitle(entry.arc)} minutes={readingMinutes(entry.wordCount)} hasSpeakers={Object.keys(speakers).length > 0} nextHref={next && `/arc/${next.arcSlug}/${next.slug}`} />
       <div className="measure">
         <header className="reader-head">
-          <p className="reader-crumb"><Link href={inList}>{arcFullTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
+          <p className="reader-crumb"><Link href={inList}>{arcShortTitle(entry.arc)}</Link>, {entry.kindLabel}</p>
           <h1>{entry.title}</h1>
           {entry.titleJa && <JapaneseTitle>{entry.titleJa}</JapaneseTitle>}
-          <StoryMeta wordCount={entry.wordCount} />
         </header>
 
         <ChapterProse markdown={entry.body} speakers={speakers} search={{ title: entry.title, context: `${arcShortTitle(entry.arc)}, ${entry.kindLabel}` }} />
@@ -88,13 +86,13 @@ export default async function ChapterPage({
           {next && panel && (
             <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next" style={{ "--ground": panel.ground, "--on": panel.on } as CSSProperties}>
               <ArcBody arc={next.arc} crop="0 150 200 150" />
-              <span className="next-where">Next: {where(next)}, {formatMinutes(next.wordCount)}</span>
+              <span className="next-where">Next: {where(next)}</span>
               <strong>{next.title}</strong>
             </Link>
           )}
           {!next && (arcDone
-            ? <p className="newest">That’s the end of {arcFullTitle(entry.arc)}.{nextArc && <> <Link className="text-link" href={`/arc/${nextArc.arcSlug}`}>{arcFullTitle(nextArc.arc)}</Link> is next.</>}</p>
-            : <p className="newest">This is the newest chapter. The next one goes up as soon as it’s finished.</p>)}
+            ? <p className="newest">End of {arcShortTitle(entry.arc)}.{nextArc && <> Next: <Link className="text-link" href={`/arc/${nextArc.arcSlug}`}>{arcFullTitle(nextArc.arc)}</Link></>}</p>
+            : <p className="newest">This is the newest chapter.</p>)}
           <div className="after-links">
             <ChapterCompletion key={href} href={href} />
             {prev && <IntentLink href={`/arc/${prev.arcSlug}/${prev.slug}`} rel="prev">Previous chapter</IntentLink>}

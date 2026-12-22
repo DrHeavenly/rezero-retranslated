@@ -34,6 +34,18 @@ const ARC_NAMES_JA: Record<number, string> = {
   10: "獅子王の国",
 };
 
+/** Where each arc starts, for readers who haven't got there: the premise only, no later turns or deaths. */
+const ARC_BLURBS: Record<number, string> = {
+  7: "Stranded in the Vollachia Empire with a Rem who doesn’t remember him, Subaru is drawn into a war for the throne.",
+  8: "The Great Disaster falls on Vollachia, and the Empire’s warring sides must face it together.",
+  9: "With the fighting in Vollachia over, Subaru returns to the Pleiades Watchtower to help Al.",
+  10: "In Lugunica’s Royal Capital, the Church of the Divine Dragon offers to cure Crusch, and a stranger shakes up the Royal Selection.",
+};
+
+export function arcBlurb(arc: number): string | undefined {
+  return ARC_BLURBS[arc];
+}
+
 /** The arc's Japanese title, as it appears on Syosetu. */
 export function arcNameJa(arc: number): string | undefined {
   return ARC_NAMES_JA[arc];

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useCallback, useEffect, useId, useRef, useState } from "react";
 import {
   FACES,
   THEMES,
@@ -18,6 +18,7 @@ import {
   useTextZoom,
   useTheme,
 } from "@/lib/readingPrefs";
+import { useDismiss } from "@/lib/useDismiss";
 
 /* Reading settings behind the "Aa" button in the header, so they are one tap away
    from any line of a chapter. All of them are presentation only. The pre-paint
@@ -59,24 +60,7 @@ export default function ReadingOptions() {
     });
   }, [theme]);
 
-  useEffect(() => {
-    if (!open) return;
-    const onPointer = (event: PointerEvent) => {
-      if (!root.current?.contains(event.target as Node)) setOpen(false);
-    };
-    const onKey = (event: KeyboardEvent) => {
-      if (event.key === "Escape") {
-        setOpen(false);
-        trigger.current?.focus();
-      }
-    };
-    document.addEventListener("pointerdown", onPointer);
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("pointerdown", onPointer);
-      document.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
+  useDismiss(open, useCallback(() => setOpen(false), []), root, trigger);
 
   return (
     <div className="aa" ref={root}>

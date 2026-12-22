@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 import { getArcBySlug, getArcs } from "@/lib/chapters";
-import { arcProgress } from "@/lib/libraryStatus";
+import { chapterTotal } from "@/lib/libraryStatus";
 import { OG_SIZE, OgCover, ogFonts } from "@/lib/og";
 
 export const size = OG_SIZE;
@@ -19,7 +19,7 @@ export default async function Image({ params }: { params: Promise<{ arc: string 
   if (!arc) return new Response("Not found", { status: 404 });
 
   const name = arc.name ?? arc.shortTitle;
-  const progress = arc.chapterCount ? arcProgress(arc) : "Not translated yet";
+  const progress = chapterTotal(arc);
   const nameJa = arc.nameJa ?? "";
   const fonts = await ogFonts(`Re:Zero Re:Translated Arc ${arc.arc} ${name} ${progress}`, nameJa);
 
