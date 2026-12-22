@@ -34,7 +34,7 @@ While the master whose safety he had prayed for lost her life.
 
 Even now, Berstetz Fondalfon continues to live on in disgrace.
 
-Having failed in his duty, having pursued the throne of an Emperor who would lead the Empire to ruin, having failed to notice the covert schemes of the Great Disaster advancing behind his own plots—a disgraceful wretch presumptuous even to call himself a sword wolf.
+Having failed in his duty, having sought to oust from his throne an Emperor who would lead the Empire into decline, having failed to notice the covert schemes of the Great Disaster advancing behind his own plots—a disgraceful wretch presumptuous even to call himself a sword wolf.
 
 Failing to fulfill even a single scrap of the command given to him, he continues to live on in shame.
 
@@ -64,7 +64,7 @@ Before Goz, grinding his teeth, Lamia—no, the Lamias tilted their heads.
 
 Watching silky orange hair spill over slender shoulders, Goz’s insides burned.
 
-“Why do you permit such an act!! There is no blasphemy! No blasphemy greater than this! It makes a mockery of Her Excellency Lamia’s life!!”
+“Why do you permit such an act!! Never! Never has there been such blasphemy as this! It makes a mockery of Her Excellency Lamia’s life!!”
 
 Pouring his surging rage into his voice while burning away his welling tears with hot blood, Goz cried out to the endlessly duplicated bodies of Lamia.
 
@@ -76,7 +76,7 @@ Yet in response to that plea from the depths of Goz’s gut, the Lamias pressed 
 
 “That Witch is so rigid in her thinking. If she can revive someone the moment they shatter, there is no reason she cannot revive them before they shatter too. You can make as many vessels as you want, so all you have to do is dilute the source and fill them up. Once you grasp that intuitively—you can pull off something dreamy like this, wouldn’t you saaay?”
 
-Smiling bewitchingly with a flush of color on her pale face, Lamia Godwin retained all the devilish brilliance she had possessed in life as she spread both arms to flaunt her multiplied existence.
+With a bewitching, blood-colored smile on her pale face, Lamia Godwin retained all the devilish brilliance she had possessed in life as she spread both arms to flaunt her multiplied existence.
 
 “————”
 
@@ -112,7 +112,7 @@ Confronted with Goz’s fierce resolve, Lamia knitted her shapely brows.
 
 “Magnanimous though Your Excellency’s mercy may be! I, Goz Ralphon! Must respectfully decline!!”
 
-“Turned down, just as I thought.”
+“Turned down, just as I thooought.”
 
 As Lamia narrowed her golden eyes, Goz thought of the phantom vision he had seen behind his closed eyelids a moment ago.
 
@@ -120,11 +120,11 @@ The image of a dead Goz turned into a corpse soldier like Lamia and the rest, go
 
 Shattering it, shaking off the clinging illusion, he roared.
 
-“I retract my earlier statement! I said that none of the Nine Divine Generals bend to His Excellency the Emperor’s will! Yet I am His Excellency’s loyal pawn! No matter what the others may be! I alone! Wish to remain so!!”
+“I correct my earlier statement! I said that none of the Nine Divine Generals bend to His Excellency the Emperor’s will! Yet I am His Excellency’s loyal pawn! No matter what the others may be! I alone! Wish to remain so!!”
 
 Refusing to die and become a vanguard of ruin, he wished to remain His Excellency the Emperor’s living piece.
 
-That was Goz Ralphon’s way of being as an imperial sword wolf, the path he had chosen.
+That was Goz Ralphon’s way of being as an imperial sword wolf, the path he had wished for.
 
 Profound deliberation and the creation of ideals—all of that he would leave to Vincent, the ruler, while Goz fulfilled the role asked of him.
 
@@ -176,9 +176,9 @@ Dampening the enthusiasm of Goz, who fought a lonely battle against the Yang Swo
 
 In the distant sky, the figure of a wolfman clashed violently with a wicked dragon as immense as a black storm cloud.
 
-“Not being able to use Bargren was outside my calculations, though tying that thing up is good enough for meee.”
+“Not being able to use Bargren was outside my calculations, but keeping that one’s hands full is very well dooone.”
 
-Even to Lamia’s narrowed golden eyes, the wolfman who looked like Bargren was in a class of his own.
+Even to Lamia’s narrowed golden eyes, the wolfman facing off against Bargren was in a class of his own.
 
 Goz, one of the Empire’s nine First Generals, was unquestionably among the strongest fighters in the world. Yet that figure, surpassing even Goz, was trading blows on equal footing with the strongest living creature in the world.
 
@@ -186,7 +186,7 @@ Goz, one of the Empire’s nine First Generals, was unquestionably among the str
 
 The only reason it had not been overwhelmed completely was that the wicked dragon’s regenerative power outpaced the onslaught it endured. Shattered over and over, the wicked dragon kept restoring itself faster than the shinobi could kill it.
 
-Even merely not being killed was a sight more than bizarre enough.
+Though merely not being killed already made for a more than bizarre enough sight.
 
 “Still, even if that wolfman dies he won’t be of any use, so that’s a shaaame.”
 
@@ -198,7 +198,7 @@ Looking in the same direction as Lamia, eyeing the battle between the wicked dra
 
 Lamia gave a soft scoff through her nose and smiled at the boy.
 
-“I thought I smelled beast—you’re a demi-human, aren’t yooou?”
+“I thought I smelled beast—you’re a half-beast, aren’t yooou?”
 
 “…Don’t wanna hear that from some dirt-smellin’ woman. Nah, that ain’t all.”
 
@@ -206,7 +206,7 @@ Lamia gave a soft scoff through her nose and smiled at the boy.
 
 “Havin’ a bunch of women with the exact same face lined up—Granny’s already enough of that, huh?!”
 
-Thud—the demi-human boy slammed his fists together in front of his chest, and at his defiant declaration, Lamia and the other Lamias narrowed their eyes.
+Thud—the half-beast boy slammed his fists together in front of his chest, and at his defiant declaration, Lamia and the other Lamias narrowed their eyes.
 
 She had no idea what the boy’s complaint meant—only that, much like Lamia right now, the boy had experienced facing a swarm of beings sharing the exact same form before.
 
@@ -242,7 +242,7 @@ In his head, the boy linked that instinct of his with Lamia’s earlier words.
 
 “That talk about ‘the Admirer’ bein’ no use, plus lookin’ disappointed over where I’m from, put together—”
 
-“—That is quite enough chatter.”
+“—That is quite enough chaaatter.”
 
 A boy who clearly had no talent for using his head, yet insisted on using it anyway.
 
@@ -330,7 +330,7 @@ Even so, watching Lamia’s form shatter and turn to dust shook Berstetz to his 
 
 “High Countess Dracroy…”
 
-“Do not make that face, Prime Minister. You saw the same thing I did, didn’t you? Now that Her Excellency Lamia has been shattered like that, her private soldiers in the Pruning Corps might just stop. Though,”
+“Do not make that face, Chancellor. You saw the same thing I did, didn’t you? Now that Her Excellency Lamia has been shattered like that, her private soldiers in the Pruning Corps might just stop. Though,”
 
 “————”
 
@@ -352,7 +352,7 @@ Raising a crisp, resonant voice, the young man dressed in Waso wielded his sword
 
 A slash tracing a rainbow arc carved effortlessly through the sturdy black armor worn by the Pruning Corps, slicing it apart as easily as heated steel cutting through ice.
 
-Even to Berstetz’s eyes, unblessed with martial prowess, it was plain that the young man—Julius—possessed skill equal to that of the Empire’s finest warriors.
+Even to Berstetz’s eyes, unblessed with martial prowess, it was plain that the young man—Julius—possessed skill in no way inferior to that of the Empire’s champions.
 
 “Even my Julius can’t fight forever, though. We’ve gotta get things movin’.”
 
@@ -376,15 +376,15 @@ Just as Anastasia said, a red welt-like trace was visible on the pale skin glimp
 
 “Well, well, are all the participants of the Rite of Imperial Selection gathering together? In that case, I should love to reminisce with His Excellency Bartroy, who so kindly sent flowers when I wrested the headship of my house from my father.”
 
-The magic eye of Palladio Manesque, a Vollachian prince carrying the blood of the Magic Eye Tribe, had locked onto its targets—was that why the Pruning Corps was concentrating its attacks here without letup?
+The magic eye of Palladio Manesque, a Vollachian prince carrying the blood of the magic-eyed folk, had locked onto its targets—was that why the Pruning Corps was concentrating its attacks here without letup?
 
 Beside Berstetz as he reached that deduction, Serina licked her lips while keeping enemies at bay with her own sword.
 
-“Whether we move from here or not, I have no desire to pick the wrong choice between front and back and get myself killed. If we are struck down, the Empire won’t just lose its head—it’ll lose everything from the waist up. Though I am rather curious whether a creature in that state has any path left besides dying…”
+“Even if we are to move from here, I have no desire to pick the wrong choice between front and back and get myself killed. If we are struck down, the Empire won’t just lose its head—it’ll lose everything from the waist up. Though I am rather curious whether a creature in that state has any path left besides dying…”
 
 “…I must ask you not to say such imprudent things. Leaving aside an aged frame like this servant’s, neither His Excellency nor you can be replaced.”
 
-“No human being is irreplaceable, Prime Minister. Much like how you presumptuously arranged a stand-in for His Excellency the Emperor himself. At any rate—”
+“No human being is irreplaceable, Chancellor. Much like how you presumptuously arranged a stand-in for His Excellency the Emperor himself. At any rate—”
 
 No matter the situation, Serina never lost her caustic composure, and just as she delivered that pointed jab at Berstetz’s deeds in the imperial capital, the situation shifted.
 
@@ -408,7 +408,7 @@ Hurrying in with a clatter of footsteps were the boy named Natsuki Subaru and a 
 
 Shoving back a corpse soldier bursting through a carriage window head-on, Julius asked the question and Subaru answered. At the grimacing boy’s reply, Anastasia closed one eye and murmured before turning her pale-blue gaze behind the boy—toward the blonde girl.
 
-“Aaauh…”
+“Ah-ah-uh…”
 
 “Judgin’ by that, your talk got cut short?”
 
@@ -480,35 +480,35 @@ What took top priority right now was—
 
 “We ought to move before Garf, roaring above our heads, turns into a roasted tiger.”
 
-“Don’t phrase it like she’s makin’ yakitori… Still, what Rem said a second ago makes a good point.”
+“Don’t say it like he’s yakitori… Still, what Rem said a second ago makes a good point.”
 
 Nodding at the pink-haired girl’s words, Subaru turned around, and everyone’s gaze converged on the girl named Spica. Under the weight of all those stares, the girl let out a low sound in her throat and looked around in bewilderment.
 
-“If we are to believe the tale of this so-called Stargazer, that girl… Spica is the natural enemy of the Great Disaster, in fact. Even so, I wonder why she is being overlooked, I suppose?”
+“If we are to believe the tale of this so-called Stargazer, that girl… Spica is the natural enemy of the Great Disaster, in fact. Even so, why is she being overlooked, I suppose?”
 
 “—? Is that really so strange? I mean, we wouldn’t have known about it either if that man hadn’t told us, right? So wouldn’t that just mean the enemy doesn’t know either?”
 
-“…Wait, so does that mean there’s no Stargazer on the zombie side?”
+“…Wait, so does that mean there’s no Stargazer on the corpse soldiers’ side?”
 
 Listening to the girls trade questions, Subaru muttered with a sudden realization.
 
 Turned upon by that remark, however, Ubilluk slowly shook his head back and forth with a helpless look on his face.
 
-“Weeell, sorry about that. Anything unrelated to the Heavenly Mandate is beyond what I know either.”
+“Weeell, sorry about that. I don’t know about anything unrelated to the heavenly command either.”
 
-“Could you at least tell us what it is about Spica-chan that makes her the ray of light you spoke of? Simply pointing her out and leaving it at that is far too irresponsible, is it not?”
+“In that case, could you at least tell us what it is about Spica-chan that makes her the ray of light you spoke of? Simply pointing her out and leaving it at that is far too irresponsible, is it not?”
 
 “Sorry for being so irresponsiiible!”
 
 At Ubilluk’s shameless shrug, Rem’s expression darkened with hostility. Yet while Ubilluk’s answer was unhelpful, the topic Rem had raised might well be worth examining.
 
-“With the cards we currently hold, our only option is to protect those bearing the mark and barrel straight into the fortified city aboard this linked dragon carriage before it falls apart midair. Though that city should still be undergoing repairs.”
+“With the cards we currently hold, our only option is to protect those bearing the mark and barrel straight into the fortified city aboard a linked dragon carriage liable to fall apart at any moment. Though that city should still be undergoing repairs.”
 
 “I don’t think we’ve got the luxury of that much time left.”
 
 Even as they spoke, the dragon carriage exposed to the Pruning Corps’s onslaught continued to lose its original shape bit by bit. As they had already concluded, if its means of locomotion stopped, annihilation was certain.
 
-To put an end to this battle, they had to deal with the commander leading the enemy forces—Lamia.
+To put an end to this battle, they had to deal with the commander presumably leading the enemy forces—Lamia.
 
 “————”
 
@@ -556,15 +556,15 @@ Treated with such reverence—a kind of treatment she was totally unused to—Me
 
 It had been like that ever since Flop and Abel’s conversation earlier. Abel had scolded her for it, since Medium had gone along with her brother without hearing a word of what Flop was actually thinking.
 
-Looking back on it now, Abel was right—she really should have listened to the explanation first.
+Looking back on it now, Abel was right—she should have listened at least a little first.
 
 “If I had, I wouldn’t have gotten such a huge shock…!”
 
-“My sister! Brooding and fretting does not suit you at aaall!”
+“Sister of mine! Brooding and fretting does not suit you at aaall!”
 
-“Whose fault do you think that is, Big Bro?!”
+“Whose fault do you think that is, an-chan?!”
 
-Pouring her frustration into her machetes, she locked blades against a thrusting pair of giant shears and planted her feet hard. Medium dug in so she would not lose in brute strength and shoved back. Just then, a blade darted out from beneath Medium’s arm—Jamal had circled behind and pierced the enemy straight through the chest.
+Pouring her anger into her machetes, she locked blades against a thrusting pair of giant shears and planted her feet hard. Medium dug in so she would not lose in brute strength and shoved back. Just then, a blade darted out from beneath Medium’s arm—Jamal had circled behind and pierced the enemy straight through the chest.
 
 Having done so, Jamal scraped his twin swords together in midair.
 
@@ -582,11 +582,11 @@ But there was zero room to spare for anything like that.
 
 Because—
 
-“—Empress? Now that is something I cannot let pass.”
+“—Empress? Now that is something I cannot let paaass.”
 
 “——!”
 
-“Do you really believe you possess the qualifications to walk beside the sword wolf among sword wolves?”
+“Do you really believe you possess the qualifications to walk beside the sword wolf among sword wooolves?”
 
 Tilting her head as she spoke was a corpse soldier who stood completely apart from the black-armored hordes pressing in—a corpse soldier who looked stunningly beautiful even to Medium’s eyes.
 
@@ -598,7 +598,7 @@ Whether that overwhelming presence came from after her death or from when she wa
 
 That was why the one who answered back was not Medium, but Abel.
 
-At the front and the very back of the passenger car, with Medium’s group and the corpse-soldier troops wedged between them, Abel and that beautiful corpse soldier glared at each other—no, locked eyes.
+At the front and the very back of the passenger car, with Medium’s group and the corpse-soldier troops wedged between them, Abel and that beautiful corpse soldier glared at each other—no, gazed at each other.
 
 “Hiii, Brother Vincent. You look just as dignified as ever, I seee. …Though have you lost a tiny bit of weight?”
 
@@ -614,7 +614,7 @@ Giggling softly behind a hand raised to her lips, the corpse-soldier princess sn
 
 At that single remark, Abel’s dark eyes wavered ever so slightly. Keeping his eyes fixed on her, Abel started to retort—
 
-“Nobody won’t! ’Cause I think Abel-chin’s the Emperor!”
+“It’s not nobody! ’Cause I think Abel-chin’s the Emperor!”
 
 “Same here, Your Excellency! There ain’t no reason to listen to a word some dead person says!”
 
@@ -622,9 +622,9 @@ Unable to hold back any longer, Medium’s shout and Jamal’s chiming in shook 
 
 At their outbursts, Abel’s eyes went even rounder than before, while the princess narrowed hers. Turning her corpse-soldier golden eyes toward Medium and Jamal, she looked them over.
 
-“Bold words. Does that soldier over there even know who I am?”
+“Bold words. Does that soldier over there even know who I aaam?”
 
-“Huh?! From the looks of ya, you’re Vollachian royalty, sure, but what’s that matter when you’re already dead?! Dead folks are losers, and the ones still breathin’ are sword wolves! Ain’t that! The way of the Empire?!”
+“Huh?! From the looks of ya, you’re Vollachian royalty, sure, but what’s that matter when you’re already dead?! Dead folks are losers, and the ones still breathin’ are sword wolves! Ain’t that! The imperial way?!”
 
 Shouting out the simplest logic in the world, Jamal plunged back into the melee with the enemy troops.
 
@@ -670,7 +670,7 @@ And to Lamia, whose eyes widened slightly, he said:
 
 At the words cast at her, Lamia’s expression underwent a dramatic change.
 
-Until that moment, her face had worn nothing but bewitching, sadistic, or faintly petulant expressions—yet at Abel’s words, an entirely different look appeared.
+Until that moment, her face had worn nothing but bewitching, deeply sadistic, or else discontented expressions—yet at Abel’s words, an entirely different look appeared.
 
 Her golden eyes flew wide open, and she bit her lip.
 
@@ -678,7 +678,7 @@ Her golden eyes flew wide open, and she bit her lip.
 
 The very next instant, the expression Medium had seen vanished as if it had been a lie, replaced by another face altogether.
 
-With unmistakable fury filling her bloodless face and her golden eyes blazing wildly, she thrust a hand into the empty air and drew forth a brightly glowing treasured sword.
+With unmistakable fury filling her bloodless face and her golden eyes blazing wildly, she thrust a hand into the empty air and drew forth a treasured sword glowing bright red.
 
 Clutching that dazzlingly radiant blade, Lamia lunged forward herself, kicking off the floor, kicking off the wall, threading through the gaps between corpse soldiers to leap straight at Abel.
 
@@ -696,7 +696,7 @@ A fraction of a beat behind, Jamal’s twin swords came in just like Medium’s 
 
 Breaking right past Medium and Jamal’s interference, Lamia’s strike reached Abel.
 
-As all of Abel was engulfed in crimson light, Medium started to let out a scream.
+Thinking that all of Abel was about to be swallowed by the red light, Medium started to let out a scream.
 
 It was at that exact moment.
 
@@ -704,7 +704,7 @@ It was at that exact moment.
 
 Nobody knew what had happened.
 
-Not Flop and Katya behind Abel, who had both grabbed onto Abel’s coat together and yanked him down onto his rear; not Medium, whose chest had tightened with a horrible ache at the thought that Abel was going to die; and not Jamal, whose face had twisted in despair thinking it was all over.
+It was not Flop and Katya, behind Abel where he stood planted, pulling together on his coat and dropping him onto his rear; not Medium, whose chest had ached terribly at the thought that Abel was going to die; and not Jamal, with the despairing face of a man who thought it was all over.
 
 —Right there on the spot, as though struck by a sudden gust of wind, Lamia’s stance had collapsed.
 
@@ -772,7 +772,7 @@ With that, Berstetz had kept his promise to those who had gone on ahead.
 
 “There is no need to put yourself down like thaaat. Nine years have gone by since then, yet you haven’t changed a bit. You are the exact same as when I dieeed.”
 
-“—It is just as Your Excellency says.”
+“—It must be just as Your Excellency says.”
 
 To Lamia’s teasing remark, Berstetz replied in a low, raspy voice.
 
@@ -792,7 +792,7 @@ As if exasperated, Lamia narrowed her golden eyes.
 
 Slowly—the flow of time felt slow, sluggish. Nor was it merely a feeling; he truly was slow. Compared to Julius and Garfiel, who had been fighting to protect Berstetz and the others until moments before, his movements were so feeble it was presumptuous even to compare them.
 
-Among a pack of wolves, he had been a sheep who painted his own fleece black—and then became a cunning old billy goat, making a desperate show of puffing out his horns to prove he still had a role to play even among a pack of wolves.
+Among a pack of wolves, he had been a sheep who painted his own body black. He had become a cunning old goat. Making his horns look large, desperately asserting that even among a pack of wolves he had a role to play.
 
 “—Yang Sword.”
 
@@ -802,7 +802,7 @@ Slender fingers gripped it tightly and drew forth the treasured sword that was t
 
 It was a blessing that he kept his eyes narrowed to slits. Thanks to that, even if his eyelids were burned, his eyeballs would be spared.
 
-Harboring such trivial, useless thoughts, Berstetz raised his fist. Upon that fist sat a ring—the emblem of the Prime Minister of the Vollachia Empire.
+Harboring such trivial, useless thoughts, Berstetz raised his fist. Upon that fist sat a ring—the emblem of the Chancellor of the Vollachia Empire.
 
 It was a Meteor imbued with the power of fire mana.
 
@@ -830,13 +830,13 @@ Ferociously, Berstetz hurled his entire body straight at Lamia.
 
 Confronted with the old man’s frame hurtling toward her, Lamia’s golden eyes opened wide—and within those widened golden eyes was reflected Berstetz Fondalfon.
 
-Looking at the face reflected there, Lamia froze with the Yang Sword still raised aloft.
+Looking at the face reflected there, Lamia, with the Yang Sword still raised aloft, said:
 
 “—So you were capable of making a face that bitter after aaall.”
 
 Master and servant, having served long without growing close, never once sharing what lay inside their hearts.
 
-At the first genuine expression ever shown on that wrinkled face, behind those narrow slit eyes that never revealed his pupils—at the sight of an old man looking as though he were about to weep—Lamia’s hand stopped.
+At an expression shown for the first time by a retainer whose thoughts could never be read, with that wrinkled face and those narrow slit eyes that never revealed his pupils—at the sight of an old man looking as though he were about to weep—Lamia’s hand stopped.
 
 —Head-on, Berstetz and Lamia’s bodies collided.
 
@@ -888,6 +888,6 @@ A ringing shout—the cry of a black-haired boy clasping hands with the girls on
 
 The girl in the dress conjured the light, the black-haired boy called out the name, and the last of the three to dive in stretched out the hand not linked with the boy’s—
 
-“——Ih-ah-ah-ih-ah-uh”
+“—Ih-ah-ah-ih-ah-uh”
 
-—Touching the back flying toward her, she swept her hand away and stripped away the name of the Poison Princess.
+—She followed through with the hand that touched the back flying toward her, and stripped away the name of the Poison Princess.

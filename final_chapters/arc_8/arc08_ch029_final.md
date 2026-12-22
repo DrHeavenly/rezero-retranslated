@@ -2,7 +2,7 @@
 
 —Standing atop the hill, the man was gazing out at the distant horizon.
 
-Hours had already passed since sundown, and the poor, isolated village, lacking light sources, could not hold back the darkness of night.
+Some time had already passed since sundown, and the poor, isolated village, with few sources of light, was no match for the darkness of night.
 
 All the more so when most of the able-bodied men had been injured and fewer watchfires than usual were lit; to the young girl’s eyes, the figure of the man standing in the pitch dark looked terribly strange.
 
@@ -12,11 +12,11 @@ Even so, it was a small mercy that the village had escaped total destruction, an
 
 When the brigands raided the village, the men who fought back were killed or wounded, and the women and children were captured one after another.
 
-Just as the girl faced the prospect of being sold off—or suffering a far worse fate—the man on the hill had appeared alongside soldiers dispatched from the capital.
+Just as the girl faced the prospect of being sold off—or suffering a worse fate—there had appeared soldiers dispatched from the capital, the man on the hill among them.
 
 In the blink of an eye, they had surrounded the brigands and wiped them out with scarcely any resistance.
 
-Afterward, under the pretext of offering protection and aiding in the reconstruction, they had garrisoned themselves beside the village, working briskly until the settlement boasted sturdier walls than it had possessed before the raid.
+Afterward, citing protection and aid with the reconstruction as their reason, they had garrisoned themselves beside the village, working briskly until the settlement boasted sturdier walls than it had possessed before the raid.
 
 Once the men’s wounds healed, the village would be safe for the time being.
 
@@ -26,13 +26,13 @@ She had spotted the man on the hill on her way home, after those chores had fina
 
 “————”
 
-Standing wordlessly, straining his eyes into the darkness of night, the man could easily have been called ridiculous.
+Standing wordlessly, straining his eyes into the darkness of night, the man could have been called ridiculous.
 
 Peering intently into blackness where nothing could possibly be seen was the very height of wasted effort. Actions that yielded no results were granted no value—such was the harsh way of the Empire.
 
 To the girl’s eyes, however, the man did not look ridiculous at all.
 
-Single-mindedly fixing his gaze upon the far distance, he seemed to be trying to verify something invisible to ordinary people.
+Single-mindedly fixing his gaze upon the far distance, he seemed to be trying to verify something that others could not see.
 
 And she grew unbearably curious about just what it was he was trying to see.
 
@@ -40,7 +40,7 @@ And she grew unbearably curious about just what it was he was trying to see.
 
 Before she knew it, she had called out to the man’s back.
 
-When he turned around, a faint surprise lingered in his eyes—and somehow, that filled her with pride.
+When he turned around, a faint surprise showed in his eyes—and somehow, that filled her with pride.
 
 —Such was the meeting between the girl and the king, destined to become a fairy tale told for ages upon ages.
 
@@ -48,33 +48,33 @@ When he turned around, a faint surprise lingered in his eyes—and somehow, that
 
 —That reunion was wholly unexpected.
 
-One could only call it a prank of fate, or a strange twist of destiny.
+One ought, perhaps, to call it a prank of fate, or a strange twist of destiny.
 
-Within the Vollachian Empire, now exposed to an unprecedented peril, almost everyone had learned the full scope of the *Great Disaster* at nearly the exact same moment.
+Within the Vollachian Empire, now exposed to an unprecedented peril, almost everyone had learned the full scope of the *Great Disaster* at the same moment.
 
 The march of the dead, risen anew as corpses, had plunged every living soul into chaos.
 
-Yet there were those who tasted that unavoidable fall into confusion and crawled back out of it.
+Yet there were those who tasted the unavoidable fall into that chaos and crawled back out of it.
 
-Individuals who stood tall as paragons of spiritual strength regardless of physical might—those who appeared as heroes or extraordinary figures in the eyes of ordinary folk. More often than not, such strong-willed people possessed physical strength to match, and their actions heavily swayed the fate of the Imperial Capital.
+Individuals who rose to their feet as the strong in spirit, regardless of strength in body—those who appeared as heroes or extraordinary figures in the eyes of ordinary folk. More often than not, such strong-willed people possessed physical strength to match, and their actions heavily swayed the fate of the Imperial Capital.
 
-Thus, the opening strike of the *Great Disaster*—the worst possible surprise attack upon the living—was contained well below the simplest projections of its devastation.
+Thus, the opening strike of the *Great Disaster*—the worst possible surprise attack upon the living—ended in damage far below what a simple projection would have suggested.
 
 That signified a valiant struggle by the living, yet it did not signify the best possible outcome.
 
-For the initial ambush had swallowed up someone who ought rightfully to have been counted among those extraordinary figures, before she had the chance to climb out of the first wave of confusion.
+For the initial ambush had swallowed up someone who ought rightfully to have been counted among those extraordinary figures, before that person could crawl out of the initial chaos.
 
 “—Nn.”
 
 A faint sigh escaped her lips, and her consciousness drifted gently toward wakefulness.
 
-Eyelids fringed with long lashes trembled; like a sun fearful of the dawn, her eyes slowly took in the world, blinking her blue eyes once, twice—and in an instant, the fleeting dream popped, her awareness anchoring itself firmly in reality.
+Eyelids fringed with long lashes trembled; like a sun fearful of the dawn, her eyes slowly took in the world, and those blue eyes blinked once, twice—and in that instant, the fleeting bubble of a dream popped, her awareness anchoring itself clearly in reality.
 
 “—!”
 
 Sitting up hastily, she found an unfamiliar place filling her vision.
 
-It was a high-ceilinged room whose walls and floors bespoke first-rate materials and master craftsmanship. Furnishings worthy of a fine chamber were arranged within, marking it at a glance as a place of noble bearing.
+It was a high-ceilinged room whose walls and floors bespoke first-rate materials and master craftsmanship. The fine room had been given furnishings befitting a fine room, marking it at a glance as a place of noble bearing.
 
 The fact that she had been laid upon a soft bed inside this spacious room only reinforced that impression, yet the very reality she had grasped felt uncanny.
 
@@ -94,7 +94,7 @@ And yet here she was in a place like this. It was far too baffling—
 
 Having thought that far, she belatedly noticed the unfamiliar texture beneath the hand pressed to her chest.
 
-Looking down at herself in the bed, she saw that her limbs were clad not in her accustomed kimono, but in a blue dress made of fine, luxurious fabric.
+Looking down at herself in the bed, she saw that her limbs were clad not in her accustomed kimono, but in a blue dress, this too made of fine, luxurious fabric.
 
 Her neatly bound hair had been let down, and both her hair ornaments and earrings appeared to have been removed.
 
@@ -106,9 +106,9 @@ Just as she moved to leave the bed in search of her missing adornments, that voi
 
 “—Ah.”
 
-Without exaggeration, the sudden sound striking her eardrums robbed her brain of all activity.
+Without exaggeration, the voice that suddenly struck her eardrums robbed her brain of all activity.
 
-The voice came from the entrance of the room, along the way to which stood an array of elegant, dazzling furnishings meant to catch the eye. Yet not one of them entered her sight.
+The voice came from the entrance of the room, and in the space before it stood an array of elegant, dazzling furnishings fit to steal one’s gaze. Yet not one of them entered her sight.
 
 As if her ears had been stolen, as if her heart had been stolen, her entire consciousness was drawn in that direction.
 
@@ -118,19 +118,19 @@ For her—for Yorna Mishigure—it was unavoidable.
 
 Eyes opened wide, Yorna stared from the bed at the figure standing in the doorway.
 
-It was a slight silhouette. Much shorter than Yorna, who was tall for a woman, he possessed a slender build almost like a child’s, yet his features were sharply chiseled—those of a handsome grown man.
+It was a slight silhouette. Much shorter than Yorna, who was tall for a woman, he possessed a slender build almost like a child’s, yet his handsome, thorn-sharp features were those of a full-grown man.
 
 Hair of a green so dark it bordered on black reached his shoulders, paired with unhealthy-looking eyes ringed by deep shadows that suggested ill humor; together, they seemed to reflect a temperament that kept others at bay.
 
 In truth, however, Yorna knew that people merely feared him—he was not the one pushing people away. —Indeed, he had never tried to push her away.
 
-Even with his final moment right before his eyes, he had refused from the bottom of his heart to keep her at a distance.
+Even with that final moment right before his eyes, he had refused from the bottom of his heart to keep her at a distance.
 
 That was why she was here now—Yorna knew this.
 
 Because she knew—
 
-“…Your Majesty, would it be?”
+“…Your Excellency, would it be?”
 
 “You speak in a strange manner. Yet I shall allow it. Everything bound up with your soul.”
 
@@ -148,7 +148,7 @@ Though, of course, it was utterly unthinkable that any other human being would b
 
 After all, this was—
 
-“A tryst separated by nearly three hundred years. I shall let no one interfere between you and me.”
+“A tryst after nearly three hundred years apart. I shall let no one intrude upon you and me.”
 
 “————”
 
@@ -156,13 +156,13 @@ After all, this was—
 
 As the man stepped slowly forward and spoke those words, Yorna’s heart trembled.
 
-Even she could not clearly name the emotion driving it. Naturally, she felt the urge to rejoice at this impossible reunion and throw herself into his chest.
+Even she could not clearly name the emotion driving it. Naturally, she felt the urge to rejoice at this impossible reunion and throw herself against his chest.
 
-At the same time, however, she had three hundred years’ worth of reasons why she must not do so. Above all, the past few decades stood as the single greatest reason preventing Yorna from acting on impulse.
+At the same time, however, she had three hundred years’ worth of reasons why she must not do so. For the moment, the most recent few decades were the greatest reason Yorna did not act on impulse.
 
 Thus, holding conflicting emotions inside herself, Yorna parted her trembling lips toward the approaching man—
 
-“—Your Majesty, Eugard Vollachia.”
+“—Your Excellency, Eugard Vollachia.”
 
 At her call, his footsteps halted, and Yorna pressed her lips tightly together.
 
@@ -178,23 +178,23 @@ A tale famous for depicting the meeting, parting, and tragic end of a young girl
 
 Iris’s soul had never ascended to heaven; bound instead to the soil of the Empire, it had undergone countless reincarnations to become Yorna Mishigure. And the one who had bound Iris’s soul to the imperial earth was none other than the *King of Thorns*, Eugard Vollachia.
 
-In other words, this was the untold sequel to *Iris and the King of Thorns*—
+In other words, this was the untold sequel to Iris and the King of Thorns—
 
-“Nay, it is hardly so lovely a tale as that.”
+“Nay, by no means is it so lovely a tale as that.”
 
 Slowly shaking her head from side to side, Yorna suppressed the impulse surging in her chest.
 
-Reuniting with Eugard after their unwanted parting had been, one might say, Yorna’s lifelong dearest wish. In a sense, this could be called the very moment that wish was granted.
+Reuniting with Eugard after their unwanted parting had been, one might say, Yorna’s dearest, long-cherished wish. In a sense, this could be called the very moment that wish was granted.
 
 Yet it was wrong. The reunion Yorna had envisioned had never looked like this.
 
-“I never wished to lay eyes upon Your Majesty wearing such a countenance and gaze.”
+“I never wished to lay eyes upon Your Excellency wearing such a countenance and gaze.”
 
 Against the cruelty of a fate that seemed to mock her, Yorna looked at Eugard with sorrowful anger.
 
 Halting his steps to meet Yorna’s gaze, her beloved Emperor—now bearing pale skin and a pair of golden eyes—had changed beyond recognition from the figure she knew.
 
-Specifically, she did not know what had happened to him.
+What, specifically, had happened to him, she did not know.
 
 Yet she could be certain that Eugard’s state was anything but normal, and that it would bring no good whatsoever to her or to her beloved children.
 
@@ -202,7 +202,7 @@ Eugard, brought back in an impossible resurrection with his appearance altered b
 
 The possibility that something monumental had occurred, altering the very nature of the Empire.
 
-“Your Majesty, whatever befell my lord that you should appear thus…”
+“Your Excellency, whatever befell my lord that you should appear thus…”
 
 Words she wanted to share welled up like unceasing tears.
 
@@ -214,15 +214,15 @@ However—
 
 Yorna’s question was sealed away by Eugard’s gesture as he raised a single finger.
 
-Not that the gesture itself held any power to silence her mouth. Rather, accompanying that motion, a sharp pain clamped down on Yorna’s heart and choked off her words.
+Not that the gesture itself held any power to seal Yorna’s mouth. Rather, it was the sharp pain accompanying that gesture, clamping down on her heart, that sealed it.
 
 “Kh, uh…”
 
-Pierced through the heart by searing agony, Yorna let out a groan instead of a question.
+Pierced through the heart by the sharp pain, Yorna let out a groan instead of a question.
 
 Glancing down at the chest she had clutched by reflex, she saw a design that had not been on the dress a moment ago—gray thorns had been added to it.
 
-Those thorns coiled at the center of Yorna’s chest, passing straight through her pale skin into her interior.
+Those thorns coiled at the center of Yorna’s chest, slipping through her pale skin and reaching inside her.
 
 Their spikes drove deep into Yorna’s heart, and a horrific pain seized her entire body. Worse still, when she tried to touch them with her hand, her fingers passed right through, unable even to make contact.
 
@@ -230,21 +230,21 @@ Amid thoughts bleached white by agony, Eugard’s epithet flashed across Yorna�
 
 Quite literally, Eugard bound others in the pain of thorns and bent them to his will.
 
-With intangible thorns implanted inside them, Eugard had subjugated the citizens of the Empire, using pain and terror as the Great Emperor who expanded imperial territory to its present borders.
+For Eugard was the great emperor who had subjugated the people of the Empire with the intangible thorns implanted in them, and who had used pain and terror to expand imperial territory to its present shape.
 
-Tormented by unbearable agony, Yorna’s throat trembled with ragged gasps.
+Tormented by unbearable agony, Yorna gasped, her throat trembling.
 
 And then she remembered—how, during that battle for the Imperial Capital, right after she and Priscilla had subdued a weeping, rampaging Arakiya, she had let her guard down.
 
 It was nothing complicated.
 
-Taken aback by the sight of Eugard appearing on the scene, Yorna had failed to evade the binding of his thorns. And then Priscilla, carrying a bound Yorna and an unconscious Arakiya, had been left facing Eugard and the host of golden-eyed figures trailing behind him—
+Her attention stolen by the sight of Eugard appearing on the scene, Yorna had failed to evade the binding of his thorns. And then Priscilla, carrying a bound Yorna and an unconscious Arakiya, had been left facing Eugard and the host of golden-eyed figures trailing behind him—
 
-“—Is Prisca unharmed, pray?”
+“—Is Priska unharmed, pray?”
 
 Her question was forced out through fierce, piercing pain.
 
-That lips which had only been letting slip groans of endurance managed to form a meaningful query was solely because her concern outweighed the agony.
+Lips that had let slip nothing but groans of endurance managed to form a meaningful question for one reason alone: her feelings had outweighed the pain.
 
 In truth, the pain inflicted upon her had not wavered in the slightest.
 
@@ -254,11 +254,11 @@ Planting thorns and binding others were as natural to Eugard as breathing.
 
 Just as a person walked on two legs, Eugard bound others with thorns.
 
-The weeping and flowing blood of those pierced deeply by his spikes were merely his means of connecting with others.
+The cries and the flowing blood of those pierced deeply by his spikes were nothing more than his means of making contact with others.
 
 Therefore, to be with him meant to exist alongside this pain.
 
-Recalling that truth firsthand in her own flesh, Yorna managed to bring even the faintest smile to the corner of her lips as she asked her question.
+Recalling that truth in her own flesh, Yorna was able to voice her question with even a faint smile at the corner of her lips.
 
 “Are the two who were there beside me unharmed, pray?”
 
@@ -268,7 +268,7 @@ Recalling that truth firsthand in her own flesh, Yorna managed to bring even the
 
 To her repeated inquiry, Eugard’s answer was not the one she had hoped for.
 
-Seeing Yorna’s voice drop at that realization, however, Eugard narrowed his eyes as though a thought had struck him.
+Seeing Yorna’s voice drop on that account, however, Eugard narrowed his eyes as though a thought had struck him.
 
 “…Yet the *Witch* brought living ones into the castle. Those of whom you speak may be among them.”
 
@@ -278,13 +278,13 @@ Unlike the indigo eyes in her memories, Eugard’s black eyeballs now harbored a
 
 Feeling her chest tighten with an ache altogether different from the thorns, she spoke.
 
-“In that case, I have a request to make of Your Majesty.”
+“In that case, there is a wish I would ask of Your Excellency.”
 
-“A favor?”
+“A wish?”
 
 “—. This *Witch*, was it? I would ask that you confirm whether those whom this *Witch* brought into the castle were my companions.”
 
-She wanted to be certain that Prisca and Arakiya were both safe.
+She wanted to be certain that Priska and Arakiya were both safe.
 
 For Yorna, who had yet to grasp the full situation, confirming the safety of those two took absolute priority.
 
@@ -300,15 +300,15 @@ Making no sound, Yorna lifted her face to find Eugard looking down at her.
 
 At Eugard’s words, Yorna could find nothing to say right away. She could hardly dismiss them as nonsense. Without a doubt, he had struck straight at her true intent.
 
-Her soul bound to the soil of the Empire, reviving in a new body under a new name each time she died—that was the wish harbored by Yorna, and by Iris.
+Her soul bound to the soil of the Empire, she revived in a different body under a new name each time she died. —The wish harbored by Yorna, by Iris, who had repeated that over and over.
 
-Eugard Vollachia had seen right through it.
+That, Eugard Vollachia had correctly seen through.
 
 “…Blood truly cannot be denied.”
 
-Vincent Vollachia had seen through the exact same thing.
+And Vincent Vollachia, too, had seen through the exact same thing.
 
-That was precisely why Yorna had joined hands with Vincent and chosen to throw herself into the battle to retake the Imperial Capital from the rebels. Naturally, the ruin of the Demon City weighed heavily on her as well, yet Yorna considered it dishonest even to hesitate over where her true feelings lay.
+That was precisely why Yorna had joined hands with Vincent and chosen to throw herself into the battle to retake the Imperial Capital from the rebels. Naturally, the ruined Demon City accounted for a large part of it as well, yet Yorna considered it dishonest even to waver over which of the two her true feelings lay with.
 
 Therefore, Yorna nodded at Eugard’s question.
 
@@ -324,11 +324,11 @@ Contrary to his tender touch, his fingers were cold, and the thorns drove deeper
 
 “Wait a short while.”
 
-Releasing Yorna as she endured the pain stabbing into both heart and body, Eugard left those words behind and turned his back.
+Taking his hand from Yorna as she endured the pain stabbing into both heart and body, Eugard left those words behind and turned his back.
 
 Just as ever, once he decided to act, he moved swiftly.
 
-Harboring that bittersweet reflection, Yorna called out a question to his back as he headed toward the chamber door.
+Harboring that sentiment, Yorna called out a question to his back as he headed toward the chamber door.
 
 “What became of the kimono I was wearing, along with my hair and ear ornaments, pray?”
 
@@ -336,7 +336,7 @@ Harboring that bittersweet reflection, Yorna called out a question to his back a
 
 So saying, Eugard gestured with one hand toward a cabinet beside the bed, bringing his reply to an end without wasting another word.
 
-The plain directness with which he then walked out of the room was the exact man Yorna knew. During his life, he had always lived in that same rush, as though chased by time itself.
+The matter-of-fact way he then walked out of the room was the very image of the man Yorna knew. In life, he had always rushed through his days like that, as though chased by time.
 
 Wanting to tell such a man that there was no need to hurry, Iris had stood beside him—
 
@@ -356,18 +356,18 @@ An uncharacteristic, thin sound slipped from her throat at the very same instant
 
 Bending forward, Yorna clenched her teeth tightly to stifle a sob.
 
-She must not shed tears. They were a curse that would drag the steadfastly crafted *Riot of Color*—Yorna Mishigure, Mistress of the Demon City—back into being Iris, an ordinary village girl.
+She must not shed tears. They were a curse that would drag the solidly built-up *Riot of Color*—Yorna Mishigure, Mistress of the Demon City—back into being Iris, an ordinary village girl.
 
-Returning to Iris meant narrowing all that she loved down to a single person.
+Returning to Iris meant narrowing all that she loved down to only one.
 
-It meant erasing every day of the past three hundred years—all the times she had spent as someone’s child, someone’s parent, someone’s wife.
+It meant making it as though none of the past three hundred years had ever been—all the days she had spent as someone’s child, someone’s parent, someone’s wife.
 
-“Why must it be so, Your Majesty… why now?”
+“Why must it be so, Your Excellency… Why does it have to be now?”
 
-She wanted to remain herself—someone capable of loving Prisca, the residents of the Demon City, and the many people living across this Empire.
+She wanted to remain herself—someone capable of loving Priska, the residents of the Demon City, and the many people living across this Empire.
 
 Yet the pain of the thorns, asserting their spikes inside her chest, was trying to make her forget all of it.
 
-That sweet, maddeningly nostalgic agony filled Yorna with an overwhelming dread.
+That sweet, maddeningly nostalgic pain frightened Yorna more than she could bear.
 
-Filled her with dread.
+More than she could bear.
