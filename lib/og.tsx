@@ -4,7 +4,7 @@
  * and an arc's cover redrawn for Satori (flexbox only).
  */
 
-import ArcBody from "@/components/ArcBody";
+import ArcScene from "@/components/ArcScene";
 import { arcGround } from "@/lib/palette";
 
 export const OG_SIZE = { width: 1200, height: 630 };
@@ -37,13 +37,12 @@ const TURNED = new Set(["ー", "〜", "～", "…", "―", "─", "「", "」", 
 
 /** An arc's volume at `width`, matching components/ArcCover.tsx. Satori has no vertical text, so characters are stacked. */
 export function OgCover({ arc, nameJa, width }: { arc: number; nameJa: string; width: number }) {
-  const { ground, on } = arcGround(arc);
+  const { ground, low, on } = arcGround(arc);
   const columns = nameJa.split("・");
-  const longest = Math.max(1, ...columns.map((column, i) => column.length + i));
-  const size = (Math.min(24, 100 / longest) / 100) * width;
+  const size = 0.125 * width;
   return (
-    <div style={{ display: "flex", position: "relative", width, height: width * 1.5, background: ground, borderRadius: 4, overflow: "hidden" }}>
-      <div style={{ display: "flex", position: "absolute", left: 0, top: 0 }}><ArcBody arc={arc} width={width} /></div>
+    <div style={{ display: "flex", position: "relative", width, height: width * 1.5, background: `linear-gradient(${ground} 35%, ${low})`, borderRadius: 4, overflow: "hidden" }}>
+      <div style={{ display: "flex", position: "absolute", left: 0, top: 0 }}><ArcScene arc={arc} width={width} /></div>
       <div style={{ display: "flex", flexDirection: "row-reverse", position: "absolute", top: width * 0.11, right: width * 0.13 }}>
         {columns.map((column, c) => (
           <div key={column} style={{ display: "flex", flexDirection: "column", marginTop: c * size }}>

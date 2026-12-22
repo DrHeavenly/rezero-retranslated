@@ -13,7 +13,7 @@ import ReadingPositionRecorder from "@/components/ReadingPosition";
 import IntentLink from "@/components/IntentLink";
 import JapaneseTitle from "@/components/JapaneseTitle";
 import PassageReport from "@/components/PassageReport";
-import ArcBody from "@/components/ArcBody";
+import ArcScene from "@/components/ArcScene";
 import { tocAnchor } from "@/components/ChapterToc";
 import { arcGround } from "@/lib/palette";
 import { excerpt, readingMinutes } from "@/lib/readingStats";
@@ -84,8 +84,8 @@ export default async function ChapterPage({
 
         <footer className="chapter-end">
           {next && panel && (
-            <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next" style={{ "--ground": panel.ground, "--on": panel.on } as CSSProperties}>
-              <ArcBody arc={next.arc} crop="0 150 200 150" />
+            <Link className="next-chapter" href={`/arc/${next.arcSlug}/${next.slug}`} rel="next" style={{ "--ground": panel.ground, "--low": panel.low, "--on": panel.on } as CSSProperties}>
+              <ArcScene arc={next.arc} wide />
               <span className="next-where">Next: {where(next)}</span>
               <strong>{next.title}</strong>
             </Link>

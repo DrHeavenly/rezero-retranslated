@@ -1,5 +1,4 @@
 import Link from "next/link";
-import type { CSSProperties } from "react";
 import { getArcs } from "@/lib/chapters";
 import ArcCover from "@/components/ArcCover";
 import { ArcReadCount, StartOrContinue } from "@/components/ReadingProgress";
@@ -20,8 +19,8 @@ export default function LibraryPage() {
       </section>
 
       <ul className="shell shelf" aria-label="Arcs">
-        {arcs.map((arc, i) => (
-          <li key={arc.arc} style={{ "--i": i } as CSSProperties}>
+        {arcs.map((arc) => (
+          <li key={arc.arc}>
             <Link href={`/arc/${arc.arcSlug}`} className="volume">
               <ArcCover arc={arc.arc} nameJa={arc.nameJa} />
               <span className="volume-text">

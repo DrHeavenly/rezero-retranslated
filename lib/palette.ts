@@ -65,16 +65,17 @@ export function ifAccent(story: string): string {
 }
 
 /**
- * Each arc's cover cloth, the ink its title is set in, and the colour of the
+ * Each arc's cover cloth, the lighter tone it eases into toward the foot (`low`),
+ * the ink its title is set in, and the colour of the
  * body in its sky (components/ArcCover.tsx). `on` reads on `ground` as text.
  */
-const ARC_GROUNDS: Record<number, { ground: string; on: string; body: string }> = {
-  7: { ground: "#23402f", on: "#eef3e4", body: "#d5dfb4" }, // the jungle at night
-  8: { ground: "#7b2226", on: "#fbeadc", body: "#d45f3e" }, // imperial crimson
-  9: { ground: "#232f5c", on: "#e8ecff", body: "#ffffff" }, // the sky the nameless star sits in
-  10: { ground: "#d3a34c", on: "#33220a", body: "#fbeec4" }, // lion gold
+const ARC_GROUNDS: Record<number, { ground: string; low: string; on: string; body: string }> = {
+  7: { ground: "#1f3a2c", low: "#35573f", on: "#eef3e4", body: "#dfe7c4" }, // the jungle at night
+  8: { ground: "#6b1c22", low: "#8e2f2b", on: "#fbeadc", body: "#c4523a" }, // imperial crimson
+  9: { ground: "#1c2750", low: "#36447c", on: "#e8ecff", body: "#ffffff" }, // the sky the nameless star sits in
+  10: { ground: "#cb9a43", low: "#dfb868", on: "#33220a", body: "#f6e2ac" }, // lion gold
 };
 
-export function arcGround(arc: number): { ground: string; on: string; body: string } {
-  return ARC_GROUNDS[arc] ?? { ground: "#453c66", on: "#efeaff", body: "#c9bdf0" };
+export function arcGround(arc: number): { ground: string; low: string; on: string; body: string } {
+  return ARC_GROUNDS[arc] ?? { ground: "#3d355c", low: "#574d7e", on: "#efeaff", body: "#c9bdf0" };
 }
