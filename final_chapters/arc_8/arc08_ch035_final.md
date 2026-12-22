@@ -2,13 +2,13 @@
 
 “Huh? What did you just say?”
 
-“I will not say it a third time.—So long as an imperial subject falls within the scope I have been able to grasp since ascending to the throne as Emperor, every single face and name matches.”
+“I will not say it a third time.—As for those imperial subjects I have been able to account for since ascending to the throne as Emperor, I can match the face and name of every last one.”
 
 “Are you an idiot or what?!”
 
 Subaru’s voice cracked at the absurd answer Abel delivered with his arms crossed and a solemn expression on his face.
 
-They were inside a dragon carriage, en route after departing the Fortress City of Garkla toward the Imperial Capital of Lupugana, which had now become the stronghold of the zombies.
+They were inside a dragon carriage, en route after departing the Fortress City of Garkla toward the imperial capital of Lupugana, which had now become the stronghold of the zombies.
 
 Broadly speaking, the strike team—the “Save the Vollachian Empire from Ruin Squad”—had split up across three dragon carriages carrying the Kingdom’s faction, the Empire’s faction, and the necessary supplies, yet at present, Subaru had deliberately boarded the carriage on the Empire’s side of that division.
 
@@ -16,13 +16,13 @@ His reason was no betrayal of the Kingdom; rather, there was something he desper
 
 Of course, since this was the decisive showdown over Vollachia’s survival, one could say it was only natural for Abel to stand on the main battlefield given his position. However, speaking from the experience of someone who had survived plenty of unwanted crises alongside Abel up till now, while Abel had brains, he had zero martial might.
 
-In terms of the pure combat power that would be needed ahead in the Imperial Capital, there was nothing remotely persuasive about him tagging along.
+In terms of the pure combat power that would be needed ahead in the imperial capital, there was nothing remotely persuasive about him tagging along.
 
 He didn’t think even Abel had Vollachia-for-brains, so if he was coming along, there had to be a reason that overturned all that. Still, there was a chance it was the kind of thing he wouldn’t want to say in front of the Kingdom folks, which was why Subaru had gone out of his way to ride in this carriage.
 
 And so, skipping any beating around the bush, he had straight-up asked, “What good are you even going to be?”—
 
-“Every citizen’s face and name matches…”
+“You can match the face and name of every single citizen…”
 
 At such an absurdly off-the-charts statement, Subaru’s jaw hung open. Whereupon Abel himself, having just been insulted like that, knit his brows in displeasure.
 
@@ -54,17 +54,17 @@ That was precisely why, as things stood, they had no choice but to cling to a me
 
 “Still, it ticks me off that your way-too-ridiculous memory actually comes in handy for that…”
 
-“Schwartz-sama, is that not rather an unfair accusation? Even if the person you are addressing is His Excellency the heartless Emperor, who so frequently treats Yorna-sama coldly.”
+“Schwarz-sama, is that not rather an unfair accusation? Even if the person you are addressing is His Excellency the heartless Emperor, who so frequently treats Yorna-sama coldly.”
 
 “Is that advice meant for this fellow, or is it a grievance against me dressed up in that guise?”
 
-“Why, it is counsel for Schwartz-sama, of course?”
+“Why, it is counsel for Schwarz-sama, of course?”
 
 Answering with a straight face and turning her head away from Abel’s gaze was the kimono-clad girl, Tanza.
 
-Having joined the strike team as one of its accompanying members, she seemed to be someone who harbored quite a few feelings toward Abel over Yorna—her biggest reason for heading into this battle.
+Having joined the strike team as one of its accompanying members, she was apparently one of those with issues of their own with Abel, in her case over Yorna—her biggest reason for heading into this battle.
 
-From what Subaru had heard, Abel had flatly turned down Yorna’s marriage proposals left and right, so—including his cold treatment of the Demon City—Tanza had zero reason to think favorably of Abel; in fact, she was well into the negatives.
+From what Subaru had heard, Abel had flatly turned down Yorna’s marriage proposals left and right, so—including his cold treatment of the Demon City—Tanza had zero reason to think favorably of Abel; if anything, she was probably in the negatives.
 
 “Let me make this clear: the one Yorna Mishigure held affection for was not me, but a former Emperor.”
 
@@ -78,7 +78,7 @@ Prompted by Abel, Tanza gently placed a hand over one of her eyes and answered q
 
 That was no wishful thinking, but a clear certainty born from the blessing of Yorna’s power lent to Tanza. So long as that remained, Yorna’s survival was guaranteed.
 
-However, they had no way of knowing what sort of situation she was in back at the Imperial Capital, which made the wait agonizing.
+However, they had no way of knowing what sort of situation she was in back at the imperial capital, and that was maddening.
 
 Not just Yorna—Priscilla, whose whereabouts were unknown, Al, who had stayed behind to save her, and Cecilus, who had wandered off on his own, were all weighing on Subaru’s mind, making him increasingly impatient.
 
@@ -106,7 +106,7 @@ Outside this carriage, Emilia and the others were riding together in the dragon 
 
 Of course, it wasn’t as though the strike team had zero people from the Empire on its roster.
 
-Yet at the top of that list were Abel, whose top-heavy intellect had just been proven inhuman all over again, and Medium, who had supposedly appealed to him directly to join the expedition. Alongside them was a lineup like Jamal, who had somehow been promoted to “General,” handpicked as an escort, and was now triumphantly acting as coachman.
+Yet at the top of that list were Abel, whose top-heavy intellect had just been proven inhuman all over again, and Medium, who had supposedly appealed to him directly to join the expedition. Then there were the likes of Jamal, who had somehow been promoted to “General,” handpicked as an escort on top of that, and was now triumphantly acting as coachman.
 
 There was no doubt that Medium and Jamal ranked on the higher end of combat strength among people of the Empire, yet even so, you couldn’t call either of them stronger than Garfiel.
 
@@ -154,7 +154,7 @@ Even though he was an outrageous old geezer, flashing an injury to fish for symp
 
 While Beatrice patted Subaru’s head as he clutched it in agony, Abel ignored his anguish and addressed Olbart. At that call, the eerie old man nodded with a “More or less,” and continued.
 
-“There’s some caster puppeteering the dead in the Imperial Capital, so we’re headin’ over to kill ’em, right? I can practically picture that fella Goz bawlin’ his eyes out after gettin’ left behind by Your Excellency. Poor bastard, ain’t he?”
+“There’s some caster puppeteering the dead in the imperial capital, so we’re headin’ over to kill ’em, right? I can practically picture that fella Goz bawlin’ his eyes out after gettin’ left behind by Your Excellency. Poor bastard, ain’t he?”
 
 “He has a role that only he can fulfill. Naturally, the same applies to you.”
 
@@ -166,7 +166,7 @@ Even before Abel, the Emperor himself, Olbart never dropped his breezy demeanor.
 
 To Olbart, who raised an eyebrow with a “Hm?” at that preamble, Abel spoke.
 
-“Consider that from this point onward, no occasion for that bad habit of yours to rear its head will ever come until the day your lifespan runs out.”
+“Know that from this point onward, until the day your lifespan runs out, there will be no occasion for that bad habit of yours to rear its head.”
 
 “————”
 
@@ -178,9 +178,9 @@ Those words directly addressed a considerable concern Subaru harbored regarding 
 
 If Olbart were to fly into a rage right here, there was nobody in this dragon carriage capable of stopping him.
 
-However, Olbart fell silent for a moment, lightly tapped his own hip with his remaining left hand, and spoke.
+However, Olbart fell silent for a moment, lightly tapped his own lower back a few times with his remaining left hand, and spoke.
 
-“Good grief, I can’t stand young’uns—too much room to grow. Never thought even Your Excellency’d go that far. Harsh world for an old geezer, I tell ya.”
+“Good grief, I can’t stand young’uns—too much room to grow. Never figured that’d go for even Your Excellency. Harsh world for an old geezer, I tell ya.”
 
 “I am magnanimous.”
 
@@ -192,7 +192,7 @@ Sensing that this marked the conclusion of the silent duel between Abel and Olba
 
 Regardless of how funny Abel’s joke actually was, a hair-trigger explosion between the two had been averted.
 
-“…Then, Olbart-sama, will you be accompanying us to the Imperial Capital as well?”
+“…Then, Olbart-sama, will you be accompanying us to the imperial capital as well?”
 
 Tanza had apparently felt the same tension as Subaru. At her question, spoken with a slight stiffness in her voice, Olbart narrowed his eyes beneath his bushy brows.
 
@@ -200,7 +200,7 @@ Tanza had apparently felt the same tension as Subaru. At her question, spoken wi
 
 “Besides?”
 
-“There’s other folks in the Imperial Capital too, ain’t there? At least Moguro and that bastard Ceci.”
+“There’s other folks in the imperial capital too, ain’t there? At least Moguro and that bastard Ceci.”
 
 “…And Yorna-sama as well.”
 
@@ -212,7 +212,7 @@ Among the names mentioned, Subaru wasn’t acquainted with anyone called Moguro,
 
 “Still, we’ve got Halibel-san on our side too, so even with Ceci and the rest, we’ve got the slight edge… or rather, Ceci’s my ally anyway.”
 
-“You believe you can put a collar on that man? If so, the depth of your understanding of him is transparent.”
+“You believe you can put a collar on that man? If so, it is plain how shallow your understanding of him is.”
 
 “Aah, that guy Halibel’s along for the ride, huh. He’s the only shinobi in this world stronger than me, so I genuinely can’t stand ’im.”
 
@@ -264,9 +264,9 @@ However, Jamal snorted in annoyance at Subaru’s words.
 
 “Kachua’ll cry if I die? Who gives a damn about that?! What matters is how useful I am to His Excellency and the country when I die, and whether that earns a reward!”
 
-“There you guys go again, throwing lives away cheaply over honor or whatever—”
+“There you guys go again, throwing lives away cheaply over honor or whatever…”
 
-“You don’t get a damn thing, brat! She’s a woman who can’t even stand on her own two feet, and she can’t bear children either! Without Todd around, no man’s gonna take her in! Kachua needs money to survive!”
+“You don’t get a damn thing, brat! She’s a woman who can’t even stand up, and she can’t bear children either! Without Todd around, no man’s gonna take her in! Kachua needs money to survive!”
 
 As Subaru tried to press the point, Jamal raised his voice, spraying spit at him.
 
@@ -276,13 +276,13 @@ Looking straight past Subaru toward Abel seated behind him, Jamal continued.
 
 “——!”
 
-At the sheer force of Jamal’s conviction, Subaru involuntarily caught his breath.
+At the sheer intensity of Jamal’s way of thinking, Subaru involuntarily caught his breath.
 
 “Subaru-chin…”
 
 Looking at Subaru as he fell silent, Medium lowered the corners of her brows in concern. Yet her gesture went no further than that; she raised no objection to Jamal’s reasoning. Nor was it only Medium—the same held true for Abel and Olbart.
 
-Jamal’s logic held water. From the perspective of the Empire’s people, that was common sense.
+Jamal’s logic held water. From the perspective of the Empire’s people, that was a shared view.
 
 Only Beatrice took half a step closer, leaning her shoulder against Subaru’s as if sharing in his feelings.
 
@@ -298,13 +298,13 @@ Still, what Jamal was saying—and the fact that Abel and the others didn’t sa
 
 “As long as the salary Abel pays a ‘General’ isn’t dirt cheap, you can pull that off, right?—I’ve made up my mind, Jamal.”
 
-“Huh? You still got somethin’ to—”
+“Huh? You still got somethin’ to…”
 
-“I am going to wreck that future plan of yours, no matter what.—You are not dying, Jamal. Not a chance!”
+“That future plan of yours—no matter what, I’m gonna stop it.—No matter what, you don’t get to die.”
 
 Clenching his back teeth hard, Subaru declared it like a challenge.
 
-Hearing that, everyone around them reacted: Abel gave a small snort through his nose, and Olbart bared his teeth in amusement with a low chuckle. Tanza hugged her own arms tight, and Medium’s eyes went wide before she gave a firm nod.
+Hearing that, everyone around them reacted: Abel gave a small snort through his nose, and Olbart bared his teeth in amusement with a low chuckle. Tanza hugged her own arms tight, and Medium’s eyes went wide before she nodded.
 
 Meanwhile, Beatrice and Spica stood side by side with Subaru, fixing Jamal with a steady stare.
 
@@ -328,7 +328,7 @@ Something like that was nothing more than a method too agonizing for even Abel t
 
 That was why Natsuki Subaru had to keep rejecting that path, no matter what it took.
 
-Contrary to the speed of the rushing dragon carriages, the Imperial Capital at the heart of it all felt agonizingly far away. Thinking of what was unfolding there, his heart urged them on—faster, faster.
+Contrary to the speed of the rushing dragon carriages, the imperial capital at the heart of it all felt agonizingly far away. Thinking of what was unfolding there, his heart urged them on—faster, faster.
 
 Faster, faster—Subaru’s impatience only kept mounting.
 
@@ -338,7 +338,7 @@ Faster, faster—Subaru’s impatience only kept mounting.
 
 Dark clouds hung overhead, a sky that seemed to forebode the fate of an Empire marching toward ruin.
 
-Flooded by the immense torrent of water that had poured forth from beyond its shattered floodwalls, the Imperial Capital of Lupugana—having driven out countless living inhabitants from within its star-shaped ramparts—had become a city of zombies.
+Flooded by the immense torrent of water that had poured forth from beyond its shattered floodwalls, the imperial capital of Lupugana—having let the multitude of the living within its star-shaped ramparts escape—had become a city of zombies.
 
 The risen dead roamed the streets while survivors held their breath and fought against the terror of being discovered—and among them were fierce souls who refused merely to hide, choosing instead to fight to win their survival.
 
@@ -348,7 +348,7 @@ Once begun, battle meant an endless contest of endurance against zombies that ke
 
 Ironically, the bravest were the first to lose their lives, joining the ranks of the zombies to hunt down the next among the living.
 
-The Imperial Capital had now degenerated into a spiraling city of death where zombies called forth more zombies, transforming into a living manifestation of hell boiled down from all the despair in this world.
+The imperial capital had now degenerated into a spiraling city of death where zombies called forth more zombies, transforming into a living manifestation of hell boiled down from all the despair in this world.
 
 However—
 
@@ -360,7 +360,7 @@ Conspicuous in his *waso* and *zori*, the boy shaded his eyes with one hand like
 
 His warm, blood-flushed skin and blue eyes belonged to one of the living, far removed from the most unmistakable traits of a zombie.
 
-Yet the remark he offered while surveying the pandemonium of the transformed Imperial Capital from above was, in a sense, further removed from the living than any run-of-the-mill zombie.
+Yet the remark he offered while surveying the pandemonium of the transformed imperial capital from above was, in a sense, further removed from the living than any run-of-the-mill zombie.
 
 Perhaps some might have defined a true transcendent as a being granted such absolute license that even the distinction between living and dead could be rendered meaningless.
 
@@ -372,13 +372,13 @@ No, a light that could only be called mad dwelt within them because he had never
 
 Lowering his hand, the boy—whose gaze would sooner inspire terror in others—stopped gazing into the distance and tilted his head.
 
-“Why is it, I wonder? Somehow it just doesn’t feel like that’ll lead to a very good plot twist!”
+“Why is it, I wonder? Somehow it just doesn’t feel like that’ll lead to a very good plot development!”
 
 Throwing both hands up toward the sky in surrender, the boy stayed true to his gut instinct.
 
-With the boy’s caliber of strength, he could, without exaggeration, mow down the vast majority of the zombies overrunning the Imperial Capital all by himself. Yet the boy did not do so. And he was agonizing over the fact that he couldn’t quite put into words why he wasn’t doing it.
+With the boy’s caliber of strength, he could, without exaggeration, mow down the vast majority of the zombies overrunning the imperial capital all by himself. Yet the boy did not do so. And he was agonizing over the fact that he couldn’t quite put into words why he wasn’t doing it.
 
-To the multitudes suffering across the Imperial Capital, that was a worry so wildly beside the point it went past luxury straight into something that would make a person die of sheer indignation—a concern incomprehensible and meaningless to anyone except the boy, yet of monumental importance to him.
+To the multitudes suffering across the imperial capital, that was a worry so wildly beside the point it went past luxury straight into something that would make a person die of sheer indignation—a concern incomprehensible and meaningless to anyone except the boy, yet of monumental importance to him.
 
 Groaning with a low “Hmm, hmm” over it, the boy let out a troubled sigh and then spoke.
 
@@ -402,8 +402,8 @@ At any rate, looking down at the man in such a perilous predicament, the boy—C
 
 Beneath Cecilus’s beaming face, a faint, strained sound escaped the throat of the dangling man—Al.
 
-The Imperial Capital of Lupugana had now become a hell churned by a spiral of death where zombies called forth more zombies, yet—
+The imperial capital of Lupugana had now become a hell churned by a spiral of death where zombies called forth more zombies, yet—
 
 “Ah, crap, seriously the worst…”
 
-At the very least, during this single scene in this single moment, it had devolved into a situation where two of the living—who had no business fighting each other—were questioning where the other’s life stood.
+At the very least, during this single scene in this single moment, it had devolved into a situation where two of the living—who should have had no need to fight each other—were questioning where life lay.

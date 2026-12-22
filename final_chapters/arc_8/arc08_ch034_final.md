@@ -4,11 +4,11 @@
 
 At the gates of the fortress city Garkla, refugees from the imperial capital and its surrounding territories were still streaming in one after another this morning, swelling into numbers that even a city built to house a vast population could no longer contain.
 
-Everyone was rushing around frantically trying to manage and accommodate them, yet unfortunately, it was not a matter in which outsiders with no ties to the Empire could meddle or offer input.
+Everyone was rushing around frantically trying to manage and accommodate them, yet unfortunately, it was not a matter in which outsiders with no ties to the Empire could have a hand or a say.
 
-That was precisely why they had to see the task entrusted to them through to the very end.
+That was precisely why they had to see the task entrusted to them through properly.
 
-They had to see it through properly—
+They had to see it through, properly—
 
 “It is very, very painful… Yet I cannot be of any use at all.”
 
@@ -24,9 +24,9 @@ So she understood how Schult felt, painfully well.
 
 With his round eyes brimming with tears, Schult pleaded with Emilia.
 
-For a child so young to hold back his tears and ask someone to save the people he loved took an enormous amount of courage.
+For a child this small to have to ask someone to save the people he loved, all while holding back his tears, took an enormous amount of courage.
 
-It was something Emilia herself had not been able to do back then. That was why she respected Schult’s bravery.
+It was something Emilia had not been able to do. That was why she respected Schult’s bravery.
 
 And she would bring back a different ending for Schult than the one Emilia had gotten back then.
 
@@ -36,7 +36,7 @@ And she would bring back a different ending for Schult than the one Emilia had g
 
 “Because now, no matter what Priscilla says to try and push me away, I can talk right back and tell her I came because I was properly asked!”
 
-Thumping her chest with a *thud*, Emilia declared this to put Schult at ease.
+Thumping her chest with a thud, Emilia declared this to put Schult at ease.
 
 Hearing that, Schult widened his already round eyes even further, and then his expression immediately brightened.
 
@@ -44,7 +44,7 @@ Hearing that, Schult widened his already round eyes even further, and then his e
 
 Even if it was forced cheer, Schult had recovered some strength in his voice. Determined to do just as he said, Emilia gave a firm nod and answered, “Yeah!”
 
-“Eeh, so reliable. But, so reckless. Bea better keep a close eye on her.”
+“E is so reliable. But, so worrying to watch. Best if Be keeps a close eye on her.”
 
 “…I intend to do just that without needing to be told by you, I suppose.”
 
@@ -52,49 +52,49 @@ Beside Emilia and Schult as they spoke, two short girls were exchanging words of
 
 Emilia’s attendant, Beatrice, and Schult’s attendant, Utakata. Having watched Emilia and Schult’s exchange with satisfied expressions, the two traded a glance.
 
-“Things over here probably will not be safe at all either, you know. You would be wise to keep your head down and stay out of sight with that Schult boy, I suppose.”
+“Things over here probably will not be safe at all either, you know. You would be wise to curl up with your head in your hands where no one will find you, along with that Schult, I suppose.”
 
-“If things go bad, U will protect Schu and fight. Bea works hard with Su and the others.”
+“If things go bad, Uu will protect Shu and fight. Be will go do her best with Su and the others.”
 
 “…Good grief, how reliable of you, you know.”
 
-And so, despite the gap in their inner ages beneath their youthful appearances, the two wished each other well and shared their resolve for the battle that would decide the fate of the Vollachia Empire.
+And so, despite the gap in their inner ages beneath their youthful appearances, the two pledged to each other to fight well and shared their resolve for the battle that would decide the fate of the Vollachia Empire.
 
 ***
 
 Meanwhile, a short distance away—
 
-“—Well, I’m off, Big Bro! Sis Serena!”
+“—Well, I’m off, an-chan! Sis Serina!”
 
 Calling out in a bright, high voice, Medium flashed a spirited smile at the two seeing her off.
 
-Joining the strike team bound for the imperial capital, Medium was being seen off, naturally, by her older brother Flop, as well as their beloved great benefactor with whom they had reunited on the battlefield, Serena Dracroy.
+Joining the strike team bound for the imperial capital, Medium was being seen off, naturally, by her older brother Flop, as well as their beloved great benefactor with whom they had reunited on the battlefield, Serina Dracroy.
 
-Serena, who had looked after Flop and Medium for so long since their childhood, saw Medium off to the front lines with the same striking beauty—white scar across her face and all.
+Serina, who had looked after Flop and Medium for so long since their childhood, saw Medium off to the front lines with the same striking beauty—white scar across her face and all.
 
-It was just like more than five years ago, when the siblings Flop and Medium had left her care to set out on their own.
+It was just as it had been more than five years ago, when the siblings Flop and Medium had left her care to set out on their own.
 
-“To think that little Medium would not only outgrow me in height, but surpass me in rank as well. Once you are safely installed as His Excellency’s consort, see that you repay my kindness in full.”
+“To think that little Medium would not only outgrow me in height, but surpass me in rank as well. Once you are safely installed as His Excellency’s consort, see that you remember just how much you owe me.”
 
-“C’mon~, I’m trying not to think about that right now! I’m on my way to see Big Bro Balleroy—I don’t have time to think about Abel-chin!”
+“C’mon~, I’m trying not to think about that right now! I’m on my way to see Bal-nii—I don’t have time to think about Abel-chin!”
 
-“Indeed. You were never a clever enough girl for that. And that is precisely why—”
+“Indeed. You are not so deft a girl as to manage both. That is precisely why—”
 
-Stepping quietly closer, Serena laid a hand against Medium’s cheek.
+Stepping quietly closer, Serina laid a hand against Medium’s cheek.
 
-Serena was tall for a woman herself, yet Medium stood taller still. Even so, when Serena touched her like this, Medium felt herself return to the days when she was just a little girl.
+Serina was tall for a woman herself, yet Medium stood taller still. Even so, when Serina touched her like this, Medium felt herself return to the days when she was just a little girl.
 
-On that day years ago when they had first set out, Serena had touched Medium’s face just like this—resting her hand on the exact spot mirroring the white sword scar on her own face, and gently tracing it with her fingers.
+On that day years ago when they had first set out, Serina had touched Medium’s face just like this—resting her hand on the exact spot mirroring the white sword scar on her own face, and gently tracing it with her fingers.
 
 “I envy you, able to wish to speak with him without hesitation.”
 
-“Sis Serena…”
+“Sis Serina…”
 
 “With both Balleroy and Miles, I missed my chance to exchange final words. This time, too, it seems I will not be granted an opportunity to speak with Balleroy. …Whether that pains me or brings me relief, even I cannot tell. Though there is little in this world I fear.”
 
-Fearless—that had always been Medium’s impression of Serena.
+Fearless—that had always been Medium’s impression of Serina.
 
-In fact, Medium had heard that when Serena seized the headship of her house from her own father, she had not even flinched when he screamed curses at her and carved a lifelong scar across her face.
+In fact, Medium had heard that when Serina seized the headship of her house from her own father, she had not even flinched when he screamed curses at her and carved a lifelong scar across her face.
 
 “That is a lie. It hurt, and my father’s words cut deep as well. Blood simply flowed in place of tears.”
 
@@ -102,25 +102,25 @@ In fact, Medium had heard that when Serena seized the headship of her house from
 
 “Shut up. Be quiet.”
 
-Silencing Flop with a frosty snap as he tilted his head, Serena kept her hand on Medium’s cheek and narrowed her eyes, gazing at her with quiet affection.
+Silencing Flop with a frosty snap as he tilted his head, Serina kept her hand on Medium’s cheek and narrowed her eyes, gazing at her with quiet affection.
 
-“The scar on my face was something I had to earn in order to be reborn. I do not wish for the same scar to mar your face, yet I do wish for you to gain something from this.”
+“The scar on my face was something I had to earn in order to be reborn. I do not wish for the same scar to mar your face, yet I do wish for you to gain something.”
 
-“…Yeah. Sis Serena, is there anything you want me to tell Big Bro Balleroy? I promise I’ll tell him!”
+“…Yeah. Sis Serina, is there anything you want me to tell Bal-nii? I promise I’ll tell him!”
 
-“—. Very well.”
+“—. Let me see.”
 
-At Medium’s resolve—her determination to carry a message—Serena fell silent for a moment, weighing her thoughts. Yet, sharp-minded as she was, she swiftly gave Medium an answer.
+At Medium’s resolve—her determination to carry a message—Serina fell silent for a moment, weighing her thoughts. Yet, sharp-minded as she was, she swiftly gave Medium an answer.
 
 What she wished to convey to Balleroy was—
 
-“—Go back to sleep already. Miles is grumbling that he is bored without you around.”
+“—Hurry up and go to sleep. Miles is grumbling that he is bored without you around.”
 
-It was a message utterly characteristic of Serena—harsh yet brimming with love, meant for someone who had been neither mere subordinate nor mere younger brother.
+It was a message utterly characteristic of Serina—harsh yet loving, and full of feeling for someone who could not quite be called either a subordinate or a little brother.
 
 ***
 
-“—Schwartz, if it comes to the worst, I won’t blame you for not coming back.”
+“—Schwarz, if it comes to the worst, I won’t blame you for not coming back.”
 
 “Whoa, hey.”
 
@@ -138,7 +138,7 @@ The lizardman blinked his surprisingly round eyes and glared at Idra.
 
 “Huh?! There’s nothing to misunderstand!! Traitor! We got a traitor in our own ranks! Brother, what the hell, this is bad!”
 
-“Hold on, hold on, hold on, calm down, Hiain. Doesn’t it seem weird for Idra to suddenly come out and say something like this? No way he means it straight.”
+“Hold on, hold on, hold on, calm down, Hiain. Doesn’t it seem weird for Idra to suddenly come out and say something like this? There’s just no way.”
 
 Idra lowered his gaze as Hiain jumped down his throat. Subaru felt bad given how dreadfully grim the guy looked, but Subaru wasn’t empty-headed enough to take those words at face value.
 
@@ -146,9 +146,9 @@ More than that, the bond he’d built with Idra wasn’t that flimsy.
 
 “So, why’d you say something like that? Spill the reason, come on.”
 
-“…I had an audience with His Excellency the Emperor alongside Governor Gustav. While there, I asked His Excellency what he intended to do with Schwartz.”
+“…I had an audience with His Excellency the Emperor alongside Governor Gustav. While there, I asked His Excellency what he intended to do with Schwarz.”
 
-Idra clenched his fist tightly and spoke with bitter weight, drawing an “Ooh” from Subaru.
+Idra clenched his fist tightly and spoke with bitter weight, drawing a “Whoa” from Subaru.
 
 Subaru had heard last night that Gustav was going to speak with Abel, but he hadn’t known Idra had been present—or that Idra had dropped such a massive bombshell.
 
@@ -162,13 +162,13 @@ Even so, confronting Abel about it directly took serious guts.
 
 “I-Is that true… So, what did the Emperor say he’s gonna do to Brother?”
 
-“His Excellency stated that whether Schwartz lives or dies depends entirely on his performance…”
+“His Excellency stated that whether Schwarz lives or dies depends entirely on his performance…”
 
 “T-That’s bullcrap…! That just means it’s up to whatever mood the Emperor’s in!”
 
 Hearing what Idra had brought back, Hiain’s voice trembled with rage.
 
-In Subaru’s mind, he could picture Abel saying those exact words and guess roughly what he meant by them, yet to men who didn’t know Abel’s character, it sounded like a convenient pretext to dispose of Subaru once the war was over.
+In Subaru’s mind, he could picture Abel saying those exact words and guess roughly what he meant by them, yet to men who didn’t know Abel’s character, it would probably sound like a convenient pretext to dispose of Subaru once the war was over.
 
 “And that’s why you told me to go die?”
 
@@ -188,15 +188,15 @@ Idra cast his eyes down in frustration.
 
 “Man, every time I think about it, the Vollachia Empire is just awful…”
 
-The worst part about Idra and Hiain’s line of thinking was that, given the Empire’s political climate, they weren’t overthinking it at all.
+The fact that Idra and Hiain weren’t overthinking things with ideas like these was the Empire’s national character for you.
 
-Subaru hoped Abel’s rule would soften at least a little going forward, though changing Idra and the others’ perception of him overnight wasn’t going to happen.
+Subaru hoped Abel’s rule would soften at least a little going forward, though completely changing Idra and the others’ perception of him would probably be difficult at this point.
 
-Still, much as he appreciated Idra looking out for him and Hiain scrambling for a way out—
+Still, bad as he felt toward Idra, who’d been looking out for him, and Hiain, who was searching for a way out—
 
 “No faking my death. And obviously no actually dying, either. I’m coming back properly. Besides, there’s stuff I still gotta tell everyone once I do.”
 
-“Schwartz…”
+“Schwarz…”
 
 “Don’t make such a grim face. I dunno if everything’s gonna wrap up neat and tidy… but I still think we’ll avoid the worst-case scenario.”
 
@@ -204,7 +204,7 @@ Either way, when it came to the *struggle for the imperial throne* that Idra and
 
 He did worry about what would happen to his relationship with his battalion comrades afterward, though when that time came, he’d just have to offer them his sincerest, most heartfelt apology.
 
-“I’m coming back for sure. —So let’s quit trying to sneak onto the dragon carriage, Weitz.”
+“I’m coming back properly. —So let’s quit trying to sneak onto the dragon carriage, Weitz.”
 
 “Guh…”
 
@@ -216,7 +216,7 @@ Right behind where they were standing sat the dragon carriage scheduled to carry
 
 Directly beneath its undercarriage, clinging to the axle between the wheels, was a tattooed man. Weitz, his body covered in skull tattoos, reluctantly crawled out from underneath.
 
-“Even with the Divine Protection of Wind Evasion cutting down the shaking, if you cling to a spot like that for a whole day, you’re straight-up gonna fall off and die!”
+“Even with the Divine Protection of Wind Evasion cutting down the shaking, if you cling to a spot like that for a whole day, you’re straight-up gonna fall off and die.”
 
 “I entrusted my life to you… Dying for your sake would be my greatest wish…”
 
@@ -226,9 +226,9 @@ Weitz, whose sense of camaraderie had misfired in completely the wrong direction
 
 Just then, Hiain and Idra stepped forward as well.
 
-“Hey, you bastard, we promised to stay put and guard the place Brother comes back to! Don’t try to sneak off ahead on your own, you backstabber!”
+“Hey, you, we promised to stay put and guard the place Brother comes back to! Don’t try to sneak off ahead on your own, you traitorous bastard!”
 
-“Shut up. Do not lump me in with that obnoxious whiskered bastard over there…!”
+“Shut up, don’t lump me in with that obnoxious whiskered bastard over there…!”
 
 “Stop calling me a traitor! You already realized that wasn’t the case!”
 
@@ -238,7 +238,7 @@ Barking at the three of them as they launched into their usual squabbling, Subar
 
 Yeah—they’d grown close enough that this felt like business as usual. Still, he needed them to stay behind in the fortress city and prepare for the coming battle against the hordes of zombies.
 
-Tough, resilient, and now the single hardest unit to kill in the entire Empire—in a fight against zombies where you could neither kill nor be killed, there was no force more dependable than the Pleiades Battalion.
+Tough, resilient, and now the single hardest unit to kill in the entire Empire—in a fight against zombies where you could afford neither to kill nor to be killed, there was no force more dependable than the Pleiades Battalion.
 
 “I’m counting on you guys to look after everyone here. A lot of my precious friends are staying behind. Unlike you guys, they can’t fight… well, mostly can’t fight.”
 
@@ -246,9 +246,9 @@ Tough, resilient, and now the single hardest unit to kill in the entire Empire�
 
 Picturing Rem, Ram, and the others remaining in the city, Subaru knew it would be a lie to say they couldn’t fight at all, yet he couldn’t claim they needed zero protection in battle either—which had left his phrasing awkwardly noncommittal.
 
-Hiain yelled right over that, drawing a wry smile from Subaru.
+Hiain raised his voice at that for all he was worth, drawing a wry smile from Subaru.
 
-“Right, my bad. It’s not about whether they can fight or not—they’re people I don’t want having to fight. You guys are different on that front. Go ahead and fight to your hearts’ content!”
+“Yeah, you’re right. It’s not about whether they can fight or not—they’re people I don’t want having to fight. You guys are different on that front. Go ahead and fight to your hearts’ content!”
 
 “…May I take that as an expression of genuine trust?”
 
@@ -260,13 +260,13 @@ Subaru met Hiain’s eyes, then Idra’s, and finally Weitz’s as he spoke. Wei
 
 After brooding in silence, Weitz slowly uncrossed his arms.
 
-“Under… under, under… stood…”
+“Under… under, under… under…”
 
 “Just accept it already!”
 
 “Understood…”
 
-Oozing far too much agonized reluctance, Weitz finally agreed to Subaru’s plan.
+Oozing far too much agonized reluctance, Weitz, too, agreed to Subaru’s plan.
 
 Then Weitz slowly reached out and rested a hand on Subaru’s shoulder. In an uncharacteristically gentle voice, he said,
 
@@ -284,13 +284,13 @@ Hearing that, Weitz smiled with quiet satisfaction. However—
 
 “Hey, hey, hey, hey, quit copying my nickname for him, you thieving bastard!”
 
-“You just started calling him that on your own… Schwartz called me it back…”
+“You just started calling him that on your own… Schwarz called me it back…”
 
 “Stop bickering over nonsense! Hadn’t we just come to an agreement?!”
 
 “Knock it off already, Brothers!!”
 
-Barking at them once again as another noisy argument broke out for a whole new reason, Subaru savored his reluctance to part ways for a little while with these troublesome brothers of his.
+Barking at them once again as another noisy argument broke out for a whole new reason, Subaru regretted having to part, even for a little while, with these troublesome brothers of his.
 
 ***
 
@@ -298,17 +298,17 @@ Barking at them once again as another noisy argument broke out for a whole new r
 
 “Au-au.”
 
-At the girl nodding with a solemn face—or at least what she likely intended as one—Vincent closed one eye in exasperation.
+At the girl nodding with a solemn face—or at least what she likely intended as one—Vincent closed one eye.
 
-A Sin Archbishop whom Natsuki Subaru had been leading around—the power possessed by this girl with such an outrageous pedigree was the sole specific remedy against the endlessly rising corpse soldiers.
+A Sin Archbishop whom Natsuki Subaru had been leading around—the power possessed by this girl with such an outrageous billing was the very thing that would serve as a miracle cure for the corpse soldiers rising up one after another.
 
-Even knowing that to be true, incorporating a Sin Archbishop’s cooperation into a battle plan was unheard-of even in the Vollachia Empire, a nation routinely called mad by foreign lands.
+Even if that was true, incorporating a Sin Archbishop’s cooperation into a battle plan was unheard-of even in the Vollachia Empire, a nation routinely called mad by foreign lands.
 
 In the first place, the very premise of securing a Sin Archbishop’s cooperation was an impossibility.
 
 “Your Excellency! The dragon carriages are ready! Provided all proceeds smoothly, we should reach the imperial capital before long, even without linked carriages!!”
 
-As Vincent stood facing the girl—Spica—Goz’s voice boomed across to him, loud enough to carry over a mountain. Naturally, since Goz was standing right beside Vincent rather than over a mountain, the volume was wildly excessive.
+As Vincent stood facing the girl—Spica—Goz’s voice boomed across to him, loud enough, it seemed, to be heard from the far side of a mountain. Naturally, since Goz was standing right beside Vincent and not on the far side of a mountain, the volume was wildly excessive.
 
 Be that as it may—
 
@@ -322,7 +322,7 @@ Sure enough, Goz’s stern, earth-rumbling voice shook with bitter regret.
 
 “Is there truly no way I may accompany you!!”
 
-“Au—!”
+“Au—”
 
 Goz’s plea packed far too much force for words supposedly squeezed out, making Spica recoil as though struck by a gust of wind. Even Vincent felt the vibration of the sound against his skin.
 
@@ -340,7 +340,7 @@ Not only when rampaging with his beloved mace, but even without it, Goz’s shee
 
 At Vincent’s words, Goz widened his eyes and stiffened from head to toe.
 
-Berstetz was a civil official, and while Serena was a capable High Countess, she was no soldier. Since Zikr likewise lacked experience commanding a host of this magnitude, no one other than Goz could assume supreme command. That was Vincent’s unvarnished assessment.
+Berstetz was a civil official, and while Serina was a capable High Countess, she was no soldier. Since Zikr likewise lacked experience commanding a host of this magnitude, no one other than Goz could assume supreme command. That was Vincent’s unvarnished assessment.
 
 “I entrust every officer and soldier to you. Consider the survival of the Empire to rest upon those broad shoulders of yours.”
 
@@ -354,7 +354,7 @@ With a fierceness worthy of the title Lion Knight blazing in his eyes, Goz press
 
 “Well done.”
 
-“At once!!”
+“Yes, Your Excellency!!”
 
 To Vincent’s terse acknowledgment and slight nod, Goz bowed deeply.
 
@@ -374,15 +374,15 @@ And yet—
 
 “A fine answer! That is a true soldier of the Vollachia Empire!!”
 
-Just as Goz puffed out his brawny chest to see him off, that spirit was the Vollachian way.
+As Goz showed by puffing out his brawny chest and sending him off with those words, this attitude was the very essence of the Vollachian way.
 
-Seen in that light, unruly figures like Subaru and those from the Kingdom—even if one could understand or sympathize with them—remained ill-suited as tools to be wielded.
+Seen in that light, it had to be said that Subaru and those from the Kingdom, who had indeed been hard to handle, were people ill-suited to being used, even if one could understand or sympathize with them.
 
 “I say this once more: do not become a useless tool when the critical moment comes.”
 
 “Uuh, au.”
 
-Glancing aside from Goz and Jamal’s booming exchange, Vincent looked toward Spica, who was covering her ears, and spoke.
+With a sidelong glance at Goz and Jamal’s booming exchange, Vincent looked toward Spica, who was covering her ears, and told her so.
 
 At Vincent’s words, Spica scowled and pouted her lips.
 
@@ -394,13 +394,13 @@ And so—
 
 —Three dragon carriages were setting out, carrying a company that seemed tiny compared to the crowds pouring into the fortress city by beast-drawn cart and on foot.
 
-Yet without a doubt, they were the single arrow of hope loosed to halt the Great Disaster that had struck the Vollachia Empire—no, the Great Disaster that would otherwise destroy it.
+Yet without a doubt, they were the single arrow of hope loosed to halt the Great Disaster that had struck the Vollachia Empire—no, the Great Disaster that would surely go on to destroy it.
 
 Each and every one of them bore fierce resolve and the hopes of countless people as they returned to the imperial capital, now a city of corpse soldiers, to strike down the mastermind behind it all—the *Witch* named Sphinx.
 
 Watching them—
 
-“…It feels unreal that Big Brother is among them.”
+“…It feels unreal that my brother is one of them.”
 
 Katya murmured as she wheeled her chair up to the window and gazed down at the scene below. Hearing her, Rem, standing at her side, softened her eyes.
 
@@ -408,13 +408,13 @@ Katya’s brother, Jamal, was one of those heading for the imperial capital as A
 
 Rem’s memories of first meeting him were far from pleasant, yet because he was Katya’s brother, she could not treat him too coldly either, making him a difficult person to deal with.
 
-Even so, for Abel to select him as a personal guard in the final stage meant he had earned Abel’s trust.
+Even so, for Abel to select him as a personal guard in the final stage meant he had apparently earned Abel’s trust.
 
-“My brother’s simpleminded. It’s probably because he’s easy to handle, or easy to use as a sacrificial pawn.”
+“My brother’s simpleminded. It’s because he’s easy to handle, or easy to use as a sacrificial pawn, that sort of reason.”
 
 “Even for Abel-san, I do not think he is quite that ruthless…”
 
-“I wonder about that. At the very least, my brother expects as much… Y-you heard what he said yesterday before leaving, didn’t you?”
+“I wonder about that. At the very least, my brother intends as much… Y-you heard what he said yesterday before leaving, didn’t you?”
 
 “Um, well… yes.”
 
@@ -422,11 +422,11 @@ Unable to dodge the question as Katya looked up at her, Rem nodded.
 
 The previous night, Jamal had visited Katya to report that he had been chosen as Abel’s bodyguard to accompany him to the capital, and then laughed as he told her:
 
-“Don’t worry, Katya. I’ll make myself useful to His Excellency and go out in a blaze of glory! That way, even without that bastard Todd around, the reward money will keep you from ever struggling to get by!”
+“Don’t worry, Katya. I’ll make myself useful to His Excellency and go die in a blaze of glory! That way, even without that bastard Todd around, the reward money will keep you from ever struggling to get by!”
 
 “He did not seem to have any ill intent at all, did he.”
 
-“N-no ill intent doesn’t make it okay… Why do both my brother and Todd treat their own lives like that, deciding everything on their own, seriously…!”
+“J-just because there’s no ill intent doesn’t make it okay… Why do both my brother and Todd treat their own lives like that, deciding everything on their own, seriously…!”
 
 No doubt Jamal had spoken out of his own brotherly concern for Katya’s livelihood, yet Rem earnestly wished he would care more for Katya’s feelings than her finances.
 
@@ -452,7 +452,7 @@ That Jamal still thought the way he did could only be blamed on the twisted cult
 
 According to Subaru and Ram, Rem’s homeland was the neighboring Kingdom of Lugunica.
 
-Given how frequently Subaru trashed the Empire, the Kingdom had to be at least somewhat more livable by comparison.
+Given how frequently Subaru trashed the Empire, the Kingdom was probably at least somewhat more livable by comparison.
 
 All the same—
 
@@ -480,7 +480,7 @@ Spica, Abel, and Subaru were all aboard.
 
 Turning her face away, Katya grimaced as she recalled the argument she had had with Jamal.
 
-Still, in her own way, she seemed satisfied that she had said everything she needed to say to her brother before he headed into danger. As if to make that very point, Katya shifted only her eyes toward Rem.
+Still, in her own way, she seemed satisfied that she had said everything she needed to say to her brother before he headed into danger. As if to say that this was exactly why she was asking, Katya shifted only her eyes toward Rem.
 
 “What about you? Did you say what you actually wanted to say?”
 
@@ -498,9 +498,9 @@ Stung by such an unwarranted accusation, Rem blinked in surprise.
 
 “————”
 
-Pressed so pointedly, Rem pressed her lips shut at Katya’s words.
+She was being awfully confrontational, Rem thought, closing her lips at Katya’s words.
 
-The way Katya put it made it sound as though Rem were lying. She was not sulking, nor was there any need for her to say anything more.
+The way Katya put it made it sound as though Rem were lying. She was not sulking, nor, surely, was there any need for Rem to say anything more.
 
 Subaru had both Emilia and Beatrice with him.
 
@@ -538,14 +538,14 @@ He had fought so desperately for Rem’s sake, yet he had Emilia and Beatrice; h
 
 “Until you tell me what that is, I will not forgive you.”
 
-It was not because of the foul, nose-wrinkling stench clinging to him.
+It was not because of the evil, nose-wrinkling stench clinging to him.
 
-It was because Rem, who had no *memories*, wanted an answer to what title she ought to give him—the person who stood everywhere inside the new *memories* she had formed.
+It was because Rem, who had no *memories*, wanted the answer to this: by what title ought she to remember you, who were everywhere in the *memories* she had newly formed?
 
 Swallowed up by the wind, Rem’s loud cry might not even have reached him.
 
-All she saw was a small hand—a child’s small hand—waving back toward her from an open window in the rearmost of the three departing dragon carriages.
+But she did see a small hand—a child’s small hand—waving back toward her from an open window in the rearmost of the three departing dragon carriages.
 
-“How silly. Looking so happy like that.”
+“Like an idiot. Making such a happy face.”
 
-—At Rem’s profile as she watched the hand wave, Rem thought she heard Katya let out that sigh.
+—As she watched it, Rem thought she heard Katya sigh those words at the sight of her profile.

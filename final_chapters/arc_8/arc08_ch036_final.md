@@ -1,6 +1,6 @@
 # Chapter 36 — Corpse City Lupugana
 
-—Imperial Capital Lupugana, occupied by corpse soldiers.
+—The imperial capital of Lupugana, occupied by corpse soldiers.
 
 In Lupugana, a place now better called a corpse city than an imperial capital, Al had been fighting a lone battle in search of Priscilla, whose whereabouts had become unknown.
 
@@ -30,7 +30,7 @@ If that wasn’t a display of malice, what was?
 
 “A test, a check—either way, the purpose was to size you up. Seeing as you didn’t plummet headfirst, your reactions do look a bit better than the Boss’s.”
 
-“Is that right. Makes zero sense.”
+“Is that… right. Makes zero sense.”
 
 “You needn’t understand! After all, I’m the one who has a grasp on my own thoughts and wishes. Also, just to let you know, I won’t be helping pull you up, Al-san.”
 
@@ -40,7 +40,7 @@ Al hadn’t understood the reason for this outrageous act until he asked, and ev
 
 He had been rescued from a formidable corpse soldier, exchanged brief introductions, explained his movements so far and his goal going forward—and then he had been kicked off the roof.
 
-Truly, running into him was nothing short of the end of one’s luck, yet Al wasn’t particularly disheartened by his answer.
+Truly, he was a being of whom one could only say that running into him meant your luck had run out, yet Al wasn’t particularly disheartened by his answer.
 
 Because—
 
@@ -52,9 +52,9 @@ Answering thus, Al let go of the ledge of his own accord and surrendered himself
 
 Cecilus’s surprised-sounding voice receded above him, and amid the sensation of weightlessness, Al raced through his thoughts.
 
-The distance to the ground was roughly fifteen meters—a height superhumans could land from without breaking a sweat, except Al was an ordinary guy, so he would plain die. Instant squashed tomato.
+The distance to the ground was roughly fifteen meters—a height superhumans could land from without breaking a sweat, except Al, believe it or not, was an ordinary guy, so he would plain die. Instant squashed tomato.
 
-The rushing ground below was wet cobblestone—not enough water to soften the impact of the fall, and no muddy earth to act as a cushion either. Way too unforgiving.
+The rushing ground below was wet cobblestone—not enough water to soften the impact of the fall, and no muddy earth to act as a cushion either. Way too unforgiving a design.
 
 Therefore, to survive, he needed to take some action here other than simply falling.
 
@@ -86,7 +86,7 @@ Naturally, the noise drew attention from the surroundings—
 
 “In here?!”
 
-“Yeah, right there!!”
+“Yeah, that’s right!!”
 
 Accompanied by hurried footsteps, corpse soldiers burst through the door and charged into the room.
 
@@ -108,9 +108,9 @@ Right—his tried-and-true tactic of using a corpse as a shield didn’t work on
 
 “In here?!”
 
-“Yeah, right there!!”
+“Yeah, that’s right!!”
 
-Accompanied by hurried footsteps, he took off the head of the corpse soldier that kicked open the door.
+Accompanied by hurried footsteps, a corpse soldier kicked open the door, and he sent its head flying.
 
 Without breaking stride, he kicked the obstructive headless corpse aside and leaped backward toward the back of the room. Chasing after him, the second attacker lunged in with his short spear thrust forward.
 
@@ -136,7 +136,7 @@ He had taken out the vanguard by surprise, and the second and third with a neat 
 
 The earthen pillar blocking the entrance was pulverized along with the surrounding wall as the final corpse soldier forced its way into the room.
 
-It was a corpse soldier of the Cyclops tribe, wielding a massive battle-axe and bearing a giant golden eye in the center of its face. Judging at a glance that this one was on a whole other, deadlier level from the previous three, Al turned his back and bolted frantically toward the room’s window—
+It was a corpse soldier of the one-eyed folk, wielding a massive battle-axe and bearing a giant golden eye in the center of its face. Judging at a glance that this one was on a whole other, deadlier level from the previous three, Al turned his back and bolted frantically toward the room’s window—
 
 “Like I’m gonna make it!!”
 
@@ -146,9 +146,9 @@ Even if he had made it in time, it wouldn’t have mattered; taking the full des
 
 “In here?!”
 
-“Yeah, right there!!”
+“Yeah, that’s right!!”
 
-Accompanied by hurried footsteps, he took off the head of the vanguard corpse soldier that kicked open the door.
+Accompanied by hurried footsteps, the vanguard corpse soldier kicked open the door, and he sent its head flying.
 
 Next, he already knew there were two in the hallway and one worst-case enemy coming up the stairs. With that in mind, Al leaped far backward—
 
@@ -158,7 +158,7 @@ He had to deal with the second and third enemies right in front of him and carve
 
 ***
 
-“Whoa, amazing, amazing! That gentleman of the Cyclops tribe who charged in last looked like someone you could never possibly beat, Al-san, yet you really pulled it off!”
+“Whoa, amazing, amazing! That gentleman of the one-eyed folk who charged in last looked like someone you could never possibly beat, Al-san, yet you really pulled it off!”
 
 “Total piece of shit…”
 
@@ -182,19 +182,19 @@ Chuckling breezily, Cecilus offered up a twisted excuse for himself.
 
 At Cecilus’s answer, Al stayed crouched where he was, focusing on catching his breath. While Al remained silent, Cecilus held up a single finger and went on.
 
-“That gentleman of the Cyclops tribe earlier was quite skilled, you know. Nowhere near my level, regrettably, but if you fought him a hundred times, Al-san, you’d lose a hundred times. That is the truth as seen by my own eyes!”
+“That gentleman of the one-eyed folk earlier was quite skilled, you know. Nowhere near my level, regrettably, but if you fought him a hundred times, Al-san, you’d lose a hundred times. That is the truth as seen by my own eyes!”
 
 “…Yet I’m alive, aren’t I? Or are you saying I’m dead?”
 
 “No, no, you’re alive, I’m sure. I did briefly suspect you might be a corpse soldier pretending to be alive, though it seems that’s not the case either. Which leaves only one possibility—you drew the hundred-and-first try, Al-san.”
 
-Raising one finger on that hand and one finger on his other hand, Cecilus held up two fingers to show him.
+With one finger still raised on the first hand, Cecilus raised one on his other hand as well, showing him two fingers.
 
 Adding those two together only made two, and even interpreted charitably it only made eleven, yet more than the gesture failing to match his meaning, it was Cecilus’s words and demeanor that made Al catch his breath.
 
-“I’m not attached to the number one hundred and one. One hundred and two, one hundred and three, two hundred—any of those is fine! If you fought that Cyclops a hundred times, Al-san, you’d lose a hundred times. But what if you did it a thousand times, ten thousand times, a hundred thousand times? You might pull off a literal one-in-ten-thousand shot. And you drew that on your very first try. Am I wrong?”
+“I’m not attached to the number one hundred and one. One hundred and two, one hundred and three, two hundred—any of those is fine! If you fought that one-eyed gentleman a hundred times, Al-san, you’d lose a hundred times. But what if you did it a thousand times, ten thousand times, a hundred thousand times? You might pull off a literal one-in-ten-thousand shot. And you drew that on your very first try. Am I wrong?”
 
-“—Tch.”
+“—!”
 
 Pretending to just stay quiet and focus on catching his breath had reached its limit.
 
@@ -202,7 +202,7 @@ Inside his iron helm, Al twisted his unseen face into a grimace, feeling a deep,
 
 What Cecilus had just said practically hit the nail on the head regarding the Authority Al possessed. And not through logic, either—through what could only be called a blind guess.
 
-The boy who called himself Cecilus Segmunt not only bore the same name as the “Blue Lightning,” the strongest in this Vollachian Empire, he was clearly an anomaly in this world.
+The boy who called himself Cecilus Segmunt not only bore the same name as the Blue Lightning, the strongest in this Vollachian Empire, he was clearly an anomaly in this world.
 
 “His height might be for the same reason as mine and bro’s, though…”
 
@@ -220,7 +220,7 @@ At Cecilus’s quiet question, Al leaned against the wall at his back and pushed
 
 The perilous edge lingering inside Cecilus’s quiet tone was proof that a pendulum inside him was swinging wide from side to side—a pendulum deciding whether he would stand as Al’s enemy or his ally.
 
-It was an obsession over a trivial whim, utterly indifferent to the fact that they were in a corpse city struck by an unprecedented calamity.
+It was a fixation on a trifling matter, one to which even being in a corpse city struck by an unprecedented calamity made no difference.
 
 “I wonder. I do wonder, you know. Suppose you possess something that lets you draw that one-in-ten-thousand chance on the very first try, Al-san… could you draw it against me, too?”
 
@@ -232,9 +232,9 @@ Still, so long as they weren’t zero.
 
 “Well, well! Talking like that to me, of all people. I don’t dislike it—in fact, I like it.”
 
-Al let out a sigh at Cecilus’s reaction, which made him look all the more intrigued.
+Al let out a sigh at Cecilus’s reaction, which suggested he now found Al all the more interesting.
 
-He wanted to find some words to dampen Cecilus’s interest if he could, yet by the looks of things, there wasn’t time. He had only just survived the fall-and-corpse-soldier rush.
+He wanted to find some words to dampen Cecilus’s interest if he could, yet by the looks of things, there wasn’t time. He had finally weathered the fatal fall and the corpse-soldier rush that followed.
 
 The strain was heavy, but he needed to advance the stage.
 
@@ -258,7 +258,7 @@ Skidding across the ground from such an outrageous stunt, Al yelled at the top o
 
 “Look at what…”
 
-Pushing himself up once he finished skidding, Al followed the hand Cecilus gestured toward the wall in explanation. Looking over, right where Al had been standing a moment ago at roughly chest height, a fist-sized hole had been punched into the wall.
+When Al finished skidding and pushed himself up, Cecilus, still pleading his case, gestured toward the wall. Looking over, Al saw that right where he had been standing a moment ago, at roughly chest height, a fist-sized hole had been punched into it.
 
 It hadn’t been there a second ago. Yet it had appeared out of nowhere.
 
@@ -358,11 +358,11 @@ His small left leg was blown away below the knee, spraying blood through the air
 
 “—Over there!”
 
-Shouting that instead of screaming, Cecilus spotted the enemy somewhere far off in the sky.
+Shouting that instead of screaming, Cecilus spotted what was probably the enemy, somewhere far off in the sky.
 
-Without hesitation, he planted his remaining foot against Al’s body—which he was still gripping—and launched himself off Al as a springboard toward whatever he had found.
+In the same motion, he planted his remaining foot against Al’s body—which he was still gripping—and launched himself off Al as a springboard toward whatever he had found.
 
-Even with the propulsion of just a single leg, his momentum was ferocious; he would probably catch up to the enemy.
+Even with the propulsion of just a single leg, his momentum was ferocious; being Cecilus, he would probably catch up to the enemy.
 
 In that state, missing a leg—
 
@@ -382,7 +382,7 @@ And without hesitation, he violently swung the edge—
 
 The instant Cecilus was about to kick off toward the building collapsing straight ahead of the three toppling structures, Al bellowed loud enough to drown out the roar of crumbling masonry, forcing a change of course.
 
-The moment Al’s shout reached his ears, Cecilus grinned and licked his lips.
+Al could tell that the moment his appeal reached Cecilus’s ears, the boy grinned and licked his lips.
 
 In a flash, Cecilus forcibly switched the direction of his launch and, still clutching Al, crashed straight into the collapsing building on the right.
 
@@ -402,7 +402,7 @@ Regrettably, the owner’s preparations had been in vain and they had failed to 
 
 The instant the box was secured, their escape from the tilting building reverted to the plan relying on Cecilus’s absurd leg strength and equally absurd thinking.
 
-Carrying Al, who in turn clutched the box, Cecilus sprinted upward, punching straight through lower ceilings and upper floors one after another until they rocketed to the top story.
+Carrying Al, who in turn clutched the box, Cecilus sprinted upward, punching straight through the ceiling of one story and the floor of the next, over and over, until they rocketed to the top story.
 
 And the moment they smashed through the top floor’s ceiling and burst outside, facing a sight he had already lost count of seeing, Al dropped the box in his hands on the spot.
 
@@ -414,7 +414,7 @@ Inside the dropped box, the crude magic Al had triggered served as a spark, igni
 
 “————”
 
-Feeling the searing heat scorch their skin, the curtain of fire they had created nevertheless concealed Al and Cecilus from their surroundings. That said, even if the flames hid them for this single instant, a sniper of this caliber wouldn’t lose sight of them—no, of Cecilus—and would still shoot them down.
+Al felt the searing heat scorch his skin, yet the curtain of fire that had been born concealed him and Cecilus from their surroundings. That said, even if the flames hid them for this single instant, a sniper of this caliber wouldn’t lose sight of them—no, of Cecilus—and would still shoot him down.
 
 That was why the goal wasn’t to throw off the sniper’s aim.
 
@@ -490,8 +490,8 @@ Behind Al, watching the sudden intruder, Cecilus let out a “Huh,” and added,
 
 At Cecilus’s deadpan remark, Al was left dumbfounded.
 
-The man visible in the distance whom Cecilus had just called his father—linking up with him was fine and all, except the real problem was—
+The man visible in the distance whom Cecilus had just called his father—that they would presumably link up with him was fine and all, but the problem was—
 
-“…You’re seriously not gonna let us die after this, right?”
+“…Surely we’re not gonna go and die after this, right?”
 
 With the formidable sniper gone and the three buildings still violently collapsing directly beneath them, Al—savoring the sensation of midair weightlessness—muttered that while leaving the rest in Cecilus’s hands.
