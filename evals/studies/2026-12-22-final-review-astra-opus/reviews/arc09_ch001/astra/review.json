@@ -1,0 +1,244 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 217
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 1,
+      "jp_quote": "穏やかに、驚くほど静かに",
+      "before": "were something that slipped by gently, with an astonishing quiet",
+      "after": "slipped by gently, with astonishing quiet",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes a cumbersome predicate.",
+      "elements_kept": "Gentleness followed by surprising quiet."
+    },
+    {
+      "id": "C002",
+      "block": 5,
+      "jp_quote": "その瞬間だけを切り取ってみれば",
+      "before": "if you cut out that instant alone",
+      "after": "if you took that instant in isolation",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Clarifies the figurative isolation of each moment.",
+      "elements_kept": "Each individual instant considered alone."
+    },
+    {
+      "id": "C003",
+      "block": 8,
+      "jp_quote": "見下ろしてくる眼差しを見返し",
+      "before": "Returning the gaze looking down upon her, her own lips offered a loving call in reply.",
+      "after": "She met his downward gaze, and a loving reply rose to her own lips.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Gives the gaze to the woman instead of her lips.",
+      "elements_kept": "Reciprocal gaze, direction, lips and loving answer."
+    },
+    {
+      "id": "C004",
+      "block": 33,
+      "jp_quote": "敬い、願う",
+      "before": "wished for her with",
+      "after": "wished for her happiness with",
+      "category": "clarity",
+      "severity": "minor",
+      "rationale": "The previous sentence supplies the object of his wish.",
+      "elements_kept": "Respect and solicitude within immense love."
+    },
+    {
+      "id": "C005",
+      "block": 35,
+      "jp_quote": "正しさがアイリス＝ヨルナ以外にとっても正しいということ",
+      "before": "whether that rightness was right",
+      "after": "the fact that such rightness held true",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "She intends to prove an assertion.",
+      "elements_kept": "Rightness extending to others and suspended lead-in."
+    },
+    {
+      "id": "C006",
+      "block": 43,
+      "jp_quote": "その距離がゆっくりと離れ",
+      "before": "the distance slowly parted",
+      "after": "they slowly drew apart",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The lovers move apart.",
+      "elements_kept": "Gradual separation before the dash."
+    },
+    {
+      "id": "C007",
+      "block": 47,
+      "jp_quote": "口付けを交わし、愛の言霊を渡し合い",
+      "before": "Exchanging a kiss, passing words of love to one another, the smile that shaped his lips was the last of it.",
+      "after": "They exchanged a kiss, gave each other words of love, and the last thing was the smile that formed on his lips.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes a dangling modifier that made the smile exchange a kiss.",
+      "elements_kept": "Mutual kiss, mutual declarations, final smile in order."
+    },
+    {
+      "id": "C008",
+      "block": 57,
+      "jp_quote": "彼らしからぬ沈黙を作り",
+      "before": "—so unlike himself, who answered all things immediately after an instant’s deliberation—fell into silence",
+      "after": " fell into a silence most unlike him, a man who answered every question after only an instant’s deliberation",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Makes the unusual silence the focus.",
+      "elements_kept": "Immediate habitual answers after thought, exceptional silence."
+    },
+    {
+      "id": "C009",
+      "block": 75,
+      "jp_quote": "大きな大きな",
+      "before": "a huge,",
+      "after": "a huge, huge,",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Restores repeated emphasis.",
+      "elements_kept": "Repeated size before depth and pain."
+    },
+    {
+      "id": "C010",
+      "block": 85,
+      "jp_quote": "頬に力を込めていた",
+      "before": "puffing tension into her cheeks",
+      "after": "tensing her cheeks",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "The muscles tighten without inflation.",
+      "elements_kept": "Cheek tension alongside pressed lips."
+    },
+    {
+      "id": "C011",
+      "block": 91,
+      "jp_quote": "どっちの方が頑張ったから偉いとかはないと思います",
+      "before": "I think effort works like that—one person is greater because they worked harder than someone else.",
+      "after": "I don’t think working harder than someone else makes you any better than them.",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Petra rejects ranking people by effort, prompting her self-reproach.",
+      "elements_kept": "Tentative opinion, comparative effort and denial of superiority."
+    },
+    {
+      "id": "C012",
+      "block": 95,
+      "jp_quote": "何日も経ってない",
+      "before": "It’s barely been any days",
+      "after": "It’s only been a few days",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Uses idiomatic elapsed time.",
+      "elements_kept": "Short interval and surprise."
+    },
+    {
+      "id": "C013",
+      "block": 98,
+      "jp_quote": "こういう状況でも……いえ",
+      "before": "like this—no",
+      "after": "like this… no",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Restores the hesitation.",
+      "elements_kept": "Pause before self-correction."
+    },
+    {
+      "id": "C014",
+      "block": 113,
+      "jp_quote": "わたしや他の姉様たちは",
+      "before": "Me and the other older girls",
+      "after": "The older girls and I",
+      "category": "voice",
+      "severity": "minor",
+      "rationale": "Keeps Petra’s polite grammar and distinguishes her from the older girls.",
+      "elements_kept": "First person and senior companions."
+    },
+    {
+      "id": "C015",
+      "block": 125,
+      "jp_quote": "おそらくはあなたよりも大きい",
+      "before": "is simply a bit wider than yours",
+      "after": "is probably wider than yours",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Restores the qualification without specifying degree.",
+      "elements_kept": "Probable wider circle of people."
+    },
+    {
+      "id": "C016",
+      "block": 153,
+      "jp_quote": "微妙に肩透かしなロズワールの受け答えに、ペトラは眉を顰めてそう答える",
+      "before": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+      "after": "A little taken aback by Roswaal’s response, Petra knitted her brows as she answered.",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "Petra frowns and gives the preceding answer.",
+      "elements_kept": "Roswaal’s disarming reply and Petra’s reaction."
+    },
+    {
+      "id": "C017",
+      "block": 155,
+      "jp_quote": "もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+      "before": "lack of sleep.",
+      "after": "lack of sleep. Of course, stamina didn’t just well up endlessly, so at some point she was bound to hit her limit.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "Restores the missing qualification on magical compensation.",
+      "elements_kept": "Finite stamina and inevitable eventual limit."
+    },
+    {
+      "id": "C018",
+      "block": 157,
+      "jp_quote": "――。いいや",
+      "before": "“——. No",
+      "after": "“—. No",
+      "category": "format",
+      "severity": "minor",
+      "rationale": "Matches the single pause.",
+      "elements_kept": "Beat before refusal."
+    },
+    {
+      "id": "C019",
+      "block": 190,
+      "jp_quote": "どちらがどちらに傾くのが",
+      "before": "which way the scale tipping would turn out well",
+      "after": "which way the scales would have to tip for things to turn out well",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Clarifies the uncertain outcome.",
+      "elements_kept": "Two colors, direction, benefit and self-correction."
+    },
+    {
+      "id": "C020",
+      "block": 191,
+      "jp_quote": "わからないなりに、ペトラができることがあるとすれば、一個だけ。",
+      "before": "Not knowing, if there was one thing Petra could do, it was just one.",
+      "after": "Even without knowing, if there was anything Petra could do, there was just one thing.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Removes the circular phrasing while keeping the final beat.",
+      "elements_kept": "Ignorance, conditional possibility, only one thing."
+    },
+    {
+      "id": "C021",
+      "block": 195,
+      "jp_quote": "もう一年半も彼に仕えて",
+      "before": "for half a year",
+      "after": "for a year and a half",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "Corrects the duration to match the next sentence.",
+      "elements_kept": "Service for eighteen months."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

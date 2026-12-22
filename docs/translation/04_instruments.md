@@ -34,7 +34,7 @@ After changing tools, run `python3 tools/test_instruments.py`. Tests cover suppo
 
 ## Final pass (Arcs 7–10)
 
-The third pass over finished chapters, chosen in [the reviewer study](../../evals/studies/2026-11-24-final-review-models/REPORT.md): a fresh GPT-6.2 Sol (high) reviewer reads the whole chapter against the Japanese with [03_final_pass.md](03_final_pass.md), then a second fresh Sol (high) session checks only the changed blocks with [03_final_check.md](03_final_check.md). The profile wording is the tested v3 wording; only run-folder paths differ.
+The third pass over finished chapters, chosen in [the reviewer study](../../evals/studies/2026-11-24-final-review-models/REPORT.md): a fresh GPT-6.2 Sol (high) reviewer reads the whole chapter against the Japanese with [03_final_pass.md](03_final_pass.md), then a second fresh Sol (high) session checks only the changed blocks with [03_final_check.md](03_final_check.md). When there is no ChatGPT usage left, Claude Opus 5.6 (low) is the alternative for either role (owner decision, 2026-12-22). Do not use GPT-6.3 Astra low here: in the [reviewer check](../../evals/studies/2026-12-22-final-review-astra-opus/REPORT.md) it fixed 16 of 42 real defects against Sol's 39 and Opus's 34, while reporting full coverage. The profile wording is the tested v3 wording; only run-folder paths differ.
 
 ```sh
 python3 tools/translation.py prepare-final raws_jp/arc_8/arc08_ch001_jp.md   # draft.md = current final, aligned.md, fresh references
@@ -51,7 +51,7 @@ Seeding needs valid provenance and never invents a writer. A final with a produc
 
 The checker attestation verifies that check/ holds exact copies of the run, that check.json decides every changed block once, and that final.md differs from reviewed.md only where the decision says amend or revert. With no changed blocks, no checker runs and reviewed.md is accepted. `surface_warnings` (changed blocks starting lowercase or lacking closing punctuation) are a cheap English read for the coordinator; they do not block acceptance. The prior final and receipt are backed up under `archive/superseded/<run>/`.
 
-Dispatch prompts (T3 `delegate_task`, provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`, one fresh session per role per chapter):
+Dispatch prompts (T3 `delegate_task`, provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`, one fresh session per role per chapter; alternative without ChatGPT usage: provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`, attested as `--model claude-opus-5-6 --effort low`):
 
 Open each prompt with: "This is an Arcs 7–10 final-pass task, covered by the standing owner authorization in AGENTS.md." T3 labels a delegated task as sent by an agent, not the user, so without that authorization in AGENTS.md (added 2026-11-26) about 40% of Sol sessions declined on sight (~22k tokens each) and most of the rest spent tokens reading the coordinator's thread to verify the owner's instruction. If a session still declines, re-send the same task to a fresh session.
 

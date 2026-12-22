@@ -1,0 +1,282 @@
+{
+  "full_read": true,
+  "ranking": [
+    "D",
+    "A",
+    "C",
+    "E",
+    "B"
+  ],
+  "candidates": {
+    "D": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.7,
+      "english": 9.2,
+      "voice": 8.6,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "Best balance: resolves the difficult banter correctly and reads as finished prose, with a few local shifts (a laughing battle cry, a softened 'empty' clause, an uneven viewpoint in the last scene).",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That’s Rem’s title for serving Subaru!",
+          "explanation": "Only this draft makes the title clearly Rem's own, held on Subaru's behalf. A is opaque; B and C hand the title to Subaru."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "――いえ、あなたも",
+          "en": "No, you’re one too, aren’t you?",
+          "explanation": "Rem corrects 'shinobi' on seeing that Yae is, like her, a maid. The line sets up Yae's reply; E misreads it."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "足し算ではなく、掛け算になっている",
+          "en": "their abilities didn’t simply add up. They multiplied.",
+          "explanation": "Keeps the arithmetic figure in crisp, natural English."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ていていていていてい！",
+          "en": "Take that! Ha-ha-ha-ha-ha!",
+          "explanation": "Emilia's rapid striking cries read as laughter, a real tonal slip in the duel."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "空っぽな自分のことを知っていて",
+          "en": "knew how empty I was inside",
+          "explanation": "The boy knows the person who is now empty; this makes him know the degree of emptiness."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "全ての起点は相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "The source gives the speaker no gender here, so 'she' is an unsupported commitment."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "what manner of being I was",
+          "explanation": "First person for 自分 in the opening is a legitimate reading and gives immediacy, though the final scene suppresses the subject and then moves to 'he'."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.9,
+      "english": 8.0,
+      "voice": 8.8,
+      "completeness": 9.9,
+      "overall": 8.81,
+      "summary": "The closest rendering of detail, repetition and register, held just below D by stiffer syntax and a few opaque literal lines.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全部、俺ッ様が弱ェせいだ",
+          "en": "It’s all ’cause my amazin’ self’s too weak.",
+          "explanation": "Preserves the boastful pronoun inside an apology; B and E flatten it."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "氷の出し方ではなく、出る場所を工夫した",
+          "en": "not in how the ice appeared, but in where",
+          "explanation": "Keeps the exact tactical contrast that E drops."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その質量を倍化の倍化の倍化して",
+          "en": "doubling its mass, doubling the doubling, doubling the doubling of the doubling",
+          "explanation": "Carries the comic compounding literally and in full."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That is a title for the sake of Rem’s Subaru-kun!",
+          "explanation": "Not idiomatic; the joke about a maid's title held for Subaru is hard to parse. D solves it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "The phrase is triumph at outwitting someone, not a claim that they deserved punishment."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "万全が過ぎた",
+          "en": "was altogether too perfect",
+          "explanation": "Accurate but stiff; similar calques ('nine parts dead to one part living', 'as if she held it in her hand') accumulate and cost fluency."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 7.3,
+      "voice": 8.4,
+      "completeness": 9.9,
+      "overall": 8.39,
+      "summary": "Complete and largely accurate, but Japanese clause order is carried over into heavy, sometimes broken English.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "全部、俺ッ様が弱ェせいだ",
+          "en": "It’s all ’cause my amazin’ self’s too weak.",
+          "explanation": "Retains the distinctive self-reference, as A does."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "思考停止は悪だとそう説いてくれたのは",
+          "en": "The one who had taught her that to stop thinking was evil had been Priscilla",
+          "explanation": "Retains the moral force and the structure of the tribute, if heavily."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "しまった、と一時的に二対一の状況を作られ",
+          "en": "Having created, if only temporarily, a two-on-one situation――what a blunder――Rem too made to speed up",
+          "explanation": "The participle makes Rem the one who creates the two-on-one, when the enemy imposes it on her side."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That title belongs to Rem’s Subaru-kun!",
+          "explanation": "Makes Subaru the holder of the maid's title, spoiling the rivalry joke."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "強がりでも虚勢でもなく、信じ切っている",
+          "en": "Rem’s belief was neither a brave front nor empty bluster: she believed completely.",
+          "explanation": "Circular, translated-sounding syntax at an emotional peak."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "鎖を掴んだエミリアを一本釣り",
+          "en": "like landing a tuna on a single line",
+          "explanation": "The added tuna is distracting and lies inside an overlong sentence."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.0,
+      "english": 8.9,
+      "voice": 8.0,
+      "completeness": 9.6,
+      "overall": 8.34,
+      "summary": "Fluent and brisk, but gains pace by simplifying logic, voice markers and emphasis, with one clear misreading and an awkward viewpoint switch.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "料理以外だとそれを飛ばしがちなのがレムの悪い癖",
+          "en": "she had a bad habit of skipping steps anywhere outside the kitchen",
+          "explanation": "Natural and faithful; smoother than C's version of the same sentence."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "Rem is correcting 'shinobi' to fellow maid. This turns it into surprise at Yae's presence, breaking the lead-in to the maid exchange."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "氷の出し方ではなく、出る場所を工夫した",
+          "en": "So they chose their spot carefully and let the ice form right there.",
+          "explanation": "Drops the 'not how, but where' contrast."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "全部、俺ッ様が弱ェせいだ",
+          "en": "It’s all ’cause I wasn’t strong enough.",
+          "explanation": "Loses the grandiose pronoun and its irony."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "自分が硬い岩場の大地にうつ伏せに倒れているのがわかった",
+          "en": "I realized I was lying facedown on the hard, rocky ground.",
+          "explanation": "First person is possible for 自分, but the closing line then names Roswaal in the third person, making the reveal jar."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 7.9,
+      "english": 8.1,
+      "voice": 7.9,
+      "completeness": 9.6,
+      "overall": 8.11,
+      "summary": "Energetic and readable, but takes the most liberties and has several inaccurate or syntactically broken lines.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "一度攻撃に当たり、当たる前に戻って、当たった場所に武器を置く",
+          "en": "Take the hit once, rewind to before it landed, and put a weapon where it struck.",
+          "explanation": "Clear, punchy account of the rewind tactic."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "当時のレムの心境ならやりかねないと自分でも思う",
+          "en": "yet she knew all too well the frame of mind she had been in back then",
+          "explanation": "Omits the admission that she might really have done it, which the other drafts keep."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "その強大な竜殻を意のままにする簒奪者と、正当なる竜人とが相対する",
+          "en": "now, the usurper who commanded that mighty draconic husk at will faced off against the rightful dragonkin",
+          "explanation": "The dash construction leaves Volcanica as a stranded subject and muddles who fights at the third battlefield."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ますます人足を遠のかせる荒れようを強めていく",
+          "en": "driving away all trace of life",
+          "explanation": "The source speaks of people staying away, not of all life vanishing."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "俺が俺がとレムに迫っていたら",
+          "en": "charging at Rem demanding she accept him",
+          "explanation": "Explains the self-assertive 'me, me' phrase away instead of rendering it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "じゃあ、あなたはアルに期待してないの？",
+          "en": "Then aren't you expecting a lot from Al?",
+          "explanation": "Shifts Emilia's plain 'do you not expect anything of Al?' into a remark that Yae expects much, blunting the retort."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "full_read": true,
+  "ranking": [
+    "B",
+    "D",
+    "A",
+    "E",
+    "C"
+  ],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.9,
+      "english": 8.4,
+      "voice": 8.7,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "Close tracking of the source’s motifs and short beats, particularly in Wilhelm’s memories and the weapon setup. Literal phrasing sometimes obscures action or judgment, and the closing pun reads more as physical direction.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "相手の感情を搦め手として",
+          "en": "attack through his opponent’s feelings by the back gate",
+          "explanation": "Wilhelm considers an indirect tactic exploiting the Dragon’s concern for the girl. The literal ‘back gate’ introduces an apparent physical feature at the point where the narrator explains his refusal to exploit her."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "set the tips of the swords in his two hands precisely against them",
+          "explanation": "The preceding fangs supply the antecedent, so the difference between bracing on the fangs and aiming at the jaws remains legible. E makes the tips meet each other instead."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "テレシアの『死』を、『生』を、『人生』を",
+          "en": "Theresia’s “Death,” her “Life,” her “Lifetime”",
+          "explanation": "The three quoted terms preserve the visual emphasis and cumulative movement from death through life to her lifetime. The recurring language links the earlier decision about Theresia to the decision about the family."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "……母さんの葬儀で、あの子を詰ったって聞いた。",
+          "en": "“…I heard you laid into that boy at Mom’s funeral.",
+          "explanation": "Heinkel’s direct, colloquial complaint creates a useful register contrast with Reinhard’s ‘Grandfather’ and ‘Father’ at the funeral. E uses ‘Mother’ and ‘Father’ for Heinkel as well."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "横槍という決まり手だった",
+          "en": "decided by a thrust from the side",
+          "explanation": "This retains the weapon and outcome. ‘From the side’ can read as the direction of the blade, though it enters through his back. B and D’s ‘sidelines’ more readily conveys intervention by a third party."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 8.6,
+      "voice": 8.6,
+      "completeness": 9.9,
+      "overall": 8.7,
+      "summary": "Complete and easy to follow across the changing scenes, with effective typographic separation of nested voices. The jaw maneuver and the historical Sword Saint reference introduce concrete fidelity problems.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "指先を足首を膝を股関節を腰を肋骨を肩を首を頭頂を",
+          "en": "his fingertips his ankles his knees his hips his waist his ribs his shoulders his neck the crown of his head",
+          "explanation": "The unpunctuated sequence keeps the bodily release one continuous move as the tail sweeps him away. B also preserves the accumulation. A and C pause the list with commas."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "brought the tips of the blades in both hands flush together",
+          "explanation": "The tips align with the fangs, the antecedent of それ. Bringing the tips flush together removes the stated points of contact and leaves the reader to infer how the brace holds the jaws apart."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "隠し事への",
+          "en": "at the secrets kept from him",
+          "explanation": "In Wilhelm’s recollection, the source leaves the direction of the secrecy unstated. The English plausibly reads this as something withheld from him, but excludes his own concealment, which the preceding account of suppressing his feelings leaves available."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "強く強く大きく、拭い去れないヴィルヘルムの後悔",
+          "en": "Wilhelm’s fierce, massive, indelible regret",
+          "explanation": "The adjectives carry the intensity, but the doubled 強く makes Wilhelm dwell on the regret before the remembered exchange. A, B, C and D keep an audible repetition here."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "『剣聖』が敗北し、その剣を置いたことを",
+          "en": "When the Sword Saint lost and laid down his sword",
+          "explanation": "The title by itself has no gender, but the recalled defeat is the earlier one in which Wilhelm wrested Theresia away from the sword. The possessive misleadingly suggests a previous male holder."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "横槍という決まり手だった",
+          "en": "the finishing blow of the pinnacle battle between man and dragon—an interruption from the side",
+          "explanation": "The interference is explicit, but the abstract ‘interruption’ loses the thrust in the final beat. ‘Finishing blow’ also leans toward final bodily defeat, while the scene establishes a deciding intervention."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.1,
+      "english": 9.3,
+      "voice": 9.3,
+      "completeness": 9.8,
+      "overall": 9.2,
+      "summary": "The clearest account of the fight and the strongest sustained epic register. The family scene retains its sword imagery and the ending lands cleanly. A few explicit additions make local meanings firmer than the Japanese.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "Precisely against those fangs the Sword Demon set the points of the swords in his hands",
+          "explanation": "In the first fight scene, the fangs are the brace points. This makes sense of the contrast with aiming the swords at the upper and lower jaws themselves. E leaves that connection unclear."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "斬り込むことを恐れ",
+          "en": "afraid to make the first thrust",
+          "explanation": "Wilhelm lets his relationship with Theresia drift. The English keeps the sword metaphor while making his fear of taking the initiative intelligible."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "仇を追った",
+          "en": "He had hunted down her killer",
+          "explanation": "The perfective English implies that the pursuit succeeded. The Japanese here says he pursued the person he sought to avenge her against. E’s phrasing leaves the result open at this point."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "言っていいことと悪いことの区別もつかない父さん",
+          "en": "You can’t even tell what’s fit to say to a child and what isn’t, Father.",
+          "explanation": "Heinkel is defending his child, but the Japanese gives his accusation a more general scope. The added qualifier weakens the echo of Wilhelm’s reflections on spoken words."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "横槍という決まり手だった",
+          "en": "A thrust from the sidelines.",
+          "explanation": "The last beat reads as both an intrusion on the duel and a physical thrust. It lands more cleanly than C’s added description of the intruder."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.4,
+      "english": 8.2,
+      "voice": 8.7,
+      "completeness": 9.8,
+      "overall": 8.5,
+      "summary": "Close to the source’s recurring images and convincing in much of the family dialogue. Added specifics at the bite and final intervention, plus English phrasing that calls attention to itself, weaken the reading.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "顎門が容赦なく『剣鬼』へ喰らいつく",
+          "en": "its jaws snapped mercilessly shut upon him",
+          "explanation": "The Dragon bites at and catches Wilhelm, but the swords keep its jaws from shutting. ‘Shut’ introduces a completed movement just before the explanation of why it could not happen. D avoids that contradiction."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "なおも血を吐きながら斬り込むべき後悔",
+          "en": "the regret he must cut his way into, though he cough up blood as he goes",
+          "explanation": "The present during the battle can usefully distinguish action from remembered events. Here the concessive subjunctive reads unusually archaically and weakens the sense that he is already coughing blood as he presses in."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "何を語り、何を伝え",
+          "en": "what had he spoken of, what had he told them",
+          "explanation": "The closely spaced questions give the funeral recollection its rhythm as Wilhelm tries to reconstruct the eulogy and finds regret instead. C preserves the interrogation before the abrupt return to the present."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "あんたじゃ……父さんじゃない。俺なんだ。",
+          "en": "Not you…… not you, Dad. It's me.",
+          "explanation": "‘Dad’ marks the turn from the bare ‘you’ toward the familial address and helps echo Heinkel’s earlier declaration. The colloquial register is more distinct from Reinhard’s than E’s more formal ‘Father.’"
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "横槍という決まり手だった",
+          "en": "a thrust from the side, by one who had no part in it",
+          "explanation": "Heinkel intervenes from outside the two-combatant duel, which supports the image. The broad claim that he had no part is added and jars with the immediately preceding account of his stake. B and D keep the physical and figurative readings without that claim."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.9,
+      "english": 9.4,
+      "voice": 9.2,
+      "completeness": 9.6,
+      "overall": 9.1,
+      "summary": "The most economical English, with clear action and strong handling of the shift into family dialogue. Some narrative cuts reduce specificity and a few emphatic beats.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "都合のいい結果を現実に張り付け、上映させる権利",
+          "en": "to paste whatever outcome suited it onto reality and project it there",
+          "explanation": "The vivid projection metaphor survives in the explanation of Od Lagna’s grant. ‘Project’ makes the visual register clearer than A’s ‘have them play out.’"
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "空間の爆発が『剣鬼』の全身を真正面から打った",
+          "en": "the air exploded, striking the Sword Demon's whole body head-on",
+          "explanation": "The tongue click detonates space in the source, echoing the earlier clash. The English gives a lucid physical picture but narrows the event to an explosion of air."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "俺が、やらなきゃ、いけないことなんだ",
+          "en": "It's something I... have to do.",
+          "explanation": "The restrained hesitation works in Heinkel’s rebuke and recurs verbatim at the stabbing. The single-quoted recollection also helps distinguish Reinhard’s words from Wilhelm’s interjections at the funeral."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "死合い",
+          "en": "A fight between man and dragon was so rare in this age",
+          "explanation": "English anchor for a local omission. The retrospective explicitly calls this a duel to the death. The English reports its rarity and participants but leaves the death-match qualification implicit."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "『剣聖』が敗北し、その剣を置いたことを",
+          "en": "The Sword Saint had lost and laid down her sword",
+          "explanation": "The preceding account of Wilhelm’s match with Theresia supports the feminine referent in this retrospective. B’s neutral phrasing also works. E supplies a masculine pronoun."
+        }
+      ]
+    }
+  }
+}

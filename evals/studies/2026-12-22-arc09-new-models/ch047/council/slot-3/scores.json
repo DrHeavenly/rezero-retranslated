@@ -1,0 +1,243 @@
+{
+  "full_read": true,
+  "ranking": ["A", "D", "B", "C"],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.9,
+      "english": 8.3,
+      "voice": 8.7,
+      "completeness": 9.9,
+      "overall": 8.9,
+      "summary": "The strongest balance of source detail and register, especially in the combat narration and final reveal. Stiff phrasing and a change in the force of Otto’s closing thought keep it below the highest tier.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "my amazin’ self’s too weak",
+          "explanation": "The inflated pronoun survives alongside the dialect and self-reproach. B retains the remorse and accent but drops the swagger, and D adds a claim of friendship."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "「してやったりだ」と",
+          "en": "Serves you right.",
+          "explanation": "The strongest reading in context is that Otto laughs at having retained his instinct to help and takes satisfaction in having foiled whoever emptied him. The speaker is implicit, but A’s wording makes the thought about deserved punishment. B better captures the reversal."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "愛情鉄球",
+          "en": "iron ball of love",
+          "explanation": "The mock-affectionate name for the ball survives as a noun phrase. B and D put the affection into the polishing, which smooths the English but loses the joke in Rem’s narration."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――ここからです！！",
+          "en": "—finished yet!!",
+          "explanation": "The shared English sentence makes a neat volley, but Rem’s independent reply says the fight starts here. D and B preserve the fresh resolve after Emilia breaks Rem’s spiral."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "称号です",
+          "en": "a title for the sake of Rem’s Subaru-kun",
+          "explanation": "The possessive third-person self-reference and address survive. The phrasing obscures Rem’s claim that the job title is reserved for serving her Subaru, which D makes clearer."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "氷の出し方ではなく、出る場所を工夫した",
+          "en": "inventive not in how the ice appeared, but in where",
+          "explanation": "Retains the explicit contrast that explains how the two casters separate Al and Yae. B keeps the choice of location but drops the contrast in the tactical reasoning."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "もう、声もまともに聞こえない",
+          "en": "he could no longer properly hear even voices",
+          "explanation": "The third-person injury passage keeps the speaker identity open until the last line and preserves the broader loss of hearing voices. D narrows the line to one voice. A also retains the full half-dead to nine-parts-dead escalation."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.5,
+      "english": 9.0,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.8,
+      "summary": "Fluent action and distinctive speech, with particularly clear chain choreography. Several localized interpretations add details to character relationships or narrow the final scene, and the heading and scene progression are intact.",
+      "observations": [
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "what manner of being I was",
+          "explanation": "First person is possible because the Japanese uses a viewpoint-bound reflexive and leaves the narrator unsettled. The elevated wording makes the doubt sound more like uncertainty about species than B’s straightforward uncertainty about identity."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "yer amazin’ pal here’s so damn weak",
+          "explanation": "The boastful dialect works, but “pal” adds a reciprocal familiarity that Garf’s emphatic first person does not state. A preserves the distinctive self-reference more directly."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "鎖を掴んだエミリアを一本釣り",
+          "en": "reeled Emilia in on the end of the chain in one mighty haul",
+          "explanation": "This keeps the line-fishing image, the single haul and the rescue easy to picture. A’s “landed Emilia” is less well suited to pulling her up while all are still falling, and C specifies tuna."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ていていていていてい",
+          "en": "Ha-ha-ha-ha-ha!",
+          "explanation": "The sequence reads as laughter in English and changes the contrast between Emilia’s cute battle cries and ferocious attack. B’s repeated syllable is closer to a string of strikes."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "じゃあ、あなたはアルに期待してないの？",
+          "en": "Why, don’t you have faith in Al?",
+          "explanation": "The natural question keeps Emilia’s clean reversal of Yae’s skepticism about her master. A’s “not expecting anything of Al” sounds more like a question about demands placed on him."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "The Japanese does not specify the reporter’s sex. Naming the person as the speaker makes the causal relation clear, but “she” settles an identity detail the closing passage withholds. C keeps the reference open."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "声もまともに聞こえない",
+          "en": "He could barely hear the voice anymore.",
+          "explanation": "The definite singular can mean the reporter’s voice, a possible local referent. The Japanese can also indicate his failing ability to hear voices generally. A keeps that broader sense and the opening echo more available."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.4,
+      "english": 9.1,
+      "voice": 8.5,
+      "completeness": 9.7,
+      "overall": 8.7,
+      "summary": "The cleanest English and a strong interpretation of Otto’s closing laugh. Some smoothing removes verbal texture and tactical contrast, and the closing half-dead beat and several initial speech cues are lost.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "「してやったりだ」と",
+          "en": "the joke was on them",
+          "explanation": "An idiomatic reading of Otto’s satisfaction that whoever emptied him has failed to change his essential response to others. The agent of the Japanese expression is implicit. B makes the likely reversal land more naturally than A’s reproof or C’s direct taunt."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "俺が俺がとレムに迫っていたら",
+          "en": "insisting, “It’s me! It’s me!”",
+          "explanation": "Given the amnesia, an insistence on his identity is imaginable, but this expression suggests pushing himself and his wants to the fore. B turns Rem’s hypothetical about Subaru’s impatience into something closer to an attempted reminder of who he is."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "足し算ではなく、掛け算",
+          "en": "Together, she and Al multiplied each other’s strength. It was more than the sum of what they could do alone.",
+          "explanation": "The smooth two-sentence rendering makes the force-multiplier logic clear and motivates Rem’s choice to split them. A’s version keeps the focus on Yae but reads more mechanically."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "『氷結の魔女』",
+          "en": "‘Frozen Witch.’",
+          "explanation": "The epithet can be read as a witch associated with freezing, while the English naturally suggests a witch who has herself frozen. The active use of ice favors the association conveyed by the other three versions."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "視界がぼやけ、意識が朦朧とし",
+          "en": "My vision was blurred, my awareness fogged",
+          "explanation": "First person in both framing scenes makes the disoriented recovery of perception at the end echo Otto’s opening. Third person is also defensible given the absence of a fixed first-person narrator in the Japanese."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "I lay somewhere around nine parts dead to one part alive.",
+          "explanation": "True omission. The English quotation is the nearby anchor. B keeps the final ratio but leaves out the familiar half-dead expression from which the narration escalates."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.1,
+      "english": 7.2,
+      "voice": 8.0,
+      "completeness": 9.8,
+      "overall": 8.1,
+      "summary": "Preserves the section markers, many repeated beats and the final speaker’s ambiguity. Frequent literal syntax obscures action and character idiom, with a few consequential local semantic changes.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ここがどこで、今がいつで",
+          "en": "Where this was, when now was",
+          "explanation": "The clipped inventory is apt for the speaker’s disorientation. “When now was” is harder to parse than the purposeful simplicity of the Japanese or D’s “when it was.”"
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "レムのスバルくんのための称号",
+          "en": "That title belongs to Rem’s Subaru-kun!",
+          "explanation": "The possessive self-reference and suffix survive in a much snappier retort than A’s. “Belongs” can briefly suggest Subaru holds the title, though the surrounding exchange establishes that the maid reserves it for her own service."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "飛んでくるヤエに左の剛腕を叩き付ける",
+          "en": "slamming her mighty left arm into the oncoming Yae",
+          "explanation": "“Into” presents a landed blow even though the following line says Yae braked and dodged. A and D use directional wording and keep the two action beats consistent."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "一時的に二対一の状況を作られ",
+          "en": "Having created, if only temporarily, a two-on-one situation――what a blunder――Rem too",
+          "explanation": "The English participle makes Rem the agent of the unfavorable matchup. The adversative passive registers her realization that the opponents have achieved it. Her shot did help send Yae down there, but D makes it clearer who now has the advantage."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "私たちの主がお相手してくださっていますから",
+          "en": "Our master is keeping it company.",
+          "explanation": "The polite wording can lightly understate the encounter, but the context is active combat and why the dragon cannot come to Yae’s aid. “Keeping it company” evokes social companionship and makes the repeated phrasing in Yae’s response awkward. D and B convey the tactical meaning with “keeping him occupied.”"
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "that other party and that party’s opponent",
+          "explanation": "Stiff English, but C alone keeps the reporter’s sex unstated here. The ambiguity matters in a closing scene built around withholding identities and revealing the injured man in the final line."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "半死半生どころか九割死一割生",
+          "en": "not merely half dead, but at a ratio of something like nine parts dead to one part alive",
+          "explanation": "The phrasing is heavy, but the escalation from an idiom to a grim numerical estimate survives in full, unlike in B."
+        }
+      ]
+    }
+  }
+}

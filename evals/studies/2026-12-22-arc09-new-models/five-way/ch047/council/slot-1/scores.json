@@ -1,0 +1,275 @@
+{
+  "full_read": true,
+  "ranking": [
+    "A",
+    "B",
+    "C",
+    "E",
+    "D"
+  ],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.3,
+      "english": 9.4,
+      "voice": 9.3,
+      "completeness": 10.0,
+      "overall": 9.39,
+      "summary": "Best balance of fluent action, distinct speech and precise relationships. A few interpretive additions narrow the source.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "息と『声』を合わせ",
+          "en": "drew breath together and spoke with their “voices” in perfect accord",
+          "explanation": "Keeps both the physical synchronization and the marked, felt voices, a distinction B softens. First person suits the unidentified consciousness."
+        },
+        {
+          "kind": "strength",
+          "severity": "major",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That’s Rem’s title for serving Subaru!",
+          "explanation": "Clearest reading of the joke. Rem claims the matching maid role for herself in relation to Subaru."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "蹴るのではなく踏ん張るのに用い",
+          "en": "to brace herself instead of kicking off it",
+          "explanation": "The rescue reads quickly while preserving the reversal of Rem’s first plan."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ていていていていてい！",
+          "en": "Ha-ha-ha-ha-ha!",
+          "explanation": "The rapid striking cries can now sound like laughter, changing the impression of Emilia’s attack."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "moderate",
+          "jp": "相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "The most consequential narrowing. The packet does not establish the speaker’s gender. A female speaker is possible, as is a male one. E and D keep this open."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.8,
+      "english": 9.3,
+      "voice": 8.7,
+      "completeness": 9.8,
+      "overall": 8.99,
+      "summary": "Especially readable under pressure. More compression than A in the voice motif, the rescue and the closing reckoning.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "I wasn’t strong enough",
+          "explanation": "The boy’s rough diction survives, but the grandiose self-reference in the midst of self-blame disappears. A and C catch that tension."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "the joke was on them",
+          "explanation": "Makes the reversal clear, though it trades Otto’s direct little crow of triumph for narration."
+        },
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "一度攻撃に当たり、当たる前に戻って",
+          "en": "Take the hit once, go back to before it lands",
+          "explanation": "The clipped instructions make repeated time reversal immediately intelligible without slowing the duel."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "蹴るのではなく",
+          "en": "She planted herself on it",
+          "explanation": "English anchor for the omitted rejection of kicking off. The bracing action remains, but its contrast with Rem’s first idea is less pointed."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "nine parts dead to one part alive",
+          "explanation": "English anchor for the omitted half-dead baseline. The ratio survives but loses the narrator’s grim self-correction."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "moderate",
+          "jp": "相手も返事を期待していなかった",
+          "en": "He wasn’t expecting an answer either",
+          "explanation": "The first-person injury sequence works, but the switch to a definite male interlocutor goes beyond the packet."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 9.0,
+      "english": 7.8,
+      "voice": 8.6,
+      "completeness": 10.0,
+      "overall": 8.82,
+      "summary": "Close in detail and structure, with effective vocal echoes. Literal syntax repeatedly slows the fight and the final sensory sequence.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "坊ちゃんらしい",
+          "en": "That’s just like you, Young Master.",
+          "explanation": "The answering “That’s just like ya, Otto-bro.” keeps the parallel construction and differentiates the two rescuers."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "The main shift in characterization. Gloating fits, but this suggests deserved punishment where Otto takes satisfaction in getting one over on someone."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ここからです",
+          "en": "finished yet",
+          "explanation": "The joined cry works rhythmically but loses Rem’s positive claim that this is where things begin, retained by B and E."
+        },
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "磨き上げたスバルの心意気",
+          "en": "the spirit of Subaru who had polished it",
+          "explanation": "Connects the rescue to the earlier loving care of the weapon more clearly than D’s polished spirit."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "手に取るようにわかった",
+          "en": "as clearly as if she held it in her hand",
+          "explanation": "A literal idiom leaves the reader trying to picture Rem holding a state of mind."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "あちこち傷付けている",
+          "en": "wounding his insides here, there, and everywhere",
+          "explanation": "The singsong expansion jars during the painstaking inventory of injuries, though the subsequent nine-to-one correction lands."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.4,
+      "english": 8.4,
+      "voice": 8.4,
+      "completeness": 9.9,
+      "overall": 8.55,
+      "summary": "Brisk and generally clear, narrowly ahead of D on fluency. Added specifics change some physical and emotional implications.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ここで",
+          "en": "So right now, Otto-bro, you just",
+          "explanation": "English anchor for the missing location. The boy asks Otto to stay here, and the draft substitutes a time cue."
+        },
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "刻み、刻み、刻み",
+          "en": "slicing, slicing, and slicing",
+          "explanation": "The reply to Rem’s triple doubling keeps the rapid rhythm through the further triple splitting, more economical than C."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "落下しながらでは",
+          "en": "while plummeting at terminal speed",
+          "explanation": "Falling makes circling the disk difficult. The specific physical limit is an invention."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "あなたはアルに期待してないの？",
+          "en": "Then aren't you expecting a lot from Al?",
+          "explanation": "The retort still exposes a parallel, but changes the challenge from whether Yae has any faith in Al to how much she expects."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "ますます人足を遠のかせる",
+          "en": "driving away all trace of life",
+          "explanation": "The largest exaggeration. Increasingly discouraging human visitors becomes the disappearance of all life."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "the speaker, and the foe they faced",
+          "explanation": "Preserves the unnamed combatants without assigning a gender, while avoiding D’s bureaucratic diction."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 8.7,
+      "english": 7.1,
+      "voice": 8.4,
+      "completeness": 10.0,
+      "overall": 8.48,
+      "summary": "Thorough and often sensitive to voice, but the maid-title reversal and sustained awkward syntax weigh heavily.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "my amazin’ self’s too weak",
+          "explanation": "The swagger survives even in apology, a revealing collision B and E flatten."
+        },
+        {
+          "kind": "defect",
+          "severity": "major",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That title belongs to Rem’s Subaru-kun!",
+          "explanation": "The possessives allow some ambiguity, but Yae has just presented herself as Al’s maid. Making Subaru the titleholder breaks the parallel Rem claims."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "その一進一退の攻防に",
+          "en": "Into that seesawing exchange of attack and defense caught up Yae",
+          "explanation": "The inverted phrasal verb stumbles precisely when Yae’s arrival creates the two-on-one danger."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "一本釣り",
+          "en": "like landing a tuna on a single line",
+          "explanation": "The fishing image is apt, but the species adds an unnecessary comic detail."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "not merely half dead",
+          "explanation": "Preserves the setup for the macabre nine-to-one estimate that B compresses."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "that other party and that party’s opponent",
+          "explanation": "Accurate anonymity, but legalistic diction distances the reader from the injured observer’s dawning realization."
+        }
+      ]
+    }
+  }
+}

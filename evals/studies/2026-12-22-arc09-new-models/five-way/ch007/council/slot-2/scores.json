@@ -1,0 +1,261 @@
+{
+  "full_read": true,
+  "ranking": [
+    "B",
+    "C",
+    "A",
+    "D",
+    "E"
+  ],
+  "candidates": {
+    "B": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.1,
+      "english": 8.5,
+      "voice": 8.9,
+      "completeness": 9.9,
+      "overall": 9.04,
+      "summary": "Most exact on logic, hedging and forms of address across all three scenes; some stiff or doubled phrasing keeps the English below C.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "それがあると、そう言い切れるわけではない",
+          "en": "That didn't mean he could say for certain that Al had that right.",
+          "explanation": "Keeps the unresolved question of Al's right to read the book, and the following 'one of three people' keeps the narrator's limited claim."
+        },
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "その、対策と待ち合わせなんだ",
+          "en": "We're here to meet up with our countermeasure.",
+          "explanation": "Correctly fuses countermeasure and rendezvous, setting up Meili's entrance. A splits them and E makes them a list."
+        },
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "エミリア姉様にも後れは取りません",
+          "en": "I won't be outdone, not even by Sister Emilia.",
+          "explanation": "Keeps Petra's 'sister' address, which matters to the head-patting exchange. 'Sister' sounds slightly formal, but the relationship survives, unlike in C."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "わたしがやりたいだけなの",
+          "en": "I only want to do it because I want to.",
+          "explanation": "Circular English for Petra's simple 'I just want to'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "しくしくと胸の奥を疼かせる",
+          "en": "he felt a dull, weeping ache",
+          "explanation": "Over-literal fusion of the mimetic; the sense is a dull persistent ache, as C has it."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.8,
+      "english": 9.1,
+      "voice": 8.6,
+      "completeness": 9.9,
+      "overall": 8.95,
+      "summary": "The most polished English, with lively banter and sound comprehension; small liberties and flattened sibling address place it just behind B.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "ベア子のほっぺももちもちランドだからな",
+          "en": "Beako’s cheeks are a regular Mochi Wonderland.",
+          "explanation": "Keeps the texture and theme-park joke in natural comic English."
+        },
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "自分の『死者の書』だとわかれば、それを彼が読むことを拒絶しないのではとも思えた",
+          "en": "Subaru thought she might not refuse to let him read it",
+          "explanation": "Handles the long hypothetical cleanly and keeps its tentativeness; E hardens it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "エミリア姉様とかレム姉様の頭、撫でたりする？",
+          "en": "do you ever pat Emilia or Rem on the head?",
+          "explanation": "Drops 姉様, here and in Petra's request to Frederica and Ram, so her junior, sisterly relation to the women she measures herself against is weakened."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腐っても客商売だ",
+          "en": "He was in the service industry, after all.",
+          "explanation": "Loses the backhanded 'for all his faults' force of the idiom, which B keeps."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "二人のやり取りにその意があったと感じたのだ",
+          "en": "he felt he’d heard as much in the words she and Al exchanged",
+          "explanation": "Turns an inferred intent into something nearly heard."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.8,
+      "english": 8.1,
+      "voice": 8.6,
+      "completeness": 9.9,
+      "overall": 8.75,
+      "summary": "Close and nearly complete, comparable to C in accuracy, but noticeably stiffer, with a few awkward or shifted renderings.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "傲慢で尊大なものばかりだが、笑顔しか思い出せないプリシラ",
+          "en": "the only face of hers he could recall was a smiling one",
+          "explanation": "Keeps the paradox of arrogance and an exclusively smiling memory."
+        },
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "ペトラちゃんとベアトリスちゃんも、元気してそうでよかったわあ",
+          "en": "I'm glad you both look well, toooo.",
+          "explanation": "Marks Meili's drawl, which E largely loses."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "その、対策と待ち合わせなんだ",
+          "en": "That's what we're here for: our countermeasure, and a meetup.",
+          "explanation": "Separates one idea into two; the point that the countermeasure is the person they are meeting is obscured, and the line is awkward."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "プリシラと最後に話したスバルにしか",
+          "en": "since you were the last one to speak with Priscilla",
+          "explanation": "最後に can mean 'at the end' as well as 'last'. With Al also present at the farewell, 'at the end' is safer."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "丹念に撫でるかしら",
+          "en": "You will pat her with the utmost care, so that Betty",
+          "explanation": "Beatrice's self-reference becomes a confusing 'her' before Betty is named."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 7.9,
+      "english": 8.8,
+      "voice": 7.9,
+      "completeness": 9.5,
+      "overall": 8.24,
+      "summary": "Smooth, readable and complete in event, but it recasts reasoning, trims sound effects and flattens Otto's register more than the top three.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "だから、あなたは卑怯です",
+          "en": "That’s why you fight dirty.",
+          "explanation": "Idiomatic and characterful for Rem's affectionate reproach."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "あるいは『死に戻り』ですら取り戻せない、プリシラと同じ状況に陥り",
+          "en": "What if Subaru lost someone dear to him, as Al had lost Priscilla, and had no Return by Death?",
+          "explanation": "Moves the Priscilla comparison from the irreversible case to the case without the power and recasts it through Al, loosening the two-part hypothesis."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ナツキさんも十分以上に帝国で消耗したはずでしょう",
+          "en": "you’ve had more than enough taken out of you in the Empire too, Natsuki",
+          "explanation": "Bare 'Natsuki' and 'Rem' lose Otto's habitual courtesy; it also clashes with 'Miss Ram' in the same speech."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "いつまで経っても成長できないスバルでも",
+          "en": "However long it took him to grow up, even Subaru knew",
+          "explanation": "Weakens the narrator's self-reproach that he never manages to grow."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "「ほわ」と息を吐いた",
+          "en": "she let out a soft sigh",
+          "explanation": "The voiced comic sound is summarized; ぷは is likewise reduced to a breath."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "前は連れの治療で顔を出さなかっただけなのよ",
+          "en": "Betty was seeing to an injured companion and didn’t come in, that’s all.",
+          "explanation": "'Injured' is an inference; the source says only that she was treating a companion."
+        }
+      ]
+    },
+    "E": {
+      "status": "translation",
+      "rank": 5,
+      "fidelity": 7.4,
+      "english": 8.0,
+      "voice": 7.6,
+      "completeness": 9.7,
+      "overall": 7.77,
+      "summary": "Energetic and structurally complete, but it has the clearest meaning errors and the most added emphasis.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "姉様と再会したときもそうでしたけど",
+          "en": "You were like this when you reunited with Nee-sama too",
+          "explanation": "Wrong subject: Rem means her own reunion with her sister, which Subaru likewise regretted missing. The parallel is broken."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "レムさんのこともですが、ナツキさんも",
+          "en": "Setting Rem-san aside, Natsuki-san must have been",
+          "explanation": "Reverses 'there is Rem too' into dismissal of Rem, although Otto has just agreed with Ram about her."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "前々から言ってるはずなのよ",
+          "en": "Betty should have told you ages ago",
+          "explanation": "Beatrice says she has told Petra repeatedly; this reads as if she failed to."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ちょっと野暮用で",
+          "en": "Got a little unfinished business",
+          "explanation": "A casual errand becomes unresolved business, changing Subaru's offhand deflection."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――もお、相変わらずこのあたりって砂だらけなんだからあ",
+          "en": "Geez, this whole area is just as sandy as ever, isn't it?",
+          "explanation": "Meili's drawn-out speech is lost at her entrance; the other drafts mark it."
+        },
+        {
+          "kind": "strength",
+          "severity": "n/a",
+          "jp": "悪戯っぽく、まるでしてやったりとでも言いたげな様子で",
+          "en": "The playful, almost triumphant look on her face",
+          "explanation": "Captures Rem's teasing victory naturally."
+        }
+      ]
+    }
+  }
+}

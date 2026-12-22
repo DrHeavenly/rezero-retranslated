@@ -1,5 +1,7 @@
 # Translation in Gemini Tasks
 
+Earlier workflow, kept for reference. Since 2026-12-22 the default writer is GPT-6.3 Astra low and the default reviewer GPT-6.2 Sol high; see [README](README.md).
+
 Arc 8 Chapters 46–74 used the native Gemini Mac app in Task mode. Arc 9 starts with the same workflow, with Chapters 1–4 as the first wave. At the Arc 8 closeout, the repository held 59 main Arc 9 sources and had zero Arc 9 acceptances. Resolve current identities and status with `python3 tools/batch_status.py 9` and `raws_jp/READING_ORDER.md`. Extras require an explicit request. [Arc 8 production report](reports/2026-11-14-arc08-hydrogen-continuation/REPORT.md)
 
 ## Setup and dispatch

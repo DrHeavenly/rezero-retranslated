@@ -1,0 +1,56 @@
+{
+ "full_read": true,
+ "ranking": ["D","B","A","E","C"],
+ "candidates": {
+ "D": {
+ "status":"translation","rank":1,"fidelity":9.6,"english":9.2,"voice":9.4,"completeness":10.0,"overall":9.5,
+ "summary":"Best sustained control of the narrator’s reversals, the family’s remorse and the closing double meaning. Occasionally overformal and less precise about the memorial.",
+ "observations":[
+ {"kind":"strength","severity":"major","jp":"死域との距離を自ら詰めた","en":"himself closed the distance to the realm of death","explanation":"Repeats the realm whose footsteps he could have muffled. His voluntary advance makes the mock deduction land."},
+ {"kind":"defect","severity":"minor","jp":"空っぽの墓標","en":"an empty grave","explanation":"An understandable inference about absent remains, but it replaces the visible marker in the funeral tableau with a claim about the grave."},
+ {"kind":"strength","severity":"major","jp":"見られなかったから知らないのだ","en":"He had been unable to look, so he did not know.","explanation":"After explicitly ruling out a lapse of memory, the plain causal sentence makes Wilhelm confront his own avoidance."},
+ {"kind":"preference","severity":"minor","jp":"片や辛抱","en":"On the one hand, forbearance","explanation":"The elevated diction can suggest restraint toward another person. Endurance better anticipates the pain of impalement."},
+ {"kind":"strength","severity":"major","jp":"横槍という決まり手","en":"A thrust from the sidelines.","explanation":"The isolated finish compresses weapon play and outside interference into one idiomatic image, without implying a lateral wound."}]
+ },
+ "B":{
+ "status":"translation","rank":2,"fidelity":9.3,"english":9.4,"voice":9.1,"completeness":10.0,"overall":9.4,
+ "summary":"Especially readable action and a convincing child’s voice. A few unnecessary factual commitments and a weaker echo of Heinkel’s words put it just behind D.",
+ "observations":[
+ {"kind":"strength","severity":"minor","jp":"上映させる権利","en":"project it there","explanation":"Projection preserves the cinematic conceit of pasting a chosen outcome onto reality more distinctly than simply having it play out."},
+ {"kind":"defect","severity":"minor","jp":"その巨体で空を支配することを許された龍","en":"a dragon whose enormous body entitled it to rule the sky","explanation":"The dragon is permitted to rule with that great body. Making size itself the source of entitlement adds a causal explanation."},
+ {"kind":"strength","severity":"major","jp":"嘆かれなくとも、アストレア家は安泰です","en":"So you needn't grieve, Grandfather. The House of Astrea is safe.","explanation":"The child offers reassurance in simple, respectful clauses. The mismatch between family security and bereavement comes through clearly."},
+ {"kind":"defect","severity":"minor","jp":"二度目の龍との戦い","en":"the second dragon the Sword Demon had fought","explanation":"The narrator counts encounters. A different individual is possible but unestablished, and the preceding phrase also softens the mortal stakes to a fight."},
+ {"kind":"preference","severity":"minor","jp":"父さんじゃない。俺なんだ。","en":"It can't be you, Father. It's me.","explanation":"The modal is plausible under pressure, but the earlier memory uses a simple denial. D more exactly repeats the clause as the son stabs his father."}]
+ },
+ "A":{
+ "status":"translation","rank":3,"fidelity":8.9,"english":8.2,"voice":8.6,"completeness":10.0,"overall":8.8,
+ "summary":"Strong moral wordplay and vivid shifts into Wilhelm’s present. The jaw sequence contradicts itself and the son’s broken delivery sometimes reads like faulty punctuation.",
+ "observations":[
+ {"kind":"strength","severity":"minor","jp":"技でなく、業で","en":"not with skill, but with sin","explanation":"Alliteration recreates the sound play while expressing his contempt for exploiting the girl. Sin is a strong but defensible moral reading."},
+ {"kind":"defect","severity":"major","jp":"顎の閉じ切らぬ支え棒","en":"its jaws snapped mercilessly shut upon him","explanation":"The preceding attack is rendered as completed closure, immediately contradicted by the brace that prevents closure. Contact alone would preserve the peril."},
+ {"kind":"strength","severity":"minor","jp":"思い出すのは、後悔だ","en":"What he remembers is regret.","explanation":"The short present-tense answer after the long question brings the funeral into the ongoing fight."},
+ {"kind":"defect","severity":"minor","jp":"そんなのは何かの間違いだ！","en":"Like hell! It's got to be some kind of mistake!","explanation":"The extra expletive pushes Heinkel’s desperate denial toward swagger."},
+ {"kind":"defect","severity":"minor","jp":"ルアンナが、取り戻せない","en":"Your way won't get, Louanna back.","explanation":"The source catches on Louanna’s name. A comma between verb and object makes the sob difficult to hear naturally in English."}]
+ },
+ "E":{
+ "status":"translation","rank":4,"fidelity":8.8,"english":7.6,"voice":8.2,"completeness":10.0,"overall":8.6,
+ "summary":"Careful about the family history and recurring terms. Literal idioms and punctuation weigh on the English, especially at the funeral and the return to legend.",
+ "observations":[
+ {"kind":"defect","severity":"minor","jp":"相手の感情を搦め手として","en":"attack through his opponent’s feelings by the back gate","explanation":"The military origin of the idiom is visible, but the back gate suggests a physical route in an already complicated spatial maneuver."},
+ {"kind":"defect","severity":"major","jp":"嘆かれなくとも、アストレア家は安泰です","en":"So even if you don’t grieve, the House of Astrea is secure","explanation":"A formally possible concessive reading makes grief sound like a possible safeguard for the house. The child is trying to say Grandfather need not grieve because the house is secure."},
+ {"kind":"strength","severity":"major","jp":"テレシアの屍兵を交えた","en":"where Theresia appeared as a corpse soldier","explanation":"Clarifies the likely identity of the reanimated figure where a possessive in B, A and C could suggest a soldier serving her."},
+ {"kind":"defect","severity":"minor","jp":"様々な要因を孕みながらも","en":"pregnant with all manner of factors","explanation":"A conspicuously literal metaphor interrupts the renewed legendary cadence. Repeated dash-comma endings similarly distract from pauses."},
+ {"kind":"defensible","severity":"minor","jp":"横槍という決まり手","en":"a thrust from the side","explanation":"Keeps the physical pun, though the idiomatic interference is less clear than in D and B given that the blade entered from behind."}]
+ },
+ "C":{
+ "status":"translation","rank":5,"fidelity":8.3,"english":8.4,"voice":8.6,"completeness":10.0,"overall":8.5,
+ "summary":"Effective kinetic rhythm and well-marked remembered speech. The attribution of the past defeat to a male Sword Saint disrupts the chapter’s central family parallel.",
+ "observations":[
+ {"kind":"strength","severity":"minor","jp":"飛んでいく、飛んでいく、飛んでいく","en":"and flew, and flew, and flew","explanation":"The three beats release the tension of the breathless unpunctuated inventory of joints."},
+ {"kind":"uncertain","severity":"minor","jp":"それに両手の剣の剣先をピタリと合わせ","en":"brought the tips of the blades in both hands flush together","explanation":"A single brace suggests paired tips, but the preceding fangs are the likely target of the alignment. Unlike A, this wording gives no sense of contact with them."},
+ {"kind":"defect","severity":"moderate","jp":"嘆かれなくとも","en":"even if you don’t grieve","explanation":"The literal conditional obscures the child’s intended consolation that Grandfather need not mourn given the house’s safety."},
+ {"kind":"defect","severity":"major","jp":"『剣聖』が敗北し、その剣を置いた","en":"the Sword Saint lost and laid down his sword","explanation":"The clause alone is ungendered, but Wilhelm won Theresia from the Sword God, Grandmother held the title, and he now seeks to repeat that feat with Reinhard. A male predecessor is unsupported and breaks that parallel."},
+ {"kind":"strength","severity":"minor","jp":"父さんじゃない。俺なんだ。","en":"it isn’t you, Father. It’s me.","explanation":"The remembered declaration returns almost verbatim in the stabbing scene, now prefaced by a faltering denial."}]
+ }
+ }
+}

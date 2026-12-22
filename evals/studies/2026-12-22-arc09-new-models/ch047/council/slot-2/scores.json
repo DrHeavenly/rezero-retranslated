@@ -1,0 +1,213 @@
+{
+  "full_read": true,
+  "ranking": [
+    "C",
+    "D",
+    "A",
+    "B"
+  ],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.4,
+      "english": 8.6,
+      "voice": 8.2,
+      "completeness": 9.5,
+      "overall": 8.53,
+      "summary": "Brisk, highly readable prose with good solutions, but it smooths away details and register and misreads a key elliptical line.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "Most consequential criticism: Rem is not remarking on Yae's presence but noticing that she too is a maid. The correction of 'shinobi' and the lead-in to the title joke vanish."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "全部、俺ッ様が弱ェせいだ",
+          "en": "It’s all ’cause I wasn’t strong enough.",
+          "explanation": "Garfiel's signature boastful self-reference, ironic in an apology, is flattened; B, C and D all attempt it."
+        },
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "「してやったりだ」と",
+          "en": "the joke was on them",
+          "explanation": "Natural and accurate handling of Otto's wry triumph."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "一度攻撃に当たり、当たる前に戻って、当たった場所に武器を置く",
+          "en": "Take the hit once, go back to before it lands, put a weapon where it landed.",
+          "explanation": "Crisp, exact account of Al's method that suits the pace of the fight."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "視界がぼやけ、意識が朦朧とし",
+          "en": "My vision was blurred, my awareness fogged",
+          "explanation": "First person fits the subjectless narration, but the closing third-person naming of Roswaal then produces a viewpoint jolt."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 7.3,
+      "voice": 8.1,
+      "completeness": 9.8,
+      "overall": 8.35,
+      "summary": "Complete and mostly accurate, but the most literal and awkward English, with a few confused or embellished action beats.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "一時的に二対一の状況を作られ",
+          "en": "Having created, if only temporarily, a two-on-one situation",
+          "explanation": "Most consequential criticism: the passive means the enemy made it two-on-one. B's dangling participle attaches the act to Rem and muddles the tactical turn."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "鎖を掴んだエミリアを一本釣り",
+          "en": "like landing a tuna on a single line",
+          "explanation": "The fishing image is in the source but the tuna is added, and it is distracting at the climax."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That title belongs to Rem’s Subaru-kun!",
+          "explanation": "Makes Subaru the holder of the maid's title, rather than Rem holding it for him."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "強がりでも虚勢でもなく、信じ切っている",
+          "en": "Rem’s belief was neither a brave front nor empty bluster: she believed completely",
+          "explanation": "Redundant, clumsy syntax typical of the draft."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "足し算ではなく、掛け算になっている",
+          "en": "that ability was not added to his, but multiplied by it",
+          "explanation": "Retains the arithmetic figure clearly."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.6,
+      "english": 8.9,
+      "voice": 8.7,
+      "completeness": 9.7,
+      "overall": 8.78,
+      "summary": "Most fluent and characterful draft, resolving several elliptical lines best; held back by an unsupported 'she' for the speaker in the Roswaal scene and some loose adaptation.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "No, you’re one too, aren’t you?",
+          "explanation": "Rem corrects 'shinobi' on seeing another maid. C makes the elliptical line set up Yae's maid introduction; A loses this."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That’s Rem’s title for serving Subaru!",
+          "explanation": "Correctly makes the title Rem's own, held for Subaru's sake. B gives the title to Subaru instead."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "全ての起点は相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "Most consequential criticism: the source gives the dragonkin attendant no gender here. 'She' is an invented specification that misdirects the reader about who is fighting at the close."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ていていていていてい！",
+          "en": "Ha-ha-ha-ha-ha!",
+          "explanation": "Emilia's rapid strike cries read as laughter in the middle of the duel."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "「してやったりだ」と",
+          "en": "Got you there.",
+          "explanation": "Keeps Otto's sly triumph over whoever emptied him, where D's 'Serves you right' shifts to vindictiveness."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "I had absolutely no idea what manner of being I was",
+          "explanation": "First person is a legitimate rendering of the subjectless 自分 narration, and gives the opening intimacy."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.8,
+      "english": 7.9,
+      "voice": 8.4,
+      "completeness": 9.8,
+      "overall": 8.68,
+      "summary": "The closest and most consistently accurate draft, with only small slips; its syntax is often stiff and translated-sounding, which puts it just behind C.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "その質量を倍化の倍化の倍化して",
+          "en": "doubling its mass, doubling the doubling, doubling the doubling of the doubling",
+          "explanation": "Preserves the comic compounding repetition more exactly than the other drafts."
+        },
+        {
+          "kind": "strength",
+          "severity": "moderate",
+          "jp": "全ての起点は相手とその相手",
+          "en": "the origin of it all was that other, and the opponent he faced",
+          "explanation": "Keeps the oblique identification of the combatants in the Roswaal scene, though 'that other' is stiff."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "「してやったりだ」と",
+          "en": "Serves you right.",
+          "explanation": "The phrase is satisfaction at having pulled one over on someone; 'Serves you right' implies deserved punishment and blurs the joke."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That is a title for the sake of Rem’s Subaru-kun!",
+          "explanation": "Meaning is roughly retained but the comic retort becomes unidiomatic."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "その会心の結果を、レムはモーニングスターの柄を握りしめながら見届けた",
+          "en": "Rem watched that superb result through to the end",
+          "explanation": "Most consequential criticism: such source-shaped phrasing recurs through the battle and slows it, unlike C."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "何を言うんです、ガーフさん！",
+          "en": "What are you saying, Garf?!",
+          "explanation": "Drops the dragon's polite さん, which A, B and C keep."
+        }
+      ]
+    }
+  }
+}

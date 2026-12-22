@@ -1,0 +1,570 @@
+{
+  "results": {
+    "sol-6-2-high": {
+      "mean": {
+        "fidelity": 8.722,
+        "english": 9.078,
+        "voice": 8.622,
+        "completeness": 9.667,
+        "overall": 8.878,
+        "rank": 2.667
+      },
+      "by_chapter": {
+        "ch007": 8.787,
+        "ch028": 9.077,
+        "ch047": 8.77
+      },
+      "by_judge": {
+        "astra-6-3-medium": 9.153,
+        "opus-5-6-medium": 8.63,
+        "sol-6-2-high": 8.85
+      },
+      "rank_by_judge": {
+        "astra-6-3-medium": 2.333,
+        "opus-5-6-medium": 3,
+        "sol-6-2-high": 2.667
+      },
+      "firsts": 1
+    },
+    "astra-6-3-low": {
+      "mean": {
+        "fidelity": 8.933,
+        "english": 9.033,
+        "voice": 8.856,
+        "completeness": 9.856,
+        "overall": 9.038,
+        "rank": 1.556
+      },
+      "by_chapter": {
+        "ch007": 9.063,
+        "ch028": 9.07,
+        "ch047": 8.98
+      },
+      "by_judge": {
+        "astra-6-3-medium": 9.377,
+        "opus-5-6-medium": 8.917,
+        "sol-6-2-high": 8.82
+      },
+      "rank_by_judge": {
+        "astra-6-3-medium": 1.333,
+        "opus-5-6-medium": 1,
+        "sol-6-2-high": 2.333
+      },
+      "firsts": 5
+    },
+    "opus-5-6-low": {
+      "mean": {
+        "fidelity": 8.878,
+        "english": 8.089,
+        "voice": 8.589,
+        "completeness": 9.889,
+        "overall": 8.792,
+        "rank": 2.333
+      },
+      "by_chapter": {
+        "ch007": 9.087,
+        "ch028": 8.543,
+        "ch047": 8.747
+      },
+      "by_judge": {
+        "astra-6-3-medium": 8.943,
+        "opus-5-6-medium": 8.68,
+        "sol-6-2-high": 8.753
+      },
+      "rank_by_judge": {
+        "astra-6-3-medium": 2.333,
+        "opus-5-6-medium": 2.667,
+        "sol-6-2-high": 2
+      },
+      "firsts": 3
+    },
+    "sonnet-5-6-medium": {
+      "mean": {
+        "fidelity": 8.633,
+        "english": 7.678,
+        "voice": 8.4,
+        "completeness": 9.9,
+        "overall": 8.546,
+        "rank": 3.444
+      },
+      "by_chapter": {
+        "ch007": 8.9,
+        "ch028": 8.393,
+        "ch047": 8.343
+      },
+      "by_judge": {
+        "astra-6-3-medium": 8.65,
+        "opus-5-6-medium": 8.503,
+        "sol-6-2-high": 8.483
+      },
+      "rank_by_judge": {
+        "astra-6-3-medium": 4,
+        "opus-5-6-medium": 3.333,
+        "sol-6-2-high": 3
+      },
+      "firsts": 0
+    }
+  },
+  "pairs": {
+    "astra-6-3-low vs sol-6-2-high": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "astra-6-3-low": 8,
+          "sol-6-2-high": 1
+        },
+        "mean_difference": 0.16,
+        "differences": {
+          "ch007/astra-6-3-medium": 0.16,
+          "ch007/opus-5-6-medium": 0.49,
+          "ch007/sol-6-2-high": 0.18,
+          "ch028/astra-6-3-medium": 0.21,
+          "ch028/opus-5-6-medium": 0.12,
+          "ch028/sol-6-2-high": -0.35,
+          "ch047/astra-6-3-medium": 0.3,
+          "ch047/opus-5-6-medium": 0.25,
+          "ch047/sol-6-2-high": 0.08
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "opus-5-6-medium"
+        ],
+        "wins": {
+          "astra-6-3-low": 3,
+          "sol-6-2-high": 0
+        },
+        "mean_difference": 0.287,
+        "differences": {
+          "ch007/opus-5-6-medium": 0.49,
+          "ch028/opus-5-6-medium": 0.12,
+          "ch047/opus-5-6-medium": 0.25
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": 0.223,
+        "opus-5-6-medium": 0.287,
+        "sol-6-2-high": -0.03
+      }
+    },
+    "opus-5-6-low vs sol-6-2-high": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "opus-5-6-low": 5,
+          "sol-6-2-high": 4
+        },
+        "mean_difference": -0.086,
+        "differences": {
+          "ch007/astra-6-3-medium": 0.26,
+          "ch007/opus-5-6-medium": 0.31,
+          "ch007/sol-6-2-high": 0.33,
+          "ch028/astra-6-3-medium": -0.49,
+          "ch028/opus-5-6-medium": -0.31,
+          "ch028/sol-6-2-high": -0.8,
+          "ch047/astra-6-3-medium": -0.4,
+          "ch047/opus-5-6-medium": 0.15,
+          "ch047/sol-6-2-high": 0.18
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "astra-6-3-medium"
+        ],
+        "wins": {
+          "opus-5-6-low": 1,
+          "sol-6-2-high": 2
+        },
+        "mean_difference": -0.21,
+        "differences": {
+          "ch007/astra-6-3-medium": 0.26,
+          "ch028/astra-6-3-medium": -0.49,
+          "ch047/astra-6-3-medium": -0.4
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": -0.21,
+        "opus-5-6-medium": 0.05,
+        "sol-6-2-high": -0.097
+      }
+    },
+    "sonnet-5-6-medium vs sol-6-2-high": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 2,
+          "sol-6-2-high": 7
+        },
+        "mean_difference": -0.332,
+        "differences": {
+          "ch007/astra-6-3-medium": -0.31,
+          "ch007/opus-5-6-medium": 0.42,
+          "ch007/sol-6-2-high": 0.23,
+          "ch028/astra-6-3-medium": -0.7,
+          "ch028/opus-5-6-medium": -0.62,
+          "ch028/sol-6-2-high": -0.73,
+          "ch047/astra-6-3-medium": -0.5,
+          "ch047/opus-5-6-medium": -0.18,
+          "ch047/sol-6-2-high": -0.6
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 1,
+          "sol-6-2-high": 5
+        },
+        "mean_difference": -0.315,
+        "differences": {
+          "ch007/astra-6-3-medium": -0.31,
+          "ch007/opus-5-6-medium": 0.42,
+          "ch028/astra-6-3-medium": -0.7,
+          "ch028/opus-5-6-medium": -0.62,
+          "ch047/astra-6-3-medium": -0.5,
+          "ch047/opus-5-6-medium": -0.18
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": -0.503,
+        "opus-5-6-medium": -0.127,
+        "sol-6-2-high": -0.367
+      }
+    },
+    "opus-5-6-low vs astra-6-3-low": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "opus-5-6-low": 3,
+          "astra-6-3-low": 6
+        },
+        "mean_difference": -0.246,
+        "differences": {
+          "ch007/astra-6-3-medium": 0.1,
+          "ch007/opus-5-6-medium": -0.18,
+          "ch007/sol-6-2-high": 0.15,
+          "ch028/astra-6-3-medium": -0.7,
+          "ch028/opus-5-6-medium": -0.43,
+          "ch028/sol-6-2-high": -0.45,
+          "ch047/astra-6-3-medium": -0.7,
+          "ch047/opus-5-6-medium": -0.1,
+          "ch047/sol-6-2-high": 0.1
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "opus-5-6-low": 2,
+          "astra-6-3-low": 1
+        },
+        "mean_difference": -0.067,
+        "differences": {
+          "ch007/sol-6-2-high": 0.15,
+          "ch028/sol-6-2-high": -0.45,
+          "ch047/sol-6-2-high": 0.1
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": -0.433,
+        "opus-5-6-medium": -0.237,
+        "sol-6-2-high": -0.067
+      }
+    },
+    "sonnet-5-6-medium vs astra-6-3-low": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 1,
+          "astra-6-3-low": 8
+        },
+        "mean_difference": -0.492,
+        "differences": {
+          "ch007/astra-6-3-medium": -0.47,
+          "ch007/opus-5-6-medium": -0.07,
+          "ch007/sol-6-2-high": 0.05,
+          "ch028/astra-6-3-medium": -0.91,
+          "ch028/opus-5-6-medium": -0.74,
+          "ch028/sol-6-2-high": -0.38,
+          "ch047/astra-6-3-medium": -0.8,
+          "ch047/opus-5-6-medium": -0.43,
+          "ch047/sol-6-2-high": -0.68
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 1,
+          "astra-6-3-low": 5
+        },
+        "mean_difference": -0.375,
+        "differences": {
+          "ch007/opus-5-6-medium": -0.07,
+          "ch007/sol-6-2-high": 0.05,
+          "ch028/opus-5-6-medium": -0.74,
+          "ch028/sol-6-2-high": -0.38,
+          "ch047/opus-5-6-medium": -0.43,
+          "ch047/sol-6-2-high": -0.68
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": -0.727,
+        "opus-5-6-medium": -0.413,
+        "sol-6-2-high": -0.337
+      }
+    },
+    "sonnet-5-6-medium vs opus-5-6-low": {
+      "all": {
+        "judges": [
+          "astra-6-3-medium",
+          "opus-5-6-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 2,
+          "opus-5-6-low": 7
+        },
+        "mean_difference": -0.247,
+        "differences": {
+          "ch007/astra-6-3-medium": -0.57,
+          "ch007/opus-5-6-medium": 0.11,
+          "ch007/sol-6-2-high": -0.1,
+          "ch028/astra-6-3-medium": -0.21,
+          "ch028/opus-5-6-medium": -0.31,
+          "ch028/sol-6-2-high": 0.07,
+          "ch047/astra-6-3-medium": -0.1,
+          "ch047/opus-5-6-medium": -0.33,
+          "ch047/sol-6-2-high": -0.78
+        }
+      },
+      "outside_models_only": {
+        "judges": [
+          "astra-6-3-medium",
+          "sol-6-2-high"
+        ],
+        "wins": {
+          "sonnet-5-6-medium": 1,
+          "opus-5-6-low": 5
+        },
+        "mean_difference": -0.282,
+        "differences": {
+          "ch007/astra-6-3-medium": -0.57,
+          "ch007/sol-6-2-high": -0.1,
+          "ch028/astra-6-3-medium": -0.21,
+          "ch028/sol-6-2-high": 0.07,
+          "ch047/astra-6-3-medium": -0.1,
+          "ch047/sol-6-2-high": -0.78
+        }
+      },
+      "per_judge": {
+        "astra-6-3-medium": -0.293,
+        "opus-5-6-medium": -0.177,
+        "sol-6-2-high": -0.27
+      }
+    }
+  },
+  "nonverbatim_quotes": [],
+  "reported_score_differences": [
+    {
+      "location": "ch007/slot-1/A",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.8,
+      "computed": 8.83,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-1/B",
+      "model": "sol-6-2-high",
+      "reported": 9.1,
+      "computed": 9.14,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/A",
+      "model": "sonnet-5-6-medium",
+      "reported": 9.0,
+      "computed": 9.01,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/B",
+      "model": "sol-6-2-high",
+      "reported": 8.6,
+      "computed": 8.59,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-2/D",
+      "model": "astra-6-3-low",
+      "reported": 9.1,
+      "computed": 9.08,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-3/A",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.9,
+      "computed": 8.86,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-3/B",
+      "model": "astra-6-3-low",
+      "reported": 8.8,
+      "computed": 8.81,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-3/C",
+      "model": "opus-5-6-low",
+      "reported": 9.0,
+      "computed": 8.96,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch007/slot-3/D",
+      "model": "sol-6-2-high",
+      "reported": 8.6,
+      "computed": 8.63,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/A",
+      "model": "sol-6-2-high",
+      "reported": 9.2,
+      "computed": 9.22,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/B",
+      "model": "astra-6-3-low",
+      "reported": 9.4,
+      "computed": 9.43,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/C",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.5,
+      "computed": 8.52,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-1/D",
+      "model": "opus-5-6-low",
+      "reported": 8.7,
+      "computed": 8.73,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/A",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.2,
+      "computed": 8.15,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/B",
+      "model": "sol-6-2-high",
+      "reported": 8.8,
+      "computed": 8.77,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/C",
+      "model": "astra-6-3-low",
+      "reported": 8.9,
+      "computed": 8.89,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-2/D",
+      "model": "opus-5-6-low",
+      "reported": 8.5,
+      "computed": 8.46,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-3/A",
+      "model": "opus-5-6-low",
+      "reported": 8.4,
+      "computed": 8.44,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-3/B",
+      "model": "astra-6-3-low",
+      "reported": 8.9,
+      "computed": 8.89,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-3/C",
+      "model": "sol-6-2-high",
+      "reported": 9.2,
+      "computed": 9.24,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch028/slot-3/D",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.5,
+      "computed": 8.51,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-3/A",
+      "model": "opus-5-6-low",
+      "reported": 8.9,
+      "computed": 8.86,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-3/B",
+      "model": "sol-6-2-high",
+      "reported": 8.7,
+      "computed": 8.68,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-3/C",
+      "model": "sonnet-5-6-medium",
+      "reported": 8.1,
+      "computed": 8.08,
+      "rounding_compatible": true
+    },
+    {
+      "location": "ch047/slot-3/D",
+      "model": "astra-6-3-low",
+      "reported": 8.8,
+      "computed": 8.76,
+      "rounding_compatible": true
+    }
+  ]
+}

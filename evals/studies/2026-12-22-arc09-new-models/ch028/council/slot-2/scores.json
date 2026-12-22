@@ -1,0 +1,227 @@
+{
+  "full_read": true,
+  "ranking": [
+    "C",
+    "B",
+    "D",
+    "A"
+  ],
+  "candidates": {
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.8,
+      "english": 8.7,
+      "voice": 8.9,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "The closest match of accurate combat logic and legendary register; its faults are small additions and some over-antique phrasing.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "指先を足首を膝を股関節を腰を肋骨を肩を首を頭頂を脱力し",
+          "en": "fingertips ankles knees hip joints waist ribs shoulders neck crown of his head",
+          "explanation": "Combat scene, tail strike. Alone among the drafts, C reproduces the breathless unpunctuated run of body parts, then keeps the triple 飛んでいく as well."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "ですから、嘆かれなくとも、アストレア家は安泰です、お祖父様",
+          "en": "So you needn’t grieve, Grandfather. The House of Astrea is safe.",
+          "explanation": "Funeral memory. The child's courteous, misplaced comfort is understood and voiced correctly; A distorts this line."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "それが伝説の一節、人と龍との頂上決戦の、横槍という決まり手だった",
+          "en": "A thrust from the sidelines.",
+          "explanation": "Closing beat. Placing the interference last keeps the anticlimactic force of 横槍という決まり手 and its spear image."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "言っていいことと悪いことの区別もつかない父さんに",
+          "en": "You can’t even tell what’s fit to say to a child and what isn’t, Father.",
+          "explanation": "Heinkel's reproach is general in Japanese; 'to a child' is added and narrows it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "『神龍』もさるもの、やられ通しではいない",
+          "en": "the Divine Dragon was a match for him and gave as good as it got",
+          "explanation": "Slight overstatement: the source says it is formidable and does not merely take punishment."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "無粋。無粋以前に、無礼千万無利無益",
+          "en": "But how graceless. Quite apart from grace, how utterly discourteous, how profitless, how futile.",
+          "explanation": "The elevated cadence suits the legend frame and echoes the piled 無, but this diction is sustained so heavily that it is sometimes mannered."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.6,
+      "english": 8.9,
+      "voice": 8.6,
+      "completeness": 9.7,
+      "overall": 8.8,
+      "summary": "The most fluent draft and nearly as accurate as C, but it smooths away rhetorical breaks and compresses some of the logic.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "テレシアの『死』を、彼女の『生』を、悲劇で終えないため、仇を追った",
+          "en": "He pursued her killer so that Theresia's death, so that her life, would not end in tragedy.",
+          "explanation": "Memory scene. Plain, natural English that retains the paired death and life."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "思えばあの頃から、泣かれると自分に勝ち目はなかったと",
+          "en": "Come to think of it, even back then, once the boy started crying, he never stood a chance.",
+          "explanation": "Ending. The rueful paternal admission lands simply and clearly."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "思い出せないのではなく、見られなかったから知らないのだ",
+          "en": "He didn't know what it had looked like. He'd never been able to look.",
+          "explanation": "Reinhard's face. The explicit correction 'it is not that he cannot remember' is absorbed, weakening the contrast; A, C and D keep it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "否、我が物としたのか、我が物とされたのか",
+          "en": "Or had he made her his, or had she made him hers?",
+          "explanation": "The self-correcting 否 becomes an awkward doubled 'or' at an important emotional turn."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "狭い。剣を振るうにも",
+          "en": "Too close. There was too little room here to swing a sword",
+          "explanation": "'Too close' momentarily suggests proximity rather than confinement, though the next sentence clarifies it."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "――『剣鬼』も戦場で生きた男だ。",
+          "en": "The Sword Demon, too, was a man who had lived on the battlefield.",
+          "explanation": "The leading dash is dropped here and at most similar beats. It reads cleanly but reduces the source's marked pauses."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.4,
+      "english": 8.0,
+      "voice": 8.3,
+      "completeness": 9.9,
+      "overall": 8.5,
+      "summary": "Very full and usually precise, but with two concrete combat/object misreadings, unstable tense and stilted emotional dialogue.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "超越者同士の戦いの趨勢は、『剣鬼』と『神龍』には付けられなかった",
+          "en": "it was not the Sword Demon or the Divine Dragon who could tip the scales of a battle between transcendent beings",
+          "explanation": "Final scene. Clearly preserves the hint that a third party will decide the fight."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "因縁深き『アストレア』の名剣を打ったのと同じ剣工筋の逸品だ",
+          "en": "the famed blade of the Astreas, to which he was so deeply bound by fate",
+          "explanation": "Astrea is the sword's name, as the ending confirms. Making it a family possession blurs the setup for the blade that stabs him."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "両手の剣の剣先をピタリと合わせ、顎の閉じ切らぬ支え棒とした",
+          "en": "brought the points of the swords in his two hands precisely together",
+          "explanation": "Dragon-jaw scene. The points are matched against the fangs; joining them to each other confuses the prop's mechanics."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "あんたのやり方じゃ、ルアンナが、取り戻せない",
+          "en": "Your way won't get, Louanna back.",
+          "explanation": "Japanese pauses are copied as ungrammatical commas, making the climactic sob look like a punctuation error."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "横槍という決まり手だった",
+          "en": "a thrust from the side, by one who had no part in it",
+          "explanation": "The added gloss explains 横槍 and softens the final punch. It is also debatable, given Heinkel's claim that this is his task."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "愛しい女の問いかけが聞こえる",
+          "en": "he hears the question of the woman he loves",
+          "explanation": "The present tense mirrors Japanese locally but alternates with past through the memory scene, producing noticeable wobble."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.2,
+      "english": 7.3,
+      "voice": 7.8,
+      "completeness": 9.9,
+      "overall": 8.2,
+      "summary": "Complete and mostly dependable in sense, but the most literal prose, with a damaging error in young Reinhard's consolation.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "母さんを死なせただの、加護を奪っただの！　そんなのは何かの間違いだ",
+          "en": "That he let Mom die, that he stole her Divine Protection! That’s all some kind of mistake!",
+          "explanation": "Heinkel's quoted accusations and denial are clear, and the term for 加護 stays consistent, unlike in B and C."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "ですから、嘆かれなくとも、アストレア家は安泰です、お祖父様",
+          "en": "So even if you don’t grieve, the House of Astrea is secure, Grandfather.",
+          "explanation": "The child means there is no need to grieve. The literal concessive makes the pivotal consolation illogical."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "剣光に命を血走らせなくてはならないのだ",
+          "en": "had to make his very life run bloodshot in the gleam of his blade",
+          "explanation": "The striking metaphor is carried over word by word, yielding baffling English at the climax of the memory scene."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "背の高い刻限塔が落下する老剣士の途上に割り込み",
+          "en": "a tall time-tower, thrust itself into the path of the falling old swordsman",
+          "explanation": "'Time-tower' is an unidiomatic calque in the midst of action; the other drafts use 'clock tower'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "白く煤けた『剣鬼』が崩れる塔から飛び降り",
+          "en": "Scorched white by the aftermath of the light",
+          "explanation": "煤け indicates sooting or discoloration; 'scorched' overlaps with the separate later statement that his back was burned."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "相手の感情を搦め手として",
+          "en": "attack through his opponent’s feelings by the back gate",
+          "explanation": "The etymological image is exposed instead of the idiom's sense of an indirect approach."
+        }
+      ]
+    }
+  }
+}

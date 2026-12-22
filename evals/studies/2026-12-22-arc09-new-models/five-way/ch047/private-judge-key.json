@@ -1,0 +1,32 @@
+{
+  "slot-1": {
+    "judge": "astra-6-3-medium",
+    "labels": {
+      "A": "astra-6-3-low",
+      "B": "sol-6-2-high",
+      "C": "opus-5-6-low",
+      "D": "sonnet-5-6-medium",
+      "E": "helium-high"
+    }
+  },
+  "slot-2": {
+    "judge": "opus-5-6-medium",
+    "labels": {
+      "A": "opus-5-6-low",
+      "B": "helium-high",
+      "C": "sonnet-5-6-medium",
+      "D": "astra-6-3-low",
+      "E": "sol-6-2-high"
+    }
+  },
+  "slot-3": {
+    "judge": "sol-6-2-high",
+    "labels": {
+      "A": "sonnet-5-6-medium",
+      "B": "opus-5-6-low",
+      "C": "astra-6-3-low",
+      "D": "sol-6-2-high",
+      "E": "helium-high"
+    }
+  }
+}

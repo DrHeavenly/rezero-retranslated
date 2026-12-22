@@ -1,0 +1,299 @@
+{
+  "coverage": {
+    "english_read_first": true,
+    "complete_source_read": true,
+    "complete_source_comparison": true,
+    "changes_rechecked": true,
+    "blocks_compared": 292
+  },
+  "changes": [
+    {
+      "id": "C001",
+      "block": 7,
+      "jp_quote": "ここに",
+      "before": "here in the Vollachian Empire",
+      "after": "here",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Subaru gives no geographical gloss.",
+      "elements_kept": "The question concerns her presence here."
+    },
+    {
+      "id": "C002",
+      "block": 15,
+      "jp_quote": "女――プリシラ",
+      "before": "was Priscilla",
+      "after": "was the woman—Priscilla",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Restore the pause before the identification.",
+      "elements_kept": "The confident reply without turning precedes the name."
+    },
+    {
+      "id": "C003",
+      "block": 17,
+      "jp_quote": "ゆっくりと",
+      "before": "began to move once more",
+      "after": "slowly began to move once more",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restore the pace.",
+      "elements_kept": "The action resumes gradually before a stunned Subaru."
+    },
+    {
+      "id": "C004",
+      "block": 21,
+      "jp_quote": "それを成し遂げたのが",
+      "before": "And facing the culprit behind that devastation",
+      "after": "And the one who had wrought all that devastation was",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "The lead-in identifies the perpetrator, not her opponent.",
+      "elements_kept": "Arakiya caused the destruction and is named after the pause."
+    },
+    {
+      "id": "C005",
+      "block": 25,
+      "jp_quote": "帝国一将『弐』",
+      "before": "Imperial First General of the Second Seat, Arakiya",
+      "after": "Imperial First General Arakiya, the Two",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Use the scoped seat label.",
+      "elements_kept": "The imperial rank and numbered designation are distinct."
+    },
+    {
+      "id": "C006",
+      "block": 26,
+      "jp_quote": "実力の片鱗",
+      "before": "demonstrated overwhelming power worthy of that title",
+      "after": "given them a glimpse of the power that earned her that reputation",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restore the limited display of power.",
+      "elements_kept": "Her power matches her reputation, with only a fraction revealed."
+    },
+    {
+      "id": "C007",
+      "block": 26,
+      "jp_quote": "眼帯に覆われていない赤い右目",
+      "before": "her uncovered crimson right eye",
+      "after": "her crimson right eye, the one her eyepatch left uncovered",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Identify what covers the other eye.",
+      "elements_kept": "Her uncovered red right eye meets the force of the stare before the correction."
+    },
+    {
+      "id": "C008",
+      "block": 37,
+      "jp_quote": "かもしれない",
+      "before": "forward—ready to throw",
+      "after": "forward. Perhaps she meant to throw",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "The embrace is conjecture.",
+      "elements_kept": "The lowered branch, attempted step and possible immediate embrace remain in sequence."
+    },
+    {
+      "id": "C009",
+      "block": 38,
+      "jp_quote": "従おうとしたのだろう",
+      "before": "To embrace her and give",
+      "after": "She probably wanted to embrace her and give",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "Keep the inference tentative.",
+      "elements_kept": "A guessed desire to cling to Priscilla and yield to surging emotion."
+    },
+    {
+      "id": "C010",
+      "block": 46,
+      "jp_quote": "焚火のような火力",
+      "before": "In height, the flames rose no higher than a campfire, reaching barely to Arakiya’s shins.",
+      "after": "The flames burned with the heat of a campfire and came no higher than Arakiya’s shins.",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The campfire comparison concerns intensity.",
+      "elements_kept": "The fire has campfire intensity and reaches at most shin height."
+    },
+    {
+      "id": "C011",
+      "block": 47,
+      "jp_quote": "その気になれば",
+      "before": "hopped over a fire of that size without breaking stride",
+      "after": "easily stepped over a fire of that size if she wished",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "She could step over it without jumping.",
+      "elements_kept": "Her long legs make a simple step possible if she chooses."
+    },
+    {
+      "id": "C012",
+      "block": 52,
+      "jp_quote": "歩み寄りを完全に遮断",
+      "before": "slamming the door shut on Arakiya’s joy",
+      "after": "leaving no room for reconciliation with Arakiya",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The barrier concerns reconciliation.",
+      "elements_kept": "Priscilla shows contempt and exasperation and refuses all rapprochement."
+    },
+    {
+      "id": "C013",
+      "block": 53,
+      "jp_quote": "わかったのだろう",
+      "before": "Even Arakiya could not miss",
+      "after": "Arakiya, too, seemed to sense",
+      "category": "certainty",
+      "severity": "minor",
+      "rationale": "The narrator infers her understanding.",
+      "elements_kept": "Her shock suggests she understood the gulf between them."
+    },
+    {
+      "id": "C014",
+      "block": 77,
+      "jp_quote": "場合じゃ……",
+      "before": "nitpick—",
+      "after": "nitpick…",
+      "category": "device",
+      "severity": "minor",
+      "rationale": "Restore the trailing ellipsis.",
+      "elements_kept": "The pause trails off during Subaru’s protest."
+    },
+    {
+      "id": "C015",
+      "block": 95,
+      "jp_quote": "それも『弐』",
+      "before": "the Second of the Nine Divine Generals",
+      "after": "one of the Nine Divine Generals, and the Two at that",
+      "category": "reference",
+      "severity": "minor",
+      "rationale": "Use the seat label and preserve the escalation.",
+      "elements_kept": "The attacker belongs to the Nine Divine Generals and holds the emphasized seat."
+    },
+    {
+      "id": "C016",
+      "block": 111,
+      "jp_quote": "腕が痛ぇ",
+      "before": "wrist",
+      "after": "arm",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "The pain is in his arm.",
+      "elements_kept": "Al complains that his arm hurts after the parry."
+    },
+    {
+      "id": "C017",
+      "block": 111,
+      "jp_quote": "人の渾身を軽々と打ち返す",
+      "before": "full-power sneak attack with a twig",
+      "after": "best shot",
+      "category": "addition",
+      "severity": "minor",
+      "rationale": "Al does not mention the twig or the surprise tactic here.",
+      "elements_kept": "Al complains casually about how effortlessly his all-out strike was returned."
+    },
+    {
+      "id": "C018",
+      "block": 112,
+      "jp_quote": "想像の埒外",
+      "before": "had half expected",
+      "after": "had never imagined would show up",
+      "category": "meaning",
+      "severity": "major",
+      "rationale": "The draft reverses his surprise before the hindsight in the next beats.",
+      "elements_kept": "Once again the arrival is beyond Subaru’s expectations."
+    },
+    {
+      "id": "C019",
+      "block": 122,
+      "jp_quote": "閣下、殺せない",
+      "before": "I can’t kill Your Excellency with you there",
+      "after": "I can’t kill His Excellency",
+      "category": "actor",
+      "severity": "major",
+      "rationale": "She speaks to Al about Abel.",
+      "elements_kept": "Arakiya orders Al aside because he prevents her killing Abel."
+    },
+    {
+      "id": "C020",
+      "block": 178,
+      "jp_quote": "不殺の小細工",
+      "before": "pull his blow to avoid killing her",
+      "after": "turn his blade to avoid killing her",
+      "category": "meaning",
+      "severity": "minor",
+      "rationale": "He changes the striking surface without reducing force.",
+      "elements_kept": "Al turns the blade to spare her while still swinging at full strength."
+    },
+    {
+      "id": "C021",
+      "block": 183,
+      "jp_quote": "だが、致命打にはなり得ない",
+      "before": "and a fatal blow",
+      "after": "but the blow could not have killed her",
+      "category": "negation",
+      "severity": "major",
+      "rationale": "Restore the explicit negation that explains her counterattack.",
+      "elements_kept": "The injury looks horrific but cannot prove fatal."
+    },
+    {
+      "id": "C022",
+      "block": 198,
+      "jp_quote": "全身を炎で焼かれた",
+      "before": "A victim of Arakiya’s opening attack, the Chieftain of Shudraq fought on in her agonizing, burned state",
+      "after": "Mizelda had fallen victim to Arakiya’s first attack when she burst in. Horribly burned from head to toe, she fought on",
+      "category": "omission",
+      "severity": "minor",
+      "rationale": "Restore the extent of the burns and the two beats.",
+      "elements_kept": "Mizelda was struck when Arakiya burst in, burned all over and fights as if consuming her life."
+    },
+    {
+      "id": "C023",
+      "block": 232,
+      "jp_quote": "覚悟を決めておけ",
+      "before": "Have your resolve settled",
+      "after": "Make up your mind",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Use idiomatic speech that echoes Arakiya’s earlier claim.",
+      "elements_kept": "Priscilla recalls ordering Arakiya to reach a decision before their next meeting."
+    },
+    {
+      "id": "C024",
+      "block": 233,
+      "jp_quote": "その真意は余人には立ち入る資格もない",
+      "before": "What past promise lay between them, no outsider had the right to intrude upon its true meaning.",
+      "after": "No outsider had the right to pry into the true meaning of the promise they had made long ago.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Remove the dangling introductory clause.",
+      "elements_kept": "Outsiders have no standing to probe the meaning of the past promise."
+    },
+    {
+      "id": "C025",
+      "block": 257,
+      "jp_quote": "意識を手放している余裕などない",
+      "before": "rely on magic.",
+      "after": "rely on magic. Subaru could not afford to pass out.",
+      "category": "omission",
+      "severity": "major",
+      "rationale": "Restore the missing repeated thought before the consequences of collapse.",
+      "elements_kept": "Scarce healers require ordinary first aid and Subaru must stay conscious."
+    },
+    {
+      "id": "C026",
+      "block": 279,
+      "jp_quote": "スバルに代わり",
+      "before": "Unable to move or speak, Subaru was answered for by Abel.",
+      "after": "Subaru could neither move nor speak. Abel spoke in his stead.",
+      "category": "english",
+      "severity": "polish",
+      "rationale": "Clarify who takes the floor.",
+      "elements_kept": "Abel speaks in the place of the immobilized, speechless Subaru."
+    }
+  ],
+  "unresolved": [],
+  "limitations": []
+}

@@ -1,0 +1,227 @@
+{
+  "full_read": true,
+  "ranking": [
+    "D",
+    "A",
+    "C",
+    "B"
+  ],
+  "candidates": {
+    "D": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.0,
+      "english": 9.1,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 9.1,
+      "summary": "The most natural and lively prose with nearly all of the source logic intact; loses a little through dropped 'sister' address and one shifted referent.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "なんだ、その絵面",
+          "en": "What in blazes am I looking at?",
+          "explanation": "Milk scene. The proprietor gets a consistent gruff idiom (also 'lad', 'a sight more worried'), livelier than the plainer shopkeepers elsewhere."
+        },
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "ベア子のほっぺももちもちランドだからな",
+          "en": "Beako’s cheeks are a regular Mochi Wonderland",
+          "explanation": "Cheek banter. Keeps the mochi image and the theme-park joke together; the best rendering of this line in the set."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "エミリア姉様とかレム姉様の頭、撫でたりする？",
+          "en": "do you ever pat Emilia or Rem on the head?",
+          "explanation": "Most consequential criticism. Petra's 姉様 is dropped here and when she volunteers, erasing her deferential, family-like address in a scene about how she ranks beside those women. The other three keep it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "アルにはそれがあると、そう言い切れるわけではない",
+          "en": "say for certain that Al had it in him",
+          "explanation": "Book of the Dead reflection. それ most naturally points to 資格, the right to read; this suggests inner capacity. The next sentence restores 'the right'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腐っても客商売だ",
+          "en": "He was in the service industry, after all.",
+          "explanation": "Tavern opening. The concessive barb of 腐っても is lost, though the joke's point survives."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "そんな先達の問いかけに",
+          "en": "his fellow adventurer of an earlier day",
+          "explanation": "Slightly embellished against the plain 'one who had gone before'."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 9.1,
+      "english": 8.4,
+      "voice": 8.9,
+      "completeness": 9.8,
+      "overall": 9.0,
+      "summary": "The closest overall in detail and address, held just below D by literal phrasing and awkward punctuation of terms.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "エミリア姉様にも後れは取りません",
+          "en": "I won't fall behind Big Sis Emilia, either.",
+          "explanation": "Return to the tavern. Petra's sisterly address is kept throughout, so the later head-patting comparison has its proper social footing, unlike D."
+        },
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "心から親愛を寄せていた主",
+          "en": "the mistress to whom he had been devoted from the bottom of his heart",
+          "explanation": "Al's motive. Retains both the master-servant relation and the depth of feeling without making it romantic, as B risks doing."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "腐っても客商売だ",
+          "en": "Rotten or not, he was in the business of serving customers.",
+          "explanation": "Tavern opening. Calques an idiom, so the owner sounds oddly 'rotten'; C's 'for all his faults' conveys the sense."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "しくしくと胸の奥を疼かせるスバル",
+          "en": "felt a sniffling ache deep in his chest",
+          "explanation": "Most consequential criticism, representing a pattern of literal wording. しくしく here is a dull persistent pain; 'sniffling ache' is nearly comic in a wistful beat. D's 'dull, persistent ache' is right."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "『賢者』の塔に到達者が出たらしい",
+          "en": "someone's made it to the 'Sage's' tower",
+          "explanation": "Reproducing Japanese term brackets as quotation marks, including in speech, clutters the English."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 9.0,
+      "english": 8.3,
+      "voice": 8.6,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "Careful and complete, very close to A in fidelity, but stiffer, with a few misfitted replies and mixed honorific conventions.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "腐っても客商売だ",
+          "en": "for all his faults, he was in the service trade",
+          "explanation": "Tavern opening. Preserves the concessive idiom more accurately than D and more naturally than A."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その意があったと感じたのだ",
+          "en": "he had sensed something of that will in what passed between Al and Priscilla",
+          "explanation": "Priscilla's last moments. Careful rendering of an inference from an exchange, retaining its tentativeness."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "頼もしい頼もしい",
+          "en": "I'm counting on you, I'm counting on you.",
+          "explanation": "Return to the tavern. The phrase is an amused comment that Petra seems reliable, not a request; A's 'Very reassuring' is closer."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "「だねー」と頷いていた",
+          "en": "nodded. \"It really is.\"",
+          "explanation": "Petra agrees with Subaru's remark on the blowing sand and underestimating it; the English reply has no clear grammatical antecedent."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "わたしがやりたいだけなの",
+          "en": "I only want to do it because I want to.",
+          "explanation": "Most consequential criticism, representing stiffness in dialogue. The line is circular where Petra simply says she wants to do it."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "ペトラさん？　なんか圧が、ありますよね",
+          "en": "Petra-san? I'm sensing, like, some pressure here",
+          "explanation": "Retained -san/-chan sits beside 'Mr. Natsuki', 'Lady Emilia' and 'Sister Emilia', giving a mixed system of address."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.4,
+      "english": 8.9,
+      "voice": 8.3,
+      "completeness": 9.4,
+      "overall": 8.6,
+      "summary": "Clean, readable English, but it smooths, recasts and trims more than the others, costing nuance, sound play and narrative beats.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "notable",
+          "jp": "アルに手を差し伸べる必要があるのは、今この瞬間であるという事実が決め手になり",
+          "en": "But Al needed someone to reach out to him now, in this very moment. That settled it.",
+          "explanation": "Objections scene. Breaks a heavy sentence into forceful, idiomatic English with its logic intact; smoother than A or C."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "心から親愛を寄せていた主",
+          "en": "the lady he loved from the bottom of his heart",
+          "explanation": "Most consequential criticism. The explicit master relation (主) recedes and 親愛 becomes 'loved', inviting a romantic reading. The other drafts keep liege or mistress."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "いつまで経っても成長できないスバルでも、ちゃんとわかっていたから",
+          "en": "However long it took him to grow up, even Subaru knew",
+          "explanation": "End of the farewell. Self-reproach at never managing to grow becomes merely slow growth, and the closing causal から, which explains his silence, disappears."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "ベアトリスは「ほわ」と息を吐いた",
+          "en": "she let out a soft sigh",
+          "explanation": "Head-patting comedy. The vocal sound is flattened; ぷは and えへへ are likewise paraphrased while the others keep them."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "すなわちプレアデス監視塔への再訪問",
+          "en": "to return to the Pleiades Watchtower, had begun with a request",
+          "explanation": "Scene opening. The isolated dash-led statement is fused with the next paragraph, weakening a deliberate beat."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "レムさんのこともですが、ナツキさんも",
+          "en": "Rem needs her rest, and you’ve had more than enough taken out of you in the Empire too, Natsuki",
+          "explanation": "Otto says 'Miss Ram' in the previous sentence but bare 'Rem' and 'Natsuki' here, breaking his uniformly polite address."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "だから、あなたは卑怯です",
+          "en": "That’s why you fight dirty.",
+          "explanation": "Rem's reproach. A lively and possible reading, but more combative than 'unfair', which suits her quiet hurt better."
+        }
+      ]
+    }
+  }
+}

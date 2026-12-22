@@ -1,0 +1,51 @@
+{
+  "full_read": true,
+  "ranking": ["B","A","D","C"],
+  "candidates": {
+    "A": {
+      "status":"translation","rank":2,"fidelity":9.1,"english":9.3,"voice":9.0,"completeness":10.0,"overall":9.2,
+      "summary":"The most fluid action and an economical close. A few shifts in agency and identity put it just behind B.",
+      "observations":[
+        {"kind":"strength","severity":"minor","jp":"飛んでいく、飛んでいく、飛んでいく","en":"went flying, and flying, and flying","explanation":"The long inventory of relaxing muscles releases into three effortless beats. The momentum carries straight into the count of buildings."},
+        {"kind":"defect","severity":"minor","jp":"テレシアの屍兵","en":"Theresia's corpse soldier","explanation":"The possessive suggests a soldier belonging to Theresia. In the account of the family reunion the stronger reading is Theresia herself as a corpse soldier, as B and C make clear."},
+        {"kind":"defect","severity":"minor","jp":"二度目の龍との戦い","en":"the second dragon the Sword Demon had fought","explanation":"The narrator counts encounters. This asserts two distinct opponents, a history the passage leaves open."},
+        {"kind":"uncertain","severity":"minor","jp":"あんたのやり方じゃ、ルアンナが、取り戻せない","en":"Your way, we can't... get Louanna back.","explanation":"A shared goal is possible, but introducing a collective subject at the stabbing pulls against Heinkel's immediate insistence on sole responsibility."},
+        {"kind":"strength","severity":"minor","jp":"横槍という決まり手","en":"the deciding stroke was a thrust from the sidelines","explanation":"The idiom conveys both a physical blow and outside interference without explaining the joke."}
+      ]
+    },
+    "B": {
+      "status":"translation","rank":1,"fidelity":9.5,"english":9.0,"voice":9.3,"completeness":10.0,"overall":9.4,
+      "summary":"Best control of the narrator's reversals, the family recollections and the return to legend. Occasional ornate phrasing and a smoothed vocal echo cost a little.",
+      "observations":[
+        {"kind":"strength","severity":"minor","jp":"足場の方から馳せ参じる","en":"a foothold came racing to his aid from below","explanation":"Preserves the comic personification, the direction and the last-second rescue. D and C put the foothold at his side."},
+        {"kind":"preference","severity":"minor","jp":"終焉の絶壁","en":"the sheer cliff of the end","explanation":"The grand register is warranted, but the abstract English construction makes the danger harder to picture than A's precipice and misstep."},
+        {"kind":"strength","severity":"minor","jp":"思い出せないのではなく、見られなかったから知らないのだ","en":"It was no lapse of memory. He had been unable to look, so he did not know.","explanation":"The terse correction makes the distinction between forgetting and never having seen Reinhard's reaction painfully clear."},
+        {"kind":"strength","severity":"minor","jp":"体の大小も、足場の有無も","en":"Whatever the disparity in size, with footing or without","explanation":"Makes the paradox of equal combat across radically unequal conditions clearer than C or D."},
+        {"kind":"defect","severity":"minor","jp":"俺が、やらなきゃ、いけないことなんだ","en":"I’m the one who has to do it.","explanation":"The exact verbal echo survives from the earlier confrontation to the stabbing, but both deliveries lose the internal catches of breath. At the climax the voice sounds steadier than the sobs suggest."}
+      ]
+    },
+    "D": {
+      "status":"translation","rank":3,"fidelity":8.8,"english":8.0,"voice":8.5,"completeness":10.0,"overall":8.7,
+      "summary":"Strong rhetorical echoes and distinct family registers. Contradictory action, stiff exposition and an overexplicit ending weaken the effect.",
+      "observations":[
+        {"kind":"strength","severity":"minor","jp":"技でなく、業で","en":"not with skill, but with sin","explanation":"Like C, finds a memorable sound pairing for the two readings of waza. Sin intensifies the moral judgment but suits his revulsion."},
+        {"kind":"defect","severity":"moderate","jp":"顎門が容赦なく『剣鬼』へ喰らいつく","en":"its jaws snapped mercilessly shut upon him","explanation":"Shut prematurely completes the very action the swords prevent. The counterfactual immediately afterward makes full closure fatal."},
+        {"kind":"defensible","severity":"minor","jp":"父さんじゃない。俺なんだ。","en":"Not you, Dad. It's me.","explanation":"Dad distinguishes Heinkel's familiar address from the child's formal Grandfather. The repeated wording carries through to the attack, though the following commas sound mechanical."},
+        {"kind":"defect","severity":"minor","jp":"様々な要因を孕みながらも","en":"pregnant though it was with all manner of factors","explanation":"Carrying the metaphor across literally makes the narrator sound ponderous just as the legend resumes."},
+        {"kind":"defect","severity":"minor","jp":"横槍という決まり手","en":"a thrust from the side, by one who had no part in it","explanation":"Heinkel is outside the duel, but the added categorical gloss risks denying his stake in events. The blade actually entered from behind. B and A convey interference more neatly."}
+      ]
+    },
+    "C": {
+      "status":"translation","rank":4,"fidelity":8.6,"english":7.6,"voice":8.4,"completeness":10.0,"overall":8.5,
+      "summary":"Careful motif tracking and a recognizable father-son refrain. Literal idioms repeatedly cloud the tactics, the child's consolation and the emotional climax.",
+      "observations":[
+        {"kind":"defect","severity":"minor","jp":"相手の感情を搦め手として","en":"attack through his opponent’s feelings by the back gate","explanation":"The indirect tactic is exploiting the dragon's concern. The literal gate distracts with a possible physical route through the battlefield."},
+        {"kind":"defect","severity":"moderate","jp":"嘆かれなくとも、アストレア家は安泰です","en":"even if you don’t grieve, the House of Astrea is secure","explanation":"A possible surface reading, but it oddly suggests grieving might keep the house safe. The boy is offering the family's security as a reason Grandfather need not grieve."},
+        {"kind":"strength","severity":"minor","jp":"『死』を、『生』を、『人生』を","en":"“Death,” her “Life,” her “Lifetime”","explanation":"The visible three-step expansion picks up the earlier marked terms and broadens the scope of Wilhelm's refusal of tragedy."},
+        {"kind":"defect","severity":"minor","jp":"剣光に命を血走らせなくてはならない","en":"make his very life run bloodshot in the gleam of his blade","explanation":"The source itself strains the image, but bloodshot in English evokes eyes so strongly that the vow becomes hard to parse. B's coursing lifeblood works better."},
+        {"kind":"strength","severity":"minor","jp":"俺が、やらなきゃ、いけないことなんだ","en":"It’s something that I, I have to do.","explanation":"The stammer is an adaptation of the pauses. Repeating it at the stabbing makes the earlier promise audible through the sobs."},
+        {"kind":"defect","severity":"minor","jp":"胸を掻き毟られるような","en":"as though he were clawing at his own chest","explanation":"Turns the wrenching effect of the voice into an active image of Heinkel clawing himself, particularly distracting with both hands on the hilt."}
+      ]
+    }
+  }
+}

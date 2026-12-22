@@ -1,0 +1,227 @@
+{
+  "full_read": true,
+  "ranking": [
+    "D",
+    "C",
+    "B",
+    "A"
+  ],
+  "candidates": {
+    "D": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.3,
+      "english": 9.5,
+      "voice": 9.3,
+      "completeness": 9.9,
+      "overall": 9.4,
+      "summary": "Best balance of readable action, comic timing and attention to the voice motif. A few flourishes narrow the source.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "息と『声』を合わせ",
+          "en": "drew breath together and spoke with their “voices” in perfect accord",
+          "explanation": "Keeps the marked sensory channel even in the shared response, where C simplifies it to ordinary speech."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That’s Rem’s title for serving Subaru!",
+          "explanation": "The clearest comic objection. Rem claims the maid title and Subaru is the beneficiary."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "質量を分化、分化、分化して殺す",
+          "en": "dividing its mass, dividing and dividing it again to kill the force of the blow",
+          "explanation": "Answers Rem’s repeated doubling in kind and makes clear what Yae neutralizes."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "とりゃ！　ていていていていてい！",
+          "en": "Take that! Ha-ha-ha-ha-ha!",
+          "explanation": "A rapid string of cute effort sounds now risks reading as a taunt and laughter."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "正当なる竜人",
+          "en": "a trueborn dragonkin",
+          "explanation": "The main overreach. Legitimate standing in opposition to a usurper becomes a specific claim about birth."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "none",
+          "jp": "相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "The packet leaves the speaker’s gender open. D supplies she, just as B and C supply he."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 9,
+      "english": 9.4,
+      "voice": 8.8,
+      "completeness": 9.4,
+      "overall": 9.1,
+      "summary": "Especially lucid combat and close interior narration. Some compression weakens characterization and the paired sensory scenes.",
+      "observations": [
+        {
+          "kind": "defensible",
+          "severity": "none",
+          "jp": "自分がいったい何者なのか",
+          "en": "who on earth I was",
+          "explanation": "First person is plausible for the anonymous consciousness. Repeating it for the wounded observer creates a strong parallel, though the final external naming is a sharper switch."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "俺ッ様が弱ェせいだ",
+          "en": "I wasn’t strong enough",
+          "explanation": "Loses the boy’s grandiose self-reference precisely when he blames himself. The dialect elsewhere only partly compensates."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "The most disruptive local shift. The correction from shinobi to fellow maid strongly suggests recognition of a shared role. This sounds like surprise at attendance."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "一度攻撃に当たり、当たる前に戻って、当たった場所に武器を置く",
+          "en": "Take the hit once, go back to before it lands, put a weapon where it landed.",
+          "explanation": "Brisk and exactly ordered, with the hit doing triple duty as in Japanese."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "まだまだ――！！",
+          "en": "We’re far from done—!!",
+          "explanation": "Unlike B, gives Emilia a full rallying cry before Rem’s separate declaration that they are just starting."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか",
+          "en": "nine parts dead to one part alive",
+          "explanation": "Omission. The English anchor preserves the grim ratio but drops the explicit correction of the half-dead cliché."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 9,
+      "english": 7.5,
+      "voice": 8.2,
+      "completeness": 9.8,
+      "overall": 8.7,
+      "summary": "Detailed and generally accurate, with good physical continuity. Literal idioms and a change to Otto’s punch line hold it back.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "The key loss. Otto’s surviving impulse to help gives him a small triumph over whoever emptied him. This suggests deserved punishment for that person instead."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "磨き上げたスバルの心意気",
+          "en": "the spirit of Subaru who had polished it",
+          "explanation": "Connects the rescue to Subaru’s care for the ball more clearly than A’s polished spirit."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――ここからです！！",
+          "en": "—finished yet!!",
+          "explanation": "Completes Emilia’s negative sentence, swallowing Rem’s affirmative claim that the fight begins here."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "手に取るようにわかった",
+          "en": "as clearly as if she held it in her hand",
+          "explanation": "Literalizing the idiom makes the mental state awkwardly tangible and slows the setup for Yae’s denial."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "アルさんは",
+          "en": "Al is",
+          "explanation": "Flattens Rem’s polite address just beside Lady Emilia. A, C and D retain Mister or Mr."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "九割死一割生",
+          "en": "nine parts dead to one part living",
+          "explanation": "Retains the narrator’s bleak arithmetic and the preceding half-dead comparison, giving the final reveal its full buildup."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.8,
+      "english": 7.4,
+      "voice": 8.4,
+      "completeness": 10,
+      "overall": 8.6,
+      "summary": "Very complete, with careful social registers and separate beats. A reversed relationship and several strained or embellished action lines put it just behind B.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "ガーフさん",
+          "en": "Mister Garf",
+          "explanation": "Preserves the dragon’s courtesy against the boy’s rough familiarity, a distinction B softens."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "してやったりだ",
+          "en": "Got you good.",
+          "explanation": "The little boast fits the laugh and keeps the reversal pointed at the person responsible."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "レムのスバルくんのための称号",
+          "en": "That title belongs to Rem’s Subaru-kun!",
+          "explanation": "Most consequential error. Assigns the maid title to Subaru himself, breaking the joke about Rem’s own service."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "その一進一退の攻防に、レムに撃ち落とされたヤエが追いつく",
+          "en": "Into that seesawing exchange of attack and defense caught up Yae",
+          "explanation": "The inversion and stranded phrasal verb impede the sudden arrival that puts Emilia in danger."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "一本釣り",
+          "en": "like landing a tuna on a single line",
+          "explanation": "The fishing image is right, but specifying tuna adds an incongruous visual during the rescue."
+        },
+        {
+          "kind": "strength",
+          "severity": "none",
+          "jp": "相手とその相手",
+          "en": "that other party and that party’s opponent",
+          "explanation": "Stiff diction, but uniquely avoids guessing the speaker’s gender in the closing scene."
+        }
+      ]
+    }
+  }
+}
