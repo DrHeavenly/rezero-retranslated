@@ -3,7 +3,8 @@
 
 Workers write draft.md/reviewed.md in a run. Only accept places a canonical final.
 Final-pass runs (prepare-final) seed draft.md from an accepted or exception-published
-final, add a nuance checker over the reviewer's changed blocks, and accept check/final.md.
+final, add a nuance checker over the reviewer's changed blocks, and accept check/final.md
+(or reviewed.md with accept --no-checker, which the receipt records).
 """
 from pathlib import Path
 import argparse
@@ -216,11 +217,12 @@ def accept_saved_repair(run,data,source,result,replace):
     atomic_json(run/'repair-applied.json',record)
     return {'repaired':data['final_path'],'backup':record['backup_path'],'production_acceptance':False,'existing_publication_exception_updated':bool(entry)}
 
-def accept(run,replace=False,saved_repair=False):
+def accept(run,replace=False,saved_repair=False,no_checker=False):
     run=run.resolve()
     data,source=run_data(run)
     if data['kind']!='production':raise ValueError('Evaluation candidates cannot become production finals')
-    if data.get('pass')=='final':return accept_final(run,data,source,replace)
+    if data.get('pass')=='final':return accept_final(run,data,source,replace,no_checker)
+    if no_checker:raise ValueError('--no-checker applies only to final-pass runs')
     result=check(run)
     if result['candidate']!='reviewed.md' or result['errors']:raise ValueError('Complete source review and passing mechanical checks required')
     if saved_repair:return accept_saved_repair(run,data,source,result,replace)
@@ -418,7 +420,7 @@ def surface_warnings(draft, candidate, source=None):
     return warnings
 
 
-def accept_final(run, data, source, replace):
+def accept_final(run, data, source, replace, no_checker=False):
     final = canonical_final(source, ROOT)
     seed = data['seed']
     final_inputs(run, data)
@@ -435,7 +437,9 @@ def accept_final(run, data, source, replace):
         raise ValueError('Stale or incomplete reviewer handoff')
     changes = changed_blocks(paragraphs((run/'draft.md').read_text()), paragraphs((run/'reviewed.md').read_text()))
     checker = None
-    if changes:
+    if no_checker and ((run/'checker.json').exists() or (run/'check/final.md').exists()):
+        raise ValueError('This run has checker output; accept it with the checker or remove it first')
+    if changes and not no_checker:
         if not (run/'checker.json').exists():
             raise ValueError('Changed blocks need a checker handoff')
         checker = json.loads((run/'checker.json').read_text())
@@ -446,7 +450,7 @@ def accept_final(run, data, source, replace):
         if e and (e['source_sha256'] != data['source_sha256'] or e['reference_sha256'] != data['reference_sha256'] or e['unresolved_material_issues'] != 0):
             raise ValueError('Stale or unresolved worker handoff')
     result = check(run)
-    candidate = 'check/final.md' if changes else 'reviewed.md'
+    candidate = 'check/final.md' if changes and not no_checker else 'reviewed.md'
     if result['candidate'] != candidate or result['errors']:
         raise ValueError(f'{candidate} must be the candidate and pass mechanical checks')
     backup = ROOT/'archive/superseded'/run.name
@@ -455,7 +459,7 @@ def accept_final(run, data, source, replace):
     if receipt_path(final).exists():
         shutil.copy2(receipt_path(final), backup/receipt_path(final).name)
     (run/'changes.diff').write_text(''.join(difflib.unified_diff((run/'draft.md').read_text().splitlines(True), (run/candidate).read_text().splitlines(True), fromfile='draft.md', tofile=candidate)))
-    final_pass = {'run': run.relative_to(ROOT).as_posix(), 'seed': seed, 'reviewer': reviewer, 'checker': checker,
+    final_pass = {'run': run.relative_to(ROOT).as_posix(), 'seed': seed, 'reviewer': reviewer, 'checker': checker, 'checker_skipped': bool(changes and no_checker),
                   'check_record_sha256': digest(run/'checks.json'), 'surface_warnings': result['surface_warnings']}
     applied = now()
     if seed['kind'] == 'receipt':
@@ -464,7 +468,7 @@ def accept_final(run, data, source, replace):
                    'output_sha256': result['output_sha256'], 'reference_sha256': data['reference_sha256'], 'profile_sha256': data['profile_sha256'],
                    'evidence': {'run': final_pass['run'], 'review_scope': 'complete-source-review', 'checks': 'passed',
                                 'check_record_sha256': final_pass['check_record_sha256'], 'writer': seed['writer'],
-                                'reviewer': reviewer, 'checker': checker, 'final_pass': {'seed_final_sha256': seed['final_sha256'], 'prior_receipt_sha256': seed['receipt_sha256'], 'prior_run': seed['prior_run']}}}
+                                'reviewer': reviewer, 'checker': checker, 'final_pass': {'seed_final_sha256': seed['final_sha256'], 'prior_receipt_sha256': seed['receipt_sha256'], 'prior_run': seed['prior_run'], 'checker_skipped': final_pass['checker_skipped']}}}
         atomic_bytes(final, (run/candidate).read_bytes())
         atomic_json(receipt_path(final), receipt)
     else:
@@ -479,7 +483,7 @@ def accept_final(run, data, source, replace):
     atomic_json(run/'final-pass-applied.json', final_pass)
     data.update(accepted_utc=applied, accepted_output_sha256=result['output_sha256'])
     atomic_json(run/'run.json', data)
-    return {'accepted': data['final_path'], 'seed': seed['kind'], 'changed_blocks': len(changes),
+    return {'accepted': data['final_path'], 'seed': seed['kind'], 'changed_blocks': len(changes), 'blocks': data['blocks'],
             'surface_warnings': result['surface_warnings'], 'backup': final_pass['backup_path']}
 
 
@@ -504,7 +508,7 @@ def main():
     x=subs.add_parser('changes',help='Build check/ for the nuance checker after the final-pass reviewer attests');x.add_argument('run',type=Path)
     x=subs.add_parser('check');x.add_argument('run',type=Path);x.add_argument('--normalize',action='store_true')
     x=subs.add_parser('attest');x.add_argument('run',type=Path);x.add_argument('role',choices=['writer','reviewer','checker']);x.add_argument('--agent',required=True);x.add_argument('--model',required=True);x.add_argument('--effort',default='unknown');x.add_argument('--unresolved',type=int,default=0);x.add_argument('--complete',action='store_true');x.add_argument('--segmented',action='store_true',help='Attest exact assembly with separate complete writer self-checks for every source segment')
-    x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
+    x=subs.add_parser('accept');x.add_argument('run',type=Path);x.add_argument('--replace',action='store_true');x.add_argument('--no-checker',action='store_true',help='Final pass only: accept reviewed.md without a nuance checker, and record that');x.add_argument('--saved-repair',action='store_true',help='Apply explicitly requested saved-file repairs with repair.json evidence; preserve unaccepted status')
     x=subs.add_parser('revoke');x.add_argument('final',type=Path);x.add_argument('--reason',required=True)
     x=subs.add_parser('status');x.add_argument('arc',nargs='?')
     a=p.parse_args()
@@ -513,7 +517,7 @@ def main():
         elif a.command=='prepare-final':out=prepare_final(a.source,a.run,a.include,a.exclude_reference)
         elif a.command=='changes':out=build_changes(a.run.resolve())
         elif a.command=='attest':out=attest(a.run,a.role,a.agent,a.model,a.effort,a.unresolved,a.complete,a.segmented)
-        elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair)
+        elif a.command=='accept':out=accept(a.run,a.replace,a.saved_repair,a.no_checker)
         elif a.command=='revoke':out=revoke(a.final.resolve(),a.reason)
         elif a.command=='status':out=status(a.arc)
         else:

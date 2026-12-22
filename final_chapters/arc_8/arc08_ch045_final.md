@@ -2,17 +2,17 @@
 
 —Thus once again, time turns back to the same hour as the battlefield where dragon and tiger clash.
 
-Having charged in through the first vertex of the star-shaped fortress at the South Gate of the Imperial Capital of Lupugana, Garfiel is locked in a fierce clash with the ruler of the skies, Mezoreia, the Cloud Dragon.
+Having charged in through the First Vertex of the star-shaped fortress at the South Gate of the imperial capital of Lupugana, Garfiel is locked in a fierce clash with the ruler of the skies, Mezoreia, the Cloud Dragon.
 
 In the distance, the sky choked with unnaturally thick clouds is either proof that the Cloud Dragon is running wild, or else preparation to unleash its peak performance.
 
 Either way, the die has been cast, and the battle to roll the number they want has already begun.
 
-The reason Subaru entrusted Garfiel with leading the vanguard and had him pin Mezoreia down first was that the Cloud Dragon’s mobility and offensive power posed the single greatest obstacle to capturing the Imperial Capital.
+The reason Subaru entrusted Garfiel with leading the vanguard and had him pin Mezoreia down first was that the Cloud Dragon’s mobility and offensive power posed the single greatest obstacle to capturing the imperial capital.
 
 Capable of retreating high into the sky and unleashing breath attacks from extreme range, a *Dragon* was something none but a handful of combatants with off-the-charts fighting strength could survive even a single hit from.
 
-Having those attacks spammed from above and getting wiped out without being able to do a thing would be the worst-case scenario for the Squad to Save the Vollachian Empire from Ruin. —Garfiel had been tasked with shutting that option down.
+Having those attacks spammed from above and getting wiped out without being able to do a thing would be the worst possible tactic for the Squad to Save the Vollachian Empire from Ruin to face. —Garfiel had been tasked with shutting that option down.
 
 Even so, pinning down Mezoreia didn’t mean it would be smooth sailing from there on out.
 
@@ -38,7 +38,7 @@ The edge meant to take the opponent’s head only severed his left arm at the sh
 
 Yet that halberd would never reach any of their allies.
 
-“—Gaoran Peishit, Duke of White Clouds.”
+“—The Duke of White Clouds, Gaoran Peishit.”
 
 “————”
 
@@ -54,9 +54,9 @@ And then—
 
 “Iaah-iauh.”
 
-As if peeling away the proof of what that once-living being had been in life to verify it, a star named Spica devoured the role forcing him to toil on as a corpse.
+Peeling away the proof of what that once-living being had been in life, as if to verify it, a star named Spica devoured the role that had him driven hard as a corpse.
 
-Behind Spica, who had darted past at a speed that practically gouged the street and waved her little hand, the corpse stripped of that role—no, the body of Gaoran Peishit—crumbled into dust.
+Behind Spica, who had darted past at a speed that practically gouged the street and swung her little hand, the corpse whose role had been devoured—no, the body of Gaoran Peishit—crumbled into dust.
 
 “————”
 
@@ -68,9 +68,9 @@ Though there was no way of knowing what emotion within the vanishing dead had mo
 
 The very same voice that had called Gaoran’s name rattled off another string of names in rapid succession.
 
-The sheer speed made it sound almost as though he were rattling off whatever names popped into his head at random, yet that was not the case. Every single one belonged to someone who had lived a real, distinct life.
+The sheer speed made it sound almost as though he were just listing off every name that popped into his head, yet that was not the case. Every single one belonged to someone who had lived a real, distinct life.
 
-They were the names of the corpses leaping out one after another to block the Squad to Save the Empire from Ruin as it advanced through the Imperial Capital—
+They were the names of the corpses leaping out one after another to block the Squad to Save the Empire from Ruin as it advanced through the imperial capital—
 
 Though their features and very state of being had changed beyond recognition from when they were alive, the black-haired Emperor—Vincent Vollachia—identified every last one without a single mistake, lighting the path for *Star-Eating* to devour.
 
@@ -82,23 +82,23 @@ And infuriatingly enough—
 
 Beatrice tugged the hand of Subaru, whose cheek twitched at the sight of Abel fulfilling his role with such regal poise.
 
-Amid Lupugana, where corpses prowled the streets—no, a city now turned into a corpse capital—Beatrice was endlessly dependable, guiding Subaru with her unchanging form and unchanging love as the hem of her ornate dress fluttered.
+In an imperial capital where corpses strode the streets—no, in Lupugana, now turned into a corpse capital—Beatrice was endlessly dependable, guiding Subaru with her unchanging form and unchanging love as the hem of her ornate dress fluttered.
 
 Pointing the hand opposite the one tightly clasped with Subaru’s down the street, she wove magic with her adorable lips and beloved voice against the dead barring their way.
 
 “El Minya!!”
 
-The instant she chanted, violet-black crystals sprouted from Beatrice’s palm and shot through the air, binding the corpses’ hands, feet, and weapons to strip away their fighting strength.
+The instant she chanted, violet-black crystals sprouted from Beatrice’s palm and shot through the air, robbing the corpses of their hands, feet, and weapons and whittling down their fighting strength.
 
 Beatrice’s Yin magic was uniquely effective against corpses, yet shattering them completely would run counter to their mission objective.
 
-So she deliberately dialed back the output; borrowing the strength of his lovely partner, Subaru leaped forward too. Then, lifting Spica—held in his left hand, opposite the right hand clasped with Beatrice’s—with all his might,
+Hence the deliberate fine-tuning; borrowing the strength of that lovely partner, Subaru leaped forward too. Then, with all his might, he hauled up Spica, who was clasping his left hand—the one opposite the right hand he had clasped with Beatrice’s.
 
 “Here we go! Atrem Nevi, Difon Trevora, Gaion Talfo, Lesker Blaine, Niolf Trad, Yaren Swalker—”
 
 “Auh! Uh! Uuh-uh! Aah-uh! Uah-uh! Uh—uuh!”
 
-Matching each of the names Abel had called out in exact order to the faces of the hostile corpses charging at them, Subaru brought Spica into contact with every single one without missing a beat.
+Matching each of the names Abel had called out in exact order to the faces of the hostile corpses charging at them, Subaru brought Spica into contact with every single one.
 
 Spica understood her role as well; with outstretched hands against the oncoming corpses, she sometimes traced them, sometimes pierced them, sometimes struck them down, and sometimes hurled them aside, activating the Authority of *Star-Eating*—
 
@@ -110,7 +110,7 @@ Dead ahead, a sword slash bore down to split Subaru’s forehead; locking eyes w
 
 The opponent’s blade halted a hair’s breadth from his brow because his entire right side, from the shoulder down to the hip, had crystallized, leaving him unable to move it at will.
 
-Silently thanking Beatrice for that covering shot, Subaru urged Spica forward, and her hand touched Bellum’s chest.
+Grateful to Beatrice for that covering shot, Subaru urged Spica forward, and her hand touched Bellum’s chest.
 
 Slowly, the corpse’s form dissolved into dust, his cheeks twisted into what looked like a satisfied smile.
 
@@ -118,17 +118,17 @@ Slowly, the corpse’s form dissolved into dust, his cheeks twisted into what lo
 
 Seeing Bellum and the surrounding corpses neutralized, Subaru let out a deep breath.
 
-That frantic, stepping-stone melee brought back memories of their grueling days on the Gladiator Island. As Subaru heaved for breath, Spica peeked around at him with an “Aah-uh?” and patted his back, finally letting him catch his wind.
+That melee, close to a tightrope walk, brought back memories of the violent days on the Gladiator Island. As Subaru heaved for breath, Spica peeked around at him with an “Aah-uh?” and rubbed his back, finally letting him catch his wind.
 
 On the opposite side from Spica, Beatrice planted her hands on her hips and glared at Subaru.
 
 “You’re charging in far too recklessly, in fact! Betty said she wanted to see you look cool in action, I suppose. Even if it’s a cool way to die, I have no desire to see that, in fact.”
 
-“I know, I know. That move only worked because I was counting on Beako backing me up. Even I’ll admit that was bad.”
+“I know. That move only worked because I was counting on Beako backing me up. Even I’ll admit that was bad.”
 
 “…If you understand, then fine, I suppose.”
 
-Faced with Subaru’s surprisingly honest contrition, Beatrice—who had been all geared up to lecture him—pouted her lips.
+Faced with Subaru’s honest contrition, Beatrice—who was in full lecture mode—pouted her lips.
 
 Even though they couldn’t afford a lengthy postmortem on a battlefield, she looked like the wind had been taken right out of her sails. Still, he hadn’t just brushed her words aside. Beatrice’s scolding was something he needed to take seriously.
 
@@ -136,17 +136,17 @@ Just moments ago, he had come within a hair of getting his skull split open and 
 
 “You nearly died from overeagerness at the very outset of the battle. Exercise restraint.”
 
-“Look who’s talking…”
+“Listen, you…”
 
 Scolded by Beatrice and comforted by Spica, Subaru scowled and looked back at that utterly unsympathetic remark from behind him. Standing there with his arms crossed, Abel hadn’t shown the slightest inclination to lend a hand during their desperate fight.
 
-In fact, Subaru was almost impressed by how refreshingly comfortable the Emperor was leaving all the work to others.
+The Emperor was so thoroughly content to leave things to others that it was downright refreshing; if anything, Subaru was impressed.
 
 “We’ve been through a lot together, but I don’t think you’ve ever looked more like an emperor than you do right now.”
 
 “I have just finished one task. Out of consideration for the two at your sides, I shall overlook that insolent remark.”
 
-“You oughta realize that to any onlooker, you’re playin’ the absolute worst kind of noble aristocrat—standin’ around with your arms crossed while kids do the fightin’.”
+“You oughta realize that to any onlooker, you’re playing the role of the absolute worst kind of royalty—standing around with your arms crossed while kids do the fighting.”
 
 An emperor spectating while children fought corpses looked like some sick form of entertainment out of a post-apocalyptic world after a zombie pandemic. There was a limit to how bad the optics could get.
 
@@ -154,15 +154,15 @@ Still, considering Abel’s position, role, and actual combat ability, it was ho
 
 Just then—
 
-“Tch. We cleared out the lookouts right inside the capital, sure… but doin’ things this way takes way too damn long.”
+“Tch. We cleared out the lookouts right inside the imperial capital, sure… but doin’ things this way takes way too damn long.”
 
 Spitting irritably onto the ground as he spoke was Jamal.
 
 Having taken on hordes of corpses and contributed to their opening victory, he adjusted his eyepatch with a hand still gripping one of his twin swords as he scanned their surroundings.
 
-“Choppin’ down every corpse that pops up from the get-go would settle things way faster. Why the hell aren’t we doin’ that?”
+“Choppin’ down every last corpse that pops up would settle things way faster. Why the hell aren’t we doin’ that?”
 
-“…What a hopelessly hardheaded man, in fact. If you do that, Spica’s Authority won’t be able to make the corpses reach *johbutsu*, I suppose.”
+“…This man simply does not listen, no matter what, in fact. If you do that, Spica’s Authority won’t be able to make the corpses reach *johbutsu*, I suppose.”
 
 “Huh? What the hell’s *johbutsu*?”
 
@@ -180,15 +180,15 @@ Therefore—
 
 In the end, Abel chimed in from the side and stole all the credit, leaving Beatrice grinding her teeth in vexation at Jamal’s shameless about-face. Cute.
 
-Spica stopped patting Subaru’s back and peered up at him as the exchange softened his mood just a little.
+Spica stopped rubbing Subaru’s back and peered up at him as the exchange softened his mood just a little.
 
 “Uah-uh?”
 
-“Yeah, I’m fine. What about you, Spica? You feelin’ okay—nothin’ off?”
+“Yeah, I’m fine. What about you, Spica? You feeling okay—nothing off?”
 
 “Uh! Aah-uh!”
 
-At the question, Spica put on a slightly determined expression and puffed out her chest to show she was in top shape and reassure him. Seeing no hint of pretense in her manner, Subaru clenched his fist in relief both that *Star-Eating* wasn’t taking a toll on Spica and that their plan was moving forward.
+At the question, Spica put on a slightly determined expression and puffed out her chest to show she was in top shape and reassure him. Seeing no hint of pretense in her manner, Subaru clenched his fist at the fact that *Star-Eating* wasn’t doing Spica any harm, and at the progress of their plan.
 
 Narrowing his dark eyes at Subaru’s profile, Abel spoke.
 
@@ -196,19 +196,19 @@ Narrowing his dark eyes at Subaru’s profile, Abel spoke.
 
 “I don’t get why it’s galling, but what did?”
 
-“The obvious. —The main body of the enemy’s army has been directed toward the fortress city where we left the bulk of our forces. What remains in the Imperial Capital is only a fraction of the corpses, along with soldiers unsuited for conventional warfare.”
+“The obvious. —The main body of the enemy’s army has been directed toward the fortress city where we left the bulk of our forces. What remains in the imperial capital is only a fraction of the corpses, along with soldiers ill-suited to war.”
 
-“…Yeah. The ones left behind are the types who can’t work in an army formation. Every single one of ’em is disgustingly strong, sure, but that ugly Imperial mindset is workin’ in our favor here.”
+“…Yeah. The ones left behind are the types who can’t work in an army formation. Every single one of ’em is disgustingly strong, sure, but that’s the imperial way at its worst, and for us it’s a tailwind.”
 
-Subaru nodded in agreement with Abel, who had assessed the state of the Imperial Capital and reached that conclusion.
+Subaru nodded in agreement with Abel, who had assessed the state of the imperial capital and reached that conclusion.
 
-Just as Abel said, the main army of corpses was currently besieging the fortress city of Garkla. Holed up inside that sturdy urban stronghold, the holdout contingent was drawing the enemy’s attention—and the harder they fought over there, the more the unfavorable numerical odds in the Imperial Capital would be eased.
+Just as Abel said, the main army of corpses was currently besieging the fortress city of Garkla. Holed up inside that sturdy urban stronghold, those who had stayed behind were drawing the enemy’s attention for them—and the harder they fought over there, the more the unfavorable numerical odds in the imperial capital could be expected to ease.
 
-The essence of this strategy was a blitzkrieg: strike down the ringleader in the Imperial Capital while the fortress city kept the enemy’s eyes occupied.
+The essence of this strategy was a blitzkrieg: strike down the ringleader in the imperial capital while the fortress city kept the enemy’s eyes occupied.
 
-However, if the enemy at the fortress city was built around *quantity*, the force in the Imperial Capital was built around *quality*.
+However, if the enemy at the fortress city was built around *quantity*, the force in the imperial capital was built around *quality*.
 
-Starting with Mezoreia, the Cloud Dragon—who blanketed the skies above the capital—every last combatant left to defend the city was a one-man army, a lineup of transcendents wielding extraordinary power.
+Starting with Mezoreia, the Cloud Dragon—who blanketed the skies above the imperial capital—every last combatant left to defend the city was a one-man army, a lineup of transcendents wielding extraordinary power.
 
 Which was precisely why—
 
@@ -216,7 +216,7 @@ Which was precisely why—
 
 At the words Subaru spoke, Abel, Beatrice, and the others tightened their expressions.
 
-At present, Subaru and his group were in the northwest of the Imperial Capital—near the Fifth Vertex. The massive breach in the star-shaped rampart there had reportedly been Garfiel’s handiwork during the earlier battle for the capital.
+At present, Subaru and his group were in the northwest of the imperial capital—near the Fifth Vertex. The massive breach in the star-shaped rampart there had reportedly been Garfiel’s handiwork during the earlier battle for the imperial capital.
 
 There was no telling how much more dependable Garfiel could grow in such a short span of time, and the ones who had infiltrated through the oversized landmark he’d carved out were Subaru & Beatrice with Spica, paired with the mismatched master-and-retainer duo of Abel and Jamal—a lineup that looked sorely lacking in raw combat power on paper, yet it was the optimal deployment.
 
@@ -232,7 +232,7 @@ And to defeat Sphinx now that she had become a corpse, there was no method other
 
 However—
 
-“Then before any more pesky nuisances come swarmin’ out, we charge straight from here to the Crystal Palace and waste the enemy’s boss! After that, His Excellency makes his proclamation, and the capital’s ours again!”
+“Then before any more pesky nuisances come swarmin’ out, we charge straight from here to the Crystal Palace and waste the enemy’s boss! After that, His Excellency makes his proclamation, and the imperial capital’s ours again!”
 
 “Uh—uuh!!”
 
@@ -240,21 +240,21 @@ However—
 
 “Huuuh?” “Aah-uh-uh?”
 
-Spica had echoed Jamal’s enthusiasm as he pointed his sword tip toward the Crystal Palace, the enemy’s stronghold. Now, with the wind taken out of their sails, both of them turned toward Subaru, who had deflated them.
+Spica had echoed Jamal’s enthusiasm as he pointed his sword tip toward the Crystal Palace, held to be the enemy’s stronghold. Now, with the wind taken out of their sails, both of them turned toward Subaru, who had deflated them.
 
 Subaru, however, slowly shook his head from side to side.
 
-“Marchin’ straight into the Crystal Palace is impossible. Worse than that, we can’t even carelessly get close to the castle.”
+“Marching straight into the Crystal Palace is impossible. Worse than that, we can’t even afford to go near the castle carelessly.”
 
 “You bastard, don’t tell me you’re gettin’ cold feet…”
 
 “There is no chance cowardice is the reason, I suppose. What is waiting for us, in fact?”
 
-“—A *curse*. Because of it, just gettin’ close to the castle leaves you completely incapacitated.”
+“—A curse. Because of it, just getting close to the castle leaves you completely incapacitated.”
 
 Cutting off the teeth-grinding Jamal, Subaru answered Beatrice as she looked his way—pressing a hand tightly against his chest as though recalling an inescapable, unbearable agony.
 
-As long as that obstruction remained in place, they could not approach the castle. —Even worse, no one would even be able to function properly inside the Imperial Capital.
+As long as that obstruction remained in place, they could not approach the castle. —Even worse, no one would even be able to function properly inside the imperial capital.
 
 “How the hell can you say that much about somethin’ you haven’t even tried yet, huh?”
 
@@ -284,21 +284,21 @@ With all hesitation vanished from his face, he bowed deeply.
 
 As Vincent gave a small nod at Jamal’s answer, Beatrice’s eyes flashed with anger.
 
-“Why are you injuring yourself, I suppose!? Let me heal it right away, in fact!”
+“Why are you injuring yourself, I suppose!? It is getting healed this instant, in fact!”
 
 “Haaah!? Damn it, don’t butt in, shrimp! This is my oath’s—”
 
 “You only have one eye to begin with—what would you do if blood got into it, I suppose! Every single one of you acts without thinking ahead, and it makes things so hard on Betty, in fact!”
 
-Bickering loudly back and forth, Beatrice swiftly healed the wound on Jamal’s forehead.
+Even as the two of them bickered loudly back and forth, Beatrice swiftly healed the wound on Jamal’s forehead.
 
 Beside that commotion, Abel gave a “Now then” and turned his gaze back toward Subaru.
 
-“If we cannot ascend to the castle as things stand, do we simply wait in silence for the others to set things in motion and carve a path? Surely that is not the case.”
+“If we cannot ascend to the castle as things stand, do we simply wait in silence for the others to set things in motion and carve a path? Surely that is not the case?”
 
-“You’re makin’ it sound like you’re just watchin’ to see what I can do. …Our fight here has a real purpose too.”
+“You’re making it sound like you’re just watching to see what I can do. …Our fight here has a real purpose too.”
 
-Meeting that questioning gaze, Subaru rested a hand on Spica’s head beside him. Looked up at with an “Uh?” by Spica—the linchpin of their entire operation—Subaru gave her a reassuring nod.
+Meeting that questioning gaze, Subaru rested a hand on Spica’s head beside him. Spica—the linchpin of their entire operation—gazed at him with an “Uh?” and Subaru gave her a nod in return.
 
 Charging blindly into the Crystal Palace was suicide, yet there was nothing Subaru and his group could do directly against that *curse*. As things stood, no one could storm the castle.
 
@@ -320,7 +320,7 @@ None of Subaru’s group could argue with Jamal’s remark. To greater or lesser
 
 “—Ooooh.”
 
-Emitting a low, deep, eerie sound like wind howling through a cavern, a grotesque aberration dragged its body sluggishly forward through the Imperial Capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from anything natural—looking like the embodiment of innocent chaos, as though a young child had scribbled wildly with a brush to draw a parent for the very first time.
+Emitting a low, deep, eerie sound like wind howling through a cavern, a grotesque aberration dragged its body sluggishly forward through the imperial capital. It might once have possessed a human shape, yet the number and form of its limbs were far removed from anything natural—looking like the embodiment of innocence and disorder alike, as though a young child had scribbled wildly with a brush to draw a parent for the very first time.
 
 An unnaturally long right arm branching off at its joints whipped around like a beast’s tail, while a thick, stubby left arm clawed at the ground to haul its torso forward. Conversely, though it had four spindly-looking legs, none of them functioned, dangling limply as the arms dragged it along.
 
@@ -332,7 +332,7 @@ Even the thickness of its torso was wildly uneven across its chest, belly, and s
 
 When Beatrice called his name, Subaru nodded as if to say she didn’t need to spell it out.
 
-This was not the first time Subaru and the others had run into that grotesque, unnatural entity. Reuniting with the very creature they had thought finished off for good by that dust explosion—
+This was not the first time Subaru and the others had run into that grotesque, unnatural entity. Reuniting with the very creature they had thought finally finished off for good by that dust explosion—
 
 “—Ooooh!!”
 
@@ -340,31 +340,31 @@ Before he even had a chance to wipe away the cold sweat trickling down his skin 
 
 ***
 
-—At that very same hour, as Subaru and Abel’s group faced off against the grotesque entity.
+—At that very same hour, as the Subaru & Abel team faced off against the grotesque entity.
 
-Without many days having passed since the earlier battle for the capital, the Imperial Capital of Lupugana had once again become a battlefield.
+Not many days after the earlier battle for the imperial capital, Lupugana, the imperial capital, had once again become a battlefield.
 
-Though the pieces on the board had shifted, the war for the Empire remained fundamentally unchanged: a decisive battle aimed at taking the head of the ruler inside the Crystal Palace, the beautiful castle towering at the innermost heart of the capital.
+Though the hands moving the pieces on the board had changed, the war for the Empire remained fundamentally unchanged: a decisive battle aimed at taking the head of the ruler of the Crystal Palace, the beautiful castle towering at the innermost heart of the imperial capital.
 
-That held true not only for the victory conditions, but for how the battle itself had to be fought—namely, that the struggle over the five vertices of the star-shaped fortress encircling the Imperial Capital would decide victory or defeat.
+That held true not only for the victory conditions, but for how the battle itself had to be fought—namely, that the struggle over the five vertices of the star-shaped fortress encircling the imperial capital would decide victory or defeat.
 
 Hence—
 
 “Not yet—not yet! Ifrūze Without a Chance is just gettin’ started, you nosebleed dragon!”
 
-Forgetting his pain in the rush of fighting spirit and exhilaration, determined to answer unyielding trust, the boy burned every ounce of his body and soul to challenge a living myth.
+Forgetting his pain in the rush of fighting spirit and exhilaration, determined to answer unyielding trust, the boy burned every ounce of his body and soul to challenge a myth.
 
 “Let the spectators in the heavens bear witness as well—to which of us the world shall choose.”
 
-Affecting a sing-song cadence, wearing a feigned smile, dancing along the border between his true self and an act, the lightning bolt in childlike form slashed into a swelling second sun with stubborn refusal to yield.
+Affecting a sing-song cadence, wearing a feigned smile, dancing along the border between what was like him and what was not, the lightning bolt in childlike form slashed into a swelling second sun with stubborn refusal to yield.
 
 “—At last. At last, my wish to see you once more has been granted.”
 
-Letting unmistakable joy ring in her voice, the deer-antlered girl in a kimono arrived bringing snow in her wake, rushing to the crisis of the precious person she had longed to reunite with.
+Her voice carrying a joy she could not fully hide, the deer-antlered girl in a kimono arrived bringing snow in her wake, rushing to the crisis of the precious person she had longed to reunite with.
 
 “I’m not letting you go off anywhere on your own anymore. Talk to me properly, Bal-nii.”
 
-Tightening her sun-bright, cheerful expression, the young woman resolved to face a cruel reunion locked eyes with the wyvern rider soaring across the heavens, aided by a mage.
+Tightening her sun-bright, cheerful expression, the young woman resolved to face a cruel reunion, with a mage lending her a hand, locked eyes with the flying dragon rider soaring across the heavens.
 
 And then—
 
@@ -372,4 +372,4 @@ And then—
 
 Before a curse far more abominable than its own existence, the abominable beast of black kimono and black fur opened the golden eyes hidden beneath its narrow lids.
 
-The decisive battle for the Imperial Capital, the assault on the Five Vertices—the fight to bring down a star—had truly begun.
+The decisive battle for the imperial capital, the assault on the Five Vertices—the fight to bring down a star—had truly begun.

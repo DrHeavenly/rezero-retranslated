@@ -14,7 +14,7 @@ Either way, no matter who had taught him the knowledge, he knew the ins and outs
 
 And none of it had any bearing on the success or failure of Aldebaran’s cherished wish. Far more important than any interest in the Stargazers, or whether they were involved at all, was the fact that he had managed to drag *that* into this.
 
-At first, when Priscilla announced she was heading for Vollachia, he had tried all sorts of schemes to stop her, but once she had made up her mind, nothing on earth could bend her will.
+At first, when Priscilla announced she was heading for Vollachia, he had gone through all sorts of trial and error to see if she could be stopped, but once she had made up her mind, nothing on earth could bend her will.
 
 So he had accompanied her at the very least, striving to serve as whatever insurance he could—and running into *that* in this Empire had been, for Aldebaran, truly a prank of fate.
 
@@ -24,7 +24,7 @@ Consequently, he had never held a shred of goodwill toward fate, yet for once, h
 
 If *that* was here, everything changed. If he could get *that* swept up in this, the situation would shift dramatically.
 
-If *that* stepped inside the circle of what could not be abandoned—if *that* stretched that circle wider and wider, beyond what any pair of hands could hold—then Aldebaran’s cherished wish would be fulfilled.
+If one came within the circle of what *that* could not abandon—if the circle of what *that* could not abandon was stretched wider and wider, until it was too large for any hands to hold—then Aldebaran’s cherished wish would be fulfilled.
 
 Once, Aldebaran had thrown everything away.
 
@@ -42,7 +42,7 @@ Whether it was a Witch, a Stargazer, or the Great Disaster, it did not matter wh
 
 —Twenty-two times in total.
 
-That was the number of attempts Al had needed simply to grasp what had happened to him. A whiteout so sudden that, in an instant, he could not even register that his own body had vaporized—
+That was the number of attempts Al had needed simply to grasp what had happened to him. A whiteout so sudden that he could not even notice his own body had vaporized in an instant—
 
 “—Nah, the cause wasn’t clouds or snow, it was fire, so it’s a redout. Or call it a crimson-out, ’cause that sounds cooler.”
 
@@ -50,15 +50,15 @@ Letting out a deep breath, he muttered pointless nonsense.
 
 He could not say with certainty whether his mind was still intact, yet he had at least managed to talk himself, on flimsy grounds, into believing he was still sane.
 
-For now, that was enough. If there was a problem—
+For now, that was enough. If there was a problem, it was that—
 
 “At this level of a fight, there’s no damn room for me to step in!”
 
-Right before Al’s eyes as he roared those words, one of the objectives they had to accomplish in the Imperial Capital—capturing one of the five points of the star-shaped city wall—was completed.
+Right before Al’s eyes as he roared those words, one of the objectives they had to accomplish in the imperial capital—capturing one of the five points of the star-shaped city wall—was completed.
 
-The towering, ironclad wall that had boasted overwhelming defensive power had been blown away without a trace; if that did not count as mission accomplished, what did?
+The ironclad wall that had boasted overwhelming defensive power had been blown away without a trace; if that did not count as mission accomplished, what did?
 
-That said, at the Second Point, where the towering wall and all surrounding buildings had been wiped clean, an obstacle far greater than the vanished ramparts stood blocking the way ahead.
+That said, at the Second Point, where the high, high wall and the surrounding buildings had been wiped clean, an obstacle far greater than the vanished ramparts stood in their way as the next hurdle.
 
 —A lone girl, dyeing the overcast sky crimson as she entrusted her body to the air by some unknown law.
 
@@ -66,7 +66,7 @@ With short silver hair, red eyes, and much of her brown skin bared, the girl non
 
 Leaving the master of thorns to Groovy and making use of the werewolf pelt, Al and Cecilus had reached the Second Point without a hitch—no, they had tried to reach it.
 
-Strictly speaking, the Second Point had ceased to exist, and Al had been caught up in that annihilation, suffering incomprehensible damage over and over before finally grasping both the situation and how to push forward.
+Strictly speaking, the Second Point had ceased to exist, and Al had been caught up in that annihilation, suffering damage he could not even perceive, over and over, before finally grasping both the situation and how to push forward.
 
 Even so, if told to do the exact same thing again, he did not even want to imagine how many rounds of overtime it would take to reach this outcome.
 
@@ -80,11 +80,11 @@ Just as he had shouted a moment ago, there was no room for him to intervene. Yet
 
 It would have been a different story if Cecilus had scooped Al up and bolted out of the lethal zone together, the way he had against that sniper, but—
 
-“My apologies, Al-san. However, my intuition is crying out to me. It tells me this is my moment to shine, and that fussing over you would mar my bearing.”
+“Sorry about this, Al-san. But my intuition is crying out to me, you see. It tells me this is my moment to shine, and that fussing over you would undermine my very way of being.”
 
-So saying, Cecilus promptly abandoned any pretense of protecting Al and challenged the girl in the sky—Arakiya.
+So saying, Cecilus promptly gave up on protecting Al and challenged the girl in the sky—Arakiya.
 
-How many times had Al laid eyes on her now? Looking back, he had fought alongside her when she was still a child during his gladiator days on Ginunhive, then faced her as an enemy in the walled city of Guaral, and now been vaporized by her in the Imperial Capital—their relationship was deteriorating right on schedule.
+How many times had Al laid eyes on her now? Looking back, he had fought alongside her when she was still a child during his gladiator days on the Gladiator Island, then faced her as an enemy in the fortified city of Guaral, and now been vaporized by her in the imperial capital—their relationship was deteriorating right on schedule.
 
 Yet even setting aside his perspective as an old guy who had crossed paths with her more than once, he could tell at a single glance that Cecilus was right: something was deeply wrong with Arakiya.
 
@@ -114,11 +114,11 @@ What Arakiya was doing right now was that very thing.
 
 “Don’t tell me you’re gonna say you can’t leave a crying kid alone!?”
 
-Clutching his head as he scrambled desperately to escape annihilation, Al shouted half-desperately at the back of Cecilus, who was charging straight toward it instead.
+Clutching his head as he scrambled frantically to escape annihilation, Al shouted half in desperation at the back of Cecilus, who was charging straight toward it instead.
 
 Hearing that, Cecilus did not even look back, letting only a tremor of his shoulders show that he was laughing.
 
-“The tears of women and children can be the spark that sets a story in motion. Thus, it would be entirely natural for me to find myself unable to overlook them—though that is not the case this time.”
+“The tears of women and children can be the spark that sets a story in motion. So it would be perfectly natural for me to be unable to overlook them—though that is not the case this time.”
 
 “Then—!”
 
@@ -126,7 +126,7 @@ Hearing that, Cecilus did not even look back, letting only a tremor of his shoul
 
 The instant he finished speaking, using a chunk of melted rubble as a foothold, Cecilus launched himself at lightning speed.
 
-All around them, the barricades erected to defend the Second Point had liquefied into a living hell, as though magma had been poured across the district. One careless step into that magma did not merely deal chip damage—whatever went in charred instantly into a wound too gruesome to look at. Source: himself.
+All around them, the barricades erected to defend the Second Point had liquefied into a living hell, as though magma had been poured across the district. One careless step into that magma meant something far worse than damage over time—whatever went in charred instantly into a wound too gruesome to look at twice. Source: himself.
 
 Yet diving headlong into that garden of magma, Cecilus hopped across the scant footholds available, aiming straight for Arakiya suspended in the sky.
 
@@ -140,7 +140,7 @@ The lance of light she loosed pierced the magma; a beat later, space compressed 
 
 Al went speechless, instinctively shielding his head with his arms despite knowing he was out of range—and though a single shot carried terrifying power, the barrage never stopped.
 
-One shot, two shots, three and four in rapid succession, reshaping the Imperial Capital with every blast.
+One shot, two shots, three and four in rapid succession, reshaping the imperial capital with every blast.
 
 Streets ceased to be streets; the earth ceased to be earth.
 
@@ -148,7 +148,7 @@ The blasts chased Cecilus as he sprinted across the ground, firing one after ano
 
 “Ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta—!!”
 
-Dodging splatters of scorching magma like boiling spittle and evading glances of ruinous flash, Cecilus tore furiously through the death-drenched space, punching straight through clouds of white dust.
+With magma, that scorching saliva, spattering all about, Cecilus evaded the gaze of ruin that blinked in flashes of light, burst through the white dust, and tore furiously through a space where death rained down.
 
 Even where not a single foothold remained and magma flooded beneath his soles in place of solid ground, Cecilus charged right across it in zōri sandals that surely possessed zero fire resistance.
 
@@ -162,19 +162,19 @@ Cecilus was doing that exact thing, not on water, but on magma.
 
 Answering Al’s shriek with sunny cheer, embodying an outrage that laughed in the face of physics, Cecilus charged straight into a house that had escaped destruction; the next instant, the house collapsed, and a pillar kicked out from inside the crumbling building shot skyward like an arrow.
 
-A massive timber out of all proportion hurtled toward Arakiya fast enough to pierce the torso of a giant beast. Yet before it could strike her, it burst into flames and burned to nothing in midair.
+That thick arrow, its scale all wrong, hurtled toward Arakiya fast enough to pierce the torso of a giant beast. Yet before it could strike her, it burst into flames and burned to nothing in midair.
 
 Around the glowing Arakiya, the sheer heat radiating off her warped not only her silhouette but the very sky itself, making it impossible for any half-baked attack to even get close.
 
 Cecilus had to have realized that. And yet—
 
-“Hyah! Hup-hup! Hyah-hyah-hyah!!”
+“Hyah! Hyah-hyah! Hyah-hyah-hyah!!”
 
 Smashing through building after building with thunderous roars, Cecilus kicked pillars, roofs, and household furnishings from the collapsing structures at blinding speed, relentlessly peppering Arakiya in the sky.
 
 Naturally, it was not a question of which projectile might reach her—every single one vanished in midair before getting close.
 
-Worse still, the reply to each futile volley was a lance of light guaranteed to be fatal even on a graze.
+Worse still, the reply to each futile volley was an arrow of light guaranteed to be fatal even on a graze.
 
 “Idiot, stop it, don’t you get it!? If you draw her attention blindly like that—”
 
@@ -182,19 +182,19 @@ Worse still, the reply to each futile volley was a lance of light guaranteed to 
 
 “You spotlight-hogging—no, wait.”
 
-Voluntarily demolishing buildings and provoking collateral devastation across the district, Cecilus kept contributing to the ruin of the capital’s skyline. Al started to dismiss the man’s usual star-actor banter with a humorless scoff, then caught on.
+Voluntarily demolishing buildings and provoking collateral devastation across the district, Cecilus kept contributing to the ruin of the imperial capital’s skyline. Al started to dismiss the man’s usual star-actor banter with a humorless scoff, then caught on.
 
-In every position Cecilus took, he kept Arakiya on the inner side of the Imperial Capital while circling to the outer side himself to draw her fire—in other words, he was fighting so her attacks would never be aimed inward into the city.
+In every position Cecilus took, he kept Arakiya on the inner side of the imperial capital while circling to the outer side himself to draw her fire—in other words, he was fighting so her attacks would never be aimed inward into the city.
 
 Once Al realized that, he finally understood what Cecilus had been trying to say.
 
-“Right now, that young lady has neither consciousness nor reason. All that remains is an instinctual defensive reflex to keep herself from bursting and to keep from being killed. Left alone, she looks liable to drift straight toward the heart of the city—and what do you suppose happens if she runs wild in the center?”
+“Right now, that lady has neither consciousness nor reason. All that remains is an instinctual defensive reflex to keep herself from bursting and to keep from being killed. Left alone, she looks liable to drift straight toward the heart of the city—and what do you suppose happens if she runs wild in the center?”
 
 “It’ll leave a crater nobody can live in for the next hundred years…”
 
-“And a great many people would die. Were they enemies, that would be one thing, but having so many ordinary folk perish is hardly desirable. It would make the world a lonely place.”
+“And a great many people would die, too. If they were enemies, that would be one thing, but it’s not very desirable for a great many people who aren’t to die. The world would get lonely, after all.”
 
-Speaking in that quiet tone, Cecilus dodged a beam of lethal light grazing past him and surrendered himself to lightning speed to make good on his own words.
+Speaking in that quiet tone, Cecilus dodged a beam of lethal light about to graze him and surrendered himself to lightning speed to make good on his own words.
 
 Unable to hide his surprise at Cecilus’s unexpectedly decent intentions, Al hooked a finger under his heat-warmed iron helmet, adjusted its angle, and stood his ground.
 
@@ -202,7 +202,7 @@ Unable to hide his surprise at Cecilus’s unexpectedly decent intentions, Al ho
 
 Having taken in something beyond Al’s imagination, Arakiya was straining desperately to keep it from overflowing, lashing out reflexively only at threats that might interfere.
 
-And Cecilus, judging it necessary to keep her from destroying the capital, had deliberately placed himself at a lethal distance and kept pestering her to pin her down right here.
+And Cecilus, judging it necessary to keep her from destroying the imperial capital, had deliberately placed himself at a lethal distance and kept pestering her to pin her down right here.
 
 “————”
 
@@ -238,21 +238,21 @@ Inside his redefined territory, he steeled himself to step onto a grand stage fi
 
 —Once, Cecilus Segmunt had spoken of it to Arakiya.
 
-Amid one of the life-or-death bouts between the One and the Two that were treated as everyday occurrences in the Imperial Capital.
+Amid one of the life-or-death bouts between the One and the Two that were treated as everyday occurrences in the imperial capital.
 
-While the defeated Arakiya and the victorious Cecilus chatted pleasantly across scorched earth, Cecilus had sliced a cloud in two with his katana and called the technique a street performer’s trick.
+While the defeated Arakiya and the victorious Cecilus were chatting pleasantly on the scorched earth, Cecilus had sliced a cloud in two with his katana and called the technique a street performer’s trick.
 
 In truth, Cecilus believed it had no use beyond startling people, and Arakiya, having witnessed it firsthand, likewise judged it a technique of no practical value.
 
-It was the peerless, void-cleaving mastery that Rowan Segmunt had spent his entire life forging—yet to transcendent monsters, it amounted to nothing more than flashy showmanship.
+It was a divine feat of the empty void that Rowan Segmunt had spent his entire life devising—yet to transcendent monsters, it amounted to nothing more than flashy showmanship.
 
-And thus—
+That is to say—
 
 —A long leg sliced through the air, the trailing gale blowing clouds of dust aside.
 
 Ducking instinctively beneath the sweeping kick, he drew his blade toward the slender waist left open by the wide swing, meaning to cleave her in two—when an impact slammed into his chest.
 
-The air was wrung from his lungs; as his eyes went wide, what he saw below—having rattled his breastbone—were multiple tails sprouting from the hips of the woman who had thrown the kick.
+The air was wrung from his lungs, and below his widened eyes, what had made his breastbone creak were the multiple tails sprouting from the backside of the woman who had thrown the kick.
 
 “—Guh.”
 
@@ -266,7 +266,7 @@ Watching heaven and earth flip upside down once, then twice, he drove his katana
 
 A flash of steel—the opening motion of the strike he was meant to unleash alongside the rasp of the scabbard was halted by the woman’s hand resting lightly atop the hilt of the sheathed blade. In the instant he froze, right before his eyes, the woman lowered the outer corners of her long, narrow eyes in pity.
 
-“A master such as yourself is no match for me.”
+“You are no match for me, good sir.”
 
 “Ooooooh—!!”
 
@@ -278,7 +278,7 @@ However—
 
 “————”
 
-What shattered to pieces on impact was the scabbard itself, while the woman—the fox-person who had named herself Iris—showed not the slightest hint of pain or discomfort on her face.
+What shattered to pieces on impact was the scabbard itself, while the woman—the foxkin who had named herself Iris—showed not the slightest hint of pain or discomfort on her face.
 
 Instead, with pity lingering on her trembling lips, she raised the hand that had held down his hilt.
 
@@ -320,7 +320,7 @@ Simply, Rowan Segmunt had never met them.
 
 He had never met a worthy rival with whom to sharpen one another, never met a formidable foe who forced him to push beyond his limits, never met a beloved who could lift him to heights unattainable alone.
 
-He cut down everyone he met one after another; by some quirk of fate, he crossed blades only with opponents against whom his swordsmanship sufficed, missing every chance to clash with the countless transcendents existing in the world—until at last, despairing that he could never reach the summit and wishing for death, he received a divine mandate and became a Stargazer.
+He cut down everyone he met one after another; by some quirk of fate, he crossed blades only with opponents against whom his swordsmanship sufficed, missing every chance to clash with the countless transcendents existing in the world—until at last, just as he despaired that he could never reach the summit and was about to wish for death, he received a heavenly command and became a Stargazer.
 
 Given the chance, Rowan Segmunt might have made his swordsmanship thunder across the entire world.
 
@@ -330,7 +330,7 @@ It was not that he had coldly decided sentiment had no place on the path of the 
 
 Rowan had simply failed to meet anyone who could show him where he stood, or anyone who could push him beyond where he was.
 
-He had only evaded the opening strike of Iris, who had dropped straight down from the Crystal Palace, because she abhorred taking life and had never intended to land a killing blow.
+He had only evaded the opening strike of Iris, who had dropped straight down from the Crystal Palace, because she abhorred taking life and had never intended to let the attack hit him.
 
 The corpse-soldier Balleroy Temeglyph had fled from Cloud-Cleave only because he feared an unexpected counterattack from Cecilus Segmunt and avoided pressing his pursuit.
 
@@ -340,9 +340,9 @@ When Cecilus Segmunt had refused Rowan’s past instigation to assassinate the E
 
 The sole reason Rowan Segmunt had kept escaping death up to this very day was that whenever the scales of fortune and misfortune tipped, they had always tipped toward fortune.
 
-And now, in an Imperial Capital turned into a city of corpses, the opponent Rowan had encountered was likewise the single enemy who had no intention of taking his life.
+And now, in an imperial capital turned into a city of corpses, the opponent Rowan had encountered was likewise the single enemy who had no intention of taking his life.
 
-—The world refused to grant Rowan’s wish, yet never ceased lighting the path for him to survive.
+—The world would not grant Rowan’s wish, yet it always kept the path to his survival, and that alone, lit.
 
 “————”
 
@@ -350,17 +350,17 @@ And now, in an Imperial Capital turned into a city of corpses, the opponent Rowa
 
 Iris knitted her brows as Rowan slowly pushed his sprawled body up off the ground.
 
-Dozens of meters now separated them, yet perhaps because her presence was impossible to tear one’s awareness away from, Rowan heard Iris’s words with crystal clarity.
+Dozens of meters now separated them, yet perhaps because her presence was impossible to tear one’s awareness away from, Rowan heard Iris’s words clearly.
 
 —No, or perhaps this was a change brought on by encountering a truly mighty foe for the very first time.
 
-It felt as though an unbreakable shell that had always encased him from the outside had finally cracked open. And through that breach, he understood unmistakably.
+Perhaps the reason was a sensation as though the one unbreakable shell that had always encased him from the outside had been broken open. Because of it, he understood clearly.
 
-Standing before him, Iris had immense mana coursing through her entire body—both its sheer volume and the brief clash moments ago made it blindingly obvious.
+The powerful mana coursing through the entire body of Iris, who stood before him with her eyes fixed on him—its sheer volume, and the clash they had just fought, made it clear.
 
-In Lupugana, now a necropolis, Iris stood guard before the Crystal Palace where the mastermind behind the enemy surely waited—this woman was the strongest existence in the Vollachian Empire.
+Iris, who had barred his way in Lupugana, now a city of corpses, as the guardian of the Crystal Palace where the mastermind behind the enemy most likely waited—this very woman was the strongest existence in the Vollachian Empire.
 
-Not even Cecilus, hailed as the One of the Nine Divine Generals, could match her—the ultimate existence behind this calamity—
+Not even Cecilus, hailed as the One of the Nine Divine Generals, could match her—the ultimate existence made for this calamity—
 
 “Ka-ha-ha, what fortune, what fortune! What an auspicious day this is…!”
 
@@ -388,7 +388,7 @@ With the rasp of the scabbard, a flash of swordlight shot forth, streaking strai
 
 Cleaving the air in its path, cleaving a drifting leaf that strayed between them, leaving even wind and sound behind, that single flash was the most finely honed stroke of Rowan’s entire life.
 
-It swept toward the neck of the lovely, gowned woman, Iris, to sever her head—
+That stroke would sever the neck of the lovely woman in the gown, Iris, and—
 
 “—This is as far as you go.”
 
@@ -402,25 +402,25 @@ Struck straight down from above, Rowan was driven helplessly deep into the stree
 
 “————”
 
-Looking down at the swordsman buried face-first in the stone, Iris swirled the hem of her gown and turned her back on the man she had faced.
+Looking down at the swordsman buried face-first in the stone, Iris swirled the hem of the gown that had done it and turned her back on the man she had faced.
 
 He surely had no strength left to fight. Turning her back posed no threat whatsoever.
 
 Sad to say, even had he retained his strength and launched a surprise attack, it would never have reached Iris.
 
-“Leave the Imperial Capital while you still have your life.”
+“Leave the imperial capital while you still have your life.”
 
 Words she would utter with a flick of a finger to the weak, or at the end of a mortal struggle to the strong.
 
-As someone to whom those words had to be delivered, Rowan was a terribly troublesome man.—Not weak. Yet not strong, either. If forced to put a name to it, he stood at the pinnacle of ordinary men.
+As someone to whom those words had to be delivered, Rowan was a terribly troublesome man—not one of the weak. Yet not one of the strong, either. If forced to put a name to it, he stood at the pinnacle of ordinary men.
 
-And in the Imperial Capital right now, that reality meant his mere presence here could be called a sin.
+And in the imperial capital right now, that reality meant his mere presence here could be called a sin.
 
 “A sin, is it? Truly, what right have I to speak of such things…”
 
 Pressing a hand gently against her chest, Iris murmured as though cursing herself.
 
-Even so, she had decided. She had made up her mind. And she had carried it out in a way that left no room for excuses. No matter who came, or in what numbers, so long as she pushed them all back—
+Even so, she had decided. She had gone and decided. And she had carried it out in a way that left no room for excuses. As long as she could just push every one of them back, no matter who came, or in what numbers.
 
 Then the tale of Iris and Eugard would—
 
@@ -432,9 +432,9 @@ It was the presence of the swordsman, Rowan, rising to his feet—though the blo
 
 She had believed the gulf in strength had been made plain enough; perhaps that assumption had been naive. Even knowing the gap, there were times a person could not step back—was this one of them?
 
-“When an opponent has no intention of sparing you, a man may well fight with his back to the water. Yet I—”
+“When your foe has no intention of letting you go, you may well fight with your back to the wall. Yet I—”
 
-“…You have no intention of killin’ me. And that, ma’am, is the problem.”
+“…You’ve no such intention, you’re sayin’. And that, ma’am, is the problem.”
 
 “————”
 
@@ -442,7 +442,7 @@ The faint, rasping reply went beyond Iris’s comprehension.
 
 If that was what people called a warrior’s pride or a man’s stubbornness, it was something Iris could not understand.
 
-Iris could not help thinking of what she wished to cherish above all else.
+More than any of that, Iris could not help thinking of what she herself wished to cherish.
 
 And so—
 
@@ -454,9 +454,9 @@ Just as Iris braced herself to confront Rowan’s resolve—
 
 “…Eh?”
 
-Turning around, Iris’s eyes went wide in shock.
+Turning around, Iris stared wide-eyed in shock.
 
-It was not some freak miracle in which Rowan had closed the gap in strength between them in the blink of an eye, nor had someone arrived on the scene to turn a weapon on her in Rowan’s place.
+It was not some freak occurrence in which Rowan had closed the gap in strength between them in the blink of an eye, nor had someone arrived on the scene to turn a weapon on her in Rowan’s place.
 
 Rowan stood there alone—yet it was unmistakably Rowan who had stunned Iris.
 
@@ -464,7 +464,7 @@ Rowan stood there alone—yet it was unmistakably Rowan who had stunned Iris.
 
 “Wha—”
 
-A beat later, blood erupted in a ferocious torrent from his severed neck.
+A beat later, blood erupted in a ferocious torrent from his neck, its vessels severed.
 
 Before her eyes, the street was dyed crimson by the gushing blood as the very source of life poured out of Rowan Segmunt’s body and soaked into the stones.
 
@@ -472,41 +472,41 @@ Before her eyes, the street was dyed crimson by the gushing blood as the very so
 
 At a sight beyond all comprehension, breath escaped Iris’s lips in a gasp.
 
-Seeing Iris like that, Rowan—blood still spurting from his throat—widened eyes burning with a manic light and laughed as dark blood spilled from the corners of his mouth.
+Seeing Iris like that, Rowan—blood still spurting from his throat—widened eyes burning with a manic light and laughed as blood welled back up and spilled from the corners of his mouth.
 
 He laughed, and he spoke.
 
-“Even in death, this humble self shall—”
+“Even in death, yours truly shall—”
 
 Mid-sentence, Rowan’s blue eyes rolled back, showing only white as he collapsed.
 
-Even as she felt that this was no mere loss of consciousness, but the loss of life itself, Iris darted forward instinctively, reaching out toward the man whose life she had only tried to spare.
+Even as she felt that this was no mere loss of consciousness, but the loss of life itself, Iris darted forward instinctively, reaching out toward the life of the man whose life, at least, she had tried to save.
 
 Yet her hand never reached his corpse.
 
 Because—
 
-““—This humble self shall attain the Heavenly Sword.””
+““—Yours truly shall reach the Heavenly Sword.””
 
 As Iris broke into a run, multiple corpse-soldiers of the newly slain Rowan Segmunt lunged at her all at once from every direction.
 
 ***
 
-—When the dragon’s breath shot forth, tearing straight through the streets of the Imperial Capital toward him, there was almost nothing Heinkel could do.
+—When the dragon’s breath shot forth, tearing straight through the streets of the imperial capital toward him, there was almost nothing Heinkel could do.
 
 He had merely swung his sword as his survival instincts screamed at him, gouging a token hole in the ground, and managed to slide inside just in time.
 
 Token was all it was, of course; the dragon’s breath plowed deep into the earth along its line of fire as it roared past, so it may not even have served as cold comfort.
 
-And thus, the life of Heinkel Astrea, current head of the Sword Saint lineage that had guarded the Dragon Kingdom for generations, was ironically wiped out without a trace by a Dragon’s breath—
+And thus, the life of Heinkel Astrea, current head of the Sword Saint lineage that had guarded the Dragonfriend Kingdom for generations, was ironically wiped out without a trace by a Dragon’s breath—
 
-“—Hey, hey, you ain’t dyin’ that easily, old man!”
+“—Hey, hey, you ain’t dyin’ that easily, old man.”
 
 Grabbed by the scruff of the neck, Heinkel was yanked bodily out of the hole he had forced into the earth. His body was hauled upward with tremendous force, and the very next instant, the acrid stench of the world scorched by dragonfire hit his nostrils.
 
 “Uoh, ooohaaah!?”
 
-His vision spun wildly; scattering blood from his split forehead and stomach acid spilling from the corner of his mouth without restraint, his body experienced a brief sensation of weightlessness before crashing onto the dirt.
+His vision spun wildly; scattering blood from his split forehead, stomach acid from the corner of his mouth, and whatever else was inside him without restraint, his body experienced a brief sensation of weightlessness before crashing onto the dirt.
 
 Flung down without even managing a proper breakfall, he propped himself up on one arm and looked around.
 
@@ -514,9 +514,9 @@ Flung down without even managing a proper breakfall, he propped himself up on on
 
 An involuntary groan escaped him at the sight of the devastation where he had been seconds ago.
 
-Scoured by the dragon’s breath, the spot had been completely obliterated, hissing plumes of white steam. Had he been a fraction slower to escape, he would have become part of that steam himself.
+Brushed by the dragon’s breath, the spot had been completely obliterated, hissing plumes of white steam. Had he been a fraction slower to escape, he would have become part of that steam himself.
 
-“My job was raisin’ hell in the south to draw eyes so the Boss and the rest could slip in easy… Hah! Couldn’t believe my damn eyes.”
+“My job was raisin’ hell in the south to draw eyes so the Cap’n and the rest could slip in easy… Hah! Couldn’t believe my damn eyes.”
 
 “Wha…?”
 
@@ -532,6 +532,6 @@ With Heinkel still kneeling in the dirt behind him, he squared off against the c
 
 Then, slamming his fists powerfully together in front of his chest—
 
-“—I’ll lend ya a hand, old man! Like they say, ‘The stones of Quain don’t lift themselves alone’!!”
+“—I’ll lend ya a hand, old man! Like they say, ‘The stones of Quain don’t get lifted alone’!!”
 
 —With a beastly roar, Garfiel Tinsel, vanguard of the Save-the-Vollachian-Empire-from-Destruction Squad, let out a battle cry as he opened battle against the Cloud Dragon.

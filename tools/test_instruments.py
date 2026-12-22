@@ -269,6 +269,17 @@ import(pathToFileURL(process.cwd()+'/gate.mjs').href).then(g=>{
     def test_final_pass_without_changes_needs_no_checker(self):
         _,final=self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
         self.final_review(run,EN,0);self.assertEqual(tr.accept(run,True)['changed_blocks'],0);self.assertTrue(ac.accepted(final,self.root))
+    def test_final_pass_no_checker_accepts_review_and_records_it(self):
+        _,final=self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run'];reviewed=EN.replace('Subaru.','Subaru, then.')
+        self.final_review(run,reviewed)
+        with self.assertRaisesRegex(ValueError,'checker handoff'):tr.accept(run,True)
+        self.assertEqual(tr.accept(run,True,no_checker=True)['changed_blocks'],1)
+        self.assertEqual(final.read_text(),reviewed);self.assertTrue(ac.accepted(final,self.root))
+        r=json.loads(ac.receipt_path(final).read_text())['evidence'];self.assertIsNone(r['checker']);self.assertTrue(r['final_pass']['checker_skipped'])
+    def test_final_pass_no_checker_refuses_existing_checker_output(self):
+        self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
+        self.final_review(run,EN.replace('Subaru.','Subaru, then.'));self.final_check(run,EN.replace('Subaru.','Subaru, then!'),[{'block':1,'decision':'amend'}])
+        with self.assertRaisesRegex(ValueError,'checker output'):tr.accept(run,True,no_checker=True)
     def test_final_pass_checker_must_be_fresh_and_exact(self):
         self.publish();run=self.root/tr.prepare_final(self.raw,'fp')['run']
         self.final_review(run,EN.replace('Subaru.','Subaru, then.'))
