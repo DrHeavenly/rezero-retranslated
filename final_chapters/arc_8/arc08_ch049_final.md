@@ -2,21 +2,21 @@
 
 —Halibel, called the Admirer, who held unchallenged claim to the title of strongest in the Kararagi City-States.
 
-It was said that across all Four Great Nations there was no *shinobi* his equal—a powerhouse whom even Olbart, the strongest shinobi in the Empire, acknowledged with a sour face. Ranked alongside the Sword Saint, the Mad Prince, and the Blue Lightning, he also possessed a record fully worthy of one of each nation’s strongest.
+It was said that across all Four Great Nations there was no *shinobi* his equal—a powerhouse whom even Olbart, the strongest shinobi in the Empire, acknowledged with a sour face. Ranked as an equal alongside the Sword Saint, the Mad Prince, and the Blue Lightning, he also possessed a record fully worthy of a man counted among the strongest of the nations.
 
 If there was just one respect in which Halibel differed from the other three, it was that he belonged to no nation, styling himself a masterless wanderer.
 
-Needless to say, the Sword Saint was bound to the Kingdom by treaty, and the Mad Prince was imprisoned in the northernmost tower as a traitor to his state—and even the Blue Lightning, whose willfulness resounded all the way to foreign lands, held an official standing.
+The Sword Saint, bound to the Kingdom by treaty, and the Mad Prince, imprisoned in the northernmost tower as a traitor to his state, had their positions, of course, but even the Blue Lightning, whose willfulness resounded all the way to foreign lands, had one.
 
 Only Halibel the Admirer stood alone as a free man without a title.
 
-Of course, Halibel himself felt gratitude and a sense of belonging toward his homeland, and whenever serious trouble arose in Kararagi, he did take on requests to investigate or resolve it. Even so, he detested above all else the idea of being owned by anyone, or used as a bargaining chip in deals and negotiations.
+Of course, Halibel himself felt gratitude and a sense of belonging toward his homeland, and when serious trouble arose in Kararagi, he would sometimes take on requests to investigate or resolve it. Even so, he absolutely detested the idea of being owned by anyone, or used as a bargaining chip in deals and negotiations.
 
-—Side with those he wished to side with, and spare not even a glance for anything that failed to interest him.
+—Side with those he wished to side with, and not so much as turn his nose toward anything that failed to interest him.
 
 That was Halibel’s motto as the strongest, and precisely because of that whimsical nature, opinions among those who knew him split cleanly down the middle.
 
-On one side were those he had turned down with a “You folks’ll be fine, fine even without me—good on you.”
+On one side were those he had turned down with a “You folks’ll be fine, just fine, even without me—good on you.”
 
 On the other were those he had accepted with a “Pretty impressive you got someone like me moving—good on you.”
 
@@ -32,7 +32,7 @@ Puffing smoke from the *kiseru* held between his lips, Halibel spoke without a t
 
 His tone dipped slightly, carrying a rough edge; anyone who knew him would surely have been startled by such rare ill humor.
 
-Halibel himself had no favorable impression of zombies as a concept, yet even he had been impressed by the effect and scale of such a formidable art, and by the capability of the enemy caster behind it.
+Halibel himself had no favorable impression of zombies themselves, yet even he had been impressed by the effect and scale of such a formidable art, and by the capability of the enemy caster behind it.
 
 Before the state of the opponent in front of him, however, not a shred of admiration welled up.
 
@@ -40,7 +40,7 @@ Before the state of the opponent in front of him, however, not a shred of admira
 
 Opening his thread-thin eyes a fraction, Halibel fixed his golden gaze on the man in question—Eugard, who had cast off his tattered coat and held an unbelievable masterwork blade lowered in one hand.
 
-The formidable foe who had just been trading blows with Groovy, one of the Nine Divine Generals, had a trouble far beyond mere martial skill coiled around his soul.
+The formidable foe who had just been trading blows with Groovy, one of the Nine Divine Generals, had something coiled around his soul that made him troublesome in more than mere martial skill.
 
 Looking upon that very same thing, Groovy beside him wiped his blood-stained mouth with his hand.
 
@@ -52,7 +52,7 @@ Stroking his goatee with one hand, Halibel recalled the boy who had assigned him
 
 Respected even by Vincent and commanding the immense trust of those around him for his judgment, the boy had earned such expectations that even Anastasia had told Halibel to respect his opinions as much as possible.
 
-By that boy—on the strength of being a powerhouse well versed in curse arts as well—Halibel had been entrusted with handling an opponent said to hold the decisive key to this battle for the imperial capital. Having talked big to Anastasia too, he had come in fired up to display every bit of Kararagi’s strongest might, and yet—
+It was that boy who had entrusted Halibel, as a powerhouse well versed in curse arts as well, with handling an opponent said to be the very one who would decide the fate of this battle for the imperial capital. Having talked big to Anastasia too, he had come in fired up to display every bit of Kararagi’s strongest might, and yet—
 
 “Didn’t see this one coming…”
 
@@ -68,11 +68,11 @@ Yet Halibel rated the other possibility higher than that one.
 
 Namely—
 
-“—Demi-human there, answer my question.”
+“—You there, demi-human, answer my question.”
 
 Having finished testing the feel of his regenerated right hand, Eugard cast those words toward them.
 
-Naturally, the gaze that pierced forward with those words fell on Halibel, the sudden intruder. When Halibel pointed at himself with a “Me?”, Eugard gave a deep nod.
+Naturally, the one his gaze pierced with those words was Halibel, the sudden intruder. When Halibel met the question by pointing at himself with a “Me?”, Eugard gave a deep nod.
 
 “If my eye does not deceive me, are you a wolfman?”
 
@@ -86,11 +86,11 @@ It had been his best extinction joke, yet Eugard merely nodded quietly as if con
 
 “N’t th’ time f’r tha’, damn it! Th’ Emp’ror of Thorns is…!”
 
-“—I bear you personally no grudge.”
+“—I bear no grudge against you personally.”
 
 Before Groovy’s bloodshot voice could finish, that declaration took physical form and was unleashed.
 
-A slash of black light from the casually swung Wicked Sword tore forth, ignoring Groovy’s presence and cleaving straight through Halibel from crotch to crown as if to split him in two.
+A slash of black light from the casually swung Wicked Sword tore forth, ignoring Groovy’s presence and driving straight through Halibel from crotch to crown to split him in two.
 
 In the span of a single blink, there stood a Halibel split vertically down the middle.
 
@@ -146,7 +146,7 @@ Against the Halibels closing in from left and right, each magic sword was poised
 
 “Sorry about this, but I can go up to three.”
 
-With both arms locked and his footing held in place, Eugard took the knife-hand thrusts of the two arriving Halibels straight into his head and torso.
+With both arms locked, Eugard held his footing, and the knife-hands of the two Halibels, arriving a moment later, plunged into his head and torso respectively.
 
 Having mastered the *Flow Method*, Halibel delivered spear-hand thrusts that were masterwork blades keener than any half-baked steel.
 
@@ -156,7 +156,7 @@ Yet—
 
 “Do not attempt to deceive me. From any save my star, it is impudence.”
 
-So saying, his unpierced left eye met Halibel’s gaze, and the next moment the Yang Sword’s radiance surged. In the instant that followed, the crimson glow erupted into fire, engulfing the entire area—Eugard included—in a sudden blaze.
+With those words, his unpierced left eye met Halibel’s gaze, and the next moment the Yang Sword’s radiance surged. In the instant that followed, the crimson glow erupted into fire, engulfing the entire area—Eugard included—in a sudden blaze.
 
 Within that explosive spread of flame, all three Halibels in contact with Eugard were swallowed and burned.
 
@@ -170,7 +170,7 @@ Then he swept his golden eyes around—and took note that Groovy, who ought to h
 
 “—Not a fan of this. Whatever we try to cook up, he sees right through it in a heartbeat.”
 
-Gazing from afar at Eugard, left behind on the distant battlefield, Halibel shook his head in exasperation and sighed at a troublesomeness that went far beyond swordsmanship.
+Gazing from afar at Eugard, left behind on the distant battlefield, Halibel shook his head in exasperation and sighed at a troublesomeness that was not limited to his swordsmanship.
 
 Far from being mastered by those mighty magic swords, Eugard wielded them with consummate skill.
 
@@ -192,15 +192,15 @@ Granted, Halibel could understand a warrior’s distaste for being pulled away f
 
 At Groovy’s slight start of surprise at being called out, Halibel flicked his own nose with a finger.
 
-The true nature of the faint, strange odor mixed into Groovy’s blood was easy enough to guess for a shinobi versed in every kind of poison. As for the way it was being used, even if the thought had crossed Halibel’s mind, he would never have dreamed of trying it himself—it made him shudder just to think about.
+The true nature of the faint, strange odor mixed into Groovy’s blood was easy enough to guess for a shinobi versed in every kind of poison. As for the way it was being used, even if the idea had occurred to Halibel, it was not something he could possibly have tried, so the mere thought of it made him shudder.
 
-“Honestly, you Vollachian folks have terrifying resolve. Olbart-san too—grinning away like nothing after losing his right hand, isn’t that nuts? An old-timer like him, I’m no match.”
+“Honestly, you Vollachian folks have terrifying resolve. Olbart-san too—grinning away like nothing after losing his right hand, isn’t that nuts? He’s an old man, and I’m still no match for him.”
 
 “Whaddabout… you, then…!”
 
 “Hm?”
 
-“Damn well multiplyin’, actin’ all normal—whad’ya do ’bout the curse…!”
+“Damn well multiplyin’, actin’ all normal—what happ’ned to th’ curse…!”
 
 “—Now that’s the problem, isn’t it.”
 
@@ -210,7 +210,7 @@ Withdrawing from the battlefield like this with Groovy in tow was not out of any
 
 Charging in blindly without knowing one’s opponent was a fool’s act. Against most foes, Halibel’s sheer underlying strength let him brute-force a win anyway, but that would not fly against this opponent.
 
-And not simply because his opponent was a top-tier powerhouse.
+And that was not because his opponent was a top-tier powerhouse.
 
 “Well, if we just kept going at it, I’d probably be the stronger one. Thing is, though—”
 
@@ -228,7 +228,7 @@ The greatest problem was that very fact.
 
 Carried by Halibel as he kicked briskly off the ground and ran, Groovy peered at Halibel’s chest. At the loosely overlapped front of his *wasou*, the *Curse of Thorns* that ought to have been there had vanished.
 
-It stood to reason that a curse radiating a nagging, festering ache would be regarded as one of the greatest obstacles to eliminate in the battle against the zombies. Yet Halibel had not taken a single active measure to remove it.
+It stood to reason that a curse radiating a nagging, festering ache would be regarded as one of the greatest obstacles to eliminate in the battle against the zombies. Yet Halibel had still not taken a single active measure to remove it.
 
 The thorns had vanished without him doing a thing. Flip that around, and it meant Halibel was not the one who had made the thorns disappear.
 
@@ -248,7 +248,7 @@ The logical reason the *Curse of Thorns* was coiled around Eugard’s chest was 
 
 “Those thorns aren’t Emperor-san cursing everyone around him…”
 
-“His Excellency Eugard got cursed by some damn bastard, and it’s blown up like hell.”
+“His Excellency Eugard got cursed by some damn bastard, and it’s spread like hell.”
 
 ***
 
@@ -256,7 +256,7 @@ The logical reason the *Curse of Thorns* was coiled around Eugard’s chest was 
 
 By now, it was no longer certain which of his rival imperial siblings had ordered it, nor how renowned a curse-user had been involved.
 
-All that remained clear was that a cruel plot meant to thin the field of rivals ahead of the coming Rite of Imperial Selection had drastically twisted the fate of the young imperial child who would later become Eugard Vollachia.
+Still, a cruel plot meant to thin the field of rivals ahead of the coming Rite of Imperial Selection had drastically twisted the fate of the young imperial child who would later become Eugard Vollachia.
 
 —The *Curse of Thorns* cast upon Eugard was terribly cruel, and terribly simple.
 
@@ -268,15 +268,15 @@ Whenever the young Eugard wept and screamed from the agony of the curse, his hou
 
 A curse designed to leave Eugard to die in solitude and agony—that was the true nature of the *Curse of Thorns* laid upon him.
 
-By that horrifying, pitiless *Curse of Thorns*, Eugard was supposed to have become a tragic imperial scion whose brief life ended before he ever reached the Rite of Imperial Selection.
+By that pitiless *Curse of Thorns*, horrifying even to hear of, Eugard was supposed to have become a tragic imperial scion whose brief life ended before he ever reached the Rite of Imperial Selection.
 
-Such should have been the script written by whoever had ordered the curse placed on Eugard—yet here intervened a vast, vast coincidence, one great enough to alter the fate of the Empire.
+Such should have been the script written by whoever had ordered the curse placed on Eugard—yet here intervened a vast, vast coincidence, one vast enough to alter the fate of the Empire.
 
 From birth, Eugard had *analgesia*—he could feel no pain.
 
-Because of that, the ceaselessly active *Curse of Thorns* inflicted no agony upon Eugard himself, and instead kept inflicting the pain of thorns on the people around him—leaving him alone.
+Because of that, the ceaselessly active *Curse of Thorns* inflicted no agony upon Eugard himself, and instead kept inflicting the pain of thorns on the people around him, and as a result, he ended up all alone.
 
-Unable to be approached even by family or servants, spending his days alone in the estate allotted to him without ever having the chance to interact with others, Eugard believed that childhood was the reason his expression had hardened—though whether it owed more to his innate temperament was fifty-fifty.
+Unable to be approached even by family or servants, spending his days alone in the estate allotted to him without ever having the chance to interact with others, Eugard believed that such a childhood was the reason his expression had hardened—though whether it owed more to his innate temperament was fifty-fifty.
 
 In any event, Eugard and the *Curse of Thorns* continued their miraculous coexistence.
 
@@ -284,7 +284,7 @@ He kept contact with others to a bare minimum, yet occasions still arose when co
 
 In truth, Eugard himself did not know whether the *Curse of Thorns* had been cast upon him by someone else, or whether he was triggering it himself for some reason.
 
-What was more, the curse-user who might have held that answer never appeared in Eugard’s life again, and the identity of whoever had given the order remained unknown.
+What was more, the curse-user who presumably held that answer never appeared in Eugard’s life again, and the identity of whoever had given the order remained unknown.
 
 Thus, the King of Thorns went on walking for a long, long time, never knowing the true nature of the thorns that dogged his every step.
 
@@ -308,7 +308,7 @@ The thorns had left Eugard in solitude; even if not in its intended form, the ai
 
 “To attempt to deceive an Emperor is impudence. However, I commend you for admitting your fault at once, and I shall overlook the lie you just told.”
 
-Meeting Halibel head-on as he literally swept back in, Eugard drew his chin back magnanimously.
+Meeting Halibel head-on as he literally swept back in, Eugard dipped his chin magnanimously.
 
 Showing no displeasure toward Halibel for leaving the battlefield once and returning, Eugard spoke with a grounded poise that carried all the gravitas of an Emperor.
 
@@ -338,7 +338,7 @@ Hearing Eugard’s answer—one likely a stranger to lies or pretense—Halibel 
 
 The *Curse of Thorns* was not there. On him—a wolfman whom Eugard ought to loathe and abhor—the curse was not activating. —That rubbed Halibel’s feelings the wrong way all the more.
 
-“If that kid read all the way ahead to me feeling like this when he sent me here… Ana-bou, you’d better watch yourself.”
+“If that kid sent me here having read far enough ahead to know I’d end up feeling like this, Ana-bou, you’d better watch yourself.”
 
 Picturing behind his closed eyelids the girl he had known since she was small, who had never grown very tall, Halibel murmured that and placed his kiseru between his lips.
 
@@ -362,4 +362,4 @@ Merely defeating him would fulfill neither the role entrusted to him nor his own
 
 Therefore—
 
-“I’ll free you from that lousy curse and turn you into just an ordinary king, King of Thorns.”
+“I’ll free you from that sickening curse and turn you into just an ordinary king, King of Thorns.”

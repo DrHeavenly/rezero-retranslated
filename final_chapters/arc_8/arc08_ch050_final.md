@@ -18,11 +18,11 @@ Until that age came, Eugard absorbed all the knowledge he could and devoted hims
 
 Eugard, corroded by the Curse of Thorns and forced into solitude.
 
-Yet even placed in such circumstances, Eugard did not consider himself unfortunate. As for his being cursed, so long as there was a rational answer to the *why*, he bore no resentment toward the person who had carried it out.
+Yet even placed in such circumstances, Eugard did not consider himself unfortunate. As for his being cursed, since there was a rational answer to the *why*, he bore no resentment toward the person who had carried it out.
 
 Some were born blind; others were born without the full use of their limbs. That he could not stand beside other people was, he thought, merely another affliction of the same sort.
 
-And in a world where there was no end to those who lost their lives because they were blind or crippled, he thought himself fortunate to have survived thanks to his station as royalty.
+And in a world where there was no end to those who lost their lives because they could not see, or lacked the full use of their limbs, he thought himself fortunate to have survived thanks to his station as royalty.
 
 Thanks to his imperial birth, even without family or anyone close at his side, Eugard had been able to go on living without ever knowing hunger. That being so, he would fulfill his duty as a member of the imperial family.
 
@@ -54,11 +54,11 @@ The Curse of Thorns would not activate on anything he did not love.
 
 “Having a heart that big—wonder who that turned out worst for, huh.”
 
-Mixing a helpless sigh into the purple smoke, Halibel drew in the smoke from the kiseru between his lips all in one breath.
+Mixing his helpless frustration into the purple smoke, Halibel drew in the smoke from the kiseru between his lips all in one breath.
 
 The special tobacco dropped into the bowl burned to ash in a single draw, smoke filling Halibel’s extraordinarily large lungs to the brim. The next instant, he clenched his teeth and flipped the kiseru high overhead; clad in his black kimono, he leaned his upper body back, and the Wicked Sword flashed diagonally across, shearing off the dark hair at the back of his head.
 
-Behind him, as the buildings of the Imperial Capital tilted at a slant under the slash’s shockwave, three more tall figures stepped up simultaneously alongside Halibel’s own tall frame as he surged forward.
+Behind him, as the buildings of the imperial capital tilted at a slant under the slash’s shockwave, three more tall figures stepped up simultaneously alongside Halibel’s own tall frame as he surged forward.
 
 Every one of those tall figures was Halibel—clones identical to him in form and feature.
 
@@ -70,7 +70,7 @@ The Yang Sword raised in his right hand came sweeping down, blanketing the path 
 
 A curtain of fire so intensely incandescent it looked white was drawn across the street, forcing a choice upon the Halibels. Two options: leap over the flames, or go around them—yet Halibel chose neither of those two, taking a third option instead.
 
-“Little different from the trick earlier.”
+“This one’s a little different from the trick earlier.”
 
 Two of the four Halibels took the lead, thrusting their palms straight at the rising curtain of fire.
 
@@ -84,7 +84,7 @@ Because the trailing pair overtook the front two and slammed matching battering-
 
 Stifling a groan in the back of his throat, Eugard took the impact and went flying straight backward. Yet the blow was shallow. In a split second, he had caught Halibel’s palms against the flat of the Yang Sword and leaped backward of his own accord.
 
-Even so, he could not completely kill the force of Halibel’s attack—yet for someone who held the station of Emperor, what extraordinary prowess as a martial artist.
+Even so, he could not completely kill the force of Halibel’s attack—yet for someone who held the station of Emperor, what extraordinary prowess he had as a martial artist.
 
 It made a mockery of Halibel’s own position, doing nothing but being a *shinobi* without ever playing Emperor.
 
@@ -110,7 +110,7 @@ Spinning from the blast set off by the crimson-heated Yang Sword, Eugard’s sla
 
 The four Halibels erupted into flame at once—and every last one of them turned into fur.
 
-In their place, from directly overhead, an elbow drop as ferocious as a battle-axe slammed straight into Eugard’s skull; tumbling end over end, the Emperor plummeted into the capital street, carving out a circular crater with a thunderous boom.
+In their place, from directly overhead, an elbow drop as ferocious as a battle-axe slammed straight into Eugard’s skull; tumbling end over end, the Emperor plummeted into a street of the imperial capital, carving out a circular crater with a thunderous boom.
 
 Landing beside the crater, Halibel smoothly held out a hand, catching the kiseru he had tossed from his mouth a split second before the clash just as it fell back down.
 
@@ -162,7 +162,7 @@ In a flash, Eugard had vaulted out of the crater and was raising the Yang Sword 
 
 As the Yang Sword came down, Halibel instantly stepped inside its arc, blocking the attack by catching not the blade, but the right arm gripping it.
 
-A moment later, the shockwave tore past Halibel’s back, shredding and incinerating the buildings of the Imperial Capital into scattered ash and cinder.
+A moment later, the shockwave tore past Halibel’s back, shredding and incinerating the buildings of the imperial capital into scattered ash and cinder.
 
 At that moment, all Eugard held was a single blade—the Yang Sword. The Wicked Sword he had been wielding in his left hand until now had been driven upright into the crater and left behind.
 
@@ -170,7 +170,7 @@ That was not a decision to give up a powerful weapon.
 
 “Rather than two blades I am unaccustomed to, I shall face you with the single blade I know well.”
 
-“You really are a nasty piece of work, Your Imperial Majesty.”
+“You really are a nasty piece of work, Your Excellency the Emperor.”
 
 Always picking the single optimal move an opponent hated most—that was supposed to be a shinobi’s trick.
 
@@ -182,7 +182,7 @@ In the blink of an eye, he dismissed the Yang Sword from his pinned right hand, 
 
 Two of them were decoys made of fur, but the one throwing stones had been real.
 
-Catching the singed stench of his own fur scorched rough and short, Halibel whipped out a knife-hand that grazed and gouged Eugard’s cheek—and thus began several seconds at the very pinnacle of combat.
+Catching the singed stench of a great swath of his own fur burned away, Halibel whipped out a knife-hand that grazed and gouged Eugard’s cheek—and thus began several seconds at the very pinnacle of combat.
 
 ***
 
@@ -222,7 +222,7 @@ Yet this encounter held one more irony that could only be called a prank of fate
 
 As already stated, to Eugard, battle had always been one-sided.
 
-The Curse of Thorns ate away at his targets, leaving Eugard to face enemies nowhere near whole or in their true form, winning only by taking their heads.
+The Curse of Thorns ate away at his targets, leaving Eugard to face enemies who could be called neither fully fit nor in their usual form, winning only by taking their heads.
 
 Now, Eugard Vollachia’s very concept of *battle* was changing.
 
@@ -242,11 +242,11 @@ Unfeigned praise—approval that the choice was the right one—filled Eugard’
 
 For all the unhealthy pallor of its skin, this revived body was in fine condition; Eugard even felt the illusion that he could keep moving without limit.
 
-In reality, of course, that was not the case. This body did not surpass the strength it had possessed in life, nor should he demand recklessness beyond the mending of damaged flesh.
+In reality, of course, that was not the case. This body did not surpass the strength it had possessed in life, nor should he demand of it anything more outrageous than the mending of damaged flesh.
 
 Even in a zombie’s body, one still felt pain.
 
-For that very reason, Eugard stood alone as the guardian of this place. Even if others were zombies, entering the curse’s range would leave them tormented by its bindings.
+For that very reason, Eugard stood alone as the guardian of this place. Anyone else, even a zombie, would be tormented by its bindings upon entering the curse’s range.
 
 Even if they were zombies, Eugard had no intention of needlessly tormenting his own citizens.
 
@@ -256,9 +256,9 @@ And above all—
 
 Battle—yes, this was battle.
 
-Matching techniques against Halibel, reshaping the face of the Imperial Capital as they fought, Eugard poured every ounce of strength into the arm holding the Yang Sword and lost himself in this tryst with a foe he could not put down.
+Matching techniques against Halibel, reshaping the face of the imperial capital as they fought, Eugard poured every ounce of strength into the arm holding the Yang Sword and lost himself in this tryst with a foe he could not put down.
 
-Feeling exhilaration at swinging his sword against another—since his birth, and since his death, this was the first time for either.
+To feel exhilaration at swinging his sword against another—whether counted from his birth or from his death, this was the first time.
 
 The first time Eugard had ever killed a person was when an assassin broke into the estate where he lived apart from his family, collapsed in the garden clutching his chest in agony, and begged to be killed.
 
@@ -292,13 +292,13 @@ Now, that very swordsmanship was being honed at breakneck speed, absorbing an im
 
 Eugard did not know that the being facing him was the strongest in the Kararagi City-States—that is, one of the five mightiest warriors in the world today.
 
-Yet the vast combat experience he drank in from that unwitting clash was driving Eugard, zombie though he was, to grow more voraciously formidable than he had ever been in life.
+Yet the vast combat experience he drank in from that unwitting clash was driving Eugard, zombie though he was, to grow into something mightier, more ravenously than he ever had in life.
 
 “I commend… No, I thank you.”
 
 Thus, what spilled from Eugard’s lips was not praise, but gratitude.
 
-This detested descendant of the wolfmen facing him had brought him an emotion he had never known in life. So long as it was not unpleasant, what had been offered deserved its due recognition.
+This detested descendant of the wolfmen facing him had brought him an emotion he had never known in life. Since it was not unpleasant, what had been offered deserved its due recognition.
 
 To Eugard, those words came from the heart.
 
@@ -334,13 +334,13 @@ It had taken everything he had. A tremendous blow—the most refined strike he h
 
 That sensation kept surpassing itself one moment after another in this battle against Halibel. He had stepped half a pace deeper. Next time, he might step half a pace deeper still.
 
-Perhaps even further beyond that lay a vista Eugard had never seen.
+Or perhaps further, still further beyond that, lay a vista Eugard had never seen.
 
 With Halibel rising to his feet again, he might be able to seize it. So get up, get up, get back up—recognizing that part of himself wishing so from the depths of his heart, Eugard—
 
 “—I must go to my star’s side. This is as far as I go with you.”
 
-Crushed that warrior’s emotion, that exhilaration of reaching greater heights, beneath his love for Iris.
+He crushed that warrior’s emotion, that exhilaration of reaching greater heights, beneath his love for Iris.
 
 “————”
 
@@ -352,17 +352,17 @@ He did not know whether he would ever have an experience this worthwhile again.
 
 Yet even so—no matter what happened.
 
-“Not a single moment of it compares to holding my star in these eyes for even the span of a blink.”
+“It cannot equal holding my star in these eyes, even for a single blink.”
 
 That was Eugard’s scale of values, unchanging in life and unchanging in death.
 
 No unknown thrill, no exhilaration could ever reach Eugard, who knew Iris.
 
-The reason he had coveted the throne even while knowing he ought to relinquish it, ought to give it up, was because he knew that otherwise he could not keep even a single extra second with Iris.
+The reason he had coveted the throne even while knowing he ought to relinquish it, ought to give it up, was that he knew he could not otherwise keep even a single extra second with Iris.
 
 Because he had claimed the throne in exchange for that selfishness, even though the time after losing Iris was far longer than the time he had spent with her, he had continued to fulfill his duty as Emperor.
 
-Of all who had worn the crown, Eugard Vollachia was the Emperor who spent the least time in the Crystal Palace of the Imperial Capital.
+Of all who had worn the crown, Eugard Vollachia was the Emperor who, during his reign, spent the least time in the Crystal Palace of the imperial capital.
 
 Having lost Iris, Eugard spent nearly the entirety of his life as Emperor alone. Even the task of producing an heir he accomplished with the barest minimum of contact, devoting his life to the Empire.
 
@@ -394,17 +394,17 @@ The arm was gone from the right shoulder down, without even a hint of regenerati
 
 He could tell with absolute clarity: ahead of the rest of his revived body, Eugard’s right arm had died a second time.
 
-What had accomplished it was Halibel before him—and what he had called a *death point*.
+What had accomplished it, it seemed, was Halibel before him—and what he had called a *death point*.
 
 “The world still overflows with things I do not know.”
 
-“Yeah, well. Glad I could teach you something. Almost had the wolfmen wiped out before I got the chance.”
+“Yeah, well. Glad I could teach you something. The wolfmen nearly died out before I got the chance.”
 
 Chuckling low in his throat, Halibel nodded as smoke drifted from his nose.
 
 Time and again this wolfman’s versatility had impressed him, yet this was of the highest order. That he even possessed a way to kill a zombie—the mastery of craft was a fearsome thing.
 
-“And with that, just as you did my arm, can you kill even my life?”
+“And with that, can you put even my life to death, just as you did my arm?”
 
 “That’s what all the watching was for. Looks a bit tricky, though… well, I’d say I can pull it off, don’t you think?”
 
@@ -430,15 +430,15 @@ They named themselves in unison; the next instant, both Eugard and Halibel vanis
 
 Behind the two as they launched forward, the kicked earth exploded, gushing up in a sudden plume of dust. Driven by that blast, the dozens of meters separating Eugard and Halibel ceased to exist.
 
-At a speed so blistering it felt as though the world had shrunk, Eugard’s blade cleaved the air first. The diagonal crimson slash painted its path deep red, and a split second later, blistering heat erupted, fierce enough to melt even stone into liquid.
+At a speed so extreme it felt as though the world had shrunk, Eugard’s blade cleaved the air first. The diagonal crimson slash painted its path deep red, and a split second later, blistering heat erupted, fierce enough to melt even stone into liquid.
 
 Yet Halibel evaded the slash with a slight tilt of his body, limiting the damage to a red sear across the flesh of his right shoulder and back, and pressed further forward.
 
-Just like that, Halibel’s snapping front kick crashed into the one-armed Eugard; catching it on a raised knee, Eugard triggered a shockwave that detonated between them.
+Just like that, Halibel’s snapping front kick crashed into the one-armed Eugard; he caught it on a raised knee, and a shockwave detonated between them.
 
 The swelling shockwave blew flames and rubble aside as blows were traded furiously at a range close enough to feel each other’s breath. Knife-hand and crimson treasured sword, kicks and elbows, shoulder checks and grapples clashed in a blur, and in the blink of an eye, pieces of Eugard’s body were torn away one after another.
 
-Yet his opponent bore wounds no less severe.
+Yet his opponent had been wounded just the same.
 
 Strangely enough, even setting aside the missing arm, the toll on both sides was nearly even.
 
@@ -466,9 +466,9 @@ Ahead of the back-flipping Halibel lay the crater in the earth where Eugard had 
 
 And diving into that crater from outside the battlefield was a small shadow—Groovy. Groovy Gamlet, who should have been knocked out of the fight, came throwing himself in while coughing up blood.
 
-Reaching out toward where he was headed—toward the Wicked Sword planted in the crater—
+Reaching out for what lay where he was headed, the Wicked Sword planted in the crater—
 
-“Splendid coordination. —However,”
+“Splendid coordination. —However.”
 
 A sudden intruder—he would not call it cowardly.
 
@@ -484,13 +484,13 @@ In an instant, the flame-spouting treasured sword accelerated another notch, sho
 
 Even if he let it go, being able to summon it straight back to his hand was the Yang Sword’s strength.
 
-Once Groovy was skewered by the treasured sword, he would call the Yang Sword back and press Halibel. If anything, at this exact moment, his body felt lighter chasing Halibel without the Yang Sword in hand—a welcome bonus.
+Once Groovy was skewered by the treasured sword, he would call the Yang Sword back and press Halibel. If anything, at this exact moment, his body felt lighter chasing Halibel without the Yang Sword in hand—a pleasant miscalculation.
 
 Of course, accounting as well for the chance that Halibel would counterattack into that opening, he braced himself, and then—
 
 “——!”
 
-Flying true, the hurled Yang Sword skewered Groovy’s stunted frame.
+Flying true, the hurled Yang Sword skewered Groovy’s diminutive frame.
 
 Even as Groovy twisted his body, the crimson treasured sword still ran through his right side. Deeply impaled on the blade, eyes bulging from the shock, Groovy spilled clots of blood and let out a scream—
 
@@ -506,13 +506,13 @@ The Wicked Sword, still one step out of Groovy’s reach, leaped up as though fl
 
 A logic beyond comprehension—yet magic swords and treasured swords always came with such uncanny quirks.
 
-Thus flicked free from the crater, the spinning Wicked Sword was caught in a hand covered in black fur, its eerie gleaming blade flickering.
+Thus flicked free from the crater, the spinning Wicked Sword was caught in a hand covered in black fur, its eerily gleaming blade flickering.
 
 —Halibel took the Wicked Sword in hand and settled into a stance before Eugard.
 
 “————”
 
-In a split second of battle, Eugard instantly recalled the Yang Sword, and blood gushed from Groovy’s torso where the treasured sword vanished from it.
+In a split second of battle, Eugard instantly recalled the Yang Sword, and blood gushed from Groovy’s abdomen as the treasured sword was drawn from it.
 
 Still, Eugard reclaimed his weapon and raised it high against Halibel, who now bore the Wicked Sword.
 
