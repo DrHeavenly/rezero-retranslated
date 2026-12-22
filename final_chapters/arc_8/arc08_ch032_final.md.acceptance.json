@@ -3,22 +3,22 @@
   "kind": "production",
   "policy": "compact-source-review-v1",
   "revoked": false,
-  "accepted_utc": "2026-11-16T00:35:49.984483+00:00",
+  "accepted_utc": "2026-12-22T22:41:59.416999+00:00",
   "source_path": "raws_jp/arc_8/arc08_ch032_jp.md",
   "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
   "final_path": "final_chapters/arc_8/arc08_ch032_final.md",
-  "output_sha256": "6ff8b3097f26bf961b449d89a45effc6f77ed1b6766e56e685e71b8ee1284d05",
-  "reference_sha256": "d10b95d5872110ea5f285c39d783183ac649498ab789b70f3fc4b9df9e9caeaf",
+  "output_sha256": "a5e3d1a0bf5ff988476fb2c380e3660ea729c7dca21026186ce9dd30085e5d1d",
+  "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
   "profile_sha256": {
-    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
-    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
     "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
   },
   "evidence": {
-    "run": "translations/work/arc08-ch032-chat-20261114",
+    "run": "translations/work/F-arc08_ch032",
     "review_scope": "complete-source-review",
     "checks": "passed",
-    "check_record_sha256": "ccb0b84b71ba08da0f90abad4d17cb434fd56cbfe0efe9cfd9e5cd5f1468d97d",
+    "check_record_sha256": "fd07c07119e943d4e6808eb49fe00a86884957052b42c2a37fa7942c1847f2c8",
     "writer": {
       "role": "writer",
       "agent": "gemini-chat-arc08-ch032-writer-20261114",
@@ -33,16 +33,45 @@
     },
     "reviewer": {
       "role": "reviewer",
-      "agent": "gemini-chat-arc08-ch032-reviewer-20261114",
-      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
-      "effort": "high (app selector)",
-      "scope": "complete-source-review",
-      "completed_utc": "2026-11-16T00:35:49.941110+00:00",
+      "agent": "claude-task-a30d7493",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:41:27.637777+00:00",
       "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
-      "reference_sha256": "d10b95d5872110ea5f285c39d783183ac649498ab789b70f3fc4b9df9e9caeaf",
-      "output_sha256": "6ff8b3097f26bf961b449d89a45effc6f77ed1b6766e56e685e71b8ee1284d05",
+      "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
+      "draft_sha256": "6ff8b3097f26bf961b449d89a45effc6f77ed1b6766e56e685e71b8ee1284d05",
       "unresolved_material_issues": 0,
-      "draft_sha256": "fdc1c9b335182d431b639a7238457a805ae4a8e013643f14c8d539f935170b8c"
+      "scope": "complete-final-pass-review",
+      "output_sha256": "dd0278c7f30b77a47fcd060e432dd2c714910df1dfca763b2bc7da64e9463658",
+      "report_sha256": "35eb7b5e2035111a085426b8bc7c26ca730c6903431d2b37e48d9e4bbe0635ec",
+      "changes_reported": 27,
+      "unresolved_listed": 0
+    },
+    "checker": {
+      "role": "checker",
+      "agent": "claude-task-ee58fe20",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-22T22:41:59.278489+00:00",
+      "source_sha256": "edbef4d547db7106b8a278cb24fd2dc78f8f44ce243ec9321a0ca4b6a68f3cc2",
+      "reference_sha256": "4b08e23a01230cf2b290dfaa7fc7155ecca666c7edbdff89d0b58f8936c2fac7",
+      "draft_sha256": "6ff8b3097f26bf961b449d89a45effc6f77ed1b6766e56e685e71b8ee1284d05",
+      "unresolved_material_issues": 0,
+      "scope": "complete-changed-block-check",
+      "reviewed_sha256": "dd0278c7f30b77a47fcd060e432dd2c714910df1dfca763b2bc7da64e9463658",
+      "output_sha256": "a5e3d1a0bf5ff988476fb2c380e3660ea729c7dca21026186ce9dd30085e5d1d",
+      "report_sha256": "6891947cf1afae71c76fd250892d32a855da2e8f4659dda4c262489898695a36",
+      "changed_blocks": 26,
+      "decisions": {
+        "keep": 25,
+        "amend": 1,
+        "revert": 0
+      }
+    },
+    "final_pass": {
+      "seed_final_sha256": "6ff8b3097f26bf961b449d89a45effc6f77ed1b6766e56e685e71b8ee1284d05",
+      "prior_receipt_sha256": "7deeb497ab0e0c392141b7b3af14cf9c93174b121aee9e7b389fc017c761858d",
+      "prior_run": "translations/work/arc08-ch032-chat-20261114"
     }
   }
 }

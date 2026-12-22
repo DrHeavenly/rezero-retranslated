@@ -32,7 +32,7 @@ At Halibel’s remark, however, Anastasia frowned in displeasure at being poked 
 
 “What’s that supposed to mean? Put it like that and you make me sound like a cold-hearted employer, don’t you? I’ve already said I’ll pay you fairly for the work you put in, haven’t I?”
 
-“See, just like that. Trying to settle every last thing with coin-counting—you’ve grown up into a real uncharming kid… Maybe Ricardo’s hands-off parenting made you a little too shrewd?”
+“See, just like that. Trying to settle every last thing with coin-counting—you’ve gone and turned into a kid with no charm at all… Maybe Ricardo’s hands-off parenting made you a little too shrewd?”
 
 “Haaaliiibeeel.”
 
@@ -42,9 +42,9 @@ Their back-and-forth in the Kararagi dialect came to a close with Anastasia’s 
 
 Even accounting for how long they had known each other, the easy familiarity between them brought to mind an uncle and his young niece. Despite her petite frame and baby face, Anastasia’s personality was the polar opposite of childish, making it rare for anyone to get that impression of her.
 
-Leaving Subaru’s impression aside, Halibel—having conceded defeat to Anastasia—didn’t let the conversation end there. “Thing is, though,” he went on.
+Leaving Subaru’s impression aside, Halibel—having conceded defeat to Anastasia—didn’t let the conversation end there. “Thing is,” he went on.
 
-“Found out once I tangled with it, though—the zombies in Vollachia work a little differently from the zombies in Kararagi. Honestly, they’re probably a terrible matchup for me.”
+“Found out once I tangled with one—the zombies in Vollachia work a little differently from the zombies in Kararagi. They’re probably a really terrible matchup for me.”
 
 “Zombies in Vollachia are different from zombies in Kararagi? What’s that supposed to mean? Don’t tell me there’s a whole separate zombie outbreak happening right now for a different reason?”
 
@@ -114,11 +114,11 @@ Every eye turned toward Subaru as he nominated himself, creating a brief blank p
 
 Seizing that pause, Subaru launched into his explanation for why he had to be on the team.
 
-“First off, you all saw that Spica’s Authority is a hard counter to zombies—it nullifies their revival. Only problem is, right now she needs me along as her guardian to use it. If even Halibel-san says dealing with the enemy’s resurrection is rough, Spica is an absolute must for clearing this.”
+“First off, you should all get by now that Spica’s Authority is a hard counter to zombies—it can nullify their revival. Only problem is, right now she needs me along as her guardian to use it. If even Halibel-san says dealing with the enemy’s resurrection is rough, Spica is an absolute must for clearing this.”
 
 Spica had played a vital role in defeating the formidable foe who attacked the linked dragon carriages, “Poison Princess” Lamia Godwin.
 
-If she mastered the Authority of Gluttony, she could cut off the endlessly reviving corpse soldiers’ escape through death. When it came to bringing down Sphinx, there was no card more effective than Spica.
+If she mastered the Authority of Gluttony, she could cut off the endlessly reviving corpse soldiers’ *escape through death*. When it came to bringing down Sphinx, there was no card more effective than Spica.
 
 “Neither Spica nor I can be replaced on this job. …Which naturally means I’m gonna need Beako to come to the imperial capital with me, too.”
 
@@ -136,7 +136,7 @@ With Spica’s arms wrapped around her waist and her own hands steadying the gir
 
 “Well, I’m taking Spica somewhere dangerous all over again, and if that makes you hate me, Rem, my heart’s gonna snap right in half…”
 
-“—It is not as though you cannot simply have Emilia-san comfort you instead, is it?”
+“—Well, you could simply go and have Emilia-san comfort you, could you not?”
 
 “Huh?”
 
@@ -148,7 +148,7 @@ While Subaru struggled to digest what she meant by that, Ram—standing right be
 
 “Don’t jump straight to something that gruesome, Nee-sama!”
 
-“I am joking. Even if we tore him limb from limb now, he would only come back to life, would he not? A corpse, and multiplying Barusus on top of it… A nightmare. Revolting.”
+“I am joking. Even if we tore him limb from limb now, he would only come back to life, would he not? A Barusu who is not only a corpse but multiplies… A nightmare. Revolting.”
 
 “Don’t kill me off in your head, multiply me, and then get grossed out about it!”
 
@@ -182,7 +182,7 @@ Her lovely violet-blue eyes shining with determination, she nodded at Rem.
 
 “I reaaally understand how worried you are about her, and about Subaru and the others going with her. So I’ll protect them so they’ll be all right no matter what happens!”
 
-“Emilia-san…”
+“Emilia… san…”
 
 “Leave it to me. I know I might not look it, but I’m reaaally strong.”
 
@@ -206,7 +206,7 @@ In fact, this time around, Otto was the one talking sense, not Emilia.
 
 “Be reasonable—this is an operation to charge straight into the single most dangerous place in the entire Empire! I cannot possibly send Emilia-sama off into somewhere like that with a smile and a wave!”
 
-“Still, Otto-bro, if we’re talkin’ dangerous places, it’s a little late for that the second we set foot in Vollachia, ain’t it?”
+“Still, Otto-nii, if we’re talkin’ dangerous places, it’s a little late for that the second we set foot in Vollachia, ain’t it?”
 
 “That’s hard to argue with, yet there are still degrees of danger to consider. Just as Natsuki-san said, the imperial capital is the enemy’s main stronghold—its headquarters. There’s no chance it’s defended on the same level as some strategically worthless village. The imperial capital is without a doubt the deadliest zone of all.”
 
@@ -220,7 +220,7 @@ Riding that momentum, Otto turned his gaze straight toward Subaru and Beatrice.
 
 “Look at Mr. Honesty over here. Still, like I’ve said a million times…”
 
-“I know that. Whether it started in the Kingdom or the Empire, where it happens isn’t the issue. As long as there’s a chance the ‘Witch’ has her sights set on Lugunica, I’m in agreement on that point. Even I would far rather see the Empire reduced to a wasteland than have her show up in my homeland.”
+“I know that. Kingdom or Empire, where it happened isn’t the issue—that’s your point, isn’t it? As long as there’s a chance the ‘Witch’ has her sights set on Lugunica, I’m in agreement on that point. Even I would far rather see the Empire reduced to a wasteland than have her show up in my homeland.”
 
 “You’ve really stopped even trying to hide your blatant ‘us first’ bias, haven’t you?”
 
@@ -236,7 +236,7 @@ To that end—
 
 Volunteering for the strike team partly meant accompanying Spica as her guardian so she could bring her Authority’s full power to bear.
 
-His overriding goal, however, was the imperial capital—certain to become the fiercest battleground in the Empire—where he meant to overturn someone’s inescapable death waiting ahead and repaint fate with his own two hands.
+His overriding goal, however, was the imperial capital—likely to become the fiercest battleground in the Empire—where he meant to overturn someone’s inescapable death waiting ahead and repaint fate with his own two hands.
 
 On the Gladiator Island, Subaru had pushed himself to absurd extremes to win every last gladiator over to his side.
 
@@ -256,7 +256,7 @@ With the distinctive pattern gleaming in her blue eyes, Beatrice held Otto’s g
 
 With one hand gripping Subaru’s, Beatrice thrust out her other, free hand.
 
-Looking at that small, rounded child’s hand, an image flashed through Subaru’s mind matching the sealing she had just mentioned—the fate of Roy Alphard, Sin Archbishop of Gluttony, whom they had captured at the Pleiades Watchtower.
+As he looked at that hand, with the roundness peculiar to a little girl’s, an image flashed through Subaru’s mind that recalled the “sealing” Beatrice had just mentioned—the fate of Roy Alphard, Sin Archbishop of Gluttony, whom they had captured at the Pleiades Watchtower.
 
 Encased from head to toe like hardened wax by Yin magic, Roy was bound in a state where not only his body, but even his thoughts were sealed away.
 
@@ -278,7 +278,7 @@ And so, letting out a deeply reluctant sigh, she said,
 
 “Just like Rem-san, I’m not in any position to tag along either. …At least Beatrice-chan is going with you to keep an eye on things—that’s a relief.”
 
-Knowing that he himself was the source of this all-too-understanding girl’s worry made Subaru’s chest ache. Honored by Petra’s trust, Beatrice nodded as though accepting the charge.
+Knowing that he himself was the source of this all-too-understanding girl’s worry made Subaru’s chest ache. Given Petra’s trust, Beatrice nodded as though accepting the charge.
 
 “Betty understands how Petra feels quite well, I suppose. So long as Betty is here, she will not let Subaru come to harm, you know.”
 
@@ -322,11 +322,11 @@ At Roswaal’s shrug, Otto prompted him to continue with tightly controlled voic
 
 Both Subaru and Emilia—the beneficiary of his backing—held their breath, waiting to hear Roswaal’s reasoning. Under the stares of everyone around him, Roswaal closed his eyes save for his yellow one.
 
-“It is hardly a complicated matter. Within our alliance with the Empire, Emilia-sama’s strength is one of the strongest assets we can bring to the table. Had Anastasia-sama declared she was going, everyone ought to stop her—yet Emilia-sama is not the saaaame. Everyone already acknowledged as much when Emilia-sama fought in the great battle before the zombies ever appeared.”
+“It is hardly a complicated matter. Within our alliance with the Empire, Emilia-sama’s strength is one of the strongest assets we can bring to the table. Were Anastasia-sama to declare she was going, everyone ought to stop her—yet Emilia-sama is not the saaaame. Everyone already acknowledged as much when Emilia-sama fought in the great battle before the zombies ever appeared.”
 
 “Yes, exactly! Look, even back then I clashed with Madelline and Mezoreia, and I made it back A-okay!”
 
-“The circumstances are entirely different. What’s called for here is a surprise strike by a small, elite unit—I hardly think Emilia-sama’s broad… bold fighting style is suited to that.”
+“The circumstances are entirely different. What’s called for here is a surprise strike by a small, elite unit—I hardly think Emilia-sama’s blunt… bold fighting style is suited to that.”
 
 “That can be more than compensated for. Moreover, with Emilia-sama present, even if the operation should fail, we can build a recovery plan directly into our strategy. Could she not freeze roughly half the capital solid?”
 
@@ -350,7 +350,7 @@ Namely—
 
 Subaru bit his lip at the purely malicious smirk on Roswaal’s face.
 
-That razor-thin phrasing was unmistakably a jab at the Authority only Roswaal knew about—Return by Death.
+That phrasing, skirting the very edge of what could be said, was unmistakably a jab at Subaru’s Authority, which only Roswaal knew about—Return by Death.
 
 While Roswaal didn’t know that the trigger for Subaru’s time-rewinding power was death itself, he knew Subaru possessed such a trump card.
 
@@ -358,7 +358,7 @@ And he was certain Subaru wouldn’t hesitate to play it for Emilia’s sake.
 
 Roswaal’s calculation was dead on.
 
-Subaru would use Return by Death no matter who got hurt, yet if Emilia came along, his desperation and resolve would meet—or surpass—everything Roswaal was banking on.
+Subaru would use Return by Death no matter what happened to anyone else, yet if Emilia came along, his desperation and resolve would meet—or surpass—everything Roswaal was banking on.
 
 Still, Roswaal was about the only person who could be swayed by that logic.
 
@@ -372,11 +372,11 @@ However—
 
 “Of course, I am well aware that Emilia-sama is far stronger than Otto-sama or myself, yet even so, to put her precious person at risk…”
 
-“—Even if I say I shall accompany her, perhaaaaps?”
+“—I shall accompany her. Even if I say thaaaat?”
 
 “Eh?”
 
-Frederica’s eyes went wide as she was mid-protest.
+Frederica, in the middle of protesting that she still could not agree, went wide-eyed.
 
 Roswaal had spoken briefly, yet with unmistakable finality. Raising both hands and waving them for all to see, he went on,
 
@@ -402,7 +402,7 @@ Aside from Beatrice, who was making a scrunched-up grumpy face at the news of Ro
 
 If they were talking about their camp’s top fighters, Roswaal was undeniably one of them.
 
-“I’ll—”
+“I, too—”
 
 For a split second, Otto nearly blurted something out.
 
@@ -414,13 +414,13 @@ Before the words could escape, though, he bit them back with a grind of his teet
 
 “At this point, committing anything halfway would be the greater folly. Though it irritates me to no end that even this plays right into the Margrave’s palm.”
 
-“Otto-kun really does give me faaaar too much credit at times.”
+“Otto-kun so often gives me faaaar too much credit.”
 
-Roswaal smiled serenely while Otto pressed a hand to his forehead. Seeing his big-brother figure’s agony, Garfiel clicked his fangs together and slammed his fists together before his chest.
+Roswaal smiled serenely while Otto pressed a hand to his forehead. Seeing his big-brother figure’s agony, Garfiel clicked his fangs and slammed his fists together before his chest.
 
 Letting the sharp crack ring out, Garfiel planted a foot firmly on the floor.
 
-“Fine by me. Otto-bro’s worries, Petra’s worries, and throwin’ Sis’s worries into the bargain too—my amazing self is gonna carry the whole lot of them.”
+“Fine by me. Otto-nii’s worries, Petra’s worries, and throwin’ Sis’s worries into the bargain too—my amazing self is gonna carry the whole lot of them.”
 
 “Garf, you left out Ram’s worries.”
 
@@ -456,7 +456,7 @@ Just as he was about to declare their roster the undisputed strongest, a voice c
 
 The man calling him was someone not yet named among the group—and someone Subaru would have wanted on the team without question if they were strictly assembling their top fighters.
 
-Yet the man in traditional attire, his handsome features set in a dignified gaze, stated firmly,
+Yet the man in traditional attire, the gaze in his chiseled features as dignified as ever, stated firmly,
 
 “I shall remain at Anastasia-sama’s side. Drawing the enemy’s attention toward this fortress city will also serve to aid your assault.”
 
@@ -492,7 +492,7 @@ Sweeping his gaze across everyone in the room, he confirmed the lineup one more 
 
 “Mm, let’s do our best. Ram, Anastasia-san, everyone staying behind—be super careful around the ‘zombies,’ okay?”
 
-“Comin’ from Emilia-san and the folks stormin’ the enemy’s main stronghold, that doesn’t leave us lookin’ too impressive, does it? Still, how hard things get for your group depends on how flashy a crowd we can draw right here. Time to show off what we’ve got, isn’t it?”
+“Comin’ from Emilia-san and the folks stormin’ the enemy’s main stronghold, that doesn’t leave us lookin’ too impressive, does it? Still, how hard things get for your group depends on how flashy a show we can put on to draw the crowds right here. Time to show off what we’ve got, isn’t it?”
 
 As though her merchant’s spirit had been fired up, Anastasia answered with a wicked grin.
 
@@ -504,6 +504,6 @@ And for that, they needed to hurry to the imperial capital.
 
 Because—
 
-“—if we leave Cesshi behind and he accidentally goes and slaughters a thousand or ten thousand of ’em, draining the Great Spirit’s mana and wiping out the Empire, it’ll be a total disaster.”
+“—any minute now, Cesshi, who we left behind, is gonna accidentally go and slaughter a thousand or ten thousand of ’em, and if that drains the Great Spirit’s mana and wipes out the Empire, it’ll be a total disaster.”
 
 In that event, there would be no telling whether it was Subaru’s fault for bringing Cecilus along, or the Empire’s bill finally coming due for leaving Cecilus unchecked all this time.
