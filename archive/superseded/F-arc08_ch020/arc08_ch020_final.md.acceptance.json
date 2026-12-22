@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "kind": "production",
+  "policy": "compact-source-review-v1",
+  "revoked": false,
+  "accepted_utc": "2026-11-15T19:06:36.171831+00:00",
+  "source_path": "raws_jp/arc_8/arc08_ch020_jp.md",
+  "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+  "final_path": "final_chapters/arc_8/arc08_ch020_final.md",
+  "output_sha256": "53bd7b8b10c8de04d5d15bfe41f49768fb238c775965f5ee2a2b3eced32bb3f2",
+  "reference_sha256": "875ec257f5f9b6e8f91497a843e8539db2a5db60f2de76e6d62c3f209aefde95",
+  "profile_sha256": {
+    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
+    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
+  },
+  "evidence": {
+    "run": "translations/work/arc08-ch020-chat-20261114",
+    "review_scope": "complete-source-review",
+    "checks": "passed",
+    "check_record_sha256": "61280c60f1614dad41b281bed3fb921263efaf211d6b9bec7ace191068ee711b",
+    "writer": {
+      "role": "writer",
+      "agent": "gemini-chat-arc08-ch020-writer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-translation-and-self-check",
+      "completed_utc": "2026-11-15T19:03:33.470756+00:00",
+      "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+      "reference_sha256": "875ec257f5f9b6e8f91497a843e8539db2a5db60f2de76e6d62c3f209aefde95",
+      "output_sha256": "37306d444897d83421f2001a6b6b04c9f7dfe46c220168999d11d7f87ab42753",
+      "unresolved_material_issues": 0
+    },
+    "reviewer": {
+      "role": "reviewer",
+      "agent": "gemini-chat-arc08-ch020-reviewer-20261114",
+      "model": "Gemini 4 Hydrogen (app selector; underlying ID unverified)",
+      "effort": "high (app selector)",
+      "scope": "complete-source-review",
+      "completed_utc": "2026-11-15T19:06:36.129487+00:00",
+      "source_sha256": "d71b8e60e4224348d94a71bec5a58161f692f60f6997b7d7172ca41d888fcbf1",
+      "reference_sha256": "875ec257f5f9b6e8f91497a843e8539db2a5db60f2de76e6d62c3f209aefde95",
+      "output_sha256": "53bd7b8b10c8de04d5d15bfe41f49768fb238c775965f5ee2a2b3eced32bb3f2",
+      "unresolved_material_issues": 0,
+      "draft_sha256": "37306d444897d83421f2001a6b6b04c9f7dfe46c220168999d11d7f87ab42753"
+    }
+  }
+}

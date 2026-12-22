@@ -16,7 +16,7 @@ Burning down a mansion to achieve an objective was an outrage only Petra and Ott
 
 Beatrice was secretly grateful that, without that level of decisiveness, she might never have found the courage to leave the Forbidden Library—yet even so, she still thought it was going too far.
 
-With his opening punch, Roswaal displayed an excess that rivaled the two of them.
+By throwing the first punch, Roswaal went every bit as far overboard as those two had.
 
 However—
 
@@ -26,15 +26,15 @@ Twisting midair, the enemy who had slipped clear of the burning night sky—Sphi
 
 Going to all the trouble of burning down the mansion meant nothing if the gnat itself escaped. All Roswaal had accomplished was setting the sky ablaze and startling everyone around.
 
-Had Roswaal been the only one here, that would have been the end of it.
+That would have been all if Roswaal had been the only one here.
 
 “El Minya.”
 
-Violet-blue glints materialized along the flight path of Sphinx, who soared freely through the air with her pink hair streaming behind her—the pinnacle of magic that froze a target’s time and shattered it.
+Sphinx flew freely through the air, her pink hair streaming, and along her flight path violet-blue glints rose into view, the pinnacle of magic that froze a target’s time and shattered it.
 
 It was a proven finishing blow, already verified to exert maximum effect against zombies.
 
-“It is really no good that everyone besides Subaru and Betty has failed to master Yin Magic, in fact.”
+“It is really no good that no one besides Subaru and Betty has learned Yin Magic, in fact.”
 
 Even against an army of zombies, there would be nothing to fear if a whole lineup of Yin Magic users stood shoulder to shoulder.
 
@@ -42,71 +42,71 @@ Of course, even across Beatrice’s long lifespan, she had never once seen ten o
 
 With that idle thought, Beatrice first shot dead the hesitation inside herself.
 
-—In order to pierce through the detestable “enemy” who wore the very same face as Ryuzu Meyer.
+—In order to shoot straight through the detestable *enemy* who wore the very same face as Ryuzu Meyer.
 
 “Ryuzu…”
 
-A fleeting smile from Ryuzu Meyer crossed the back of Beatrice’s mind.
+Ryuzu Meyer’s fragile smile flitted through Beatrice’s mind.
 
 Unlike the Ryuzus whom Garfiel and Frederica revered as their grandmother, Ryuzu Meyer—the original from whom they descended—had been the very first friend of Beatrice’s life.
 
 At the time, she had been unable to admit it. She had admitted it far too late.
 
-Now, however, was different. Now Beatrice could properly accept the full weight of her existence. And precisely because of that, this “enemy’s” appearance was to Beatrice—
+Now, however, was different. Now Beatrice herself could fully take in how much Ryuzu had meant to her. And precisely because of that, this *enemy’s* appearance was to Beatrice—
 
-“You have really gotten on my nerves, I suppose!”
+“Now I’m seeing red, I suppose!”
 
-Across the vision of the roaring Beatrice, Sphinx charged head-on into the volley of violet arrows.
+As Beatrice roared, Sphinx charged head-on into the volley of violet arrows right before her eyes.
 
-Narrowing her eyes slightly, the “enemy” raised both hands before her face, unleashed white light from all ten fingers on left and right, and sliced apart every single waiting Minya.
+Narrowing her eyes slightly, the *enemy* raised both hands before her face, unleashed white light from all five fingers of each hand, and sliced apart every single waiting Minya.
 
 Without even the sound of shattering, the violet-blue crystals were blown to pieces—yet Beatrice’s frustration could not be broken so easily.
 
-“—Tch.”
+“—Hk.”
 
-Sphinx’s expression, having supposedly warded off the threat, warped ever so slightly.
+Sphinx should have warded off the threat, yet her expression twisted ever so slightly.
 
-The reason was that the violet-blue crystals she had cut apart remained in their shattered state, spreading out like flying gravel and clinging in pursuit of the high-speed Sphinx.
+The reason was that the violet-blue crystals she thought she had cut down had stayed shattered, spreading as flying shards and dogging Sphinx as she sped through the air.
 
-“Magic is all about image; the moment you think an attack has been blocked, it is over for you, in fact.”
+“Magic depends on how you picture it. The instant you think your spell has been blocked, it fails, in fact.”
 
 Yet what mattered about the crystal arrows Minya formed was not that they held the shape of arrows. Their true essence lay in the effect of freezing and shattering the time of whatever they pierced.
 
 Even without taking the shape of an arrow, so long as they pierced the target, neither form nor size mattered.
 
-Thus, ignited by her refusal to lose, Beatrice’s storm of crystal shards refused to let Sphinx escape.
+Thus, fired up and unwilling to lose, Beatrice gave Sphinx no escape from her hail of crystal shards.
 
 And then—
 
 “Assessment of threat level: once again, requires revision—”
 
-“—You’re a hundred years too late t’ rethink it!”
+“—You’re a hundred years too damn late to rethink it!”
 
-Beside Sphinx, who was desperately trying to evade the shattered shards of Minya, appeared the ferocious visage of Garfiel, having kicked off the ground to leap into the air.
+As Sphinx dodged the flying fragments of Minya and fought desperately to escape, Garfiel kicked off the ground and sprang into the air, his ferocious face right beside hers.
 
-Eyes sharp and fangs bared, Garfiel snarled like a savage beast, swinging his lithe arm in a sweeping arc to slam a full-power blow straight into Sphinx.
+Eyes sharp and fangs bared, Garfiel snarled like a savage beast, whipping his lithe arm around, about to drive a blow with all his strength straight into Sphinx.
 
 For an instant, Garfiel’s and Sphinx’s eyes met.
 
-Hesitation over slamming his fist into an opponent bearing his grandmother’s face gripped Garfiel’s heart—
+Would his heart falter at the thought of driving his fist into someone with his grandmother’s face—
 
-“The scent of yer soul’s nothin’ like Grandma’s—!!”
+“Your heart doesn’t smell a damn thing like Grandma’s—!!”
 
-Such sideline worries proved wholly unnecessary for the Emilia camp’s dependable martial officer.
+There had been no need to worry from the sidelines about the Emilia camp’s dependable martial officer.
 
 The unleashed fist caught Sphinx square across the side of her face, slamming the girl’s body down from midair into the earth and driving her hard into the ground beneath his knuckles.
 
-A roar like a falling boulder echoed out alongside a plume of dust, and past the follow-through of his arm, Beatrice saw Sphinx’s body go fluttering away like a fallen leaf.
+A roar like a falling boulder echoed out alongside a plume of dust, and beyond Garfiel’s arm at the end of its swing, Beatrice too could see Sphinx’s body flutter away like a leaf.
 
-It was a blow born of pure, unalloyed wrath, devoid of mercy or hesitation.
+That single blow from Garfiel was charged with pure wrath and struck without mercy or hesitation.
 
 Taking a direct hit from a strike mighty enough that even Beatrice might have been reduced to mana in one blow, Sphinx went flying beyond the dust cloud and tumbled across the ground.
 
-“A three-on-one encirclement. That was rather good teamwork, wouldn’t you saaaay?”
+“A three-on-one encirclement. Waaasn’t that rather good teamwork?”
 
 “Big talk from the very first one to throw a tantrum, I suppose.”
 
-“Teamwork with th’ likes of you makes m’ skin crawl.”
+“Teamwork with the likes of ya makes my damn skin crawl.”
 
 At Roswaal’s shrug—his whole bearing practically declaring how cool and composed he had been—Beatrice and Garfiel each fired back a curse.
 
@@ -118,7 +118,7 @@ Whereupon—
 
 On the ground where the dust cloud was beginning to settle, Sphinx slowly stirred and murmured those words.
 
-Knocked to the earth and coated in dirt, Sphinx showed no pain on her face, yet her tone carried unmistakable accumulated damage.
+Knocked to the earth and coated in dirt, Sphinx showed no pain on her face, yet the damage she’d taken was unmistakable in her voice.
 
 “――――”
 
@@ -132,11 +132,11 @@ Feeling the same chill at that stare as Beatrice did, Garfiel clicked his tongue
 
 Keeping a sideways eye out in case Roswaal jumped the gun again, Beatrice glared at Sphinx as she tried to rise, and stepped forward.
 
-Acting as representative for the two unreliable men beside her, she meant to pry out whatever lay at the bottom of the enemy’s scheming—
+Speaking for the two unreliable men beside her, she was about to pry out what the enemy was really after—
 
-“I will humor you and call you by name, in fact, Sphinx. Just what are you thinking—”
+“I shall do you the favor of using your name, in fact, Sphinx. Just what is going through that head—”
 
-—about doing, Beatrice was on the verge of saying.
+“Of yours?” was how Beatrice had been about to finish.
 
 “――――”
 
@@ -162,7 +162,7 @@ Eyes wide in shock at Mizelda—who was beside the fallen Sphinx checking that n
 
 Roswaal and Garfiel, too, were left speechless by Mizelda’s deed.
 
-Seeing the three of them like that, Mizelda tilted her striking, fiercely eyed head.
+Seeing the three of them like that, Mizelda tilted her head, her striking face set off by those piercing eyes.
 
 “I know she was an opponent you had history with. Still, speak to her grave. That is the way of the battlefield.”
 
@@ -174,7 +174,7 @@ Vollachian values had startled her time and again, yet Beatrice revised her esti
 
 “Sphinx.”
 
-Ignoring Beatrice’s and Garfiel’s agitation, Roswaal stepped forward. Looking down at the prostrate Sphinx, he called his opponent’s name with an unreadable profile.
+Ignoring Beatrice’s and Garfiel’s agitation, Roswaal stepped forward. Looking down at the prostrate Sphinx, he called his opponent’s name, his expression hard to read in profile.
 
 That Mizelda’s strike was fatal was evident not only from where the wounds had been dealt, but from the way Sphinx’s body was crumbling away piece by piece.
 
@@ -186,19 +186,19 @@ She no longer had the strength to counterattack or struggle, yet enough remained
 
 “――――”
 
-Even knowing someone else was inside, watching Ryuzu’s form crumble away made Beatrice’s chest ache.
+Beatrice knew there was someone else inside, yet watching Ryuzu’s form crumble away made her chest ache.
 
-Whatever Roswaal felt was likely different from Beatrice’s sentimentality, yet having been interrupted by Mizelda’s uncompromising realism, any means of soothing that sentiment might well have been stolen from him.
+What Roswaal felt was probably different from Beatrice’s sadness, but Mizelda’s uncompromising realism had cut in and perhaps robbed him of a way to soothe his own feelings.
 
-At any rate, the mastermind who had driven Beatrice and the others so hard—
+At any rate, the culprit behind all the suffering Beatrice and the other two had endured—
 
-“…Careful deliberation was required.”
+“…Careful deliberation: should have been undertaken.”
 
 Amid the crumbling of her entire body, showing not a trace of pain on her face, Sphinx could be heard muttering those words under her breath.
 
-At first, Beatrice took them as regret over her own lack of strength.
+At first, Beatrice took that to be Sphinx regretting her own lack of strength.
 
-“—Where the lot of you are concerned.”
+“—Where all of you are concerned.”
 
 With the words that followed, however, Beatrice realized that was not it at all.
 
@@ -212,19 +212,19 @@ And right then—
 
 As if struck, Roswaal snapped his head up.
 
-With impatience and self-reproach etched across his face, he spun around toward the rear.—Toward the rear, in the direction of the linked dragon carriages he and Beatrice had flown past on their way ahead.
+With urgency and self-reproach etched across his face, he spun around to look behind him. —Behind him, toward the linked dragon carriages he had let go on ahead when he and Beatrice took to the air.
 
 Caught up in Roswaal’s urgency, Beatrice whipped around in the same direction.
 
 And driven by the sudden clamor inside her small chest,
 
-“—Subaru!” she called his name.
+“—Subaru.” She called his name.
 
 ***
 
 In an instant—yes, everything happened in a single instant.
 
-The moment he noticed something out of place and voiced that question aloud, everything was swallowed by white light.
+Just after he caught sight of something out of place and voiced his question, everything was swallowed by white light.
 
 Neither Emilia beside him, nor Rem, nor even Julius was granted a single moment to react, and naturally Subaru could do nothing either before the white light engulfed everything and vanished.
 
@@ -236,17 +236,17 @@ As proof—
 
 ‘—I love you.’
 
-He heard her voice whispering, determined never again to let go once she had found him.
+Because he heard her whisper those words, determined never to let him go again now that she’d found him.
 
 “Um, would you mind sorting out my confusion first, please?”
 
-The instant he heard that voice—equal parts exasperation, exhaustion, and a faint edge of irritation—the “On your marks, get set, go!” switch inside Subaru flipped on.
+The instant he heard that voice—equal parts exasperation, weariness, and a faint edge of irritation—the *Ready, set, go!* switch inside Subaru flipped on.
 
 “――――”
 
 He checked his footing and surroundings, grasping the exact moment from the faces present.
 
-The corridor of the linked dragon carriages, right where Rem had joined him while he was speaking with Emilia and Julius. Following the flow of their conversation, Subaru’s last remark had been out of concern for Rem’s state: “Maybe Priscilla put some unnecessary ideas in your head back in Guaral or something…” Up ahead in the carriages, Abel, Otto, and the others were working through the finer details of assessing their fighting strength, while far behind them, Beatrice—whom he had sent back alongside Roswaal—was tackling the problem from a magical angle to find a countermeasure against the zombies. Where Beatrice and Roswaal were headed, Garfiel and the People of Shudraq were fighting hard, and everyone in the Pleiades Battalion had to be there too; his chest was noisy with a prayer that nobody got badly hurt and the trust that they would pull through.
+The corridor of the linked dragon carriages, right where Rem had joined him while he was speaking with Emilia and Julius. Following the flow of their conversation, Subaru’s last remark had been out of concern for Rem’s state: “Maybe there’s a chance Priscilla put some unnecessary ideas in your head back in Guaral or somewhere…” Up ahead in the carriages, Abel, Otto, and the others were working through the finer details of assessing their fighting strength, while far behind the speeding carriages, Beatrice, whom he’d sent back with Roswaal, was doing her part to find a countermeasure against the zombies by looking at the problem from a magical angle. Where Beatrice and Roswaal were headed, Garfiel and the People of Shudraq were fighting hard, and everyone in the Pleiades Battalion had to be there too; his heart clamored with something like a prayer that no one would get badly hurt and the trust that, knowing them, they’d pull through.
 
 —In a single flash, Subaru’s switched-on mind took all of that in.
 
@@ -256,11 +256,11 @@ In a startled voice, Emilia called his name. To her eyes, Subaru’s gaze must h
 
 Once before, Tanza had pointed out that very thing after seeing Subaru in the same state.
 
-‘Schwartz-sama’s eyes were rolling around wildly, and, um, it was eerie.’
+‘Schwarz-sama’s eyes were rolling around wildly, and, um, it was eerie.’
 
-That had been Tanza’s comment when she tried—and failed—to choose her words carefully upon witnessing Subaru’s abnormal behavior as he scrambled to grasp his surroundings right after Return by Death.
+That had been Tanza’s comment when she chose her words as carefully as she could, though there was only so much she could do to soften her description of Subaru’s strange behavior as he tried to get his bearings right after Return by Death.
 
-Seeing the exact same thing, Emilia’s reaction was remarkably gentle by comparison.
+You can see how remarkably tactful Emilia was when she saw the very same thing.
 
 In any case—
 
@@ -268,13 +268,13 @@ In any case—
 
 Raising a hand to stave off questioning, Subaru sharpened his awareness to a razor edge.
 
-The mindset forged in an environment predicated on dying and retrying—the very sense indispensable to aiming for everyone’s survival on the Gladiator Island—enveloped Subaru, focusing every ounce of his concentration on identifying the cause that had brought about his “death.”
+The mindset forged in an environment predicated on dying and retrying—the very sense indispensable to aiming for everyone’s survival on the Gladiator Island—enveloped Subaru, focusing every ounce of his concentration on identifying the cause that had brought about his *death*.
 
-There was no time to fuss over the sluggish realization of wondering whether he had died.
+There was no time to get hung up on “Did I die?” That was already much too slow.
 
-Without a mind already caught up to the reality of “since I died,” he would never reach a solution.
+Unless he caught up with reality and got as far as “Now that I’ve died…,” he’d never find a way out.
 
-He had to understand that failing to make that mental switch swiftly enough would cost not only Subaru his life, but double the number of lives among everyone around him.
+He had to understand that failing to make that mental switch swiftly enough would get both Subaru and the people around him killed twice as many times.
 
 “—? Um…”
 
@@ -282,7 +282,7 @@ He had to understand that failing to make that mental switch swiftly enough woul
 
 Turning a questioning gaze with faintly knitted brows toward Subaru’s focused profile, Rem started to speak, only for Emilia to raise a hand and hold her back.
 
-During that brief interval, Subaru finished linking the events right before Return by Death to his “death”—
+During that brief interval, Subaru finished linking the events right before Return by Death to his *death*—
 
 “――――”
 
@@ -304,7 +304,7 @@ Without breaking stride, he tucked Subaru under one arm and leaped straight out 
 
 “Leave it to me.”
 
-The moment they exited the protection’s range, ferocious wind and inertia slammed into them like a fist. Yet Subaru handed every preparation for survival over to Julius, and Julius took it on.
+The moment they exited the protection’s range, ferocious wind and inertia slammed into them like a fist. Yet Subaru threw the whole business of keeping them alive to Julius, and Julius took it on.
 
 Lightly, yellow and green quasi-spirits floated up around Julius—one weaving a carpet of wind, the other turning the earth into a cushion to break their fall.
 
@@ -326,11 +326,11 @@ Pointing at the fake Ryuzu still suspended in midair before touching down, Subar
 
 Hearing Subaru’s cry, Julius spotted the girl’s silhouette blending into the night sky. Putting off every question of who she was or what she intended, the Finest of Knights launched himself upward.
 
-Dropping Subaru onto the softened earth below, Julius wrapped his body in the remnants of the wind carpet, bounded off the air itself as a foothold, and closed in on the fake Ryuzu in a straight line.
+Julius dropped Subaru onto the softened earth below, wrapped himself in the remnants of the wind carpet, and sprang off them through the air straight toward the fake Ryuzu.
 
-Sensing the lethal intensity of Julius’s charge, the fake Ryuzu recognized him as a threat.
+The ferocious intensity of Julius’s charge made even the fake Ryuzu recognize him as a threat.
 
-Immediately, her pupils flared with a vivid golden light even in the darkness, confirming what distance had hidden: her pale, bloodless skin marked her as a zombie.
+Just then Subaru caught the vivid golden glow of the fake Ryuzu’s eyes, bright even in the dark, and it clicked: she was one of the zombies, with that pale, bluish skin he hadn’t been able to make out at a distance.
 
 At once, the fake Ryuzu aimed her hand at Julius, about to unleash an ominous white light upon him—
 
@@ -350,7 +350,7 @@ Beneath where the fake Ryuzu fell, the nature of the ground shifted in a flash o
 
 As a result, wrapped up as though in a futon of stone, the fake Ryuzu was immobilized.
 
-“I advise against resistance. Should you fail to heed this warning, I will treat you as an ‘enemy,’ without distinction between the living and the dead.”
+“I advise against resistance. Should you fail to heed this warning, I will treat you as an *enemy*, without distinction between the living and the dead.”
 
 “――――”
 
@@ -358,27 +358,27 @@ Lying flat on her back in the dirt, the fake Ryuzu was met with Julius’s sword
 
 Having thus neutralized their opponent, Julius gave a nod to Subaru, who had watched it all unfold. Left with nothing to do but watch the sequence play out, Subaru scratched his cheek with a finger.
 
-“I mean, yeah, that’s exactly what I wanted you to do, but… seriously? That guy’s way stronger than before.”
+“I mean, yeah, that’s exactly what I wanted you to do, but… seriously? That guy’s obviously gotten a hell of a lot stronger than before.”
 
 His style of weaving quasi-spirit support into his swordplay had grown cleaner and more refined than before.
 
-Truly fitting for the Spirit Knight contracted with quasi-spirits of all six attributes, it was a seamless hybrid of magic and swordsmanship.
+Maybe this was the Spirit Knight showing what he was really capable of, with quasi-spirits of all six attributes under contract. The way he fought was a hybrid of magic and swordsmanship.
 
 “Whoa, amazing! You beat her in no time at all!”
 
 Running through the grass from behind Subaru came Emilia.
 
-Having apparently leaped off the dragon carriage in pursuit of Subaru and Julius, her eyes went round at finding there was nothing left for her to do after Julius’s dazzling display.
+She’d apparently leaped off the dragon carriage after Subaru and Julius, and now her eyes went round at finding there was nothing left for her to do after Julius’s dazzling display.
 
 “Emilia-tan, what about Rem?”
 
-“I sent her to let Otto-kun and the others know that you and Julius jumped off. I hurried right after you as fast as I could, too.”
+“I sent her to let Otto-kun and the others know that you and Julius jumped off. I thought I’d better hurry too, and I came right after you, but…”
 
 “Nah, it’s not that you were slow, Emilia-tan—that guy’s just way too fast. Plus, leaving Rem behind was definitely the right call.”
 
-For a moment he wondered if the current Rem might actually have jumped off after them too, so thanks to Emilia’s good judgment they had managed to keep her out of danger.
+For a moment he wondered if the current Rem might actually have jumped off with them, but thanks to Emilia’s good judgment it looked like they could keep her out of danger.
 
-Then again, thinking about it, pre-amnesia Rem would totally have jumped off without hesitating either, so either way, Emilia’s order for her to stay put had been spot-on.
+Then again, thinking about it, pre-amnesia Rem seemed just as likely to jump off, so either way, Emilia’s order for her to stay put had been spot-on.
 
 Regardless—
 
@@ -390,7 +390,7 @@ He didn’t even want to think about Beatrice or Ryuzu dying, yet given that the
 
 In fact, seeing a zombie wearing Ryuzu’s exact face right here, unless she were some miraculous lookalike, her origins had to be the same as Ryuzu’s.
 
-Mullings like that probably didn’t need thinking through right now, Subaru figured, walking cautiously beside Emilia toward the fake Ryuzu Julius had captured.
+On that assumption, Subaru turned over thoughts he probably didn’t need to pursue as he and Emilia made their way warily toward the fake Ryuzu Julius had captured.
 
 “This is a zombie capable of both speech and thought. Be on your guard, Subaru.”
 
@@ -406,11 +406,11 @@ This tiny figure had just wiped out Subaru and the others, linked dragon carriag
 
 Even with her limbs pinned and immobilized, there was no telling whether that was enough.
 
-“Too bad your sneak attack failed.”
+“Too bad your opening strike failed.”
 
 “—. And you are?”
 
-“My name is… almost came out on reflex, except we’re not here to make friends. All you need to know is that you’re bad news and we stopped whatever you were planning.”
+“‘My name is…’ That’s what I feel like saying on reflex, but we’re not here to make friends. You’re bad news and we stopped what you were plotting. That’s all the relationship we need.”
 
 “I see. A peculiar specimen. At a glance, you appear to possess no standout abilities.”
 
@@ -436,19 +436,19 @@ However—
 
 “Huh?”
 
-All of a sudden, the pinned girl’s lips formed an unfamiliar name.
+All of a sudden, a word Subaru didn’t know passed the lips of the girl still lying there.
 
 —No, the sound of it felt like something he might have heard somewhere before, yet Subaru couldn’t immediately recall when or in what context.
 
 Beside Subaru, who frowned in puzzlement, Emilia and Julius reacted quite differently.
 
-Both of them showed clear signs of recognizing the name.
+Both of them reacted as if they recognized the name.
 
 Yet before Emilia or Julius could press the fake Ryuzu on what she had just said—
 
 “This is a stratagem of his that was never executed in its time.”
 
-The fake Ryuzu spoke first.
+Yes, the fake Ryuzu went on before either of them could speak.
 
 And what followed connected seamlessly, brushing aside their belated question.
 
@@ -458,11 +458,11 @@ In an instant, Emilia’s voice rang out sharp with alarm, and her arm yanked hi
 
 Inside those icy ramparts, Julius too shifted the stance of his knight’s sword—previously pointed at the fake Ryuzu at his feet—and wrapped himself in rainbow radiance pooled from all six quasi-spirits.
 
-Against the imminent catastrophe, Emilia and Julius completed their preparations in a split second.
+Against whatever terrible thing was coming, Emilia and Julius completed their preparations in a split second.
 
 And all of it—
 
-“—Wha—”
+“—Wha”
 
 —was blown away in a single stroke by white light pouring down from the far reaches of the sky, as if mocking their efforts.
 
@@ -470,17 +470,17 @@ And all of it—
 
 “Um, would you mind sorting out my confusion first, please?”
 
-“—Tch.”
+“—Hk.”
 
 At Rem’s voice—equal parts exasperation, exhaustion, and irritation—Subaru let out a short breath.
 
-Unlike last time, the self-reproach of failing to prevent a “death” he had seen coming, combined with the lingering tremor in his soul from taking that known impact, battered Subaru’s heart from the inside out.
+Unlike last time, the self-reproach of having failed to avoid the *death* he knew was coming, together with the shudder his soul gave at taking a hit he knew was coming, battered Subaru’s heart from the inside out.
 
-—He had completely misjudged the cause of his “death.”
+—The cause of his *death*. He had completely misjudged it.
 
 That was the result of jumping at the first obvious anomaly in sight and smugly assuming he had stopped it.
 
-The first time around, because there had been practically no gap between spotting the fake Ryuzu and “dying,” he had missed what was actually happening.
+The first time around, because there had been practically no gap between spotting the fake Ryuzu and *death*, he had missed what was actually happening.
 
 The absurdly powerful beam of white light that had obliterated Subaru and the others hadn’t been fired by the fake Ryuzu at all—it had come from somewhere else entirely.
 
@@ -490,13 +490,13 @@ The absurdly powerful beam of white light that had obliterated Subaru and the ot
 
 Noticing Subaru lost in thought, Emilia tilted her head, and he answered by raising a hand.
 
-Cut off the postmortem; toss aside the regret. Reflection still held room to grow, whereas regret was just self-indulgent coddling disguised as remorse.
+Put reflection on hold and toss regret aside. Reflection could still lead somewhere, whereas regret was just coddling yourself into thinking you’d done your reflecting.
 
-That wouldn’t save the self he was coddling, nor anyone around him whom he’d failed.
+That wouldn’t save the self he was coddling, nor any of the people around him he’d neglected.
 
-Not a chance. Never again.
+He’d have none of that. He’d have absolutely none of that.
 
-In that final moment, the fake Ryuzu had dropped the name “Valga Cromwell.” It still didn’t ring a bell for Subaru, though Emilia and Julius had looked like they knew it. Should he ask them who that was?—No, later. Knowing who this Valga person was wouldn’t make the destructive power of that white light vanish into thin air. That attack was standing right in front of them as a real, monstrous threat. They had to block it—or better yet, could they stop it from being fired in the first place? Given the situation, it was impossible for the fake Ryuzu and that attack to be unrelated, yet was she the kind of zombie willing to negotiate? If she was a zombie capable of conversation, slamming the door on negotiation could be dangerous. No, someone who could be reasoned with wouldn’t open by trying to slaughter them without a word. Whether she could talk or not, before sitting down at the negotiating table, they first had to survive long enough to set the table up—
+At that moment, the fake Ryuzu had dropped the name “Valga Cromwell.” It still didn’t ring a bell for Subaru, though Emilia and Julius had looked like they knew it. Should he ask them for the details?—No, later. Knowing who this Valga person was wouldn’t make the destructive power of that white light vanish into thin air. That attack was standing right in front of them as a real, monstrous threat. They had to block it. Could they stop it from being fired in the first place? Given the situation, it was impossible for the fake Ryuzu and that attack to be unrelated, yet was she the kind of zombie willing to negotiate? If she was a zombie capable of conversation, slamming the door on negotiation could be dangerous. No, someone who could be reasoned with wouldn’t go straight for the kill without hearing them out. Whether she was open to talking or not, before they could sit down at the negotiating table, they needed to be able to set a table up at all—
 
 “—? Um…”
 
@@ -504,7 +504,7 @@ In that final moment, the fake Ryuzu had dropped the name “Valga Cromwell.” 
 
 Beside Subaru as his thoughts sparked at full speed, Emilia held Rem’s question back.
 
-The opening beats were the same as before, yet from here on out he had to steer events down a different path. In order, he organized what he had done so far and altered the necessary branching points to jump off the rails leading straight to “death.”
+The opening beats were the same as before, yet from here on out he had to steer events down a different path. He ran through his actions in order in his head. To get off the rails that would take him all the way to *death*, he’d change course at the points that mattered.
 
 To do that—
 
@@ -514,27 +514,27 @@ To do that—
 
 “Mm! Got it!”
 
-The instant the silhouette of the girl—the harbinger of impending “death”—flashed past outside the window, Subaru lunged at the glass and called out to both Emilia and Julius behind him.
+The instant the silhouette of the girl—the harbinger of impending *death*—flashed past outside the window, Subaru lunged for the window and called out to both Emilia and Julius behind him.
 
 Without hesitation, Julius’s blade severed the carriage wall, and as the cut section was kicked outward, all three leaped clear. Then, right before they cleared the range of the Divine Protection of Wind Evasion, Subaru shouted back,
 
-“—Rem! I’m counting on you!”
+“—Rem! I need a favor!”
 
 ***
 
-A single flash of a long leg—a kick slammed the fake Ryuzu down into the earth, the shifting ground caught the zombie’s body, and once again a futon of stone bound her entire frame.
+A long leg flashed, the kick slamming the fake Ryuzu down to earth. The ground changed beneath her and caught her zombie body, and once again a futon of earth held her fast from head to toe.
 
-“I advise against resistance. Should you fail to heed this warning, I will treat you as an ‘enemy,’ without distinction between the living and the dead.”
+“I advise against resistance. Should you fail to heed this warning, I will treat you as an *enemy*, without distinction between the living and the dead.”
 
 “――――”
 
-Lying flat on the dirt, the fake Ryuzu stared at Julius as he stood beside her with his sword leveled at her throat. Perhaps she was marveling at Julius’s fluid mastery, yet not a shred of Subaru’s Return by Death advantage had gone into how he fought.
+Flat on the ground, the fake Ryuzu stared at Julius, who had spoken from right beside her with his sword pointed at her. Perhaps she was marveling at Julius’s fluid mastery, yet not a shred of Subaru’s Return by Death advantage had gone into how he fought.
 
 Watching Julius pin the enemy down through pure, unadulterated skill, Subaru clenched his fist.
 
 “That’s not Ryuzu-san, is it?”
 
-At the sight of the fake Ryuzu beneath the feet of Julius—who had neutralized her in a blink—Emilia, having jumped off the linked dragon carriages with them this time, knitted her shapely brows.
+Julius had neutralized his opponent in a split-second exchange. This time Emilia had jumped off the linked dragon carriages with them, and at the sight of the fake Ryuzu at his feet, she knitted her shapely brows.
 
 Subaru didn’t know the fake Ryuzu’s true identity either. Beyond the fact that she was a zombie, and that she possessed both malice toward Subaru’s group and the means to act on it, he knew nothing.
 
@@ -572,7 +572,7 @@ From that exchange alone, she had surely deduced right away that Subaru was the 
 
 “That’s the name of your strategist, isn’t it?”
 
-Winking one eye, Subaru let the fake Ryuzu know he had her whole scheme figured out.
+Closing one eye, Subaru let the fake Ryuzu know he could see what she was up to.
 
 In truth, far from knowing her scheme, he didn’t even know who Valga Cromwell was—but never letting that show on his face was basic bluffing technique.
 
@@ -580,11 +580,11 @@ Using intel he’d gotten straight from the fake Ryuzu herself, he left the fake
 
 Indeed, the girl whose expression hadn’t budged until now stiffened her cheeks and fixed Subaru with an even sharper, more intense stare than before.
 
-“I believed the ones requiring caution were that mage and spirit, yet you as well warrant attention.”
+“I believed the ones requiring caution were that mage and spirit, yet you, too: attention required.”
 
-“…Your plan’s already been seen through. Might as well give it up cleanly—”
+“…Your plan’s already been seen through. If you wanna bow out gracefully—”
 
-—while you’re ahead, Subaru meant to keep bluffing. Except the fake Ryuzu possessed no heart that a bluff could break, and her actual objective was something else altogether.
+—Go right ahead, Subaru was about to add, keeping up the bluff. Except the fake Ryuzu possessed no heart that a bluff could break, and her actual objective was something else altogether.
 
 Her stratagem wasn’t the sort that failed simply because someone saw through it.
 
@@ -592,13 +592,13 @@ Her stratagem wasn’t the sort that failed simply because someone saw through i
 
 In that instant, that white light hurtled down from the far sky straight toward Subaru and the others—no, that wasn’t it.
 
-The white light wasn’t aimed at Subaru and his companions; it had been fired directly at the fake Ryuzu lying flat on the ground, set to scour away everything on the earth around her.
+The white light wasn’t aimed at Subaru and his companions; it had been fired directly at the fake Ryuzu lying flat on the ground, set to sweep away everything at ground level.
 
 “—Subaru!!”
 
-Before the encroaching light of “death” could erase Subaru’s existence, Emilia thrust out her hand and raised barriers of ice that collided head-on with the beam.
+Before the encroaching light of *death* could erase Subaru’s existence, Emilia thrust out her hand and raised barriers of ice that collided head-on with the beam.
 
-Simultaneously yanked back by the scruff of his collar, Subaru dropped to the ground behind Emilia’s braced legs. Right before Subaru’s eyes, the fake Ryuzu—closer to the beam’s center than he was—was swallowed by the white light and vanished.
+Simultaneously yanked back by the scruff of his collar, Subaru fell at Emilia’s feet as she braced herself. Right before Subaru’s eyes, the fake Ryuzu—closer to the beam than he was—was swallowed by the white light and vanished.
 
 In all likelihood, that had been the truth every single time.
 
@@ -606,17 +606,17 @@ That white light had been aimed at the fake Ryuzu herself. Her very presence ser
 
 Charging straight into enemy lines to act as a live targeting marker for an overwhelmingly destructive bombardment.—No, since she was already dead, a dead targeting marker. Either way, whoever had dreamed this up was completely out of his mind.
 
-“Whoever this Valga Cromwell guy is, what a damn lunatic—!!”
+“Whoever this Valga Cromwell guy is, what a damn idiot—!!”
 
 “Al Clauseria!!”
 
 Answering Subaru’s heartfelt roar, Julius leveled his sword tip toward the beam and unleashed his incantation.
 
-A rainbow aurora burst into being, its brilliance forming a wall that clashed against the white light and held back the multiple layers of ice barriers Emilia had raised just an instant before the beam could shatter them.
+A rainbow aurora burst into being, its brilliance forming a wall that clashed with the white light, stopping it just before it could shatter the layered ice barriers Emilia had raised.
 
 The white light of annihilation against defensive ice walls clad in aurora light.
 
-Unlike last time, when they had been forced to take the hit unprepared, they had had time to gather their strength against the beam. That was why Emilia and Julius were holding out so much better than before.
+Unlike last time, when they had been forced to take the hit unprepared, they had had time to gather their strength against the beam. That was why Emilia and Julius could hold out this time.
 
 Even so—
 
@@ -626,31 +626,31 @@ Even so—
 
 Desperation bleeding into their voices, Emilia and Julius strained against the white light.
 
-Yet what kind of ungodly firepower took everything both of them had just to keep from being pushed back? Unable to do anything in a clash like this, all Subaru could do was press his hands against Emilia’s braced back to steady her.
+Yet how much firepower did that thing have if even those two together couldn’t push it back? Unable to do anything in a clash like this, all Subaru could do was support Emilia’s back as she held her ground.
 
-“Hold on! Both of you, hang in there!”
+“Hang in there! Both of you, please hang in there!”
 
-Clenching his molars tight, unable to lend any physical aid, Subaru shouted pure willpower.
+Clenching his molars tight, unable to lend any physical aid, Subaru shouted encouragement as if willpower alone would do it.
 
-If cheering them on could magically surge enough strength into them to blow that white light away completely, that would have been great—but the world didn’t work out so conveniently.
+If his cheers could rally the two of them and send enough strength surging up in them to blow the white light away completely, that would be great—but the world didn’t work out so conveniently.
 
-No matter the crisis, no helping hand ever reached out from empty air.
+No matter what happened, no helping hand ever reached suddenly out of empty air.
 
 No matter how hard you prayed or wished, you couldn’t play a card you hadn’t been dealt.
 
 Which was why—
 
-“—Good boy calling me over, real good boy.”
+“—Good of you to call me over. Well done, well done.”
 
 At that easygoing voice—the polar opposite of their desperate predicament—Subaru caught his breath.
 
-Someone walked past right beside him. As he did, the newcomer patted Subaru’s head with a large hand, then strolled out in front of Emilia and Julius as casually as if taking an evening walk.
+Someone walked past right beside him. As he did, the newcomer stroked Subaru’s head with a large hand, then stepped out in front of Emilia and Julius as casually as if out for a stroll.
 
-Both of them stared in shock at his sudden appearance—
+His sudden move startled them both, but—
 
-“Here’s the blind spot.”
+“Here’s its fatal weak spot.”
 
-No sooner had he spoken than the figure who had stepped ahead of the three drew an arm out from his sleeve, flicked his wrist, and tossed something straight into the white light.
+No sooner had he spoken than the figure who had stepped ahead of the three drew his arm out of his sleeve and swung it, tossing something straight into the white light.
 
 It was a beam carrying the power to swallow everything and reduce it to dust. Once anything passed beyond the barrier Emilia and Julius were desperately holding up, it ought to have been engulfed and wiped out of existence.
 
@@ -660,18 +660,18 @@ Or so it seemed.
 
 Letting out a breathy whisper, Emilia widened her violet-blue eyes.
 
-Reflected in her lovely eyes was not the white “death” that had been bearing down right before their faces, but a thick-clouded night sky where that light had vanished without a trace, gouged clean into the exact silhouette of the beam.
+Reflected in her lovely eyes was no longer the white *death* that had been bearing down right before their faces. The light had vanished without a trace, and there was the night sky, its thick clouds gouged open in the shape of the beam.
 
 Witnessing the exact same sight, both Subaru and Julius lost their voices.
 
 With the aurora-clad ice walls that had clashed with the beam gone as well, and the fake Ryuzu who had made herself the target erased in the light, nothing remained there any longer—
 
-“All thanks to the blue oni kid calling me over. Still, the three of you held out real well. Want a piece of candy?”
+“All thanks to the blue oni kid calling me over. Still, you three sure hung in there. Want a piece of candy?”
 
-Saying so, the wolfman who had wiped away overwhelming “death” with a flick of his hand—the strongest in the city-states—turned around and smiled at the dumbfounded trio.
+Saying so, the wolfman who had wiped away overwhelming *death* with his own hand—the strongest in the city-states—turned around and smiled at the dumbfounded trio.
 
 Then, rummaging around inside his robe with one hand while tilting his head with his pipe still clamped between his teeth,
 
-“Ah, looks like I didn’t have any candy on me after all.”
+“Ah, I don’t have any candy on me after all.”
 
-—he gave a little wave with his empty hand, leaving a drained Subaru to drop straight onto his backside.
+he said, giving a little wave with his empty hand, leaving a drained Subaru to drop straight onto his backside.
