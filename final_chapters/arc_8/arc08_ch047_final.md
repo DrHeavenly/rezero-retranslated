@@ -1,10 +1,10 @@
 # Chapter 47 — Tanza
 
-—It was a very complicated feeling, yet just like Natsuki Schwartz, Tanza hated the Vollachian Empire.
+—It was a very complicated feeling, yet just like Natsuki Schwarz, Tanza hated the Vollachian Empire.
 
-It lauded the notion that imperial citizens must be fierce and strong as something splendid, oppressed those who were not strong just as that creed demanded, and flatly declared that even if they lost their lives, their weakness was to blame.
+It lauded the notion that imperial citizens must be fierce and strong as something splendid, oppressed those who were not strong in the way it demanded, and flatly declared that even if they lost their lives, their weakness was to blame.
 
-The weak have no right to be citizens of the Empire.—In that case, she wanted no part of it in the first place.
+The weak have no right to be citizens of the Empire.—In that case, she was the one who wanted no part of it.
 
 No one could choose the place where they were born.
 
@@ -12,13 +12,13 @@ So neither Tanza nor anyone else had been born in the Vollachian Empire by choic
 
 Tanza hated the Vollachian Empire.
 
-She hated the Empire that had robbed her of her father and mother, and that had tortured to death—for some nonsensical excuse called the imperial way—her older sister, who had desperately raised a young and weak Tanza, who had finally breathed easy at having found a place to live in peace, and to whom Tanza was at last supposed to repay all her kindness.
+She hated the Empire that had robbed her of her father and mother; that had taken the sister who had desperately raised a young and weak Tanza, the sister who had breathed easy at having finally found a place to live in peace, the sister whose kindness Tanza was at last supposed to be able to repay, and tortured her to death for some nonsensical reason called the imperial way.
 
 Surely, she thought, that was why.
 
-“Do you despise this nation?”
+“Do you hate this nation?”
 
-When asked that question, her rarely expressive face stiffened, and her breath caught in her throat.
+When she was asked that question, her rarely expressive face stiffened, and her breath caught in her throat.
 
 She thought that something she must never let be noticed, a thought she must never let be known, a sentiment that deserved only ostracism, had been seen straight through.
 
@@ -26,7 +26,7 @@ Yet, gazing at Tanza as she hung her head with her whole body trembling, the bea
 
 The warmth of those fingers felt just like that of the sister she had already lost.
 
-It felt just like the warmth of her sister, who had devoted herself to Tanza without sparing her own body, and had died without ever knowing a single thing resembling happiness of her own.
+It felt just like the warmth of her sister, who had devoted herself to Tanza without sparing even herself, and had died without ever knowing a single thing resembling happiness of her own.
 
 “I do as well.”
 
@@ -34,7 +34,7 @@ For a moment, unable to fathom what that meant, Tanza was bewildered.
 
 After her bewilderment came understanding of what those words were answering, and she drew a sharp breath.
 
-If a child ignorant of the ways of the world like Tanza spoke such words, it would end with merely a scolding and punishment. Yet the woman before her was no such thing.
+If a child ignorant of the ways of the world like Tanza spoke such words, it would end with nothing more than a scolding and punishment. Yet the woman before her was no such thing.
 
 Not only was she an adult, she was a person of high standing.
 
@@ -54,9 +54,9 @@ That was why she had been prepared to endure any words of abuse. She had told he
 
 And yet, despite all that—
 
-“—Yeah, that’s the plan. Make sure she sees your face, and go have a proper talk with her.”
+“—Yeah, that’s the plan. Go give her a proper look at your face, and have a proper talk with her.”
 
-Even though he always selfishly put Tanza’s feelings off for later, only at times like this did he hit upon her exact feelings as if they were made to order.
+He always selfishly put Tanza’s feelings off for later, and yet, only at times like this, he put into words exactly what she felt, as if it had been made to order.
 
 That was what she disliked about this black-haired boy.
 
@@ -86,11 +86,11 @@ The very next instant, a high-pitched sound like cracking glass enveloped the ar
 
 On instinct, the corpses leaped to evade, dropped low to dodge, or tried to slash the advancing frost away with their blades.—Yet few drew the right answer.
 
-Those who leaped were caught in midair, those who crouched were pinned to the ground, and those who drew their blades were engulfed naked steel and all, made part of a blooming flower of ice and frozen solid on the spot.
+Those who leaped were caught in midair, those who crouched were pinned to the ground, and those who drew their blades were engulfed naked steel and all, made part of a blooming flower of ice and quite literally frozen solid on the spot.
 
 Nearly twenty corpses were swallowed up almost to a man, leaving only a mere handful who managed to escape. With her silver hair dancing, Emilia’s power to lock down a battlefield was overwhelming.
 
-She wanted to exhaust every word of praise for it, yet right now—
+She wanted to praise it with every word she had, yet right now—
 
 “—At last. At last, I have been granted the chance to see you once again.”
 
@@ -100,9 +100,9 @@ Against the chest now freed of that hard weight, Tanza gathered the kneeling wom
 
 Honestly, she had always felt ticklish and awkward being held like this.
 
-She had thought it set a poor example, and it had frustrated her to feel treated like a child. Still, she had never hated it—and her mind had changed about being treated like a child as well.
+She had thought it set a poor example, and it had frustrated her to feel treated like a child. Still, she had never hated it—and she had come to think differently about being treated like a child as well.
 
-Both Schwartz and Cecilus, small or child though they might be, did whatever they pleased without restraint, did they not?
+Both Schwarz and Cecilus, small or child though they might be, did whatever they pleased without restraint, did they not?
 
 Being a child might be an obstacle when trying to accomplish something, yet it was a far cry from a reason to give up. Tanza returned that truth to the woman with every ounce of her small body.
 
@@ -110,7 +110,7 @@ Holding the bleeding woman whose blue eyes were round with astonishment—Yorna�
 
 And then—
 
-“Unworthy though I may be, I shall personally deal with any ruffian who turns a blade upon Yorna-sama.”
+“Unworthy though I may be, I shall be the opponent of any ruffian who turns a blade upon Yorna-sama.”
 
 She declared it clearly, as if announcing where she stood.
 
@@ -118,7 +118,7 @@ She declared it clearly, as if announcing where she stood.
 
 At Tanza’s proclamation, neither the corpse men nor Yorna in her arms could utter a word.
 
-Were they dumbfounded at the absurdity of it, or stunned by Tanza’s sudden appearance? Deciding it mattered not either way, Tanza moved to brace herself while still holding Yorna.
+Were they dumbfounded at the absurdity of it, or stunned by Tanza’s sudden appearance? Deciding it did not matter either way, Tanza moved to brace herself while still holding Yorna.
 
 And right then—
 
@@ -134,9 +134,9 @@ Stepping in on her long legs, Emilia swung down an ice hammer conjured in both h
 
 “Just now, didn’t that little girl over there say she was gonna be yours truly’s opponent?”
 
-“Tanza-chan just finally got to see Yorna-san, who she’s been wanting to meet so much. I won’t let you… you guys? You all have the same face, though… I won’t let any of you get in their way!”
+“Tanza-chan just finally got to see Yorna-san, who she’s been wanting to see. I won’t let you… you guys? You all have the same face, though… I won’t let any of you get in their way!”
 
-“A vexing matter, to be sure, yet however our numbers swell, yours truly is still yours truly… Rowan Segmunt is one man alone. No need to fret over that, I’d say.”
+“A vexing matter, to be sure, yet however our numbers swell, yours truly is still yours truly… Rowan Segmunt is one man alone. No need to get muddled over that, I’d say.”
 
 “I won’t let you get in their way!”
 
@@ -148,7 +148,7 @@ Calling out “Emilia-sama!” at her back, Tanza moved to lend her aid, only fo
 
 “————”
 
-At the mention of Schwartz’s name, Tanza faltered slightly.
+At the mention of Schwarz’s name, Tanza faltered slightly.
 
 In that interval, Emilia left her with a smile before snapping her expression into sharp focus, taking a step toward the Rowans poised with their blades sheathed, and—
 
@@ -162,7 +162,7 @@ Every color took on a silver-white sheen, and as the Rowans flashed triumphant g
 
 “Here I come!”
 
-Having clearly expected a contest of swordsmanship to begin, Rowan was caught completely off guard by the bombardment of ice, yet still met the charging Emilia’s assault head-on.
+Having apparently expected a contest of swordsmanship to begin, Rowan was caught completely off guard by the bombardment of ice, yet still met the charging Emilia’s assault head-on.
 
 Nimble weapons of ice clashed against the swinging blades of the corpses, and the swordfight began.
 
@@ -170,31 +170,31 @@ Leaving the clash of steel at her back, Tanza accepted Emilia’s consideration 
 
 “This is the first time I have ever seen such an expression on your face, Yorna-sama.”
 
-“—Is it truly Tanza?”
+“—Tanza, is it you?”
 
-Gazing intently at Tanza, the corners of whose eyes had softened ever so slightly, Yorna spoke her first coherent words since their reunion. At that question, Tanza nodded. Nearly two months had passed since they had been separated after parting in Chaosflame.
+Gazing intently at Tanza, the corners of whose eyes had softened ever so slightly, Yorna spoke her first coherent words since their reunion. At that question, Tanza nodded. Nearly two months had passed since that parting in Chaos Flame had separated them.
 
-Having been unable to send so much as a letter, it was only natural that Yorna had thought her dead.
+She had been unable to send so much as a letter, so it was only natural if Yorna had thought her dead.
 
 “Yet I remained safe and well—so that I might return to your side, Yorna-sama.”
 
-Meeting Yorna’s eyes firmly, she spoke those words.
+She spoke those words with strength, gazing straight back into Yorna’s eyes.
 
 The words she threw at Yorna, who was reeling from reality, carried a strength so great that even as she spoke them, Tanza could hardly believe they were her own.
 
-It was probably the influence of people who could say such things without a shred of hesitation.
+It was probably the influence of people who could say such things without a shred of self-consciousness.
 
 It was proof that Tanza, too, had been through a great deal during the two months apart from Yorna—yet Tanza was not the only one who had changed; Yorna had changed as well.
 
-Yorna was dressed in a beautiful blue gown. Not in her familiar kimono, and with her usually pinned-up hair let down, her appearance stirred in Tanza a sense of unease that outweighed any novelty or awe.
+Yorna was dressed in a beautiful blue gown. Not in her familiar kimono, and with her usually pinned-up hair let down, her appearance stirred in Tanza a doubt that outweighed any wonder at the novelty.
 
-It was not a change in taste that Tanza questioned. What troubled her was seeing Yorna without her ornaments—the gifts presented to her by the residents of Chaosflame.
+It was not a change in taste that Tanza questioned. What struck her as strange was seeing Yorna without her ornaments—the gifts presented to her by the residents of Chaos Flame.
 
-Every single resident living in the Demon City Chaosflame loved and revered Yorna without end.
+Every single resident living in the Demon City Chaos Flame loved and revered Yorna without end.
 
 To convey the full measure of that devotion, they had carved, shaped, and ingeniously crafted the very demi-human traits that had so often caused their ostracism, offering them to Yorna as her adornments.
 
-From hairpins and earrings to obi clasps, down to every needle and thread woven into her kimono, Yorna had draped herself in the feelings of Chaosflame’s people, declaring her presence with commanding dignity.
+From hairpins and earrings to obi clasps, down to every needle and thread woven into her kimono, Yorna had draped herself in the feelings of Chaos Flame’s people, declaring her presence with commanding dignity.
 
 Among them had been a comb carved from a piece of Tanza’s—of Tanza’s sister’s—horn.
 
@@ -230,13 +230,13 @@ Yorna—the woman of boundless affection who accepted all things—had rejected 
 
 “The same, you say?—You and I?”
 
-Struck with shock, Tanza tried to protest, and Yorna’s hand shot out toward her. Yet it was not to touch Tanza’s cheek, but to seize her by the collar.
+Though struck with shock, Tanza tried to protest, and Yorna’s hand shot out toward her. Yet it was not to touch Tanza’s cheek, but to seize her by the collar.
 
 With Yorna’s five slender fingers gripping the lapels of her kimono, Tanza’s small feet left the ground.
 
-She had been lifted into the air before. Yet never had she been handled with such roughness.
+She had been picked up and held before. Yet never had she been handled with such roughness.
 
-“You and I do not stand on the same side. I… have someone whose side I wish to remain by. At long last, I am with that person once more. Therefore…”
+“You and I do not stand on the same side. I… have one by whose side I wish to remain. At long last, I am with that person once more. Therefore…”
 
 “Yo—Yorna-sama…!”
 
@@ -250,7 +250,7 @@ The fact that she had not been taken captive, but had chosen of her own accord t
 
 Just as Yorna peered into her face, Tanza peered back into Yorna’s blue eyes.
 
-Deep within those eyes, she could see the fragment of yearning that had never vanished, not even while Yorna lived in the Demon City, treating its residents and Tanza with such gentleness.
+Deep within those eyes, she could see a fragment of yearning that had never vanished, not even while Yorna lived in the Demon City, treating its residents and Tanza with such gentleness.
 
 Yorna Mishigure had always been searching for something.
 
@@ -258,13 +258,13 @@ Surely it was something too vast and distant for Tanza to fathom—something lik
 
 Something she knew shone brilliantly and gleamed with dazzling light, yet remained forever out of reach.
 
-Yorna had always kept searching for it.
+Yorna had always been searching for it.
 
 Tanza—and everyone else—had known that she was a seeker of such a thing. They had prayed that her wish would come true, and if it could not, they had longed to offer her something in its stead.
 
 Not just Tanza—everyone had felt that way.
 
-And now, that she had finally found it, that Yorna’s wish had reached the stars.
+And that she had now finally found it, that Yorna’s wish had reached the stars.
 
 If that was the reason she was clutching Tanza by the collar like this—
 
@@ -300,7 +300,7 @@ Her sister scolded Tanza not out of irritation, but out of a parent’s care.—
 
 The superstition surrounding Deerkin horns refused to die out, and the sisters could never remain in one place.
 
-Running, running, endlessly running—just when they had grown exhausted from running without end, rumors of the Demon City Chaosflame reached the sisters’ ears.
+Running, running, endlessly running—just when they had grown exhausted from running without end, rumors of the Demon City Chaos Flame reached the sisters’ ears.
 
 It was said to be a paradise for the ostracized, where great numbers of demi-humans gathered and lived together.
 
@@ -320,7 +320,7 @@ Not on the day their father and mother died, not on the day she was made a spect
 
 Watching right beside her as that very Zoe shed tears, sobbing uncontrollably and clinging to the woman’s chest, Tanza too wept aloud and thought from the bottom of her heart:
 
-That the paradise this woman had built—no, this woman herself, Yorna Mishigure—must never, ever be lost. Fiercely, fiercely, she vowed it in her young heart.
+That the paradise this woman had built—no, this woman herself, Yorna Mishigure—must never, ever be lost. Fiercely, fiercely, she thought it in her young heart.
 
 —Given food and a place to sleep, Zoe clad in a kimono was beautiful, and she was Tanza’s pride.
 
@@ -328,15 +328,15 @@ There were many who adored Yorna and prayed earnestly to serve her. Among them a
 
 Tanza was proud of Zoe, who served the magnificent Yorna and carried out important duties.
 
-One day, she thought, she would become like her sister, serve Yorna with all her heart and soul, and let many suffering, weak people know of the paradise called Chaosflame.
+One day, she thought, she would become like her sister, serve Yorna with all her heart and soul, and let many suffering, weak people know what kind of place the paradise called Chaos Flame was.
 
 Her sister died two years after that life began.
 
-Outside the Demon City, there had been a band of demi-humans seeking refuge in Chaosflame.
+Outside the Demon City, there had been a band of demi-humans seeking refuge in Chaos Flame.
 
 When they passed near a fort held by imperial soldiers on expedition, her sister had been acting as Yorna’s envoy, meeting the group and guiding them toward the Demon City.
 
-The imperial soldiers treated the band of demi-humans as mock enemies and attacked them, and her sister was killed effortlessly. Tortured to death with nothing to do with Deerkin horns at all, her corpse was left on display.
+The imperial soldiers treated the band of demi-humans as mock enemies and attacked them, and her sister was killed, just like that. Tortured to death with nothing to do with Deerkin horns at all, her corpse was left on display.
 
 “Tanza, you mustn’t curse anyone. People who curse others easily end up being cursed just as easily themselves.”
 
@@ -344,7 +344,7 @@ Her sister’s words flashed through her mind, and amid her grief, Tanza’s hea
 
 Even after this, was it still forbidden? Even after this, must she still not curse anyone? Her sister, who was finally supposed to be happy, had been murdered—and still she must not curse?
 
-“Do you despise this nation?”
+“Do you hate this nation?”
 
 Those words were spoken to Tanza as she writhed in despair, tormented so deeply it felt as though her own horns might snap.
 
@@ -366,7 +366,7 @@ Because she knew Yorna was a woman who would do that, Tanza had not wanted to ma
 
 She had wanted to be a child who never put Yorna in danger.
 
-She had wanted to be a child who never brought sorrow to Yorna.
+She had wanted to be a child who never brought sorrow to Yorna’s eyes.
 
 Like her sister Zoe, she had wanted to be a proper attendant who never troubled Yorna.
 
@@ -374,7 +374,7 @@ Like her sister Zoe, she had wanted to be a proper attendant who never troubled 
 
 “Yorna-sama, you saved my sister.”
 
-Tightly gripping back the wrist clutching her collar, Tanza’s lips formed those words.
+As she tightly gripped back the wrist clutching her collar, Tanza’s lips formed those words.
 
 Perhaps every bit of Tanza’s reaction, her action, and her words had been beyond expectation, for Yorna’s blue eyes widened as her lips trembled faintly.
 
@@ -414,15 +414,15 @@ Indeed, that was surely true. Tanza had wanted to serve Yorna well—to obey Yor
 
 Yet a glimpse of her unsuitability for that role had already shown itself in what triggered her separation from Yorna.
 
-To keep the Emperor and the false Emperor who had visited Chaosflame from dragging Yorna into war, Tanza had acted on her own without Yorna’s leave, needlessly widening the chaos.
+To keep the Emperor and the false Emperor who had visited Chaos Flame from dragging Yorna into war, Tanza had acted on her own without Yorna’s leave, needlessly widening the chaos.
 
 As a result, the events that followed separated Tanza from Yorna, and she saw and heard much.
 
-And now, at their achieved reunion, Tanza had contradicted Yorna head-on.
+And at the reunion that had now come to pass, Tanza had contradicted Yorna head-on.
 
 A bad child. She had become a bad child.
 
-She did not want the person whose happiness she wished for to compromise on doing what it took to be happy. For the sake of that, she would even trample over that person’s own words and prayers.
+She did not want the person whose happiness she wished for to compromise on doing what it took to be happy. For the sake of that, she would even go so far as to override that person’s own words and prayers.
 
 That was the kind of bad child she had become.
 
@@ -430,11 +430,11 @@ That was the kind of bad child she had become.
 
 Wide-eyed in shock, Yorna let a faint breath escape her lips.
 
-It was Yorna’s reaction to the pain of her wrist being squeezed hard. Tanza had gripped back firmly on the very wrist holding her by the collar.
+It was Yorna’s reaction to the pain of her wrist being squeezed hard. Tanza had squeezed back, hard, on the very wrist holding her by the collar.
 
 If, as Yorna herself claimed, Tanza and the others no longer mattered to her and she were pursuing her own desires without reservation, this could never have happened.
 
-Yorna’s Soul Marriage Art bestowed strength upon those she loved.
+Yorna’s Soul Marriage Art imparted a share of her strength to those she loved.
 
 The principle by which that effect applied to Yorna herself, self-love—one could safely call it a manifestation of self-affirmation, of the conviction that one’s own actions were right.
 
@@ -506,15 +506,15 @@ Naturally enough. He could never have imagined that a full-powered strike unleas
 
 With her raised hand, Tanza had seized and halted the flash of silver light searing through the air.
 
-—Yorna’s Soul Marriage Art bestowed strength upon those she loved.
+—Yorna’s Soul Marriage Art imparted a share of her strength to those she loved.
 
 For someone who could selfishly believe from the bottom of their heart that they were right, and that there was no doubt they were loved, its effect would be immense.
 
-*“Tanza’s mine too, so you’re practically on this side anyway, right?”*
+*“Tanza’s mine too, so that’s practically the same as being on this side, right?”*
 
 Ah, how infuriating. That bad child, so confident in being loved, had rubbed off on her.
 
-It was far too itchy and unbearable to stand. Truly, it was a blessing that her face did not show what she felt.
+It was all too itchy, too much to bear. She was truly glad to be the type whose feelings did not show on her face.
 
 “My apologies. I am quite busy, so I have no time to be having happy dreams.”
 
@@ -522,12 +522,12 @@ Putting strength into her grip, she snapped the captured blade in two; hemmed in
 
 Delivering a fist hard enough to cave his nose straight into the inside of his skull, Tanza made her declaration.
 
-The days of merely dreaming of paradise and praying for the one she cherished were over.
+The days of merely dreaming of paradise and going on praying for the one she cherished were over.
 
 Neither paradise nor a cherished wish could be seized unless one moved of one’s own accord.
 
-That was the answer Tanza had arrived at—saved by her sister, rescued by Yorna, having met Natsuki Schwartz and her comrades of the Pleiades Battalion, and made her way all the way here—
+That was the answer Tanza had arrived at—saved by her sister, rescued by Yorna, having met Natsuki Schwarz and her comrades of the Pleiades Battalion, and made her way all the way here—
 
 “—Because a harsh, painful, and beloved reality awaits me.”
 
-Because in order to make one’s hand reach the stars, there was no time to stand still.
+Because if her hand was to reach the stars, there was no time to stand still.

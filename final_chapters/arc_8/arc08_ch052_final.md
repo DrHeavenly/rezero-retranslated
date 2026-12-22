@@ -6,11 +6,11 @@ Standing by the window of the command room in the fortress city of Garkla, Serin
 
 There was not a single soldier in the Vollachian Empire who failed to understand the importance of controlling the skies.
 
-Precisely for that reason, the allocation of anti-air forces had been her greatest concern in this siege as well. The People of Shudraq, wielders of formidable archery, had found exceptionally many opportunities to shine.
+Precisely for that reason, the allocation of anti-air forces had been her greatest concern in this siege as well. The People of Shudraq, wielders of formidable archery, had an exceptional number of opportunities to shine.
 
 Having so many of them watch the skies was a measure of how wary she had been of the enemy’s aerial forces.
 
-And yet, the sporadic attacks of the zombie flying dragons sent against them could hardly be called effective; as the Scorching Lord, commander of one of the finest flying dragon corps in all of Vollachia, she even felt a pang of frustration on the enemy’s behalf.
+And yet, the sporadic attacks of the corpse flying dragons sent against them could hardly be called effective; as the Scorching Lord, commander of one of the finest flying dragon corps in all of Vollachia, she even felt a pang of frustration on the enemy’s behalf.
 
 “Were I the enemy commander, I would bring this city down far more efficiently.”
 
@@ -20,9 +20,9 @@ Serina clicked her tongue in dissatisfaction at the enemy’s tactics, and the o
 
 Despite his soft appearance, he was a man of steady nerve whom Serina herself thought highly of, though regrettably he had a habit of not letting others take risks.
 
-“Insisting on taking all the risks yourself… You would make a fine subordinate, but a dull partner.”
+“Insisting on taking all the risks yourself… You would make a fine subordinate, but a dull husband.”
 
-“Being liked by Countess Dracroy makes me feel as though my character is being called flawed, so I have no objection to that assessment, though…”
+“Being liked by Countess Dracroy makes me feel as though I’m being told there’s something wrong with my character, so I have no objection to that assessment, though…”
 
 “Hmph, I see. So you have no taste for a woman with a scarred face?”
 
@@ -36,19 +36,19 @@ Beyond the exasperated Anastasia, Berstetz paid them no mind, briskly exchanging
 
 Battle reports arriving without pause, shouted orders flying back and forth. Rapidly shifting circumstances, bursting blood and lives—the fragrant scent of the battlefield.
 
-“This is the Empire as it ought to be. Under His Excellency’s rule, one’s nose for battle grows dull. Even I had nearly forgotten that war sits right beside everyday life.”
+“This, after all, is the Empire as it ought to be. Under His Excellency’s rule, one’s nose for battle grows dull. Even I had nearly forgotten that war sits right beside everyday life.”
 
-“Callin’ that the Empire doesn’t leave much reward for an emperor who’s been tryin’ to rule in peace, does it?”
+“If that’s what you’re callin’ the Empire, the emperor who’s been tryin’ to rule it in peace doesn’t get much for his trouble, does he?”
 
 “Oh, it is merely sour grapes. Had I been dissatisfied with His Excellency’s rule, I need only have appealed to force. Having failed to do so, my words are nothing more than idle nonsense. Even when establishing a reign opposed to imperialism, the means to achieve it is imperialism… Sad as it is, His Excellency is the very symbol of the Empire.”
 
 The man himself would scarcely desire sympathy, yet she could not help feeling it for the solitary path he walked.
 
-It was surely true that Vincent loathed warfare, yet if he bent the claims of others to his will in order to see his own through, even that lay within the palm of the iron-and-blood code.
+It was surely true that Vincent loathed warfare, yet if he forced the claims of others into submission in order to see his own will through, even that lay within the grasp of the iron-and-blood code.
 
 —Only in clashing and seizing from one another is anything precious born.
 
-Whether or not Vollachia’s iron-and-blood code proclaimed those exact words, that was how Serina interpreted the imperial way for herself, and she accepted those values. She knew it was fleeting to love what could only be born through such struggle, yet that was her nature.
+Whether or not Vollachia’s iron-and-blood code proclaimed those exact words, that was how Serina interpreted the imperial way for herself, and she accepted those values. She knew that to love what could only be born through such struggle was to live for the moment, yet that was her nature.
 
 And therefore—
 
@@ -66,7 +66,7 @@ Tracing with her hand the scar running vertically down the left side of her face
 
 What rose behind her eyelids was the grubby boy she had picked up in her youth—growing up, then losing his life, and in the end rising again as a zombie to turn his spear upon her—
 
-“That last part is only my own delusion.”
+“That last part is only my own imagining.”
 
 Pale skin and lifeless golden eyes—Serina had never once laid eyes on Balleroy as a zombie.
 
@@ -84,11 +84,11 @@ She had thought that if it were Balleroy, she wouldn’t mind being killed. That
 
 “————”
 
-Serina looked back at Anastasia, who was closing one eye and peering up at her face from beside her.
+Serina looked back at Anastasia, who was peering up at her face from beside her with one eye closed.
 
-Anastasia gazed at Serina with round, pale-blue eyes whose look seemed to see straight through her heart; along with Otto, merchants were a shrewd lot.
+Anastasia gazed at Serina with round, pale-blue eyes that seemed to see straight into her heart; judging by her and Otto both, merchants were a shrewd lot.
 
-That Flop and Medium had managed to survive in the cutthroat world of commerce must have been under some outrageous stroke of luck.
+That Flop and Medium had managed to survive in the cutthroat world of commerce must have been thanks to some outrageous stroke of luck.
 
 Yet the bull’s-eye Anastasia had struck was far too deep to brush off with such idle thoughts.
 
@@ -96,7 +96,7 @@ Yet the bull’s-eye Anastasia had struck was far too deep to brush off with suc
 
 “My apologies. I judged it easier to respond if the target were obvious, rather than not knowing who in this room might be shot through. With the sharp minds gathered here, even if my head were to burst open without warning, you would handle the matter calmly enough, wouldn’t you?”
 
-“Even if that were true, I think we should look for a path where nobody’s head bursts, and neither Ana nor I are confident we could stay that calm. We aren’t Otto-kun.”
+“Even if that were true, I think we should look for a path where nobody’s head bursts, and neither Ana nor I have the confidence to stay that calm throughout. We aren’t Otto-kun.”
 
 “Even I’d be frozen stiff if someone suddenly dropped dead right in front of me?!”
 
@@ -108,13 +108,13 @@ Serina agreed with both the woman and the spirit, though in any case her expecta
 
 “Right, then. Tricklin’ forces in piecemeal’s a fool’s move, sure, but gettin’ pushed back while holdin’ your hardest-hittin’ unit off the field’s bad gamblin’. I think you’re right to send ’em in. Only…”
 
-“—It is still troubling that the enemy’s flying dragon corps appears to be completely absent, though.”
+“—It is troubling, too, that the enemy’s flying dragon corps is completely absent.”
 
 Otto murmured, picking up the thread from Anastasia, whose slender brows had knitted in concern. In response to that concern, Serina let out a quiet “Hmm,” and said,
 
 “The likelihood of a pairing between a zombie *Flying Dragon Rider* and a dead flying dragon is not high… Even so, having none at all is undeniably unnatural. In that case—”
 
-“—It probably means they’re being put to an exceptional use, rather than ordinary flying dragon corps deployment.”
+“—It would mean there’s a high likelihood they’re being put to an exceptional use, rather than deployed as an ordinary flying dragon corps.”
 
 “Exceptional… that would be—”
 
@@ -128,7 +128,7 @@ Gasping for breath with an urgent expression, the messenger shouted, “Excuse m
 
 “—So they’ve come.”
 
-Hearing the messenger’s report, Serina’s expression hardened at the arrival of what had to come. Turning straight back to the window, she strained her eyes against the sky in search of enemy silhouettes.
+Serina’s expression hardened as she heard the messenger’s report; what had to come had come. Turning straight back to the window, she strained her eyes against the sky in search of enemy silhouettes.
 
 Yet no enemy flying dragon corps was anywhere in sight. Behind the puzzled Serina, the messenger spoke the rest of the report he had brought.
 
@@ -140,15 +140,15 @@ And it was—
 
 —Medium O’Connell was a bearer of the Divine Protection of Elation.
 
-Put simply, the Divine Protection of Elation caused her physical capabilities to leap upward in direct response to how high her spirits and motivation rose.
+Put simply, the Divine Protection of Elation caused its bearer’s physical capabilities to leap upward in direct response to how high their spirits and motivation rose.
 
-Medium was unaware of this Divine Protection of hers, and her brother Flop did not know his sister bore one either. She simply had the sensation that whenever it was time to try her hardest and she thought, “I gotta give it my all!” strength welled up inside her, and whenever her brother told her, “Do your best!” strength welled up inside her too.
+Medium was unaware of this Divine Protection of hers, and her brother Flop did not know his sister bore one either. She simply had the sensation that whenever it was time to try her hardest and she thought, “I gotta give it my all!” strength welled up inside her, and whenever her brother told her, “Give it your all!” strength welled up inside her too.
 
 Thus, even without knowing the particulars, the sibling bond in which they cheered each other on happened to be the optimal answer in itself—a rare case that was also the secret to the O’Connell siblings’ strength.
 
 However, the tricky part of the Divine Protection of Elation was that her abilities rose and fell right alongside her mood: while lifted spirits heightened her capabilities, sinking spirits robbed her of them just as much—a double-edged sword.
 
-For that reason, it could be called the ideal Divine Protection for the sunny, forward-looking Medium, yet here the occurrence of one of the saddest events of her entire life had backfired on her.
+For that reason, it could be called the ideal Divine Protection for the sunny, forward-looking Medium, yet here it had backfired on her, with one of the saddest events of her entire life coming to pass.
 
 In the past, even Medium—the very embodiment of a positive outlook—had fallen into a slump three times.
 
@@ -162,7 +162,7 @@ Both the first time and the second, she had cried and wailed her eyes out, takin
 
 The shock of the third time was no less than either of those previous two, yet sadly, there was not enough time to spend days crying.
 
-Had Medium, then, joined the operation with a tear-swollen face, still sunk in despair?
+Had Medium, then, joined the operation with a tear-swollen face, still in her slump?
 
 —Emphatically, no.
 
@@ -174,9 +174,9 @@ Yet Flop had not left Medium alone as she crouched there hugging her knees.
 
 “Sister of mine, I’m sorry I didn’t tell you. With the dead rising one after another as they are, it’s not as though I hadn’t considered the possibility that Balleroy might come back.”
 
-After the linked dragon carriage arrived at the fortress city, Flop had come to the assigned room where Medium remained shut inside, and told her so regarding his encounter with the zombie Balleroy.
+After the linked dragon carriage arrived at the fortress city, Flop had come to the assigned room where Medium remained shut inside, and that was what he told her about his encounter with the zombie Balleroy.
 
-When she heard her brother’s words, part of Medium wanted to think, “That’s my an-chan!”—yet she couldn’t bring herself to say it aloud as she always did.
+When she heard her brother’s words, part of Medium did think, “That’s my an-chan!”—yet she couldn’t bring herself to say it aloud as she always did.
 
 Beneath the urge to blame her brother for not telling her, she felt disgusted with her own foolishness—something she didn’t usually mind—for never having noticed it herself.
 
@@ -198,7 +198,7 @@ No, that wasn’t it.
 
 “Mm.”
 
-Pressing her head against her knees and sniffling, Medium spoke haltingly. Kneeling on one knee, Flop listened to her with a gentle face. When she finally brought up Balleroy at the end, she was grateful that he had only given a brief nod.
+Pressing her head against her knees and sniffling, Medium spoke haltingly. Kneeling on one knee, Flop listened to her with a gentle face. And she was grateful that, even when she brought up Balleroy at the end, he only gave a brief nod.
 
 She was grateful, yet it also stung with regret.
 
@@ -210,9 +210,9 @@ Flop, who said he hadn’t been able to put it into words, had kept silent, yet 
 
 That wasn’t because Medium wasn’t smart; it was because she had been looking away.
 
-Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away.—Even though she was supposed to have already regretted that very thing enough to die from it once before.
+Even though she loved her family, even though they were her beloved family, she hadn’t noticed because she had looked away.—Even though Medium was supposed to have already regretted that very thing to death once before.
 
-“When Miles-nii died, and then Bal-nii did what he did and ended up dying too, it hurt so much I couldn’t stand it.”
+“When Miles-nii died, and then Bal-nii did what he did and ended up dying too, I regretted it so, so much.”
 
 Back then, even if he hated it, even if he pushed her away, she wished she had stayed by his side.
 
@@ -238,11 +238,11 @@ Even without every word spoken, she understood what Flop meant to say.
 
 Whenever Balleroy got into a fight, he chose the fastest way to settle it. That was the very root of Balleroy’s nature, unchanged whether he became a soldier or one of the Nine Divine Generals.
 
-Balleroy would surely aim for Abel. Therefore, he was in the imperial capital.
+Balleroy would surely aim for Abel. So he was in the imperial capital.
 
-Therefore, if she went to the imperial capital, she could see him.
+So if she went to the imperial capital, she could see him.
 
-“Looks like you’re perking up a little, doesn’t it?”
+“Well now, you seem to be perking up a little, don’t you?”
 
 “…That’s my an-chan. You really know me.”
 
@@ -252,7 +252,7 @@ Therefore, if she went to the imperial capital, she could see him.
 
 Scrubbing her face briskly with her hands, Medium tilted her head with reddened eyes. At the sight of his sister, Flop put his hands on his hips and laughed.
 
-“Well, even if you say you want to go, there’s no telling whether His Excellency the Emperor-kun will nod yes. So let’s think through a proper line of persuasion to make him nod! Don’t worry. I know His Excellency the Emperor-kun’s weak point.”
+“Well, even if you say you want to go, there’s no telling whether His Excellency the Emperor-kun will nod yes. So let’s think through a proper line of persuasion to make him nod. Don’t worry. I know His Excellency the Emperor-kun’s weak point.”
 
 “Awesome! That’s my an-chan! What’s Abel-chin’s weak point?”
 
@@ -304,7 +304,7 @@ At Medium’s gratitude, he smiled with a “Nooo, not at all.”
 
 A question mark floated over Medium’s head at Roswaal, who had spoken with a small, wry smile.
 
-Maybe he meant something like she wasn’t as heavy as she looked. In fact, tall for a woman as she was, Medium stood nearly eye-to-eye with the tall Roswaal. Even so, he was lifting her up effortlessly.
+Maybe he meant something like she wasn’t as heavy as she looked. In fact, Medium was tall for a woman, her head at nearly the same height as even the tall Roswaal’s. Even so, he was lifting her up effortlessly.
 
 Still, Roswaal’s true forte wasn’t his physical strength, it seemed, but his skill with magic. That much was clearly true from the way he was flying through the sky like this with Medium in his arms.
 
@@ -318,7 +318,7 @@ The lesson she had once learned from a *Flying Dragon Rider* she trusted support
 
 Whether her partner was a flying dragon or Roswaal, the way to gain wings was to trust.
 
-“I would love for Otto-kun and Petra-kun—who never quite get used to flying—to hear that nerve and that trick of yooours.”
+“I would love for Otto-kun and Petra-kun—who never quite get used to flying—to hear about that nerve and that trick of yooours.”
 
 “Really? Then Ros-chin, shouldn’t you just get along better with those two?”
 
@@ -338,7 +338,7 @@ She didn’t understand why they went out of their way to keep their distance fr
 
 “So I’ll set an example for both Ros-chin and Abel-chin.”
 
-The very instant Medium said that, a tremendous roar echoed far beyond the two of them in flight.
+Right after Medium said that, a tremendous roar echoed far beyond the two of them in flight.
 
 It came from the east of where Medium and Roswaal flew—where thick clouds were gathering one after another, there stood the form of the Dragon, terrifying enough to make the world tremble.
 
@@ -358,9 +358,9 @@ Once they started, there would be no turning back. Even so, that was fine.
 
 “Let us begin. Come now, there is no need to tense up.—I am the strongest mage in the world, after aaall.”
 
-The instant Roswaal said that, Medium felt goosebumps rise across her entire body for a moment.
+Right after Roswaal said that, Medium felt, for an instant, goosebumps rise across her entire body.
 
-Unwittingly, that was the exact moment Roswaal unleashed magic so preternatural it surpassed Medium’s imagination—sending flames soaring above the thick clouds blanketing the imperial capital to take aim at the Crystal Palace from directly overhead.
+As it happened, that was the exact moment Roswaal unleashed magic so preternatural it surpassed Medium’s imagination—sending flames soaring above the thick clouds blanketing the imperial capital to take aim at the Crystal Palace from directly overhead.
 
 Even while wielding that ultra-high-level sorcery, Roswaal maintained his flight magic with Medium in his arms.
 
@@ -384,9 +384,9 @@ And now, facing the person she had been dying to see more than anything, that Di
 
 What she wanted to do and what she had to do aligned; shattering past regrets, clutching to her chest what her brother had entrusted to her, alongside a reliable ally, she challenged that beloved face.
 
-And so Medium spoke to Balleroy, who must have already spotted her from far away.
+And so Medium spoke to Balleroy, who must have seen her from far, far away.
 
-“I’m not letting you go off on your own anymore. Talk to me properly, Bal-nii.”
+“I’m not letting you go off anywhere on your own anymore. Talk to me properly, Bal-nii.”
 
 —The next instant, a bolt of light fired a beat later was struck down by the machete she drew and swung.
 
@@ -394,4 +394,4 @@ And so Medium spoke to Balleroy, who must have already spotted her from far away
 
 Though the shockwave tore through her entire body, Medium and Roswaal, who held her in his arms, were unscathed.
 
-Just like that, separated by an extreme long range, the fiercest aerial battle in the history of the Empire raised its curtain.
+Just like that, with an extreme distance still between them, the fiercest aerial battle in the history of the Empire raised its curtain.

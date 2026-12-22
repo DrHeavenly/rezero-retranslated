@@ -76,7 +76,7 @@ While relations among all the Four Great Nations demanded constant vigilance, th
 
 That was precisely why concluding a non-aggression pact with the Empire for the duration of the Kingdom’s Royal Selection had been a historic feat—though it had done nothing to thaw the frigid relations between the two nations.
 
-In short, the Kingdom of Lugunica’s wariness toward the Vollachia Empire as its hypothetical enemy had persisted for years, and countermeasures against its mainstay—the Nine Divine Generals—as well as its high-alert force, the flying dragon corps, were continually refined.
+In short, the Kingdom of Lugunica’s wariness toward the Vollachia Empire as its hypothetical enemy had persisted for years, and countermeasures against its mainstay—the Nine Divine Generals—as well as the flying dragon corps, another force to be guarded against, were continually refined.
 
 In those strategy councils, it had already been decided. —That the Kingdom’s mage corps would confront the Empire’s flying dragon corps, and that Roswaal, standing at its pinnacle, would clash with their greatest *Flying Dragon Rider*.
 
@@ -90,7 +90,7 @@ When it came to war, however, what mattered most was the presence of leadership.
 
 The surest way to end a war was to sever the life of its leader. —In that regard, the two feared even more than the One or the Two were the Wicked Elder and the Magic-Bullet Marksman.
 
-Accordingly, Roswaal had already deduced the techniques and caliber of the Magic-Bullet Marksman from rumor.
+Accordingly, Roswaal too had formed estimates of the Magic-Bullet Marksman’s techniques and caliber from rumor.
 
 In the end, he had heard that the man had staged a rebellion and lost his life before they ever crossed paths, rendering those simulations moot—until a strange twist of fate brought this very situation to pass.
 
@@ -104,13 +104,13 @@ This was not a question of magic being inferior to martial arts; it was a differ
 
 First of all, their mobility was worlds apart.
 
-Capable of flight magic, Roswaal was one of the rare individuals in the world able to fly unaided, yet his speed and maneuverability fell far short of a dedicated flying dragon’s. If he engaged in a head-on aerial duel, he would be overwhelmed by speed, toyed with through three-dimensional maneuvers, and shot down at best.
+Capable of flight magic, Roswaal was one of the rare individuals in the world able to fly unaided, yet his speed and maneuverability fell far short of a dedicated flying dragon’s. If he engaged in a head-on aerial duel, the best he could expect was to be thrown off by its speed, toyed with through three-dimensional maneuvers, and shot down.
 
 Second, the purpose and precision of their respective offensive methods differed.
 
 The Magic Bullet Balleroy had mastered was a technique honed solely for killing others, and in both power and accuracy it could well be called perfected.
 
-Roswaal, too, strove to master every school of magic so as to be a mage worthy of his teacher, yet the deepest abyss of magic remained distant; though he overwhelmingly surpassed Balleroy in versatility, he could state with certainty that he had nothing to match an enemy specialized in the single point of slaying a target.
+Roswaal, too, strove to master every school of magic so as to be a mage worthy of his teacher, yet the innermost depths of magic remained distant; though he overwhelmingly surpassed Balleroy in versatility, he could state with certainty that he had nothing to match an enemy specialized in the single point of slaying a target.
 
 And third, their combat conditions were different.
 
@@ -196,7 +196,7 @@ With a bond like that, every tremor of Balleroy’s thoughts and emotions passed
 
 He knew. Medium’s skill wasn’t the only reason his Magic Bullet had been stopped.
 
-It was because, faced with the sight of his little sister’s desperate, earnest expression, Balleroy had been unable to shoot her through with a warrior’s ruthlessness.
+It was because, faced with the earnest, straining expression of the girl who was like a little sister to him, Balleroy had been unable to shoot her through with a warrior’s ruthlessness.
 
 “A limb…”
 
@@ -204,9 +204,9 @@ If he took off even one arm or leg, Medium would be out of the fight for sure.
 
 The mage carrying her would surely judge there was no advantage in flying around with her badly wounded. Better an arm than a leg, if he could manage it. Losing an arm would get in the way of her life afterward less than losing a leg.
 
-Force Medium to withdraw with an injury, shoot that mage out of the sky, and beg Sphinx to spare her life. Do that, and all his worries would vanish.
+Force Medium to withdraw with an injury, shoot that mage out of the sky, and beg Sphinx to spare her life. Do that, and all his worries would vanish and be gone.
 
-All his worries would vanish into thin air.
+All his worries would vanish, and be gone.
 
 “—Let’s do this.”
 
@@ -282,7 +282,7 @@ This opponent had brought Medium along on the ambush, severely restricting Balle
 
 Would an enemy who had clearly come prepared to face Balleroy really execute a plan so half-baked that he could break straight through it just by sticking to his usual fighting style?
 
-He had to find it strange—suspicious. The very fact that he was able to fight at his absolute best was what felt wrong.
+He had to find it strange, suspicious—the very fact that he was able to do what he did best.
 
 It was the instant after Balleroy had that thought.
 
@@ -294,7 +294,7 @@ At the plea of his beloved dragon—flying at high speed above the Crystal Palac
 
 It was falling from even higher above than Balleroy and Kariyon, high in the sky as they already were.
 
-“—Hk, oh, you’ve really done it now!”
+“—Hk, that’s some stunt you’ve pulled!”
 
 Grinding his teeth with a snarl, Balleroy stared up as something broke through the thick clouds—a threat even more direct than the rain of fireballs aimed at the Crystal Palace moments before.
 
@@ -302,7 +302,7 @@ Grinding his teeth with a snarl, Balleroy stared up as something broke through t
 
 ***
 
-“Fighting Balleroy-dono in a place without cover is fatal. He is the Empire’s finest *Flying Dragon Rider*… a terrifying master whose range covers every direction.”
+“Fighting Balleroy-dono in a place without cover is fatal. He is the Empire’s finest *Flying Dragon Rider*… an astounding master whose range covers every direction.”
 
 Going by the advice of a grave-faced Julius, the aerial battle Roswaal had been forced into was the single worst battlefield choice one could possibly make against the Empire’s greatest *Flying Dragon Rider*.
 
@@ -316,7 +316,7 @@ Then was Roswaal—who, unavoidable though the conditions had been, had chosen t
 
 Roswaal would not call himself normal, yet he knew full well he had no taste for burning with a thirst for victory or reveling in the folly of an unfavorable fight.
 
-He acknowledged his own abnormality, yet that abnormality was not something he indulged in combat.
+He acknowledged his own abnormality, yet that abnormality was not of a kind that showed itself in combat.
 
 Accordingly, Roswaal had done no such foolish thing as stepping onto a battlefield with no chance of victory.
 
@@ -328,11 +328,11 @@ The intense heat radiating into his palms was proof that her body was heightenin
 
 Even knowing that the terrifying rapid-fire barrage of Magic Bullets was aimed to avoid fatal wounds, Roswaal could only marvel at Medium for batting away nearly fifty shots.
 
-Yet she would not last another ten seconds. Which was why Roswaal shifted the state of the battlefield by one stage.
+Yet she would not last another ten seconds. Which was why Roswaal moved the battle along by a stage.
 
 —Punching straight through the clouds blanketing the imperial capital, a colossal block of ice plummeted from above the cloud cover toward the earth.
 
-Naturally, it was Roswaal who had dropped that massive block of ice, big enough to be mistaken for a mountain. However, creating a chunk of ice of that scale would have scraped the bottom of even Roswaal’s mana reserves, for all his pride as the world’s finest mage.
+Naturally, it was Roswaal who had dropped that massive block of ice, big enough to be mistaken for a mountain. However, creating a chunk of ice of that scale might well have scraped the bottom of even Roswaal’s mana reserves, for all his pride as the world’s finest mage.
 
 So he had asked Emilia—who had mana to spare—to make the ice block for him.
 
@@ -360,7 +360,7 @@ The piercing shriek that tore through the sky in that moment sounded just like a
 
 The iceberg shattered, scattering fragments everywhere as massive chunks of ice tumbled wildly toward the ground.
 
-Shattered though it was, these were fragments of a mountain. Each individual piece rivaled a building or a dragon carriage in size, and their plunge from the heavens amounted to an avalanche of glacial rock.
+Shattered though it was, these were fragments of a mountain. Each individual piece rivaled a building or a dragon carriage in size, and their plunge from the heavens amounted to a landslide of shattered iceberg.
 
 It was a sight like filling a box to the brim with pebbles and sand and overturning it above a flowerbed—,
 
@@ -392,13 +392,13 @@ Above all—,
 
 A devil of an enemy, conjuring a battlefield beyond all reason.
 
-Toward the mage who used Medium as a shield to seal off his tactics, Balleroy recognized him as just that, with sharp, unmistakable hostility.
+That was how Balleroy, with sharp, unmistakable hostility, regarded the mage who used Medium as a shield to seal off his tactics.
 
 In the Vollachia Empire, so-called mages were exceedingly rare.
 
 Part of it was that the land and bloodlines tended to pass down an ineptitude for handling magic, yet ultimately it was because magic did not suit the creed of the imperial people.
 
-At the root of the imperial people lay respect for the strong—which was to say, admiration for the skill and talent of an accomplished warrior. Taking up a weapon with one’s own hands, clashing with a foe, and striking them down was the ideal of a Vollachian warrior, and any way of fighting that departed from it was looked down upon.
+At the root of the imperial people lay respect for the strong—which was to say, admiration for the skill and talent of an accomplished warrior. Taking up a weapon with one’s own hands, clashing with a foe, and striking them down was the ideal of a Vollachian warrior, and any way of fighting that departed from it was shunned.
 
 Such prejudice and bias against other methods of combat ran deep; though Vincent’s reign had begun to reconsider them, it would still take a long time before they vanished completely.
 
@@ -418,7 +418,7 @@ He wanted to put a shot straight through that man’s head, through his chest, y
 
 “——Hkk”
 
-Slapping his beloved dragon’s back to spur it on, Balleroy felt the crying flying dragon beat its wings and surge forward in speed.
+Balleroy slapped his beloved dragon’s back to spur it on, and with a cry the flying dragon beat its wings and picked up speed.
 
 Weaving through the dark sky, Balleroy and Kariyon flew straight into the storm of ice raining down on an unbelievable scale, focusing on navigating the sudden labyrinth of ice blocks and breaking through it.
 
@@ -456,7 +456,7 @@ So Balleroy didn’t hate Serina. Her granting Miles permission for that secret 
 
 The second half of his muttered words through clenched teeth went unheard even by Balleroy himself.
 
-Below them, the shattered iceberg was crashing down one piece after another into the imperial capital, roaring with thunderous booms and towering plumes of smoke as it smashed and reshaped the cityscape.
+For below them, the shattered iceberg was crashing down one piece after another into the imperial capital, roaring with thunderous booms and towering plumes of smoke as it smashed and reshaped the cityscape.
 
 The plight of the pitiful imperial capital—a calamity wrought by magic, a veritable arcane disaster—continued unabated.
 
@@ -514,7 +514,7 @@ Only a single Magic Bullet was fired behind him, yet one was enough.
 
 The fire spell racing straight toward Balleroy—who had seemed to expose an opening by turning his back—was pierced head-on by the Magic Bullet, bursting apart in midair as well.
 
-Punching straight through the enemy’s spell, the bolt of light kept flying straight on, striking Medium and the mage just as they thought they had caught him off guard—and a machete met it.
+Punching straight through the enemy’s spell, the bolt of light kept flying straight on, dead on target for Medium and the mage, who thought they had caught him off guard—and a machete met it.
 
 “Medi, I used to be one of the Nine Divine Generals, y’know.”
 
@@ -552,9 +552,9 @@ Be that as it may—,
 
 “I fought Balleroy-dono and defeated him. Needless to say, it was a victory I could never have achieved without Ferris’s aid. …And afterward, I also learned the reason why a man of Balleroy-dono’s caliber joined such a rebellion and sought His Excellency Vincent’s life.”
 
-“You read his Tome of the Dead, waaasn’t it. What a truly curious coincidence. Julius-kun, if possible, could you recount in detail what you saw…”
+“You read his Tome of the Dead, wasn’t that iiiit. What a truly curious coincidence. Julius-kun, if possible, could you recount in detail what you saw…”
 
-“—Margrave Mathers, what I will share with you is strictly Balleroy-dono’s fighting style and how I myself fought him. Please understand that I will never, for as long as I live, speak of what I saw without his permission, nor of what Balleroy-dono carried in his heart.”
+“—Margrave Mathers, what I will share with you is strictly Balleroy-dono’s fighting style and how I myself fought him. Please understand that never, for as long as I live, will I speak of the things I looked upon when he had given me no leave to do so, nor of what Balleroy-dono carried in his heart.”
 
 There had been ways to accuse the earnest-faced Julius of aiding the enemy and grill him for every last scrap of what he had gleaned from the Tome of the Dead. Yet Roswaal had not chosen that route, contenting himself with hearing only what Julius had decided to share.
 
@@ -606,7 +606,7 @@ Accordingly, surmising that this rainbow aurora too had been among the things th
 
 “——Hk”
 
-Clenching her teeth, Medium had had both machetes torn from her hands, yet she balled her fists tightly as if refusing to lose her fighting spirit.
+Medium clenched her teeth; both machetes had been torn from her hands, yet she balled her fists tightly, showing no sign of losing her fighting spirit.
 
 Perhaps she might have blocked one or two Magic Bullets at the cost of both her hands, yet he had no intention of turning this into a fight demanding that sort of price.
 
@@ -642,7 +642,7 @@ Obeying the cry of that dead survival instinct, Balleroy fired a *hidden bullet*
 
 How had he come to lose his life? Though he could recall the rebellion that had sparked it, as well as the motives and reasons that had led him to join, only the reason for his death remained hazy.
 
-If he had to forget something, he couldn’t help thinking he’d rather have forgotten everything else instead of how he died.
+If he had to forget something, a part of him did think he’d rather have forgotten everything else instead of how he died.
 
 Yet if he forgot all that, he wouldn’t even be himself anymore—he could say that much for certain.
 
@@ -662,7 +662,7 @@ Yet his reason for joining the rebellion was what it was. —Suspecting someone 
 
 Balleroy had hit on that idea after the battle of the linked dragon carriage—the clash in which he had recovered Lamia Godwin from the scene and confirmed Flop and Medium’s presence.
 
-Back then, when Balleroy had fired a Magic Bullet as a warning shot, he had seen someone inside the linked dragon carriage raise a rainbow barrier to block it. —It was after seeing that rainbow.
+Back then, when Balleroy had fired a Magic Bullet to keep them in check, he had seen someone inside the linked dragon carriage raise a rainbow barrier to block it. —It was after seeing that rainbow.
 
 He had no certainty. He had simply felt that it was nasty business.
 
@@ -674,7 +674,7 @@ That was what had served him in shattering the rainbow barrier right now.
 
 Roaring, Kariyon burst straight through the rainbow, breaking free of the encirclement even as wounds tore across its entire body.
 
-Grateful to his beloved dragon for making full use of the advantages of a zombie flying dragon—mending those painful wounds even as it flew along the path to survival—Balleroy angled his spear with a Magic Bullet loaded,
+Grateful to his beloved dragon for making full use of the advantages of a corpse flying dragon—mending those painful wounds even as it flew along the path to survival—Balleroy angled his spear with a Magic Bullet loaded,
 
 “Hit.”
 
@@ -690,7 +690,7 @@ Literally leaping across the line of death, Balleroy’s magical art had evolved
 
 “Ros-chin—!!”
 
-Struck by a ricochet from an unexpected angle, the mage whose flight had been disrupted was called out to by a scream.
+A scream called out to the mage, who had been struck by a ricochet from an unexpected angle and had his flight disrupted.
 
 It was Medium’s anguished voice—held in the mage’s arms, unable to do a thing as an attack came from a blind spot she couldn’t guard.
 
@@ -714,7 +714,7 @@ If anything, it was Medium’s usual airheaded tone, yet the strangeness of hear
 
 “Wha—”
 
-The zombie with golden irises floating in black eyes widened his gaze and fell speechless.
+A zombie with golden irises floating in black eyes, Balleroy stared wide-eyed and speechless.
 
 In Balleroy’s sight, slipping free from the flying mage’s arms, Medium was plummeting toward the ground—no, she wasn’t falling. She had been thrown away.
 
@@ -728,11 +728,11 @@ The instant after that thought crossed his mind, Balleroy understood the devil�
 
 A heartbeat before he chose to dive after Medium, Balleroy’s gaze locked with the mage’s.
 
-Now close enough at last to get a clear look at his face, what an infuriatingly maddening mug this man had, even without looking through a magnifying lens.
+Now close enough at last to get a clear look at his face, what an infuriating mug this man had, even without looking through a magnifying lens.
 
 Shot in the back, blood spilling from his lips, the man was smiling.
 
-Drive a Magic Bullet into that smile, then dive straight after Medium. He wouldn’t let things play out the way this bastard wanted—,
+Drive a Magic Bullet into that smile, then dive straight after Medium. He wouldn’t let things play out the way his opponent intended—,
 
 “——Hkk”
 
@@ -770,4 +770,4 @@ And then—,
 
 “—The reason for your defeat is that you let yourself waver for something other than what matters most.”
 
-At the exact same moment as the voice of the utterly ruthless man, the Magic Bullet loosed by his foe pierced through Balleroy’s chest and his beloved dragon’s wing, bringing this battle in the sky to its end.
+At the exact same moment as the voice of the man who had committed himself wholly to ruthlessness, the Magic Bullet loosed by his foe pierced through Balleroy’s chest and his beloved dragon’s wing, bringing this battle in the sky to its end.

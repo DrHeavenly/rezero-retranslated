@@ -22,15 +22,15 @@ As a result, the Dragons only realized how badly the tide had turned against the
 
 That choice was a binary one: whether to abide by Dragon pride or not.
 
-The Dragons who abided by their pride abandoned the earth, refusing to stoop to the attacks of hostile beings led by Reid and the Witch of Sloth, and chose to fly away into the far beyond.
+The Dragons who abided by their pride abandoned the earth, refusing to countenance the attacks of hostile beings led by Reid and the Witch of Sloth, and chose to fly away into the far beyond.
 
-The Dragons who did not abide by their pride remained upon the earth, refusing to sever ties with the arrogant beings who presumed above their station to treat Dragons as enemies, and made the aberrant choice to keep snarling at them.
+The Dragons who did not abide by their pride remained upon the earth, refusing to sever ties with the arrogant beings who presumed above their station to treat Dragons as enemies, and made the aberrant choice to go on feuding with them.
 
 By human sensibilities, the interpretation of what did or did not follow pride seemed backwards, yet by Dragon sensibilities, this was the truth.
 
-In the first place, Dragons were transcendent beings beyond comparison with any other race. There was no reason to go out of their way to clash with lesser races just to prove it. For a Dragon, battle was a struggle for survival; if victory and defeat were to be contested, survival itself was the measure. Therefore, the one able to survive was the superior individual.
+In the first place, Dragons were transcendent beings beyond comparison with any other race. There was no reason to go out of their way to clash with other races just to prove it. For a Dragon, battle was a struggle for survival; if victory and defeat were to be contested, survival itself was the measure. Therefore, the one able to survive was the superior individual.
 
-Those who failed to reach that conclusion—who fought humans for the sake of an unnecessary proof, or endangered their own lives by clinging to the earth and thereby demeaned Dragons as a whole—were the ones in the wrong.
+Those who failed to reach that conclusion—who fought humans for the sake of an unnecessary proof, or endangered their own lives by clinging to the earth and thereby demeaned Dragons as a whole—were the ones in the wrong, or so their thinking went.
 
 Thus, the greater part of the Dragons departed the earth, while those who nevertheless stayed behind were treated as oddities—or, to put it more bluntly, aberrations among Dragons.
 
@@ -44,7 +44,7 @@ Some challenged Reid or the Witch of Sloth and died; some lived like hermits in 
 
 Ironically, the existence of Reid Astrea played a major role in the birth of the dragonkin.
 
-His outrageous arrogance in cornering the Dragons until they were forced to choose whether to follow their pride was part of it, certainly—but even more than that, his strength had left an impression upon Dragon pride.
+His outrageous arrogance in cornering the Dragons until they were forced to choose whether to follow their pride was part of it, certainly—but even more than that, his strength had left a deep impression upon Dragon pride.
 
 As stated before, Dragons took pride in standing at the summit of all living creatures and knew themselves to be transcendent beings. It was an instinctive understanding, just as one knows how to move one’s limbs, how to see, and how to hear without ever being taught.
 
@@ -58,7 +58,7 @@ Yet if the flow of the age and the upheaval of the world demanded change in orde
 
 Such was the origin of the dragonkin, and their relationship to Dragons. —Dragonkin were, in short, the evolved form of the next generation of Dragons born through parthenogenesis.
 
-That was why every dragonkin, while possessing the same physical features as a human, wielded athletic prowess beyond human comparison and strength outside the bounds of ordinary life.
+That was why every dragonkin, while possessing the same physical features as a human, wielded athletic prowess beyond human comparison and strength off the scale for any living creature.
 
 However, even across the long history of Dragons, it was unprecedented to undergo so abrupt an evolution into a wholly different form, and the birth of dragonkin brought a host of complications in its wake.
 
@@ -66,13 +66,13 @@ Foremost among those grave defects was a rash of cases in which the soul of the 
 
 A Dragon reduced to a dragon husk became little better than a living corpse; aside from instinctive self-defense, it was reduced to a puppet obeying the will of the direct-line dragonkin with whom its bond ran deep.
 
-Even so, because it retained a Dragon’s outsized power intact, it remained more than a match for ordinary humans—yet it was by no means a desirable state.
+Even so, because it retained a Dragon’s outsized power intact, it remained a more than sufficient threat to ordinary humans—yet it was by no means a desirable state.
 
 Few Dragons had remained upon the earth to begin with, and fewer still evolved into dragonkin. From any number of perspectives, evolution into dragonkin was regarded by Dragons as a hideous failure.
 
 Yet even knowing the failures of other Dragons, dragonkin—though few in absolute number—continued to exist.
 
-Even knowing they would be despised by their own kind as the pathetic thrashing of foolish aberrations who had cast aside Dragon pride to stay on the earth and could not admit their choice had been a mistake.
+Even knowing their kind would scorn it as the thrashing of foolish aberrations who had cast aside Dragon pride to stay on the earth, only to be unable to admit their choice had been a mistake.
 
 —Dragonkin were still born even now, and Madelline Eschart had received life as one of them.
 
@@ -86,9 +86,9 @@ Even that would have been infuriating, no doubt, yet she could have understood i
 
 Absurd. Unacceptable. Such a thing lay utterly beyond the bounds of imagination.
 
-“—Human!!”
+“—Human!”
 
-Slammed back-first into the rampart, what entered her inverted field of vision was a blood-drenched boy beckoning to her atop the shattered cobblestones.
+She had been slammed back-first into the rampart, and what entered her inverted field of vision was a blood-drenched boy beckoning to her atop the shattered cobblestones.
 
 Golden hair, sharp fangs, a ferocious, savage aura that marked him as a beast demi-human—yet he was still a human all the same. Madelline’s flames of rage had no reason to die down.
 
@@ -114,13 +114,13 @@ Unaware of the meaning carried by the declaration of a warrior stepping into bat
 
 Using the momentum to peel its upside-down body off the wall, it landed on all fours and glared back at the boy.
 
-She could not lose. Even against an opponent who could take a breath she had been certain would kill him and burst out from under the rubble mere seconds later, Madelline could not lose.
+She could not lose. Even against an opponent who could take a breath she had been certain had killed him and burst out from under the rubble mere seconds later, Madelline could not lose.
 
 This dragon husk of the Cloud Dragon was the bridal gown Madelline had wanted for Balleroy.
 
 “You’re not the special one, mind…!”
 
-Trembling its long white whiskers, the Cloud Dragon’s throat loosed a shriek. Yet even before that Dragon roar meant to overawe the world, the half-dead Garfiel did not waver.
+Its long white whiskers quivering, the Cloud Dragon loosed a shriek from its throat. Yet even before that Dragon roar meant to overawe the world, the half-dead Garfiel did not waver.
 
 He looked as though he had a mountain of dependable allies standing at his back.
 
@@ -160,7 +160,7 @@ Step by step, steadily advancing, he closed the distance to Madelline.
 
 “I got a whole damn crowd of folks slappin’ my back and tellin’ me to go get it done so my awesome self don’t lose heart!!”
 
-Within Madelline’s questioning sight, a voice carried through destruction fierce enough to burn away sound itself.
+Before Madelline’s questioning eyes, a voice carried through destruction fierce enough to burn away sound itself.
 
 Impossible. Yet Garfiel spoke it aloud. He spoke it, and still he stepped forward. Through the breath of the Cloud Dragon—a cataclysm capable of redrawing maps—he pressed on.
 
@@ -188,13 +188,13 @@ Blocked completely—shock struck Madelline.
 
 Yet the true shock pierced her in a form far more terrifying than the mere failure of a Dragon’s breath.
 
-Swallowing loudly with an audible gulp, the red-haired human stared at the cityscape that had not been blown away by the breath and spoke.
+Swallowing with a loud gulp, the red-haired human stared at the cityscape that had not been blown away by the breath and spoke.
 
-“You’ve gotta be out of your mind… He actually stopped a breath that could’ve wiped out the whole castle…!”
+“He’s out of his mind… He actually stopped a breath like that, one that could’ve wiped out even the castle…!”
 
 “————ah”
 
-The redhead’s words, trembling in terror before the reality in front of him, were born of fear even of Garfiel for defying and outlasting a Dragon’s might—but to Madelline, they meant something else.
+The redhead’s words, trembling in terror before the reality in front of him, held fear even of Garfiel, who had defied and outlasted a Dragon’s might—but to Madelline, they meant something else.
 
 To Madelline, they stabbed home like a wicked blade forcing her to confront what she had done.
 
@@ -242,7 +242,7 @@ By doing that, Madelline could—
 
 A weeping Dragon’s voice rained down from high in the heavens, and the tiny human below looked up at the sky.
 
-Looking up, the small boy—neither fragile nor weak—clicked his fangs together.
+Looking up, the boy—small, yet neither fragile nor weak—clicked his fangs together.
 
 “—Ya great big damn idiot.”
 
@@ -296,7 +296,7 @@ For that reason, this was the first time the child had ever laid eyes on any liv
 
 The child fell silent. Or rather, she did not know any words to speak.
 
-Before the human and flying dragon who had appeared without warning, she could only hunch her shoulders and shrink back. Of all times, the Cloud Dragon said nothing, leaving its consciousness sunk beneath the murky waters of vagueness.
+Before the human and flying dragon who had appeared without warning, she could only hunch her shoulders and shrink back. Now, of all times, the Cloud Dragon said nothing, leaving its consciousness sunk beneath the murky waters of vagueness.
 
 Of course, depending on the newcomers’ next move, the Cloud Dragon would have driven Balleroy and Kariyon off by force, just as it had every flying dragon that had ever peered onto the peak.
 
@@ -304,7 +304,7 @@ Yet standing before the overwhelming presence of a Dragon and a dragonkin, Balle
 
 “First things first, wrap yourself up in this, young miss. Ain’t proper for a maiden to go showin’ her skin.”
 
-With those words, he gave the child—she whom Balleroy’s own lips would later name Madelline—the very first kindness and warmth she had ever known since birth.
+With those words, he gave the child—she whom Balleroy’s own lips would later name Madelline—the very first kindness and warmth of her life.
 
 ***
 
@@ -336,7 +336,7 @@ When he had been at a loss for what to call her and asked her name, and the chil
 
 “Partin’ came before I could rightly think of it that way. Still, the fact that it’s stayed inside me all the way to this age must mean that’s what it was, eh.”
 
-Smiling wryly with a hint of loneliness, he felt Madelline gently press her cheek against his chest.
+He gave a loose smile, somehow lonely, and Madelline gently nestled her cheek against his chest.
 
 He had given Madelline the name of someone precious to him. That meant, she thought, that Balleroy held Madelline precious too.
 
@@ -386,7 +386,7 @@ Inside a Dragon’s nest, glared down by its Dragon master, a human stood no cha
 
 Therefore, Balleroy could not take Madelline out. Nor did Madelline want Balleroy to die. That was why Madelline could not ask him to take her outside.
 
-Instead, just once, she had pleaded with him.
+Instead, just once, she had let herself plead with him.
 
 “Balleroy, won’t you stay here forever… with this dragon, mind?”
 
@@ -434,7 +434,7 @@ The apology Balleroy offered to a speechless Madelline was neither for staying a
 
 “…I wanted to beat the Cloud Dragon and take you out of here, you see.”
 
-Speaking those words through injuries that must have brought him to the brink of death, smiling sheepishly as he stroked the back of his equally battered dragon, Balleroy drew a flood of tears from Madelline.
+Speaking those words through injuries that must have brought him to the brink of death, smiling pitifully as he stroked the back of his equally battered, beloved dragon, Balleroy drew a flood of tears from Madelline.
 
 She regretted it. It was the greatest, most indelible regret of her dragon life.
 
@@ -450,7 +450,7 @@ Balleroy had risked his life trying to steal that treasure away.
 
 “No! That’s wrong, mind! Not Balleroy—this dragon’s the idiot, mind…!”
 
-Rejecting Balleroy’s self-deprecating laugh, Madelline clenched her back teeth hard.
+Rejecting Balleroy’s pitiful self-mockery, Madelline clenched her back teeth hard.
 
 Cursing herself for having done nothing but take from Balleroy up until this very moment, she finally saw on her own, without being taught, what she had to do.
 
@@ -486,7 +486,7 @@ And so—
 
 “—Why, yes. If we could manage that, how wonderful it’d be for both me and you, Madelline.”
 
-With that utmost kindness from Balleroy, fully aware that she was not his number one, Madelline exchanged that promise with him.
+By that kindness, the utmost Balleroy could give, Madelline was made fully aware that she was not his number one, and knowing it, she exchanged that promise with him.
 
 ***
 
@@ -544,7 +544,7 @@ Perhaps she had simply wanted to gather up as many of Balleroy’s footsteps as 
 
 “That it no longer exists means it fought this Empire and perished. It is merely the sensibility of an old relic such as this servant, yet I thought it might befit your cherished wish.”
 
-Following the advice of Berstetz, spoken in that low voice, Madelline Eschart was born.
+Following the advice of Berstetz, who had lowered his voice to say this, Madelline Eschart was born.
 
 Thereafter, receiving Berstetz’s recommendation, matters unfolded just as he had intended; Madelline stepped into the position Balleroy had earned and began a journey to learn of the man she had not known.
 
@@ -592,7 +592,7 @@ Hearing from a man who knew a Balleroy she did not know—stories of a Balleroy 
 
 And then, after being shaken and shaken and shaken without end, it happened.
 
-—The Great Disaster truly brought back the one thing Madelline had lost.
+—The Great Disaster truly brought back what Madelline had lost.
 
 Calling it his favorite color, he praised her sky-blue hair and patted her head.
 
@@ -686,7 +686,7 @@ Seeing himself reflected in those trembling, unfocused blue eyes, Garfiel grabbe
 
 “Jump… jump? You said jump?! What—what are you talking about?! How the hell could you do that?! How high up do you think that is?!”
 
-Shouted at with that request, Heinkel widened his eyes before shouting right back.
+At Garfiel’s shouted request, Heinkel’s eyes went round before he too shouted right back.
 
 Trying to shake off the hands gripping his shoulders, Heinkel pointed straight overhead.
 
@@ -704,7 +704,7 @@ Pointing at that literal cataclysm, Heinkel spoke with a pale face.
 
 Keeping a tight grip on his shoulders so he could not shake free, Garfiel pressed hard on Heinkel.
 
-Catching his breath, Heinkel’s cheeks stiffened. Even as one trembling finger pointed at the heavens, the man’s other hand still gripped his sword tight—and Garfiel decided to trust him.
+Heinkel caught his breath, his cheeks stiffening. Even as one trembling finger pointed at the heavens, the man’s other hand still gripped his sword tight—and Garfiel decided to trust him.
 
 “Doesn’t feel real, huh. I get it, old man. —Feels just like the end of the world.”
 
@@ -758,7 +758,7 @@ Yet contrary to the image of a hail of blades and shot, the billowing clouds of 
 
 That mighty thing was warped and sinister, yet in its single-minded purpose of ruin, almost beautiful.
 
-Spreading its white wings in the heavens and holding both hands aloft, the Cloud Dragon unleashed that shape of the end from the hands of a Dragon sobbing like a small child, belying its massive frame.
+The shape of the end, formed by the Cloud Dragon as it spread its white wings in the heavens and held out both hands, was unleashed from the hands of a Dragon sobbing like a small child, belying its massive frame.
 
 “—Disappear, mind.”
 
@@ -810,7 +810,7 @@ Drive it home, and once he had done that—
 
 “Lemme hear what ya got to say. —Just like Cap’n and the others did for my awesome self.”
 
-A surging silver arm collided with the cone-shaped black clouds of ruin.
+A mighty silver arm surged upward and collided with the cone-shaped black clouds of ruin.
 
 In that instant, the folded heavens and twisted black clouds erupted in a soundless explosion that swallowed the world.
 

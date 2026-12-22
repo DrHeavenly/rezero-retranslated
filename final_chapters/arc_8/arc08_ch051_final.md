@@ -24,9 +24,9 @@ The tip of the elegant knight’s blade was aimed at a swarm of corpses clinging
 
 He rained slashes across the backs and arms of the clinging corpses, cutting them down to the ground below.
 
-Landing himself atop one of the blades they had used as a foothold, Julius cast his eyes over the countless weapons driven into the wall.
+Alighting in turn atop one of the blades they had used as a foothold, Julius cast his eyes over the countless weapons driven into the wall.
 
-“Aro! Lend me your wind!”
+“Aro! I would borrow your wind!”
 
 The instant he called out, a green wind swirled up and coiled around the weapons embedded in the wall, wrenching them free and reducing the corpses’ painstakingly built footholds to nothing in a single stroke.
 
@@ -36,7 +36,7 @@ Tickling the green light of his contracted spirit with his fingertips, Julius le
 
 He had succeeded in stopping the enemies clinging to this section of the wall, yet he could not let his guard down.
 
-Even though, were the city’s outermost rampart to be breached, there still remained a second and third defensive wall within the city, and beyond them a sturdy fortress—
+Granted, even were the city’s outermost rampart to be breached, there still remained a second and third defensive wall within the city, and beyond them a sturdy fortress—
 
 “They have pressed this close sooner than we expected.”
 
@@ -46,7 +46,7 @@ Standing atop the wall and catching his breath, Julius was addressed by a brown-
 
 Every member of the tribe wielded a bow, able to strike the corpses from afar, making the Shudraq warriors the mainstay of the fortress city’s siege defense. In particular, Taritta, whose archery stood out even among the bow-skilled Shudraq, was one of the cornerstones of their current defensive force.
 
-In fact, even now, she had been accomplishing from atop the wall with her arrows the very same thing Julius had just done by knocking loose the weapons wedged into the rampart, hindering the corpses from scaling the wall.
+In fact, even now, she was accomplishing, with arrows loosed from atop the wall, the very same thing Julius had done in knocking loose the weapons wedged into the rampart, hindering the corpses from scaling the wall.
 
 Her skill was truly reassuring and worthy of admiration, yet her words pointed to a harsh reality that could not be ignored.
 
@@ -68,7 +68,7 @@ Just as Julius uttered those words—
 
 On the battlefield below, a group fighting in a tight cluster was blown away all at once.
 
-Looking down, those sent flying with gruff cries were the members of the Pleiades Battalion—the reinforcements Subaru had brought with him when he rushed to the imperial capital.
+Looking down, he saw that those flying through the air with deep-throated screams were the members of the Pleiades Battalion, whom Subaru had brought with him when he rushed to the imperial capital as reinforcements.
 
 By whatever unorthodox scheme, each and every one of the battalion boasted extraordinary strength, yet the one who had scattered them in every direction was a terrifyingly ferocious-looking female corpse wielding greatswords in both hands—no, whose very arms had been fused with greatswords.
 
@@ -78,15 +78,15 @@ By whatever unorthodox scheme, each and every one of the battalion boasted extra
 
 “Fall back! Surround her all together and take her down!”
 
-Before that ferocious corpse, the group that should have been defeated stubbornly climbed back to their feet.
+Before that ferocious corpse, the group that should have been defeated sturdily climbed back to their feet.
 
 That they had suffered no fatalities and their fighting spirit remained unbroken was worthy of praise, yet even to Julius’s eyes, that female warrior’s prowess was unmistakably first-rate.
 
 Thinking he must rush down there at once, Julius prepared to leave the wall to Taritta and leap down to the field below—
 
-“—No, Lion Knight-kun went down there.”
+“—No, Lion Knight-kun has gone down there.”
 
-Striking Julius’s eardrums was a cheerful voice wholly out of place on a battlefield. The information that voice brought manifested as reality on the field below.
+Striking Julius’s eardrums was a cheerful voice wholly out of place on a battlefield. The information that voice brought was borne out in fact, bringing a change to the battlefield below.
 
 Toward the dual-greatsword warrior, Goz had charged in, golden mace in hand.
 
@@ -100,9 +100,9 @@ Neither side yielded a single step—yet her advance was halted. Leaving that sp
 
 “My thanks for stopping me, Flop-dono.”
 
-“Ha-ha-ha, don’t mention it! We need Finest-kun and Taritta-san focused on the battle right in front of you, after all! This much is about all a weak fellow like me can do to help!”
+“Ha-ha-ha, don’t mention it! We need Finest-kun and Taritta-san focused on the battle at hand, after all! This much is about all a weak fellow like me can do to help!”
 
-Laughing without a trace of self-consciousness was Flop, his cheerfulness unchanged even on the battlefield.
+Laughing without a trace of strain or bravado was Flop, his cheerfulness unchanged even on the battlefield.
 
 A non-combatant, and moreover the older brother of an imperial consort candidate, he ought to have been ordered to wait inside the fortress. Seeing him show his face on the ramparts—virtually the front line—left Taritta stunned.
 
@@ -120,7 +120,7 @@ Non-combatants included, every last soul in the fight. His conduct embodied thos
 
 “How stands the battle?”
 
-“——. Everyone is fighting hard. If we commit to defense, we should be able to hold the wall for a while. However…”
+“——. Everyone is fighting hard. If we commit to defense, we should be able to hold the wall for a while. But even that…”
 
 “Should a *flying dragon rider* appear on the enemy side, that will be another matter entirely.”
 
@@ -144,7 +144,7 @@ Indeed, a single *flying dragon rider* pair alone could overwhelm a flock of a h
 
 At that time, thanks to the aid of Ferris, who had been accompanying him, he had miraculously claimed victory; had Julius been alone, victor and vanquished would surely have been reversed.
 
-There could hardly be a second *flying dragon rider* of that caliber in the entire Empire, yet if not merely corpse flying dragons but a corpse *flying dragon rider* astride one appeared on this front against the corpses, the situation would change overnight.
+There could hardly be a second *flying dragon rider* of that caliber in the entire Empire, yet if not merely corpse flying dragons but a corpse *flying dragon rider* astride one appeared on this front against the corpses, the situation would change completely.
 
 “Of course, for both a *flying dragon rider* and their beloved dragon to rise together as the dead… precisely because such an instance is so exceedingly rare, we can suppose the skies over the city have not yet been taken from us.”
 
@@ -188,7 +188,7 @@ Flop winked one eye, and his answer left Taritta at a loss for words.
 
 Julius shared Taritta’s reaction. Flop’s reasoning could hardly be called persuasive. If he was counting on the affection or mercy of Balleroy now that he had become a corpse—
 
-“Regrettably, we cannot count on such humanity from his former life. The minds of zombies… of corpses are twisted. Otherwise, there is no way so many of the dead would cooperate in the destruction of their own nation.”
+“Regrettably, we cannot count on such humanity from his former life. The minds of zombies… of corpses have been twisted. Otherwise, there is no way so many of the dead would cooperate in the destruction of their own nation.”
 
 Indeed, an immense host of corpses—enough to fill the horizon—had been mobilized.
 
@@ -218,7 +218,7 @@ Not Flop, who had known Balleroy in life, but Julius, who had crossed blades wit
 
 “…I cannot say for certain, yet the likelihood is high.”
 
-He did not deeply know how the corpses he had actually fought had been in life, yet Flop’s deduction was surely on the mark.
+He had no deep knowledge of what the corpses he had actually fought had been like in life, yet Flop’s deduction was surely on the mark.
 
 Seeing Julius’s and Taritta’s affirmative reactions, Flop smiled.
 
@@ -232,19 +232,19 @@ With a terribly wistful smile, tinged somehow with nostalgia and sorrow.
 
 However, that did not mean he despised the iron-and-blood code revered by Vollachia, or that he was some philanthropist opposed to imperial doctrine.
 
-The imperial way of thinking, in which the strong were revered and the weak trampled, had been convenient for Balleroy, born into a humble commoner household. To use that social order to climb his way up, only to turn against it the moment he gained status, would make no sense at all.
+The imperial way of thinking, in which the strong were revered and the weak trampled, had been convenient for Balleroy, born into a humble commoner household. To use that social order to climb his way up, only to turn against it the moment he gained status, would hardly stand to reason.
 
 Mind you, Balleroy himself had never thought that deeply about his relationship with imperial doctrine. Something that was already there simply happened to suit his nature and talent, so he had gone along with it—nothing more than that.
 
 Therefore, Balleroy’s distaste for the pointless deaths of soldiers had, in the end, nothing to do with imperial doctrine.
 
-It was a way of thinking Balleroy had acquired later in life, taught to him by others.
+It was not an inborn way of thinking, but one Balleroy had acquired through the teachings of others.
 
 —Two people, chiefly, had exerted a major influence on shaping Balleroy’s character.
 
 One was his benefactor, Serina Dracroy, who had seen promise in his talent, picked him up, and given him an education and the chance to meet his beloved dragon.
 
-The other was Miles—an older-brother figure he had met in the worst sort of way, who had taken advantage of a young Balleroy too green to know better and neatly used him to dispose of the pursuers chasing him over a theft.
+The other was Miles—an older-brother figure whose first encounter with him had been that of an out-and-out rascal, taking advantage of a Balleroy still too young to know better and neatly using him to dispose of the pursuers after Miles over a theft.
 
 Meeting and spending his days with those two, who each combined imperial and un-imperial traits in complicated ways, had forged the nature of the man called Balleroy Temeglyph.
 
@@ -252,7 +252,7 @@ And the humanity forged in Balleroy through them had come to detest the needless
 
 His subordinates were people within arm’s reach—his own kin and circle. —He hated losing his own.
 
-That was why, even when he joined a rebellion whose odds of victory had been snuffed out beforehand and engineered to suit the Emperor’s convenience, Balleroy had not brought his subordinates along, joining the uprising alone.
+That was why, even when he joined a rebellion that had been stripped beforehand of any chance of victory and engineered to suit the Emperor’s convenience, Balleroy had not brought his subordinates along, joining the uprising alone.
 
 And since he had ended up losing his life for it, Balleroy’s judgment had been both wrong and right.
 
@@ -264,7 +264,7 @@ And so the conclusion Balleroy Temeglyph had arrived at was sniping at the faste
 
 Soaring through the sky on the wings of his beloved dragon, creating the perfect moment himself, and shooting straight through the enemy’s vital point—its very heart—in the blink of an eye: that was the best move to grant his wish.
 
-Balleroy was a man of the Empire. No matter how many enemies died, his chest did not ache by a single splinter.
+Balleroy was a man of the Empire. No matter how many enemies died, his heart did not ache in the slightest.
 
 Still, he hated seeing his own die. That was why Balleroy’s sniping sought the swiftest possible finish. He was convinced it was the best way to spare not friend and foe alike, but his own, from casualties.
 
@@ -274,27 +274,27 @@ Therefore—
 
 Answering the call of his dead beloved dragon, Balleroy rose from beside the bed.
 
-On the bed before him, the unconscious Madelline lay sleeping quietly. —Her consciousness had now returned inside her dragon shell, Mezoreia.
+On the bed before him, the unconscious Madelline lay quietly. —Her consciousness had now returned inside her dragon shell, Mezoreia.
 
 Needless to say, the rampage of a *Dragon* was excessive force far too dangerous to unleash in the imperial capital.
 
 Yet considering the foes they faced, the terrifying thing was that one could not flatly call it excessive.
 
-“I used to serve ’em myself, but the folks of the Empire are out of their minds.”
+“I used to serve ’em myself, but the good folks of the Empire are out of their minds.”
 
 That he could think of monsters capable of not merely rivaling but surpassing a *Dragon*—supposed to be the toughest living creature in this world—was abnormal in itself.
 
 In title alone, he had been ranked alongside them, yet Balleroy himself did not believe his own skill stood on par with such extraordinary beings.
 
-It was simply that being strong and winning or losing did not have an absolute correlation.
+It was simply that there was no absolute correlation between being strong and winning or losing.
 
 Brushing aside the sky-blue hair falling over Madelline’s forehead with his fingers, Balleroy headed out to the balcony where his beloved dragon waited. Grabbing his leaning spear along the way, he found Kariyon standing on the white terrace with both wings folded, its back turned toward him.
 
 When he stroked the base of its wing, his beloved dragon rubbed its long neck against Balleroy’s shoulder.
 
-They had been together ever since it hatched from its egg. Even from back when it was still a tiny, weak baby flying dragon, Kariyon’s habits had never changed.
+They had been together ever since it hatched from its egg. Kariyon’s habits had not changed since the days when it was still a tiny, weak baby flying dragon.
 
-“Habits and tastes don’t change even after you die. …Not that I’m one to talk, either.”
+“Habits and tastes don’t change even after you die. …Not that I’m one to talk.”
 
 Muttering with a touch of self-mockery, he gave its back a brisk slap with the hand that had been petting it. At that signal, Kariyon lowered its stance, and Balleroy vaulted smoothly onto its back and faced forward.
 
@@ -308,13 +308,13 @@ However—
 
 “—I, too, am beginning to understand the sensation known as hesitation. So long as there is a risk that you will be unable to demonstrate your true performance, it cannot be called appropriate. Reassignment is required.”
 
-The caster who had raised Balleroy—the *Witch* who called herself Sphinx—had said that and decided to keep Balleroy stationed in the imperial capital. Rather than consideration for Balleroy, it had felt more like her wanting to verify a first-time sensation sprouting within herself, an unfamiliar taste.
+The caster who had raised Balleroy—the *Witch* who called herself Sphinx—had said that and decided to keep Balleroy stationed in the imperial capital. Rather than consideration for Balleroy, it had felt more like a desire to confirm a sensation that had sprouted within her for the first time, a taste she did not know.
 
 Of course, there was no doubt Balleroy was also expected to keep Madelline—who had defected to their side—under control and keep the Cloud Dragon Mezoreia aligned with them.
 
 He had his own thoughts about that expected role, yet setting that aside, being left in the imperial capital suited Balleroy just fine.
 
-Not because it spared him from riding into the fortress city and running into a pair of familiar siblings who were surely there.
+Because it spared him from riding into the fortress city and meeting a pair of familiar siblings who were surely there—that was not why.
 
 This too was Sphinx’s assessment, and something Balleroy himself sensed by instinct—
 
@@ -322,7 +322,7 @@ This too was Sphinx’s assessment, and something Balleroy himself sensed by ins
 
 The Vincent Vollachia Balleroy knew was a cold-blooded, ruthless Emperor.
 
-Even if he never stirred from his residence in peacetime, he always made sure to stand on his own two feet at the site of the final settlement. That was not unique to Vincent, but the custom of Vollachian Emperors.
+Even if he never stirred from his castle in peacetime, he always made sure to stand on his own two feet at the site of the final settlement. That was not unique to Vincent, but the custom of Vollachian Emperors.
 
 This too could be called an effect of the iron-and-blood code, the imperial way.
 
@@ -378,7 +378,7 @@ Having brushed aside the rain of fire pouring down upon them, Balleroy was left 
 
 Had the fireballs come flying straight toward the castle, or arced through the air like arrows or hurled stones, he would have easily spotted them from the Crystal Palace. The reason even Balleroy’s eyes had missed them was obvious: the fireballs had been launched from far away, flying above the thick clouds blanketing the imperial capital’s sky before dropping straight down once they reached the point directly over the Crystal Palace.
 
-Put into words, the feat was simple and clear. Yet actually pulling it off was a world apart—a terrifying act even more difficult than the godlike feat of hitting a target kilometers away with a stone tossed over the clouds without using one’s hands.
+Put into words, the feat was simple and clear. Yet actually pulling it off was a world apart—take the godlike feat of hitting a target several kilometers away with a stone tossed up over the clouds; this was a terrifying act, more difficult even than doing that without using one’s hands.
 
 Still, rare though it was in the Empire, Balleroy too was someone who could use magic, albeit specialized in a single trick.
 
