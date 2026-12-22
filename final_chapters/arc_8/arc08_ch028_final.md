@@ -10,7 +10,7 @@ What, truly, set her apart from everyone else?
 
 Being a kind girl. Trying with everything she had. Digging her heels in for someone else’s sake. All of those were wonderful, yet others met those conditions too.
 
-No—it had to be a specialty hers alone, one nobody else possessed—
+No, it was none of those, but a specialty that she alone possessed and no one else had—
 
 “—The Authority of *Gluttony*.”
 
@@ -46,7 +46,7 @@ Whether a person turned toward good or stained themselves with evil—each drew 
 
 —Louis Arneb of *Satiation*.
 
-Those who had wielded the power given them and become great sinners unforgivable to the world.
+Those who had wielded the power given them and become great sinners the world could never forgive.
 
 And a penitent who, while bearing the same power as theirs, walked a path of continuing atonement to the world.
 
@@ -60,7 +60,7 @@ A newborn girl who devoured stars: Spica of *Star-Eating*.
 
 “—Iah-aah-iah-uh.”
 
-Calling the *Name* of a thing whose *Memories* had been sealed inside an insect and revived in a vessel made of earth, the *Star-Eating* of the girl given the name of the Pearl Star activated through her outstretched hand, her touching fingertips.
+As she called the *Name* of a thing whose *Memories* had been sealed inside an insect and which had been revived in a vessel made of earth, the *Star-Eating* of the girl given the name of the Pearl Star activated in her outstretched hand, in the fingertips that touched it.
 
 She knew that white, empty place where nothing held any meaning.
 
@@ -68,7 +68,7 @@ The place where every soul had all that was beautiful and all that was filthy sc
 
 She devoured the roles of those who had been dragged down from that place.
 
-So that those souls would never again be made prey for anyone, she devoured that causality.
+So that those souls would never again become anyone’s prey, she devoured that causality.
 
 —*Star-Eating*, which devoured the deeds of the Sin Archbishops crowned with the names of stars, became real.
 
@@ -76,23 +76,23 @@ So that those souls would never again be made prey for anyone, she devoured that
 
 ***
 
-In that instant, all the Lamias took the wind together, and their movement stopped.
+In that instant, all the Lamias were hit by the wind at once, and their movements stopped.
 
-Goz Ralphon, his whole body exposed with burning wounds, did not miss that split second.
+Goz Ralphon, burning wounds laid bare all over his body, did not miss that split second.
 
-“—Got you.”
+“—Got it.”
 
 Mid-battle, showered from all sides by the menace of the *Yang Sword*, Goz had nevertheless endured by casting off his armor as flames engulfed it.
 
 Steadily parrying the attacks, his fighting spirit undiminished, Goz closed his eyes and surrendered himself to sound.
 
-Thanks to his Divine Protection of Wind Evasion, he could concentrate on the sound of the Lamia facing him. Over twenty Lamias stood there, yet the sound of every single one was identical; Goz understood he was confronting a truly terrifying foe.
+Thanks to the Divine Protection of Wind Evasion, he could concentrate on the sound of the Lamia facing him. There were over twenty Lamias, yet the sound of every single one was identical; Goz understood he was confronting a truly terrifying foe.
 
 Yet for Lamia, every copy of whom was identical, Goz was the worst possible match.
 
 For whatever reason, every last Lamia had lost her stance at the exact same moment.
 
-It had to be Vincent’s doing. The Emperor of Vollachia to whom Goz had sworn loyalty had prepared a breakthrough even in a crisis like this. It made him want to choke up with tears of gratitude.
+In all likelihood, it had to be Vincent’s doing. The Emperor of Vollachia to whom Goz had sworn loyalty had prepared a breakthrough even in a crisis like this. It made him want to choke up with tears of gratitude.
 
 Holding them back, Goz raised the mace in his hand, twisted the middle of its long haft to split it apart into two pieces—striking head and shaft—and struck the head hard with the shaft.
 
@@ -102,7 +102,7 @@ In a flash, the expanding shockwave of sound slammed exclusively into the off-ba
 
 The golden mace Goz wielded was an extraordinary piece forged specifically for him, uniting a spherical striking head to the tip of a spear-long shaft.
 
-Heavy enough in a single swing to match ten men, it combined with Goz’s brute strength and extraordinary ears to achieve a technique impossible for anyone else—*Howl*, which struck the unique vibration inherent to every living thing with that exact same vibration rendered as sound.
+Carrying the weight of ten men in a single swing, it combined with Goz’s brute strength and extraordinary ears to achieve a technique impossible for anyone else—*Howl*, which struck the unique vibration inherent to every living thing with that exact same vibration rendered as sound.
 
 Despite his bold, larger-than-life appearance, Goz Ralphon possessed ears capable of distinguishing even the timbre of the wind and the genius-level skill to play any instrument with delicacy.
 
@@ -116,7 +116,7 @@ For Roswaal, who had judged fire disadvantageous against the *Yang Sword* and wa
 
 For Garfiel, who had been furiously tearing apart Lamias, the *Pruning Squad*, and the dragon carriages alike without distinction using his beast-shifted strength and claws.
 
-For Emilia, who was reinforcing the shattered carriages one after another with ice and weaving through the pack of *Pruning Squad* ice statues she had made to fight the Lamias.
+For Emilia, who was freezing and reinforcing the carriages as they were shattered one after another, and fighting the Lamias while weaving through the pack of *Pruning Squad* ice statues she had made.
 
 Not a single person aboard the linked dragon carriage missed the instant created in an unforeseen way.
 
@@ -130,31 +130,31 @@ Holding shining *Yang Swords*, the Lamia Godwins shattered one after another—
 
 “Ah-uuh!”
 
-Clenching her back teeth, Lamia spun around and slammed her long leg into the girl who had touched her back—Spica. Taking Lamia’s kick, Spica’s body went flying violently. Subaru and Beatrice, holding hands with Spica, flew right along with her to an absurd degree.
+Clenching her back teeth, Lamia spun around and slammed her long leg into the girl who had touched her back—Spica. Taking Lamia’s kick, Spica’s body went flying violently. Subaru and Beatrice, holding hands with Spica, went flying right along with her, absurdly far.
 
 The reason lay beyond Lamia’s leg strength. Under Beatrice’s *Murak*, the gravity acting on Subaru and the others had been reduced to the absolute limit, leaving them as light as ping-pong balls.
 
 “Go!”
 
-“I am going!”
+“I go!”
 
 Diving underneath Subaru and the others as they sailed through the air, Julius stepped in toward Lamia.
 
-Breaking through the ranks of the *Pruning Squad* he had cut down, he loosed a thrust of his rainbow-imbued knight’s sword at Lamia. Charged with the auroral light, Julius’s sword strikes sliced even the heavy troopers’ great shears like pudding.
+Breaking through the ranks of the *Pruning Squad* he had cut down, he loosed a thrust of his rainbow-imbued knight’s sword at Lamia. Charged with the auroral light, Julius’s sword strikes sliced even the mighty soldiers’ great shears like pudding.
 
 Yet the *Yang Sword* in Lamia’s hand gave off light and heat surpassing even Julius’s rainbow-shining blade, meeting his thrust head-on.
 
-An explosion of light erupted between the clashing swords, knocking Julius and Lamia apart. Both immediately reversed their stances for the next exchange—yet it never began.
+An explosion of light erupted between the clashing swords, knocking Julius and Lamia apart. Both immediately swung their blades back, and the next exchange of swordplay—never began.
 
 “…Even during the *Rite of Imperial Selection*, you never once dirtied your own hands, did you?”
 
-“—Yes, I did not.”
+“—Yes, that is so.”
 
-Lamia’s words spilled out like a sigh from loosened lips. Answering her was Abel, standing directly behind her.
+Her lips relaxing, Lamia let the words spill out like a sigh. The one who answered them was Abel, standing directly behind her.
 
-In Abel’s hand was gripped a saber whose blade had been melted halfway down; shortened and dulled though it was, the blade had nevertheless pierced Lamia’s body from behind.
+In Abel’s hand was gripped a machete whose blade had been melted halfway down; shortened and dulled though it was, the blade had nevertheless pierced Lamia’s body from behind.
 
-“So you finally felt like putting your own blood-related siblings to the sword.”
+“So you finally felt like putting your own flesh-and-blood siblings to the sword.”
 
 A corpse soldier’s vital spot was neither the heart nor the head.
 
@@ -166,17 +166,17 @@ And the reason Lamia had let it fall was that her fingertips had crumbled away, 
 
 “————”
 
-Twisting her body, Lamia shook off Abel’s hand with the saber still impaled in her torso.
+Twisting her body, Lamia shook off Abel’s hand with the machete still lodged in her torso.
 
 Staggering forward just like that, she was a dead woman walking; it looked as though anyone could pick up a weapon, give her a single poke, and reduce her to dust. In fact, Jamal made a motion to slash at her with his melted twin swords, only to be checked by Abel’s outstretched arm.
 
 Then, scarcely drawing breath, Lamia looked back at Abel.
 
-“Father and Brother Bartroy will not be coming. Because the two of them are satisfied.”
+“Father and Brother Bartroy will not be coming. The two of them are satisfied, you see.”
 
 “—Lamia.”
 
-At that single remark Lamia left behind, Abel’s dark pupils wavered.
+At that single remark Lamia left behind, Abel’s black eyes wavered.
 
 Seeing that one lone reaction, Lamia narrowed her lifeless golden eyes in her pale, cracked face and smiled. —She smiled mischievously.
 
@@ -192,7 +192,7 @@ And naturally, it meant just as much to the very person whose name had been call
 
 Reacting on the instant, it was Julius who swiftly drew forth a rainbow aurora.
 
-Making the tip of his readied sword dance, Julius borrowed the power of his spirits to raise an auroral wall. That judgment of Julius’s saved the life of everyone inside the carriage.
+Making the tip of his readied sword dance, Julius borrowed the power of his spirits to raise an auroral wall. That judgment of Julius’s saved the lives of everyone inside the carriage.
 
 At the same time, however, the aurora raised to protect them impeded their own movement, delaying their next strike.
 
@@ -204,7 +204,7 @@ Gliding down toward that exposed carriage was one of the flocking corpse flying 
 
 That single black corpse flying dragon plunged into the carriage, whipping up a furious gale as it snatched Lamia away.
 
-Lamia, whose arm that had dropped the *Yang Sword* was already gone up to the shoulder, was carried off into the sky, and the one who had done it was a corpse soldier astride the corpse flying dragon—
+Lamia, the arm that had dropped the *Yang Sword* already gone up to the shoulder, was carried off into the sky, and the one who had done it was a corpse soldier astride the corpse flying dragon—
 
 “—Lord Balleroy!?”
 
@@ -218,7 +218,7 @@ Yet among them, the voice holding the deepest shock—and at the same time the d
 
 “Big Bro Bal?”
 
-Medium murmured, her blue eyes wide and round; the corpse soldier she called did not answer.
+It was a murmur from Medium, her blue eyes wide and round, and the corpse soldier it called to did not answer.
 
 He merely pulled on the reins of the corpse flying dragon he rode and shot straight upward, cradling the snatched Lamia in his arms. Just like that, the corpse flying dragon carrying the corpse soldier turned its head toward the rear of the dragon carriage and flew off in the opposite direction.
 
@@ -228,15 +228,15 @@ With every span the linked dragon carriage covered and every beat of the corpse 
 
 Reaching out frantically, Medium tried to chase after the silhouette already vanishing from sight.
 
-Flop lunged at his little sister from behind to stop her reckless rush. Members of the *Pruning Squad* still remained inside the linked dragon carriage.
+Flop threw himself on his little sister from behind and stopped her reckless rush. Members of the *Pruning Squad* still remained inside the linked dragon carriage.
 
 “Ooh, oooohhhh—!!”
 
 The figures whose faces were hidden behind black armor let out low groans and fiercely raised their great shears.
 
-It was as if a single will drove them to ensure their master’s escape.
+It was as though they were possessed of a will to see their master’s escape through.
 
-When their master had been struck down during the *Rite of Imperial Selection*, they had failed to do so because they were defeated by the *Blue Lightning*; now, turned into corpse soldiers, this was the lingering resolve they sought to fulfill.
+What they had once failed to accomplish when their master was struck down in the *Rite of Imperial Selection*, having been defeated by the *Blue Lightning*, they now sought to accomplish as corpse soldiers; such was their dying will.
 
 “Nobody let up till the very end, now!”
 
@@ -244,7 +244,7 @@ Anastasia’s command rang out, and Julius, first to catch that spirit, broke in
 
 Everyone still able to fight took up their weapons and clashed head-on with the rallying *Pruning Squad*. And this time, the clash cut them down to the very last soldier.
 
-—Yet that had truly bought the time their master needed to escape clean away, letting the *Pruning Squad* bloom one final flower in this assault.
+—Yet that had truly bought the time their master needed to escape clean away, and so the *Pruning Squad* had duly brought one last flower to bloom at the end of this assault.
 
 ***
 
@@ -262,7 +262,7 @@ To the old man lying flat on his back in the dirt, endlessly cursing his own pat
 
 She did not wear human form. Yet that lithe, powerful beast’s form was perfected in the very way the people of the Vollachian Empire judged superior and beautiful.
 
-Acting alongside the unit left behind the dragon carriage and running after the linked carriage to deliver a message, she had witnessed the old man hurl himself outside amid the flames of a *metia*.
+Acting alongside the unit left behind the dragon carriage and running after the linked carriage to deliver a message, she had, by her account, witnessed the very moment the old man hurled himself outside along with the flames of a *metia*.
 
 And just an instant before the old man slammed into the ground, she had snatched him back from death.
 
@@ -278,15 +278,15 @@ Slowly shaking her head from side to side, the leopard with a coat of beautiful 
 
 He understood both what that meant and what she was trying to say. Yet he could not know the truth.
 
-That woman might simply have shoved away an old man clinging to her because he was a nuisance. She had been a person whose true intentions no one could fathom in the slightest.
+That lady might simply have found an old man leaping at her a nuisance and shoved him away. She had been a person whose true intentions no one could fathom in the slightest.
 
-And not knowing what they were thinking applied to every member of the Vollachian Imperial Family.
+And when it came to never knowing what they were thinking, that was true of every member of the Vollachian Imperial Family.
 
 ‘—So you actually can make such a bitter face.’
 
-“—Tch.”
+“—Ngh.”
 
-Remembering the surprised look on her face when she said those words, something lodged in the old man’s throat.
+The surprised look on her face as she said those words came back to him, and something caught in the old man’s throat.
 
 Even the old man himself did not know what it was. He simply, simply thought.
 
@@ -296,7 +296,7 @@ A sheep or a goat that had played the part of a sword wolf, falsifying even the 
 
 That was the true sentiment that had lain hidden deep behind his own thread-narrowed eyes.
 
-The old man—Imperial Prime Minister Berstetz Fondalfon—chewed upon the shame of survival and forced the words out.
+The old man—Imperial Chancellor Berstetz Fondalfon—bit down on the shame of having lived on and forced the words out.
 
 ***
 
@@ -318,23 +318,23 @@ There were things of true beauty that had no need of outward wrapping.
 
 Though, that said—
 
-“Even frayed hair and torn clothes look as fine as gold beside what you are right now.”
+“Even frayed hair and torn clothes look as fine as gold beside what thou art now.”
 
-“……What a thing to say, Prisca.”
+“…What a thing to say, Priska.”
 
 Called by her old name in a saccharine voice, Priscilla Barielle narrowed her eyes.
 
 Both of her raised arms were bound by special chains, and her posture, forced upright, was that of a captive. Even so, there was not a trace of frailty in Priscilla’s eyes or bearing.
 
-No matter where she was made to stand or what chains held her, none of it could ever serve as a reason to bend herself.
+For no matter where she was made to stand or what chains held her, none of it could ever serve as a reason to bend herself.
 
 Imprisoned in the underground dungeon of the Crystal Palace in the Imperial Capital of Lupugana, Priscilla eyed the figure who had come all the way down here to see her—Lamia Godwin, turned into a corpse soldier—with suspicion.
 
-Frozen at the age at which she had died nine years ago, she still possessed the alluring presence that had earned her the title *Poison Princess*, even with the skin and eyes peculiar to corpse soldiers.
+Frozen at the age at which she had died nine years ago, she had still possessed the alluring presence that had earned her the title *Poison Princess*, even with the skin and eyes peculiar to corpse soldiers.
 
 Now, however, with her dress in tatters and half her body crumbled away, not a shadow of that remained.
 
-If one were a corpse soldier, damaged parts could be repaired. Even if not, one could simply transfer into a new earthen vessel. Having observed the corpse soldiers and deduced as much, Priscilla understood right then.
+If one were a corpse soldier, damaged parts could be repaired. Failing that, one could simply transfer into a new earthen vessel. Having observed the corpse soldiers and deduced as much, Priscilla understood right then.
 
 She understood why Lamia, who detested unsightliness and disgrace to an extreme, stood before her looking like that.
 
@@ -344,27 +344,27 @@ She understood why Lamia, who detested unsightliness and disgrace to an extreme,
 
 “————”
 
-“Oh, yes, listen to this, Prisca. Brother Vincent put me to the sword himself. That is something you, who were always treasured, could never get him to do, isn’t it?”
+“Oh, yes, listen to this, Priska. Brother Vincent put me to the sword himself. That is something you, who were always treasured, could never get him to do, isn’t it?”
 
-Pressing the hand of her intact side—a hand that looked ready to crumble at any instant—to her lips, Lamia laughed softly.
+Pressing the hand of her intact side—a hand that looked ready to crumble at any instant—to her lips, Lamia gave a mocking laugh.
 
 Whether that was anything to boast of depended on one’s values, yet Priscilla merely gave a quiet snort. At that reaction, Lamia narrowed her golden eyes.
 
 “It really was so boring. You and Brother Vincent were the only ones who could ever hold a proper conversation with me.”
 
-“Mine self and thou scarcely held a decent conversation enough times to count on one hand.”
+“The proper conversations mine self and thou held were few enough to count, were they not?”
 
 “It is not a matter of how many times, you foolish little sister.”
 
 As Lamia murmured those words, the hand she had held to her lips crumbled and vanished.
 
-Slowly, Lamia was losing her form. Because she stood directly in front of her, that sight forced itself unavoidably into Priscilla’s eyes.
+Slowly, Lamia was losing her form. Because she stood directly in front of Priscilla, that sight forced itself unavoidably into her eyes.
 
 Yet Priscilla did not close her eyelids. With her crimson eyes, she fixed her gaze upon Lamia.
 
 Keeping her eyes fixed on her—
 
-“If thine role is finished, quit the stage swiftly, Lamia. —Once more, mine self shall see thee off to thy end.”
+“If thy role is finished, quit the stage swiftly, Lamia. —Once more, mine self shall see thee off to thy end.”
 
 At Priscilla’s words, Lamia raised one eyebrow slightly.
 
@@ -372,7 +372,7 @@ Then she gave a laugh like sweet, sweet poison.
 
 “What an unendearing little sister.”
 
-So far as Priscilla’s memory served, those were the exact same words and smile as at her death in life.
+So far as Priscilla’s memory served, those were the exact same words and smile as in her final moments, when she had been alive.
 
 ***
 
@@ -380,13 +380,13 @@ So far as Priscilla’s memory served, those were the exact same words and smile
 
 A somewhat jaunty man’s voice addressed Priscilla after she had witnessed Lamia’s end.
 
-Turning her face toward the faint sound of footsteps, her gaze met that of a corpse soldier with rugged features who had come down the dungeon stairs. He bore the eyes common to all corpse soldiers, gold floating in black.
+As she turned her face toward the faint sound of footsteps, her gaze met that of a corpse soldier with rugged features who had come down the dungeon stairs. He bore the eyes common to all corpse soldiers, gold floating in black.
 
 Yet his bearing, like Lamia’s, set him apart from the shoddily made corpse soldiers.
 
 “Thou, then. It was thou who brought Lamia back to the castle.”
 
-“A spirited lady she was, alright. In that state, she walked all the way down underground on her own two feet. Truly a noble princess of Vollachia… as a citizen of the Empire, it made me proud.”
+“A stout-hearted lady she was, all right. In that state, she walked all the way down underground on her own two feet. Truly a noble princess of Vollachia… as a citizen of the Empire, it makes me proud.”
 
 “Bold words, spoken so brazenly by a traitor who bared his fangs at the Emperor.”
 
@@ -422,13 +422,13 @@ For something made by a corpse soldier, it looked like a perfectly proper meal.
 
 “————”
 
-To the silent Priscilla, Balleroy picked up the fork on the tray, speared a piece of the food, and brought it to her lips.
+Before the silent Priscilla, Balleroy picked up the fork on the tray, speared a piece of the food, and brought it to her lips.
 
 Priscilla’s arms were chained to the ceiling. She understood there was no other way to do it, yet—
 
 “I shall take thy head with mine own hands.”
 
-Declaring so quietly, Priscilla took the offered food into her mouth.
+With that quiet declaration, Priscilla took the offered food into her mouth.
 
 It was not bad. Yet it was cheap. Even using ingredients found inside the castle, when the cook’s skill and imagination were cheap, the finished dish could hardly be called fine.
 
@@ -440,17 +440,17 @@ Sensing the shift in the air, Balleroy revealed the true meaning behind his wry 
 
 Displeased by that answer, Priscilla commanded, “Wipe,” having him wipe the corner of her mouth, and then—
 
-“Why do the lot of thee seek to destroy the Empire? Having risen from the dead, what do ye desire?”
+“Why do the lot of ye seek to destroy the Empire? Having risen from the dead, what do ye desire?”
 
 “—The first one ain’t my place to answer. Though the second one’s simple enough.”
 
 At her question, the wry smile and breezy air of a moment ago vanished as Balleroy answered.
 
-Priscilla was quick to sense that change in the air surrounding Balleroy—the unmistakable anger inside him, no, the same anger that had been inside Lamia too.
+Priscilla, in turn, was quick to sense it in that change in the air surrounding Balleroy. The unmistakable anger that was inside him—no, that had been inside Lamia, too.
 
 Without betraying Priscilla’s impression in the slightest—
 
-“What corpse soldiers want, in any age, is always to settle their grudges and resentments.”
+“What corpse soldiers want, no matter the age, is settlin’ their grudges and resentments, of course.”
 
 Revealing the true heart’s desire of the corpse soldiers, Balleroy Temeglyph let out a lifeless laugh.
 
@@ -470,23 +470,23 @@ If he didn’t, that bastard would catch up. —The black-clad observer known as
 
 “I am already here, yes.”
 
-“—Tch.”
+“—Hk.”
 
-Feeling his lungs go icy cold with a sharp hiss of breath, he drew the dao from behind his waist in an instant. With neither form nor technique, he swung it in a desperate horizontal slash meant to hit the enemy wherever he stood.
+Feeling his lungs go icy cold with a sharp hiss of breath, he drew the broadsword from behind his waist in an instant. With neither form nor technique, he swung it in a desperate horizontal slash meant to hit the enemy wherever he stood.
 
-Yet the dao that should have struck anywhere sliced empty air; instead, searing pain shot beneath his armpit, knocking the dao clean out of his hand.
+Yet the broadsword that should have hit wherever he stood sliced empty air; instead, searing pain shot beneath his armpit, knocking the broadsword clean out of his hand.
 
 “Gah…!”
 
-“Resistance is meaningless. Even without that, your conditions differ from the others. If you shed blood pointlessly and cease to suit the Emperor’s wishes, you will have no value, you see.”
+“Resistance is meaningless. As it is, your conditions already differ from those of the others. If you shed blood pointlessly and cease to suit the Emperor’s wishes, you will have no value, you see.”
 
 Clamping his bleeding side tight, he struggled to slow the blood loss even a little. He would have liked to press his other hand over the wound, except it had been far too long since he’d said goodbye to that arm.
 
 Behind him as he let out a groan of pain, the blue-haired corpse soldier—holding a curved-blade knife in each hand and the lower half of his face wrapped in black cloth—turned back around.
 
-His glaring golden eyes calmly observed the bleeding figure before him.
+His glaring golden eyes unhurriedly observed the bleeding figure before him.
 
-Not that the guy had some hobby of torturing people slowly to death. Judging by what he’d repeated dozens of times so far, his goal was experimentation.
+Not that the guy had some hobby of torturing people slowly to death. If what he’d claimed dozens of times so far could be believed, his goal was experimentation.
 
 Apparently, there was something he wanted to verify using a living human body. Most likely, he’d kept doing the exact same thing while alive, which was how he’d earned the moniker *Dissector*.
 
@@ -496,23 +496,23 @@ Apparently, there was something he wanted to verify using a living human body. M
 
 “Yeah, figured… In that case.”
 
-Writing him off as pointless to talk to, he flicked his eyes down toward the dao. Fortunately, it hadn’t rolled too far; he could at least dive for it.
+Writing him off as pointless to talk to, he flicked his eyes down toward the broadsword. Fortunately, it hadn’t rolled too far; he could at least dive for it.
 
 The problem was whether he could line it up properly against his own neck. Botching it and dragging out the agony wouldn’t do him any good. —There was no time to fumble around.
 
 “—Tch!”
 
-One second to decide, one second to commit, less than a second to act. Before the *Dissector* could begin his atrocity, he threw himself forward all at once without warning, diving toward the dao.
+One second to decide, one second to commit, less than a second to act. Before the *Dissector* could begin his atrocity, he threw himself forward all at once without warning, diving toward the broadsword.
 
-That move caught Viva a beat behind, and in that opening, he went to draw the dao’s edge across his own throat—
+That move caught Viva a beat behind, and in that opening, he went to draw the broadsword’s edge across his own throat—
 
 “Now, now, betting on the next life seems a tad hasty when it comes to giving up on this one, wouldn’t you say?”
 
 “Huh!?”
 
-The blade of the dao lying on the ground, which he was just about to slide across his neck, was pinned down from directly above. Looking up, he saw it was a small foot—connected to a slender waist and a completely unhinged grin.
+The blade of the broadsword lying on the ground, which he was just about to slide across his neck, was pinned down from directly above. Looking up, he saw it was a small foot—connected to a slender waist and a completely unhinged grin.
 
-It was the outrageous stunt of a child in Japanese-style clothes, standing balanced on one foot atop the dao.
+It was the outrageous stunt of a child in Japanese-style clothes, standing balanced on one foot atop the broadsword.
 
 “A child—this too does not meet the conditions I desire, no.”
 
@@ -530,7 +530,7 @@ In the very next instant, Viva’s wide-eyed head flew clean off his torso.
 
 The child had kicked the hand gripping the knife Viva tried to swing, snapping his arm while forcing Viva’s own blade to sever his own neck.
 
-Light on his feet, the child swapped legs atop the dao and pierced straight through Viva’s remaining torso with his next kick, shattering the corpse soldier’s body—now in no need of *dissection*—to pieces.
+Light on his feet, the child swapped legs atop the broadsword and pierced straight through Viva’s remaining torso with his next kick, shattering the corpse soldier’s body—now in no need of *dissection*—to pieces.
 
 “Unfortunately, a villain with such poor taste as yourself is strictly barred from co-starring with me!”
 
@@ -544,7 +544,7 @@ Still sprawled on the ground, able to do nothing but stare blankly at that stunt
 
 “Uh, yeah, I don’t really care about that, but…”
 
-Looking up at the kid striking that ridiculous one-legged pose, he pushed his sprawled body upright and sat plopped down cross-legged. Just as the kid said, his backside was soaked and miserable, though at this point anything he did was too late.
+Looking up at the kid striking that ridiculous one-legged pose, he pushed his sprawled body upright and plopped himself down cross-legged. Just as the kid said, his backside was soaked and miserable, though at this point anything he did was too late.
 
 “More importantly, I’d like to borrow a hand with the part that *isn’t* too late. Mind patchin’ me up?”
 
@@ -586,13 +586,13 @@ If possible, he’d like this to be the last of the monster-slaying.
 
 If that were true, there was a decent chance the *Three-Headed* dragon he had just taken down would show up again.
 
-Halibel could probably beat it the next time too, though he doubted the surroundings would let him fight without dragging others into it like this time. Besides, having his hands tied up during that was no small worry for a hired man. Julius, over by Anastasia’s side, was skilled enough, yet—
+Halibel could probably beat it the next time too, though it was doubtful whether he would be somewhere he could keep from dragging others into it, as he had this time. Besides, having his hands tied up during that was no small worry for a hired man. Julius, over by Anastasia’s side, was skilled enough, yet—
 
 “Not quite on my level, I’d say.”
 
 Cracking his neck, he lit the pipe he hadn’t been able to smoke during the fight and savored the smoke.
 
-Then, once he had seen the *Three-Headed* dragon’s body vanish completely, Halibel turned around and looked out toward the linked dragon carriage that had sped off far, far into the distance, leaving him behind.
+Then, once he had seen the *Three-Headed* dragon’s body vanish completely, Halibel turned around and looked for the linked dragon carriage that had sped off far, far into the distance, leaving him behind.
 
 And then—
 

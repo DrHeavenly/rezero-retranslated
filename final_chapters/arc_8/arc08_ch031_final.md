@@ -6,9 +6,9 @@ Ranked among the Four Great Spirits, an ancient Great Spirit rooted in the soil 
 
 Unlike the other nations’ Spirit Beast, Slasher, and Mediator, it was a presence that left no voluntary deeds or assertions in history. Even though it was known to reside in Vollachia, no further information or sightings ever surfaced—a being that could perhaps be called the most spirit-like of all spirits.
 
-Such was the nature of Muspel, the Boulder, who was regarded simply as a sacred ground existing right there.
+Such was the nature of Muspel, the Boulder, who was regarded as a sacred ground that simply existed there.
 
-“—Is how Beako cutely explained it to me, except that doesn’t line up with the story at all, does it?”
+“—Or so Beako cutely explained it to me, but that’s not how it actually is, is it?”
 
 For Subaru, who lacked knowledge of the Four Great Spirits, Beatrice had shared the lore surrounding Muspel. He had listened to it with great interest, yet its contents diverged wildly from the reality.
 
@@ -28,7 +28,7 @@ With a sharp *shing* of the wind and the drawn blade that had clipped his nail, 
 
 And then—
 
-“You brat! Know your place, damn it!”
+“You brat! Know your place, damn it, your place!”
 
 “That’s my line! Don’t go giving a kid’s fingertip a sudden close trim with a sword!”
 
@@ -44,7 +44,7 @@ At that utterly reckless act, Subaru turned a look on him as though staring at s
 
 Thinking they had managed a rational conversation when breaking the news of Todd’s death to Kachua had been naive.
 
-Protesting Jamal’s unchanged crudeness, Subaru glared back as Jamal prepared to stare him down without a care for the gap in their ages, only for a raised hand to halt that childish display.
+As Subaru protested his unchanged crudeness, Jamal moved to lock glares with him without a care for the gap in their ages, only for a raised hand to halt that childish display.
 
 It was none other than Abel, seated at the round table, who commanded, “Stop.”
 
@@ -60,7 +60,7 @@ If this glare-off continued, there was no doubt they would jump into the fray at
 
 Still, seemingly oblivious to the gravity of the situation, Jamal scowled and reluctantly sheathed the blade of his outburst.
 
-“If His Excellency the Emperor says so. …Tch. You just saved your own skin, brat.”
+“If His Excellency the Emperor says so. …Tch. Lucky you, you get to live, brat.”
 
 “It’s amazing you still have the guts to say that in this situation… Felt like our alliance was a hair’s breadth from collapsing and the Empire from going under, y’know.”
 
@@ -102,11 +102,11 @@ Compared to sinister-sounding names like Slasher or Mediator, it was absurd that
 
 “Mother said the Spirit Beast is a monster of goodwill, I suppose.”
 
-“Hey now, I’d love to see every landmark in this world, sure, but there’s not a single famous figure I actually want to meet… Isn’t that kind of amazing in reverse?”
+“Hey now, I’d love to see every landmark in this world, sure, but there’s not a single famous figure I actually want to meet… Isn’t that kind of amazing in its own way?”
 
-Having spent over a year in this world, Subaru occasionally heard the names of famous figures, yet nearly all of them carried ominous titles that left him thoroughly fed up.
+Having spent over a year in this world, Subaru occasionally heard the names of famous figures, yet nearly all of them carried ominous titles that had left him a little fed up.
 
-The fact that he was already acquainted with positive celebrities like the Royal Selection candidates and the Sword Saint probably played a big part in that, too.
+The fact that he was already acquainted with positive celebrities like the Royal Selection candidates and the Sword Saint might have played a big part in that, too.
 
 At any rate—
 
@@ -132,15 +132,15 @@ Anastasia and Julius’s attitudes were natural enough for foreign powers.
 
 Of course, as Anastasia had tacked on at the end, there was no ruling out the possibility that he was revealing too much information detrimental to the Empire.
 
-“If that was something he really wanted to keep hidden, Abel could’ve talked his way around it in all sorts of ways, right? The fact that he didn’t means that’s not what he’s doing, I think.”
+“If that was something he really wanted to keep hidden, Abel could’ve talked his way around it in all sorts of ways, right? The fact that he didn’t means it isn’t something like that, I think.”
 
-“Just like Emilia-tan says. This guy’s got a nasty personality and plenty of scheming smarts. He could’ve fooled Roswaal or Anastasia-san if he’d wanted to. Even if it doesn’t look like him, this is Abel’s utmost sincerity.”
+“Just like Emilia-tan says. This guy’s got a nasty personality and plenty of scheming smarts. He could’ve fooled Roswaal or Anastasia-san if he’d wanted to. Even if it seems out of character, this is all the sincerity Abel can muster.”
 
-“That the half-elf girl comes across as less insolent than you is astonishing. You—such praise is scarcely bestowed in this day and age.”
+“That the half-elf girl comes across as less insolent than you is astonishing. You—such an assessment is scarcely ever given in this day and age.”
 
 Having gone out of his way to back him up, Subaru pursed his lips at the thankless reply.
 
-Putting a cap on that little exchange from Subaru and the others was Flop, clapping his hands to draw attention. Nodding, “Just as Boss-kun and the rest of you say,” he went on.
+Putting a cap on that little exchange from Subaru and the others was Flop, clapping his hands to draw attention. Nodding, “Just as husband-kun and the rest of you say,” he went on.
 
 “His Excellency the Emperor-kun revealed the truth. That shows just how urgent matters are, and it was also a subject he couldn’t avoid in order to explain the worst-case scenario.”
 
@@ -148,7 +148,7 @@ Putting a cap on that little exchange from Subaru and the others was Flop, clapp
 
 “That would be it!”
 
-Nodding briskly, Flop affirmed Roswaal’s confirmation.
+Nodding briskly, Flop answered Roswaal’s query in the affirmative.
 
 The end of the Empire’s lands—that was the worst-case scenario of the Great Disaster set to strike the Vollachia Empire through the use of Muspel, the Boulder.
 
@@ -158,11 +158,11 @@ And before that scenario had been revealed to Subaru and the others, the reason 
 
 “I see. So Flop-san met with Abel’s double in person.”
 
-“Yeah. As to why he acted the way he did, I have neither the answer nor any right to pass judgment on that… It’s just my nature to see through whatever’s entrusted to me.”
+“Yeah. As to why he acted the way he did, I have neither the answer nor any right to pass judgment on that… It’s just my nature to want to make good on whatever’s entrusted to me.”
 
 Flop still looked pale from the blood he had lost. His answer reflected his usual steadfast sense of duty, and, saved by it, Subaru silently thought of the Fake Emperor.
 
-The Fake Emperor who had driven Abel from the throne and laid down his life in his stead—just as when they had clashed with Abel, his true motives could only be surmised, and his answers could never be heard.
+The Fake Emperor who had driven Abel from the throne and laid down his life in his stead—just as when Subaru had clashed with Abel, his true motives could only be surmised, and his answers could never be heard.
 
 Even so, entrusting that message to Flop had surely been one of the Fake Emperor’s finest moves.
 
@@ -178,7 +178,7 @@ Even so, entrusting that message to Flop had surely been one of the Fake Emperor
 
 That was Abel’s assessment when Subaru took Beatrice’s hand and did a little two-step together with her. Ignoring Subaru and Beatrice puffing out their cheeks in unison, Abel pressed on.
 
-“There is no pact with the Boulder. However, it remained within the Empire’s territory. Thus our relationship was one of utilizing it—yet at the same time, it continued shifting beneath the Empire’s soil, putting down roots.”
+“There is no pact with the Boulder. However, it remained within the Empire’s territory. Thus our relationship was one of utilizing it… yet at the same time, it continued shifting beneath the Empire’s soil, putting down roots.”
 
 “Roots?”
 
@@ -204,7 +204,7 @@ However—
 
 “How am I supposed to NOT panic?! Gah! Don’t tell me once this is all over, you’re planning to silence all of us who know the secret…”
 
-“Do not underestimate me. Had I intended that, would I ever have let you harbor such a suspicion in the first place? Schemes and covert slaughter are not the sole prerogative of the Holy Kingdom.”
+“Do not underestimate me. Had I intended that, would I ever have let you harbor such a suspicion in the first place? Schemes and covert strife are not the sole prerogative of the Holy Kingdom.”
 
 “Shouldn’t both an Empire that brags about that and a Holy Kingdom famous for it just go ahead and perish?”
 
@@ -214,7 +214,7 @@ Because the stakes were so massive, nation-scale talk was flying around left and
 
 “Sorry, I don’t really get what you’re talking about.”
 
-“Don’t worry about it, just talking to myself. —Now, the real point of what you said earlier is this.”
+“It’s fine, it’s fine, that was just on my end. —Now, what was really meant by all that earlier, that’s on your end.”
 
 Smiling at Emilia as she tilted her head, Subaru turned the flow of the conversation back toward Abel. Accepting it, Abel quietly closed one eye and crossed his arms.
 
@@ -226,19 +226,19 @@ Smiling at Emilia as she tilted her head, Subaru turned the flow of the conversa
 
 “Don’t go quiet just ’cause the odds turned against you!”
 
-Abel’s reaction, falling silent after having the bull’s-eye hit, was proof that Subaru’s suspicion had struck home.
+Abel’s reaction, falling silent at having the truth laid bare, was proof that Subaru’s suspicion had struck home.
 
 Someday, Vollachia might be able to sever its shared fate with Muspel. Yet that day was not today, nor could it serve as a foothold for breaking through their immediate crisis.
 
 “In short, the fates of our Empire’s people and the Boulder remain intertwined. If that horde of corpses hounds us and we keep frantically cutting them down, the Boulder’s mana will eventually run dry, and the ruin of our land will be inescapable. I hear soldiers who fall in battle rise again immediately as well. Which means—”
 
-“It is a situation where defeating too many of the enemy and taking casualties of our own are both undesiraaaable, yes?”
+“It is a situation where defeating too many of the enemy and suffering deaths on our own side are both undesiraaaable, yes?”
 
 “So it would. An utterly gruesome, heart-stirringly absurd scheme, in other words.”
 
 On top of being forced onto the back foot, even the terms of their defensive battle had been rigged with malicious constraints.
 
-Subaru had no idea why Serena sounded so entertained, yet in the enemy’s relentless stratagem—going well beyond a mere brute-force push with corpses—glimpses of a deliberate design to ensure the Empire’s destruction showed through—
+Subaru had no idea why Serina sounded so entertained, yet in the enemy’s relentless stratagem—going well beyond a mere brute-force push with corpses—glimpses of a deliberate design to ensure the Empire’s destruction showed through—
 
 “—Still, why is Sphinx doing something like this, I wonder?”
 
@@ -280,7 +280,7 @@ As Subaru went speechless at the possibility Julius feared, Goz let out a roar f
 
 “G-Gnnnngh…!!”
 
-Anastasia had surely not meant to do so, yet her addendum did nothing to soothe Goz’s wrath. Instead, Goz groaned in mortification, and Jamal looked just as incensed beside him—unsurprisingly, since no one could accept having a crisis threatening their homeland brushed off as a mere afterthought.
+Anastasia had surely not meant to do so, yet her addendum did nothing to soothe Goz’s wrath. Instead, Goz groaned in mortification, and Jamal looked just as incensed as he did—unsurprisingly, since no one could accept having a crisis threatening their homeland brushed off as a mere afterthought.
 
 Sympathizing with their feelings, Subaru nonetheless noticed the expression on Beatrice’s face beside him.
 
@@ -288,39 +288,39 @@ Sympathizing with their feelings, Subaru nonetheless noticed the expression on B
 
 “—I see where Julius is coming from, I suppose. However… Roswaal.”
 
-“Ah, I understand your concern well enough. —Whether that Sphinx possesses any human emotion like vengeance against the Kingdom is another matter entirely. Indeed, I cannot shake the feeling that only half of Sir Julius’s theory is correct.”
+“Ah, I understand your concern well enough. —Whether that Sphinx truly possesses any emotion so human as vengeance against the Kingdom, I do wonder. Indeed, I cannot shake the feeling that only half of Sir Julius’s theory is correct.”
 
 “Only half of Julius’s theory…?”
 
 “The conditions aligned in the Empire. So she acted. That is all there is to it.”
 
-Leaving only his yellow eye open while closing the other, Roswaal spoke words that made Subaru catch his breath. Beside him, Beatrice’s grim expression remained silent because she shared his exact view.
+Leaving only his yellow eye open while closing the other, Roswaal spoke words that made Subaru catch his breath. Beside him, Beatrice, her expression grim, said nothing because she was of the same opinion as Roswaal.
 
 If Julius was right, then what was happening in the Empire was hardly someone else’s problem for the Kingdom either.
 
-Yet if Beatrice and Roswaal were correct, that possibility was far more devoid of salvation.
+Yet if Beatrice and Roswaal were correct, that was the more hopeless of the two.
 
 And—
 
 “In either case, the Witch has already drawn her bow against the Empire. Now that even the life of a member of the imperial family has been defiled, there is no longer any choice save to destroy the enemy. Would you not agree?”
 
-“Those are remarkably hot-blooded words from you, Lord Prime Minister. So Her Excellency Lamia’s fate really did stick in your craw, did it?”
+“Those are remarkably hot-blooded words from you, Lord Chancellor. So Her Excellency Lamia’s fate really did stick in your craw, did it?”
 
 “—Yes, and is there some problem with that?”
 
-She may have intended to needle him, yet if so, Serena’s aim missed the mark.
+She may have intended to needle him, yet if so, Serina’s aim missed the mark.
 
 In Berstetz’s expressionless, slit-eyed face dwelt an unmistakably palpable anger toward their enemy, even as his outward demeanor remained composed.
 
-At Berstetz’s words, Serena traced the sword scar on her face.
+At Berstetz’s words, Serina traced the sword scar on her face.
 
-“Not at all? The Lord Prime Minister standing here now is far more my type of man.”
+“Not at all? The Lord Chancellor standing here now is far more my type of man.”
 
 “What a terrifying thing to say.”
 
 “Hahaha! As long as you turn a blind eye to the scar, I like to think I’m quite a looker.”
 
-So remarking on Berstetz’s change of heart, Serena laughed heartily.
+So remarking on Berstetz’s change of heart, Serina laughed heartily.
 
 Their banter aside, the reality was exactly as Berstetz had stated. There was no choice other than to settle things once and for all with Sphinx, who commanded the army of corpses.
 
@@ -336,7 +336,7 @@ Regardless of what her objective might be.
 
 Sphinx, who had targeted the linked dragon carriages with a *Death Flight* using her own life.
 
-Quite apart from that tactic of throwing her life away like a disposable tool, there had been not a shred of warmth in their brief exchange. An opponent whose emotions did not stir would not rise to provocation either—the exact kind of foe Subaru was worst at dealing with.
+Quite apart from that tactic of throwing her life away like a disposable tool, there had been not a shred of warmth in their brief exchange. An opponent whose emotions did not stir would not rise to provocation either—the kind of foe Subaru was bad at dealing with.
 
 For that reason, even with Return by Death, she was a formidable enemy—
 
@@ -362,9 +362,9 @@ However, before those discussions could begin in earnest—
 
 “—It never occurred to me that the Boulder had been stationed in Garkla.”
 
-So began Berstetz in the conference room where only the Emperor and the Prime Minister remained.
+So began Berstetz in the conference room where only the Emperor and the Chancellor remained.
 
-It was a brief interval after not only the allied Kingdom party, but also Imperial figures such as Serena and Goz, had stepped out. With even his guard Jamal waiting outside the room, it was truly a meeting of the Empire’s top leadership alone—though by rights, one more person ought to have been present here.
+It was a brief interval after not only the allied Kingdom party, but also Imperial figures such as Serina and Goz, had stepped out. With even his guard Jamal waiting outside the room, it was truly a meeting of the Empire’s top leadership alone—though by rights, one more person ought to have been present here.
 
 “In short, you too danced squarely in the palm of Chisha’s designs.”
 
@@ -378,11 +378,11 @@ Shaking his head slowly from side to side, Berstetz murmured as if lamenting his
 
 As had happened time and again, Chisha had simply outthought both Vincent and Berstetz.
 
-Not only had Chisha deceived both Emperor and Prime Minister, he had also prepared a means of discerning what the coming Great Disaster would actually unleash.
+Not only had Chisha deceived both Emperor and Chancellor, he had also prepared a means of discerning what the coming Great Disaster would actually unleash.
 
-“Had the Boulder not been exploited, we would merely fortify the fortress city as our stronghold. If the Boulder had been stolen, then—”
+“If the Boulder was not being exploited, we need only fortify the fortress city as our stronghold. If the Boulder had been stolen, then—”
 
-“Then it was being used in the Great Disaster’s schemes. That utter fool evidently devised numerous methods to destroy the Empire and played them out inside his head. Hence his accuracy.”
+“Then it would be used in the Great Disaster’s schemes. That utter fool evidently devised numerous methods to destroy the Empire and played them out inside his head. Hence his accuracy.”
 
 “Measures against one plotting usurpation are one thing, but an adversary whose sole aim is destruction lay outside my calculations. Henceforth, I shall apply myself with strict vigilance.”
 
@@ -390,13 +390,13 @@ Not only had Chisha deceived both Emperor and Prime Minister, he had also prepar
 
 At Berstetz’s mention of “henceforth,” looking toward the future, Vincent was caught slightly off guard.
 
-He had considered the possibility that once this affair was settled, Berstetz might resign his post as Prime Minister and follow Lamia in death.
+He had considered the possibility that once this affair was settled, Berstetz might resign his post as Chancellor and follow Lamia in death.
 
-“Her Excellency Lamia forbade me from doing so.”
+“Her Excellency Lamia refused me that.”
 
 Sensing the question in that momentary silence, Berstetz answered of his own accord.
 
-Hearing that, Vincent said nothing, merely letting out a faint huff through his nose. Receiving Vincent’s reaction, Berstetz continued, “Be that as it may,”
+Hearing that, Vincent said nothing, merely letting out a faint huff through his nose. Receiving Vincent’s reaction, Berstetz continued, “Be that as it may—”
 
 “I was surprised that Your Excellency spoke of the Boulder and the sacred ground. Even regarding the severance of the Boulder from the Empire’s land, it can hardly be said that a clear prospect is in sight.”
 
@@ -408,7 +408,7 @@ With that, Berstetz paused a beat and opened his slit eyes just a fraction.
 
 “I trust Your Excellency understands, but please do not reveal the method by which the Boulder is anchored. Not only is it a state secret of the Empire, there is also the impression it would leave upon our allies.”
 
-“Natsuki Subaru and the half-elf spirit arts user are doubtless fastidious. —Were they to learn that we bind condemned criminals as contractors to the Boulder and expend them until death, it would prove troublesome.”
+“Natsuki Subaru and the half-elf spirit arts user are doubtless scrupulous. —Were they to learn that we bind condemned criminals as contractors to the Boulder and expend them until death, it would prove troublesome.”
 
 “Your Excellency.”
 
@@ -426,7 +426,7 @@ The sensation of sharing one’s body at every waking and sleeping hour with an 
 
 In exchange for the inevitable ruination of the mind, the Boulder possessed the trait of remaining wherever its contractor stood.
 
-Thus, the Empire stationed a condemned criminal forcibly contracted to the Boulder in whatever territory required a sacred ground, distributing the blessings of that sacred ground across the land. Because losing track of the Boulder’s whereabouts once made finding it nigh impossible, replenishing condemned criminals was a matter of paramount priority.
+Thus, the Empire stationed a condemned criminal forcibly contracted to the Boulder in whatever territory required a sacred ground, distributing the blessings of that sacred ground across the land. Because losing track of the Boulder’s whereabouts once made finding it nigh impossible, replenishing condemned criminals was one of the highest priorities.
 
 And before the decisive battle at the imperial capital had begun, Chisha—disguised as the Emperor—had moved the Boulder to the Fortress City of Garkla to prepare for the Great Disaster.
 
@@ -454,9 +454,9 @@ At that call, Vincent shook his head, saying, “No.”
 
 For an instant, a certain thought had crossed his mind, yet the odds were far too slim to factor into their coming plans.
 
-All the more so when it concerned the second most unruly existence in the Empire, second only to the single entity most impossible to rein in—
+All the more so when it concerned the thing hardest to handle in the Empire after the single being most impossible to rein in—
 
-“—If there is any chance at all of sniffing out the Boulder’s whereabouts, it would be with a hound whose nose can track quarry beyond reason—though that would be asking too much.”
+“—If there is any chance at all of sniffing out the Boulder’s whereabouts, it would be with a hound with a nose for quarry beyond reason—though that would be asking too much.”
 
 ***
 
