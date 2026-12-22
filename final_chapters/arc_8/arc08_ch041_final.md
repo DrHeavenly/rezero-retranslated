@@ -4,15 +4,15 @@
 
 It was not a sense of rejection born of loathing or hostility, but indifference in the truest sense of the word.
 
-To begin with, if one lived an ordinary life, chances to cross paths with the sort of people who spouted nonsensical ramblings like Stargazers were rare. By virtue of his station as a General, he might run into Ubilluk, who had been granted access to the castle, yet the man seldom spoke to anyone unless he had business with them.
+To begin with, if one lived an ordinary life, chances to cross paths with the likes of Stargazers, that sort who spouted nonsensical ramblings, were rare. By virtue of his station as a General, he might run into Ubilluk, who had been granted access to the castle, yet the man seldom spoke to anyone unless he had business with them.
 
-Even Groovy could scarcely recall having spoken to him beyond shutting him up when he interrupted a meeting.
+Even Groovy could scarcely recall having spoken to him beyond shutting him up when he butted into meetings with his wisecracks.
 
-Given that impression of him, Groovy found it hard to fathom why the Emperor, Vincent, and his confidant, Chisha, paid such peculiar attention to the Stargazer’s movements. It was unclear what Prime Minister Berstetz thought of the Stargazer, though as far as Groovy’s nose could tell, the man’s loyalty to the Empire was genuine, and whatever complicated anger he harbored toward Vincent did not cloud his judgment.
+Given that impression of him, Groovy found it hard to fathom why the Emperor, Vincent, and his confidant, Chisha, paid such peculiar attention to the Stargazer’s movements. It was unclear what Chancellor Berstetz thought of the Stargazer, though as far as Groovy’s nose could tell, the man’s loyalty to the Empire was genuine, and whatever complicated anger he harbored toward Vincent did not cloud his judgment.
 
 Therefore, since the Empire’s leadership had each settled on their own stance toward him, Groovy—who had no occasion to deal with the man—had no reason to take an interest in the Stargazer in the first place.
 
-All the more reason why, had he known that this clash with the Great Disaster—with the very survival of the Empire at stake—had been foreseen by the Stargazer beforehand, his habitual curses would have poured from his mouth in mountains.
+All the more reason why, had he known that this clash with the Great Disaster—with the very survival of the Empire at stake—had been foreseen by the Stargazer beforehand, a mountain of his habitual curses would have poured from his mouth.
 
 Here and now, however, the reason a familiar curse burst from Groovy’s lips was not anger at some Stargazer.
 
@@ -28,21 +28,21 @@ Grinding his back teeth against the one-sided barrage of pain, Groovy looked rig
 
 Naturally, bound by the same curse as Groovy, the man was writhing in agony as well, yet—
 
-“Dammit, back off! Things are gonna get even worse!”
+“Dammit, get back! Things are gonna get a whole damn lot worse!”
 
-“Back off, you say—guoh!”
+“Whaddya mean, get back… Guoh!”
 
 Groovy slammed a punch straight into the gut of Al, who had been slow to react, forcing his body backward.
 
 As the groaning man toppled backward onto the street, Groovy grabbed hold of him and swiftly ducked into the shadow of a nearby building.
 
-It was an indiscriminate area-of-effect attack. Taking cover in the street like this was nothing more than a palliative.
+It was an indiscriminate area-of-effect attack. Taking cover in the street like this was no more than a token comfort, though.
 
 “Even so, I’d rather avoid being spotted making a racket and having a swarm of corpses come crowding around us, you know.”
 
 “…Didn’t you get hit by these damn thorns?”
 
-“No? I received mine, all right. If they were going to go to the trouble, I think adding flowers as well as vines would have given the gift a little more flourish, literally speaking.”
+“No? I received mine, all right. Though if they were going to go to the trouble, I think adding flowers as well as vines would have given the gift, quite literally, some floral flair.”
 
 Dropping down into the same alley as Groovy and Al, Cecilus tapped his left chest as he spoke.
 
@@ -50,7 +50,7 @@ The very same thorns were faintly visible over his chest too, meaning he had to 
 
 “A star actor’s bearing is always the focal point of the audience’s gaze, you see. If one’s face is contorted in anguish over losing a beloved someone or a dear friend, that may well move the crowd. Yet twisting one’s face merely because one is in pain oneself only diminishes an actor’s stature.”
 
-“So no matter how damn painful or how damn agonizing it gets, your face won’t lose out. That’s your damn-fool creed, isn’t it?”
+“So no matter how damn painful or how damn agonizing it gets, your face never loses. That’s your damn-fool creed, isn’t it?”
 
 “Oh? Have I told this story before?”
 
@@ -70,7 +70,7 @@ Pushing himself up in the alley he had been dragged into, Al murmured as he look
 
 “My gut hurts way worse where you hit me… What’s goin’ on?”
 
-“It’s your own damn fault for not backing off quick enough! …As for the thorns, it’s probably distance.”
+“It’s your own damn fault for not getting back quick enough! …As for the thorns, it’s probably distance.”
 
 “Ho-ho, meaning the distance between the caster of these thorns and us, is that it? Certainly, if the pain vanished the instant we backed away, that stands to reason! Because we were pressed right together, it’s all the easier to tell. First Groovy-san in front, next Al-san sandwiched in the middle, and lastly me at the back—there was a difference, even if it was less than a second.”
 
@@ -92,7 +92,7 @@ So long as these thorns remained, there was a high likelihood their location was
 
 Groovy couldn’t laugh off Cecilus’s unhesitating reliance on intuition as foolish nonsense.
 
-Not only was the situation no laughing matter, but Cecilus had a track record that could not be dismissed as mere drivel. Among the First Generals, Cecilus and Arakiya were both pure intuition types, each sharp on the uptake for entirely different reasons.
+Not only was the situation no laughing matter, but Cecilus had a track record that could not be dismissed as mere drivel. Among the First Generals, Cecilus and Arakiya were pure intuition types through and through, yet each, for different reasons, had a knack for hitting the mark.
 
 Nor did Groovy think an opponent capable of unleashing a disaster on this scale would rely on nothing more than monotonous brute force.
 
@@ -100,7 +100,7 @@ Rather, if the enemy had nothing but brute force, they wouldn’t even be a matc
 
 “————”
 
-Glancing briefly at Cecilus’s profile for an instant, Groovy fell silent.
+Stealing an instant’s glance at Cecilus’s profile, Groovy fell silent.
 
 Various thoughts flickered through his mind, yet if the enemy had chosen a purely brute-force approach to begin with, clashing head-on with an Empire that boasted Cecilus and Arakiya was a flawed premise.
 
@@ -108,9 +108,9 @@ An opponent foolish enough to get that premise wrong could never threaten the Vo
 
 Of course, if reducing Cecilus to this shrunken state had been part of the enemy’s design all along, that would be something else entirely, though Groovy’s own sense of smell ruled that out.
 
-It was Chisha who had shrunk Cecilus. Of that, there was no mistaking from the lingering scent of mana.
+It was Chisha who had shrunk Cecilus. Of that, the lingering scent of mana left no doubt.
 
-And there was no possibility of Chisha siding with those who sought to destroy the Empire. Even so, the fact that Groovy ultimately couldn’t fathom Chisha’s intentions left a foul taste in his mouth.
+And there was no possibility of Chisha siding with those who sought to destroy the Empire. Even so, the fact that Groovy ultimately couldn’t fathom Chisha’s intentions sat terribly ill with him.
 
 “If our position’s gonna be given away anyway, we don’t have time to sit around overthinking it. What’s the play? Do we all rush in together and take down whoever’s casting this curse?”
 
@@ -118,9 +118,9 @@ And there was no possibility of Chisha siding with those who sought to destroy t
 
 “Next time, it won’t stop at that level of pain, huh.”
 
-“Quite possibly so, yes.”
+“Could be, yes, yes.”
 
-At the deduction Cecilus nodded along to, Al glared vexedly at the thorns on his chest.
+At the conjecture Cecilus offered with a nod, Al glared vexedly at the thorns on his chest.
 
 Groovy shared Cecilus’s view. Therein lay the true terror of an enemy who scattered this curse of thorns indiscriminately over every target within range.
 
@@ -134,7 +134,7 @@ Pausing for a beat, Cecilus clapped his hands sharply together before his chest.
 
 “That wouldn’t actually solve it, would it? If taking the opponent’s head were enough to end the matter, Groovy-san would have sent me out to do just that ages ago.”
 
-“…That’s the damn rotten thing about curses.”
+“…That’s what’s so damn nasty about crap like curses.”
 
 Before Cecilus’s bewitching smile, Groovy couldn’t suppress a sigh.
 
@@ -200,11 +200,11 @@ Into their exchange, Cecilus interjected with his hands clasped behind his head.
 
 Turning his back on Groovy and Al as they conferred, Cecilus kept stealing conspicuous glances over his shoulder while humming, “Hmm, hmm.”
 
-“What is it? If you’ve got something to say, quit sulking and spit it out.”
+“What is it? If you’ve got something to say, quit crapping around and spit it out.”
 
 “No, no. Shouldn’t the two of you just talk things over between yourselves? Whatever I say seems to go in one ear and out the other anyway, so it’s fine, really.”
 
-“Are you sulking over Arakiya, dammit?! She’s a woman you try to kill half the time! She’s probably around here somewhere! End of story, damn fool—talk already!”
+“Are you sulking over Arakiya, dammit?! She’s the woman you’re always getting into death matches with! She’s probably around here somewhere! End of story, damn fool—talk already!”
 
 “Eeeh, well, if you insist that much, I suppose I have no choice. —To put it bluntly, from the enemy’s standpoint, wouldn’t it make far more sense to put them in someone’s hands rather than leave them sitting in the castle?”
 
@@ -226,17 +226,17 @@ That being the case, the smart move was to eliminate what possibilities they cou
 
 “Then it must be one of the others. Though it would be a shame if Al-san’s clever use of Father and the rest as decoys ended up going to waste.”
 
-“No, I agree this guy’s the one we gotta clear out first. …When the bros get here, getting held up by this one bastard alone would be no joke.”
+“No, I agree this guy’s the one we gotta clear out first. …When bro and the others get here, like hell I’m gonna let this one bastard alone hold ’em up.”
 
 Al’s clenched fist trembled, and Cecilus, winking one eye at him, looked toward Groovy.
 
-Their course was set. Heading off to another apex to search for whoever might be carrying the Fiend Sword had an undeniable air of making things up as they went, yet—
+Their course was set. Heading off to the other apexes in search of whoever seemed likely to have the Fiend Sword, all to get their hands on it, had an undeniable air of making things up as they went, yet—
 
 “Damn fool, at least pick the winner on the first try. Which one’s got the best odds?”
 
 “Hmm… Somehow, I’d say the second?”
 
-“Southeast, huh—that’s still pretty close to here. Then let’s throw the pelt back on and head over, all three of—”
+“Southeast, huh—that’s still pretty close to here. Then let’s throw the pelt back on and head over, all three of us…”
 
 “No.”
 
@@ -246,7 +246,7 @@ Shaking his head, Groovy tossed the werewolf pelt he was holding to Al, turned h
 
 And then—
 
-“We split up from here. Somebody’s gotta pin this damn enemy down so they can’t move. —It’s a rotten job, but I’m the only one who can do it.”
+“We split up from here. Somebody’s gotta pin this damn enemy down so they can’t move. —It’s a damn rotten job, but I’m the only one who can do it.”
 
 “—Tch, I get what you’re sayin’, but what about the thorns?! You’re under the exact same handicap I am!”
 
@@ -260,7 +260,7 @@ As Al moved to go after him, Cecilus’s small hand tapped lightly against his c
 
 Pumping his fist into the air, Groovy declared the basis of his confidence over his shoulder to Cecilus.
 
-That seemed to strike a chord with Cecilus more than anything else. Letting out a delighted huff through his nose that Groovy didn’t even need to turn around to picture, he called back:
+That seemed to strike an exceptionally deep chord with Cecilus. Letting out a delighted huff through his nose that Groovy didn’t even need to turn around to picture, he called back:
 
 “By all means, then, give it everything you’ve got! Next time we meet, it shall be with the Fiend Sword in hand!”
 
@@ -286,7 +286,7 @@ Yet ever since pulling back from the western front upon the corpses’ appearanc
 
 Of course, frustration wasn’t why he had proposed splitting up—but now that he had the chance to cut loose freely, he intended to savor every second of it.
 
-“—Here they come, dammit.”
+“—Here it comes, dammit.”
 
 As Groovy tucked his knees and spun vertically through the air, the thorny vines etched across his furred chest writhed, reactivating their binding as the distance to the caster shrank.
 
@@ -306,7 +306,7 @@ At once, the poison coated along the dagger’s edge surged into Groovy’s body
 
 Holding back the urge to heave up the contents of his stomach, Groovy’s wide eyes went bloodshot.
 
-Capillaries burst across his eyeballs, dyeing both irises crimson, yet Groovy’s body held firm a hair’s breadth shy of death, bringing about a different alteration instead.
+Capillaries burst across his eyeballs, dyeing both eyes crimson, yet Groovy’s body held firm a hair’s breadth shy of death, bringing about a different alteration instead.
 
 Part of his bodily senses had been silenced by the poison. —He had killed his sense of pain.
 
@@ -324,7 +324,7 @@ Not that he lacked the curiosity to see whether even Cecilus would die from pois
 
 Circumstances were what they were. Right now, saving the Vollachia Empire from the brink of annihilation took absolute priority.
 
-Under normal circumstances, he would have exploited this resurrection of the corpses for all it was worth, harvesting materials from long-extinct races and rare demi-humans left and right, but he had no choice but to swallow his tears and pass it up.
+Under normal circumstances, he would have exploited this resurrection of the corpses for all it was worth, harvesting materials left and right from races already extinct and rare peoples whose numbers were few, but he had no choice but to swallow his tears and pass it up.
 
 Burning steadily inside Groovy was a reason more than strong enough to make him do so.
 
@@ -334,15 +334,15 @@ That clipped curse came from an irritation that refused to fade.
 
 —From the moment he laid eyes on the imperial capital overrun by corpses, Groovy had entertained the possibility that either Vincent or Chisha was dead. And if one of them had died, it would be Chisha.
 
-There had been signs—a faint, detached scent of death clinging to Vincent’s footsteps. Yet just when that scent had abruptly vanished, this catastrophe had erupted.
+There had been signs—a somehow detached scent of death clinging to Vincent’s footsteps. Yet just when that scent had abruptly vanished, this catastrophe had erupted.
 
-“That damn pale-faced bastard of a fool.”
+“That damn pale-faced damn-fool bastard.”
 
 He had always been a dispassionate man who never let his feelings show, and in the end, he had managed to hide his true intentions even from Groovy’s nose.
 
-On the eve of the decisive battle at the imperial capital, it had been Vincent’s orders that sent Groovy away from the front to the west—meaning that Vincent had been Chisha.
+On the eve of the decisive battle at the imperial capital, it had been Vincent’s orders that sent Groovy away from the front to the west—but that Vincent must have been Chisha.
 
-Groovy had no way of knowing what had happened to Vincent during that time, and imagining how Cecilus had ended up shrunken as well, it looked like Chisha had pulled off a solo victory.
+Groovy had no way of knowing what had happened to Vincent during that time, and when he imagined how Cecilus had ended up shrunken as well, Chisha was the sole winner here.
 
 Yet even that victory would come to nothing if the Empire lost.
 
@@ -372,7 +372,7 @@ He had to show the enemy where hell resided.
 
 Catching sight of several moving figures within his spinning field of vision, Groovy muttered.
 
-Down below, the cluster of corpses spotted Groovy soaring overhead and shouted something. Yet their reactions were sluggish. Leaving them alone wouldn’t have hurt, yet he had no reason to spare them either.
+Down below, the cluster of corpses spotted Groovy soaring overhead and shouted something. But their reactions were far too sluggish. Leaving them alone would do no harm, yet he had no reason to spare them either.
 
 Above all, amid the stench of blood, letting prey slip past was never an option for Groovy.
 
@@ -388,9 +388,9 @@ Naturally, the corpses leaped back to avoid taking it head-on, dodging clear of 
 
 “Damn fools!”
 
-At the end of Groovy’s roar, the hurled weight struck the ground.
+Where Groovy’s roar was directed, the hurled weight struck the ground.
 
-In that split second, the weight flared crimson from within, unleashing a massive explosion that engulfed the surrounding buildings; a tremendous shockwave swallowed the fleeing corpses whole and obliterated an entire street of the imperial capital.
+In that split second, the weight flared crimson from within, unleashing a massive explosion that engulfed the surrounding buildings; a tremendous shockwave swallowed whole the corpses that had dodged clear and obliterated an entire street of the imperial capital.
 
 —In the northwest of the Kararagi City-States, near the Great Waterfall, lay Girar Red Hill.
 
@@ -424,15 +424,15 @@ That unnatural parting of the blaze was proof that the descending figure had sla
 
 Had he not silenced his pain with poison, he would have been coughing up blood and writhing on the ground by now.
 
-If this foe had nothing else to rely on besides those thorns, Groovy would have claimed the upper hand without hesitation—yet unfortunately, this opponent was clearly no such pushover.
+If this foe had nothing else to rely on besides those thorns, Groovy would have liked to say he had the upper hand completely, yet unfortunately, this opponent was apparently no such pushover.
 
-“A surprise attack, you say? How absurd. Why should I resort to such underhanded tricks?”
+“A surprise attack, you say? What a strange claim. Why should I resort to such underhanded tricks?”
 
 Speaking as they touched down upon the scorched earth, the figure turned a slow gaze toward him.
 
-Cracked, pallid skin; golden pupils floating in black sclera. That appearance met every mark of a corpse just as expected, yet something standing before him overturned every expectation by one or two levels entirely.
+Cracked, pallid skin; golden pupils floating in black sclera. That appearance, meeting every mark of a corpse, was just as expected, yet there was something there that outstripped those expectations by a level, even two.
 
-First, garments of a design permitted only to Vollachian royalty; features bearing an unmistakable resemblance to Vincent Vollachia; and above all, what the figure held in hand.
+First, garments of a design permitted only to Vollachian royalty; features somehow reminiscent of Vincent Vollachia; and above all, what the figure held in hand.
 
 It was the crimson radiance of the Yang Sword, a blade permitted only to the Emperor of Vollachia—
 
@@ -446,6 +446,6 @@ Lowering the Yang Sword in his right hand, the corpse Emperor carried a differen
 
 And it was a weapon Groovy had never imagined seeing in this corpse’s grasp here—
 
-“—Just how far is this damn sword gonna defy me?!”
+“—Just how far is this damn sword gonna damn well defy me?!”
 
 Roaring in sheer fury, Groovy stared at what the corpse Emperor held in hand: the Fiend Sword Murasame—the Yang Sword and the Fiend Sword, two impossible demonic blades standing before Groovy Gamlet, the Curse Tool Master, as his enemy.

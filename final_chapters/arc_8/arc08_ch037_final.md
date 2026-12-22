@@ -20,11 +20,11 @@ The culprit had to be the zombie he had cut down right in front of the house mom
 
 The victims were probably mother and son. Unfortunately, their final expressions were far too contorted to compare their features. The old woman lay in bed, while a broken sword rested beside the man who had fallen over her as if shielding her.
 
-“They didn’t fail to get out in time… No, that’s not it.”
+“Didn’t get out in time… No, that’s not it.”
 
 They hadn’t both been caught too late to flee—the son had stayed behind to protect a mother who couldn’t run.
 
-That was the natural way to read the scene, and it was far too bitter an irony to unfold in the Imperial Capital—the very heart of the Vollachia Empire, where trampling the weak was taken for granted.
+That was the natural way to read the scene, and it was far too bitter an irony to unfold in the imperial capital—the very heart of the Vollachia Empire, where trampling the weak was taken for granted.
 
 Not that he could bring himself to laugh at the irony. If only he had arrived a few minutes sooner.
 
@@ -36,11 +36,11 @@ If he were placed in that same situation, could he stand with his beloved family
 
 “What a joke. The answer’s obvious, isn’t it?”
 
-He spat a mouthful of bitter, lingeringly sour saliva onto the floor in irritation.
+Irritably, he spat out a mouthful of bitter saliva, its loathsome taste refusing to fade.
 
 Yes, it was a question whose answer he already knew. He would turn tail and run—that much was guaranteed. Just as he mocked himself with that thought—
 
-“Hey there, Redhead! Where might you be?! This one’s business is all wrapped up!”
+“Hey there, Redhead! Where might you be?! Yours truly’s business is all wrapped up!”
 
 Suddenly, an absurdly loud voice rang out from outside the building, and he snapped his head toward the window.
 
@@ -52,7 +52,7 @@ Down on the street below stood a blue-haired man in a waso, waving his hand as h
 
 “Where might you be, Father’s companion?! We can hardly have a calm chat out here in the open, so how about moving somewhere a little easier to talk?! Assuming, of course, Father’s claim about having a companion wasn’t just a drunken hallucination or idle nonsense!”
 
-“Ooh, listen to the mouth on you! Speaking to your own flesh and blood like that—what an unfilial son you’ve grown into! Where, oh where, did this one go wrong in raising you…!”
+“Ooh, listen to the mouth on you! Speaking to your own father like that—what an unfilial son you’ve grown into! Where did yours truly, oh, where did yours truly go wrong in raising you…!”
 
 “No, no, it’s not your fault at all, Father! After all, you barely raised me in the first place!”
 
@@ -70,27 +70,27 @@ If he left them there to be swallowed up by a surging horde of zombies, they wou
 
 And when he brought the pair into the house, an unexpected bonus came trailing in with them.
 
-“Never thought I’d find you still hanging around the Imperial Capital, Heinkel-san. Figured you’d bolted ages ago, or else…”
+“Never thought I’d find you still hanging around the imperial capital, Heinkel-san. Figured you’d bolted ages ago, or else…”
 
 “Ended up dead? Right back at you, Aldebaran.”
 
-“Just Al, please.”
+“Make it just Al, would ya?”
 
 Al, the man in the iron helmet with whom he had shared this unexpected reunion, answered while fiddling with the metal fittings on his helm.
 
-During the all-out battle surrounding the Imperial Capital between the regular army and the rebels, Heinkel had been assigned on the rebel side to a different sector from Priscilla and Al, leaving him in the dark about how that battle had ended or whether Priscilla and the others were safe.
+During the all-out battle surrounding the imperial capital between the regular army and the rebels, Heinkel had been assigned on the rebel side to a different sector from Priscilla and Al, leaving him in the dark about how that battle had ended or whether Priscilla and the others were safe.
 
 Now, answers he had had no way of learning on his own had dropped right into his lap.
 
 And what answers they were—
 
-“Lady Priscilla was captured, you say? That’s hard to swallow.”
+“Lady Priscilla, of all people, got captured, huh. That’s hard to swallow.”
 
-“Well, charging headfirst into unpredictable twists is part of the Princess’s troublesome charm, sure, but even I can’t just leave things be this time. So I stayed behind in the capital, and…”
+“Well, charging headfirst into unpredictable twists is part of the Princess’s troublesome charm, sure, but even I can’t just leave things be this time. So I stayed behind in the imperial capital, and…”
 
 “And that’s when you ran into him.”
 
-At Heinkel’s words, Al gave a vertical nod with a flat “Yeah.”
+At Heinkel’s words, Al nodded with a “Yeah.”
 
 Hidden behind an iron helmet, neither Al’s expression nor his complexion was visible, yet the exhaustion in his voice and bearing spoke volumes about the ordeal he had been put through.
 
@@ -100,7 +100,7 @@ Even so, the identity of the person who had worn Al to the bone was an uncanny t
 
 “Never in a million years did I expect to reunite with you in a place like this, Father! I’d noticed you hadn’t been around for a while, so could it be you were the one who tossed me onto Gladiator Island hoping I’d pull off some kind of ‘Legend of the Solitary Isle’ arc?”
 
-Rattling on at a furious speed while gnawing on dried meat he had helped himself to from the house’s pantry was the boy in the waso—this child, who had introduced himself as Cecilus, was shockingly the son of Rowan, the man Heinkel had been traveling with.
+Rattling on at a furious speed while gnawing on dried meat he had helped himself to from the house’s pantry was the boy in the waso—this child, who had introduced himself as Cecilus, was, shockingly enough, supposedly the son of Rowan, the man Heinkel had been traveling with.
 
 And as if that weren’t enough of a sick joke, this Cecilus’s full name, family name included, was—
 
@@ -116,29 +116,29 @@ Unparalleled even in the Empire’s blood-soaked history, he was the single indi
 
 Narrowing his eyes at Cecilus, who looked roughly eleven or twelve years old, Heinkel scoffed inwardly at his own impulse to underestimate the boy’s strength on account of his youth.
 
-When it came to the truly strong, bringing up appearance or age was nothing short of pathetic and absurd.
+When it came to the truly strong, bringing up appearance or age was absurd and would only leave you feeling wretched.
 
 Heinkel had lost to his son Reinhard with a sword for the first time before Reinhard had even turned six. —In this world, beings like that simply existed.
 
 If anything, the one Heinkel had to recognize as a rare breed was Rowan.
 
-If Rowan, just like Heinkel, was the father of someone hailed as the strongest, then surely he had complicated feelings about his son Cecilus’s swordsmanship and renown—
+If Rowan, just like Heinkel, was the father of someone hailed as the strongest, then it would be no wonder if he had complicated feelings about his son Cecilus’s swordsmanship and renown—
 
 “Ha-ha-ha, you give me a good laugh! The slaughter on Gladiator Island is mere spectacle at the end of the day—no matter who or how many you cut down there, neither your blade nor your technique would learn a single thing. Tossing you into a place like that would only be a detour on the path to the Heavenly Sword, wouldn’t you say!”
 
 Completely oblivious to the thoughts stirring inside Heinkel’s head, Rowan shrugged with a flushed face, put his liquor gourd to his lips, and chatted cheerfully with his son.
 
-At Rowan’s answer, Cecilus merely tilted his head with a breezy “Was it nooow?” as he tore off another bite of dried meat.
+At Rowan’s answer, Cecilus merely tilted his head with a breezy “Is that sooo?” as he tore off another bite of dried meat.
 
-“Well, it seemed a bit aimless for one of your schemes, Father, so I figured it probably wasn’t you. Still, that makes it even harder to figure out why on earth I was on that island in the first place—a bona fide mystery, you know?”
+“Well, it seemed a bit aimless for one of your schemes, Father, so I figured it probably wasn’t you. Still, that makes it even harder to figure out why on earth I was on that island in the first place—an unfathomably mystifying mystery, you know?”
 
-“Now that’s a mighty bizarre and outlandish turn of phrase, I must say. At any rate, it wasn’t any doing of mine… Hmm?”
+“Now that’s a mighty bizarre and outlandish turn of phrase, I must say. At any rate, it wasn’t any doing of yours truly’s… Hmm?”
 
 Breaking off mid-sentence, Rowan suddenly squinted and looked Cecilus up and down from head to toe.
 
 Noticing his father’s scrutiny, Cecilus fluttered the sleeves of his waso and spun around in a twirl, letting his untied, long blue hair fan out.
 
-“What’s the matter? Even after all this time, I’d imagine a star actor’s brilliance is hard to forget.”
+“What’s the matter? Even after all this time, I’d imagine the brilliance of a star actor like me is hard to forget.”
 
 “Never mind that—hold on just a second, my boy! Where did you put Murasame and Masayume? Masterwork blades of that caliber aren’t something you carelessly leave off your hip!”
 
@@ -158,7 +158,7 @@ Even more stunned than the wide-eyed Rowan, Al shouted out.
 
 Beside him, Cecilus himself wore a blank look, muttering, “Shrunk?” Naturally, Heinkel couldn’t make heads or tails of it either.
 
-Instead, Al—who clearly knew what was going on—stomped right up to close the distance with Rowan.
+Instead, Al—who seemed to know what was going on—stomped right up to close the distance with Rowan.
 
 “Let me get one thing straight: you’re Cecilus’s old man, and the Cecilus you know was a full-grown adult. We’re on the same page there, right?”
 
@@ -166,7 +166,7 @@ Instead, Al—who clearly knew what was going on—stomped right up to close the
 
 “Shut it for now! Well, Pops?”
 
-“No need to press in so aggressively, good sir in the helmet. First of all, in a parent’s eyes, a child remains in the category of ‘child’ no matter how many inches he shoots up. Besides, young Cecilus here has always acted and spoken just like a child without growing up one bit, so…”
+“No need to press in so aggressively, good sir in the helmet. First of all, in a parent’s eyes, a child remains in the category of ‘child’ even if he shoots up a few inches. Besides, young Cecilus here has always acted and spoken just like a child without growing up one bit, so…”
 
 “Yeah, yeah, I’ve heard it a thousand times—it’s crystal clear you two are father and son…!”
 
@@ -176,11 +176,11 @@ Taking pity on Al, Heinkel scratched roughly at his red hair.
 
 “In other words, Aldebaran, are you trying to say that Cecilus Segmunt over there somehow shrank into the body of a child?”
 
-“It’s Al. …Well, I already know why it happened and how to fix it, too, so yeah.”
+“It’s Al. …Well, I do know why it happened, how to fix it, the whole deal, but yeah.”
 
 “You even know how to change him back…”
 
-Nodding along with an “Is that so?” upon hearing that a grown man had shrunk felt absurd, yet after witnessing the hellish pandemonium of that decisive battle at the Imperial Capital, he could accept just about anything.
+Nodding along with an “Is that so?” upon hearing that a grown man had shrunk felt absurd, yet after witnessing the hellish pandemonium of that decisive battle at the imperial capital, he could accept just about anything.
 
 If there was a way to turn him back, there was no need to dwell on it.
 
@@ -192,7 +192,7 @@ After slowly shaking his head from side to side, Al turned his questioning towar
 
 To that question, however, Rowan simply traced a finger along his stubbled chin.
 
-“Why, whether my boy is big or small is a trifling matter to this one, you see.”
+“Why, whether my boy is big or small is a trifling matter to yours truly, you see.”
 
 “Hey, hey, is this a shitty-dad championship? Are the fathers of every country’s strongest warrior all like this?”
 
@@ -208,11 +208,11 @@ Moving on to his third strip of dried meat, Cecilus laughed with a breezy “Let
 
 “However! And mark this well! Everything the boss, Gustav-san, the folks on the island, and all the other bit players were saying suddenly lines right up! I thought to myself, ‘Aha, this is the foreshadowing paying off!’”
 
-Slapping a nearby table, Cecilus’s voice bubbled with excitement.
+Cecilus slapped a nearby table, his voice bubbling with excitement.
 
 The boy looked as though everything had fallen neatly into place for him, but to Heinkel, who had only caught fragments of the conversation, it was complete gibberish. All he could tell was that neither father nor son was taking a major crisis like shrinking into a child all that seriously.
 
-“Still, that explains it. No wonder you seemed so nonchalant standing face-to-face with this one. Considering how we parted ways, after all.”
+“Still, that explains it. No wonder you seemed so nonchalant standing face-to-face with yours truly. Considering how we parted ways, after all.”
 
 “Oh-ho? It’s completely slipped my mind, so just how did you and I part ways, Father—”
 
@@ -234,7 +234,7 @@ The petite bearded dogkin, who had been dead asleep until that very moment, was 
 
 “You’re acting like a damn idiot yourself, you little shit!”
 
-At the bearded dogkin’s outburst, Cecilus twisted his lips into a theatrical pout.
+At the bearded dogkin’s outburst, Cecilus twisted his lips into a sulky pout.
 
 Judging from that reaction, the bearded dogkin and Cecilus knew each other—though Cecilus appeared to have forgotten him. —No, going by the flow of their conversation so far, it might be more accurate to say he had forgotten everything from before he shrank.
 
@@ -250,7 +250,7 @@ Al’s voice jumped at the unexpected reveal, and Heinkel was hit with much the 
 
 On the way here, Rowan had told him only that the man was an important personage, leaving Heinkel to haul him around like hand luggage without another scrap of information.
 
-Depending on how things had gone, he might easily have used that piece of hand luggage as a human shield against a zombie’s attack.
+Depending on how things had gone, he might well have carelessly used that piece of hand luggage as a shield against a zombie’s attack.
 
 “Which means, even if one of ’em is shrunken, we’ve got two First Generals standing right here together. I’d love to say that’s an unexpected ray of hope, except…”
 
@@ -264,15 +264,15 @@ For a moment, Groovy’s awakening and banter with Cecilus had stolen their focu
 
 Under their suspicious stares, Rowan slapped a hand to his forehead with an “Oh, dear me…”
 
-“There is a slight misunderstanding on that point. This one never plotted to assassinate His Great Excellency the Emperor. I merely tried to get my son to do it.”
+“There’s a misunderstanding on that point. Yours truly never plotted to assassinate His Great Excellency the Emperor. I merely tried to get my son to do it.”
 
-“…That’s not much of an excuse. So the two of you, father and son, are both guilty of attempted regicide?”
+“…That’s no excuse at all. So the two of you, father and son, are both guilty of attempted regicide?”
 
 Stunned by an excuse that excused nothing at all, Heinkel stared at the blue-haired father and son.
 
 Since he hadn’t heard any word of the Emperor being killed, it must have ended as a mere attempt—yet even so, it was a scandal of staggering proportions.
 
-Yet at Heinkel’s assumption, Groovy shook his head with a curt “Wrong.”
+Yet at Heinkel’s question, Groovy shook his head with a curt “Wrong.”
 
 “This piece of shit went straight to His Excellency and told him his shitty old man was plotting the whole thing. After that, he put an end to the damn scheme himself—along with his shitty old man.”
 
@@ -320,7 +320,7 @@ To plot the assassination of the Emperor of Vollachia, only to be betrayed by hi
 
 How Rowan could laugh so carefree in that position was beyond Heinkel’s comprehension.
 
-Back in his own country, Heinkel occupied a similar standing. Even so, it suffocated him to the point of madness.
+Back in his own country, Heinkel occupied a similar standing. Even that was suffocating enough to drive him mad.
 
 Merely being suspected of involvement in the royal family’s kidnapping—a crime he had no hand in—was already unbearably suffocating, and yet—
 
@@ -332,13 +332,13 @@ Inside, Al surely had plenty to think about regarding the exchange between fathe
 
 That was because Al had already decided what took priority here over immediate questions.
 
-“Every single one of us has someone to find or a goal to reach here in the Imperial Capital. Maybe we’re all heavy hitters who don’t strictly need a helping hand, but there’s no reason to turn down allies either. Am I wrong?”
+“Every single one of us has something to find or a goal to reach here in the imperial capital. Maybe we’re all heavy hitters who don’t strictly need a helping hand, but there’s no reason to turn down allies either. Am I wrong?”
 
 Asking that, Al swept his gaze around the faces in the room.
 
 In response to Al’s question, Groovy crossed his short arms and puffed out his chest.
 
-“I just woke up, and all I know is the capital reeks like a damn pile of dirt. Besides, I ain’t getting left behind with this damn idiot and this damn idiot’s old man. —And there’s no telling what His damn scheming Excellency is plotting either.”
+“I just woke up, and all I know is the imperial capital reeks like a damn pile of dirt. Besides, I ain’t getting left behind with this damn idiot and this damn idiot’s old man. —And there’s no telling what His damn scheming Excellency is plotting either.”
 
 “At the very least, setting aside friend or foe to drive off the zombies is priority number one… You’re with us on that much, right?”
 
@@ -390,15 +390,15 @@ When he had laid eyes on that unearthly spectacle, as if heaven and earth themse
 
 That was why he had abandoned the battlefield, let Rowan drag him along into drowning himself in drink, and sealed everything away.
 
-And yet, even so, he thought of her.
+And yet, he thought.
 
 “…Louanna.”
 
 Pathetic as it was, the moment he was told he still had a chance to redeem himself, lingering attachment reared its head inside his chest.
 
-If Priscilla hadn’t seen the moment he ran or the surrender in his heart—if he could still paper over the truth—then he wanted to shut his eyes to the terror that had barely passed his throat and keep reaching out.
+If Priscilla hadn’t seen the moment he ran or the surrender in his heart—if he could still paper over the truth—then he wanted to shut his eyes to the terror, now that the worst of it was past, and still reach out.
 
-“——. Still, what can we even do? Even gathered together, there are only five of us. Are you telling me the five of us can save an empire teetering on the brink of ruin?”
+“——. Still, what can we even do? Even with the whole sorry lot of us lined up, that’s only five. Are you telling me the five of us can save an empire teetering on the brink of ruin?”
 
 “Now that is an utterly outrageous remark! By headcount alone we may look like a mere party of five, sure, but my hidden might alone is worth far more than a hundred men, so you could easily call us a million and four—mmph-mmph-mmph!”
 
@@ -406,7 +406,7 @@ If Priscilla hadn’t seen the moment he ran or the surrender in his heart—if 
 
 Wrestling with his inner turmoil, Heinkel asked what odds or plan of action they actually had.
 
-True to his rank as a First General, Groovy clamped a hand over Cecilus’s mouth to stifle the pointless banter. Keeping it covered, Groovy glanced at Al with a begrudging “That said,”
+True to his rank as a First General, Groovy clamped a hand over Cecilus’s mouth to stifle the pointless banter. Keeping it covered, Groovy looked at Al, too, with a “That said…”
 
 “The middle-aged redhead bastard’s got a point. Even with me and this damn idiot here, wiping out every last one of those pieces of shit outside won’t be easy.”
 
@@ -418,7 +418,7 @@ Leaving aside the pair scuffling once again over whether Cecilus’s mouth staye
 
 Truth be told, Heinkel’s mind was already mostly made up. If he didn’t have to give up, he couldn’t bring himself to give up. All he needed now was a reason.
 
-To Heinkel, who was searching for that reason, Al flicked a metal fitting on his helmet with a sharp click.
+As Heinkel longed for that reason, Al clicked a metal fitting on his helmet with a finger.
 
 “Just like Heinkel-san said, expecting the five of us to turn the whole situation around on our own is asking way too much. That’s why our job isn’t some grand feat like saving the Empire. —It’s laying down a path.”
 
@@ -426,11 +426,11 @@ To Heinkel, who was searching for that reason, Al flicked a metal fitting on his
 
 At the question from Rowan, who had just taken a sip of liquor from his gourd and wiped his mouth on his sleeve, Al gave a nod and said, “Yeah.”
 
-He turned his head, fixing his gaze on the closed window—and beyond it, the Imperial Capital, now transformed into a city of zombies.
+He turned his head, fixing his gaze on the closed window—and beyond it, the imperial capital, now transformed into a city of zombies.
 
 And then—
 
-“Saving the Empire is a hero’s job. Our job is to set up the footholds so he can do it—as many as we can, wherever we can find ’em, since there’s no telling what’ll end up coming in handy.”
+“Saving the Empire is a hero’s job. Our job is to set up the footholds for it—as many as we can, wherever we can find ’em, since there’s no telling what’ll end up coming in handy.”
 
 Heinkel blinked at the quiet note of certainty running through Al’s words.
 
@@ -442,4 +442,4 @@ Yet the one outlier among them lit up at that single remark.
 
 Declaring this with high-spirited enthusiasm, the young Blue Lightning welcomed Al’s plan.
 
-Given the balance of power in the room, it didn’t take long for that to become the unanimous consensus of the five gathered there.
+Given the balance of power in the room, it didn’t take long for that to be deemed the collective will of the five gathered there.

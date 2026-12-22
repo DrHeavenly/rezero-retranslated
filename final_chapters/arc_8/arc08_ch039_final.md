@@ -2,23 +2,23 @@
 
 —Cecilus Segmunt is a *Stargazer*.
 
-Not in the sense of the Vollachia Empire’s official post—which began when Vincent Vollachia first took one of their kind, Ubilluk, into high favor—but a *Stargazer* in the word’s original meaning: one who has been granted a heavenly mandate, and who casts aside all else to fulfill that supreme imperative.
+Not in the sense of the Vollachia Empire’s official post—which began when Vincent Vollachia first took one of their kind, Ubilluk, into high favor—but a *Stargazer* in the word’s original meaning: one who has been granted a heavenly command, and who casts aside all else to fulfill that supreme imperative.
 
-The compulsion laid upon those who become *Stargazers* and receive a heavenly mandate is absolute.
+The compulsion laid upon those who become *Stargazers* and receive a heavenly command is powerful.
 
-It held enough power to rewrite a life—granting a mere male courtesan the standing to enter and leave the castle to counsel the Emperor, making a frail mother forget her love for the daughter she had risked her life to bear, and causing one to effortlessly abandon a lifelong goal over which he had even contemplated suicide.
+It held enough power to rewrite a life—granting a mere male courtesan enough of a voice to enter and leave the castle to counsel the Emperor, making a frail mother forget her love for the daughter she had risked her life to bear, and making someone lightly let go of a goal to which they had devoted their whole life and over which they had even contemplated suicide.
 
-Most *Stargazers* have the lives they had led until then twisted out of shape by their heavenly mandate, forced onto an entirely different path. And they do not even regard it as a tragedy.
+Most *Stargazers* have the lives they had led until then twisted out of shape by their heavenly command, forced onto an entirely different path. And they do not even regard it as a tragedy.
 
 No matter how abnormal or pitiable it may look to those around them, that is simply how it is.
 
 Among such *Stargazers*, Rowan Segmunt was the sole exception.
 
-Because the heavenly mandate he received aligned from the very beginning with the grand ambition he already pursued, to those around him—whatever the man himself thought—his way of life never appeared twisted out of course.
+Because the heavenly command he received aligned from the very beginning with the grand ambition he already pursued, to those around him—whatever the man himself thought—his way of life never appeared twisted out of course.
 
-How he reconciled his own cherished wish with the heavenly mandate bestowed upon him, and how he forged the creed he holds today, has already been told and need not be repeated here.
+How he reconciled his own cherished wish with the heavenly command bestowed upon him, and how he forged the creed he holds today, has already been told and need not be repeated here.
 
-What must be told here is the fact that Cecilus Segmunt, born into this world at the end of the heavenly mandate granted to Rowan Segmunt, is himself a *Stargazer*—
+What must be told here is the fact that Cecilus Segmunt, born into this world as the final outcome of the heavenly command granted to Rowan Segmunt, is himself a *Stargazer*—
 
 —And the reality that among the *Stargazers*, Cecilus Segmunt is the sole outlier.
 
@@ -26,19 +26,19 @@ What must be told here is the fact that Cecilus Segmunt, born into this world at
 
 With the hems of his *hakama* fluttering in the howling wind, Cecilus shaded his brow with one hand and gazed out at the distant scenery.
 
-Al had proposed an operation to bring down the five vertices of the star-shaped ramparts surrounding the Imperial Capital.
+Al had proposed an operation to bring down the five vertices of the star-shaped ramparts surrounding the imperial capital.
 
 They would punch holes in the corpse soldiers’ ironclad defenses to let reinforcements in from outside. As far as Cecilus was concerned, more actors worthy of the stage and more spectators to witness his exploits were cause for hearty welcome.
 
-If this also served as foreshadowing for exciting developments down the line, then diligently putting in a little unglamorous groundwork wasn’t half bad.
+And if he was told that this also served as foreshadowing for exciting developments down the line, then diligently putting in a little unglamorous groundwork wasn’t half bad.
 
 “That said! Let us not forget that this is strictly on the condition that a proper reward is promised afterward!”
 
 In theater and in war alike, every role calls for the right person in the right place.
 
-No matter where you go, every inch of this world is a stage—launching into Cecilus’s full philosophy would take all day, so suffice it to say that everyone has strengths and weaknesses, and when it came to fiddly tasks or steady, unglamorous buildup, Cecilus was a colossal miscasting.
+No matter where you go, every inch of this world is a stage—launching into Cecilus’s full philosophy would take all day, so suffice it to say that everyone has strengths and weaknesses, and if you asked whether fiddly tasks or steady, unglamorous buildup were among Cecilus’s strengths or his weaknesses, he was a colossal miscasting.
 
-Draping a stagehand’s black hood over the star actor—the centerpiece of the stage meant to draw every eye in the house—and putting him to work backstage was the height of theatrical absurdity.
+Draping a covering like a stagehand’s black garb over the star actor—the centerpiece of the stage meant to draw every eye in the house—and putting him to work like that was, as stage direction, about as backward as it gets.
 
 “Surely everyone in the audience agrees with me on that point, yes?”
 
@@ -50,33 +50,33 @@ Yet Cecilus was not ordinary; he was the star actor of this world.
 
 —Voices from the audience, audible to no one else, came back to Cecilus alone.
 
-They spoke to him in a deafening whisper, too solemn to be anything but flippant, and divine in their utter ignorance of propriety.
+They spoke in a shout like a whisper, they spoke with a flippancy that was all too solemn, they spoke with a divinity that seemed not to know the first thing about propriety—these voices that addressed Cecilus.
 
-And what is more—
+And what was more—
 
 “■■■■”“■●■●■●■”“——■■”“●●●●●!!”“■■■■●●■■”“●●■■●■■●●”“■■!!”“●●●■■■”“■■■●■●●■■●●”“●●■●■●●●■■●——”“●●…■”“●■●■●■●■”
 
-They rained down upon Cecilus with overwhelming force and sheer volume.
+They rained down upon Cecilus with excessive force and volume.
 
 Fervent answers from an audience whipped into a frenzy by the words of their star actor, Cecilus—no, wrong. These were not replies prepared for what Cecilus had just said.
 
 They were voices that poured down upon every single move Cecilus made, every action he took.
 
-To Cecilus, they were something he had heard endlessly since before he could even remember, something trying to dictate his every word and deed—do this, do that—and yet—
+To Cecilus, they were something he had heard endlessly since before he could even remember, something trying to dictate his every word and deed—do this, do that—and—
 
 “Hahaha, you all sound awfully excited and delighted today too! I understand, I understand. After all, down to the slightest gesture, I simply cannot stop captivating everyone! What follows will keep you unable to take your eyes off my performance for even a single second, so do look forward to it!”
 
-To Cecilus, who never paid a shred of attention to anything they said, they were nothing more than passionate cheers from his fans.
+To Cecilus, who never paid a shred of attention to anything they said, they were passionate cheers from his fans.
 
 —As stated before, Cecilus Segmunt is a *Stargazer*.
 
-And as for *Stargazers*, the vast majority—no, even Rowan Segmunt, who stood in what seemed an exceptional position—had their ways of life warped in service of fulfilling the heavenly mandate bestowed upon them.
+And as for *Stargazers*, the vast majority—no, even Rowan Segmunt, who stood in what seemed an exceptional position—had their ways of life warped in service of fulfilling the heavenly command bestowed upon them.
 
-A heavenly mandate carries that much coercive force, and a *Stargazer*’s life is ruled by it.
+A heavenly command carries that much coercive force, and a *Stargazer*’s life is ruled by it.
 
 Save for the sole outlier among *Stargazers*, Cecilus Segmunt.
 
-“Thank you, thank you for all the cheers! As usual, I haven’t the faintest clue what you’re saying, nor do I have any intention of listening, but rest assured! Defy expectations! Fulfill hopes! That is my creed as the star actor!”
+“Thank you, thank you for all the cheers! As usual, I haven’t the faintest clue what you’re saying, nor do I have any intention of listening, but rest assured! Defy expectations! Fulfill hopes! That is the way I live as the star actor!”
 
 “—Oi, dumbass. Quit makin’ a racket. If we get spotted, it’ll be a damn pain in the ass.”
 
@@ -86,9 +86,9 @@ Having soaked up the audience’s enthusiasm as usual and let the rest go in one
 
 Hands planted on his hips, Groovy fixed him with a watchful glare, and Cecilus couldn’t help admiring the sight.
 
-This demihuman warrior of the exact same height as himself—Groovy was really something.
+This beastman warrior of the exact same height as himself—Groovy was really something.
 
-First of all, he had both charm and flair in his appearance. In terms of ability, too, his skill easily ranked in the top five among all the people Cecilus had seen since leaving that isolated island. Martial might could not be measured by swordsmanship alone, and Cecilus looked forward to seeing what an intriguing fighting style he possessed.
+First of all, he had both charm and flair in his appearance. In terms of ability, too, his skill likely ranked in the top five among all the people Cecilus had seen since leaving that isolated island. His martial might could not be measured by simple swordsmanship, and Cecilus had hopes that he would fight in some intriguing way.
 
 “If there is one regrettable flaw, it would be a slight roughness in your choice of words. Stringing together too much foul language lowers one’s dignity! And once dignity drops, even a skilled gentleman cannot maintain his class. If you are going to walk the path of trading lethal blows with me, I would ask my opponent to carry a fitting measure of class!”
 
@@ -96,7 +96,7 @@ First of all, he had both charm and flair in his appearance. In terms of ability
 
 “Oh-ho, that’s a name I’ve caught in passing before. Your chilly reply concerns me too, of course, but what sort of connection does this person have with me to be brought up here?”
 
-“Even shrunk and forgetful, it’s got plenty to do with you. —’Cause the one who shrunk you is that damn egghead Chisha.”
+“You may’ve shrunk and forgotten, but it’s got to do with you too. —’Cause the one who shrunk you is that damn egghead Chisha.”
 
 Hearing Groovy’s answer, Cecilus let out a low “Hmmmm” from the back of his throat.
 
@@ -106,9 +106,9 @@ Of course, he couldn’t deny there was some persuasive weight to how Rowan had 
 
 “Still, the idea that this Chisha person made me smaller sounds awfully fishy to me.”
 
-“Huh? You gonna give me some damn line about how it’s impossible for a person to shrink?”
+“Huh? You, of all people, gonna give me some damn line about how it’s impossible for a person to shrink?”
 
-“No, no, not at all, not at all. Human imagination knows no bounds, and whatever one can envision can be brought to pass. That fairness is one of the reasons I’m so fond of this stage called the world, so a marvel like someone shrinking is certainly possible. What I find hard to believe is something far simpler and clearer. —Who could ever catch me off guard like that?”
+“No, no, not at all, not at all. Human imagination knows no bounds, and whatever one can envision can be brought to pass. That fairness is one of the reasons I’m so fond of this stage called the world, so a marvel like someone shrinking is bound to happen now and then. What I find hard to believe is something far simpler and clearer. —Who could ever catch me off guard like that?”
 
 “————”
 
@@ -134,7 +134,7 @@ On that single point, Groovy would surely realize the flaw in his own reasoning:
 
 Clapping his hands and laughing at Groovy’s remark, Cecilus then shook his head as if to say, *No, no, hold on a second.*
 
-What an outrageous assessment—enough to make him want to bury his face in his hands. Worse still, that even a warrior of Groovy’s caliber, knowing full well what Cecilus was capable of, couldn’t entirely dismiss such a suspicion.
+What an outrageous assessment—enough to make him want to bury his face in his hands. Why, to think that even a warrior of Groovy’s caliber, knowing full well what Cecilus was capable of, couldn’t entirely dismiss such a suspicion.
 
 “Clearly, that bigger me wasn’t much of a me at all! I will never become the sort of sorry spectacle that earns that kind of reputation from those around him! Just watch me ten years from now!”
 
@@ -148,7 +148,7 @@ What an outrageous assessment—enough to make him want to bury his face in his 
 
 “Don’t know, and Chisha ain’t a shinobi. His methods are like a shinobi’s, that’s all… Argh, what a damn pain.”
 
-Scratching vigorously at his head, Groovy grumbled like someone who knew more than he cared to explain.
+Scratching vigorously at his head, Groovy grumbled with the air of someone who knew a great deal.
 
 *I see,* Cecilus thought; Groovy seemed well-versed in all sorts of matters, though what mattered now wasn’t who this Chisha really was, but clearing whatever condition he had set.
 
@@ -186,15 +186,15 @@ Be that as it may—
 
 “I’m way past gettin’ hung up on how hopelessly you do your own thing. More importantly, did you spot anything from up here?”
 
-“Let’s see… Just as expected, the third and fourth points—and the fifth as well—look heavily guarded. Considering the direction the boss and the others likely retreated, I’d say that’s a natural precaution.”
+“Let’s see. —Just as expected, the third and fourth points—and the fifth as well—look heavily guarded. Considering the direction the boss and the others likely retreated, I’d say that’s a natural precaution.”
 
 “Those three spots, huh…”
 
 Touching the metal fittings of his helmet with his sole right hand, Al mulled over Cecilus’s report.
 
-The numbers Cecilus had named were the designations for the vertices of the star-shaped walls ringing the Imperial Capital.
+The numbers Cecilus had named were the designations for the vertices of the star-shaped walls ringing the imperial capital.
 
-With the glittering castle set at the northern tip, the capital’s entrance—the southernmost vertex—was called the first, the southeast the second, the southwest the third, followed by the northeast as the fourth and the northwest as the fifth.
+With the glittering castle set at the northern tip, the city’s entrance—the southernmost vertex—was called the first, the southeast the second, the southwest the third, followed by the northeast as the fourth and the northwest as the fifth.
 
 The three points lying to the north or west were defended solidly enough to be called impregnable; put another way, that meant the remaining two looked like prime targets, yet—
 
@@ -274,7 +274,7 @@ Strong and weak, clean and dirty, liked and disliked—they were all just phases
 
 Even right and wrong were not absolute.
 
-“The boss thrashes and scrambles through the mud with everything he has, yet still chooses a clean, stage-worthy path. You, on the other hand, are different, Al-san. After thrashing and scrambling through the mud with everything you have, you’re willing to take a dirty path that makes everyone want to look away. It isn’t a matter of superior or inferior. That is simply the difference between the boss and you.”
+“The boss thrashes and scrambles through the mud with everything he has, yet still chooses a clean, stage-worthy path. You, on the other hand, are different, Al-san. After thrashing and scrambling through the mud with everything you have, you can even take a dirty path that makes everyone want to look away. It isn’t a matter of superior or inferior. That is simply the difference between the boss and you.”
 
 “————”
 
@@ -288,7 +288,7 @@ That said, even if the abrupt leap in topic owed something to Groovy’s influen
 
 It was Cecilus’s personal creed that a true star actor gives audiences a reason they cannot look away even from deeds deemed filthy, unwatchable, or repulsive.
 
-“Well? You two done blabberin’ your damn nonsense? Screw life advice. Once this is wrapped up, I’ll hold a damn postmortem over your graves.”
+“Well? You two done blabberin’ your damn nonsense? Screw life advice. Once this is wrapped up, all I’ll do for you is hold a damn postmortem over your graves.”
 
 “…Hear it enough times, and yeah, I guess it sticks.”
 
@@ -306,11 +306,11 @@ That Cecilus, for once, did not blurt that thought aloud was because—also for 
 
 Rowan did not do what he didn’t want to do, and he invariably did whatever he wanted to do.
 
-That much was a trait inherited by Cecilus as well, yet Rowan and Cecilus were different—just as he had explained to Al moments ago regarding his boss, Schwartz.
+That much was a trait inherited by Cecilus as well, yet Rowan and Cecilus were different—just as he had explained to Al moments ago regarding his boss, Schwarz.
 
 It was not a question of good or bad. It was a matter of how one lived and how one died.
 
-“So, bucket-head, where’re we hittin’ ’em from?”
+“So, damn bucket-head, where you plannin’ to hit ’em from?”
 
 “——. I want to avoid the third point’s sector, where that sniper from earlier is. So either the fourth or fifth on the north side… If we’re goin’ by whichever might be even slightly thinner, it’s the fourth in the northeast.”
 
@@ -320,7 +320,7 @@ It was not a question of good or bad. It was a matter of how one lived and how o
 
 “Aww, fine, I got it.”
 
-Barked at by Groovy, Cecilus puffed out his lips and backed down. At that reaction, Groovy—who had already raised a fist—blinked in surprise.
+Barked at by Groovy, Cecilus stuck out his lips in a pout and backed down. At that reaction, Groovy—who had already raised a fist—blinked in surprise.
 
 When Cecilus asked, “What is it?” at the sight, Groovy lowered his raised arm and said,
 
@@ -332,7 +332,7 @@ When Cecilus asked, “What is it?” at the sight, Groovy lowered his raised ar
 
 Jerking his chin, Groovy turned toward the fourth vertex in question. As Cecilus started after him with a breezy “Yes, yes,” Al—who had come up with the plan—spoke up: “Are you sure?”
 
-“I answered ’cause you asked, but you guys… no, you in particular know the Imperial Capital way better than I do.”
+“I answered ’cause you asked, but you guys… no, you in particular know the imperial capital way better than I do.”
 
 “I wouldn’t nod along to a damn fool plan either. Got no complaints with your call. …I don’t wanna tangle with that dumbass Balleroy myself.”
 
@@ -342,7 +342,7 @@ Jerking his chin, Groovy turned toward the fourth vertex in question. As Cecilus
 
 *Strong*—that was Groovy’s flat verdict on the sniper’s caliber.
 
-Cecilus himself had crossed paths with him multiple times in the capital yet still hadn’t managed to lay eyes on the man properly. There was no doubt he was strong. Had agreeing a moment ago been a mistake after all? If Cecilus threw a tantrum right now, might they agree to change course? No, probably not.
+Cecilus himself had crossed paths with him multiple times in this imperial capital yet still hadn’t managed to lay eyes on the man properly. There was no doubt he was strong. Had agreeing a moment ago been a mistake after all? If Cecilus threw a tantrum right now, might they agree to change course? No, probably not.
 
 “Let’s get this show on the road, nice and quick. Holding the breach open isn’t our objective anyway, so there’s no point in putting things off.”
 
@@ -352,7 +352,7 @@ Cecilus himself had crossed paths with him multiple times in the capital yet sti
 
 “The sheer arrogance of calling yourself the headliner ahead of me!”
 
-As Al slowly shook his head and muttered with a resigned sigh, Cecilus raised his voice in theatrical indignation.
+As Al slowly shook his head and muttered with a resigned sigh, Cecilus raised his voice in inconsolable indignation.
 
 ***
 
@@ -370,7 +370,7 @@ Naturally, he was all for sparing unnecessary effort, and he hardly thought a pr
 
 Still, wasn’t the way the three of them currently looked downright ungainly?
 
-After all, Cecilus was riding piggyback on Al’s rear while Groovy clung to his front—meaning Cecilus and Groovy had Al sandwiched squarely between them.
+After all, Cecilus was riding piggyback on Al while Groovy clung to his front—meaning Cecilus and Groovy had Al sandwiched squarely between them.
 
 The reason they had ended up in such a state was that otherwise, Cecilus and Groovy would have poked out from beneath the cloak draped over Al’s head.
 
@@ -382,11 +382,11 @@ The reason they had ended up in such a state was that otherwise, Cecilus and Gro
 
 When Cecilus shook Al’s shoulders in protest, he was promptly scolded by both of his companions bundled under the same cloak.
 
-This hide garment Groovy had prepared was quite the piece of work. From what Cecilus had heard, draping it over oneself kept anyone nearby from taking notice—a remarkable trick. Rowan, Heinkel, and Groovy had apparently used this very hide to slip past enemy eyes and infiltrate the Imperial Capital.
+This hide garment Groovy had prepared was quite the piece of work. From what Cecilus had heard, draping it over oneself kept anyone nearby from taking notice—a remarkable trick. Rowan, Heinkel, and Groovy had apparently used this very hide to slip past enemy eyes and infiltrate the imperial capital.
 
 Indeed, even accounting for their choice of out-of-the-way routes, the hide’s effect likely deserved much of the credit for the three of them never once being spotted by the corpse soldiers.
 
-“Even with our size difference it’s this stifling in here—I can’t imagine how you, Father, and Heinkel-san managed to sneak into the capital together! At any rate, where did you buy such a peculiar cloak?”
+“Even with our size difference it’s this stifling in here—I can’t imagine how you, Father, and Heinkel-san managed to sneak into the imperial capital together! At any rate, where did you buy such a peculiar cloak?”
 
 “Didn’t buy it. I made it. You’re too much of a dumbass to remember, but I’m also the one who melted down your Fiend Sword and reforged it into a katana.”
 
@@ -404,25 +404,25 @@ Setting aside the whole shrunk-or-not debate, hearing tales from Groovy about a 
 
 “Meanin’ this mystery cloak is some kind of magic tool too?”
 
-“Nah, this thing’s just *werewolf* hide.”
+“Nah, this thing’s just werewolf hide.”
 
 At Groovy’s reply, Cecilus let out an impressed “Hoo,” while Al’s shoulders jerked in startled shock. Inspecting the hide garment closely, Cecilus said,
 
-“A *werewolf*—how rare. I know they exist, of course, though I’ve never once had the pleasure of laying eyes on one.”
+“A werewolf—how rare. I know they exist, of course, though I’ve never once had the pleasure of laying eyes on one.”
 
-“They’re damn near impossible to find in the first place. Like ground dragons or the Uruha of the Holy Kingdom, their whole race carries a Divine Protection. Skin ’em alive, and the Divine Protection stays lodged in the hide. Puttin’ those ambush-lovin’ bastards to good use.”
+“They’re damn near impossible to find in the first place. Like ground dragons or the Uruha of the Holy Kingdom, their whole race carries a Divine Protection. Skin ’em alive, and the Divine Protection stays lodged in the hide. Puttin’ those bastards and their knack for ambushes to good use.”
 
 “The Divine Protection of Cloud-Hiding, huh…”
 
-“Hah? That’s a damn archaic name to know. ‘The Divine Protection of Ambush’ is the more common term… not that talkin’ about damn *werewolves* is common to begin with.”
+“Hah? That’s a damn archaic name to know. ‘The Divine Protection of Ambush’ is the more common term… not that talkin’ about damn werewolves is common to begin with.”
 
 Catching Al’s quiet mutter, Groovy offered up that bit of lore.
 
-At any rate, *werewolves* were detested in the Empire, a hatred rooted in a very, very old tale—though since the tale was based on historical fact, it remained deeply tied to reality.
+At any rate, werewolves were detested in the Empire, a hatred rooted in a very, very old tale—though since the tale was based on historical fact, it remained deeply tied to reality.
 
-Cecilus himself harbored no particular animosity toward *werewolves* or wolfkin, yet—
+Cecilus himself harbored no particular animosity toward werewolves or wolfkin, yet—
 
-“Considering how *werewolves* are treated in the Empire, being saved by a *werewolf*-hide cloak is quite the irony, wouldn’t you say? Though given what it’s made of, perhaps ‘hide-rony’ is closer to the mark!”
+“Considering how werewolves are treated in the Empire, being saved by a werewolf-hide cloak is quite the irony, wouldn’t you say? Though given what it’s made of, perhaps ‘hide-rony’ is closer to the mark!”
 
 “————”
 
@@ -446,7 +446,7 @@ Setting aside all debate over whether he had been shrunk or not, it was somethin
 
 “Son of a bitch…! Pullin’ a damn stunt like this…!”
 
-Al and Groovy were evidently in the exact same predicament as Cecilus—and Groovy’s agitation, or rather his fury, was on another level altogether.
+Al and Groovy were evidently in the exact same predicament as Cecilus—and Groovy’s agitation, or rather his fury, was especially intense.
 
 Was it because the effect of his prized hide garment had been seen through? —No, that didn’t add up.
 
