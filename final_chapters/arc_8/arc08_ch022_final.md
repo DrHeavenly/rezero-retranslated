@@ -1,6 +1,6 @@
 # Chapter 22 — Wanting to Believe. Refusing to Forgive
 
-“—Village Chief-kun, do you have a moment?”
+“—Village-chief-kun, do you have a moment?”
 
 Hearing that voice call out from behind him, Vincent Vollachia came to a halt.
 
@@ -10,7 +10,7 @@ He already knew who was speaking before even turning around. Once he heard a voi
 
 Even knowing who it was, Vincent refused to entertain him.
 
-He had to confer with Berstetz, Serena, and the others regarding how to handle the oracle he had just received from Stargazer Ubilluk.
+He had to confer with Berstetz, Serina, and the others regarding how to handle the oracle he had just received from Stargazer Ubilluk.
 
 Groovy had been named as a countermeasure against the enemy, yet given the high likelihood that he was already dead, building a plan around him would be the height of folly. In that respect, placing expectations on Natsuki Subaru, who had gone to persuade the other person named in the prophecy, could at least be called the lesser foolishness.
 
@@ -18,13 +18,13 @@ To begin with, Vincent had no realistic prospect of persuading that girl himself
 
 He could not even hold a coherent conversation with her. Since none of the cards in Vincent’s hand would work on the girl, letting Subaru grasp one of the two lights was only logical.
 
-Therefore, all Vincent could do was stack up practical measures one after another—
+Therefore, all Vincent could do was keep weighing one practical measure after another—
 
-“Whoa there, you won’t know whether it’s idle chatter until we actually talk, now will you! Not even someone as clever as you, Village Chief-kun, could know what kind of seeds I have to sow before I’ve even watered them!”
+“Whoa there, you won’t know whether it’s idle chatter until we actually talk, now will you! Not even someone as clever as you, village-chief-kun, could know what sort of seeds for conversation I’ve got before I’ve even watered them!”
 
 “You insolent…”
 
-Just as Vincent said that and tried to resume walking, Flop grabbed his shoulder and held him back. It was the height of thoughtlessness—nothing short of an outrage.
+Just as Vincent said that and tried to resume walking, Flop grabbed his shoulder and held him back. It was nothing short of an outrage, the height of thoughtlessness.
 
 Under normal circumstances, it was an act of barbarism that would have seen Flop’s head lopped off on the spot.
 
@@ -34,21 +34,21 @@ Under normal circumstances, it was an act of barbarism that would have seen Flop
 
 “I did not tell you to speak—I told you to take your hand off…”
 
-“Now, now, don’t say that, Abel-chin. Just humor Big Bro and hear him out, okay?”
+“Now, now, don’t say that, Abel-chin. Just humor an-chan and hear him out, okay?”
 
 “—Kh!?”
 
 As Vincent turned only his head to glare at Flop, whose hand was still on his shoulder, another voice rang out from straight ahead, accompanied by the outrage of hands slipping under both his arms and hoisting him off his feet.
 
-Catching his breath, he saw the culprit was a brightly beaming Medium O’Connell—the brother-and-sister pair of Flop and Medium had sandwiched Vincent between them from front and back, both wearing wide smiles.
+His breath caught as he saw that it was Medium O’Connell, her face lit up in a smile—the brother-and-sister pair of Flop and Medium had sandwiched Vincent between them from front and back, both wearing wide smiles.
 
-“Abel-chin, you’ve been ignorin’ Big Bro this whole time, haven’t you? Big Bro’s all banged up and injured and needs to be lyin’ down for every second he can get, so quit bein’ mean and listen to what he has to say~”
+“Abel-chin, you’ve been ignorin’ an-chan this whole time, haven’t you? An-chan’s all banged up and injured and needs to be lyin’ down for every second he can get, so quit bein’ mean and listen to what he has to say~”
 
-“Do not spout nonsense. In the first place, how long do you intend to keep treating me with such casual familiarity? When circumstances change, one’s standing changes as well. This is no longer like our time in the Shudraq village or the walled city.”
+“Do not spout nonsense. In the first place, how long do you intend to keep treating me with such casual familiarity? When circumstances change, one’s standing changes as well. This is no longer like our time in the Shudraq settlement or the walled city.”
 
-“Well sure, maybe you’re actin’ all imperial now, Abel-chin, but brushin’ us off like that just doesn’t feel right! Big Bro!”
+“Well sure, maybe you’re puttin’ on your emperor airs, Abel-chin, but brushin’ us off like that just doesn’t feel right! An-chan!”
 
-“Right you are, my sister!”
+“Right you are, sister of mine!”
 
 The obstinate siblings paid not the slightest heed to Vincent’s words.
 
@@ -56,29 +56,29 @@ Answering his spirited sister’s call in equally high spirits, Flop threw open 
 
 Having swiftly locked the Emperor inside a closed room, Medium finally set Vincent back down.
 
-“Do you two realize this is an act of treason grave enough to bring execution not merely upon yourselves, but upon your entire clan and retainers?”
+“Do you two realize this is an outrage grave enough for your entire clan and all your retainers to be punished along with you?”
 
-“Hahahaha, too bad for you, Village Chief-kun! The only family we have is the two of us siblings. So your argument doesn’t work as a threat at all!”
+“Hahahaha, too bad for you, village-chief-kun! The only family we have is the two of us siblings. So your argument doesn’t work as a threat at all!”
 
-“Oh, wait, Big Bro, what about everyone from the orphanage? Even if we aren’t related by blood, everyone who got away is our family too!”
+“Oh, wait, an-chan, what about everyone from the orphanage? Even if we aren’t related by blood, everyone who got away is our family too!”
 
-“Hahahaha, now that you mention it! Village Chief-kun, what will it take for you to forgive us?”
+“Hahahaha, now that you mention it! Village-chief-kun, what will it take for you to forgive us?”
 
 “—Release me at once, and behave yourselves.”
 
 Even in a situation like this, the O’Connell siblings’ demeanor had not changed in the slightest.
 
-Between Medium, who had shrunk and grown back again, and Flop, who had supposedly been injured, watching them now made Vincent doubt both claims.
+Medium had shrunk and grown again, and Flop was supposed to be injured, but watching them now, Vincent was beginning to doubt both had really happened.
 
 Ordinarily, having one’s own body shrink and expand again would place a massive strain on the mind, yet Medium showed far too little awareness of having once shrunk and returned to normal.
 
-As for Flop, Vincent had heard he was gravely wounded and near death, yet he seemed full of energy. —No, upon closer inspection, the bloodlessness at his throat and the pallor of his face appeared to be disguised with makeup.
+As for Flop, Vincent had heard he was gravely wounded and near death, yet he seemed full of energy. —No, upon closer inspection, the skin at his throat looked bloodless, and he seemed to be hiding his pallor with makeup.
 
 “For a merchant, keeping up appearances is pretty important too, after all.”
 
 “————”
 
-“However, while the ironclad rule of commerce is normally to buy and sell whatever the customer desires, I can’t grant your wish right now, Village Chief-kun. I don’t want to put this off any longer.”
+“However, while the ironclad rule of commerce is normally to buy and sell whatever the customer desires, I can’t grant your wish right now, village-chief-kun. I don’t want to put this off any longer.”
 
 “What are you…”
 
@@ -86,11 +86,11 @@ As for Flop, Vincent had heard he was gravely wounded and near death, yet he see
 
 Expecting more nonsense, Vincent widened his eyes ever so slightly.
 
-What the O’Connell siblings had gone so far as to lock the Emperor inside an empty room to tell him. —There was only one person in this world who bore that title.
+What the O’Connell siblings had gone so far as to lock the Emperor inside an empty room to tell him. —There was only one person in this world who fit that description.
 
 And so—
 
-“You ought to hear his words, Village Chief-kun. —No, Your Imperial Majesty, Emperor Vincent Vollachia.”
+“You ought to hear his words, village-chief-kun. —No, Your Excellency, Emperor Vincent Vollachia.”
 
 Faced with the serious expression Flop showed for the very first time, Vincent chose not to speak a word to interrupt him.
 
@@ -106,7 +106,7 @@ It was a forbidden box that had always sat within arm’s reach, yet one whose l
 
 Deciding this was not a conversation to hold out in a corridor, Subaru and the others had taken over a spacious cabin for themselves.
 
-That had been Abel’s consideration—telling them to use it if they needed it—an uncharacteristically thoughtful gesture mindful of human feelings. —Then again, since the outcome of this discussion could prove a matter of grave consequence for the Empire as well, perhaps his consideration was only natural.
+Abel had been considerate enough to tell them they could use it if they needed it, an especially rare gesture of concern for how people felt. —Then again, since the outcome of this discussion could prove a matter of grave consequence for the Empire as well, perhaps his consideration was only natural.
 
 Gathered inside that cabin were the members of the Emilia Camp—Emilia, Beatrice, Otto, Garfiel, and Roswaal—and in addition to them—
 
@@ -114,7 +114,7 @@ Gathered inside that cabin were the members of the Emilia Camp—Emilia, Beatric
 
 Gently resting a hand against her cheek, Anastasia murmured quietly, with Julius standing silently beside her—these two were also indispensable participants in this discussion.
 
-Not simply because the two of them had crossed the border from afar to come to Subaru and the others’ aid, but because they, too, were direct victims of *Gluttony*’s harm.
+They had traveled a long way across the border to help Subaru and the others, but what made them indispensable here was that they, too, were direct victims of *Gluttony*.
 
 “Louis herself is with Rem and the others right now. Aside from Anastasia-san and Julius, everyone here already knows about Louis, I’m sure, but…”
 
@@ -132,7 +132,7 @@ Which was why he wanted to thank them for not taking any drastic action back the
 
 “You guys held back really well. Especially Otto and Garfiel—you two look like you’re ready to erupt at any second.”
 
-“As a matter of fact, Garfiel and I were strictly between two options: elimination or restraint. The only reason she was spared either was because Emilia-sama persuaded everyone around her.”
+“As a matter of fact, Garfiel and I thought she should either be eliminated or restrained. The only reason she was spared either was because Emilia-sama persuaded everyone around her.”
 
 “Emilia-tan did…?”
 
@@ -140,17 +140,17 @@ True to form, Otto had apparently been the spearhead of the hard-liners, only fo
 
 Meeting Subaru and the others’ eyes, she gave a brief nod, “Yes,” and spoke.
 
-“Medium-chan was protecting that girl… Louis, with everything she had. If she’s a girl who’s cherished that much by the people around her, I thought it’d be scary to decide everything right then and there.”
+“Medium-chan was protecting that girl… Louis, with everything she had. If she was a girl the people around her cared that much about, I thought it’d be scary to decide everything right then and there.”
 
 “I see, Medium-san did…”
 
 Hearing that Medium had stood up for Louis brought a faint sense of relief to Subaru’s chest.
 
-Originally, Louis had grown quite attached to the cheerful, caring Medium. Even so, once Louis’s identity as a Sin Archbishop had been revealed, Medium had come to fear her—that had been the last interaction Subaru had witnessed between the two in the Demon City of Chaosflame.
+Originally, Louis had grown quite attached to the cheerful, caring Medium. Even so, once Louis’s identity as a Sin Archbishop had been revealed, Medium had been afraid of her too—that had been the last interaction Subaru had witnessed between the two in the Demon City of Chaos Flame.
 
 If she had protected Louis after that, then some change of heart must have taken place where Subaru hadn’t seen it. That made him glad.
 
-“I’ve been through it myself, you know. Having everyone think I was a reaaally scary existence, calling me a witch, and nobody around me even willing to talk to me. So…”
+“I’ve been through it myself, you know. Everyone thought I was someone reaaally scary, that I was a witch, and no one around me would even talk to me. So…”
 
 “In your case, Emilia-sama, that was the unreasonable prejudice directed at half-elves. Her case, however, is different. It is a stark distinction brought about by nothing other than her own deeds.”
 
@@ -158,23 +158,23 @@ If she had protected Louis after that, then some change of heart must have taken
 
 To Emilia, who had shared her own reason for siding with Louis alongside Medium’s defense of her, Otto delivered a crisp, unyielding rebuttal. He did not hesitate to make his stance unmistakably clear: he was Emilia’s ally, and at the same time, Louis’s enemy.
 
-Traveling together up to this point had been nothing more than a stay of execution until a final decision was reached.
+Letting her travel with them this far had simply meant putting the matter on hold until they reached a final decision.
 
 “May I chime in for a moment?”
 
 Into the tense air sparked by Otto’s declaration, Roswaal raised a hand with a rather casual air. When Subaru prompted him with a glance, Roswaal closed his blue eye.
 
-“Ram, Anastasia-sama, and I are part of the group that joined up laaaater, after all. Ultimately, we do not know how this girl Louis behaves… Were there any suspicious signs? Naturally, Garfiel kept his eyes, ears, and nose peeled, did he not?”
+“Ram, Anastasia-sama and her party, and I are part of the group that joined up later, aaafter all. When it comes down to it, we don’t know how this girl Louis has been behaving… Were there any suspicious signs? Naturally, Garfiel kept his eyes, ears, and nose peeled, did he not?”
 
-“I ain’t got my eyes and ears flashin’ all over the place! Still, Otto-nii and I are on the same page. That’s why I kept watchin’ her nonstop from the second we ran into her right through that huge battle, but…”
+“I ain’t flashin’ all over the place like that! Still, me, I’m with Otto-nii. That’s why I kept watchin’ her nonstop from the second we ran into her right up to that huge battle, but…”
 
 “And your surveillance came up empty. Theeeen, on what grounds do we conclude the girl is a dangerous Sin Archbishop?”
 
-“Beatrice-chan and I are the grounds. In Priestella, we came into contact with a girl calling herself Louis Arneb of *Gluttony*. I even had my leg gouged out by her, so I’m not about to forget.”
+“Beatrice-chan and I can attest to it. In Priestella, we came into contact with a girl calling herself Louis Arneb of *Gluttony*. She even gouged a chunk out of my leg, so I’m not about to forget.”
 
 Speaking as the representative of those who had had little contact with Louis, Roswaal drew responses from both Garfiel and Otto.
 
-As he spoke, Otto stroked his leg—the very injury that had forced him off the front lines for quite some time.
+As he spoke, Otto stroked his leg. That was the injury that had forced him off the front lines for quite some time.
 
 It was easy to understand why Otto in particular would be so fiercely on guard against Louis.
 
@@ -200,13 +200,13 @@ If that were true, they could separate the Louis here with them from *Gluttony*�
 
 However—
 
-“…No, that’s not it. Louis is probably reproducing the abilities of people she’s eaten. There’s no doubt the reason is the Authority of *Gluttony*.”
+“…No, that’s not it. Louis is probably reproducing the abilities of people she’s eaten. It’s got to be because of the Authority of *Gluttony*.”
 
-“I see. Forgive me for offering a remark that only muddies the waters.”
+“I… see. Forgive me for offering a remark that only muddies the waters.”
 
 As Subaru shook his head, Julius closed his eyes and apologized.
 
-It wasn’t his fault. If his guess had been right, Subaru wouldn’t have had to agonize like this either. Still, a convenient excuse wouldn’t cut it here.
+It wasn’t his fault. If his guess had been right, Subaru wouldn’t have had to agonize like this either. Still, an excuse just to get them through the moment wouldn’t cut it here.
 
 What they needed had to be an answer reached only after sharing the truth.
 
@@ -222,11 +222,11 @@ Quietly, everyone’s eyes focused on him.
 
 They were the eyes of companions he knew inside and out, yet Subaru felt an unmistakable tightness in his chest. What was about to begin felt almost like being graded, or checking his answers against an answer key.
 
-An answer key to determine whether Louis would truly be accepted by his friends.
+It felt like checking the answers so his friends could come to truly accept Louis.
 
 “Subaru, you don’t have to rush, okay?”
 
-Seeing Subaru tense up, Emilia spoke to him gently. Beside him, Beatrice also gave his hand a reassuring squeeze and nodded.
+As Subaru steeled himself, Emilia spoke to him gently. Beside him, Beatrice also gently adjusted her grip on his hand and nodded.
 
 Buoyed by their kindness, Subaru drew a breath and began to speak.
 
@@ -248,13 +248,13 @@ Because Louis had stayed right by Subaru and Rem’s side the entire time, drawi
 
 And so—
 
-“—Louis and I teamed up with Yorna-san and managed to beat Olbart-san in his game. Even if that included bending the rules to turn hide-and-seek into tag.”
+“—Louis and I teamed up with Yorna-san and managed to beat Olbart-san in his game. We did cheat by turning hide-and-seek into tag, though.”
 
 “————”
 
-“I heard something crazy happened in Chaosflame after that. That the people living there miraculously made it out safe and joined up with Abel’s rebel army. I blacked out there and got separated from them… From that point on, you guys know more about what Louis was doing than I do, right?”
+“I heard something crazy happened in Chaos Flame after that. That the people living there miraculously made it out safe and joined up with Abel’s rebel army. I blacked out there and got separated from them… From that point on, you guys know more about what Louis was doing than I do, right?”
 
-“—. Yes. Because it was after that when we welcomed Abel and the others back in Guaral, where we’d gotten beaten up pretty badly.”
+“—. Yes, because it was after that that we welcomed Abel and the others back in Guaral, where we’d gotten beaten up pretty badly.”
 
 Seeing Emilia nod in confirmation, Subaru let out a long breath, having finished his explanation.
 
@@ -264,7 +264,7 @@ Knowing it was impossible to avoid telling the story from his own subjective per
 
 And on top of that—
 
-“Just like I told you, Louis didn’t do anything suspicious the whole time she was with me. I’m sure you’d hear the exact same thing from Rem.”
+“Just like I told you, Louis didn’t do anything suspicious the whole time she was with me. I think you’d hear the same thing from Rem.”
 
 “I’m not doubting that part. If Ram-san genuinely thought she was suspicious, there’s no way she would leave her anywhere near Rem-san.”
 
@@ -290,9 +290,9 @@ Even for a woman as sharp as she was, it was an enormous amount of information t
 
 That quiet remark stopped Subaru’s next words dead in their tracks.
 
-Having spoken, Anastasia lightly traced her lips with the same finger she had pressed to her brow, snaring Subaru’s attention with her intelligent pale-blue eyes as she went on.
+Having spoken, Anastasia lightly traced her lips with the same finger she had been rubbing between her brows, snaring Subaru’s thoughts with her intelligent pale-blue eyes as she went on.
 
-“I don’t dislike that mindset of yours, Natsuki-kun—makin’ use of whatever you can get your hands on. From what I hear, Meili-san was an enemy at first too when you needed to cross the Augria Sand Dunes, so if we’re talkin’ in those terms, this girl falls into the same bucket.”
+“I don’t dislike that mindset of yours, Natsuki-kun—makin’ use of whatever you can get your hands on. From what I hear, you used Meili-san to get across the Augria Sand Dunes even though she’d started out as an enemy, so if we’re talkin’ in those terms, this girl falls into the same bucket.”
 
 “Right? They’re the same, aren’t they? Meili and Louis are in the exact same position.”
 
@@ -300,7 +300,7 @@ Having spoken, Anastasia lightly traced her lips with the same finger she had pr
 
 “—Kh.”
 
-At her quiet, layered words, Subaru looked around in startled shock.
+At those further words, spoken just as quietly, Subaru looked around with a startled expression.
 
 He looked across the faces of everyone else in the room—everyone Anastasia had just referred to—hoping someone among them would speak up and tell Anastasia she was wrong.
 
@@ -330,19 +330,19 @@ Anticipating the inevitable “why,” his answer captured the reason none of th
 
 “As a matter of fact, we ourselves have suffered harm at the hands of *Gluttony*. All the more so when you consider how difficult it is for that damage to come to light—one wonders just how many hidden victims there truly areeee.”
 
-“Though we have no means of verifying it… I can all too easily imagine the bitter regret of those who lost themselves, were forgotten by others, and remained unable to return with nowhere left to turn.”
+“Though we have no means of verifying it… I can all too easily imagine the bitter regret of those who lost themselves, were forgotten by others, and had nowhere left to turn and no way back.”
 
-Following Beatrice’s gentle concern for Subaru, Roswaal and Julius spoke the unvarnished truth from the perspective of those affected by *Gluttony*’s Authority—and a direct victim himself.
+Following Beatrice’s gentle concern for Subaru, Roswaal and Julius spoke their honest views, one as someone close to a victim of *Gluttony*’s Authority and the other as someone who had suffered it himself.
 
 “————”
 
 Just as Roswaal and Julius said, those who even knew they had been victimized were the lucky ones.
 
-What was truly hopeless was knowing there must be countless victims whose *Names* and *Memories* had been stolen, left stranded with nowhere to return to and no one to save them.
+What was truly hopeless was the thought that there were probably many victims who’d had their *Names* or *Memories* stolen, lost any place to return to, and never been saved.
 
 And as for the Sin Archbishop of *Gluttony* who had created so many victims—
 
-“I don’t think it’s that everyone can’t believe you.”
+“I don’t think believing you is what they’re having trouble with.”
 
 “Emilia…”
 
@@ -352,7 +352,7 @@ It wasn’t that Subaru hadn’t explained enough, or that his feelings hadn’t
 
 That wasn’t where the real issue lay—Emilia’s words, spoken with lowered brows, shattered Subaru’s heart.
 
-Having heard about Louis’s time with Subaru and knowing what had happened while Subaru was gone, Emilia and the others fully understood that the Louis of the *present* posed no harm to them.
+Having heard about Louis’s time with Subaru and knowing what had happened while Subaru was gone, Emilia and the others fully understood that the Louis of the *present* wasn’t someone who would harm them.
 
 Understanding that, the problem that remained was Louis’s deeds in the *past*.
 
@@ -370,15 +370,15 @@ The memory of having those words thrown at him now existed only inside Subaru hi
 
 “—Ugh.”
 
-“First off, she’s gotta give back all the *Names* and *Memories* she’s eaten up to now, isn’t it? Even if we tried movin’ forward without that, you wouldn’t be satisfied yourself, Natsuki-kun, would you?”
+“She’s gotta give back all the *Names* and *Memories* she’s eaten up to now before anything else, doesn’t she? Even if we tried movin’ forward without that, you wouldn’t be satisfied yourself, Natsuki-kun, would you?”
 
-Anastasia’s blades of words sliced into the stiffened Subaru one after another.
+Anastasia’s words cut the rigid Subaru to ribbons, one blade after another.
 
 Every point she made was undeniably sound, yet the one that hurt the most was her very last—that unless the stolen *Memories* and *Names* were returned, they weren’t even standing on the starting line for deciding Louis’s fate.
 
-That was the foundational premise behind what Emilia had just called *unforgivable*.
+That was the very foundation of Emilia’s conclusion that they *couldn’t forgive her*.
 
-“Granted, His Imperial Majesty also knows of this prophecy Subaru-kun heard. Refusing to have this girl Louis cooperate in the coming battle would hardly be realistic, noooo?”
+“Granted, His Excellency the Emperor also knows of this supposed prophecy Subaru-kun heard. Refusing to have this girl Louis cooperate in the coming battle would hardly be realistic, woooould it?”
 
 “Huh? What the hell are ya tryin’ to say, huh? Spit it out already!”
 
@@ -390,11 +390,11 @@ Even after being told to spit it out, Roswaal kept speaking in his roundabout ma
 
 What he proposed was—
 
-“It is a matter of what we tell her to secure her cooperation, you seeee. For instance, we promise her a pardon once we have weathered this existential crisis facing the Empire—and then, once the matter is settled, we quietly carry out a punishment fitting her crimes. Surely that would be the cleanest method, leaving no lingering complications.”
+“It is a matter of what we tell her, and how we say it, to get her to cooperate, you seeee. For instance, we will grant her a pardon once we have weathered this existential crisis facing the Empire—that is what we promise her. Then, once the matter is settled, we carry out a punishment fitting her crimes as a matter of course. Surely that would be the cleanest method, leaving no lingering complications.”
 
 “—Damn it, quit screwin’ around!”
 
-At the ruthless course Roswaal laid out, Garfiel bared his fangs and snapped. Glaring fiercely at Roswaal, he barked,
+At the ruthless course Roswaal laid out, Garfiel clicked his fangs together and snapped. Glaring fiercely at Roswaal, he barked,
 
 “Just because our enemy’s a bastard don’t mean we gotta become bastards too! Danglin’ some fake bait in front of her to make her help us—I ain’t standin’ for that!”
 
@@ -402,7 +402,7 @@ At the ruthless course Roswaal laid out, Garfiel bared his fangs and snapped. Gl
 
 “Don’t lump Otto-nii in with your damn self!”
 
-“—. What the Margrave just said likely speaks for most people. A Sin Archbishop should never be granted a pardon. Or what—”
+“—. What the Margrave just said likely speaks for most people. A Sin Archbishop should never be granted a pardon. Or—”
 
 Pausing there for a beat, Otto fixed his gaze squarely on Subaru.
 
@@ -426,33 +426,33 @@ Otto’s question tried to drag the deepest part of Subaru’s heart out into th
 
 A Sin Archbishop must never be forgiven. That line—drawn not only by Otto, but as an unyielding boundary by everyone in the room—was something Subaru understood completely.
 
-Wanting to put Louis in a separate category despite that was, just as Otto said, completely absurd.
+Wanting to put Louis in a separate category despite that didn’t make sense, just as Otto had said.
 
 “————”
 
-Bathing in everyone’s stares at once, Subaru questioned his own heart once more.
+With everyone’s eyes on him alone, Subaru questioned his own heart once more.
 
-What did Subaru want to do with Louis? In the Corridor of Memories, they had hated each other bitterly, and Subaru had made the choice not to save her while she suffered from the aftereffects of *Return by Death*. He didn’t think that choice had been wrong. If placed in that exact same situation again, he would make the same decision.
+What did Subaru want to do with Louis? In the Corridor of Memories, they had hated each other bitterly, and Subaru had made the choice not to save her while she suffered from the aftereffects of *Return by Death*. He didn’t think that choice had been wrong. If placed in that exact same situation again, he would probably make the same decision.
 
 Yet at the very same time, he knew the Louis who had shared all those hardships with him in the Vollachian Empire.
 
 The fact that he had seen her risk her life—and actually lose her life—over and over again to save him was seared indelibly into his soul.
 
-Somewhere along the way, Louis’s desperate devotion had melted Subaru’s guard—
+Somewhere along the way, Louis’s desperate efforts had melted away Subaru’s wariness—
 
 “Why?”
 
 “————”
 
-Suddenly, that quiet question was directed at the side of Subaru’s pensive face.
+The quiet question came suddenly, directed at Subaru’s pensive profile.
 
-Opening his closed eyelids, he met the violet-blue eyes of Emilia, who had asked the question, head-on. Narrowing her eyes framed by long lashes, she repeated the exact same question once more.
+When he opened his eyes, he met the violet-blue eyes of Emilia, who had asked the question, head-on. Her eyes, framed by long lashes, narrowed as she asked the same question again.
 
 She asked—
 
 “Why did you start feeling that way, Subaru?”
 
-“Why, you ask…”
+“Why I feel that way…”
 
 “You reaaally hated the Sin Archbishop of *Gluttony* too, didn’t you, Subaru? You thought she was unforgivable. So why do you feel differently now?”
 
@@ -460,9 +460,9 @@ She asked—
 
 They had endured so many trials together, and Louis had tried so earnestly to protect Subaru and Rem.
 
-The events in the Empire had left an impression on Subaru every bit as searing—if not more so—than the Corridor of Memories, where she had seemed an unforgivable enemy. That was why.
+The events in the Empire had left as searing an impression on Subaru as the encounter that had made him see Louis as an unforgivable enemy in the Corridor of Memories, perhaps even more so. That was why.
 
-That was why Natsuki Subaru’s feelings toward Louis had changed.
+That was why Natsuki Subaru’s feelings toward Louis had gradually changed.
 
 “Subaru, allow me to state a cruel truth to you once more.”
 
@@ -486,7 +486,7 @@ At those heavy words, Subaru found himself unable to say anything in return.
 
 However—
 
-“I, too, wish for nothing other than death for a Sin Archbishop. Nothing other than the *death* of an existence we regard as an enemy of the world. That is the furthest extent of what I can say.”
+“I, too, wish for nothing other than death for a Sin Archbishop. Nothing other than the *death* of an existence we regard as an enemy of the world. That is as much as I can say.”
 
 “…Huh?”
 
@@ -510,13 +510,13 @@ Even knowing he was no match for him in martial strength, he didn’t yield an i
 
 “Nothing other than the *death* of a Sin Archbishop…”
 
-Beside the two men’s clash, Subaru murmured those words as part of his mind felt numb.
+As the two went back and forth beside him, Subaru murmured those words, feeling as if part of his brain had gone numb.
 
 What Julius had been trying to say, and why the perceptive Otto had snapped at him so fiercely—there was something hidden beneath the surface of those words that Subaru hadn’t yet grasped.
 
-Nothing other than the *death* of a Sin Archbishop would be wished for. The world would never forgive Louis Arneb.
+All anyone wished for a Sin Archbishop was *death*. The world would never forgive Louis Arneb.
 
-A Sin Archbishop—Louis Arneb—the world would…
+A Sin Archbishop, Louis Arneb, the world would—.
 
 “—Ah.”
 
@@ -526,17 +526,17 @@ The very instant a faint breeze seemed to blow through the labyrinth of his thou
 
 Looking up at Subaru with her round eyes bearing their distinctive crest-like pupils, she continued.
 
-“Betty ran into the Sin Archbishop Louis in Priestella, I suppose. Afterward, when Betty ran into her again here in the Empire, this is what Betty thought seeing how that girl acted, in fact. —That she seemed like a completely different person, I suppose.”
+“Betty ran into the Sin Archbishop Louis in Priestella, I suppose. Afterward, when Betty ran into her again here in the Empire, Betty saw how that girl was acting and had a thought, in fact. —That she seemed like a different person, I suppose.”
 
 “————”
 
-“That girl is different from the Sin Archbishop Betty knows, in fact. How did she look to you, Subaru, I suppose? To you, who traded words with that Sin Archbishop face to face.”
+“That girl is different from the Sin Archbishop Betty knows, in fact. How did she look to you, Subaru, I suppose? To you, who argued with that Sin Archbishop face to face.”
 
 Beatrice’s gentle yet inescapable words pressed him for an answer.
 
 He understood what she was getting at. It was something Subaru himself had refused to admit because he hadn’t wanted to acknowledge it.
 
-The *Louis* of today seemed like a completely different person from the Louis Arneb he had met in the Corridor of Memories.
+The *Louis* of today seemed like a different person from the Louis Arneb he had met in the Corridor of Memories.
 
 Yet, just as Subaru had pointed out in refuting Julius’s theory, *Louis* was using the Authority. Just as *Gluttony* had done, she freely wielded the unnatural powers of those she had devoured.
 
@@ -548,7 +548,7 @@ For example, just like—
 
 If that were true, had *Louis* been suffering all this time?
 
-Just as Subaru had chased after the phantom of *Natsuki Subaru* back then, agonizing and unable to trust anyone around him, had *Louis* been crying out for help too?
+Just as Subaru had chased after the phantom of *Natsuki Subaru* back then, agonizing and unable to trust anyone around him, had *Louis* been reaching out for help too?
 
 Even in that state, *Louis* had helped Subaru and Rem, making it all the way to this very moment.
 
@@ -558,9 +558,9 @@ And then—
 
 “Emilia…”
 
-“If you apologize and try to make up for it, and people still tell you no, sometimes you start feeling like apologizing or making amends is pointless, right? So I’ve been thinking about a way to keep that from happening… though a way that amazing isn’t easy to find. Still.”
+“If you say you’re sorry and make up for what you did, and people still say that isn’t enough, you can get to where you don’t want to say sorry or make up for it anymore, right? So I’ve been thinking about a way to keep that from happening… But a way that amazing isn’t easy to find. But.”
 
-“Still?”
+“But?”
 
 “There’s just one way that might work. A way you taught me, Subaru.”
 
@@ -586,7 +586,7 @@ Even so, her words settled cleanly and firmly right into place inside his chest.
 
 Why was Subaru agonizing so much for the sake of a Sin Archbishop—for the sake of *Louis*?
 
-Because what *Louis* had done for Subaru far outweighed what Louis had done to him.
+Because *Louis* had done more for Subaru than Louis had done to him.
 
 And therefore—
 
@@ -594,7 +594,7 @@ And therefore—
 
 Having listened to Emilia’s words and Subaru’s faint sigh, Anastasia spoke up.
 
-Stroking Eridna around her collar, she looked back and forth between Subaru and Emilia and spoke.
+Stroking Collaridna at her throat, she looked back and forth between Subaru and Emilia and spoke.
 
 “—Where are you plannin’ to land this whole thing?”
 
@@ -618,15 +618,15 @@ She felt guilty, and yet—
 
 Just as she let out that heavy sigh, a gentle voice called out to her from the side.
 
-It was Ram, returning to the cabin they had been assigned with tea prepared. Behind her, she had brought along the girl with deer antlers—Tanza, was her name?
+It was Ram, returning to the cabin they had been assigned after preparing the tea. She had brought the girl with deer antlers along behind her—Tanza, was that her name?
 
 Noticing Rem’s gaze, Ram gave a nod, “Ah,” and spoke.
 
-“She looked like she had nothing to do, so Ram brought her along.”
+“I brought her along because she looked like she had nothing to do just then.”
 
 “I would not say I had nothing to do…”
 
-“Really? Discontent was practically oozing off her face after being sidelined from the rest of that noisy lot. So even the Empire has notions like fighting to protect women and children. Ram thought they were far more foolish than that.”
+“Really? Your displeasure was written all over your face when they sent you away from the rest of that noisy lot. So even in the Empire, there are people willing to fight to protect women and children. I thought they were more foolish than that.”
 
 “N-Nee-sama, is that not going a bit too far…”
 
@@ -638,9 +638,9 @@ That aside, Tanza did look rather displeased by the way Ram had phrased it.
 
 “It is true that many in the battalion, starting with Cecilus-sama, tend to view things simply, though there are also sharp-minded individuals among them, such as Governor-sama.”
 
-“I see. So you were ordered to stay behind and house-sit by this sharp-minded Governor, then.”
+“I see. So you were ordered to stay behind and house-sit by this sharp-minded governor of yours, then.”
 
-“—. No, it was Schwartz-sama who instructed me to rest, however.”
+“—. No. It was Schwarz-sama who instructed me to rest, though.”
 
 “Ugh.”
 
@@ -656,11 +656,11 @@ Realizing what she had done, Rem apologized to Louis, “I am sorry.”
 
 “Uuh.”
 
-At Rem’s reply while still holding her cheeks, Louis shot her a suspicious look.
+At Rem’s reply, with her cheeks still cupped in Rem’s hands, Louis gave her a suspicious look.
 
-Looking away from Louis, Rem’s eyes met Ram’s just as Ram was serving the tea. Setting a cup of fragrant, steaming tea down in front of Rem, Ram spoke.
+Rem looked away from Louis and met Ram’s eyes just as Ram was serving the tea. Ram set a cup of tea with a warm fragrance down in front of Rem and spoke.
 
-“Even on a secret Imperial dragon carriage, their selection of tea leaves leaves much to be desired. The flavor is nothing special, though you ought to warm yourself up.”
+“Even on a secret Imperial dragon carriage, they don’t exactly keep a wide selection of tea leaves. The flavor is nothing special, though you ought to warm yourself up.”
 
 “Th-thank you very much. I will gladly accept.”
 
@@ -670,9 +670,9 @@ Looking away from Louis, Rem’s eyes met Ram’s just as Ram was serving the te
 
 Having finally released Louis’s cheeks and just taken a sip of tea, Rem spat it out at those sudden words. As Rem hurriedly set her cup down, Louis tried to wipe Rem’s face with her own sleeve.
 
-“I am fine, I am completely fine, Louis-chan. …Um, what is it, Nee-sama?”
+“I am fine, I am fine, Louis-chan. …Um, what is it, Nee-sama?”
 
-“What do you mean, ‘what is it’? Barusu’s behavior is rude and inconsiderate in the vast majority of cases. Even a wild guess has a high chance of hitting the mark as to why Rem’s face is clouded over.”
+“There’s no ‘what is it’ about it. Barusu’s behavior is rude and inconsiderate most of the time. Even a wild guess is likely to hit the mark when it comes to why Rem’s face has clouded over.”
 
 “Even so, is that not going much too far…”
 
@@ -686,7 +686,7 @@ Under that silent pressure, Rem quickly caved in and confessed.
 
 “Emilia-sama? Yes, Emilia-sama can certainly be ignorant and inconsiderate at times. So that is why Rem’s face was clouded over.”
 
-“N-no, that is not it! Well… I was just wondering what sort of relationship that person—Natsuki Subaru—and Emilia-san have…”
+“N-no, that is not it! Well… I was just wondering what sort of relationship that man, the one called Natsuki Subaru, and Emilia-san have…”
 
 Lowering her voice, Rem managed to ask the question while maintaining as much composure as she could.
 
@@ -704,13 +704,13 @@ Smiling faintly, her sister was breathtakingly lovely, yet the words coming out 
 
 She had just taken a sip of her own poured tea and let out a soft “Fwah” of surprise at the taste, yet she spoke up at once.
 
-“Is that not a rather reckless thing to say? I gather that ‘Barusu’ refers to Schwartz-sama, and if anyone lays a hand on him, neither I nor anyone in the battalion will show mercy.”
+“Is that not a little reckless to say? I take it ‘Barusu’… refers to Schwarz-sama, and if you lay a hand on Schwarz-sama, neither I nor anyone in the battalion will show mercy.”
 
 “What a spirited answer. …Tanza, how old are you?”
 
 “—? I am turning twelve this year, though.”
 
-“That explains it. Ram is satisfied.”
+“That explains it. I’m satisfied.”
 
 “You may have satisfied yourself, yet I am not satisfied at all.”
 
@@ -726,7 +726,7 @@ If someone asked her “So what if they are?” Rem could only have answered “
 
 Which was why she wanted to clear up what that was as soon as possible, so Rem could focus on Rem’s own problem.
 
-Rem’s problem—that was to say, well, simply Rem’s problem.
+Rem’s problem, which was to say it was—well, it was Rem’s problem.
 
 “Yes, that is right. It is a trivial matter I wish to settle quickly so that I can face a far larger problem. It is nothing more and nothing less than that.”
 
@@ -740,13 +740,13 @@ Apologizing once again to Louis, who let out a startled “Auuh!?” at being li
 
 “Wh-who is there?”
 
-“Who else could it be but Barusu, soon to be torn limb from limb? —It seems their little talk has ended.”
+“Who else could it be but Torn-to-Pieces Barusu? —I wonder if their talk is over.”
 
 “Ah…”
 
 At the words of Ram, who was gracefully savoring her tea, Rem let out a small breath and hugged Louis close. Burying the tip of her nose in the golden hair of Louis, who tilted her head with an “Ah-uh?”, Rem closed her eyes.
 
-Just earlier, Rem had been present when the Linked Dragon Carriage had come under attack, yet she had not joined the subsequent discussion when Abel had worn a grave expression and led Subaru away.
+Just earlier, Rem had been present when the Linked Dragon Carriage had nearly come under attack, yet she had not joined the subsequent discussion when Abel had worn a grave expression and led Subaru away.
 
 Naturally, part of it was knowing she wouldn’t be of any use in an important discussion, and another part was that trivial matter she had just been mulling over.
 
@@ -756,15 +756,15 @@ Yet the biggest reason of all was—
 
 —an uneasy premonition she had felt concerning Louis, the girl now in her arms.
 
-She didn’t know why, yet Rem’s heart had instinctively told her that she needed to stay by Louis’s side. And so, right after she had retreated to this cabin—
+She didn’t know why, yet Rem’s heart had instinctively told her that she needed to stay by Louis’s side. And so, while she was keeping to this cabin—
 
-“—Please come in, Schwartz-sama.”
+“—Please come in, Schwarz-sama.”
 
 “Yeah, thanks. …Wait, Tanza, you were in here too?”
 
-“Yes. Because Schwartz-sama conspired with everyone else to saddle me with staying behind.”
+“Yes. Because Schwarz-sama conspired with everyone else to saddle me with staying behind.”
 
-“Man, the way you phrase that makes a wave of guilt wash right over me…”
+“Man, the way you phrase that makes the guilt well right up in me…”
 
 While Rem stood frozen in flustered hesitation, Tanza went ahead and let their visitor into the cabin instead.
 
@@ -782,7 +782,7 @@ No doubt because, even when he was somewhat taller, his face had never quite los
 
 Reacting dramatically to Ram’s teasing, Subaru marched into the cabin with heavy steps.
 
-Somehow unable to bring herself to look directly at Subaru, Rem hid her face behind Louis, whom she was still holding up, refusing to face him head-on.
+Somehow unable to bring herself to look directly at Subaru, Rem hid her face behind Louis, whom she was still holding up, without facing him head-on.
 
 In her stead, Louis interacted with Subaru, letting out a “Uah-uh.”
 
@@ -794,7 +794,7 @@ In her stead, Louis interacted with Subaru, letting out a “Uah-uh.”
 
 “—. If you have something important to discuss, please stop fooling around and get to the point.”
 
-“Whoa, Rem! You were behind Louis the whole time?! I had no idea!”
+“Whoa, Rem! You were behind Louis! I had no idea!”
 
 At Rem’s interjection, Subaru put on an exaggerated, blatantly theatrical reaction. Granted, that theatricality apparently worked on Louis, whose shoulders slumped in deep disappointment at having failed to keep Rem hidden.
 
@@ -810,7 +810,7 @@ Feeling that Subaru’s demeanor just moments ago had looked like forced bravado
 
 At those words, Subaru’s eyes widened—yet a moment later, he gave a wry smile.
 
-“Nah, objectively speaking, I’m surprisingly close to Superman, so I’ll just gratefully take that opinion of yours as a cute little remark, Rem.”
+“Nah, believe it or not, objectively speaking, I’m Superman, so thanks for that opinion, Rem, but all I’m gonna take from it is that you’ve got a cute voice.”
 
 “Please do not joke around.”
 
@@ -818,7 +818,7 @@ At those words, Subaru’s eyes widened—yet a moment later, he gave a wry smil
 
 Straightening his posture, Subaru dropped his wry smile and spoke those words straight to her.
 
-Hearing that, Rem caught her breath, while beside their exchange Ram let out a sigh.
+Hearing that, Rem caught her breath, and beside them Ram let out a sigh in her stead.
 
 “Barusu, should Ram and the others step out?”
 
@@ -834,4 +834,4 @@ Then, meeting Subaru’s gaze as he turned back toward her, Rem gently drew Loui
 
 And then—
 
-“—Let’s settle this once and for all. This weird, incomprehensible, precious relationship of ours.”
+“—Let’s settle this once and for all. This puzzling, precious relationship of ours.”
