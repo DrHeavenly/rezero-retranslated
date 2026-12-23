@@ -1,0 +1,139 @@
+{
+  "sol-6-2-high": {
+    "response_sha256": "d97686fe4b2e5dc6cee01caa88b5c386bea79128837de8776aa14c73232eacfd",
+    "candidate_sha256": "e6001578851bd1966c569cbf6cacef34b9295a17d49ec110aeb8dbc7f8736206",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "wordless-beat",
+          "paragraph": 2,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 5,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 8,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 22,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 61,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 67,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 176,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 183,
+          "reason": "Preserve the source wordless beat and its dash count"
+        }
+      ],
+      "source_body_units": 185,
+      "english_body_units": 185,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "astra-6-3-low": {
+    "response_sha256": "fb886e89eaf6f9426caea010eca145a6133d46759e85813342476c24162ad38d",
+    "candidate_sha256": "4e148c326246391a3869f21c7ef5b485af06ff8b0674df5381bfd87b60aafcd3",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "wordless-beat",
+          "paragraph": 176,
+          "reason": "Preserve the source wordless beat and its dash count"
+        }
+      ],
+      "source_body_units": 185,
+      "english_body_units": 185,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "opus-5-6-low": {
+    "response_sha256": "0baa23bde1b51a27e454a002504895c0bd1ddc4158607f94c557ebc8bf3bbb80",
+    "candidate_sha256": "d35b78eee84bde0d188d3d47e7aa6444ba3efbdeb86a9e6172d05273f73e6d6a",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "wordless-beat",
+          "paragraph": 2,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 5,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 8,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 176,
+          "reason": "Preserve the source wordless beat and its dash count"
+        }
+      ],
+      "source_body_units": 185,
+      "english_body_units": 185,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  },
+  "opus-5-6-high": {
+    "response_sha256": "631157a33a4c8a490aaeff7000ef6c7e5fecd0e9b42e0881b7417497de9a184f",
+    "candidate_sha256": "38000a1d9bd40c7616facd24e5bd763d63fc6e21f5013e472dd4b727447392ab",
+    "outer_fence_removed": true,
+    "mechanical": {
+      "errors": [
+        {
+          "check": "wordless-beat",
+          "paragraph": 2,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 5,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 8,
+          "reason": "Preserve the source wordless beat and its dash count"
+        },
+        {
+          "check": "wordless-beat",
+          "paragraph": 176,
+          "reason": "Preserve the source wordless beat and its dash count"
+        }
+      ],
+      "source_body_units": 185,
+      "english_body_units": 185,
+      "source_dividers": 2,
+      "english_dividers": 2
+    }
+  }
+}

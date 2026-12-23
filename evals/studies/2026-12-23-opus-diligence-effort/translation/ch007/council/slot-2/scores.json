@@ -1,0 +1,234 @@
+{
+  "full_read": true,
+  "ranking": [
+    "C",
+    "B",
+    "D",
+    "A"
+  ],
+  "candidates": {
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.0,
+      "english": 9.1,
+      "voice": 8.6,
+      "completeness": 9.9,
+      "overall": 9.1,
+      "summary": "The most natural and best-timed prose with the source's logic almost wholly intact. Held back by dropped 'sister' address and some added folksiness.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "今なら撫で放題かしら",
+          "en": "For a limited time, you can pat all you like, I suppose.",
+          "explanation": "Beatrice's offer is caught as service-industry patter, which sets up Subaru's 'all-you-can-pat offer' reply. B and D's 'it's all you can pat' reads as a limit."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "頼もしい頼もしい",
+          "en": "Good to know we’re in such safe hands.",
+          "explanation": "Conveys Subaru's playful approval of Petra idiomatically. B and D repeat 'I'm counting on you' mechanically."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "プリシラと同じ状況に陥り、大切な誰かを失うことがあったとしたら",
+          "en": "as had happened with Priscilla, he found himself in a situation even Return by Death couldn’t undo",
+          "explanation": "Keeps both branches of the hypothetical and the comparison to Priscilla's case in a sentence that reads clearly."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "フレデリカ姉様とラム姉様は、お屋敷とエミリア姉様たちをお願いしますっ！",
+          "en": "Frederica, Ram, I’m counting on you two to look after the mansion and Emilia and everyone!",
+          "explanation": "Most consequential criticism: Petra's 姉様 address is removed here and in the later head-patting exchange, flattening her register and household relationships."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そんな先達の問いかけに",
+          "en": "his fellow adventurer of an earlier day",
+          "explanation": "先達 is one who went before; 'fellow adventurer' is a slightly laboured expansion. The sense survives."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "なんだ、その絵面",
+          "en": "What in blazes am I looking at?",
+          "explanation": "With 'lad' and 'a sight more worried', gives the owner a rustic idiolect stronger than the plain gruff Japanese. Consistent, but embellished."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.9,
+      "english": 8.4,
+      "voice": 8.8,
+      "completeness": 9.9,
+      "overall": 8.9,
+      "summary": "Close and complete, with address forms and speech habits well kept, but wordier and more literal than C and with a few small meaning shifts.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "フレデリカ姉様とラム姉様は、お屋敷とエミリア姉様たちをお願いしますっ！",
+          "en": "Big Sister Frederica, Big Sister Ram, please take care of the mansion and Big Sister Emilia and everyone!",
+          "explanation": "Retains Petra's sisterly address, which C loses."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その旅程も吹っ飛ばしてしまった",
+          "en": "that leg of the itinerary had gone flying right along with him",
+          "explanation": "Reproduces the wordplay between Subaru being flung away and the itinerary being blown off."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. So you... you made it...",
+          "explanation": "The owner's wordless, halting acknowledgement is made explicit. The added content weakens a restrained emotional beat."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "今なら撫で放題かしら",
+          "en": "Right now it's all you can pat, I suppose.",
+          "explanation": "Most consequential type of criticism: a stiff calque that obscures 'as much as you like'. Similar stiffness recurs in 'I'm counting on you, I'm counting on you.'"
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "王選候補者として",
+          "en": "As a royal candidate",
+          "explanation": "Emilia is a candidate in the royal selection; the shortened phrase is imprecise, though context recovers it."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "本来、プレアデス監視塔からの帰路に立ち寄るはずだったが",
+          "en": "He had been supposed to stop here",
+          "explanation": "Grammatical but clumsy phrasing in the opening paragraph."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.8,
+      "english": 8.1,
+      "voice": 8.7,
+      "completeness": 9.9,
+      "overall": 8.8,
+      "summary": "Faithful and structurally complete, nearly level with B, but with the most translated-sounding prose and several mismatched replies.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "その旅程も吹っ飛ばしてしまった",
+          "en": "that leg of the itinerary had gone flying right along with him",
+          "explanation": "Keeps the opening joke's repeated flying image."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "それをする資格もないし、読んで耐えられるものとも思えなかった",
+          "en": "He had no right to do so, nor did he think he could bear it if he did.",
+          "explanation": "Clear handling of Subaru's reasoning about the right to read the book, leading correctly to the doubt about Al."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "「だねー」と頷いていた",
+          "en": "nodded. \"It really is.\"",
+          "explanation": "Answers Subaru's 'Guess I underestimated it a little' without a matching antecedent. The other drafts supply replies that connect."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "スバルが無理やり引っこ抜いたかしら！",
+          "en": "You're the one who plucked me out of it, I suppose!",
+          "explanation": "Beatrice falls into 'me' within a line that then says 'Betty', a lapse in the self-reference the drafts otherwise maintain."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "わたしがやりたいだけなの",
+          "en": "I only want to do it because I want to.",
+          "explanation": "Tautological English for a simple 'I just want to'."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "しくしくと胸の奥を疼かせるスバル",
+          "en": "he felt a dull, weeping ache",
+          "explanation": "しくしく here is a dull persistent pain; 'weeping' imports its other sense and makes an odd collocation. This sort of literalism is the main reason D trails B and C."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "そうか。そう、か……",
+          "en": "I see. So that's... how it is...",
+          "explanation": "The hesitation is kept, but the wording suggests explanation or resignation more than quiet awe."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.5,
+      "english": 8.8,
+      "voice": 8.4,
+      "completeness": 9.7,
+      "overall": 8.7,
+      "summary": "Lean and very readable, often better English than B or D, but it repeatedly trims or redirects nuance and drops the source's emphatic dashes.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "腐っても客商売だ",
+          "en": "However grumpy he was, he ran a business.",
+          "explanation": "Economical, idiomatic rendering of a phrase that others explain at length."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "そう言われるのも仕方のない顔ぶれだと",
+          "en": "they were just the sort of party that would make a man wonder",
+          "explanation": "Turns a cumbersome closing thought into natural comic narration."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "いつまで経っても成長できないスバルでも",
+          "en": "However long it took him to grow up, even Subaru knew",
+          "explanation": "The source says he never manages to grow up however much time passes. This implies that he eventually does and dulls the self-deprecation."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "その感想、俺の中だとエミリアたんぐらいしかされないやつだな",
+          "en": "Those two things together? Emilia-tan’s about the only person I’d say that about...",
+          "explanation": "Subaru is remarking on a review that only Emilia receives; A adds a question and recasts it as his own compliment. A small reversal of the comic angle."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "心から親愛を寄せていた主、プリシラ・バーリエルを失ったアル",
+          "en": "the lady he loved from the bottom of his heart",
+          "explanation": "'Lady he loved' leaves out the explicit master-servant bond in 主 and tilts devotion toward romance. B, C and D retain mistress or liege."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――だから、あなたは卑怯です",
+          "en": "That’s why you fight dirty.",
+          "explanation": "Rem's reproach concerns the unfairness of making her understand; the combative idiom is harsher and less apt. The preceding dash becomes an ellipsis, one of many weakened isolated beats."
+        }
+      ]
+    }
+  }
+}

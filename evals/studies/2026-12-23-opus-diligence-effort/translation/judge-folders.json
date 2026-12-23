@@ -1,0 +1,38 @@
+{
+  "ch007/slot-1": {
+    "judge": "astra-6-3-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j622"
+  },
+  "ch007/slot-2": {
+    "judge": "opus-5-6-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j836"
+  },
+  "ch007/slot-3": {
+    "judge": "sol-6-2-high",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j105"
+  },
+  "ch028/slot-1": {
+    "judge": "astra-6-3-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j676"
+  },
+  "ch028/slot-2": {
+    "judge": "opus-5-6-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j224"
+  },
+  "ch028/slot-3": {
+    "judge": "sol-6-2-high",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j750"
+  },
+  "ch047/slot-1": {
+    "judge": "astra-6-3-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j349"
+  },
+  "ch047/slot-2": {
+    "judge": "opus-5-6-medium",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j275"
+  },
+  "ch047/slot-3": {
+    "judge": "sol-6-2-high",
+    "folder": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/j626"
+  }
+}

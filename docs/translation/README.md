@@ -7,7 +7,7 @@ The writer reads [Translate](01_translating.md), [Output](output.md), the source
 **Default models** (owner decision, 2026-12-22). Dispatch each role as a fresh T3 `delegate_task` session; the reviewer is never the chapter's writer session.
 
 - **Writer:** GPT-6.3 Astra low (provider `codex`, model `gpt-6.3-astra`, `reasoningEffort: low`), from the [new-model study](../../evals/studies/2026-12-22-arc09-new-models/REPORT.md) of first drafts. Its drafts tended to drop forms of address (Petra's 姉様), so reviewers should watch for it.
-- **Reviewer:** GPT-6.2 Sol high (provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`). When there is no ChatGPT usage left, use Claude Opus 5.6 low (provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`). Astra low is not used for review; see the [reviewer check](../../evals/studies/2026-12-22-final-review-astra-opus/REPORT.md).
+- **Reviewer:** GPT-6.2 Sol high (provider `codex`, model `gpt-6.2-sol`, `reasoningEffort: high`). When there is no ChatGPT usage left, use Claude Opus 5.6 low (provider `claudeAgent`, model `claude-opus-5-6`, `effort: low`) and add the diligence paragraph from [04_instruments.md](04_instruments.md) to its dispatch text. Astra low is not used for review; see the [reviewer check](../../evals/studies/2026-12-22-final-review-astra-opus/REPORT.md).
 
 [Gemini Tasks](gemini-tasks.md) documents the earlier file-based workflow used to finish Arc 8 and start Arc 9. It keeps whole-chapter writing and independent review while running up to four chapters per wave.
 

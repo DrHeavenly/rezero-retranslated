@@ -1,0 +1,220 @@
+{
+  "full_read": true,
+  "ranking": [
+    "B",
+    "C",
+    "A",
+    "D"
+  ],
+  "candidates": {
+    "B": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.0,
+      "english": 8.6,
+      "voice": 9.0,
+      "completeness": 9.8,
+      "overall": 9.0,
+      "summary": "Close, complete and well-voiced; few real errors, mostly slightly heavy syntax and one garbled beat.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "普通！　あれを！　やったら！　オレの勝ち逃げ！　だろうが！",
+          "en": "He gets to quit! While he’s ahead! Dammit!",
+          "explanation": "Clash of Emilia and Al. Keeps the chopped rhythm, gives 勝ち逃げ its idiomatic sense and conveys the exasperated だろうが."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "レムのスバルくんのための称号です",
+          "en": "That is Rem’s title, and it is for Subaru-kun!",
+          "explanation": "Rem's retort to Yae: clear, comic and in Rem's formal register, where C's version reads ambiguously."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "視界がぼやけ、意識が朦朧とし",
+          "en": "Vision blurred, consciousness hazy",
+          "explanation": "The closing scene withholds the sufferer's identity through impersonal phrasing, then uses 'he', so the reveal of Roswaal's name lands as in the source."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "レムもまた落下の速度を加速させようと足場を――否、",
+          "en": "she too moved to speed up her fall, a foothold to—no.",
+          "explanation": "The broken-off thought is imitated so literally that the English clause is garbled."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "忘れるなよ、オルタ",
+          "en": "don’t you forget, Alter",
+          "explanation": "Al's aside. オルタ may be a name derived from 'alter', but the packet shows only a form of address; the English makes the pun explicit. Not treated as a proven error."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "轟と、風を殺しながら迫った氷塊に",
+          "en": "slaughtering the wind in its path",
+          "explanation": "Ice-block attack: overliteral and overheated image; the wording draws attention to itself."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 9.0,
+      "english": 8.2,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "As accurate as B and structurally exact, but more often stiff or literal in English.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "氷の出し方ではなく、出る場所を工夫した",
+          "en": "they had been inventive not in how the ice appeared, but in where",
+          "explanation": "Preserves the exact contrast behind the ice-sheet tactic, which D drops."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "the origin of it all was that other, and the opponent he faced",
+          "explanation": "Final scene: keeps the unnamed speaker and the speaker's opponent as the two sources of the upheaval. The 'he' is the only addition."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "それはレムのスバルくんのための称号です！",
+          "en": "That is a title for the sake of Rem’s Subaru-kun!",
+          "explanation": "Follows the Japanese noun chain so closely that the comic claim (this is Rem's own title, in Subaru's service) is blurred."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "当たる前に戻って",
+          "en": "returned to before it hit",
+          "explanation": "Explanation of Al's time regression: understandable but clumsy; typical of the draft's literal syntax."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "Otto's closing beat. The phrase is nearer to 'got one over on you'; the defiant satisfaction survives, but the nuance shifts to deserved punishment. B makes the same choice."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.5,
+      "english": 9.0,
+      "voice": 8.7,
+      "completeness": 9.5,
+      "overall": 8.7,
+      "summary": "The most fluent prose, offset by scattered liberties, a misread battle cry and an unsupported gender.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "氷板はその巨大さの分だけ風の抵抗を受け、落下速度が極端に落ちる",
+          "en": "The enormous sheet of ice caught so much wind that its fall slowed dramatically.",
+          "explanation": "Clear, natural action prose without loss of cause and effect; the best English of the four."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "Got you there.",
+          "explanation": "Otto's defiant satisfaction at spoiling the culprit's plan is closer to the phrase than 'Serves you right'."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "ていていていていてい",
+          "en": "Take that! Ha-ha-ha-ha-ha!",
+          "explanation": "Emilia's rapid striking cries become what reads as laughter, changing her manner in a desperate exchange."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "全ての起点は相手とその相手",
+          "en": "all of it originated with the speaker and the foe she faced",
+          "explanation": "Final scene: assigns a female gender to a speaker whom the source leaves unmarked, giving the reader an unsupported identity cue."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "エミリアとレムの声が重なり、もらった勇気と湧き上がった力で攻撃を再開する",
+          "en": "Rem went back on the attack",
+          "explanation": "The shared resumption after the joined shout is narrowed to Rem alone."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "自分がいったい何者なのか",
+          "en": "I had absolutely no idea what manner of being I was",
+          "explanation": "自分 permits first person. It is used consistently through this scene, and A returns to third person for Roswaal."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 7.7,
+      "english": 8.5,
+      "voice": 7.8,
+      "completeness": 9.0,
+      "overall": 8.0,
+      "summary": "Readable and lively, but simplifies logic and emphasis most often, misses a comic turn and changes the closing viewpoint.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "If someone had done this to me, the joke was on them.",
+          "explanation": "A natural rendering of Otto's sense of having outdone whoever harmed him."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "ロズワール・Ｌ・メイザースの命は、風前の灯火だった",
+          "en": "Roswaal L. Mathers’s life was a candle flame in the wind.",
+          "explanation": "The scene has been told as 'I', then abruptly names its subject from outside. The viewpoint break muddles the reveal and suggests the narrator is someone other than Roswaal."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "Rem is correcting 'shinobi' on noticing that Yae is also a maid. This becomes mere surprise at her presence, so Yae's maid introduction loses its cue."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "俺が俺がとレムに迫っていたら",
+          "en": "It’s me! It’s me!",
+          "explanation": "俺が俺が describes pushy self-assertion; the English sounds like someone announcing his identity."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "氷の出し方ではなく、出る場所を工夫した",
+          "en": "So they chose their spot carefully and let the ice form right there.",
+          "explanation": "The explicit 'not how, but where' contrast is lost."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "半死半生どころか九割死一割生ぐらいの割合で",
+          "en": "somewhere around nine parts dead to one part alive",
+          "explanation": "Drops the joke's first step, 'far from merely half-dead'. English anchor for a partial omission of 半死半生どころか."
+        }
+      ]
+    }
+  }
+}

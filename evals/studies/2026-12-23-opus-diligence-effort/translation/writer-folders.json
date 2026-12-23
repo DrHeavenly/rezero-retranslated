@@ -1,0 +1,14 @@
+{
+  "ch007/sol-6-2-high": "./evals/studies/2026-12-22-arc09-new-models/ch007/writers/sol-6-2-high",
+  "ch007/astra-6-3-low": "./evals/studies/2026-12-22-arc09-new-models/ch007/writers/astra-6-3-low",
+  "ch007/opus-5-6-low": "./evals/studies/2026-12-22-arc09-new-models/ch007/writers/opus-5-6-low",
+  "ch007/opus-5-6-high": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/w728",
+  "ch028/sol-6-2-high": "./evals/studies/2026-12-22-arc09-new-models/ch028/writers/sol-6-2-high",
+  "ch028/astra-6-3-low": "./evals/studies/2026-12-22-arc09-new-models/ch028/writers/astra-6-3-low",
+  "ch028/opus-5-6-low": "./evals/studies/2026-12-22-arc09-new-models/ch028/writers/opus-5-6-low",
+  "ch028/opus-5-6-high": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/w934",
+  "ch047/sol-6-2-high": "./evals/studies/2026-12-22-arc09-new-models/ch047/writers/sol-6-2-high",
+  "ch047/astra-6-3-low": "./evals/studies/2026-12-22-arc09-new-models/ch047/writers/astra-6-3-low",
+  "ch047/opus-5-6-low": "./evals/studies/2026-12-22-arc09-new-models/ch047/writers/opus-5-6-low",
+  "ch047/opus-5-6-high": "/private/tmp/claude-501/-Users-user-dev-rezero-retranslated/9c02360f-de30-4433-ac3e-025e015e7760/scratchpad/bench/w863"
+}

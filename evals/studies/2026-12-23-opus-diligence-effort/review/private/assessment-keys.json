@@ -1,0 +1,12 @@
+{
+ "arc07_ch025": {
+  "A": "opus-low",
+  "B": "opus-low-diligent",
+  "C": "sol"
+ },
+ "arc09_ch001": {
+  "A": "sol",
+  "B": "opus-low",
+  "C": "opus-low-diligent"
+ }
+}

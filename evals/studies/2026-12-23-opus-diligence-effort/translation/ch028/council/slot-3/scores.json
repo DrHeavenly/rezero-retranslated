@@ -1,0 +1,194 @@
+{
+  "full_read": true,
+  "ranking": ["C", "B", "A", "D"],
+  "candidates": {
+    "A": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.2,
+      "english": 8.0,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.4,
+      "summary": "Preserves the chapter heading, scene structure, speaker distinctions and Heinkel's strained refrain. The altered sword brace and the ambiguous direction of the final thrust weigh down otherwise strong work.",
+      "observations": [
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "set the points of the swords in his two hands precisely against each other",
+          "explanation": "The likely antecedent is the fangs. The counterfactual about aiming the tips at the jaws themselves supports B and C's reading and makes a different brace from the one described here."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "技でなく、業で埋めて盗み取る勝利",
+          "en": "a victory stolen by filling the gap in his swordsmanship not with skill, but with guile",
+          "explanation": "Guile fits the contemplated exploitation of the girl's position and produces a clean antithesis, though it softens the possible moral charge of 業."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "ですから、嘆かれなくとも、アストレア家は安泰です、お祖父様",
+          "en": "And so you need not grieve. The House of Astrea is secure, Grandfather.",
+          "explanation": "The child's orderly, formal reasoning reads as sincere comfort. A's italics distinguish recollected speakers and preserve the distinction between the two silences at the end."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "――俺が、やらなきゃ、いけないことなんだ",
+          "en": "—I'm the one, who has to, do this.",
+          "explanation": "The conspicuous pauses carry distress in the earlier refusal and recur word for word at the stabbing."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "横槍という決まり手",
+          "en": "the move that decided it, a blade thrust in from the side",
+          "explanation": "The English can suggest the angle of the wound, although the blade enters from behind. B and C make the intervention from outside the duel clearer."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.0,
+      "english": 7.8,
+      "voice": 8.5,
+      "completeness": 9.7,
+      "overall": 8.2,
+      "summary": "Complete chapter with a strong audible change of address in Heinkel's climax. The misread sword brace and frequent stiffness, especially in the action narration, put it fourth.",
+      "observations": [
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "その爪も、その牙も、その鱗も、天然の神器",
+          "en": "Its claws, its fangs, its scales: each could rightly be called a sacred weapon wrought by nature.",
+          "explanation": "Weapon suits the immediate use, although treasure is broader. The following reference to those weapons continues to encompass all three."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "brought the points of the swords in his two hands precisely together",
+          "explanation": "The fangs are the natural antecedent. Making the tips meet each other changes the geometry of the escape, which the next sentence distinguishes from aiming at the jaws themselves."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "水面が弾け",
+          "en": "the bursting of a water's surface",
+          "explanation": "The sound image survives, but the wording is awkward. Similar stiffness appears in the final battle recap's 'with skill that spent his every last strength'."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "あんたじゃ……父さんじゃない",
+          "en": "Not you…… not you, Dad.",
+          "explanation": "The change in address is audible and contrasts with the child's formal Grandfather and Father at the funeral. The old refrain with its internal pauses returns intact just after this."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "a thrust from the side, by one who had no part in it",
+          "explanation": "The extra wording clarifies that a third person intervenes, though it can suggest Heinkel lacked any stake of his own."
+        }
+      ]
+    },
+    "B": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.4,
+      "english": 8.6,
+      "voice": 8.3,
+      "completeness": 9.7,
+      "overall": 8.6,
+      "summary": "The rhythmic tail defense and crisp closing stroke stand out. Some action wording confuses or reverses specific details, and Heinkel's repeated line loses its audible strain.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "指先を足首を膝を股関節を腰を肋骨を肩を首を頭頂を脱力し",
+          "en": "gone limp in time with the sweep of the tail, fingertips ankles knees hip joints waist ribs shoulders neck crown of his head",
+          "explanation": "The unpunctuated rush follows the physical sequence and source rhythm, then carries straight into the triple repetition of flying."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "その巨体で空を支配することを許された龍",
+          "en": "a dragon granted dominion over the sky for all its vast bulk",
+          "explanation": "For all treats bulk as an impediment. The Japanese describes the dragon ruling the sky with its enormous body. The earlier 'one false step meant his life' also blurs a clear threat of death."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "仇を追った",
+          "en": "He had hunted down her killer",
+          "explanation": "The English adds a successful culmination to the pursuit, which this sentence itself does not assert."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "――俺が、やらなきゃ、いけないことなんだ",
+          "en": "—I’m the one who has to do it.",
+          "explanation": "The remembered refusal and the line at the stabbing match, but the deliberate breaks disappear from both. Father also makes the final change from the bare pronoun less marked than Dad in D."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "A thrust from the sidelines.",
+          "explanation": "The isolated sentence preserves both the thrust and the intervention, giving the title callback a pointed close."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 8.7,
+      "english": 8.9,
+      "voice": 8.6,
+      "completeness": 9.5,
+      "overall": 8.8,
+      "summary": "The clearest account of the action, with precise funeral imagery and a strong double sense in the closing line. It smooths some emphatic breaks and loses a local death-match detail in the recap.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "それに両手の剣の剣先をピタリと合わせ",
+          "en": "He lined up the points of the swords in his hands precisely with the fangs",
+          "explanation": "The fangs are the natural antecedent. They also account for the contrast with aiming the tips at the upper and lower jaws themselves."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "空っぽの墓標",
+          "en": "an empty grave marker",
+          "explanation": "C keeps the marker itself in the funeral tableau. The others give an empty grave, a plausible implication but a different object."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "貴重な死合い",
+          "en": "A fight between man and dragon was so rare in this age",
+          "explanation": "The English is an anchor for the omitted death-match sense. The next clause, 'this was the second dragon the Sword Demon had fought', counts distinct opponents where the Japanese counts encounters."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "あんたのやり方じゃ、ルアンナが、取り戻せない",
+          "en": "Your way, we can't... get Louanna back.",
+          "explanation": "The Japanese leaves the agent unstated. We is possible but adds a joint effort to a speech that pivots to Heinkel alone taking responsibility."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "横槍という決まり手",
+          "en": "the deciding stroke was a thrust from the sidelines",
+          "explanation": "The closing image preserves the actual stab and the sense of a third party intervening in the duel."
+        }
+      ]
+    }
+  }
+}

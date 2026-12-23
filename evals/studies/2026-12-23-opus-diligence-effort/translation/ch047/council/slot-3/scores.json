@@ -1,0 +1,248 @@
+{
+  "full_read": true,
+  "ranking": [
+    "B",
+    "C",
+    "D",
+    "A"
+  ],
+  "candidates": {
+    "B": {
+      "status": "translation",
+      "rank": 1,
+      "fidelity": 9.0,
+      "english": 8.3,
+      "voice": 8.8,
+      "completeness": 9.8,
+      "overall": 8.9,
+      "summary": "The strongest balance of precise physical action, controlled viewpoint, and differentiated voices. The rescue payoff misfires, and some deliberation and dialogue remain stiff.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "ガーフさん！",
+          "en": "Mr. Garf?!",
+          "explanation": "The dragon addresses Garf with audible courtesy as it protests his self-blame. The register gap sits well against Garf’s repeated my amazin’ self, which B preserves where D flattens it. A keeps the boast but drops the courtesy here."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "This recasts Otto’s self-satisfied laugh at the persistence of his old character as a rebuke. D more clearly keeps the joke on the hypothetical culprit, although the Japanese compresses what has been won."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "一度攻撃に当たり、当たる前に戻って、当たった場所に武器を置く",
+          "en": "Take the attack once, go back to before it hit, and place a weapon where it had hit.",
+          "explanation": "The procedural rhythm preserves the distinction between taking an initial hit and placing the weapon at the point of contact after resetting. The impersonal formulation reads as Rem’s deduction."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "大切な相手に期待されれば、やる気になります",
+          "en": "When someone precious to you expects something of you, it is motivating.",
+          "explanation": "The repeated language of expectation matters when Emilia turns the question back on Yae. The abstract ending still sounds more explanatory than sympathetic, especially beside D’s conversational phrasing."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "英雄の介添え人",
+          "en": "The Hero’s Helpmate",
+          "explanation": "Helpmate conveys Rem’s chosen supporting role and her warmth toward Subaru, but it can suggest a spousal relationship that the title itself leaves open. Attendant in the other drafts avoids that implication."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "that speaker, and that speaker’s opponent",
+          "explanation": "The wording makes both causes of the upheaval explicit without assigning the speaker a gender. The injured perspective stays limited up to the reveal, and the nearby rightful dragonkin preserves the contrast with a usurper without making a claim about birth."
+        }
+      ]
+    },
+    "C": {
+      "status": "translation",
+      "rank": 2,
+      "fidelity": 8.6,
+      "english": 9.2,
+      "voice": 8.8,
+      "completeness": 9.6,
+      "overall": 8.8,
+      "summary": "The most fluid action prose. C also gets the interrupted maid recognition and the rescue payoff, but its closing assumptions about the dragonkin and the speaker reduce fidelity.",
+      "observations": [
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "Got you there.",
+          "explanation": "The taunt gives Otto the satisfaction of a small victory after being recognized. It tracks the reversal more closely than A and B’s rebuke, though addressing the culprit directly makes the thought more explicit than D’s private joke."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "『――坊ちゃん！",
+          "en": "“—Young master!",
+          "explanation": "The disembodied speech uses the same outer double marks as ordinary dialogue in the later scenes. The other drafts preserve a separate mark for the rescue voices before normal hearing returns. C does retain nested marks once Otto can both feel and hear them."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "――いえ、あなたも",
+          "en": "—No, you’re one too, aren’t you?",
+          "explanation": "C keeps Rem’s ongoing reclassification and waits for Yae’s answer to supply the category. D instead makes the line about Yae’s presence. The following handy-dandy maid of all trades suits Yae’s playful self-introduction."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "万全が過ぎた",
+          "en": "that full-body protection was far too thorough",
+          "explanation": "The completeness of the defense is what alerts Rem to a reset. C makes the inference clear with an idiomatic description, especially beside B’s far too flawless."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "とりゃ！　ていていていていてい！",
+          "en": "Take that! Ha-ha-ha-ha-ha!",
+          "explanation": "Take that adds a verbal challenge to the cries. The repeated ha can be performed as exertion, but on the page it can also read as laughter. D’s repeated Tei more readily keeps the syncopated attack sounds."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "正当なる竜人",
+          "en": "a trueborn dragonkin",
+          "explanation": "Trueborn injects birth or bloodline into a contrast framed as legitimacy versus usurpation. Heredity could explain legitimacy elsewhere, but this passage only warrants the narrower sense, which B and D preserve with rightful."
+        },
+        {
+          "kind": "uncertain",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "the speaker and the foe she faced",
+          "explanation": "The Japanese gives the two combatants relational roles and does not specify the speaker’s gender. She may be right, but the packet does not settle it. B preserves the uncertainty and still makes the causal link clear."
+        }
+      ]
+    },
+    "D": {
+      "status": "translation",
+      "rank": 3,
+      "fidelity": 8.4,
+      "english": 9.1,
+      "voice": 8.6,
+      "completeness": 9.7,
+      "overall": 8.7,
+      "summary": "The singular title, clean action prose, and dry rescue payoff work well. Two reframings in the gorge change what motivates a character or what she recognizes, and Emilia’s epithet changes meaning.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "してやったりだ",
+          "en": "the joke was on them",
+          "explanation": "The laugh after the two rescuers recognize the old Otto reads as a private reversal of whoever emptied him. This lands more naturally than the moral rebuke in A and B. The Japanese leaves the thought compressed and the culprit hypothetical."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "俺様だけじゃ足りねェ分を",
+          "en": "Whatever I can’t do on my own",
+          "explanation": "The self-deprecating admission is clear, but D flattens the boastful way Garf names himself here and in the apology. A and B let his inflated self-address coexist with the admission."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "俺が俺がとレムに迫っていたら",
+          "en": "insisting, “It’s me! It’s me!”",
+          "explanation": "The hypothetical warns against Subaru impatiently centering himself and pressing Rem. Making it a demand for recognition gives his imagined behavior a narrower motive. A, B, and C retain the egocentric repetition."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "――いえ、あなたも",
+          "en": "Ah, you’re here too.",
+          "explanation": "The interruption revises Rem’s thought as she is about to classify the redhead as a shinobi. Yae’s immediate maid introduction and Rem’s possessive reply favor a dawning likeness, probably that Yae is a maid too. An observation that Yae is present resolves the ellipsis in a less plausible direction."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "ここからです！！",
+          "en": "We’re just getting started!!",
+          "explanation": "Paired with Emilia’s preceding challenge, this preserves Rem’s own complementary declaration. The other drafts turn the two women’s lines into halves of one sentence."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "氷結の魔女",
+          "en": "Frozen Witch",
+          "explanation": "The self-introduction gives Emilia a title associated with freezing. The English readily suggests a witch who is herself frozen, while Witch of Frost in the other drafts keeps the association clear."
+        },
+        {
+          "kind": "defensible",
+          "severity": "minor",
+          "jp": "倒れている",
+          "en": "I lay somewhere around nine parts dead to one part alive",
+          "explanation": "First person keeps the broken sensory perceptions immediate and echoes the opening rescue. The Japanese leaves the pronoun unstated, and the switch from I to the narrator naming Roswaal in the final line is sharper here than in the third-person endings."
+        }
+      ]
+    },
+    "A": {
+      "status": "translation",
+      "rank": 4,
+      "fidelity": 8.8,
+      "english": 7.8,
+      "voice": 8.2,
+      "completeness": 9.8,
+      "overall": 8.6,
+      "summary": "Careful about structure, material details, and repeated phrasing. Stiff English in the action and the close blunts the prose, while the rescue’s final retort changes the point of Otto’s laugh.",
+      "observations": [
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "俺様だけじゃ足りねェ分を",
+          "en": "Whatever my amazin’ self can’t manage alone",
+          "explanation": "The repeated grandiose self-reference survives even as Garf admits that he needs help. D smooths away that tension, and C preserves the brag only in the earlier apology."
+        },
+        {
+          "kind": "defect",
+          "severity": "moderate",
+          "jp": "してやったりだ",
+          "en": "Serves you right.",
+          "explanation": "Otto laughs after the rescuers recognize his old disposition. The line more plausibly savors having turned the tables on a possible culprit than declares that the culprit got a deserved punishment. D better conveys the private satisfaction."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "質量を倍化の倍化の倍化して",
+          "en": "doubling its mass, doubling the doubling, doubling the doubling of the doubling",
+          "explanation": "The effort to mirror every nesting of the Japanese impedes the beat and makes it harder to tell whether the mass doubles at each step. B, C, and D keep both the three pulses and the physical action legible."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "エミリアを一本釣り",
+          "en": "landed Emilia like a fish on a line",
+          "explanation": "The fishing image survives Rem’s switch from accelerating herself to hauling Emilia by the chain. B also preserves the simile directly. C keeps the reeling motion but leaves the fish implicit."
+        },
+        {
+          "kind": "strength",
+          "severity": "minor",
+          "jp": "大切な相手に期待されれば",
+          "en": "When someone precious to you is counting on you",
+          "explanation": "Rem’s formal but sympathetic line makes the parallel with Yae intelligible, and Yae’s terse reply punctures it. The first half reads more naturally than B’s repeated expects something phrasing."
+        },
+        {
+          "kind": "defect",
+          "severity": "minor",
+          "jp": "相手とその相手",
+          "en": "that other, and the opponent he faced",
+          "explanation": "The doubled reference points first to the speaker and then to the speaker’s opponent. The literal that other momentarily obscures who is generating the upheaval. B resolves the reference and leaves the speaker’s gender open."
+        },
+        {
+          "kind": "preference",
+          "severity": "minor",
+          "jp": "風前の灯火",
+          "en": "a candle flame before the wind",
+          "explanation": "The image and death threat are present, but before the wind has an awkward spatial sound in English at the reveal. B and D’s in the wind gives the image a more idiomatic close."
+        }
+      ]
+    }
+  }
+}

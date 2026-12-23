@@ -1,0 +1,51 @@
+{
+  "full_read": true,
+  "ranking": ["A", "C", "B", "D"],
+  "candidates": {
+    "A": {
+      "status": "translation", "rank": 1, "fidelity": 9.4, "english": 9.4, "voice": 9.2, "completeness": 10.0, "overall": 9.44,
+      "summary": "Best combination of Otto’s quiet triumph, legible combat and sustained rhythm. Some added characterization and specificity.",
+      "observations": [
+        {"kind":"strength","severity":"major","jp":"してやったりだ","en":"Got you there.","explanation":"Otto can still surprise whoever emptied him by behaving exactly like himself. This captures his satisfaction better than a judgment about deserved punishment."},
+        {"kind":"defect","severity":"minor","jp":"俺ッ様が弱ェせいだ","en":"yer amazin’ pal here’s so damn weak","explanation":"The boast within the apology works, but pal adds a claim of friendship to the self-aggrandizing pronoun and the boast disappears on its next occurrence."},
+        {"kind":"strength","severity":"major","jp":"質量を分化、分化、分化して殺す","en":"dividing its mass, dividing and dividing it again to kill the force of the blow","explanation":"Maintains the triple counterbeat to Rem’s doubling and identifies what Yae neutralizes while leaving the iron ball in play."},
+        {"kind":"defensible","severity":"minor","jp":"自分がいったい何者なのか","en":"what manner of being I was","explanation":"First person conveys the disorientation well, though the elevated diction and emphasis on species are stronger than necessary."},
+        {"kind":"uncertain","severity":"minor","jp":"相手とその相手","en":"the speaker and the foe she faced","explanation":"The two roles are clear. The packet does not establish the speaker’s gender, so this narrows the final scene unnecessarily."}
+      ]
+    },
+    "C": {
+      "status": "translation", "rank": 2, "fidelity": 9.2, "english": 8.4, "voice": 8.8, "completeness": 10.0, "overall": 9.08,
+      "summary": "Careful staging, differentiated address and a restrained final reveal. Some literal phrasing blurs the action and Otto’s punch line shifts.",
+      "observations": [
+        {"kind":"defect","severity":"moderate","jp":"してやったりだ","en":"Serves you right.","explanation":"Defiance is plausible, but this implies deserved consequences for the culprit. The laugh more directly expresses Otto’s sense of having scored a point."},
+        {"kind":"strength","severity":"minor","jp":"それはレムのスバルくんのための称号です！","en":"That is Rem’s title, and it is for Subaru-kun!","explanation":"Makes both halves of Rem’s possessive joke clear, preserving her self-reference and affectionate address."},
+        {"kind":"defect","severity":"moderate","jp":"分化、分化、分化して殺す","en":"and dividing it, and dividing it, until she had killed it","explanation":"Good repetition, but the last it appears to refer to mass or the weapon. The ball survives and its remaining impact must still be dispersed."},
+        {"kind":"defensible","severity":"minor","jp":"両手に氷槌を生み出す","en":"created hammers of ice in both hands","explanation":"A hammer in each hand is possible. Japanese leaves the number open, so the other drafts’ two-handed reading is also viable."},
+        {"kind":"strength","severity":"moderate","jp":"相手とその相手","en":"that speaker, and that speaker’s opponent","explanation":"Slightly formal, but uniquely keeps the speaker ungendered and preserves the recursive phrasing as Roswaal identifies the source of the upheaval."}
+      ]
+    },
+    "B": {
+      "status": "translation", "rank": 3, "fidelity": 8.7, "english": 9.3, "voice": 8.6, "completeness": 9.6, "overall": 8.90,
+      "summary": "Fast, lucid action and a persuasive first-person frame. Loses a recognition beat, some marked diction and part of the closing numerical joke.",
+      "observations": [
+        {"kind":"defensible","severity":"minor","jp":"自分が硬い岩場の大地にうつ伏せに倒れている","en":"I was lying facedown on the hard, rocky ground","explanation":"The parallel first-person passages link two disoriented minds effectively. Japanese permits this, though the final naming then requires a conspicuous switch back to third person."},
+        {"kind":"defect","severity":"minor","jp":"俺ッ様が弱ェせいだ","en":"I wasn’t strong enough","explanation":"The rough contractions nearby help, but the boy’s comically grand self-reference disappears even as he disparages himself."},
+        {"kind":"strength","severity":"moderate","jp":"まだまだ","en":"We’re far from done","explanation":"Paired with We’re just getting started, this gives both women complete cries that can actually overlap and preserves both ideas."},
+        {"kind":"defect","severity":"moderate","jp":"いえ、あなたも","en":"Ah, you’re here too.","explanation":"Changes Rem’s interrupted correction of shinobi to maid into recognition of someone’s presence. Yae’s introduction answers the former."},
+        {"kind":"defect","severity":"minor","jp":"半死半生どころか","en":"somewhere around nine parts dead to one part alive","explanation":"English anchor for an omission. The nine-to-one ratio survives, but the initial half-and-half estimate it comically corrects is gone."}
+      ]
+    },
+    "D": {
+      "status": "translation", "rank": 4, "fidelity": 9.0, "english": 7.8, "voice": 8.4, "completeness": 10.0, "overall": 8.8,
+      "summary": "Very full detail and strong typographic distinctions, with recurrent literal constructions that obscure relationships and slow the battle.",
+      "observations": [
+        {"kind":"strength","severity":"moderate","jp":"俺様だけじゃ足りねェ分","en":"Whatever my amazin’ self can’t manage alone","explanation":"Repeats the boy’s grandiose self-designation even in admitting dependence on others, a contrast A and B soften."},
+        {"kind":"defect","severity":"moderate","jp":"してやったりだ","en":"Serves you right.","explanation":"The taunt is possible, but replaces satisfaction at outwitting someone with an assertion of just deserts. The dangling then also jars."},
+        {"kind":"defect","severity":"moderate","jp":"それはレムのスバルくんのための称号です！","en":"That is a title for the sake of Rem’s Subaru-kun!","explanation":"The possessive can attach to Subaru, but this cumbersome formulation obscures Rem’s competing claim to the maid title."},
+        {"kind":"defect","severity":"moderate","jp":"倍化の倍化の倍化して","en":"doubling the doubling of the doubling","explanation":"The escalating pattern is intentional, but the nested nouns make three rapid doublings harder to follow than A’s or C’s repeated verbs."},
+        {"kind":"uncertain","severity":"minor","jp":"相手とその相手","en":"that other, and the opponent he faced","explanation":"The source leaves gender open. The abstract other and the new he also make it harder to distinguish the speaker from the injured man."},
+        {"kind":"strength","severity":"minor","jp":"半死半生どころか九割死一割生","en":"not so much half-dead and half-alive as something like nine parts dead to one part living","explanation":"Keeps the complete grim recalculation at the climax."}
+      ]
+    }
+  }
+}

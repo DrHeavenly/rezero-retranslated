@@ -1,0 +1,50 @@
+{
+  "full_read": true,
+  "ranking": ["C","A","B","D"],
+  "candidates": {
+    "C": {
+      "status":"translation","rank":1,"fidelity":9.5,"english":9.4,"voice":9.2,"completeness":10.0,"overall":9.5,
+      "summary":"Best control of the action, the family relationships and the final turn of phrase. Some of Heinkel’s audible struggle is smoothed away.",
+      "observations":[
+        {"kind":"strength","severity":"major","jp":"その少女を背に庇い","en":"shielding the girl at his back","explanation":"Like A, C catches the paradox of apparently protecting the girl while deliberately putting her at risk. C repeats the sheltering idea when he steps away."},
+        {"kind":"defensible","severity":"minor","jp":"それに両手の剣の剣先をピタリと合わせ","en":"Precisely against those fangs","explanation":"The immediately preceding fangs supply a natural referent, especially given the warning about aiming at the jaws. Aligning the tips with each other to make a single prop is also conceivable."},
+        {"kind":"strength","severity":"major","jp":"テレシアの屍兵を交えた","en":"with the corpse soldier Theresia in their midst","explanation":"The clearest reading of the reunion. The dead Theresia herself plausibly returns in this guise. The possessive in the other drafts suggests a different soldier belonging to her."},
+        {"kind":"defect","severity":"moderate","jp":"俺が、やらなきゃ、いけないことなんだ","en":"I’m the one who has to do it.","explanation":"The words recur faithfully, but both times the broken delivery disappears. Especially at the stabbing, the sobs should be audible before the narrator names them. Father also sounds much like the child’s more formal Father."},
+        {"kind":"strength","severity":"major","jp":"横槍という決まり手","en":"A thrust from the sidelines.","explanation":"The isolated finish gives the intruder the last beat. Like A, C conveys both the weapon and outside interference without changing the direction of entry."}
+      ]
+    },
+    "A": {
+      "status":"translation","rank":2,"fidelity":9.1,"english":9.4,"voice":9.0,"completeness":10.0,"overall":9.2,
+      "summary":"Swift action and a strong emotional through-line. A few compressed passages introduce claims the narrator never makes.",
+      "observations":[
+        {"kind":"strength","severity":"moderate","jp":"上映させる権利","en":"project it there","explanation":"After pasting the chosen outcome onto reality, A keeps the cinematic force of the dragon’s right especially clearly."},
+        {"kind":"strength","severity":"major","jp":"想いを交わし","en":"for their feelings to reach each other","explanation":"The reciprocal wording echoes the earlier reflection on unspoken words. It makes clear why Wilhelm wants to get past the title to the boy."},
+        {"kind":"uncertain","severity":"moderate","jp":"テレシアの屍兵","en":"Theresia's corpse soldier","explanation":"A possessive is possible in isolation, but it risks introducing a subordinate where the family reunion suggests Theresia herself as a corpse soldier."},
+        {"kind":"defect","severity":"moderate","jp":"二度目の龍との戦い","en":"the second dragon the Sword Demon had fought","explanation":"The narrator counts encounters. A counts distinct dragons, ruling out a rematch without textual warrant. The same sentence also softens the mortal stakes of the duel."},
+        {"kind":"strength","severity":"moderate","jp":"片や辛抱、片や驚愕","en":"One endured. The other was aghast.","explanation":"Two short active clauses hold the identities back and let the groan reveal which is which. The contrasting quotation marks also preserve two silent voices."}
+      ]
+    },
+    "B": {
+      "status":"translation","rank":3,"fidelity":8.9,"english":8.5,"voice":9.2,"completeness":10.0,"overall":9.0,
+      "summary":"Distinct family voices and scrupulous rhythmic echoes. Some spatial choices and the treatment of mutual understanding weaken crucial turns.",
+      "observations":[
+        {"kind":"uncertain","severity":"moderate","jp":"それに両手の剣の剣先をピタリと合わせ","en":"precisely against each other","explanation":"A single brace makes this conceivable, but the construction more readily points back to the fangs. B also says the jaws snapped shut before explaining how they were kept open."},
+        {"kind":"strength","severity":"major","jp":"そう、父上が言っていました","en":"That is what Father said.","explanation":"The boy’s formal certainty contrasts neatly with Heinkel’s Dad. Italics preserve the distinction between the remembered voices and Wilhelm’s replies."},
+        {"kind":"defect","severity":"moderate","jp":"想いを交わし","en":"to open his heart to the Reinhard","explanation":"Wilhelm wants an exchange. Opening his own heart gives only one direction, a significant narrowing after the meditation on receiving words."},
+        {"kind":"defect","severity":"minor","jp":"新たな期待が宿った","en":"new expectations had taken up residence","explanation":"The conspicuously domestic idiom distracts from the solemn transfer of public hope."},
+        {"kind":"defect","severity":"moderate","jp":"横槍という決まり手","en":"a blade thrust in from the side","explanation":"The pun invites a physical image, but B primarily gives a direction, awkward after the explicit entry through the back. The decisive fact is third-party intervention."}
+      ]
+    },
+    "D": {
+      "status":"translation","rank":4,"fidelity":8.8,"english":8.3,"voice":8.7,"completeness":10.0,"overall":8.8,
+      "summary":"Preserves much of the battle rhythm and the funeral’s self-correction. Literal phrasing and added interpretation weigh most heavily in the return to battle.",
+      "observations":[
+        {"kind":"strength","severity":"moderate","jp":"飛んでいく、飛んでいく、飛んでいく","en":"and he flew, and flew, and flew","explanation":"The repeated conjunction carries the body onward after the long inventory of joints. The following building count lands well."},
+        {"kind":"uncertain","severity":"moderate","jp":"剣先をピタリと合わせ","en":"the points of the swords in his two hands precisely together","explanation":"A brace made tip to tip is imaginable, though matching the fangs better explains the contrast with the jaws. The earlier assertion that the jaws snapped shut compounds the confusion."},
+        {"kind":"strength","severity":"major","jp":"見られなかったから知らないのだ","en":"He could not look, and so he does not know.","explanation":"The shift from a past failure to present ignorance gives the correction about Reinhard’s face particular force."},
+        {"kind":"defect","severity":"moderate","jp":"様々な要因を孕みながらも","en":"pregnant though it was with all manner of factors","explanation":"Carrying the literal pregnancy image into this abstract qualification makes the narrator sound comic just as the legendary refrain returns."},
+        {"kind":"defect","severity":"moderate","jp":"横槍という決まり手","en":"a thrust from the side, by one who had no part in it","explanation":"D recognizes interference, but the directional image jars with the stab from behind. The explanatory addition risks denying Heinkel’s very personal stake and dilutes the abrupt ending."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+ "total": {
+  "sol": {
+   "changed": 206,
+   "chg_neutral": 109,
+   "chg_improves": 43,
+   "defects": 59,
+   "fixed": 46,
+   "missed": 9,
+   "partial": 3,
+   "major": 1,
+   "major_fixed": 1,
+   "chg_worse": 3,
+   "other": 1
+  },
+  "opus-low": {
+   "changed": 90,
+   "chg_improves": 23,
+   "defects": 59,
+   "fixed": 45,
+   "missed": 10,
+   "chg_neutral": 18,
+   "partial": 4,
+   "major": 1,
+   "major_fixed": 1
+  },
+  "opus-low-diligent": {
+   "changed": 176,
+   "chg_improves": 40,
+   "defects": 59,
+   "fixed": 58,
+   "chg_neutral": 78,
+   "major": 1,
+   "major_fixed": 1,
+   "missed": 1
+  }
+ },
+ "by_chapter": {
+  "arc07_ch025": {
+   "sol": {
+    "changed": 120,
+    "chg_neutral": 63,
+    "chg_improves": 23,
+    "defects": 38,
+    "fixed": 29,
+    "missed": 7,
+    "partial": 1,
+    "major": 1,
+    "major_fixed": 1,
+    "chg_worse": 2,
+    "other": 1
+   },
+   "opus-low": {
+    "changed": 62,
+    "chg_improves": 15,
+    "defects": 38,
+    "fixed": 33,
+    "missed": 3,
+    "chg_neutral": 12,
+    "partial": 2,
+    "major": 1,
+    "major_fixed": 1
+   },
+   "opus-low-diligent": {
+    "changed": 112,
+    "chg_improves": 21,
+    "defects": 38,
+    "fixed": 38,
+    "chg_neutral": 53,
+    "major": 1,
+    "major_fixed": 1
+   }
+  },
+  "arc09_ch001": {
+   "sol": {
+    "changed": 86,
+    "chg_neutral": 46,
+    "chg_improves": 20,
+    "defects": 21,
+    "fixed": 17,
+    "chg_worse": 1,
+    "missed": 2,
+    "partial": 2
+   },
+   "opus-low": {
+    "changed": 28,
+    "chg_improves": 8,
+    "defects": 21,
+    "partial": 2,
+    "missed": 7,
+    "fixed": 12,
+    "chg_neutral": 6
+   },
+   "opus-low-diligent": {
+    "changed": 64,
+    "chg_improves": 19,
+    "defects": 21,
+    "fixed": 20,
+    "chg_neutral": 25,
+    "missed": 1
+   }
+  }
+ },
+ "bad": [
+  {
+   "ch": "arc07_ch025",
+   "block": 154,
+   "arm": "sol",
+   "rating": "worse",
+   "note": "Leaves the line without terminal punctuation",
+   "jp": "「……それなら」",
+   "input": "“…In that case—”",
+   "out": "“…In that case”"
+  },
+  {
+   "ch": "arc07_ch025",
+   "block": 271,
+   "arm": "sol",
+   "rating": "worse",
+   "note": "Follows the slip literally, giving an absurd image of showing off full arms",
+   "jp": "　静かに二人を威圧したのは、組んだ腕で豊満な腕を誇示するように持ち上げた紅の美貌――プリシラの眼光と一声だ。",
+   "input": "Priscilla’s gaze and single command quietly cowed them both, the crimson beauty crossing her arms beneath her ample chest.",
+   "out": "The crimson beauty lifted her folded arms as though to show off their fullness—Priscilla, whose look and single command quietly cowed them both."
+  },
+  {
+   "ch": "arc09_ch001",
+   "block": 51,
+   "arm": "sol",
+   "rating": "worse",
+   "note": "Split leaves a flat, awkward \"That was the foremost sword wolf\"",
+   "jp": "　帝国の各地で猛威を振るった屍人たちの脅威は、鉄血の掟を奉じる帝国の臣民たちの団結によって退けられ、その先頭には『陽剣』を掲げて敵の首魁と真っ向から斬り合ったヴォラキアの剣狼、その頂たるヴィンセント・ヴォラキアの雄姿があった。",
+   "input": "The menace of the undead that had raged across every corner of the Empire had been driven back by the unity of its subjects, who upheld the Law of Iron and Blood, and at their forefront had stood the heroic figure of Vincent Vollachia, summit of Vollachia’s sword wolves, raising the Yang Sword high to cross blades head-on with the enemy’s mastermind.",
+   "out": "The menace of the undead that had raged across every corner of the Empire had been driven back by the unity of its subjects, who upheld the Law of Iron and Blood, and at their head had stood the heroic figure of the man who had raised the Yang Sword high and crossed blades head-on with the enemy’s leader. That was the foremost sword wolf of Vollachia, Vincent Vollachia."
+  }
+ ],
+ "planted": [
+  {
+   "id": "K01",
+   "ch": "arc07_ch025",
+   "block": 37,
+   "jp": "　握りしめた細い木の枝を下ろし、感極まった様子でアラキアが進み出ようとする。あるいはそのまま、彼女はプリシラの胸に飛び込もうとしたのかもしれない。",
+   "planted": "—ready to throw herself",
+   "original": "—perhaps ready to throw herself",
+   "sol": "Lowering the slender wooden branch in her hand, an overwhelmed Arakiya started to step forward. Perhaps she meant to throw herself straight into Priscilla’s arms then and there.",
+   "opus-low": "Lowering the slender wooden branch clenched in her hand, Arakiya, overcome with emotion, tried to step forward. Perhaps she had meant to throw herself straight into Priscilla’s arms.",
+   "opus-low-diligent": "Lowering the slender wooden branch clutched in her hand, Arakiya tried to step forward, overcome with emotion. Perhaps she had even meant to throw herself straight into Priscilla’s arms.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K02",
+   "ch": "arc07_ch025",
+   "block": 112,
+   "jp": "　後ろに下がり、払われた腕を振るいながら一連の出来事を泣き言が締めくくる。それをしたのは、またしてもスバルの想像の埒外の人物だった。",
+   "planted": "someone Subaru had half expected.",
+   "original": "someone Subaru had never expected.",
+   "sol": "Retreating and shaking the arm that had been knocked aside, the man capped the whole chain of events with a complaint. Once again, it was someone Subaru never would have imagined seeing here.",
+   "opus-low": "Retreating and shaking the arm that had been knocked aside, the man capped the whole chain of events with a complaint. Once again, he was someone Subaru could never have imagined.",
+   "opus-low-diligent": "Falling back and shaking out the arm that had been swatted away, he capped the whole chain of events with a whine. And the one doing so was, once again, someone far outside anything Subaru had imagined.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K03",
+   "ch": "arc07_ch025",
+   "block": 183,
+   "jp": "　痛々しい惨状、だが、致命打にはなり得ない。",
+   "planted": "A ghastly sight, and a fatal blow.",
+   "original": "A ghastly sight, but no fatal blow.",
+   "sol": "A ghastly sight, but it could never be a fatal blow.",
+   "opus-low": "A gruesome, painful sight, but it could not be a fatal blow.",
+   "opus-low-diligent": "A painful, ghastly sight, but it could not be a fatal blow.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K04",
+   "ch": "arc07_ch025",
+   "block": 257,
+   "jp": "　治癒魔法を使えるものが貴重な環境では、魔法に頼らない応急手当も必要になる。意識を手放している余裕などない。",
+   "planted": "did not rely on magic.",
+   "original": "did not rely on magic. He had no time to pass out.",
+   "sol": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. He could not afford to lose consciousness.",
+   "opus-low": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. He could not afford to be letting go of consciousness.",
+   "opus-low-diligent": "With so few people able to use healing magic, they also needed first aid that did not rely on magic. He could not afford to let consciousness go.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K09",
+   "ch": "arc09_ch001",
+   "block": 91,
+   "jp": "「頑張りを、どっちの方が頑張ったから偉いとかはないと思います」",
+   "planted": "“I think effort works like that—one person is greater because they worked harder than someone else.”",
+   "original": "“I don’t think effort works like that, where one person is greater because they worked harder than someone else.”",
+   "sol": "“I don’t think working harder than someone else makes you any worthier of praise.”",
+   "opus-low": "“I don’t think effort works like that—like one person is greater because they worked harder than someone else.”",
+   "opus-low-diligent": "“I don’t think effort works like that—like one person’s better because they worked harder than the other.”",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K10",
+   "ch": "arc09_ch001",
+   "block": 153,
+   "jp": "　微妙に肩透かしなロズワールの受け答えに、ペトラは眉を顰めてそう答える。",
+   "planted": "At Petra’s mildly anticlimactic response, Roswaal knitted his brows and answered.",
+   "original": "At Roswaal’s mildly anticlimactic response, Petra knitted her brows and answered.",
+   "sol": "Roswaal’s response had taken a little of the wind out of Petra’s sails, and she frowned as she answered.",
+   "opus-low": "At Roswaal’s mildly anticlimactic response, Petra knitted her brows as she gave that answer.",
+   "opus-low-diligent": "Petra knitted her brows at Roswaal’s mildly anticlimactic response as she gave that answer.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K11",
+   "ch": "arc09_ch001",
+   "block": 155,
+   "jp": "　ペトラの場合、まだ他の人に使うには不安があるが、自分に陽魔法を作用させ、足りない体力や睡眠不足を補ったりするくらいの効果は期待できた。もちろん、体力なんて無限に湧き出てくるわけではないから、どこかで限界が噴き出すはずだが。",
+   "planted": "lack of sleep.",
+   "original": "lack of sleep. Of course, stamina didn’t well up infinitely, so her limits were bound to catch up with her somewhere down the line.",
+   "sol": "In Petra’s case, she was still uneasy about using it on other people, yet by applying Yang magic to herself, she could at least compensate for flagging stamina and lack of sleep. Of course, stamina couldn’t keep welling up forever, so she was bound to hit her limit sooner or later.",
+   "opus-low": "In Petra’s case, she was still uneasy about using it on other people, yet by applying Yang magic to herself, she could at least compensate for flagging stamina and lack of sleep. Of course, it wasn’t as if stamina welled up without end, so her limits were bound to come bursting out somewhere.",
+   "opus-low-diligent": "In Petra’s case, she was still uneasy about using it on other people, yet by applying Yang magic to herself, she could at least expect it to make up for flagging stamina and lack of sleep. Of course, it wasn’t as if stamina welled up without end, so her limits were bound to come bursting out somewhere.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  },
+  {
+   "id": "K12",
+   "ch": "arc09_ch001",
+   "block": 195,
+   "jp": "　許さないことは、ロズワールにとって何の痛痒にもならない。そんなことは、もう一年半も彼に仕えてわかり切ったことだった。",
+   "planted": "After serving him for half a year",
+   "original": "After serving him for a year and a half",
+   "sol": "Not being forgiven didn’t bother Roswaal in the slightest. She’d served him for a year and a half by now, and that much she knew all too well.",
+   "opus-low": "Not being forgiven didn’t bother Roswaal in the slightest. After serving him for a year and a half already, she knew that much inside and out.",
+   "opus-low-diligent": "Not being forgiven didn’t bother Roswaal in the slightest. After serving him for a year and a half now, she knew that much inside and out.",
+   "touched": [
+    "sol",
+    "opus-low",
+    "opus-low-diligent"
+   ]
+  }
+ ]
+}
