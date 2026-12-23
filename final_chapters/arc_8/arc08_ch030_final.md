@@ -20,7 +20,7 @@ Below, multiple neatly erected fortresses had been put to use to make that sight
 
 “It is quite different from what I had heard… Even within the Empire, the prevailing rumor was that the Fortress City was still in the thick of reconstruction, thouuugh.”
 
-Leaving aside people of other nations, not even the citizens of the Empire knew the true state of the Fortress City.
+Leaving aside people of other nations, the true state of the Fortress City was not common knowledge even among the citizens of the Empire.
 
 Had any country swallowed whole the information that the Fortress City was incomplete and acted on it, it would have been met by an Empire standing at full readiness.
 
@@ -50,11 +50,11 @@ As he spoke, Berstetz leaned on a cane with one hand, dragging his right leg sli
 
 No matter how immense the effect of healing magic might be, producing a result far beyond the recipient’s own capacity for recovery required nothing short of a miracle.
 
-Unfortunately, it seemed Berstetz’s miracle had stopped at sparing his life—though the old man himself appeared to regard even that as an excessive marvel.
+Unfortunately, it seemed Berstetz’s miracle had stopped at sparing his life—though the old man himself appeared to regard even that as an excessive miracle.
 
 At any rate—,
 
-“Minimal casualties, and entering the Fortress City without losing any notable fighting strength is a stroke of good fortune. I feel for the Chancellor and his crippled leg, but we could hardly hope for a better outcome.”
+“That we kept casualties to a minimum and entered the Fortress City without losing any notable fighting strength is a stroke of good fortune. I feel for the Chancellor and his crippled leg, but we could hardly hope for a better outcome.”
 
 The one who spoke was Serina, who had entered the conference room alongside Roswaal.
 
@@ -62,7 +62,7 @@ Seated in one of the chairs around the round table in the center of the room, sh
 
 At that uncharacteristically considerate gesture from her, Berstetz gave a bow and took his seat.
 
-“High Countess Dracroy’s words are blunt, yet her gestures are thoughtful… I am at a loss as to how I ought to judge you.”
+“High Countess Dracroy, your words are ill-mannered, yet your gestures are considerate… I am at a loss as to how I ought to judge you.”
 
 “Do not overthink it. Both are me. Should this fortress collapse, I would run with a withered stick of a Chancellor in my arms while offering my candid opinion of the effort required.”
 
@@ -90,7 +90,7 @@ Serina mercilessly pointed out the very phrasing he had hesitated to voice.
 
 On that score, Roswaal himself held no clear answer, unable to gauge whether a life revived as a corpse soldier welcomed that existence in itself.
 
-Speaking personally, he would not condemn the revival of life itself as evil. Yet that state of being resurrected as a corpse soldier—,
+Speaking personally, he would not condemn reviving a life as evil in itself. Yet that state of being resurrected as a corpse soldier—,
 
 “—Saved. Or freed, rather. I believe one may safely say so.”
 
@@ -110,13 +110,13 @@ Roswaal felt he understood what lay in Berstetz’s heart—though unfortunately
 
 In any event, that too was a major part of what their discussion would center on.
 
-“The enemy is mighty, and the situation is mired in chaos. In a situation where we are in peril unless we stand as one, this is hardly the time for infighting among ourselves, wouldn’t you agreeee, Subaru-kun?”
+“The enemy is mighty, and the situation is mired in chaos. When we are in peril unless we stand as one, this is hardly the time for infighting among ourselves, wouldn’t you agreeee, Subaru-kun?”
 
 “…I know that without you telling me.”
 
 Laughing briskly, Roswaal called out toward the entrance of the conference room.
 
-Just then, the black-haired boy who had opened the door and poked his head in answered with a bitter look on his face.
+The black-haired boy, who had just then opened the door and poked his head in, answered with a bitter look on his face.
 
 ***
 
@@ -128,7 +128,7 @@ Right at the very start of the discussion in the grand fortress’s conference r
 
 Those who had already learned the circumstances aboard the linked dragon carriages naturally took the confession calmly. On the other hand, the reaction from the Imperial side, who had not known, was entirely predictable.
 
-Stunned shock came first, followed immediately by a reaction whose nature never changed whether the confession was fact or jest—namely, fury.
+Stunned shock came first, followed by a reaction whose nature never changed whether the confession was fact or jest—namely, fury.
 
 “What—what are you spouting?! A Sin Archbishop?! Preposterous! Do you utter such outrageous nonsense knowing full well this is the Fortress City?! This is a city that was once brought down by a Sin Archbishop!!”
 
@@ -160,11 +160,11 @@ Nodding in confirmation to Berstetz, who had deduced the gist of things from the
 
 During the battle aboard the linked dragon carriages, Berstetz had confronted Lamia alone, risking his life to exclude both her and her duplicates from the Divine Protection of Wind Evasion. Still, that action had been taken entirely on his own initiative, and it had nearly cost him his life.
 
-“I’m begging you, don’t let even smart people like you get steeped in the imperial way. Accomplishing something at the cost of your life isn’t noble or admirable in the slightest.”
+“I’m begging you, don’t you smart people go getting steeped in the imperial way, too. Accomplishing something at the cost of your life isn’t noble or admirable in the slightest.”
 
 “Opinions on that matter would likely vary… At the very least, however, little could be gained in exchange for this servant’s life. Understood.”
 
-Yielding where he ought to yield and standing stubborn where he could not, Berstetz replied.
+Berstetz was saying that he would yield where he ought to yield and stand stubborn where he could not.
 
 Since Subaru was of the same mind there, the two of them seemed set to stay on parallel lines where the value of life was concerned—though Subaru had not the slightest intention of letting any of them go and die some heroic death in the line of duty.
 
@@ -174,7 +174,7 @@ Since Subaru was of the same mind there, the two of them seemed set to stay on p
 
 Propping her chin on her hand at the round table, Serina prioritized curiosity over hostility toward Spica. Met with her natural question, Subaru glanced over at Spica.
 
-Blinking her blue eyes at his gaze, the girl held up her clenched hand.
+The girl blinked her blue eyes at his gaze, and he held up her hand, clasped in his own.
 
 “I think Spica can use the Authority of Gluttony to eat the special powers of someone whose name she knows… or something like that. That lets her nullify the spell formula making the zombies revive endlessly.”
 
@@ -182,7 +182,7 @@ Blinking her blue eyes at his gaze, the girl held up her clenched hand.
 
 “I wanna give a more convincing, concrete explanation myself, y’know!”
 
-Anastasia, who was supposed to be an ally, ruthlessly shot Subaru in the back as he tried to force through his vague explanation.
+Anastasia, who was supposed to be an ally, ruthlessly shot Subaru in the back after his impassioned but vague explanation.
 
 Still, his reasoning deserved to be shot down, and taking a fatal hit for it was unavoidable—even if it was equally true that Subaru had no other way to explain it.
 
@@ -190,15 +190,15 @@ Still, his reasoning deserved to be shot down, and taking a fatal hit for it was
 
 “I, too, concur with Beatrice-sama’s assessment. Furthermore, the Pruning Unit that stood its ground there and strove with all its might to buy time for its master’s retreat… it is difficult to believe that their desperate struggle was the product of mere compromise.”
 
-“What a sentimental answer from the two of you. Still, that’s only circumstantial evidence… If we can’t be sure of its effect, usin’ it is way too dangerous a poison—you do understand that, don’t you?”
+“What a sentimental answer from the two of you. Still, that’s only circumstantial evidence… If we can’t be sure of its effect, it’s way too dangerous a drug to go usin’—you do understand that, don’t you?”
 
 “That’s… Of course. I’d like to think I understand that.”
 
 Even with Beatrice and Julius backing him up, the soundness of Anastasia’s argument remained unshaken.
 
-The validity of her point was obvious from the reaction of the Imperial side, whom they now had to persuade as well. Protecting the Empire was vital, yet whether a Sin Archbishop was worth the risk they would be taking on was, frankly, a difficult judgment call.
+The validity of her point was obvious from the reaction of the Imperial side, whom they now had to persuade as well. The Empire was what they had to protect, yet whether a Sin Archbishop was worth the risk they would be taking on was, frankly, a difficult judgment call.
 
-Of the two lights to resist the Great Disaster spoken of by Ubilluk the Stargazer, the survival of the other half was said to be hopeless, leaving Spica as effectively the only one they could rely on.
+The two lights to resist the Great Disaster, as spoken of by Ubilluk the Stargazer—one of the pair was said to have no hope of having survived, leaving Spica as effectively the only one they could rely on.
 
 When Beatrice and the others’ desperate investigation had revealed that the relentless onslaught of attacking zombies was an application of the Sacrament of the Immortal King and restoration magic, Subaru had hit upon Spica’s potential.
 
@@ -220,7 +220,7 @@ Beside the struggling Subaru, Emilia, who held a seat at the round table, spoke 
 
 “No, that’s not it. Well, that’s part of it too, of course, but… I want to do something about people who’ve died being turned into *zombies* even more.”
 
-“Do somethin’ about the zombies?”
+“You want to do something about the zombies?”
 
 “I can’t put it into words very well, but… seeing people who aren’t here anymore turned into *zombies* and forced to move around like that—I reaaally hate it. I’m sure Abel didn’t want to see his little sister that way either. And Medium-chan too.”
 
@@ -244,9 +244,9 @@ He had been so fixated on the threat of the zombies that he had failed to feel f
 
 Paying no mind to Subaru’s shame at Emilia’s remark, Otto chimed in.
 
-Having observed the situation quietly for a while, he leaned his back against the fortress wall and looked up toward the ceiling.
+Having observed the situation quietly for a while, he looked up toward the ceiling with his back resting against the fortress wall.
 
-“Zombies are not beings that were merely brought back to life. So many of them by now… Part of that was a single woman appearing in droves, but even disregarding that, we have seen a great number of zombies. I do not think every one of them bore a grudge against His Excellency the Emperor while alive. Surely not.”
+“Zombies are presumably not beings that were merely brought back to life. So many of them by now… Part of that was a single woman appearing in droves, but even disregarding that, we have seen a great number of zombies. I do not think every one of them bore a grudge against His Excellency the Emperor while alive. Surely not.”
 
 “Yeah, surely not.”
 
@@ -278,7 +278,7 @@ At any rate—,
 
 “We can delve into the dynamic between Roswaal and the internal affairs officer at a later date, but the Chancellor held the same opinion. Did you not?”
 
-Prompted into the conversation by both Roswaal and Serina, Berstetz nodded. Keeping both hands on his cane, he surveyed the participants around the table with his unreadable, thread-thin eyes.
+Prompted into the conversation by both Roswaal and Serina, Berstetz nodded. Keeping both hands on his cane, he surveyed the participants in the meeting with his unreadable, thread-thin eyes.
 
 “Knowing Her Excellency Lamia’s character, she would never have wished for a second life. Still less would she have schemed to overturn the death of her first life by means of it.”
 
@@ -302,17 +302,17 @@ Either way, they seemed to share the consensus that the zombies’ minds were no
 
 Squeezing Spica’s hand tightly—not merely figuratively—Subaru declared to Otto.
 
-Meeting Subaru’s gaze, Otto turned eyes that seemed to peer into her heart toward Spica. Facing that mercilessly suspicious stare, Spica squeezed Subaru’s hand back and faced him squarely.
+Meeting Subaru’s gaze, Otto turned on Spica a look that seemed to peer into her heart. Facing that mercilessly suspicious stare, Spica squeezed Subaru’s hand back and faced him squarely.
 
 “Ah-uh-aah-uh!”
 
-She let out a forceful vocalization, as if declaring her own resolve to walk a thorny path.
+She let out a forceful groan, as if insisting that she herself had resolved to walk a thorny path.
 
 Hearing Spica’s answer, Otto exhaled through his nose.
 
 “Let me make it clear that there is no point in convincing me. I do not hold enough say over whether she is actually incorporated into our strategy.”
 
-“Even if you don’t have a formal voice in this meeting, your presence carries huge weight with us. At the very least, how am I supposed to convince anyone else if I can’t even convince my own people?”
+“Even if you don’t have any say in this meeting, your presence carries huge weight with us. At the very least, how am I supposed to convince anyone else if I can’t even convince my own people?”
 
 “Is that so. Then perhaps I ought to have graded you a little more strictly.”
 
@@ -328,11 +328,11 @@ Subaru had simply hated leaving things fuzzy without confirming it.
 
 Just when he had secured consensus among his own inner circle, Anastasia—who counted as half-family—stood in his way.
 
-Sharing the same boat as them, at least while in this Empire, she pressed a finger to her lips at the sour-faced Subaru’s question.
+In the same boat as them, at least while in this Empire, she pressed a finger to her lips at the sour-faced Subaru’s question.
 
-“Truth is, I’d rather you figured that part out yourself, too, but it’s way better than havin’ you keep groanin’ over an answer that won’t come. —First off, that’d be nailin’ down what that girl can actually do, and if possible, checkin’ what happens afterward, wouldn’t it?”
+“Truth is, I’d rather you figured that part out yourself, too, but it’s way better than havin’ you keep groanin’ over an answer that won’t come. —First off, that’d be nailin’ down what that girl can actually do, and if possible, checkin’ what effects it has afterward, wouldn’t it?”
 
-“What she can do, and what happens afterward…”
+“What she can do, and what effects it has afterward…”
 
 “What she can do means stopping the *zombies* from getting back up again, right? But what do you mean by what happens afterward?”
 
@@ -384,7 +384,7 @@ If only they could at least show, in a form everyone could accept, that Spica’
 
 “—Unfortunately, we do not have the luxury of sparing time for verification.”
 
-A low voice cut straight into the room, unapologetically stirring up the air where Subaru was on the defensive.
+A low voice cut straight in, unceremoniously stirring up the atmosphere that had Subaru on the defensive.
 
 Every gaze snapped at once toward the slender, black-haired figure who had appeared at the conference room entrance—Abel, who was supposed to be the central figure of the meeting, yet had shown up late.
 
@@ -448,7 +448,7 @@ Against an enemy surging forth in inexhaustible numbers, Spica’s Star-Eating a
 
 Naturally, the more fighting strength they had to hold back the zombies’ onslaught until Star-Eating could be unleashed, the better. Or perhaps, just as Puck specialized in area attacks even beyond Emilia’s current capabilities, the Boulder possessed some dependable power as well.
 
-“Unfortunately, matters won’t proceed that way. You all remember His Excellency the Emperor-kun telling us just now that there’s no time, don’t you?”
+“Unfortunately, things won’t work out that way. You all remember His Excellency the Emperor-kun telling us just now that there’s no time, don’t you?”
 
 “Flop-san?”
 

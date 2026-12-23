@@ -1,6 +1,6 @@
 # Chapter 51 — Tennōzan
 
-—By the plan Natsuki Subaru had devised, the Save-the-Vollachia-Empire-from-Destruction Squad had scattered across the imperial capital.
+—Under the plan Natsuki Subaru had devised, the Save-the-Vollachia-Empire-from-Destruction Squad had scattered across the imperial capital.
 
 It was a strategy aimed at achieving *non-interfering* coordination by having each member fulfill their own role—yet the linchpin of that operation was, in truth, none of the people fighting in the imperial capital.
 
@@ -70,7 +70,7 @@ On the battlefield below, a group fighting in a tight cluster was blown away all
 
 Looking down, he saw that those flying through the air with deep-throated screams were the members of the Pleiades Battalion, whom Subaru had brought with him when he rushed to the imperial capital as reinforcements.
 
-By whatever unorthodox scheme, each and every one of the battalion boasted extraordinary strength, yet the one who had scattered them in every direction was a terrifyingly ferocious-looking female corpse wielding greatswords in both hands—no, whose very arms had been fused with greatswords.
+Through who knew what unorthodox scheme, each and every member of the battalion boasted extraordinary strength, yet the one who had scattered them in every direction was a terrifyingly ferocious-looking female corpse wielding greatswords in both hands—no, whose very arms had been fused with greatswords.
 
 “Damn it… she got us good…!”
 
@@ -78,7 +78,7 @@ By whatever unorthodox scheme, each and every one of the battalion boasted extra
 
 “Fall back! Surround her all together and take her down!”
 
-Before that ferocious corpse, the group that should have been defeated sturdily climbed back to their feet.
+Before that ferocious corpse, the group that should have been done for proved tough enough to climb back to their feet.
 
 That they had suffered no fatalities and their fighting spirit remained unbroken was worthy of praise, yet even to Julius’s eyes, that female warrior’s prowess was unmistakably first-rate.
 
@@ -90,7 +90,7 @@ Striking Julius’s eardrums was a cheerful voice wholly out of place on a battl
 
 Toward the dual-greatsword warrior, Goz had charged in, golden mace in hand.
 
-“I never had the chance to meet you in life, yet there is no mistaking you! Have you risen again, Gladiator Empress?!”
+“I never had the chance to face you, yet there is no mistaking you! So you have risen again, Gladiator Empress!!”
 
 The roaring Goz’s mace and the female warrior’s greatswords clashed, sending shockwaves tearing across the battlefield.
 
@@ -104,7 +104,7 @@ Neither side yielded a single step—yet her advance was halted. Leaving that sp
 
 Laughing without a trace of strain or bravado was Flop, his cheerfulness unchanged even on the battlefield.
 
-A non-combatant, and moreover the older brother of an imperial consort candidate, he ought to have been ordered to wait inside the fortress. Seeing him show his face on the ramparts—virtually the front line—left Taritta stunned.
+A non-combatant, and moreover the older brother of an imperial consort candidate, he was supposed to be under orders to wait inside the fortress. Seeing him show his face on the ramparts—virtually the front line—left Taritta stunned.
 
 “Flop?! Why are you up here…?”
 
@@ -118,7 +118,7 @@ He had likely been walking along the wall distributing quivers to the other Shud
 
 Non-combatants included, every last soul in the fight. His conduct embodied those words.
 
-“How stands the battle?”
+“How goes the battle?”
 
 “——. Everyone is fighting hard. If we commit to defense, we should be able to hold the wall for a while. But even that…”
 
@@ -132,13 +132,13 @@ Anyone from the Vollachia Empire knew more than well enough just how formidable 
 
 “————”
 
-Immediately after the battle began, a coordinated volley from Julius and the People of Shudraq had driven back the first wave of dead flying dragons—a flock of corpse flying dragons. Even since then, the Shudraq tasked with hunting corpse flying dragons had been reliably dealing with the sporadic aerial threats that flew in.
+Immediately after the battle began, a coordinated volley from Julius and the People of Shudraq had driven back the first wave of dead flying dragons—a flock of corpse flying dragons. Since then, too, the Shudraq tasked with hunting corpse flying dragons had been reliably dealing with the sporadic aerial threats that flew in.
 
 Yet that was only possible because the enemy lacked corpse *flying dragon riders*.
 
 A lone flying dragon without a handler could not be compared to a flying dragon paired with a *flying dragon rider*.
 
-Indeed, a single *flying dragon rider* pair alone could overwhelm a flock of a hundred flying dragons. That was how extraordinary a *flying dragon rider* who tactically commanded the skies truly was.
+Indeed, a single *flying dragon rider* pair alone could overwhelm a flock of a hundred flying dragons. That was how far above the rest a *flying dragon rider*, making tactical use of the skies, truly stood.
 
 —Once in the past, Julius himself had crossed swords with a *flying dragon rider*.
 
@@ -176,7 +176,7 @@ For all they knew, he might even appear at this very moment.
 
 With an unusually certain tone and expression, Flop dismissed Julius’s caution.
 
-Julius furrowed his brow at that remark, and Taritta, who had just loosed an arrow at a corpse clinging to the wall, confirmed it had struck her target’s knee as she spoke.
+Julius furrowed his brow at that remark, and Taritta, too, who had just loosed an arrow at a corpse clinging to the wall, spoke up as she confirmed it had struck her target’s knee.
 
 “Why can you say that with such certainty?”
 
@@ -202,7 +202,7 @@ At Julius’s observation, Flop scratched his cheek with a finger and nodded, sa
 
 “Then you mean that Balleroy-dono, at least, retains his affection and mercy?”
 
-“Now that would really tug at the heartstrings! No, that isn’t it, Finest-kun. I think this is something you and Taritta-san would notice more easily than I would.”
+“Now that would really tug at the heartstrings! But no, that isn’t it, Finest-kun. I think this is something you and Taritta-san would notice more easily than I would.”
 
 “We would?”
 
@@ -244,7 +244,7 @@ It was not an inborn way of thinking, but one Balleroy had acquired through the 
 
 One was his benefactor, Serina Dracroy, who had seen promise in his talent, picked him up, and given him an education and the chance to meet his beloved dragon.
 
-The other was Miles—an older-brother figure whose first encounter with him had been that of an out-and-out rascal, taking advantage of a Balleroy still too young to know better and neatly using him to dispose of the pursuers after Miles over a theft.
+The other was Miles—an older-brother figure who had come into his life as an out-and-out rascal, taking advantage of a boyhood Balleroy still too young to know better and neatly getting him to dispose of the pursuers on Miles’s own tail over a theft.
 
 Meeting and spending his days with those two, who each combined imperial and un-imperial traits in complicated ways, had forged the nature of the man called Balleroy Temeglyph.
 
@@ -280,7 +280,7 @@ Needless to say, the rampage of a *Dragon* was excessive force far too dangerous
 
 Yet considering the foes they faced, the terrifying thing was that one could not flatly call it excessive.
 
-“I used to serve ’em myself, but the good folks of the Empire are out of their minds.”
+“I used to serve alongside ’em myself, but the good folks of the Empire are out of their minds.”
 
 That he could think of monsters capable of not merely rivaling but surpassing a *Dragon*—supposed to be the toughest living creature in this world—was abnormal in itself.
 
@@ -288,7 +288,7 @@ In title alone, he had been ranked alongside them, yet Balleroy himself did not 
 
 It was simply that there was no absolute correlation between being strong and winning or losing.
 
-Brushing aside the sky-blue hair falling over Madelline’s forehead with his fingers, Balleroy headed out to the balcony where his beloved dragon waited. Grabbing his leaning spear along the way, he found Kariyon standing on the white terrace with both wings folded, its back turned toward him.
+Brushing aside the sky-blue hair falling over Madelline’s forehead with his fingers, Balleroy headed out to the balcony where his beloved dragon waited. Grabbing his propped-up spear along the way, he found Kariyon standing on the white terrace with both wings folded, its back turned toward him.
 
 When he stroked the base of its wing, his beloved dragon rubbed its long neck against Balleroy’s shoulder.
 
@@ -348,7 +348,7 @@ And then, without stopping, the threat of the Great Disaster would march north, 
 
 “——Hkk.”
 
-In an instant, his beloved dragon’s cry drew Balleroy’s attention to *it*.
+In that instant, his beloved dragon’s cry drew Balleroy’s attention to *it*.
 
 “————”
 
@@ -368,17 +368,17 @@ As if to block their ascending flight path, fireballs as large as a human fell w
 
 “That won’t do.”
 
-In Balleroy’s hand, the tip of the spear aimed skyward took on a pale glow; the next instant, an invisible bolt of light fired forth and collided with a falling fireball, detonating in midair and dyeing the sky red.
+In Balleroy’s hand, the tip of the spear aimed skyward took on a pale glow; the next instant, an invisible bolt of light shot forth and collided with a falling fireball, detonating in midair and dyeing the sky red.
 
 Not just one shot. A second, a third—shooting down thirteen fireballs in rapid succession with bolts of light, Balleroy and Kariyon punched straight through the swelling flames as thunderous blasts enveloped the skies of the imperial capital.
 
 “What a stunt to pull, sending ’em over the clouds like that.”
 
-Having brushed aside the rain of fire pouring down upon them, Balleroy was left with nothing to do but marvel at his opponent’s skill.
+Having brushed aside the rain of fire pouring down upon them, Balleroy was nonetheless left with nothing to do but marvel at his opponent’s skill.
 
 Had the fireballs come flying straight toward the castle, or arced through the air like arrows or hurled stones, he would have easily spotted them from the Crystal Palace. The reason even Balleroy’s eyes had missed them was obvious: the fireballs had been launched from far away, flying above the thick clouds blanketing the imperial capital’s sky before dropping straight down once they reached the point directly over the Crystal Palace.
 
-Put into words, the feat was simple and clear. Yet actually pulling it off was a world apart—take the godlike feat of hitting a target several kilometers away with a stone tossed up over the clouds; this was a terrifying act, more difficult even than doing that without using one’s hands.
+Put into words, the feat was simple and clear. Yet actually pulling it off was a world apart—hitting a target several kilometers away with a stone tossed up over the clouds would be a godlike feat; this was a terrifying act, more difficult even than doing that without using one’s hands.
 
 Still, rare though it was in the Empire, Balleroy too was someone who could use magic, albeit specialized in a single trick.
 
@@ -406,7 +406,7 @@ The nonexistent spyglass forged by refracted light leaped far across the streets
 
 Balleroy Temeglyph let out a hoarse breath as his spyglass reflected that figure clearly.
 
-Her golden hair gleaming like sunlight as it danced in the wind, rising into the sky held in the arms of a long-robed man, she fixed her blue eyes straight toward Balleroy, whom she could not possibly see.
+Her golden hair gleaming like sunlight as it danced, rising into the sky held in the arms of a long-robed man, she fixed her blue eyes straight toward Balleroy, whom she could not possibly see.
 
 And her lips sent unheard words echoing unmistakably into Balleroy’s heart.
 

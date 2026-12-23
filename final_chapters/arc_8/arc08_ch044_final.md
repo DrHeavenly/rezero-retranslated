@@ -4,7 +4,7 @@ Every muscle in his body pulsed with life, and his surging fighting spirit sharp
 
 Planting his soles firmly on the street—cracked and torn up by the aftermath of battle—he let the vitality surging up from the ground fill his soul, and glared head-on at the majestic figure spreading its wings high in the sky ahead.
 
-The rush of his coursing blood was swift, his heartbeat loud and high, like a war drum rousing his entire being.
+The sound of the blood coursing through him was swift, his heartbeat loud and high, like a drum rousing his entire being.
 
 In other words—
 
@@ -16,7 +16,7 @@ Moving to meet him was that majesty in the sky—and with himself reflected in t
 
 As one arrow in the rebel army’s quiver, he had traded fists with one powerhouse after another in the decisive battle for the imperial capital.
 
-Fighting a man who rivaled the Nine Divine Generals, and then one of the Nine Divine Generals themselves—battles against undeniable masters had made Garfiel truly feel the weight of the role he had taken upon himself as a member of their camp.
+Fighting a man who came close to the Nine Divine Generals, and then one of the Nine Divine Generals themselves—battles against undeniable masters had made Garfiel truly feel the reality of the role he had taken upon himself as a member of their camp.
 
 Clashing with the Generals of the famed Vollachian Empire was a genuine honor as a warrior.
 
@@ -24,13 +24,13 @@ And yet—even while acknowledging all of that as priceless experience—this wa
 
 “Never thought I’d get a shot at goin’ toe-to-toe with a Dragon!”
 
-Anyone of the Dragonfriend Kingdom of Lugunica—indeed, any living creature in this world—knew all too well how mighty a Dragon was, how utterly beyond human comprehension.
+Any subject of the Dragonfriend Kingdom of Lugunica—indeed, any living creature in this world—knew all too well how mighty a Dragon was, how utterly beyond human comprehension.
 
 Garfiel was no exception, of course. He knew a Dragon could not be measured by the laws of the mortal world.
 
 Yet at the Pleiades Watchtower and in the decisive battle for the imperial capital, Emilia had twice gotten the chance to clash with a Dragon—and both times had come back alive in splendid fashion.
 
-“A Dragon? Well, both Volcanica and Mezoreia were reaaally strong. Their bodies are huge, and their breath is dangerous… I couldn’t stop being surprised the whole time!”
+“Dragons? Well, both Volcanica and Mezoreia were reaaally strong. Their bodies are huge, and their breath is dangerous… I was just surprised the whole time!”
 
 Those had been Emilia’s exact words when she told him about the threat of a Dragon.
 
@@ -42,7 +42,7 @@ And right here, he was experiencing firsthand the gap that Emilia’s words hadn
 
 As Garfiel blasted the ground apart and hurtled fiercely toward it, the Cloud Dragon opened its jaws.
 
-As Garfiel braced himself for the same breath that had scorched the imperial capital moments earlier, Mezoreia aimed at him and unleashed its breath, just as the signs had foretold.
+Mezoreia took aim at Garfiel, who was bracing himself for the same breath that had scorched the imperial capital moments earlier, and unleashed a breath just as the signs had foretold.
 
 Except—
 
@@ -50,11 +50,11 @@ Except—
 
 Struck by a bizarre blend of heat and shockwave—neither scorching fire nor bitter frost—Garfiel let out a groan of pain.
 
-It happened the instant he leaped sideways out of the line of fire to dodge Mezoreia’s first blast. A second breath struck him right where he had dodged.
+It happened right after he leaped sideways out of the line of fire to dodge the breath Mezoreia had unleashed. A second breath assailed him right where he had dodged to.
 
 He didn’t even need to blink in confusion to grasp what his opponent had done.
 
-Instead of unleashing a single sweeping breath capable of mowing down an entire district of the capital at once, it had chopped the blast into short bursts. Not one long exhale, but two sharp ones.
+Instead of unleashing all at once a breath capable of mowing down an entire district of the imperial capital in one go, it had simply chopped it into short bursts. Not one long exhale, but two short ones.
 
 —No, not just two. By splitting a single breath, it could do the exact same thing three or four times over.
 
@@ -68,23 +68,23 @@ Battered by rapid-fire bursts of breath, the house had its walls effortlessly st
 
 “Ooooooraaah!!”
 
-Before the breath-battered house could be blown to splinters, a roaring Garfiel tore the entire building up with both arms, ground and all, and hurled it skyward with wild abandon.
+Before the breath-battered house could be smashed to bits, a roaring Garfiel tore the entire building up with both arms, ground and all, and hurled it skyward with wild abandon.
 
 Spinning furiously through the air while raining chunks of street behind it, the house-cannonball—by sheer coincidence, the very same tactic Natsuki Subaru had pulled during the retreat from the imperial capital—hurtled toward Mezoreia, who let out an especially huge breath as the massive projectile closed in.
 
 “You’re in the waay, mind!”
 
-Roaring in an unexpectedly cute tone completely at odds with its colossal majesty, the Cloud Dragon blew the house apart before it could even reach it.
+It roared in a cute tone at odds with its colossal majesty, and the house was blown apart before it could reach the Cloud Dragon.
 
 If Mezoreia thought that meant it could catch its breath, though, it was dead wrong.
 
 “Ora-ora-ora-ora-ora-ora-ora-oraaah!”
 
-Seeing his first house-cannonball stopped, Garfiel grabbed one building after another from the capital’s neatly ordered streets and launched them exuberantly at the Cloud Dragon in the sky.
+Seeing his first house-cannonball stopped, Garfiel grabbed one building after another from the neatly ordered streets of the imperial capital and hurled them with wild abandon at the Cloud Dragon in the sky.
 
-It was a combination of Garfiel’s brute strength and the ground beneath the capital having been loosened by repeated impacts, yet the unhinged barrage of massive projectiles made Mezoreia’s golden eyes go wide.
+It was a combination of Garfiel’s brute strength and the ground beneath the imperial capital having been loosened by repeated impacts, yet the unhinged barrage of massive projectiles made Mezoreia’s golden eyes go wide.
 
-“Soooo in the waaay, miiiind!!”
+“You’re an eeeyesooore, miiiind!!”
 
 Beating its wings, Mezoreia intercepted the incoming house-cannonballs head-on.
 
@@ -96,19 +96,19 @@ And then—
 
 “——!”
 
-Having seen straight through the surprise attack as Garfiel bounded skyward using the shattered wreckage of the thrown houses as stepping stones, Mezoreia caught him dead center and slammed its dragon claws down from both sides.
+Having seen straight through the surprise attack as Garfiel bounded skyward using the shattered wreckage of the thrown houses as stepping stones, Mezoreia caught him squarely in its sights and slammed its dragon claws in from both sides.
 
-Caught in a trajectory like giant hands clapping before a chest, Garfiel shot his shield-clad arms out midair to strike back, catching the Dragon’s right arm with his left and its left arm with his right.
+Caught between claws that closed like hands clapping before a chest, Garfiel shot his shield-clad arms out midair to beat them back, catching the Dragon’s right arm with his left and its left arm with his right.
 
 A monstrous shockwave tore through Garfiel’s entire body, cracking his clenched teeth and sending blood spurting from his nose.
 
-Yet any human other than Garfiel wouldn’t have lasted a single second before being pulped into a lump of meat. Even Mezoreia’s whiskers quivered at the outcome, betraying its shock at a human who refused to be crushed.
+Yet any human other than Garfiel would have been pulped into a lump of meat in an instant, without lasting even a single second. Even Mezoreia’s whiskers quivered at the outcome, betraying its shock at a human who refused to be crushed.
 
-Seeing Mezoreia’s surprise, Garfiel twisted his cheek into a grin—
+At that surprise of Mezoreia’s, Garfiel twisted his cheeks and flashed it a grin—
 
 “How d’ya—”
 
-Before he could even finish roaring *like that* in defiance, the Dragon’s tail plummeted straight from above and slammed directly into his pinned body—blasting Garfiel away faster than sound itself, tumbling over and over and over as the shockwave reshaped the city streets, until he crashed from the inside against the capital’s outer wall and came to a stop.
+Before he could even finish roaring *like that* in defiance, the Dragon’s tail plummeted straight from above and slammed directly into his body, still pinned between its arms—and Garfiel went flying fast enough to leave sound behind, tumbling over and over and over and reshaping the city streets with the impact, until he crashed from the inside into the imperial capital’s rampart and came to a stop.
 
 “H-hey?! Hey, kid?!”
 
@@ -118,7 +118,7 @@ Having been able to do nothing but watch in a stupor as Garfiel and the Cloud Dr
 
 “He’s dead… Is he dead? Of course he’s dead! Taking a hit like that…”
 
-“…Don’t go… killin’ me off… on your own…”
+“…Don’t go… killin’ me off… without askin’…”
 
 Standing before the mound of rubble picturing a fragile life snuffed out, Heinkel heard the voice. He gasped as the pile of debris shifted and collapsed, revealing Garfiel sitting there with both legs sprawled out.
 
@@ -134,7 +134,7 @@ Probing inside his mouth with his tongue, he felt the tooth that had snapped off
 
 “You… are you seriously unhurt…?”
 
-“The hell I am! Just took one—nah, two, three direct hits from a Dragon! Practically *Manfroy the Living Miracle* right here, ain’t I?!”
+“The hell I am. Just took one—nah, two, three direct hits from a Dragon. Practically *Manfroy the Living Miracle* right here, ain’t I?”
 
 “————”
 
@@ -152,13 +152,13 @@ Hearing Garfiel’s mutter, Heinkel couldn’t help shouting.
 
 With Garfiel reflected in his wide blue eyes, the man clawed roughly, frantically at his own hair with his free hand—
 
-“Why did you come back?! It makes no sense! That’s a Dragon… a Dragon, you hear me?! There’s no way in hell you can beat it! Coming here is something only an idiot would do! And yet—!”
+“Why did you come back? It makes no sense! That’s a Dragon… a Dragon, you hear me?! There’s no way in hell you can beat it. Coming here is something only an idiot would do! And yet—!”
 
 “Goes both ways, doesn’t it, old man?”
 
 “Huh…?”
 
-“I’m sayin’ if standin’ here and squarin’ up against a Dragon is somethin’ only an idiot would do, then you’re in the exact same boat, old man!”
+“I’m sayin’ if standin’ here and squarin’ up against a Dragon is somethin’ only an idiot would do, then you’re in the exact same boat, old man.”
 
 Struck speechless by those words, Heinkel froze his hand in his hair and stared wide-eyed.
 
@@ -170,15 +170,15 @@ His whole posture screamed *don’t lump me in with you*, yet if that was what h
 
 Garfiel believed that was proof of a sliver of a wish Heinkel still hadn’t thrown away.
 
-Maybe his fingers were just locked shut from terror. —Wrong. Chew that thought up and crush it.
+Maybe his fingers were just locked shut from terror. —Wrong. Chew it to pieces.
 
-Maybe he’d simply forgotten he was holding it in his panic. —Wrong. Chew that thought up and crush it.
+Maybe he’d simply forgotten he was holding it in his panic. —Wrong. Chew it to pieces.
 
-Maybe he’d been about to sheathe it and bolt that very second. —Wrong. Chew that thought up and crush it.
+Maybe he’d been about to sheathe it and bolt that very second. —Wrong. Chew it to pieces.
 
-Every weak thought, every faltering impulse, every excuse to lose his nerve—he chewed them all up and crushed them.
+Every weak thought, every faltering impulse, every reason to lose his nerve—he chewed them all to pieces.
 
-Because he believed that once you chewed up and crushed all of it, every last bit, what took shape on the other side was the face of a man gritting his teeth and facing his wish head-on—that was why he chewed it up and crushed it.
+Because he believed that once all of it, every last bit, had been chewed to pieces, what took shape on the other side was the face of a man gritting his teeth and facing his wish head-on—that was why he chewed it to pieces.
 
 “Cap’n’s like that, and so’s Otto-nii. And that’s how I wanna be, too.”
 
@@ -192,7 +192,7 @@ Then he spoke to Heinkel, who still hadn’t pulled himself together.
 
 “—Huh?”
 
-Heinkel’s eyes widened at the quiet drop in Garfiel’s tone.
+Heinkel’s eyes widened at the quietness of Garfiel’s voice.
 
 As Heinkel waited for the rest of the sentence, what Garfiel gave him wasn’t words—it was a hard shove straight to the chest with an outstretched hand.
 
@@ -202,7 +202,7 @@ The very next instant, a blast of the Cloud Dragon’s breath fired from the sky
 
 “O-oooh…!”
 
-As Garfiel shot straight up along the wall, the breath—resembling a white beam of searing heat—tilted its trajectory upward in pursuit. Scorching the streets and reducing the rampart to dust, the blast chased the airborne Garfiel higher, higher, higher.
+As Garfiel shot straight up with the wall at his back, the breath—resembling a white beam of searing heat—tilted its trajectory upward in pursuit. Scorching the streets and reducing the rampart to dust, the blast chased the airborne Garfiel higher, higher, higher.
 
 Before it could catch up to the tips of Garfiel’s toes and incinerate him whole—
 
@@ -214,7 +214,7 @@ Tucking into a tight somersault in midair, Garfiel planted his soles against a s
 
 Forward, forward, forward—hurtling toward the Cloud Dragon soaring over the imperial capital, mouth wide open as the rushing wind washed over his sharp, freshly grown fangs—
 
-“—Told me to go knock that high-and-mighty flyin’ Dragon right out of the sky!!”
+“—Told me! To go knock that high-and-mighty flyin’ Dragon right outta the sky!!”
 
 “——?!”
 
@@ -222,9 +222,9 @@ Soaring straight over the beam of breath to close in on the Cloud Dragon, Garfie
 
 A thunderous boom like a warehouse packed with magic stones exploding echoed across the sky; taking the blow square on, the Cloud Dragon reared back and, the next instant, spurted bright red blood.
 
-Blood gushed from the Dragon’s battered snout, showering down in a crimson downpour over Garfiel after the recoil of his own punch slammed him back into the ground. Drenched in it, Garfiel laughed.
+A nosebleed poured from the Dragon’s smashed snout, and Garfiel, slammed into the ground by the recoil of his own fists, was spectacularly drenched in it. Drenched in it, Garfiel laughed.
 
-“Da-ha-ha-ha! Made a Dragon get a nosebleed!”
+“Da-ha-ha-ha! Gave a Dragon a nosebleed!”
 
 “Y-youuuu!!”
 
@@ -238,7 +238,7 @@ Heinkel’s weak murmur came at almost the exact same moment that shifts in the 
 
 Before the sight of the dragon and tiger clashing without a care for any of it, Heinkel could not move.
 
-Unable to run, unable even to stand, he remained frozen.
+Unable to run, unable even to stand, he could not move.
 
 —Yet his right hand never let go of his sword.
 
@@ -250,9 +250,9 @@ Unable to run, unable even to stand, he remained frozen.
 
 The splash of cold water hitting his cheeks and forehead snapped Subaru’s consciousness wide awake.
 
-It wasn’t that he felt drowsy or heavy-limbed. Still, something inside him clicked neatly into place, and he let out a long, deep breath.
+It wasn’t that he felt drowsy or heavy-limbed. Still, he had the sense of something inside him switching over with a click, and he let out a long, deep breath.
 
-In the rippling water of the bucket before him, he saw his own face wavering and distorted—a mean-eyed scowl that didn’t just retain a trace of youth, it looked flat-out childish.
+In the rippling water of the bucket before him, he saw his own face wavering and distorted—a mean-eyed face that didn’t so much retain a trace of childhood as look flat-out childish.
 
 He’d grown completely used to it by now, though he couldn’t afford to start thinking it was fine to stay like this forever. As he poked and squished at his cheeks with his fingers—
 
@@ -268,9 +268,9 @@ His heart racing at how unexpectedly close her face was, Subaru nonetheless answ
 
 “Whoa, my heart’s doin’ backflips… Oops.”
 
-Resting a finger against her lips, Emilia delivered that utterly unselfconscious remark, leaving Subaru flustered. Trying to hide his flushing cheeks by wiping his wet face on his sleeve, he was suddenly offered a hand towel from the side—two hand towels, actually, from left and right, held out by Beatrice and Tanza.
+Resting a finger against her lips, Emilia delivered that utterly unselfconscious remark, leaving Subaru flustered. To hide his flushing cheeks, he went to wipe his wet face on his sleeve, only for a hand towel to be held out from the side. —Two hand towels, from left and right: Beatrice and Tanza.
 
-Both of them widened their already round eyes in surprise at their overlapping timing, only to immediately recognize each other and narrow their gazes.
+Both of them widened their already round eyes in surprise at their overlapping timing, only to immediately recognize each other and narrow those eyes.
 
 “Deer girl, Subaru desires Betty’s towel, in fact. Put yours away, I suppose.”
 
@@ -294,15 +294,15 @@ Seeing Subaru’s shoulders slump, Emilia put her hands on her hips with a “Je
 
 Seeing Subaru clutch his head, Beatrice and Tanza reluctantly softened their attitudes.
 
-Subaru couldn’t help tilting his head at somehow ending up the bad guy without meaning to, but since Emilia gently patted him on the head, he decided to call it good.
+Subaru couldn’t help tilting his head at having had no choice but to end up the bad guy without meaning to, but since Emilia gently patted him on the head, he decided to call it good.
 
 At any rate—
 
-“Really though, I’m not just puttin’ on a brave front, I’m genuinely feelin’ great, Emilia-tan. I got plenty of rest at the fortress before we set out… After all, if I went and collapsed from lack of sleep, everybody in the Pleiades Battalion would fall to pieces.”
+“Really though, I’m not just puttin’ on a brave front, I’m genuinely feelin’ great, Emilia-tan. I got plenty of rest at the fortress before we set out… After all, if I got careless and collapsed from lack of sleep, everybody in the Pleiades Battalion would fall to pieces.”
 
 Joined together by strong bonds, the Pleiades Battalion had both a clear strength and a clear weakness.
 
-United as one, the battalion was an unstoppable, gung-ho juggernaut—yet what held them all together was Subaru himself, or rather, not to brag, Subaru’s *Cor Leonis*.
+United as one, the battalion was an unstoppable, gung-ho juggernaut, yet what held them all together was Subaru’s presence—not to brag, but Subaru’s *Cor Leonis*.
 
 And since that effect snapped off cleanly the moment Subaru fell asleep or passed out, dozing off carelessly from here on out was strictly off the table.
 
@@ -314,7 +314,7 @@ And since that effect snapped off cleanly the moment Subaru fell asleep or passe
 
 “Try asking your own heart why that might be.”
 
-Trust was built up through past actions. Having Emilia subtly point that out left Subaru without a single peep of protest.
+Trust was built up through past actions. Having even Emilia hint as much left Subaru without a single peep of protest.
 
 Still, it was the honest truth that Subaru felt startlingly good in both body and mind. The extreme tension had probably keyed his nerves up to a fever pitch, meaning once this whole battle was wrapped up, the bill would come due all at once and knock him flat on his back.
 
@@ -322,7 +322,7 @@ Even so, if taking out an advance on his energy would get them through this, he 
 
 —Currently, having departed the fortress city of Garkla and set course for the imperial capital of Lupugana, the Save the Vollachian Empire from Ruin Squad was in the middle of swapping out dragon carriages in preparation for their final approach.
 
-They had stopped at one of the camps dotted along the road between Garkla and Lupugana so Abel and the strategists could review the war situation while fresh ground dragons were hitched up for the decisive battle ahead.
+They had stopped at one of the camps dotted along the road between Garkla and Lupugana so Abel and the other experts could review the war situation while fresh ground dragons were hitched up for the decisive battle ahead.
 
 “Of course, Patrasche is stickin’ with us the whole way.”
 
@@ -336,11 +336,11 @@ Afterward, she had accepted Subaru’s profuse apologies and been giving him her
 
 “—Well now, this little ground dragon belongs to you folks, does she?”
 
-Ambling up as Subaru and Patrasche shared that moment was Halibel.
+Ambling up as Subaru and Patrasche were playing around together was Halibel.
 
 The tall wolfman shinobi bobbed the pipe held in his large mouth up and down with his lips—
 
-“When I was tangling with that dragon zombie, she was putting up a mighty fine fight—thought to myself, ‘What a good girl.’”
+“When I was tangling with that Dragon zombie, she was putting up a mighty fine fight—thought to myself, ‘What a good girl.’”
 
 “Ooh! You get it too, Halibel-san—just how amazing our Patrasche is!”
 
@@ -360,11 +360,11 @@ How reassuring, how encouraging—and how apologetic that made him feel.
 
 “I remember, I remember, nothing reckless! Still, if it’s absolutely necessary…?”
 
-“See, there you go breaking it already.”
+“See, there you go again, breaking it right away.”
 
 Pouting slightly, Emilia gave him a sulky look, prompting Subaru to scratch his cheek.
 
-Chuckling low in his throat at the exchange, Halibel looked thoroughly entertained. What awaited them was a battle for the survival of the Empire—perhaps even the world—yet the man remained completely unruffled.
+Chuckling low in his throat at the exchange, Halibel looked thoroughly entertained. What awaited them was a battle for the survival of the Empire—perhaps even the world—and yet, what nerves of steel he had.
 
 “Halibel-dono, surely you wouldn’t want to hear thaaat coming from Subaru-kun, now wouuuld you?”
 
@@ -400,19 +400,19 @@ Obvious though it was, Abel’s sullen face—which Subaru had seen so much he w
 
 “What’s wrong, Subaru? You’re my knight, aren’t you? Pull yourself together!”
 
-“Right?! This isn’t a dream! Whew, that was a close one—all Abel’s fault.”
+“Right?! This isn’t a dream, right?! Whew, that was a close one—all Abel’s fault.”
 
 Tossing in a bit of banter likely to make Abel scowl if it reached his ears, Subaru nonetheless welcomed the fact that this very emperor-like idea was working just as intended.
 
-Though considering how Medium must feel being paraded around as the future empress he’d wed once the war ended just to fire up the troops, he couldn’t exactly applaud it wholeheartedly either.
+Though considering how Medium must feel, being put on show as the consort Abel would take once the war ended, all to fire up the Imperial soldiers, he couldn’t exactly applaud it wholeheartedly either.
 
-“I hope Spica stickin’ to her like glue is helpin’ take Medium-san’s mind off things at least a little… What the hell does that bastard think marriage is anyway?”
+“I hope havin’ Spica stick to her like glue is helpin’ take Medium-san’s mind off things at least a little… What the hell does that bastard think marriage is anyway?”
 
 “Yeah. I think Abel is reaaally smart, but I agree that part of him isn’t very good.”
 
 “Pullin’ stunts like this all the time is the exact reason he got booted off the throne in the first place.”
 
-Nodding along in complete agreement over Abel’s flaws, Subaru and Emilia exchanged looks while Halibel let out another low chuckle.
+Subaru and Emilia nodded firmly to each other, in complete agreement over Abel’s flaws. At the sight of the two of them, Halibel let out another low chuckle.
 
 “Fearless little bunch, mouthing off about the Emperor of Vollachia like that.”
 
@@ -422,7 +422,7 @@ Nodding along in complete agreement over Abel’s flaws, Subaru and Emilia excha
 
 “I dare say we wouldn’t want anyone from the Empire overhearing this conversation, now would weee.”
 
-In a camp buzzing over the Emperor’s triumphant return, badmouthing the Emperor was bound to end in bloodshed—or so Roswaal’s wry smile suggested amid the scathing remarks aimed at Abel. Smiling wryly, Roswaal then, with a sudden “Now then,” closed one eye—
+In a camp buzzing over the Emperor’s triumphant return, badmouthing the Emperor was bound to end in bloodshed—or so Roswaal’s wry smile suggested amid the scathing remarks aimed at Abel. After that wry smile, Roswaal abruptly closed one eye with a “Now then”—
 
 “Considering he hasn’t shown his face despite all this chatter, Garfiel must be concentrating quite hard. —He is all fired up over Subaru-kun picking him for so grand a role, it appeaaars.”
 
@@ -434,7 +434,7 @@ Rather than joining Subaru and the others’ conversation, Garfiel was currently
 
 It was proof he was putting everything he had into living up to Subaru’s expectations—Subaru’s request that he take on the Cloud Dragon, Mezoreia, one-on-one.
 
-“With that kind of mobility and absurd destructive power, we’ve gotta pin Mezoreia down somehow. Right now, Garfiel’s the best person we can trust with that job.”
+“Mezoreia’s mobile and its destructive power’s way too high, so we’ve gotta pin it down somehow. Right now, Garfiel’s the best person we can trust with that job.”
 
 “Mind if I ask why? For the record, Ana-bou told me to follow your lead as much as possible, though… I’m stronger than that tiger kid, you know?”
 

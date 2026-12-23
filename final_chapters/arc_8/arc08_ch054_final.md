@@ -1,6 +1,6 @@
 # Chapter 54 — Soumatou
 
-—When he came to, Garfiel Tinsel was slumped in a dark place.
+—When he came to, Garfiel Tinsel was sitting in a dark place.
 
 “Huh?”
 
@@ -62,15 +62,15 @@ It was, quite literally, a play-fight that broke out.
 
 Stunned speechless, Garfiel watched the cats tangle on stage.
 
-The stage sets were surprisingly elaborate: against a backdrop recreating a stone-built cityscape, painted flats of houses and walls cracked, collapsed, and went flying in time with the cats’ battle.
+The stage sets were surprisingly elaborate: against a backdrop recreating a stone-built cityscape, painted flats of houses and walls broke, collapsed, and got thrown about in time with the cats’ battle.
 
-It was so flashy and painstakingly crafted a bit of playacting that it almost brought a smile to his face, except—
+It was such a flashy, painstakingly crafted bit of play that it almost brought a smile to his face, except—
 
 “——? Come to think of it, that cat… somewhere…”
 
 Focusing suddenly on the little feline performers, Garfiel felt something snag in his memory. Scratching at that half-shut lid, he pried it open bit by bit until realization sprang out.
 
-Those little cats looked just like the drawings of Emilia’s contracted Great Spirit that Emilia and Beatrice were always pestering Subaru to sketch for them.
+Those little cats looked just like the drawings of Emilia’s contracted Great Spirit that Emilia and Beatrice often pestered Subaru to sketch for them.
 
 “Wait, what the hell’s that supposed to mean?!”
 
@@ -84,7 +84,7 @@ Not that he didn’t want to insist he had no reason to apologize, yet—
 
 “Uh…”
 
-“Watching quietly is basic theater etiquette. Do you intend to ruin the performance?”
+“Watching quietly is basic theater etiquette. Do you intend to disrupt the performance?”
 
 Addressed out of nowhere, Garfiel whipped his head to the side and stared.
 
@@ -154,7 +154,7 @@ Having grasped the situation, Garfiel tried to bolt immediately, only to let out
 
 —only for Natsuki Subaru, sitting just past Ram, to check him.
 
-It was Subaru as Garfiel hadn’t seen him in a long while, with long arms and legs—well, long only compared to how he looked right now, not actually all that long, though still that version of Subaru.
+It was a Subaru he hadn’t seen in a long while, with long arms and legs—well, long only compared to how he was these days, not actually all that long, but that was the Subaru sitting there.
 
 “Hey, weren’t you just thinking something super hurtful?”
 
@@ -166,7 +166,7 @@ It was Subaru as Garfiel hadn’t seen him in a long while, with long arms and l
 
 “Sorry, Subaru. I’ll listen properly to what you have to say later…”
 
-That long-unseen version of Subaru got brushed off in unison by Beatrice, perched on his lap, and Emilia, seated right beside him. Both were utterly absorbed in every move the little cats made on stage, with no time to spare for Subaru.
+Subaru, back at that long-unseen size, got brushed off in unison by Beatrice, perched on his lap, and Emilia, seated right beside him. Both were utterly absorbed in every move the little cats made on stage, with no time to spare for Subaru.
 
 Listening to that exchange from the crestfallen Subaru and the others, Garfiel also remembered that the name of that little cat—whom he had never met in person—was Puck.
 
@@ -178,13 +178,13 @@ For that matter, he felt as though he’d seen a similar back-and-forth between 
 
 “Otto-nii, Petra…”
 
-Turning toward the voices coming from behind him this time, his eyes met Petra, waving her hand lightly, and Otto, shrugging his shoulders beside her.
+Turning toward the voices coming from behind him this time, his eyes met Petra, waving her hand lightly, and Otto, shrugging his shoulders beyond her.
 
 And beyond Otto, he caught sight of a woman with long blond hair—
 
 “Grr…”
 
-“What a pathetic face you’re making, Garf. Besides, for once Ram is talking complete sense. Sit down and calm yourself.”
+“What a pathetic face you are making, Garf. Besides, for once Ram is talking complete sense. Sit down and calm yourself.”
 
 “E-easy for ya to say, calm down…”
 
@@ -218,19 +218,19 @@ Rem herself, however, ignored Garfiel and turned right back toward the front.
 
 “If that’s as close to the real thing as they gotta be, how many people’re gonna wind up in these seats?!”
 
-At Rem’s flat, colorless manner, Subaru—idly playing with Beatrice’s hair on his lap—answered him.
+As for Rem’s flat, colorless manner, it was Subaru who supplied the answer, idly playing with Beatrice’s hair as she sat on his lap.
 
 It made a hazy sort of sense, yet if this place couldn’t even reproduce the real person properly, Garfiel wondered what the point of seating her in the theater was at all.
 
 “That is where you are mistaken, Garf. You may not know Rem well yet, it is true, but that does not mean she is absent from your thoughts. That is why she is here.”
 
-“Indeed. Anyone who stays on your mind will linger strongly in your heart. In this case, I believe the important point is that how close you are to the person is not all that crucial.”
+“Indeed. Anyone who stays on your mind will linger strongly in your heart. In this case, I believe the key point is that closeness to the person is not all that important.”
 
 “Real bad for my heart, this.”
 
-He was starting to get a vague grasp of the theater’s rules, yet having them explained by Frederica and—for some reason seated in the row behind—Reinhard felt completely unreal.
+He was starting to get a vague grasp of the theater’s rules, yet having them explained by Frederica and—for some reason seated in the row behind—Reinhard felt unreal.
 
-Since none of this was reality, feeling unreal was probably the right reaction. Frederica and Reinhard had probably never even traded words in the same room before.
+Since none of this was reality, feeling unreal was probably the right reaction. After all, Frederica and Reinhard had probably never traded words like this in the same place.
 
 Still—
 
@@ -274,7 +274,7 @@ He was beginning to understand the meaning behind the seating arrangement too. W
 
 His craggy face unchanged, the giant glanced briefly at Garfiel and said nothing.
 
-Exposed to that silent pressure, Garfiel gave a small gulp and clenched his fists tight, tighter still. Just then, a small figure leaned back from the row ahead, wrapping her hand around his clenched fist.
+Exposed to that silent pressure, Garfiel gave a small gulp and clenched his fists tight, tighter still. Just then, a small figure leaned over from the row ahead, wrapping her hand around his clenched fist.
 
 “Garf, you look okaaaay? Mimi’s suuuper worried about whether you can pull it off.”
 
@@ -308,7 +308,7 @@ If he didn’t get up right away, wouldn’t he fail to fulfill the role entrust
 
 “Ooh, I want both Nii-chas to do their best, I suppose…!”
 
-“That’s right. No matter how it turns out, we’ll watch it through to the end…!”
+“That’s right. No matter how it turns out, let’s watch it properly through to the end…!”
 
 Heedless of the impatient Garfiel, Beatrice and Emilia seemed to be growing ever more excited over the play, their feelings building toward a climax.
 
@@ -328,7 +328,7 @@ He really did have to get back right now—
 
 It was the familiar insult, yet unlike her usual tone with its faint trace of kindness, this single word carried a far sharper rebuke.
 
-As Garfiel’s eyes widened at Ram’s voice, she pointed toward the stage with the hand not resting on his. Drawn to look back at the stage, he saw things moving.
+As Garfiel’s eyes widened at Ram’s voice, she pointed toward the stage with the hand not resting on his. Drawn to look back at the stage, he saw that the situation was already in motion.
 
 The fallen blond-haired Puck rose and shoved the red-haired Puck aside. He charged straight on at the fluffy Puck—and a single blow from the fluffy Puck turned the blond-haired Puck into light.
 
@@ -350,7 +350,7 @@ Beyond the curtain stood the blond-haired Puck and red-haired Puck who should ha
 
 “What the…”
 
-Unable to make sense of what was unfolding, Garfiel’s throat trembled.
+Unable to make sense of what was unfolding, Garfiel felt his throat tremble.
 
 Then, to Garfiel as his mind went blank—
 
@@ -416,7 +416,7 @@ Still, even if he piled up piece after piece here and carried it all back to rea
 
 Peered at by Ryuzu, Garfiel let his bitter feelings spill out.
 
-Charging in full of himself, nearly getting killed mid-battle, and as if that weren’t enough, building a theater inside his own head to be comforted by a big crowd of companions—well, some of them weren’t companions, but anyway, by all that lot.
+Charging in full of himself, nearly getting killed mid-battle, and as if that weren’t enough, building a theater inside his own head to be comforted by a big crowd of companions—well, some of them weren’t companions, but anyway, by all of those people.
 
 “And what is pathetic about that?”
 
@@ -464,7 +464,7 @@ People he liked, and people he doubted he’d ever get along with—and every la
 
 Looking at the same sight as Garfiel, Ryuzu laughed in good spirits.
 
-Just as his grandmother said, the full-to-bursting theater even had people standing in the aisles. All of them were watching the Pucks up on stage, watching the Puck playing Garfiel lose over and over.
+Just as his grandmother said, the full-to-bursting theater even had people standing to watch. All of them were watching the Pucks up on stage, watching the Puck playing Garfiel lose over and over.
 
 At that realization, heat rushed straight to his face. What a pathetic, disgraceful showing.
 
@@ -472,7 +472,7 @@ Everyone must be completely fed up with him—
 
 “—Fool.”
 
-“Listen, Garf. This is inside Garf’s head, right? Only, Garf isn’t very smart. Just like Mimi! So what everybody says is like that toooo, y’know?”
+“Listen, Garf. This is inside Garf’s head, right? But Garf isn’t very smart. Just like Mimi! So what everybody says is like that toooo, y’know?”
 
 Hit from both sides in quick succession, Garfiel blinked.
 
@@ -504,11 +504,11 @@ He stared up at the ceiling, thought it over for a moment, and lowered his gaze.
 
 “Guess I figure Cap’n can throw whatever crazy jobs he wants at me, so maybe that’s why the Cap’n in my head says stuff like that.”
 
-“And even if he did, he knows the people around him would give him a proper earful for it. Honestly, who did he learn that kind of sneaky thinking from…”
+“And he must know that even if it came to that, the people around Natsuki-san would give him a proper earful for it. Honestly, who did he learn that kind of sneaky thinking from…”
 
 “…And you are the one saying that, Otto-sama?”
 
-At Frederica’s wry smile, Otto pointed at himself looking genuinely offended. Seeing that, Petra clapped a hand over her mouth with an “Aha,” and the laughter rippled through the people around them.
+At Frederica’s wry smile, Otto pointed at himself looking offended. Seeing that, Petra put a hand to her mouth and laughed, “Aha,” and the laughter rippled through the people around them.
 
 Before he knew it, even in a situation like this, Garfiel was laughing too.
 
@@ -530,7 +530,7 @@ A low, heavy word of praise settled over Garfiel’s surging resolve.
 
 Garfiel didn’t bother checking that it came from the giant sitting behind him with four pairs of arms folded. There was only one thing he wanted to check right now.
 
-“Ya said it, didn’t ya, Cap’n! Told me to go knock that big-shot Dragon out of the sky!”
+“Ya said it, didn’t ya, Cap’n! Told me to go knock down that Dragon flyin’ around up there like it owns the place!”
 
 “—Yeah! I said it! Go get it done!”
 
@@ -538,11 +538,11 @@ Garfiel didn’t bother checking that it came from the giant sitting behind him 
 
 Answering with a roar of spirit, Garfiel shot powerfully to his feet.
 
-And Ram—who until now had tugged him back down every time he stood—didn’t do so this time. Glancing her way, Garfiel saw her sitting with her arms folded around her elbows, eyes on the stage.
+And Ram—who until now had tugged him back down every time he stood—didn’t do so this time. Glancing her way, Garfiel saw her sitting there hugging her own elbows, eyes on the stage.
 
 “What?”
 
-“Hah! Nothing. Even inside my own head, you don’t go easy on a guy.”
+“Hah! Nothing. Even inside my own head, you’re one tough woman.”
 
 “I simply see no need to state the obvious. That is your role, after all, Garf.”
 
@@ -578,13 +578,13 @@ So at the very end, he pointed sharply back at the Pucks on stage—
 
 A Dragon was a being sometimes likened to natural disasters or cataclysms, and the Cloud Dragon Mezoreia was unleashing a rampage that left no room to dispute the comparison.
 
-The onslaught of that incarnation of destruction, remaking the imperial capital into a landscape unrecognizable from mere minutes before, shattered Heinkel’s heart as he stood witnessing an otherworldly sight with knees that refused to stop trembling.
+The onslaught of that incarnation of destruction, remaking the imperial capital into a landscape unrecognizable from mere minutes before, shattered the heart of Heinkel, whose knees refused to stop trembling at the otherworldly sight before his eyes.
 
 For a fleeting instant, there had been someone who nearly overturned Heinkel’s fate.
 
 Yet he had been decisively beaten in his clash with the Dragon, blown away after taking an earth-splitting roar head-on. Rubble had rained down as well, burying him beneath it.
 
-This was why he had told him it was useless.
+He had *told* him it was useless.
 
 Meaninglessly, mercilessly, the blond boy’s life had been snuffed out.
 
@@ -610,7 +610,7 @@ Heinkel was struck speechless by the sight of him—nothing like someone who had
 
 “Wh-a… hk…”
 
-The Dragon should have finally shot down Garfiel, who had been darting all over the place and landing unbelievably heavy blows that made a mockery of their size difference.
+The Dragon was supposed to have finally shot down Garfiel, who had been darting all over the place and landing unbelievably heavy blows that made a mockery of their size difference.
 
 It had killed him for certain. Watching that certainty shatter in a mere five seconds, even Heinkel felt a pang of sympathy. —Though what good was sympathy, directed at a creature beyond nature like the Cloud Dragon?
 

@@ -1,10 +1,10 @@
 # Chapter 56 — Arakiya
 
-—Nobody had told her to do it. That was not why Arakiya stuffed it into her mouth.
+—It was not because anyone had told her to that Arakiya stuffed it into her mouth.
 
 “————”
 
-Throb by throb, the rush of her own blood surged over her as pain.
+Throb by throb, the sound of her own blood flowing surged over her as pain.
 
 Her heartbeat raced faster even than in the thick of battle; with every bound of her heart, a shock like nails driven straight into her soul tore through her whole body, yet somehow that only eased Arakiya’s mind.
 
@@ -12,7 +12,7 @@ If the organ in her chest was still pumping blood, it seemed she still held huma
 
 Even if that were nothing more than a sliver of comfort, small as a rounding error, Arakiya needed it so she would not be churned apart and have her soul scattered to nothing.
 
-—The singular existence known as a Spirit Eater existed nowhere else in this world save for Arakiya.
+—Of that singular existence known as a Spirit Eater, Arakiya was the only one still extant in this world.
 
 A taboo creation forged at the far end of the obsessions of people better called lunatics than researchers, the Spirit Eater—named Arakiya—had been kept alive as one of a kind, bound to a fate she could share with no one in this world.
 
@@ -22,13 +22,13 @@ She had thought that was enough.
 
 Yet once she lost her *pillar*, she learned that it was not.
 
-Even having learned it, it should have been too late; had the Spirit Eater met her intended end, her ego would have collapsed at once, swallowed by the spirits she had taken in, her soul painted over completely.
+That knowledge should have come too late; had the Spirit Eater met her natural end, her ego would have collapsed in short order, and she would have been swallowed by the spirits she had taken in, her soul painted over completely.
 
 Yet Arakiya had not ended up that way. Two reasons could account for it.
 
 The first was that the one Arakiya had made her *pillar* was a person like a dazzling sun, far too bright to lose sight of merely for being parted.
 
-And the other was a reason Arakiya would never, ever care to admit—throughout the days since she had been torn from her *pillar*, a clap of thunder that forced her to stay keenly aware of being Arakiya had endlessly rattled her soul, reminded her of her inferiority, and kept prodding her individuality awake.
+And the other was a reason Arakiya would never, ever care to admit—throughout the days since she had been torn from her *pillar*, thunder that forced her to stay keenly aware of being Arakiya had endlessly rattled her soul, reminded her of her sense of inferiority, and kept prodding at her individuality.
 
 Lit by a dazzling sun, jeered on without cease by noisy thunder, Arakiya had kept hold of her soul.
 
@@ -38,13 +38,13 @@ Lit by a dazzling sun, jeered on without cease by noisy thunder, Arakiya had kep
 
 That had been the year Arakiya’s rank overtook Olbart’s and she was promoted to the Two.
 
-The opinion of Chisha—who claimed to have combed through whatever surviving records remained on the Spirit Eater—carved onto Arakiya’s face a grimace so sour that even he, who had unexpectedly known her for a long time, saw it for the first time.
+The opinion of Chisha—who claimed to have combed through whatever surviving records remained on the Spirit Eater—carved onto Arakiya’s face a grimace so sour that even he, who had ended up knowing her for an unexpectedly long time, saw it for the first time.
 
-Of course it did. Chisha was clever and easy enough to follow, yet that conclusion alone was impossible for Arakiya to swallow.
+Of course it did. Chisha was clever and easy enough to follow, yet that conclusion alone was hard for Arakiya to swallow.
 
-Arakiya herself understood what she was as a Spirit Eater only by instinct, yet even so, she wanted to believe that everything she was made of came from Priska.
+Arakiya herself understood what she was as a Spirit Eater only by instinct, yet even so, she wanted to believe that the whole of her was made of Priska.
 
-She did not want that prayerlike wish diluted by that ingredient of all things.
+She did not want that prayerlike wish diluted by that ingredient, of all things.
 
 In the first place—
 
@@ -52,15 +52,15 @@ In the first place—
 
 Just as her question implied, the very fact that Chisha had broached the subject had caught her off guard.
 
-Priska, Arakiya’s *pillar*—that she had been made an exception in the Rite of Imperial Selection, allowed to escape and sent out of the country alive, was among the deepest secrets of the Vollachia Empire.
+Priska, Arakiya’s *pillar*—the fact that she had, as an exception, been allowed to escape the Rite of Imperial Selection and been sent out of the country alive was among the deepest secrets even in the Vollachia Empire.
 
 Naturally Arakiya and Chisha, who had been involved in that exile at the time, knew of it, yet it was a subject they had not spoken aloud for years lest anyone else overhear.
 
 So why, then, had Chisha chosen that moment to speak of it?
 
-“I merely wish to know whether you are a fragile, fleeting existence doomed to vanish, or not. Whether I may count you among our numbers for the great battle that will come in time.”
+“You see, I wish to know whether you are a fragile, fleeting existence doomed to vanish, or not. Whether I may count you among our numbers for the great battle that will come in time.”
 
-“…Makes no sense. I’m one of the Nine Divine Generals.”
+“…Makes no sense. I’m one of the Nine Divine Generals, after all.”
 
 Being called out to put down whatever rebellion or the like Chisha and Vincent foresaw was a given.
 
@@ -72,13 +72,13 @@ Catching Arakiya off balance with that smile, Chisha went on.
 
 “————”
 
-“Even knowing as much, going undenied stings a little, I should say.”
+“Even knowing as much, I find it stings a little to have it go undenied, I should say.”
 
 “…For the Princess’s sake, I won’t disappear.”
 
 Ignoring Chisha’s gesture of raising a hand to his brow, Arakiya stroked her own eyepatch as she answered.
 
-She had a proper reason for being herself, an answer for the soul called Arakiya. Nothing of the sort Chisha worried over would happen. Not to put Chisha at ease, she said it anyway.
+She had a proper reason for being herself, an answer for the soul called Arakiya. Nothing of the sort Chisha worried over would happen. It was not to put Chisha at ease, but she told him so.
 
 “And Cecilus has nothing to do with it.”
 
@@ -108,7 +108,7 @@ Even so, Chisha had taught Arakiya how to read and write. She owed him for that.
 
 —Or would this, too, end up counting as a reason other than Priska?
 
-She hated Cecilus. Her feelings toward Vincent were complicated, though given what had happened with Priska, she leaned toward not forgiving him. Olbart’s jokes were funny. Goz’s face was funny. Groovy had a foul mouth but looked out for people, and Moguro listened without ever pulling a sour face. She did not quite know how to deal with Yorna, yet somehow could not bring herself to dislike her. Balleroy took her up into the sky on his flying dragon from time to time, and with Madelline, she felt like they mutually avoided crossing paths. To Todd, she was grateful.
+She hated Cecilus. Her feelings toward Vincent were complicated, though given what had happened with Priska, she leaned toward not forgiving him. Olbart’s jokes were funny. Goz’s face was funny. Groovy had a foul mouth but looked out for people, and Moguro listened without ever pulling a sour face. She did not quite know how to deal with Yorna, yet somehow could not bring herself to dislike her. Balleroy took her up into the sky on his flying dragon from time to time, and as for Madelline, she had the feeling they had both made a point of not crossing paths. To Todd, she was grateful.
 
 —Would all of this and that, too, end up counting as reasons other than Priska?
 
@@ -116,25 +116,25 @@ She hated Cecilus. Her feelings toward Vincent were complicated, though given wh
 
 Feeling as though she were about to fall to pieces, about to be ripped to shreds, as though her very self slipped away as fast as she could remember it, Arakiya scraped together every last scrap of *Arakiya*.
 
-Not because, if she stopped, her own existence would vanish into nothing.
+Because if she stopped, her own existence would vanish into nothing—no, that was not why.
 
 “—in, cess”
 
 If she stopped, she would no longer be able to hold down the thing thrashing inside her, threatening to burst free.
 
-It was an unfathomably huge thing. It was an unimaginably heavy thing. It was an unbearably warped thing. It was a thing that, left unchecked, would destroy the Empire.
+It was an unfathomably huge thing. It was an unbelievably heavy thing. It was an unbearably warped thing. It was a thing that, left unchecked, would destroy the Empire.
 
 If she could not keep it pinned down, she could not protect her *pillar*—Priska.
 
-That was why Arakiya, without anyone telling her to, had stuffed it into her mouth. Into her own incomparably slender, small body, she had taken Muspel the Boulder.
+That was why Arakiya, without anyone telling her to, had stuffed it into her mouth. Into her own body, too slender and small even to compare, she had taken Muspel the Boulder.
 
 She could not let the monster calling herself the Witch make use of this Great Spirit and bring the Empire to ruin.
 
-For that sake—
+And to that end—
 
 “By the look of things, did you put something bad in your mouth? —Really, you are such a handful.”
 
-An illusion that noisy thunder was stitching together a soul torn into a thousand shreds.
+The illusory feeling that noisy thunder was stitching together her soul even as it was torn into a thousand shreds.
 
 Racked by that thundercloud of pain and loss, Arakiya scraped *Arakiya* together, scraped it together, scraped it together, continuing to fight off the dissolution of her churned-up existence.
 
@@ -148,9 +148,9 @@ He would not say anything so clever as that putting an exact number on it let hi
 
 And that habit kept count. —This made try number one hundred and ninety-one.
 
-“Even I’m sick of how ordinary I am…”
+“I’m so ordinary even I’m sick of it…”
 
-Al muttered as heat trapped itself inside his helmet and streaming sweat soaked the interior.
+Al muttered, feeling the heat trapped inside his helmet and the streaming sweat soaking its interior.
 
 With the melted Second Point as the stage, the out-of-place bit player’s desperate struggle dragged on. The heat wave enveloping the entire area made the air shimmer and warp, turning the space unmistakably into another dimension.
 
@@ -164,13 +164,13 @@ Yet even under such brutal conditions—
 
 “Ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta-ta—!!”
 
-Charging furiously straight across bubbling, boiling magma, a star actor moving at speeds easily mistaken for lightning put on a grand spectacle of a fight.
+Charging furiously straight across bubbling, boiling magma, a marquee actor moving at speeds easily mistaken for lightning put on a grand spectacle of a fight.
 
 His tousled hair of deep, rich blue bouncing as he ran, his vivid peach kimono whipping in the wind, it was Cecilus Segmunt, styling himself the star actor of this world.
 
 The sprinting speed to race across magma, unbelievable leg strength unthinkable for a child’s slender limbs, seemingly bottomless stamina, and the nerve and sheer weight of destiny to trade blows with an enemy who could reshape the world in the blink of an eye—every single piece of him was first-rate.
 
-Declaring the world his stage, casting himself as its leading man, mindful even of how he looked to an unseen audience, Cecilus lived up to every word of his grand boasts.
+Declaring the world his stage, casting himself as its leading man, mindful even of how he looked to an unseen audience, Cecilus was himself to the fullest, in a way that did his grand boasts no shame.
 
 Faced with an opponent this far outside every measure, who else could even have made a fight of it?
 
@@ -180,13 +180,13 @@ With a child’s characteristically high-pitched shout, Cecilus’s body launche
 
 The very instant he kicked off, the ground where he had stood a heartbeat before bulged and detonated from within. Turning even that blast to his advantage, the rocketing Cecilus twisted in midair.
 
-Without breaking momentum, a lightning kick strong enough to shatter a stone pillar thick as an ancient tree trunk hurtled straight toward the silver-haired dogkin hovering in midair—Arakiya.
+Without breaking momentum, a lightning kick strong enough to blow away even a stone pillar thick as the trunk of a great tree hurtled straight toward the silver-haired dogkin hovering in midair—Arakiya.
 
 “—Ah, uh”
 
-Arakiya, much of her brown skin bared, wept tears of blood from eyes red as jewels.
+Arakiya, much of her brown skin bared, wept tears of blood from jewel-red eyes.
 
-Straight toward her torso as she groaned came Cecilus’s *zori*, soles scorched black, closing, closing, closing—and at the instant of impact, a thunderous boom split the sky.
+Straight toward her torso as she groaned came Cecilus’s zori, soles scorched black, closing, closing, closing—and at the instant of impact, a thunderous boom split the sky.
 
 “Ghhk!!”
 
@@ -194,9 +194,9 @@ Immediately afterward, slammed back down even faster than he had leapt, Cecilus 
 
 A beat later, blood spurted from his pale forehead, staining the young boy’s childish face red.
 
-“She’s started matching me cleanly now, hasn’t she.”
+“She’s started matching me perfectly now, hasn’t she.”
 
-Licking away the blood trickling down the neat bridge of his nose, Cecilus summed up having been squarely intercepted.
+Licking away the blood trickling down the neat bridge of his nose, Cecilus offered this appraisal of having been so handily intercepted.
 
 There was no hint of surprise in it. After all, this was not the first time he had been intercepted.
 
@@ -204,9 +204,9 @@ Over a dozen times already, Cecilus’s lightning-fast attacks had been answered
 
 “Miss Arakiya’s in bad shape.”
 
-Watching for an opening to intervene, Al looked up at Arakiya floating in warped space.
+Watching for an opening to intervene, Al looked up at Arakiya floating there, warping the space around her.
 
-Her form had mutated even further than mere tens of seconds ago, magic crystals sprouting as though bursting outward from inside the slender girl’s body.
+Her form had mutated even further from what it had been just a few dozen seconds ago, magic crystals sprouting as though bursting outward from inside the slender girl’s body.
 
 Growing from Arakiya’s arms and back, they looked from a distance almost like an angel’s wings.
 
@@ -214,35 +214,35 @@ In reality, however, they were nothing other than the far too massive existence 
 
 “Son of a bitch.”
 
-Watching Arakiya’s choice leave her steadily eroded by power, drifting past human form, Al could do nothing but spit out his aimless anger as a curse.
+At Arakiya’s choice, which was leaving her steadily eroded by power and drifting past human form, Al could do nothing but spit out as a curse an anger that had nowhere to go.
 
 He understood the feeling of falling short of one’s wish and craving some way to make up for the strength one lacked.
 
 He could also imagine that Arakiya had the potential to reach heights far, far above someone like Al, with plenty of options within her reach.
 
-Even so, take in something beyond your own measure, and Arakiya’s very gifts would turn their fangs back on herself, on everyone around her, and on what she had wanted to protect.
+Even so, take in something beyond your own measure, and Arakiya’s very gifts would turn their fangs back on herself, on everyone around her, and on what she had wanted to hold dear.
 
-And the answer to that all-too-obvious backlash was the state of things right now.
+And the answer, a backlash almost too easy to understand, was the state of things right now.
 
 —At first, it had been Cecilus who held the upper hand in the fight against Arakiya.
 
-To hold down Arakiya—now a hazard capable of blowing away the Second Point and wiping out the entire Imperial Capital along with it—Cecilus had deliberately hurled barbed hostility at her, continuously prodding her instinctive sense of danger to set the stage.
+To hold down Arakiya—now a hazard capable of blowing away the Second Point and wiping out the entire imperial capital along with it—Cecilus had deliberately hurled barbed hostility at her, continuously prodding her instinctive sense of danger to set the stage.
 
 To put it plainly, this was a battle of transcendents not one or two rungs above him as warriors, but ten rungs clear.
 
-Staying behind left Al almost no room to intervene, yet even so, across nearly two hundred rounds of trial and error, he had twice managed to keep Cecilus’s limbs from being blown off.
+Even having stayed behind, Al had almost no room to intervene, yet even so, across nearly two hundred rounds of trial and error, he had twice managed to keep Cecilus’s limbs from being blown off.
 
 All the while, like someone forced to hold a cup into which water poured without end, Arakiya splashed the overflow indiscriminately, putting both Al’s and Cecilus’s lives in grave peril.
 
-Still, had it only gone on repeating like that, she would never have caught Al with his cheat of a territory—let alone Cecilus, bounding about as an existence outside all reason.
+Still, had it only gone on repeating like that, she could never in all eternity have caught Al, of course, with his cheat of a territory, nor Cecilus, bounding about as an existence outside all reason.
 
-Then the situation changed.
+But then the situation changed.
 
 Because that mutation of Arakiya’s had progressed further, the way she fought abruptly shifted.
 
 “—Here it comes!”
 
-Raising a voice that sounded almost eagerly bellicose, Cecilus wiped away the blood, his eyes gleaming.
+Raising a voice so eager for battle that it even sounded buoyant, Cecilus wiped away the blood, his eyes gleaming.
 
 In an instant, the space around Cecilus warped, and twisted pillars of stone burst out from all four sides like giant serpents lunging at the boy. Ducking, leaping aside, twisting past the stone pillars snapping furiously at him, Cecilus shot forward and hit top speed.
 
@@ -252,7 +252,7 @@ Kicking off the ground as he accelerated, Cecilus saw the earth ahead of him pee
 
 “Sorry, but touching the actors on stage is strictly forbidden!”
 
-Tossing out the line lightly, Cecilus used the artificial arms swinging down like flyswatters as footholds to break through, running up them into the sky like a flight of stairs; once he had altitude, he flipped around, turning an incoming stone fist against itself to try leaping at Arakiya once more.
+Tossing out the line lightly, Cecilus used the artificial arms swinging down like flyswatters as footholds to break through, running up them into the sky like a flight of stairs; once he had altitude, he flipped around and turned an incoming stone fist to his own use, trying to leap at Arakiya once more.
 
 But—
 
@@ -266,7 +266,7 @@ Hurtling toward Arakiya with the force of a ballistic missile, Cecilus saw a whi
 
 Roaring, Al swung his broadsword overhead and brought the blade down before Cecilus could fly into the light.
 
-The next instant, the light struck directly by the broadsword flared fiercely for a blink, swallowing the closing Al and the hurtling Cecilus alike and blowing them away—
+The next instant, the light struck directly by the broadsword flared fiercely for a blink, swallowing the bodies of the closing Al and the hurtling Cecilus alike and obliterating them—
 
 ***
 
@@ -284,9 +284,9 @@ For an instant, a fierce flash seared Al’s eyes even through his helmet, yet i
 
 “Al-san, niiice!!”
 
-Seeing at a glance whose handiwork had burst the light, swallowing even his brush with death in a heartbeat, Cecilus charged straight into Arakiya.
+Seeing at a glance whose handiwork had burst the light, swallowing down in a heartbeat even his feelings at having narrowly escaped with his life, Cecilus charged straight into Arakiya.
 
-His raised right hand was set in a knife-hand strike, keen enough to outcut any half-baked famed blade. It flashed through the air, cleaving diagonally into Arakiya with her sprouted wings of magic crystal—
+His raised right hand was set in a knife-hand strike, probably keen enough to outcut even a half-baked famed blade. It flashed through the air, striking diagonally at Arakiya with her sprouted wings of magic crystal—
 
 “——Hk!”
 
@@ -294,7 +294,7 @@ At that instant, literal thunder roared, and Al hallucinated the sight of the sk
 
 In truth it was no illusion; the shockwave from Cecilus’s knife-hand passed straight through behind her, delivering the coup de grâce to a cluster of buildings already teetering on collapse beyond, bringing the whole block crashing down.
 
-Yet—still—Arakiya herself, the one who had taken that strike.
+Yet—still—the one who mattered, Arakiya, who had taken that strike.
 
 “————”
 
@@ -314,9 +314,9 @@ Enduring the sensation of her existence, the very seat of her soul, being steadi
 
 She had been an unwanted burden. Created at the cost of countless sacrifices, yet abandoned without a thought once made, she had been nothing but a hazard with nowhere to go.
 
-Yet she had calmly set that purely terrifying creature—whose purpose and proper handling no one knew—beside herself on the path of her own life, and flatly told Arakiya to follow.
+Yet she had calmly set that purely terrifying creature—whose use and proper handling no one knew—at her side on the path of her own life, and flatly told Arakiya to follow.
 
-How could anyone possibly defy such perfected grandeur?
+How could Arakiya possibly have defied such perfected grandeur?
 
 Defiance or resistance could never have taken root. She was the symbol of everything Arakiya believed right, and her very existence was the reason Arakiya had been born.
 
@@ -332,9 +332,9 @@ She had thought the sun had cast her aside.
 
 She had thought the sun would never shine on her again.
 
-Yet when they faced each other in that decisive battle at the Imperial Capital, the sun who pointed the Yang Sword at a sobbing Arakiya—Priska—had not cut Arakiya down with that crimson treasure blade.
+Yet when they faced each other in that decisive battle at the imperial capital, the sun who pointed the Yang Sword at a sobbing Arakiya—Priska—had not cut Arakiya down with that crimson treasure blade.
 
-Even afterward, when the servants of the Great Disaster appeared and surrounded them, she could have escaped had she chosen to. Instead, she chose to become a prisoner in exchange for Arakiya’s safety.
+Even afterward, when the servants of the Great Disaster appeared and surrounded them, she could surely have escaped had she wanted to. Yet she chose to become a prisoner in exchange for Arakiya’s safety.
 
 In her spirit, in her radiance, not a single thing had changed.
 
@@ -354,7 +354,7 @@ She held back an existence on the brink of being swallowed and painted over.
 
 While Arakiya went on resisting that violation of her mind, out in the real world—where she had no spare awareness to turn—the entity borrowing her body was even now widening its devastation.
 
-The destruction grew more refined, the ruin gathered force, and collapse was only a matter of time.
+The destruction grew more refined, the ruin gathered force, and collapse was surely only a matter of time.
 
 The Boulder, which had spent centuries in stagnation, uncaring whether slivers of its power were exploited in human wars or turned to enriching human lives—upon entering the fragile vessel called Arakiya, it had learned to resist vanishing.
 
@@ -364,9 +364,9 @@ The Great Spirit taken inside Arakiya awakened a defensive instinct it would nev
 
 She felt someone—someone—fighting to stop Arakiya.
 
-Because that someone was draining at least some of Arakiya’s strength, she even felt a brake holding back the loss of *Arakiya*.
+Because that someone was draining at least some of Arakiya’s strength, she also thought, a brake was being put on the loss of *Arakiya*.
 
-Yet it was not enough. Weakening her alone, holding her back alone, was not enough.
+Yet it was not enough. Only weakening her, only holding her back, was not enough.
 
 To get in the way of the Great Disaster’s aim, Arakiya had stuffed it into her mouth.
 
@@ -392,7 +392,7 @@ So, on the verge of bursting apart, Arakiya longed for it.
 
 The instant he heard those words, unthinkable as it was, his thoughts froze dead.
 
-Right after he drove home an all-out knife-hand strike only to be glared down as though it had not worked at all, the beautiful girl weeping tears of blood had begged him in a faint, tearful voice.
+Right after he drove home an all-out knife-hand strike only to be met with a glare that told him it had not worked at all, the beautiful girl weeping tears of blood had begged him in a faint, tearful voice.
 
 “————”
 
@@ -432,7 +432,7 @@ And yet—
 
 Finding the line she had spoken harder to accept than either the pain or the shock, Cecilus ground his teeth.
 
-In an instant, tucking his knees to flip his headfirst plummet right side up, he landed without a hitch, dodged, dodged, dodged a chain of stone pillars crashing down on his landing spot, and leapt, skimming the ground with his heels.
+In an instant, tucking his knees to flip his headfirst plummet right side up, he landed without a hitch, dodged, dodged, dodged a chain of stone pillars crashing down on his landing spot, and leapt, skidding along the ground on his heels.
 
 Then he raised his face.
 
@@ -444,7 +444,7 @@ Even so, he knew perfectly well that the one the weeping girl had called out to,
 
 The big match, the crucible, the money scene, his showcase episode—call it whatever you liked.
 
-With such a moment, such a scene, such a spotlight laid out before him, how could the Cecilus Segmunt called onto that stage ever be anyone other than himself?
+With such a moment, such a scene, such a spotlight laid out before him, how could it ever be right for the Cecilus Segmunt called onto that stage to be anyone other than himself?
 
 Therefore—
 
@@ -456,4 +456,4 @@ Answering Al—who, seeing Cecilus gravely wounded and bleeding, had for some re
 
 Then he smiled, looked up at the weeping girl—the heroine—and declared:
 
-“Bear witness, Spectators on High. —See which of us the world chooses.”
+“Bear witness as well, Spectators on High. —See which one the world chooses.”

@@ -10,7 +10,7 @@ Precisely for that reason, the allocation of anti-air forces had been her greate
 
 Having so many of them watch the skies was a measure of how wary she had been of the enemy’s aerial forces.
 
-And yet, the sporadic attacks of the corpse flying dragons sent against them could hardly be called effective; as the Scorching Lord, commander of one of the finest flying dragon corps in all of Vollachia, she even felt a pang of frustration on the enemy’s behalf.
+And yet, the sporadic attacks of the corpse flying dragons sent against them could hardly be called effective; as the Scorching Lord, commander of one of the finest flying dragon corps in all of Vollachia, she even found herself frustrated with the enemy.
 
 “Were I the enemy commander, I would bring this city down far more efficiently.”
 
@@ -18,7 +18,7 @@ And yet, the sporadic attacks of the corpse flying dragons sent against them cou
 
 Serina clicked her tongue in dissatisfaction at the enemy’s tactics, and the one who caught her muttering and chimed in was Otto, a gentle-featured man likewise stationed in the command room.
 
-Despite his soft appearance, he was a man of steady nerve whom Serina herself thought highly of, though regrettably he had a habit of not letting others take risks.
+Despite his soft appearance, he was a man of steady nerve whom Serina herself thought highly of, though regrettably he tended to be loath to let others take risks.
 
 “Insisting on taking all the risks yourself… You would make a fine subordinate, but a dull husband.”
 
@@ -30,7 +30,7 @@ Despite his soft appearance, he was a man of steady nerve whom Serina herself th
 
 “What’re you two even talkin’ about? Pull yourselves together already.”
 
-Otto had traded remarks with an exasperated look at Serina, who stood with her arms folded by the window. Looking even more exasperated at that exchange was Anastasia, the envoy from Kararagi.
+With an exasperated look, Otto had been answering Serina, who stood by the window with her arms folded. Looking even more exasperated at those answers was Anastasia, the envoy from Kararagi.
 
 Beyond the exasperated Anastasia, Berstetz paid them no mind, briskly exchanging words with messenger soldiers as he studied an unfolded map.
 
@@ -40,7 +40,7 @@ Battle reports arriving without pause, shouted orders flying back and forth. Rap
 
 “If that’s what you’re callin’ the Empire, the emperor who’s been tryin’ to rule it in peace doesn’t get much for his trouble, does he?”
 
-“Oh, it is merely sour grapes. Had I been dissatisfied with His Excellency’s rule, I need only have appealed to force. Having failed to do so, my words are nothing more than idle nonsense. Even when establishing a reign opposed to imperialism, the means to achieve it is imperialism… Sad as it is, His Excellency is the very symbol of the Empire.”
+“Oh, it is merely sour grapes. If I was dissatisfied with His Excellency’s rule, I should have appealed to force. The moment I failed to do so, my words became nothing more than idle nonsense. Even if he seeks to establish a reign opposed to imperialism, the means by which he achieves it is imperialism… It is sad, how thoroughly His Excellency is the symbol of the Empire.”
 
 The man himself would scarcely desire sympathy, yet she could not help feeling it for the solitary path he walked.
 
@@ -56,7 +56,7 @@ And therefore—
 
 Gazing out across the vast, desolate sky, Serina murmured as if leaving behind one last regret.
 
-The battle had already been underway for some time, and no small number of casualties had fallen on both the attacking and defending sides. A battlefield long past its first spear and opening vanguard—which meant the Magic-Bullet Marksman, whose creed was to settle a battle with minimal sacrifice, was not flying in the skies above this battlefield.
+The battle had already been underway for some time, and no small number of casualties had fallen on both the attacking and defending sides. A battlefield where the first spear and the vanguard’s charge had both already come and gone—which meant the Magic-Bullet Marksman, whose creed was to settle a battle with minimal sacrifice, was not flying in the skies above this battlefield.
 
 Had he come, Serina’s heart would have been pierced through long ago.
 
@@ -70,11 +70,11 @@ What rose behind her eyelids was the grubby boy she had picked up in her youth�
 
 Pale skin and lifeless golden eyes—Serina had never once laid eyes on Balleroy as a zombie.
 
-During the battle for the imperial capital, he had targeted Vincent at the Crystal Palace, and at the linked dragon carriage he had carried off the soul-shattered Lamia. Yet on neither occasion had Serina crossed paths with Balleroy.
+During the battle for the imperial capital, he had targeted Vincent at the Crystal Palace, and at the linked dragon carriage he had carried off the soul-shattered Lamia. Yet on neither occasion had Serina been able to come face to face with Balleroy.
 
 And Balleroy was not at this fortress city either. That was the reality.
 
-“…You have every right to hate me, you know.”
+“…And yet you have every right to hate me.”
 
 Murmuring those words, Serina stood by the window, picturing the zombie Balleroy who had not appeared. Standing there, she could not help acknowledging an unexpected state of mind within herself.
 
@@ -194,19 +194,19 @@ No, that wasn’t it.
 
 “That’s right. I’ve never doubted it. Of course, I love them both dearly too, indeed I do.”
 
-“…And I really love Bal-nii, too.”
+“…And I really love Bal-nii, too, and…”
 
 “Mm.”
 
 Pressing her head against her knees and sniffling, Medium spoke haltingly. Kneeling on one knee, Flop listened to her with a gentle face. And she was grateful that, even when she brought up Balleroy at the end, he only gave a brief nod.
 
-She was grateful, yet it also stung with regret.
+She was grateful, but it also filled her with regret.
 
 “Even though I love him so much, I was trying not to think about someone I love.”
 
 The possibility that the dead Balleroy might rise again as a zombie.
 
-Flop, who said he hadn’t been able to put it into words, had kept silent, yet he had still thought about it. Medium, on the other hand, hadn’t even thought of it.
+Flop, who said he hadn’t been able to say it aloud, had kept silent, yet he had still thought about it. Medium, on the other hand, hadn’t even thought of it.
 
 That wasn’t because Medium wasn’t smart; it was because she had been looking away.
 
@@ -260,7 +260,7 @@ Scrubbing her face briskly with her hands, Medium tilted her head with reddened 
 
 Holding up a single finger, Flop declared it brimming with confidence.
 
-Had anyone other than Medium heard that, they might not have understood what he meant and tilted their heads or pulled a strange face.
+Had anyone other than Medium heard that, they might all have tilted their heads or pulled strange faces, not understanding what he meant.
 
 Yet no matter what Flop told her, Medium broke into a wide grin and answered.
 
@@ -296,7 +296,7 @@ The one she spoke to was the figure holding her cradled in his arms in midair—
 
 At Medium’s gratitude, he smiled with a “Nooo, not at all.”
 
-“I am the one who is grateful to be allowed to accompany you, indeeeed. Truth be told, the opponent you wish to face is a formidable foe. One wants as many cards in one’s hand as possible.”
+“I am the one who is grateful to be allowed to accompany you, indeeeed. Truth be told, the opponent you wish to face is an exceedingly formidable foe. One wants as many cards in one’s hand as possible.”
 
 “—? I’m not a card, I’m a woman?”
 
@@ -340,7 +340,7 @@ She didn’t understand why they went out of their way to keep their distance fr
 
 Right after Medium said that, a tremendous roar echoed far beyond the two of them in flight.
 
-It came from the east of where Medium and Roswaal flew—where thick clouds were gathering one after another, there stood the form of the Dragon, terrifying enough to make the world tremble.
+It came from east of Medium and Roswaal—and there, where thick clouds were gathering one after another, was the form of the Dragon, terrifying enough to make the world tremble.
 
 Just as arranged beforehand, the one fighting the Dragon was Garfiel.
 
@@ -374,13 +374,13 @@ Therefore, instead of praising him with words, Medium showed it through action.
 
 She stared intently at the distant sky: directly above the Crystal Palace at the innermost heart of the imperial capital, bursts of bright-red flame detonated in a chain—and cutting straight through the crimson fireballs blooming one after another, a flying dragon soared into the high sky.
 
-Far, far in the distance, kilometers away and no bigger than a bean—yet to Medium right now, she could clearly make it out as the very person she wanted to see, wanted to talk to, wanted to touch.
+Far, far in the distance, kilometers away and no bigger than a bean—yet Medium, as she was now, could clearly make it out as the very person she wanted to see, wanted to talk to, wanted to touch.
 
 —Medium O’Connell was a bearer of the Divine Protection of Elation.
 
 The Divine Protection of Elation, whose power grew the higher her spirits rose, was the ideal Divine Protection for the sunny, forward-looking Medium.
 
-And now, facing the person she had been dying to see more than anything, that Divine Protection exerted the greatest, highest effect it ever had since the day Medium was born.
+And now, facing the person she had longed and longed to see until she could hardly bear it, that Divine Protection exerted its greatest, highest effect since the day Medium was born.
 
 What she wanted to do and what she had to do aligned; shattering past regrets, clutching to her chest what her brother had entrusted to her, alongside a reliable ally, she challenged that beloved face.
 

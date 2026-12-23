@@ -8,9 +8,9 @@ At once, his opponent collapsed without so much as a cry. Catching the falling b
 
 “Good grief, holding up a grown man with one hand is rough on an old-timer. —Empty on the inside, yet still heavy as all get-out, what a pain, eh.”
 
-Grumbling thus, the white-haired, white-browed old man—Olbart—held the downed foe in his left arm alone and lightly tapped the castle wall beside him with the tip of his toe. At that, the stone wall rippled like the surface of water where he had struck it, swallowing the enemy’s body as he shoved it in and sealing it right back up.
+Grumbling thus, the white-haired, white-browed old man—Olbart—held the downed foe in his left arm alone and lightly tapped the castle wall beside him with the tip of his toe. At that, the stone wall rippled like the surface of water where he had struck it, swallowing the enemy’s body as he shoved it in and closing right back over it.
 
-Fortunately, zombies didn’t seem to die even without breathing, so burying them in a wall spared him from killing them.
+Fortunately, zombies didn’t seem to die even without breathing, so he could bury them in a wall without killing them.
 
 Their hearts weren’t beating, so no blood flowed either. Even if you killed one, you only had to sweep up the shattered fragments with a broom, making cleanup nice and easy when disposing of them.
 
@@ -20,7 +20,7 @@ Among the traits of the zombies they faced, the one Olbart regarded as most dang
 
 Not because being revived over and over would break the spirit of even battle-hungry imperial soldiers—the problem was that a zombie revived after being killed retained its memories from before it died.
 
-If they did that, the enemy could instantly share any and all information in exchange for a replaceable life.
+That let the enemy instantly share any and all information in exchange for a replaceable life.
 
 As the head of the shinobi, Olbart knew more than well enough how vital the freshness and accuracy of intelligence were in war. Over the course of his life, the enemies Olbart had killed most were a close race between scouts and messengers.
 
@@ -30,11 +30,11 @@ Normally you killed them to prevent information from being passed along; having 
 
 Harassment was supposed to be a shinobi’s bread and butter, yet this was putting him right out of business.
 
-According to the tests carried out during the delaying actions of the retreat from the imperial capital to the fortress city, inside a zombie lay a vital spot called a *core bug*, which was apparently the source of its revival. Some zombies regenerated even after losing their heads, and that was because the core bug hadn’t been killed.
+According to the tests carried out during the delaying actions of the retreat from the imperial capital to the fortress city, inside a zombie lived something called a *core bug*, which served as its vital spot and was apparently the source of its revival. Some zombies regenerated even after losing their heads, and that was because the core bug hadn’t been killed.
 
 To top it off, the source of the core bugs’ power was said to be the Great Spirit, the Boulder, meaning that if too many zombies were killed along with their core bugs, a drained Muspel would no longer be able to hold up the Empire’s land.
 
-Therefore, Olbart was taking great pains to enforce a *no-killing* policy against the zombies.
+Therefore, Olbart was, at great pains, sticking strictly to a *no-killing* policy against the zombies.
 
 The zombie he had just buried in the wall had likewise been robbed of its mobility and neutralized by accurately striking its pressure points, the vital spots of the human body. In that fashion, Olbart had buried around fifty zombies in the walls—and even if their frames and insides were papier-mâché fakes, he was relieved that pressure points still worked on them as vital spots.
 
@@ -44,21 +44,21 @@ Still, compared to the sheer, staggering number of zombies, that was only a drop
 
 It was an opinion that would make the allied forces from the Kingdom and the City-States, cooperating to save the Empire, scowl if they heard it, yet one that a good many imperial citizens would sympathize with.
 
-As a result, the enemy leading the Great Disaster had forced upon the Vollachian Empire the very thing it was worst at: a defensive battle predicated on not killing. —No, it was hardly *as a result*.
+As things had turned out, the enemy leading the Great Disaster had forced upon the Vollachian Empire the very thing it was worst at: a defensive battle predicated on not killing. —No, this was hardly just *how things had turned out*.
 
 “Always picturing the worst is a bad habit of old folks, I s’pose. A foe that uses all the blood the Empire’s soaked into the soil up till now… going straight for our weak spot through and through.”
 
-A battlefield where veteran warriors rose again one after another was an environment that could only exist in strife-ridden Vollachia.
+A battlefield where veteran warriors rose again one after another was likewise an environment that could only exist in strife-ridden Vollachia.
 
-Considering that under the same conditions, another country wouldn’t have suffered a catastrophe of this scale, the enemy was making the most fitting moves possible to conquer Vollachia.
+Considering that under the same conditions, another country likely wouldn’t have suffered a catastrophe of this scale, the enemy was making the most fitting moves possible to conquer Vollachia.
 
 Which was precisely why they had to understand that this was a board where they couldn’t afford to misread a single move either.
 
 “————”
 
-Narrowing his eyes beneath his white brows, Olbart held his breath inside the Crystal Palace, which he had infiltrated alone.
+Narrowing his eyes beneath his white brows, Olbart kept his breathing hushed inside the Crystal Palace, which he had infiltrated alone.
 
-Concealing his form by erasing his presence to the utmost was the very essence of the shinobi chief—including thinning out the sentries without being noticed, he could not allow his presence to be detected.
+Concealing himself by killing his presence to the utmost, he was living up to his name as chief of the shinobi—and that included thinning out the sentries without anyone noticing, for he could not allow his presence to be detected.
 
 If his presence were detected and he were included among the targets of the Curse of Thorns, even Olbart would be neutralized. He was bad with pain. Just imagining thorny vines piercing his heart made him want to switch sides.
 
@@ -66,7 +66,7 @@ To keep that from happening, Olbart was exercising the utmost caution in every m
 
 —Strike into the imperial capital with a small elite force and swiftly take down the enemy’s ringleader.
 
-That was the plan adopted for the final phase of the war against the Great Disaster, and it could be called the best possible move, one to which not only Vincent but Olbart as well had no objection.
+That was the plan adopted for the final phase of the war against the Great Disaster, and it could be called the best possible move, one to which Olbart, to say nothing of Vincent, had no objection.
 
 The zombies outnumbered the entire imperial army, and even if they fought a war of attrition, it would only whittle away the Boulder’s life and shorten the Empire’s lifespan—a thoroughly underhanded trap.
 
@@ -74,7 +74,7 @@ It was obvious to anyone’s eyes that they had to force a swift conclusion.
 
 “Naturally, the enemy’s probably expecting as much.”
 
-Even if the enemy knew it, however, when there was no other move to make, you had no choice but to make that move. After that, it was a matter of how many elements that betrayed the enemy’s expectations you could pack into a play whose lines were already seen through.
+Even if the enemy knew it, however, when there was no other move to make, you had no choice but to make that move. After that, it was a matter of how many elements that could betray the enemy’s expectations you could pack into a move they already saw coming.
 
 That was why they had split the small elite force even further, preparing multiple flashy decoys to draw the enemy’s eyes.
 
@@ -92,13 +92,13 @@ Olbart wasn’t fool enough to provoke Cecilus carelessly either.
 
 In any case, given the low odds, Olbart put retrieving the swords on the back burner.
 
-Ideally, he would pinpoint Sphinx’s location and secure the culprit. If he could manage that, then with the power of that eccentric boy who’d been shrunk yet didn’t want to change back—Schwartz—and the girl with him, they could destroy the zombies, soul and all.
+Ideally, he would pinpoint Sphinx’s location and take the ringleader into custody. If he could manage that, then with the power of that eccentric boy who’d been shrunk yet didn’t want to change back—Schwarz—and the girl with him, they could even destroy the zombies, souls and all.
 
 Bringing that about was the most desirable conclusion to this war against the Great Disaster.
 
 That said, it was no easy task either.
 
-“—Good grief, they turned this into a dead end too.”
+“—Good grief, they’ve gone and turned this into a dead end too.”
 
 Contrary to his wish for a quick resolution, Olbart’s steps were halted time and again.
 
@@ -106,7 +106,7 @@ Being able to grasp a layout flawlessly from a map and never forgetting a place 
 
 Even so, the reason Olbart’s search wasn’t going smoothly was that the interior of the Crystal Palace, which he ought to have known by heart, had been completely remade from what he remembered.
 
-“Misdirection like this is supposed to be our specialty, y’know.”
+“Misdirection like this is supposed to be our trade and nobody else’s, y’know.”
 
 Olbart saw no value in it himself, yet the Crystal Palace was known as one of the most beautiful castles in the world. Partly from the effects of the battle for the imperial capital, there were traces of partial wall collapses and the like, yet from a distance, the impression of its exterior hadn’t changed much.
 
@@ -116,13 +116,13 @@ The layout of the corridors, the positions of the rooms, the sizes of the doors�
 
 Precisely because the exterior looked unchanged, anyone who entered without a plan was guaranteed to be led astray.
 
-Just bringing back this piece of information was more than enough to justify Olbart going in ahead. Or had Schwartz, acting as strategist, anticipated even this situation?
+Just bringing back this piece of information was more than enough to justify Olbart going in ahead. Could it be that Schwarz, who had served as strategist, had anticipated even this situation?
 
 If so, that keen eye was both reassuring and a future threat.
 
 The Kingdom and the City-States were cooperating for now, yet there was no telling what attitude they would take toward the Empire once the zombie Great Disaster was stopped in its tracks.
 
-And when that time came, Chisha would no longer be at Vincent’s side.
+After all, when that time came, Chisha would no longer be at Vincent’s side.
 
 “—Still, you really pulled one off, Cheshi.”
 
@@ -142,13 +142,13 @@ Nothing new would be born into the world, and Olbart would have nothing left to 
 
 Within his limited time, Chisha had sought the best possible outcome.
 
-In the end, Chisha’s choice and Olbart’s were the same. Olbart was an old man nearing his end, and Chisha had been a doomed soldier who had set the hour of his own end close at hand.
+In the end, Chisha’s choice and Olbart’s were the same. Olbart was an old man nearing his end, and Chisha had been a soldier already resolved to die, who had set the hour of his own end close at hand.
 
 So to increase the cards in his hand, he hadn’t been picky about the means.
 
 Going for broke with so few moves available to him, Chisha had won this present state of affairs.
 
-—The present state of affairs in which Vincent was kept alive, and Olbart was on his side.
+—The present state of affairs in which Vincent was kept alive, and Olbart was won over as an ally.
 
 “————”
 
@@ -162,7 +162,7 @@ In a role where most lives were treated as disposable and not living long was ta
 
 One could simply call that the lot of a shinobi’s way of life, yet Olbart had lived exceptionally long even among shinobi. —In that case, his end didn’t have to be shinobi-like either.
 
-If vanishing silently into the shadows of history without leaving a name behind was what it meant to be a shinobi, then why shouldn’t Olbart deliberately aim for the exact opposite?
+If quietly leaving no name behind and vanishing without a sound into the darkness of history was what it meant to be a shinobi, then why shouldn’t Olbart deliberately aim for the exact opposite?
 
 For that reason, Olbart had been lying in wait, biding his time for that opportunity.
 
@@ -180,7 +180,7 @@ If that Empire were destroyed, Olbart’s wish could never come true by any mean
 
 It wasn’t as though he hadn’t considered humbly committing regicide during the postwar rebuilding of an exhausted Empire, before the Kingdom or the City-States could make a move—but it smacked too much of piggybacking on the Great Disaster, so his heart wasn’t in it.
 
-At any rate, unable to spot the ideal opening, Olbart tucked away his wishful thinking and ambition until the Great Disaster was driven back, and looked ahead. —Before Olbart’s gaze stood the great doors leading to what, in the original castle, would have been the audience chamber.
+Alas, still unable to spot the ideal opening, Olbart told himself that even this was counting chickens before they hatched until the Great Disaster was driven back, tucked away his ambition, and looked ahead. —Before Olbart’s gaze stood the great doors leading to what, in the original castle, would have been the audience chamber.
 
 “————”
 
@@ -192,11 +192,11 @@ Ordinarily, Olbart’s judgment would never budge from the former alone. Yet Olb
 
 Whether it was Sphinx, Moguro, the swords, or none of them at all, he didn’t know, yet—
 
-“…Dragging this out and missing an old man’s last chance to topple the state would leave me unable to die in peace, good grief.”
+“…If I drag this out and an old man with this little time left misses his chance to topple the state, I won’t be able to rest even when I’m dead, good grief.”
 
 Grumbling that in a raspy voice, Olbart decided whether to advance or retreat.
 
-Figuring that if it was where the audience chamber had been, he ought to be able to inspect the inside through an opening in the wall without passing through the doors, Olbart slipped out a corridor window and scaled the wall to reach the room in question.
+Figuring that if it was where the audience chamber had been, he ought to be able to inspect the inside through a hole in the wall without passing through the doors, Olbart slipped out a corridor window and made his way along the wall to reach the room in question.
 
 Without opening the doors, he peered into the room—
 
@@ -208,9 +208,9 @@ At the Witch’s handiwork sitting inside that utterly transformed hall, the shi
 
 —That thing’s soul had already lost sight of its original form and been torn to shreds.
 
-Called back to the earth by forbidden arts, a wretched prisoner of a soul forced to submit to the banner meant to destroy the very Empire to which it had once belonged—such was the plight of the zombies.
+Called back to the earth by forbidden arts, wretched captive souls brought to submit to the banner meant to destroy the very Empire to which they had once belonged—such was the plight of the zombies.
 
-To a greater or lesser degree, the zombies had their mental structures tampered with, altered from how they had been in life. Otherwise, all the resurrected dead would never have ended up aiding in the Empire’s destruction.
+To a greater or lesser degree, the zombies had their mental structures tampered with, altered from how they had been in life. Otherwise, the resurrected dead would surely not all have ended up aiding in the Empire’s destruction.
 
 The degree of tampering ranged from light to heavy, yet the heavier the burden placed on their original nature, the more obedient they became to orders—at the risk of being unable to bring out their true strength.
 
@@ -218,9 +218,9 @@ For that reason, the stronger a being had been in life, the more any caster natu
 
 In fact, with skilled fighters like the Emperor of Thorns and the Magic-Bullet Marksman, the decline in strength caused by mental burden had been severe, so the Witch had steered toward maintaining their strength even if it meant allowing them some measure of free will.
 
-Had even those mighty warriors been fashioned into docile puppets, they would have made a pathetic showing without bringing out even half their true power.
+Had even those mighty warriors been fashioned into docile puppets, they would have made a pathetic showing, unable to bring out even half their true power.
 
-In any event, aside from such exceptional titans and beings like Lamia Godwin, who had shown a willingness to cooperate with the Witch of her own accord, the souls of the zombies were ruthlessly toyed with.
+In any event, aside from those few exceptionally mighty warriors and beings like Lamia Godwin, who had taken the initiative in showing a willingness to cooperate with the Witch, the souls of the zombies were ruthlessly toyed with.
 
 No matter what wishes they had held in life, no matter how noble a warrior they had been, no matter what they had cherished, all of it was trampled underfoot and exploited.
 
@@ -234,7 +234,7 @@ Sadly enough, that thing had matched the conditions the Witch had set for turnin
 
 Moderately high skill, a more-than-average obsession with battle, no drop in combat utility even when turned into a docile puppet, and fierce regret and hatred seared into its final moments—
 
-For that reason, it raged furiously, driven by endless, unstoppable fury.
+For that reason, it rampaged fiercely, driven by endless, unstoppable fury.
 
 Pulled along by a soul torn apart and losing its original shape, its body had already forgotten how to be humanoid, warping into a hideous monstrosity dreadful to behold.
 
@@ -312,9 +312,9 @@ Even so—
 
 “Iaaiau”
 
-At the end of their joined hands, Spica—flung forward as if swung into the charge—slapped her palm against what looked like the chest of the monstrous being called Izmail.
+At the end of their joined hands, Spica, all but swung around and sent charging in, slapped her palm against what looked like the chest of the monstrous being he had called Izmail.
 
-Neither punching through nor striking hard, Star-Eating activated, and Subaru and the others held their breath.
+Star-Eating, which neither punched through nor struck, activated, and Subaru and the others held their breath.
 
 If the conditions were met, then even if its form had strayed far from human, it ought to meet the same end as the other zombies.
 
@@ -322,19 +322,19 @@ Sure enough, before Subaru and the others watching with bated breath, Izmail’s
 
 And then—
 
-“——ah”
+“—Ah”
 
-Leaving something unsaid in a voice that formed no words, that monstrous giant crumbled into dust all at once.
+Leaving behind some last words in a voice that was no voice, that monstrous, giant body crumbled into dust all at once.
 
 “Ah, damn it! I can’t believe it! What the hell was that monster just now!”
 
-“It is Izmail, a warrior of the one-eyed folk known as the Great Eye. Just as I called him at the end.”
+“That was Izmail, called the Great Eye, a warrior of the one-eyed folk. Just as I called him at the end.”
 
-“The one-eyed folk aren’t just folks with one eyeball, they’re monsters like that… is how it is, sir.”
+“So the one-eyed folk ain’t just folks with one eyeball, they’re damn monsters like that, huh… sir.”
 
-Having finished the fight with a powerful zombie, Jamal muttered while wiping the blood and sweat running down his chin.
+Having finished the fight with a powerful zombie, Jamal grumbled while wiping the blood and sweat running down his chin.
 
-He caught himself having forgotten he was speaking to Abel and slipping into rough language, though his remark was wide of the mark.
+He was repentant about forgetting he was speaking to Abel and slipping into rough language, but his remark was surely wide of the mark.
 
 The man named Izmail hadn’t looked like that from the beginning.
 
@@ -350,7 +350,7 @@ He had run into Izmail during the battle for the imperial capital as well, when 
 
 Whether he had failed to die even after being blown away by the dust explosion, or had been revived again after dying, his monstrous transformation had progressed even further.
 
-Still, that endless hell should have been brought to a close by Spica’s Star-Eating.
+But that endless hell, too, should have been brought to a close by Spica’s Star-Eating.
 
 “Still, it’s amazing you figured out who he was when he’d ended up looking like that.”
 
@@ -362,7 +362,7 @@ Barely a trace of a humanoid form remained; Subaru had only matched him to the f
 
 Even so, calling it right on the mark made Subaru think it was more fitting to suspect some kind of cheat skill than a monster-grade memory.
 
-“One keeps track of the capable soldiers within one’s nation. Whether they become foe or ally, there is no harm in having ample grounds for judgment.”
+“One keeps track of the capable soldiers within one’s nation. Whether they become foe or ally, one can never have too many grounds for judgment.”
 
 Yet the words Abel added after that showed he hadn’t seen through his opponent merely from physical traits, but because he had evaluated other aspects of him as well.
 
@@ -370,9 +370,9 @@ Yet the words Abel added after that showed he hadn’t seen through his opponent
 
 Hearing that, Subaru recalled Izmail’s final moment, just before he turned to dust.
 
-That single cry, too faint to form words or let its meaning be caught, had somehow seemed to hold a far more solemn emotion than hatred or resentment.
+That single cry had not formed words, and he had been unable to catch its meaning, yet rather than a voice of hatred or resentment, it had seemed to be filled with some more solemn emotion.
 
-Perhaps it had been awe toward the Emperor who had called his name true.
+Perhaps it had been awe toward the Emperor who had correctly named him.
 
 In any case—
 
@@ -384,7 +384,7 @@ In Subaru’s line of sight, breaking through the cloud-covered sky, an iceberg 
 
 Farther off in the sky, swirling clouds had become an ominous weapon, while in another direction, thunder from the ground roared noisily, and he could even see streets collapsing, sliced apart by crystal-clear sword strikes.
 
-At each point, it was proof that everyone was keeping to the conditions Subaru had instructed and waging fierce battles of their own.
+It was proof that, at each of the points, everyone was keeping to the conditions Subaru had laid down and waging fierce battles of their own.
 
 “That Roswaal is putting on quite the flashy show, I suppose. He is getting far too carried away, in fact.”
 
@@ -396,7 +396,7 @@ With a sound as though the sky itself were splitting, the shattered iceberg scat
 
 Roswaal, together with Medium, was currently facing the Flying Dragon Rider—dealing with that enemy was one of the hardest hurdles of all, so there was nothing for it but to believe in Roswaal’s victory and leave it to him.
 
-Of course, the Curse of Thorns and the Cloud Dragon were undeniably hopeless threats in their own right.
+Of course, the Curse of Thorns and the Cloud Dragon were undeniably insurmountable threats in their own right.
 
 “After that, it’s whether Emilia-tan and Tanza can pull things off…”
 
@@ -416,15 +416,15 @@ That in itself was something to welcome—setting aside the mental resistance to
 
 “Yes, sir! If Your Excellency commands it, I can take on a hundred or two hundred of ’em!”
 
-“So he says. See that the rest of you exert yourselves as well.”
+“So he says. See that the rest of you exert yourselves to the full as well.”
 
 “Damn it, acting all high and mighty just ’cause you’re doing a job nobody else can.”
 
-Muttering a curse at Abel, who hadn’t joined the fighting and stood there as the lone cool-headed face, Subaru then checked on Beatrice and Spica.
+Cursing at Abel, who hadn’t joined the fighting and was the only one with a cool look on his face, Subaru then checked on Beatrice and Spica.
 
-It was one tightrope walk after another, and every battle against the zombies was an all-out effort with their current forces. Given their aim to proceed cautiously, moving forward with anyone becoming a weak link was no good idea.
+It was one tightrope walk after another, and every battle against the zombies was an all-out effort with their current forces. Given their aim to proceed cautiously, moving forward while anyone was a weak link was not a wise move.
 
-“Betty is no-pro, I suppose.”
+“Betty is no-prob, I suppose.”
 
 “Aah-uh!”
 
@@ -444,7 +444,7 @@ It was just as he tried to call out to his companions.
 
 Suddenly, they spun around as if jolted by a voice coming from outside everyone’s awareness.
 
-In Subaru’s wide-eyed view was the figure of a third party who hadn’t been there until now—a short, pale-skinned zombie crouched down, testing the dust piled on the ground with her fingers.
+In Subaru’s wide-eyed view was the figure of a third party who hadn’t been there until now—a short, pale-skinned zombie crouched down, testing the dust piled on the ground with a finger.
 
 Toying with the dust of Izmail, who had been destroyed by Star-Eating, was a familiar pink-haired zombie—
 
@@ -452,7 +452,7 @@ Toying with the dust of Izmail, who had been destroyed by Star-Eating, was a fam
 
 “From the look of it, you did not interfere directly with the bug serving as the core. The bug died after losing its host… Loss of the soul? Seizure, confiscation, retrieval… Most intriguing.”
 
-Murmuring thus and licking the dust smudging her fingertips to check it was a being who bore the exact likeness of someone close to Subaru and the others, yet held in her eyes a lack of warmth utterly unlike her—Sphinx.
+The one who murmured this and tested the dust smudging her fingertips with a lick of her tongue was a being who bore the exact likeness of someone close to Subaru and the others, yet held in her eyes a lack of warmth utterly unlike that person—Sphinx.
 
 The ringleader of the Great Disaster, the very objective of this final battle’s operation, had appeared right here.
 
@@ -478,24 +478,24 @@ Even without knowing the enemy’s intentions or aim, they could end the battle.
 
 Therefore—
 
-“Sphin—”
+“Sphin…”
 
 “What is needed is a match between the target’s *name* and *soul*. To think you would make use of even the Authority of Gluttony—I am surprised. Countermeasures required.”
 
-“——Hk.”
+“—Hk.”
 
 His attempt to strike first was crushed by Sphinx’s quiet analysis.
 
-Hearing her name the Authority of Gluttony on the spot, seeing through the true nature of Spica’s Star-Eating at a single glance, Subaru gasped. He had let himself gasp.
+At hearing her name the Authority of Gluttony on the spot, at having even the true nature of Spica’s Star-Eating seen through at a single glance, Subaru gasped. He had let himself gasp.
 
 Forgetting the strength of an Authority that, even if the intent were seen through, could not be escaped once it landed.
 
 And so he was forced to pay the price for it.
 
-“—Idiot.”
+“—Damn idiot.”
 
-With that rough curse, a voice cut between Sphinx and Subaru’s group as they were shoved aside.
+With that foul-mouthed curse, a voice cut in between Sphinx and Subaru’s group, who had been shoved aside.
 
 Sphinx had raised a single slender finger, pointing its tip toward Subaru and the others. Before the white ray of heat loosed from that fingertip could pierce Subaru’s and Spica’s heads, a man leapt in.
 
-The sword Jamal raised was gouged out in a clean circle matching the heat ray’s shape, and the beam he failed to block pierced straight through the torso of the fierce warrior of a man, the raw, coppery stench of scorching blood hitting Subaru’s nostrils hard, unbearably hard.
+The sword Jamal raised was gouged out in a clean circle matching the heat ray’s shape, and the beam he failed to block pierced through the torso of that wild warrior of a man, the raw stench of scorching blood striking Subaru’s nostrils hard, so hard.

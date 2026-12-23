@@ -14,9 +14,9 @@ Yet for that very reason, the tale told as a tragic romance that kindles warmth 
 
 Iris and the King of Thorns did not spend their days peacefully nurturing their love.
 
-In an age of upheaval, within an empire crisscrossed by betrayal and wailing grief, the two lived on the razor’s edge, throwing themselves day and night into battle to win the future they wished for, and fell into a burning love.
+In an age of upheaval, within an empire crisscrossed by betrayal and wailing grief, the two lived on the razor’s edge, throwing themselves day and night into battle to win the future they wished for, and shared a burning love.
 
-And in truth, Iris and the King of Thorns turned the entire Vollachian Empire upside down and at last seized the Empire itself.—Needless to say, the tragedy that followed requires no retelling.
+And in this way, Iris and the King of Thorns actually turned the entire Vollachian Empire upside down and at last seized the Empire itself.—Needless to say, the tragedy that followed requires no retelling.
 
 Yet before that tragedy struck, the two truly accomplished it.
 
@@ -36,11 +36,11 @@ His fur bristled as instinct grasped how close he had come to burning to death�
 
 “How well the pup dances. Yet when it comes to dancing, my star’s is far more worth watching.”
 
-Even as he boasted of his beloved in a flat, emotionless tone, trails of red bloomed in a wild flurry as they came slashing in.
+Even as the foe boasted of his beloved in a flat, emotionless tone, his attacks came in trails of red that seemed to burst into riotous bloom.
 
-What he swung was the worst kind of lethal weapon, one that would not even permit a clash of blades, just as the kusarigama that had parried it had burst into flame on the spot—as one would expect of the treasured sword bearing the Empire’s name, not only its sharpness but its very properties were far too troublesome. If he could, he wanted to forge a masterpiece of that caliber with his own hands.
+What he swung was the worst kind of lethal weapon, one that would not even permit a clash of blades, as shown by the way the kusarigama that parried it had instantly burst into flame—as one would expect of the treasured sword bearing the Empire’s name, not only its sharpness but its very properties were far too troublesome. If at all possible, Groovy wanted to forge a masterpiece of that caliber with his own hands.
 
-“If only His Shitty Excellency had let me see it up close!”
+“If only His Shitty Excellency had at least let me see it up close!”
 
 As it was a treasured sword that none save its rightful owner could wield, chances to lay eyes on the real thing were vanishingly rare.
 
@@ -56,11 +56,11 @@ Even though he had dodged the Yang Sword that burned and sliced the world, the b
 
 Not even his habitual curses would come out.
 
-Unleashed with the momentum of his Yang Sword barrage as he twisted his body, the flash of the Fiend Sword swept mere centimeters above the head of Groovy, who had crouched with his fur standing on end.
+Carrying straight on from the momentum of his Yang Sword barrage, the foe twisted his body and unleashed a flash of the Fiend Sword that swept mere centimeters above the head of Groovy, who had crouched with his fur standing on end.
 
-The aftermath of that slash did not end with him merely being glad to keep his head.
+The outcome of that slash was not one where he could simply be glad his head hadn’t gone flying and leave it at that.
 
-Along the line of the blade’s path, everything for dozens of meters beyond was sheared clean through, tracing its trajectory; the streets of the imperial capital tilted at a slant, and severed buildings collapsed one after another behind him.
+Along the line of the blade’s path, everything for dozens of meters beyond was sheared clean through, tracing its trajectory; the townscape of the imperial capital tilted at a slant, and severed buildings collapsed one after another behind him.
 
 A sharpness so absurd that merely crafting a scabbard to house its blade had been an ordeal—such was the might of the blade called the Fiend Sword Murasame.
 
@@ -68,7 +68,7 @@ Wielding a Fiend Sword that manifested impossible blade-power naturally demanded
 
 “And you’re swingin’ it around, whoosh-whoosh-whoosh-whoosh, so damn casually…!”
 
-“You concern yourself with me while facing me in battle? Then such solicitude is unnecessary. Puny creatures such as yourselves need only fret over your own hides. My star alone is enough to worry for me.”
+“You concern yourself with me while facing me in battle? Then such solicitude is unnecessary. Puny creatures such as you need only fret over yourselves. My star alone is enough to worry for me.”
 
 “Can’t get a damn word through to you!”
 
@@ -76,7 +76,7 @@ The Yang Sword Vollachia in his right hand, the Fiend Sword Murasame in his left
 
 The foe wielding the worst pair of blades Groovy’s imagination could conjure had not even given his name, yet since he held the Yang Sword without being burned, he was its rightful, qualified owner.
 
-Add to that his green hair, his crown of thorns, and the fact that the dead were rising again as zombies—as the worst possible answer surfaced for the identity of this worst of dual-wielders, Groovy’s curses knew no end.
+Add to that his green hair, his crown of thorns, and the fact that the dead were rising again as zombies—as the worst possibility surfaced for the identity of this worst of dual-wielders, Groovy’s curses knew no end.
 
 And so—
 
@@ -90,7 +90,7 @@ Before him, standing atop the burning wreckage of a building, the zombie gave a 
 
 At the zombie’s—Eugard’s—answer, Groovy snorted rudely,
 
-“Even if I don’t look it, I’m one of the better-read ones among the shitty First Generals. And while I’m damn well at it, I’m one of the Nine Divine Generals.”
+“I might not look it, but I’m one of the better-read ones among the shitty First Generals. And if I can add one more damn thing while I’m at it, I’m one of the Nine Divine Generals.”
 
 “The Nine Divine Generals… Ah, so that office still exists.”
 
@@ -120,11 +120,11 @@ Why had the institution of the Nine Divine Generals vanished during Eugard’s r
 
 It was because—
 
-“—It could not be helped. Those weaker than I sought to take the life of my star.”
+“—It could not be helped. After all, those weaker than I sought to take the life of my star.”
 
 —Every last one of the Nine Divine Generals of that era had been put to death by the Emperor of Thorns’ own hand.
 
-Of course, Groovy hadn’t been among the Nine Divine Generals back then, nor did he imagine there had been transcendent monsters like Cecilus or Arakiya. Even so, he could not believe that fighters who had borne the name of the Nine Divine Generals had been so weak that they could not hold a candle to Groovy and his peers today.
+Of course, Groovy hadn’t been among the Nine Divine Generals back then, nor did he imagine there had been transcendent powerhouses like Cecilus or Arakiya. Even so, he could not believe that fighters who had borne the name of the Nine Divine Generals had been so weak that they could not hold a candle to Groovy and his peers today.
 
 In short—
 
@@ -132,11 +132,11 @@ In short—
 
 “Cease heaping filthy word upon filthy word, as you have for some time now. It is disrespectful.”
 
-Kicking off the slash-scarred street, Groovy launched himself straight at Eugard.
+Tearing up the slash-scarred street underfoot, Groovy launched himself straight at Eugard.
 
-Even as he took issue not with the two handaxes Groovy brandished but with his language, Eugard calmly raised the Yang Sword to intercept him. Baring his fangs fiercely at his braced opponent, Groovy brought a handaxe slamming straight down in a vertical cleaving blow.
+Taking issue not with the two handaxes Groovy held at the ready but with his language, Eugard calmly took his stance to meet him with the Yang Sword. Baring his fangs fiercely at his braced opponent, Groovy brought a handaxe slamming straight down in a vertical cleaving blow.
 
-Naturally, it was stopped by the Yang Sword lifted to meet it—just as he wanted.
+Naturally, it was stopped by the Yang Sword, swung up as though held aloft—but that was just what he wanted.
 
 “Hm.”
 
@@ -152,17 +152,17 @@ To avoid catching fire, he had released the handaxe the very instant it met the 
 
 It was a cursed tool originally crafted to kill foes clad in thick armor and steel helms right through their gear. With its blade hyper-vibrating so finely it could not be seen, even a fleeting moment of contact transmitted the vibration through flesh and blood, pulverizing bone and viscera.
 
-He didn’t know how effective damage that would be lethal to a living creature would prove against a zombie, yet—
+Such damage was lethal to a living creature; how effective it would be against a zombie, he didn’t know, but—
 
 “Intriguing. Yet if you have no follow-up—”
 
 “Who said I don’t? I’ve got a shitload of ’em—my cursed tools!”
 
-As if to say one or two wasn’t enough, Groovy drew yet more handaxes into both hands. Hearing his answer, Eugard raised an eyebrow slightly on his cracked face.
+As if to say one or two wasn’t enough, Groovy drew yet more handaxes and readied them in both hands. Hearing his answer, Eugard slightly raised an eyebrow on his cracked face.
 
 Groovy hurled the handaxes at him; judging he must not block them, Eugard pivoted and unleashed a slash. Groovy leaped clear of the strike and tossed more handaxes in rapid succession.
 
-“Take this, take this, take this, take thiiis!”
+“Take this, take this, take this, take this, take this, take this, take thiiis!”
 
 “————”
 
@@ -178,13 +178,13 @@ The deadly poison coursing through his blood chipped away at his life moment by 
 
 Even to an amateur’s eye it was obvious who held the advantage, and all the more so to the two locked in combat.
 
-Therefore, Groovy used his disadvantaged position.
+Therefore, Groovy made use of the very fact that he was at a disadvantage.
 
 “I’ll damn well show you what’s what.”
 
 Groovy did not think of himself as outstandingly strong among the Nine Divine Generals.
 
-Once, he had prided himself on being the strongest in Vollachia, yet once Vincent summoned him and he laid eyes on those who shared the rank of General, that illusion had vanished.
+Once, he had prided himself on being the strongest in Vollachia, yet when Vincent summoned him and he saw for himself those who shared the rank of General, that illusion vanished.
 
 He wanted to be strong, yet he had no desire to step outside the bounds of the ordinary, nor was it within his power to do so.
 
@@ -206,7 +206,7 @@ He too was a martial artist of the highest order; he must have realized that Gro
 
 The coughed-up blood was merely confirmation of that certainty.
 
-Even if his blades never reached him, Groovy would simply exhaust his strength and die on his own. Yes—Eugard’s keen insight must have seen straight through to that.
+Even if no blade ever reached him, Groovy would simply exhaust his strength and die on his own. Yes—Eugard’s keen insight must have seen straight through to that.
 
 And for that very reason, he failed to wholly evade the mist of blood Groovy sprayed from the mouthful he had been holding.
 
@@ -216,7 +216,7 @@ Knitting his brow slightly, Eugard fell back while vaporizing the bloody mist wi
 
 That blood was laced with the poison Groovy had taken into himself, yet even if his foe were drenched in it, the damage would be negligible. The aim was not to eat away at him with poison.
 
-It was to get Groovy’s blood on him.—And it succeeded on the sleeve he could not quite pull clear.
+It was to get Groovy’s blood on him.—And with the sleeve Eugard could not quite pull clear, that had succeeded.
 
 “That’s a damn death trap for ya.”
 
@@ -262,13 +262,13 @@ And so Groovy was certain he had killed him—
 
 In an instant, Eugard’s stern, fearless face loomed directly before Groovy’s eyes.
 
-The follow-through slash of the Fiend Sword sheared off the right ear Groovy had hastily ducked aside, and a rising kick slammed straight into his solar plexus, sending his short frame flying backward.
+The sweeping slash of the Fiend Sword sheared off Groovy’s right ear as he hastily tilted his head aside, and his foe’s kick shot up and slammed straight into his solar plexus, sending his short frame flying backward.
 
-Yet even as he was sent flying, Groovy undid his sash and whipped out a segmented blade fashioned from linked serpent-kin fangs, aiming to sweep off the head of the pursuing Eugard.
+Yet even as he was sent flying, Groovy undid his sash and lashed out with a segmented sword fashioned from linked serpent-kin fangs, aiming to sweep off the head of the pursuing Eugard.
 
 “Had you been among the rebels, even my star’s life might have been in peril.”
 
-The segmented sword struck, writhing and coiling outward like a serpent’s body.
+Undulating, the segmented sword unleashed a strike that writhed out long, like a serpent’s body.
 
 Mercilessly dismantling the incoming blade with the Fiend Sword, Eugard measured Groovy’s fighting strength against his own experience and rendered that verdict.
 
@@ -276,13 +276,13 @@ As proof of how honored he felt by that praise from the strongest emperor in his
 
 “Admirable, even in this predicament.”
 
-Having both heels sheared off along with the grappling hooks, Groovy spat up the blood forced to his throat by the kick, tore the cloth wound around his neck free, and unfurled it in midair.
+Both his heels shorn away along with the grappling hooks, Groovy spat up the blood forced to his throat by the kick, tore the cloth wound around his neck free, and unfurled it in midair.
 
 For a single instant, it blocked the line of sight between Groovy and Eugard.
 
 “You—piece—of—shiiiit—!!”
 
-Through that unfurled cloth, Groovy flicked the magic crystal embedded in his own throat with a finger, blasting a roaring shockwave that shook the very air straight at Eugard.
+From behind that unfurled cloth, Groovy flicked the magic crystal embedded in his own throat with a finger, blasting a roaring shockwave that shook the very air straight at Eugard.
 
 An attack practically indistinguishable from sound, fired from out of sight—an ambush impossible to dodge.
 
@@ -292,7 +292,7 @@ Yet against that sound, Eugard brought the Fiend Sword’s true power to bear.
 
 It means to hit the heart of a matter, yet everything possesses a *core* worthy of that name. In every object, every phenomenon, and even every concept, there exists a *core* that embodies its essence.
 
-The Fiend Sword Murasame was a magic sword that severed whatever *core* it perceived.
+The Fiend Sword Murasame was a magic sword that severed whatever *core* it grasped.
 
 Once, despising Groovy for having melted it down and reforged it, Murasame had severed the core of its *scent* so that his keen nose could never track it down.
 
@@ -308,11 +308,11 @@ A sudden gust of wind saved a life that should have been severed, sparing it fro
 
 “Whoa, that was a close call, wasn’t it? Lucky for you I happened to be out for a stroll.”
 
-Cradling Groovy—who had been a hair’s breadth from losing his life after every cursed tool he’d scattered as a last resort was neutralized—the tall figure who had strolled onto the scene spoke in an easygoing tone.
+Cradling Groovy—who had been a hair’s breadth from losing his life after the cursed tools he’d scattered as an emergency measure were neutralized one after another—the tall figure who had strolled onto the scene spoke in an easygoing tone.
 
-Not only Groovy, but Eugard as well could not hide his surprise at this sudden intruder.
+Groovy could not hide his surprise at this sudden intruder, and neither could Eugard.
 
-Not only had he stepped straight into the middle of this fierce battle, he had not let either of them notice his approach until this very instant.
+Not only had he stepped straight into the middle of this fierce battle, he had not let either of them so much as notice his approach until this very instant.
 
 “You baztard…”
 
@@ -324,7 +324,7 @@ With that, he cast his thread-thin eyes toward Eugard, who glared down at them,
 
 “I see. A handy thing like a cursed tool that chases its target to the ends of the earth, and he shut it down at the cost of a single arm. And on top of that—”
 
-Before the eyes of the wolfman who paused there, Eugard’s lost right arm regenerated.
+The wolfman broke off there, and before his eyes, Eugard’s lost right arm regenerated.
 
 Just as the wolfman said, the instant the storm of Blood Axes had been about to erupt upon him, Eugard had severed his own right arm along with the bloodstained sleeve to evade it.
 
@@ -350,6 +350,6 @@ Then, trailing a wisp of smoke, he lowered his voice slightly and went on.
 
 Looking at the very same sight as the wolfman who spoke those words, Groovy felt the exact same way.
 
-Testing the feel of his regenerated right arm, Eugard—the ancient, mighty emperor holding the Fiend Sword in his left hand—had cast off the coat scorched and tattered by the blast.
+Testing the feel of his regenerated right arm, Eugard—the ancient, mighty emperor holding the Fiend Sword in his left hand—had cast off the coat buffeted and scorched by the blast.
 
 —And upon Eugard’s chest, just as upon Groovy’s, lay the Curse of Thorns.

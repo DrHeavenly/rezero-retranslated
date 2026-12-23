@@ -22,7 +22,7 @@ What Sphinx had whispered into Arakiya’s ear while the captive Priscilla was s
 
 Arakiya was on the verge of bursting from holding something far too vast within herself, and Sphinx was observing Priscilla as she witnessed Arakiya’s torment.
 
-In those twin eyes of hers, where black sank into gold, lay a curiosity she could not fully conceal and the color of anticipation.
+In those twin eyes of hers, where black sank into gold, lay a curiosity she could not fully conceal and a tinge of anticipation.
 
 Sphinx was hoping for it. —That Arakiya’s tragedy would shake Priscilla’s heart.
 
@@ -40,13 +40,13 @@ Its origin remained unclear, yet any deed driven by obsession was detestable wit
 
 “You are in high spirits now that things suit your wishes.”
 
-“Indeed. I affirm it. Just as you say, I am experiencing a sense of elation. I had considered it only natural for matters to proceed according to a plan laid in advance… yet my past self, too, ought to have known a sense of accomplishment. Had I done so, the outcome of the Demi-Human War would surely have changed as well.”
+“Indeed. I affirm it. Just as you say, I am experiencing a sense of elation. I had considered it only natural for matters to proceed according to a plan laid in advance… yet my past self, too, ought to have known a sense of accomplishment. Had I known it, the outcome of the Demi-Human War would surely have changed as well.”
 
 “————”
 
 “—Yet, were that the case, I could neither be given anything, nor obtain anything.”
 
-Sphinx, who had been peering into Priscilla’s face and speaking in a buoyant flow, placed a hand over her own chest and lowered her gaze as if savoring something.
+Sphinx, who had been peering into Priscilla’s face and speaking with great vigor, placed a hand over her own chest and lowered her gaze as if dwelling deeply on something.
 
 Discerning there an emotion different from either the delight or the anger directed at her, Priscilla understood.
 
@@ -60,11 +60,11 @@ As before, on a battlefield where a clash that seemed fit to alter the very stat
 
 Yet within it, Priscilla did not overlook something so faint it seemed on the verge of being blotted out.
 
-“Weak, brittle, timid—born innocent with nothing in its hands, struggling against becoming no one at all—would such a thing leave its footprints upon a verse of myth?”
+“Weak, brittle, timid—born innocent with nothing in its hands, struggling against never being able to become anyone—would such a thing leave its footprints upon a verse of myth?”
 
 “What—”
 
-Sphinx’s awareness shifted, wondering what Priscilla—who had turned her eyes away from her—had spotted in the orb. Yet she never got the chance to verify what had caught Priscilla’s notice.
+Sphinx’s attention shifted as she wondered what Priscilla, having taken her eyes off her, had seen in the orb. Yet she never got the chance to ascertain just what it was that had caught Priscilla’s notice.
 
 Before she could, tremors strong enough to reach even the dungeon erupted across the imperial capital.
 
@@ -78,13 +78,13 @@ Within her mind, that must have been a possibility of no great likelihood. Confi
 
 That an Emperor who had once abandoned the imperial capital could find a way to break through that horde of corpse soldiers…
 
-“The swordsman who ended my life is in the very midst of a duel with First General Arakiya… Even if the Emperor of Vollachia is a man of cunning, a checkmated board cannot be overturned. —No.”
+“The swordsman who ended my life is likewise in the very midst of a duel with First General Arakiya… Even if the Emperor of Vollachia is a man of wisdom, a checkmated board cannot be overturned. —No.”
 
 Trailing a finger along her lips, Sphinx tried to rule out any troubling possibility. Yet midway through her deliberation, she narrowed her black eyes.
 
 And then—
 
-“—Has the foreign element that thwarted Valga’s stratagem mixed itself in?”
+“—Has the foreign element that thwarted Valga’s stratagem found its way in?”
 
 “Oh? So something does come to mind.”
 
@@ -100,15 +100,15 @@ Sphinx looked her way on reflex, and Priscilla gave her a bewitching smile.
 
 “Think of it as the heart sensing the taste of the wind. Though it must be an irony for one of the dead.”
 
-When Priscilla gave a soft scoff, Sphinx fell silent and weighed her words.
+When Priscilla said so with a snort, Sphinx fell silent and weighed her words.
 
-Neither laughing them off nor brushing them aside out of hand was an innate habit of hers—calling it innate was equally ironic, yet Sphinx set notions of life and death aside and continued thinking.
+It was an innate habit of hers neither to laugh them off nor to brush them aside out of hand—calling it innate was equally ironic, yet Sphinx set notions of life and death aside and continued thinking.
 
 At length, she slowly looked up overhead—
 
 “I shall concede it. There is a foreign element capable of derailing my plan. —Revision required.”
 
-Facing Sphinx, who had acknowledged a step of change within herself, Priscilla likewise looked up overhead.
+Facing Sphinx, who had acknowledged that she herself had changed by a step, Priscilla likewise looked up overhead.
 
 All that lay there was the blackened, dull ceiling of the dungeon, faintly lit by the orb’s glow, yet unable to conceal the weight of its history.
 
@@ -122,7 +122,7 @@ She did so lest her heart miss the moment to sense the taste of the wind.
 
 —A battle that had begun abruptly, concluded matter-of-factly, and resumed in blasphemy.
 
-Against the onslaught of countless identical-faced swordsmen lunging from every direction, Iris, after a single instant of surprise, smashed them head-on.
+Faced with the attacks of countless identical-faced swordsmen lunging from every direction, Iris, after a single instant of surprise, smashed them head-on.
 
 “How uncanny—yet it is naught but an empty bluff.”
 
@@ -130,7 +130,7 @@ Iris, clad in her gown, swung her arm, and the surging cluster of blue-haired sw
 
 Yet a handful of Rowans slipped past that opening strike and closed to blade’s reach of Iris. Two of the all-out blows they hurled at her, Iris caught effortlessly between the fingers of one hand; she leaned her body to evade another stroke, and with the shockwave of her raised leg slamming down, she scattered the rest.
 
-It was a rout at a single brush of the sleeve, quite literally; even mustering numbers, they were no match for her.
+It was a rout at a single brush of the sleeve, quite literally; muster what numbers they might, they were no match for her.
 
 Such was the gulf in strength between Iris and Rowan, now turned into a corpse soldier.
 
@@ -142,19 +142,19 @@ Only—
 
 At the sheer absurdity of the foes she had scattered welling up one after another, her thoughts froze.
 
-Wearing grins of supreme satisfaction, faces alight as though their hands had finally closed upon their heart’s desire, the men bearing down on her—no, a throng all composed of the very same Rowan—turned their blades toward Iris.
+Wearing grins of supreme satisfaction, faces alight as though they had laid hands upon their heart’s desire, the men bearing down on her—no, a throng all composed of the very same Rowan—turned their blades toward Iris.
 
 Even as she answered their raging slashes by reflex and deflected every single one—what flashed across Iris’s mind was the self-reproach that she herself had erred.
 
 She had pinned them down by force and driven them off without taking their lives, trying to reduce the number of dead by even a fraction.
 
-That arrogant notion of hers had made her close her eyes to the fact that it would shatter to pieces the hearts of those steeped in the imperial way and leave them in agony.
+That arrogant notion of hers had made her close her eyes to the likelihood that it would shatter to pieces the hearts of those steeped in the imperial way and leave them in agony.
 
 The result of that—its victim—was the state of Rowan right before her eyes.
 
 “I…”
 
-Slipping past the swinging blades, she struck down countless oncoming faces with her smoking pipe. When her slender, long leg kicked one man skyward from between his thighs, she seized the airborne body by the ankle and slammed him wildly into the surrounding Rowans, once more blasting away nearly ten of them.
+Slipping past the swinging blades, she struck down countless oncoming faces with her smoking pipe. When her long, slender leg kicked one man skyward from between his thighs, she seized the airborne body by the leg and slammed him with sweeping force into the surrounding Rowans, once more blasting away nearly ten of them.
 
 Yet strike them or whittle them down as she might, the momentum of the reviving Rowans knew no end.
 
@@ -166,29 +166,29 @@ Like a ceramic vessel breaking into pieces, Rowan fell apart—only for the next
 
 Repeating that over and over was no different from being cast in the role of an executioner whose task had no end.
 
-By nature, there are those who think nothing of breaking things in human form.
+There are those who by nature think nothing of breaking things in human form.
 
-Yet in most cases, the act of breaking something shaped like a person—a vessel of life—is made possible only by great resolve or determination, or else by habituation or resignation.
+Yet in most cases, the act of breaking something in human form—a vessel of life—is made possible only by great resolve or determination, or else by habituation or resignation.
 
 Iris, of all people, could be said to have been the very epitome of the latter.
 
-Even now, though they stood as her enemies, she could not kill without feeling any pang in her heart.
+Even now, she could not kill even those who stood as her enemies without feeling some pang in her heart.
 
-That was precisely why the Soul Marriage Art—a power one could never master without compassion for others—had manifested in Iris.
+That was precisely why the *Soul Marriage Art*—a power one could never master without compassion for others—had manifested in Iris.
 
 Though what had pushed her to the pinnacle of strength known as the Nine Divine Generals was the malicious miracle binding her soul to the soil of the Empire.
 
-At any rate, whether he was an aberration like Rowan Segmunt, or a creature that appeared again and again no matter how many times it was shattered, each time she broke him, Iris’s heart groaned under the strain.
+At any rate, whether he was an aberration like Rowan Segmunt, or a creature that appeared again and again no matter how many times it was shattered, each time she shattered him, Iris’s heart groaned under the strain.
 
-Tormented by unbearable pain, her heart eaten away fiercely, relentlessly, Iris was laid bare.
+Tormented by unbearable pain, her heart fiercely, fiercely eaten away, Iris was laid bare.
 
-With every single life she snuffed out, with every tangible form she broke, every time she stripped away the world as it stood—just as it was—Iris, whose soul was cracking apart.
+With every single life she snuffed out, with every tangible form she broke, every time she stripped away the world as it stood, just as it was—the Iris whose soul cracked apart.
 
 “I—!”
 
 And thus, the destination a cracked soul arrived at.
 
-It was a state unknown to Iris, who had gone on living unwillingly through ages upon ages; unknown to Sandra Benedict, who had given birth to Priska and met an ill-fated death; and unknown to Yorna Mishigure, who had been shaken by a cherished reunion centuries in the making—
+It was a state unknowable to Iris, who had gone on living unwillingly through ages upon ages; unknowable to Sandra Benedict, who had given birth to Priska and met an ill-fated death; and unknowable to Yorna Mishigure, who had been shaken by a cherished reunion centuries in the making—
 
 “—Ah.”
 
@@ -202,7 +202,7 @@ A smile spilled forth. —The wicked smile of a swordsman.
 
 ***
 
-Slipping past her outstretched hand, the naked blade grazed the exposed shoulder of the lady.
+Slipping past the outstretched hand, the naked blade grazed the exposed shoulder of the lady.
 
 A beat later, a spray of blood vividly dyed the gray street, and Rowan surpassed the finest sword strike of his life—no, he was already a corpse soldier, so it was not life, but the finest strike of his entire existence.
 
@@ -212,25 +212,25 @@ Yet an insatiable craving pumped out from a heart that no longer beat, coursing 
 
 Straight ahead, the beautiful foxkin facing him was terrifyingly strong. An unbelievably formidable foe. A gulf in power so vast it defied resistance had effortlessly crushed everything Rowan had built up.
 
-By rights, Rowan’s challenge ought to have ended the moment he suffered that defeat. Yet this abnormality threatening the imperial capital, the Empire, and the world had refused to let Rowan end.
+By rights, Rowan’s challenge ought to have ended the moment he suffered that defeat. Yet this abnormal crisis threatening the imperial capital, the Empire, and the world had not let Rowan end.
 
 Pressing a blade to his own throat, cutting ties with an idle, worthless life.
 
-Believing there was a realm one could reach only by casting away one’s own body—thinking that if he fell short, he would simply rot and die—the moment he drew the blade across, Rowan’s vision had truly opened wide.
+When he drew the blade across, believing there was a realm one could reach only by casting away one’s own body, and that if he fell short, he would simply rot and die, Rowan’s vision had opened wide in the truest sense.
 
 “Ah, ah, aaah! What an unsightly thing the world I used to see was, wouldn’t you say?”
 
-With his vision opened wide, Rowan stepped with ease beyond the realm his living self had reached with bloodshot eyes.
+With his vision opened wide, Rowan stepped with ease beyond the realm his living self had reached in bloodshot desperation.
 
-Life really was no good. Life was a bad thing. Precisely because it was the first thing handed to you at birth, even a recluse like Rowan had clung to it.
+Life really was no good. Life was a bad thing. Precisely because it was the first thing handed to you at birth, even a recluse like Rowan had felt an attachment to it.
 
 Only after flinging every last shred of it away had Rowan gained the lightness of foot to aim for the Heavenly Sword.
 
 This—this very freedom from attachment—was the qualification to climb the steps to the Heavenly Sword.
 
-“Oh yeah, watch this, you fool of a son. Even you couldn’t pull this off, could ya?”
+“That’s right, watch this, you fool of a son. Even you couldn’t pull this off, could ya?”
 
-This was a height only one who had cast away life could at last attain.
+This was a state only one who had lost their life could at last attain.
 
 In other words, a vista that not even Cecilus Segmunt, unable to transcend death, could behold.
 
@@ -238,7 +238,7 @@ To be unreachable without dying—what a spiteful place for the Sword God to hav
 
 He had won the wager. —Therefore, he would collect the swollen pot.
 
-“HahahahaHAhaHAhaHAHAHA!”
+“HahahahaHAhaHAHAhaHAHAHAHA!”
 
 As Rowan laughed aloud, his sword strokes began to reach the heights that had once been so very distant.
 
@@ -260,7 +260,7 @@ Rowan had a cherished dream. He had something he had never stopped seeking. He h
 
 And at last, he had encountered the opportunity—the worthy rival—needed to make it come true.
 
-The obsession with the Heavenly Sword that did not fade even in death revived Rowan Segmunt as a corpse soldier; no matter how many times he was shattered, or whether he was shattered at all, it created identical beings of his soul one after another, each following on the last, transforming the man into a monster beyond all comparison with his living self.
+The obsession with the Heavenly Sword that did not fade even in death revived Rowan Segmunt as a corpse soldier; no matter how many times he was shattered, or whether he was shattered at all, it created beings identical in soul one after another, each taking its turn in the last one’s place, transforming the man into a monster beyond all comparison with his living self.
 
 One who crosses blades with a mighty foe, witnesses skill far surpassing one’s own, and feeds upon a life-or-death struggle can sometimes achieve a leap of dramatic growth.
 
@@ -268,7 +268,7 @@ That very same thing was about to occur within Rowan as a miracle.
 
 An environment in which he crossed blades with the mighty foe named Iris, witnessed skill far surpassing his own time and time again, and fed upon a battle in which his life was quite literally shattered over and over.
 
-Had Natsuki Subaru been there, perhaps he would have called this dying in order to learn something like *Learning by Death*.
+Had Natsuki Subaru been there, perhaps he would have called this learning through death something like *Learning by Death*.
 
 That corpse soldier’s abnormal obsession fused with his hunger to learn, honing Rowan’s sword to a razor edge.
 
@@ -284,7 +284,7 @@ He didn’t want to hear it. He didn’t want to hear it. He didn’t want to he
 
 Rowan was grateful to Iris. Thanks to her, he had grown strong. Dying had been nothing more than a trigger. It had been necessary for the self who would someday reach the Heavenly Sword. There wasn’t the slightest reason for Iris to fret over it.
 
-So—because he didn’t want to hear it, because it grated unbearably on his ears, because when the inferior overtakes the superior, what he wanted wasn’t whimpering but applause.
+So—because he didn’t want to hear it, because it grated unbearably on his ears, because with the inferior overtaking the superior, what he wanted wasn’t whimpering but applause.
 
 So—
 
@@ -292,9 +292,9 @@ So—
 
 Iris caught a downward overhead slash with the smoking pipe she raised on reflex, while her other hand punched straight through the dead center of Rowan’s torso.
 
-This Rowan was finished. Yet it didn’t matter. Right after, another Rowan darted out, closing in on Iris while her arm remained tied up until the impaled Rowan crumbled apart.
+This Rowan was finished. Yet it didn’t matter. Right after, another Rowan darted out, closing in on Iris, whose arm was trapped until the impaled Rowan shattered apart.
 
-A whipping kick shattered that Rowan. With that, one of her arms and one of her legs were tied up. A Rowan thrust from behind; a nimble tail struck him back, yet blood spurted from the base of the tail. A slash had landed. Iris’s face twisted in pain. No good. Truly no good.
+A whipping kick shattered that Rowan. With that, one of her arms and one of her legs were trapped. A Rowan thrust from behind; a nimble tail struck him back, yet blood spurted from the base of the tail. A slash had landed. Iris’s face twisted in pain. No good. Truly no good.
 
 “Why don’t you go ahead and die and come back too, and keep yours truly company till the end of time?”
 
@@ -310,9 +310,9 @@ Glory does not visit one who looks not to the future, but to the past, regrettin
 
 That alone, Rowan regretted from the bottom of his empty, hollowed-out heart—
 
-“—Your life, I’ll take it.”
+“—I’ll be taking your life.”
 
-A streak of silver light raced straight ahead—swordsmanship once again surpassing the peak of his existence—and descended upon the woman’s slender neck.
+A streak of silver light raced straight ahead—swordsmanship once again surpassing the finest of his existence—and descended upon the woman’s slender neck.
 
 Just like that, a decapitation so crisp it bordered on art would be complete—or so it should have been.
 
@@ -334,7 +334,7 @@ Forcibly thrusting her whole body between them had warded off his mighty blade, 
 
 Even if she threw every bit of that slender frame in the way, the slash had carried enough force to cleave clean through, that body and all. And yet—
 
-“You’ve all got the same face, but move out of the way, every last one of you!”
+“You’ve all got the same face, but all of you, get out of the way!”
 
 Right after, a voice like the chiming of bells rang out boldly, and the sound of air snapping taut tore through the world.
 
@@ -352,6 +352,6 @@ Bleeding and fallen to her knees, Iris was cradled against the slight chest of t
 
 And then, the girl embracing Iris turned her black eyes toward Rowan—
 
-“Unworthy though I may be, I shall be the opponent of any villain who turns a blade upon Yorna-sama.”
+“Unworthy though I may be, I shall be the one to face any villain who turns a blade upon Yorna-sama.”
 
-So the girl with deer antlers declared, clear and unmistakable.
+So the girl with deer antlers declared, clearly and firmly.
