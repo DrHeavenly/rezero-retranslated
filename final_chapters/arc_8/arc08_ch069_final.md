@@ -1,28 +1,28 @@
 # Chapter 69 — I Shall Forgive
 
-His silver gauntlets howled as they smashed through the head and torso of a zombie blocking his path.
+His silver gauntlets howled as they smashed through the head and torso of a corpse soldier blocking his path.
 
-Inside a zombie’s body was a core bug, and unless you crushed it, even blowing off its head or heart wouldn’t deal a fatal wound.—Then all he had to do was punch so the shockwave spread through the whole body.
+Inside a corpse soldier’s body was a core bug, and unless you crushed it, even blowing away its head or heart wouldn’t prove fatal.—Then all he had to do was punch so the shockwave spread through the whole body.
 
 “Like this!”
 
-Until now, his priority had been swinging his fists with brute force to land a hit, never paying mind to what happened after impact. But he changed that way of thinking.
+Until now, his priority had been landing the fists he swung with brute force, and he’d never paid any mind to what happened after they hit. But he changed that way of thinking.
 
 He pictured the shockwave born from his fist slamming home, rippling out through the target’s entire body. Doing that changed both how he threw the punch and the result it produced.
 
 “——Hk.”
 
-A tremor of feedback shivered down his back, and a beat after the blow landed, the struck zombie’s entire body shattered into dust all at once. Proof that the shockwave had traveled through its whole frame and killed the core bug.
+The blow connected with a jolt that sent a shiver down his back, and a beat behind the spot he’d struck, the corpse soldier’s entire body shattered into dust all at once. Proof that the shockwave had traveled through its whole frame and killed the core bug.
 
-Determined not to lose that feel now that he’d grasped it, he met the countless swarming zombies with his fists.
+Determined not to lose that feel now that he’d grasped it, he met the countless swarming corpse soldiers with his fists.
 
-One, two, three—the number of zombies he pulverized climbed at an accelerating pace—
+One, two, three—the number of corpse soldiers he pulverized climbed at an accelerating pace—
 
 “Hey, kid! Knock it off already—there’s no end to ’em!”
 
-A rough voice called out at his back as he stood his ground, swinging his fists into the zombies.
+A rough voice called out at his back as he stood his ground, swinging his fists into the corpse soldiers.
 
-Wielding a finely crafted sword to deal with the zombies that slipped past him, Heinkel kept up a desperate resistance, his hair and face battered and ragged.
+Wielding a finely crafted sword to deal with the corpse soldiers that slipped past him, Heinkel kept up a desperate resistance, his hair and face battered and ragged.
 
 At that whiny, cracking voice, Garfiel twisted the corner of his mouth into a grin.
 
@@ -30,21 +30,21 @@ If Heinkel wanted to run, he could’ve run, yet he was dutifully holding his gr
 
 He’d insisted it was safer staying with Garfiel than fleeing alone, though in a pinch this tight, it was hard to believe that claim still held water.
 
-After all, this was the Great Main Gate, the entrance to the imperial capital—the choke point holding back the massive army of zombies pouring in from it, the very linchpin of the campaign to retake the imperial capital.
+After all, this was—the Great Main Gate, the entrance to the imperial capital, the choke point holding back the massive army of corpse soldiers pouring in through it, the very linchpin of the campaign to retake the imperial capital.
 
-“I ain’t budgin’. If I don’t hold this spot, it’s gonna get in the way of Cap’n and the others’ plan.”
+“Can’t budge. If I don’t hold this spot, it’s gonna get in the way of Cap’n and the others’ plan.”
 
 That was why defending this place to the death was Garfiel’s job, no matter what.
 
 Clapping his fists together in front of his chest, Garfiel fired himself up, and Heinkel clicked his tongue at the answer. Wearing a bitter, sour scowl, Heinkel snarled, “But…!” and went on,
 
-“If all you’re doing is your job, falling back would make it a hell of a lot easier! There’s no reason to stand your ground here… Just leave that dragon alone!”
+“If all you want is to do your job, it’d be a hell of a lot easier farther back! There’s no reason to stand your ground here… Just leave that dragon alone!”
 
-Slashing a zombie aside, Heinkel pointed with the tip of his raised blade toward the Cloud Dragon, Mezoreia, lying sprawled on the ground after its deathmatch with Garfiel.
+Slashing a corpse soldier aside, Heinkel pointed with the tip of his raised blade toward the Cloud Dragon, Mezoreia, lying sprawled on the ground after its deathmatch with Garfiel.
 
-By allegiance, Mezoreia ought to have been on the zombies’ side, yet they were directing merciless hostility even at the fallen Cloud Dragon; left alone, the Dragon’s scales would soon be stained with blood.
+By allegiance, Mezoreia ought to have been on the corpse soldiers’ side, yet they were directing merciless hostility even at the fallen Cloud Dragon; left alone, the Dragon’s scales would be stained with blood.
 
-“Ain’t happenin’!”
+“Can’t do that!”
 
 “Why?! It’s the enemy! Let ’em tear each other apart!”
 
@@ -52,21 +52,21 @@ By allegiance, Mezoreia ought to have been on the zombies’ side, yet they were
 
 At Garfiel’s childish answer, Heinkel’s face went stiff and he was left speechless.
 
-Still, it was the flat honest truth. Even in this battle, Subaru wanted to keep the casualties fewer and fewer, as close to zero as they could get. Garfiel wanted to help with that, too.
+Still, it was the flat honest truth. In this battle, too, Subaru wanted the casualties few, as few as could be, as close to zero as they could get. Garfiel wanted to help with that, too.
 
 Besides, he still hadn’t exchanged proper words with the Cloud Dragon, Mezoreia.
 
 So—
 
-“I ain’t movin’ an inch! C’mon at me, ya zombies!”
+“I ain’t budgin’! C’mon at me, ya zombies!”
 
 Roaring at the top of his lungs, Garfiel slammed his gauntlets together with a thunderous clang.
 
-Let the zombies hear it and flock here, drawn by the living overflowing with vitality.
+Let the corpse soldiers hear it and come flocking here, out to get a living man overflowing with vitality.
 
 “Yeah, that’s it.—Every tough one of ya, c’mon right to me!”
 
-Because the harder he dug in and held the line, the easier things would be for the people Garfiel cared about, even if only by a little.
+Because the harder he dug in and held the line, the easier things ought to be for the people Garfiel cared about, even if only by a little.
 
 “…You’re out of your mind.”
 
@@ -76,25 +76,25 @@ Heinkel listened to Garfiel’s war cry with a twisted grimace.—Never noticing
 
 The moment she was gently lifted from the bed, Madelline knew for certain this was the end.—Because there, in the chest of Balleroy standing before her, gaped a painfully large hole.
 
-It was a zombie’s body. Madelline knew well enough that a mortal wound wasn’t simply mortal to it. Yet the fact that a wound meant to close at once remained unhealed made her sense Balleroy’s will.
+It was a corpse’s body. Madelline knew well enough that a mortal wound wasn’t simply mortal to it. Yet the fact that a wound meant to close at once remained unhealed made her sense Balleroy’s will.
 
-That Madelline’s beloved—the one she loved—was going once more to a place beyond her reach. To a faraway expanse even higher than the clouds, unreachable even for Madelline, a child of the Dragon who commanded them.
+That Madelline’s husband—the one she loved—was going once more to a place beyond her reach. To a place far, far more distant than the heights above the clouds, unreachable even for Madelline, a child of the Dragon who commanded those clouds.
 
 “—I’m sorry, Madelline.”
 
-As Balleroy’s eyes drooped and he spoke those words, Madelline’s eyes widened faintly.
+The corners of Balleroy’s eyes softened as he spoke those words, and Madelline’s own eyes widened faintly.
 
-That expression on Balleroy’s face overlapped with how he had looked in life, before their reunion as a zombie. Of course, his eyes were still black flecked with gold, his complexion the pale blue of the dead.
+That expression on Balleroy’s face overlapped with how he had looked in life, before he had come back to her as a corpse. Of course, his eyes were still gold floating in black, his complexion still the bluish pallor of a corpse.
 
 Even so, a fleeting warmth of life seemed to dwell in both Balleroy’s gaze and his voice.
 
 Just like all those times he had come to the summit of Mount Parzoa to see Madelline.
 
-—That she hadn’t been the one to bring that warmth back to him filled her with bitter regret from the bottom of her heart.
+—That she hadn’t been the one to bring that warmth back to him stung her to the bottom of her heart.
 
 “——Hk.”
 
-Choking on her helplessness and inadequacy, Madelline’s golden eyes welled with tears.
+Helplessness and inadequacy choked off her voice, and Madelline’s golden eyes welled with tears.
 
 Reflecting Madelline—alive, yet with such frail eyes—in his own eyes of the same color, Balleroy, dead yet with strength in his gaze, said,
 
@@ -102,9 +102,9 @@ Reflecting Madelline—alive, yet with such frail eyes—in his own eyes of the 
 
 Having decided what he had to do, having decided on farewell, Balleroy stood beside Madelline.
 
-This was his opening line. Madelline could already tell that what would follow this opening were Balleroy’s words of apology and gratitude.
+This was his opening line. Madelline could already tell that what followed this opening would be Balleroy’s words of apology and gratitude.
 
-Yes, she could already tell.
+Yes, because she could already tell.
 
 “Stop it, mind…”
 
@@ -116,15 +116,15 @@ Her teeth chattering, forcibly evaporating the tears gathered in her eyes, Madel
 
 Her consciousness, still half-linked to the dragon husk, wouldn’t let her put strength into her limbs. Yet she crushed that excuse by sheer force of will and seized the arm of Balleroy, who was holding her up.
 
-She gripped it so hard that his arm—a zombie’s arm—cracked and crushed under her fingers.
+She gripped it so hard that his arm—a corpse’s arm—cracked and caved in under her fingers.
 
-Still, what she wanted to convey with that wasn’t anger or hatred or anything of the sort. It was simply, purely the will Madelline held inside her, the thing she wanted him to know.
+Still, what she wanted to convey with that wasn’t anger or hatred or anything of the sort. It was simply, purely the will Madelline held inside her, the will she wanted to convey.
 
-“If you say you were selfish, the most selfish thing Balleroy ever did was leaving on his own, mind. Coming to this dragon’s nest on your own, becoming this dragon’s most precious thing on your own, stopping your visits on your own, dying on your own, disappearing on your own… and now you mean to disappear on your own again, mind…!”
+“If you say you were selfish, the most selfish thing Balleroy ever did was selfishly going away, mind. Selfishly coming to this dragon’s nest, selfishly becoming something precious to this dragon, selfishly not coming anymore and selfishly dying and selfishly going away… and now, that you mean to selfishly go away again, mind…!”
 
 “————”
 
-“You’ve been selfish enough already, mind. So… so! This dragon won’t let you be selfish anymore, mind…! Not Balleroy’s farewells or thanks… listen to what this dragon has to say, mind…!”
+“You’ve been selfish enough already, mind. So… so! This dragon won’t forgive any more selfishness, mind…! Not Balleroy’s farewells or thanks… listen to what this dragon has to say, mind…!”
 
 Even as his arm was crushed in her grip, Balleroy gazed silently at Madelline.
 
@@ -138,7 +138,7 @@ It was—
 
 At Madelline’s words, Balleroy’s eyes went wide.
 
-Told something unexpected, Balleroy looked genuinely taken aback. It was the first time Madelline had ever seen that expression on him. Even on a zombie’s face, seeing a new side of the one she loved made her happy.
+Told something unexpected, Balleroy looked genuinely taken aback. It was the first time Madelline had ever seen that expression on him. Even if it was a corpse’s face, seeing a new face on the one she loved made her happy.
 
 As if burning every bit of it into the whole of her sturdy dragonkin body, Madelline went on.
 
@@ -152,11 +152,11 @@ If only she had chosen sooner. She had no end of regrets like that.
 
 If only they had talked more, touched more. She had no end of laments like that.
 
-Even so, she wouldn’t give up a single scrap of having chosen, of having talked, of having touched.
+Even so, she didn’t want to let go of a single scrap of having chosen, of having been able to talk, of having touched.
 
 “Everything Balleroy gave… Balleroy brought this dragon outside, mind.”
 
-She wouldn’t let the time Balleroy had come to offer his thanks and farewells be spent on such things.
+Balleroy had come to offer his thanks and farewells, but she wouldn’t let him spend this time on such things.
 
 She didn’t want to waste what little time remained with Balleroy listening to meaningless talk or denying it. If ten seconds were all that remained, then Madelline would use those ten seconds—
 
@@ -172,21 +172,21 @@ Answer me. Want me. Hold the same heat for me that I hold for you.
 
 Casting aside all those troublesome parts of love, Madelline became a pure mass of feeling.
 
-Whether someone tried to belittle Balleroy, or Balleroy himself wished it, Madelline would never allow it. She refused to allow it.
+Whether someone tried to belittle Balleroy, or Balleroy himself wished it, Madelline would never allow it. She didn’t want to allow it.
 
 With the entirety of her life as a dragonkin, Madelline would love Balleroy Temeglyph.
 
 “A dragonkin’s life is long beyond anything humans can compare to, mind.”
 
-Through all that long, long time—a span so long it might seem an eternity compared to humans—Madelline would live on, holding Balleroy carved into her soul.
+Through all that long, long time—a span so long it might seem an eternity compared to humans—Madelline would live on, loving the Balleroy she had carved into her soul.
 
 She made sure Balleroy Temeglyph knew he had left something that great behind.
 
-“——. What on earth do you see in me, I wonder? A man as unworthy of love as myself.”
+“——. What do you see in me, I wonder? A man so little worth falling for.”
 
 To Balleroy’s quiet, self-deprecating murmur, Madelline gave no answer.
 
-Madelline was busy pressing her forehead to his chest, pouring out her feelings. A man who didn’t even understand his own charm could go look for his own answers on his own time.
+Madelline was busy pressing her forehead to his chest, pouring out her feelings. A man who didn’t even understand his own charm could selfishly go look for his answers by himself.
 
 It seemed Madelline’s intent had gotten through. Balleroy let out a long breath.
 
@@ -196,9 +196,9 @@ And then—
 
 “————”
 
-“Be happy, Madelline. My beloved, precious dragon princess.”
+“Be happy, Madelline. My beloved, adorable dragon princess.”
 
-For the first time in her life, Madelline was cleanly turned down by the one she loved.
+For the first time in her life, Madelline was plainly turned down by the one she loved.
 
 ***
 
@@ -208,7 +208,7 @@ Balleroy’s voice, making no attempt to hide his satisfaction, drew the attenti
 
 Her nerve in holding down Vincent’s hand as he gripped the Yang Sword was in a league of its own.
 
-If someone without the qualification carelessly touched the Yang Sword, they would go up in flames. That was a plea made brushing shoulders with death. Though, admittedly, nothing less would get through to Vincent.
+If someone without the qualification carelessly tried to grip the Yang Sword, they would go up in flames. That was a plea made side by side with death. Though, admittedly, nothing less was likely to get through to Vincent.
 
 To an emperor who knew his own life was the most important in the Empire, yet understood the value of his own life least of anyone in the Empire.
 
@@ -226,9 +226,9 @@ Witnessing for a brief instant a baffling, intricate swirl of colors in Vincent�
 
 He needed someone to narrow down his choices, brace his back so he could make the best of what he chose, and smile beside him looking toward the future.—Though Balleroy, who had taken Chisha from him, had no right to say so.
 
-Then again, if it were Chisha Gold, Balleroy wouldn’t put it past him to have calculated even the guilt Balleroy would feel in a zombie’s body.
+Then again, if it were Chisha Gold, Balleroy wouldn’t put it past him to have calculated even the guilt Balleroy would feel once he’d become a corpse.
 
-Thinking that might be overthinking it a bit, Balleroy gave a wry smile and called out,
+Deciding that that, at least, had to be overthinking it, Balleroy gave a wry smile and called out,
 
 “Medi.”
 
@@ -236,7 +236,7 @@ At Balleroy’s call, Medium sensed his intent and trotted briskly over. Into Me
 
 The precious dragonkin girl who had kept telling Balleroy of her love even on the edge of waking and dreaming.
 
-The girl who had fallen back asleep as if she’d cried herself out—the girl on whom he had left an eternal wound.
+The girl who had fallen back asleep as if she’d cried herself out—the girl for whom he had become an eternal wound.
 
 “Bal-nii.”
 
@@ -248,7 +248,7 @@ Receiving Madelline’s body with care, Medium looked closely at Balleroy. Then,
 
 “——. Yes, I’ll give it my all.”
 
-Who would ever believe in vitality welling up inside a zombie’s body?
+Who would ever believe in vitality welling up inside a corpse’s body?
 
 Drawing strength from something nobody would believe in, Balleroy turned briskly on his heel. He swung onto the back of his beloved dragon waiting at the edge of the battery’s collapsed wall and patted its wing.
 
@@ -256,9 +256,9 @@ Instantly, a surging gale lifted Kariyon into the sky, their altitude climbing i
 
 Rising higher and higher and higher, Balleroy and Kariyon surged rapidly toward the heights above the clouds.
 
-It was the sensation of flight where the roar of the wind vanished, wrapping them in a vacuum of pure concentration.
+It was that sensation of flight in which the sound of the wind vanished and they were wrapped in a vacuum of pure concentration.
 
-“Balleroy, not just two. I, am here.”
+“Balleroy, you two, only two, wrong. I, am here.”
 
 “Ah, so you are. My apologies.”
 
@@ -272,7 +272,7 @@ Ranked among the Nine Divine Generals as the Steel-Folk, contrary to his inorgan
 
 The words Moguro chose as he broke down his reason were, ironically, the very same ones Sphinx had spoken time and again.
 
-Sphinx, who sought to destroy the Empire to fulfill her purpose of creation, and Moguro, who sought to protect it. And himself, throwing his lot in with both, wandering unsteadily back and forth between them.
+To fulfill their purposes of creation, Sphinx sought to destroy the Empire, and Moguro to protect it. And then there was himself, throwing his lot in with both, wandering unsteadily back and forth between them.
 
 “Why did you betray, Balleroy.”
 
@@ -294,7 +294,7 @@ It was probably the first time he had ever said it with his feelings behind it, 
 
 Perhaps sensing that feeling Balleroy found embarrassing, Kariyon glanced back while beating its wings skyward, and Balleroy gave a nod in return. By the nature of a *Flying Dragon Rider*, only Kariyon knew.—No, it seemed Medium had seen through him too, but either way, it was something he’d kept hidden.
 
-Having that laid bare on him couldn’t be easy for Moguro either, he thought, yet—
+Moguro could hardly be happy to have that revealed to him, he thought, yet—
 
 “I see. Understood. We, the same.—Someone important, for their sake.”
 
@@ -304,11 +304,11 @@ Having that laid bare on him couldn’t be easy for Moguro either, he thought, y
 
 Moguro’s inorganic forgiveness, reaching out to stand beside him all the same, made Balleroy’s cheeks stiffen.
 
-Color—not a zombie’s, but that of the living—returned to Balleroy’s cheeks, and his eyes regained their true gleam, unlike the black flecked with gold.—It was Balleroy Temeglyph’s final radiance.
+Color—not a corpse’s, but that of the living—returned to Balleroy’s cheeks, and his eyes regained their true gleam, unlike that gold floating in black.—It was Balleroy Temeglyph’s final radiance.
 
 “Much obliged, Moguro.”
 
-Speaking those words as a dead man no different from the living, Balleroy looked up to the heavens.
+Speaking those words as a dead man every bit the equal of the living, Balleroy looked up to the heavens.
 
 Accelerating even faster, Balleroy and Kariyon pierced through the clouds. The clouds they pierced began to swirl as though they had a will of their own, wrapping around them as they tore through the sky.
 
@@ -316,7 +316,7 @@ Balleroy had seen that long ago atop Mount Parzoa, and it wasn’t meant to crus
 
 “————”
 
-Countless faces rose in Balleroy’s mind.
+A great many faces rose in Balleroy’s mind.
 
 Vincent, the Nine Divine Generals, Madelline, Serina, Medium, Flop, Miles.
 
@@ -328,19 +328,19 @@ Holding all of it close together with his beloved dragon, Kariyon—
 
 “——Hkk.”
 
-Even his dying words couldn’t go all the way without stopping halfway, earning him a scolding from his beloved dragon—an unpolished finish to the very end.
+Even his dying words came out half-baked, unable to go all the way, and wound up earning him a scolding from his beloved dragon—he just couldn’t cut a sharp figure.
 
 ***
 
-In an instant, dragon claws drove into the earth, and the fallen body heaved itself upright with sudden force. The red-haired man right beside it yelped, “Whoa?!” and fell flat on his rear, but it paid him no mind.
+In that instant, dragon claws drove into the earth, and the fallen body heaved itself upright with sudden force. The red-haired man right beside it yelped, “Whoa?!” and fell flat on his rear, but it paid him no mind.
 
 Far more than such a trifle, right now—
 
 “Balleroy——!”
 
-The impact of the blows it had taken was far too heavy to stand. Yet it didn’t need to stand. What it needed wasn’t the strength to rise to its feet, but its power as a celestial being.
+The shock of the blows it had taken was too great; it couldn’t possibly stand. Yet it didn’t need to stand. What it needed wasn’t the strength to rise to its feet, but its power as a celestial being.
 
-Trembling its long whiskers, pouring strength into its sharp eyes, it focused its mind on the sky directly above the Crystal Palace. A radiance shooting straight upward drew a line of green light across the heavens. At the tip of that line of light, still climbing, was the one it held dear.
+Quivering its long whiskers, pouring strength into its sharp eyes, it focused its mind on the sky directly above the Crystal Palace. A radiance shooting straight upward drew a line of green light across the heavens. At the tip of that line of light, still climbing, was the one it held dear.
 
 His will, his resolve, his determination, his selfishness—all of it, forgiven.
 
@@ -352,7 +352,7 @@ And so the Cloud Dragon, Mezoreia—Madelline—wrung out every last ounce of st
 
 “——Ah.”
 
-In an instant, the world flashed bright, and the swirling clouds were torn apart from within.
+In that instant, the world flashed bright, and the swirling clouds were torn apart from within.
 
 What that meant, what had been lost from the world, what had slipped far away from her—she felt it with excruciating clarity.
 
@@ -360,4 +360,4 @@ What that meant, what had been lost from the world, what had slipped far away fr
 
 Looking up at the sky where the clouds had scattered to shreds, thinking of the beloved of whom not even a remnant remained, through the Cloud Dragon’s great maw and thick throat, Madelline burst into unrestrained weeping.
 
-—Beneath a hatefully clear sky, the dragon maiden brokenhearted in love wept on and on.
+—Beneath a hatefully clear sky, the dragon maiden whose love had ended in heartbreak wept on and on.

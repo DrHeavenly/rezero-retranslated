@@ -4,11 +4,11 @@
 
 That was the grand objective for which the Witch Sphinx had brought this cataclysm upon the Vollachia Empire as its Great Disaster.
 
-Brought into this world and having spent more than three hundred years unable to fulfill the purpose of her creation—no matter how far she went, that remained the proposition at Sphinx’s very core.
+The purpose of her creation, left unfulfilled through the more than three hundred years since she had been brought into this world—no matter how far she went, that remained the proposition at Sphinx’s very core.
 
-If one followed the logic of the Stargazers said to appear only in the Vollachia Empire, it could be called the heavenly mandate bestowed upon Sphinx from birth.
+If one followed the logic of the Stargazers said to appear only in the Vollachia Empire, it could be called the heavenly command bestowed upon Sphinx from birth.
 
-To fulfill that mandate, she would not hesitate to destroy either the Kingdom or the Empire.
+To fulfill that command, she would not hesitate to destroy either the Kingdom or the Empire.
 
 And in fact—
 
@@ -16,7 +16,7 @@ And in fact—
 
 Chained inside the prison cell, both arms raised, Priscilla narrowed her crimson eyes.
 
-In those intelligent eyes there was no trace of surprise at what stood before her—only blazing scarlet flames fueled by quiet comprehension.
+In those intelligent eyes there was no trace of surprise at what had taken place before her—only blazing scarlet flames fueled by quiet comprehension.
 
 Twisting her lips into a smile beneath that crimson gaze, Sphinx, now become the Witch of Greed, gave a nod.
 
@@ -24,7 +24,7 @@ Twisting her lips into a smile beneath that crimson gaze, Sphinx, now become the
 
 Intended as a reproduction of the Witch of Greed, yet having her soul placed into a vessel different from the Witch of Greed’s own, Sphinx had been forced into being as an incomplete Witch of Greed.
 
-She had never found those more than three hundred years of flawed trial and error painful, yet even Sphinx felt a sense of accomplishment at the horizon she had finally reached.
+She had never found those three-hundred-plus years of defect-ridden trial and error a hardship, yet even Sphinx felt a sense of accomplishment at the horizon she had finally reached.
 
 And, just as Priscilla said, there was no doubt that this path had been brought to completion through the Great Disaster she had instigated in the Empire.
 
@@ -36,13 +36,13 @@ For the two to be mismatched is to exist in an unnatural state for a living thin
 
 Of course, whatever corrective force may act, instances of a vessel altering itself to match a soul are exceedingly rare.
 
-The arts of *shinobi* who alter their souls and reshape their vessels to fit them, or the curse of reincarnation wrought by sacrificing countless lives, are among those rare real examples; yet the former demands a talent for techniques that align soul and vessel into the proper form, while the latter cannot take hold without a strong bond between the caster and a multitude of sacrifices.
+The arts of *shinobi* who alter their souls and reshape their vessels to fit them, or the curse of reincarnation wrought by sacrificing countless lives, are among those rare actual cases; yet the former demands a talent for techniques that align soul and vessel into the proper form, while the latter cannot take hold without a strong bond between the caster and a multitude of sacrifices.
 
 Neither was a condition Sphinx could satisfy—both were possibilities she had been forced to abandon for lack of feasibility in realizing her wish.
 
 Therefore, Sphinx had made use of it. —Of the Great Disaster.
 
-“Raising the dead across the entire Empire through dark sorcery, and in that process observing countless unseen, untouchable souls. A prime verification for your purpose, then.”
+“Raising the dead across the entire Empire through dark sorcery, and in that process observing countless unseen, untouchable souls. Ideal for the verification your purpose demanded, then.”
 
 “It was foreseen that the Great Disaster would occur. The only question remaining was whether my plan would be recognized as worthy of it… and the result is as you see.”
 
@@ -52,11 +52,11 @@ Therefore, Sphinx had made use of it. —Of the Great Disaster.
 
 Priscilla’s words were right. It had indeed been an undertaking filled with uncertain factors.
 
-Whether she could modify the formula of the Sacrament of the Immortal King and connect it to the Boulder, the Great Spirit of Vollachia, to realize an army of zombies; whether the artificially created Sphinx would be recognized as a single soul and included among the subjects revived as zombies; whether individuals capable of inducing a transmutation of the soul that Sphinx herself could not achieve would emerge among those zombies—every bit of it had been uncertain.
+Whether she could modify the formula of the Sacrament of the Immortal King and connect it to the Boulder, the Great Spirit of Vollachia, to realize an army of corpses; whether the artificially created Sphinx would be recognized as a single soul and included among the subjects revived as corpses; whether individuals capable of inducing a transmutation of the soul that Sphinx herself could not achieve would emerge among those corpses—every bit of it had been uncertain.
 
 “However.”
 
-She had succeeded in raising zombies by reproducing the Sacrament of the Immortal King; her plan to revive herself as a zombie had gone smoothly; and furthermore, individuals who accepted the transformation of their souls—such as Lamia Godwin and Izmail the Great Eye—had appeared, laying the foundation Sphinx required.
+She had succeeded in raising corpses by reproducing the Sacrament of the Immortal King; her plan to revive herself as a corpse had gone smoothly; and furthermore, individuals who accepted the transformation of their souls—such as Lamia Godwin and Izmail the Great Eye—had appeared, laying the foundation Sphinx required.
 
 And then—
 
@@ -72,19 +72,19 @@ And then—
 
 At this denial of the fact that she had escaped a desperate crisis in which her soul was being burned away, Sphinx tilted her head.
 
-Even the height of her gaze differed from that of the incomplete vessel she had worn as the Witch of Greed only moments ago. Her face, the nape of her neck, and her exposed skin were no longer the bloodless pallor of a corpse, and her eyes were no longer the gold-flecked black of a zombie, but reproduced black pupils.
+Even the height of her gaze differed from that of the vessel she had worn until only moments ago, incomplete as that of the Witch of Greed. Her face, the nape of her neck, and her exposed skin were no longer drained of blood and pale, and her eyes were no longer those of a corpse, gold floating upon black; black irises had been reproduced in their place.
 
-Yet even so, Sphinx was unmistakably a zombie.
+Yet even so, Sphinx was unmistakably a corpse.
 
-The establishment of a soul reproduced to a state as close as possible to the living had exerted a profound effect upon her outward form. Achieving that in itself was nothing less than proof that Sphinx’s theory was correct.
+The successful reproduction of a soul in a state infinitely close to that of the living had exerted a profound effect upon her outward form. Achieving that in itself was nothing less than proof that Sphinx’s theory was correct.
 
-“And wherein lies my mistake? Explanation is required.”
+“And what is it you claim I am mistaken about? Explanation is required.”
 
-“Do not describe what you wrought with bloodless words like ‘countless deliberations.’ On the very brink of your life burning out, you clawed and struggled desperately, unsightly though it was, to survive.”
+“Do not describe what you wrought with bloodless words like ‘countless deliberations.’ On the very brink of your life burning out, you struggled to live, ugly and desperate.”
 
 “——. I am one of the dead, however.”
 
-“Would you say the dead have no right to struggle for life? Not one of the slender ropes you crossed time and again could ever be traversed merely by standing aloof.”
+“Would you say the dead have no right to struggle to live? Not one of the slender ropes you crossed time and again could ever be traversed merely by standing there at your ease.”
 
 “————”
 
@@ -94,7 +94,7 @@ To the silent Sphinx, Priscilla spoke those words with stately poise despite her
 
 At Priscilla’s piercing words and gaze, Sphinx furrowed her brow ever so slightly.
 
-Priscilla’s sharp tongue had lost none of its characteristic edge, yet it sounded almost as though she were praising Sphinx’s endeavor.
+Priscilla’s sharp tongue had lost none of its characteristic edge, yet it sounded almost as though she were praising the challenge Sphinx had taken on.
 
 As though she were acknowledging the fact that Sphinx’s trial and error had borne fruit.
 
@@ -114,7 +114,7 @@ Curving her red lips like a bow, Priscilla ignored Sphinx’s declaration that s
 
 There was a potent force in her words, in the resonance of her voice. Once she began to speak, no matter how much one wished to stop one’s ears against what she said, it held the power to compel one to listen.
 
-“Why you carried out this scheme in the Empire, and why you remain before me even now that your aim of remaking yourself into that Witch’s vessel has succeeded—the reason for both is plain as day.”
+“Why you carried out this scheme in the Empire, and why you remain before me even now that your aim of remaking yourself into this Witch’s vessel, as you call it, has succeeded—the reason for both is plain as day.”
 
 Thus, to Sphinx, who could not silence her, Priscilla pressed on.
 
@@ -130,39 +130,39 @@ And then—
 
 “—Echidnaaaaa!!”
 
-His voice trembling with fury, Al seized a makeshift stone guandao rising from the earth and hurled it at the Witch of Greed, who floated in midair with her white hair streaming.
+His voice trembling with fury, Al seized a makeshift stone broadsword rising from the earth and hurled it at the Witch of Greed, who floated in midair with her white hair streaming.
 
-Distorting space like a mirage as she prepared to launch some kind of attack, the Witch found the guandao hurtling furiously toward her, spinning end over end.
+Distorting space like a mirage as she prepared to launch some kind of attack, the Witch found the broadsword hurtling furiously toward her, spinning end over end.
 
 The blade flew straight toward the Witch of Greed at a height Al’s leap could never reach—
 
-“It is unexpected that someone would call me by that name. Explanation is required.”
+“It was unexpected that anyone would call me by that name. Explanation is required.”
 
-Speaking with flat detachment, the Witch of Greed effortlessly evaded the guandao with the barest sway.
+Speaking with flat detachment, the Witch of Greed effortlessly evaded the broadsword with the barest sway.
 
-Having missed its mark, the blade flew emptily past without so much as grazing the Witch of Greed.
+Having missed its mark, the blade flew uselessly past without so much as grazing the Witch of Greed.
 
 —Which was exactly as planned.
 
 “Eat this!”
 
-The instant Al roared in a thick voice, the missed guandao flared with light and detonated.
+The instant Al roared in a thick voice, the missed broadsword flared with light and detonated.
 
-He had never been naive enough to think a thrown sword would actually hit. Rather, Al knew all too well that his own attacks were naturally useless against most opponents.
+He had never been naive enough to think a thrown sword would actually hit. Rather, Al was well aware that his own attacks failing to work on most opponents was only to be expected.
 
 That was why, in Al’s fights, every single move had to be a setup, or there was no point even starting.
 
 “————”
 
-The shattered stone guandao turned into a hail of shrapnel, descending mercilessly upon the Witch of Greed’s slender frame.
+The shattered stone broadsword turned into a hail of shrapnel, descending mercilessly upon the Witch of Greed’s slender frame.
 
 Turned into a makeshift fragmentation bomb, it had been crafted to break in a way that, while far from fatal, would deal damage too severe to ignore if she took it head-on.
 
-Even with his meager supply of mana, he had deliberately shaped the guandao so its shards would be razor-sharp. —Making do with whatever was on hand to squeeze out maximum effect was his specialty.
+Even with his meager supply of mana, he had deliberately shaped the broadsword so its shards would be razor-sharp. —Making do with whatever was on hand to squeeze out maximum effect was his specialty.
 
 “Because I lived in a place where you died if you couldn’t pull that off!”
 
-Above the roaring Al, the flying shards struck into the Witch of Greed with a sickening sound—or so he might have hoped, though things did not go nearly that conveniently.
+Above the roaring Al, the flying shards drove into the Witch of Greed with a painful sound—or so he might have hoped, though things did not go nearly that conveniently.
 
 “Hmm.”
 
@@ -174,25 +174,25 @@ Yet to Al, even that was depressingly predictable.
 
 “—Tch!”
 
-Even for a split second, even for a heartbeat, if the Witch of Greed’s attention shifted elsewhere, that was enough.
+Even for a split second, even by the slightest fraction, if the Witch of Greed’s attention shifted elsewhere, that was enough.
 
 Using that opening, Al cast magic beneath his running feet; the rising earth became a springboard, launching his body high into the sky.
 
-Next, airborne, Al transformed a stone clenched in his fist into a second guandao.
+Next, airborne, Al transformed a stone clenched in his fist into a second broadsword.
 
 Rather than conjuring fire or water out of thin air, using a pebble as a catalyst to reshape it into a large blade consumed far less mana and forged it orders of magnitude faster.
 
 “Ooooohhhh—!!”
 
-Using the spring of his entire body, he swung a full-powered blow straight at the Witch of Greed.
+Using the spring of his entire body, he wound up and let fly a blow at the Witch of Greed.
 
-Unlike flying shards, this was not something her wind could automatically parry. Al’s all-out strike drove straight for that infuriatingly well-proportioned face—
+Unlike flying shards, this was not something her wind could automatically parry. Al’s all-out strike drove straight for that hateful face with its too-perfect features—
 
 “Gah—”
 
 “I commend your attitude of compensating for insufficient strength with ingenuity, but strength is required.”
 
-Moving with effortless fluidity, the Witch of Greed’s slender arm smoothly deflected the guandao, and her long leg struck sharply into the astonished Al’s torso. Folding Al’s body in half midair, the Witch of Greed put the twist of her hips into it and kicked him straight down to the ground.
+Moving with effortless fluidity, the Witch of Greed’s slender arm smoothly deflected the broadsword, and her long leg struck sharply into the astonished Al’s torso. As Al doubled over in midair despite himself, the Witch of Greed added a twist of her hips and kicked him straight down to the ground.
 
 “Gwahk!”
 
@@ -206,7 +206,7 @@ Still, there was no escaping the damage of having his entire body slammed violen
 
 Lowering the leg that had delivered the kick, the Witch of Greed spoke—and as her words sank into his brain, Al’s eyes went wide.
 
-That was wrong. That was impossible. As far as Al knew, she was the sort to stick her nose shamelessly into everything, yet her athleticism alone had been catastrophic. No matter how much theory she built up, none of it ever stuck in her body; she couldn’t have pulled off a stunt like that even standing on her head. For that matter, she couldn’t even do a handstand.
+That was wrong. That was impossible. As far as Al knew, she was the sort to dabble indiscriminately in anything and everything, yet her athleticism alone had been catastrophic. No matter how much theory she built up, none of it ever stuck in her body; she couldn’t have pulled off a stunt like that even standing on her head. For that matter, she couldn’t even do a handstand.
 
 Which meant—
 
@@ -222,7 +222,7 @@ It was missing from the black eyes of this Witch of Greed—no, this Witch. The 
 
 “————”
 
-To Al, who fell silent at that certainty, the being who wore Echidna’s form without being Echidna narrowed her white-lashed eyes in faint displeasure.
+As Al fell silent at that certainty, the being who wore Echidna’s form without being Echidna narrowed her white-lashed eyes in faint displeasure.
 
 “Refusal to answer, is it? I would like to know more about who you are beyond being Priscilla Barielle’s retainer, but—”
 
@@ -246,13 +246,13 @@ That much even Al—reeling from the arrival of a familiar-faced Witch and the r
 
 However—
 
-“—Reconsideration was required.”
+“—Deliberation was required.”
 
 Understanding the phenomenon that occurred next was impossible on the first try.
 
 “————”
 
-Scattering white hair shorn off in the decapitation, the severed, spinning head’s lovely features slackened their lips faintly in that mocking remark.
+Scattering white hair shorn off in the beheading, the lovely face, now nothing but a head spinning round and round, loosened its lips ever so slightly as it uttered that mocking remark.
 
 The next instant, the space around the falling Witch warped violently white—
 
@@ -268,7 +268,7 @@ Aiming for her slender neck from behind, Cecilus stared in astonishment at a wal
 
 “Hey, hey, Al-san! What’s the big idea, jumping in to get in my way like that?! That was supposed to be the super satisfying scene where I get underestimated at the start and then show off my real chops! Even the audience is booing up a storm!”
 
-“Sorry for stealin’ your spotlight, but I can’t let you do that. ’Cause if you do, everyone—well, maybe not everyone, but at least I’m gonna get blown to smithereens.”
+“Sorry for stealin’ your spotlight, but I can’t let you do that. ’Cause if you do, everyone—well, maybe not everyone, but me at the very least—is gonna get blown to smithereens.”
 
 “——. Hmm.”
 
@@ -306,9 +306,9 @@ At the Witch’s flat, unevasive statement of her position, Al finally climbed o
 
 Even so, what remained unresolved was the question of the Witch’s appearance.
 
-“That look of yours… damn it. I can’t think of a single possibility other than Teacher pullin’ some unnecessary stunt…!”
+“That look of yours… no good. I can’t think of a single possibility other than Teacher havin’ pulled some uncalled-for stunt…!”
 
-“What you know of my creator is something for which verification is required once again, though—”
+“As for what you know of my creator, I would like to ask once more—verification is required, but—”
 
 “Too bad, you’ve got me right here!”
 
@@ -318,7 +318,7 @@ Still, having Cecilus here wasn’t working out as an unmitigated plus.
 
 As noted before, the Witch’s dead man’s switch was still live—unless they could get past that, they couldn’t carelessly strike the Witch of Greed down either.
 
-“…No. She ain’t the Witch of Greed.”
+“…No. She ain’t no Witch of Greed.”
 
 Saying so, Al rejected the thought that had sprouted in his own head.
 
@@ -328,7 +328,7 @@ And that didn’t apply only to the Witch of Greed. —Being a Witch wasn’t so
 
 “Like hell just anyone gets to waltz up and become a Witch.”
 
-“I have no desire for honor to boast of my achievements, yet to be told that reaching this point was easy is somewhat regrettable.”
+“I have no craving for glory that would make me flaunt my results, yet I do take some exception to being told that reaching this point was easy.”
 
 “Shut up. Go die a hundred times a hundred times over, then talk.”
 
@@ -358,7 +358,7 @@ The reason the Witch, bearer of the Great Disaster, had come here in person was 
 
 “————”
 
-“My Soul Marriage Art and the Blue Lightning’s Masayume were the unforeseen causes. With only one or the other, who can say, yet Arakiya had both. —Though, of course, had Arakiya herself not endured until both were brought to bear, your calculations would have been fulfilled.”
+“My *Soul Marriage Art* and the Blue Lightning’s Masayume were the unforeseen causes. With only one or the other, who can say, yet Arakiya had both. —Though, of course, had Arakiya herself not endured until both were brought to bear, your calculations would have been fulfilled.”
 
 Stating this flatly, Priscilla drew certainty in her own reading from Sphinx’s silent posture.
 
@@ -386,13 +386,13 @@ To Priscilla’s assertion, Sphinx too inclined her head in agreement.
 
 It was an acknowledgment of a dramatic, fateful shift in the situation—proof that she recognized the Boulder, Muspel, which Arakiya had absorbed, had become deeply, inseparably bound to Arakiya herself.
 
-In all likelihood, Arakiya’s original intent had been to absorb a portion of Muspel, then have Cecilus slay her once linked so as to teach the Great Spirit the terror of death, thereby ending the situation in which Sphinx exploited the Boulder for the large-scale invocation of the Sacrament of the Immortal King.
+In all likelihood, Arakiya’s original intent had been to absorb a portion of Muspel, then, thus linked to it, have Cecilus slay her and so teach the Great Spirit the terror of death, ending the situation in which Sphinx exploited the Boulder for the large-scale invocation of the Sacrament of the Immortal King.
 
 Looking at the outcome alone, however, that design had failed.
 
-In short, for both the living and the dead standing across from the Boulder, this state of affairs was an unforeseen *irregular*.
+In short, for both the living and the dead on either side of the Boulder, this state of affairs was an unforeseen *irregular*.
 
-“Nevertheless, it is still your side that is cornered. Should she… First-Class General Arakiya lose her life, Muspel the Boulder will perish along with her. The demise of the Vollachia Empire will be inescapable.”
+“Nevertheless, it is still your side that is cornered. Should she… First General Arakiya lose her life, Muspel the Boulder will perish along with her. The demise of the Vollachia Empire will be inescapable.”
 
 “Do you imagine my eyes will cloud over should a homeland I once discarded meet its ruin? How lightly you take me.”
 
@@ -404,11 +404,11 @@ Before the heat and sharpness of Priscilla’s gaze, however, Sphinx’s iron wi
 
 Its source was a hatred for Priscilla rivaling the centuries-long obsession with which Sphinx had achieved her goal of becoming the Witch of Greed—
 
-“You hate me to such a degree… no, you long for that one so deeply, O Witch?”
+“You hate me to such a degree… no, you hold that one so dear, O Witch?”
 
 “This splinter deep within my chest has no name. Or do you know what this thing inside me is? An answer is required.”
 
-“—Do not make me commit the boorishness of having an outsider give it a name.”
+“—Do not make me commit the boorishness of an outsider putting it into words.”
 
 Priscilla had no intention of naming an emotion that the one who held it had not named herself.
 
@@ -420,15 +420,15 @@ Falling silent at Priscilla’s reply, Sphinx instead snapped her fingers.
 
 In an instant, the far-seeing image that had once been reflected in the magic crystal set at the tip of her staff before the Witch’s form changed appeared upon the surface of a water mirror conjured in midair.
 
-—The sight of a being with the exact same form as the Witch before her bringing stars down from a still-bright sky to bring the Land of the Sword Wolf to its end.
+—The sight of a being with the exact same form as the Witch before her bringing stars down from a still-bright sky to put an end to the Land of the Sword Wolf.
 
 ***
 
 “—Clouds to the moon, wind to the blossoms, as they say.”
 
-Rolling those elegant, poetic words across his tongue, Cecilus plunged straight into the storm of flying debris.
+Rolling those elegant, poetic words across his tongue, Cecilus deliberately plunged straight into the storm of flying debris.
 
-Dead ahead, the swirling vortex of rubble was a lethal hail of blades and stone, yet Cecilus hugged Arakiya tightly to his chest and evaded it all with the barest minimum of movement—or rather,
+Dead ahead, the swirling vortex of rubble was a lethal hail of blades and stone, yet Cecilus hugged Arakiya tightly to his chest and evaded it all with the barest minimum of movement—no,
 
 “Splendid! A difficulty level only I can handle!”
 
@@ -452,7 +452,7 @@ In an instant, a lightning-fast draw of the Dream Sword loosed a cloud-cleaving 
 
 Bathed in the flash of the blade, the fireball unleashed in the sky the firepower meant to turn the ground into a sea of flames, painting the sky—which had briefly returned to its ordinary hue—a destructive crimson once more.
 
-The spectacle was flashy enough and well and good, yet he could hardly sit back and admire the magnificent view.
+The spectacle was tremendously flashy, and all well and good, yet he could hardly sit back and delight in the magnificent view.
 
 Because that falling mass of flame was not the only one.
 
@@ -460,7 +460,7 @@ Because that falling mass of flame was not the only one.
 
 With rapid-fire incantations, an immense deluge of ruinous fire rained down like a nightmare.
 
-Facing a rain of fire from which not a single drop could be missed, Cecilus’s eyes blazed bright—he tossed the Arakiya he was carrying straight to the side and gripped the hilt of the Dream Sword.
+Facing a rain of fire from which not a single drop could be missed, Cecilus’s eyes blazed bright—he tossed Arakiya from his arms straight to the side and gripped the hilt of the Dream Sword.
 
 “Bam-bam-bam-bam, ba-ba-ba-bam!!”
 
@@ -468,23 +468,23 @@ Marking a staccato rhythm, the flashes of the Dream Sword sheared through every 
 
 Even as his cheeks curved in a grin, however, Cecilus did not welcome being forced into a war of attrition.
 
-Though Cecilus could ignore to the utmost the risks traded for the Dream Sword’s power, it looked like both sides were forcefully trampling over the management of what ought to be finite resources.
+Though Cecilus could ignore to the utmost the risks traded for the Dream Sword’s power, it looked like the two of them were alike in brazenly skipping out on the bill for managing what ought to be finite resources.
 
 In other words, the clash between Cecilus and the Witch was currently a stalemate.
 
 If Al’s story was true, carelessly taking off the Witch’s head would blow the whole area sky-high. Squinting closely, the air around the Witch was indeed warped, so the credibility of that claim was pretty high.
 
-Even if space did blow apart, Cecilus might manage to run clear of it, yet the very fact that Al—who, like Schwartz, was strongly suspected of possessing *foresight*—wasn’t telling him to do it hinted that it was a bad bet.
+Even if space did blow apart, Cecilus might manage to run clear of it, yet the very fact that Al—who, like Schwarz, was strongly suspected of possessing *foresight*—wasn’t telling him to do it hinted that it was a bad bet.
 
 Hence the stalemate: any move by Cecilus that could dramatically shake up the situation led straight to ruin—
 
 “So this is your time to shine, Al-san!”
 
-“I know! And stop chuckin’ Miss Arakiya around like baggage!”
+“I know! And quit chuckin’ Miss Arakiya away left and right!”
 
-“Tossing her aside? How hurtful! That’s a feat made possible only by the bond of trust between you and me!”
+“Chucking her away? How hurtful! That’s a feat made possible only by the bond of trust between you and me!”
 
-At Cecilus, who had made countless crimson flowers of flame bloom across the sky, Al shouted back while catching and cradling the tossed Arakiya with one arm.
+At Cecilus, who had made countless crimson flowers of flame bloom across the sky, Al shouted back, holding the tossed Arakiya in one arm.
 
 Of course, Cecilus had tossed her trusting that Al would be in a good position to catch her, though from Al’s perspective it apparently looked like she was being chucked away.
 
@@ -496,21 +496,21 @@ With that brief murmur, a white beam of heat shot from the Witch’s fingertip.
 
 It aimed not at Cecilus, but straight at Al—no, at Arakiya in his arms—yet the strike meant to stop her heart failed to reach.
 
-At the very last hairline instant, with heart-stopping recklessness, Al dodged it.
+At the very last instant, in a nail-biting fashion that could only be called precarious, Al dodged it.
 
 It was a terribly ungraceful, desperate sort of evasion, yet—
 
 “All’s well that ends well, as long as it fits the character! Still, just like you said, Al-san, she’s gunning straight for Anya!”
 
-“Because it looks like if Miss Arakiya dies, the bottom falls right out of the Empire!”
+“’Cause if Miss Arakiya dies, looks like the bottom falls right out of the Empire!”
 
 “I see—I don’t get it at all!”
 
-Told something that sounded like a joke in a tone that sounded dead serious, Cecilus laughed without brushing it off, scooped Arakiya from Al’s arm as he darted past, and accelerated.
+Told something that sounded like a joke in a tone that sounded dead serious, Cecilus laughed but did not laugh it off, scooped Arakiya from Al’s arm as he darted past, and accelerated.
 
-“Now, now, come on, come on—if you can keep up, follow with your eyes, follow with your heart, follow with your soul—whoa?!”
+“Now, now, come on, come on—if you can keep up, chase with your eyes, chase with your heart, catch up with your soul—whoa?!”
 
-Kicking off the ground with Arakiya in his arms, Cecilus’s speed approached that of lightning.
+Cecilus kicked off the ground with Arakiya in his arms, his speed closing in on that of lightning.
 
 Springing into being in midair to surround his sprinting path were numerous mirrors formed of lovely water—their surfaces reflecting the white heat rays loosed by the Witch in a wild dance of light.
 
@@ -518,9 +518,9 @@ Truly, lethal beams rained down from every direction at once, targeting Cecilus.
 
 “G-g-g-g-g-g-g-g-g-godspeed!”
 
-Through that raging storm of light, Cecilus raced as though dancing, as though gliding. Leaning his body, ducking forward, spreading his stance low, at times striding right over a beam in a long bound.
+Through that raging storm of light, Cecilus raced as though dancing, as though gliding. He leaned his body, ducked forward, spread his legs to drop his stance low, and at times strode right over a beam in a long bound.
 
-And against angles he could not wholly evade, he met the light with the Dream Sword’s blade, deflecting it to shatter the water mirrors. Raising the skipping-stone splash of flat pebbles skimming water, he charged through the storm bathed in the spray of shattered mirrors—
+And against angles he could not wholly evade, he met the light with the Dream Sword’s blade, deflecting it to shatter the water mirrors. With a splash like that of a flat stone skipped across water, he charged through the storm, showered in the flying droplets of the shattered mirrors—
 
 “—This is what it feels like to make an enemy of the world.”
 
@@ -534,7 +534,7 @@ What it feels like to make an enemy of the world—that too was an awfully class
 
 Indeed, in the Vollachia Empire, where proper mages were scarce to begin with, one would never get a chance to cross paths with a wielder of this caliber.
 
-“You seem not to know, however. —That the world is always waiting for my grand performance!”
+“But it seems you haven’t heard. —That the world is always waiting for my grand performance!”
 
 Contrary to his dropping body temperature, his exhilaration shone ever brighter. At once, the mana coursing through Cecilus’s body surged wild with the inexplicable force of ignited lightning, vaporizing in a flash the frost trying to steal his warmth and freedom, and he resumed his sprint.
 
@@ -602,17 +602,17 @@ With that gratitude in his breast, he blessed all things.
 
 Who could have noticed that the sound of the breath escaping his lips had changed?
 
-What Cecilus needed in this instant—what he desired in order to swing the Dream Sword in his hand freely, without a shadow of doubt—the answer had been brought by a terribly faint, blood-reeking passion.
+What Cecilus needed in this instant—what he desired in order to swing the Dream Sword in his hand to the fullest, without a care—the answer had been brought by a terribly faint, blood-reeking affection.
 
 That final exchange of blades with his father had taught Cecilus Segmunt—where the soul resides.
 
-The sword of Rowan Segmunt, who had profaned both life and death.
+The sword of Rowan Segmunt, who had profaned both life and death, had taught him.
 
 Therefore—
 
 “—Swordsman, Cecilus Segmunt.”
 
-Pronouncing that solemn stage-name declaration, the Blue Lightning, Cecilus Segmunt, swung the Dream Sword with the reach of limb befitting the strongest being in the Vollachia Empire—its leading star.
+Delivering that solemn introduction, the Blue Lightning, Cecilus Segmunt, swung the Dream Sword with limbs of a length befitting the strongest being in the Vollachia Empire—its leading star.
 
 ***
 
@@ -620,13 +620,13 @@ Pronouncing that solemn stage-name declaration, the Blue Lightning, Cecilus Segm
 
 To describe what had happened, no other words were fitting.
 
-The only problem lying before one’s eyes upon actually witnessing it was whether one could believe that what one saw was real.
+The only question left, upon actually witnessing it, was whether one could believe that what one saw was real.
 
 Yet—
 
 “No matter how ridiculous it is…!”
 
-Cecilus Segmunt had cut down a star.
+Cecilus Segmunt had actually cut a star.
 
 The mastermind wearing the likeness of the Witch of Greed, who had invoked the forbidden magic that had been her specialty, stared wide-eyed at the same reality as Al.
 
@@ -644,7 +644,7 @@ Straight toward the Witch, frozen in shock after dropping a star only to have it
 
 “It is a fact that I was astonished. However—”
 
-The stone guandao Al brought crashing down as he lunged shattered against the Witch’s open palm strike. It was a fusion of magic and martial art that hyper-vibrated the wind clad around her palm to pulverize its target.
+The stone broadsword Al brought crashing down as he leaped at her was shattered by the Witch’s palm strike. It was a fusion of magic and martial art that hyper-vibrated the wind clad around her palm to pulverize its target.
 
 A demonic technique that, on a clean direct hit, would shred and shatter flesh, bone, and everything else to pieces.
 
@@ -662,13 +662,13 @@ In that instant, Al’s left arm—a makeshift prosthetic forged of stone and ea
 
 “————”
 
-At Al’s words, turning the meaning of his usual phrase around, the Witch’s eyes wavered.
+As Al said this, giving his usual phrase a different meaning, the Witch’s eyes wavered.
 
 It was the split second in which she moved to devise some counterattack or countermeasure. —Before Al, who had already finished his preparations, that split second was as distant as an eternity.
 
 “—Ol Shamak.”
 
-Inside the iron helmet, the world transformed in answer to the incantation spun by Al’s lips.
+In answer to the incantation spun by Al’s lips inside the iron helmet, the world transformed.
 
 It coiled around the entire body of the Witch, caught in an instant’s blankness of thought by the unexpected blow, halting both her movement and the activity of the Gate within her body.
 
@@ -696,7 +696,7 @@ By the feel of it, his sight wasn’t coming back anytime soon. At least he had 
 
 Gasping for breath, the corner of his mouth smeared with bile-streaked saliva, Al lifted his head.
 
-Even raised, his vision stayed dark, yet he turned his face toward the voice in disbelief.
+Even raised, his vision stayed dark, yet he turned his face toward the voice, questioning.
 
 What had the Witch just said?
 
@@ -704,13 +704,13 @@ With her Gate forcibly sealed, unable to weave magic, what could the Witch possi
 
 “What?”
 
-With his sight shut off, Al could not notice. —That at the northernmost edge of the Imperial Capital, the entirety of the Crystal Palace, hailed as the most beautiful castle in the world, had begun to glow with a pale light.
+With his sight shut off, Al could not notice. —That at the northernmost edge of the imperial capital, the entirety of the Crystal Palace, hailed as the most beautiful castle in the world, had begun to glow with a pale light.
 
 ***
 
 “————”
 
-The Crystal Palace blinked, and the Magic Crystal Cannon—the ultimate weapon of the Imperial Capital Lupugana—was fired.
+The Crystal Palace flashed, and the Magic Crystal Cannon—the ultimate weapon of the imperial capital Lupugana—was fired.
 
 Fired once during the imperial civil war when the living fought one another for the throne, right before the Great Disaster threatened the entire Empire, it was a weapon beyond mortal hands, capable of redrawing the very map.
 
@@ -722,9 +722,9 @@ It was a suicidal tactic locking onto the Witch herself to make sure her targets
 
 Checking the feel of the magic sword in his hand, Cecilus tried to push his body forward right after having cut a star.
 
-Any more spotlight for Al after his massive upset would be overkill; behind him lay the sleeping heroine whom neither the story nor a leading star could fail to protect; and here stood Perfect Cecilus, risen anew by vaguely turning his father’s death into fuel—how could he not be fired up?
+Any more spotlight for Al after his massive upset would be overkill; behind him lay the sleeping heroine whom he had to protect, or else fail both the story and his part as its leading star; and here stood Perfect Cecilus, risen anew by vaguely turning his father’s death into fuel—how could he not be fired up?
 
-A star, and next the Empire’s supreme treasure, and facing it was the Blue Lightning himself—and just then.
+A star, then the Empire’s supreme treasure, and standing against them, he himself, the Blue Lightning—and it was just then.
 
 “————”
 
@@ -734,7 +734,7 @@ Then he exhaled lightly and set his raised foot back down on the spot. Setting i
 
 “—Al Shamak!!”
 
-The split second before the light of the Magic Crystal Cannon struck home, a loud voice echoed across the sky of the Imperial Capital.
+The split second before the light of the Magic Crystal Cannon struck home, a loud voice echoed across the sky of the imperial capital.
 
 Immediately after, the sky—dyed red and white at whim—was swallowed by black, and a hole of fathomless size that devoured even light opened across the heavens.
 

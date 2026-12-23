@@ -6,19 +6,19 @@
 
 “Someone stronger than you, Halibel-san…”
 
-“The only one who’s guaranteed stronger than me is the Kingdom’s Sword Saint. Aside from him, it’s all down to matchups and circumstances.”
+“The only one who’s absolutely stronger than me is the Kingdom’s Sword Saint. Aside from him, it’s all down to matchups and circumstances.”
 
 At Halibel’s mild, unhurried answer, Subaru felt a mix of reassurance and a chill down his spine.
 
 Just like with Cecilus, having a powerhouse openly boast of their own strength was nothing short of reassuring when they were on your side. All the more so when they stood at the very pinnacle of the world.
 
-Which was precisely why Subaru couldn’t help swallowing hard at how utterly off the charts Reinhard had to be for even a world-class fighter like this to guarantee his strength as *absolute*.
+Which was precisely why Subaru couldn’t help swallowing hard at how utterly off the charts Reinhard had to be for one who stood at that very pinnacle to guarantee his strength as *absolute*.
 
 “Idle chatter? You fools seem remarkably at ease.”
 
 Abel’s ill-humored voice cut into the exchange between Subaru and Halibel.
 
-Running at the head of the group with the Yang Sword in hand, he drew lines of flame with the crimson treasure blade, serving as their vanguard as he cut down the zombies rushing into their path and set their very existence ablaze.
+Running at the head of the group with the Yang Sword in hand, he drew lines of flame with the crimson treasure blade, serving as their vanguard as he cut down the corpses rushing into their path and set their very existence ablaze.
 
 The power of the Yang Sword was staggering—capable of letting Abel, who normally could at best manage a catfight with a child-sized Subaru, move on par with a first-rate martial artist.
 
@@ -26,19 +26,19 @@ Honestly, the sheer incongruity of watching Abel kick nimbly off the ground in a
 
 “Insolent fools, do not leave all the fighting to the Emperor.”
 
-“Shut up, that’s your punishment for hiding a trump card. Besides, it’s not like we’re making you do all the work—”
+“Shut up, that’s your punishment for hiding a trump card. Besides, it’s not like we’re making you do all the—”
 
-Before Subaru could finish the thought, a tremor through the earth cut him off.
+Before Subaru could get out the final “work,” a rumbling of the earth cut him off.
 
 “————”
 
-The cause of the tremor was a pair of zombies that had leaped down from above.
+The cause of the rumbling was a pair of corpses that had leaped down from the sky.
 
-One massive and the other tall, the two landed as if to block the road, raising their weapons behind a scowling Abel and the glaring Subaru respectively, poised to make them pay the price for bickering on a battlefield—
+One massive and the other tall, the two landed as if to block the road, raising their weapons behind a scowling Abel and the Subaru glaring at him, respectively, poised to make them pay the price for the folly of bickering on a battlefield—
 
 “Strong-Arm Rondand.”
 
-Skewering the zombie that had appeared directly behind him with the Yang Sword and setting its existence aflame, Abel reflected the zombie behind Subaru in his calm black eyes and called out its name.
+Driving the Yang Sword through the corpse that had appeared directly behind him and setting its existence aflame, Abel reflected the corpse behind Subaru in his calm black eyes and called out its name.
 
 Catching the name handed to him, Subaru looked back at the man standing behind him—whose right arm alone was abnormally developed—and saw Halibel stopping that surprise punch with a single raised finger.
 
@@ -48,13 +48,13 @@ It wasn’t that he’d overpowered the giant in a contest of raw strength.
 
 Standing with his heels lifted, Halibel let the impact disperse as the street rippled like the surface of water beneath his feet. It laid bare both Strong-Arm’s brute strength and, at the very same time, the gulf in class between him and Halibel.
 
-Whether that was any consolation or not, either way, it was time to grant him his release.
+Whether that was any consolation or not, either way, we shall humbly grant him his release.
 
 “Rondand!”
 
 “Uh!”
 
-Spica, still holding Subaru’s hand, pressed her palm against the halted Strong-Arm’s torso. In the next instant, the role of zombie was peeled away, and their foe—Rondand, his eyes clouded with hostility—blinked.
+Spica, still holding Subaru’s hand, pressed her palm against the halted Strong-Arm’s torso. In the next instant, the role of corpse was peeled away, and their hostility-clouded foe—Rondand—blinked.
 
 Turning to dust from his fingertips onward, Rondand was freed from the mission forced upon him. Was it only because Subaru wanted to believe it that their faces looked relieved as they faded away?
 
@@ -92,9 +92,9 @@ Just as always, Subaru was only struggling desperately against the problems righ
 
 “Spica seems to be saying it is far too late for that once you became Betty’s partner and Emilia’s knight, in fact.”
 
-“There’s no way Spica knows that level of detailed world affairs!”
+“There’s no way Spica knows world affairs in that much detail!”
 
-Subaru protested Beatrice’s arbitrary translation. Even so, Spica’s reaction didn’t look all that wrong in the broad strokes. He tried to stare solemnly down at his own hands, only to realize he couldn’t even do that since both were clasped with little girls. Tragic.
+Subaru protested Beatrice’s arbitrary translation. Even so, Spica’s reaction didn’t seem at all wrong in the broad strokes. He tried to stare fixedly at his own hands, only to realize he couldn’t even do that since he was holding hands with a little girl on each side. Tragic.
 
 Halibel watched the scene in high spirits through eyes narrowed to threads, until—
 
@@ -102,7 +102,7 @@ Halibel watched the scene in high spirits through eyes narrowed to threads, unti
 
 Once again, Abel spoke in a cool, cutting voice that split the air.
 
-This time, however, no one—not even Subaru—had any complaint to raise, because they had finally arrived right before their destination.
+This time, however, no one, Subaru included, had any complaint to raise—because they had finally arrived right before their destination.
 
 “—The Crystal Palace.”
 
@@ -124,15 +124,15 @@ When Subaru glanced sideways to ask what she meant, her eyes—marked with their
 
 “Wait, that means…”
 
-Beatrice turned her face away in a sulk, and a chill ran through Subaru at her words.
+Beatrice’s face was set in haughty displeasure, and a chill ran through Subaru at her words.
 
-Put simply, a magic stone was a condensed lump of mana, and one of high purity was called a magic crystal. For Beatrice to look at the Crystal Palace, built lavishly out of it, and speak with such sour displeasure could only mean one thing.
+Put simply, a magic stone was a condensed lump of mana, and one of high purity was called a magic crystal. And if Beatrice, looking at the Crystal Palace built so lavishly out of it, had put it that way with such sour displeasure, then…
 
-“Prepare a vast quantity of colorless mana and condense it, and magic crystal stones can be produced artificially. I will not deny that such a process was used in completing this Crystal Palace.”
+“Prepare a vast quantity of colorless mana and condense it, and magic crystals can be produced artificially. I will not deny that such a process was used in completing this Crystal Palace.”
 
 “Not just Subaru—Betty will say it too, in fact. —I despise it, I suppose. The Empire.”
 
-From Abel’s phrasing and Beatrice’s reaction, Subaru grasped the truth that countless spirits had been sacrificed to build this castle. Even as a fledgling spirit arts user, he couldn’t help having feelings about that, yet—
+From Abel’s phrasing and Beatrice’s reaction, Subaru grasped the truth that countless spirits had been sacrificed to build this castle. As a spirit arts user himself, however minor, even he couldn’t help having feelings about that, yet—
 
 “Beako, I get how you feel. Still, that and this fight are…”
 
@@ -152,11 +152,11 @@ Then, noticing Spica peering past Subaru to look at her,
 
 Looking even more displeased than when she had seen the Crystal Palace, Beatrice then smiled. At that smile, Spica let out a relieved “Uuh,” and Subaru exhaled a long breath as well.
 
-Meanwhile, Abel—who actually lived in the castle at the root of all this—remained completely indifferent to their little meeting of hearts, simply gazing steadily up at the palace.
+Meanwhile, Abel—who lived in the castle that was the root of all this evil—remained completely indifferent to their little meeting of hearts, simply gazing steadily up at the palace.
 
 “Even if it wasn’t you, we’re talking about what your ancestors did. Look a little guilty, would you?”
 
-“An Emperor does not bow his head lightly. If you truly wish to hold those of that era to account, go walk around and look. You may well find someone who had a hand in the castle’s construction.”
+“An Emperor does not bow his head lightly. If you truly wish to hold those of that era to account, go walk around and look. Perhaps you may even find someone who had a hand in the castle’s construction.”
 
 “Really, you…”
 
@@ -174,9 +174,9 @@ Facing obstacle after obstacle, the group steeled themselves to breach the palac
 
 What Abel had briefly touched on was the Crystal Palace’s dungeon—and picturing the person who might be chained inside it, Subaru sighed.
 
-Priscilla, who had remained in the Imperial Capital and whose whereabouts had been unknown ever since.
+Priscilla, who had remained in the imperial capital and whose whereabouts had been unknown ever since.
 
-Her survival had been confirmed thanks to Schult, who could sense his bond with her, yet through all of Subaru’s repeated attempts, she had never once been sighted in the Imperial Capital.
+Her survival had been confirmed thanks to Schult, who could sense his bond with her, yet through all of Subaru’s repeated attempts, she had never once been sighted in the imperial capital.
 
 And Sphinx, whom they had just defeated, had tried to spirit Abel away to the castle with the promise of letting him see Priscilla.
 
@@ -186,19 +186,19 @@ And Sphinx, whom they had just defeated, had tried to spirit Abel away to the ca
 
 “Shut up, you siscon bastard! Your sister’s got the worst personality imaginable, sure, but she’s on my don’t-let-die list too, so I’m saying let’s rescue her while we’re at it!”
 
-Starting from the day they met, Priscilla had done nothing but yank him around, leaving him with no fond memories of her. Still, her attendant Al came from the same homeland as Subaru, and Priscilla herself had bailed him out more than a few times.
+Starting from the day they met, Priscilla had done nothing but yank him around, leaving him with no fond memories of her. Still, her attendant Al came from the same homeland as Subaru, and Priscilla herself had bailed him out a few times.
 
 Besides, part of him wanted to save Priscilla from a genuine pinch for once, just to see what kind of face she’d make when she actually had to say thank you.
 
-“Knowing that girl, she would probably complain that we took too long or tell us we did well enough, in fact.”
+“Knowing that girl, she would probably say that we took too long or commend us for our service, in fact.”
 
 “I can totally picture it, which is all the more reason to find out. Abel, that’s my policy.”
 
 “——. Do as you please.”
 
-Thinking that somehow felt like a dress rehearsal for Priscilla refusing to say thanks, Subaru traded looks and nods with everyone other than Abel.
+Thinking that the reply somehow felt like a dress rehearsal for Priscilla not saying thanks, Subaru traded looks and nods with everyone other than Abel.
 
-For a moment, he felt tempted to wait for Emilia and the others—who, according to Halibel, had linked up with the past Vollachian emperors he’d sent on their way—to catch up.
+For a moment, he did feel tempted to wait for Emilia and the others—who had apparently been joined by the past Vollachian emperor Halibel said he had seen off—to catch up, but…
 
 “Can’t miss the decisive moment just ’cause I miss her! Let’s go!”
 
@@ -210,31 +210,31 @@ For a moment, he felt tempted to wait for Emilia and the others—who, according
 
 —For Viva the Dissector, this second life granted by revival felt like a dream.
 
-Those revived as zombies obeyed the caster’s will for a variety of reasons.
+Those revived as corpses obeyed the caster’s will for a variety of reasons.
 
 Most felt an aversion to fighting for the destruction of their own homeland, and so they had been stripped of nearly all sense of self and placed under a suggestion that directed their primal violent impulses against the living.
 
 On the other hand, a certain number had been subjected to almost no such mental manipulation.
 
-Those whose abilities would plummet drastically under mental manipulation, for instance, were left with only the bare minimum—a light suggestion ensuring they would not defy the caster’s intentions.
+Those whose abilities might plummet drastically under mental manipulation, for instance, were left with only the bare minimum—a light suggestion ensuring they would not defy the caster’s intentions.
 
 Viva, too, was one of those whose minds had been touched as lightly as possible.
 
-Yet the caster had not done so to avoid dulling Viva’s abilities. —Viva simply had not the slightest reason to defy the caster’s intentions.
+Yet it was not to avoid dulling Viva’s abilities that the caster had done so. —Viva simply had not the slightest reason to defy the caster’s intentions.
 
 Not defying the bearer of the Great Disaster, who sought to destroy the Vollachian Empire—did that mean Viva harbored hatred for the Vollachian Empire?
 
 Unfortunately, to such a question, the answer had to be no.
 
-Where Viva’s aims aligned with those of the Great Disaster’s bearer had nothing to do with the survival or ruin of the Vollachian Empire. —It was the pursuit of the soul, and of its true nature.
+Where Viva’s aims aligned with those of the Great Disaster’s bearer had nothing to do with the survival or ruin of the Vollachian Empire. —It was the soul, and the pursuit of its nature.
 
-Viva had come to be called the Dissector because, as a warrior of the Vollachian Empire, he had fought countless enemies and dismantled their bodies by the thousands, even tens of thousands.
+Viva had come to be called the Dissector because, as a warrior of the Vollachian Empire, he had fought many enemies and dismantled their bodies by the thousands, even tens of thousands.
 
 Yet his dismantling of body after body, regardless of whether his subjects lived or died, was not born of any perverse taste. It was born of inquiry.
 
-At the end of all that dissection, what Viva truly wished to verify was not flesh and blood, but the soul.
+At the end of all that dismantling, what Viva truly wished to verify was not flesh and blood, but the soul.
 
-The individual differences of life, the divide between strong and weak, the distinction between man and woman—what made an individual an individual. Wanting to know, Viva had taken apart countless lives.
+The individual differences of life, the divide between strong and weak, the distinction between man and woman—what made an individual an individual. Wanting to know, Viva had dismantled many lives.
 
 Even after all that, in life Viva had never managed to sense the soul, let alone touch it with so much as a fingertip. He had died in regret. Such had been Viva’s life.
 
@@ -252,7 +252,7 @@ Granted the right to toy with life in the castle so he might examine the soul to
 
 For the sake of this inquiry, it mattered not how many lives were lost.
 
-Rather, the more who died, the greater the variety of materials he could use and reuse without end—so the more he killed, the closer Viva came to his desire.
+Rather, the more who died, the greater the variety of materials he could use and reuse without end—so the more he killed, the more Viva’s desire was fulfilled.
 
 To that end, he still needed to claim many more lives—
 
@@ -280,11 +280,11 @@ Mocking himself as he laughed—after killing so many, dismantling their bodies,
 
 ***
 
-—For the team storming the Crystal Palace, the battle had reached a fever pitch.
+—For the team storming the Crystal Palace, the battle was ferocious in the extreme.
 
-Blocking their path as if to reject the intrusion of the living, the horde of the dead welled up without end, their grotesque forms repulsive enough to make most anyone hesitate.
+Blocking their path as if to reject the intrusion of the living, the horde of the dead welled up without end, their grotesque forms hideous enough that most would likely balk.
 
-The zombie named Great Eye Izmail they had already encountered had wandered the Imperial Capital twisted far beyond its original shape, and these shared a similar flavor.
+The corpse named Great Eye Izmail, whom they had already encountered, had wandered the imperial capital in a form far removed from his original one, and these were close to that in flavor.
 
 If there was a difference, it was that unlike Izmail—who had reshaped himself chaotically out of pure destructive impulse—there was a concept behind the deformity of these dead.
 
@@ -302,17 +302,17 @@ So anyone who could be taken down with *Star-Eating* would be taken down with *S
 
 “————”
 
-Even so, Abel had cleanly lopped off the head of the very foe he’d named with the Yang Sword.
+Even so, Abel had used the Yang Sword to cleanly lop off the head of the very foe he’d named.
 
 Naturally, the Yang Sword’s unsparing power set the opponent’s soul ablaze. —Just how agonizing that was, Subaru, who had never gone so far as to have his soul burned, couldn’t know.
 
-Yet the very fact that Abel had cut down with the Yang Sword someone he could have defeated without suffering spoke clearly to his anger toward that foe.
+Yet the very fact that Abel had cut down with the Yang Sword someone he could have defeated without making them suffer spoke clearly to his anger toward that foe.
 
-“Scary, scary. Can’t say I don’t see where Mr. Emperor’s coming from, though.”
+“Scary, scary. I get how Mr. Emperor feels, though.”
 
 Commenting on what might well be called Abel’s execution stroke, Halibel cracked open his thread-thin eyes just a fraction and glided through the enemy ranks, his golden gaze sweeping the air.
 
-What stood in the path of the smoothly moving Halibel were grotesque zombies modeled like long-armed, long-legged creatures, yet they were no match for the strongest in Kararagi.
+What stood in the path of the smoothly moving Halibel were grotesque corpses seemingly modeled on the folktale Long-Arms and Long-Legs, yet they were no match for the strongest in Kararagi.
 
 Their elongated arms and legs were snapped without mercy, and more than a dozen of them sank waist-deep together into ground softened as if melting, rendered completely immobile.
 
@@ -332,25 +332,25 @@ Subaru had known he could use a cloning technique, yet seeing it up close again 
 
 “I truly think we are fortunate he is on our side, in fact.”
 
-Loosing violet arrows from her open hand to halt an approaching zombie in its tracks, Beatrice shared Subaru’s exact impression of Halibel.
+Loosing violet arrows from her open hand to halt the approaching corpses in their tracks, Beatrice shared Subaru’s exact impression of Halibel.
 
-Just as Halibel said, against zombies whose forms had been warped so drastically far from their originals, Spica couldn’t land an effective blow.
+Just as Halibel said, against corpses whose forms had been warped so drastically far from their originals, Spica couldn’t land an effective blow.
 
 “Uuh!”
 
 “I know, it’s frustrating, right? Still, don’t rush, don’t jump the gun, don’t panic. Better to thin their numbers out here than get surrounded once we’re inside the cramped castle.”
 
-Soothing the growling Spica, Subaru squinted at the deformed zombies.
+Soothing the growling Spica, Subaru peered hard at the deformed corpses.
 
 Beatrice and Halibel pinned them down, those Abel could name were felled by *Star-Eating*, and the rest were cut down by the Yang Sword—that was how they were whittling down their numbers.
 
 Fortunately, if one could call it that, these warped ones didn’t seem to be churned out systematically one right after another without pause.
 
-Put the other way, that meant after being revived as zombies, they’d been reshaped by hand through some method into those forms—which didn’t make Subaru’s stomach turn any less.
+Put the other way, that meant after being revived as corpses, they’d been reshaped by hand through some method into those forms—which didn’t leave Subaru feeling much less sick to his stomach.
 
-“Still, knowing that taking them down once lets them break free of that state…”
+“Still, the fact that taking them down once lets us free them from that state…”
 
-Just as Subaru was about to say that was a small mercy—
+Just as Subaru was about to say that was a mercy—
 
 “—Subaru!!”
 
@@ -370,21 +370,21 @@ For the Crystal Palace to shine meant—
 
 “—They have activated the Magic Crystal Cannon!”
 
-Spinning swiftly to cut down two zombies, one before him and one behind, Abel raised his voice as he caught sight of the Crystal Palace’s glow.
+Spinning swiftly to cut down two corpses, one before him and one behind, Abel raised his voice as he caught sight of the Crystal Palace’s glow.
 
-The Magic Crystal Cannon—a weapon of anti-army caliber fired using the magic crystal stones studding the entire Crystal Palace and the power stored within them, the very thing they had just been talking about.
+The Magic Crystal Cannon—a weapon of anti-army caliber blasted off using the magic crystals studding the entire Crystal Palace, the very ones they had just been talking about, and the power stored within them.
 
 Subaru caught his breath at the light heralding its discharge.
 
 “Are they aiming at us?!”
 
-“No! Sweeping the foot of the castle with the Magic Crystal Cannon would be far too shortsighted, even for zombies who can revive without limit! Their target is elsewhere!”
+“No! Sweeping the foot of the castle with the Magic Crystal Cannon would be far too shortsighted, even for corpses who can revive without limit! Their target is elsewhere!”
 
 “————”
 
 Hearing Abel’s shout, Subaru’s thoughts grew hot and began to race.
 
-Abel’s deduction that they weren’t the target was no relief—it was far worse. If Subaru and the others had been the target, even getting blown to smithereens would have been easy to deal with.
+Abel’s deduction that they weren’t the target was no relief—if anything, it was bad news. If Subaru and the others had been the target, even getting blown to smithereens would have been easy to deal with.
 
 What was truly irreversible for Subaru was having allies die somewhere beyond his reach.
 
@@ -392,7 +392,7 @@ He had never once experienced a case where the Magic Crystal Cannon was fired.
 
 Now that they had pushed past defeating Sphinx, he couldn’t let it fire before they linked up with their allies.
 
-Stop the Magic Crystal Cannon. No—they wouldn’t make it in time.
+Stop the Magic Crystal Cannon. But they wouldn’t make it in time.
 
 There was no doubt this light was the pre-firing charge, yet none of the conditions for stopping it had been met at all. No good. No good, no good, no good, no good, no good.
 
@@ -436,7 +436,7 @@ As the Halibel sprinting straight ahead kicked off the ground, another Halibel w
 
 Halibel shot upward like an arrow, like a bullet—yet it wasn’t over.
 
-Next, two more Halibels leaped from the buildings on the left and right to pincer and catch up to him, each planting a foot against the soles of the first Halibel as he traced an arc through the air.
+Next, two more Halibels leaped from the buildings on the left and right, closing in from both sides to catch up with him, each planting a foot against the soles of the first Halibel as he traced an arc through the air.
 
 “Not done yet.”
 
@@ -444,7 +444,7 @@ Next, two more Halibels leaped from the buildings on the left and right to pince
 
 The kicks of the second and third Halibels launched the first Halibel even higher into the sky.
 
-Soaring higher and higher at a steep angle, Halibel checked his posture in midair at the very apex of his climb.
+Up and up and up and up Halibel went hurtling at an angle, and when his momentum had carried him to its highest point, he steadied himself in midair.
 
 “This is as far as I can get you. Think you can pull it off?”
 
@@ -452,7 +452,7 @@ Soaring higher and higher at a steep angle, Halibel checked his posture in midai
 
 At that answer, the Halibel carrying Subaru and the two girls chuckled low in his throat. Then, arching his back with all his might, he hurled them even farther from there.
 
-Gaining huge distance and altitude in one burst through the four-Halibel tag-team of his cloning technique, Subaru flew through the air with Beatrice and Spica clutched in his arms.
+Gaining huge distance and altitude in one burst through co-op play by four Halibels using the cloning technique, Subaru flew through the air with Beatrice and Spica clutched in his arms.
 
 Having climbed high enough, his whole body buffeted by a fierce wind, Subaru still forced his eyelids open and looked back at the now-distant Crystal Palace.
 
@@ -462,7 +462,7 @@ He locked his eyes firmly on the Crystal Palace—whose white light was swelling
 
 “Uah-uh!!”
 
-Tilting her head toward the direction the Magic Crystal Cannon was aimed, in the very next instant, Spica’s *Teleportation* activated.
+Spica tilted her head toward the direction the Magic Crystal Cannon was aimed, and in the very next instant, her *Teleportation* activated.
 
 Taking Subaru and Beatrice along with her, Spica chained *Teleportation*—again and again and again, closing in all at once until they were right in the Magic Crystal Cannon’s line of fire.
 
@@ -472,7 +472,7 @@ Taking Subaru and Beatrice along with her, Spica chained *Teleportation*—again
 
 Answering Spica’s earnest cry, the Yin magic Beatrice cast lightened Subaru and herself.
 
-Twisting her body in midair, Spica kicked the now-utterly weightless Subaru and Beatrice with all her strength for one final push.
+Twisting her body in midair, Spica kicked Subaru and Beatrice, now light in the extreme, with all her strength for one final push.
 
 Catching sight of Spica spinning away out of the corner of his eye, Subaru gripped Beatrice’s hand tight.
 
@@ -492,4 +492,4 @@ And then—
 
 “—Al Shamak.”
 
-The light of the Magic Crystal Cannon was swallowed into a great, vast rift that opened in the sky.
+The light of the Magic Crystal Cannon was swallowed into a great, great rift that opened in the sky.

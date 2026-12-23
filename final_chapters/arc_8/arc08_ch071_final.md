@@ -1,14 +1,14 @@
 # Chapter 71 — Hero-Fantasy
 
-Let us state one thing with certainty here.
+—Let us state one thing with certainty here.
 
-It is the fact that without Emilia’s impulsive solo action, the Witch Sphinx’s scheme would have succeeded, and the ruin of the Vollachian Empire would have arrived beyond any hope of escape.
+It is this fact: without Emilia’s impulsive solo action, the Witch Sphinx’s scheme would have succeeded, and the ruin of the Vollachian Empire would have come in a form impossible to escape.
 
-Moreover, it was something no one other than Emilia might have been able to prevent.
+Moreover, it might have been something no one other than Emilia could have prevented.
 
 “—Yah!”
 
-Letting out a sharp breath and tensing her cheeks, Emilia parries the beams of heat-light and orbs of light raining down from every direction with her polished ice weapons, digging her heels in with everything she has.
+Letting out a sharp breath and tensing her cheeks, Emilia parries the searing beams and orbs of light raining down from every direction with her polished ice weapons, digging her heels in with everything she has.
 
 Straight ahead, every spell cast by her foe Sphinx—the spitting image of Echidna—is formidable, and the attacks too difficult to dodge can only be weathered by skillfully blocking them with ice polished to a mirror sheen.
 
@@ -28,21 +28,21 @@ Just thinking of Subaru lets Emilia forget her fatigue and swing a huge ice hamm
 
 Facing Emilia, keeping her distance while firing magic, is Sphinx. Exposed to her fierce barrage, Emilia doesn’t notice the impatience that never shows on her opponent’s face.
 
-Originally, Sphinx had snuck into this deserted place to do something. Emilia had vaguely sensed it and rushed right over—that was what sparked the fight.
+Originally, Sphinx had snuck into this deserted place to do something. Emilia had vaguely sensed it and just gone for it, rushing over—that was what sparked the fight.
 
 Whatever Sphinx was trying to do, she must not be allowed to do it.
 
-Thinking that, though it isn’t her forte, Emilia concentrated thoroughly on getting in her opponent’s way.
+With that in mind, Emilia was concentrating thoroughly on getting in her opponent’s way, though it isn’t her forte.
 
-Here too, Emilia is making the best possible move—one no one else in the imperial capital could make.
+—Here too, Emilia is making the best possible move, one that nobody else in the imperial capital could make.
 
 Had Emilia taken Sphinx’s life, the Witch would have carried the memory of being killed back to her soul, grasped the threat of Emilia, and manifested a new body equipped with countermeasures.
 
 However, while Emilia intends to stop Sphinx, she has no intention of killing her.
 
-Because of that, the situation Subaru dubbed *dying to escape* never occurs, and Sphinx sends no new selves as reinforcements against an unshared threat named Emilia.
+Because of that, the situation Subaru dubbed *dying to escape* never occurs, and Sphinx sends no new selves as reinforcements against the threat of Emilia, of which her other selves have not been told.
 
-This would not have held if the one here had been a powerhouse like Cecilus or Halibel, a schemer like Vincent or Roswaal, or a rule-breaker like Subaru or Al.
+This would not have worked if the one here had been a powerhouse like Cecilus or Halibel, a schemer like Vincent or Roswaal, or a rule-breaker like Subaru or Al.
 
 No one other than Emilia could have pinned Sphinx down here.
 
@@ -54,13 +54,13 @@ Having pulled off that miraculous alignment on sheer instinct, Emilia—complete
 
 “——. One-sided and greedy. You truly are quite like a witch.”
 
-At the eager, leaning-forward Emilia’s demands, Sphinx mutters coldly.
+At the demands of Emilia, leaning forward in her eagerness, Sphinx mutters coldly.
 
 Yet in that mutter was an unmistakable irritation she could not quite hide.
 
 ***
 
-White light fills his vision, and the next instant the world ends.
+—White light fills his vision, and the next instant the world ends.
 
 That is the new Return by Death predicament Natsuki Subaru has been forced to taste over and over in a short span of time.
 
@@ -72,13 +72,13 @@ Beatrice’s presence, Roswaal’s warmth, the sensation of wind rushing over hi
 
 Not only that—
 
-“About that dragon-slaying just now, competing over whose head-count gets the credit doesn’t seem all that classy to me, you know. What we’re really after isn’t trophy heads, it’s thunderous applause, isn’t it? So for now, how about we wrap it up as the twin champions of Vollachia and Kararagi standing side by side!”
+“About that dragon-slaying just now, competing for credit by the number of heads doesn’t seem all that classy to me, you know. What we’re really after is thunderous applause more than trophy heads, isn’t it? So for now, how about we wrap it up as the twin champions of Vollachia and Kararagi standing side by side!”
 
-“Fine by me, fine by me. Stand out too much and it’s a pain when folks try to hoist you onto their shoulders for all the postwar fuss anyway.”
+“Fine by me, fine by me. Stand out too much and that’s a pain in its own way, getting dragged out for all the postwar this and that.”
 
 Paying no mind to the corpse wicked dragon whose existence had been severed and which was dissipating in the sky, Cecilus and Halibel—who had literally killed it in an instant—could be seen and heard bantering back and forth as they fell toward the ground.
 
-Unquestionably at the pinnacle of the world, two transcendents neither inferior to the other, yet even they couldn’t defy the laws of physics and stay up in the sky—there was a certain satisfaction in that, but—
+Two transcendents, unquestionably at the pinnacle of the world and neither inferior to the other, yet even they couldn’t defy the laws of physics and stay up in the sky—there was a certain sense of rightness to that, but—
 
 “—Right now.”
 
@@ -92,25 +92,25 @@ Think, think, think. Thinkthinkthinkthinkthinkthinkthinkthinkthinkthinkthinkthin
 
 “—Subaru.”
 
-Into the eardrums of Subaru, whose thoughts are racing like that, comes Beatrice’s firm, steady voice.
+As Subaru’s thoughts race like that, Beatrice’s voice, firm to its core, reaches his eardrums.
 
 Holding his hand, she must have felt the intense sense of loss his mind and body—no, his soul—had tasted, and his resolve that he had to do something about it.
 
-That Beatrice doesn’t press him with words on top of that is proof of her sweet, noble resolve.
+That Beatrice, knowing that, doesn’t belabor it with words is proof of the adorable girl’s noble resolve.
 
 “Tell me anything, I suppose. Betty will help you with all of it, in fact.”
 
-How much is he saved by Beatrice saying that without asking a bunch of questions?
+How much it saves him, Beatrice saying that without asking a bunch of questions.
 
 Feeling disgusted with himself for always, every single time, just taking from her, Subaru nods.
 
 He nods, and—
 
-“—You can take me right up to the edge of blacking out. I’ll give you the signal, so be ready to use what we did earlier at any moment!”
+“—You can drain me right up to the edge of blacking out. I’ll give you the signal, so be ready to use what we did earlier at any moment!”
 
 ***
 
-Overhead, Subaru raises a loud shout, and in response, black and blue streak across the sky.
+—Overhead, Subaru raises a loud shout, and in response, a streak of black and a streak of blue race across the sky.
 
 He couldn’t hear the exact contents of the instructions. Yet in their place, he felt like he heard something else.
 
@@ -118,15 +118,15 @@ To spin out a time of light, the mismatched gears of the world engaging and begi
 
 “————”
 
-Even if it’s an auditory hallucination, it doesn’t matter. In fact, that’s how it has to go.
+Even if it’s an auditory hallucination, it doesn’t matter. In fact, that’s how it should turn out.
 
-Natsuki Subaru thought, and played his best hand to break through the situation. Then he can trust it. —No, he has no choice but to trust it.
+Natsuki Subaru thought, and played this as the best move to break through the situation. Then he can trust it. —No, he has no choice but to trust it.
 
 That was the last-ditch best move left to Al—Aldebaran—who had called out to Subaru that the Witch hadn’t run out of tricks yet.
 
 “Damn it.”
 
-A short curse, echoing weirdly loud to his own ears inside the helmet.
+A short curse, echoing weirdly loud inside the helmet, to his own ears alone.
 
 Because of that, it felt like having it rubbed in his face that he’d muttered it unconsciously.
 
@@ -136,15 +136,15 @@ He’d known from the very moment he found Natsuki Subaru in this empire: when p
 
 Hating that, loathing it, was in the end just pathetic pride.
 
-Of someone who is nothing more than a following star unable to do what that Natsuki Subaru can.
+—The pride of one who is himself nothing more than a following star, unable to do the same things as that Natsuki Subaru.
 
 “…Reconsideration required.”
 
-At the voice heard unexpectedly, Aldebaran turns around in silence.
+At the voice that suddenly reaches him, Aldebaran turns around in silence.
 
 There lies Sphinx, encased from the neck down in solid black light, sprawling defenseless on the rough ground.
 
-With her Gate completely sealed, literally helpless, Sphinx nevertheless shows neither panic nor anger on that detestable face, staring steadily at Aldebaran.
+With her Gate completely sealed, literally unable to lift a finger, Sphinx nevertheless shows neither panic nor anger on that detestable face, staring steadily at Aldebaran.
 
 It was an unpleasant gaze, as if he were being observed.
 
@@ -166,7 +166,7 @@ Yes, you can’t. —Not Aldebaran.
 
 “Huh?”
 
-“I had recognized you merely as a retainer of Priscilla Barielle… yet you are the same as me, are you not.”
+“I had recognized you merely as a retainer of Priscilla Barielle… yet you are the same thing that I am, are you not.”
 
 “————”
 
@@ -178,17 +178,17 @@ At Sphinx’s gaze, devoid of any lie, Aldebaran’s throat freezes solid.
 
 Aldebaran is fully aware that the true nature of the chill freezing his throat is murderous intent.
 
-He has to kill this smart-mouthed woman wearing a witch’s face. He has to end her life. Of all things, he cannot allow her to say that to Aldebaran with that face.
+He has to kill this smart-mouthed woman wearing a witch’s face. He has to end her life. With that face, of all faces, she cannot be allowed to say that to Aldebaran.
 
-Who on earth does she think made him Aldebaran?
+—Who on earth does she think made him Aldebaran?
 
 “You—”
 
 “Al! Lend me your strength!!”
 
-It was the very instant his vision dyed crimson and his thoughts whited out.
+It was the very instant his vision was dyed crimson and his thoughts were painted over in white.
 
-Not even a second—a few fractions of a second later, and Aldebaran would have killed Sphinx. Yet a wind gliding fiercely down pulls him back along with a voice that strikes like a blow.
+Not even a second—a few fractions of a second later, and Aldebaran would have killed Sphinx. Yet a wind gliding fiercely down holds him back, together with a voice that strikes like a blow.
 
 “I need your help! Just like you said, the Great Disaster isn’t over yet! It’s an all-out war!”
 
@@ -204,9 +204,9 @@ Bringing alongside him two dependable companions—a long-haired mage and a spir
 
 With all kinds of awkwardness jumbled together, Aldebaran had let that slip.
 
-Yet Subaru, as if oblivious to what’s going on inside Aldebaran, thrusts out his fist,
+Yet Subaru, as if to say that what’s going on inside Aldebaran is no concern of his, thrusts out his fist,
 
-“I don’t have the luxury to sit around tending to everyone’s personal hang-ups right now! So flip the switch right this second and work with me! You said it yourself before, didn’t you?!”
+“I don’t have the luxury of tending to everyone’s troubles one by one right now! So just for this moment, flip the switch and work with me! You said it yourself before, didn’t you?!”
 
 “Me, before…?”
 
@@ -222,7 +222,7 @@ Rejected by a girl named Rem, his footing wobbling, Subaru had been encouraged b
 
 Back then, what had Aldebaran said to him—
 
-“Lost confidence, all of it—the only way to win it back is with results. It’s all the same as it’s always been!”
+“Lost confidence and everything else—the only way to win it back is with results. It’s all the same as it’s always been!”
 
 “————”
 
@@ -234,11 +234,11 @@ And Subaru, who gives strength to everyone around him, holds out his hand to Ald
 
 ***
 
-The Witch’s scheme, the ruin of the Vollachian Empire, *death*, was accomplished time and again.
+—The Witch’s scheme, the ruin of the Vollachian Empire, *death*, all came to fruition time and again.
 
 An end that is a painless death might perhaps be an ideal way to end.
 
-A demise that arrives before you even know what happened might be the one gentle means of saving humans who fear the end that must eventually come.
+A demise that arrives before you even know what happened might be the one gentle means of saving humans, who fear the end that must eventually come, from their terror.
 
 Even so, he thinks:
 
@@ -256,7 +256,7 @@ Therefore, no compromise exists in this battle other than crushing the Great Dis
 
 “…Little by little, I’m startin’ to see it.”
 
-At first, the world dyed white with nothing he could do, and Subaru could only be swallowed by the forced *death* without even knowing what was destroying him and his companions.
+At first, the world was dyed white with nothing he could do about it, and Subaru could only be swallowed by the *death* thrust upon him without even knowing what was destroying him and his companions.
 
 Moreover, the point he returned to was right after Subaru and Beatrice were tucked under Roswaal’s arms and the attacking wicked dragon was cut down by Cecilus and Halibel.
 
@@ -268,13 +268,13 @@ The grace period is short, and there is much to do.
 
 If Al hadn’t told him it was the Witch’s scheme, it would have taken time just to uncover that much. Thanks to that, he probably shaved off five or more Returns by Death.
 
-Even so, it took trial and error to pin down what was happening.
+Even so, it took a number of attempts to pin down what was happening.
 
 And in the middle of that trial and error—
 
-“The most likely possibility is that the Boulder… Muspel is being killed, I suppose. If the enemy has a trump card left to turn the tables, that ought to be the highest probability, in fact.”
+“The most likely possibility is that the Boulder… Muspel will be killed, I suppose. If the enemy has one move left to turn the tables, that ought to be the likeliest one, in fact.”
 
-“There is iindeed a possibility that our foe has prepared a trigger to bring about the collapse of the Empire’s land, that great catastrophe. —Going by Sphinx’s usual methods, some sort of magic circle is also possible.”
+“There is a possibility that our foe has prepared a trigger to bring about the collapse of the Empire’s land, that great catastrophe, yeees. —Going by Sphinx’s usual methods, some sort of magic circle is also possible.”
 
 “Well, Groovy already undid the biggest headache, that *Curse of Thorns*, so I wouldn’t really bet on them still holding an even bigger curse up their sleeve, would you?”
 
@@ -284,31 +284,31 @@ And in the middle of that trial and error—
 
 “So you are unharmed, child…! I hear Tanza has been greatly in your debt. Should there be aught in which I may lend a hand, pray speak of it.”
 
-“Schwartz-sama, I have a bad feeling… Is everyone in the battalion safe?”
+“Schwarz-sama, I have a bad feeling… Is everyone in the battalion safe?”
 
-“Though young, you have fine eyes. My star, too—not to the extent she relies on me, of course—seems to place her trust in you. Should you have need of anything, you may speak it.”
+“Though young, you have fine eyes. My star, too—not to the extent she relies on me, of course—seems to place her trust in you. Should you have need, you may ask for anything.”
 
 “Cap’n! I’m glad and all, but it’s too early to be praisin’ my awesome self! This ain’t over yet, is it? Just say the word, and I’ll do whatever ya need!”
 
 “…Get lost. Don’t lump me in with the rest of you, brat.”
 
-“*Fading away, mind… This dragon can no longer do anything more…*”
+“*Go away, mind… This dragon, now, no more, nothing…*”
 
-“Fading away, mind… This dragon can no longer do anything more…”
+“Go away, mind… This dragon, now, no more, nothing…”
 
 “Subaru-chin, I’m no good at thinking, but I’ll think! Do your best too, Subaru-chin!”
 
-“Oh, sorry about this, but I’ve lost both my arms, so how about you turn yourself back on your own power? Like this, I don’t think I can knead your soul back into its old shape either, ka-ka-kakka!”
+“Oh, sorry about this, but I’ve lost both my hands, so how about you turn yourself back on your own power? Like this, I don’t think I can knead your soul back into its old shape either, ka-ka-kakka!”
 
 He isn’t some Superman who can rack his brains alone and solve everything.
 
-Repeating that limited single minute over and over in exchange for *death*, Subaru narrows down the board the enemy has built, one move at a time, one move at a time, with certainty.
+Repeating that limited single minute over and over in exchange for *death*, Subaru works the board the enemy has built toward checkmate, one move at a time, one move at a time, with certainty.
 
-The death of Muspel the Boulder, a magic circle, the *Curse of Thorns*, Arakiya’s life, Spica’s *Star-Eating*, thank goodness Yorna’s safe, the battle at the fortress city, a zombie emperor cheerfully gushing about his wife, our Garfiel is the best, a hopeless drunk, a dragon you can’t talk to, a dragonkin you can’t talk to, do your best, please don’t say stuff that kills my will to do my best, etc., etc.—.
+The death of Muspel the Boulder, a magic circle, the *Curse of Thorns*, Arakiya’s life, Spica’s *Star-Eating*, thank goodness Yorna’s safe, how the battle at the fortress city is going, a corpse emperor cheerfully gushing about his beloved, our Garfiel is the best, a drunk not worth talking to, a dragon you can’t talk to, a dragonkin you can’t talk to, I’ll do my best, please don’t say stuff that kills my will to do my best, etc., etc.—.
 
 “—Fool. Do not look down, Natsuki Subaru.”
 
-“Neither I nor you have time to hang our heads. We resolved to struggle on, did we not.”
+“Neither you nor I have time to be looking down. We resolved to struggle on, did we not.”
 
 “I have no intention of giving up. —Who do you take me for.”
 
@@ -324,7 +324,7 @@ The same goes for her, whom he can’t find no matter how hard he searches.
 
 Rather than worrying about it, his feeling of trust wins out right now. —She might be running into danger, sure, yet staying quietly in a safe place doesn’t suit her; she’s surely fighting hard to win the future for them.
 
-So let’s go flip it over. —The Witch’s board.
+So let’s go overturn it. —The Witch’s board.
 
 “Come on, Al! —Shoulder it with me, this hero-fantasy!”
 
@@ -366,7 +366,7 @@ The fondness Priscilla Barielle held toward Sphinx.
 
 “Why…”
 
-“Why do I make such a face, you ask? Was it not an evaluation of those men you just asked of me? Truly worthy of the Witch of Greed—covetous even of answers.”
+“Why do I make such a face, you ask? Was it not my evaluation of the men just named that you asked for? Truly worthy of the Witch of Greed—covetous even of answers.”
 
 “If this is mockery…”
 
@@ -380,7 +380,7 @@ It claws at Sphinx’s chest from the inside. An unfamiliar sensation.
 
 Different from when she was driven relentlessly by a sense of mission, telling herself she had to fulfill her purpose of creation.
 
-It is, for Sphinx, an unbearable, inescapable impulse.
+It is, for Sphinx, an impulse hard to bear and hard to let go.
 
 “Remember this. That is what it means to yearn.”
 
@@ -404,11 +404,11 @@ Therefore—
 
 ***
 
-The imperial capital, surrounded by a star-shaped fortress with five vertices; a five-pointed star magic circle laid out so as to sit directly inverted against the fortress’s five vertices—the Sphinxes tasked with activating it accepted its effect even while puzzled by the incomplete formula’s activation.
+Within the imperial capital, enclosed by a star-shaped fortress with five vertices, lay a five-pointed star magic circle, set exactly inverted against those five vertices of the fortress—and the Sphinxes tasked with activating it accepted its effect even while puzzled by the incomplete formula’s activation.
 
-The target of the magic circle’s effect is the magic crystal of the now-defenseless Crystal Palace.
+The target of the magic circle’s effect is the now-defenseless magic crystal of the Crystal Palace.
 
-Dismantling that colossal mass of colorless mana, the Witch Sphinx had schemed to draw it into her own soul—on the brink of mana depletion—and gain immense power.
+Dismantling that colossal mass of colorless mana, the Witch Sphinx was scheming to draw it into her own soul—on the brink of mana depletion—and gain immense power.
 
 Having now succeeded in recreating the soul of the Witch of Greed, Sphinx can wield the same power as her creator, who retained knowledge of all magic—if only she can secure the mana for it.
 
@@ -416,13 +416,13 @@ To that end—
 
 “The completion of the magic circle—”
 
-“Afraid it’s orders from His Excellency and the boss that I come stop that, you see.”
+“Afraid my orders from His Excellency and the boss are to go and stop exactly that, you see.”
 
-In an instant, a flash of sword-light doesn’t even allow a reaction before slicing Sphinx’s head clean off.
+In that instant, a surging flash of sword-light sends Sphinx’s head flying without even allowing her to react.
 
-Long white hair severed at the line of the cut neck, spinning round and round through the air, Sphinx’s tumbling vision catches sight of the young man who killed her.
+Her long white hair shorn off at the line of her severed neck, Sphinx sees, in a field of vision spinning round and round through the air, the young man who killed her.
 
-A flash too beautiful—yet still insufficient. It cannot end.
+A flash too beautiful. But it is still not enough. She cannot end yet.
 
 Even with an incomplete magic circle, she managed to let her soul catch a breath.
 
@@ -430,7 +430,7 @@ All that remains—
 
 “—Oh, I see. You’re drowning too, aren’t you.”
 
-At the outcome of Sphinx’s immediate choice, Cecilus Segmunt, blade in hand, smiles.
+At the outcome of the choice Sphinx made the very next moment, Cecilus Segmunt, blade in hand, smiles.
 
 In Cecilus’s sight, determined not to let him stop the magic circle’s full activation, multiple Sphinxes—restored from the soul that had carried back the taste of his slash—stand in his way.
 
@@ -448,7 +448,7 @@ Yet paying it no mind, Cecilus rests his hand on the hilt of his sheathed blade,
 
 “—The Witch of Greed, Sphinx.”
 
-Before she knew it, those words had slipped naturally from the Sphinxes’ mouths.
+Before they knew it, those words had slipped naturally from the Sphinxes’ mouths.
 
 ***
 
@@ -468,7 +468,7 @@ At the very same moment the techniques of the Blue Lightning and the Witch shook
 
 Natsuki Subaru’s handpicked elite face the Witch as spears meant to crush the Great Disaster’s final scheme, exposed to the ferocious onslaught of her magic.
 
-If the dismantling magic crystal of the Crystal Palace flows completely into the Witch’s soul, there will no longer be any way to stop her design.
+If the magic crystal of the Crystal Palace, now being dismantled, flows completely into the Witch’s soul, there will no longer be any way to stop her design.
 
 Because her means will expand to infinity.
 
@@ -488,9 +488,9 @@ What is truly terrifying is the thoroughness that doesn’t put all her eggs in 
 
 “Ul Goa.”
 
-A storm of violet arrows and fireballs spreads with nowhere to flee, blowing away the surging zombies.
+A storm of violet arrows and fireballs spreads all around, leaving nowhere to flee, and blows away the surging corpse soldiers.
 
-Yet even as they beat back the vanguard, the zombies clambering over them have by now had their egos completely shattered, attacking like puppets obeying orders—to kill Arakiya.
+Yet even as they beat back the vanguard, the corpse soldiers clambering over them have by now had their egos completely shattered, attacking like puppets obeying orders. —To kill Arakiya.
 
 Not just the magic circle—stopping that too was necessary for Subaru and the others’ victory condition.
 
@@ -498,7 +498,7 @@ Not just the magic circle—stopping that too was necessary for Subaru and the o
 
 “I know!”
 
-Breaking through the encirclement, Al leaps at a zombie aiming for the girl’s life, plunges a broadsword made of compacted earth into it, swells it inside the enemy, and blows it apart from within.
+Breaking through the encirclement, Al leaps at a corpse soldier aiming for the girl’s life, plunges a broadsword made of compacted earth into it, swells it inside the enemy, and blows it apart from within.
 
 It’s his first time seeing Al fight since Chaos Flame, and even seeing it again, it’s way too reckless and nerve-wracking. You could hardly call him a skilled fighter.
 
@@ -514,7 +514,7 @@ Even confronted with the Witch whose form was identical to Echidna—virtually h
 
 “Subaru, that is a different person from Mother, in fact.”
 
-“Indeed it is. She bears no resemblance whatsoever to Echidna, the Witch of Greed. —Though she is an exceedingly, utterly unpleasant opponent, yeees.”
+“Indeed she is. She bears no resemblance whatsoever to Echidna, the Witch of Greed. —Though she is an exceedingly, utterly unpleasant opponent, yeees.”
 
 Bolstered as well by Roswaal’s words—for some reason just as certain as Beatrice’s—Subaru focused his mind on seeing through the eerie Witch’s aim rather than her appearance.
 
@@ -542,9 +542,9 @@ Just as he thought, it was an attack from the Witch.
 
 However, not an obvious one that inflicts grievous bodily harm, but an attack that pierces the spirit—thrusting an inescapable reality before them in a form no one can tear their eyes away from.
 
-Reflected in the sky’s water mirror is the fortress city, surrounded by a vast army of zombies.
+—Reflected in the sky’s water mirror is the fortress city, surrounded by a vast army of corpses.
 
-Drawing in the zombie host and waging a battle staking the Empire’s survival just like Vincent and the others, the stronghold of the Sword Wolves—above it, starlight can be seen pouring down from the sky.
+Drawing in the corpse host and waging a battle staking the Empire’s survival just like Vincent and the others, the stronghold of the Sword Wolves—above it, starlight can be seen pouring down from the sky.
 
 It is the same beautiful judgment of ruin that fell to bring destruction upon the imperial capital as well.
 
@@ -562,11 +562,11 @@ Therefore—
 
 It was the instant after Vincent spoke those words.
 
-As if smashing the sky’s water mirror to pieces, from a hole torn open in the heavens, the fire of ruin shot straight north from the imperial capital.
+—As if smashing the sky’s water mirror to pieces, from a hole torn open in the heavens, the fire of ruin shot straight north from the imperial capital.
 
 ***
 
-Truly, genuinely, Natsuki Subaru and Beatrice’s trump card.
+—Truly, genuinely, Natsuki Subaru and Beatrice’s trump card.
 
 Sending the Magic Crystal Cannon’s fire of ruin into another dimension with Al Shamak, then bringing it back from that other dimension with another Al Shamak to shoot down the starlight meant to end the Fortress City.
 
@@ -586,7 +586,7 @@ That limit looms before his eyes, and Subaru involuntarily drops to one knee.
 
 Supported by Beatrice, who cried out, he wants to reassure her, yet his voice won’t come out.
 
-Beatrice tries to wipe the steadily dripping nosebleed with the sleeve of her dress. He wants to stop her so her lovely outfit won’t get stained, yet his arm won’t rise either.
+Beatrice tries to stanch the endlessly dripping nosebleed with the sleeve of her dress. He wants to stop her so her lovely outfit won’t get stained, yet his arm won’t rise either.
 
 “Not yet, not yet…”
 
@@ -594,9 +594,9 @@ He can’t stop here.
 
 There is still a role he has to fulfill, a scheme he has to stop.
 
-The one who declared this an all-out war was none other than Subaru himself.
+The one who decided this would be an all-out war was none other than Subaru himself.
 
-For that very Subaru to run out of gas first—what a ridiculous joke that would be.
+For that very Subaru to run out of gas first—like hell he’ll stand for anything that ridiculous.
 
 So—
 
@@ -620,7 +620,7 @@ It was a sensation similar to, yet different from, becoming one in spirit with h
 
 And Subaru immediately understands what has brought it about.
 
-The shattered water mirror of the heavens; the fire of ruin trailing ribbons of light as it pierces the distant starlight. In the imperial capital’s sky swept by them, a new light has been born.
+—The shattered water mirror of the heavens; the fire of ruin trailing ribbons of light as it pierces the distant starlight. In the imperial capital’s sky swept by them, a new light has been born.
 
 Small compared to the starlight, smaller still compared to the fire of ruin—yet in radiance alone, it not only holds its own against them, it overwhelms them with its brilliance.
 
@@ -628,7 +628,7 @@ Falling from the heavens is a woman like flame, clad in a dress the color of blo
 
 “—Well done.”
 
-Everyone had looked up at the sky even for the water mirror meant to project despair. Yet with a vividness far beyond that, she draws the eyes of every soul in the imperial capital to the sky, scorching their spirits.
+Everyone had looked up at the sky for the water mirror meant to project despair, too. Yet with a vividness far beyond that, she draws the eyes of every soul in the imperial capital to the sky, scorching their spirits.
 
 She is falling. Orange hair streaming, crimson eyes gleaming with fierce brilliance, the female Sword Wolf—
 
@@ -642,4 +642,4 @@ That is to say—
 
 Thus, he called the name of her who descended.
 
-As one with a flame lit in his right eye, partaking of the sun’s grace, he called her name.
+—As one with a flame lit in his right eye, partaking of the sun’s grace, he called her name.

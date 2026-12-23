@@ -1,8 +1,8 @@
 # Chapter 62 — The Power of Love
 
-—Her entire body bursting into flame, the Witch turned to dust.
+—Her entire body going up in flames, the Witch was turning to dust.
 
-The might of the Yang Sword, unveiled at last, was staggering; the sheer ferocity of flames that burned even the soul to ash from a single graze went far beyond what Subaru had imagined, even having bet on the plan to use it.
+The might of the Yang Sword, unveiled at last, was staggering; the sheer ferocity of flames that burned even the soul to ash from a single graze went beyond even what Subaru, who had gone along with the plan to use it, had imagined.
 
 “So this is the Yang Sword’s real power…”
 
@@ -16,9 +16,9 @@ Across every battlefield, every turn of events, every dire crisis up to this ver
 
 Subaru could not even imagine what kind of nerve it took to bring that to fruition.
 
-“What is that dissatisfied look upon your face?”
+“What is that unconvinced look upon your face?”
 
-“I’m stunned, okay. Even after coming this far together, I still keep finding brand-new things to complain about in your personality…!”
+“I’m stunned, okay? Even after we’ve come this far together, things to complain about in your character still just keep popping up…!”
 
 “I wondered what you were about to say… Surely you do not mean my keeping a trump card concealed? If so, you were racking your brains over the very same stratagem.”
 
@@ -26,15 +26,15 @@ Subaru could not even imagine what kind of nerve it took to bring that to fruiti
 
 “I did. And?”
 
-“‘I did. And?’ Ow-ow-ow-ow!”
+“‘I did. And?!’ Ow-ow-ow-ow!”
 
 With the crimson treasure sword in hand, Abel affirmed it without a shred of shame, leaving Subaru flabbergasted—and an instant later, the pain in his right arm, broken by Sphinx to make an example of him, came roaring back all at once.
 
-As he clutched that broken arm with teary eyes, Beatrice hurried to his side with a “Subaru,” holding her hands out and casting healing magic for him.
+As he clutched that broken arm with teary eyes, Beatrice came to his side with a “Subaru,” held her hands over it, and used healing magic for him.
 
 And so, while gently tending to Subaru, Beatrice spoke.
 
-“No matter how much you say to that man, it will not reach him, in fact. The part of him that feels guilt must be dead, I suppose. He is the same breed as Roswaal, in fact.”
+“No matter how much you say to that man, it will not reach him, in fact. The function that lets him feel guilt is probably dead, I suppose. He is the same breed as Roswaal, in fact.”
 
 “Grrrrgh…!”
 
@@ -54,7 +54,7 @@ When three more Sphinxes had appeared after the very first one was defeated, Jam
 
 “Uah-uh.”
 
-“Hey, Spica, you really gave it your all. How’s your body? Nowhere badly hurt?”
+“Hey, Spica, you really gave it your all. How’s your body? Not hurt bad anywhere?”
 
 “Ah-uh!”
 
@@ -66,13 +66,13 @@ He had to admit that Abel’s trump card had contributed to it more than anythin
 
 “Still, I’m gonna hold a grudge over this for the rest of my life.”
 
-“If it has driven you to say that much, then the one who proposed this plan will be satisfied as well.”
+“If it has driven you to say that much, then the one who proposed this plan is surely satisfied as well.”
 
 No matter how resentfully Subaru glared at him, Abel brushed it off with a cool face.
 
 That cold brush-off was infuriating, yet for devising the plan to keep the Yang Sword hidden and seeing it through on faith, Subaru had nothing but words of praise.
 
-—Subaru himself had only learned that Abel could wield the Yang Sword and was choosing not to during the loops after the battle with Sphinx had already begun.
+—It was only within the loops, after the battle with Sphinx had already begun, that Subaru himself had learned Abel could use the Yang Sword and had chosen not to.
 
 Frankly, it was war-criminal-level secrecy.
 
@@ -86,7 +86,7 @@ With the Yang Sword and Star-Eating as twin pillars, they could deploy both as t
 
 “Uuh?”
 
-“Listen here, Spica. This scheming emperor knew he could use the Yang Sword, and he knew it was a key item for taking out zombies. And the same goes for you, right, Spica? Even more so, we had to go on the offensive and whittle down the zombies with Star-Eating. So what happens when we do that?”
+“Listen here, Spica. This scheming emperor knew he could use the Yang Sword, and he knew it was a key item for taking out zombies. And the same goes for you, right, Spica? If anything, we were the ones who had to go on the offensive and whittle down the zombies with Star-Eating. So what happens when we do that?”
 
 “Aah, aah-ah-uh?”
 
@@ -94,21 +94,21 @@ With the Yang Sword and Star-Eating as twin pillars, they could deploy both as t
 
 “Ah-uh-ah-ah!”
 
-At the end of Subaru’s explanation, Spica’s eyes went wide and she pointed at Abel’s Yang Sword. At her quick grasp of it, Subaru praised her with a “Spot on!” and patted her head.
+At the end of Subaru’s explanation, Spica’s eyes went wide and she pointed at Abel’s Yang Sword. Subaru met her understanding with a “Spot on!” and patted her head.
 
 Then, standing side by side with Spica, he turned on Abel the sort of gaze reserved for human garbage.
 
-“Listen well, Spica. Those are the eyes of a man with a twisted personality. If you aren’t that pitch-black inside, you can’t become Emperor of Vollachia. …Seriously, wouldn’t it be better if the Empire just fell?”
+“Listen well, Spica. Those are the eyes of a man with a twisted personality. If you aren’t about that pitch-black, you can’t become Emperor of Vollachia. …Wouldn’t it be better if the Empire got destroyed after all?”
 
 “Switching sides the very instant the enemy’s ringleader burns to ash? Even for treachery, your timing is far too poor.”
 
-“Look, please, after we save the Empire, don’t go getting yourself ousted in a rebellion five minutes later, okay…?”
+“Look, I’m begging you, don’t go getting yourself fired by a rebellion right after we save the Empire, okay…?”
 
-Necessary though it was, the Empire was terrible for Spica’s moral upbringing. Abel was practically its poster boy, making him the very first person Subaru would never want around her under normal circumstances.
+Necessary though it was, the Empire was terrible for Spica’s moral upbringing. Abel was practically its poster boy, making him the number one person Subaru would not want near her under any other circumstances.
 
 Spica ought to spend time with kinder, more wholesome people—role models like Emilia, Rem, Beatrice, and Tanza.
 
-“Which means I’d better keep Otto and Roswaal away from her too. Nee-sama… I like her, sure, but two or more of her would be rough. Garfiel seems like a good influence, though…”
+“Which means I’d better keep Otto and Roswaal away from her too. Nee-sama… I like her, sure, but two or more of her would be rough. Garfiel seems like he’d be a good influence too, though…”
 
 “Subaru! The healing over here is at a stopping point as well, in fact!”
 
@@ -118,7 +118,7 @@ Answering Beatrice’s call, Subaru and the others headed over to Jamal together
 
 Yet there was no voice from Jamal to greet them as they approached; he remained sprawled limply on the ground, arms and legs thrown wide.
 
-“For the moment, he is out of mortal danger, I suppose. However, healing him any further will take time, and it also touches upon Betty’s remaining reserves, in fact.”
+“For the moment, he is out of mortal danger, I suppose. However, healing him any further will take time, and it bears on Betty’s remaining reserves as well, in fact.”
 
 “Beako’s reserves… you mean like how much mana you’ve got left?”
 
@@ -136,7 +136,7 @@ Either his connection with everyone in the Pleiades Battalion was having a posit
 
 Still, if it were the latter, he doubted Beatrice would be unable to tell the cause, so he figured the former was more likely.
 
-“Honestly, the idea that my bond with everyone is turning into strength makes me happier and gets me more fired up.”
+“Personally, I’d be happier if it’s my connection with everyone that’s giving me strength, and it fires me up more, too.”
 
 “Subaru…”
 
@@ -174,9 +174,9 @@ At any rate, though the reality of having defeated so formidable a foe as Sphinx
 
 Because—
 
-“—It would seem there was already meaning in leaving my hands free.”
+“—It would seem that keeping my hands free has already found its purpose.”
 
-With those words, Abel jerked his chin, and into the street where Subaru and the others stood came a steady stream of shadows—corpses, perhaps drawn by the sounds of their battle with Sphinx moments ago.
+With those words, Abel jerked his chin toward a steady stream of shadows coming into the street where Subaru and the others stood—corpses, perhaps drawn by the sounds of their battle with the Sphinxes moments ago.
 
 Subaru ground his teeth at what that meant, and at the galling rightness of Abel’s words.
 
@@ -192,15 +192,15 @@ The fact that corpses were still appearing here meant only one thing.
 
 Taking in Beatrice’s words, Subaru turned his gaze toward the northernmost point of the imperial capital—the Crystal Palace.
 
-It was the stronghold Sphinx and her ilk had occupied, and the most fitting place imaginable if something symbolic were to be set there. Of course, there was also the chance that Sphinx, who cared nothing for romance or drama, had placed the mechanism somewhere else.
+It was the stronghold the Sphinxes had occupied, and the most fitting place imaginable if something symbolic were to be set there. Of course, there was also the chance that Sphinx, who cared nothing for romance or drama, had placed the mechanism somewhere else.
 
-“—No, it is without question the Crystal Palace. Whatever the Witch’s intentions may be, if it requires a connection to the *stone mass*, then contact with the core of the Crystal Palace… with Moguro Hagane is necessary.”
+“—No, it is without question the Crystal Palace. Whatever that Witch’s intentions may be, if she requires a connection to the *stone mass*, then contact with the core of the Crystal Palace… with Moguro Hagane is necessary.”
 
 “Wait, isn’t Moguro one of the Nine Divine Generals…?”
 
 “Indeed. At present, I have him sleeping in the Crystal Palace. Or more accurately, I have the Crystal Palace itself sleeping.”
 
-“You are! Definitely! Explaining all of this properly later!”
+“You are definitely! Later on! Explaining this properly!”
 
 Telling that to Abel, who still seemed to be hiding plenty more besides the Yang Sword, Subaru nonetheless welcomed having their destination firmly settled on the Crystal Palace.
 
@@ -208,13 +208,13 @@ Telling that to Abel, who still seemed to be hiding plenty more besides the Yang
 
 To tell the truth, even knowing that whatever lay at the core of the Great Disaster was in the Crystal Palace, he wanted to check on the safety of the allies he had sent to the other battlefields. In particular, Emilia and Tanza.
 
-Their deployment was the one piece Subaru had not been able to confirm to the very end.
+Their deployment was the one piece Subaru had not been able to fully confirm.
 
 And that anxiety and impatience of Subaru’s—
 
 “—Whoa now, you folks are all beaten to a pulp. Even the Emperor’s got sweat on his brow and mud all over him—turns out you’re a pretty hard worker, huh.”
 
-A black shadow fluttered lightly down and forcefully crushed that tension with a tone that sounded almost carefree.
+A black shadow fluttered lightly down and forcefully crushed those feelings with a tone that sounded almost carefree.
 
 Landing right between Subaru’s group and the approaching corpses, the figure strolled casually over to them and crouched down in front of Subaru and Beatrice.
 
@@ -222,9 +222,9 @@ Then, smiling with a golden *kiseru* held between his lips, he held out his cupp
 
 “For all you hard workers… here, brought you a souvenir.”
 
-With those words, he opened his clasped hands, revealing several strange, coin-sized crystals resting on his large palm.
+With those words, he opened his clasped hands, revealing several strange, coin-sized crystals resting on his large palms.
 
-Subaru had no idea what they were, yet Beatrice, holding his hand, realized at once.
+Subaru had no idea what they were, but Beatrice, holding his hand, recognized them.
 
 “Those are core bugs…!”
 
@@ -232,7 +232,7 @@ Subaru had no idea what they were, yet Beatrice, holding his hand, realized at o
 
 Nodding calmly, the man pressed his palms back together and rubbed them briskly against each other.
 
-The next instant, the corpses down the street let out groans of agony and crumbled to dust all at once. —With the cores sustaining their forms crushed, they could no longer hold their bodies together.
+The next instant, the corpses down the street let out groans of agony and crumbled to dust all at once. —With the cores that recreated them crushed, they could no longer hold their bodies together.
 
 The one who had pulled that off in an instant, without breaking a sweat, was a tall black wolfman—
 
@@ -242,7 +242,7 @@ The one who had pulled that off in an instant, without breaking a sweat, was a t
 
 Nodding at Subaru’s startled cry was Halibel, who had been acting separately.
 
-Subaru had asked him to handle what was arguably the single most important target in this decisive battle for the imperial capital—eliminating an enemy who had to be removed if everyone was to perform at their best.
+Subaru had asked him to eliminate what was arguably the single most important opponent in this decisive battle for the imperial capital—an enemy who had to be removed if everyone was to perform at their best.
 
 And the fact that he was standing right here now meant—
 
@@ -252,7 +252,7 @@ And the fact that he was standing right here now meant—
 
 “Mm, not one to hold back, are you. Sure, sure, let’s hear it.”
 
-“I want you to head toward the castle with us! Only, along the way, I want to leave backing up some of the others to you. Over here, I’m gonna work Abel to the bone!”
+“I want you to head toward the castle with us! Only, along the way, I want you to take care of backing up some of the others. Over here, I’m gonna work Abel to the bone!”
 
 “Insolence…”
 
@@ -264,7 +264,7 @@ In any case, if Halibel had finished his job, that was a stroke of pure luck. Em
 
 “Hold, Natsuki Subaru. Is that based on strategic judgment? If it is not—”
 
-“If that’s what it takes to convince you, then sure, I’ll say it is! It directly affects my performance, after all!”
+“If that’s what it takes to convince you, then sure, I’ll say it is! It does affect my performance, after all!”
 
 Snapping back at Abel for cutting in, Subaru locked eyes with him in a glare.
 
@@ -278,7 +278,7 @@ He chopped his hand down between Subaru and Abel, as though slicing through the 
 
 Stroking the fur beneath his chin as he spoke, Halibel left Subaru blinking in surprise.
 
-Meeting Subaru’s gaze demanding the basis for that claim, the Admirer turned his thread-thin eyes toward the distance.
+In response to that gaze demanding the basis for his claim, the Admirer turned his thread-thin eyes toward the distance.
 
 “Guess this is one of those ‘the power of love is mighty’ kinda deals, huh.”
 
@@ -294,29 +294,29 @@ No longer able to define whether she was Yorna Mishigure or Iris, she could only
 
 The name spun from her trembling lips belonged to the deer-kin girl who, with flame kindled in one eye and the hem of the kimono they had chosen together swirling around her, was fiercely standing her ground against the onslaught of corpse swordsmen.
 
-She was fighting far, far more swiftly, powerfully, and confidently than the Tanza she knew.
+Tanza was fighting far, far more swiftly and powerfully than the Tanza she knew, brimming with confidence.
 
 Tanza had been a girl without confidence.
 
 So clever and capable despite her tender years, and yet a child who rated herself far too low, forever thinking she was not enough. When she herself had truly been Tanza’s age, she could never have done what Tanza did.
 
-She had been a foolish child who got carried away thinking it was her duty to fulfill the tasks her parents and the people of her home village entrusted to her only so as not to burden her, never noticing the kindness of those around her.
+She had been a foolish child who got carried away thinking it was her duty to fulfill the tasks her parents and the people of her home village had entrusted to her with care that they not be a burden, never noticing the kindness of those around her.
 
 And now, when even the ground beneath her own feet had grown uncertain, she had been reunited with this Tanza—so much more admirable than she herself had ever been, the Tanza she had believed parted from her by death.
 
 Priska, the Empire, the Demon City, Tanza—and Eugard. Her mind was in the greatest state of turmoil it had known across more than ten lifetimes.
 
-The only times she could recall anything like this were when she first learned she was reincarnating through a curse, when she learned Priska was alive, when she was reunited with Eugard, and when a living Tanza refused to listen to a single word she said.
+The only times she could recall anything like this were when she first learned she had been reincarnated through a curse, when she learned Priska was alive, when she was reunited with Eugard, and when Tanza, alive after all, refused to listen to a single word she said.
 
-“Far too many have come of late…”
+“Far too many have come of late…!”
 
-Yet the present moment was far too frantic to lament a lifetime with far too many shocks piled atop one another.
+Yet the present moment was far too frantic to lament this lifetime, with its far too many shocks piled one atop another.
 
-To protect her—drained of the will to fight by that relentless succession of mental blows—Tanza boldly wielded the effects of the *Soul Marriage Art* along with something else besides, and her back looked so very large.
+To protect her—unable to recover the will to fight amid that relentless succession of mental blows—Tanza boldly wielded the effects of the *Soul Marriage Art* along with something else besides, and her back looked so very large.
 
 Just how much had happened since they were separated in the Demon City?
 
-Ever since Tanza had come to Chaos Flame with her older sister Zoe, she had believed she was the one watching Tanza’s growth from closest by. Yet would the Tanza before her now have come to be if she had stayed by her side?
+Ever since Tanza had come to Chaos Flame with her older sister Zoe, she had believed she was the one watching Tanza’s growth from closest by. Yet if Tanza had stayed by her side, would the Tanza of now have come to be?
 
 Someone other than herself had stood beside Tanza, pushed her forward, and made her strong.
 
@@ -328,9 +328,9 @@ She felt it in Tanza’s resolute gaze, in her footwork, in the fist she drove s
 
 Her voice ringing like a silver bell, the silver-haired girl—Emilia—moved in concert with Tanza.
 
-Long hair dancing as she swung weapons fashioned of ice to beat back the corpse swordsmen and cover both offense and defense, she and Tanza breathed in seamless harmony.
+Long hair dancing, she swung weapons fashioned of ice to beat back the corpse swordsmen, supporting Tanza in attack and defense alike, and the two of them were splendidly in sync.
 
-Even though the time Tanza and Emilia had had to build a bond could not have been long at all.
+Even though Tanza and Emilia could not have had all that much time to build a bond.
 
 Faced with the unexpected prowess of Tanza and Emilia, the blue-haired swordsmen—the Corpse Swordmasters—shattered one after another, scattering fragments across the ground around them.
 
@@ -340,9 +340,9 @@ Yet—
 
 “Honestly! Don’t act so high and mighty when you’re cheating!”
 
-Emilia rose to the bait of the Corpse Swordmaster who smiled mockingly, his golden eyes—the mark of a corpse—gleaming.
+Emilia rose to the taunt of the Corpse Swordmaster, who was smiling tauntingly, the golden eyes peculiar to corpses gleaming.
 
-Raising both hands and slamming them hard against the ground, she sent ice branching out from the street like boughs and leaves an instant later, weaving around Emilia and Tanza to ensnare the swordsmen’s hands, feet, and torsos.
+She raised both hands and slammed them hard against the ground, and the next instant ice spread from the street like branches putting out leaves, avoiding Emilia and Tanza and ensnaring the swordsmen’s hands, feet, and torsos.
 
 —To her eyes, it looked just like vines of thorns.
 
@@ -356,7 +356,7 @@ Catching that careless slip in the corner of her eye, Tanza cried her name like 
 
 “One must be greedy for victory, indeed.”
 
-“——Hk.”
+“—Hk.”
 
 A ferocious front kick snapped out, blasting Tanza’s small body backward.
 
@@ -368,7 +368,7 @@ It would only pull Tanza’s attention away for nothing all over again.
 
 “Yes, Yorna-sama.”
 
-Answering the cry she still could not hold back, the airborne Tanza righted herself in midair. Barely halting herself an instant before colliding with her, Tanza stood right before her eyes, that small yet broad back shielding her.
+Answering the cry she still could not hold back, the airborne Tanza righted herself in midair. Tanza halted herself just barely, an instant before colliding with her, and that small yet large back was right before her eyes.
 
 Toward them both, the Corpse Swordmaster’s merciless sword strike bore down to cleave them together—
 
@@ -390,13 +390,13 @@ Centered on the corpse’s driven-in head, the street caved inward in a circle n
 
 “————”
 
-She gazed wordlessly at Tanza’s dashing figure. Noticing her stare, Tanza glanced back, the corners of her eyes softening slightly in a smile.
+Without a word, she found herself captivated by Tanza’s dashing figure. Noticing her stare, Tanza glanced back, the corners of her eyes softening slightly in a smile.
 
 Her lips moved, about to call her “Yorna.”
 
 “—Hk, no!”
 
-In that split second, Emilia thrust both hands forward from a distance, and with a shriek of freezing air, two Corpse Swordmasters behind her were skewered by ice and turned into frozen statues.
+In that split second, Emilia thrust both hands forward from where she stood at a distance. There was a shriek of freezing air, and at her own back she sensed two Corpse Swordmasters being skewered by ice and turning into frozen statues.
 
 Yet she could not voice a word of gratitude to Emilia.
 
@@ -406,7 +406,7 @@ Before that, she had to stop the outrage of yet another Corpse Swordmaster who h
 
 She had overlooked so many things, let so many things slip through her fingers, disappointed so many people, and stood here atop so many lives.
 
-Even if she had never been able to repay a single one of those countless things, Tanza at least—
+Even if she had never been able to repay a single one of those many, many things, Tanza at least—
 
 “————”
 
@@ -418,7 +418,7 @@ Now, if only this body of hers—taller and longer-limbed than it had once been�
 
 “—Truly, only you could astonish me to such an extent.”
 
-That gentle voice rang out, sweet as a whisper at her ear and impossibly calm for a battlefield howling with sword-wind, melting away the heart that had just resigned itself to death as though it were a lie.
+That gentle voice rang out, sweet as a whisper at her ear and impossibly calm for a battlefield howling with sword-wind, melting, as if by magic, the heart that had only just resigned itself to death.
 
 “————”
 
@@ -438,4 +438,4 @@ Yet for this one moment alone, she could say it clearly.
 
 “Your Excellency…!”
 
-Before the man who spoke those words and stroked her cheek with the hand opposite the one blocking the enemy’s strike—before Eugard Vollachia’s warm, living skin, unchanged from life, and eyes that held a living heart—neither Yorna nor Iris could hold back the flood of boundless tenderness.
+For before the man who spoke those words and stroked her cheek with the hand opposite the one blocking the enemy’s strike—before Eugard Vollachia’s warm, living skin, unchanged from life, and eyes in which a heart dwelled—neither Yorna nor Iris could hold back the flood of boundless love.

@@ -2,15 +2,15 @@
 
 —The man known as Rowan Segmunt was wholly unfit to be a father.
 
-Even Cecilus Segmunt, who believed so-called ordinary sensibilities had no place in a star actor, could tell that Rowan was a far cry from any normal idea of a father.
+Even Cecilus Segmunt, who believed so-called ordinary sensibilities had no place in a star actor, could tell that Rowan was a father far removed from any ordinary picture of a family.
 
 An ideal father does not cut down his own children simply because they look *unlikely to grow* the way he wants.
 
-A single-minded abnormality utterly devoid of paternal love—that was the entirety of the reason Rowan had killed Cecilus’s older brothers while they were still infants.
+A single-minded abnormality utterly devoid of paternal love—that was the whole of the reason Rowan had killed Cecilus’s older brothers while they were still infants.
 
 A swordsman harboring a genuine madness that would trample anything and everything to reach the Heavenly Sword—Rowan Segmunt was nothing more and nothing less.
 
-Looking across the entire world, Rowan surely ranked among its foremost failures as a father. Yet having been born the son of a father for whom he felt neither respect nor familial love, Cecilus genuinely considered himself fortunate.
+Even if one looked across the entire world, Rowan would probably rank among its foremost failures as a father. Yet having been born the son of a father for whom he felt neither respect nor familial love, Cecilus genuinely considered himself fortunate.
 
 —The desire Rowan held for the Heavenly Sword was one Cecilus held as well.
 
@@ -20,9 +20,9 @@ Had he been raised in honorable poverty by a respectable, storied house—or by 
 
 That was why it had to be Rowan Segmunt.
 
-He cut down even his own blood kin who would be mere hindrances and entanglements, removed without hesitation every obstacle to mastering the way of the sword with unyielding resolve, and set up trial after trial where his son’s life was a distant second.
+He cut down even his own blood kin, every last one who would become a tie in his way, removed without hesitation every obstacle to mastering the way of the sword with unyielding resolve, and set up trial after trial where his son’s life was a distant second.
 
-Rowan poured that pure, unadulterated madness staked upon the sword into Cecilus without stint.
+Rowan poured that pure, unadulterated madness he staked on the sword into Cecilus without stint.
 
 Therefore, Cecilus thought:
 
@@ -30,11 +30,11 @@ Therefore, Cecilus thought:
 
 ***
 
-Drawn from a scabbard of dreams, a single flash of the Dream Sword tore across the waking sky—.
+Drawn from a scabbard of dreams, a single flash of the Dream Sword tore across the waking sky—
 
 It clove straight through the burst of light that had threatened to trigger the very collapse of the world, bringing its point home to the beautiful girl who bore a blue flame in one eye and wept tears of blood.
 
-Bathed in that transcendent stroke, the girl—Arakiya’s slender frame—was not severed in two along with her life.
+That transcendent stroke bathed the girl—Arakiya—and yet her slender frame was not severed in two, life and all.
 
 Because a magic sword forged by laws not of this world does not bend even the outcome of its slash to common sense.
 
@@ -50,7 +50,7 @@ Even if he had known that destroying Muspel would bring the earth of the Empire 
 
 Prioritizing the heroine’s existence over the earth of the Empire was only the natural judgment for a star actor.
 
-In the first place, it was impossible by the script for something Cecilus carried out with unwavering faith in its rightness to lead to a bad ending.
+In the first place, it was impossible, script-wise, for something Cecilus carried out with unwavering faith in its rightness to lead to a bad ending.
 
 And therefore—
 
@@ -58,35 +58,35 @@ And therefore—
 
 Arakiya, who had been unable to contain the power she had taken into herself and stood on the brink of bursting apart.
 
-Before the eyes of Cecilus, who had subdued the immense power threatening her with the Dream Sword, the countless ribbons of light coiling around Arakiya—the radiance of diamond—dissolved into dazzling particles and melted into the crimson Imperial Capital.
+Before the eyes of Cecilus, who had used the Dream Sword to subdue the immense power that had threatened her, the countless ribbons of light coiling around Arakiya—ribbons of diamond—turned into dazzling particles and melted into the crimson imperial capital.
 
 As Arakiya drifted slowly down through the whirling motes of light, Cecilus slid the Dream Sword into the scabbard that had materialized at his hip as though in a dream, and reached out his arms.
 
-She was battered from head to toe. Covered in countless lacerations, her blood-soaked kimono was torn and frayed, reduced to a design far too daring to pass for a showpiece outfit.
+She was battered from head to toe. Her whole body bore many lacerations, and her blood-soaked kimono was torn and frayed, reduced to a design far too daring to pass for a showpiece outfit.
 
 Yet in stark contrast to her pitiable state, there was not the slightest shadow in the light of Cecilus’s eyes as he caught Arakiya in his arms.
 
 “————”
 
-Limp and unconscious, she kept both eyes shut, wearing a sleeping face like that of the dead.
+Limp and unconscious, she lay with both eyes closed, wearing a sleeping face like that of the dead.
 
-He could tell from the feel of her in his arms that she was not actually dead, so there was no cause for panic. Quietly, he only gave a resigned shrug of his shoulders.
+He could tell from the feel of her in his arms that she was not actually dead, so there was no cause for panic. He only gave a quiet, resigned shrug of his shoulders.
 
 “You really are quite the troublemaker, Anya.”
 
 Of the memories that had hazily resurfaced in the midst of battle, the bulk had been a conversation at dusk with the friend who had shrunk Before-Cecilus down into After-Cecilus. Yet in the remainder of his memories outside that bulk, she was the one who had left the most footprints.
 
-Cecilus was notorious, both to himself and to everyone else, for being incapable of looking after others. To make him go through this much trouble cleaning up after her meant she was high-maintenance beyond belief.
+Cecilus had an established reputation, by his own account and everyone else’s, for being incapable of looking after others. To make even him go through this much trouble cleaning up after her meant she was high-maintenance beyond belief.
 
-It might not even be an exaggeration to call her the most troublesome person in the entire Empire.
+It might not even be an exaggeration to call her the most high-maintenance person in the entire Empire.
 
-“…Can I take it that things are wrapped up?”
+“…It’s safe to say this is wrapped up, right?”
 
 A somewhat tense voice called out from behind Cecilus as he held Arakiya.
 
 Approaching with guarded footsteps was Al, left just as battered and ragged by the aftermath of the battle as Cecilus himself.
 
-Not only had he survived the edge of a summit clash without being reduced to cinders, he had also played the supporting role of tossing a weapon into Cecilus’s big moment at the end—he certainly knew how to read a scene.
+Not only had he survived on the edge of a summit clash without being reduced to cinders, he had also played the supporting role of tossing a weapon into Cecilus’s big moment at the end—he certainly understood what a big moment was.
 
 “Quite the seasoned supporting performance there, Al-san. Reading my intentions and tossing that weapon in at the exact right moment earned you some very high marks in my book.”
 
@@ -122,31 +122,31 @@ Just like the friend he had parted with at dusk, it was a phantom born of what m
 
 At Cecilus’s casual murmur, Al let out a sound of surprise. Cecilus did not answer in words, merely turning his gaze in another direction as his reply.
 
-In the aftermath of the battle with Arakiya, buildings, streets, and everything else had melted into a hellish, crimson-dyed Imperial Capital—and standing amid that spectacle was a madness befitting the scene.
+The aftermath of the battle with Arakiya had melted buildings, streets, and everything else, leaving a hellish, crimson-dyed imperial capital—and standing amid that spectacle was a madness befitting the scene.
 
 “————”
 
-A blue-haired man, his entire body wreathed in flickering, unquenchable flames.
+A blue-haired man, his entire body wreathed in blazing, unquenchable flames.
 
-Though his scorched, blackened, charred skin concealed one of his features, the fierce glow of his golden eyes announced to all and sundry at a single glance that the man was a zombie.
+Though his scorched, blackened, charred skin concealed one of the hallmarks, the fierce glow of his golden eyes announced to all and sundry at a single glance that the man was a corpse soldier.
 
 And to Cecilus, it announced one fact beyond what any ordinary onlooker could know.
 
-“—Oh my, oh my, oh my! Here I thought someone was sprinting over here at full tilt, and you make your entrance on fire! Now isn’t that a wonderfully flashy bit of staging?”
+“—Oh my, oh my, oh my! Just when I thought someone was charging over at full tilt, you make your entrance on fire! Now isn’t that a wonderfully flashy bit of staging?”
 
 He had not been running blindly; he must have been running with a clear purpose.
 
 That his headlong, life-burning pace had come to a halt here was because his purpose lay in this place—no, in none other than Cecilus Segmunt.
 
-—The swordsman who had pursued the Heavenly Sword and cast aside everything else, Rowan Segmunt.
+—The swordsman who had pursued the Heavenly Sword and slighted absolutely everything else, Rowan Segmunt.
 
-At his father, who had finally discarded even his own life as unnecessary and arrived here in this altered form, Cecilus nodded repeatedly and laughed.
+At his father, who, it seemed, had finally discarded even his own life as unnecessary and arrived here so utterly altered, Cecilus nodded repeatedly and laughed.
 
 Rowan, too, sneered as the flames swallowed him. Cecilus, drenched in blood, laughed as well.
 
 The father and son who had no choice but to live and die by the sword laughed and sneered—
 
-“For the first time, Father, I think I can say this about you. —I don’t hate it; in fact, I love it.”
+“Just now, Father, I felt this about you for the first time. —I don’t hate it; in fact, I love it.”
 
 With those words, he celebrated the chance to fulfill the promise Before-Cecilus had made—one that, ironically, After-Cecilus had forgotten.
 
@@ -162,23 +162,23 @@ Whatever had sparked it lay beyond the reach of memory; its beginning lay at the
 
 From the moment he first touched steel shaped into a sword, no path had remained for Rowan Segmunt save the mastery of swinging it.
 
-Even after receiving his destiny as a Stargazer and siring a son as a vessel who might reach the Heavenly Sword, Rowan had continued his relentless training so that he himself would be the one to reach it.
+Even after receiving his heavenly command as a Stargazer and siring a son as a vessel that would likely reach the Heavenly Sword, Rowan had continued his relentless training so that he himself would be the one to reach it.
 
-Using even the fact that he had created by his own hand his greatest rival for the Heavenly Sword as a stepping stone, he honed his honing, and honed the honing of his honing—
+To make a foundation of even the fact that he had created, by his own hand, the greatest enemy to his own reaching of the Heavenly Sword, he honed his honing, and honed the honing of his honing—
 
 “Ahh… quite the grand stage, ain’t it now.”
 
 His burning soul, his life on the verge of turning to ash, his fate moments from running out.
 
-Feeding all of it to the flames, letting his sense of self bleed into the unseen realm, Rowan stepped into a domain reachable by neither the living nor the dead—a point between life and death, or perhaps beyond them both.
+Feeding all of it to the flames, letting his sense of self bleed into the world beyond, Rowan stepped into a domain reachable by neither living man nor corpse—a point between life and death, or perhaps beyond them both.
 
 It was akin to peeling back the very nature, the essence, of life and the soul.
 
-Only a few seconds remained, yet in this reality, the final meaning of Rowan Segmunt’s existence overflowed.
+Only a few seconds remained, and yet they were real; the final meaning of Rowan Segmunt’s existence overflowed.
 
 “————”
 
-Drawing into stance with the beloved blade that had revived alongside him every time his zombie body was shattered, he faced forward.
+Drawing into stance with the beloved blade that had revived alongside him every time his corpse body was shattered, he faced forward.
 
 Seeing the small silhouette beyond the swaying flames take the exact same stance as his own—
 
@@ -186,13 +186,13 @@ Seeing the small silhouette beyond the swaying flames take the exact same stance
 
 “Have at you—!!”
 
-—Challenging the Heavenly Sword, Rowan Segmunt’s fleeting instant flashed.
+—The momentary glimmer of Rowan Segmunt, challenger to the Heavenly Sword, flashed forth.
 
 ***
 
 “Please look after Anya.”
 
-To answer the call of the blazing Rowan who had appeared on the remnants of what could no longer be called a street, Cecilus unceremoniously thrust Arakiya from his arms into Al’s.
+To answer the call of the blazing Rowan who had appeared on the remnants of what could no longer be called a street, Cecilus forcibly thrust Arakiya from his arms onto Al.
 
 Caught off guard, Al let out a bewildered “Hey, hold on?!”—but Cecilus pushed that voice off the edge of his awareness and focused every nerve on a single person.
 
@@ -212,25 +212,25 @@ In an instant, the distance between them vanished.
 
 That was nothing unusual in the battles of Cecilus, the Blue Lightning, yet this instant was not crafted by Cecilus alone; it was proof that Rowan had stepped across the boundary of the human realm.
 
-“I’m impressed.”
+“I’m amazed.”
 
 It was an honest expression of admiration.
 
-Hours earlier, when he had parted from a still-living Rowan, his father had not reached this realm in Cecilus’s eyes. Yet now, meeting him again as a zombie, Rowan’s swordsmanship had surged forward by leaps and bounds, his talent blossoming after death.
+Hours earlier, when he had parted from a still-living Rowan, his father had not reached this realm in Cecilus’s eyes. Yet now that Rowan had become a corpse and they had met again, his swordsmanship had surged forward by leaps and bounds, his talent for the sword blossoming after death.
 
 It was neither speed nor technical polish, but a transformation drawn out by a shift in awareness.
 
-The effect of mindset on performance was nothing to scoff at, yet breaking through a mental shell did not dramatically boost physical ability on its own. Thus, what had happened to Rowan was not some extreme physical change.
+The effect of mindset on performance was nothing to scoff at, yet breaking through a mental shell did not dramatically boost physical ability. Thus, what had happened to Rowan was not some extreme physical change.
 
 —Rowan had become able to step *one pace* deeper.
 
-Not a physical pace, it was something hard to explain beyond a feeling. Just as a wide gulf separated amateur from professional, another gulf still lay between second-rate and first-rate professionals.
+It was not a physical pace, and it was hard to explain as anything more than a feeling. Just as a wide gulf separated amateur from professional, another gulf still lay between second-rate and first-rate professionals.
 
 And between the first-rate, the supreme, and the transcendents above even them, there was yet another gulf.
 
-That unseen thing, impossible to capture fully in words, Cecilus chose to call *one pace*—and acknowledged that Rowan had crossed that boundary.
+That unseen thing, impossible to capture fully in words, Cecilus here ventured to call *one pace*—and acknowledged that Rowan had crossed that boundary.
 
-To cross through death the single pace he could never clear in life.
+To think that by experiencing death he had crossed the one-pace gap he could not cross in life.
 
 People would call it foolish, unbearably ironic. Yet Cecilus alone—
 
@@ -238,9 +238,9 @@ People would call it foolish, unbearably ironic. Yet Cecilus alone—
 
 Body and very life burning in unquenchable flames, Rowan stepped into the realm of death and unleashed his strike, and Cecilus was utterly captivated by the flash of steel racing through a world stripped of sound and color.
 
-Unceasing discipline, training without a single shortcut—the light of the sword imbued with all of it made his eyes dazzle.
+Unceasing discipline, training without a single shortcut—the light of the sword imbued with all of it dazzled his eyes.
 
-Rowan would surely be judged the lowest, worst of fathers, and Cecilus would not deny it; still, he loved that spirit of pouring one’s whole soul into one’s assigned role.
+Rowan would surely be judged the lowest, worst of fathers, and Cecilus would not deny it; still, that spirit of ceaselessly pouring his whole soul into his assigned role—that part of him, he loved.
 
 “————”
 
@@ -258,7 +258,7 @@ A magic sword that housed the power to grant a wish in exchange for the motivati
 
 Hence the Dream Sword was given the name *Masayume*—a *true dream* that made dreams reality—and had been sung of through the ages as a blade that, depending on its wielder, could be either a dull piece of iron or a magic sword capable of cleaving the world itself.
 
-Passing through the hands of those who, as the price of seeing their wishes granted, forgot even why they had yearned for them, changing owners time and again across the passing years, the Dream Sword now rested in Cecilus’s hand.
+Passing through the hands of those who, as the price of seeing their wishes granted, forgot even why they had yearned for them, changing owners time and again across countless years, the Dream Sword now rested in Cecilus’s hand.
 
 It was a miraculous meeting of fates, both for Cecilus and for the Dream Sword.
 
@@ -270,13 +270,13 @@ That was why Cecilus Segmunt was the master of the Dream Sword.
 
 His outsized hunger for the dream he held drew out Dream Sword Masayume’s potential to the absolute fullest.
 
-—In a single instant, the flash he unleashed severed even the boundary between dream and reality all at once.
+—In that instant, the flash he unleashed cut through everything in one sweep, even the boundary between dream and reality.
 
 “————”
 
-Compared to the summit clash between Cecilus and Arakiya just moments before, it was an almost impossibly quiet duel.
+Compared to the summit clash between Cecilus and Arakiya just moments before, it was an exceedingly quiet duel.
 
-Its impact on the Imperial Capital, the Empire, or the world was negligible; a one-on-one bout with a zombie that would have vanished even if left alone was nothing more than a triviality.
+Its impact on the imperial capital, the Empire, or the world was negligible; a one-on-one bout with a corpse that would have vanished even if left alone was nothing more than a triviality.
 
 Yet to the father and son, Cecilus Segmunt and Rowan Segmunt, it held meaning.
 
@@ -284,9 +284,9 @@ Yet to the father and son, Cecilus Segmunt and Rowan Segmunt, it held meaning.
 
 Crossing blades for a single exchange, they had passed each other in an instant and now stood back to back.
 
-The zombie father, whose face could no longer even be seen, let out a long, bitter breath and said,
+The corpse father, whose face could no longer even be seen, let out a long, bitter breath and said,
 
-“If it was gonna come to this, I oughta’ve just sliced you cleanly while you were still in your first bath.”
+“If it was gonna come to this, I oughta’ve just cut you down, nice and quick, while you were still in your first bath.”
 
 “Hahahaha! Yes, yes, quite right! That was your only chance to win, Father!”
 
@@ -306,7 +306,7 @@ That was the end of the mad swordsman Rowan Segmunt—a man who had pursued the 
 
 Ahh, how I hate this, how I hate this, Rowan thought as he faded away.
 
-Walking without ever stopping for his entire life, in the end he had failed to reach the Heavenly Sword.
+He had kept walking his entire life without ever stopping, and in the end he had failed to reach the Heavenly Sword.
 
 Even the final brilliance of his scorched, burning soul had never managed to illuminate the unseen path to the summit of the sword. How utterly, maddeningly frustrating.
 
@@ -320,19 +320,19 @@ Still—
 
 Had Rowan beaten Cecilus in that final bout, would he have reached the Heavenly Sword?
 
-He had not won. In the end, there was no point dwelling on unrealized what-ifs. Rowan did not think about pointless things—least of all on the verge of vanishing.
+He had not been able to win. In the end, there was no point dwelling on unrealized what-ifs. Rowan did not think about pointless things—least of all on the verge of vanishing.
 
-Telling himself not to do what shouldn’t be done, he tried to think of something else, and suddenly realized.
+Telling himself he should not do what he did not do, he tried to think of something else, and suddenly realized something.
 
-Ever since he was old enough to know himself, he had aimed for the Heavenly Sword, sustaining his very existence to this day solely by dreaming, waking and sleeping, of reaching it.
+Ever since he was old enough to remember, he had aimed for the Heavenly Sword, sustaining his very existence to this day by dreaming, waking and sleeping, of nothing but reaching the Heavenly Sword.
 
 Once he concluded that he would not reach the Heavenly Sword, Rowan had nothing left to think about.
 
 “Hmm.”
 
-For the first time since he had first conceived his hunger for the Heavenly Sword, he let it go.
+For the first time since conceiving his hunger for the Heavenly Sword, he let it go.
 
-The feeling brought Rowan less a sense of liberation than a sense of loss, and a strange sort of discomfort. Amid a sensation that made even his soul feel faintly ticklish, Rowan wondered for the very first time in his life:
+The feeling brought Rowan less a sense of liberation than a sense of loss, and a certain kind of discomfort. Amid a sensation that even made his soul feel ticklish, Rowan wondered for the very first time in his life:
 
 —Did the flash of my soul, which I spent my whole life to reach, amount to at least a candle’s flame lighting my son’s path?
 
@@ -342,29 +342,29 @@ Leaving behind nothing but ash and dust, Rowan Segmunt vanished from sight.
 
 Cecilus Segmunt understood in his soul that this truly meant his father’s death.
 
-Already finished as a living man, Rowan had sunk to becoming a zombie and still aimed for the Heavenly Sword—and with his own hand, Cecilus had cleanly severed that last ember of his life.
+Already finished as a living man, Rowan had aimed for the Heavenly Sword even if it meant sinking to a corpse—and with his own hand, Cecilus had without a doubt severed that life on the verge of burning out.
 
 “Sorry for dumping Anya on you out of nowhere, Al-san. It can’t be easy carrying someone with just one arm, so I’ll take her back off your hands.”
 
 Sheathing Masayume now that its work was done, Cecilus turned around and called out to Al.
 
-Yet Al gave no reply. Dropping to one knee where he was, supporting Arakiya’s body with his single arm, he shook his head weakly.
+Yet Al gave no reply. Down on one knee where he was, supporting Arakiya’s body with his single arm, he shook his head weakly.
 
-“How the hell… are you fine with this?”
+“How… can you be fine with this?”
 
 “Meaning?”
 
 “You know damn well what I mean! That was your old man, wasn’t it?! He was alive and kicking when we split up, and then he dies, gets used by the enemy, and you—!”
 
-“Hold on, hold on, stop right there, Al-san. You’ve got the wrong idea, so let me clear that up. Father had definitely turned into a dead man, yes, but he wasn’t being used. He didn’t come swinging at me because he’d lost his sanity.”
+“Hold on, hold on, stop right there, Al-san. You’ve got the wrong idea, so please let me correct just that one point. Father had definitely turned into a dead man, yes, but he wasn’t being used. He didn’t come swinging at me because he’d lost his sanity.”
 
 “Wha—”
 
-“Oh, by the way, I’m using ‘sane’ to mean his usual self, so it’s quite possible Father was never anywhere close to sane to begin with. Please keep that in mind.”
+“Oh, by the way, I’m using ‘sane’ to mean his usual self, so it’s quite possible Father was never anywhere close to sane to begin with. Do forgive me on that point.”
 
-Waving a hand lightly, Cecilus added that footnote regarding Rowan’s state of mind.
+Waving a hand lightly, Cecilus added that footnote regarding Rowan’s mentality.
 
-At any rate, he wanted to clear up Al’s misunderstanding—the notion that Rowan had been turned into a zombie, had his mind twisted, and attacked only for Cecilus to strike him down in self-defense.
+At any rate, he wanted to clear up Al’s misunderstanding—the notion that Rowan had been turned into a corpse soldier, had his mind twisted, and attacked only for Cecilus to strike him down in self-defense.
 
 “A son killing his father is a classic dramatic trope—they even had it in The Guillotine of Magritza, you know. —Though in our case, Father and I ending up like this had been booked by fate a long time ago.”
 
@@ -374,13 +374,13 @@ At any rate, he wanted to clear up Al’s misunderstanding—the notion that Row
 
 It was an outcome both Cecilus and Rowan had known would come sooner or later.
 
-That was why Cecilus had felt surprisingly little shock when Rowan, whom he had parted from alive, returned among the dead. To Rowan, everything other than reaching the Heavenly Sword was a trifle, so it made perfect sense that he would toss aside even his own life as a matter of course if it proved necessary.
+That was why Cecilus had felt surprisingly little surprise when Rowan, whom he had parted from alive, returned as a dead man. To Rowan, everything other than reaching the Heavenly Sword was a trifle, so it made perfect sense that he would toss aside even his own life as a matter of course if it proved necessary.
 
 No one could understand Rowan. —No one except Cecilus.
 
 His father, who had been as peerless a cautionary example as one could ask for, was no incomprehensible monster. That was more than enough proof that the Segmunt father and son had enjoyed an unconventional yet healthy parent-child relationship.
 
-“Most folks would probably reject the relationship between Father and me, though—”
+“Most people would probably reject the relationship between Father and me, though—”
 
 Unlike Rowan, Cecilus did not consider everything in the world a trifle. As long as one properly distinguished cheers from noise, the wider one looked, the more the world overflowed with blessings.
 
@@ -390,17 +390,17 @@ Sunlight and a cool breeze, falling raindrops and the scent of crushed grass, an
 
 Naturally, that would be no consolation to Rowan, whose lifelong wish had gone unfulfilled.
 
-If he were called an unfilial son in that sense, Cecilus had no room to make excuses. Not that he had the slightest intention of living a life that required excuses in the first place.
+If he were called an unfilial brat in that sense, Cecilus had no room to make excuses. Not that he believed for one moment that he was living a life that required excuses in the first place.
 
 “————”
 
 Walking right up beside the stunned, speechless Al, Cecilus folded his arms and tilted his head.
 
-His present dilemma was what to do with Arakiya next. Even if he wanted to carry her somewhere safe, where in the Imperial Capital right now could a safe spot possibly exist?
+His present dilemma was what to do with Arakiya next. Even if he wanted to carry her somewhere safe, where in the imperial capital right now could a safe spot possibly exist?
 
 Indeed, was there any safe spot anywhere other than right beside Cecilus himself?
 
-“Still, running around carrying Anya the whole time would be a bit awkward… And if we don’t head back soon, Groovy-san—who’s holding off that curse user for us—might really chew us out. Come to think of it, do you suppose Groovy-san will be fine with it if I bring back the Dream Sword instead of the Fiend Sword?”
+“Still, running around carrying Anya the whole time would be a funny way to go about it… And if we don’t head back soon, Groovy-san—who’s holding off that curse user for us—might bawl us out spectacularly. Come to think of it, do you suppose Groovy-san will be fine with it if I bring back the Dream Sword instead of the Fiend Sword?”
 
 Originally, this had been an unplanned battle sparked by running into Arakiya.
 
@@ -412,9 +412,9 @@ Cecilus and Al had come here in search of Fiend Sword Murasame, which could seve
 
 “Al-san?”
 
-Al shook his head, rejecting Cecilus’s proposal. Rising from his knee, he thrust the unconscious Arakiya back into Cecilus’s arms.
+Al shook his head, rejecting Cecilus’s proposal. Rising from his knee, he thrust Arakiya, whom he had been holding, back at Cecilus.
 
-Before Cecilus could do more than instinctively catch her, Al spoke.
+When Cecilus reflexively took Arakiya as she was thrust upon him, Al spoke.
 
 “I told you already. I’ve got my own business I have to take care of. Miss Arakiya was one hell of a detour. …Sorry to Groovy, though.”
 
@@ -428,9 +428,9 @@ Lowering his voice, Al directed his gaze from behind the iron helm toward the Dr
 
 “Yes, so it seems. I can somehow tell that much.”
 
-At the quiet certainty in Al’s tone, Cecilus gave a nod of agreement.
+At the near certainty in Al’s tone, Cecilus gave a nod of agreement.
 
-Having traveled together this far, Cecilus had come to think Al possessed a trait much like Schwartz’s—something akin to a *lookout*. With a *lookout* like that seeing so uncannily far ahead, perhaps Al really would not die for nothing.
+Having traveled together this far, Cecilus had come to think Al possessed a trait much like Schwarz’s—something akin to a *lookout*. With a *lookout* like that seeing so uncannily far ahead, perhaps Al really would not die for nothing.
 
 “Still, that’s not the only reason you want to get away from me, is it, Al-san?”
 
@@ -452,17 +452,17 @@ If Al had someone he wanted to rescue, the proper thing to do was help him rescu
 
 Worst case, he could knock Al out, sling him over a shoulder, head back to Groovy, sweep away every last problem with the Dream Sword, and then all of them could go fetch this *Princess* of Al’s together.
 
-It was just as he thought that.
+It was just then, as that thought crossed his mind.
 
-“—That you would choose not to take her life is unexpected. Reconsideration required.”
+“—That you would not try to take her life was unexpected. Reconsideration required.”
 
 Suddenly, a third voice cut into Cecilus and Al’s conversation.
 
-Turning toward the sound, Cecilus narrowed his eyes slightly. —The speaker was in midair, not in the middle of a leap, but simply floating there.
+Turning toward the sound, Cecilus narrowed his eyes slightly. —The speaker was in midair, not in the middle of jumping down, but simply floating there.
 
 For a split second, the familiar turn of phrase reminded Cecilus of the Witch he had once killed, yet the figure hovering there was not that Witch—
 
-“—No, it is the same person. Your appearance is different, yet the inside is the same… hmm? Or is the inside a little different too? Can something like that even happen?”
+“—No, you’re the same person, aren’t you? Your appearance is different, but the inside’s the same… hmm? Or is the inside a little different too? Can something like that even happen?”
 
 “When the traits of a soul change, its outer vessel changes. The reverse holds true as well, yet… by what principle did you see through that at a single glance? Answer required.”
 
@@ -470,21 +470,21 @@ For a split second, the familiar turn of phrase reminded Cecilus of the Witch he
 
 With no intention of mocking or provoking her, Cecilus laughed because he genuinely did not know.
 
-He had simply been somehow convinced at first sight that the woman floating overhead, her white hair streaming in the air, was the very same existence as that Witch.
+He had simply been somehow convinced at first sight that the woman floating overhead, her white hair streaming in the air, was the very same being as that Witch.
 
-“Still, why are you here? I killed you once already—did you come back for a rematch without learning your lesson? I do find that kind of stubbornness appealing in an opponent, mind you…”
+“Still, why are you here? I killed you once already—did you come back for a rematch without learning your lesson? I do find that kind of refusal to be beaten appealing in an opponent, mind you…”
 
-“To put it plainly, it is to fulfill my objective. I have achieved one of my two primary objectives. Once I achieve the remaining one, I project that I will be able to devote myself to my original purpose of creation.”
+“To put it plainly, it is to fulfill my objective. I have achieved one of my two primary objectives. Once I achieve the remaining one, I project that I will be able to devote myself to the original purpose for which I was created.”
 
-“Oho, I see—I don’t understand at all!”
+“Oho, I see, I don’t understand!”
 
 “I believe I explained it concisely. Explanation required.”
 
-“Then I’ll give you an answer that’s unusually brief and concise for me, too! —If you came to me hoping to fulfill your objective, you’re not going to pull it off.”
+“Then I’ll answer simply too, with unusual brevity, and concisely by my standards! —If you came to me hoping to fulfill your objective, then that objective isn’t going to be fulfilled, now is it?”
 
 Simple, straightforward, utterly self-evident—an answer that could not possibly be clearer.
 
-Hearing it, the white-haired Witch narrowed her eyes framed by long lashes and gave a nod.
+Hearing it, the white-haired Witch narrowed her eyes, framed by long lashes, and gave a nod.
 
 And then—
 
@@ -496,13 +496,13 @@ And then—
 
 Speaking in a flat, matter-of-fact tone, the Witch raised both hands toward the sky.
 
-In that instant, Cecilus felt on his skin an eerie sensation, as though the space around the Witch and the sky itself were warping. Past Cecilus’s side, Al stepped forward a single pace.
+In that instant, Cecilus felt on his skin an eerie sensation, as though the space around the Witch and the sky itself were warping. Past Cecilus’s side, Al took a single step forward.
 
 Al, who had not spoken a single word since the Witch’s appearance.
 
 Looking up at the Witch as she continued to generate that uncanny pressure, he flung his sole arm straight out to the side. —The very next moment, the melted ground surged upward, forming a misshapen stone broadsword that slid into Al’s outstretched hand.
 
-Raising that stone broadsword high, Al’s throat trembled as he faced the Witch—
+Raising that stone broadsword high, Al let his voice tear from his throat at the Witch—
 
 “I am the Witch of Greed—”
 

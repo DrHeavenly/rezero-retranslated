@@ -8,7 +8,7 @@ More than a year had passed since the Royal Selection began, and in the Kingdom 
 
 To put it the way Subaru would, Emilia had made a name for herself as Emilia.
 
-Because of that, she had fewer occasions to wear her recognition-inhibiting robe in her daily life. The only reason she was wearing it properly again here in the Empire was so people wouldn’t realize she was Emilia.
+Because of that, she had fewer occasions to wear her recognition-inhibiting robe in her daily life. The reason she was wearing it properly for the first time in a while, here in the Empire, was so people wouldn’t realize she was Emilia.
 
 So it really had been a long time since anyone had called her the Witch of Envy. And even when she was called that, she wasn’t shaken. —She had a core inside her that let her say, plainly and firmly, *no, that’s wrong.*
 
@@ -16,33 +16,33 @@ A core built on knowing there were people who recognized Emilia as Emilia, and t
 
 “I’m Emilia—just Emilia. I’m not the Witch of Envy.”
 
-Supported by that core, Emilia stood tall and answered her back.
+Supported by that core, Emilia was able to answer her back, still standing tall.
 
 Having said her piece, Emilia stared intently at the familiar white-haired woman before her.
 
-“And you… you look reaaally alike, but you don’t seem to be Echidna? Wait, are you Echidna’s twin, like Ram and Rem? Echidna’s older sister? Younger sister?”
+“And you… you look reaaally similar, but you don’t seem to be Echidna? Are you maybe Echidna’s twin, like Ram and Rem? Echidna’s older sister? Younger sister?”
 
 “——. You appear to have a rich imagination. However, I am a construct of my creator, not a blood relative. Correction required.”
 
-“Construct, creator…”
+“Con-struct, cre-ator…”
 
 Knitting her brows at the unfamiliar words, Emilia understood only that the woman had denied being Echidna’s sister.
 
-When she thought about it calmly, Echidna was a girl from four hundred years ago, so meeting either her or a sister of hers here would be awfully strange. Of course, with the dead rising up again all around them, it wasn’t impossible to wonder if Echidna and her sister had too, but—
+When she thought about it calmly, Echidna was a girl from four hundred years ago, so meeting either her or a sister of hers here would be awfully strange. Of course, with the dead rising up again all around them, it did cross her mind that maybe Echidna and her sister had too, but—
 
 “Still, you look full of life, so it doesn’t seem like you’re dead.”
 
-This woman who looked so much like Echidna didn’t have the sickly complexion of the zombies, and the look in her eyes was ordinary. Compared to Echidna, her expression might have been just a little stiffer.
+This woman who looked so much like Echidna didn’t have the sickly complexion of the corpses, and the look in her eyes was ordinary. Compared to Echidna, her expression might have been just a little stiffer.
 
-The Echidna Emilia knew had often worn a mean-spirited expression. —And the tearful face she had shown at the very end still lingered strongly in Emilia’s heart.
+The Echidna Emilia knew had often made mean faces. —And the face she had shown at the very end, as if she were about to cry, still lingered strongly in Emilia’s heart.
 
 “Um, I get that you’re not Echidna, but can I ask your name?”
 
 “Indeed. I too feel some compunction at being called by my creator’s name. Please, call me the Witch of Greed.”
 
-“…Isn’t there a name that’s a little easier to call you?”
+“…Isn’t there a name that’s a little easier to call you by?”
 
-“——. Response required. Otherwise, Sphinx.”
+“——. Response required. If not that, then Sphinx.”
 
 “I see. …Sphinx?!”
 
@@ -62,11 +62,11 @@ In that instant, the woman tilting her head—Sphinx—loosed a beam of white li
 
 If Emilia’s affinity had been earth instead of fire, that single shot might have punched straight through a wall of earth or stone and dealt her a fatal wound.
 
-It was an attack brimming with enough chilling intent to kill to make her think so.
+It was an attack so full of chilling intent to kill that it made her think so.
 
 And what was more—
 
-“Geez! You started that reaaally all of a sudden!”
+“Geez! Starting reaaally out of nowhere like that!”
 
 That single blast of white light wasn’t the end of it; rays of searing light carved up the world in pursuit of Emilia as her silver hair danced, and the battle had begun.
 
@@ -74,13 +74,13 @@ Her opponent looked just like Echidna, and apparently excelled at magic just lik
 
 Still, the same went for Emilia.
 
-“If that’s how you want to play it, I’ll go all out too! I’m going to immobilize you and drag you straight to Subaru and the others!”
+“If that’s how you want to play it, I’ll go all out too! I’m going to make it so you can’t move and haul you off to Subaru and the others!”
 
-“I have no wish to meet them again. Therefore, I shall take your life right here and see what sort of face Priscilla Barielle makes.”
+“I have no wish to ever meet them again. Therefore, I shall take your life right here and see what sort of face Priscilla Barielle makes.”
 
 “——! You know where Priscilla is?”
 
-Weaving freely in every direction as she batted aside the oncoming rays of light with an ice sword polished bright as a mirror, Emilia’s violet-blue eyes lit up at Sphinx’s words.
+As she used an ice sword polished bright as a mirror to slash aside the attacks of light flying in every direction, Emilia’s violet-blue eyes lit up at Sphinx’s words.
 
 Partly out of a vague wish that Priscilla would be there, she had assumed Priscilla was in the Crystal Palace—but if she could get her exact whereabouts straight from Sphinx’s mouth, nothing could be better.
 
@@ -100,7 +100,7 @@ A shinobi’s techniques lived and died by their variety and adaptability. That 
 
 As a battlefield for achieving that, this space was ideal.
 
-“Tight quarters like this gotta feel real cramped for a mage, don’t they?”
+“Tight quarters like this gotta be cramped and rough goin’ for a mage, don’t they?”
 
 Fighting meant forcing your strengths onto your opponent’s weaknesses.
 
@@ -120,13 +120,13 @@ And word was that genius girl was dead too, so raising talent was nothing but a 
 
 —Truly, his whole life was nothing but regrets.
 
-“So at least give this old man a reason for havin’ lived till he went gray.”
+“So at least give this old man some meanin’ for havin’ lived till he got this decrepit.”
 
 He kicked off the floor, sending shattered stone fragments flying to smash the Witch’s skull.
 
 In the same motion, Olbart swung his armless right shoulder and intact left arm out to the sides, hurling kunai that curved in on a staggered delay, and exploded forward off his back foot.
 
-Even if she dodged the hurled stones, even if she evaded Olbart’s knife-hand, even if she knocked down the kunai closing in from left and right, one of them would sap the Witch’s momentum and let him sink his fangs into her life.
+Even if she dodged the hurled stones, even if she evaded Olbart’s knife-hand, even if she knocked down the kunai closing in from left and right, one of them would sap the Witch’s ability to act and let him sink his fangs into her life.
 
 And that shinobi assault—
 
@@ -136,7 +136,7 @@ Narrowing her eyes slightly, the white-haired Witch did nothing at all and took 
 
 “————”
 
-Her brow split by the stone fragments, kunai buried in her neck and thigh, Olbart’s knife-hand driven straight through the center of her chest—and through it all, the Witch had not moved a single step.
+Her brow split by the stone fragments, kunai buried in her neck and thigh, Olbart’s knife-hand driven straight through the center of her chest—and through it all, the Witch had made no move to take a single step.
 
 She couldn’t react to Olbart’s movements. —No, the Witch’s gaze had been tracking him. She wasn’t as sluggish as she looked, Olbart judged.
 
@@ -146,13 +146,13 @@ The next instant, countless fist-sized spheres of light materialized all around 
 
 “Olbart!”
 
-At Moguro’s shout—having sensed the exact same thing—Olbart arched one long eyebrow and looked at the Witch.
+At the shout from Moguro, who had sensed the same thing, Olbart arched one long eyebrow and looked at the Witch.
 
 Without a tremor disturbing her lovely features, the Witch was observing what decision Olbart would make next. Under that gaze, he felt as though his ninety years of life were being peered right through, and nausea rose in his throat.
 
 Even so, Olbart made his priority clear. Not taking the Witch’s life—thwarting her objective.
 
-Even with fatal wounds across her body and a hand punched through her chest, she still kept her palm pressed to the pedestal—so he would sever the mana the Witch was pouring into the Crystal Palace’s magic core.
+Severing the mana the Witch was pouring into the Crystal Palace’s magic core through the pedestal, where her hand still rested even with fatal wounds all over her body and her chest run through.
 
 “Bein’ a nuisance is the true soul of a shinobi, y’know.”
 
@@ -166,11 +166,11 @@ The instant he sensed something amiss, Vincent shouted to Yorna, who had stepped
 
 The voice of Olbart that had rained down from overhead, from the half-ruined Magic Crystal Cannon emplacement, carried an urgency that even the Wicked Elder could not mask behind his usual breezy manner.
 
-Glancing sideways, Vincent met the eyes of Eugard, who stood beside him wielding the Yang Sword to keep the surrounding zombies in check.
+Glancing sideways, Vincent met the eyes of Eugard, who stood beside him wielding the Yang Sword to keep the surrounding corpses in check.
 
 “Go.”
 
-Leaving the field to Eugard, who had grasped his intent and answered with a single word, Vincent sprinted toward Yorna. Catching Vincent’s gaze, Yorna looked momentarily startled, then drew her lips firm, let go of the deer-folk girl at her side—Tanza—and called out.
+Leaving the field to Eugard, who had grasped his intent and answered with a single word, Vincent sprinted toward Yorna. Catching Vincent’s gaze, Yorna looked blank for a moment, then drew her lips firm, let go of the hand of the deer-folk girl at her side—Tanza—and called out.
 
 “Tanza, I pray you see to His Excellency Vincent!”
 
@@ -182,13 +182,13 @@ The very next instant, with the upward swing of her slender arms, Tanza hurled V
 
 “——Hk”
 
-Making up the shortfall in distance and momentum by kicking off the castle wall, Vincent reached the topmost tier, over fifty meters above. A fleeting thought crossed his mind that he had just pulled a stunt like Cecilus, too lazy to use the stairs, but the notion vanished at once.
+Making up the shortfall in distance and momentum by kicking off the castle wall, Vincent reached the highest level, over fifty meters above. A fleeting thought crossed his mind that he had just pulled a stunt like Cecilus, too lazy to use the stairs, but the notion vanished at once.
 
 For the Olbart before his eyes was a sight Vincent had never seen before.
 
 “Ka-ka-kakka…! Thinkin’ somethin’ like that’s gonna kill me—ain’t that a laugh?”
 
-Slumped with one knee raised against the wall of the half-ruined cannon emplacement, Olbart laughed low in his throat. Yet the eerie old man’s entire body was drenched in blood, and even his trademark overly long eyebrows drooped. Worst of all his injuries was that, following his right arm, his left arm too had been blown away.
+Slumped by the wall of the half-ruined cannon emplacement with one knee raised, Olbart laughed low in his throat. Yet the eerie old man’s entire body was drenched in blood, and even his trademark overly long eyebrows drooped. Worst of all his injuries was that, following his right arm, his left arm too had been blown away.
 
 For Olbart to be pushed to such desperate straits—what sort of formidable foe had been here?
 
@@ -202,7 +202,7 @@ For Olbart to be pushed to such desperate straits—what sort of formidable foe 
 
 Turning at the words of Olbart, who was quite literally spitting blood, Vincent looked toward the pedestal set deep within the ravaged emplacement, and at the green orb embedded there—the magic core.
 
-Built with an extravagant abundance of magic crystal stones, the Crystal Palace—an extraordinary condensation of mana, as it were—was no different from a colossal bomb. The sole reason it could sit proudly in the imperial capital at the heart of the Empire was the existence of the magic core keeping it under control.
+Built with an extravagant abundance of magic crystals, the Crystal Palace—an extraordinary condensation of mana, as it were—was no different from a colossal bomb. The reason it could sit proudly in the imperial capital at the heart of the Empire was the existence of the magic core keeping those crystals under control.
 
 The magic core—the very heart of the Crystal Palace. —Before Vincent’s black eyes, the green radiance of that heart was swelling to an abnormal intensity.
 
@@ -210,17 +210,17 @@ What that meant was—
 
 “—She intends to overload the magic core and blow the imperial capital to smithereens along with the Crystal Palace!”
 
-“Olbart, prevented it. The Witch, partway through, stopped.”
+“Olbart, prevented it. Stopped the Witch, partway through.”
 
 As Vincent shuddered upon grasping the true aim of the Witch’s ploy that Olbart had named, the voice of the magic core—Moguro Hagane—confirmed it.
 
-As noted, it was the magic core’s feat that kept the Crystal Palace’s magic crystal stones in miraculous stability. By pouring an immense volume of mana into that core, the Witch had placed a massive burden on its processing capacity—engineering it to lose its control function, shatter the equilibrium of the magic crystal stones, and blow the city sky-high.
+As noted, it was the magic core’s feat that kept the Crystal Palace’s magic crystals in miraculous stability. By pouring an immense volume of mana into that core, the Witch had placed a massive burden on its processing capacity—engineering it to lose its control function, shatter the equilibrium of the magic crystals, and blow the city sky-high.
 
-Having understood that much, a momentary snag caught in the back of Vincent’s mind.
+Having understood that much, Vincent felt something snag for a moment in the back of his mind.
 
 “The Witch was present here? Before she was set ablaze?”
 
-“No. The Witch, did not burn. Attacked Olbart and herself, together.”
+“No. The Witch, has not burned. Attacked Olbart and herself, together.”
 
 “————”
 
@@ -250,7 +250,7 @@ There was only one way Vincent could repay so loyal a retainer as Moguro.
 
 “——. Your Excellency, I give thanks. Your Excellency, does not lie.”
 
-“Fool. If necessary, I will deceive others as much as I please.”
+“Fool. If necessary, I will deceive others as much as it takes.”
 
 “People, you deceive. Me, you do not deceive.”
 
@@ -282,11 +282,11 @@ What an overestimation, to claim no one in the world could devise a countermeasu
 
 “Entertain no idle thoughts, foolish Vincent Vollachia.”
 
-Spitting out that verdict of folly upon himself, Vincent gripped the Yang Sword in both hands.
+Having spat out that he was a fool, Vincent readied the Yang Sword in both hands.
 
 Facing the pedestal where the magic core’s glow steadily intensified, he beseeched the radiance of the Yang Sword—the crimson treasure blade of the Vollachia Empire—to unleash its power for him as the reigning Emperor of Vollachia.
 
-The next instant, the air around Vincent—no, around the Yang Sword—took on heat, and the world began to shimmer and warp like a mirage. Dust caught fire, the air seared, and the mana in the atmosphere was forcibly painted over into fire, bolstering the Yang Sword’s brilliance.
+The next instant, the air around Vincent—no, around the Yang Sword—took on heat, and the world began to shimmer and warp like a mirage. Dust caught fire, the air seared, and the mana in the atmosphere was forcibly repainted with the fire attribute, bolstering the Yang Sword’s brilliance.
 
 The crimson blade began to pale toward white beneath the heat it radiated and the portent of rising flame.
 
@@ -304,25 +304,25 @@ And yet—
 
 Even as he felt an unprecedented surge of power, Vincent was certain the output was insufficient.
 
-Calculating from the ever-rising pressure of the magic core and the proportion of magic crystal used in constructing the Crystal Palace, the Yang Sword’s current output could not burn away the force of the coming explosion. Merely dampening it somewhat was not enough. What was required was complete annihilation.
+Calculating from the ever-rising pressure of the magic core and the proportion of magic crystal used in constructing the Crystal Palace, he knew the Yang Sword’s current output could not fully burn away the force of the coming explosion. Merely dampening it somewhat was not enough. What was required was complete annihilation.
 
-And that was beyond Vincent’s incomplete Yang Sword.
+And that would be difficult with Vincent’s incomplete Yang Sword.
 
 Vincent Vollachia’s Yang Sword could not bring forth its true worth.
 
-The reason was plain and simple—Vincent had allowed his blood sister, Priska Benedict, to live, and had never formally concluded the Rite of Imperial Selection. He was a provisional emperor who had deceived every citizen of the Empire to take the throne, without ever earning the true qualification of Emperor.
+The reason was plain and simple—Vincent had allowed his younger sister by blood, Priska Benedict, to live, and had never formally concluded the Rite of Imperial Selection. He was a provisional emperor who had deceived every citizen of the Empire to take the throne, without ever earning the qualifications of an emperor.
 
 Therefore, the Yang Sword Vollachia would not grant Vincent its true power.
 
 The same held true for Eugard, one of the past emperors, regarding the Yang Sword’s true worth.
 
-The Yang Sword lent its power to Eugard the zombie solely by virtue of imperial blood, but the true core of that power resided only in the reigning, genuine Emperor.
+The Yang Sword lent its power even to Eugard, a corpse, solely by virtue of imperial blood, but the true core of that power resided only in the reigning, genuine Emperor.
 
 Had he no choice but to face it with an incomplete Yang Sword? Or else—
 
 “—In exchange for my life.”
 
-Offering a price, he would call down the true flames of the Yang Sword.
+Offering a price, he would seek to call down the true flames of the Yang Sword.
 
 It was a choice that risked breaking the promise he had just exchanged with Moguro, yet if that was what was required, Vincent would do it.
 
@@ -334,9 +334,9 @@ Therefore—
 
 “—No there isn’t, Abel-chin.”
 
-Vincent had been beseeching the Yang Sword in his grip, ready to offer even his life as fuel to burn. And then his hands were pressed down by the white hands of someone standing right beside him.
+Vincent had been beseeching the Yang Sword in his grip, ready to offer even his life as the price to be burned. And then his hands were pressed down by the white hands of someone standing right beside him.
 
-Slipping into the gap in his awareness while he had been too focused to spare attention elsewhere was a tall woman. Meeting the blue eyes peering at his profile, Vincent’s eyes widened.
+Slipping into the gap in his awareness while he had been too focused to spare attention elsewhere was a tall woman. At the blue eyes peering into his face from the side, Vincent’s own eyes widened.
 
 “Medium O’Connell…”
 
@@ -350,9 +350,9 @@ This chamber, where the heat of the Yang Sword continued to mount, was no longer
 
 Still smiling, still holding Vincent’s hands down, she spoke.
 
-“I know you’re carrying a huge responsibility, Abel-chin. But going and getting yourself killed is no good. I hate that kind of thing more than anything.”
+“I know you’re carrying a huge responsibility, Abel-chin. But going and killing yourself is no good. I hate that kind of thing more than anything.”
 
-“Consider the gravity of this matter. In the first place, you have no right to voice an opinion.”
+“Consider… the gravity of this matter. In the first place, you have no right to voice an opinion.”
 
 “Whaaat~! Yes I do! I’m gonna be your wife, Abel-chin, aren’t I?!”
 
@@ -366,9 +366,9 @@ Still smiling, still holding Vincent’s hands down, she spoke.
 
 Pushed back by her sheer forcefulness, Vincent found himself overwhelmed by Medium’s vehemence. It was a different kind of pressure from that applied by assassins aiming for his life or potential political rivals.
 
-It was the sort of thing Vincent had prepared no way to resist.
+It was the sort of thing Vincent had never prepared himself to resist.
 
-“Face reality. No matter how much you may covet the seat of Empress, if the Empire itself—”
+“Face reality. No matter how loath you may be to lose the seat of consort, if the Empire itself—”
 
 It was the very instant he tried to brush her aside.
 
@@ -376,7 +376,7 @@ A sudden impact struck his cheek, whipping his face aside, and Vincent’s eyes 
 
 “Don’t you ever talk like that again about why I’m worried about you, Abel-chin.”
 
-“You insolent…”
+“You…”
 
 As Medium set her jaw firmly and declared that, Vincent involuntarily blinked. Seeing it, Medium let out a surprised “Ah,” and—
 
@@ -386,13 +386,13 @@ Her face broke into a beaming smile as she said it, leaving Vincent speechless.
 
 Keep your eyes open. Closing both eyes at once puts the Emperor’s life in jeopardy. That was an iron rule of Vollachia, one Vincent had upheld even in sleep.
 
-She had made him break it. Not to take his life, but a woman who slapped his cheek out of concern for him.
+And he had been made to break it. Not in a bid to take his life, but by a woman who would slap his cheek out of concern for him.
 
-“Ka-ka-kakka! Hey, hey, hardly the time for that, is it? Still, what a masterpiece!”
+“Ka-ka-kakka! Hey, hey, this ain’t hardly the time for that, but ain’t it priceless?”
 
 Catching sight of Vincent’s fluster, the dying old man noisily chimed in. That brought back Vincent’s faculty of thought and judgment, and he clenched his teeth.
 
-Even if she had momentarily knocked the wind out of him, the situation had not changed in the slightest.
+Even if it was true that she had nearly disarmed him for a moment, the situation had not changed in the slightest.
 
 The imperial capital, the Empire, the world—all were still on the brink of ending. And yet—
 
@@ -428,23 +428,23 @@ The mage in question had said, “It was a razor-thin margin—either of us coul
 
 In all likelihood, if he fought that man a hundred times, Balleroy would lose a hundred times. That was just the matchup between them.
 
-Able to become utterly ruthless for the sake of a single goal.
+A man who could become utterly ruthless for the sake of a single goal.
 
-In the end, the moment he couldn’t see it through despite having been resurrected on the strength of his unfinished business and lingering regrets, Balleroy had been no match for an opponent whose blood ran colder than a zombie’s.
+In the end, the moment he couldn’t see it through despite having been resurrected on the strength of his unfinished business and lingering regrets, Balleroy had been no match for an opponent whose blood ran colder than a corpse’s.
 
 When Medium was tossed aside, he couldn’t abandon the little sister he knew would die if he looked away. That was Balleroy’s weakness—and the whole reason he had lost.
 
 “That’s not true. It’s because you’re kind, Bal-nii.”
 
-Medium, however, refused to accept the reason for his defeat that Balleroy himself had made peace with.
+Balleroy himself accepted that reason for his defeat. Medium, however, did not accept it.
 
-Calling weakness and softness “kindness”—even though she had grown tall, Medium remained the little sister he was proud of, her straightforward spirit and sunny smile undimmed in the slightest.
+Medium, who called weakness and softness kindness, was a little sister he was proud of, her straightforward spirit and sunny smile not the least bit dimmed even now that she had grown tall.
 
 Yes, his little sister. Balleroy had truly been blessed in the people he’d met.
 
 Serina, Flop, Medium, Madelline—every single one of them.
 
-To say nothing of his partner Kariyon, the host of imperial soldiers who had ridden beside Balleroy as he climbed the ranks to General, and the Nine Divine Generals too.
+His partner Kariyon went without saying, and then there were the many imperial soldiers who had kept pace beside Balleroy as he raced up the ranks as a General, and the Nine Divine Generals too.
 
 And yet, even though he was grateful for every last one of those meetings, he couldn’t let go.
 
@@ -478,11 +478,11 @@ One was self-mockery at having his heart seen straight through, and the other wa
 
 “That’s an-chan! Besides, Abel-chin never even smiles… ah.”
 
-Clapping a hand over her mouth, Medium’s cheeks flushed scarlet. At yet another reaction he had never seen from his little sister before, Balleroy laughed. Laughing, he slowly pushed himself up.
+Medium clapped a hand over her mouth, scarlet rising to her cheeks. At yet another reaction he had never seen from his little sister before, Balleroy laughed. Laughing, he slowly pushed himself up.
 
 Balleroy really was halfway through and through.
 
-If he hated that enough to cut everything off cleanly like the mage who’d beaten him, maybe he could have become a different man.
+If he hated that, and could be as clean-cut about everything as the mage who’d beaten him, maybe he could become a different man.
 
 “No thanks to bein’ a cold-blooded bastard like that.”
 
@@ -496,9 +496,9 @@ And precisely because he was a man whose life and death, whose wishes and grudge
 
 “I told you, I still don’t know yet!”
 
-Turning bright red, wearing a face unlike either her childhood or her girlhood, insisting like that didn’t carry an ounce of conviction.
+Insisting like that while bright red, with a face unlike any she had worn as a small child or as a girl, she wasn’t the least bit convincing.
 
-If whoever made Medium wear that face still went and made her cry, Balleroy would kill the bastard with his own hands. Setting himself conveniently aside, that was what he thought.
+If whoever made Medium wear that face still went and brought her sorrow, Balleroy would kill the bastard with his own hands. Setting himself conveniently aside, that was what he thought.
 
 “——Hkk”
 
@@ -510,7 +510,7 @@ At Balleroy’s selfish big-brother sentiment, Kariyon—one in body and spirit 
 
 No one could explain why they had done so.
 
-Many could probably explain why *they* had looked up. Those with keen senses felt a mighty surge of mana; those with sharp ears heard the ringing cry of a flying dragon. Some had already been watching the source of the Magic Crystal Cannon fired moments before, and others had the castle as their destination.
+Many could probably explain why *they* had looked up. Those with keen senses felt a mighty surge of mana; those with sharp ears heard the ringing cry of a flying dragon. Some had already been watching the source of the Magic Crystal Cannon blast fired moments before, and others had the castle as their destination.
 
 Yet while each could explain their own reason, none could explain why *everyone* did.
 
@@ -522,7 +522,7 @@ So he would have declared in a ringing voice, bold and beaming with a radiant sm
 
 And in this Vollachia Empire, there was not a single person who could gainsay him.
 
-That was because of his strength—and the only one who could gainsay that star actor for a reason other than strength was left watching the reason everyone looked up depart right before his eyes.
+That was because of his strength—and the only one who could gainsay that star actor for a reason other than strength was left to see off, from right up close, the reason everyone looked up at the sky.
 
 —Higher and higher, faster and faster, a dazzlingly bright green light drew a line into the sky directly above the Crystal Palace.
 
