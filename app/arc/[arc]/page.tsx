@@ -9,7 +9,7 @@ import ChapterToc, { tenths, tocAnchor } from "@/components/ChapterToc";
 import { ArcAction, ArcMeter } from "@/components/ReadingProgress";
 import { SOURCE_WORK_URL } from "@/lib/source";
 import { formatAbout, formatMinutes, formatWords } from "@/lib/readingStats";
-import { arcStatus, chapterTotal } from "@/lib/libraryStatus";
+import { arcFacts, arcStatus, chapterTotal } from "@/lib/libraryStatus";
 
 // Every page is built ahead; any other address is a 404.
 export const dynamicParams = false;
@@ -75,7 +75,7 @@ export default async function ArcPage({ params }: { params: Promise<{ arc: strin
 
         <header className="arc-head">
           <h1>{arc.name ?? arc.shortTitle}</h1>
-          <p className="arc-facts">Arc {arc.arc}, {chapterTotal(arc).replace(/^N/, "n")}</p>
+          <p className="arc-facts">{arcFacts(arc)}</p>
           {rows.length > 0 && <ArcDetails blurb={arcBlurb(arc.arc)} stats={stats} chapters={rows} />}
         </header>
 

@@ -3,7 +3,7 @@ import type { CSSProperties } from "react";
 import { getArcs } from "@/lib/chapters";
 import ArcCover from "@/components/ArcCover";
 import { ArcReadCount, StartOrContinue } from "@/components/ReadingProgress";
-import { chapterTotal } from "@/lib/libraryStatus";
+import { arcFacts } from "@/lib/libraryStatus";
 
 export default function LibraryPage() {
   const arcs = getArcs();
@@ -26,7 +26,7 @@ export default function LibraryPage() {
               <ArcCover arc={arc.arc} nameJa={arc.nameJa} />
               <span className="volume-text">
                 <h2>{arc.name ?? arc.title}</h2>
-                <span className="volume-facts">Arc {arc.arc}, {chapterTotal(arc).replace(/^N/, "n")}</span>
+                <span className="volume-facts">{arcFacts(arc)}</span>
                 <ArcReadCount hrefs={arc.entries.map((e) => `/arc/${e.arcSlug}/${e.slug}`)} />
               </span>
             </Link>
