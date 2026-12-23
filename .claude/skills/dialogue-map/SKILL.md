@@ -44,7 +44,8 @@ dialogue and paragraphs with two speakers get no label.
 
 ## Procedure
 
-1. Confirm the user asked for this chapter, and that they are done editing it.
+1. Build maps only for the chapters the user named. Treat the request as confirmation that editing
+   is finished; a later edit drops only the labels of the paragraphs it changes.
 2. `packet <final>` prints each dialogue paragraph (D0001…) with the lines around it.
 3. Write a JSON array with one label per D-number, in order, to a scratch file.
 4. `write <final> <labels.json>` builds the keyed map in `dialogue_speakers/`.

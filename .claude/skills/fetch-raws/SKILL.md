@@ -9,11 +9,13 @@ description: Fetch Japanese Re:Zero raws from Syosetu into raws_jp/ with tools/s
 cached to `raws_jp/.episode_index.tsv`.
 
 ```
-python3 tools/scrape/scrape_syosetu_raws.py --list          # the index, nothing written
+python3 tools/scrape/scrape_syosetu_raws.py --index --list  # refetch the index and print it; no raws written
 python3 tools/scrape/scrape_syosetu_raws.py <selector>      # fetch
 ```
 
-Run `--list` first and read the routing back to the user before fetching anything.
+Run `--index --list` first and read the routing back to the user before fetching anything.
+Without `--index` the scraper uses the cached index, which misses chapters published since it was
+written.
 
 ## Where things land
 

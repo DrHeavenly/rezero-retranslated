@@ -4,7 +4,7 @@ This repository translates immutable Japanese in `raws_jp/` and serves accepted 
 
 **Production:** prepare → compact translation → fresh brief bilingual source review → mechanical check/repair → accept. Use `translate-chapter` for one source and `translate-batch` for ranges. These skills share one worker protocol. Writers read only `01_translating.md`, reviewers only `02_revising.md`, each with `output.md` and scoped references. Full workflow: `docs/translation/README.md`.
 
-The coordinator manages identities, dispatch, shared choices and mechanical status; workers read chapter prose. A single-source task may use the session as writer with a separate reviewer. Whole chapters are normal; segment only for an actual context/output limit. Preserve A/B variants, multipart identity and extras; extras require an explicit request.
+The coordinator manages identities, dispatch, shared choices and mechanical status; workers read chapter prose. Dispatch the writer and the reviewer as separate fresh sessions on the default models in `docs/translation/README.md`, for a single source too. Whole chapters are normal; segment only for an actual context/output limit. Preserve A/B variants, multipart identity and extras; extras require an explicit request.
 
 Only `tools/translation.py accept` places finals and receipts in `final_chapters/` or `final_if_routes/`. Never modify raws, hand-edit acceptance records or reuse experiment/archive prose as a production draft. Reconcile reference proposals before accepting a wave.
 
