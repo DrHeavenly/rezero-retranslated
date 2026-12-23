@@ -191,6 +191,9 @@ html[data-returning] .start-first { visibility: hidden; }
 .volume-facts { display: block; text-wrap: balance; font-size: 16px; color: var(--soft); }
 .volume h2 { margin: 0 0 4px; font-size: 21px; line-height: 1.25; letter-spacing: -.01em; }
 .volume-facts .is-read { color: var(--fuji); }
+/* The one unprompted movement on the site: on arrival, each light rises from behind its land. */
+.shelf .scene-light { animation: rise 1.2s cubic-bezier(.16, .8, .24, 1) backwards; animation-delay: calc(var(--i, 0) * 100ms); }
+@keyframes rise { from { opacity: 0; transform: translateY(48px); } }
 
 /* ---------- Arc ---------- */
 .arc-layout { display: grid; grid-template-columns: 264px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 88px; padding-top: 48px; }
