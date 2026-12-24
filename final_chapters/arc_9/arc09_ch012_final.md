@@ -10,7 +10,7 @@ In other words, chanting a magic spell was nothing less than a polite greeting�
 
 Naturally, being a greeting, it could be ignored or rejected.
 
-The spell’s construction might be sloppy, a lack of mana might cause it to fizzle, or it might misfire and summon a result different from what was intended—all sorts of things could happen.
+The spell’s construction might be sloppy, a lack of mana might cause it to fizzle, or it might misfire and summon a result different from what was intended—well, all sorts of things could happen.
 
 In the first place, this analogy itself was nothing more than a digression.
 
@@ -22,7 +22,7 @@ Therefore, this was—
 
 “—Territory expansion, matrix redefinition.”
 
-—a murder notice from himself, who wished to break it anyway, to a world that did not want to be broken.
+—a death threat from him, who wished to break it anyway, to a world that did not want to be broken.
 
 Kill. Break. Shatter. Trample. Ravage. Desecrate. Tear apart. Carve to pieces. Burn to ash. Crush flat. Smash to bits. Melt down. Saturate.
 
@@ -46,29 +46,29 @@ Even if it was starlight beyond a nayuta, he would reach it without fail.
 
 Surprisingly, the one who gave him the most trouble to remove from the board was the margrave with the flippant attitude.
 
-Sharp-eyed and seasoned in bloodshed, the margrave was utterly immune to emotional appeals, and when it came to anything that did not serve his camp—no, his own interests—his attitude was ruthlessly severe.
+Insightful and long used to life-or-death situations, the margrave was utterly immune to emotional appeals, and when it came to anything that did not serve his camp—no, his own interests—his attitude was ruthlessly severe.
 
-Given the circumstances, there were no benefits Aldebaran could offer, so he had no choice but to write off any hope of winning him over by dangling profit. Still, being sensitive to profit and loss meant having a keener nose than most for disadvantage as well.
+Given the circumstances, he himself had no benefits to offer, so there had been no choice but to write off any hope of winning the margrave over by dangling profit. Still, being sensitive to profit and loss meant having a keener nose than most for disadvantage as well.
 
 So the best move was to make him think he would lose out if he didn’t play along. —Once he hit on that angle, untangling the knotted threads got much easier.
 
-He wasn’t entirely without guilt over exploiting Schult’s predicament in the end, but to keep the Barielle domain from falling into chaos going forward, they were going to need someone’s help one way or another.
+He wasn’t entirely without guilt over exploiting Schult’s predicament in the end, but to keep the Barielle Domain from falling into chaos going forward, someone’s help would have been needed one way or another.
 
-Go ahead and carve it up however you like. She wasn’t anywhere anymore, after all.
+Go ahead and carve it up however you like—that was fine. She wasn’t anywhere anymore, after all.
 
 —Nine hundred and seventy-two.
 
 The next hardest were the oni sisters, with the older sister in particular proving a formidable foe.
 
-From the start, he had known beforehand that she was someone to watch out for.
+From the start, he had gone in knowing that she would likely be someone to watch out for.
 
-Getting past that freakishly sharp intuition was no ordinary feat. Even so, in her case there was a clear point of leverage—the younger sister whose *memories* had been stolen and with whom she had finally been reunited, the single greatest, most glaring weak spot in someone who otherwise showed almost no openings.
+Getting past that freakishly sharp intuition was no ordinary feat. Even so, in her case there was a clear point of leverage—the younger sister whose *memories* had been stolen and with whom she had finally been reunited, the single greatest, most inviting weak spot in someone who otherwise showed almost no openings.
 
 She wanted to bring her precious little sister back to their base as soon as possible. —That awareness was always there, so all he had to do was poke at it. Still, balancing blatant against subtle was fiendishly difficult, and he had to endure the grind of chasing an unreachable goal over and over.
 
-And while the younger sister was less guarded than the elder, she had built up her own twists and turns in the Empire on top of her lost *memories*, spinning bonds she didn’t show on the surface, making her no less formidable an opponent.
+And while the younger sister was less guarded than the elder, she had piled the twists and turns of her time in the Empire on top of her lost *memories* and spun bonds she didn’t show on the surface, which made her no less formidable an opponent.
 
-Exploiting sisterly love made his chest ache, sure, but whatever. She wasn’t anywhere anymore, after all.
+Exploiting sisterly love made his chest ache, but that was fine. She wasn’t anywhere anymore, after all.
 
 —Six hundred and thirty-three.
 
@@ -76,13 +76,13 @@ The hardest one to win over emotionally was the internal affairs officer who was
 
 Contrary to his soft appearance, he had a tough streak, and anyone who mistook him for a pushover would get burned. Facing him forced the kind of tension you’d feel squaring off against a fighting bull with its horns lowered.
 
-The approach to cracking him was the same as with the margrave, but since this one was far more human than the margrave, Aldebaran offered realistic compromises and hammered out terms until he got a yes.
+The approach to cracking him was the same as with the margrave, but since this one was far more human than the margrave, he had put forward realistic compromises himself and hammered out the terms until he got a yes.
 
-No weapons, a three-day limit, an escort by a trustworthy military officer—every single one was a completely reasonable restriction, so none of it hurt. He had been taught a hundred times over that getting greedy for anything more in front of him was dangerous. Once the guy shut a conversation down, there was zero chance of getting it started again.
+No weapons, a three-day limit, an escort by a trustworthy military officer—every single one was a restriction only to be expected, so none of it hurt. He had been taught a hundred times over that getting greedy for anything more in front of him was dangerous. Once the guy shut a conversation down, there was zero chance of getting it started again.
 
-Even with him, though, the finishing move was the same. —Making him consider the person who would feel responsible if an unstable Aldebaran vanished on his own.
+Even with him, though, the finishing move was the same. —Making him worry for the person who would feel responsible if the unstable man in front of him disappeared.
 
-Taking advantage of kindness stung, sure, but whatever. She wasn’t anywhere anymore, after all.
+Taking advantage of kindness stung, but that was fine. She wasn’t anywhere anymore, after all.
 
 —Ninety-four.
 
@@ -92,23 +92,23 @@ Tactful and refined, the bearer of rare blood would have been penciled in as an 
 
 Still, the quickest and surest way to steer a deeply considerate person in the direction you wanted was to make use of that very consideration. Once you understood her strong sense of belonging to the group and her intense dislike of disrupting its harmony, laying down an easy path for her to walk wasn’t hard.
 
-By this point, he had a handle on almost every relationship in the camp, even including people he had never met face-to-face. Once she realized that her coming along would leave an ill-matched pairing behind and place a burden on a young child who was already feeling uneasy, she threw herself into solving that problem on her own initiative.
+By this point, he had a handle on almost every relationship in the camp, even including people he had never met face-to-face. Once she realized that her coming along would create an ill-matched pairing and place a burden on a young child who was already feeling uneasy, she threw herself into solving that problem on her own initiative.
 
 What mattered wasn’t making the impossible possible. It was bringing a non-zero possibility into reality.
 
-He had no words of comfort to offer her, but whatever. She wasn’t anywhere anymore, after all.
+He had no words of comfort to offer her, but that was fine. She wasn’t anywhere anymore, after all.
 
 —Five.
 
-He knew inside and out how to tilt *her* heart, and honestly, it was easy.
+He knew inside and out how to sway *her* heart, and honestly, it was easy.
 
-Kind, merciful, overflowing with compassion, and gullible, *she* did not know how to doubt his words and took everything earnestly at face value. A magnanimity that by rights shouldn’t have failed him even once—meaning the failures weren’t *her* fault, they were his own.
+Kind, merciful, overflowing with compassion, and gullible, *she* did not know how to doubt his words and took everything earnestly at face value. Magnanimity such that, by rights, he shouldn’t have failed even once—meaning the failures weren’t *her* fault, they were his own.
 
 It was simply that he had hesitated to deceive *her* and twist *her* thoughts to suit himself.
 
-Once he ignored that creaking in his chest, filling *her* violet-blue eyes with sorrow was effortless. From the start, *she* was someone trying to stand close to his wounds. All he had to do was appeal to what the best thing *she* could do for her was, and *her* resolve fell naturally into place.
+Once he ignored that creaking in his chest, filling *her* violet-blue eyes with sorrow was effortless. From the start, *she* was someone trying to stand close to his wounds. What was the best thing *she* could do for her? All he had to do was appeal to that, and *her* resolve fell naturally into place.
 
-He was truly beyond saving now, sure, but whatever. She wasn’t anywhere anymore, after all.
+He was truly beyond saving now, but that was fine. She wasn’t anywhere anymore, after all.
 
 —Zero.
 
@@ -122,7 +122,7 @@ After all—
 
 “—Ol Shamak.”
 
-Under the conditions, catching Beatrice in this trump card as well was his highest priority.
+Given the conditions, catching Beatrice in this trump card as well was his highest priority.
 
 “————”
 
@@ -134,19 +134,19 @@ Instantly pulling his arm close to respond was the very model of a contracted sp
 
 —Ol Shamak, a trump card built for use against the Witch, was a forbidden spell designed for restraint and sealing, forcibly locking down the target’s gate and stripping away even their ability to move.
 
-Forbidden in the sense that revealing its very existence was taboo, even the Witch who created it avoided committing it to writing, passing it down only by word of mouth—and to Aldebaran alone.
+It was forbidden in the sense that revealing its very existence was taboo; even the Witch who created it avoided committing it to writing and went no further than passing it down by word of mouth—and to Aldebaran alone.
 
-A forbidden art capable of killing perhaps even the Witch who devised it; the reason she entrusted it solely to Aldebaran was not out of affection or trust for a disciple, but solely out of cold-blooded certainty that Aldebaran would never misuse this forbidden spell or put it to any other purpose.
+It was a forbidden art that could perhaps kill even the Witch who devised it, and the reason it had been passed to Aldebaran alone was not affection or trust toward a disciple, but purely the cold, hard certainty that Aldebaran would never misuse this forbidden spell or put it to any other purpose.
 
-“Turns out the night of the first day, right after a nice heart-to-heart, is when you’re loosest.”
+“Turns out the night of the first day, right after a nice heart-to-heart, is when your guard’s loosest.”
 
-In fact, Aldebaran had never thought of turning this forbidden spell against the Witch or any other Witch, and never had. —More accurately, it would be right to say he had failed to turn it even against the one he was supposed to.
+In fact, Aldebaran had never thought of turning this forbidden spell against the Witch or any of the other Witches, nor had he ever actually done so. —More accurately, it would be right to say he had been unable to turn it even against the one he was supposed to.
 
 In other words, the forbidden spell that had been devised and passed down had finally seen the light of day.
 
 “I know, bro… no, Natsuki Subaru. —I’m not gonna kill you.”
 
-During the battle against the Great Disaster, he had used it as a trump card against Sphinx, who had claimed the name of the Witch, but due to an issue on Sphinx’s side—the lack of a Witch Factor—it had failed to display its true power.
+During the battle against the Great Disaster, he had also used it as a trump card against Sphinx, who had claimed the name of the Witch, but due to an issue on Sphinx’s side—the lack of a Witch Factor—it had failed to display its true power.
 
 Thus, this very moment was the first time the forbidden spell Ol Shamak had properly activated.
 
@@ -156,7 +156,7 @@ He pinched up what looked like a black glass marble that had dropped onto the fl
 
 Inside this opaque sphere that let nothing show through, he had sealed Natsuki Subaru and Beatrice together. —Beatrice was a Great Spirit of Yin affinity; it would be trouble if she analyzed the forbidden spell.
 
-Getting her within the spell’s range at the same time, and whether she would even qualify as a target of the forbidden art, had been a gamble.
+Whether he could catch her within the spell’s range at the same time, and whether she would even qualify as a target of the forbidden art, had been a gamble.
 
 But he had won the gamble. Contracted to Natsuki Subaru and sharing a gate with him, Beatrice had become a target of the spell, her existence sealed away inside the sphere.
 
@@ -164,13 +164,13 @@ Building the situation up to this point had been a slog. Still, a slog was all i
 
 She wasn’t anywhere anymore. So—
 
-“I’m startin’, Teacher. —So that I can be myself.”
+“I’m startin’, Teacher. —So that I can be me.”
 
-It was the very instant Aldebaran declared this with resolve.
+It was the very instant after Aldebaran declared this with resolve.
 
 “OOOOOOH—!!”
 
-Letting out a tremendous roar, a golden beast kicked off the library floor hard enough to crack it and lunged at him with the speed of an arrow.
+Letting out a tremendous roar, a golden beast kicked off the library floor nearly hard enough to crack it and lunged at him with the speed of an arrow.
 
 The lithe, mighty arm raised to strike held enough power to smash someone like Aldebaran in a single blow, robbing him of all capacity to act in a fraction of a second.
 
@@ -212,9 +212,9 @@ Yet the beast’s aim wasn’t to send Aldebaran flying with a punch, but to gra
 
 “That oughta—”
 
-The very moment he thought he had blunted the other’s momentum, a shockwave slammed into Aldebaran’s torso.
+The very moment he thought he had blunted the other’s momentum, an impact slammed into Aldebaran’s torso.
 
-Having taken the elbow straight to the snout with his own charging momentum behind it, Garfiel fired a front kick while spraying nosebleed—one blow shattered Aldebaran’s hip bone and blasted him backward.
+Having taken the elbow straight to the snout with his own charging momentum behind it, Garfiel fired a front kick with blood spilling from his nose—and that one blow shattered Aldebaran’s hip bone and blasted him backward.
 
 Being put out of action was bad.
 
@@ -222,7 +222,7 @@ Being put out of action was bad.
 
 “Next.”
 
-Toppling back and dragging a bookshelf down with him, he broke open the poison packet amid the pile of buried books.
+Toppling back and dragging a bookshelf down with him, he broke open the poison packet while buried in the pile of books.
 
 Shock tore through his whole body—
 
@@ -232,13 +232,13 @@ Shock tore through his whole body—
 
 Dodging the reaching arm of the beast charging in with a roar, he snapped his elbow up.
 
-If all he did was clip the guy’s nose, the result would be the same as before. Even knowing it was coming, Aldebaran had no way to dodge a front kick fired at that speed.
+If all he did was strike the guy’s nose, the result would be the same as before. Even knowing it was coming, Aldebaran had no way to dodge a front kick fired at that speed.
 
 In that case, he just had to keep him from throwing the front kick at all.
 
 “Gbuagh?!”
 
-Covering the elbow aimed at the charging face in a rock protector, he swung it around with the force of slamming a pickling stone straight into Garfiel’s snout.
+Covering the elbow aimed at the charging face in a rock protector, he swung it around as hard as if he were bashing him with a pickling stone and drove it straight into Garfiel’s snout.
 
 Taking a counter backed by his own momentum straight to the face, Garfiel arched backward in midair and went flying past Aldebaran’s side, scattering blood from his nose.
 
@@ -264,7 +264,7 @@ The true nature of the restraint enveloping Aldebaran was a massive volume of wa
 
 Speaking as he held a hand out toward him, a diminutive figure—Ezzo Cadner—approached slowly, his black cloak billowing.
 
-Rather than putting on airs, it was the cautious tactic of a mage wary of his opponent’s moves.
+He wasn’t putting on airs so much as using the tactics of a mage wary of his opponent’s moves.
 
 Being regarded with such caution was an honor, though he didn’t think he could live up to those expectations.
 
@@ -274,7 +274,7 @@ Against such extraordinary magical skill, Aldebaran had no way to fight back.
 
 Yet Ezzo maintained a fixed distance from Aldebaran as he spoke.
 
-“Al-dono, might I hear a satisfactory explanation from you? What was that unknown magic just now, which even I do not recognize? What have you done to Natsuki-dono and Lady Beatrice with it? The two of them feared that you might grow desperate and throw your own life away. To those two—”
+“Al-dono, might I hear a satisfactory explanation from you? What was that unknown magic just now, which even I do not recognize? What have you done to Natsuki-dono and Lady Beatrice with it? The two of them feared that you might give in to despair and stop valuing yourself. To those two—”
 
 —One hundred and six.
 
@@ -284,17 +284,17 @@ Contrary to his youthful appearance, Ezzo Cadner was a remarkably decent, sincer
 
 For that very reason, what was absolutely indispensable when facing Ezzo was sincerity and respect. —As long as those were upheld, he would always remain passive. His nature was to expect too much of others. In that regard, even though both were mages, his very way of being differed fundamentally from Roswaal’s.
 
-Roswaal wouldn’t have cared about any damage to the Tome of the Dead—he would have scorched Aldebaran’s limbs on the spot, flooded his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement.
+Roswaal wouldn’t have cared about any damage to the Tomes of the Dead—he would have scorched Aldebaran’s limbs on the spot, flooded his lungs with wind to rob him of consciousness, and encased him in earth to seal his movement.
 
 Ezzo didn’t do that. Which was why.
 
-“—Tch, what foolishness!”
+“—! What foolishness!”
 
-Cutting off his own words, Ezzo shouted with a stiff expression as crimson spread around Aldebaran’s face inside the film of water.
+Cutting off his own words, Ezzo shouted with a stiff expression as, before his eyes, vivid crimson spread around Aldebaran’s face inside the film of water.
 
 Proof that his scorched, dissolving innards had surged back up his throat and spilled from his mouth.
 
-At once, Ezzo released the water restraint and tried to switch to healing magic, but too late.
+At once, Ezzo released the water restraint and tried to switch to healing magic, but it was too late.
 
 If you waited until your head figured it out, you couldn’t catch up to Aldebar—
 
@@ -320,15 +320,15 @@ Ezzo, on guard against him, and Garfiel, buried under the books from the fallen 
 
 Thrusting an arm out from the mound of books, Garfiel shoved the fallen bookshelf back upright and got back on his feet. Taking a wide stride so as not to step on the books scattered on the floor, he glared at Aldebaran.
 
-When he wiped the blood from his mouth with the back of his hand, the bleeding had already stopped in mere seconds. From the very foundation of his existence, his body operated on a completely different level of combat power from Aldebaran’s.
+When he used the back of his hand to wipe his mouth, where blood from his nose had dripped, the bleeding had already stopped in mere seconds. From the very foundation of his existence, his body operated on a completely different level of combat power from Aldebaran’s.
 
 Dragging that sturdy, rock-solid body forward, Garfiel moved to step in—
 
 “Wait, Garfiel-kun! Approaching carelessly is dangerous!”
 
-“Huh?! Like this is the time for that, Sensei-san! Cap’n and Beatrice got turned into that damn marble! Right now I gotta—”
+“Huh?! Like this is the time for that, Sensei-san! Cap’n and Beatrice got turned into that damn marble that don’t make a lick of sense! Right now I gotta—”
 
-“That is precisely why! Even I do not know magic like that! Above all, he just weathered both your attack and mine cleanly! That is abnormal!”
+“That is precisely why! Even I do not know magic like that! Above all, he just weathered both your attack and mine perfectly! That is abnormal!”
 
 “—!”
 
@@ -342,13 +342,13 @@ Above all, Ezzo’s insight—spotting a glimpse of Aldebaran’s cheat move as 
 
 In truth, Ezzo was right.
 
-No matter how much Aldebaran schemed, there had been no way to exclude Ezzo and his group, who had already arrived at the tower first, or Garfiel, who had come along as the Emilia camp’s compromise escort.
+No matter how much Aldebaran schemed, there had been no way to exclude Ezzo and his group, who had already reached the tower ahead of them, or Garfiel, who had come along as the Emilia camp’s compromise escort.
 
 Yet at the same time, you could also say he had succeeded in limiting the enemy’s fighting strength to nothing more than a combo of a super-powered warrior and a mage.
 
-“Still ain’t just a pain—it’s a hundred times a pain.”
+“Even so, that ain’t just plenty of trouble—it’s plenty times ten, dammit.”
 
-Muttering a curse of a complaint, Aldebaran studied the two of them closely.
+Grumbling as if laying a curse, Aldebaran studied the two of them closely.
 
 Ezzo keeping a sharp eye on his every movement, and Garfiel regaining his cool at Ezzo’s words—they had settled into a seriously troublesome formation.
 
@@ -356,7 +356,7 @@ So—
 
 “H-Hey, you bastard?!”
 
-“—Tch, what foolishness!”
+“—! What foolishness!”
 
 Listening to Garfiel’s and Ezzo’s stunned voices, Aldebaran collapsed to his knees. Pitching forward onto the floor, his body went limp as it tumbled down the library steps, blood pouring in a flood from the collar of his helmet—
 
@@ -366,7 +366,7 @@ Listening to Garfiel’s and Ezzo’s stunned voices, Aldebaran collapsed to his
 
 The instant Ezzo called out to stop Garfiel from coming closer, Aldebaran grabbed the bookshelf beside him and yanked it down in one pull, sending it toppling like dominoes toward Ezzo on the lower tier.
 
-Normally, the bookshelves of Taygeta wouldn’t budge an inch under the sheer weight of all the Tomes of the Dead packed inside, but it was a different story when you had secretly wedged *stones* underneath them beforehand.
+Normally, the bookshelves of Taygeta wouldn’t budge an inch, what with the weight of all the Tomes of the Dead packed inside, but it was a different story when you had secretly wedged *stones* underneath them beforehand.
 
 —Three hundred and ninety-seven.
 
@@ -384,19 +384,19 @@ That regard for the books was admirable, sure, but—
 
 Next, he toppled the bookshelves to Ezzo’s left, right, and rear as well, closing in from all four sides.
 
-Faced with falling shelves and an avalanche of books, Ezzo reluctantly gave up on protecting the volumes and rode the wind to leap clear, escaping unharmed.
+Faced with falling shelves and an avalanche of books, Ezzo made the agonizing choice to give up on protecting the volumes and rode the wind to leap clear, escaping unharmed.
 
 “Sensei-san!”
 
-And Garfiel, no longer held back by Ezzo, went wide-eyed and turned a face of pure fury toward Aldebaran.
+And Garfiel, whom Ezzo had not held back this time, went wide-eyed and turned a face of pure fury toward Aldebaran.
 
-Into those emerald eyes burning with extreme rage and agitation, Aldebaran drove one final nail.
+To those emerald eyes burning with extreme rage and agitation, Aldebaran gave one last push.
 
-With his middle, ring, and little fingers pinching the black sphere in his hand, he used his remaining two fingers to lift the gap of his helmet and shoved it inside—
+With his middle, ring, and little fingers pinching the black sphere in his hand, he used his remaining two fingers to lift his helmet and shoved the sphere into the gap—
 
 “Gulp.”
 
-—forcing the fairly large, awful-going-down thing straight into his stomach.
+—forcing the thing, fairly large and absolutely awful going down, into his stomach.
 
 “YOU BASTAAAARD—!!”
 
@@ -422,13 +422,13 @@ Garfiel had been entrusted with a grave duty by Otto, Emilia, and the others.
 
 Every single one of them must have wanted to travel with Subaru after he had finally made it back from the Vollachian Empire.
 
-Yet every single one of them had roles they had to fulfill, so they had swallowed all kinds of feelings and left everything in Garfiel’s hands. Of course, Beatrice, Petra, and Meili, who had come along too, had roles expected of them as well.
+Yet every single one of them had roles they had to fulfill, so they had swallowed all kinds of feelings and left everything in Garfiel’s hands. Of course, Beatrice, Petra, and Meili, who had come along too, must have had roles expected of them as well.
 
-Even so, protecting Subaru’s safety had been Garfiel’s job.
+Even so, keeping Subaru safe had been Garfiel’s job.
 
 And yet—
 
-“Damn idiot that I am!!”
+“I’m such a goddamn idiot!!”
 
 His clenched molars cracked, got repaired by the Divine Protection of Earth Spirits, and cracked again as he bit down. That was how fierce Garfiel’s anger was.
 
@@ -440,7 +440,7 @@ At the same time, though, Garfiel had someone else besides Al to keep his eye on
 
 None other than Subaru himself.
 
-*“Listen carefully, Garfiel. Keep a close eye on Natsuki-san. I doubt he’ll go reckless over Priscilla-sama, but… if he’s not careful, he’s just liable to do anything within his power for Al-san’s sake.”*
+*“Listen carefully, Garfiel. Keep a close eye on Natsuki-san. I doubt he’ll go reckless over Priscilla-sama, but… if he’s not careful, he’s liable to do anything within his power for Al-san’s sake.”*
 
 “—!”
 
@@ -450,7 +450,7 @@ Al had closed that half-step as if he had known it would be there. —No, it was
 
 “Raaagh!!”
 
-The backfist Garfiel threw with a roar was ducked at the last hairline. Its force bled off to barely grazing the edge of his little finger, Garfiel ground his back teeth.
+The backfist Garfiel threw with a roar was ducked at the last instant. With its force cut down to a mere graze from the underside of his little finger, Garfiel ground his back teeth.
 
 Not landing. After throwing this many strikes in a row, he still hadn’t landed a single clean hit.
 
@@ -462,7 +462,7 @@ A short incantation; the sensation of magic interfering with the world made the 
 
 The next instant, as if waiting right where Garfiel leaned his face, a lump of stone materialized in midair and snapped violently against his cheek.
 
-“Pwah!” A pained grunt escaped him as the inside of his mouth split open. The power was weak. At least for Garfiel, who had fought back-to-back battles against top-tier warriors in the Empire and even clashed with the Dragon, it wasn’t even enough to count as real damage, let alone put him out of action.
+“Pwah!” A pained grunt escaped him as the inside of his mouth split open. The power was weak. At least for Garfiel, who had fought back-to-back battles against top-tier warriors in the Empire and even clashed with a Dragon, it wasn’t even enough to count as real damage, let alone put him out of action.
 
 Nor did he think it was the result of the other man holding back.
 
@@ -480,7 +480,7 @@ You didn’t even need to think about how much stamina and focus it must take to
 
 You didn’t even need to think about it, and yet—
 
-“I ain’t hittin’…!”
+“Ain’t… landin’…!”
 
 Unable to make sense of what was happening to him, Garfiel grew confused.
 
@@ -502,15 +502,15 @@ For a split second, he wondered if he should listen to Ezzo and size up Al’s b
 
 “Yeah, fall back, fall back. Go run cryin’ to your sis and granny, Garf-chan.”
 
-“—I’ll waste ya!”
+“—I’ll beat the hell outta ya!”
 
-The instant he tried to gauge the right moment to withdraw, the jeer tossed in tore his thoughts to shreds.
+The instant he settled on the right moment to withdraw, the jeer tossed in tore his thoughts to shreds.
 
-Vision flooded crimson with fury, Garfiel swung both arms up and charged Al. This time, he was resolved not to stop his hands or his feet from the start, no matter what got in his way.
+Vision flooded crimson with fury, Garfiel swung both arms up and charged Al. This time, he was resolved from the start not to stop his hands or his feet, no matter what got in his way.
 
 If his arms and legs got dodged, he’d just slam his whole body into him and grapple him down.
 
-“Honestly, that’s the one thing that’s toughest on me.”
+“Honestly, that’s the one thing that’s toughest for me to deal with.”
 
 Reading Garfiel’s intent, Al muttered as he let out a heavy breath.
 
@@ -538,7 +538,7 @@ At Ezzo’s voice warning of danger, Garfiel sensed something rushing straight t
 
 A full-power punch aimed to smash the face of a blinded Garfiel lured right in. Yet that wasn’t enough to break Garfiel’s resolve to push through no matter what.
 
-“I’ll patch ya up proper after!”
+“I’ll pash ya uh proher afher!”
 
 Feeling his fangs sink into the fist and stop it cold, Garfiel promised he’d heal him once he’d stripped away his combat strength, and put force into his jaw.
 
@@ -560,13 +560,13 @@ On top of that, fingers extending inside his mouth jabbed the back of Garfiel’
 
 Robbed of sight, he felt heaven and earth flip upside down inside a pitch-black void. His jaw struck and his brain rattled, his sense of balance vanished, and his knees buckled beneath him.
 
-Being played so utterly, one-sidedly like a fool, Garfiel realized a beat too late.
+Being toyed with so utterly one-sidedly, Garfiel realized a beat too late.
 
 Ezzo’s desperate shout just now had been a frantic warning because he had foreseen this exact outcome if Garfiel tried to catch Al’s attack.
 
 Meaning that up to this point, everything had gone right along with Al’s bait—
 
-“Sayin’ reckless charges are the toughest was a lie. Guys who don’t think ain’t my enemies.”
+“That bit about reckless charges bein’ the toughest was a lie. Guys who don’t think are no match for me.”
 
 The mortification and humiliation at those taunting words kept dyeing Garfiel’s thoughts redder and redder, solid crimson.
 
@@ -574,7 +574,7 @@ The mortification and humiliation at those taunting words kept dyeing Garfiel’
 
 The nonstop barrage of attacks was like a storm or a tornado; anyone caught in it had no choice but to be blown away like a leaf or a snapped twig.
 
-Despite how one-sided the exchange looked, the result bore fruit in the exact opposite direction.
+Yet one-sided as the exchange was, it bore fruit just as one-sidedly in the opposite direction.
 
 “Garfiel-kun!!”
 
@@ -582,7 +582,7 @@ Witnessing that abnormal phenomenon, Ezzo shouted at Garfiel’s back.
 
 Swinging both arms wide, Garfiel had charged straight ahead to keep Al from escaping. Ezzo could see his vision being robbed by a thin curtain of sand spread across his path.
 
-There had been no magical reaction. That was a simple sand blind—just scattering what he had scooped up on the way in from the Sand Sea outside the tower.
+There had been no magical reaction. That was a simple sand blind—just scattering what he had grabbed on the way up from the Sand Sea outside the tower.
 
 And seeing the attack that followed the blind, Ezzo had cried out.
 
@@ -600,7 +600,7 @@ Garfiel collapsed to his knees. —A sequence of actions far too devoid of waste
 
 “Something like that wouldn’t even land in prearranged sparring…!”
 
-Seeing Al halt Garfiel’s advance so cleanly with a combination you couldn’t even pull off in a choreographed drill, Ezzo’s wariness climbed to its peak.
+Seeing Al halt Garfiel’s advance so cleanly with a combination you couldn’t even pull off in a choreographed drill, Ezzo’s wariness kept climbing to its very peak.
 
 Still, if Garfiel’s momentum had been stopped, it was almost a stroke of luck—
 
@@ -608,7 +608,7 @@ Still, if Garfiel’s momentum had been stopped, it was almost a stroke of luck�
 
 Unable until now to unleash powerful magic out of concern for Garfiel fighting in close quarters right beside Al, Ezzo moved to strip away the enemy’s fighting strength.
 
-Following Ezzo’s incantation, the released mana intervened in the spell formula and rewrote the world. And what erupted was a ferocious torrent of *wind*.
+Following Ezzo’s incantation, the released mana was acted upon by the spell formula and rewrote the world. And what erupted was a ferocious torrent of *wind*.
 
 A feigned incantation—disguising the chant as Siha-series water magic while altering the actual spell cast.
 
@@ -650,7 +650,7 @@ Clearly inferior to Garfiel in martial skill, yet evading even the sure-hit tech
 
 In all likelihood, if he had to guess—
 
-“Could it be… observation of the extremely short-term future?”
+“Could it be… observation of the extremely near future?”
 
 At the fact that he had to seriously test such an absurd possibility, Ezzo could not help feeling a chill run to his core.
 
@@ -664,7 +664,7 @@ It was nothing as mild as intuition or rules of thumb. —Every single move was 
 
 Presumptuous though it was to say, as an educator Ezzo had been blessed with opportunities to teach others. From that vantage point, he knew well that unnatural answers came from unnatural processes.
 
-An answer that skipped every step needed to derive it was, more often than not, the result of peeking at the answer key.
+An answer that skipped the steps along the way to deriving it was, more often than not, the result of peeking at the answer key.
 
 In other words, the same possibility applied to the phenomenon Al was producing.
 
@@ -710,7 +710,7 @@ Her arm tugged by Petra, Meili looked up toward the ceiling where the noise was 
 
 “—Can you tell who it is?”
 
-“Who knows? Buuut, Onii-san and the fanged Onii-san don’t have any reason to fight, sooo, that leaves either Sensei-san or the helmeted guy, wouldn’t you saaay?”
+“Who knows? Buuut, Onii-san and the fanged Onii-san don’t have any reason to fight, sooo, that leaves either Sensei-san or the helmeted old guy, wouldn’t you saaay?”
 
 “Al-san and Ezzo-san…”
 
@@ -738,7 +738,7 @@ And then—
 
 “—At the very least, we have to brace ourselves so we’re ready for anything.”
 
-If she trusted Meili’s words, there was a high chance someone was fighting on the upper floor—in the library of the Tome of the Dead. The people who had gone up for after-dinner work had to be there, naturally including the two Meili had named.
+If she trusted Meili’s words, there was a high chance someone was fighting on the upper floor—in the library of the Tomes of the Dead. The people who had gone up for after-dinner work had to be there, naturally including the two Meili had named.
 
 And—Natsuki Subaru, too.
 
@@ -776,7 +776,7 @@ Her still-immature Yang magic was unstable when cast on anyone other than hersel
 
 Taking the effect of Petra’s Yang magic, Garfiel next jammed both hands forcibly into the room’s floor and pried up a slab of the stone masonry by sheer strength.
 
-Screaming at the baffling act, Meili asked Garfiel as he hefted the torn-up slab, “W-What are you doing~?”
+Screaming at the baffling act, Meili asked Garfiel as he hefted the torn-up slab, “W-What are you going to do~?”
 
 Hearing that, Garfiel looked back toward the room’s entrance.
 
@@ -796,29 +796,29 @@ Petra’s round eyes went wide too as the sound and crushing pressure told her w
 
 Why, for what purpose, and who had created it?
 
-“If he’s readin’ ahead… let’s see how he handles an attack ya can’t do squat about even if ya read it…!”
+“If he’s readin’ ahead… leh’s see how he hanles an ahack ya can’h do squah abouh eben if ya read ih…!”
 
-Bracing both feet against the floor, holding fast against the ferocious surge of water, Garfiel twisted his cheek.
+Bracing both feet against the floor, holding fast against the ferocious surge of water, Garfiel contorted his cheeks.
 
 At that vicious, belligerent grin laced with fury, Petra felt a chill run down her spine. Who on earth was Garfiel fighting with a face like that?
 
 And why had he rushed to Petra and Meili all by himself?
 
-“—Do your best!”
+“—Hang in there!”
 
 Swallowing down the swarm of questions sprouting in her chest, she braced her hands against Garfiel’s back.
 
 “—!”
 
-Feeling Petra’s hands supporting his back, strength surged through Garfiel’s entire body.
+With Petra’s hands supporting his back, Garfiel’s entire body surged with strength.
 
 Of course, Petra’s slender arms couldn’t possibly add to Garfiel’s strength. Focusing on her Yang magic would have helped far more.
 
 Still, in that moment, Petra entrusted all of her worry and trust to Garfiel’s back.
 
-And she felt sure Garfiel tried to answer that with everything he had.
+And she thought Garfiel, too, tried to answer that with everything he had.
 
-Before long, the roar of the massive deluge scrubbing the corridor clean softened, gradually easing into a modest trickle like rainwater dripping from eaves after a shower.
+Before long, the roar of the massive deluge scrubbing the corridor clean softened, gradually easing into a modest trickle like rainwater dripping from a gutter after a shower.
 
 Garfiel let the tension out of his braced legs, set aside the stone slab of floor that had blocked the entrance, and let out a huge breath.
 
@@ -830,17 +830,17 @@ Perhaps another application of magic, Ezzo’s voice rang out so loud it destroy
 
 With his usual sharp fangs broken off, he hesitated for a moment, torn over whether to explain the situation to Petra and Meili—
 
-“Stay with Meili…! I’ll explain later…!”
+“Shay wih Meili…! I’ll exhlain laher…!”
 
 “—Is it Al-san?”
 
-“…Yeah.”
+“…Thah’s righ’.”
 
 Sharing in the fewest words only who had started it, Garfiel dashed off down the wet corridor in haste to rejoin Ezzo.
 
 Watching his back disappear, Petra let out a trembling breath and buried her face in both hands.
 
-“Don’t cry, don’t cry, don’t cry, don’t cry, don’t cry, don’t cry…”
+“Don’t cry, don’t cry don’t cry don’t cry don’t cry don’t cry…”
 
 Desperate to drive away the awful feeling slowly welling up inside her, Petra forced those words out.
 
@@ -854,7 +854,7 @@ Then her hair was ruffled around in circles, and only afterward did Petra realiz
 
 Comforting Petra clumsily like that, Meili let out a small sigh.
 
-“Maybeee it’s my fault. …Not everyone can be saved by Onii-san’s and onee-san’s kindness~”
+“Maybeee it’s my fault. …Not everyone can just let themselves be saved by Onii-san’s or onee-san’s kindness~”
 
 “That’s not… true…”
 
@@ -862,7 +862,7 @@ She wanted to tell her firmly that it wasn’t, yet Petra couldn’t find the co
 
 ***
 
-When he was hit by the raging torrent filling the corridor from wall to wall, setting aside taunts and sore-loser pride, Aldebaran was struck by genuine helplessness—his opponent had truly stepped onto the optimal solution.
+When the raging torrent filling the corridor from wall to wall hit him, Aldebaran was struck by helplessness—taunts and sore-loser talk aside, his opponent had genuinely landed on the optimal solution.
 
 Even armed with a cheat move like this, even handed an advantage like this, true masters still closed the gap and chased him down.
 
@@ -896,7 +896,7 @@ Climbing the stairs with measured steps, the mage and the warrior looked down at
 
 The two who had marched steadily up the very staircase Aldebaran had been swept up helplessly, battering his whole body along the way, looked fatigued yet still full of fight.
 
-Aldebaran, meanwhile, was a drowned rat of a wrung-out rag, battered from head to toe.
+Aldebaran, meanwhile, was a tattered rag, soaked like a drowned rat, battered from head to toe.
 
 “Egh.”
 
@@ -908,7 +908,7 @@ He hated the stars.
 
 Looking down on the earth from on high, shining away all on their own as they pleased—he hated the stars.
 
-“Give Cap’n and Beatrice back…”
+“Gib Cap’n and Beahrice bahk…”
 
 To Aldebaran lying flat on his back, Garfiel, missing his fangs, spat the words out.
 
@@ -922,7 +922,7 @@ Not Garfiel, whom he had just fought, not Ezzo, not Petra or Meili or Flam here 
 
 The only ones he hated were himself and Natsuki Subaru.
 
-“Hey, bastard, ya hearin’ me?!”
+“Hey, bahsard, ya hearin’ me?!”
 
 “Calm yourself, Garfiel-kun. Al-dono, silence here can only be taken as provocation. And needless provocation at that. You already understand, do you not?”
 
@@ -934,7 +934,7 @@ Restraining the emotional Garfiel, Ezzo spoke with thorough rationality.
 
 Having been handled this completely, Aldebaran had to admit Ezzo’s words carried plenty of weight. With his genuine skill and keen observation, Ezzo had cracked Aldebaran’s Authority.
 
-Right at this moment, unable to move a single finger, he didn’t even have an excuse to stand on.
+Right at this moment, he couldn’t move a single finger, so no excuse would hold up, either.
 
 Only—
 
@@ -946,7 +946,7 @@ At that, Garfiel and Ezzo each reacted differently. Garfiel with irritation, Ezz
 
 Even saying that wouldn’t make them drop their guard—it was enough to make him sick of it.
 
-Sick of it, sure, but whatever. She wasn’t anywhere anymore, after all.
+He was sick of it, but that was fine. She wasn’t anywhere anymore, after all.
 
 —Seven hundred and forty-eight.
 
@@ -962,7 +962,7 @@ And at last, he had drawn it.
 
 “What are you…”
 
-“I wanted to come here. This place was my one and only win condition.”
+“I wanted to get here. This place was my one and only win condition.”
 
 Ignoring the question marks hanging over Ezzo and Garfiel, Aldebaran kept going.
 
@@ -982,13 +982,13 @@ Even if the two of them didn’t understand what it meant for that to be here, t
 
 It was—
 
-“A Tome of the Dead…?”
+“A Tome ob the Deah, ya say…?”
 
 “Whose is it?!”
 
 Soaked through, yet still keeping the shape of a book, a single Tome of the Dead.
 
-Seeing it lying open on the floor, displaying its waterlogged pages, the two widened their eyes in shock and trembled in their voices.
+Seeing it lying open on the floor, displaying its waterlogged pages, the two widened their eyes in shock, their voices trembling.
 
 Understanding still hadn’t caught up. Honestly, even after hearing the answer, it probably wouldn’t make sense.
 
@@ -1002,7 +1002,7 @@ The title of that Tome of the Dead—what was written there was—
 
 “————”
 
-Given the answer key, a momentary blankness seized Ezzo and Garfiel.
+With the answer laid out for them, a momentary blankness seized Ezzo and Garfiel.
 
 It was a clear opening, though unfortunately Aldebaran had no stamina left to exploit it. That once-in-a-lifetime opening was not one Aldebaran could seize.
 
@@ -1014,4 +1014,4 @@ And the creature clad in pale-blue scales, said to be the mightiest being in the
 
 “—The stars were bad.”
 
-The next instant, aimed straight at the frozen mage and warrior, the breath of the Divine Dragon Volcanica—no, of the Divine Dragon Aldebaran—was unleashed without mercy.
+The next instant, aimed straight at the mage and warrior standing rooted to the spot, the breath of the Divine Dragon Volcanica—no, of the Divine Dragon Aldebaran—was unleashed without mercy.

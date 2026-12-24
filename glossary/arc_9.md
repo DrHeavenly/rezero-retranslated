@@ -8,9 +8,11 @@
 - **『鉄血都市』グララシア → Iron-Blood City Glarasia** and **『雲海都市』メゾレイア → Cloud-Sea City Mezoreia**.
 - **ギルドレイ山 → Mount Gildray**. This is the project spelling established in Chapter 3.
 - **『太陽姫』 → the Sun Princess** for Priscilla's source-marked epithet.
-- **セッシー → Cessy**, **アーニャ → Anya**, and **スピンクス → Sphinx**.
+- **セッシー → Ceci** (Arc 7–8 spelling; Cessy retired 2026-12-24), **アーニャ → Anya**, and **スピンクス → Sphinx**.
 - **ナツキ・シュバルツ → Natsuki Schwarz** and **シュバルツ → Schwarz** (Arc 7 spelling; Schwartz retired 2026-11-24). Follow the source's use of the full or short name.
 - **エッゾ・カドナー → Ezzo Cadner**, **エッゾ → Ezzo**, and **フラム → Flam**. Preserve an address suffix when supplied, as in **エッゾ殿 → Ezzo-dono**.
+- **親竜王国 → the Dragonfriend Kingdom**, as in Arcs 7, 8 and 10. **獅子王国 → the Lion Kingdom**.
+- **カチュア → Katya**, matching the Arc 10 main story (*Kachua* belongs to the IF routes).
 - **バーリエル領 → Barielle Domain**.
 - **『神龍アルデバラン』 → Divine Dragon Aldebaran**. Preserve the source-marked **『アルデバラン』 → *Aldebaran*** where it distinguishes that referent. **『神龍』ボルカニカ → Divine Dragon Volcanica**.
 - **後追い星 → the Following Star** for Aldebaran's self-epithet in Chapter 14.
@@ -44,13 +46,15 @@
 ## Terminology
 
 - **癒者団 → healer corps** for the medical unit in Chapters 1–2.
-- **屍人 → undead** in the reanimated-combatant sense used in Chapters 1 and 4.
+- **屍人 → corpse** or **corpse soldier** for the reanimated combatants, matching Arcs 8 and 10 (*undead* retired 2026-12-24). **ゾンビ → zombie** only where the Japanese uses that word.
+- **皇妃 → consort**, as an address **Lady Consort**. **女帝 → Empress** is a separate word.
 - **狼人 → wolf-folk** and **土鼠人 → mole-folk** for the two peoples named in Chapter 1.
 - **鉄血の掟 → the Law of Iron and Blood** for the Vollachian precept.
 - **陽魔法 → Yang magic** and **陽属性 → Yang affinity**.
 - **『邪剣』 → Wicked Sword** for the weapon designation in Chapter 2.
 - **魂の姉妹 → soul sister** for the Shudraq bond in Chapter 3.
 - **『天命』 → *heavenly command*** in Chapter 3's related use of the established term. Preserve the source's withholding about the speaker.
+- **ケジメ → make things right** for Subaru's Sparka with the Pleiades Battalion (Chapters 5, 6 and 8), as in Arc 7 ch. 93. Not *settle the score*, which implies revenge.
 - **『スパルカ』 → Sparka** for the named rite and **『星食』 → Star Eclipse** for the named event.
 - **小紅蠍 → little Red Scorpion**. Preserve the suffix in **小紅蠍ちゃん → little Red Scorpion-chan**.
 - **陰魔法 → Yin magic** and **陰属性 → Yin affinity**.

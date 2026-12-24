@@ -6,11 +6,11 @@ With few words, Clind expressed his gladness at Subaru’s return.
 
 Ever since Subaru had been knighted in Emilia’s service and thrown himself into living up to the title, Clind had been the one to coach him—teaching him how to train his body, how to handle a whip, and all sorts of other skills that now underpinned Subaru’s confidence. To all intents and purposes, he was Subaru’s master in this world.
 
-Yet even from that position, Clind ordinarily kept a measured distance from everyone in the household he served, Subaru included. That was why it left such an impression when, speaking those words of reunion, Clind placed a hand on Subaru’s shoulder and seemed to let the corners of his eyes soften ever so slightly.
+Yet even from that position, Clind ordinarily kept a measured distance from the people of the household he served, and from Subaru as well. That was why it left such an impression when, speaking those words of reunion, Clind placed a hand on Subaru’s shoulder and seemed to let the corners of his eyes soften ever so slightly.
 
 At the same time, it drove home that he had made even the seemingly unflappable Clind worry.
 
-“Well, yeah, of course I did. I mean, I’m really sorry. I heard you lent a huge hand helping Emilia-tan and the others come get me, too, Clind-san.”
+“Well, yeah, of course I did. I mean, I’m really sorry. I heard you gave Emilia-tan and the others a huge hand in coming to get me, too, Clind-san.”
 
 “Not at all; I merely did what I could within my means. I am receiving commensurate compensation, so the matter is negligible. Acceptable.”
 
@@ -20,7 +20,7 @@ At the same time, it drove home that he had made even the seemingly unflappable 
 
 “Huh?”
 
-“If it were Emilia-sama—whom Subaru-sama reveres as his liege, growing so purely and gallantly while retaining her youthfulness—what would she say at a time like this? Deliberation.”
+“If it were Emilia-sama—whom Subaru-sama reveres as his liege, and who is growing so pure and valiant while still retaining her childlike qualities—what would she say at a time like this? Deliberation.”
 
 At Clind’s words, Subaru drew a small breath.
 
@@ -30,7 +30,7 @@ At a time like this, when someone had done something for her, Emilia wouldn’t 
 
 “Not ‘I’m sorry,’ but ‘thank you.’”
 
-“Indeed. Ready answer.”
+“Indeed. Splendid answer.”
 
 Answering straight-faced without a trace of a smile right there was probably what made Clind so unmistakably Clind.
 
@@ -44,7 +44,7 @@ Mind you, as for Frederica’s complicated inner feelings, she brought up Clind�
 
 To Clind’s question, Subaru answered with his mind on the distant sky.
 
-Right now, the Emilia camp—Subaru’s group included—had divided its duties across the Kingdom of Lugunica. Emilia and Otto had headed to the Royal Capital to report what had happened in the Empire; Ram was at the mansion looking after Rem as she recuperated her *memories*; and Roswaal and Frederica had gone south—to the Barielle Domain.
+Right now, the Emilia camp—Subaru’s group included—had divided its duties across the Kingdom of Lugunica. Emilia and Otto had headed to the Royal Capital to report what had happened in the Empire; Ram was at the mansion looking after Rem, who was convalescing on account of her *memories*; and Roswaal and Frederica had gone south—to the Barielle Domain.
 
 With Priscilla dead and her husband, Leip Barielle, already deceased, the Barielle Domain had lost the lord hailed as the Sun Princess, and major turmoil was only to be expected.
 
@@ -52,11 +52,11 @@ In order to keep that turmoil to a minimum, Roswaal had accompanied Schult—the
 
 “Frederica is good with children, and Schult is fond of her, so we can leave him in her hands without worry, I suppose. Just imagining it being Roswaal alone gives me the chills, in fact.”
 
-“I get it, I get it, but don’t be too hard on him. Roswaal’s mellowed out plenty… Even this time, when Emilia-tan asked him to help Schult out, he agreed without a second’s hesitation, didn’t he?”
+“I get it, but don’t be too hard on him. Roswaal’s mellowed out plenty… Even this time, when Emilia-tan asked him to help Schult out, he agreed without a second’s hesitation, didn’t he?”
 
 Beatrice, as harsh on Roswaal as ever, was adorable, but Subaru was genuinely grateful for how Roswaal had handled this. Emilia, who had apparently spoken with Schult while Subaru was doing the Sparka, had looked relieved that Roswaal had taken it on as well.
 
-Honestly, Subaru couldn’t entirely shake the thought that behind Roswaal’s unhesitating cooperation in another camp’s affairs might lie a desire to gain influence over the Barielle Domain. Still, even if that were the case, he trusted Roswaal more than he would some other ambitious noble—that was how Subaru had made his peace with it, for the time being.
+Honestly, Subaru couldn’t entirely shake the thought that behind Roswaal’s unhesitating cooperation in another camp’s affairs might lie a desire to gain influence over the Barielle Domain. Still, even if that were the case, he could trust Roswaal with it more than he could some other ambitious person—that was how Subaru had made his peace with it, for the time being.
 
 In the first place, if they were talking about sticking their noses into other camps’ affairs, Subaru had been barging in far more brazenly than Emilia or Roswaal ever had.
 
@@ -94,11 +94,11 @@ So this pairing had simply been the natural outcome.
 
 “Clind-san?”
 
-“—. I apologize for speaking in such a hedging, roundabout manner. Apology. Considering my station, it was an overstepping remark. Discretion.”
+“—. I apologize that I can speak only in such a hedging, roundabout manner. Apology. Considering my station, it was an overstepping remark. Discretion.”
 
 Seeing Clind bow his head and draw that line between them made Subaru feel a twinge of loneliness.
 
-He had always been the type to know his place and keep to it, of course, but—
+He had always been a man who respected the line between his own domain and other people’s, of course, but—
 
 “I’m not Roswaal, and I’m not Annerose. So I don’t think there’s any such thing as overstepping with me. You’re one of our comrades too, Clind-san.”
 
@@ -106,13 +106,13 @@ After all, he had just thanked him moments ago.
 
 If someone who went to such lengths to lend them his strength wasn’t a comrade, then what was he?
 
-“Both you and I are on sweet, healthy Emilia-tan’s side, right?”
+“Both you and I are on healthy, adorable Emilia-tan’s side, right?”
 
-“—. Yes, that is so. Affirmation. However, unlike Subaru-sama, who anticipates her rapid growth, my position is to watch over the tender budding of her potential as it flourishes steadily. Cradle.”
+“—. Yes, that is so. Affirmation. However, unlike Subaru-sama, who hopes for her swift growth, my position is that I wish to go on watching over the budding of her potential as it flourishes steadily. Cradle.”
 
 “I’m sensing an irreconcilable factional split over how we stan her!”
 
-“For the record, Betty’s position is one of pride toward Nii-cha for how Emilia has grown now, I suppose.”
+“For the record, Betty’s position is that the way Emilia has grown by now is something to be proud of in front of Nii-cha, I suppose.”
 
 While it was clear there was a wide gulf in how the camp rooted for Emilia, it was safe to conclude Beatrice’s stance was the most grown-up of the lot.
 
@@ -126,7 +126,7 @@ Narrowing his eyes, Clind let a flicker of worry show behind his monocle.
 
 It was plain to see that at the center of his deliberation stood his mistress, Annerose.
 
-Young though she was, Annerose already possessed the spirit of a first-rate noble—dependable, yet fragile in equal measure. As the one closest to her, Clind naturally felt uneasy about staying away from his mistress’s side for too long.
+Young though she was, Annerose already possessed the spirit of a first-rate noble—dependable, yet at the same time precarious in some ways. As the one closest to her, Clind naturally felt uneasy about staying away from his mistress’s side for too long.
 
 Which was why—
 
@@ -148,7 +148,7 @@ As the sand wind blew around them, Meili—the undisputed MVP of crossing the se
 
 “Whaaat? You’re making it sound like it’s my fault~. If you want to show off your strength so much, why doesn’t Fang-onii-san just run back and forth across the sandbox by himself~?”
 
-“Meili-chan, don’t provoke him like that! I’m sorry, Garf-san. Meili-chan doesn’t mean any harm. She just doesn’t know when to stop talking…”
+“Meili-chan, don’t provoke him like that! I’m sorry, Garf-san. Meili-chan doesn’t mean any harm. She’s just got a bit of a smart mouth…”
 
 “Petra-chan is being so harsh on me~…”
 
@@ -156,9 +156,9 @@ Sulking, Meili reluctantly backed down as Petra stepped in to mediate.
 
 It wasn’t just because of what had happened at the tavern in Mirula, either—for some reason, the balance of power between these two leaned overwhelmingly in Petra’s favor, making for an amusing friendship.
 
-“Is it really just the power dynamic between the one who feeds and the one who gets fed?”
+“So it does come down to the power dynamic between the one who feeds and the one who gets fed, huh?”
 
-“I doubt it’s as simple as that, in fact. People in the mansion who can actually go toe-to-toe with Petra are rare, I suppose. Only Emilia and Ram, really, in fact.”
+“I question whether even that is right, in fact. People in the mansion who can actually go toe-to-toe with Petra are rare, I suppose. Emilia and Ram are about the only ones, in fact.”
 
 “Emilia-tan’s naturally strong, and Ram’s just plain strong.”
 
@@ -166,11 +166,11 @@ Nodding vigorously along with Beatrice’s remark, Subaru couldn’t help agreei
 
 Needless to say, neither Subaru nor Beatrice would have claimed they could beat Petra even on pain of death. They knew exactly where they stood. Good on them.
 
-“Still, coming back here like this, it really starts welling up inside you.”
+“Still, coming back here like this, you really do feel something slowly welling up inside.”
 
 As he said that, a dull ache throbbed in Subaru’s chest at the imposing sight of the tower before him.
 
-Part of it was that this was the place where he’d been whisked off to the Vollachia Empire, and despite everything that had happened, it was also the place that had led him to meet Spica.
+Part of it was that this was the place where he’d been whisked off to the Vollachia Empire, and despite everything that had happened, you could also call it the place that had brought him and Spica together.
 
 Yet what made Subaru’s chest ache most sharply right now was the girl who had vanished.
 
@@ -178,7 +178,7 @@ Yet what made Subaru’s chest ache most sharply right now was the girl who had 
 
 Shaula.—The very first person Natsuki Subaru, bearer of Return by Death, had failed to save.
 
-Now Priscilla had been added to that count, forcing Subaru to understand not just in his head, but in his soul, that Return by Death was not omnipotent.
+Now Priscilla had been added to that count, forcing Subaru to understand in his soul what he should already have understood in his head: that Return by Death was not omnipotent.
 
 And precisely because of that, he never wanted to taste that feeling—that wound—ever again.
 
@@ -186,25 +186,25 @@ And precisely because of that, he never wanted to taste that feeling—that woun
 
 Whether she had sensed his thoughts through their joined hands or not, Beatrice deliberately left his sentimentality untouched, allowing Subaru to simply nod back with a “Yeah.”
 
-The Pleiades Watchtower itself had been visible even from as far away as Mirula. Perhaps the clouds and swirling sand hanging over it had thinned compared to before, to the point where there was hardly any risk of losing sight of the tower.
+The Pleiades Watchtower itself had been visible even from as far away as Mirula. Perhaps because the clouds and swirling sand hanging over it had thinned compared to before, there was hardly any risk of losing sight of the tower.
 
-Of course, that ceased to hold true during Sand Time, when the sand wind grew fierce—yet now that they had already conquered the dunes once and knew about the spatial distortion inside Sand Time that led to the tower, they had practically looked forward to Sand Time arriving.
+Of course, that ceased to hold true during Sand Time, when the sand wind grew fierce—yet now that they had already conquered the dunes once and knew about the spatial distortion of sorts inside Sand Time that led to the tower, they had practically looked forward to Sand Time arriving.
 
-“Even in that sand wind, he kept careful watch around the dragon carriage and steered us clear of the rocky crags and ravines—Garfiel is sulking far too much when he earned real credit, I suppose.”
+“Even in that sand wind, he kept careful watch around the dragon carriage and steered us clear of the rocky crags and ravines—Garfiel is moping far too much when he earned real credit, I suppose.”
 
-“Preventing danger before it happens is totally thanks to him, too, yeah, but feeling like he hasn’t done a job unless he uses his muscles might be Garfiel’s next big hurdle.”
+“Preventing danger before it happens is totally thanks to him, too, yeah, but feeling like he hasn’t done a job unless he uses his muscles might be something for Garfiel to work on from here on.”
 
-If you ranked the MVPs of crossing this sea of sand, Garfiel easily placed in the top three. One of the others, of course, was Meili, and the last was—
+If you simply ranked the MVPs of conquering this sea of sand, Garfiel had a solid place in the top three. One of the others, of course, was Meili, and the last was—
 
-“Sorry for dragging you on another long haul right after the last one, Patrasche. Every single time, your stamina, your grit, and your elegance save our hides.”
+“Sorry for dragging you on another long haul right after the last one, Patrasche. Every single time, your stamina, your breakthrough power, and your elegance save our hides.”
 
 “——!”
 
-At Subaru’s words, Patrasche let out a snort as if to say *naturally*.
+At Subaru’s words, Patrasche let out a whinny as if to say *naturally*.
 
-Not only throughout the Vollachia Empire, but once again on this journey back to the Pleiades Watchtower, she had pulled their dragon carriage without fail—an undeniably irreplaceable member of the team.
+Not only throughout the Vollachia Empire, but once again on this journey back to the Pleiades Watchtower, she had pulled their dragon carriage for them—an undeniably indispensable member of the team.
 
-It had been one long trip after another with no chance to catch their breath, so once they finally got back to the mansion and settled down, he’d have to pamper her with a thorough brushing, a picnic, whatever she wanted.
+It had been one long trip after another with no chance to catch their breath, so once they finally got back to the mansion and settled down, he’d have to reward her for her hard work with a brushing, a picnic, anything at all.
 
 And while Subaru and the others congratulated one another on reaching the tower safely—
 
@@ -214,9 +214,9 @@ Climbing down from the dragon carriage behind the rest, Al gazed quietly up at t
 
 The fleeting emotion mixed into his tone was so raw and earnest that Subaru’s cheeks nearly stiffened; he hastily pinched them with his fingers to hold it back.
 
-All through this journey, Subaru had stayed on guard, doing his utmost not to show a grim or worried face in front of Al. Given the purpose of the trip, they couldn’t simply pretend it didn’t exist, yet even so, he wanted to avoid fretting over Al or treating him like something fragile that might shatter at a touch.
+All through this journey, Subaru had stayed on guard, doing his utmost not to show a grim or worried face in front of Al. Given the purpose of the trip, he couldn’t treat Al as if he’d forgotten all about it, yet even so, he wanted as much as possible to avoid fretting over Al or treating him like something fragile that might shatter at a touch.
 
-Because Subaru knew how he’d feel if their positions were reversed.
+Because Subaru, at least, knew how he’d feel if their positions were reversed and he were treated that way.
 
 “Our destination—the Pleiades Watchtower. Might’ve been a cramped ride, but good work making it here.”
 
@@ -226,7 +226,7 @@ With that in mind, Subaru kneaded his pinched cheeks to loosen them up before ca
 
 “Nobody’s thinking of you as a nuisance.”
 
-“Yeah, my bad, my bad—didn’t mean it snide or sarcastic. Man, I’m hopeless. Keep blurting out stuff I don’t need to say. Pretty pathetic for a grown-ass man.”
+“Yeah, my bad, my bad—didn’t mean it snide or sarcastic. Man, I’m hopeless. Can’t help wanting to say stuff I don’t need to. Pretty pathetic for a middle-aged guy who oughta know better.”
 
 Shaking his head slowly, Al pressed a hand to the brow of his helmet and muttered. Understanding at least a fraction of Al’s tangled state of mind, Subaru couldn’t quite find the right words to say.
 
@@ -234,25 +234,25 @@ Just as Subaru was trying to be considerate of Al, Al was trying to be considera
 
 Only, no matter how much he tried to put on a brave front and act like he wasn’t down, the truth was that he *was* down, so the act never quite held together.
 
-As a result, he ended up putting on an awkward toughness and saying things he didn’t need to say.
+As a result, he ended up putting on a strange bravado and saying things he didn’t need to say.
 
-“No one thinks you are a pathetic man at all times, in fact. Everyone has moments when they cannot keep their head up, I suppose. What matters is reflecting on it afterward, in fact.”
+“No one thinks you are a pathetic man day in and day out, in fact. Everyone has moments when they cannot keep their head up, I suppose. What matters is reflecting on yourself as you are doing, in fact.”
 
-“…Good grief. That comfort actually hits right where it counts. Thanks, Beako-chan.”
+“…Good grief. That comfort’s seriously sinking in, slow and deep. Thanks, Beako-chan.”
 
 “—. That name is permitted to Subaru alone, I suppose. Watch yourself next time, in fact.”
 
 Seeing Beatrice turn her nose up primly as she answered Al filled Subaru with warmth, and he gently patted her head.
 
-Then he turned toward Garfiel and the others, who were about to open the tower’s main gate—
+Then he headed toward Garfiel and the others, who were about to open the tower’s main gate—
 
 “—Bro, thanks.”
 
-Al’s quiet thanks called out to his back. Subaru almost stopped in his tracks, but in the end he didn’t; he simply raised a hand in a wave over his shoulder and walked on toward the tower’s entrance alongside Beatrice.
+Al’s voice called out its thanks to his back. Subaru almost stopped in his tracks, but in the end he didn’t; he simply raised a hand in a wave over his shoulder and walked on toward the tower’s entrance alongside Beatrice.
 
 He’d had plenty of doubts about coming to the Pleiades Watchtower—about whether seeking Priscilla’s Tome of the Dead was truly the right thing to do.
 
-Still, even before knowing whether they’d actually find the Tome of the Dead, one thing felt certain: racking his brains for Al’s sake hadn’t been meaningless.
+Still, even before knowing whether they’d actually find the Tome of the Dead, one thing felt certain: taking such pains for Al’s sake hadn’t been meaningless.
 
 And then—
 
@@ -264,19 +264,19 @@ And then—
 
 “Is that so~. Before, naked onee-san or Emilia-onee-san… and Sword Saint-san opened it, so I didn’t knooow.”
 
-Beside Petra, whose eyes had gone wide with astonishment, Meili hugged her elbows and remarked lightly.
+Beside Petra, whose eyes had gone wide with astonishment, Meili hugged her elbows and murmured this.
 
-Hearing the Sword Saint—Reinhard—casually dropped into conversation was a bit startling, though apparently, while Subaru was away, Meili had visited the tower once alongside Felt and Reinhard in order to satisfy the Sage Council.
+Hearing her allude to the Sword Saint—Reinhard—was a bit startling, though apparently, while Subaru was away, Meili had visited the tower once alongside Felt and Reinhard in order to win the Sage Council’s assent.
 
 Which meant this was Meili’s third visit to the tower in a short span of time. She was probably the woman who had visited the Pleiades Watchtower more than anyone else in the world, and looked poised to keep running up that count.
 
 “Riiight, riiight, so about when we came here before~…”
 
-“Whoa, hold on a sec. That story’s fine and all, but c’mon, let’s get inside the tower already. If it ain’t openin’ without brute force, then this is my amazin’ self’s time to—”
+“Whoa, hold on a sec. That story’s fine and all, but c’mon, let’s get inside the tower already. If it ain’t openin’ without brute force, then this is my amazin’ self’s turn to—”
 
 Cutting off Meili before she could launch into the tale of her last trip, Garfiel cracked his knuckles and stepped forward. Jumping right in at the words “brute force,” eager to claim his moment in the spotlight, was honestly endearing—and in fact, Garfiel really was the best man for the job.
 
-Thinking so, Subaru was just about to give him an encouraging “Go for it”—when it happened.
+Thinking so, Subaru was just about to give him an encouraging “It’s all yours”—when it happened.
 
 “—Huh?”
 
@@ -290,21 +290,21 @@ Beyond the stunned Garfiel, through the widening gap of the doorway—
 
 What rang out was a man’s voice brimming with confidence and pride.
 
-The speaker—his words laced with a smug, smiling lilt—stepped slowly, steadily into Subaru and the others’ view.
+The speaker—his words laced with a smug, smiling lilt—was slowly, steadily revealed to the eyes of Subaru and the others.
 
 Standing ready to greet them was a figure in black robes with neatly trimmed green hair.
 
-“By channeling a minute trace of specific mana through a magic circle, the mechanism links directly to the door. Thus I have rectified the tower’s inefficient, cumbersome entry right from the threshold! I name this mechanism the High-Efficiency Magical Induction Door—”
+“When specific mana, if only a minute trace, is channeled through a magic circle, the mechanism works in tandem with the door. Thus I have rectified the tower’s inefficient, cumbersome entry right from the threshold! I name this mechanism the High-Efficiency Magical Induction Door—”
 
 “—It’s a door that opens automatically, so it’s an automatic door.”
 
 “Ngah?!”
 
-Just as the man’s voice climbed higher and higher toward its crescendo, a cool voice cut in from the side like a bucket of cold water, tripping his momentum flat on its face.
+Just as the man’s voice, its voltage climbing higher and higher, was at last about to hit its peak, a voice as chilly as cold water cut in from the side, and his momentum pitched flat on its face.
 
 Choking on his own words, the robed man—short in stature, like a child—stared aghast to his side, pointing a trembling finger at the person standing next to him.
 
-“Miss Flam! How many times must I tell you? This may look modest and its convenience may be subtle, yet it is a new technology destined to serve usefully in countless facilities! Precisely for that reason, it requires a name befitting its stature—”
+“Miss Flam! How many times must I tell you? This may be plain, and its convenience hard to appreciate, yet it is a new technology that ought eventually to be put to good use in many facilities! Precisely for that reason, it requires a name befitting its stature—”
 
 “But it’s hard to say and hard to remember. Automatic door it is.”
 
@@ -312,7 +312,7 @@ Choking on his own words, the robed man—short in stature, like a child—stare
 
 Beside the man, whose eyes were wide with disbelief, a pink-haired girl slowly shook her head.
 
-Greeted by a pair of roughly the same height—though calling it a greeting was generous when they were leaving the newcomers completely behind—Subaru called out a “Hey there!” to the early arrivals.
+Greeted by a pair of roughly the same height—though calling it a greeting was generous when they were leaving the newcomers completely behind—Subaru, in any case, called out a “Hey there!” to the early arrivals.
 
 “Sorry to interrupt while you’re in the middle of something, but you two are…”
 
@@ -324,7 +324,7 @@ Realizing that what she’d said was *teacher* and a girl’s name—and judging
 
 When Meili had previously visited the Pleiades Watchtower with Felt and the others, the Felt camp members who had stayed behind at the tower as lookouts and liaisons—
 
-“Hm, is that Garfiel-dono I see there? It has been a long time—not since Priestella! Have you been keeping well? I am Ezzo Cadner.”
+“Hm, is that Garfiel-dono I see there? It has been a long time. I have not seen you since Priestella! Have you been keeping well? It is I, Ezzo Cadner.”
 
 “And here is Ezzo-sama, as lively and noisy as ever today.”
 
@@ -344,7 +344,7 @@ Hearing Ezzo greet him so warmly, Subaru assumed Garfiel would be glad to run in
 
 Upon hearing the news of Priscilla’s death, Ezzo bowed his head in a silent, quiet prayer.
 
-In the practiced grace of his requiem, a quiet intellect shone through his childlike dwarven appearance.
+In his practiced prayer for the repose of her soul, an unmistakable intellect showed through his small-folk appearance, youthful as a child’s.
 
 As a member of the Felt camp, he naturally would have known of Priscilla as a rival candidate; yet he showed no fluster at the news of her death, instead turning his gaze toward Al.
 
@@ -364,7 +364,7 @@ An outlander whose face was hidden behind an iron helmet, and a man displaying a
 
 “Well, those two have their own way of doing things. …Actually, I’ve got this sneaking suspicion Reinhard kind of enjoys watching Felt make a sour face.”
 
-Felt was refreshingly perfunctory with Reinhard. To someone like Reinhard, whom everyone else treated with spotless courtesy, a reaction like hers might well feel refreshing.
+Felt was refreshingly perfunctory with Reinhard. To someone like Reinhard, whom everyone else treated with spotless courtesy, a reaction like hers might come across as something new.
 
 If *that* was why he stuck by Felt’s side, Reinhard had quite the personality himself.
 
@@ -374,7 +374,7 @@ Emilia and the others had been away from the Kingdom for nearly two months on th
 
 During that time, none of the matters tied to the Royal Selection had moved forward, and they also had to report the shifting relations with the Empire to the Royal Capital as soon as possible—including the bombshell news of Priscilla’s death, which would shake the Royal Selection to its core.
 
-Putting off the report to the Capital simply hadn’t been an option.
+And so, putting off the report to the Capital simply hadn’t been an option.
 
 At the same time, they couldn’t leave a despondent Al hanging for long, nor keep him tied down when he wished to head for the tower; just as Ezzo said, it had been an agonizing decision.
 
@@ -392,7 +392,7 @@ Given all the urgent matters that couldn’t be postponed—the report to the Ro
 
 “Ah, no—merely thinking aloud. Just as you judged the bond between Miss Felt and her knight, each camp has its own way. I can only imagine what transpired in the Empire, after all.”
 
-Resting a finger against his slender chin, Ezzo gave a composed nod.
+Resting a finger against his slender chin, Ezzo gave a gracious, unhurried nod.
 
 There was something oddly calming about Ezzo’s manner and way of speaking—Subaru could see why Meili called him *teacher*.
 
@@ -414,7 +414,7 @@ As Al turned at the call, Ezzo raised a single finger.
 
 “Silence, Natsuki-dono. I am asking Al-dono. This is important.”
 
-The instant Ezzo spoke those quiet words, the tip of his raised finger glowed faintly, and Subaru felt his voice cut off in his throat. Realizing at once that it was Ezzo’s magic, Subaru was struck anew by the fact that this mage was even more formidable than rumor claimed.
+The instant Ezzo spoke those quiet words, the tip of his raised finger glowed faintly, and Subaru felt his voice cut off in his throat. Realizing at once that it was Ezzo’s magic, Subaru had it brought home to him that this mage was even more formidable than rumor claimed.
 
 With Subaru forcibly barred from interrupting beside them, Ezzo and Al locked eyes.
 
@@ -430,7 +430,7 @@ Yet the fact remained that he had been deeply, grievously wounded, on the verge 
 
 Enough that the entire Emilia camp had agreed unanimously—
 
-“You’re right, Ezzo-dono. Just like you say, there’re people who can lose someone close to ’em and pick themselves back up on their own. Without borrowing the power of any book.”
+“You’re right, Ezzo-dono. Just like you say, there’re people who can pick themselves back up on their own even when someone close to ’em dies. Without borrowing the power of any book.”
 
 “I am glad we are of the same mind. Though it sounds as if you have more to say.”
 
@@ -470,7 +470,7 @@ Then Ezzo snapped his fingers.
 
 “Ah, ahh, ahh, my voice is back… What was that just now?”
 
-“Yin magic… or so it might appear, yet it was an application of Yang magic. I did not stop your voice from coming out; I merely pitched it so high it could not ordinarily be heard. The register bats and the like emit.”
+“Yin magic… or so I made it seem, but it was an application of Yang magic. I did not stop your voice from coming out; I merely pitched it so high it could not ordinarily be heard. The register bats and the like emit.”
 
 “You can do something like that…? Color me impressed. And also…”
 
@@ -480,7 +480,7 @@ Hand on his throat, Subaru glanced over toward Al. Reading the meaning in Subaru
 
 “Is that… all right with you?”
 
-“What a strange thing to ask. You all swallowed your own reasons and made your peace with it, did you not? Besides, speaking for myself, if I were to die and someone wished to read my Tome of the Dead, I would welcome it. I would want them to know everything of my life and use it as a foundation for the future.”
+“What a strange thing to ask. You, too, each swallowed this and came to terms with it in your own way, did you not? Besides, speaking for myself, if I were to die and someone wished to read my Tome of the Dead, I would welcome it. I would want them to know everything of my life and use it as a foundation for the future.”
 
 “————”
 
@@ -494,6 +494,6 @@ Honestly, having just come back from an Empire where practically everyone you me
 
 At any rate—
 
-“Forgive me for keeping you waiting. I hate to steal the spotlight from Natsuki-dono and the rest of you who already know the way, yet as the one currently frequenting the library most often, allow me to guide you myself.—To the centerpiece of Great Library Pleiades: Taygeta, where the Tomes of the Dead are kept.”
+“Forgive me for keeping you waiting. I hate to steal the spotlight from Natsuki-dono and the rest of you who already know the way, yet as the one who, at present, probably frequents the library most often, allow me to guide you myself.—To the centerpiece of Great Library Pleiades: Taygeta, where the Tomes of the Dead are kept.”
 
 And so, the moment to fulfill the purpose that had brought them to the Pleiades Watchtower had finally arrived.

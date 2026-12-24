@@ -22,19 +22,19 @@ Calling that name, he tried to devour the role of the Witch who had plotted ever
 
 That vile Authority that had stolen the lives of so many, spawned misfortune, and concealed disaster—this time, he was trying to use it squarely and openly to seize happiness, to reclaim the lives of so many people.
 
-And desperately, he chased after the soul of the Witch who rejected it, shifting through a literal myriad of forms.
+And desperately, he chased after the Witch’s soul as it rejected this, shifting, quite literally, through a myriad of forms.
 
 “————”
 
-By continuing to resurrect zombies, the Witch Sphinx had learned the nature of the soul.
+By continuing to resurrect corpses, the Witch Sphinx had learned the nature of the soul.
 
 Having thereby succeeded in recreating the Witch of Greed, she had acquired the means to alter the nature of her own soul and escape both the flames of the Yang Sword and the light of Star-Eating.
 
-It felt like an impossibly aimless journey—like searching for a single needle dropped in a vast desert, like searching for a wordless spirit that had dissolved and vanished into the air, or like searching for someone who had cast themselves into a sea that did not exist in this world.
+It felt like an impossible, aimless journey—like searching for a single needle dropped in a vast desert, like searching for a wordless spirit that had dissolved and vanished into the air, or like searching for someone who had cast themselves into a sea that did not exist in this world.
 
-“You can’t row out onto the ‘Great Wide Sea’ without a map or a compass.”
+“You can’t go rowin’ out onto the ‘Great Wide Sea’ without a map or a compass.”
 
-At the back of Subaru, who was about to take on the final great gamble of the Empire’s upheaval, a man from the same world called out those words to him.
+To Subaru’s back, as he was about to take on the final great gamble of the Empire’s upheaval, a man from the same world called out those words.
 
 His true face was hidden beneath a cold iron helmet, never shown. In all likelihood, his—Al’s—eyes were lit and burning with flame, just like Subaru’s.
 
@@ -46,7 +46,7 @@ Al was right. If you knew you were standing in a desert, gazing out at an unfami
 
 The small hand gripping his right hand asserted its presence through warmth and touch.
 
-The reason he could know Spica was right there wasn’t just because they were holding hands. It was because, long before they ever touched like this, he had clashed with her over and over trying to understand her.
+The reason he could know Spica was right there wasn’t just because they were holding hands. It was because, before they ever touched like this, he had clashed with her over and over trying to understand her.
 
 Again and again, trying to come to know the girl he couldn’t understand, Natsuki Subaru had—
 
@@ -54,7 +54,7 @@ Again and again, trying to come to know the girl he couldn’t understand, Natsu
 
 The more he looked back on it, the worse things had been when he was first thrown into the Vollachia Empire.
 
-With no one to rely on, pushed away by Rem when he wanted to stay by her side, clung to by Spica when he tried to drive her away, he had lost his way and kept walking anyway.
+With no one to rely on, pushed away by Rem when he wanted to stay by her side, while Spica stayed by his when he told her to keep back and tried to push her away, he had kept walking with his way lost.
 
 Yet even without her memories, Rem was still Rem; even with her past, Spica was still Spica; and no matter where he went, what he did, or who he met, Subaru could only ever be Subaru.
 
@@ -64,7 +64,7 @@ Calling that name, still holding Spica’s hand, he reached out to touch the Wit
 
 —The power of Star-Eating was a wish.
 
-A convenient, selfish, pipe-dream wish—like entrusting your hopes to a shooting star—trying to save someone with a power that had only ever stolen and degraded.
+A convenient wish to save someone with a power that had only ever stolen and degraded—a selfish wish that relied on others to grant it, just like entrusting your hopes to a shooting star.
 
 Still, precisely because of that—precisely because he was entrusting his wish to something never meant for it—he had to be sincere.
 
@@ -90,7 +90,7 @@ That’s right. Yeah, that’s right. Not *you* and *you*. Not *I* and *I*.
 
 Not a blind call meant to grope at a soul, but a call meant to make her turn around.
 
-At that different ring in his voice, he could tell the Witch—no, the woman—who had been walking, crossing, and drifting through the wide desert, the unfamiliar world, the great sea to flee from him, turned back.
+At that different ring in his voice, he could tell the Witch—no, the woman—who had been walking the wide desert, crossing the unfamiliar world, and drifting on the great sea as if to flee from him, had turned around.
 
 “————”
 
@@ -98,7 +98,7 @@ Though she had been close enough for his breath to reach her, for the first time
 
 No matter what face the other person wore, you couldn’t ignore their heart and still touch their deepest place.
 
-Right here, in the final battle of the Empire, let’s have that completely ordinary conversation.
+Right now, in the final battle of the Empire, let’s have that completely ordinary conversation.
 
 “My name is Natsuki Subaru. It comes from the name of a star. —And you?”
 
@@ -106,13 +106,13 @@ Right here, in the final battle of the Empire, let’s have that completely ordi
 
 Three Yang Swords assembled outside the bounds of reason, and the Magic Crystal Colossus standing in the way of the Empire’s tomorrow.
 
-Both sides harboring power beyond the norm clashed; against the Empire sinking into the setting sun, suns upon the earth rejected the dusk and pushed it back, their brilliance illuminating the Imperial Capital.
+Both harboring power beyond the norm, the two sides clashed; as the setting sun steadily dyed the Empire, suns upon the earth that rejected the sunset pushed it back, their brilliance illuminating the imperial capital.
 
 “————”
 
-Magic crystals flickered ominously, unleashing a light of ruin that dyed the streets of the Imperial Capital dark, yet the sword-wolves scattered swiftly in three directions without exchanging a word, dodging it with ease.
+Magic crystals flickered ominously, unleashing a light of ruin that dyed the streets of the imperial capital dark, yet the sword-wolves, scattering in three directions without exchanging a word, nimbly dodged it.
 
-As grass, trees, and flowers bathed in the Magic Crystal Colossus’s dark light saw the time of their lives grind to a halt, the King of Thorns raced up the rooftops of the buildings, aiming for the legs of the inorganic humanoid colossus.
+While the grass, trees, and flowers bathed in the Magic Crystal Colossus’s dark light fell still, life’s time stopping within them, the King of Thorns raced up the rooftops of the buildings, aiming for the legs of the inorganic humanoid colossus.
 
 The dazzling slash he unleashed swept in to cut down the colossus’s unguarded leg—and was deflected with a hard impact.
 
@@ -120,13 +120,13 @@ The dazzling slash he unleashed swept in to cut down the colossus’s unguarded 
 
 Seeing the blade of her ancestor, the King of Thorns, turned aside, the Sun Princess laughed. Her crimson eyes had already taken in the white raiment woven of mana that unfurled to shield the Magic Crystal Colossus’s massive frame.
 
-Unlike the Steelman Moguro Hagane, she thought, wrapping herself in robes proved the Witch was still a woman.
+Unlike the Steel-Folk, Moguro Hagane, the Witch wrapped herself in raiment—so she, too, was a woman after all, the Sun Princess thought.
 
-“Brace yourself!”
+“Brace yourselves!”
 
 In stark contrast to the laughing Sun Princess, the Wise Emperor shouted, his expression severe.
 
-An instant later, a colossal sweep of sword-light reshaped more than a kilometer of the Imperial Capital’s streets in the mere wake of hunting the foes darting around its feet.
+An instant later, a colossal sweep of sword-light reshaped more than a kilometer of the imperial capital’s streets in the mere wake of hunting the foes darting around its feet.
 
 What had wrought that devastation was a pillar of magic crystal seized in the Magic Crystal Colossus’s hand.
 
@@ -138,7 +138,7 @@ However—
 
 Standing atop the blade of the swung magic-crystal greatsword, her Yang Sword driven into it, was the Sun Princess.
 
-From the tip of the swung-through sword, more than a hundred meters above the ground, she glared at the colossus’s head—the section that had originally been the Magic Crystal Cannon’s turret and had now become the Witch’s throne.
+From the tip of the fully swung blade, more than a hundred meters above the ground, she glared at the colossus’s head—the section that had originally been the Magic Crystal Cannon’s turret and had now become the Witch’s throne.
 
 The throne resembled a closed flower bud of magic crystal, preventing her from meeting the Witch’s eyes directly.
 
@@ -148,9 +148,9 @@ Then she would simply make the Witch look at her—
 
 In that instant, answering the gleam of the Yang Sword, the magic-crystal greatsword in the colossus’s hand burst into flames all at once.
 
-Swelling violet fire—a fifty-meter stone pillar of magic crystal turned into light, blinding the eyes of the world.
+Violet flames swelled, and the stone pillar of magic crystal, all of fifty meters, turned into light, blinding the eyes of the world.
 
-Naturally, burning the greatsword cost her her footing, sending the Sun Princess plummeting headlong toward the ground—her pale arm stretched skyward, and a celestial maiden beating wings of flame swooped in and snatched her up.
+Naturally, burning the greatsword meant losing her footing, and the Sun Princess who had done it plummeted headlong toward the ground—her pale arm stretched skyward, and a celestial maiden beating wings of flame swooped in and snatched her up.
 
 “Well done.”
 
@@ -164,15 +164,15 @@ Aimed at the colossus’s slender torso, twin streaks of sword-light surged upwa
 
 The combined strike of the King of Thorns and the Wise Emperor broke straight through the raiment guarding the colossus’s body, driving dazzling white slashes mercilessly into its massive frame.
 
-The crisp ring of treasured blades striking magic crystal echoed across the skies of the Imperial Capital like the colossus’s own scream.
+The crisp ring of treasured blades striking magic crystal echoed across the skies of the imperial capital like the colossus’s own scream.
 
 “————”
 
-With a grating groan, the greatsword shattered, and cracks spread across the Magic Crystal Colossus’s entire body. It was proof that they were cornering a being beyond reason—and at the same time, the trigger that made the colossus change how it fought.
+With a grating groan, the greatsword shattered, and cracks spread across the Magic Crystal Colossus’s entire body. It was proof that they were cornering a being beyond the norm—and at the same time, the trigger that made the colossus change how it fought.
 
 Countless fissures across its entire body began to glow from within, and the very next instant, aimed quite literally in every direction with no blind spots, a rain of light—no, an inescapable mist of light—was unleashed.
 
-Were it raindrops, there existed a Sword Saint, a Blue Lightning, an Admirer who could dodge them.
+Were it raindrops, there were the Sword Saint, the Blue Lightning, the Admirer, who could dodge them.
 
 Yet once it became droplets of mist, even such transcendents would find it hard to evade them all.
 
@@ -184,9 +184,9 @@ At one point in the sky and two points on the ground—three points in all—the
 
 The Witch’s destruction was halted; yet the fissures across the Magic Crystal Colossus that had unleashed it widened, peeling away its violet radiance like a serpent shedding old skin, and the colossus’s brilliance deepened by another notch.
 
-Determined not to let the Magic Crystal Colossus make its next move, a wave of power unlike the Yang Sword spread outward—and slowly, as though plucked up by an invisible colossal palm, the buildings forming the streets of the Imperial Capital rose from the earth, ten, twenty, nearly a hundred of them surrounding the colossus.
+As if to keep the Magic Crystal Colossus from making its next move, a wave of power unlike the Yang Sword spread outward—and slowly, as though plucked up by an invisible colossal palm, the buildings forming the streets of the imperial capital rose from the earth, ten, twenty, nearly a hundred of them surrounding the colossus.
 
-The one who had done it was the celestial maiden, pointing the hand not holding the Sun Princess toward the colossus—
+The one who had done it was the celestial maiden, pointing the hand opposite the one from which the Sun Princess hung toward the colossus—
 
 “I am the Princess’s dog.”
 
@@ -196,21 +196,21 @@ Immediately after, a storm of buildings whirled into motion, surging in to devou
 
 Against that tempest, the colossus extended both arms, seizing a pillar of magic crystal in each hand, adopting a dual-wielding stance with the greatswords, and spun its massive torso from the waist up at high speed—unveiling a sword dance of shattering, destruction, and ruin.
 
-Too mighty a sword dance by far, it not only cut down the oncoming swarm of buildings, but drew in the mist of light to become a tornado poised to march in triumph across the Imperial Capital of Lupugana.
+Too mighty a sword dance by far, it not only cut down the oncoming swarm of buildings, but drew in the mist of light to become a tornado poised to march in triumph across the imperial capital of Lupugana.
 
 “How many times must we witness the end of the world in a single day?”
 
-Before that unimaginable sword-storm of light, the Wise Emperor let out a sigh, yet advanced without letting the gaze of his black eyes falter for an instant, setting his blade against the gale that would trample the Imperial Capital, the Empire, the world.
+Before that unimaginable sword-storm of light, the Wise Emperor let out a sigh, yet advanced without letting the gaze of his black eyes falter for an instant, setting his blade against the gale that would trample the imperial capital, the Empire, the world.
 
 At the same time, the sword-flashes of the Sun Princess and the King of Thorns aligned their aim with the Wise Emperor, halting the sword-storm’s advance.
 
-“—Tch.”
+“—Hk.”
 
-Drawing blood from his clenched lip as he stood his ground, the Wise Emperor bore a halo of radiance at his back. The same light appeared behind the other two resisting the sword-storm, and the resonance of light and power began to swallow the tempest in flame.
+Blood running from his bitten lip as he stood his ground, the Wise Emperor bore a brilliant radiance at his back. The same light appeared behind the other two resisting the sword-storm, and the resonance of light and power began to swallow the tempest in flame.
 
 The tornado cloaked in violet light burned under the Yang Swords’ fire, gradually shifting hue. The swirling drizzle of sword-wind turned to sparks, and before long was remade into a pillar of fire towering high enough to pierce the heavens.
 
-Good enough. To accomplish that much with an incomplete Yang Sword incapable of showing its true worth—
+Excellent. To accomplish that much with an incomplete Yang Sword incapable of showing its true worth—
 
 “————”
 
@@ -224,19 +224,19 @@ The instant after—
 
 Bursting straight through the incinerated sword-storm of light without giving them a moment to breathe, the Magic Crystal Colossus lunged out. A tall geta kicked upward, knocking back the greatsword strike the colossus swung down.
 
-A beat behind, bathed in the piercing blast of wind, spinning in midair with the hem of her kimono fluttering, was the Polychrome—eyes lit with flame, vividly shifting both her beauty and the way she danced.
+A beat behind, bathed in the blast of wind tearing past, there in midair with the hem of her kimono fluttering, was the Polychrome—eyes lit with flame, vividly shifting both her beauty and the way she danced.
 
 “————”
 
-Still aiming for the Polychrome as she hung helpless in midair, the colossus moved to sweep through her with the other greatsword, the one that hadn’t been deflected. Yet even that failed to reach.
+Even then, aiming for the Polychrome as she danced through midair, unable to maneuver, the colossus moved to sweep through her with the other greatsword, the one that hadn’t been deflected. But, even so, that, too, did not reach.
 
 “I will not let you lay a hand on my star so easily.”
 
-Cutting in between, the King of Thorns swept the Polychrome into a cradle carry, caught the slash head-on with his vertically held Yang Sword, and burned straight through the greatsword’s blade.
+Cutting in between, the King of Thorns swept the Polychrome up, cradled in his arms, caught the slash head-on with his vertically held Yang Sword, and burned straight through the greatsword’s blade.
 
-In this epilogue to Iris and the King of Thorns revived in the present age, the severed tip of the greatsword bounced across the ground, flying from the north of the Imperial Capital to the south while gouging the city along the way.
+In this epilogue to Iris and the King of Thorns revived in the present age, the severed tip of the greatsword bounced across the ground, flying from the north of the imperial capital to the south while gouging the city along the way.
 
-The moment their awareness turned toward the south of the Imperial Capital—a white light shot northward through the city.
+The moment their awareness turned toward the south of the imperial capital—a white light shot northward through the city.
 
 *“————!!”*
 
@@ -268,11 +268,11 @@ Keeping enemies away so no one could interfere with Subaru and Spica’s despera
 
 “Yeah, come on! Nobody’s beatin’ me and the Princess!”
 
-Roaring to fire himself up, Al kept swinging his makeshift broad-bladed dao.
+Roaring to fire himself up, Al kept swinging his makeshift broadsword.
 
 Behind Al sat Sphinx with her back against the rampart, and sitting squarely cross-legged in front of her, continuing to face her head-on, was Subaru.
 
-What Subaru was trying to pull off with Spica’s help was an idea outside even Al’s wildest bounds.
+What Subaru was trying to pull off with Spica’s help was an idea that would never have occurred even to Al.
 
 Relying on the Authority of Gluttony—what an outrageous scheme; he’d doubted their sanity when he first heard it, yet in truth, Subaru had judged he could do it, and Priscilla had ordered him to do it.
 
@@ -282,15 +282,15 @@ If that led to the future, then Al would back him with everything he had. He’d
 
 Above Al’s head, Roswaal flew freely through the sky, raining down fire.
 
-Even if it wasn’t top-tier magic, firing off spells like that in rapid succession was abnormal in its own right. Only, for this one time, even that freakish magical prowess couldn’t overwhelm his opponent.
+Even if it wasn’t top-tier magic, firing off spells like that in rapid succession was abnormal in its own right. Only, this time alone, even that freakish magical prowess couldn’t overwhelm his opponent.
 
 “Ul Huma.”
 
 Countering the downpour of fire was a barrage of water launched skyward from the ground.
 
-In both volume of attacks and area of effect, both were world-class practitioners locked in a magical duel scarcely ever seen in the present age—the mage and the Witch each won the world over to their side, made the world turn coat against the other, and played the world like a fickle lover for their own ends.
+In volume of attacks and area of effect alike, the two were world-class practitioners locked in a magical duel scarcely ever seen in the present age—the mage and the Witch each won the world over to their side, each made the world turn traitor, each made the world into a fickle flirt and used it.
 
-Priscilla had loudly proclaimed her presence, yet not every Witch flocked to her like moths to a flame. A portion of the Witches had seen through that the Yang Sword wasn’t the only thing they had to fear, and had come to this spot instead.
+Priscilla had loudly proclaimed her presence, yet not every Witch flocked to her like moths to a flame. A portion of the Witches had perceived that the Yang Sword wasn’t the only thing they had to fear, and had come to this spot instead.
 
 However—
 
@@ -298,13 +298,13 @@ However—
 
 Looking like a little girl, moving like an athlete, Beatrice—her right eye burning—activated Yin magic.
 
-Instantly, her raised hands conjured a pale-violet haze across the surrounding area, slowing the movements of both the attacking Witches and the zombies charging blindly on impulse at their command.
+Instantly, her raised hands conjured a pale-violet haze across the surrounding area, slowing the movements of both the attacking Witches and the corpse soldiers who, following their orders, came charging in on impulse with no will of their own.
 
-Al briskly capitalized on Beatrice’s nice assist.
+Al capitalized on Beatrice’s nice assist with gusto.
 
 “Guess your stars weren’t lined up!”
 
-Her exquisite magical control weakened the foes and granted Al alone a window of invincibility. Beheading the pitiful zombies one after another, Al shot a wink through his helmet at Beatrice for the assist.
+Her exquisite magical control weakened the foes and granted Al alone a window of invincibility. Beheading the pitiful corpse soldiers one after another, Al shot a wink through his helmet at Beatrice for the assist.
 
 At once, Beatrice’s face went pale at the wink she shouldn’t have been able to see.
 
@@ -328,7 +328,7 @@ In that instant, a mighty arm charged past Al straight into the shard to meet it
 
 A thunderous roar and a gale blasted past behind them, yet the flying shard was stopped dead in its tracks. The one who had pulled it off, gnashing his sharp canines, was Garfiel.
 
-“Sorry I’m late, Beatrice! Captain…”
+“Sorry I’m late, Beatrice! Cap’n…”
 
 “You did well to join us, in fact! Protecting Subaru and Spica is our victory condition, I suppose!”
 
@@ -336,7 +336,7 @@ A thunderous roar and a gale blasted past behind them, yet the flying shard was 
 
 Kicking away the massive shard he’d halted, Garfiel bumped his fists together in front of his chest. Garfiel’s eyes, too, were literally burning, and fighting spirit surged through his entire body in resonance with his will to fight.
 
-“—Exit is required.”
+“—Exit required.”
 
 Yet a quiet voice announced another Witch’s entry, and when Al and the others snapped their heads up toward the sky, the sight of multiple swirling vortices of light jumped into view. Perhaps the vortices carried some sort of gravitational pull, for nearby buildings and rubble lifted off the ground, got swallowed into the eddies, and were chewed into dust of light.
 
@@ -362,11 +362,11 @@ Realizing the same wolfkin had both thrown the girl and caught her left Al’s h
 
 “Can’t say no, though that’s a category I’d rather skip.”
 
-“It has been some time. If I may be so bold, Cecilus-sama and Halibel-sama are worlds apart in character, so that is rather rude. —Are we to protect Schwartz-sama?”
+“It has been some time. If I may be so bold, Cecilus-sama and Halibel-sama are worlds apart in character, so that is rather rude. —Are we to protect Schwarz-sama?”
 
 “O-oh, yeah. Quick on the uptake! And hey, strong guys are more than welcome. Let’s keep my bro safe together!”
 
-“Fair enough. Looks like we’re near the finish line anyway, and we even got ourselves a nice little gift like this.”
+“Fair enough. Looks like we’re near the finish line, and we’ve even been sent a gift like this.”
 
 The kimono-clad girl he’d spotted in the Demon City—Tanza—introduced the wolfkin as Halibel. Priscilla’s blessing dwelled as flame in both their eyes as well, making them as reassuring as allies could possibly get.
 
@@ -388,11 +388,11 @@ Watching sparks fly between Beatrice’s and Tanza’s locked glares, Al shrugge
 
 ***
 
-Protected like that by Al and the others, Subaru was immersed in ultimate concentration.
+Protected like that by Al and the others, Subaru was immersed in the utmost concentration.
 
-He wasn’t unconscious, nor was he dreaming. Yet even so, the battle raging around him lay outside his awareness, and his sense of self was no longer in the Imperial Capital.
+He wasn’t unconscious, nor was he dreaming. Yet even so, the battle raging around him lay outside his awareness, and his sense of self was no longer in the imperial capital.
 
-Right now, the being known as Natsuki Subaru existed not in the battleground of the Imperial Capital, but in a white world where only he, Spica holding his hand, and Sphinx looking straight at him stood.
+Right now, the being known as Natsuki Subaru existed not in the battleground of the imperial capital, but in a white world where only he, Spica holding his hand, and Sphinx looking straight at him stood.
 
 —It was a space easily mistaken for that Corridor of Memories.
 
@@ -402,7 +402,7 @@ A place he’d stumbled into by accident and had his *memories* forcibly devoure
 
 He’d put Emilia and Beatrice through absolute hell there, and beating Ram and Julius to a pulp was still fresh in his mind.
 
-Above all, this was the place where *Natsuki Subaru* had been supposed to disappear.
+And above all, because this was the place where *Natsuki Subaru* had had to disappear.
 
 “Still, that’s exactly why everything I am is right here.”
 
@@ -412,7 +412,7 @@ Above all, this was the place where *Natsuki Subaru* had been supposed to disapp
 
 Smiling at the puzzled-looking Spica, Subaru then let out a deep breath.
 
-In this serene white space, the reason Subaru was facing Spica and Sphinx wasn’t just because they were all buddies whose names started with *S*.
+In this serene white space, the reason Subaru was facing Spica and Sphinx wasn’t because they were all buddies whose names started with *S*.
 
 It was because they were all people deeply tied to a *self* other than themselves, and he wanted to talk things over privately, just the three of them.
 
@@ -424,7 +424,7 @@ It was because they were all people deeply tied to a *self* other than themselve
 
 Facing him directly, Sphinx told Subaru the origin of her name with surprising calm.
 
-A sphinx—the one Subaru knew was a monster with a lion’s body and a human head. He had the impression of it guarding pyramids and being fond of asking riddles.
+A sphinx—the one Subaru knew was a monster with a lion’s body and a human head. He had the impression of it guarding pyramids and being good at posing riddles.
 
 “Four legs in the morning, two at noon, three at night… Do you know what that is?”
 
@@ -432,7 +432,7 @@ A sphinx—the one Subaru knew was a monster with a lion’s body and a human he
 
 “Right? Makes sense you’d think that. By the way, the answer’s a human.”
 
-When he gave them the classic riddle, both Sphinx and Spica pulled sour faces. They looked thoroughly unconvinced, though any complaints should really be directed to the other sphinx who’d come up with it.
+When he gave them the classic riddle, both Sphinx and Spica pulled sour faces. They looked thoroughly unconvinced, though any complaints should really be directed to the other sphinx who’d posed it.
 
 At any rate—
 
@@ -452,7 +452,7 @@ He’d heard once that memory and scent were closely linked. Plenty of memories 
 
 Either way, following his own scent, walking through this unreal Corridor of Memories, Subaru slowly tried to reel in something uncertain and make it certain.
 
-Across his many uses of Return by Death, Olbart—having lost both arms—had apologized in a breezy tone that undoing his *infantilization* would be tough. —So in place of an apology, Subaru had asked him to teach him how.
+Amid the many rounds of Return by Death, Olbart, who had lost both arms, had apologized to him in a breezy tone, saying it would be tough to undo the *infantilization*. —So in place of an apology, Subaru had asked to be taught how.
 
 Both the vessel and the soul wanted to go back. All he had to do was follow the scent and guide them home.
 
@@ -460,7 +460,7 @@ If he did that—
 
 “—My name is Natsuki Subaru. Throughout heaven and earth, the one and only flat-broke guy.”
 
-The voice cracking that lame joke grew a little thicker, a little lower. His eye level shifted, and the feel of Spica’s hand in his suddenly seemed smaller.
+The voice making that lame joke grew a little thicker, a little lower. His eye level shifted, and the feel of Spica’s hand in his suddenly seemed smaller.
 
 Except it was the other way around. Spica hadn’t shrunk. —Subaru had changed.
 
@@ -468,19 +468,19 @@ Except it was the other way around. Spica hadn’t shrunk. —Subaru had changed
 
 A visceral shift. His soul had never stopped trying to return to its original shape.
 
-The emotion of seeing that fulfilled—literally the growing pains of a heart and soul completing their growth from child back to adult—coursed through his veins and nerves, soaking into every cell of Subaru’s body.
+The emotion of seeing that fulfilled, borne by what were literally the growing pains of a heart and soul that had grown from child to adult, coursed through his veins and nerves, soaking into every cell of Subaru’s body.
 
 Having thus reclaimed himself in the truest sense, Subaru faced Sphinx once more—no, faced Sphinx head-on for the very first time.
 
 “—Pleased to meet you, Natsuki Subaru.”
 
-Sensing his intent, Sphinx, who had watched the change unfold, offered a greeting for a first meeting. Receiving it, Subaru thought she wasn’t someone you couldn’t talk to at all.
+Sensing his intent, Sphinx, who had watched the change unfold, offered a greeting for a first meeting. Receiving it, Subaru thought she was someone you could talk to after all.
 
 With his head and body, his heart and soul all back the way they belonged, Natsuki Subaru thought so.
 
 “Still, we’ve gotta settle things.”
 
-“Yes, indeed. —Parting is required.”
+“Yes, indeed. —Parting required.”
 
 “…Why?”
 
@@ -496,7 +496,7 @@ If Sphinx’s sole objective had been recreating her Creator—the Witch of Gree
 
 “You had to have other ways. You picked the wrong way. If you just hadn’t picked the wrong way, then we—”
 
-“Could have avoided fighting? That would be impossible. Reconsideration is required.”
+“Could have avoided fighting? That would be impossible. Reconsideration required.”
 
 “Why?!”
 
@@ -528,9 +528,9 @@ And then—
 
 ***
 
-Exhilarating, Priscilla thought, applauding her own existence as she bathed in the wind scented with dusk.
+Exhilarating, Priscilla thought, applauding existence as she bathed in the wind scented with dusk.
 
-The rampage of the Magic Crystal Colossus Sphinx had raised using the mechanism of the Crystal Palace—a Meteor—and the banquet of battle with the Generals Vincent had assembled had made her heart leap.
+The rampage of the Magic Crystal Colossus that Sphinx had raised using the mechanism of the Crystal Palace, itself a Meteor, and the banquet with the Generals Vincent had assembled had made her heart leap.
 
 She wanted to keep watching a dream that never woke, a play that never ended, a story without an *ending*.
 
@@ -540,9 +540,9 @@ Yet such a childish *ego* was unfit for the curtain call of this battle, so—
 
 Saying that, Priscilla let go of the hand of Arakiya, flying above the clouds, and fell into the sky.
 
-Plummeting straight down, Priscilla sheathed the Yang Sword in her hand into its invisible scabbard, spread both arms wide to bathe her whole body in the setting sun, and closed her eyes.
+Plummeting straight down, Priscilla returned the Yang Sword in her hand to the scabbard of the sky, spread both arms wide to bathe her whole body in the setting sun, and closed her eyes.
 
-Even without looking, the full-souled fervor of those with whom she had shared the flame of her soul reached her like sweet whispers from the world itself.
+Even without looking, the whole-souled efforts of those with whom she had shared the flame of her soul reached her like sweet whispers from the world itself.
 
 Clad in ribbons of light, Arakiya struck down the Witches’ magic, while the dragon armored in white clouds contained the damage so it wouldn’t spill beyond the city. Standing affectionately beside her reunited husband, Yorna was busy shattering the earth with extreme displays of love, paying no mind to her daughter’s gaze.
 
@@ -550,15 +550,15 @@ And her unworthy brother, the Emperor of Vollachia, Vincent Vollachia—
 
 “Too slow.”
 
-Uttering those two curt words, he looked up fearlessly with black eyes at the Magic Crystal Colossus directly before him. The colossus had raised two magic-crystal greatswords in both hands, poised to cleave the pinnacle of the Empire along with the Imperial Capital itself.
+Uttering those two curt words, he looked up fearlessly with black eyes at the Magic Crystal Colossus directly before him. The colossus had raised two magic-crystal greatswords high in its arms, poised to cleave the pinnacle of the Empire along with the imperial capital itself.
 
-Right there, a bolt of lightning pierced through from behind Vincent—
+Just then, a bolt of lightning shot past from behind Vincent—
 
 “—Let the spectators in the heavens bear witness as well! Watch which of us the world… no! Watch it choose me!”
 
 Two streaks—a white sword-light and a black slash-light, blade-flashes that severed even starlight and the laws of curses—raced across the sky.
 
-They severed both arms of the Magic Crystal Colossus, that harbinger of the Imperial Capital’s annihilation, clean off at the shoulders. Amid a thunderous roar and billowing smoke, the brilliance of the magic crystal turned to dust as the gleams of the Dream Sword and the Fiend Sword cut off their very existence.
+They severed both arms of the Magic Crystal Colossus, that harbinger of the imperial capital’s annihilation, clean off at the shoulders. Amid a thunderous roar and billowing smoke, the brilliance of the magic crystal turned to dust as the gleams of the Dream Sword and the Fiend Sword cut off their very existence.
 
 Even still, stripped of its arms, the colossus swung the countless swords floating around it, seeking to cut away the Empire’s will to resist.
 
@@ -566,21 +566,21 @@ And naturally, the falling Priscilla was included in its aim.
 
 “—Priscilla Barielle.”
 
-A light of ruin so forceful it pierced through her eyelids as though repainting the color of the sky. Sensing it bearing down on her, Priscilla opened her eyes and stretched both arms out to her sides.
+A light of ruin, piercing so forcibly through her eyelids that it seemed to repaint the color of the sky. Sensing it bearing down on her, Priscilla opened her eyes and stretched both arms out to her sides.
 
-The next instant, the Yang Sword thrown by the Wise Emperor settled into Priscilla’s right hand, and the King of Thorns’s into her left; swinging the twin blades, she burned away the magic-crystal swords unleashed by the Witch in a single sweep. Igniting in a chain reaction, the blazing swords swirled around the Magic Crystal Colossus, shrouding the sky in a crimson curtain of flame.
+The next instant, the Yang Sword thrown to her by the Wise Emperor settled into Priscilla’s right hand and the one from the King of Thorns into her left at the same time; swinging the twin blades, she burned away the magic-crystal swords unleashed by the Witch in a single sweep. Igniting in a chain reaction, the blazing swords swirled around the Magic Crystal Colossus, shrouding the sky in a crimson curtain of flame.
 
 “————”
 
 For a split second, Priscilla vanished from everyone’s sight—and in the next instant, bursting straight through the curtain of flame, the Sun Princess closed in directly on the Magic Crystal Colossus’s head, the closed bud of magic crystal.
 
-What enabled her to do so was the third Yang Sword—riding her own Yang Sword launched from its invisible scabbard, Priscilla flew with her brother’s and her ancestor’s Yang Swords in either hand.
+What enabled her to do so was the third Yang Sword—riding her own Yang Sword launched from the scabbard of the sky, Priscilla flew with her brother’s and her ancestor’s Yang Swords in either hand.
 
 —The tip of the Yang Sword carrying Priscilla pierced into the magic-crystal bud, tearing through the closed petals to plunge inside.
 
 “—Priscilla Barielle.”
 
-Instantly, she cut apart the barrage of light spheres surging out to intercept her with the King of Thorns’s Yang Sword.
+In that instant, with the King of Thorns’s Yang Sword, she cut away the barrage of light spheres surging in to intercept her.
 
 Flame filled her vision as Priscilla landed on the floor and pressed forward.
 
@@ -592,13 +592,13 @@ Their gazes crossed, and Priscilla burned straight through her opponent’s blad
 
 “—Priscilla Barielle.”
 
-Priscilla smiled at Sphinx, who called her name over and over with eyes burning with violent emotion. Catching that smile in her sight, Sphinx sprang backward and raised both hands.
+Priscilla smiled at Sphinx, who called her name over and over with eyes burning with violent emotion. Catching that smile in her sight, Sphinx sprang backward and readied both hands.
 
 From her ten fingers, ten blades of light were born, running wild inside the bud and ricocheting irregularly off the interior of the magic crystal, flashing into a beautiful kaleidoscope of *death*.
 
 Amid that chaotic, emotional radiance, Priscilla stretched both hands toward the heavens.
 
-And gripping the hilt of the treasured sword jutting out from ahead of her outstretched reach—
+And gripping the hilt of the treasured sword jutting out from where she reached—
 
 “—Priscilla Barielle!”
 
@@ -606,9 +606,9 @@ And gripping the hilt of the treasured sword jutting out from ahead of her outst
 
 Hostility tinged with unmistakable heat dwelled in that ringing roar. Straight into it, Priscilla swung down the brightly, blindingly shining Yang Sword.
 
-—A single flash of crimson flame; light reminiscent of a new daybreak, be it dawn or first light, warmly illuminated life. Lit from within, the bud of magic crystal blossomed open.
+—A single flash of crimson flame; light reminiscent of a new daybreak, be it dawn or first light, hotly illuminated life. Lit from within, the bud of magic crystal blossomed open.
 
-Namely, it was the sprouting of a soul—
+In other words, it was the sprouting of a soul—
 
 “Be proud, Sphinx.”
 
@@ -630,7 +630,7 @@ At that reply, Sphinx lowered the corners of her brows, letting out a sigh with 
 
 Saying so, she smiled as a being who had found a reason to exist different from the one for which she had originally been made.
 
-—That was the settlement between the Sun Princess, Priscilla Barielle, and the Great Disaster, Sphinx.
+—That was how matters were settled between the Sun Princess, Priscilla Barielle, and the Great Disaster, Sphinx.
 
 ***
 
@@ -642,11 +642,11 @@ In contrast, what of now?
 
 “Even though, just like back then, I am vanishing without reaching my wish—”
 
-Like a young child eagerly awaiting not the setting sun, but the rising sun—be it dawn or first light—she felt an unmistakable *heat* alight within her chest, setting her unpulsing body pulsing.
+Be it dawn or first light, her heart was like that of a young child yearning not for the setting sun, but for the rising sun, and she felt that an unmistakable *heat* had been lit within her chest and had set her pulseless body pulsing.
 
-And being shown that this very thing was the true nature of that abhorrent *heat* which had shone so dazzlingly in the cold, parched eyes of a monster chained in that place for decades—
+And being taught that this very thing was the true nature of that abhorrent *heat* which had shone so dazzlingly in the cold, parched eyes of a monster chained in that place for decades—
 
-“Thank you. For teaching me who I am. —Gratitude is required.”
+“Thank you. For teaching me who I am. —Gratitude required.”
 
 The self that had been formless, uncertain, hazy and indistinct had been established as *herself*, and though it was far removed from what she had thought from the start she had to become, she did not dislike it.
 
@@ -662,9 +662,9 @@ And so, vanishing now without fulfilling a wish that was hers alone, she spoke t
 
 As Subaru called her name, Spica touched her soul and devoured her very being.
 
-The moment Star-Eating activated, a quiet sense of accomplishment and satisfaction welled up in Subaru, along with a touch of loneliness. Perhaps it was close to the loneliness at the end of a meal filled with unbroken laughter.
+The moment Star-Eating activated, a quiet sense of accomplishment and satisfaction welled up in Subaru, and, at the same time, loneliness. Perhaps it was close to the loneliness at the end of a meal filled with unbroken laughter.
 
-Like a moment when you were surely full, yet somehow just a tiny bit wanting.
+Like a moment when you were surely full, yet just a tiny bit unsatisfied.
 
 “————”
 
@@ -694,7 +694,7 @@ It was always like this. That lovely, silver-bell voice always stripped Natsuki 
 
 Unable to make a sound, Subaru stood up and turned around, the sunset shining into his eyes. That sunset bringing the afterglow of victory was in the way right now. —Inside that light was the face he wanted to see.
 
-Long silver hair capturing the drops of moonlight from the night sky, violet-blue eyes like the loveliest jewels in this world—from the top of her head to the tips of her toes, there wasn’t a single part of her he didn’t find endearing.
+Long silver hair capturing the drops of moonlight from the night sky, violet-blue eyes that were the loveliest jewels in this world—from the top of her head to the tips of her toes, there wasn’t a single part of her to be found that he didn’t hold dear.
 
 “Uah-uh.”
 
@@ -702,7 +702,7 @@ Having let go of his hand, Spica patted the back of Subaru, who was on the verge
 
 Given a push and courage by the feel of that palm, Subaru broke into a run.
 
-He darted past Al giving him a thumbs-up, was seen off by Halibel puffing violet smoke, clapped the shoulder of Garfiel who was bawling his eyes out in Subaru’s place, poked the cheek of Beatrice who was holding back the urge to jump into his arms, gave a wry smile at how very Tanza it was for her to bow deeply, and had a coat draped over him by Roswaal as he descended from the sky.
+He darted past Al giving him a thumbs-up, was seen off by Halibel puffing violet smoke, clapped the shoulder of Garfiel who was bawling his eyes out in Subaru’s place, poked the cheek of Beatrice who was holding back the urge to jump into his arms, gave a wry smile at how very Tanza it was for her to bow deeply, and had Roswaal, who had alighted from the sky, take off his coat and drape it over him.
 
 “Subaru-kun, you’re stark naked, aaaaare you not?”
 
@@ -712,15 +712,15 @@ Except this wasn’t his original world—it was the other world where Subaru li
 
 “Suba—”
 
-Without slowing his momentum, Subaru silenced her just as she opened her mouth, having come hurrying toward him at a light jog from her side too, by pulling her straight into a hug.
+She had come hurrying toward him at a light jog from her side too, and as she went to open her mouth, Subaru, without slowing his momentum, silenced her by going straight in for a hug.
 
-Holding that slender body tight, properly, with his own full-sized arms—
+Holding that slender body tight, properly, with his own arms, back to their original size—
 
 “—E.M.T.”
 
 “…Dummy.”
 
-Caught in a head-on embrace by Subaru, Emilia looked slightly surprised, then smiled helplessly.
+Caught in a head-on embrace by Subaru, Emilia looked slightly surprised, then smiled as if there were no helping him.
 
 Of course his heart had leaped when they’d reunited in the Vollachia Empire too. Being able to touch her again after being separated, Subaru had truly felt his love for her from the bottom of his heart.
 

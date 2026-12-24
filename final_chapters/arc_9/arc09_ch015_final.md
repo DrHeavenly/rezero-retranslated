@@ -10,11 +10,11 @@ And just like that first time, Aldebaran had lost once again.
 
 He had laid out exhaustive preparations, devised every scheme he possibly could, and—so long as his spirit didn’t break—he had infinite chances to fine-tune his plan, and still he had lost.
 
-How pathetically weak his heart was. He was truly, truly sick of himself.
+How weak his own heart was. He was truly, truly sick of himself.
 
 A weak heart.
 
-More than lacking talent, more than seeing his efforts go unrewarded, more than going unloved by anyone, that was the virulent poison that made Aldebaran hate himself most of all.
+More than lacking talent, more than seeing his efforts go unrewarded, more than going unloved by anyone—far, far more than any of that, it was the virulent poison that made Aldebaran hate himself.
 
 “————”
 
@@ -22,31 +22,31 @@ Through repeated trial and error alongside the Dragon, they had finally succeede
 
 That triumph had been overturned by the Divine Protection of Bleeding—an absurd Divine Protection that made him stronger the more blood he shed—yet leaving both of his arms unusable was still a hard-won result.
 
-Honestly, Aldebaran had held out some hope that making Reinhard—a man who had surely fought battle after battle without ever taking a real wound—finally taste pain might cast even a slight shadow over his status as the strongest.
+Honestly, Aldebaran had held out some hope that making Reinhard—a man who had surely fought battle after battle with hardly a wound—taste pain might cast a shadow over his status as the strongest.
 
 Unfortunately, the strongest man in the world, the strongest of all generations, the strongest in history, was tough against pain too.
 
-Thus, even with both arms mangled and shattered, his expression hadn’t twitched by a fraction.
+Thus, even with both arms mangled and shattered, he hadn’t so much as changed his expression.
 
 That was why—
 
 “…I get it.”
 
-Lying in the sea of sand, Aldebaran nodded up at Reinhard standing right before him.
+Lying in the sea of sand, Aldebaran nodded to Reinhard, who stood before him, looking down.
 
 There was the gritty unpleasantness of sand in his mouth, the taste of blood welling from the sliced inside of his cheek, and a heavy, throbbing ache across his entire body from being battered by shockwaves—yet he couldn’t help saying it.
 
-Because across more than a hundred and thirty thousand battles, Reinhard hadn’t changed his expression even when both arms were reduced to that state. —And yet now, Aldebaran had seen that face twist in unbearable anguish.
+Because across more than a hundred and thirty thousand battles, Reinhard hadn’t changed his expression even when both arms were reduced to that state. —And yet now, Aldebaran had seen that face twisted in unbearable anguish.
 
 “I get it.”
 
-To Reinhard, whose face looked like that of a child who had let go of his parent’s hand in the middle of a shopping mall and gotten lost, Aldebaran repeated his words of understanding.
+To Reinhard, whose face looked like that of a child who had let go of his parent’s hand in the middle of a shopping trip at the mall and gotten lost, Aldebaran repeated his words of understanding.
 
 Repeated them, and went on.
 
 “Family always drags us down.”
 
-“—Ghh, there is no proof that what you say is—”
+“—Ghh, there is no guarantee that what you say is—”
 
 “Why don’t you check? Like… you know, the Duchess’s Divine Protection of Wind Indication. Use that thing that lets you tell when someone’s lying, and see for yourself whether I’m telling the truth.”
 
@@ -56,7 +56,7 @@ Repeated them, and went on.
 
 At that jab, a pained flicker crossed Reinhard’s face.
 
-A single pinhole opened in the impregnable defenses of the invincible Sword Saint, like water beginning to spill through a dike. And the more Aldebaran bathed in that seeping water, the deeper his sense of defeat grew.
+A single pinhole opened in the defenses of the invincible, impregnable Sword Saint, as though water were starting to spill through a dike. And the more Aldebaran bathed in that seeping water, the deeper his sense of defeat grew.
 
 He hadn’t been able to beat him in *body* or in *technique*. So he had resorted to the foul play of attacking the *mind*.
 
@@ -64,15 +64,15 @@ It was a visibly effective strategy.
 
 What Aldebaran hadn’t been able to accomplish in over a hundred and thirty thousand tries was about to be achieved without shedding a drop of blood or sweat—simply by stooping to something despicable.
 
-And there was not a shred of fault in the young man who had been born Reinhard van Astrea and wished into becoming the Sword Saint.
+And there was not a shred of fault in the young man who had been born Reinhard van Astrea and called on to become the Sword Saint.
 
-“Then how about checking it with logic?”
+“Then how about working it out with logic?”
 
 “…Logic?”
 
 “Yeah, logic.”
 
-With a low grunt, Aldebaran pushed himself up on the sand, pressing Reinhard into a corner.
+Straining, Aldebaran pushed himself up on the sand as he backed Reinhard into a corner.
 
 If *Aldebaran* had been able to get back up, there would have been the option of fighting on while leaving that seed of doubt planted.
 
@@ -98,7 +98,7 @@ Because the root of her intentions had been hidden in the depths of a heart as f
 
 —Or perhaps he should have.
 
-Without caring if he burned to a crisp, he should have reached into that fire with the one arm left to him after losing his left, ready to let it char to charcoal and crumble to ash.
+Without caring if he burned to a crisp, perhaps he should have groped through that fire with the one arm that remained to him after losing his left, ready to let it char to charcoal and crumble to ash.
 
 If he had, then Priscilla Barielle would still—
 
@@ -110,7 +110,7 @@ If he had, then Priscilla Barielle would still—
 
 At Aldebaran’s flat declaration, Reinhard’s eyes narrowed slightly.
 
-Even for Reinhard, who for his own reasons refused to receive the Divine Protection of Wind Indication, that should have been more than enough to make him believe it.
+Even to Reinhard, who for his own reasons was unwilling to receive the Divine Protection of Wind Indication, he should have given enough information to make him believe it.
 
 “————”
 
@@ -134,9 +134,9 @@ Hearing that, Aldebaran let out a long, long breath, satisfied that attacking hi
 
 “Let you go?”
 
-At the reply laced with sheer disbelief, Aldebaran nodded.
+At a reply that all but said it was out of the question, Aldebaran nodded.
 
-He had no intention of thrusting ridiculous terms at Reinhard, like ordering him to kill himself or telling him to shut down the Sage Council in exchange for his father.
+He had no intention of thrusting ridiculous terms at Reinhard, like ordering him to kill himself or telling him to tie the Sage Council’s hands in exchange for his father.
 
 After all, he already knew. —Reinhard would never take a hostage deal.
 
@@ -146,7 +146,7 @@ Reinhard genuinely feared for Heinkel’s safety, genuinely didn’t want even a
 
 And yet, when the moment came, he could bundle up all of that human compassion and sacrifice it to the ruthlessness required to preserve the world’s balance.
 
-Reinhard could sacrifice Heinkel even while genuinely fearing for him; he could kill Aldebaran even while not wanting him to die; he could leave Flam and Ezzo to perish even while worrying for them back at the tower. —That was what the Sword Saint was.
+Reinhard could sacrifice Heinkel even while genuinely fearing for him; he could kill Aldebaran even while not wanting him to die; he could leave his own people back at the tower, Flam and Ezzo, to perish even while worrying for them. —That was what the Sword Saint was.
 
 That was why only someone capable of sacrificing even himself to uphold the greater cause could become the Sword Saint.
 
@@ -162,13 +162,13 @@ There had been twists and turns, yet in the end Priscilla had acknowledged the o
 
 In the end, this entire hostage negotiation was a farce with a foregone conclusion.
 
-No matter how many words Aldebaran spent, Reinhard’s mangled arms already proved how dangerous he was. Claiming he was harmless now left zero room for belief.
+No matter how many words Aldebaran spent, Reinhard’s mangled arms already proved how dangerous he was. Even if he now insisted he was a harmless man, there was no room for him to be believed.
 
 There was no chance the Sword Saint, Reinhard van Astrea, would let Aldebaran go.
 
-Then what was the point of this whole exchange? The answer was obvious. —Everything Aldebaran had set up existed solely to achieve what came next.
+Then what was the point of this whole exchange? The answer was obvious. —Everything Aldebaran had set up existed solely to achieve the goal that lay ahead.
 
-“—Here it comes.”
+“—So it’s here.”
 
 The reason Aldebaran sensed that faint shift in the air first was simple: unlike Reinhard, who hadn’t seen it coming, Aldebaran had been waiting for it. —For the arrival of the one thing that would end this endless battle with the Sword Saint, Reinhard van Astrea.
 
@@ -192,7 +192,7 @@ The Augria Sand Dunes, where the Pleiades Watchtower stood—the reason that tow
 
 ***
 
-—Around the time Aldebaran’s battle of one hundred and thirty-two thousand and forty-four attempts had begun.
+—It was around the time Aldebaran’s battle of one hundred and thirty-two thousand and forty-four attempts began.
 
 “That does it for first aid, at least…”
 
@@ -208,11 +208,11 @@ Petra had tended to Garfiel, while the one tending to Ezzo—
 
 “Yes. Fortunately, Al-sama only restricted my movements and did not harm me.”
 
-Gesturing to herself, Flam answered calmly.
+So Flam answered, gesturing to herself.
 
 At the name she spoke, Petra’s expression clouded slightly. Flam was unharmed, yet Garfiel and Ezzo were hanging on by a thread—and it was none other than Al who had done this.
 
-He hadn’t laid a hand on Petra and the others either, not just Flam. Even so, that neither justified nor excused what Al had done.
+He hadn’t laid a hand on Petra and the others either, not just Flam. Even so, that didn’t mean what Al had done could be condoned, or that it could be forgiven.
 
 “You twooo, are you all done patching them up~?”
 
@@ -230,15 +230,15 @@ Even hearing an excuse that was no excuse and comfort that was no comfort, Petra
 
 “If only Garf-san would wake up…”
 
-It would mean making him heal himself, yet Garfiel was the one in the Emilia camp who could use healing magic most reliably. With his Divine Protection of Earth Spirits, simply standing on the ground restored his vigor, and being able to cast healing magic on top of that was the tough, sturdy Garfiel’s great strength.
+It would mean making him heal himself, but Garfiel was the one in the Emilia camp who could use healing magic most reliably. With his Divine Protection of Earth Spirits, simply standing on the ground restored his vigor, and being able to cast healing magic on top of that was the tough, sturdy Garfiel’s great strength.
 
-Precisely because of that, neither Petra nor anyone else in the camp had ever imagined Garfiel being the first one taken out of the fight. —No, this time, Garfiel hadn’t been the first.
+Precisely because of that, it was fair to say that neither Petra nor any of her other companions in the camp had imagined Garfiel being the first one taken out of the fight. —No, this time, the first one taken out of the fight hadn’t been Garfiel.
 
 “Subaru…”
 
-Pressing her clenched fist to her chest, Petra’s lips shaped that name.
+Petra pressed her clenched fist to her chest, and her lips shaped that name.
 
-Subaru and Beatrice were nowhere to be found inside the tower. They seemed to have been neutralized by Al even before Garfiel and Ezzo, yet where on earth had they gone?
+Subaru and Beatrice were nowhere to be found inside the tower. They seemed to have been neutralized by Al even before Garfiel and Ezzo, but where on earth had they gone?
 
 She didn’t want to think it, yet the possibility that they had been erased without even leaving bodies behind still crept into her mind.
 
@@ -276,33 +276,33 @@ Petra’s eyes went wide at the title of Sword Saint, while Meili, who had stepp
 
 “If Sword Saint-san is flying over here, it sounds like everything’ll be fine no matter what Helmet-san is plotting~. Honestly, I’m starting to feel sorry for Helmet-san~.”
 
-“He’s someone even Meili-chan talks like that about…”
+“So he’s someone even you would say all that about, Meili-chan…”
 
-“Sword Saint-san was clashing with Divine Dragon-chan like it was nothing, you know~? Oh, though Divine Dragon-chan is on Helmet-san’s side now, so I wonder if we can be sure~.”
+“Sword Saint-san was clashing with Divine Dragon-chan like it was perfectly normal, you know~? Oh, but Helmet-san has Divine Dragon-chan with him now, so I guess there’s no telling~.”
 
 “…Even if Al-san gets beaten up, I won’t feel sorry for him at all.”
 
 Rather, Petra couldn’t help wishing he’d get beaten completely black and blue.
 
-Having her own feelings trampled was one thing. Petra barely knew Al, so the sting of having her trust in him betrayed was small enough to bear.
+Having her own feelings trampled was one thing. Petra barely knew Al, so even having her feelings toward him betrayed left her with only a little pain.
 
 The ones truly hurting were the people who knew Al far better than Petra did.
 
-Both Subaru and Emilia had been genuinely worried about Al, and for his sake they had even held back on time they wanted to spend together to make this time for him. —And Al had betrayed that.
+Both Subaru and Emilia had been genuinely worried about Al, and for his sake they had even forgone time they wanted to spend together in order to make this time. —And Al had betrayed that.
 
-“I don’t want to forgive him…”
+“I don’t want to forgive him…!”
 
 Sometimes Petra wondered if she was a terribly narrow-minded, unpleasant girl.
 
-It wasn’t just the anger she felt toward Al right now. Ever since the incident surrounding the Sanctuary, she still hadn’t forgiven Roswaal, and in the Empire she had run into plenty of things she couldn’t forgive either.
+It wasn’t just the anger she felt toward Al right now. Ever since the incident surrounding the Sanctuary, she still hadn’t forgiven Roswaal, and in the Empire she had time and again run into things she felt she couldn’t forgive.
 
-Petra’s heart couldn’t forgive those things, and she didn’t even want to try. The only people Petra wanted to treat well were the ones who didn’t do things she couldn’t forgive.
+Petra’s heart couldn’t forgive those things, and she couldn’t bring herself to want to forgive them, either. The only people Petra wanted to treat well were the ones who didn’t do things she couldn’t forgive.
 
-Whenever she was around truly kind people, it made her feel like an awful girl.
+Whenever she was around truly kind people, being that way made her feel like a very unpleasant girl.
 
 “You’re plenty kind too, Petra-chan~. I can vouch for that~.”
 
-Petra’s gaze had dropped before she knew it, and Meili lightly patted her head with a couple of gentle taps. Looking up at the feel of her palm, Petra saw a strange expression on Meili’s face.
+Petra’s gaze had dropped before she knew it, and Meili gave her head a few light, easy pats. Looking up at the feel of her palm, Petra saw a strange expression on Meili’s face.
 
 Half exasperated with herself, half exasperated with Petra—an odd look like that.
 
@@ -310,9 +310,9 @@ Half exasperated with herself, half exasperated with Petra—an odd look like th
 
 Saying nothing about either Meili’s expression or the hand on her head, Petra made the suggestion.
 
-Fortunately, neither Garfiel nor Ezzo was especially large for a man. Even so, Petra and Meili were as frail as any young girls—
+Fortunately, neither Garfiel nor Ezzo was especially large for a man. More to the point, though, Petra and Meili were, as anyone could see, frail young girls—
 
-“Understood. Let us carry Ezzo-sama down as well. Tending to them split between upstairs and downstairs would be far more troublesome.”
+“Understood. Let us carry Ezzo-sama down as well while we are at it. Tending to them split between upstairs and downstairs would be far more troublesome.”
 
 Even as she spoke, Flam effortlessly hoisted both men up.
 
@@ -320,15 +320,15 @@ She was a girl the same age as Petra and Meili, yet her physical strength was be
 
 In any case—
 
-“I don’t feel like this is over yet.”
+“I feel like this isn’t over yet.”
 
-After committing an outrageous betrayal, Al had left the tower with the Divine Dragon, and before long, having received Flam’s message, the Sword Saint Reinhard would be pursuing him.
+After doing something so outrageous, Al had left the tower with the Divine Dragon, and before long, having received Flam’s message, the Sword Saint Reinhard would be pursuing him.
 
 Both Meili and Flam seemed to think that would ruin whatever Al was after, yet Petra couldn’t be that optimistic.
 
 Part of it might have been that Petra didn’t know Reinhard personally.
 
-More than that, though, it struck her as strange to think that Al—who had managed to handle Subaru as he pleased—would have made no countermeasures against Reinhard at all.
+More than that, though, it struck her as a little strange to think that Al—who had managed to handle Subaru as he pleased—would have made no countermeasures against Reinhard at all.
 
 What if even Reinhard couldn’t stop Al? What then?
 
@@ -340,13 +340,13 @@ It was—
 
 “…A book?”
 
-What came out of the bag and settled into Petra’s hands was a single book—one she recognized. She recognized it all too well: it was one of the books piled literally like mountains inside this tower.
+What came out of the bag and settled into Petra’s hands was a single book—one she recognized. She recognized it all too well: it was one book out of the literal mountains of them inside this tower.
 
-There was no mistaking it. This was one of the Tomes of the Dead lined up by the thousands in the third-floor library.
+There was no mistaking it. This was one of the Tomes of the Dead lined up in vast numbers in the third-floor library.
 
 A Tome of the Dead being here wasn’t strange in itself.
 
-No—being *here* was strange. Ezzo had warned them strictly beforehand never to take any Tomes of the Dead out of the library, and everyone had agreed.
+No—being *here* was strange. Ezzo had sternly warned them beforehand not to take any Tomes of the Dead out of the library, and everyone was supposed to have agreed to that.
 
 And yet a Tome of the Dead had turned up inside a bag. Not just any bag—
 
@@ -390,7 +390,7 @@ At that voice, Petra, whose hands had frozen, turned back toward Meili. At first
 
 Gripping the book’s binding tightly, Petra thought her guess wasn’t so far off the mark.
 
-Al’s sudden rampage inside the tower—originally, Al’s goal had been to read the Tome of the Dead of the late Royal Selection candidate, Priscilla Barielle. Maybe he had some other goal as well, yet either way, his objective had been here in the tower.
+Al’s sudden rampage inside the tower—originally, Al’s goal had been to read the Tome of the Dead of the late Royal Selection candidate, Priscilla Barielle. Maybe he had some other goal as well, but either way, his objective had to have been here in the tower.
 
 What if that objective had been this very Tome of the Dead, and Subaru had judged that he couldn’t let Al have it, hiding it inside his own bag?
 
@@ -408,13 +408,13 @@ At Meili, who said that with a face that practically read *what a handful*, Petr
 
 No matter what Meili said, Petra was going to do it. —Both Subaru and Beatrice had told her until they were blue in the face how dangerous it was to read a Tome of the Dead.
 
-Ezzo had boasted that the trick to reading a Tome of the Dead was to close off your heart and empty your mind, though Petra didn’t know if she could pull that off.
+For what it was worth, Ezzo had boasted that the trick to reading a Tome of the Dead was to close off your heart and empty your mind, though Petra didn’t know if she could pull that off.
 
-Only, Petra Leyte was not the kind of girl who could sit quietly huddled up doing nothing and accept being left behind.
+Only, Petra Leyte was not the kind of girl who would quietly accept being left behind, or who could forgive herself for huddling up and doing nothing.
 
 And so—
 
-“—Meili-chan, if anything happens, I’m counting on you.”
+“—Meili-chan, if anything happens, I’m leaving the rest to you.”
 
 “Asking someone like me for that—you really have terrible judgment, Petra-chan~.”
 
@@ -422,7 +422,7 @@ After that exchange, Petra took a deep breath, rested the book on her knees, and
 
 “—Ah.”
 
-—and touched the taboo *memories* of this world.
+—and touched the *memories* that were this world’s taboo.
 
 ***
 
@@ -430,19 +430,19 @@ Even Aldebaran hadn’t been certain when it would happen.
 
 It was possible the girls’ hearts were more fragile than he gave them credit for—that, unable to bear what had happened, they would simply weep and never flip over the face-down card.
 
-Had that happened, Aldebaran might have repeated another hundred and thirty thousand attempts on top of the first hundred and thirty thousand, still piling up countless stones in an endless task.
+Had that happened, Aldebaran might have repeated another hundred and thirty thousand attempts on top of the first hundred and thirty thousand, and even then have gone on piling up countless stones with no end in sight.
 
 Yet—
 
 “I figured those girls would think that far.”
 
-The girls left behind—Petra, Meili, and Flam—possessed experience and sharpness far beyond their years, along with rare abilities fostered by their circumstances.
+The girls left behind—Petra, Meili, and Flam—possessed experience and sharpness far beyond their years, along with rare abilities fostered by favorable circumstances.
 
 Aldebaran had read that once they finished tending to the dying Garfiel and Ezzo, they wouldn’t stand still; they would start moving to take positive action.
 
 And in trying to do so, they would find it. —A single Tome of the Dead, meaningfully hidden inside Natsuki Subaru’s bag.
 
-With no one to rely on and their signpost lost, it must have looked to them like a handful of hope left behind by Natsuki Subaru. If they could only pull on that thread of possibility, they were sure they would find a light leading out of the sealed dead end.
+With no one to rely on and their signpost lost, it must have looked to them like a sliver of possibility left behind by Natsuki Subaru. If they could only pull on that thread of possibility, they were sure they would find a light leading out of the sealed dead end.
 
 There was no room for them to realize it was a trap Aldebaran had laid.
 
@@ -460,7 +460,7 @@ It was—
 
 Widening his blue eyes, Reinhard let out the exact same stunned word once more.
 
-Yet no matter how fiercely he tried to deny that reality, it would not be overturned. If the Sword Saint Reinhard was a being blessed by the world, then that was a being that cursed it.
+Yet no matter how fiercely he tried to deny that reality, it would not be overturned. If the Sword Saint Reinhard was a being blessed by the world, then that was a being that cursed the world.
 
 Blessing and curse were two sides of the same coin; it was not a balance of power where one simply overpowered the other.
 
@@ -468,7 +468,7 @@ Therefore—
 
 “Nobody besides the Sword Saint can stop that thing.”
 
-Sitting cross-legged right where he was, Aldebaran looked past Reinhard’s shoulder at the nocturnal sea of sand—a landscape lit only by starlight, now being dyed even blacker by the encroaching threat.
+Plopping down cross-legged right where he was, Aldebaran looked past Reinhard’s shoulder at the nocturnal sea of sand—a landscape lit only by starlight, now being dyed even blacker by the encroaching threat.
 
 From the farthest eastern edge of the world, even farther east than the tower where the Sage had lived, from the sealed shrine from which all existence averted its eyes, came the very symbol of flipping the table and ruining everything.
 
@@ -480,7 +480,7 @@ That was the massive time bomb Aldebaran had planted specifically for Reinhard�
 
 “—Ghh, you—”
 
-“If you’re thinking of finishing me off first, I’ll fight back with everything I’ve got. Fair warning: if you don’t go, the world ends. Not that I mind either way.”
+“If you’re thinking of finishing me off first, I’ll fight back with everything I’ve got. Fair warning: if you don’t go, the world ends. Not that I’d care if it did.”
 
 “What are you…”
 
@@ -488,7 +488,7 @@ That was the massive time bomb Aldebaran had planted specifically for Reinhard�
 
 That was why Aldebaran himself couldn’t be the switch for the bomb.
 
-Only someone sharp, observant, and brave enough to try to break through a dead end could serve as that switch.
+Only someone sharp, observant, and brave enough to break through a dead end could serve as that switch.
 
 “Reinhard, I don’t want to destroy the world. Quite the opposite, actually.”
 
@@ -502,7 +502,7 @@ Grinding his teeth in frustration, he had probably spat out the worst curse he w
 
 Turning his back on Aldebaran and his partner, Reinhard charged straight in—leaping fiercely from the flank at the Witch of Envy’s demonic hand as it bore down to swallow the Pleiades Watchtower.
 
-—In that instant, Aldebaran felt the illusion that sound, color, light, heat, everything that ought to exist had been uprooted from the world.
+—In that instant, Aldebaran had the illusion that sound, color, light, heat, everything that ought to exist had been uprooted from the world.
 
 “————”
 
@@ -512,7 +512,7 @@ It rivaled the cataclysmic big bangs of starlight, lightning shells, and night-i
 
 And that big bang didn’t end with a single burst—it went on, and on, and on.
 
-Again, and again, time after time, without end, never ending, knowing no end—heat was born, light was born, color was born, sound was born, colliding as if to remake the world, as if to cleave the world that had been from the world to come.
+Again, and again, time after time, and time after time, without end, never ending, knowing no end—heat was born, light was born, color was born, sound was born, colliding as if to have the world born anew, as if to cleave the world that had been from the world to come.
 
 —It was an inconclusive battle between that which never ends and that which never perishes.
 
@@ -520,7 +520,7 @@ Again, and again, time after time, without end, never ending, knowing no end—h
 
 The scheme had worked; he had succeeded in pitting Reinhard against the Witch of Envy.
 
-Even though the legendary clash between the Sword Saint and the Witch of Envy was unfolding kilometers away near the tower, its aftershocks were terrifying enough to reach all the way here.
+Even though the legendary clash between the Sword Saint and the Witch of Envy was unfolding several kilometers away near the tower, its aftershocks were terrifying enough to reach all the way here.
 
 Perhaps stirred by those shockwaves, the unconscious *Aldebaran* woke up.
 
@@ -532,7 +532,7 @@ Sprawled flat on his back on the sand in a display wholly unbecoming the stronge
 
 “*Aside from my throat feeling scratchy and even this dragon husk of a mana tank losing a huge chunk of mana. Flying out of the sand sea’s no problem.*”
 
-“Good enough. We can sync up what happened while you were out later. While we’ve got the chance—”
+“Good enough. We can sync up later on what happened while you were out. While we’ve got the chance—”
 
 The instant he moved to stand up and go, something came hurtling from far in the distance at tremendous speed straight for Aldebaran’s legs, and *Aldebaran* reflexively swatted it aside with his tail.
 
@@ -548,13 +548,13 @@ Thinking that must surely be the influence of someone at Reinhard’s side—
 
 “—Told you, hero. I’m gonna win anyway. Even if I lose a hundred thousand times.”
 
-Leaving behind words that would never reach him, Aldebaran was gripped by *Aldebaran* and took once more to the sky.
+Leaving behind words that would never reach him, Aldebaran, held in *Aldebaran*’s grip, took once more to the sky.
 
-Across the nocturnal sea of sand, the sight of the Sword Saint holding back the Witch of Envy’s obsession—darker than the night itself—head-on looked like a martyr standing all alone against a massive tidal wave.
+Across the nocturnal sea of sand, the Sword Saint, holding back head-on the Witch of Envy’s obsession—darker than the night itself—looked like a martyr standing all alone against a massive tidal wave.
 
 Though in truth, that martyr was the one who would be left behind alone in the world after it ended.
 
-“*Right now, couldn’t we sandwich the Sword Saint with that thing and take him out too?*”
+“*Right now, couldn’t we catch the Sword Saint between us and that thing and take him out too?*”
 
 “…And what would that accomplish? If Reinhard’s gone, there’s nobody left to keep the lid on hell. I need him to play the lid.”
 

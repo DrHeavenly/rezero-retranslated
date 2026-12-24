@@ -2,25 +2,25 @@
 
 Twin blades, swung in the shape of a cross, carved the decisive wound into his opponent.
 
-Blood poured from the none-too-shallow cuts covering his body, yet Wilhelm’s mind could not hide its vexation at his own blade’s flash—at the clumsiness of his swordsmanship.
+Blood poured from the none-too-shallow cuts covering his body, yet Wilhelm’s mind could not hide its frustration at his own blade’s flash—at the clumsiness of his swordsmanship.
 
 “—Weak.”
 
 What spilled from between his clenched teeth was disappointment and anger at his own aged, diminished self.
 
-He could scarcely bear to look at how pathetic he had grown, piling years and age upon his frame. Were he a poet, were he an artist, those accumulated years would turn straight into knowledge and craft, and the honed handling of words or brush would reveal heights unreachable in youth.
+The wretchedness of this body of his, which had piled up the months and years and heaped on old age, only made him want to cover his face. Were he a poet, were he an artist, those accumulated years would turn straight into knowledge and craft, and the honed handling of words or brush would reveal heights unreachable in youth.
 
 For a swordsman, however, there was no such thing.
 
-Years enough to feel one’s age were only coat upon coat of undeniable decay; neither strength nor skill nor speed could compare with when he had been at his sharpest.
+Years enough to feel one’s age were only coat upon coat of decay beyond any excuse; neither strength nor skill nor speed could compare with when he had been at his sharpest.
 
-—And that was simply infuriating.
+—And that was simply, utterly frustrating.
 
 He had tasted that same frustration many times before.
 
 When, as Captain of the Kingdom’s Royal Guard, he had decided to step back from the front lines.
 
-When the White Whale stole his wife from him, and after spending fourteen years pursuing vengeance, he was forced to recognize that he had no choice but to face that all-important foe with dulled swordsmanship.
+When, after the White Whale stole his wife from him and he spent fourteen years pursuing vengeance, he was forced to recognize that he had no choice but to face that all-important foe with dulled swordsmanship.
 
 And now, the frustration scorching Wilhelm’s body was, without exaggeration, the greatest of all he had tasted in his entire life—rivaling the moment during the Demi-Human War when he first learned that Theresia was the Sword Saint, and had it driven home how hopelessly far short of her he fell.
 
@@ -28,7 +28,7 @@ Weak. Far too weak.
 
 That fact of being weak was an unforgivable sin in a world governed by the law of strength.
 
-In this world, excuses did not pass. There was only strong or weak—nothing else.
+In this world, excuses did not hold. There was only strong or weak—nothing else.
 
 Talent, sloth, sickness, age—all of it ceased to matter the instant one stepped into the ring where strength was contested.
 
@@ -50,11 +50,11 @@ He could not even imagine how much training the girl had endured to reach such h
 
 Even if one loved the sword above all else, whether the sword answered had nothing whatsoever to do with the depth or magnitude of that love.
 
-Rather, the deeper and greater that love, the more terribly the heart of the one who learned their devotion went unrewarded cracked and shattered beyond repair.
+Rather, the deeper that love, the greater that love, the worse it cracked the heart of one who learned that all they had poured out had gone unrewarded, until it was broken beyond repair.
 
-Setting that sentiment to a corner of his mind, Wilhelm did not lower his guard even with the outcome decided.
+Setting that sentiment in a corner of his mind, Wilhelm did not lower his guard even with the outcome decided.
 
-As the girl fell, her body snagged on a single surviving thread that had not snapped, leaving her dangling in midair. Blood ran down her inverted frame and dripped away, yet her slender torso had not been cleaved in two.—That was why he stayed on guard.
+As the girl fell, he saw her body snag on a single surviving thread that had not snapped, leaving her dangling in midair. Blood ran down her inverted frame and dripped away, yet her slender torso had not been cleaved in two.—That was why he stayed on guard.
 
 In a battle to the death, neither side had any margin to hold back.
 
@@ -64,9 +64,9 @@ He had swung and struck with the unmistakable intent to take her life. That the 
 
 Most likely—
 
-“—Thread?”
+“—Thread, is it.”
 
-The thread the girl had strung beforehand even throughout this pit descending into the earth, working it with every finger and toe.
+The thread that the girl, using every one of her fingers and toes, had strung beforehand even throughout this pit leading down to the depths of the earth.
 
 That crystallization of technique—which must have demanded rare talent and blood-soaked training to manipulate at will—could serve as blades to slice an enemy apart, as chains to bind a foe’s movements, and, wrapped tightly around her own body, had likely even functioned as armor to turn aside a sword strike.
 
@@ -74,7 +74,7 @@ At the final flash of his blades, the girl had moved to guard her neck and heart
 
 To preserve even a sliver of a chance through instantaneous judgment was nothing short of admirable.
 
-His vigilance did not peel away, yet Wilhelm himself welcomed the girl’s survival. Capturing the enemy alive if possible was the shared understanding on the allied side.
+He could not shed his vigilance, yet the girl’s survival was in itself what Wilhelm, too, wished for. After all, it was the shared view on the allied side that the enemy should be captured alive if possible.
 
 “—Ngh.”
 
@@ -96,9 +96,9 @@ Therefore, no matter how the girl tried to hint at a trump card with her gaze to
 
 Having seen through her bluff, Wilhelm warned the girl against resisting any further.
 
-Wilhelm had already heard that the girl was one of those conspiring with Priscilla Barielle’s knight—Al. He had heard, too, of the tragedy in which Priscilla lost her life in the Vollachian Empire, and the conjecture that it was what had driven Al to his outrage.
+Wilhelm had already heard that the girl was one of those conspiring with Priscilla Barielle’s knight—Al. He had heard, too, of the tragedy in which Priscilla lost her life in the Vollachian Empire, and the conjecture that it was what had driven Al to commit this outrage.
 
-Wilhelm understood all too painfully the feelings of a man who had lost the one he loved.
+What Al felt, having lost the one he loved, Wilhelm understood all too painfully.
 
 It must feel as though his flesh were being sliced away, his heart torn apart, his soul left to burn for eternity in bottomless helplessness.
 
@@ -114,7 +114,7 @@ This shinobi girl, too, was one of the cogs that had to be removed from that sch
 
 Those words rode out on a faint, spent breath barely clinging to life.
 
-Realizing her bluff had failed to work on Wilhelm, the suspended girl let her disappointment in herself spill out without hiding it.
+Seeming to realize that her bluff had failed to work on Wilhelm, the suspended girl let her disappointment in herself spill out without hiding it.
 
 It was—
 
@@ -124,7 +124,7 @@ Had she not been hanging upside down, tears might even have accompanied that rem
 
 If that remorse had been aimed solely at the outcome of her battle with Wilhelm, perhaps he would finally have released the last scrap of his vigilance.
 
-It was not. Immediately after the girl’s murmur, a sound rang out.—Overhead, from outside the pit.
+It was not. Immediately after the girl’s murmur, a sound rang out.—From overhead, outside the pit.
 
 A heavy thud, like something toppling onto the floor. And right after it—
 
@@ -138,7 +138,7 @@ Rebounding from wall to wall, Wilhelm burst out of the pit—and his eyes went w
 
 Kicking her legs wildly, Felt hung suspended in midair, clawing frantically at her throat with her fingers.
 
-She was strung up by a thread looped around her neck. Yet the thread-wielding girl could have had no strength left for this.—Then Wilhelm spotted a collapsed section of wall in the corner of the room, and understood at once that it was both the source of the sound he had heard and the mechanism that had hoisted Felt into the air.
+She was strung up by a thread looped around her neck. Yet the thread-wielding girl should have had no strength left for this.—Then Wilhelm spotted a collapsed section of wall in the corner of the room, and understood at once that it was both the source of the sound he had heard and the mechanism that had hoisted Felt into the air.
 
 A timed trap: a thread looped around Felt’s neck, rigged so that when a pre-cut slanted section of wall gave way on schedule, it would yank the thread taut and hang her.—That way, regardless of how the battle unfolded, the contraption would trigger independently of whether the girl lived or died, and Felt would be strung up.
 
@@ -174,33 +174,33 @@ It was not “Save me.”—It was “Run.”
 
 “————”
 
-It was the very instant Wilhelm’s eyes caught that—when the colossal arm of the Dragon smashed straight through the wall of the Barielle villa and struck Wilhelm mercilessly from the side.
+It came the very moment after Wilhelm’s eyes had clearly caught that.—The colossal arm of the Dragon, smashing straight through the wall of the Barielle villa to strike Wilhelm mercilessly from the side.
 
 ***
 
 —Infiltrate Royal Capital Lugunica and free the Sin Archbishop of Gluttony held in the Prison Tower.
 
-Having declared a plan so absurd it could only mean he had lost his mind, Aldebaran had marched briskly into the city alone, leaving Heinkel with tangled feelings.
+Aldebaran had declared a plan that went past absurd, one that could only mean he had lost his mind, then promptly marched into the city alone, and Heinkel harbored tangled feelings toward him.
 
 The root of Aldebaran’s objective had not been shared with Heinkel.
 
-Apparently Yae, who followed him around, had been given roughly the same paltry amount of information, yet unlike Heinkel—who cooperated with Aldebaran in exchange for a reward—Yae’s participation in this scheme seemed to stem from a warped obsession with Aldebaran.
+Apparently Yae, who attended him, had been given roughly the same amount of information, yet unlike Heinkel—who cooperated with Aldebaran in exchange for a reward—Yae’s participation in this scheme seemed to stem from a warped obsession with Aldebaran.
 
 “A warped obsession, huh. …Quite a thing to say without a shred of shame.”
 
-Yae’s unfathomable feeling for Aldebaran, neither love nor hatred. Heinkel laughed bitterly at himself, cold to the bone, for measuring and judging it by his own yardstick.
+Yae’s unfathomable feeling for Aldebaran, neither love nor hatred. For having measured and judged it by his own yardstick, Heinkel mocked himself with terrible bleakness.
 
 In the first place, by what standard could anyone judge whether something was straight or warped?
 
 If Yae’s obsession could be called warped, then what about his own? Heinkel’s obsession, which had driven him in search of a way to wake his sleeping wife until he had finally reduced himself to a traitor to the realm.
 
-“—Tch.”
+“—Ngh.”
 
-Caught in a self-interrogation where self-reproach and self-mockery bled together, a splitting headache stabbed through him; Heinkel pressed his fingers hard into his temples as if gouging them, trying to dull the pain.
+At this self-interrogation, where self-reproach and self-mockery bled together, he felt a splitting headache; Heinkel pressed his fingers hard into his temples as if gouging them, trying to dull the pain.
 
-Normally, liquor was the surest remedy for this fog-like ache with no answer. Drink did not heal the pain, but it numbed it and let him forget for a little while.
+Normally, liquor was the surest remedy for this ache that was like being lost in a fog, with no answer in sight. Drink did not heal the pain, but it numbed it and let him forget for a little while.
 
-Even knowing how unhealthy it was, Heinkel could barely even keep his eyes open to face the world properly unless wrapped in the haze liquor made.
+Unhealthy as he knew it was, Heinkel could barely so much as open his eyes to look at things properly unless wrapped in the haze liquor made.
 
 Even so, he could not touch a drop now in search of that numbing stupor.—At long last, the moment might actually have come.
 
@@ -208,9 +208,9 @@ The moment of his dearest wish, pursued for nearly twenty years, craved and long
 
 “—Louanna.”
 
-Behind his closed eyelids, at the beloved woman’s name his lips shaped, her image rose.
+Behind his closed eyelids, at the name his lips had shaped, the name of the woman he loved, her image rose.
 
-His wife’s youthful, lovely, endearing face—unchanged since the day they met—had not altered a bit since the year she fell asleep. Not because his memories had stopped updating, but because her sleeping face truly ignored every passing year, remaining just as it had been long ago.
+His wife’s youthful, delicate, endearing looks—unchanged since the day they met—had not altered a bit since the year she fell asleep. Not because his memories had stopped updating, but because her sleeping face truly ignored every passing year, remaining just as it had been long ago.
 
 He wanted to see those eyelids open again. He wanted to hear her lips spin words, to burn into his sight the lively, unrestrained way she moved—so at odds with her delicate looks, unable to sit still for even a single second.
 
@@ -224,7 +224,7 @@ At the voice rising suddenly from right beneath him, Heinkel’s breath caught. 
 
 Despite its majestic, overwhelming presence, the Divine Dragon spoke with utter flippancy—and though it should not have been able to see Heinkel’s face atop its back, it read his mood with uncanny sharpness.
 
-At that question from the Divine Dragon—hardly something he could call concern—Heinkel was at a loss for an answer.
+At that question from the Divine Dragon—which might or might not have been concern—Heinkel was at a loss for an answer.
 
 Naturally.—For Heinkel, being left alone like this with the Divine Dragon was exactly like a flying dragon or a water dragon having its favorite treat dangled right in front of its nose.
 
@@ -248,7 +248,7 @@ Heinkel rode on the Divine Dragon’s back, high, high up in the sky. Perhaps be
 
 It was maintaining an altitude from which there would be no surviving if Heinkel ever drew his sword.
 
-“Even if you gouged out my heart and got the blood right out of it, wouldn’t mean much if we both plummeted to our deaths, right? So even with just the two of us, you can’t lay a finger on me up here, old man. Well? Not a bad idea, huh?”
+“Even if you gouged out my heart and got hold of the heart’s blood, there’d be no point if we both plummeted to our deaths, right? So even with just the two of us, you can’t lay a finger on me up here, old man. Well? Not a bad idea, huh?”
 
 “Don’t praise yourself. First of all, nobody calls that considerate or calculating. What if your plan backfires and I draw my sword without caring what happens after…”
 
@@ -256,33 +256,33 @@ It was maintaining an altitude from which there would be no surviving if Heinkel
 
 “Wha—”
 
-“Decent folks can properly feel fear. I’ve seen plenty of people with screws loose in my time, and you just can’t become like them, old man.”
+“Decent folks can properly think about what’s scary. I’ve seen plenty of people with screws loose in my time, and you just can’t become like them, old man.”
 
 At the Divine Dragon’s oracle—spouting whatever it pleased without restraint—Heinkel’s mouth opened and closed helplessly, unable to muster an immediate retort.
 
-Yet when his ears flushed bright red first, was it from anger or from embarrassment?
+Yet his ears had turned red before anything else—was the reason anger or embarrassment?
 
-If the former, the very fact that he could not unleash a reckless volley of curses proved the Divine Dragon’s assessment right. If the latter, then having a guilty conscience at being chided proved the Divine Dragon right just the same.
+If the former, the very fact that he could not unleash a reckless volley of curses proved the Divine Dragon’s assessment right. If the latter, then the chiding had struck something he recognized in himself, which proved the Divine Dragon right just the same.
 
 In short, the moment his ears turned red, Heinkel’s defeat was already sealed.
 
 “Me… decent…!”
 
-Clenching his fingers tighter around his head, Heinkel’s voice grated against the Divine Dragon’s judgment.
+Clenching his fingers tighter around his head, Heinkel answered the Divine Dragon’s appraisal in a grating voice.
 
 Decent—considering where Heinkel stood now, no appraisal could be more bitterly ironic. What was the Divine Dragon thinking? What decent human being would push selfishness to the extreme and turn traitor to their country?
 
-Heinkel was neither decent nor upright. He did not deserve an appraisal that spoke of the ordinary goodness so many common folk possessed as a matter of course.
+Heinkel was neither decent nor upright. He did not deserve an appraisal that spoke of goodness, the kind so many common folk could earn as a matter of course.
 
 “That’s why, when Lady Priscilla died, I took Aldebaran up on his offer.”
 
 Priscilla Barielle, who had intervened in the Vollachian Empire’s crisis and scattered her life there.
 
-Heinkel was in no position to claim, even if his mouth were torn open, that he had sworn loyalty to her. Their relationship had been nothing more than a partnership of aligned interests—and even then, he had no idea now how much use Priscilla had actually seen in him.
+Heinkel was in no position to claim, not for the life of him, that he had sworn loyalty to her. Their relationship had been nothing more than a partnership of aligned interests—and even then, he had no idea now how much use Priscilla had actually seen in him.
 
 Still, though Heinkel had never pledged her his loyalty, he had never doubted that she possessed the caliber of a ruler to claim the throne and guide the people as the Kingdom’s new sovereign.
 
-Superb ability, keen foresight, and even her stunning beauty were all worthy qualities of a queen.
+Superb ability, keen foresight, and her beautiful looks as well were all worthy qualities of a queen.
 
 Priscilla had been qualified to become Queen of the Kingdom of Lugunica.—And once that came to pass, she was supposed to grant him permission to use Dragon’s Blood as his reward.
 
@@ -294,13 +294,13 @@ And to a crushed Heinkel who had lost all hope, Aldebaran had extended a hand.
 
 If he cooperated, in exchange for making an enemy of the world, he could obtain Dragon’s Blood.—To Heinkel, it had been an offer far too sweet to resist.
 
-Losing a hope that had drawn right before his eyes, almost within his grasp, was agony.—And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
+Losing a hope that had drawn right before his eyes, one that should have been his, was agony.—And having the light of hope snuffed out one step from the goal was happening to Heinkel for the second time.
 
-He could never forget that helplessness from the first time, when his own foolish blunder had let the chance slip away.
+That helplessness from the first time, when his own foolish blunder had let the chance slip away, was hard to forget.
 
 That was precisely why Heinkel clung so shamelessly to this possibility, swearing that this time he would not fail.
 
-Calling that decent was the height of missing the mark.
+To call that decent—the Divine Dragon’s remark was the height of missing the mark.
 
 “Withdrawn back into your grumpy shell again? Might be rich comin’ from me, but nobody’s gonna love a sulky middle-aged guy, you know?”
 
@@ -310,13 +310,13 @@ Calling that decent was the height of missing the mark.
 
 Even a simple shrug looked absurdly exaggerated on the Divine Dragon’s massive frame.
 
-Seeing an unmistakable likeness to Aldebaran in that eerily human gesture, Heinkel ignored the headache throbbing sharper at the sheer absurdity of it.
+Seeing an unmistakable likeness to Aldebaran in that eerily human gesture, Heinkel ignored the headache throbbing sharper at how inexplicable it was.
 
 Loved by no one. That was just what Heinkel wanted.
 
 He was not fool enough to spout some pathetic whine about never having been loved once in his life. Heinkel had been born into love, and more than a few people had loved even a man like him.
 
-And far from repaying the affection turned his way, he had betrayed it, walking on through the drizzling mist.
+And far from merely failing to repay the affection turned his way, he had betrayed it, walking on through the drizzling mist.
 
 “—. Come to think of it, we don’t get many chances to be alone together, so there’s somethin’ I wanted to double-check with you real quick, old man.”
 
@@ -324,7 +324,7 @@ And far from repaying the affection turned his way, he had betrayed it, walking 
 
 “I’m the type who can’t stand quiet. Maybe ’cause I always had a chatterbox stuck to my side.”
 
-The Divine Dragon’s true nature was a complete unknown, yet it did not volunteer much, and Heinkel had no desire to ask. Either way, once this business was finished, he was going to have it die so he could claim its heart’s blood. There was no need to pile on reasons to feel guilty.
+The Divine Dragon’s true nature was a complete unknown, yet it did not volunteer much, and Heinkel had no desire to ask much. Either way, once this business was finished, he was going to have it die so he could claim its heart’s blood. There was no need to pile on reasons to feel guilty.
 
 Besides, even if it was meant as consideration, he was grateful for the change of subject.
 
@@ -336,7 +336,7 @@ Talking about something else might at least distract him a little from this head
 
 “————”
 
-“Huh? Did I go and step in it?”
+“Huh? Did I just do somethin’?”
 
 At the Divine Dragon’s feigned innocence, Heinkel ground his teeth in bitter irritation.
 
@@ -346,13 +346,13 @@ The sharper spike in his headache proved his hope of a moment ago had missed the
 
 Falling silent, Heinkel looked down at his open palm and let out a breath.
 
-The Divine Dragon’s question was about Heinkel’s body. Naturally, it was his own body. He was well aware of its abnormality, and he knew the reason for it well enough.—Among the many sins Heinkel had committed, this was the punishment for one of the heaviest.
+The Divine Dragon’s question was about Heinkel’s body. It was his own body, naturally. He was aware of its abnormality, and he knew the reason for it well enough.—Among the many sins Heinkel had committed, this was the punishment for one of the heaviest.
 
 Louanna Astrea’s unbroken sleep.—That had unquestionably been the beginning of the fracture in House Astrea, Heinkel included, yet what had made it decisive was the event fifteen years ago.
 
-Theresia van Astrea’s sortie in the White Whale subjugation, the transfer of the Divine Protection of the Sword Saint mid-battle that replaced the Sword Saint, and Theresia’s death.—And the trigger for it all: the kidnapping of the daughter of Ford Lugunica, the King’s younger brother.
+Theresia van Astrea’s sortie in the White Whale subjugation, the change of Sword Saints brought about by the transfer of the Divine Protection of the Sword Saint in the midst of that battle, and Theresia’s death.—And the trigger for it all: the kidnapping of the daughter of Ford Lugunica, the King’s younger brother.
 
-The unforgivable betrayal Heinkel had committed on the night of that incident, and the worst failure of his life that had rendered that betrayal meaningless.—Heinkel as he was now was heaven’s retribution for it.
+The unforgivable betrayal Heinkel had committed on the night of that incident, and the worst of failures, which had rendered that betrayal meaningless.—Heaven’s retribution for it was Heinkel as he was now.
 
 “Why on earth would I go out of my way to confess that to you…”
 
@@ -372,9 +372,9 @@ Even so, piecing together what had cracked, dragging along what was stretched ta
 
 “————”
 
-“—? Wait… what is it?”
+“—? Uhh… what’s wrong?”
 
-Sensing a faint shift in the air, Heinkel asked the Divine Dragon. For a split second he hesitated over whether to simply call it Volcanica, then settled on a safe way of addressing it. Paying no mind to Heinkel’s hesitation, however, the Divine Dragon turned its head downward—toward the Royal Capital beneath the clouds.
+Sensing a faint shift in the air, Heinkel put the question to the Divine Dragon. For a split second he hesitated over whether to simply call it Volcanica, then settled on a safe way of addressing it. Paying no mind to Heinkel’s hesitation, however, the Divine Dragon turned its head downward—toward the Royal Capital beneath the clouds.
 
 And then—
 
@@ -382,15 +382,15 @@ And then—
 
 “Gwah—?!”
 
-The next instant, a violent blast of wind slammed down from directly above, pinning Heinkel flat against the Divine Dragon’s back in a forced prostration. Without a moment to catch his breath from the sudden impact, the Divine Dragon dove straight down with Heinkel plastered to its back, piercing through the sky above the Royal Capital.
+The next instant, a violent blast of wind slammed down from directly above, pinning Heinkel flat against the Divine Dragon’s back in a forced prostration. Before he could even gasp at the sudden impact, the Divine Dragon dove straight down with Heinkel still plastered to its back, piercing through the sky above the Royal Capital.
 
-Hiding above the clouds while Aldebaran tackled the Prison Tower was completely ruined.—Which meant a need to reveal itself had arisen.
+Lying hidden above the clouds while Aldebaran tackled the Prison Tower had all gone to waste.—Which meant a need to reveal itself had arisen.
 
-At a speed that did not allow Heinkel even to lift his head, the Divine Dragon reached its destination. A wild dragon forelimb swung out, smashing straight through a building’s wall with a tremendous crash.
+At a speed that did not allow Heinkel even to lift his head, the Divine Dragon reached its destination. The raging dragon’s forelimb swung out, smashing straight through a building’s wall with a tremendous crash.
 
 Both the reason for this sudden outrage and its aim were completely unclear.
 
-All that was certain was that the building struck by the appalling calamity of the Divine Dragon’s blow lay brutally wrecked, and the dragon’s claws had swept away everything inside—
+All that was certain was that the building struck by the appalling calamity of the Divine Dragon’s blow lay brutally wrecked, and the dragon’s claws had smashed everything inside to pieces, sparing nothing—
 
 “—No way!”
 
@@ -398,9 +398,9 @@ That voice, bursting from the mouth of the Divine Dragon that had just wrought m
 
 Narrowing its golden eyes, the Divine Dragon peered into the building where it had thrust its arm, voicing its shock at the outcome of its ruthless blow.
 
-Small wonder.—The Divine Dragon’s claws, sharper and harder than virtually any blade in the world, had been severed, sheared away, and turned into dissipating particles.
+Small wonder.—The Divine Dragon’s claws, sharper and harder than virtually any blade in the world, had been severed, sheared away, and turned into particles.
 
-And who could have done such a thing—
+And the one who had done it was, of all people—
 
 “—Father.”
 
@@ -420,7 +420,7 @@ Thanks to that, he had managed to assume a defensive stance by a hair’s breadt
 
 “Hey, even if you made it in time, nobody’s supposed to be able to stop that!”
 
-Raising its voice against Wilhelm’s quiet reflection was the colossal form standing outside the villa—an absolute powerhouse whose terrifying yet mystical presence made most people fall prostrate at the mere sight of it.
+The one that raised its voice at this sentiment of Wilhelm’s was the colossal form standing outside the villa—an absolute powerhouse whose terrifying yet mystical presence made many fall prostrate at the mere sight of it.
 
 The imposing figure of Divine Dragon Volcanica peered into the villa from outside.
 
@@ -454,7 +454,7 @@ Even so—
 
 “I see.”
 
-Though he replied with those words, it was hardly a convincing explanation for Volcanica’s change. Still, Wilhelm had no leisure here to press into that shift in demeanor.
+Though he replied with those words, it was hardly a convincing explanation for Volcanica’s change. Still, Wilhelm had no time here to pursue that shift in demeanor.
 
 There was a more urgent matter.—Volcanica, who had burst in upon them, was not alone. The Dragon carried someone else upon its back. That the rider had kept silent until now and tried to hide their presence was not to take Wilhelm by surprise, but rather—
 
@@ -462,15 +462,15 @@ There was a more urgent matter.—Volcanica, who had burst in upon them, was not
 
 “—!”
 
-At Wilhelm’s call, he could feel the other flinch through the air itself.
+At Wilhelm’s call, he could feel, through the very air, the other flinch.
 
 No matter how he bowed his head, muffled his voice, and struggled to conceal himself, Wilhelm already knew that Heinkel was among those aiding Al, who had become a traitor moving against the Kingdom.
 
 Al’s actions were more than enough to threaten the survival of the Kingdom.
 
-For Wilhelm, a former Captain of the Royal Guard, not drawing his sword in such a crisis was unthinkable. Yet even setting such duties aside, the reason Wilhelm had resolved to take up the lead with blade in hand was the very fact of Heinkel’s presence.
+For Wilhelm, a former Captain of the Royal Guard, not drawing his sword in such a crisis was unthinkable. Yet even setting such duties aside, the reason Wilhelm had resolved that he must take the lead, sword in hand, was the very fact of Heinkel’s presence.
 
-“No doubt you were told you would be given Dragon’s Blood if you cooperated. And with it, you intend to wake your wife… Louanna. If so, your folly knows no bounds.”
+“No doubt you were told you would be given Dragon’s Blood if you cooperated. And with it, you intend to wake your wife… Louanna. If so, your thinking is far too shallow.”
 
 Indeed, tremendous power resided within the Dragon’s Blood kept in the royal castle.
 
@@ -478,13 +478,13 @@ With the power of that supreme treasure of the Kingdom, it might well be possibl
 
 However—
 
-“Do you truly believe Lord Al—no, that traitor Al—will keep his word? That man is betraying what his own late mistress, Lady Priscilla Barielle, left behind, deceiving even those around him who worried for him to carry out this scheme. Why on earth would he grant your wish alone?”
+“Do you truly believe Lord Al—no, that traitor Al—will keep his word? That man is betraying what was left behind by the mistress he served, Lady Priscilla Barielle, and deceiving even those around him who worried for him, all to set this scheme in motion. Why on earth would he grant your wish alone?”
 
 “Hey, look, I get why you’d be suspicious, all right? Still, ain’t that a little too one-sided—”
 
 “Venerable Dragon of Lugunica, I am not speaking to you.”
 
-Met with Wilhelm’s flat refusal in both word and bearing, Volcanica fell silent with a quiet “Mm…” Past the hushed Dragon, Wilhelm pressed on toward the figure hiding on its back.
+Met with Wilhelm’s flat refusal in both word and bearing, Volcanica fell silent with a quiet “Mm…” Past the hushed Dragon, Wilhelm continued speaking to the one hidden on its back.
 
 “What is the matter? Have you nothing to say? Is it because I hit the mark, or had you never even thought that far? Yes, that is just like you. Since long ago, whenever something displeased you, you have only averted your eyes, plugged your ears, and fled. And so even now, you refuse to look at anything save what suits you—”
 
@@ -498,7 +498,7 @@ With a roar torn out as if coughing up blood, a human figure rose on Volcanica�
 
 At that familiar face, that well-known voice, that tantrum thrusting a trembling finger down at him, Wilhelm let out a deep breath. In it lay exasperation, disappointment, and a sliver of relief.
 
-There were many reasons for that relief—that enough fighting spirit remained in him to lift his head when spoken to so harshly, and that skulking out of sight while siding with a traitor was the act of a coward.
+There were many reasons for that relief—that enough fighting spirit remained in him to lift his head when spoken to so harshly, and that skulking out of sight while siding with a traitor would have been the act of a coward.
 
 Yet summing it all up—
 
@@ -526,19 +526,19 @@ Answering Wilhelm’s question in place of Heinkel, who hung his head unable to 
 
 “Skip the second apology. Told the old guy the same thing—it’s just that his way and mine are different. Ain’t a question of good or bad.”
 
-Despite having been dragged into this and made a victim herself, there was no anger in Felt’s reply. In that poised perspective, Wilhelm saw the unmistakable caliber of a ruler.
+Though she had been dragged into this and made a victim herself, there was no anger in Felt’s reply. In that dignified way of looking at things, Wilhelm saw the unmistakable caliber of a ruler.
 
 Without question, Felt too, just like Crusch, was one of the five chosen by the Dragon Tablet.—And yet, for that very Divine Dragon to stand in their way like this…
 
-“Descending to the ground like this and swinging your claws without mercy—many must already have witnessed it. The foundations of the Dragon Kingdom are shaking. Are you aware of that?”
+“Descending to the ground like this and swinging your claws without mercy—many must already have witnessed it. The foundations of the Dragonfriend Kingdom are shaking. Are you aware of that?”
 
-“Yeah, I feel bad about it. Truly, I do. Still, even if the Dragon Kingdom goes back to being the Lion Kingdom, that’s a hell of a lot better than the world gettin’ wrecked.”
+“Yeah, I feel bad about it. Truly, I do. Still, even if the Dragonfriend Kingdom goes back to being the Lion Kingdom, that’s a hell of a lot better than the world gettin’ wrecked.”
 
 “I would say your treason is grave enough to break the world on its own.”
 
 At the very least, there was no doubt that a violent tremor would soon rock the Kingdom of Lugunica.
 
-That tremor might crack the Kingdom’s precarious foundations, and the resulting fissures could swallow countless lives. Even supposing Volcanica and its allies were acting to counter something worse than even that—
+That tremor might crack the Kingdom’s precarious foundations, and the resulting fissures could swallow a great many people. Even supposing Volcanica and its allies were acting to counter something worse than even that—
 
 “Even with a transcendent Dragon among you, this is not a matter for a mere handful of people to decide. Still more inexcusable that an immature fool who can see no further than his own feet should be counted among that handful.”
 
@@ -564,15 +564,15 @@ The numbness from turning aside that first strike had left his hands. Yet if a s
 
 Shouting that, Felt glared at Wilhelm and Volcanica in turn and stuck out her tongue.
 
-Sparing her only the barest fraction of his attention, Wilhelm focused on Volcanica’s every movement. The Dragon, too, had rushed here to rescue the shinobi girl. Its figure had already been sighted; as time passed, the uproar would spread and leave it unable to move freely.—Here too, it would be a swift battle.
+Sparing her only the barest fraction of his attention, Wilhelm focused on Volcanica’s every movement. The Dragon, too, had rushed here to rescue the shinobi girl. Its figure had already been sighted; as time passed, the uproar would spread and leave it unable to move freely.—Here too, it would be a short, decisive battle.
 
 “For the record, I’m still a legendary dragon, y’know? Shouldn’t you be lookin’ for an option besides throwin’ down?”
 
-“As it happens, I was just thinking that I must once more surpass a legend. My apologies for using you so conveniently, but I must ask you to indulge me.”
+“Unfortunately, I was just thinking that I must once more surpass a legend. My apologies for using you so conveniently, but I must ask you to indulge me.”
 
 “—!”
 
-When Wilhelm answered Volcanica’s warning thus, Heinkel—who had been unable to speak for so long—caught his breath, his cheeks going rigid.
+When Wilhelm answered Volcanica’s warning thus, he could tell that Heinkel—who had been unable to speak for so long—had caught his breath, his cheeks going rigid.
 
 His eyelids trembling violently, Heinkel stared blankly at Wilhelm with blue eyes.
 
@@ -588,7 +588,7 @@ Entrusting himself to that sense, Wilhelm pictured his regret behind his closed 
 
 An overcast sky, and an empty gravestone holding nothing within. Crowds of grief-stricken mourners, and His Majesty the King’s words praising a life laid down in the line of duty.
 
-A son absent from the place he ought to have stood, and his own weak self lacking the strength to drag him there.
+A son absent from the place he ought to have stood, and his own weak self lacking even the will to bring him out.
 
 And then—
 

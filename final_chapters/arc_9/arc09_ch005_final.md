@@ -2,11 +2,11 @@
 
 —On the rooftop of the Great Fortress of Fortress City Garkla, a stronghold that towered with singular presence even in a city where the aftermath of the fierce battle against the Great Disaster still lingered heavily, an unusual atmosphere hung in the air.
 
-The rooftop had been built to line up a considerable number of soldiers to loose arrows in times of crisis, yet even so, it had surely never been meant to hold a crowd of this size—more than a hundred people gathered together.
+The rooftop had been designed for a considerable number of soldiers to line up and loose arrows in times of crisis, yet it had surely never been meant to hold a crowd of this size—more than a hundred people gathered together.
 
-The sight of powerfully built men standing shoulder to shoulder might have suggested they were assembled for some form of punishment, threatening to press a gloomy air upon all inside and out. Yet in truth, no such grim despair showed on their faces; instead, an earnest, solemn light dwelled in their eyes.
+The sight of powerfully built men standing shoulder to shoulder might have suggested that they were being punished for something, threatening to press a gloomy air upon all inside and out. Yet in truth, no such grim despair showed on their faces; instead, an earnest, sincere light dwelled in their eyes.
 
-And ahead of those more than a hundred pairs of eyes lay a wide, open space.
+And before those hundred-plus pairs of eyes lay a wide, open space.
 
 There—
 
@@ -16,7 +16,7 @@ With a rasping wet sound, a black-haired boy spat the blood pooling in his mouth
 
 His face was smeared with blood from his nose, his eyelids were badly swollen, his head swayed unsteadily back and forth—at a single glance, anyone could see he was wounded from head to toe, battered to pieces. Barely able to stand, a wonder he was standing at all—yet even in such a condition, the boy planted his hands on his knees, stamped one foot hard against the ground, and lifted his face.
 
-—Straight into that face, a blow hammered squarely across the bridge of his nose, sending the boy flying backward more dramatically than he had yet flown.
+—Into that face, a nose-crushing blow was driven head-on, and the boy flew backward more spectacularly than at any point so far.
 
 He flew, and flew, and tumbled, and sprawled out flat on his back.
 
@@ -26,35 +26,35 @@ With arms and legs flung limp, after all the damage that had piled up upon him t
 
 The one who overturned that assumption was none other than the boy sprawled flat on the floor.
 
-Slowly pushing his upper body up, smearing his mouth further with a fresh trickle of blood from his nose, the boy still rose to his feet right there and let out a deep breath.
+Slowly pushing his upper body up, smearing his mouth further with a fresh trickle of blood from his nose, the boy nonetheless got up where he was and let out a deep breath.
 
 And then—
 
 “——Hk.”
 
-By the fist his opponent swung down, the boy was violently struck once more.
+The fist his opponent had raised came down, and the boy was violently struck once more.
 
 ***
 
-“—This is how I settle my score. So whatever happens, don’t you dare step in.”
+“—This is how I make things right. So please, whatever happens, don’t step in.”
 
 Had he not told her that beforehand, she would have leapt out there at once.
 
-Instead, she swallowed down that impulse, bit her lip, and respected his wishes. Right now, that was all Beatrice could do for her partner, Natsuki Subaru.
+Instead, she swallowed down that impulse, bit her lip, and respected his wishes. Right now, that was what Beatrice could do for her partner, Natsuki Subaru.
 
 “——Hk.”
 
 A hard impact rang out, and Subaru’s face snapped to the side as a pained groan escaped him. Catching himself as his body began to tip, Subaru clenched his teeth and turned his face back to the front.
 
-The next fist slammed straight into his nose, snapping his head far back. It snapped him back, and yet—
+The next fist slammed straight into his nose, and he reeled far back. He reeled back, and yet—
 
 “N-not, not yet…!”
 
-Nosebleed dripping steadily down his face, Subaru forced the words out with eyes shot solid red.
+Blood dripping steadily from his nose, Subaru forced the words out, his eyes bloodshot a deep red.
 
 At that voice, the man with the skull tattoo who had already punched Subaru more than twenty times—Weitz—twisted his fierce features and raised his fist once again.
 
-And so, struck again, Subaru’s nosebleed spattered out, staining the floor of the Great Fortress’s rooftop.
+And so Subaru was struck again, and the blood from his nose spattered, further staining the floor of the Great Fortress’s rooftop.
 
 This had been repeated over and over these past few days, and for more than an hour today alone.
 
@@ -80,13 +80,13 @@ Watching the same scene, Beatrice felt a sharp, prickling irritation at Tanza’
 
 Because it felt like an unspoken claim that Tanza understood Subaru’s heart in undertaking this ritual she called Sparka better than Beatrice did.
 
-Well, of course she would feel that way.
+After all, wasn’t it true?
 
 “…Betty does not understand why Subaru has to do something like this, in fact.”
 
 Subaru had chosen this himself, imposing upon himself a ritual of being beaten without fighting back.
 
-Asked to witness it because it was how he had to settle his score, Beatrice could only endure the ache in her chest and keep standing here like this, wishing at the very least to grant him that request.
+Asked to witness it because it was how he had to make things right, Beatrice could only endure the ache in her chest and keep standing here like this, wishing at the very least to grant him that request.
 
 —The death of Priscilla Barielle had left a wound in many who knew her.
 
@@ -96,15 +96,15 @@ And, sadly enough, Beatrice was the former, while Subaru was overwhelmingly the 
 
 “————”
 
-When he began this Sparka, Subaru had called it settling his score.
+When he began this Sparka, Subaru had called it making things right.
 
-Having met the gladiators in a body shrunk by *infantilization*, Subaru said he had lied about who he was out of circumstance and calculation to gather allies, deceiving them and dragging them into the very heart of this war.
+Having met the gladiators in a body shrunk by *infantilization*, Subaru said he had lied about who he was because of how things had unfolded and his own calculations about gathering allies, deceiving them and dragging them into the very heart of this war.
 
 Considering the ferocity of that battle and the immense role the battalion had played within it, without them the losses would have been far greater, and the Fortress City itself might even have fallen.
 
-So Subaru’s judgment and his choices had been the right answer to save the Empire.
+So Subaru’s judgment and his choices had been the right answer for saving the Empire.
 
-It was only that Subaru himself could not forgive it, and sought punishment like that—
+It was only that Subaru, of all people, could not forgive it and was seeking punishment like that—
 
 “Eh-ah-oh…”
 
@@ -114,25 +114,25 @@ Glancing over, she saw Spica reaching out, peering up at Beatrice with a worried
 
 Even making Spica worry about her made Beatrice feel pathetic.
 
-Spica was the only other person here who, like Beatrice, had nothing to do with the Pleiades Battalion. Beatrice earnestly wished that all of her worry and concern right now would go to Subaru instead.
+Of everyone here, only Spica, like Beatrice, had nothing to do with the Pleiades Battalion, and so Beatrice earnestly wished that all of her worry and concern right now would go to Subaru instead.
 
 “I am sorry, I suppose. Spica, your—”
 
-“—Oh my. I noticed quite a crowd up on the rooftop and thought I’d drop by, and here it’s the boss’s Sparka? Letting himself be punched to his heart’s content again today—he’s surprisingly conscientious despite how he looks, isn’t he.”
+“—Oh my. I noticed quite a crowd up on the rooftop and thought I’d drop by, and here it’s the boss’s Sparka? Another day of getting punched without limit—he really is conscientious despite how he looks, isn’t he.”
 
 “————”
 
 Just as Beatrice squeezed Spica’s hand back, a figure with a breezy voice and manner hopped lightly onto the rooftop fence, showing his face at the site of the Sparka.
 
-He moved with the casual ease of someone taking stairs two at a time, yet springing up onto the roof of a fortress nearly a hundred meters tall was hardly supposed to be simple. Though it seemed such common sense did not apply to this kimono-clad swordsman—the Blue Lightning, Cecilus Segmunt.
+He moved with the casual ease of someone taking stairs two at a time, yet hopping up onto the roof of a fortress nearly a hundred meters tall could hardly be easy. Then again, it seemed such common sense did not apply to this kimono-clad swordsman—the Blue Lightning, Cecilus Segmunt.
 
 “Cecilus-sama.”
 
 Balancing on one foot atop the fence and shielding his eyes with a hand to watch the Sparka, Cecilus broke into a slack, easygoing grin at Tanza’s address.
 
-“Why hello there, Tanza-san. Somehow having a different eye level with you like this feels fresh and wonderfully odd, doesn’t it. This state is my true standard and the kiddie version of me up till now was just a temporary form, yet I spent way longer with you like that so doesn’t it feel kinda weird?”
+“Why hello there, Tanza-san. Somehow having a different eye level with you like this feels fresh and downright odd, doesn’t it. This state is my true standard and the kiddie version of me up till now was just a temporary form, yet I spent way longer with you like that so doesn’t it feel kinda weird?”
 
-“Indeed. Though the height of your physical gaze has changed, the height of your heart’s gaze has not, so to be honest, my impression has scarcely changed at all.”
+“Indeed. Though your body’s eye level has changed, your heart’s eye level has not, so to be honest, my impression has scarcely changed at all.”
 
 “Hahahaha, nice joke!”
 
@@ -142,19 +142,19 @@ Clapping his hands and laughing at Tanza’s curt reply, Cecilus then swung his 
 
 “…Of course I am, in fact. There is no need for Subaru to put himself through anything like that, I suppose.”
 
-“Let’s not talk about need or no need. Twist that to the extreme and it turns into a terribly unrefined debate over whether a life has worth or not. Besides, even if there’s no need, there’s a reason. Even if it isn’t in you, it’s right there inside the boss.”
+“Let’s not talk about need or no need. Twist that to the extreme and it could turn into a terribly unrefined debate over whether a life has worth or not. Besides, even if there’s no need, there’s a reason. Even if it isn’t in you, it’s right there inside the boss.”
 
 “————”
 
-“Well, I do think he’s being a bit too earnest, actually. Since he kept deceiving everyone in the battalion who’ve been with him ever since the Gladiator Island, he’s gonna apologize with all his heart and soul until he earns every last person’s forgiveness. Still, the folks in the battalion are hot-blooded gladiators, so naturally this is how atonement has to go.”
+“Well, I do think he’s being a bit too earnest, actually. Since he kept deceiving everyone in the battalion who’s been with him ever since the Gladiator Island, he’s gonna keep on apologizing with all his heart and soul until he earns every last person’s forgiveness. Still, the folks in the battalion are hot-blooded gladiators, so naturally this is how atonement has to go.”
 
 Rattling it all off fluently at a brisk clip, Cecilus finished by pointing at the battered Subaru.
 
-Maddening though it was, nothing Cecilus had pointed out was wrong. —Just as he said, the score Subaru was settling by letting Weitz beat him was his atonement to the Pleiades Battalion.
+Maddening though it was, nothing Cecilus had pointed out was wrong. —Just as he said, the way Subaru was making things right, by letting Weitz go on hitting him, was his atonement to the Pleiades Battalion.
 
 Nine hundred and thirty-one members of the Pleiades Battalion—in total, nine hundred and thirty-one purifying blows of the fist.
 
-Taking every last one of them from Weitz as the battalion’s representative was the ritual Subaru had imposed upon himself and gotten the battalion’s men to accept—Sparka.
+Taking every last one of them, as Weitz dealt them out on the battalion’s behalf, was the ritual Subaru had imposed upon himself and gotten the battalion’s members to accept—Sparka.
 
 “Even split across several days, nine hundred blows, right? Take that many punches and even I would die, you know. Not that I’ve ever once imagined standing still and letting myself be hit, so the whole premise kinda falls apart… How far along is he now?”
 
@@ -168,7 +168,7 @@ Beatrice wanted to snap back at his flippancy, yet he was the sort of person for
 
 During this Sparka, Subaru had forbidden Beatrice from casting healing magic on him.
 
-So the instant today’s Sparka ended, she would rush to him a single second sooner, building up her mana now so she could mend his wounds.
+So she was building up her mana now, in order to rush to him even a second sooner once today’s Sparka ended and mend his wounds.
 
 “Cecilus.”
 
@@ -186,17 +186,17 @@ Folding his four burly arms, the large man with the fearsome countenance—Gusta
 
 “Her grief and hardship are more than easy to imagine. Even so, the role only you can fulfill bears upon the very survival of the Empire. Not merely this officer, but every citizen of the Empire places their hopes in you.”
 
-“Aw, come on, what are you saying, Gustav-san, you’re embarrassing me.”
+“What on earth are you saying? Oh, come now, Gustav-san.”
 
 “Hm…”
 
-“I’m the star actor of this world, you know? Carrying someone’s expectations—heck, carrying the entire Empire’s expectations all on my own—is just everyday business for me. —Besides, it’s Anya we’re talking about, so I won’t cut any corners.”
+“I’m the star actor of this world, you know? Carrying someone’s expectations—heck, carrying the entire Empire’s expectations—is just everyday business for me. —Besides, it’s Anya we’re talking about, so I won’t cut any corners.”
 
 Cecilus answered with utter nonchalance, yet just how monumental a task he had spoken of with such a seemingly light-hearted air was proven in plain sight.
 
 —Behind Cecilus, across the wide wasteland visible beyond the western city wall from the fortress rooftop, a number of freshly carved scars of cataclysmic devastation lay etched into the earth.
 
-They were proof that Cecilus, who had strolled up here with an unbothered face, had been helping Arakiya vent her power to keep her from going berserk after taking in the extraordinary might of a Great Spirit ranked among the Four.
+They were proof that Cecilus, who had strolled up here with an unbothered face, had been helping Arakiya vent her power to keep her from going berserk after taking in the extraordinary might of one of the Four Great Spirits.
 
 Left unchecked, that vast power could easily become a second Great Disaster. Yet no half-baked fighter could even manage to remain near Arakiya as she was now.
 
@@ -210,7 +210,7 @@ For that reason, search the breadth of the Empire as one might, only Cecilus cou
 
 Winking one eye as he answered Beatrice, Cecilus murmured those last words.
 
-At his words, Beatrice gasped, “Eh,” and whipped around as if struck at the exact same moment Weitz’s fist drove Subaru flat onto the floor.
+At his words, Beatrice’s breath caught with an “Eh,” and she whipped around with a start at the very moment Weitz’s fist drove Subaru flat onto the floor.
 
 “Hah… hah… That’s it…!”
 
@@ -220,7 +220,7 @@ Breathing raggedly, Weitz lowered the fist stained with blood from punching Suba
 
 “Wait, I suppose. I will heal your hand too, in fact.”
 
-“Don’t need it… Put Schwartz ahead of me…”
+“Don’t need it… Put Schwarz ahead of me…”
 
 “That will not do, I suppose. Spica.”
 
@@ -234,7 +234,7 @@ Yet even a man whose skull tattoo gave him a vicious air could never intimidate 
 
 “Two hundred and fifty-eight blows, Hiain-sama.”
 
-“Six hundred and seventy-three… left. …Still a long road ahead.”
+“That leaves… six hundred and seventy-three, huh. …It’s a long road ahead.”
 
 Beside Beatrice and the others, it was the lizard-folk Hiain who asked Tanza in a trembling voice. When Tanza gave him the count in answer, the bearded Idra shook his head gloomily.
 
@@ -244,19 +244,19 @@ At that, Hiain glanced around and said, “Hey, listen.”
 
 “Save your sleep-talking for bed, you lizard bastard…! If we quit halfway, what the hell do you think I stepped up to take this job for…!”
 
-“What for? Because you’re the most pissed off, ain’tcha?! Me, I ain’t nearly that mad!”
+“What for? Because you’re the most pissed off, ain’tcha?! Me—me, I ain’t nearly that mad!”
 
-As Hiain flicked out his long tongue and his voice cracked, a vein bulged on Weitz’s forehead. When he tried to close in on Hiain, however, Tanza held him back with a calm, “You are still being healed.”
+As Hiain flicked out his long tongue and his voice cracked, a vein bulged on Weitz’s forehead. When he tried to close in on Hiain, however, Tanza held him back, saying, “You are still being healed.”
 
 In his stead, Idra let out a sigh and turned to face Hiain.
 
-“To be honest, I agree with what you’re saying. Sure, I was floored by who Schwartz really was, and I felt tricked, too, but…”
+“To be honest, I agree with what you’re saying. Sure, I was floored by who Schwarz really was, and I felt tricked, too, but…”
 
-“Schwartz got us off that island… What else do we need…!”
+“Schwarz got us off that island… What else do we need…!”
 
 “Th-then nobody even wants to do this! So why the hell—”
 
-“Because it is what Natsuki Schwartz—no, Natsuki Subaru himself requires. So long as Tanza and his contracted spirit Beatrice do not stop it, this officer supports this undertaking.”
+“Because it is what Natsuki Schwarz—no, Natsuki Subaru himself requires. So long as Tanza and his contracted spirit Beatrice do not stop it, this officer supports this undertaking.”
 
 Gustav cut into the exchange between Idra, Weitz, and Hiain, and at his heavy, stern words, the surrounding gladiators each showed roughly the same sentiment through their own gestures and murmurs.
 
@@ -266,9 +266,9 @@ Of course, there had surely been some among them who were furious and unwilling 
 
 Beatrice holding her hands over him, and crouching on the opposite side, Spica peering worriedly at Subaru, who lay limp with his face swollen.
 
-Seeing those girls like that, and seeing Subaru throw himself so painfully into atonement, anyone who felt nothing at all would never have belonged to the Pleiades Battalion in the first place.
+Anyone who could see those girls like that, and see Subaru throwing himself so painfully into atonement, and feel nothing at all would never have belonged to the Pleiades Battalion in the first place.
 
-“Right now, Schwartz-sama needs this, I believe. Proof that he himself has not stopped moving forward. Even if that proof takes the form of pain.”
+“Right now, Schwarz-sama needs this, I believe. Proof that he himself has not stopped moving forward. Even if that proof takes the form of pain.”
 
 That single remark from Tanza brought the question Hiain had raised to its conclusion.
 
@@ -296,17 +296,17 @@ And then—
 
 “Leave the rest to you…”
 
-Leaving those words behind, Weitz strode off the fortress rooftop. Following his back, the other men—and Idra, leading away a reluctant Hiain—filed off the rooftop as well.
+Leaving those words behind, Weitz strode off the fortress rooftop. Following in his wake, the other men—and Idra, leading away a reluctant Hiain—filed off the rooftop as well.
 
 Last of all, Gustav gave a nod to Beatrice and the others remaining behind.
 
-“This officer shall take his leave as well. Natsuki Subaru… No, Schwartz still sits better on the tongue. I leave him in your care.”
+“This officer shall take his leave as well. Natsuki Subaru… No, Schwarz still sits better on the tongue. I leave him in your care.”
 
 “You do not need to tell me that, in fact. Still, remember this, I suppose.”
 
 “What might that be?”
 
-“If Subaru is Schwartz to you, then Subaru will not object if you keep calling him that, in fact. There is no need to throw away a special name among yourselves out of needless courtesy, I suppose.”
+“If Subaru is Schwarz to you, then Subaru will not object if you keep calling him that, in fact. There is no need to throw away a special name among yourselves out of needless courtesy, I suppose.”
 
 “—You have my gratitude.”
 
@@ -318,25 +318,25 @@ Once the gladiators who had witnessed the Sparka all withdrew together, Beatrice
 
 “There is no need to concern yourself on my account; I am fine. Unlike the others, there is nothing strange about my remaining here.”
 
-“——. You have your own master to worry over, I suppose. She is suffering too, in fact.”
+“——. You have your own master to worry over, I suppose. That one is suffering too, in fact.”
 
 “————”
 
 The remark had not been meant as sarcasm or spite, yet Beatrice regretted for an instant that it had come out sounding that way.
 
-The remark made Tanza’s cheek stiffen faintly. Her master, Yorna Mishigure, was another who had suffered a deep wound from Priscilla’s death—for by the irrational binding upon her soul, a past incarnation among her many rebirths had been the mother of the late Priscilla.
+The remark made Tanza’s cheek stiffen faintly. Her master, Yorna Mishigure, was another who had suffered a deep wound from Priscilla’s death—for by the irrational binding upon her soul, a past incarnation among her many rebirths had, it was said, been the mother of the late Priscilla.
 
 In other words, the mother-and-daughter pair of Priscilla and Yorna had each tasted a tangled, painful bereavement.
 
-“Thank you for your concern, Beatrice-sama. …However, Yorna-sama has said that she is all right on her own, and so—”
+“Thank you for your concern, Beatrice-sama. …However, Yorna-sama is all right on her own. That is—”
 
 “————”
 
-“And so, because those were her words—”
+“That is what she has said, and so—”
 
 At Tanza’s lowered eyes and reply, Beatrice realized she had misjudged her.
 
-Tanza was not satisfied with Yorna’s words. Even so, just as Beatrice had resolved to see Subaru’s score-settling through, Tanza had resolved to respect Yorna’s wishes.
+Tanza was not satisfied with Yorna’s words. Even so, just as Beatrice had resolved to watch to the end as Subaru made things right, Tanza had resolved to respect Yorna’s wishes.
 
 It was hard for anyone else to fathom what Yorna was feeling now as she insisted she was fine alone. —Yet Beatrice felt she could understand a piece of it.
 
@@ -354,19 +354,19 @@ Even so—
 
 All at once, Subaru’s eyelids trembled, and his dark eyes slowly opened. When Spica’s eyes lit up at his response and she pounced onto him, Subaru blinked rapidly right where he lay.
 
-Seeing his dazed look, Beatrice sighed, realizing his memory right before he blacked out was hazy.
+Seeing him like that, Beatrice sighed, realizing that his memory from before he blacked out was gone.
 
 “They are already gone, I suppose. I was just in the middle of casting healing magic on you, in fact.”
 
-“Ah, aah, right! Right, right, sorry, sorry! Man, always making Beako worry nonstop—my bad! Without you I’m seriously hopeless, huh!”
+“Ah, aah, right! Right, right, sorry, sorry! Man, always making you worry nonstop, Beako—my bad! Without you I’m seriously hopeless, huh!”
 
-As understanding caught up with him at Beatrice’s explanation, Subaru slapped both hands hard against his own cheeks. With a dry smack, Subaru sprang to his feet with a sharp “Hup!”
+As understanding caught up with him at Beatrice’s explanation, Subaru slapped both hands hard against his own cheeks. The smack rang out dry, and Subaru sprang to his feet with a sharp “Hup!”
 
 His momentum was a bit too strong, nearly pitching him forward on his face, but—
 
 “Uuh-uh!”
 
-“Whoa, sorry, sorry, Spica… Wait, thanks for being a witness. You really held back well without jumping in. Thinking about it now, it was kinda walking a tightrope wondering if you’d accidentally wallop Weitz one.”
+“Whoa, sorry, sorry, Spica… Or, I mean, thanks for being a witness. Nice job holding back and not jumping in. Thinking about it now, I feel like we were on a pretty thin tightrope there, with you maybe slipping up and going wham! on Weitz.”
 
 “Auuh-uh, uah-uh.”
 
@@ -380,15 +380,15 @@ Though the swelling on his face had gone down considerably under her healing mag
 
 Sighing at Subaru as he danced with Spica, Tanza poked back at him. At that, Subaru made a sour face and said, “Hey, hey.”
 
-“Haven’t your words gotten kinda prickly ever since I went back to my normal size? Also, having you call me anything other than Schwartz-sama actually hits me right in the gut, so please stop.”
+“Haven’t your words gotten kinda prickly ever since I went back to my normal size? Also, having you call me anything other than Schwarz-sama actually hits me right in the gut, so please stop.”
 
 “My apologies, Natsuki Subaru-sama. As I have been informed that Natsuki Subaru-sama is an honored guest from the Kingdom, I could not possibly commit such an impropriety, Natsuki Subaru-sama.”
 
 “Tanzaaa~”
 
-At Tanza’s deliberately distant answer, Subaru clutched Spica to his chest and put on a pitiful face. —That absurdly bright act of pretending everything was normal was almost too much for Beatrice to bear watching.
+At the emotional distance in Tanza’s answer, Subaru clutched Spica to his chest and put on a mournful face. —That absurdly bright act of pretending everything was normal was more than Beatrice could bear to watch.
 
-Demanding to settle his score with the Pleiades Battalion, while putting on a cheerful front before Beatrice and those close to him. It was surely all so he would not make anyone around him worry, yet—
+Demanding to make things right with the Pleiades Battalion, while putting on a cheerful front before Beatrice and those close to him. It was surely all so he would not make anyone around him worry, yet—
 
 “…It has the exact opposite effect, I suppose.”
 
@@ -396,15 +396,15 @@ Acting cheerful when he wanted to cry, trying to make everyone laugh when he was
 
 Beatrice loved that side of Subaru’s nature, yet that only held when the tears and the pain had not overflowed what Subaru could bear.
 
-No matter who they were, no one ought to clap a lid over their own tears and pain like this.
+Because no one, no matter who they were, ought to put a lid on their own tears and pain like this.
 
-“Beako? What’s up with making such a cute face?”
+“Beako? What’s with that cute face?”
 
 “——. Betty is adorable at all times, in fact. More importantly, I am not finished healing you, so sit still, I suppose.”
 
-“I’d like to say I shouldn’t put you to all that trouble… but if I’m not in top shape, I haven’t even climbed halfway up this mountain yet. All right, hit me with it.”
+“I’d like to say I can’t put you to all that trouble… but I’m not even halfway up this mountain yet, so I’ve gotta be in top shape. All right, bring it on.”
 
-Nodding, Subaru sat down right there, settled Spica onto his lap as he sat cross-legged, and put on a brisk, ready face.
+Nodding, Subaru sat down right there, settled Spica onto his lap as he sat cross-legged, and put on a crisply serious face.
 
 Resuming her healing magic on Subaru, Beatrice cast a sidelong glance at Tanza. Tanza, however, only shook her head slowly in silence.
 
@@ -418,7 +418,7 @@ Seemingly oblivious to the tension among Beatrice and the others fretting over S
 
 At the call, Subaru spotted Cecilus on the fence and let out an “Oh.”
 
-“Thought I heard somebody, and it’s full-sized Cessy. Seriously, you just scaled straight up with zero awkwardness, huh.”
+“I was wondering who it was, and it’s big ol’ Ceci. Seriously, you just scaled straight up as is. My sense of wrongness is slacking on the job, huh.”
 
 “I’d like to say the same about you, boss, except now that you’ve properly grown back, your nasty glare really stands out. When you were little it had a certain charm, but on you now it’s just a straight-up weapon.”
 
@@ -428,7 +428,7 @@ At the call, Subaru spotted Cecilus on the fence and let out an “Oh.”
 
 So saying, Cecilus hopped lightly down from the fence and landed right in front of Subaru. Greeting him, Subaru and Spica tilted their heads at the exact same angle.
 
-At their twin reaction, Cecilus broke into a wide grin—
+At their twin reaction, Cecilus broke into a sly grin—
 
 “You folks are heading back to the Kingdom pretty soon, aren’t you, boss? Before you go, won’t you let me watch you clock His Excellency right across the jaw?”
 
@@ -438,7 +438,7 @@ At their twin reaction, Cecilus broke into a wide grin—
 
 “Begone, at once.”
 
-Shooting his hand up in a crisp salute and barging in with a bright smile, Cecilus was cut down on the spot by Vincent, who appeared swamped with paperwork and did not even lift his eyes from his documents.
+Thrusting his hand crisply into the air and barging in with a bright smile, Cecilus was cut down on the spot by Vincent, who appeared swamped with paperwork and did not even lift his eyes from his documents.
 
 It was only the natural response from a busy Emperor, yet no matter how natural the response, Cecilus—likely the most willful man in the entire Empire—was not about to back down.
 
@@ -452,7 +452,7 @@ Pouting with a dissatisfied “Aww~,” he brazenly parked his backside right on
 
 “Vanish, at once.”
 
-“Booo! Workaholic Excellency! Don’t you agree, Lady Empress?”
+“Booo! Workaholic Excellency! Don’t you agree, Lady Consort?”
 
 “Meee?”
 
@@ -482,7 +482,7 @@ Prompted by Vincent’s cold voice and, in stark contrast, Medium’s warm one, 
 
 “Temporary though it may be, this is my office. Are you serving the Emperor ‘nothing fancy’?”
 
-“An-chan taught me that’s good manners! I don’t really get manners all that well, so I’m trying as hard as I can~”
+“An-chan taught me that’s good manners! And hey, I don’t really get manners all that well, so I’m trying as hard as I can~”
 
 As she spoke, Medium poured a refill into the cup on Vincent’s desk as well. Even as steam curled upward, Vincent made no particular complaint, and Beatrice confirmed with her own tongue that there was nothing wrong with the brewed tea.
 
@@ -492,7 +492,7 @@ Beside Beatrice as she sipped, Subaru knitted his brows.
 
 “Umiuu!”
 
-“What was that sound you just made?”
+“What was that cry just now?”
 
 “U-uhh~ Hearing it said out loud like that is still a little embarrassing.”
 
@@ -500,7 +500,7 @@ Flushing red and letting out a tiny whinny, Medium looked bewildered by the posi
 
 Honestly, Beatrice did not know Vincent’s character very well.
 
-Only, because Subaru had trashed his personality up and down so thoroughly, she paradoxically suspected he might be someone with plenty of redeeming qualities, much like Otto or Julius.
+Still, because Subaru had trashed his personality up and down so thoroughly, she paradoxically figured he was probably someone with a fair number of redeeming qualities, much like Otto or Julius.
 
 “Otherwise, I could hardly rest easy leaving Medium to him, in fact.”
 
@@ -516,7 +516,7 @@ Talked at from every angle and with his papers physically pinned down, Vincent n
 
 Giving up on pulling the documents out from under Cecilus’s rear, Vincent instead pierced Subaru with his dark gaze.
 
-“I hear you have been engaging in eccentric behavior with the escaped convicts of the Gladiator Island, calling it settling a score.”
+“I hear you have been engaging in repeated eccentricities with the escaped convicts of the Gladiator Island, calling it ‘making things right’ or some such.”
 
 “…Figured you’d call it pointless. More importantly, I can’t let ‘escaped convicts’ slide. Everyone from the island—”
 
@@ -540,7 +540,7 @@ Indeed, Subaru glared at Vincent, trembling from head to toe.
 
 “D-do you enjoy messing with people over a problem that’s already solved…?!”
 
-“Ah, I get it, I get it! Your Excellency really does have that side to him. Come to think of it, Chisha used to pull mean little tricks like that on me all the time, too, so is this just something smart people all have in common?”
+“Ah, I get it, I get it! His Excellency really does have that side to him. Come to think of it, Chisha used to pull mean little tricks like that on me all the time, too, so is this just something smart people all have in common?”
 
 “Speaking of matters already settled, if you mean getting even with the Emperor like Cecilus has been harping on about, Subaru already took care of that himself long ago, I suppose.”
 
@@ -592,17 +592,17 @@ It was a violent emotion, anger and grief churned together.
 
 “A problem that’s already solved… What—what the hell are you talking about?!”
 
-“Most of the matters you are occupying yourself with right now. Your atonement to the gladiators, yes, and your attitude toward me and Yorna Mishigure as well. Above all—”
+“Most of the problems you are occupying yourself with right now. Your atonement to the gladiators, yes, and your attitude toward me and Yorna Mishigure as well. Above all—”
 
 “Stop it!!”
 
-As Vincent prepared to continue, Subaru sprang up from the sofa to choke off his words, lunging fiercely toward him.
+As Vincent prepared to continue, Subaru sprang up from the sofa to choke off his words and made to close in on him in a fury.
 
 Yet a third party stepped between them—Cecilus.
 
 Having slid his rear off the desk, Cecilus stepped squarely in front of Subaru as he tried to close in on the Emperor of Vollachia, blocking his advance.
 
-“Get out of my way, Cessy! You wanted to see me punch Abel, didn’t you?!”
+“Get out of my way, Ceci! You wanted to see me punch Abel, didn’t you?!”
 
 “Yes, indeed, that’s true enough. Except what I want to see is a Sparka between you and His Excellency, boss—not some impulsive, boring matchup.”
 
@@ -612,7 +612,7 @@ Both back to their proper heights, both no longer in the bodies of children, the
 
 Yet during this standoff between Subaru and Cecilus, Beatrice did not feel her usual urge to side with Subaru. Rather, she found herself siding with Cecilus—no, with Vincent, who was hurling his words straight at Subaru.
 
-In how he phrased it, it was nothing short of cruel, and though there had to be countless other ways to say it, she detested that he had deliberately chosen words steeped in blood and pain—and yet—
+The way he phrased it was nothing but cruel, and she detested that he had deliberately chosen words that came with blood and pain when there had to be countless other ways to say it—and yet—
 
 “—Priscilla’s death, too, is already in the past.”
 
@@ -622,15 +622,15 @@ At that flat declaration, Subaru roared with fierce, fierce fury and glared at V
 
 It was the women—Beatrice, Spica, and Medium alike—whose faces went rigid at the sight of Subaru’s raw pain.
 
-“Priscilla was your… she was your little sister! Even so, you—”
+“Priscilla was your… she was your little sister, wasn’t she. Even so, you…”
 
 “Indeed. She was my younger sister. Clever and impudent from childhood, and she lost her life before I ever succeeded in correcting that nature of hers. …Just as when I lost Chisha, losing Priscilla has indeed left a wound within me. I will not hide that.”
 
 Shaking his head slowly, Vincent laid a hand over his own chest as he let those words fall.
 
-One could tell that beneath the pride he upheld as Emperor, Vincent truly held his own turmoil over his sister and his own grief at losing her.
+One could tell that, hidden away behind his pride as Emperor, there truly lay Vincent’s own turmoil over his sister and his own grief at losing her.
 
-Subaru regretted having caused that wound in Vincent, and that was precisely why he had not known what to say and had been unable to show his face.
+And one could tell, too, that Subaru regretted having caused this in Vincent, and that this was precisely why he had not known what to say and had been unable to show his face.
 
 However—
 
@@ -638,9 +638,9 @@ However—
 
 “————”
 
-“It is a matter between Priscilla and me. Do you crave the right to lay your finger even upon that?”
+“It is a matter between Priscilla and me. Do you crave the right to lay a finger even upon that?”
 
-“N-no… That’s not, that’s not it. It isn’t like that, it’s just…”
+“N-no… That’s not, that’s not it. It isn’t like that. It isn’t like that, but…”
 
 Under Vincent’s sharp tongue, cold water was dashed over the fury Subaru had felt a moment before, and his eyes wandered as he searched in vain for words to say.
 
@@ -654,7 +654,7 @@ Vincent went on quietly. What he asked was—
 
 “————”
 
-“If they were words of a curse, then I shall take upon myself whatever remains inside you. Yet if they were not… then that is the fruit of all that stood between you and Priscilla.”
+“If they were words of a curse, then I shall take upon myself whatever remains inside you. Yet if they were not… then that is the fruit of what passed between you and Priscilla.”
 
 “————”
 
@@ -664,9 +664,9 @@ What words he ought to speak. What he ought to do to atone.
 
 All those questions and doubts, the desperation that he could not afford to stop moving, the self-punishing belief that he had to suffer—those had been the root of everything Subaru had done these past few days.
 
-And Vincent declared outright that the very starting point of that root had been buttoned wrong from the beginning.
+And Vincent declared outright that the very starting point of that root was a button fastened in the wrong hole.
 
-“Priscilla…”
+“Priscilla, she…”
 
 “What did she say?”
 
@@ -676,7 +676,7 @@ And Vincent declared outright that the very starting point of that root had been
 
 “————”
 
-At those few words, Subaru’s expression broke apart.
+At those few words, the dam in Subaru’s expression burst.
 
 The violent emotion ruled by anger and grief was swept away, and what surged forth from behind it was a torrent of feeling, unstoppable as boiling water overflowing a scalding pot.
 
@@ -688,13 +688,13 @@ Something he had likely kept himself from looking straight at ever since the mor
 
 “It is all right, in fact. Betty knows… Betty, and Emilia, and everyone else—we all understand, I suppose.”
 
-Stepping close to Subaru’s side as he stood rooted there, Beatrice took his hand and nodded to him. At Beatrice’s words, Subaru’s face crumpled, unable to hold back the spilling tears.
+Stepping close to Subaru’s side as he stood rooted there, Beatrice gave his hand a tug and nodded to him. At Beatrice’s words, Subaru’s face crumpled, unable to hold back the spilling tears.
 
 And so at last, for the very first time since that morning, Beatrice felt certain that her voice had finally reached Subaru.
 
 “Wabuh, in fact.”
 
-It happened the very instant she thought Subaru had suddenly dropped to his knees.
+It happened right after it struck her that Subaru had suddenly dropped to his knees.
 
 Kneeling before her, Subaru threw his arms around Beatrice from the front. Feeling the frail strength of that clinging embrace, Beatrice gently wrapped her own arms around Subaru in return.
 
@@ -710,8 +710,8 @@ And Subaru, burying his face in Beatrice’s chest as he sobbed, could not see w
 
 “————”
 
-The Emperor of Vollachia, who had broken Subaru’s dam, lowering the corners of his eyes by the barest fraction.
+The Emperor of Vollachia, who had broken Subaru’s dam, his eyes softening at the corners by the barest fraction.
 
-Even Beatrice, who had known him only briefly, could tell. —That was surely a face this man called the Wise Emperor, Vincent Vollachia, seldom—or perhaps never—showed to anyone.
+Even Beatrice, who had known him only briefly, could tell. —That was probably a face this man called the Wise Emperor, Vincent Vollachia, had seldom—or perhaps never—shown to anyone.
 
 It was the look of one who honored another for shedding tears in his stead at the end of his beloved sister’s life.

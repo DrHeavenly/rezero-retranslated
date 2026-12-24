@@ -4,9 +4,9 @@ Light splits the pitch-black dark, and a single thread of hope sets your chest a
 
 The inescapable end pressing right before your eyes feels like something you could shove aside, push back, slip away from if only you forced yourself hard enough, and expectation sets your heart surging.
 
-No—that’s wrong. You aren’t that strong.
+But that’s wrong. You aren’t that strong.
 
-I thought I knew. That you weren’t strong—I really did think so.
+I thought I knew. That you weren’t strong—but truly, I only thought I knew.
 
 Knowing nothing of the truth, like a nestling begging for food, I simply pecked at every single second you gave me, never knowing what had been spent to buy that single second.
 
@@ -16,7 +16,7 @@ Cold water splashes over that surging heart, and your pulse leaps hard.
 
 From behind a black veil—black as darkness itself—a face that must never be glimpsed peeks through.
 
-Long lashes, lovely amethyst eyes, finely sculpted features, pale cherry-blossom lips—beloved you.
+Long lashes, lovely amethyst eyes, finely sculpted features, thin lips the color of cherry blossoms—you, so beloved.
 
 Behind the veil, the face that ought to be the most detestable of all is identical to the one most dear.
 
@@ -28,9 +28,9 @@ The means to refuse it rests in your hand as a scrap of white cloth wrapped in l
 
 *Stop*, I screamed harder than I ever had before.
 
-*Make it stop*, I clung harder than I ever had before.
+*Make it stop*, I begged, clinging harder than I ever had before.
 
-*Stop it for him*, I prayed harder than I ever had before.
+*For his sake, stop*, I prayed harder than I ever had before.
 
 None of it made it in time, none of it was enough, none of it—
 
@@ -48,13 +48,13 @@ What had slammed into him as he relied on the steel threads wound around a great
 
 That boulderlike fist connected to a log-thick arm to match, which in turn extended from a torso clad in thick, heavy armor of muscle. That torso was wrapped in a black suit wholly out of place on a battlefield, worn by a huge pig-faced man—
 
-“Will you not squeal like a pig?”
+“So you will not squeal like a pig?”
 
 Uttering a lame joke in a low, growling voice, the pig-faced man snorted through his snout.
 
 Despite standing nearly two meters tall and weighing no less than two hundred kilograms, the pig-face had closed on the airborne Aldebaran with the leaping force of a cannonball and delivered that blow.
 
-Taken completely by surprise, that he hadn’t died on the spot was a sheer miracle—no, not a miracle.
+It had been a complete surprise attack, and that he hadn’t died on the spot was a sheer miracle—no, not a miracle.
 
 “…Does that mean your arm is going on the dinner table tonight?”
 
@@ -62,7 +62,7 @@ Beside Aldebaran, who had just eaten that devastating strike, Yae muttered with 
 
 What her narrowed eyes watched was the pig-face’s outstretched arm—the fist that had punched Aldebaran now falling apart into neat cubes from the fingertips back.
 
-Yae’s steel threads, strung throughout the air, had caught the pig-face’s punch head-on, and the giant’s own brute strength had diced his arm against the razor-tough wire.
+Yae’s steel threads, strung throughout the air, had caught the pig-face’s punch head-on, and the giant’s own brute strength had diced his arm against the tough steel threads.
 
 As a result, Aldebaran escaped instant death, and the pig-face lost an arm.
 
@@ -74,7 +74,7 @@ And yet—
 
 “Then I shall stew it in the blood wrung from the lot of you.”
 
-Both the pig-face who had lost an arm and Yae, whose trump card had been smashed through by sheer force, stayed outwardly composed while harboring lethal intent in their eyes, exchanging pleasantries with refined poise.
+Both the pig-face who had lost an arm and Yae, whose trump card had been smashed through by sheer force, stayed outwardly composed while harboring the utmost lethal intent in their eyes, exchanging it with refined poise.
 
 It was all well and good for beings unshackled from ordinary human limits to carry on a conversation a cut above the rest, but Aldebaran, a cut below, was already at his limit.
 
@@ -112,17 +112,17 @@ Look closely and the control was sloppy, a shoddy fake that looked like it would
 
 “Uwoaaaaah!!”
 
-Because he had only just looped back, Aldebaran’s shout to stop him came too late.
+In the end, partly because he had only just looped back, Aldebaran’s shout to stop him came too late.
 
 Panicked, Heinkel yanked the steel thread, and the felled-tree cannons already rigged for launch fired one after another straight into the fake Al Goa.
 
-Once he’d failed to stop it, the outcome was the same—he clicked his tongue inwardly. Not at Heinkel for failing to listen, nor at Lachins for covering immature skill with sheer nerve, but at himself for botching it.
+Once he’d failed to stop it, the outcome was the same—he clicked his tongue inwardly. He was angry not at Heinkel for failing to listen, nor at Lachins for covering immature skill with sheer nerve, but at himself for botching it.
 
 When a pathetically weak blast went off contrary to its grand appearance, the truth of the enemy’s ruse finally got through to the other two—unlike Aldebaran, who already had the answer key.
 
 Too late for regrets, unable to halt the momentum of the charging foes, Aldebaran borrowed Yae’s help to block their rush with the same cage of steel threads as before.
 
-This time, though, so things wouldn’t play out the same way, he didn’t flee up into the trees; instead he deliberately leaped backward and stood beside Heinkel, changing his position.
+This time, though, so things wouldn’t play out the same way, he didn’t flee up into the trees; instead he deliberately leaped backward and stood beside Heinkel, changing the circumstances.
 
 Now this time—
 
@@ -146,7 +146,7 @@ Taking only that piece of information with him—
 
 “—Next.”
 
-Before Yae could drop from above to finish him off, Aldebaran swallowed the poison himself.
+Before Yae, in midair, could deal him the finishing stroke, Aldebaran swallowed the poison himself.
 
 A fierce, overwhelming lethal heat burned Aldebaran through from throat to guts, and—
 
@@ -156,15 +156,15 @@ A fierce, overwhelming lethal heat burned Aldebaran through from throat to guts,
 
 “Uwoaaaaah!!”
 
-Watching out of the corner of his eye as Heinkel flinched at the fake sun and launched a meaningless barrage of fallen trees, Aldebaran quickly scanned his surroundings for the next refuge—neither in the air nor on the ground.
+Watching out of the corner of his eye as Heinkel flinched at the fake sun and sent his meaningless resistance flying in the form of great trees, Aldebaran quickly scanned his surroundings for the next refuge—neither in the air nor on the ground.
 
-Testing was necessary—so he wouldn’t let slip the scrap of a best-case path he still had.
+Testing was necessary—so he wouldn’t let go of what little he had left of the best outcome.
 
 ***
 
 —Seventy-three times.
 
-Restarting the matrix from the moment the fake Al Goa rose into the sky and probing it from every angle, what Aldebaran learned was this: no matter where he ran or hid, the pig-face’s massive arm came straight to crush Aldebaran every single time without fail.
+The matrix restarted from the moment the fake Al Goa rose into the sky, and what Aldebaran learned from probing it from every angle was this: no matter where he ran or hid, the pig-face’s massive arm came straight to crush Aldebaran every single time without fail.
 
 Which meant—
 
@@ -172,19 +172,19 @@ Which meant—
 
 Whether beside Yae or beside Heinkel, on the ground or in the air, in the shadow of the trees or keeping his distance from the battlefield, Aldebaran couldn’t escape the pig-face’s fist.
 
-A punch thrown with the resolve to sacrifice an arm was hard to stop completely even with Yae’s steel-thread art—sure, weathering just the opening blow might be doable by combining Yae’s steel threads with Aldebaran’s magic.
+A punch thrown with the resolve to sacrifice an arm was hard to stop completely even with Yae’s steel-thread arts—sure, weathering just the opening blow might be doable by combining Yae’s steel threads with Aldebaran’s magic.
 
-Even if they survived that one shot, though, the guy still had another arm, not to mention two legs. And the pig-face had the sheer nerve to keep coming until he killed his target no matter how many limbs he lost.
+Even if they survived that one shot, though, the guy still had another arm, not to mention two legs. And the pig-face had the grit to finish off his target no matter how many limbs he lost.
 
-Neither pain nor mutilation was any reason for that pig-face to stop moving.
+Neither pain nor loss was any reason for that pig-face to stop moving.
 
 And yet, when Aldebaran tried to pry even a scrap of information out of him about who he was—
 
-“—Do not squeal like a piglet.”
+“—Do not squeak and squeal like a piglet.”
 
-Crushed with that single line; the bastard wouldn’t listen to a word.
+That single line crushed the attempt; the man wouldn’t listen to a word.
 
-In Aldebaran’s experience, opponents who had already decided what they were going to do and locked their resolve in place were the worst kind of trouble.
+In Aldebaran’s experience, opponents who had fully decided what they were going to do and hardened their resolve never to budge from it were trouble.
 
 Against types like that, Aldebaran’s trial and error lost its point. Someone who has decided to kill you no matter the cost will kill you no matter the cost.
 
@@ -230,25 +230,25 @@ For the duration of this test, he would close his eyes to Heinkel’s noble sacr
 
 “Try not to bite your tongue, okay~!”
 
-Leaving Heinkel behind along with any guilt, Yae swung her arms from Aldebaran’s grasp.
+With Heinkel left behind, guilt and all, Yae swung her arms as she said this from within Aldebaran’s hold.
 
-At the base of the five slender fingers on each of her slender hands sat plain, unadorned rings, and from them extended razor-thin steel threads nearly invisible even if you strained your eyes.
+At the base of the five even slenderer fingers on each of her slender hands sat unadorned rings, and from them extended razor-thin steel threads nearly invisible even if you strained your eyes.
 
-Among the *shinobi*, known for their extraordinary skill, she was the only one to have properly mastered the steel-thread art—wielding it to the fullest, Yae hooked her threads onto tree after tree ahead of them, carrying their arcing momentum straight into a Tarzan-like swing to eat up distance.
+Among the *shinobi*, known for their extraordinary skill, she was the only one to have properly mastered the steel-thread arts—wielding them to the fullest, Yae hooked her threads onto tree after tree ahead of them, carrying their arcing momentum straight into a Tarzan-like swing to eat up distance.
 
 However—
 
 “—!”
 
-Where Aldebaran and Yae were swinging straight through was the escape corridor shepherded by smoke—that is, the zone where thick white smoke still billowed without mercy.
+Where Aldebaran and Yae were swinging straight through was the escape route the smoke had steered them down—that is, the zone where thick white smoke still billowed without mercy.
 
-Forcing their way through with steel threads, they were running the white-smoke escape route in reverse, flying toward the final confirmation at the end of all his testing.
+Forcing their way through with steel threads, they were heading back up the white-smoke escape route they had been driven down, flying toward the final confirmation at the end of all his testing.
 
 Yet even though they covered speed and distance incomparable to running on foot, their only chance to breathe was at the apex of each swing, the single moment they broke clear of the smoke above the treetops.
 
 Even that grew harder the farther they went; as the smoke thickened and climbed higher, merciless agony began to eat into his lungs, his eyeballs, his mucous membranes.
 
-If he went swinging around blindly at this rate, superhuman Yae might be fine, but Aldebaran—with nothing more than average human specs—would be done in by the smoke in no time.
+If they went flying around blindly at this rate, superhuman Yae might be fine, but Aldebaran—with nothing more than average human specs—would be done in by the smoke in no time.
 
 Which meant he had to pick his destination carefully, though—
 
@@ -270,9 +270,9 @@ The instant he choked down the violent emotion surging in his chest and clenched
 
 The moment their swing burst through the white smoke and cleared the treetops, a furious volley of stones came hurtling out from beyond the smoke, aimed straight at the airborne Aldebaran and Yae.
 
-Not mere pebbles to be scoffed at, they rained down like hail; Aldebaran threw up an earthen wall on reflex and bulled straight through the first wave.
+Too powerful to be scoffed at as mere pebbles, they came on like hail; Aldebaran threw up an earthen wall on reflex and bulled straight through the first wave.
 
-More stones would follow right after, though. So before that—time to cut loose.
+More stones would follow right after, though. So before that, it was time to detach.
 
 “—Al-sama!!”
 
@@ -284,7 +284,7 @@ From the highest point of the swing, Yae had thrown him even farther beyond.
 
 Roaring, he coated the front of his flying body in a wall of earth and plunged headfirst into the welcoming hail of stones.
 
-Unstable and too thin to spare the weight, the earthen wall was brittle, offering no more protection against the barrage than pulling a blanket over his head.
+Unstable, and impossible to make thick because of the weight, the earthen wall was brittle, offering no more protection against the barrage than a blanket pulled over him.
 
 Even so, Aldebaran punched clear through the white smoke and emerged outside the woods once more.
 
@@ -292,7 +292,7 @@ Out onto the plain where he’d first received their declaration of war and been
 
 And there, just as Aldebaran had expected—
 
-“—Coming out alone to capture the commander? That’s got to be near the bottom of the barrel for bad moves.”
+“—Coming out alone to capture our leader? That’s got to be near the bottom of the barrel for bad moves.”
 
 Below him, looking up at Aldebaran bursting from the white smoke, a bald old giant spoke—a figure wearing a gauntlet fitted with multiple Conversation Mirrors along that thick, long giant arm.
 
@@ -302,7 +302,7 @@ The instant he saw it, everything clicked—every single trap had been set by th
 
 The gap between his appearance and his role was so massive Aldebaran hadn’t even imagined it.
 
-He would’ve had an easier time buying it if someone had told him that thug-looking Lachins was the chief tactician. Normally, giants used their physique to hold the front line. Making him the brain-work guy—same with Ezzo, really; having a dwarf and a giant pull that off was just too neat.
+He would’ve had an easier time buying it if someone had told him that thug-looking Lachins was the chief tactician. Normally, giants used their physique to hold the front line. Making him the brain-work guy—same with Ezzo, really; having one of the small-folk and a giant both turn out that way was just too neat.
 
 His head overflowing with such pointless griping, Aldebaran realized something else.
 
@@ -310,7 +310,7 @@ His head overflowing with such pointless griping, Aldebaran realized something e
 
 Nowhere to be seen on the plain—that, too, was a blow to Aldebaran.
 
-Naturally, wiping out five hundred enemies to end this battle wasn’t realistic. So as an achievable goal, capturing Felt had always been in the back of Aldebaran’s mind. And the enemy had cleanly sealed that off.
+Naturally, wiping out five hundred enemies to end this battle wasn’t realistic. So as an achievable goal, capturing Felt had always been on Aldebaran’s mind. And the enemy had cleanly sealed that off.
 
 Obviously, his clearest win condition was their clearest loss condition. Infuriating as it was, pulling Felt back made complete sense.
 
@@ -326,19 +326,19 @@ All that remained was finding the way to win—and yet.
 
 The split second he used his head to update his win condition, an impact from straight above drove right through it.
 
-The voice was thick, yet the words weren’t the familiar pig-face joke. Looking up, it was the burly thug—Gaston—who had leaped up beside Aldebaran above the white smoke and brought both clasped hands down like a sledgehammer.
+The voice was thick, yet the words weren’t the familiar pig-face joke. He looked and saw that it was the work of the burly thug who had leaped up beside him, high above the white smoke, and brought both clasped hands down like a sledgehammer—Gaston.
 
 “Are you kiddin’ me…?”
 
-Aldebaran let out a groan at an attack unmistakably backed by the Flow Method.
+Aldebaran let out a groan at an attack from an opponent who had unmistakably mastered the Flow Method.
 
 The Flow Method wasn’t something mastered through ordinary training; it was the gateway to becoming a first-rate warrior. With another threat capable of wielding it added to the mix, Aldebaran revised his underestimated tally of the enemy’s fighting strength.
 
-And while revising it, that single blow smashed him down into the earth.
+And even as he revised it, that single blow smashed him down to the ground.
 
 “Gah, guoaah…!”
 
-Failing to break his fall in time, his right arm landed awkwardly and snapped at the elbow. Writhing in the needless agony of broken bone punching through flesh and skin, Aldebaran ground his helmet into the dirt.
+He failed to break his fall in time, and his right arm, planted awkwardly, snapped at the elbow. Writhing in the needless agony of broken bone punching through flesh and skin, Aldebaran ground his helmet into the dirt.
 
 It hurts, it hurts, ithurtsithurtsithurtsithurtsithurts, it hurts, it hurts, yet he had seen what he wanted to see.
 
@@ -362,7 +362,7 @@ This opponent had used Divine Dragon Volcanica and the Witch of Envy to devise a
 
 Then again, the existence of such a dangerous, cunning *enemy* was exactly what Old Man Rom wanted.
 
-Not for any foolish reason like the fierce, warlike instincts common to giants craving a blood-pumping battle.
+Many giants were extremely warlike and wild by nature, and those instincts were craving a battle to get the blood pumping—no, it wasn’t for any reason as foolish as that.
 
 What he wanted was a crisis capable of shaking the Kingdom, and the honor of eliminating it.
 
@@ -378,13 +378,13 @@ The deeds of the helmeted bastard—capable of shaking not just the Royal Select
 
 When Felt stepped up to face the helmeted bastard, it wasn’t out of any calculating long-term view; it was purely because she had the means to stand against an immediate crisis, and for the sake of her First Knight, who had been saddled with the duty of charging in first in times like these.
 
-So scheming to turn this situation to advantage later could be left to a petty, conniving old man like himself—for all his oversized frame—and the dirt-stained adults who ruled the underworld.
+So scheming to turn this situation to advantage later could be left to a petty, conniving old man like himself—for all his oversized frame—and the thoroughly tainted adults who ruled the underworld.
 
-He would use the ruffians of the three great organizations famed in Flanders, the Earth Dragon Capital—the Scales, the Flower Prison Garden, and the Black Silver Coin—and win the prize that would put the crown on Felt’s head.
+He would use the ruffians of the three great organizations famed in Flanders, the Earth Dragon Capital—the Scales, the Flower Prison Garden, and the Black Silver Coin—and win the victory that would put the crown on Felt’s head.
 
 —At first, Old Man Rom had been dead set against Felt entering the Royal Selection, or getting entangled in the heart of anything as huge as the Kingdom of Lugunica.
 
-Knowing Felt’s birth and the fate running in her blood, that was only natural for Old Man Rom.
+For Old Man Rom, who knew of Felt’s birth and the fated burden of the blood that ran in her, that was only natural.
 
 And yet, on the other hand, Old Man Rom had stayed in the Royal Capital with Felt. Had he wanted to, he could have taken Felt before she was old enough to remember and lived in some remote corner of the countryside far from the Capital.
 
@@ -406,7 +406,7 @@ Nearly half a century had passed, and the Demi-Human War was a distant memory.
 
 Even so, across all that long, long time, the embers of regret had kept simmering in a pot inside Old Man Rom. Now, given a chance to see the light of day, that pot’s lid lifted.
 
-The foolish Valga Cromwell of back then hadn’t been enough—compensating for that folly with time, still just as bullheaded as ever, Old Man Rom turned his wits to work.
+The foolish Valga Cromwell of back then hadn’t been enough—compensating for that folly with time, still just as slow-witted as ever, Old Man Rom turned his wits to work.
 
 That is to say—
 
@@ -414,13 +414,13 @@ That is to say—
 
 ***
 
-“—Threads, you say?”
+“—Threads? The hell?”
 
 The instant he charged into the woods, Lachins had been bound hand and foot in razor-thin steel threads; Aldebaran stood within arm’s reach, listening to him spit the words in frustration.
 
 Aldebaran had deliberately exposed himself, lured the enemy into rushing straight at him, and sprung the trap.
 
-Fifty-two enemies were bound by Yae’s steel-thread art.
+Fifty-two enemies were bound by Yae’s steel-thread arts.
 
 He had tangled with them enough times to have already counted their heads, though of course Yae wasn’t holding them down with brute strength.
 
@@ -430,7 +430,7 @@ Yae had explained the trick to him, yet even after hearing it he didn’t unders
 
 Regardless, knowing that Lachins and his men, tangled in layer upon layer of steel thread, had almost zero chance of escaping without Yae’s say-so was more than enough.
 
-With that settled, under the glare of the four-white eyes of Lachins—immobilized with his target right in front of him—Aldebaran reached straight into his clothes without a word and rummaged through his coat.
+With that settled, under the glare of the white-ringed eyes of Lachins—immobilized with his target right in front of him—Aldebaran laid hands on his clothes without giving him any say in it and rummaged inside his coat.
 
 “Wh—what the hell, you bastard?! I ain’t into that kinda thing…!”
 
@@ -442,7 +442,7 @@ Pinning down the struggling Lachins, Aldebaran barked at Yae and Heinkel as he s
 
 —The speed and accuracy of information relay changed the face of war.
 
-That line was worn thin across every work of fiction, East and West, yet only now—after getting clubbed over the head by a concept he’d only ever grasped vaguely on paper—did Aldebaran truly feel it in his bones.
+That line was worn thin across every work of fiction, old and new, East and West, yet only now—after getting clubbed over the head by a concept he’d only ever grasped vaguely on paper—did Aldebaran truly feel it in his bones.
 
 The old giant acting as their brains had outfitted a gauntlet with multiple Conversation Mirrors.
 
@@ -462,21 +462,21 @@ Feeling what he was looking for beneath his fingertips, Aldebaran pulled it out 
 
 “Conversation Mirrors are Metia you can copy, sure, but they’re still ridiculously expensive.”
 
-He could see Lachins, probably the unit’s commander, carrying one.
+It made sense for Lachins, probably the unit’s commander, to be carrying one.
 
-He could even see a deputy carrying one so the commander wouldn’t have to handle comms himself. Having still more of them handed out, though, made no sense.
+It also made sense for a deputy to be carrying one, so the commander wouldn’t have to handle comms himself. Having still others made to carry them, though, made no sense.
 
 No matter how you cut it, there was no way they could equip the bulk of their force with Conversation Mirrors.
 
 Which meant these were—
 
-“—Dummies?!”
+“—Dummies? The hell?”
 
 “Moron.”
 
 Lachins’s taunt, delivered with his tongue stuck out, landed right on top of Aldebaran’s stunned mutter.
 
-Catching sight of the colored rings glinting at the tip of that long tongue, Aldebaran reflexively worked his tongue to open the poison packet tucked behind his molars—at that exact instant.
+Catching sight of the colored rings swaying at the tip of that long tongue, Aldebaran reflexively worked his tongue to open the poison packet tucked behind his molars—at that exact instant.
 
 “—What, as slow as a pig?”
 
@@ -490,7 +490,7 @@ It was an insult that amounted to nothing less than praise for a foe who wasn’
 
 ***
 
-“—Threads, you say?”
+“—Threads? The hell?”
 
 His fake Al Goa—really a Goa—had worked as a hook, letting him charge into enemy ranks with minimal losses from the felled-tree cannons, only for Lachins to realize in undisguised shock that what had locked him down were threads so fine he could barely even see them.
 
@@ -512,7 +512,7 @@ An involuntary snarl of rage leaked from his throat, and the threads binding Lac
 
 In that moment, though, his anger outweighed the shallow sting of wire cutting into flesh.
 
-“What the hell is goin’ on?! How’d you nail it on the first try…!”
+“What the hell is goin’ on?! How’d you nail it on the first try…”
 
 “Wasn’t the first try. Wasn’t the tenth or twentieth either. My luck’s just garbage.”
 
@@ -524,7 +524,7 @@ Somehow, the helmeted bastard had seen through their use of Conversation Mirrors
 
 He had just finished lecturing himself a moment ago, and already it was rearing its head again.
 
-That bottomless inferiority complex toward those beyond his reach.
+That inferiority complex, never tiring of welling up, toward those his own strength couldn’t match.
 
 “Hey, what’re we doin’ with these guys? …We killin’ ’em all?”
 
@@ -532,15 +532,15 @@ Paying no mind to Lachins’s thoughts, the middle-aged redhead—Heinkel—chim
 
 Reinhard’s father, from what he’d heard. Sure enough, the red hair, blue eyes, and ridiculously fine knight’s sword carried plenty of House Astrea about them.
 
-From the moment he’d sided with a rival candidate, Priscilla, instead of Felt whom his own son supported, Lachins had pegged him for an idiot who couldn’t even pick where he stood—and he was even worse than expected.
+From the moment he’d sided with a rival candidate, Priscilla, instead of Felt, whom his own son supported, Lachins had pegged him for an idiot who couldn’t even pick where he stood—and he was even worse than expected.
 
-“—What a pathetic fool.”
+“—Damn fool.”
 
 Lachins hated Reinhard.
 
-Reinhard probably didn’t think a thing about Lachins one way or the other, yet they were alike in having been born into families of some standing and falling out with their fathers. Of course, the weight they’d been born carrying was worlds apart, and Lachins knew Reinhard had never even dreamed of throwing away what Lachins had selfishly walked out on.
+Reinhard probably didn’t think a thing about Lachins one way or the other, yet they were alike in having been born into families of some standing and falling out with their fathers. Of course, the weight they’d been born carrying was different, and Lachins knew Reinhard had never even dreamed of throwing away what Lachins had selfishly walked out on.
 
-Born into a noble house, running away from home because he couldn’t get along with his family, and somehow ending up working under Felt—he was half-baked through and through.
+Born into what was technically a noble house, running away from home because he couldn’t get along with his family, and somehow ending up working under Felt—he was half-baked through and through.
 
 Still, even if Lachins and Reinhard carried the same trouble, there was one decisive difference.
 
@@ -562,7 +562,7 @@ What appeared, however, was a tiny lump of flame no bigger than the tip of a thu
 
 “Y-you scared the crap outta me! You think I’m fallin’ for a cheap trick like that twice?!”
 
-Taking out his embarrassment over having been fooled by the fake Al Goa moments earlier, Heinkel’s face flushed red with anger as he slashed upward through the fireball with his knight’s sword.
+To vent his spleen over having been fooled by the look of the fake Al Goa moments earlier, Heinkel, his face red with anger, slashed upward through the fireball with his knight’s sword.
 
 For a split second, that casual stroke looked startlingly refined, lingering in Lachins’s eyes—never mind that.
 
@@ -580,19 +580,19 @@ Remembering Ezzo, who had taught him the basics of magic, lecturing him so pompo
 
 Skipping steps and abusing magic in defiance of steadiness—that was the exact thing Ezzo would get angriest over.
 
-Still, he wouldn’t be getting another chance to yell at him anyway, so it was like hitting and running—
+Still, Ezzo would never get the chance now, so it was like he was having the last word and running off—
 
 “————”
 
 Split by the sword’s tip, the fireball unraveled in midair, unleashing the immense firepower compressed and stored within—hellish flames exploding outward to incinerate everything around them in an instant.
 
-A hair’s breadth from being swallowed by those flames himself, Lachins found himself amused that the lament he’d been making just moments ago—*where the hell did my life go crooked?*—didn’t even surface.
+A hair’s breadth from being swallowed by those flames himself, Lachins found it unbearably funny that the lament he’d been making just moments ago—*where the hell did my life go crooked?*—didn’t even surface.
 
-With a smile even touching his lips, Lachins’s body was about to be consumed by fire—
+And so, with even a smile on his lips, Lachins’s body was swallowed by the flames—
 
 “That’s enough.”
 
-The suicidal flames that should have erupted were crushed inside the hand of the helmeted bastard, who had stepped in as if he’d known all along, never once unleashing their fury.
+The flames he had staked his life on, which should have erupted, were crushed inside the hand of the helmeted bastard, who had stepped in as if he’d known all along, never once unleashing their fury.
 
 ***
 
@@ -632,7 +632,7 @@ Useless, and yet—
 
 Snarling at Lachins for chanting again even after his first ember had been snuffed out, Aldebaran raised his fist and drove it into the helpless man’s body.
 
-He smashed him across the jaw, buried a kick in his gut, and clubbed his head once more. Unable even to brace himself to endure it, Lachins took it all like a punching bag.
+He smashed him across the side of the face, buried a kick in his gut, and clubbed his head once more. Unable even to brace himself to endure it, Lachins took it all like a punching bag.
 
 Even if Aldebaran was a second- or third-rate fighter, as long as he hit the right spots he could bring down even Garfiel. And yet—
 
@@ -682,7 +682,7 @@ Yae was far more sensitive to whether someone was alive or dead than Aldebaran w
 
 Neither her praise nor the fact that Lachins had only fainted offered Aldebaran any comfort.
 
-More than he’d realized, he simply could not afford to underestimate this number—five hundred—he had to take it not as a mere number, but as five hundred souls hardened to the utmost resolve.
+Far more than he had thought, this number, five hundred, simply could not be underestimated—he had to take it not as a mere number, but as five hundred souls hardened to the utmost resolve.
 
 “H-hey, Aldebaran…”
 
@@ -720,15 +720,15 @@ It was fortunate that Lachins and his men had been the first to make contact, an
 
 “————”
 
-However, he didn’t know the fate of Lachins and the band he had led into the helmeted bastard before Doltero arrived. Naturally, that included Lachins himself, their commander.
+However, he didn’t know whether the band Lachins had led in the clash with the helmeted bastard before Doltero arrived was safe. Naturally, the same went for Lachins himself, their commander.
 
 Rather, given the enemy’s cunning, it was more reasonable to assume Lachins was dead.
 
-“—No good.”
+“—This won’t do.”
 
 Once battle was joined, there was no chance of settling things unscathed.
 
-Of course there would be casualties—not only among the underworld ruffians, but in their own camp as well—relying on the shred of hope in the report Grassis had received from Flam would be foolish.
+Of course there would be casualties, not only among the underworld ruffians, but in their own camp as well—and relying on the shred of hope in the report Grassis had received from Flam would be foolish.
 
 So Old Man Rom blinked once, shut the lid on his own feelings, and focused on the situation before him.
 
@@ -740,7 +740,7 @@ With that cutting off any way to track Lachins’s unit, the enemy had undeniabl
 
 Yet the *way* he had made that optimal move was far too unnatural.
 
-Even if he had deduced from their coordination and preparations that they had Conversation Mirrors ready in advance, what came after that—
+Even if he had deduced from their coordination and preparations that they had Conversation Mirrors ready in advance, what he did after that—
 
 “Would be impossible unless he could see inside our heads, or see something else altogether.”
 
@@ -750,7 +750,7 @@ Even so, having lived for more than a century, Old Man Rom knew that powers beyo
 
 Those who stopped thinking and called such things impossible always met the exact same end.
 
-And he could never allow someone he loved to walk down that tragic road.
+And he could never allow someone he loved to meet that wretched end.
 
 “—There’s something I want to test. All units, new orders.”
 

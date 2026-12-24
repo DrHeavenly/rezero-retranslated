@@ -4,7 +4,7 @@
 
 A piercing blue sky, and a gentle breeze stirring black hair. A chair I had found myself seated in before I knew it; across the white table, a girl of white and black was savoring her tea.
 
-Warm steam rose from the teacup, yet I sensed no aroma. —Like a papier-mâché imitation that had copied only the outer shell of the concept of tea.
+Warm steam rose from the teacup, yet I sensed no aroma. —A papier-mâché style of workmanship, as if only the outer shell of the concept of tea had been copied to perfection.
 
 That was the sly sort of impression she gave.
 
@@ -20,7 +20,7 @@ An answer.
 
 One that could hardly be called an answer to the confusion that had gripped me until just a moment ago.
 
-With all my might, I used reason to hold back the urge to hurl at the girl before me my irritation at being evaded and my frustration at what had happened.
+It took everything I had to let reason hold me back from hurling it all at the girl before me: my irritation at feeling as though I had been evaded, and my frustration at what had happened.
 
 And mixed in there, just a pinch of it, was the perspective of *myself* as a bystander.
 
@@ -32,7 +32,7 @@ Atop the green hill, I faced the girl who called herself a Witch, once again ass
 
 Again, again and again and again, it had been like that.
 
-Always, at all times, in every situation, everything that happened had been an unbroken chain of the inexplicable and the absurd. Against all of it, he had gritted his teeth, forced his head up with everything he had, and kept on challenging it.
+Always, at all times, in every situation, everything that happened had been an unbroken chain of the inexplicable and the absurd. Against all of it, I had gritted my teeth, forced my head up with everything I had, and kept on challenging it.
 
 —He had kept on challenging it, for our sake.
 
@@ -42,7 +42,7 @@ Always, at all times, in every situation, everything that happened had been an u
 
 —Please, I’m begging you, stop. Don’t make him say what comes next. Don’t make him say it.
 
-“Taking action to obtain a desired result is a noble thing. My view on that has not changed. And it is precisely those who take such action whom I believe are worthy of living.”
+“Taking action to obtain a desired result is a noble thing. My view on that has not changed. And it is precisely those who take such action, I believe, who are worthy of living.”
 
 —Please, stop. Please, stop. Please, I’m begging you, stop.
 
@@ -50,7 +50,7 @@ Always, at all times, in every situation, everything that happened had been an u
 
 —Stop.
 
-“Echidna. I can Return by—Death.”
+“Echidna. I Return by—Death.”
 
 —Ah, ah, ah, please.
 
@@ -80,7 +80,7 @@ Always, at all times, in every situation, everything that happened had been an u
 
 —The troublesome thing about mental exhaustion, unlike physical fatigue, is that you cannot see it.
 
-Of course, there are obvious enough signs—your head refusing to work right, your nerves wound up tighter than a spring, dark circles beneath your eyes blacker than a bottomless bog.
+Of course, there are obvious enough signs—your head refusing to work right, your nerves hopelessly wound up, dark circles beneath your eyes blacker than a bottomless bog.
 
 Still, those obvious signs are physical ailments, and in the end, not much different from bodily fatigue—that was Aldebaran’s conclusion.
 
@@ -104,15 +104,15 @@ So long as he stayed within his set territory, he could gulp down poison and rep
 
 In the end, he had been forced to play a card he had never wanted to play to settle things, so from Aldebaran’s point of view it could hardly be called a win—a draw at best. Put more plainly, they had both lost.
 
-Either way, his sluggish head and frayed nerves were somewhat better now.
+Either way, the head that refused to work right and the wound-up nerves were both somewhat better now.
 
 Unfortunately, he had no idea what had become of the dark circles under his eyes, and he had no time to spare covering them with makeup, so he made do with a rugged black helmet that paired nicely with his battered body and mind.
 
 In truth, though he called his body and mind battered, his physical condition was actually phenomenal.
 
-He was in a state where he could freely spend the—calling it inexhaustible was an exaggeration, so let us say vast—mana of the Dragon, the strongest super-organism in existence. Loaded to the brim with Water magic healing and Yang magic buffs, it was no stretch to say that the strongest Aldebaran since the day he drew his first breath was sitting right here.
+He was in a state where he could freely spend the—calling it inexhaustible was an exaggeration, so let us say vast—mana of the Dragon, the strongest super-organism in existence. With Water magic healing and Yang magic buffs both heaped on, it was no stretch to say that the strongest Aldebaran since the day he drew his first breath was sitting right here.
 
-“Course, it’s like giving an ant a hundred times its normal power—no matter how many buffs you stack, it still ain’t beating a human…”
+“Then again, it’s like giving an ant a hundred times its normal power—no matter how many buffs you stack, it still ain’t beating a human…”
 
 And worse, by that scale, his opponent was not even a human, but an elephant or a lion.
 
@@ -134,13 +134,13 @@ His conduct in Mirula, the town closest to the Augria Sand Dunes, had been an ex
 
 Partly because it was his rendezvous point with his allies, and partly because he had genuinely been dying for a drink of milk. More than that, though, the townspeople had needed to be shown just how far beyond the norm the events unfolding nearby were—and that no one was coming to save them from it.
 
-After all, barely a dozen kilometers away, the greatest battle on earth was taking place.
+After all, only a dozen-odd kilometers away, the greatest battle on earth was taking place.
 
 Reinhard would fight with everything he had to stop the Witch of Envy whom Aldebaran’s scheme had lured out. Even so, there was no guarantee the fallout would stay confined to the sea of sand. Nobody could stay calm with the sky flashing nonstop like that anyway, and evacuation was a must.
 
-And the seven-day deadline Aldebaran had set was not unrelated to that battle. —Rather, it was tied to it closely.
+And the seven-day deadline Aldebaran had set was not unrelated to that battle. —If anything, the two were closely tied.
 
-As far as Aldebaran knew, the Sword Saint and the Witch of Envy were evenly matched. Their fight was a stalemate, an endless back-and-forth that would never reach a conclusion.
+As far as Aldebaran knew, the Sword Saint and the Witch of Envy were evenly matched. Their fight was a thousand-day stalemate, an endless back-and-forth that would never reach a conclusion.
 
 That held true, however, only between the Sword Saint and the Witch of Envy themselves.
 
@@ -150,7 +150,7 @@ Because—
 
 “The world’s gonna break before those two ever settle it. And once that happens, it’s game over.”
 
-Before the end of the world came to pass, he had to put a period at the end of that battle, too.
+Before the end of the world came to pass, he had to bring that battle to an end, too.
 
 In that sense—ironic as it was, considering he had set up the matchup himself—that summit clash could also become a cause of the world’s end, making it one of the things Aldebaran had declared he would eliminate.
 
@@ -162,11 +162,11 @@ His Authority kept mental wear in check, and Water and Yang magic had forcibly r
 
 Of course, the moment he had started this, he had forfeited any right to whine where anyone could hear—
 
-“—Why be so stubborn over nothing when leaning all limp on someone is a perfectly valid option too, don’t you think?”
+“—Or you could drop the silly tough act~ and go all liiimp against somebody. That’s one way to do it too, don’t you think?”
 
 “…Yae?”
 
-“Yes, yes, yes, it’s your all-purpose, ever-helpful *shinobi* maid, Yae, at your service~”
+“Yes, yes, yes, it’s your all-purpose, ever-helpful shinobi maid, Yae, at your service~”
 
 Without a trace of presence or a single footstep, appearing as though she had literally sprouted out of the shadows, the girl—Yae—tossed out that breezy quip with a smile.
 
@@ -178,7 +178,7 @@ Clasping her hands behind her back as she walked over, she drew a shrug from Ald
 
 “…A cat-type subjugated shinobi maid?”
 
-“Eww~ That’s the kind of phrasing that screams unpopular with the ladies. Plus you kept ‘shinobi maid’ in there.”
+“Eww~ That’s the kind of thinking that screams unpopular with the ladies. Plus you kept ‘shinobi maid’ in there.”
 
 Fixed with a look of fairly genuine scorn, Aldebaran clicked his tongue and muttered, “Shut up.”
 
@@ -190,9 +190,9 @@ He was right in the middle of wrestling with problems that demanded his full att
 
 “You’re an all-purpose, ever-helpful shinobi maid, aren’t you? Work hard enough to live up to the title.”
 
-“Really~, Al-sama—combine ‘demon’ and ‘beast’ and you get a demonic beast, you know~”
+“Hooonestly, combine ‘demon’ and ‘beast’ and you get a demonic beast, and that’s you, Al-sama~”
 
-Sticking out her tongue with a sharp little *bleh*, Yae shot back without hiding her displeasure. When Aldebaran glared at her, she raised a finger and said, “I know, I know.”
+Sticking out her tongue with a *bleh*, Yae shot back without hiding her displeasure. When Aldebaran glared at her, she raised a finger and said, “I know, I know.”
 
 “Food is all ready. Shinobi rations, though. Perimeter watch around the cabin, complete. Even woods like these have Witchbeasts, huh~ As for the woods, I found a path with decent footing. You really ought to train your legs and core a bit more, you know. And as for Heinkel-sama…”
 
@@ -204,7 +204,7 @@ Sticking out her tongue with a sharp little *bleh*, Yae shot back without hiding
 
 “I can see your aura, you know. Yours is pretty loud, Al-sama.”
 
-Saying something that almost made sense and almost did not, Yae turned her face away with a huff. Aldebaran, however, did not look away, keeping his stare locked on her profile.
+Saying something that almost made sense and almost did not, Yae turned her face away with a huff. Aldebaran, however, did not look away, and went on glaring at her profile.
 
 Before long, as if admitting defeat, she let out a deep sigh.
 
@@ -220,7 +220,7 @@ Before long, as if admitting defeat, she let out a deep sigh.
 
 Raising both hands in a show of harmlessness to prove she would not disobey, Yae got Aldebaran to relax his shoulders.
 
-Her tone was light and she liked to needle him, but there was likely no lie in her words. What Aldebaran had done to Yae was far too harsh for her to be scheming anything here.
+Her tone was light and she did fool around, but there was likely no lie in her words. What Aldebaran had done to Yae was far too harsh for her to be scheming anything here.
 
 As thoroughly and mercilessly as he could, he had broken her defiance—no, broken her spirit itself.
 
@@ -230,21 +230,21 @@ The fact that Yae Tenzen was cooperating with Aldebaran now was the direct resul
 
 When Priscilla declared her candidacy in the Royal Selection, word of Priscilla Barielle inevitably reached the Vollachia Empire, and it was only a matter of time before someone realized she was Priska Benedict, who had escaped the conclusion of the Empire’s Rite of Imperial Selection and survived in a foreign land.
 
-Yae was the assassin dispatched by Chisha Gold of the Empire’s Nine Divine Generals to douse the spark of Priscilla before the smoke rising in the Kingdom could catch fire.
+Yae was the assassin dispatched by Chisha Gold of the Empire’s Nine Divine Generals to throw water on the spark that was Priscilla, which had begun to send up smoke in the Kingdom.
 
-Indeed, her infiltration as a shinobi had been masterful; hired as one of Priscilla’s attendants, she had worked diligently as a maid in the Barielle Domain, earning Priscilla’s favor and Schult’s deep affection. Aldebaran himself had thought of her as an easygoing coworker.
+Indeed, her infiltration as a shinobi had been masterful; hired as one of Priscilla’s attendants, she had worked diligently as a maid in the Barielle Domain, earning Priscilla’s favor and Schult’s deep affection. Aldebaran himself had thought of her as a friendly, approachable coworker.
 
 Yet Yae had never forgotten her original mission, and she had moved to take Priscilla’s life.
 
 And so—
 
-“Al-sama was so scary that day~ Under the name of village training, I’ve tasted just about every awful thing this world has to offer with this body of mine, but… I’ve never been that terrified in my entire life.”
+“You were so scary that day, Al-sama~ Under the name of village training, I’ve tasted just about every awful thing this world has to offer with this body of mine, but… I’ve never been that terrified in my entire life.”
 
-“…That’s a story that makes my chest prickle.”
+“…That story gives me a prickling pain in the chest.”
 
-“You ought to feel at least a little heartache. If you put yourself in the shoes of someone who’s been forced to play loyal servant to a terrifying Al-sama ever since that day, I’m sure you can take it. Kept away from the Mistress and Schult-chan… made to obey Al-sama’s every whim, letting you do whatever you please with this body…”
+“You could at least have a taste of heartache. Put yourself in my shoes, forced to play loyal servant to such a scary Al-sama ever since that day, and I’m sure you can take it. Kept away from the Mistress and Schult-chan… made to obey your every whim, Al-sama… and this body of mine, however you please…!”
 
-“I haven’t laid a single finger on you!”
+“I haven’t laid a single finger on you, though?!”
 
 Hugging her slender shoulders, Yae put on a fawning, pity-seeking voice, drawing that immediate protest from him.
 
@@ -266,7 +266,7 @@ Yet Yae cast a sidelong glance at Aldebaran, who took it that way, and said,
 
 Pointing at Yae as she gave off a sultry air, Aldebaran questioned her true intent.
 
-Unfortunately for her, no matter how seductive a line Yae spun, Aldebaran was not taking the bait. For what it was worth, Aldebaran had spent over ten years as a gladiator on the Gladiator Island, the most lawless place on earth. He was sick to death of that kind of sales pitch.
+Unfortunately for her, no matter how seductive a line Yae spun, Aldebaran was not taking the bait. For what it was worth, Aldebaran had spent over ten years as a gladiator on the Gladiator Island, where law and order was at its very worst. He was sick to death of that kind of sales pitch.
 
 Besides, this was not the first time Yae had propositioned Aldebaran like this. Naturally, it was not the first time he had turned her down, either—yet Yae ran a hand down her own body with an air of disappointment.
 
@@ -280,25 +280,25 @@ Besides, this was not the first time Yae had propositioned Aldebaran like this. 
 
 “I can see your scary face, you know?”
 
-Tilting her head, Yae drove her words like a sharp blade into Aldebaran’s chest.
+Tilting her head, Yae drove her words like a sharp blade into Aldebaran’s heart.
 
 There was no chance she meant no harm. Yae was fully intent on hurting Aldebaran, and Aldebaran accepted that blade without resistance. Neither of them had ever said it aloud, yet Aldebaran had meant to protect Priscilla’s life, and Yae had believed the Mistress’s—Priscilla’s—life would be protected.
 
 Now that this unspoken understanding had been broken, Yae’s torment was nothing more than his deserved punishment.
 
-“I won’t say that wasn’t the deal. We never confirmed it in words, after all. I just thought that since Al-sama loved the Mistress, you would naturally protect her to the very end.”
+“I won’t say, ‘That’s not what we agreed.’ We never confirmed it in words, after all. It’s just that you loved the Mistress, Al-sama, so I thought you would naturally protect her to the very end.”
 
 Touching her own lips, Yae spun words that sliced Aldebaran to ribbons.
 
 Silently savoring the keen edge of that blade, Aldebaran listened for what came next. Telling himself it was the clear punishment he had to bear—
 
-“—Don’t misunderstand, okay? It’s not like I’m blaming Al-sama for failing to protect the Mistress.”
+“—Don’t misunderstand, okay? It’s not like I’m blaming you for failing to protect the Mistress, Al-sama.”
 
 “Huh?”
 
 “I liked the Mistress. Even though I tried to kill her on orders. Noble, clever, beautiful, and surprisingly kind beneath it all. Still, once someone dies, there’s nothing to be done about it. The dead don’t come back. Though I hear they almost did back in the Empire~”
 
-Though he had not shared the details of what had happened in the Empire, Yae brought up the Great Disaster, having picked it up from somewhere or other. Aldebaran’s mind, however, was less on where she had gotten her information than on the unreadable drift of her words.
+Though he had not shared all that much detail about what had happened in the Empire, Yae brought up the Great Disaster, having picked it up from somewhere or other. Aldebaran’s mind, however, was less on where she had gotten her information than on the unreadable drift of her words.
 
 If Yae did not mean to blame Aldebaran, then what was her aim in dragging up Priscilla’s death and verbally carving him up like this?
 
@@ -306,15 +306,15 @@ If Yae did not mean to blame Aldebaran, then what was her aim in dragging up Pri
 
 “Duty to explain yourself?”
 
-“You’re the one who asked, didn’t you? What my motive is for offering to comfort Al-sama… Well~, maybe your wording was a bit rougher than that?”
+“You’re the one who asked, didn’t you? What my motive is for offering to comfort Al-sama… Well~, maybe your wording was a bit vaguer than that?”
 
 “————”
 
-“Before, it was so I could win Al-sama’s affection and have you protect me. Now I know even that isn’t guaranteed, so it’s no-no-not the same motive as back then.”
+“Before, it was so I could win your affection, Al-sama, and have you protect me. Now I know even that isn’t guaranteed, so it’s nope, nope, not the same motive as back then.”
 
 As she spoke, Yae walked slowly right up in front of Aldebaran and folded her knees beneath her. Bringing her eyes level with Aldebaran’s as he sat on the dirty floor, she said,
 
-“My offer to comfort Al-sama now isn’t seduction. You could call it insurance.”
+“My offer to comfort you now, Al-sama, isn’t seduction. You could call it insurance.”
 
 “Insurance…”
 
@@ -322,13 +322,13 @@ As she spoke, Yae walked slowly right up in front of Aldebaran and folded her kn
 
 Breaking off there, Yae gently reached out with pale fingers and touched Aldebaran’s neck. Tickling the side of his throat with her short-nailed fingertips, she brought her lips close to his ear as if to whisper.
 
-“Please, see Al-sama’s goal through to the end. For that, use my body, my abilities, my skills, anything you like. I’ll be your comfort, whether for peace of mind or to take your frustrations out on.”
+“Please, Al-sama, see your goal through to the end. For that, use my body, my abilities, my skills, anything you like. I’ll be your comfort, whether for peace of mind or to take your frustrations out on.”
 
-Her breath was feverish, and there was no falsehood in her voice as she offered up her entire existence; showing the faint glint of a snaggletooth at the corner of her mouth, Yae continued.
+Her breath was feverish, and there was no falsehood in the voice that pledged her entire existence to him; showing the snaggletooth that peeked out at the corner of her mouth, Yae continued.
 
 And what she said was—
 
-“—And once you’ve achieved your goal, please die properly. If Al-sama doesn’t die for me, I don’t think I’ll ever be able to rest easy for the rest of my life.”
+“—And once you’ve achieved your goal, please die properly. If you don’t die for me, Al-sama, I don’t think I’ll ever be able to rest easy for the rest of my life.”
 
 In the most chillingly sultry voice she had used yet, Yae smiled.
 
@@ -346,7 +346,7 @@ That fiery end was Yae Tenzen’s wish—no, it was Aldebaran’s wish as well.
 
 Once his goal was fulfilled, he would gladly let himself be burned at the stake. And just like her, who had burned herself to ash to save her homeland, Aldebaran too would turn to ash.
 
-—Only then would Aldebaran finally undo his territory and discard his matrix.
+—Only then would Aldebaran finally be able to undo his territory and discard his matrix.
 
 “————”
 
@@ -390,13 +390,13 @@ Remembering that, he said,
 
 “I’ll do it, I’ll do it. Look, look, Yae-chan’s pinky and Al-sama’s pinky are hooked together.”
 
-The way she phrased it sounded lewd enough, though Aldebaran said nothing more about it. Keeping their hooked pinkies linked, he shook their hands up and down.
+It was the way she phrased it that was lewd, but Aldebaran no longer said anything about that. Keeping their hooked pinkies linked, he shook their hands up and down.
 
 “Pinky swear, pinky swear, swallow a thousand needles if you tell a lie. —Sworn.”
 
 And so he sealed the pinky swear promising his own end.
 
-Seeing Yae so delighted by it left Aldebaran, as the one whose death she was wishing for, with complicated feelings—yet he did think she was a shinobi maid whom those omitted words “beautiful,” “dainty,” and “adorable” suited well enough.
+Seeing Yae so terribly delighted by it left Aldebaran, as the one whose death she was wishing for, with complicated feelings—yet he did think that she was indeed a shinobi maid suited to the words she had cut, “beautiful,” “dainty,” and “adorable” alike.
 
 “S-somebody, somebody do something! Guh, gah! Gwaaaaah!!”
 
@@ -404,7 +404,7 @@ Left unattended still, Heinkel’s pained cries of agony echoed loud and clear t
 
 ***
 
-“You little bastard, you’re gonna pay for this, maid…!”
+“God damn it, you’re gonna pay for this, maid…!”
 
 “Please don’t use such foul language~, Heinkel-sama. As you can see, we’re completely on our own and short-handed, so we can’t spare manpower to waste on standing guard over you.”
 
@@ -414,9 +414,9 @@ Left unattended still, Heinkel’s pained cries of agony echoed loud and clear t
 
 “Why, you…!”
 
-Rubbing the red line across his neck—where blood had seeped through—Heinkel bristled at Yae’s attitude, always having a comeback, and instinctively reached for the sword at his waist.
+Rubbing the red line across his neck—where blood had seeped through—Heinkel bristled at the attitude of Yae, who always had a comeback, and instinctively reached for the sword at his waist.
 
-Seeing a dangerous glint ignite in Yae’s eyes at the exact same instant, Aldebaran had no choice but to step in with a sharp “Hold it.”
+Seeing a dangerous glint ignite in Yae’s eyes at the exact same instant, Aldebaran had no choice but to cut into their exchange with a “Hold it.”
 
 “Yae, stop baiting him. And old man, you oughta know by now she’s just like this…”
 
@@ -434,15 +434,15 @@ Seeing a dangerous glint ignite in Yae’s eyes at the exact same instant, Aldeb
 
 Fixing a stern look on Yae for deliberately rubbing Heinkel’s nerves raw yet again, Aldebaran got nothing back from her but a jaunty hand salute and a “My apologies~”
 
-The first time the two had met was when Aldebaran had brought Heinkel in on this plan and sent him out of the imperial capital ahead of time to rendezvous with Yae, and they got along even worse than he had expected. Leaving aside Heinkel disliking Yae, Yae seemed to genuinely despise Heinkel.
+The first time the two had met was when Aldebaran had brought Heinkel in on this plan and sent him out of the imperial capital ahead of time to rendezvous with Yae, and they got along even worse than he had expected. Leaving aside Heinkel’s dislike of Yae, Yae seemed to dislike Heinkel quite a lot as well.
 
-Honestly, her hostility toward Heinkel was unusually transparent for someone like Yae.
+Honestly, her aversion to Heinkel was so easy to read that it was unlike her.
 
 “Sorry, old man. Thing is, both you and Yae have roles I can’t do without from here on. I’m not asking you to be buddies, just make it work.”
 
-Giving up on getting Yae to mend her attitude, Aldebaran decided to ask Heinkel to compromise instead. Tough luck for Heinkel, but so long as he wanted the Dragon’s Blood, he could not go against Aldebaran’s plans or orders. He would just have to sit tight and let himself be used.
+Giving up on getting Yae to mend her attitude, Aldebaran decided to ask Heinkel to compromise instead. He felt bad for Heinkel, but so long as the man wanted the Dragon’s Blood, he could not go against Aldebaran’s plans or opinions. He would just have to sit tight and let himself be used.
 
-Contrary to Aldebaran’s expectation that he would push back, Heinkel only answered with a curt “I know,” then added,
+Contrary to Aldebaran’s expectation that he would naturally push back, Heinkel only answered with a curt “I know,” then added,
 
 “More importantly, it’s true, right? That you’re gonna settle this in seven more days.”
 
@@ -450,7 +450,7 @@ Contrary to Aldebaran’s expectation that he would push back, Heinkel only answ
 
 “And then you hand over Volcanica’s Dragon’s Blood to me. Don’t you dare break that promise. …And what about the Witch of Envy?”
 
-“I’ve already got a way to pull her back in. Before anything happens to your son in his fight with the Witch of Envy, too. Nothing to worry about.”
+“I’ve already got a way worked out to pull her back in, too. Before anything happens to your son in his fight with the Witch of Envy. Nothing to worry about.”
 
 “Who’s worried about…!”
 
@@ -492,7 +492,7 @@ No one would think he would go out of his way to separate from the Divine Dragon
 
 From the standpoint of Aldebaran’s objective, however, standing out more than necessary was pointless, so it was only logical to leave the inevitably conspicuous *Aldebaran* out of the group.
 
-Having read Aldebaran’s Tome of the Dead and sharing his objective, his plan, and his intentions, *Aldebaran* would no doubt fulfill the role assigned to him.
+Having read Aldebaran’s Tome of the Dead and sharing his objective, his plan, and his intentions, *Aldebaran* would no doubt do a fine job of fulfilling the role assigned to him.
 
 In the meantime, Aldebaran and his companions would smoothly close the physical distance to their goal.
 
@@ -502,7 +502,7 @@ For that as well, Yae’s skills as a shinobi would be a huge help—
 
 At Yae’s sudden words as she stopped in her tracks, Aldebaran held his breath.
 
-Heinkel, bringing up the rear, halted too and called out, “Hey.” Ignoring him, Yae kept her gaze fixed quietly past the trees—toward the edge of the woods.
+Heinkel, bringing up the rear, halted too and called out, “Hey.” Ignoring him, Yae kept her gaze fixed quietly past the trees—toward what lay outside the woods.
 
 “Combine ‘most’ and ‘bad’ and you get the worst, I’m afraid—we’re being ambushed.”
 
@@ -510,7 +510,7 @@ Heinkel, bringing up the rear, halted too and called out, “Hey.” Ignoring hi
 
 “Huh?! Ambushed?! What the hell’s going on?! What about the Dragon’s distraction?!”
 
-Aldebaran’s cheek stiffened at the unexpected report, while Heinkel raised his voice. Though Heinkel sounded more rattled than angry, Aldebaran silently agreed with him.
+Aldebaran’s cheeks stiffened at the unexpected report, while Heinkel raised his voice. Heinkel was more rattled than angry, and though he did not say so aloud, Aldebaran was of the same mind.
 
 They should never have been ambushed. The presence of Divine Dragon Volcanica could not be ignored. Unless, that is, someone was capable of looking past Divine Dragon Volcanica’s sheer might—
 
@@ -518,14 +518,14 @@ They should never have been ambushed. The presence of Divine Dragon Volcanica co
 
 “————”
 
-A voice hurled right at them with bullseye precision, as if timing the exact instant they drew breath.
+A voice hurled right at them with bullseye precision, as if timing the exact instant their breath caught.
 
-No—that was wrong. It was not that she had timed it. Unlike those who did not have it, those who did simply never missed their timing in moments like this.
+No—that was wrong. It was not a matter of having timed it. Unlike those who did not have it, those who did simply never missed their timing in moments like this.
 
 The Sun Princess, Priscilla Barielle, had been the same.
 
-And so the same miracle had merely come to dwell in her, too—the one who held the same standing as Priscilla Barielle, and who had vied with her for the same seat at the Kingdom’s summit.
+And so the same miracle had merely come to dwell in her, too—the one who held the same title as Priscilla Barielle, and who had vied with her for the same seat at the Kingdom’s summit.
 
 Waiting outside the woods for Aldebaran and his companions, the second coming of the Golden Lion—
 
-“Sounds like my useless knight’s been in your care, huh? Guess I’ve got no choice but to clean up after him. —He’s probably not used to having somebody else wipe his ass for him—especially not me.”
+“Sounds like you took real good care of my useless knight, huh? Guess I’ve got no choice but to do the wiping for him. —That ass of his, which probably ain’t used to being wiped by anybody else, is gettin’ wiped by me.”

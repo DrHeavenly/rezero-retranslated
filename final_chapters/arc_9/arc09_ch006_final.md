@@ -14,9 +14,9 @@ He had always made choices.
 
 Countless choices, innumerable choices, an inexhaustible number of choices, chosen through his own will and his own steps. I had watched them—sometimes up close, sometimes from afar, sometimes transcending physical and spiritual distance alike.
 
-Not all of those choices had carried him to the place he wished to reach.
+Not all of those choices, by any means, had carried him to the place he wished to reach.
 
-Even so, using every ounce of strength he possessed, he never stopped choosing.
+Even so, he used every ounce of strength he possessed, and the one thing he never stopped doing was choosing.
 
 With nothing else to rely on, I had kept watching that figure as my model. Even when, at the end of agonizing prayers, a conclusion waited that made one want to weep, he never halted his steps.
 
@@ -30,21 +30,21 @@ It seems this body has committed many wrongs and many mistakes.
 
 So that I neither seal over nor patch up the scars carved into it that will never fade—so that I neither forget them nor pretend not to see them.
 
-Not knowing whether it is right, yet believing in wanting to be right, just as he chooses his path.
+Not by whether it is right, but by believing in the wish to be right, just as he chooses his path.
 
 So that his—Natsuki Subaru’s—choice to choose me will not be a mistake.
 
 “—I never imagined you would be the one asking to speak with me.”
 
-Beyond the door that felt heavy not physically, but by weight of mind, a black-haired man sat at a grand desk, looking through stacks of paper, and spoke those words.
+Beyond the door I pushed open, which felt heavy not physically but because of my state of mind, a black-haired man seated at a grand desk, looking through stacks of paper, spoke those words.
 
-I knew that with those sharp black eyes, he too had stared down many choices, chosen the single thing that could be chosen, and now sat in that seat.
+I knew that with those sharp black eyes, the man too had stared down many choices, chosen the single thing that could be chosen, and now sat in that seat.
 
-All of it was the result of the man’s choices, and the result of his choices as well.
+All of it was the result of the man’s choices, and the result of *his* choices as well.
 
 And—
 
-“As you can see, I am busy. I made time because that one… Medium O’Connell put in a word for you, yet I cannot spare much. If there is something you desire, I shall procure whatever befits your service. Though—”
+“As you can see, I am busy. I made time because that one… Medium O’Connell put in a word for you, yet I cannot spare much. If there is something you desire, I shall provide it, so long as it is commensurate with your service. Though—”
 
 There the man broke off, raised his gaze from the stacks of paper, and looked my way. A very clever king, turning over all manner of designs in the depths of those dark black pupils.
 
@@ -56,7 +56,7 @@ Asked that, I shook my head vigorously from side to side.
 
 I did have a request for the man before me, yet it was not directly about him.
 
-There was probably nothing I could do for him as he was now—just as there was nothing for the many other people around him. So my reason for coming here was something else.
+There was probably nothing I could do for him as he was now—just as there was nothing the many other people around him could do, either. So my reason for coming here was something else.
 
 Surely, in the end, he would choose to stand up again.
 
@@ -66,11 +66,11 @@ So that when he chose to stand up, I too would be a self who had properly made a
 
 “Then what is your purpose?”
 
-Gazed upon by the man’s black eyes, I met them with my blue eyes, and took a beat.
+The man’s black eyes gazed at me, I met them with my blue ones, and a beat passed.
 
-In this vast, vast country called the Empire, the eyes that had witnessed the most of his choices were probably my blue eyes, her gentle pale-blue eyes, and the black eyes of the man before me.
+In this vast, vast country called the Empire, the eyes that had witnessed the most of his choices were probably my blue eyes, the pale-blue eyes of that gentle girl, and the black eyes of the man before me.
 
-Precisely because he knew the weight of choice, I opened my mouth to speak to him.
+For that very reason, I opened my mouth to speak to one who knew the weight of choice.
 
 And—
 
@@ -108,7 +108,7 @@ Toward both Flop and Taritta, Subaru felt nothing but gratitude.
 
 “————”
 
-Yet when Flop embraced him straight on like that, Subaru caught his breath. As Subaru stiffened despite himself, Flop spoke in his usual—no, an even more emotional voice than usual.
+Yet when Flop embraced him straight on like that, Subaru caught his breath. As Subaru stiffened despite himself, Flop spoke in his usual—no, in an even more emotional voice than usual.
 
 “That day, when you appeared before Medium and me carrying the missus seated in a chair, I thought I’d stumbled into a tremendously fateful encounter. And I wasn’t wrong. From beneath a distant sky, I’ll be wishing for the happiness of you and everyone dear to you.”
 
@@ -140,11 +140,11 @@ Subaru smiled back, pouring into those words the greatest gratitude he had to gi
 
 “Excuse me?”
 
-“I’m sorry, it was in the heat of the moment, though she really is precious to me!”
+“I’m sorry it was the heat of the moment but she really is precious to me.”
 
 Glared at sharply by pale-blue eyes, Subaru shrank back sheepishly and apologized profusely.
 
-Until a moment ago he’d been playing out a moving farewell with Flop, and now the drop-off was way too steep. At any rate, he’d managed to keep the tears brimming in his eyes over parting from his friend from spilling over.
+Until a moment ago he’d been playing out a moving farewell with Flop, and now the drop-off was way too steep. At any rate, though his eyes had welled up at parting from his friend, he’d somehow managed not to let any tears fall.
 
 “A man can’t just cry at the drop of a hat… There’re only three times in a man’s whole life when he’s allowed to cry in front of other people.”
 
@@ -160,21 +160,21 @@ When Subaru raised his voice at the harsh remark, Rem let out a sigh. At that na
 
 For the past few days, mostly because of his own issues, things had been horribly awkward between Subaru and Rem—and with all his friends, too. He’d probably, likely, considerably, ridiculously worried them all, so from here on out he intended to fix his attitude and make up for it through his actions.
 
-“How about on your end, Rem? Did you get to talk properly with Kachua-san?”
+“How about on your end, Rem? Did you get to talk properly with Katya-san?”
 
 “I do not know if it was properly, but… yes. She said she will send me letters. I would like to send some from my side as well, though I am not sure what I should write.”
 
-“Letters between friends, right? Like updates on how you’re doing, or ‘How’ve you been holding up?’—that sort of direction, probably. Not that I’d know, since I’ve never exchanged letters with a friend.”
+“Letters between friends, right? Like updates on how you’re doing, or ‘How’ve you beeen?’—that sort of direction, probably. Not that I’d know, since I’ve never exchanged letters with a friend.”
 
-“Would such aimless things really be all right?”
+“Would such idle little things really be all right?”
 
-“I think they would. Aimless things like that.”
+“I think they would. Idle little things like that.”
 
-Answering the troubled Rem, Subaru presumptuously tried to imagine how Kachua felt.
+Answering the troubled Rem, Subaru presumptuously tried to imagine how Katya felt.
 
-As the one who had witnessed the final moments of her fiancé Todd, Subaru hadn’t really been able to sit down and talk properly with Kachua. Even so, toward Kachua—who had stayed with the abducted Rem and become her friend—Subaru felt nothing but gratitude and goodwill.
+As the one who had witnessed the final moments of her fiancé Todd, Subaru hadn’t really been able to sit down and talk properly with Katya. Even so, toward Katya—who had stayed with the abducted Rem and become her friend—Subaru felt nothing but gratitude and goodwill.
 
-He didn’t think what Kachua hoped for in exchanging letters with Rem was some dramatic saga.
+He didn’t think what Katya hoped for in exchanging letters with Rem was some dramatic saga.
 
 “What matters is proof that you’re connected, that you’re thinking of each other. Even if you aren’t within arm’s reach, letting the other person know they still have a proper place in the corner of your mind—I think that’s what matters.”
 
@@ -186,7 +186,7 @@ He didn’t think what Kachua hoped for in exchanging letters with Rem was some 
 
 To Subaru’s timid question, Rem slowly shook her head. Then she relaxed her lips and added, “You are right.”
 
-“Just as you say, I do not think it is something to feel anxious about. If I put myself in her shoes, what I would hope for from Kachua-san’s letters is not anything special either—just that a letter from Kachua-san arrives.”
+“Just as you say, I do not think it is something to feel anxious about. If I put myself in her shoes, what I would hope for from Katya-san’s letters is not anything special either—just that a letter from Katya-san arrives.”
 
 “Right?”
 
@@ -204,7 +204,7 @@ The person Subaru and Rem had to speak with together was—
 
 “Uah-uh! Eh-uh!”
 
-Turning at the call, Spica’s face lit up at once. Swishing the blond hair tied at the back of her head like a tail, she came dashing furiously toward Subaru and Rem.
+Spica turned at the call, and her face lit up at once. Swishing the blond hair tied at the back of her head like a tail, she came dashing furiously toward Subaru and Rem.
 
 Subaru spread both arms wide, bracing to catch her—
 
@@ -218,7 +218,7 @@ At Spica rubbing her cheek and head eagerly against her with an “Eh-uuh,” Re
 
 Watching the two of them, Subaru muttered, “Good grief,” and clasped his now-idle hands behind his head.
 
-“Clinging to Rem as usual, huh. If I tried pulling the same thing, I’m guaranteed to get the coldest stare of my life from Rem.”
+“Clinging to Rem as usual, huh. If I pulled the same thing, I’d be guaranteed a crazy cold stare from Rem.”
 
 “Excuse me? Why are you suddenly stating the obvious?”
 
@@ -230,7 +230,7 @@ Watching the two of them, Subaru muttered, “Good grief,” and clasped his now
 
 Still clinging to Rem’s waist, Spica fixed Subaru with a stern look. When his shoulders slumped at that gaze, Rem said in exasperation, “What are you doing?”
 
-At that banter between Rem and Spica, Subaru scratched his head, feeling strangely relieved.
+At that exchange with Rem and Spica, Subaru scratched his head, feeling strangely relieved.
 
 “————”
 
@@ -250,9 +250,9 @@ After all—
 
 “She is shaking her head. Please stop twisting Spica-chan’s wishes.”
 
-Glared at by Rem’s half-lidded eyes, Subaru stiffened his cheeks with an “Urgh” and fell silent. Leaning her back against Rem’s chest, Spica nodded again and again with a serious face.
+Under that half-lidded glare from Rem, Subaru’s cheeks stiffened with an “Urgh,” and he was silenced. Leaning her back against Rem’s chest, Spica nodded again and again with a serious face.
 
-Even from that expression alone, it came through clearly that she had no intention of bending her will.
+From that expression, too, it came through clearly that she had no intention of bending her will.
 
 For Subaru, it was a decision he had a terribly, terribly hard time accepting.
 
@@ -260,17 +260,17 @@ For Subaru, it was a decision he had a terribly, terribly hard time accepting.
 
 Parting from Subaru and the others as they returned to the Kingdom, she would stay in the Empire and devote herself to a certain duty.
 
-That was the path she alone had decided on after talking things over with those around her while Subaru had been lost in Sparka with the Pleiades Battalion.
+That was the course for her own future that Spica had talked over with those around her and gone and settled on while Subaru was lost in Sparka with the Pleiades Battalion.
 
-“Staying in Vollachia to send all the undead revived in the Great Disaster back to Od Laguna with Star Eclipse… I want to support the idea itself, I really do, but…”
+“Staying in Vollachia to send all the corpses revived in the Great Disaster back to Od Laguna with Star Eclipse… I want to support the idea itself, I really do, but…”
 
-The many undead resurrected by the Witch Sphinx and used as the vanguard of the Great Disaster.
+The many corpses resurrected by the Witch Sphinx and used as the vanguard of the Great Disaster.
 
 Even now that the Great Disaster was settled, those that had not been destroyed had fled and remained loose in the Empire. Spica had decided it was her duty to polish off every last one of them.
 
 However—
 
-“Unlike before, the undead can’t revive endlessly anymore. Even without Star Eclipse, just defeating them ought to be enough to wipe them out. You don’t have to be the one to do it, Spica.”
+“Unlike before, the corpses can’t revive endlessly anymore. Even without Star Eclipse, just defeating them ought to be enough to wipe them out. You don’t have to be the one to do it, Spica.”
 
 “Aah, ah-uh. Uh! Uuh, uh!”
 
@@ -280,7 +280,7 @@ However—
 
 To Subaru’s attempt at persuasion, Spica nodded with a look of firm resolve.
 
-They’d already had this exact exchange nearly ten times, and though Subaru had racked his brains trying every angle to change Spica’s mind, he hadn’t achieved the result he wanted right up to today.
+They’d already had this exact exchange nearly ten times, and though Subaru had racked his brains trying every angle to change Spica’s mind, to this day he still hadn’t gotten the result he wanted.
 
 What made him furious was that Abel—whom Spica had consulted about this resolve and decision—had taken advantage of Subaru having his hands full with Sparka to get her completely set on it.
 
@@ -294,11 +294,11 @@ He couldn’t imagine it, and yet—
 
 “I know! I know that, okay, but I can’t help feeling all knotted up about it…!”
 
-To Subaru, who could only argue on emotion, Rem slowly shook her head.
+To Subaru, who could only argue from emotion, Rem slowly shook her head.
 
 Still, even as she did, Rem couldn’t fully hide the loneliness in her expression—she too, just like Subaru, was one of the people who had earnestly discussed Spica’s future with her.
 
-If he might say so himself, for Rem—whose *memories* had not returned—Spica’s influence was a huge part of what made up who she was now. Parting from Spica had to hit her far harder than it did him.
+It might not be the nicest way to put it, but for Rem—whose *memories* had not returned—Spica’s influence was a huge part of what made up who she was now. Parting from Spica had to hit her far harder than it did him.
 
 And even so—
 
@@ -310,9 +310,9 @@ Gently stroking Spica’s head, Rem honored the young girl’s great decision.
 
 Ahead of the graceless Subaru, she had firmly made up her mind to see Spica off. That stance was admirable, and of course Subaru understood Rem’s point.
 
-“Still, it hurts, and hurt is hurt…”
+“Even so, what hurts still hurts…”
 
-Even if people called him graceless, a sore loser, overprotective, meddlesome, and creepy, it still hurt.
+Even if people called him graceless, a man who didn’t know when to give up, overprotective, meddlesome, and creepy, it still hurt.
 
 Spica’s decision was amazing, of course, yet to speak his honest feelings, while he wanted the souls of the dead exploited by the Great Disaster to return in peace, his desire not to let Spica do anything dangerous outweighed it.
 
@@ -326,21 +326,21 @@ In his currently bruised heart, Subaru honestly felt like putting everyone dear 
 
 “You were the one who brought up a box… Abel-san is taking this matter seriously as well. That is why he is going to assign the two strongest people in this country to Spica-chan, is it not?”
 
-“Cessy’s just strong and nothing else! He’s a terrible influence on Spica’s upbringing!”
+“Ceci’s just strong and nothing else! He’s a terrible influence on Spica’s upbringing!”
 
 Subaru loudly insisted that Rem’s rebuttal wasn’t a rebuttal at all.
 
-The two companions Abel had proposed assigning to Spica on her undead-eating journey were none other than Cecilus Segmunt and Arakiya.
+The two companions Abel had proposed assigning to Spica on the corpse-eating journey she had decided to make were none other than Cecilus Segmunt and Arakiya.
 
 Certainly, any worry about Spica in situations requiring combat strength would vanish without a trace.
 
-“Still, that’s all! In fact, the downsides besides strength stand out so much that I’m heavily suspecting that bastard Abel just dumped his problem children onto Spica!”
+“But that’s all. If anything, the downsides besides the strength stand out so much that I’m heavily suspecting that bastard Abel just dumped his headaches onto Spica.”
 
-“You are being far too suspicious. Arakiya-san… the spirit that woman took in was the source of the power reviving the dead. That is why she has the ability to sense where the escaped undead are, just as Abel-san explained…”
+“You are being far too suspicious. Arakiya-san… the spirit that woman took in was the source of the power reviving the dead. That is why she has the ability to sense where the escaped corpses are, just as Abel-san explained…”
 
-“I’ve got trauma from Arakiya too! She got me with water I don’t know how many times! Cessy, who seems like you can talk to him until you can’t, and Arakiya, who seems like you can’t talk to her and you really can’t… Yep, the anxiety’s rushing right back up! Spica! I can’t make you a wild-beast tamer—”
+“I’ve got trauma from Arakiya too! She got me with water I don’t know how many times! Ceci, who seems like you’re getting through to him but you’re not, and Arakiya, who seems like you can’t get through to her and you can’t… Yep, the anxiety’s rushing right back up! Spica! Making you a wild-beast tamer is something I just—”
 
-Subaru’s words—he’d been about to say “I can’t let you do it”—were cut off mid-sentence.
+“Can’t do,” Subaru had been about to say, but his words were cut off partway.
 
 Because Spica had let go of Rem and thrown herself against Subaru’s chest. Catching her light frame, Subaru caught his breath as Spica looked up at him from below.
 
@@ -348,21 +348,21 @@ And—
 
 “Uah-uh.”
 
-At Spica’s smiling face as she spoke that single sound, Subaru couldn’t say anything more.
+At the smile on Spica’s face as she said that single word, Subaru could no longer say the rest.
 
-“…That piece-of-crap Abel, working things out with Spica while I was busy—what a cowardly, underhanded bastard.”
+“…That piece-of-crap Abel, working things out with Spica while I was busy—what a truly underhanded, filthy bastard.”
 
-“That is going too far. Let us leave it at petty, cunning, and having a flawed personality.”
+“That is going too far. Let us leave it at calling him sneaky and cunning, with a flawed personality.”
 
 “How is that any different from what I said?”
 
-“…I do not want to be separated from Spica-chan either, after all.”
+“…It is not as though I want to be separated from Spica-chan either, after all.”
 
 To Subaru, voicing his grievances in a weak, raspy voice, Rem answered while hiding the tremor in her own.
 
 Sensing the loneliness in Rem’s heart, Subaru swallowed his weakness. Then, pulling Spica tight in his arms, he spoke.
 
-“Listen, don’t count on Abel or Cessy. If you run into trouble, rely on Medium-san and Flop-san. Have the two of them help you write letters, too.”
+“Listen, don’t count on Abel or Ceci. If you run into trouble, rely on Medium-san and Flop-san. Have the two of them help you write letters, too.”
 
 “Uuh.”
 
@@ -374,7 +374,7 @@ Sensing the loneliness in Rem’s heart, Subaru swallowed his weakness. Then, pu
 
 “Uuh-uh, eh-ah-uh, ah-uah, aah-uh.”
 
-“…You properly decided how to use your own power. You’re amazing, Spica. —I’ve gotta learn from your example, too.”
+“…You made a proper decision about how to use your own power. You’re amazing, Spica. —I’ve gotta learn from your example, too.”
 
 He truly, genuinely thought so from the bottom of his heart.
 
@@ -414,15 +414,15 @@ And then, without either starting it, they both burst out laughing.
 
 With Spica joining in, the three of them walked toward the meeting spot, laughing together.
 
-It was a closing moment for the three of them, to the tale of the Vollachia Empire that the three of them had begun.
+It was a time for the three of them to bring to a close the tale of the Vollachia Empire that the three of them had begun.
 
 ***
 
-“—That girl will be able to shed that troublesome title of having been a Sin Archbishop. That ought to lift a fair weight from your shoulders as well.”
+“—That girl. You can let go of one saddled with so troublesome a title as former Sin Archbishop. No doubt a commensurate weight shall be lifted from your shoulders.”
 
 “You…”
 
-Having loaded far too little luggage onto the dragon carriage considering the sheer number of events that had happened, Subaru was stroking the neck of Patrasche, who had come hustling all the way out to the Empire, when His Excellency the Emperor of Vollachia delivered that remark with an utterly high-and-mighty look on his face.
+Having loaded far too little luggage onto the dragon carriage considering the sheer number of events that had happened, Subaru was stroking the neck of Patrasche, who had huffed and puffed all the way out to the Empire to come to his aid, when His Excellency the Emperor of Vollachia delivered that remark with an utterly high-and-mighty look on his face.
 
 Going out of his way to see them off and still never missing a chance to needle him—Subaru almost had to admire the commitment.
 
@@ -436,7 +436,7 @@ Going out of his way to see them off and still never missing a chance to needle 
 
 “————”
 
-It sounded like the snide remarks Abel breathed out as naturally as air, yet it carried a faint, understated nuance that was something more.
+It sounded like the snide remarks that came to Abel as naturally as breathing, yet it carried a faint, understated nuance that was something more.
 
 Subaru couldn’t help worrying whether an Emperor who needed people to pick up on subtleties this hard to read would really manage all right in the Empire going forward, yet—
 
@@ -444,7 +444,7 @@ Subaru couldn’t help worrying whether an Emperor who needed people to pick up 
 
 Upon hearing the Stargazer’s prophecy of the coming Great Disaster and the Emperor who would be lost, Abel had imposed upon himself days with no private life apart from public duty, and spent his years that way until now.
 
-With that binding undone, from here on out Abel would carry on as Vincent Vollachia—for the first time, an Emperor bound by nothing, beyond merely preparing for the Great Disaster.
+With that binding undone, from here on out Abel, as Vincent Vollachia, would for the first time be an Emperor who did something other than prepare for the Great Disaster, an Emperor bound by nothing.
 
 He might be bewildered at first, yet surely he too would come to look out for those around him a little more.
 
@@ -456,9 +456,9 @@ As proof of that—
 
 That was Abel’s true intent in backing Spica’s decision to remain in the Empire.
 
-The tale in the Empire had begun with the three of them—Subaru, Rem, and Spica. —As one of the first to step into that tale, this was Abel’s own way of repaying Subaru.
+The tale in the Empire had begun with the three of them—Subaru, Rem, and Spica. —This was how Abel, one of the first to step into that tale, repaid Subaru in his own way.
 
-No matter how many words one spent, the fact that Spica’s past was that of a Sin Archbishop of Gluttony would not change, and there were countless people who would condemn and reject her for it.
+No matter how many words one spent, the fact that Spica’s past was that of a Sin Archbishop of Gluttony would not change, and there were a great many people who would condemn and reject her for it.
 
 One could not deny those who harbored such negative feelings, nor should one.
 
@@ -470,9 +470,9 @@ Even so, if one wished to affirm the life and existence of the girl named Spica 
 
 “Abel…”
 
-“If aught should happen, speak. You, and those who walk the path with you, are alike of the Sword Wolf’s own.”
+“If aught should happen, speak. You, and those who walk the path with you, are alike companions of the Sword Wolf.”
 
-With those single words, Subaru felt he had been shown the heart of Abel—Vincent Vollachia, a man never permitted to bow his head or curry favor with another.
+With that one statement, Subaru felt he had been shown the heart of Abel—Vincent Vollachia, a man never permitted to bow his head or curry favor with another.
 
 As a tremor ran through Subaru from the very root of his soul at that feeling, Abel gave a nod.
 
@@ -494,7 +494,7 @@ Walking with the Emperor’s gaze at his back, Subaru saw Emilia and the others 
 
 “————”
 
-Sparka, begun at Subaru’s own plea—everyone who had refused to listen when he insisted he couldn’t end his reckoning with all nine hundred and thirty-one of them with six hundred and seventy-three blows still left.
+Sparka had begun at Subaru’s own plea, and when he insisted that his reckoning with the nine hundred and thirty-one of them couldn’t end with six hundred and seventy-three blows still left, these were the people who had all refused to listen.
 
 All of them were gathered there, and when their eyes met Subaru’s—a man who hadn’t kept his word—
 
@@ -502,7 +502,7 @@ All of them were gathered there, and when their eyes met Subaru’s—a man who 
 
 —One after another, the lined-up members of the Pleiades Battalion raised their hands, rough hands adorning the path Subaru walked like a flower-lined walkway.
 
-Understanding what they meant, Subaru lifted his face once. Holding back what welled up so it wouldn’t spill from his eyes—holding it back, holding it back, holding it back, holding it back, and then—
+Understanding what they meant, Subaru lifted his face once. Holding back what welled up so it wouldn’t spill from his eyes—holding it back, holding it back, holding it back, and then—
 
 “I love you guys, every last one of you!”
 
@@ -510,7 +510,7 @@ Shouting once more the very thing Rem had scolded him for, Subaru broke into a r
 
 Toward the many hands reaching out from left and right, Subaru reached out his own hands to meet them. Sharp slaps rang out as palm met palm, chaining together endlessly like the sound of rain.
 
-Not only hands meeting hands—some slapped Subaru’s body too. Tossed about by them, jostled and jostled and jostled, probably forgetting all about the six hundred and seventy-three blows remaining, those who knew Natsuki Schwartz lent their strength to Subaru’s Sparka.
+Not only hands meeting hands—some slapped Subaru’s body too. They jostled him, jostled him and jostled him, and, probably forgetting all about there being six hundred and seventy-three left, those who knew Natsuki Schwarz lent their strength to Subaru’s Sparka.
 
 “This officer found it quite enjoyable as well.”
 
@@ -520,7 +520,7 @@ Four thick, massive hands clapped him on the back.
 
 He slapped palms with a man far more solidly built and supple than his looks suggested.
 
-“Dammit, dammit! Thanks a bunch, Schwartz!”
+“Dammit, dammit! Thanks a bunch, Schwarz!”
 
 He bumped his fist against the tail of the lizardman who, teary-eyed as ever, yelled with his tongue trembling.
 
@@ -530,7 +530,7 @@ In passing, a solid knuckle-punch landed on the side of his cheek, and Subaru cl
 
 And then—
 
-“—Schwartz-sama.”
+“—Schwarz-sama.”
 
 Slipping out of the throng that had roughed him up, he came before the girl in a kimono waiting at the very end. She was waiting for Subaru alongside another woman dressed in a kimono, Yorna.
 
@@ -548,7 +548,7 @@ To the mistress of the Demon City as she softened her lips in a gentle smile, Su
 
 Then, turning anew to face the girl standing beside Yorna—Tanza—
 
-“You called me Schwartz-sama again, huh.”
+“You called me Schwarz-sama again, huh.”
 
 “—. Because that is the way of addressing you that sits most naturally on my tongue.”
 
@@ -576,11 +576,11 @@ Because inside Subaru, an unfading gratitude and joy truly remained—.
 
 “I love you, Tanza.”
 
-“…If you keep going on like that, you are surely going to regret it, Schwartz-sama.”
+“…If you keep going on like that, you are surely going to regret it, Schwarz-sama.”
 
 “Rem told me something pretty similar. If we’d had more time, you two probably would’ve gotten along great… and in exchange, I’d die under your freezing glares?!”
 
-“Please do not get carried away on your own and die on your own. …Besides, acting as though this were a final parting in this life will come back to haunt you later, Schwartz-sama.”
+“Please do not get carried away on your own and die on your own. …Besides, acting as though this were a final parting in this life will come back to haunt you later, Schwarz-sama.”
 
 “Hm? What do you mean by that?”
 
@@ -610,13 +610,13 @@ He’d already said plenty of clingy, reluctant things. Even so, he thought to t
 
 Hugging tight the Spica who had leapt into his arms, stroking her head, Subaru raised his face.
 
-“Seriously, I’m counting on you with Spica, Cessy.”
+“Seriously, I’m counting on you with Spica, Ceci.”
 
 “All right, boss!”
 
-At the reply of the caretaker who was somehow reliable yet an endless source of worry, Subaru gave him one last high-five.
+At the reply of the caretaker who was reliable yet an endless source of worry, Subaru gave him one last high-five.
 
-Doing that, he turned around.
+With that done, he turned around.
 
 Looking out over every single face gathered there, Subaru drew in a breath.
 
@@ -628,7 +628,7 @@ And—
 
 Thrusting both hands to the sky, Subaru shouted, and the voices of the Pleiades Battalion thundered back.
 
-At that burst of energy, the folks who didn’t know the battalion’s routine were wildly startled, while the battalion’s members laughed uproariously and wept, spreading out an absurdly loud, ridiculous scene.
+At that burst of energy, the folks who didn’t know the battalion’s routine were wildly startled, while the battalion’s members laughed uproariously and wept, and an absurdly loud scene spread out before them.
 
 “—To the very end, what an utterly irreverent, colossal fool.”
 
@@ -646,19 +646,19 @@ Twisting his lips at Beatrice’s scolding, Subaru still couldn’t argue back.
 
 It really was true. Just as Beatrice said, Spica was thinking far more realistically.
 
-Taking her past as a Sin Archbishop seriously, Spica had set out to drive away that infamy—even though they were the sins of a *self* she had no recollection of.
+Taking her past as a Sin Archbishop seriously, Spica had set out to drive away that infamy—even though the sins were those of a *self* she had no recollection of.
 
 “You treated Spica-chan so coldly time and again, so she had plenty of chances to learn the position she was in, did she not.”
 
-“Oh, my. Whatever the circumstances, that is Barusu for you. Still as narrow-minded as ever, even toward a girl so attached to him.”
+“Oh, is that so. Whatever the circumstances, that is Barusu for you. Still as narrow-minded as ever, even toward a girl so attached to him.”
 
 “Urgh!”
 
-From across the carriage, where the oni sisters sat side by side with their hands resting together, came a razor-sharp volley.
+From across the carriage, where the oni sisters sat side by side with their hands resting together, came the lash of oni tongues.
 
 That too was a point about Subaru’s own track record he couldn’t talk back to. It was heartwarming to see the sisters so in sync, though the sharpness of it left him little room to just smile fondly.
 
-“Personally, I’m relieved by her judgment. Originally, if we were going to bring her back, she’s a child who’d require crisis management on the level of locking her in a box…”
+“Personally, I’m relieved by her judgment. To begin with, if we were going to bring her back, she’s a child who’d require crisis management on the level of locking her in a box…”
 
 “Is it just my imagination, or do your box and my box have slightly different roles and comfort levels?”
 
@@ -684,13 +684,13 @@ Not that it made his worry for his friends or his concern for the distant Spica 
 
 “—Everyone’s right here with you.”
 
-Suddenly, to Subaru’s profile as he narrowed his eyes, Emilia—sitting beside him—spoke softly.
+Just then, Emilia, sitting beside him, spoke those words to Subaru’s profile as he narrowed his eyes.
 
 When he turned at the gentle squeeze of her hand around his, her soft violet-blue eyes were gazing at him with tender care, and his chest tightened.
 
 No one asked Subaru.
 
-Whether he was okay now, or whether he was still down—none of those obvious questions.
+Whether he was okay now, or whether he was feeling down—none of those obvious questions.
 
 He was down, he was hurt, and he didn’t even know if he was okay yet. Because they understood those feelings of his without needing to ask.
 
@@ -700,7 +700,7 @@ He was down, he was hurt, and he didn’t even know if he was okay yet. Because 
 
 “Thank you, everyone. —For coming to save us.”
 
-To Emilia and to everyone who had crossed the border into the battle-torn land of the Vollachia Empire to save Subaru and the others, he voiced his gratitude.
+To Emilia and to everyone who had crossed the border into the land of carnage that was the Vollachia Empire to save Subaru and the others, he voiced his gratitude.
 
 And to his thanks, each and every one of them offered their own reply—
 
@@ -718,7 +718,7 @@ Perhaps that was why, even though he had so many, so many regrets—
 
 He mourned her—the one who had burned only that fearless, arrogant figure into Subaru’s memories.
 
-That was Natsuki Subaru’s lament, mingled with heartfelt gratitude and thanks, for the woman who had spent her final moments conversing with him.
+That was Natsuki Subaru’s lament, in which heartfelt gratitude and contrition mingled, for the woman who had spent her final moments conversing with him.
 
 And—
 

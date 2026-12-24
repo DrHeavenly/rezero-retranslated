@@ -8,15 +8,15 @@ For Aldebaran’s Authority, which could not rewind time very far, this was a ga
 
 “—Territory expansion, matrix redefinition.”
 
-Step by step, move by move, action by action, he tested, locked in, and closed off the board.
+Step by step, move by move, action by action, he tested each one, locked it in, and closed out the board.
 
-That top-tier warriors built all of this inside time that never stopped moving forward, in a one-shot world with no do-overs—truly, it was beyond imagination.
+That top-tier warriors built all of this inside time that never stopped moving forward, in a one-shot world that never came to a halt—truly, it was beyond imagination.
 
 “—Territory expansion, matrix redefinition.”
 
 Not only warriors—top-tier tacticians were the same when it came to an otherworldly caliber of thought.
 
-If anything, assembling how the world would unfold purely inside their heads, without real combat, knowing neither the scent of real blood nor the sting of real wounds, made them feel even more monstrous.
+If anything, assembling how the world would unfold purely inside their heads, without putting it into practice, knowing neither the scent of real blood nor the sting of real wounds, perhaps made them seem even more monstrous.
 
 In any case—
 
@@ -34,9 +34,9 @@ By this filthy, underhanded method, victory was the one thing he was going to st
 
 “…You could at least show as much charm as a pig begging for slop.”
 
-Spun out in a low, growling voice from behind a porcine face, the joke from the Pig King, Doltero Amul, was hoarse compared to the heavy sense of despair he had exuded until moments ago.
+Spun out in a low, growling voice from a porcine face, this joke from the Pig King, Doltero Amul, was hoarse compared to his earlier ones, which had brought on a heavy sense of despair.
 
-Naturally. His entire body had been lashed with steel-thread lacerations, and blood poured in torrents from countless wounds. If anything, the fact that he was still conscious—and that not a trace of misery showed on his face—was far stranger.
+Naturally. His entire body was covered in lacerations from the steel thread, and blood poured in torrents from countless wounds. If anything, the fact that he was still conscious—and that not a trace of misery showed on his face—was far stranger.
 
 “After all this, I can tell you’re not scared of dyin’. Still, even if you ain’t afraid to die, what hurts still hurts, doesn’t it?”
 
@@ -48,9 +48,9 @@ Doltero’s argument equated the fear born of death with the fear born of pain. 
 
 More than that, pain was a physical stimulus to the body—so it felt different from fear, too.
 
-“—. Say what you like, it is only the howling of a pig.”
+“—. Whatever I say, it is only the howling of a pig.”
 
-Standing before Aldebaran, white foam flecking the corners of his mouth, Doltero muttered those words.
+Before Aldebaran, white foam flecking the corners of his mouth, Doltero muttered those words.
 
 Around the Pig King’s thick neck, hair-thin steel thread was wound layer upon layer, crushing his windpipe. Doltero had jammed his fingers under the noose to fight it, but the two fingers buried against his throat gave out, and his massive frame, starved of blood to the brain, finally dropped to its knees.
 
@@ -64,7 +64,7 @@ Part of it, of course, was how tightly coordinated the attacks of the Pig King a
 
 The steel thread coiled around Doltero’s neck did not extend from Yae’s hand, but from Aldebaran’s, using a ring borrowed from her.
 
-Manipulating a single finger’s steel thread, he had parried Doltero’s ferocious assault move by move, looped the wire around his neck, and bundled it thick enough to crush that massive throat. —Inside this brutal territory, learning the steel-thread art from scratch until he could actually put it to use had taken over twenty thousand loops.
+Manipulating a single finger’s steel thread, he had parried Doltero’s ferocious assault move by move, looped the wire around his neck, and bundled it thick enough to crush that massive throat. —Inside this brutal territory, learning the steel-thread arts from scratch until he could actually put them to use had taken over twenty thousand loops.
 
 “————”
 
@@ -78,7 +78,7 @@ Even for an enemy, it was a stance that demanded admiration.
 
 Standing beside Aldebaran as he caught his breath in front of the silent Doltero, Yae—who had strung up every enemy besides Doltero in midair—spoke up.
 
-Her eyes, narrowed like a cat’s, were fixed on the steel-thread work Aldebaran had used to truss Doltero up. Even so, he could hardly take that praise at face value.
+Her eyes, narrowed like a cat’s, were fixed on the steel-thread technique Aldebaran had used to truss Doltero up. Even so, he could hardly take that praise at face value.
 
 “Don’t be stupid. Just one finger, and every muscle from the top of my head to the tips of my toes is about to cramp up. You’re doin’ ten times that with all ten fingers—you look skinny, sure, but are you secretly ripped underneath?”
 
@@ -88,19 +88,19 @@ Her eyes, narrowed like a cat’s, were fixed on the steel-thread work Aldebaran
 
 Answering Yae’s mischievous jab, Aldebaran stroked the ring fitted on the ring finger of his right hand. He had tried several fingers, and in his case the ring finger felt the most natural.
 
-Honestly, he had felt some reluctance about putting a ring on his ring finger, though he didn’t have a left arm in the first place. Bringing that sort of maidenly sentiment onto a battlefield was ridiculous.
+Honestly, he had felt some reluctance about putting a ring on his ring finger, but he didn’t have a left arm in the first place. Bringing that sort of maidenly sentiment onto a battlefield was ridiculous.
 
 In any case—
 
-“Pops, you okay? Sorry I didn’t have the headroom to watch out for you.”
+“Pops, you okay? Sorry I couldn’t spare you any attention.”
 
-“N-no, it’s fine. I’m… fine.”
+“N-no, that’s fine. That much is… fine.”
 
 When Aldebaran checked on him, Heinkel stumbled over his words and nodded.
 
 During the fight with Doltero, Heinkel had, to put it bluntly, been completely useless and out of commission—yet he had contributed by knocking out the men Yae strung up and smashing the mirror-bearers’ Conversation Mirrors, so as far as Aldebaran was concerned, he had done his job.
 
-Sure enough, once they ran into real heavy hitters—Doltero obviously, and even someone like Gaston—it became hard to count Heinkel as a fighting force. Aldebaran couldn’t bring himself to blame Heinkel for carrying that kind of mental fragility.
+Sure enough, once they went up against anyone of a certain caliber—Doltero obviously, but even someone around Gaston’s level—it became hard to count Heinkel as a fighting force. Aldebaran couldn’t bring himself to blame Heinkel for carrying that kind of mental fragility.
 
 Everyone had an opponent their very soul refused to face.
 
@@ -114,7 +114,7 @@ For Yae, that was Aldebaran, and for Aldebaran—never mind that.
 
 “————”
 
-Looking at him as if gazing upon something uncanny, Heinkel spoke those words.
+Looking at him as if gazing upon something awe-inspiring, Heinkel spoke those words.
 
 Listening to him, Aldebaran revised his opinion—for all his faults, the man had a good eye.
 
@@ -124,7 +124,7 @@ Aldebaran hadn’t grown stronger, nor had he been a good matchup against Dolter
 
 “—He’s a monster.”
 
-Which was why Yae’s attitude—cutting straight to the chase and asking nothing more—was almost refreshing.
+Which was why Yae’s attitude—flatly declaring as much and asking nothing more—was even refreshing.
 
 Answering Heinkel in Aldebaran’s place, she showed neither awe nor fear on her face. Within Yae, her verdict on Aldebaran was already settled.
 
@@ -136,7 +136,7 @@ Answering Heinkel in Aldebaran’s place, she showed neither awe nor fear on her
 
 Her tone was mild, her expression smiling, yet her words brooked no argument.
 
-Cowed by the calm force behind Yae’s demeanor, Heinkel fell silent.
+Cowed by the force behind Yae’s outwardly calm demeanor, Heinkel fell silent.
 
 “Monster or not, we’re stickin’ to the same plan from here on out. Yae keeps their numbers pinned down, I take the strong ones. Pops, follow my calls and handle the mirrors.”
 
@@ -152,7 +152,7 @@ Even knowing it was a precaution in case Doltero woke up, it didn’t sit well w
 
 Honestly, he had underestimated Felt’s side.
 
-Aside from Reinhard—and Ezzo—he had assumed the rest barely counted as combatants. And yet the old giant in question, Grassis, Gaston, and Felt herself were still waiting ahead—
+Aside from Reinhard—and Ezzo—he had assumed the rest barely counted as combatants. And yet the old giant in question, Grassis, Gaston, and his real target, Felt, were still waiting ahead—
 
 “If Al-sama would just take off one little shackle, I could be ever so much more useful, you know?”
 
@@ -162,7 +162,7 @@ Aside from Reinhard—and Ezzo—he had assumed the rest barely counted as comba
 
 Every now and then, for whatever reason, Yae spoke words meant to tempt Aldebaran—and that whisper struck his eardrums far more sweetly than any invitation to bed.
 
-Unlike Heinkel, who couldn’t bring out his strength for emotional reasons, the only reason Yae couldn’t show her true capability was that she was obeying Aldebaran’s ego.
+Unlike Heinkel, who couldn’t bring out his strength for emotional reasons, the only reason Yae couldn’t show her true capability was that Aldebaran was making her obey his ego.
 
 If he removed that shackle, a wooded grove full of cover like this would instantly become Yae’s hunting ground. —Even if there were five hundred enemies, it wouldn’t take long to dye the green leaves red with blood.
 
@@ -190,11 +190,11 @@ Erasing the mood of their banter from a moment before, Yae tilted her head, and 
 
 Then, picturing Felt and the old giant plotting their path to victory beyond the trees, he muttered quietly.
 
-“You guys are strong. Just—you drew a bad star.”
+“You guys are strong. It’s just—your stars were bad.”
 
 ***
 
-—Upon seeing the third Conversation Mirror shatter, Old Man Rom was certain.
+—With the shattering of the third Conversation Mirror, Old Man Rom was certain.
 
 “Sure enough, he is doing more than merely seeing through our tactics.”
 
@@ -218,11 +218,11 @@ Shaking his thick neck, Old Man Rom cast off the pessimistic thought.
 
 Truth be told, the Sword Devil was a kind of trauma for Old Man Rom. Against the Sword Devil, even if his side had a thousand men and the enemy stood alone, he could not see the faintest sign of victory.
 
-It was not a question of whether the Sword Devil was literally the strongest on earth, but of the *stature* that made you believe he was.
+It was not a question of whether the Sword Devil was literally the strongest on earth, but of the stature that made you believe he was.
 
-Even without actually being invincible, there were those who possessed a stature that convinced their foes they could not win.
+Even without actually being the strongest, there were those who possessed a stature that convinced their foes they could not win.
 
-Even Felt could hardly match the underworld’s heavyweights head-on in brawn or wits, and yet they looked up to her as their king.
+It was the same with Felt: he could not imagine her matching the underworld’s heavyweights head-on in brawn or wits, and yet they looked up to her as their king.
 
 That was unshakable *stature*. —And the helmet bastard did not have it.
 
@@ -240,7 +240,7 @@ It was—
 
 An instant later, white light split the sky over the battlefield like lightning, and the clouds vanished in a flash. The radiance of the blue sky revealed beyond drove off the approaching dusk and rewrote the hour. —No, not quite. The Night-Banisher’s effect was strictly a reproduction of daytime.
 
-Fired at night, it overwrote the night sky and recreated a daytime sky in its place. Recreating a clear sky on a rainy day could even produce the eerie spectacle of raindrops falling from a cloudless blue expanse.
+Fired at night, it overwrote the night sky and recreated a daytime sky in its place. Recreating a clear sky on a rainy day could even produce the baffling spectacle of raindrops falling from a cloudless blue expanse.
 
 Ordinarily, the Night-Banisher was used to dispel the night that plunged battlefields into chaos, yet this magic stone possessed another effect few people knew of.
 
@@ -264,7 +264,7 @@ Yet he felt no disappointment. He had rated that possibility low from the start.
 
 In response to the helmet bastard’s optimal moves, the first order Old Man Rom had issued was to rotate the mirror-bearers at fixed intervals and pass the next orders in writing across the mirrors.
 
-Even so, the helmet bastard had adapted, taking down the mirror-bearer first twice in a row.
+Even so, the helmet bastard had adapted, taking down the mirror-bearer first for two mirrors in a row.
 
 Even if he had been watching their movements from the sky, he could not have countered that.
 
@@ -274,7 +274,7 @@ Which left—
 
 Listing the possibilities in order, he laid out his plan to eliminate them one by one.
 
-Judging from the helmet bastard’s behavior, a Great Spirit was unlikely. A spirit’s true strength lay in magic, yet the helmet bastard showed no sign of borrowing a spirit’s power to break through. A Yang-affinity or Yin-affinity spirit’s magical support would be harder to spot than other affinities, true, yet such spirits were exceedingly rare.
+Judging from the helmet bastard’s behavior, a Great Spirit was unlikely. A spirit’s true strength lay in magic, yet the helmet bastard showed no sign of borrowing a spirit’s power to break through. A Yang-affinity or Yin-affinity spirit’s magical support would be harder to spot than that of other spirits, true, yet such spirits were themselves rare.
 
 The chance he had one in tow wasn’t zero, but—
 
@@ -290,15 +290,15 @@ Therefore—
 
 ***
 
-Ever since the sudden Night-Banisher, Aldebaran felt the situation deteriorate dramatically.
+From the sudden Night-Banisher onward, Aldebaran felt the situation take a dramatic turn for the worse.
 
-Deliberate randomness began bleeding into the enemy’s movements; just pinpointing the mirror-bearer grew far harder, bumping his attempt count up by an order of magnitude.
+Clearly deliberate randomness began bleeding into the enemy’s movements; just pinpointing the mirror-bearer grew far harder, bumping his attempt count up by an order of magnitude.
 
 “They’re shufflin’ the mirror-bearers around, so if my timing on contact shifts even a little, the guy holdin’ the mirror’s somebody else…!”
 
 On top of that, attacks aimed simply at pinning them down, beating them, or killing them dropped off, replaced by a surge of attacks that felt designed to test his reactions. Whatever their intent, dealing with strikes not directly tied to killing him gave Aldebaran fits.
 
-A lethal blow meant to take his life for sure he could crush without mercy, sealing off its opening move without hesitation. But when he had to clear away every attack whose intent was unclear or whose effect seemed minor, like kicking pebbles off a road, the sheer number of actions required exploded.
+If it was a lethal blow, one certain to take his life, he could crush it without mercy, sealing off its opening move without hesitation. But when he had to clear away every attack whose intent was unclear or whose effect seemed minor, like kicking pebbles off a road, the sheer number of actions required exploded.
 
 “At the extreme end, it turns into whether I gotta redo the whole thing over a single scratch.”
 
@@ -310,7 +310,7 @@ Yet he couldn’t afford to ignore attacks that might act like slow-acting poiso
 
 The higher the stack of shattered mirrors climbed, the more dangerous Old Man Rom judged the battle’s trajectory.
 
-Thanks to word sent down beforehand from the heads of each syndicate, the underworld’s roughnecks obeyed Old Man Rom’s orders with astonishing discipline. Some were surely going down without ever understanding what their role had been, yet they fell without a single complaint—a resolve that commanded respect.
+Thanks to word sent down beforehand from the heads of each syndicate, the underworld’s roughnecks obeyed Old Man Rom’s orders with astonishing readiness. Some were surely going down without ever understanding what their role had been, yet they fell without a single complaint—an attitude he could only bow his head to.
 
 Because of them, his own hand was dwindling at a perilous pace, yet in exchange, the opponent’s hidden card was slowly, surely being laid bare.
 
@@ -340,7 +340,7 @@ He could sense they had already crossed off every plausible option like magic an
 
 Still, even seeing through it didn’t make checkmating Aldebaran easy. Ezzo’s call—flooding every escape route with water magic—was one optimal answer, yet pulling off the same trick in an open expanse like this would be next to impossible.
 
-Even so, a sliver of dread refused to leave the pit of Aldebaran’s chest, making him hesitate to refresh his matrix at short intervals and gradually piling up the difficulty of recovering from a single mistake.
+Even so, a sliver of dread refused to leave the pit of Aldebaran’s chest, making him hesitate to refresh his matrix at short intervals and gradually, ever so gradually piling up the difficulty of recovering from a single mistake.
 
 In the first place, why the hell was Valga Cromwell—that famous figure from the Demi-Human War—still alive, and helping Felt of all people? Wasn’t Valga a notorious human-hater, the grand strategist whose ruthless schemes had claimed thousands of lives during the Demi-Human War? His head felt ready to boil over cursing the sheer absurdity of that pairing. It was completely insane, seriously.
 
@@ -348,9 +348,9 @@ In the first place, why the hell was Valga Cromwell—that famous figure from th
 
 At this point, his worst premonition had gone beyond a shadow of a doubt—holding back the nausea rising in his chest, Old Man Rom rubbed his bald pate hard for no good reason.
 
-He was now convinced the helmet bastard wielded an Authority—neither Divine Protection nor magic, but an out-of-bounds power once said to be controlled by the Witches, capable of warping the laws of the world. Back in the Demi-Human War, Sphinx, the successor to the Witch he had been involved with, had called herself a failure unable to reproduce an Authority; to run into someone possessing a power even that Witch coveted so desperately—he had said he wanted an achievement for Felt’s sake, yes, but this was a bit too troublesome a foe.
+He was now convinced that the helmet bastard, in all likelihood, wielded an Authority—neither Divine Protection nor magic, but an out-of-bounds power once said to be controlled by the Witches, capable of warping the laws of the world. Sphinx, the Witch’s successor, with whom he had been involved back in the Demi-Human War, had once called herself a failure unable to reproduce an Authority; to run into someone possessing a power even that Witch coveted so desperately—he had said he wanted an achievement for Felt’s sake, yes, but this was a bit too troublesome a foe.
 
-Worse still, reluctant as he was to admit it, he had narrowed the helmet bastard’s Authority down to either *reading his opponent’s mind* or *glimpsing the immediate future*. For the moment, though, he judged precognition far more likely than mind-reading.
+Worse still, reluctant as he was to admit it, he had narrowed the helmet bastard’s Authority down to either *reading his opponent’s mind* or *glimpsing the immediate future*. For the moment, though, he judged precognition more likely than mind-reading.
 
 Given how relentlessly the man kept dodging their attacks, if he were reading anyone’s mind, it would unquestionably have to be his own—so Old Man Rom had set a test to verify it.
 
@@ -378,7 +378,7 @@ Against that flurry, however, the helmet bastard stomped hard on the ground—
 
 “Used your head, Gaston. Too bad not usin’ it was the right call here.”
 
-A surging wall of earth shielded the helmet bastard, blocking Gaston’s power-trimmed blows. The instant Gaston ground his teeth at the backfire, the helmet bastard folded that earthen wall straight into a gauntlet around his arm and drove a punch into Gaston’s forehead, snapping him far backward.
+A surging wall of earth shielded the helmet bastard, blocking Gaston’s power-trimmed blows. It had backfired, just as the helmet bastard said—and the instant after Gaston ground his teeth at that, the helmet bastard folded that earthen wall straight into a gauntlet around his arm and drove a punch into Gaston’s forehead, snapping him far backward.
 
 Right on the heels of that stagger, Gaston sensed the helmet bastard’s follow-up.
 
@@ -392,9 +392,9 @@ That nimble, spinning kick was an imitation of the catlike acrobatics Felt used 
 
 Along with that nonsensical remark, Gaston’s kick sliced empty air.
 
-Even the attack he’d honed to the point of calling it his finishing move hadn’t worked. Before he could even curse it, a strange sensation seized Gaston’s body.
+Even the attack he’d honed to the point of calling it his finishing move hadn’t worked. Before he could even regret it, a strange sensation seized Gaston’s body.
 
-With a crushing squeeze like a giant’s arm grabbing hold, his right leg was yanked upward. —Looking down, he saw it was a snare of hair-thin wire extending from the helmet bastard’s right hand.
+With a crushing squeeze like a giant’s arm grabbing hold, his right leg was yanked upward. —When he looked, he saw it was a snare of hair-thin wire extending from the helmet bastard’s right hand.
 
 Not just the red-haired maid with him—the helmet bastard could use that stuff too?
 
@@ -418,9 +418,9 @@ So—
 
 “—H-hey, don’t try anything stupid—*buegh*!”
 
-Smashing his fist into the man’s stiffened face as he reacted, Gaston launched himself straight at the helmet bastard’s retreating back. Yet before his arms could grab hold, his balance collapsed; the enemy half-turned to sidestep the tackle, and Gaston crashed hard onto the ground.
+Smashing his fist into the face that had stiffened at his move, Gaston launched himself straight at the helmet bastard’s retreating back. Yet before his arms could grab hold, his balance collapsed; the enemy half-turned to sidestep the tackle, and Gaston crashed hard onto the ground.
 
-He’d blown it. —Tearing his foot loose from the wire by force, his nearly severed ankle had failed to hold his weight.
+He’d blown it. —He’d torn his foot loose from the wire by force, and his nearly severed ankle had failed to hold his weight.
 
 “You, on that foot…?”
 
@@ -428,7 +428,7 @@ He’d blown it. —Tearing his foot loose from the wire by force, his nearly se
 
 “————”
 
-“What pisses me off most is how half-assed you bastards look doin’ it! Don’t go pickin’ fights with people if you can’t even grin and cheer for what your own pals pull off!”
+“What pisses me off most is that you bastards are doin’ this like you don’t even wanna! Don’t go pickin’ fights with people if you can’t even grin and cheer for what your own pals pull off!”
 
 Hurling his fury at the silent helmet bastard, Gaston scraped together every ounce of strength and forced himself back up.
 
@@ -436,11 +436,11 @@ Blood still gushed from his right ankle, white bone gleaming deep inside the gou
 
 Gaston had a woman he’d fallen for.
 
-A woman who had trembled at the thought that a villain with the Divine Dragon might come, who had held him close and told him not to worry, and then pushed him out the door to go with Felt.
+A woman who had trembled at the thought that a villain with the Divine Dragon might come, who had held him close and told him not to worry, and then given him the push he needed to go with Felt.
 
 Gaston had men he’d fallen for, too.
 
-A friend who complained nonstop out loud while constantly watching out for everyone around him. An old pal who stayed a coward at his core, knees shaking, yet never once ran away. A senior who droned on with tedious lectures yet looked after everybody, bragging that anyone had what it took to make it big. An unlikely ally who loved a girl bold enough to make good on her big talk, turning even a cursed past into strength.
+A friend who complained nonstop out loud while constantly watching out for everyone around him. An old pal who stayed a coward at his core, knees shaking, yet never once ran away. A senior who droned on with tedious lectures yet looked after everybody, bragging that anyone had what it took to make it big. An ill-fated crony who loved a girl who stood proud, out to make good on her big talk, and who turned even a past worth cursing into strength.
 
 Gaston had a man and a woman he looked up to.
 
@@ -448,9 +448,9 @@ A strong man so mighty he could protect anything he wished to protect.
 
 A strong woman so dazzling you could never forget her, no matter where you went.
 
-—Gaston had reasons he could hold his head high and fight for.
+—Gaston had reasons to hold his head high and fight.
 
-“Don’t you dare step into a ring where people are givin’ it everything they’ve got when you don’t have a single one of those!!”
+“Don’t you dare step into a ring where people are givin’ it everything they’ve got when you don’t have a single one of your own!!”
 
 Roaring from the bottom of his soul, Gaston charged the helmet bastard again—deliberately planting his right foot.
 
@@ -508,7 +508,7 @@ There stood—
 
 “—So you’re Camberley.”
 
-A halfling man, blood dripping steadily from his nose, leaning against the Star Staff that had fired the light.
+A small-folk man, blood dripping steadily from his nose, leaning against the Star Staff that had fired the light.
 
 Already, since this battle began, he had looped twenty-nine thousand, two hundred and twenty-one times. By now, Aldebaran understood the gathered roughnecks better than they understood themselves.
 
@@ -524,17 +524,17 @@ Anyway—
 
 Seeing the blood oozing from his eyes and nose and the veins bulging along his neck and forehead, Aldebaran realized those were the side effects of a certain forbidden drug.
 
-Called Hexel, it was an outright contraband narcotic refined from bocco fruit, which stimulated mana within the body, banned even in the Kingdom of Lugunica. —It had narcotic effects, too, yet its true nature was overproducing mana by forcing the gate into overdrive.
+Called Hexel, it was an outright prohibited drug made from bocco fruit, which stimulated mana within the body, its use banned even in the Kingdom of Lugunica. —The drug had narcotic effects, too, yet its true nature was overproducing mana by forcing the gate into overdrive.
 
 While that doping effect lasted, even someone lacking the qualifications could wield the Star Staff.
 
 “Even so, your insides are gonna be shredded. Pullin’ a stunt like that…”
 
-“Like I could… back down alone. Lachins, Gaston, everybody’s desperate… Reinhard too, y’know? Heh, I’m standin’… in one hell of a spot…”
+“Like I could… back down alone. Lachins, Gaston, everybody’s desperate… Reinhard too, y’know? Heh, look at me… standin’ someplace this amazin’…”
 
-Pale as a corpse, not even bothering to wipe the shockingly vivid bloody tears and nosebleed from his face, Camberley looked all but dead on his feet.
+Pale as a dying man, not even bothering to wipe the shockingly vivid bloody tears and nosebleed from his face, Camberley looked all but dead on his feet.
 
-Yet his smiling words held none of the reckless abandon of a man who’d thrown his life away in despair.
+Yet his smiling words held none of the careless abandon peculiar to a man who’d given in to desperation.
 
 “Every last one of you…”
 
@@ -558,7 +558,7 @@ That, however, was impossible.
 
 “Gah—!”
 
-Not enough mana to handle it. —As if punishing an unworthy wielder, a backfire from the Star Staff scorched Camberley’s gate, sending white smoke puffing from his small frame.
+Not enough mana to handle it. —As if punishing an unworthy wielder, a backfire from the Star Staff scorched Camberley’s gate, sending white smoke puffing from all over his small frame.
 
 If someone unqualified went through the activation steps, not only did it fail to fire, it dealt a nasty little penalty. A safety valve built in by the Witch who made the Star Staff so children wouldn’t play with it. That she thought *this* counted as a safety valve proved the Witch genuinely didn’t understand human hearts.
 
@@ -568,7 +568,7 @@ At any rate, struck by that safety valve, Camberley’s eyes rolled back and he 
 
 A woman rushed in and caught his small body before it hit the ground.
 
-Brown-skinned and clad in a provocative dress, from her look she was the female boss of the Flower Prison Garden. Cradling the unconscious Camberley, she turned a fierce glare on Aldebaran.
+Brown-skinned and clad in a provocative dress, she was, going by her features, the female boss of the Flower Prison Garden. Cradling the unconscious Camberley, she turned a fierce glare on Aldebaran.
 
 “…No need to glare like that. I don’t have the hobby or the spare time for kickin’ corpses.”
 
@@ -584,7 +584,7 @@ Meeting that stare, Aldebaran narrowed his eyes behind his helmet, silently aski
 
 He still hadn’t laid eyes on Grassis, who’d landed that painful first blow, or their leader, Felt.
 
-Ignoring Aldebaran’s musing, Toto kept her limbs coiled tight and jerked her chin at him as if to say *Get lost*.
+Ignoring Aldebaran’s musing, Toto kept her limbs coiled tight and jerked her chin at him as if to say *Go*.
 
 A wry laugh escaped him at her defiance, and Aldebaran turned his back.
 
@@ -592,9 +592,9 @@ And then—
 
 “—Gh, ah…”
 
-Behind him, he heard Toto drop the iron fan she had swung up, clawing desperately at the steel thread coiled around her throat, and collapse when she couldn’t pry it loose.
+Behind him, he heard Toto drop the iron fan she had swung up, claw at the steel thread coiled around her throat, and collapse when she couldn’t pry it loose.
 
-Walking up beside the fallen Toto, Yae picked up the iron fan from the ground.
+The one who had done it, Yae, walked up beside the fallen Toto and picked up the iron fan from the ground.
 
 “Whoa, it’s laced with poison. Going by the smell and color… jiranme, maybe? Fast-acting lethal stuff—she really meant business~”
 
@@ -610,13 +610,13 @@ Hearing Aldebaran’s reply, Yae went “Hmph” and fell silent with a complica
 
 “Anyway, that wraps up the crew here. …And Pops?”
 
-“A bit toasted, but his pulse is lively as ever. Isn’t there something off about him, too?”
+“A bit toasted, but he’s alive and kicking. Isn’t there something off about him, too?”
 
 “Of course he’s off. He’s an Astrea.”
 
 “Even like *that*, he’s still an Astrea?”
 
-Still, even for a member of House Astrea, a direct hit from the Star Staff clearly hurt.
+Still, even for a member of House Astrea, a direct hit from the Star Staff apparently hurt.
 
 Calling out to check on Heinkel, who looked to be in the worst agony he’d suffered yet, Yae shot Aldebaran a look suggesting they take this chance to leave him behind.
 
@@ -634,7 +634,7 @@ Made it back, and—
 
 “Same here. Guess ’cause I’ve been thinkin’ about you the whole time.”
 
-On the plain from which they had first been driven, Aldebaran had finally, after twenty-nine thousand, two hundred and twenty-one trials and errors, succeeded in facing his enemy—Valga Cromwell—head-on.
+On the plain from which they had first been driven, Aldebaran had finally, after twenty-nine thousand, two hundred and twenty-one trials and errors, succeeded in formally facing his enemy—Valga Cromwell—head-on.
 
 ***
 
@@ -658,9 +658,9 @@ Aside from elves—who were said not to die unless killed—giants were probably
 
 “You seem awfully well-versed in history for a youngster. And word has it you’re quite chummy with the Witch of Envy yourself.”
 
-“Chummy? That ain’t even a funny joke.”
+“Chummy? That’s one unfunny joke.”
 
-Tit for tat—it was obvious Valga was trying to needle him, yet Aldebaran couldn’t let it slide.
+Tit for tat—it was obvious Valga was trying to needle him, yet Aldebaran couldn’t help but fire back.
 
 Calling him *chummy* with the Witch of Envy—irony or joke, he couldn’t ignore that.
 
@@ -694,7 +694,7 @@ He had decided. Aldebaran had.
 
 Never again would he let a single soul slip through his fingers from the world she loved, within the reach of his interference. With the sole exception of Natsuki Subaru.
 
-For that sake, Aldebaran would take no one’s—
+To that end, Aldebaran would take no one’s—
 
 “—You can’t bear to watch a life be lost right before your eyes anymore, can you.”
 
@@ -712,11 +712,11 @@ For that sake, Aldebaran would take no one’s—
 
 “Hey…”
 
-“Forcing Flam to use the Divine Protection of Telepathy, then ambushing the Sword Saint in the Augria Sand Dunes where he is at his weakest… that much was a sound enough scheme, yet it gave no reason to leave Ezzo alive. And Flam had outlived her usefulness once she used her Divine Protection.”
+“Forcing Flam to use the Divine Protection of Telepathy, then lying in wait for the Sword Saint, once he got word, in the Augria Sand Dunes where he is at his weakest… that much was a sound enough scheme, yet it gave no reason to leave Ezzo alive. And Flam had outlived her usefulness once she used her Divine Protection.”
 
 “Hey, old man… geezer…”
 
-“Cut off future threats at the root. You failed to do even that obvious thing. —You asked me where I sent Felt. I had that girl follow the trail you left behind. And then—”
+“Cut off future threats at the root. You failed to do even that obvious thing. —You asked me where I sent Felt. I had that girl retrace the route you fled by. And then—”
 
 Ignoring Aldebaran’s trembling voice, Valga raised his arm—the gauntlet fitted with Conversation Mirrors—and tapped a finger against the one whose lid stood open.
 
@@ -724,13 +724,13 @@ Aldebaran and his group had smashed twelve mirrors so far; the one set in that g
 
 “Given that you took no lives, not a few of them can still move once their bindings are cut. Five hundred may be too much to ask, yet do you still have the stamina left to face over a hundred of them all over again?”
 
-“You… bastard…!!”
+“You… geezer…!!”
 
 Veins bulged on Aldebaran’s forehead inside his helmet as Valga delivered those words with a smile.
 
-To think he had turned Aldebaran’s no-kill rule against him, quietly preparing to put the neutralized fighters right back onto the field.
+To think he had turned Aldebaran’s no-kill rule against him, biding his time as he prepared to put the neutralized fighters right back onto the field.
 
-Still, Aldebaran hadn’t been idle either. He hadn’t merely tied them up—he’d broken their arms and legs so getting back into the fight would be near impossible—
+Still, it wasn’t as though Aldebaran’s group hadn’t thought ahead, either. They hadn’t merely tied them up—they’d broken their arms and legs so getting back into the fight would be near impossible—
 
 “Just in case, I had Hexel prepared for every last one of them. Next time, you won’t be fighting men who don’t fear pain—you’ll be fighting men who can’t feel it.”
 
@@ -754,7 +754,7 @@ Only for an instant. As a violent chill shot up his spine, Aldebaran finally def
 
 In the next breath, Aldebaran wrung out a shout, ordering the waiting Yae to attack.
 
-He had to use Yae’s steel-thread art to bind Valga Cromwell and shut the mouth voicing those thoughts. Taking his life would be fastest. Yet he would not do that.
+He had to use Yae’s steel-thread arts to bind Valga Cromwell and shut the mouth voicing those thoughts. Taking his life would be fastest. Yet he would not do that.
 
 Not for the reason Valga had claimed—never for that—but by his own will.
 
@@ -766,13 +766,13 @@ To do it, he ordered Yae to strike—
 
 “—There.”
 
-What rang out was an out-of-place man’s voice, reeking of malice like a cauldron boiled down from a dozen poisons.
+What rang out was an out-of-place man’s voice, reeking of malice like a cauldron in which countless poisons had been boiled down.
 
-A man who had lain hidden in the grass of the plain—an ugly figure covered head to toe in tattoos of scales—fixed his gaze on a single point in the woods, his grotesquely oversized right eye rolling.
+A man who had lain hidden in the grass of the plain—an ugly figure covered head to toe in tattoos of balance scales—fixed his gaze on a single point in the woods, his grotesquely oversized right eye rolling.
 
 Distorted as though an eyeball not his own had been jammed into the socket by force, that gaze pierced straight through Yae as she leaped out to obey Aldebaran’s order.
 
-That man—Manfred of the Scales, surely—had seen right through a *shinobi*’s stealth.
+That man—Manfred of the Scales, surely—had seen right through a shinobi’s stealth.
 
 Then Manfred clapped a palm over his right eye and fixed Yae with his left—likewise housing an ill-fitting eyeball—
 
@@ -798,7 +798,7 @@ Hidden in the grass just like Manfred, Grassis sprang up and drove a kick straig
 
 “Pretty much everyone’s to blame for Flam.”
 
-Caught up for a moment by Grassis’s sweeping vengeance, Yae had her hands full.
+For a moment, Grassis’s sweeping vengeance kept Yae’s hands full.
 
 Heinkel, whom Yae had dumped in the woods, still hadn’t recovered from that Star Staff blast—and even if he had, he couldn’t be counted on here.
 
@@ -814,7 +814,7 @@ To do that—
 
 The instant he invoked his Authority and spread the sensation of twisting the world to his own rules, Aldebaran saw Valga’s jaw move as he bit down on something inside his mouth.
 
-He recognized it because he had the same habit of keeping poison tucked in a back tooth. —And in this situation, there was only one thing Valga could be swallowing.
+He recognized it because he had the same habit of downing poison he kept tucked in a back tooth. —And in this situation, there was only one thing Valga could be swallowing.
 
 “Hexel.”
 
@@ -832,7 +832,7 @@ At the very moment that pressure nearly overwhelmed him—
 
 The man he hadn’t expected to be of any use at all let out a shout, pointing at the sky.
 
-Aldebaran only caught him out of the corner of his eye, yet there was only one reason Heinkel would point skyward with urgency rather than terror or panic in a moment like this.
+Aldebaran only caught him out of the corner of his eye, yet here, too, there was only one reason Heinkel would point skyward with urgency rather than terror or fright in a moment like this.
 
 From beyond the sky, the very time limit that would end this battle was arriving.
 
@@ -870,19 +870,19 @@ Reach into someone’s coat to identify the mirror-bearer. Confirm whether it wo
 
 Making sense of it had driven Old Man Rom into a fury at how utterly nonsensical it was.
 
-Mind-reading and precognition had been absurd enough, and now he was seeing the result and coming back—he didn’t know what to call it, only that it was a blatant cheat, and how was he supposed to stop it?
+Mind-reading and precognition had been absurd enough, and now the man was seeing the result and coming back—he didn’t know what to call it, only that it was a blatant cheat, and how was he supposed to stop it?
 
 “Still, there is a hole.”
 
-In the first place, if it were an all-purpose power capable of observing every outcome and countering everything, the helmet bastard could have avoided running into them here altogether.
+In the first place, if it were an all-purpose power capable of observing every situation and countering everything, the helmet bastard could have avoided running into them here altogether.
 
 He had planned for Reinhard and succeeded in trapping him, yet slipping past Reinhard altogether would have been far safer than going toe-to-toe with him.
 
 If he hadn’t done that, there was a reason he couldn’t.
 
-—The window he could redo after seeing the outcome wasn’t very long.
+—The window of time he could redo after seeing the outcome wasn’t very long.
 
-And if he could choose when to activate that Authority by his own will, then creating an ebb and flow between safety and danger would naturally tempt the helmet bastard to carve out a safe spot in the lull. —And *there*, he would lay the trap.
+And if he could choose when to activate that Authority by his own will, then giving him an ebb and flow between safety and danger would naturally tempt the helmet bastard to carve out a safe spot in the lull. —And *there*, he would lay the trap.
 
 All he had to do was turn the place the helmet bastard thought was safe into an inescapable crucible of a trap.
 
@@ -892,7 +892,7 @@ And the final piece he set at the heart of the trap he had built was—
 
 “————”
 
-The instant that presence appeared across the sky, both the helmet bastard’s camp and Felt’s camp knew for certain it meant the end of the battle.
+The instant that presence appeared across the sky, both the helmet bastard’s camp and, naturally, everyone in Felt’s camp knew for certain it meant the end of the battle.
 
 The absence of an overwhelming powerhouse was the only thing that had made this fight possible in the first place.
 
@@ -900,7 +900,7 @@ Once the Divine Dragon returned and swept the plain with a single breath, whethe
 
 To prove it, the Divine Dragon would loose a single blast meant to shatter their will to fight. —Without fail, it was a breath that would be fired as a ritual to end the battle.
 
-And he would make it misfire in a situation where dodging was impossible.
+And he would have it fired by mistake, in a situation where dodging was impossible.
 
 “—The Night-Banisher’s effect is to make night look like broad daylight. By extension, it covers over the true scenery with an illusion.”
 
@@ -924,7 +924,7 @@ Making it fire at a spot it believed empty—that was how Old Man Rom, Valga Cro
 
 The helmet bastard tried to bolt on reflex, yet Valga Cromwell clamped down on his leg.
 
-Realizing he couldn’t escape, the helmet bastard sucked in a breath and looked up at the sky. The Divine Dragon’s eyes could not see them. White light swelled inside its jaws, and its breath loosed straight toward the *empty* plain.
+Realizing he couldn’t escape, the helmet bastard sucked in a breath and looked up at the sky. The Divine Dragon’s eyes could not see them. White light swelled inside its jaws, and its breath was loosed straight toward the *empty* plain.
 
 “—Felt.”
 
@@ -932,13 +932,13 @@ In that instant, across the mind of Valga Cromwell—no, Old Man Rom—flashed t
 
 From when she was a baby, through her childhood, all the way to who she was now, it passed in a blink, and Old Man Rom let out an out-of-place smile, thinking *So this is the sight you see on the brink of death*.
 
-Even though this needlessly huge body of his had once been brimming with hatred and rage, not even the faces of Libre or Sphinx, with whom he had crossed the line of death, flickered into view.
+Even though this needlessly huge body of his had once been brimming with hatred and rage, not even the faces of Libre or Sphinx, with whom he had braved the brink of death, flickered into view.
 
 With that final thought, Old Man Rom, together with the helmet bastard, was about to be swallowed by the Dragon’s breath—
 
 “—Don’t screw with me!!”
 
-In a split second, a bolt of starlight slammed straight into the side of the Dragon’s face in midair, knocking the breath off course to detonate a truly empty stretch of plain.
+In that split second, a bolt of starlight slammed straight into the side of the Dragon’s face in midair, knocking the breath off course to detonate a truly empty stretch of plain.
 
 “Wh—”
 
@@ -948,7 +948,7 @@ The unbelievable power of the Dragon’s breath—had things gone as he intended
 
 And yet—
 
-“I had a bad feeling, and sure enough, look what you pull! Bein’ ready to die and bein’ eager to kick the bucket are two totally different things! You damn idiot, Old Man Rom!!”
+“I had a bad feeling, and sure enough, look what you pull! Bein’ ready to die and wantin’ to die at the drop of a hat are two totally different things! You damn idiot, Old Man Rom!!”
 
 Shattering Valga Cromwell’s scheme to smithereens, roaring with her red eyes even redder, tears welling up as she clutched the Star Staff—was his darling granddaughter.
 

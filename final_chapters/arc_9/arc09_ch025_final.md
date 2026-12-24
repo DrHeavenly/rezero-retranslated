@@ -12,17 +12,17 @@ So this was a first.
 
 “————”
 
-Running into a moment where Emilia’s eyes were nothing but anger as she glared fiercely at someone.
+Being there to see Emilia glare fiercely at someone, her eyes filled with nothing but anger.
 
 Still less could he ever have imagined being the one on the receiving end of all that anger.
 
-“…Guess saying I never imagined it is asking a bit too much.”
+“…Guess it’s a bit too convenient of me, saying I never imagined it.”
 
-He was an enemy of the world who had hijacked the dragon husk of Divine Dragon Volcanica and set the Witch of Envy in motion for the purpose of stalling the Sword Saint, Reinhard. Even before that, the moment he sealed away Natsuki Subaru, there were already plenty of people who would become Aldebaran’s enemies—even without counting the rest of the world.
+He was an enemy of the world who had hijacked the dragon husk of Divine Dragon Volcanica and set the Witch of Envy in motion for the purpose of stalling the Sword Saint, Reinhard. —Even before that, from the moment he sealed away Natsuki Subaru, there were plenty of people who would become Aldebaran’s enemies, if not on a worldwide scale.
 
-Emilia stood at the very head of that line. This confrontation was the inevitable price of his decision.
+Emilia was foremost among them. This confrontation was the inevitable price of his decision.
 
-“Oh myyy, isn’t this funny~? Looks like you really made her mad, old man. That big sis gets real scary when you tick her off, didn’t ya knooow?”
+“Uh-ohhh, now isn’t that strange~? Looks like you really made her mad, old man. That big sis gets real scary when you tick her off, didn’t ya knooow?”
 
 “Shut up.”
 
@@ -30,9 +30,9 @@ Emilia stood at the very head of that line. This confrontation was the inevitabl
 
 Slung over Aldebaran’s shoulder and unable to move, Roy snickered mockingly.
 
-The whole reason Roy had been captured in the first place was the battle against Natsuki Subaru and his companions at the Pleiades Watchtower—and naturally, Emilia had been right there too. It was only a matter of course that he knew her.
+The whole reason Roy had been captured in the first place was the battle against Natsuki Subaru and his companions at the Pleiades Watchtower—and naturally, Emilia had been right there too. It was only natural that he knew her.
 
-Even before that, Roy had devoured countless *names* and *memories* in Priestella, so it would be no surprise if some among them knew Emilia as well.
+Even before that, Roy had devoured a great many *names* and *memories* in Priestella, so it would be no surprise if some among them knew Emilia as well.
 
 Which meant what mattered right now wasn’t Roy’s slimy banter, but—
 
@@ -40,13 +40,13 @@ Which meant what mattered right now wasn’t Roy’s slimy banter, but—
 
 Aldebaran opened his mouth, having agonized over choosing that very first line.
 
-Unfortunately, all the trouble he had gone to choosing that opening remark was completely wasted.
+Unfortunately, all the trouble he had gone to in choosing that opening remark was wasted.
 
 Because—
 
 “——!”
 
-Midway through Aldebaran’s opening words to gauge her reaction, Emilia leaned forward, the thin layer of snow beneath her feet exploded, and her silver hair danced beautifully as she kicked off the ground.
+Midway through those words, with which Aldebaran had meant to gauge her next move, Emilia leaned forward, the thin layer of snow beneath her feet exploded, and her silver hair danced beautifully as she kicked off the ground.
 
 The instant her dancing silver hair flashed across his snow-dusted field of vision—
 
@@ -56,17 +56,17 @@ The instant her dancing silver hair flashed across his snow-dusted field of visi
 
 ***
 
-—Time rewinds just slightly before that blow to the solar plexus.
+—Time rewinds to just slightly before that blow to the solar plexus.
 
 “Subaru and the others…?!”
 
-“Yeah, word just came in from my folks. Said everyone at the tower got done in.”
+“Yeah, that’s the word from my folks. Said everyone at the tower got trounced.”
 
-The one who brought that news was Felt, who happened to be staying in the Royal Capital at the time.
+The one who brought that news was Felt, who was staying in the Royal Capital at the time.
 
 It was their first reunion since Priestella, the Water Gate City, yet the report left them no leisure to catch up on old times.
 
-To begin with, Emilia’s own reason for visiting the Royal Capital was hardly a warm one—she had come to report to the royal castle the fact that Priscilla Barielle had lost her life in the Vollachian Empire.
+To begin with, Emilia’s own reason for visiting the Royal Capital was hardly a warm one—she had come to report to the royal castle that Priscilla Barielle had lost her life in the Vollachian Empire.
 
 Emilia’s heart had already been aching terribly at bringing back a report that would heavily affect the Royal Selection and, above all, grieve the many people who had known and loved Priscilla.
 
@@ -86,9 +86,9 @@ And yet—
 
 Standing beside Emilia, who was biting her lip with her fists clenched tight, it was Otto—who had accompanied her to the Royal Capital—who spoke up to Felt.
 
-In contrast to Emilia, whose heart was in a frantic flutter over news she didn’t want to believe, Otto’s profile as he watched Felt was quiet, and his voice remained calm. Still, Emilia knew. This was the attitude Otto wore when he was angriest of all.
+In contrast to Emilia, whose heart was in a frantic flutter over news she didn’t want to believe, Otto’s profile as he watched Felt was quiet, and his voice remained calm. Still, Emilia knew—this was how Otto acted when he was at his very angriest.
 
-Seeming to feel the quiet pressure radiating from Otto’s trademark anger—well known to everyone in the Emilia Camp—Felt crossed her arms with a “Fair enough,” and went on.
+Seeming to feel the quiet pressure radiating from Otto, who was angry in the way everyone in the Emilia Camp knew so well, Felt crossed her arms with a “Let’s see,” and went on.
 
 “Word is, the knight guy and the little spirit squirt got nabbed by Helmet Bastard. Don’t know how he pulled it off, but it sounds like he ain’t planning on killing ’em.”
 
@@ -104,7 +104,7 @@ Having told them everything without holding back, Felt turned her gaze to Emilia
 
 Then, to Emilia, whose cheeks had gone stiff, Felt continued.
 
-“We’ve already decided our move. From here, I’m having Reinhard take me straight back to the domain in one go. Gotta talk things over with Old Man Rom—we’ve got a mountain of stuff to do.”
+“We’ve already decided our move. From here, I’m having Reinhard take us straight back to the domain in one go. Gotta talk things over with Old Man Rom—we’ve got a mountain of stuff to do.”
 
 “Your domain—you mean the Astrea Domain, right? Then that’s close to the Augria Sand Dunes too, so we can go with you, Felt-chan—”
 
@@ -114,15 +114,15 @@ Then, to Emilia, whose cheeks had gone stiff, Felt continued.
 
 Otto’s composed voice held back Emilia as she leaned forward, propelled by urgency.
 
-Unable to understand why he had stopped her, Emilia looked perplexed. After all, Subaru and the others were in terrible trouble at the tower right now—they had to rush over at once.
+Unable to understand why he had stopped her, Emilia was perplexed. After all, Subaru and the others were in terrible trouble at the tower right now—they had to rush over at once.
 
-“Is it because adding us would make it harder for Reinhard? That’s… um, it’d be hard to get reaaally light right this second, but I’ll try my best…!”
+“Is it maybe because adding us would make it harder for Reinhard? That’s… um, it’d be hard to get reaaally light right this second, but I’ll try my best…!”
 
-“Adding Big Sis Emilia and the zodda-bug guy wouldn’t make much difference to that guy’s workload. That ain’t what this is about, right?”
+“Adding Big Sis Emilia and the zodda-bug guy wouldn’t make much difference to the load on that guy. That ain’t what this is about, right?”
 
 “Setting aside how Felt-sama thinks of me… yes.”
 
-Seeing Felt and Otto nod to each other, question marks danced above Emilia’s head.
+As Felt and Otto nodded to each other, question marks danced above Emilia’s head.
 
 Even so, Emilia had no doubt that whatever the two of them had figured out—something she hadn’t quite caught up to yet—was right, and thoroughly thought through.
 
@@ -132,7 +132,7 @@ Even so, Emilia had no doubt that whatever the two of them had figured out—som
 
 “—No, I’m glad you told me honestly that you can’t promise.”
 
-Their reunion had been brief, and nothing they talked about had been happy at all. Even so, Emilia hugged Felt at the end and saw her off from the royal castle as Felt pulled an awkward face.
+Their reunion had been brief, and nothing they talked about had been happy at all. Even so, Emilia hugged Felt at the end, and though Felt pulled a funny face at that, she saw her off from the royal castle.
 
 After this, Felt and her people were going to fly to the Astrea Domain by Reinhard’s hand, where she said they had all sorts of things—so many things—they needed to do.
 
@@ -144,9 +144,9 @@ Even now, she couldn’t get the tension to leave her clenched fists. From what 
 
 Yet among all of them, the one Emilia worried about most of all was her own knight, Subaru.
 
-Even in the Empire, he had worked so hard for Rem and Spica, fought alongside Abel, shrunk and grown back again, and still hadn’t been able to save Priscilla.
+Even in the Empire, he had kept on working so hard for Rem and Spica, fought alongside Abel, shrunk and grown back again, and still hadn’t been able to save Priscilla.
 
-To punish himself for it, he had let all his friends in the Empire hit him—it had been agonizing just to watch. And now, the kindness that very Subaru had thought through for Al’s sake had been betrayed—
+To punish himself for it, he had made his many friends in the Empire hit him, and she could hardly bear to watch. And now that same Subaru had seen the kindness he had thought up for Al’s sake betrayed—
 
 “…I…”
 
@@ -154,7 +154,7 @@ At the strange sensation simmering to life deep in her chest, Emilia became awar
 
 It was a little different from sadness, and a little different from heartache—an emotion Emilia rarely felt, which was precisely why it bewildered her so deeply.
 
-The last time she had felt her chest, the back of her eyes, the very center of her heart boiling and churning like this was back then—in Priestella, when she had faced Regulus.
+The last time she had felt her chest, the backs of her eyes, the very center of her heart boiling and churning like this had been back then—in Priestella, when she had faced Regulus.
 
 At Regulus, who had bound the hearts of Sylphy and the other brides for utterly selfish reasons, Emilia had grown truly, genuinely furious. An anger equal to that time—or even greater—was burning in her now.
 
@@ -170,15 +170,15 @@ Of course he did. Otto, too, had gone all the way to the Empire alongside Emilia
 
 With a sharp *smack*, Emilia slapped both of her own cheeks with her hands. It was so sudden that it startled Otto into blurting, “E-Emilia-sama?”
 
-Feeling a bit apologetic for that, Emilia lowered her hands from her tingling cheeks.
+Feeling sorry about that, Emilia lowered her hands from her tingling cheeks.
 
-“My head was all in a whirl just now, so I didn’t think I could talk properly. But I’m all right now! …Saying I’m all right is a lie, though, but I can talk properly now.”
+“My head was all in a whirl just now, so I didn’t think I could talk properly. But I’m all right now! …Well, the all-right part is a lie, but I can talk properly now.”
 
 “…I see. Then I will too—”
 
 “Kyah!”
 
-Imitating Emilia as she nodded, Otto slapped his own cheeks with a loud *whack*. He put so much force into it that the sound made Emilia jump, worried he might get a nosebleed.
+Imitating Emilia as she nodded, Otto slapped his own cheeks with a loud *whack*. He went at it with such abandon that the sound, loud enough to give someone a nosebleed, made Emilia jump.
 
 Otto didn’t get a nosebleed, though; with his cheeks surely just as red as Emilia’s, he spoke.
 
@@ -186,35 +186,35 @@ Otto didn’t get a nosebleed, though; with his cheeks surely just as red as Emi
 
 “…Go on, I’m listening.”
 
-Emilia didn’t interrupt Otto as he kept both hands pressed to his cheeks to explain.
+Emilia didn’t interrupt as Otto explained, both hands still pressed to his cheeks.
 
 She had questions. She had things she wanted to say, too. Still, she would hear him out completely first. Whatever Emilia was thinking, Otto had surely prepared an answer for it.
 
-“If Reinhard-san is taking the front line, sending in extra people based on fighting strength is meaningless. Felt-sama must know that too. And yet the reason she returned to her domain is—”
+“If Reinhard-san is taking the front line, then no matter how many people we send in for their fighting strength, it’s meaningless. Felt-sama must know that too. And yet the reason she returned to her domain is—”
 
 “—To prepare?”
 
-“Exactly. Think about it. Setting aside Natsuki-san and the others, attacking Felt-sama’s people at the tower makes it a foregone conclusion that Reinhard-san will step in. Even knowing that, Al-san… *that man* went through with it.”
+“Exactly. Think about it. Setting aside Natsuki-san and the others, attacking Felt-sama’s people at the tower makes it a foregone conclusion that Reinhard-san will step in. And yet Al-san… that man went through with it.”
 
 At last, Emilia began to grasp what Otto was trying to say.
 
-Reinhard was very strong. Probably, out of everyone Emilia knew—no, including people she didn’t know—Reinhard was the strongest person in the world. Puck had said so too, so there was no mistake.
+Reinhard was very strong. Probably, out of everyone Emilia knew—no, including people she didn’t know—Reinhard was the strongest person in the world. Puck had said so too, so there was no mistaking it.
 
-Knowing he would clash with that very Reinhard, it would be strange if Al hadn’t prepared anything. Which meant Al must have made preparations, and even Reinhard might be in danger.
+It would be strange if Al, knowing he would clash with that very Reinhard, hadn’t prepared anything. Which meant Al must have made preparations, and even Reinhard might be in danger.
 
 “Felt-chan went back to prepare because she’s worried about Reinhard, didn’t she. …Still, what about us, then? If we’re preparing, couldn’t we do it together with Felt-chan and the others…?”
 
-“We are the contingency for Felt-sama and the others—the step after Reinhard-san.”
+“After Reinhard-san come Felt-sama and the others, and we are the preparation behind them.”
 
-“—I see. If he knew Reinhard was coming and prepared for that, then even if he prepared for the preparation against that preparation… um…”
+“—I see. If he knew Reinhard was coming and made preparations for that, then even if he’s also prepared for the preparations against those preparations… um…”
 
-“You’ve got it right. Of course, if we start talking about preparations for preparations for preparations, there’s no end to it. The reason that man resorted to this outrage stems from what happened in the Empire… I don’t think he could have schemed all that deeply or spent much time preparing. He should only have had the same amount of time we did.”
+“You’ve got it right. Of course, if we start talking about preparations for preparations for preparations for preparations, there’s no end to it. The reason that man resorted to this outrage stems from what happened in the Empire… I don’t think he could have schemed all that deeply or spent much time preparing. He should only have had the same amount of time we did.”
 
 “…Mm, right, that makes sense.”
 
 Thanks to his careful, thorough explanation, Emilia’s understanding caught up with Otto and Felt. While admiring how deeply he had thought it through, Emilia couldn’t help feeling a sharp pang at the way Otto had switched to calling Al *that man*.
 
-Otto had a very strong sense of loyalty to his companions—probably the strongest among all of them. That made him wonderfully dependable, yet in return, it forced him to make painfully harsh cutoffs.
+Otto had a very strong sense of loyalty to his companions—probably the strongest among all of them. That made him wonderfully dependable, yet in return, it forced him to draw the line in terribly painful ways.
 
 Even so—
 
@@ -222,21 +222,21 @@ Even so—
 
 He had a reason. There was no way he didn’t. Yet even when there was a reason, some things were still unforgivable.
 
-She was worried about Subaru. Was Beatrice all right? She had heard Garfiel was hurt. Petra and Meili must be filled with anxiety. Even Patrasche, who loved Subaru so much, might be crying. A fierce heat flared up deep inside her chest.
+She was worried about Subaru. Was Beatrice all right? She had heard Garfiel was hurt. Petra and Meili must be filled with anxiety. Even Patrasche, who loved Subaru so much, might be crying. —A fierce heat flared up deep inside her chest.
 
-“—It is my blunder.”
+“—This is my blunder.”
 
 In front of Emilia, who was nursing that fire in her heart, Otto suddenly murmured those words.
 
-Having no idea what he could possibly mean, Emilia widened her eyes and went speechless. Otto covered his face with the hands he had been pressing to his cheeks and stared up at the ceiling. Because he was taller than her, she couldn’t see his face when he did that.
+Having no idea what he could possibly mean, Emilia felt her eyes go round, struck speechless. Otto covered his face with the hands he had been pressing to his cheeks and stared up at the ceiling. Because he was taller than her, she couldn’t see his face when he did that.
 
 Still, she could tell that the tremor in his voice wasn’t coming from simple anger alone.
 
-“I thought Natsuki-san was getting too emotionally invested. I forced myself to accept it, thinking that acting for the sake of what the late Priscilla-sama left behind might distract him and offer some salvation. I tried to convince myself he’d be fine as long as Beatrice-chan, who’d been separated from him, stayed by his side. And that Petra-chan would dutifully handle the care and follow-up—that’s what I told myself.”
+“I thought Natsuki-san was getting too emotionally invested. I forced myself to accept it, thinking that acting for the sake of what the late Priscilla-sama left behind might distract him and offer some salvation. I tried to convince myself he’d be fine as long as Beatrice-chan, who’d been separated from him, stayed by his side. And that Petra-chan would devotedly handle the care and follow-up—that’s what I told myself.”
 
 “Otto-kun…”
 
-“Above all, I dumped it all onto Garfiel alone. Something all of us should have handled together, I left to Garfiel—straightforward, honest, sensitive Garfiel.”
+“Above all, I left it to Garfiel alone. Something all of us should have done together, I made Garfiel do—straightforward, honest, sensitive Garfiel.”
 
 “Otto-kun!”
 
@@ -252,19 +252,19 @@ The instant the tremor in his voice teetered on the brink of breaking completely
 
 “——!”
 
-She didn’t want to hear another word of Otto blaming himself with a face on the verge of tears.
+She didn’t want to hear another word of Otto blaming himself, looking as if he were about to cry.
 
-So Emilia pulled him in by the arms she was already holding and pressed Otto’s head against her chest. Holding his head tight, she forced him quiet. Caught completely off guard by Emilia’s move, Otto froze without a sound. Seizing that opening—
+So Emilia pulled him in by the arms she was already holding and pressed Otto’s head against her chest. Holding his head tight, she forced him quiet. Otto must have been awfully startled by what Emilia did, for he froze without a sound. Seizing that opening—
 
 “Don’t talk badly about yourself like that! You’re doing your best, Otto-kun! We all know that. We know it, and that’s why we want to listen properly to what you have to say!”
 
 “Emi—Emilia-sama…”
 
-“I know! Even if I say this, you already understand that much yourself, don’t you, Otto-kun? But I only have my own words, and I can only say what I’ve thought of myself, so all I can do is put my feelings into them and tell you. So—”
+“I know! Even if I say this, you already understand that much yourself, don’t you, Otto-kun? But I only have my own words, and I can only say the things I’ve thought, so all I can do is put my feelings into them and tell you. So—”
 
 “————”
 
-“Nothing’s over yet. We can still try reaaally hard!”
+“Nothing’s over yet. We can still keep on trying reaaally hard!”
 
 Still hugging Otto’s head tightly against her, Emilia declared it firmly. The words sounded as though she were convincing herself, yet at the same time, she truly believed them.
 
@@ -284,7 +284,7 @@ Had Emilia’s plea gotten through to him? Suddenly, the stiffness drained out o
 
 “I understand! I understand, so please let me go!”
 
-As Otto squirmed and flailed, Emilia reluctantly released her arms. As she watched him intently to see if he really had cheered up, Otto sighed while wiping the sweat from his forehead with a handkerchief.
+With Otto squirming and flailing, Emilia reluctantly let go of him. As she watched him intently to see if he really had cheered up, Otto sighed while wiping the sweat from his forehead with a handkerchief.
 
 A truly huge, deep sigh.
 
@@ -296,23 +296,23 @@ A truly huge, deep sigh.
 
 Wiping the corners of his eyes with his handkerchief to erase any trace of tears, Otto said so with a quiet expression. Unlike his furious look from moments before, it was the brave face of someone who had made up his mind.
 
-“Our opponent has abducted Natsuki-san and Beatrice-chan. There must be a reason for it. Normally, the aim of an abduction is either to threaten those close to them, or because the target is the captives themselves…”
+“Our opponent has abducted Natsuki-san and Beatrice-chan. There must be a reason for it. Normally, the aim of an abduction is either to threaten those close to the captives, or else it lies with the captives themselves…”
 
 “So he has business with us, or with Subaru, right?”
 
 “Yes. If the Divine Dragon is truly involved, then this is a matter for the entire Kingdom. Let us fulfill the role we have to play here in the Royal Capital.”
 
-“—Yes, let’s do that. We’ve got to get moving right away.”
+“—Yes, let’s do that. We’ve got to get moving, chop-chop.”
 
 Listening to Otto lay out what lay ahead, Emilia did her utmost to hold back an impulse.
 
 “————”
 
-It was a delayed urge to rush straight to Subaru and the others this very instant—a strong, overpowering feeling trying to shove aside all the sound reasoning Otto had worked out about Reinhard being there and Felt making preparations.
+It was a belated urge to rush straight to Subaru and the others this very instant—a strong, strong feeling trying to shove aside all the sound reasoning Otto had worked out about Reinhard being there and Felt making preparations.
 
 She wanted to touch him. She wanted to look at him. She wanted to hear his voice.
 
-When he was surely hurt and about to hang his head, she wanted to be right there by his side.
+When you were surely hurt and about to hang your head, she wanted to be right there by your side.
 
 “—Subaru.”
 
@@ -326,9 +326,9 @@ Charging straight in and driving a full-power blow into Al’s solar plexus with
 
 “Hold back the urge to hear his side of the story or his reasons. There’ll still be time for all of that after we’ve kept him from turning over his cards.”
 
-Otto, who had pushed Emilia out the door, had used his Divine Protection of Soul Language to its absolute limit to track Al and his companion down, leaving his already fair face as pale as a sick man’s.
+Otto, who had given Emilia an encouraging push as she dashed out, had used his Divine Protection of Soul Language to its absolute limit to track Al and his companion down, leaving his already fair face as pale as a sick man’s.
 
-She didn’t want him pushing himself too hard. Still, when the moment called for recklessness, there was nothing for it but to be reckless. Emilia herself hadn’t lived a life free enough of recklessness to stop him.
+She didn’t want him being reckless. Still, when the moment called for recklessness, there was nothing for it but to be reckless. And Emilia’s own way of living wasn’t free enough of recklessness for her to stop him.
 
 So, to bring that recklessness to an end as soon as possible, Emilia would give it everything she had.
 
@@ -336,11 +336,11 @@ So, to bring that recklessness to an end as soon as possible, Emilia would give 
 
 About to finish with “that,” Emilia felt something off in the sensation against her ice-hardened fist.
 
-She was supposed to have slammed her fist into Al’s exposed body, yet what rebounded against her was the recoil of striking a hard, sturdy wall—
+She was supposed to have slammed her fist into Al’s exposed body, yet what came back was a recoil like that of striking a hard, sturdy wall—
 
 “Out of nowhere, huh…!”
 
-Al’s torso, as he ground out those words, was protected by armor made of stone.
+Al ground out those words, his torso protected by armor made of stone.
 
 It had been the preemptive strike Otto had told her to make, and it had failed. Still, this was no time to mope over it. If one hit didn’t get through, she would just keep coming with a second and a third.
 
@@ -354,13 +354,13 @@ It had been the preemptive strike Otto had told her to make, and it had failed. 
 
 Taking Emilia’s punch on his stone armor, Al was knocked backward as he spoke; cutting herself off by clamping her mouth shut, Emilia swung an ice hammer formed in both hands in a horizontal sweep.
 
-One-armed Al was carrying a small figure over his right shoulder. Even while thinking it was a bit unfair to exploit that handicap, Emilia deliberately aimed her strike at Al’s left side.
+One-armed Al was carrying a small figure over his right shoulder. Even while thinking it was unfair to exploit that handicap, Emilia deliberately aimed her strike at Al’s left side.
 
-A full-force swing like that would hurt terribly if it landed. And not only that.
+A full-force swing like that would hurt terribly if it landed. And that wasn’t all.
 
 “Tch!”
 
-Al caught Emilia’s sneaky strike with his left arm—an arm made of stone conjured by magic. Yet Al, the one who had blocked it, clicked his tongue and immediately shattered and discarded the left arm he had gone to the trouble of making.
+Al caught Emilia’s unfair strike with his left arm—an arm made of stone conjured by magic. Yet Al, the one who had blocked it, clicked his tongue and immediately shattered and discarded the left arm he had gone to the trouble of making.
 
 The reason was that frost had begun spreading from the spot where the ice hammer struck, nearly reaching Al’s own body.
 
@@ -368,9 +368,9 @@ The reason was that frost had begun spreading from the spot where the ice hammer
 
 “—I promised not to do anything reckless like Subaru!”
 
-Holding her pre-departure exchange and promise with Otto in her heart, Emilia conjured a fresh pair of twin ice blades. Another new variation had been added to how she used her Ice Brand Arts.
+Holding her pre-departure exchange and promise with Otto in her heart, Emilia conjured fresh twin blades of ice. —Another new variation had been added to how she used her Ice Brand Arts.
 
-The ice weapons she created froze whatever they hit, robbing both the opponent’s body and weapons of their freedom. They took a little more mana to make than ordinary weapons, but unless she had to fight a huge crowd, it was a negligible difference.
+The ice weapons she created froze whatever they hit, robbing both the opponent’s body and weapons of their freedom. They took a little more mana to make than ordinary weapons, but unless she had to do a lot of fighting, it was a negligible difference.
 
 Stopping an opponent without taking their life—a new possibility for her martial art, born from Emilia’s own wish.
 
@@ -382,7 +382,7 @@ Having ditched his half-frozen prosthetic arm, Al barked at the figure slung ove
 
 Confirming with her own eyes that the person Al was going to such lengths to keep carrying was Roy Alphard, who had been locked up in the Prison Tower, Emilia bit her lip.
 
-Roy was the Sin Archbishop whom Emilia and the others had worked together with Anastasia’s camp to capture at the Pleiades Watchtower. Julius had worked hardest of all, and Emilia thought very warmly of both his decision not to take Roy’s life and Anastasia’s courage in endorsing it.
+Roy was the Sin Archbishop whom Emilia and the others had worked hard together with Anastasia’s camp to capture at the Pleiades Watchtower. Julius had worked hardest of all, and Emilia thought very warmly of both his decision not to take Roy’s life and Anastasia’s courage in endorsing it.
 
 “And yet, both of them are going to be so disappointed…!”
 
@@ -400,15 +400,15 @@ Even so—
 
 The barrier of ice and snow she had stretched around the Prison Tower would not permit his escape.
 
-A shriek of “Gwah?!” rang out overhead as Al’s getaway came to an abrupt end, blocked by the canopy of ice deployed to enclose the entire area.
+A shriek of “Gwah?!” rang out overhead as Al’s getaway ended in failure, blocked by the canopy of ice deployed to enclose the entire area.
 
-As Al slammed his head into the icy ceiling and plummeted upside down, Emilia circled to his landing point and drove her twin ice blades into him midair—
+As Al slammed his head into the icy ceiling and plummeted upside down, Emilia circled to his landing point and swung her twin ice blades at him in midair—
 
 “——?!”
 
 When her twin blades were knocked back with a hard impact, Emilia’s eyes went wide and she gasped.
 
-If Al had merely blocked her again with another prosthetic arm like before, she wouldn’t have been this shocked. Al had indeed made a new arm, yet that wasn’t all he had made. What he had conjured were twin blades of stone.
+If Al had merely blocked her again with another prosthetic arm like before, she wouldn’t have been this shocked. Al had indeed made a new arm, yet that wasn’t all he had made. —What he had conjured were twin blades of stone.
 
 “Guess you’d call this Earth Brand Arts, huh.”
 
@@ -428,15 +428,15 @@ Al stood there with a stone arm and stone weapons—and Roy, who had been on his
 
 At Emilia’s startled flinch, Al shrugged and jerked his chin. He was pointing toward the pillar of earth that had surged up a moment ago—halfway up it, Roy was pinned upside down.
 
-Tucked under a blanket of earth and stuck to the pillar, Roy grinned at Emilia’s gaze.
+Tucked under a blanket of earth and stuck to the pillar, Roy sneered at Emilia’s gaze.
 
 “Do your best, big sis! If you don’t win, we’ve got no choice but to do whatever this old man says, y’knooow? Huh~? Wait, even if you do win, it’s straight back to the Prison Tower for us… Haha! Either way, it’s the same story, isn’t it~?”
 
-“…If you can wake up and reflect on what you’ve done, then stay awake and reflect.”
+“…If you can stay awake and reflect, then stay awake and reflect.”
 
-Answering Roy as he stared intently at her, Emilia felt relieved that he hadn’t gotten away, and turned back to face Al anew.
+Answering Roy as he looked her up and down, Emilia felt relieved that he hadn’t gotten away, and turned back to face Al anew.
 
-Having the seal undone on Roy, who had been frozen in place by magic, was terribly dangerous—yet locked away in stopped time, there was no way to make him reflect on his sins either. Preparing a place he could never escape from and having him reflect while awake was Emilia’s compromise.
+It was terribly dangerous that the seal had come undone on Roy, who had been frozen in place by magic, but while he was frozen along with time itself, there was no making him reflect even if she wanted to. At the very least, preparing a place he could never escape from and having him reflect there, awake, was Emilia’s compromise.
 
 “All of that comes after we properly finish things here.”
 
@@ -444,11 +444,11 @@ Having the seal undone on Roy, who had been frozen in place by magic, was terrib
 
 “Ah! …Starting now. From here on, I’m not talking anymore.”
 
-“Cold as ever. Here I thought if I talked it out with you, missy, you’d underst—whoa!”
+“So cold. Here I thought if I talked it out with you, missy, you’d underst—whoa!”
 
-At Al, who still wanted to keep talking, Emilia fired an icicle stake to make her stance clear. As he leapt sideways to dodge it, she circled to his flank and drove an ice halberd toward his side.
+At Al, who still wanted to keep talking, Emilia fired a stake of ice to make her stance clear. As he leapt sideways to dodge it, she circled to his flank and drove an ice pike toward his side.
 
-The tip of the ice halberd met the blade of a stone sword, and both shattered at the exact same instant.
+The tip of the ice pike was caught on the blade of a stone sword, and both shattered at the exact same instant.
 
 At once Emilia conjured her next ice rapier, and Al formed another stone sword; their clash erupted into a chain of strikes where weapons broke only to be remade, and were remade only to break again.
 
@@ -456,17 +456,17 @@ At once Emilia conjured her next ice rapier, and Al formed another stone sword; 
 
 Roy’s voice carried over as he licked his lips, watching Emilia and Al’s clash of ice and rock.
 
-Consciously tuning him out, Emilia unleashed volley after volley of sharp attacks—and felt a growing unease at the way Al kept narrowly, precariously dodging blows she was certain had landed.
+Consciously tuning him out, Emilia unleashed volley after volley of sharp attacks—and felt something off about the way Al kept narrowly, precariously dodging blows she was certain had landed.
 
-So close to hitting, yet never connecting. It felt almost like trying to kick shapeless water.
+So close to hitting, yet never connecting. It somehow felt like kicking at shapeless water.
 
 And above all—
 
-“—Hate to give compliments, but that’s one heck of a technique. Two lovebirds in perfect sync—makes me jealous, missy.”
+“—Don’t much wanna praise it, but that’s one well-made technique. Head over heels for each other, huh—makes me jealous, missy.”
 
 At those outrageous words—Emilia was furious.
 
-She resolved that she must remove that cunning, tyrannical king—recalling the set phrase Subaru had once told her was mandatory whenever one got furious, Emilia was furious.
+She resolved that she must, without fail, remove that cunning, tyrannical king. —Recalling that line, which Subaru had once told her was the customary set phrase for when one got angry, Emilia was furious.
 
 She did not want to hear Al talk about her and Subaru like that.
 
@@ -474,15 +474,15 @@ And what made Emilia even angrier was that Al didn’t actually mean it—he had
 
 And besides—
 
-“I’ve been wondering for a while now, Al, why do you always look so lonely when you talk to me?”
+“I’ve sort of wondered for a while now, but why do you look so lonely when you talk to me, Al?”
 
 “—Thought you weren’t gonna talk to me…”
 
 “Don’t bring that up only when it’s convenient for you! And one more thing!”
 
-Raising her voice, Emilia swung down a massive greatsword of ice with all her might; Al raised a stone sword overhead to catch it—and someone clung tight to both of Al’s legs and his waist.
+Raising her voice, Emilia swung a greatsword of ice down from high above her; Al held a stone sword over his head to catch it—and someone clung tight to both of Al’s legs and his waist.
 
-As Al gasped, what had grappled onto his body were arms of ice—her ice soldiers.
+As Al gasped, the ones grappling onto his body were the owners of arms of ice—her ice soldiers.
 
 Seeing the ice soldiers Emilia relied on, modeled after Subaru, Al gritted his teeth. “The absolute worst…!”
 
@@ -500,9 +500,9 @@ Felt was too sharp-eyed to miss the faint twitch of Yae’s brow.
 
 She hadn’t been sure of it. It was just that, stuck in a pathetic spot where she couldn’t do a single thing, looking a little more undignified barely mattered—so she had decided to grasp at every shred of hope she could reach.
 
-One of those hopes was recalling a time before when she had been *made to resign herself to death*, and betting that some insignificant little thing might be listening in on her conversation with Yae.
+One of those hopes lay in recalling the earlier time she had been *made to resign herself to death*, and counting on the chance that some insignificant little thing might be listening in on her conversation with Yae.
 
-“Be quiet.”
+“Quiet, please.”
 
 Opening one of her usually narrowed eyes, Yae stepped toward the room’s door.
 
@@ -516,7 +516,7 @@ As Felt caught her breath, Yae’s pale throat was run through by the blade—no
 
 The attacker hadn’t stopped it. Yae had barely checked it by tangling her threads around the blade’s tip.
 
-A narrow escape by a hair’s breadth, yet Yae’s peril did not end there. A second sword, distinct from the one she had halted, flashed—slicing the door clean down as a storm of slashing light erupted.
+It was truly a brush with death, the narrowest of escapes, yet Yae’s peril did not end there. —A second sword, distinct from the one she had halted, flashed—slicing the door clean down as a storm of slashing light erupted.
 
 “————”
 
@@ -528,7 +528,7 @@ Working both hands with deft precision, Yae unleashed a barrage of threads that 
 
 “Dzaaaah!!”
 
-“——Guh!”
+“—Guh!”
 
 A front kick drove squarely into Yae’s slender waist. Twisting her body at the last second, Yae was sent flying in a half-spin, planted her feet against the wall, dropped to the floor, and pressed a hand to her stomach.
 
@@ -536,15 +536,15 @@ Then, fixing her eyes straight on the intruder who had done it—
 
 “Kicking a lady in the stomach right out of nowhere? What a merciless guest you are~”
 
-“—Is there any need for mercy toward a *shinobi* such as yourself?”
+“—Is there any need for mercy toward a shinobi such as yourself?”
 
 “Isn’t that shinobi discrimination? That’s hardly the behavior of a gentleman, you know?”
 
-“Regrettably, I have no recollection of ever meriting the title of gentleman. Go wherever I may, with no talent save swinging a blade, I can never be anything more than a swordsman.”
+“Regrettably, I have no recollection of ever meriting the title of gentleman. However far I may go, I, who have no talent save swinging a sword, can never be anything but a swordsman.”
 
 Saying so, the figure shook the threads off the blades in both hands and turned his calm blue eyes upon Yae—and at that self-assessment, Felt muttered under her breath, “Don’t talk stupid.”
 
-Sure, she didn’t know whether he was a gentleman or not. Still, calling him just a “swordsman” didn’t begin to cover it. Felt knew plenty of people would never let that man get away with describing himself as nothing more than that.
+Sure, she didn’t know whether he was a gentleman or not. Still, calling him just a “swordsman” didn’t begin to cover it. Felt knew plenty of people would never stand for that man being described as nothing more than that.
 
 Because the man who called himself a swordsman was the Sword Devil, who had once triumphed over the pinnacle of the sword—
 
@@ -554,6 +554,6 @@ Listening to that introduction, Felt backed into the corner of the room and let 
 
 Harboring deeply complicated feelings at this utterly unexpected reinforcement—
 
-“…That zodda-bug guy really doesn’t hold anything back, huh. …What the hell’s going on with the folks over in Big Sis Emilia’s camp?”
+“…That zodda-bug guy really will stop at nothing, huh. …What the hell’s going on with the folks over in Big Sis Emilia’s camp?”
 
 —she murmured, half exasperated and half impressed.

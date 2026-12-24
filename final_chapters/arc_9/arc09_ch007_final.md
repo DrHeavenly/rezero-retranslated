@@ -10,7 +10,7 @@ As a result, this was his second visit to this desolate post town, and his first
 
 Greeting Subaru and his companions as they ducked through the shop’s entrance was a sour-looking proprietor who had been idly polishing a glass.
 
-Thinking that he had been welcomed in much the same tone last time, Subaru patted and brushed off as much of the sand clinging to him as he could at the doorway. Even so, it was impossible to get it all off, so he wrote the proprietor’s sour mood off as a necessary cost of doing business and took a seat at the counter.
+Fairly sure he had been welcomed in much the same tone last time, Subaru patted and brushed off as much of the sand clinging to him as he could at the doorway. Even so, it was impossible to get it all off, so he accepted the proprietor’s sour mood as a necessary expense and took a seat at the counter.
 
 “What’ll it be?”
 
@@ -20,9 +20,9 @@ Thinking that he had been welcomed in much the same tone last time, Subaru patte
 
 “Milk—I’d like mine warm too, please.”
 
-Hit with three orders of milk in a row at a tavern, the proprietor visibly scowled with that stern face of his. Even so, he started warming the milk over the fire without a single complaint or curse—for all his gruffness, he was still in the hospitality business.
+Hit with three orders of milk in a row at a tavern, the proprietor visibly screwed up that stern face of his. Even so, he started warming the milk over the fire without a single complaint or curse—for all his gruffness, he was still in the hospitality business.
 
-Beside the proprietor as he worked, Subaru pulled down the cloth wrapped around his mouth with a relieved “Phew,”
+While the proprietor worked, Subaru pulled off the cloth wrapped around his mouth with a “Pwah.”
 
 “Whew—after what happened last time, we made sure to avoid Sand Time, and the wind’s still blowing plenty of sand around anyway. Guess I underestimated it a bit.”
 
@@ -32,7 +32,7 @@ Grumbling, Subaru used a finger to clear the grit from his mouth. Beside him, th
 
 “I have told you time and again, in fact. Betty can reset her appearance with a snap, I suppose. Never mind Betty and focus on yourself, in fact.”
 
-“Hmm, I know, but Beatrice-chan’s hair is so thick and rewarding to take care of that I just want to do it myself.”
+“Hmm, I know, but Beatrice-chan’s hair is so thick and so rewarding to take care of. I’m only doing it because I want to.”
 
 “I get it, I get it. Messing with Beako’s hair is practically a mini-adventure.”
 
@@ -68,11 +68,11 @@ She was at the prime age for wanting to be spoiled, yet she always tried to act 
 
 “Whoops, here it comes. C’mon, Beako, back to your seat~”
 
-“Back to my seat or not, Subaru was the one who yanked me out of it by force, I suppose! I am fuming, in fact!”
+“What do you mean, back to my seat? Subaru was the one who yanked me out of it by force, I suppose! I am fuming, in fact!”
 
 Smiling wryly at the exasperated look on the proprietor’s face as he held the steaming cups of milk, Subaru set Beatrice back on her stool and took the warm cups.
 
-Then, as the proprietor finally set down the glass of cold milk Subaru had ordered—
+Then, as the proprietor held out the last of the order, Subaru’s glass of cold milk—
 
 “Ah, I thought so. You’re the kid who went out into the sea of sand with that stunner of a young lady before, aren’t you?”
 
@@ -114,13 +114,13 @@ Subaru understood well enough that doing this went against Priscilla’s creed�
 
 Still, he couldn’t help wondering what he would do if their positions were reversed.
 
-If Subaru didn’t have Return by Death—or if he fell into the same situation as Priscilla, where not even Return by Death could bring them back, and lost someone precious to him.
+If Subaru didn’t have Return by Death, or if he fell into the same situation as with Priscilla, where not even Return by Death could bring a person back—if he were to lose someone precious to him that way.
 
 At a time like that, could Subaru keep himself from wishing to know that *someone*’s final thoughts? —Before that question, he felt that sound arguments and lofty ideals meant nothing at all.
 
 Of course, Subaru had no intention of reading Priscilla’s Tome of the Dead himself.
 
-He had no right to do so, nor did he think he could bear reading it. Not that he could say for certain that Al had that right, either.
+He had no right to do so, nor did he think he could bear reading it. So it wasn’t as though he could say for certain that Al did have it.
 
 Even so, if anyone had the right, it would be one of Abel, Yorna, or Al.
 
@@ -144,7 +144,7 @@ Among them, the ones who opposed it most strongly were Otto and, surprisingly, E
 
 “I agree with Ram-san. There is Rem-san to think of as well, of course, but Natsuki-san, you must be more than worn out from the Empire too. Not only did your body shrink and grow back, even without that your nerves must have been stretched taut the whole time. Why don’t you stay put for a little while?”
 
-“Um, I reaaally understand how you feel about worrying for Al, Subaru. I think I know how much Al is hurting, too. …Still, I know it isn’t the tower’s fault, but that’s where you got blown all the way to Vollachia, right? If we let you go back there again, I keep worrying you’ll get blown off to Gusteko or somewhere this time…”
+“Um, I reaaally understand how you feel, Subaru, being worried about Al. And I think I understand that Al is hurting, too. …Still, I know it isn’t the tower’s fault, but that’s where you got blown all the way to Vollachia, right? If we let you go back there again, I keep worrying you’ll get blown off to Gusteko or somewhere this time…”
 
 Otto’s objection was pragmatic, while Emilia’s came from anxiety.
 
@@ -158,13 +158,13 @@ Frankly, all he could do on this point was keep bowing his head in genuine apolo
 
 “Beatrice, hold Subaru’s hand super tight. Don’t you ever let go, okay?”
 
-“You need not even say it, in fact. Betty refuses to ever go through regret like when Subaru and the others were blown off to the Empire again, I suppose.”
+“You need not even say it, in fact. Betty, too, absolutely refuses to ever again suffer the kind of regret she felt when Subaru and the others were blown off to the Empire, I suppose.”
 
-Leaving Subaru behind as he racked his brain for words to persuade them, Otto and Emilia—who were supposed to be standing in his way—had each entrusted the matter to Garfiel and Beatrice.
+Paying no mind to Subaru, who was racking his brain to squeeze out words to persuade them, Otto and Emilia—who were supposed to be standing in his way—had each entrusted the matter to Garfiel and Beatrice.
 
 Thrown completely by that, Subaru could only blink at them, and the two exchanged a shrug.
 
-“Ever since Al-san brought it up, I figured it would come to this. …However, including the report on Priscilla-sama, Emilia-sama and I have to go to the royal capital. Therefore—”
+“Ever since Al-san brought it up, I figured it would come to this. …However, with the report on what happened to Priscilla-sama to make as well, Emilia-sama and I have to go to the royal capital. Therefore—”
 
 “We talked it over and decided to make sure we asked Beatrice and Garfiel to look after you. Honestly, I definitely, reaaally want to go with you too, though…”
 
@@ -180,7 +180,7 @@ Even so—
 
 Meeting Emilia’s earnest amethyst eyes, Subaru felt his mouth go dry.
 
-Once again, all too much, he was dumping a burden onto kindhearted Emilia and Otto just to see his own way through. By rights, as Emilia’s knight—and above all, as someone directly involved in the events in the Vollachian Empire—Subaru should have been going to the royal capital with them.
+Once again, he had dumped a great, great burden onto kindhearted Emilia and Otto, just to see his own ideas through. By rights, as Emilia’s knight—and above all, as someone directly involved in the events in the Vollachian Empire—Subaru should have been going to the royal capital with them.
 
 And yet, he still leaned on everyone’s kindness.
 
@@ -190,41 +190,41 @@ Right beside Subaru as his eyes welled up at that warmth, it was Petra who shot 
 
 Naturally, heading to the Pleiades Watchtower would once again be a fairly long journey. They would need someone to look after everyone on the road and at the tower.
 
-Volunteering herself for that role, Petra puffed up with flushed cheeks.
+Volunteering herself for that role, Petra was all fired up, her cheeks flushed.
 
 “This time I’ll be the one making myself useful! Frederica-nee-sama and Ram-nee-sama, please take care of the manor and Emilia-nee-sama and the others!”
 
-“Y-yes. …Quite the enthusiasm, isn’t it.”
+“Y-yes. …What remarkable enthusiasm you have.”
 
-“Yes! I’m always the one left behind, so I decided I wasn’t going to hold back this time!”
+“Yes! I’m always the one left behind, so I’d already decided I wasn’t going to hold back this time!”
 
 Taken aback by Petra’s spirited burst of initiative, Frederica accepted it all the same.
 
-From Subaru’s perspective too, having Petra come along left nothing wanting. With the group heading to the tower now decided, Subaru turned last of all to Rem.
+Subaru, too, could ask for nothing more if Petra was coming along. With the group heading to the tower now decided, Subaru turned last of all to Rem.
 
-They had finally returned from Vollachia to Lugunica, and he had been looking forward to taking their time at Roswaal Manor—not the old manor where so many of Rem’s memories remained, granted, yet still there—working through trial and error to help her recover her old *memories*.
+They had finally returned from Vollachia to Lugunica, and from here on he had wanted to take things slowly at Roswaal Manor—not the former manor where so many of Rem’s memories remained, granted, but even so—working through trial and error to recover her old *memories*.
 
-“Which is why it’s super frustrating that it’s gonna move forward without me again…”
+“And now that’s gonna move forward without me again, which is super frustrating…”
 
-“It was the same when I reunited with Nee-sama, so please do not feel frustrated over something like that. …Are you truly going?”
+“You were the same when I reunited with Nee-sama, but please do not feel frustrated over something like that. …Are you truly going?”
 
 “Yeah, I’m going. I can’t leave Al on his own. You get it, right?”
 
 “I do understand. —That is why you are unfair.”
 
-Hearing that, Subaru widened his eyes in surprise.
+At that, Subaru’s eyes widened in surprise.
 
-At his reaction, Rem bowed her head with an “I went too far,”
+At his reaction, Rem said, “I went too far,” and bowed her head.
 
-“Please make sure you return properly. Until then, so that you will not be disappointed, I will try my best not to remember.”
+“Please make sure you come back. Until then, so that you will not be disappointed, I will try my best not to remember.”
 
 “No, that’s… I don’t want my own selfishness getting in the way of what you want to do, Rem.”
 
 “Then that is impossible, is it not. —After all, there is surely no chance that what you do will have no effect on me.”
 
-Pushed lightly in the chest as she said that, Subaru was left speechless.
+Pushed in the chest as she said that, Subaru was left unable to say anything.
 
-Gazing at Subaru as he fell silent, Rem stuck out the tip of her tongue. Mischievous, looking as though she had gotten one over on him, she left Subaru even more at a loss for words.
+Gazing at Subaru as he fell silent, Rem stuck out the tip of her tongue. Mischievous, looking as though she had gotten one over on him, she left Subaru even more unable to say anything.
 
 —Because even a Subaru who never seemed to grow up could tell full well that it was Rem’s—and everyone’s—way of cheering him on and giving him a push from behind.
 
@@ -246,7 +246,7 @@ Beatrice, however, shook her head in answer to Subaru’s look.
 
 “Nothing seems amiss, I suppose. Nothing beyond the milk mustache under your nose, in fact.”
 
-“Gah! Tell me sooner! I just tried to act all super cool!”
+“Gah! Tell me sooner! I went and acted all super cool just now!”
 
 “You looked cool, though? And I thought it was cute, too.”
 
@@ -258,7 +258,7 @@ At any rate—
 
 “I see. I… see…”
 
-Ignoring Subaru as he hastily wiped under his nose, the proprietor muttered with deep emotion. Then, brushing the corner of his eye with a finger, he slapped his palm down briskly on the counter.
+As Subaru hastily wiped under his nose, he heard the proprietor, paying him no mind, murmur with deep emotion. Then the man wiped at his eyes with a finger and slapped his palm down hard on the counter.
 
 “Good. Well done. Today’s on the house!”
 
@@ -268,7 +268,7 @@ Ignoring Subaru as he hastily wiped under his nose, the proprietor muttered with
 
 “Fair enough!”
 
-Subaru and the proprietor, whose mood had brightened right up, shared a laugh. Yet as his face broke into a grin, the proprietor looked over at the girls accompanying Subaru and tilted his head.
+Subaru and the proprietor, whose mood had brightened right up, shared a laugh. But then the proprietor, who had been beaming, looked over at the girls accompanying Subaru and tilted his head.
 
 To the proprietor, it was probably strange that Emilia—who must have left an even stronger impression than Subaru last time—wasn’t at his side. Subaru could understand the feeling, though—
 
@@ -280,15 +280,15 @@ To the proprietor, it was probably strange that Emilia—who must have left an e
 
 “It’s genuinely my first time, but I won’t fall behind Emilia-nee-sama either.”
 
-“Whoa, what confidence. How reliable, how reliable.”
+“Whoa, what confidence. How reassuring, how reassuring.”
 
-Having missed his chance earlier, Subaru reached out to pat the head of the girl puffing out her chest—only for his outstretched hand to be swiftly caught from below by hers.
+Having missed his chance earlier, Subaru reached out to pat the head of the girl puffing out her chest, for real this time—only for his outstretched hand to be swiftly caught from below by hers.
 
 Then, staring straight into Subaru’s startled eyes, the girl—Petra—peered up at him with a flat, half-lidded gaze.
 
 “Subaru, you were just about to pat my head, weren’t you?”
 
-“Ueh? Well, yeah… did you not like it?”
+“Ueh? Well, yeah… do you not like that?”
 
 “…It’s not that I don’t like it, but can I ask you something? Subaru, do you pat Emilia-nee-sama’s or Rem-nee-sama’s head?”
 
@@ -296,7 +296,7 @@ Asked in such a serious tone, Subaru blinked and stopped to think.
 
 If asked whether he patted Emilia’s or Rem’s head, well, he had patted Rem’s head back in the day, sure, but if he tried patting Rem’s head now he might get his arm twisted.
 
-And patting Emilia’s head felt high-difficulty just thinking about it.
+And patting Emilia’s head was a high-difficulty feat even just to think about.
 
 “No, for various reasons, I don’t pat either of their heads. Nope, don’t do it.”
 
@@ -308,17 +308,17 @@ And patting Emilia’s head felt high-difficulty just thinking about it.
 
 Turning her face away in a huff, she tossed his hand aside, leaving Subaru stunned. That Petra would hit a rebellious phase like this was a bolt from the blue for Subaru.
 
-Seeing Subaru slump like that, Beatrice shrugged with a “Good grief, I suppose,”
+Seeing Subaru slump like that, Beatrice shrugged with a “Good grief, I suppose.”
 
 “Then pat Betty’s head instead, in fact. Right now it is all-you-can-pat, I suppose.”
 
 “Uuu~, please keep that all-you-can-pat service running forever, Beako…”
 
-“Hmph, that depends on Subaru’s future conduct, in fact. Stroke carefully so that Betty continues to find having her head patted by Subaru not unpleasant, I suppose.”
+“Hm-hmm, that depends on Subaru’s future conduct, in fact. Stroke with painstaking care, so that Betty can go on thinking that having her head patted by Subaru is not bad, I suppose.”
 
 “You’re setting the bar high! Still, I’m gonna clear it…!”
 
-Toward the haughty Beatrice, Subaru extended a hand infused with focus right down to the fingertips. At his gentle touch, Beatrice let out a soft sigh.
+Toward the haughty Beatrice, Subaru extended a hand infused with focus right down to the fingertips. At his gentle touch, Beatrice let out a breathy “Hwah.”
 
 “Th-this is… not bad at all, in fact… rather, is it good? It is good, I suppose? I never dreamed you were still hiding this much potential, in fact…!”
 
@@ -330,7 +330,7 @@ Toward the haughty Beatrice, Subaru extended a hand infused with focus right dow
 
 As Subaru patted Beatrice’s head with his God Hand, Petra shifted her stool half a step closer and bored a sharp gaze right into him.
 
-Petra herself, however, played innocent at Subaru’s words with a breezy “Is there~?” While Subaru floundered under her demeanor,
+Petra herself, however, played innocent at Subaru’s words with a breezy “Is there~?” And while Subaru floundered in the face of that attitude—
 
 “Well, I can see you’re a lively bunch, all right. Still, are you sure you’re fine? Just because it worked out once doesn’t mean that’s a place you can afford to take lightly.”
 
@@ -338,30 +338,30 @@ Petra herself, however, played innocent at Subaru’s words with a breezy “Is 
 
 “Glad to hear it, but… so you do know what the problems are. What’re you going to do about them?”
 
-“We’re meeting up with our countermeasure right now.”
+“We’re actually here to meet up with our countermeasure for that.”
 
-In conquering the Augria Sand Dunes, three hurdles barred a challenger’s path—one was Sand Time, when the sand wind grew violently fierce; one was the ferocious Witchbeasts inhabiting the sea of sand; and the last had been Shaula, though, lonely as it was, they no longer had to worry about that one.
+In conquering the Augria Sand Dunes, three hurdles barred a challenger’s path—one was Sand Time, when the sand wind grew extremely strong; one was the ferocious Witchbeasts inhabiting the sea of sand; and the last had been Shaula, though, lonely as it was, they no longer had to worry about that one.
 
-And as for the Witchbeasts—the biggest obstacle standing in the way of a crossing that forced them to brave Sand Time on purpose—
+And as for the Witchbeasts, the likeliest thing of all to thwart them in a challenge that required deliberately braving Sand Time—
 
 “—Jeeez, this whole area is still just as full of sand as ever~”
 
-Hearing that disgruntled voice and the sound of someone brushing sand off their clothes from the doorway, Subaru and the others turned around right on cue and took in who stood there.
+Hearing that disgruntled voice and the sound of someone brushing sand off their clothes from the doorway, Subaru and the others turned around as if to say they’d been waiting for this, and took in the sight of the newcomer.
 
-Standing there was a girl with blue braids dressed in black.
+Standing there was a girl dressed in black, her blue hair braided.
 
-Noticing the gazes of Subaru and the others lined up at the counter, her eyes widened for an instant before she broke into a mischievous smile.
+When she noticed the gazes of Subaru and the others seated in a row at the counter, her eyes widened for an instant, and then she smiled mischievously.
 
 “Heya, Onii-san, looks like you made it back safe and sound~ I’m glad Petra-chan and Beatrice-chan look like they’re doing well, too~”
 
 As she—Meili Portroute—waved her hand, a tiny scorpion popped out of her hair and waved its tail in time with her hand.
 
-In that fashion, Meili and the little Red Scorpion together welcomed Subaru and his companions back to the Kingdom of Lugunica for their long-awaited reunion.
+In that fashion, Meili and the little Red Scorpion together welcomed both the return of Subaru and the others to the Kingdom of Lugunica and the long-awaited moment of their reunion.
 
-At Meili’s arrival, Subaru smiled back at the proprietor behind the counter.
+At Meili’s arrival, Subaru threw a smile over his shoulder at the proprietor behind the counter.
 
 “That girl’s our number-one ally for conquering the Augria Sand Dunes.”
 
-“A goofy grinning kid and three little girls… Could it be the Sage’s tower isn’t actually as far away as I thought?”
+“A goofy grinning kid and three girls… Could it be the Sage’s tower isn’t actually as far away as I thought?”
 
 Hearing the dumbfounded proprietor’s remark, Subaru figured that, put like that, he couldn’t blame the man given their lineup, and scratched his cheek with one hand while continuing to pat Beatrice’s head with the other.

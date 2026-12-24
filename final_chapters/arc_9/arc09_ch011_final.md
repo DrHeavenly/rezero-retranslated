@@ -4,7 +4,7 @@
 
 Inside the Pleiades Watchtower, while preparing dinner for the whole group, Petra voiced her thoughts on the stiff atmosphere hanging over them.
 
-Half a day had already passed since their arrival at the tower. Including the three-day limit on their stay, they had no time to waste, so Subaru and the others had gone into the archive and were running themselves ragged searching for the book they needed.
+Half a day had already passed since their arrival at the tower. With a three-day limit on their stay on top of that, they had no time to waste, so Subaru and the others had gone into the archive and were running themselves ragged searching for the book they needed.
 
 In the meantime, Petra was hard at work making dinner for everyone, knowing they’d come back hungry—but the atmosphere in the archive right before this had been awful.
 
@@ -30,7 +30,7 @@ When she actually met the awakened Rem and spoke with her, Petra had taken a lik
 
 “Still, it’s suspicious.”
 
-“Hmm, reaaally? Well, Onii-san does have that side to him~ No matter how hard you glare at him all prickly-like, going ‘what’s your deal~’, it somehow starts feeling silly~”
+“Hmm, reaaally? Well, Onii-san does have that siiide to him, doesn’t he~ No matter how hard you glare at him all prickly-like, going ‘what’s your deal~’, it somehow starts feeling silly~”
 
 “Yes, yes, that’s it! At first I thought Subaru was a weirdo too… Wait, didn’t the way you just said that sound suspicious, Meili-chan?”
 
@@ -48,11 +48,11 @@ Anyone who spent even a little time with Subaru soon saw how good he was. And on
 
 “He really did! Most of them were men, so that was fine, but you can’t let your guard down!”
 
-Having not seen it for herself, Meili laughed it off as a joke, but Petra was in no mood to laugh.
+Not having seen it for herself, Meili laughed it off as a joke, but Petra was in no mood to laugh.
 
 Clenching one fist resolutely while stirring the pot with the other hand so it wouldn’t boil over, she kept her heart devoted to Subaru at all times.
 
-If she didn’t, he was bound to wander off somewhere out of her sight, sidle up to someone who was hurting, and pour his heart out for them all over again.
+If she didn’t, he was bound to go drifting over to the side of someone who was hurting, somewhere out of her sight, and pour his heart into helping them all over again.
 
 —Just like right now, coming all the way to this tower to help Al start looking forward again.
 
@@ -66,21 +66,21 @@ If she didn’t, he was bound to wander off somewhere out of her sight, sidle up
 
 “Meili-chan…”
 
-Having finished tasting and stepped away from the pot, Meili had plopped down on the stacked luggage. At her exasperatingly blasé reply, chin propped on her hands over her knees, Petra puffed out her cheeks with a “Really!”
+Having finished tasting and stepped away from the pot, Meili had plopped down on some luggage left there and was resting her chin in her hands atop her knees. At her exasperating reply, Petra puffed out her cheeks with a “Really!”
 
 It couldn’t be helped that Meili had joined them partway and only caught bits and pieces of what happened in the Empire, still—
 
 “Don’t sit there looking like your job’s already done. You’re one of us too, Meili-chan, so take a proper interest.”
 
-“Even if you say sooo, I don’t have any more work until the trip back~ Telling me not to look like I’m done won’t change that~ …And I’m not sure about being one of you guys eiiither.”
+“Even if you say sooo, I don’t have any mooore work until the trip back~ You can tell me not to look like I’m done, but I just can’t do that~ …And I’m not sure about being one of you guys eiiither.”
 
-“Stop doubting that yourself. You got permission from the Sage Council in the Royal Capital, didn’t you? Then hold your head high! Chest out—come on, give me a cute face!”
+“No more doubting that part yourself. You got permission from the Sage Council in the Capital, didn’t you? Then hold your head high! Chest out—come on, give me a cute face!”
 
 “Yeees, cute face.”
 
 Petra sighed at Meili, who pressed both hands to her cheeks with a deadpan expression and didn’t even smile.
 
-Meili wasn’t a bad kid at heart, yet the habit of pretending she was rotten to the core had soaked right into her. By now, she probably couldn’t even tell herself whether it was her real nature or an act.
+Meili wasn’t a bad kid at heart, yet the habit of pretending she was rotten to the core had soaked right into her. By now, even she could no longer tell whether it was her real nature or an act. Probably.
 
 “Sigh… There are so many people I have to teach from scratch…”
 
@@ -90,7 +90,7 @@ Meili wasn’t a bad kid at heart, yet the habit of pretending she was rotten to
 
 “Besiiides?”
 
-“I can’t go around saying I’m tired. The person I want to take it easy the most already refuses to rest. If I complain, it’ll only make it harder for him to say anything, won’t it?”
+“I can’t go around saying I’m tired. The person I most want to take it easy won’t rest as it is. I’d only be making it even harder to bring up, wouldn’t I?”
 
 “————”
 
@@ -108,11 +108,11 @@ For a day or two it would be one thing, but this was the first time Petra alone 
 
 Her determination was on a whole different level because of it. She had to keep an eye on everyone properly.
 
-“That’s why I’m worried about Al-san too. …The helmet guy. There isn’t anyone else.”
+“That’s why I’m worried about how things are with Al-san too. …The helmet guy. There isn’t anyone else.”
 
 “Yes, yes, he sure stands out~ Let’s seee, we came to the tower for his sake, riiight?”
 
-“Yeah. Because there’s a Tome of the Dead he wants to read no matter what. …If reading it helps him cheer up, then I hope it works, though.”
+“Yeah. Because there’s a Tome of the Dead he wants to read no matter what. …If reading it can cheer him up, then I think that’s a good thing, but…”
 
 “—? That’s a funny way of putting it~ Are you really that worried about this Al guyyy?”
 
@@ -124,7 +124,7 @@ Meeting Meili’s gaze, Petra went on, “Because—”
 
 “Both of them are taking it way too hard, like it’s their own problem. When someone important to you—family or a friend—is down in the dumps, sometimes you end up sinking right down with them while trying to comfort them, y’know?”
 
-“…Who knows? Is that how it goooes?”
+“…Who knows? Is thaaat how it goooes?”
 
 “Maybe I was being silly asking you, Meili-chan…”
 
@@ -138,21 +138,21 @@ Petra couldn’t even imagine whether such a thing was actually possible, yet as
 
 Petra knew that when head and heart—reason and emotion—didn’t match up, performance dropped dramatically. Not just for Petra, either; anyone got better results when their sense of purpose and their actual actions lined up.
 
-Right now, could you really say Subaru and the others’ were lining up?
+Right now, could the two really be said to be lining up for Subaru and the others?
 
 “————”
 
 “If you ask me, you overthink things just as much, Petra-chan~ —Oh~?”
 
-Watching Petra’s thoughtful profile, Meili noticed something and raised her voice. Drawn by it with a “Huh?” Petra caught sight of the figure peeking in at the doorway of the room.
+Watching Petra’s thoughtful profile, Meili noticed something and let out a cry. Prompted by it, Petra went “Huh?” and caught sight of the figure peeking in at the doorway of the room.
 
-Of the many rooms on the fourth floor, the one Petra and Meili were using to make dinner had just been visited by the very person they’d been talking about—
+The fourth floor had many rooms, and the one who had come to visit Petra and Meili in the room where they were preparing dinner was the very person they’d just been talking about—
 
 “Yo. Thought I smelled somethin’ good, and here you two young ladies are makin’ dinner?”
 
 Giving a casual wave as he spoke, Al strode heavily toward them. Trailing quietly behind him—perhaps so he wouldn’t be left alone—was Flam.
 
-Caught off guard by the unexpected pair, Petra momentarily lost her words, but Meili spoke right up.
+Caught off guard by the unexpected pair, Petra was momentarily at a loss for words, but—
 
 “That’s right~ Getting dinner ready… though~ I’m just watching, and Petra-chan’s the one doing the cooking~”
 
@@ -162,7 +162,7 @@ Caught off guard by the unexpected pair, Petra momentarily lost her words, but M
 
 “No arguin’ there, no arguin’ there. Much obliged, much obliged~”
 
-Pressing his right hand up in a one-handed gesture of thanks, Al bowed his head to the strutting Meili. Beside their banter, Flam stepped over to Petra as she stirred the pot.
+Pressing his right hand up in a one-handed gesture of thanks, Al bowed his head to Meili as she put on airs. While the two of them bantered, Flam stepped over to Petra as she stirred the pot.
 
 “Thank you for your hard work. I apologize for leaving the meal preparations to you.”
 
@@ -174,13 +174,13 @@ Pressing his right hand up in a one-handed gesture of thanks, Al bowed his head 
 
 At Flam’s heartfelt words, Petra couldn’t help nodding deeply in sympathy.
 
-Flam was a fellow servant, though she looked a year or two younger than Petra. Born into a lineage that served House Astrea, she might actually be Petra’s senior in terms of years in service—still,
+Flam was a fellow servant, though she was probably a year or two younger than Petra. From what Petra had heard, she’d been born into a family that served House Astrea, so she might actually be Petra’s senior in terms of years in service, but—
 
 “Let’s both do our best looking after everyone. You can come to me for advice about anything.”
 
-Thumping her chest, Petra played the big sister for Flam.
+Thumping her chest, Petra played the big sister to Flam.
 
-No matter how much her work improved, Petra’s position as the youngest in the camp never budged. No matter how hard you tried, age was the one thing you could never catch up to or overtake—that was the drawback of being the youngest.
+No matter how much her work improved, Petra’s position as the youngest in the camp never budged. No matter how hard you tried, age was the one thing you could never catch up to or overtake—that was the drawback of being younger.
 
 Of course, the camp also had Beatrice, who was over four hundred years old yet adorable, and Emilia, who was over a hundred yet adorable—not that Petra could exactly act like a big sister to either of them.
 
@@ -202,7 +202,7 @@ Personally, Petra thought Subaru was the greater knight, though she felt a twing
 
 Either way—
 
-“Still, I totally understand how it feels to be treated like a kid when you don’t want to be. For starters, you should get him to stop patting your head.”
+“Still, I know how it feels too, being treated like a kid when you don’t want to be. For starters, you should get him to stop patting your head.”
 
 “My head… Putting myself aside, Grassis does not seem to dislike having her head patted by the young master. Putting myself aside.”
 
@@ -210,13 +210,13 @@ Either way—
 
 Petra herself was right in the middle of trying to fix that very stalemate in her own relationship. As a result, her answer to Flam’s question came out oddly specific.
 
-Hearing Petra’s fist-clenching reply, Al let out a low chuckle in his throat.
+Hearing the reply Petra gave with her fist clenched, Al let out a low chuckle in his throat.
 
 “Hmph. Al-san, what is it?”
 
 “Sorry, sorry. Just thinkin’ that as advice for Miss Flam, you might be a little off the mark. Looks to me like Miss Petra and Miss Flam are pointin’ their feelings in different directions.”
 
-“Huh, really? You don’t mean you’re in love with Reinhard-san?”
+“Huh, really? It’s not that you’re in love with Reinhard-san?”
 
 “I am fond of the young master, but as a member of the opposite sex, he receives a failing grade.”
 
@@ -238,7 +238,7 @@ As Al shrugged, his stomach suddenly growled, voicing its hunger. Petra’s lips
 
 “Ah, sorry to rush you. That wasn’t me, that was the bug in my belly.”
 
-At Al’s quip—always quick with a comeback—Petra nodded with a “Yes, yes.”
+At this quip from Al, who you could say always had a comeback, Petra nodded with a “Yes, yes.”
 
 Exchanging easy banter with Al like this, Petra once again worried that Subaru and Garfiel’s attitude toward him really was overblown.
 
@@ -254,7 +254,7 @@ She probably hadn’t read Petra’s mind, yet Meili addressed Al with that rema
 
 “Meili-chan…!”
 
-“Nah, nah, I don’t mind. I know there’s a limit, and it’s only natural to wonder if I’m even serious when I’m takin’ it this easy.”
+“Nah, nah, I don’t mind. I know there’s a limit, and it’s only natural to think, ‘Hey, you takin’ it that easy, are you even serious about this?’”
 
 Waving his hand lightly, Al didn’t fault Meili for her overly blunt words. Then he lifted that hand to his head, tapping his helmet with a fingernail as he added, “Thing is—”
 
@@ -268,7 +268,7 @@ Waving his hand lightly, Al didn’t fault Meili for her overly blunt words. The
 
 Just when she’d thought he was speaking in earnest, he suddenly threw out such a convenient idea that Petra couldn’t help bursting out laughing.
 
-Honestly, if Al really did cry and kick up a fuss and beg, they might very well end up extending their stay by half a day.
+Honestly, if Al really did cry and wail and cling to them, they might very well end up extending their stay by half a day.
 
 Still—
 
@@ -298,7 +298,7 @@ There, while Subaru’s group divided their attention between helping Al search 
 
 Inside the high-ceilinged archive, Ezzo’s voice—deeper than his appearance suggested—carried well.
 
-Even though he belonged to a different camp and didn’t share their goal, Subaru had to admire how obliging he was to tag along like this. Then again, since Flam probably didn’t indulge talks like this, his urge to hold forth might simply be bursting at the seams.
+Ezzo belonged to a different camp and didn’t share their goal, yet he was keeping them company like this, and Subaru had to admire how obliging he was. Then again, since Flam didn’t indulge him in talks like this, his urge to hold forth might simply be bursting at the seams.
 
 Either way, it was an interesting topic, so Subaru didn’t get tired of listening.
 
@@ -312,27 +312,27 @@ Conversing across the bookshelves like that, Subaru tilted his head at Ezzo’s 
 
 “Come to think of it, Ezzo-san, you’ve read over ten of them, right? …Since you’re only supposed to be able to read the Tome of the Dead of someone you know, isn’t that a pretty crazy batting average?”
 
-“Even stayin’ holed up in here, yeah. Been lookin’ for over half a day already, and I ain’t turned up a single name I know.”
+“Even if he’s been stayin’ holed up in here, yeah. Been lookin’ for over half a day already, and I ain’t turned up a single name I know.”
 
 “That batting average is far too low in its own right, I suppose. …I do come across names I know from time to time, in fact. Though knowing a name and knowing a person are two different things, I suppose.”
 
 Holding Subaru’s hand as they scanned the same shelf, Beatrice muttered under her breath.
 
-Indeed, as a knowledgeable Great Spirit who had lived for four hundred years, Beatrice seemed to spot familiar names every so often. Out of consideration, she didn’t go out of her way to mention them, yet every time she found one, Subaru felt a twitch in their joined hands, so she couldn’t hide it from him.
+Indeed, Beatrice was a font of knowledge who had lived a long four hundred years, so she did seem to spot familiar names every so often. Perhaps out of consideration, she didn’t go out of her way to mention them, yet every time she found one, Subaru felt a twitch in their joined hands, so she couldn’t hide it from him.
 
 Nor did Subaru have any intention of asking about the people she chose not to name.
 
-“I don’t take you for the vain type who’d lie just to brag about bein’ a lucky boy, Ezzo-san. If there’s some trick to your good fortune, mind sharin’ it?”
+“I don’t take you for the vain type who’d lie just to brag about bein’ a lucky boy, Ezzo-san. If there’s some secret to your good luck, mind sharin’ it?”
 
 “I regret to disappoint you, Al-dono, yet the secret is not luck. Natsuki-dono and the rest of you ought to be a bit more flexible… You should begin by questioning the premise.”
 
-“Questioning the premise?”
+“The premise?”
 
-“Question it, huh?”
+“Question it, ya say?”
 
 Perhaps because Ezzo was a skilled speaker, Subaru and Garfiel furrowed their brows at the riddle he’d posed. Pleased by their reaction, Ezzo’s tone brightened with a “Precisely!”
 
-“As Natsuki-dono stated, to bring out the full function of a Tome of the Dead, one must be acquainted with the subject of the book. Several reasons for such a restriction come to mind, though none rise above speculation, so let us set them aside for now. What matters is that because of this premise, reliving the dead of the distant past—for instance, the era of the Witches—becomes exceedingly difficult.”
+“As Natsuki-dono stated, to bring out the full function of a Tome of the Dead, one must be acquainted with the subject of the book. Several reasons for such a restriction come to mind, though none rise above speculation, so let us set them aside for now. What matters is that because of this premise, reliving the dead of the distant past… for instance, the era of the Witches, is difficult.”
 
 “Even if I could see that, I wouldn’t really want to… Wait, questioning the premise?”
 
@@ -348,17 +348,17 @@ Ezzo seemed well suited to being a teacher or something along those lines. Subar
 
 Instead—
 
-“—I did just think of a crazy possibility, though.”
+“—I did think of somethin’ crazy that just might be possible, though.”
 
 “Oh, splendid! Then would you care to share what possibility occurred to you?”
 
-“The premise is that you can only read the book of someone you know, right? Because of that, you can’t read the books of people who died way back when.—Except, if you know someone who died way back when, then you can.”
+“By premise, you mean the part where you can only read books of people you know, right? That’s why you can’t go readin’ the books of folks who died way back when.—But if you know those folks who died way back when, you can.”
 
 “Yeah, sure, except the whole point is you can’t do that, right?”
 
 “Can’t you? In here, you can, right?”
 
-As he spoke, Subaru could tell Al was sweeping his gaze around the Taygeta archive. For a moment Subaru’s understanding lagged behind Al’s words, and he fell into thought.
+Subaru could tell that Al, as he said this, was sweeping his gaze around the Taygeta archive. For a moment Subaru’s understanding lagged behind Al’s words, and he fell into thought.
 
 Then, putting together the talk of breaking the premise with the way Al had just phrased it, he arrived at a plausible answer.
 
@@ -374,13 +374,13 @@ Picking up Al’s deduction, Subaru and Beatrice arrived at that method of using
 
 Meeting their gazes, he stepped out from behind the bookshelf, spread both arms, and nodded.
 
-“Magnificent. Witnessing young people unravel a difficult problem through their own reasoning is a true delight. As one who walks a step ahead, my chest swells with excitement.”
+“Magnificent. Witnessing young people unravel a difficult problem through their own reasoning is a true delight. As one who walks ahead of you, I can but feel my heart race.”
 
 “Uh, sorry to break it to you, Ezzo-san, but I’m older than you.”
 
 “Betty also finds being lumped in with young people outrageous, I suppose. You underestimate a Great Spirit of four hundred years far too much, in fact.”
 
-“Ahem, my apologies! Still, Natsuki-dono and Garfiel-dono are young men, are they not? Seeing the look of comprehension on their faces—”
+“Ahem, my apologies! Still, Natsuki-dono and Garfiel-dono are young men, are they not? Seeing the look of comprehension on their faces…”
 
 “Grr…”
 
@@ -410,7 +410,7 @@ Therefore, her book didn’t exist in this archive, and even if it did, he had n
 
 “Still, even knowing the method, twelve books sounds like suicide. How do you even pull that off?”
 
-“Of course, even employing a technique to empty the mind, it is no easy feat. After finishing each volume, one must carefully separate one’s original self from the information that flowed in. For safety’s sake, one ought to take at least two days of rest between them.”
+“Of course, it is no easy feat even when one employs a technique to empty the mind. After finishing each volume, one must separate one’s original self from the information that flowed in. For safety’s sake, one ought to take at least two days of rest between them.”
 
 Ezzo was keeping up something pretty reckless, yet learning it was a calculated recklessness put Subaru a tiny bit at ease. Although, if he was taking two days off between books and had already finished twelve, Subaru did wonder a little whether the pace actually added up.
 
@@ -420,11 +420,11 @@ In any case—
 
 “Interest and enjoyment are separated by a hair’s breadth. So long as one takes care in how one expresses it, there is no need to reproach oneself for how one feels. On the contrary, thank you for listening.”
 
-“Much obliged.”
+“Thank you very much.”
 
-Watching Al respond politely to Ezzo’s lecture, Subaru got the distinct impression that Al was gradually regaining his composure.
+Watching Al respond politely to Ezzo’s lecture, Subaru somehow had the sense that Al was gradually regaining his composure.
 
-Back when Al had first reached recklessly for a Tome of the Dead, he’d seemed dangerously on edge—yet even though they still hadn’t found Priscilla’s book, that precarious aura Subaru had felt hanging over Al’s whole body seemed to have thinned considerably.
+When Al had first, out of nowhere, reached carelessly for a Tome of the Dead, Subaru had thought him in a dangerous state—yet even though they still hadn’t found Priscilla’s book, that precarious aura Subaru had felt hanging over Al’s whole body seemed to have thinned considerably.
 
 He still let slip the occasional self-deprecating remark, yet bits of Al’s usual banter were starting to come back, and honestly, it was a relief.
 
@@ -432,17 +432,17 @@ He still let slip the occasional self-deprecating remark, yet bits of Al’s usu
 
 As Subaru let that slip, his thoughts drifted back to his first days in the Vollachian Empire.
 
-Alone with no one he knew, having to live on edge and tremble over who he could or couldn’t trust—that stretch of time had been mentally exhausting. In the end, the Pleiades Battalion from Gladiator Island, and finally Emilia and the others, had joined up with him, sweeping away all those anxieties.
+Alone with no one he knew, having to live on edge and tremble over who he could or couldn’t trust—that stretch of time had worn him down mentally. In the end, the Pleiades Battalion had joined him from the Gladiator Island on, and ultimately Emilia and the others had too, so those sources of anxiety had been swept away.
 
-Feeling a bit of the weight lift off his shoulders, Subaru pulled himself together and looked back at the bookshelf—just at that moment.
+It happened just as Subaru, having let a bit of the weight off his shoulders in this way, pulled himself together and looked at the bookshelf.
 
-—He found a Tome of the Dead with “Natsuki Subaru” written on it.
+—He ended up finding a Tome of the Dead with “Natsuki Subaru” written on it.
 
 “————”
 
-Holding his breath, Subaru stared frozen at that Tome of the Dead.
+Holding his breath, Subaru stared, frozen, at that Tome of the Dead.
 
-After what had happened last time, it was only natural that Subaru’s Tome of the Dead was in the archive; reading it had been the key that let the amnesiac Natsuki Subaru return to being Natsuki Subaru.
+After what had happened last time, it was only natural that Subaru’s Tome of the Dead was in the archive; reading it had been the key that let the amnesiac *Natsuki Subaru* return to being Natsuki Subaru.
 
 Even so, being confronted with it all over again dropped a heavy lump into the pit of his stomach. Thinking he needed to look away from that Tome of the Dead and get out of there immediately—
 
@@ -450,11 +450,11 @@ Even so, being confronted with it all over again dropped a heavy lump into the p
 
 Wait, Subaru told himself, putting on the brakes.
 
-Having Subaru’s Tome of the Dead sitting here was one thing. Turning his eyes away and leaving it alone might be dangerous.—Al, who had been summoned to this world from Subaru’s original world just like him, was right here.
+Having Subaru’s Tome of the Dead sitting here was still one thing. Turning his eyes away and leaving it alone might be dangerous.—Al, who had been summoned to this world from Subaru’s original world just like him, was right here.
 
-The title on the book of Natsuki Subaru was written in kanji, which meant Al might be able to read it. And if Al found the book of Natsuki Subaru and carelessly opened it, wouldn’t that trigger something unimaginably messy?
+The title on the book of Natsuki Subaru was written in kanji, which meant Al might be able to read it. And if Al found the book of Natsuki Subaru and carelessly opened it, wouldn’t that trigger something incredibly messy?
 
-Al finding out how absurd Subaru’s life in another world from zero had been so far was still manageable.—The real problem was that if it collided with the penalty for someone learning about Return by Death, there was no telling what kind of disaster would break out.
+Al finding out how outrageous things had been for Subaru so far, starting life in another world from zero, was still one thing.—The problem was that if it overlapped with the penalty for someone learning about Return by Death, there was no telling what might go wrong.
 
 “————”
 
@@ -462,7 +462,7 @@ Subaru had to admit that the Witch of Envy—Satella—who had seemingly given h
 
 Shouldn’t he hide the book so no careless accident could happen?
 
-“Subaru? Why have you been fidgeting just now, I suppose? Do you need the bathroom, in fact?”
+“Subaru? Why have you been fidgeting all this while, I suppose? Do you need the bathroom, in fact?”
 
 “No, it’s not that… Um, actually, I found a pretty inconvenient Tome of the Dead, so I was thinking I’d like to move it somewhere harder to spot.”
 
@@ -478,7 +478,7 @@ Naturally, Beatrice couldn’t read kanji either, so she couldn’t read the tit
 
 So—
 
-“Beako, this book is one nobody can ever read. Like, if we mess up, the Witch of Envy might reach out from the shrine again.”
+“Beako, this is a book that must absolutely never be read. Like, if we mess up, the Witch of Envy might reach out from the shrine again.”
 
 “Y-You suddenly drop something utterly outrageous, in fact…! From the shrine again—that would be a repeat of when Subaru was whisked off to the Empire, I suppose! I refuse to have any part of that, in fact!”
 
@@ -490,15 +490,15 @@ Hearing him, Beatrice knitted her brows yet nodded along briskly.
 
 “Murak.”
 
-Beatrice’s yin magic activated, and Subaru’s body became as light as a feather. Freed from the yoke of gravity, Subaru hopped lightly up onto the top of the bookshelf and quietly stashed the book he’d just pulled out up there.
+Beatrice’s Yin magic activated, and Subaru’s body became as light as a feather. Freed from the yoke of gravity, Subaru hopped lightly up onto the top of the bookshelf and quietly stashed the book he’d just pulled out up there.
 
-“Feels like I’m a total brat pulling a prank in a library…”
+“This is just how some brat who’s serious about pulling pranks in a library would do it…”
 
-Not putting a book back where it belonged, just to give the librarian a headache—doing such a godless deed right in front of Beatrice, who had served as the librarian of the Forbidden Library for so many years, felt wrong, yet it couldn’t be helped.
+Not putting a book back where it belonged was just the sort of trick that gave librarians headaches. Doing it right in front of Beatrice, who had served as the librarian of the Forbidden Library for so many years, was an act of utter godlessness, but it couldn’t be helped.
 
 Three days from now, right before they took Al and left the tower, he had to remember to put it back.
 
-“If Ezzo-san’s spirit of inquiry found it and he read it, we’d be in huge trouble. …Actually, it’s dangerous no matter who reads it, so should I just get rid of it altogether?”
+“If Ezzo-san tracked it down with that spirit of inquiry of his and read it, we’d be in trouble. …Actually, it’s dangerous no matter who reads it, so should I just get rid of it altogether?”
 
 “Get rid of what, bro?”
 
@@ -526,23 +526,23 @@ Looking where Al was pointing, Subaru let out an “Ah” as his eyes fell on Be
 
 “Beako lovely! Beako pretty!”
 
-As Beatrice closed in on him half in tears, Subaru frantically professed his love. Puffing out her cheeks, Beatrice stayed quiet for a moment at his words, then let out a long breath.
+As Beatrice closed in on him half in tears, Subaru frantically professed his love. Puffing out her cheeks, Beatrice stayed quiet for a while at his words, then let out a long breath.
 
 And then—
 
-“Well, in light of your affection for Betty, she shall forgive you, I suppose. Be grateful for her magnanimity, in fact.”
+“Well, in light of your affection for Betty, you are forgiven, I suppose. Be grateful for such magnanimity, in fact.”
 
 “Thanks, thanks, many thanks, I always love you.—Now, uh…”
 
-Patting Beatrice’s head as she neatly tucked her tears away, Subaru turned back toward Al. Having watched their lovey-dovey routine, Al fingered the seam of his helmet and prefaced with an “Oh, you two done?”
+Patting Beatrice’s head as she neatly tucked her tears away, Subaru turned back toward Al. Having watched their lovey-dovey routine, Al fingered the seam of his helmet and opened with an “Oh, you two done?”
 
 “Always red-hot with your own spirit, huh, bro? Sorry to interrupt the honeymoon.”
 
 “Don’t sweat it now. Putting off my time with Emilia-tan and everyone after getting back from the Empire is way more… Wait, no, sorry!”
 
-Trying to answer Al’s easy teasing in his usual register, Subaru realized far too late how thoughtless that remark was and clapped a hand over his mouth.
+Trying to answer Al’s easy teasing in his usual register, Subaru realized how terribly thoughtless that remark was and clapped a hand over his mouth.
 
-Yet before the regretful Subaru, Al gave the impression of a wry smile.
+But as Subaru stood there regretting the remark, Al gave off the air of a wry smile.
 
 “Nah, you ain’t wrong. You’re right, bro. In fact, let me thank you again. Even if it’s just three days, carvin’ out time for my sake had to be rough.”
 
@@ -550,9 +550,9 @@ At Al’s words of gratitude, Subaru couldn’t quite find a good reply.
 
 On this trip to the Pleiades Watchtower in search of a Tome of the Dead, it had been none other than Al himself who proposed limiting their stay to three days. Sure, part of that was probably to improve the odds that Subaru’s group would come along and make certain he reached the tower.
 
-Even so, Subaru felt it was also proof that Al couldn’t bring himself to be completely selfish.
+Even so, Subaru felt it was also proof that Al couldn’t bring himself to be that selfish.
 
-“Sorry to drag bro along too, little Miss Beako. Thanks for comin’ with us.”
+“Sorry to you too, Beako-chan, for draggin’ bro along with me. Thanks for comin’ with us.”
 
 “—Betty being with Subaru is only natural, I suppose. Furthermore, Betty is not so merciful as to give the same warning over and over, in fact. Mend your ways on your own, I suppose.”
 
@@ -564,15 +564,15 @@ Answering Al’s quiet remark, Subaru took Beatrice’s hand again. At their exc
 
 Smiling softly at Beatrice’s endearing reaction, Subaru let out a breath.
 
-“Al, how’s the archive going?”
+“Al, how’s the archive looking?”
 
-“—As you can see, nothin’ to show for it. Figured three days’d be enough, yet the sheer number of books here is makin’ my head spin. Seriously, ain’t this like droppin’ a single needle in a desert?”
+“—As you can see, nothin’ to show for it. Figured three days’d be enough, but the sheer number of books here is makin’ my head spin. Seriously, ain’t this like droppin’ a single needle in a desert?”
 
 “————”
 
-Al swept one hand around the archive, and his comparison wasn’t far off at all.
+Al swept one hand around the archive, and his comparison probably wasn’t far off.
 
-There was no telling how many lives had ended in this world—no, since the Great Library Pleiades was built. Checking them one volume at a time was enough to make anyone dizzy.
+In this world—no, since this Great Library Pleiades had come into being, there was no telling how many had lost their lives. Checking them one volume at a time was enough to make anyone dizzy.
 
 All the more so when, as Ezzo had said, the books weren’t just increasing every day, but every second.
 
@@ -586,7 +586,7 @@ All the more so when, as Ezzo had said, the books weren’t just increasing ever
 
 At Subaru and Beatrice’s back-to-back words, Al quietly lowered his head. Watching his hanging right hand clench and unclench, Subaru sensed hesitation there.
 
-It was also—calling it an expectation sounded too coldhearted, yet something close to it—the very reaction Subaru had wanted to draw out of Al.
+It was also the reaction Subaru had been expecting—to put it that way was too coldhearted, but he’d been doing something of the sort—and had wanted to draw out of Al.
 
 Al had come to the Pleiades Watchtower intending to read Priscilla’s Tome of the Dead.
 
@@ -606,19 +606,19 @@ So he added:
 
 If he didn’t convey it right, this too would sound terribly insensitive, Subaru thought.
 
-Depending on how you took it, it sounded like he was trying to talk Al into accepting Priscilla’s death. That wasn’t what Subaru meant. Not whether Priscilla was alive or dead, but feeling that he had faced Priscilla’s death itself fully—that was closure.
+Depending on how you took it, it sounded like he was trying to persuade Al to find closure over Priscilla’s death. That wasn’t what Subaru meant. Not whether Priscilla was alive or dead, but feeling that he had faced Priscilla’s death itself fully—that was closure.
 
 Mourning her, thinking of her, and drawing a line somewhere.—That was what he needed.
 
 And for that—
 
-“Let’s give it everything we’ve got for these three days. I’m—all of us are sticking with you all the way.”
+“Let’s give it everything we’ve got for these three days. I’ll be right there with you with everything I’ve got, and so will all of us.”
 
 “That does not mean unhealthy nonsense like going without sleep or rest, in fact. You will turn into Otto, I suppose.”
 
-To Subaru’s earnest plea, Beatrice added that with a wink.
+To Subaru’s forceful appeal, Beatrice added that with a wink.
 
-At their words, Al drew a faint breath, then slowly tilted his helmet upward and exhaled. It was a long, long sigh, as though a massive weight were slipping away from him.
+At their words, Al’s breath caught faintly, then he slowly tilted his helmet upward and exhaled. It was a long, long sigh, as though a massive weight were slipping away from him.
 
 “Three days, huh.”
 
@@ -632,7 +632,7 @@ No matter the emotion, expression, or angle, Emilia would be blindingly cute, ye
 
 If possible, from here on out he wanted to see only smiles, blushes, and happy expressions on her face.
 
-“Well, no matter what face she makes, E.M.T. is still unshakable…”
+“Well, no matter what face she makes, nothing can shake the fact that she’s E.M.T.…”
 
 Saying that, Subaru shrugged at an exasperated Beatrice and turned back to Al.
 
@@ -640,13 +640,13 @@ Meeting Subaru’s gaze head-on, Al nodded—
 
 “—Ol Shamak.”
 
-—And the next instant, Natsuki Subaru’s world went dark.
+—The next instant, Natsuki Subaru’s world went dark.
 
 ***
 
 “Three days. Give ’em three days, and they stay on guard thinkin’ somethin’ll happen on day three, right?”
 
-A sharp clack fell onto the floor of the Taygeta archive, and he pinned the rolling object down with the tip of his boot so it wouldn’t get away.
+A high, sharp clack rang out on the floor of the Taygeta archive, and he pinned the thing down with the tip of his foot so it couldn’t roll away.
 
 “Result? The first night, right after a nice heart-to-heart, is when their guard’s lowest.”
 
@@ -656,18 +656,18 @@ Cold and hard to the touch like a glass marble, yet nowhere near that fragile. I
 
 “I know, bro… no, Natsuki Subaru.—I’m not gonna kill you.”
 
-Apparently there had been someone who’d thrown everything away in a frantic bid to kill Natsuki Subaru, yet they hadn’t understood. Doing that meant nothing at all.
+Apparently there had been someone who’d gone at it recklessly, come what may, in a frantic bid to kill Natsuki Subaru, but they didn’t get it. Doing that would accomplish nothing at all.
 
 Doing that put you on Natsuki Subaru’s battlefield.
 
 You must never fight Natsuki Subaru on his own battlefield.
 
-Namely—
+In other words—
 
-“I’m starting, Teacher.—So that I can be myself.”
+“I’m starting, Teacher.—So that I can be me.”
 
 Priscilla Barielle was no longer anywhere.
 
-Therefore, Al—Aldebaran—set into motion the true purpose he had once abandoned.
+Therefore, Al—Aldebaran—set to work for the sake of his own original purpose, the one he had once abandoned.
 
 —The battle to remove Natsuki Subaru from this world.

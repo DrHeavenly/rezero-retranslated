@@ -1,26 +1,26 @@
 # Chapter 22 — How to End a Battle
 
-—When Old Man Rom had first laid out his plan, something about it had snagged at the back of her mind.
+—When Old Man Rom had first laid out his plan, some small thing about it had snagged at the back of her mind.
 
-“Listen well, Felt. Should you fall into the enemy’s hands, our defeat is sealed… Naturally, our foe will aim for that as his easiest path to victory.”
+“Listen well, Felt. Should you fall into the enemy’s hands, our defeat is sealed… Naturally, our foe will aim for that as the victory condition most easily met.”
 
 “I’m the boss here. I ain’t gonna throw a fit and pretend I don’t get the logic, but if you’re tellin’ me to sit in the back or hide in a corner twiddlin’ my thumbs, you can forget it.”
 
 “In a grand war, it is hardly unusual for the commander to sit tight and wait until the issue is decided… Ack, stop growling at me like that!”
 
-Having nearly been handed a post that sounded infuriating just to hear, Felt hissed like an angry cat, and Old Man Rom patted his own bald pate with a put-upon grimace.
+Nearly offered a position that was infuriating just to hear about, Felt hissed like an angry cat, and Old Man Rom patted his own bald pate with a put-upon grimace.
 
-Felt knew that troubled look of his by heart, and she knew just as well that when he wore it, he was never half as troubled as he made out. —Whenever Old Man Rom patted his head with a helpless face, it was only to steer the talk right where he wanted it to go.
+Felt knew that troubled look of his by heart, and she knew just as well that when he wore it, he was never half as troubled as he made out. —Whenever Old Man Rom patted his head with a troubled face, it was only to steer the talk right where he wanted it to go.
 
 And the talk he wanted to steer her into here was—
 
-“All right, all right, all right. Then I will neither tell you to watch from the rear nor cower in some corner. —You shall follow the helmeted bastard’s trail, one step behind.”
+“All right, all right, all right. Then I will tell you neither to watch from the rear nor to cower in some corner. —You shall follow the helmeted bastard’s tracks, each in turn.”
 
 “…You want me tailin’ Helmet-bastard? What’s the point o’ that?”
 
 “I want his position in the woods pinned down as closely as we can, and once a squad clashes with him and gets broken through, I want you gathering the survivors to form an ambush from behind.”
 
-She understood what Old Man Rom’s strategy was: hound Helmet-bastard relentlessly, seal off every escape, and surround and crush him. She understood why that meant splitting five hundred men into squad after squad, and why the first squads to make contact might end up as sacrificial pawns.
+She understood what Old Man Rom’s strategy was: hound Helmet-bastard relentlessly, seal off every escape, and surround and crush him. She understood that to do it, five hundred people would be split into squad after squad, and that the first squads to make contact might end up as sacrificial pawns.
 
 And she understood that it put Felt in the position of knowing all that—and being unable to step in.
 
@@ -28,23 +28,23 @@ And she understood that it put Felt in the position of knowing all that—and be
 
 “Felt, so long as this is a battle…”
 
-“I know, all right? I ain’t Reinhard. I’m not naive enough to think I can toss folks in anywhere and nobody’ll die. I just hate it, that’s all. Movin’ around assumin’ people are gonna get killed.”
+“I know, all right? We ain’t talkin’ about that bastard Reinhard here. I’m not carefree enough to think you can send folks in anywhere and nobody’ll die. I just don’t like it, that’s all. Movin’ around assumin’ people are gonna die.”
 
-People treated her like a kid for the way she looked often enough, but unfortunately for them, Felt had no intention of painting reality with childish daydreams just to match her face.
+People might often treat her like a kid for the way she looked, but unfortunately for them, Felt had no intention of painting reality with dreams childish enough to earn the contempt her looks invited.
 
-Growing up in the Capital’s slums, a place where life had never come dear, had driven a philosophy deep into her core.
+Growing up in the Capital’s slums, a place where a life had never fetched a high price, had driven a philosophy deep into her core.
 
-Human life was light and fragile—and that was the exact reason she said it. *Live strong.*
+Human life was light and fragile, and that was the exact reason she said it. —*Live strong.*
 
-“—Aye. I have no fondness for squandering lives, either.”
+“—Aye. I do not like squandering lives, either.”
 
-“Those underworld types already got some kinda code about puttin’ their necks on the line. Guess if they didn’t, this many wouldn’t’ve shown up when we called, so it’s complicated.”
+“Those underworld types already got their own kinda romance about puttin’ their lives on the line. Guess if they didn’t, this many wouldn’t’ve shown up when we called, so it’s complicated.”
 
-Behind the ruffians’ oath to obey Old Man Rom’s plan to the letter lay the bloody laws of the underworld—a philosophy different from the slums’.
+Behind the ruffians’ oath to obey Old Man Rom’s plan to the letter lay the laws of blood rooted in the underworld, and a philosophy different from the slums’.
 
-Not flinching too hard at that difference, and respecting it instead, was the knack to getting along with them.
+Not shying too far away from that difference in their ways, and respecting it instead, was the trick to getting along with them.
 
-Even so, as long as Felt was the one put at the head of this outfit, here and now everyone was going to follow Felt’s philosophy.
+Even so, as long as Felt was the one entrusted with heading this outfit, here and now everyone needed to follow Felt’s philosophy.
 
 Therefore—
 
@@ -60,7 +60,7 @@ At the final moment, when Old Man Rom snapped shut the lid of the Conversation M
 
 Those had been Camberley’s words, spoken with blood leaking from every orifice on his face.
 
-She had plenty she wanted to say about the battered state he was in, but Felt snatched the Metia from his hand, left him in the care of the allies she had freed from Helmet-bastard’s restraints, and ran.
+She had plenty she wanted to say about the battered state he was in, but Felt snatched the Metia from his hand, left him in the care of the allies she had freed from the restraints of Helmet-bastard and his crew, and ran.
 
 And running faster than she ever had in her life, the instant she burst out of the woods, she stumbled straight onto it.
 
@@ -68,19 +68,19 @@ And running faster than she ever had in her life, the instant she burst out of t
 
 “—Don’t screw with me!!”
 
-Without a second thought, she raised the Metia—the Star Staff—and sighted on the swooping Dragon.
+Frantic, she raised the Metia—the Star Staff—and sighted on the swooping Dragon.
 
-She knew firsthand how tough the Dragon was from when she had gone with Ezzo and the others to the Pleiades Watchtower and watched it clash with Reinhard. —Not that its toughness had anything to do with why she aimed the Star Staff at the Dragon.
+She knew full well how tough the Dragon was, having gone with Ezzo and the others to the Pleiades Watchtower and seen him clash with Reinhard with her own eyes. —Not that his toughness had anything to do with why she aimed the Star Staff at the Dragon.
 
-It was simply that, even when crashing in to tell him to cut the crap, punching Old Man Rom had never been an option for Felt.
+It was simply that, even when barging in to tell him not to screw with her, punching Old Man Rom had never been an option for Felt.
 
 “—Ow!!”
 
-The starlit blast she loosed clipped the side of the Dragon’s jaw, wringing out a yelp devoid of any majesty befitting the Divine Dragon, and its breath veered wildly off course.
+The starlit blast she loosed smacked the Dragon across the cheek, wringing out a yelp devoid of any majesty befitting the Divine Dragon, and his breath veered wildly off course.
 
-An empty stretch of open field with nobody on it was flattened by sheer force of that breath, and she didn’t care.
+An empty stretch of open field with nobody on it was flattened by the sheer force of that breath, but she didn’t care.
 
-She had probably just ruined Old Man Rom’s all-or-nothing masterstroke, and she didn’t care about that either.
+She had probably just ruined the scheme Old Man Rom had poured everything into, but that was fine, too.
 
 “I get a bad feelin’ and walk straight into this! Bein’ ready to die and bein’ eager to get yourself killed are two completely different things! Old Man Rom, you damn fool!!”
 
@@ -96,31 +96,31 @@ If they didn’t care how they won, Felt’s side had the strength to beat anyon
 
 That was the exact reason she stayed picky about how she won, even if people pointed behind her back and called it arrogant. Because otherwise, a victory wouldn’t be worth having.
 
-For that sake, Felt saw her own philosophy through to the end.
+To that end, Felt had seen her own philosophy through.
 
 Which was—
 
-“Live strong, Old Man Rom. If we can’t stick to that, then even if we win, we lose.”
+“Live strong, Old Man Rom. If we can’t see that through, then even if we win, we lose.”
 
 ***
 
-“—I just lost.”
+“—Just now, I’d lost.”
 
-Speaking the stark truth aloud, Aldebaran was crushed beneath the weight of defeat.
+Speaking the stark truth aloud, Aldebaran was crushed beneath his sense of defeat.
 
-Valga Cromwell’s gambit a moment ago had zeroed in completely on Aldebaran’s Authority, a flawless trap that had even accounted for the time limit of the Divine Dragon’s return.
+Valga Cromwell’s gambit a moment ago had been tailored completely to Aldebaran and the Authority he held, a flawless scheme that had folded in even the time limit of the Divine Dragon’s return.
 
 *Aldebaran*’s warning breath, meant to end the battle.
 
-Once that turned into an inescapable snare, Aldebaran would have been locked into repeating a matrix that had become a one-way road to endless *death*, until his soul was ground away to nothing.
+Once that turned into an inescapable snare, Aldebaran would have gone on and on repeating a matrix that had become a one-way road to endless *death*, until eventually his soul was ground away to nothing.
 
-What made it terrifying was the uncanny generalship of Valga Cromwell, the man who had turned the Demi-Human War into a hellish civil conflict—no, that checkmate had not been the work of his mind alone.
+What was truly to be feared was the uncanny generalship of Valga Cromwell, the man who had turned the Demi-Human War into a hellish civil conflict—no, that checkmate had not been the work of his mind alone.
 
-“Five hundred of ’em, whittlin’ my options down to nothin’.”
+“Five hundred of ’em at once, and the bastards whittled my options down to nothin’.”
 
 Beyond a shadow of a doubt, that was why Aldebaran had lost.
 
-Wave after relentless wave of five hundred fighters, every last one throwing their lives and dying strength at him—each assault had steadily eroded Aldebaran’s mental stamina and dulled his judgment. Time and again he had been forced to redo exchanges over simple blunders, muscling his way past them through sheer brute-force repetition—and at the very, very end, he had botched the finish.
+Wave after relentless wave from five hundred fighters, every last one coming at him with all the life they had and every ounce of their strength—each assault had steadily eroded Aldebaran’s mental stamina and dulled his judgment. Time and again he had been forced to redo exchanges over simple blunders, muscling his way past them through sheer brute-force repetition—and at the very, very end, he had botched the finish.
 
 Provoked by Valga’s words into losing his cool, Aldebaran had misread the point where his matrix updated.
 
@@ -128,9 +128,9 @@ Maybe even that had been a trap Valga laid. And he had walked straight into it, 
 
 —No matter the trap, no matter the foe, in the end he would always overcome them.
 
-That hubris of Aldebaran’s had been pierced without mercy by the wily old Chief Strategist.
+That hubris of Aldebaran’s had been pierced without mercy by the wily old Grand Strategist.
 
-He was supposed to know better. His Authority might be invincible, but the Aldebaran wielding it was ordinary.
+He was supposed to have known that. His Authority might be invincible, but the Aldebaran wielding it was ordinary.
 
 It was because he couldn’t win when it truly mattered that Aldebaran had betrayed so many who had placed their hopes in him, and washed up here.
 
@@ -138,23 +138,23 @@ Because Aldebaran had squandered a treasure far beyond his measure—
 
 “—Priscilla…”
 
-*I couldn’t save her*—just as a hoarse breath nearly gave voice to the deepest of his self-reproaches.
+*I couldn’t save her*—it was just as a hoarse breath was about to give voice to the deepest of his self-reproaches.
 
 “Nobody move!!”
 
-A high voice rang out sharp and clear, shattering the stagnant air hanging over the battlefield’s plain.
+A high voice rang out sharp and clear, shattering the stagnant air enveloping the plain of battle.
 
-Here, where the Divine Dragon had been summoned, where the Chief Strategist who had terrorized the Demi-Human War had seen his gambit misfire, and where the battle’s chief actors now stood gathered, the one seizing the initiative was the red-haired maid—Yae.
+Here, where the Divine Dragon had been summoned, where the Grand Strategist who had wreaked havoc in the Demi-Human War had seen his gambit misfire, and where the battle’s chief actors now stood gathered, the one asserting control was the red-haired maid—Yae.
 
-Having been delayed in backing Aldebaran up by Grassis’s ambush, Yae had left Grassis trussed in steel wire at the edge of the woods and Manfred bound the same way in a corner of the plain.
+Having been delayed in backing Aldebaran up by Grassis’s ambush, Yae had left Grassis trussed in steel thread at the edge of the woods and Manfred bound the same way in a corner of the plain.
 
 And on top of that—
 
-“—Tch, this the wire that tied up Lachins and the others?”
+“—Tch, this the thread that tied up Lachins and the others?”
 
 Felt clicked her tongue in disgust, the Star Staff dropped at her feet.
 
-Her wrists and ankles had been bound neatly together with steel wire, locking her completely in place.
+Her wrists and ankles had been bound neatly together with steel thread, locking her completely in place.
 
 In short, the tables had turned.
 
@@ -168,37 +168,37 @@ Sticking out the tip of her tongue, Yae answered the immobilized Felt in her usu
 
 Glancing sideways at their exchange, Aldebaran stepped back to put distance between himself and Valga. Not that Valga, whose gambit had misfired, could move from where he knelt.
 
-His desperate gamble had come to nothing. Small wonder his strength had drained out of him—yet right now, what filled the eyes of that overly shrewd old giant was less defeat than urgent dread.
+The gamble he had staked his life on had come to nothing. Small wonder his strength had drained out of him—yet right now, what showed in the eyes of that overly shrewd old giant was something more desperate than defeat.
 
-“…Do whatever you will with me. Just do not lay a hand on Felt.”
+“…I care not what becomes of me. I beg you, do not lay a hand on Felt.”
 
 “Those’re the words I wanted to hear. That face, though—I could’ve done without seein’ it.”
 
 To the plea and the expression Valga wrung out in agony, Aldebaran answered from the heart.
 
-Picking the fight themselves and then demanding he not touch her was a convenient request. Even so, if it laid the table to end this battle, relief outweighed any irritation.
+Picking the fight themselves and then telling him not to touch her was an awfully convenient demand. Even so, if it laid the table to end this battle, relief outweighed any irritation.
 
 Of course, reworking his derailed plan made Aldebaran’s seven-day timetable even tighter.
 
-Still, right now, the sheer weight of ending a fight against the first opponent outside the Witch to ever beat him overshadowed everything else—
+Still, right now, the deep emotion of being able to end the fight with the first opponent besides the Witch to ever beat him won out—
 
 “—Yo, me. Looked like you were in pretty deep trouble there.”
 
 The one calling out to Aldebaran was *Aldebaran*, beating his wings as he dropped down to the ground.
 
-Honestly, he sounded way too shameless for someone who had nearly ruined everything with friendly fire, yet Aldebaran had forced him to abandon his job of drawing the Kingdom’s eyes elsewhere after half a day and called him back here. Since they were equally pathetic, he decided to let it slide for now.
+Honestly, he sounded way too shameless for someone who had nearly ruined everything with friendly fire, but Aldebaran had made him abandon, after half a day, his job of drawing as much of the Kingdom’s attention elsewhere as he could, and called him back here. When it came to being pathetic, they were even, so he decided to let it slide for now.
 
-“So? Looks like you unexpectedly ran smack into Missy Felt and her crew, but what the hell was that just now?”
+“So? Looks like you were unexpectedly buttin’ heads with Missy Felt and her crew, but what the hell was that just now?”
 
-“A trap to make the other me blow me away by mistake. Felt like bein’ checkmated on a *shatranj* board with nowhere left to turn. …Actually, it pretty much came down to that.”
+“A trap to make the other me blow me away by mistake. Felt like bein’ checkmated on a *shatranj* board with nowhere left to turn. …Actually, it came damn close to that.”
 
 “Man, that brings back nasty memories of Teacher wreckin’ us over and over.”
 
-At the remark from *Aldebaran*, who shared his memories through the Tome of the Dead, Aldebaran was reminded of all the times the Witch who had taught him everything had ruthlessly crushed him at the *shatranj* board, and his mood soured.
+At the remark from *Aldebaran*, who shared his memories through the Tome of the Dead, Aldebaran was reminded of all the times the Witch who had given him all manner of knowledge had beaten him to a pulp at the *shatranj* board without a shred of grown-up restraint, and his mood soured.
 
 Even so, a tabletop pastime and a battlefield where Aldebaran had his Authority in full play were two different beasts entirely. Valga really had been a terrifying enemy.
 
-“Nah, what’s really scary is the kind of pull Missy Felt’s got to have you followin’ her.”
+“Nah, what was really scary was the kind of pull Missy Felt’s got to have you followin’ her.”
 
 “…We do not follow Felt.”
 
@@ -218,17 +218,17 @@ As Aldebaran turned, his gaze met the ruffians crawling out of the woods—five 
 
 Just as Valga had threatened, so long as he didn’t take their lives, they would drag their battered bodies back up again and again and keep coming at Aldebaran to bring him down.
 
-Looking at the grit in those faces, Aldebaran felt it sink in all over again—the weight of having chosen to walk a road that no one in the entire world would ever condone.
+Looking at the grit in those faces, Aldebaran felt it sink in all over again—the consequences of having chosen to walk a road that no one in the entire world would condone anymore.
 
 “Still, things changed a minute ago. You’ve got no shot at winnin’ now. Same as the Sword Saint or the Witch of Envy. —The Divine Dragon flips the whole game upside down.”
 
-The absurdity called the Divine Dragon was like throwing a punch straight across a *shatranj* board without bothering with the pieces. A handful of beings in this world existed outside that *framework*.
+The absurdity called the Divine Dragon was like throwing a punch straight at your opponent in the middle of a *shatranj* match instead of using the pieces. A certain number of beings in this world existed outside that *framework*.
 
 He had sealed one of them, stalled another, used a third, and made a fourth his ally. —Aldebaran would wring every last drop out of that advantage without hesitation.
 
 Therefore—
 
-“Sorry, but I’m callin’ game right here. Just to make sure none of you can come chasin’ after us from here on—”
+“Sorry, but I’m forcin’ this to a game set right here. And to make sure none of you can come chasin’ after us from here on—”
 
 “—Felt-sama, would you kindly hold still?”
 
@@ -236,9 +236,9 @@ Therefore—
 
 Abruptly, Yae’s quiet voice cut across Aldebaran’s demand for surrender.
 
-Glancing over, he saw Yae standing behind the wire-bound Felt, fixing a sharp, cold gaze on the girl’s profile as she issued her warning.
+Glancing over, he saw Yae standing behind the thread-bound Felt, fixing a sharp, cold gaze on the girl’s profile as she issued her warning.
 
-Yet Felt simply answered Yae with a flat “I ain’t movin’,” and then—
+Yet Felt first told Yae, “I ain’t movin’,” and then—
 
 “—Look at me.”
 
@@ -256,7 +256,7 @@ And then—
 
 “Uh, slight problem here, me.”
 
-It was *Aldebaran*, rubbing the cheek that had taken the Star Staff’s blast with one forepaw.
+It was *Aldebaran*, using a forepaw to rub the cheek that had taken the Star Staff’s blast.
 
 That convoluted form of address was aimed at the Aldebaran who shared his memories and personality—yet *Aldebaran* wasn’t looking his way as he spoke.
 
@@ -266,13 +266,13 @@ It wasn’t a matter of bad manners. The Dragon’s eyes were fixed on Felt.
 
 Before Aldebaran could dissect what that meant, *Aldebaran* stopped rubbing his cheek and reached by force of habit for the metal clasp of a helmet he wasn’t wearing, his claws closing on empty air.
 
-“Far as I can tell, I really don’t wanna turn down anything Farsale—I mean, Missy Felt asks of me.”
+“Far as I can tell, I really don’t wanna turn down Farsale’s… Missy Felt’s requests.”
 
 And just like that, he laid bare a very real problem.
 
 ***
 
-“—Farsale, both I and all the others have grown weary of thy recklessness.”
+“—Farsale, thy recklessness has utterly exhausted both me and all the others.”
 
 The Divine Dragon had spoken those words to Felt back when she crossed the Augria Sand Dunes with Meili Portroute, heading for the Pleiades Watchtower to prove the girl’s usefulness.
 
@@ -280,39 +280,39 @@ Apparently spooked by Reinhard having tagged along, Divine Dragon Volcanica—su
 
 That wild clash, fierce enough to look like it might blow away half the dunes, had without question been the flashiest, largest-scale battle of Felt’s life.
 
-In the end, the fight between Reinhard and Volcanica had never been settled. The moment Volcanica laid eyes on Felt, all the fight went right out of him, leaving the whole thing fizzling out halfway.
+In the end, the fight between Reinhard and Volcanica had never been settled. The moment Volcanica laid eyes on Felt, all the fight went right out of him, leaving the whole thing to fizzle out halfway.
 
-And the Dragon’s parting line that brought the battle to that anticlimactic halt had been those very words.
+And the Dragon’s remark that brought the battle to that anticlimactic halt had been those very words.
 
-“Who the hell’re you callin’ Farsale? Give me a break.”
+“Who the hell’re you callin’ Farsale? Quit screwin’ with me.”
 
 Felt had bristled at the Divine Dragon’s rude case of mistaken identity.
 
-Yet even as she bristled, Felt wasn’t so ignorant that the name Farsale on Volcanica’s lips rang no bells.
+Yet bristle as she might, even Felt wasn’t so ignorant that the name Farsale on Volcanica’s lips rang no bells.
 
 In this Kingdom of Lugunica, if Divine Dragon Volcanica called someone Farsale, it could only mean the man known as the last Lion King, the one who had forged the covenant between Kingdom and Dragon—Farsale Lugunica.
 
 In other words, Volcanica had mistaken Felt for the last Lion King.
 
-Farsale Lugunica had definitely been a male king, which got her hackles up even more. Over the year and a half since the Royal Selection began, thanks to a dramatic upgrade in nutrition compared to her slum days, Felt had grown noticeably.
+Farsale Lugunica had, as far as she knew, unquestionably been a male king, so being mistaken for him had really ticked her off. Over the year and a half since the Royal Selection began, thanks to a dramatic upgrade in nutrition compared to her slum days, Felt had grown noticeably.
 
-Her build had surely filled out at least a little past that scrawny frame where you couldn’t tell boy from girl.
+Her figure, too, had surely gone from a scrawny thing that could have been a boy’s or a girl’s to something at least a little worth looking at.
 
 With her pride bruised like that, rubbing elbows with the Divine Dragon—someone almost nobody in the Dragonfriend Kingdom ever got to meet face-to-face—had left a sour taste in Felt’s mouth.
 
 Still, the encounter hadn’t ended as merely an annoying experience.
 
-He must have been awfully close with Farsale, because Volcanica had turned ridiculously friendly toward Felt—to put it bluntly, he had taken to her like a giant puppy.
+He must have been awfully close with Farsale, because Volcanica had turned ridiculously friendly toward Felt—to put it bluntly, he had taken to her to an outrageous degree.
 
 So much so that, even with his head practically as empty as a senile old man’s, he still jumped to obey Felt’s words without a shred of hesitation.
 
 “A promise between the Lugunica royal family and Volcanica, huh…”
 
-With no detailed records surviving, she had no way of knowing the finer points of what kind of bond the Lion King and the Divine Dragon had shared, what words they had exchanged, or how they had sealed their vow.
+With no detailed records surviving, she had no way of knowing the finer points of what kind of bond the Lion King and the Divine Dragon had shared, what words they had exchanged, or how they had made their promise.
 
 Still, even Felt could tell there had been something between the two of them that was neither one-sided servitude nor simple friendship and affection.
 
-On top of that, Felt wasn’t so cold-hearted that she felt nothing watching Volcanica mistake her for Farsale and faithfully try to uphold an ancient covenant.
+On top of that, Felt wasn’t so cold-hearted that she felt nothing watching Volcanica mistake her for Farsale and so devotedly try to uphold an ancient covenant.
 
 More than that, she figured Volcanica hadn’t mistaken her for Farsale solely because of the color of her hair and eyes.
 
@@ -324,9 +324,9 @@ Which meant—
 
 “—Look at me.”
 
-The instant she spoke that command, the contrast between Helmet-bastard and the *shinobi* maid, who eyed her with suspicion, and Volcanica—no, the Divine Dragon, who snapped his head around as if jerked by a string—was unmistakable.
+The instant she spoke that command, the contrast between Helmet-bastard and the shinobi maid, who eyed her with suspicion, and Volcanica—no, the Divine Dragon, who snapped his head around as if jerked by a string—was unmistakable.
 
-The Divine Dragon’s reaction was dead-certain proof that Felt’s words had carried a pull, an urge too hard to ignore, that nobody else felt.
+The Divine Dragon’s reaction was dead-certain proof that he had felt a compulsion in Felt’s words, or a sense that they were hard to ignore, that nobody else had.
 
 And that was also the one and only counter to the time limit Old Man Rom had set on this battle beforehand—Helmet-bastard’s trump card of summoning the Divine Dragon to the field.
 
@@ -344,7 +344,7 @@ Old Man Rom’s face went rigid, the deep creases across his weathered features 
 
 “Felt, I—”
 
-“I told you beforehand, didn’t I, Old Man Rom? If the Divine Dragon came back, this is what I’d do. You went off and pulled your stunt without sayin’ a word. I actually talked mine over, so my way’s the one that plays fair.”
+“I told you beforehand, didn’t I, Old Man Rom? If the Divine Dragon came back, this is what I’d do. You kept your mouth shut and did as you pleased. I actually talked it over, so me doin’ as I please is playin’ fair.”
 
 “Ngh…!”
 
@@ -352,35 +352,35 @@ Met head-on by Felt’s words, Old Man Rom had no comeback and fell silent.
 
 Both Felt and Old Man Rom had planned for the Divine Dragon’s return. The only difference was how each of them intended to handle it.
 
-Just like she said, Felt—who had actually talked it over—had far more of a leg to stand on.
+Just like she said, Felt—who had actually talked it over—surely had far more of a leg to stand on.
 
 “Hey, were you serious just now?”
 
-Beside Felt and Old Man Rom’s exchange, Helmet-bastard recovered from the shock and called up to the Divine Dragon’s face high above.
+While Felt and Old Man Rom had their exchange, Helmet-bastard recovered from the shock and called up to the Divine Dragon’s face high above.
 
 In answer, the Divine Dragon let out a long, heavy snort through his nostrils.
 
 “Dead, stone-cold serious. Honestly, you oughta praise my self-control for not flippin’ straight over to Missy Felt’s side right here. Anyone but me would’ve betrayed you in a heartbeat.”
 
-“Quit jokin’ around, man…”
+“You’ve gotta be kiddin’ me, man…”
 
 Fiddling with the clasp of his helmet, Helmet-bastard let his shoulders slump at the Divine Dragon’s reply.
 
-Listening to the two of them talk, Felt felt a nagging unease of her own—the Divine Dragon’s manner was obviously nothing like before—but she had no room to butt in about that right now.
+Listening to the two of them talk, Felt had her own nagging sense that something was off—the Divine Dragon’s manner was obviously nothing like before—but she had no room to butt in about that right now.
 
-What she had to push through here was using the lucky break that her presence countered the Divine Dragon to get Old Man Rom and the rest of her beaten forces safely out of here—
+What she had to push through here was to use the lucky break that made her very presence a counter to the Divine Dragon, and get the defeated Old Man Rom and the others safely out of here—
 
 “—You really don’t know when to give up, do you, Felt-sama?”
 
 “————”
 
-Barely had that whisper brushed her ear than a thin pressure bit into her throat. Looking down, she saw a strand so fine you’d miss it unless you squinted digging into her neck, drawing a faint bead of blood.
+No sooner had that whisper brushed her ear than a thin pressure bit into her throat. Looking down, she saw a thread, so fine you’d miss it unless you strained your eyes, digging into her neck and drawing a faint bead of blood.
 
-Naturally, the culprit was the shinobi maid who had tied Felt up in the first place.
+Naturally, the culprit was the shinobi maid who had tied Felt up with thread in the first place.
 
 “Yae, stop! My orders—”
 
-“I’ll gladly take my punishment for speaking out of turn, Al-sama. We ought to dispose of Felt-sama right here. Even I could tell that little conference you just had with Divine Dragon-sama isn’t headed anywhere good.”
+“I’ll gladly take my punishment for speaking out of turn, Al-sama. We ought to dispose of Felt-sama right here. Even I could tell the little conference you just had with Divine Dragon-sama was the kind of conference that isn’t headed anywhere good.”
 
 “That’s…”
 
@@ -392,25 +392,25 @@ The Divine Dragon’s wrath carried enough pressure to make your skin feel scorc
 
 “Terribly sorry, but the one I’m scared of is Al-sama, not Divine Dragon-sama~. You can glare at me all you like, and it won’t scare me one bit.”
 
-“Yaaae…!”
+“Yaeee…!”
 
 “Both of you, knock it off! Don’t start fightin’ each other—they’ll use it against us!”
 
-Stepping between Yae and the Divine Dragon’s staring contest, Helmet-bastard kept his guard up against Felt and Old Man Rom.
+Breaking up the glaring match between Yae and the Divine Dragon, Helmet-bastard kept his guard up against Felt and Old Man Rom.
 
 Truth be told, bound as she was, Felt couldn’t do a thing, but even now Old Man Rom hadn’t dropped the look of a man ready to pull something the second he saw an opening.
 
 Recognizing that, Yae and the Divine Dragon both reined in their hostility for the moment, turning their wariness back toward Old Man Rom.
 
-“Still and all, that doesn’t solve the problem—the fact that Felt-sama is dangerous.”
+“But, but, that doesn’t solve the problem—the fact that Felt-sama is dangerous.”
 
 “I know. …Me, is there seriously nothin’ you can do about it?”
 
-“Yeah, sorry. It ain’t like I’m bound by some compulsion or vow or restriction. I just genuinely hate the idea. Feels like my ego’s gonna split in two.”
+“Yeah, sorry. It ain’t like I’m bound by some compulsion or vow or restriction. I just genuinely hate the idea, no matter what. Feels like my ego’s gonna split in two.”
 
 At Yae’s point, Helmet-bastard and the Divine Dragon reached an impasse.
 
-Helmet-bastard had his own line he wanted to hold, and Yae and the Divine Dragon answered to him, yet down at the root, their wills weren’t completely aligned.
+Helmet-bastard had his own line he wanted to hold, and it was Yae and the Divine Dragon’s place to go along with it, yet down at the root, it seemed, their wills weren’t completely aligned.
 
 As things stood, this could still tip either way.
 
@@ -428,11 +428,11 @@ As she spoke, Felt scrutinized every twitch of Helmet-bastard, whose expression 
 
 Without a face to read, Felt had to scrape together every scrap of information—his breathing, the smallest shifts in his posture—and pour everything she had into seeing through him.
 
-There was a glaring hole in her argument, and she knew it herself. —Everything up to this point only held together because Helmet-bastard had happened to choose not to kill anyone.
+There was a fatal hole in her argument, and she knew it herself. —Everything up to this point only held together because Helmet-bastard had happened to choose not to kill anyone.
 
 If he broke that premise on a whim, Felt and her people were finished.
 
-Even with the Divine Dragon’s hands tied, just as Yae’s wire sat coiled around Felt’s throat, all five hundred of her allies would be strangled one after another until none were left.
+Even with the Divine Dragon’s hands tied, just as Yae’s thread sat coiled around Felt’s throat, all five hundred of her allies would be strangled one after another until none were left.
 
 Helmet-bastard himself had to know that. Which was why Felt poured every ounce of her spirit into choosing her words, honing them, driving them straight into his soul so he wouldn’t take that plunge.
 
@@ -440,19 +440,19 @@ Helmet-bastard himself had to know that. Which was why Felt poured every ounce o
 
 “Just so you know, my Old Man Rom’s got plenty more tricks up his sleeve than what you saw. Keep this fight goin’, and he’ll just cook up the next nasty scheme.”
 
-“…Now that is scary. Only, that’s still true if we let you go, ain’t it? Call it a draw now, and if you regroup and come right back at us, it’s just an endless game of cat and mouse.”
+“…Now that is scary. Only, that’s still true if we let you go, ain’t it? Call it a tie for now, and if you regroup and come right back at us, it’s just an endless game of cat and mouse.”
 
 “Fair. So here’s what we do. —I’ll be your hostage.”
 
 “—!”
 
-Felt caught the faint intake of breath and the startled jolt in Helmet-bastard’s posture. Feeling a bite on the line, she resisted getting greedy and carefully reeled that glimmer of hope closer.
+Felt caught the faint intake of breath, and sensed from Helmet-bastard’s movements that his eyes had widened at her proposal. Feeling a bite on the line, she resisted getting greedy and carefully reeled that glimmer of hope closer.
 
 “Long as I’m with you bastards, my folks can’t make a move. Ain’t that the win condition you were gunnin’ for from the start?”
 
 “Out of the question. Dragging a troublemaker along on purpose? The whole proposal falls apart the moment Felt-sama tries to escape—”
 
-“Then leave this wire on me. And your Divine Dragon over there—if I break my word, try to bolt, and get myself killed, that’s on me. No need to get mad about it.”
+“Then leave this thread on me. And your Divine Dragon over there—if I break my word, try to bolt, and get myself killed, that’s on me. No need to get mad about it.”
 
 “Whoa, whoa, whoa, don’t say stuff like that, Farsale.”
 
@@ -468,27 +468,27 @@ While they did, Felt fixed her eyes squarely on Helmet-bastard, the one who—ju
 
 “————”
 
-“Still, it’s a fact I can’t afford to be fightin’ with myself right now. I’ll take Missy Felt up on her hostage deal. On one condition—”
+“Still, it’s a fact I can’t afford to be fallin’ out with myself right now. I’m willin’ to take Missy Felt up on her hostage deal. On one condition—”
 
 Thinking deeply, Helmet-bastard spun out his words with quiet care. At the very end, his voice paused as if drawing out the suspense—and in that exact instant.
 
 “Uoooooh—!!”
 
-Slicing straight into the lull in the conversation, Old Man Rom let out a roar, flung both arms wide, and lunged at Helmet-bastard from behind.
+Slicing straight into the lull in the conversation, Old Man Rom let out a roar, thrust out both arms, and lunged at Helmet-bastard from behind.
 
-Thick arms locked around Helmet-bastard’s neck and waist from the rear, mirroring Yae’s hold on Felt until both sides’ leaders stood mutually captured—
+Thick arms locked around Helmet-bastard’s neck and waist from the rear, and just like Felt in Yae’s bonds, he was caught, leaving each side’s leader captured by the other—
 
 “—Dona.”
 
-In a split second, a left arm of stone conjured by Helmet-bastard’s chant slammed straight into Old Man Rom’s jaw.
+In that instant, a left arm of stone conjured by Helmet-bastard’s chant slammed straight into Old Man Rom’s jaw.
 
-The unexpected blow from a rock prosthetic sprouting off a one-armed man rattled Old Man Rom’s brains hard, and his massive frame crashed to the plain with a heavy thud.
+The unexpected blow from Helmet-bastard, who had sprouted a prosthetic of rock from his missing arm, rattled Old Man Rom’s brains hard, and his massive frame crashed to the plain with a heavy thud.
 
-Felt started forward on instinct, then caught herself as the wire bit at her neck. Facing her, Helmet-bastard let out a sigh after knocking Old Man Rom flat.
+Felt started forward on instinct, then remembered the feel of the thread at her neck and held back. Facing her, Helmet-bastard let out a sigh after knocking Old Man Rom flat.
 
-“On the condition that you let that one punch on the old man slide.”
+“On the condition that you let just this one punch on the old man slide.”
 
-Tacking that final term onto the truce after the fact, he accepted Felt’s proposal.
+Tacking on that condition for ending the battle after the fact, he accepted Felt’s proposal.
 
 ***
 
@@ -502,7 +502,7 @@ He even had *Aldebaran* sweep the area thoroughly to make sure the whole force r
 
 “You sure? I can trust you on that, right? You’re not gonna betray me?”
 
-“In manga and stuff, betrayin’ yourself is practically a classic trope, sure, but relax for now. Right now my loyalty’s split about fifty-fifty between you and Missy Felt.”
+“In manga and stuff, gettin’ betrayed by yourself is practically a classic trope, sure, but relax for now. Right now my loyalty’s split about fifty-fifty between you and Missy Felt.”
 
 “That’s already well into the danger zone…”
 
@@ -516,9 +516,9 @@ He was an almost ridiculously reliable helper for achieving Aldebaran’s goal, 
 
 As Aldebaran mulled that over, Yae came strolling back toward him, waving lightly.
 
-He had ordered her to search Felt thoroughly—just in case Valga Cromwell had slipped something onto her person.
+He had ordered her to search Felt thoroughly—just in case Valga Cromwell had given her something to carry.
 
-Judging by Yae’s breezy air, though, she hadn’t found anything on Felt.
+Judging by how Yae looked, though, nothing had turned up on Felt.
 
 “How’d it go?”
 
@@ -552,17 +552,17 @@ And on top of that, he gave her nothing she wanted and kept her in line through 
 
 “Jeez, I get searchin’ me, fine, but you didn’t have to strip me stark naked outdoors!”
 
-For her part, Felt emerged from behind *Aldebaran* muttering under her breath. When Aldebaran shot Yae a sidelong glance at that, she kept both hands clamped firmly over her ears, clearly intending to dodge any questioning over the completely unnecessary harassment.
+For her part, Felt emerged from behind *Aldebaran* muttering under her breath. When Aldebaran shot Yae a sidelong glance at that, she kept both hands clamped firmly over her ears, clearly intending to dodge any questioning over the harassment of stripping Felt when there had been no need.
 
 “…Well, chalk it up to the price of losin’ and swallow it. I’m probably way more terrified of that old man than Missy Felt realizes.”
 
-“Heh, yeah, yeah. Well, my Old Man Rom really is somethin’ else. …Though I’m never forgivin’ him for tryin’ to pull one over on me.”
+“Heh, that so, that so? Well, my Old Man Rom really is somethin’ else. …Though I’m never forgivin’ him for tryin’ to pull one over on me.”
 
 “Sounds like you’ve got some deep-seated grudges over there, too. Guess callin’ it a draw really fits.”
 
 *Aldebaran* gave a wry laugh as Felt’s mood swung up and down all on its own at the praise of Valga. Hearing him, she looked up at the laughing Dragon’s face.
 
-“Come to think of it, I been meanin’ to ask—you *are* Volcanica, right?”
+“Come to think of it, I been meanin’ to ask—ain’t you Volcanica?”
 
 It was tricky deciding how much to let her in on, yet Felt’s confusion about *Aldebaran* was only natural if she knew the Divine Dragon before the Tome of the Dead was installed. Ignoring her and letting her raise a racket would only make the road ahead harder, though—
 
@@ -580,11 +580,11 @@ Either way, if they were going to drag Felt along from here on, even if Aldebara
 
 “Anyway, right now we’ve gotta revise the plan. We’ve only got about five days left.”
 
-With the battle against Felt and her crew wedged in the middle, his schedule needed major surgery.
+With the battle against Felt and her crew wedged in the middle, the plan was forced into major revision.
 
-Still, having *Aldebaran* here—when they had originally planned to link up much later—could at least be spun as a plus for cutting down their travel time.
+Still, having *Aldebaran* here—when they had been supposed to put off linking up until later—could at least be spun as a plus for drastically cutting down their travel time.
 
-It did bother him that the Kingdom’s forces, which were supposed to be drawn north, probably hadn’t been diverted as thoroughly as planned—
+It did bother him that the Kingdom’s forces, which were supposed to be massed in the north, probably hadn’t been diverted as thoroughly as planned—
 
 “By the way, tyin’ Missy Felt up and dumpin’ her right here isn’t an option, is it?”
 
@@ -594,13 +594,13 @@ It did bother him that the Kingdom’s forces, which were supposed to be drawn n
 
 “There ain’t. I just really wanna grant whatever she asks.”
 
-Such a terminal answer made Aldebaran want to bury his head in his hands.
+It sounded like a pretty severe case, and the answer made Aldebaran want to bury his head in his hands.
 
-Sword Saint Reinhard, Chief Strategist Valga Cromwell, and now even Divine Dragon Volcanica on her side—just how many fated stars were shining over Felt’s head?
+Sword Saint Reinhard, Grand Strategist Valga Cromwell, and now even Divine Dragon Volcanica on her side—just how many fated stars were shining over Felt’s head?
 
 “Like hell I’m gonna let stars like that beat good ol’ Aldebaran.”
 
-There was no denying he felt like he’d scraped out a narrow draw while cradling an unexploded bomb, yet it was also a fact that Aldebaran had clawed his way through everything up to this point by the skin of his teeth.
+There was no denying he felt like he was cradling a narrow win, a draw, and an unexploded bomb all at once, yet it was also a fact that Aldebaran had clawed his way desperately through everything up to this point.
 
 For now, he would hold onto that fact as both a warning and a signpost for the road ahead.
 
@@ -608,23 +608,23 @@ For now, he would hold onto that fact as both a warning and a signpost for the r
 
 “————”
 
-“Can’t tell me that either? Starve the fish you’ve already caught too much, and you might be the one regrettin’ it, Aldebaran.”
+“Can’t tell me that either? Go too far starvin’ the fish you already caught, and you might be the one who ends up in a bad spot, Aldebaran.”
 
 Calling Aldebaran by name, Felt flashed a grin that showed her little snaggletooth.
 
-Yae’s steel wire was still coiled around her throat, keeping her the hostage she herself had offered to be. Yet faced with the gaze of a girl whose fighting spirit hadn’t dulled by an inch, Aldebaran swallowed a moment’s hesitation and told her.
+Yae’s steel thread was still coiled around her throat, keeping her the hostage she herself had offered to be. Yet faced with the gaze of a girl whose fighting spirit hadn’t dulled by an inch, Aldebaran swallowed a moment’s hesitation and told her.
 
-The answer to Felt’s question—namely, Aldebaran’s destination.
+The answer to Felt’s question—namely, Aldebaran’s destination—
 
-“—We’re headin’ to the Mogolade Great Crater, smack in the middle of Kararagi. It’s the only hole in this world that leads somewhere nobody can ever reach. There’s somethin’ I’ve gotta throw down there.”
+“—We’re headin’ to the Mogolade Great Crater, smack in the middle of Kararagi. It’s the only hole in this world that leads somewhere nobody can ever reach. There’s somethin’ I’ve gotta throw away down there.”
 
 “…You pulled all this crazy crap just for that?”
 
 “Yeah, that’s right. I have to. —So that I can be myself.”
 
-Felt couldn’t possibly imagine what that act truly meant, and Aldebaran let the weight of his voice make clear he had no intention of helping her guess any further.
+Felt couldn’t possibly imagine what that act truly meant, and Aldebaran let the force of his words make clear he had no intention of helping her guess any further.
 
-Hearing that, Felt narrowed her red eyes, started to say something, and then stopped. —He could tell, though, that what she’d been about to bring up was her—the one who was no longer anywhere in this world.
+Hearing that, Felt narrowed her red eyes, started to say something, and then stopped. —He could tell, though, that what she’d been about to say was probably about her—the one who was no longer anywhere.
 
 “—Gah! Wh-whoa?! Wh-what, what?! What happened?! Hey! Aldebaran! Maid! What the hell’s going—dammit! My back hurts!”
 

@@ -6,7 +6,7 @@
 
 A sensation as though the soul itself, not the mind, were rejecting comprehension.
 
-Like a taut thread snapped clean, the sensation of *just before* had been severed completely from the present self; yet what the body accepted, the soul refused to accept.
+Like a taut thread snapped clean, the sensation of *just before* had been severed completely from the present self as a thing apart; yet what the body accepted, the soul refused to accept.
 
 The nightmare was still going on.
 
@@ -16,13 +16,13 @@ Who on earth could possibly bear the sensation of their own existence being chew
 
 Yellow stomach acid spilling from the corner of the mouth, convulsing on the cold bare ground.
 
-A dim space, a place far too unnatural to be the beginning of a life, proof that a torn soul tormented by an unending nightmare had already repeated this over and over again—
+A dim space, a place far too unnatural to be the beginning of a life, proof that a torn soul tormented by a nightmare it could not wake from had already repeated this over and over again—
 
 —Why.
 
 That question was born inside the mind.
 
-It was a *why* aimed at unreason, at absurdity, at unforeseen misfortune, at some nameless malice, at an unforgivable threat, at an endless vicious cycle.
+It was a *why* aimed at unreason, at absurdity, at unforeseen misfortune, at malice of some kind or other, at an unforgivable threat, at an endless vicious cycle.
 
 —Why, why, why, why, why.
 
@@ -68,7 +68,7 @@ Spurred on by Meili’s worry, the Red Scorpion atop her head began snapping its
 
 Anyone who read a Tome of the Dead had an entire human life stuffed straight into their head.
 
-The mental strain had to be immense. Flam had mentioned that Ezzo, who had apparently pushed himself to read more than ten of them, had foamed at the mouth, wet himself, and blacked out the first time.
+The mental strain had to be immense. Flam had mentioned that Ezzo, who had apparently pushed himself too hard and read more than ten of them, had foamed at the mouth, wet himself, and blacked out the first time.
 
 Fortunately, Petra did not seem to be suffering in a way that stripped away quite that much maidenly dignity, yet—
 
@@ -76,11 +76,11 @@ Fortunately, Petra did not seem to be suffering in a way that stripped away quit
 
 The unconscious girl’s face was heavy with agony or anguish, and her labored breathing, like someone delirious with a high fever, was painful to watch.
 
-“Petra-chan, whose *memories*—what kind did it show youuu…?”
+“Petra-chan, whose *memories*, and what kind, did it show youuu…?”
 
 Glancing at the Tome of the Dead that had fallen from Petra’s hands, Meili stretched out a foot and nudged the book, lying open face-down on the floor, farther away.
 
-Its spine was facing up, but if Meili accidentally caught sight of what was inside and collapsed just like Petra, that would be a problem. —Not that many people came to mind whom both Meili and Petra shared in common such that a Tome of the Dead would take effect.
+Its spine was facing up, but if Meili accidentally caught sight of what was inside and collapsed just like Petra, that would be a problem. —Not that many people came to mind whose Tome of the Dead would take effect on Meili and Petra alike.
 
 “No way—it’s not Elsa, is iiit?”
 
@@ -130,7 +130,7 @@ In other words—
 
 Exhaling at the premonition of so abrupt a finale, Meili couldn’t help murmuring the words.
 
-In her own sigh, as though accepting a hopeless reality, Meili felt a slackening like a weight slipping from her shoulders—and realized her arms were still drawing Petra closer.
+At that sigh of her own, which seemed to accept a hopeless reality, Meili felt a slackening like a weight slipping from her shoulders—and realized her arms were still drawing Petra closer.
 
 Unconsciously, she was trying to shield Petra. Against that—the power of the *Witch*.
 
@@ -138,7 +138,7 @@ Unconsciously, she was trying to shield Petra. Against that—the power of the *
 
 Meili herself didn’t know what had made that curse slip out.
 
-Just to shut out the sound of her own feeble voice, Meili covered Petra’s body with hers. A thin little meat shield like this wouldn’t be any use at all. Regretting that she hadn’t eaten a lot more meat—
+Simply, as if to stop her ears against her own feeble voice, Meili covered Petra’s body with hers. A thin little meat shield like this wouldn’t be any use at all. Regretting that she hadn’t eaten a lot more meat—
 
 —The very next instant, a hair’s breadth before the *Witch*’s power reached the tower, something cut in between.
 
@@ -146,11 +146,11 @@ Just to shut out the sound of her own feeble voice, Meili covered Petra’s body
 
 As before, she couldn’t tell what was happening beyond the wall.
 
-Yet piercing straight through the tower’s thick stone, light and sound blew Meili and Petra across the room.
+Yet passing straight through the tower’s thick wall, light and sound blew Meili and Petra across the room.
 
 “Aaah!”
 
-Screaming, Meili’s body was slammed against the floor and wall, Petra still in her arms.
+Meili screamed as her body was pressed up against the floor and wall, Petra still in her arms.
 
 It had been their good fortune that they happened to be near the wall, already crouched low on the floor. Otherwise, both of them might have been hurled into the wall and hurt much worse.
 
@@ -194,13 +194,13 @@ Either way, expecting everyone to have that was asking the impossible, Meili tho
 
 “…If we stay here, we’ll only get in the waaay.”
 
-She didn’t know what had set off the Witch of Envy’s tantrum, but as far as Meili was concerned, both times it happened had been while they were at the tower. She didn’t want to think she herself was the cause of the Witch of Envy’s wrath, so maybe they were supposed to take it as a sign not to linger at the tower.
+She didn’t know what had set off the Witch of Envy’s tantrum, but as far as Meili was concerned, both tantrums had come while she was at the tower. She didn’t want to think she herself was the cause of the Witch of Envy’s wrath, so should she assume that it was lingering at the tower that was unwelcome?
 
 No sooner had she thought that than the Red Scorpion slipped out of her clothes and gave the nape of her neck a light tap with its pincer.
 
 “Sooorry, you were there with me both times tooo.”
 
-“Meili-sama! Let us leave the tower at once. I will carry Petra-sama—”
+“Meili-sama! Let us leave the tower at once. I will carry Petra-sama…”
 
 “—. Nope, I’m fiiine. I’ll carry Petra-chan, so Flam-chan, please get Patrasche-chan and the others ready.”
 
@@ -220,9 +220,9 @@ At the last instant, the luggage strewn across the room—above all, the Tome of
 
 Spurred on by the snappy clicking of the Red Scorpion back atop her head, Meili gripped Petra tight so she wouldn’t drop her and bolted out of the room.
 
-If they really needed to know what was in the Tome of the Dead, she could just ask Petra later. —After Petra had safely finished taking in that *someone*’s life.
+If they really needed to know what was in the Tome of the Dead, she could just ask Petra later. —After Petra had come through it safely, having fully taken in that *someone*’s life.
 
-Thinking that, Meili ran with all she had. Carried on Meili’s back, Petra let a single tear slip from behind her closed eyelids, framed by her long lashes.
+Thinking that, Meili ran with all she had. On Meili’s back, from behind Petra’s closed eyelids, framed by her long lashes, a single tear spilled down.
 
 And—
 
@@ -238,13 +238,13 @@ That heartrending plea, begging a nightmare for forgiveness, was drowned out by 
 
 Plopping down onto a counter seat, Aldebaran gave his order to the tavern’s master.
 
-It was the single tavern in Mirula, the town nearest the Augria Sand Dunes. Straight out of a western with its rundown saloon atmosphere, the place had no other customers in sight.
+It was the one and only tavern in Mirula, the town nearest the Augria Sand Dunes. Straight out of a western with its rundown saloon atmosphere, the place had no other customers in sight.
 
 Still, assuming the joint wasn’t doing well from that alone would be a bit narrow-minded.
 
 After all, Aldebaran had dropped by in the dead space between late night and early morning—the hour when early birds and night owls alike were at their sleepiest, so it was no wonder a backwater tavern was outside business hours.
 
-Even so, the proprietor had opened the place up for a visitor at this ungodly hour like Aldebaran. Truly a considerate, reasonable model of the hospitality industry.
+Even so, the proprietor had opened the place up for Aldebaran, a visitor at an hour like this. Truly a considerate, reasonable proprietor who deserved to be called a model for the hospitality industry.
 
 “So yeah, I respect the hell out of your work ethic. Wouldn’t dream of pulling anything shady or nasty on a guy like you. I’ll pay up proper, too.”
 
@@ -256,9 +256,9 @@ Though, about that too—
 
 “Hey, hey, honestly, no matter what you say, it just sounds like you’re threatening him, me.”
 
-“Well, yeah, thinking about it, I guess it does.”
+“Well, yeah, any way you look at it, I guess it does.”
 
-“I mean, a one-armed guy hiding his face in a helmet barging in at the dead of night isn’t exactly prime-time family-friendly, is it?”
+“Gotta be the one-armed guy hiding his face in a helmet, barging in outta nowhere at the dead of night. Ain’t that the reason we’re not playing well with the folks at home?”
 
 “Look who’s talking—the biggest reason right there.”
 
@@ -276,7 +276,7 @@ After taking plenty of time to steady his nerves, the proprietor finally set dow
 
 “What, booze is fine by me. No way a legendary dragon’s a lightweight.”
 
-“Giving a mythological dragon booze is literally how it gets slain. I can’t have you getting slain for a while yet. …Even if you’re a partner who’s gonna be useless for a bit.”
+“Giving a mythological dragon booze is literally how it gets slain. I can’t have you getting slain for a while yet. …Even if you’re a partner who’s gonna be useless for a while.”
 
 “Tch—countin’ on ya, boss.”
 
@@ -286,9 +286,9 @@ Noticing right then that one of the man’s legs was a prosthetic, Aldebaran fel
 
 He thought so, and yet—
 
-“…Seriously, I am beyond exhausted.”
+“…I’m seriously, insanely, exhausted.”
 
-His joints ached physically too, sure, but compared to the sheer mental drain, that was nothing.
+His joints ached physically too, sure, but compared to the sheer mental drain, that was about as big a deal as a fart.
 
 As for how worn down his mind was, he felt like he’d just fought a monster of an opponent about 132,044 times. —No, that was putting it too nicely. More accurately, he’d lost 132,043 times in a row, and only managed to end it on the 132,044th.
 
@@ -298,7 +298,7 @@ All that sat in his chest was a heavy sense of defeat, a vast helplessness, and 
 
 “Relief that I made it through… huh.”
 
-Despite having neatly pinned down both of the twin pillars standing as the greatest obstacles to his goal, feeling nothing but relief was small-minded to the core.
+Despite having neatly pinned down both of the twin pillars standing as the greatest obstacles to his goal, feeling nothing but relief made him small-time to the core.
 
 Of course, calling it “neatly handled” sounded like nothing but irony. —At the very least, Aldebaran had already torn up everyone who’d been at the tower, Reinhard included. And that tally was only going to keep climbing faster and faster from here on out.
 
@@ -308,11 +308,11 @@ The worst crisis of all was still unfolding right this second—
 
 Lifting the chin of his helmet to drink milk from the mug, Aldebaran muttered to himself.
 
-At the edge of his vision, beyond the window from which the Dragon had pulled back its head—leaking in and flickering there were the aftershocks of an apocalyptic battle raging far across the sea of sand.
+At the edge of his vision, outside the window from which the Dragon had pulled back its head—what leaked in to his ears and flickered into view from there were the aftershocks of a fierce, apocalyptic battle unfolding far across the sea of sand.
 
 A battle flashing white over and over as if slashing the night of the sand sea, kicking up sandstorms visible even from afar, sending thunderous roars rolling out one after another.
 
-No matter how far removed from fighting someone was, no matter how dull their instincts, anyone could sense on a primal level that what was unfolding out there belonged to the end of the world.
+No matter how far removed from fighting someone was, no matter how poor their intuition, anyone could tell by instinct that the sight out there was the same as what would unfold on the day the world ended.
 
 That was why, even at this predawn hour neither night nor morning, the residents of Mirula had woken up, stepped outside, and stood staring blankly across the sea of sand.
 
@@ -320,7 +320,7 @@ That was why, even at this predawn hour neither night nor morning, the residents
 
 That battle would not end even when the sun began to rise and a new day dawned.
 
-Unless they cut their losses at some point, people would stand there watching it forever. Yet somehow, he got the feeling the townsfolk would stay rooted to the spot without anything to break the spell.
+Unless they cut their losses at some point, people would stand there watching it forever. Yet he had the feeling that, with nothing to prompt them, the townsfolk would most likely go on staying right where they were.
 
 It wasn’t a lack of a sense of danger, or treating it as someone else’s problem.
 
@@ -328,7 +328,7 @@ It was simply that when human beings are bathed in a light greater than their ve
 
 And blinded like that, it’s too dangerous to start walking. So more often than not, the blinded follow the voice or the presence of the very light that blinded them.
 
-Blindly, as if drawn to the heat of a light strong enough to dazzle their eyes.
+Blindly, as if drawn to the heat of a light strong enough to blind their eyes.
 
 So there was no reason to blame the people standing frozen there—
 
@@ -336,7 +336,7 @@ So there was no reason to blame the people standing frozen there—
 
 Abruptly, a high-pitched girl’s voice sliced through an atmosphere as bleak as wartime.
 
-Out-of-place bright and bubbly, the voice came from outside the tavern where Aldebaran was nursing his milk.
+Out-of-place bright and bubbly, the voice came from outside the tavern where Aldebaran was hitting the milk like a drunk.
 
 At the sound, Aldebaran slid around on his stool to face the entrance.
 
@@ -344,7 +344,7 @@ The next instant—
 
 “—You in here, Aldebaran?! Get out here right now!”
 
-A red-haired man burst through the tavern entrance, and the moment he spotted Aldebaran, he marched straight up to him with rough, violent strides.
+A red-haired man stormed in, all but breaking down the tavern entrance, and the moment he spotted Aldebaran, he marched straight up to him with rough, violent strides.
 
 Without pausing, the man whipped out his sword and thrust its point at Aldebaran.
 
@@ -352,7 +352,7 @@ At the sheer ferocity of it, Aldebaran raised his one hand, saying, “Whoa, who
 
 “You tell me to get out there, then barge in yourself—kinda hard to oblige, y’know.”
 
-“Don’t nitpick me! Forget that—the thing outside! That’s unmistakably, unmistakably…!”
+“Quit picking at my words! Forget that—the thing outside! That’s unmistakably, unmistakably…!”
 
 “The thing outside?”
 
@@ -360,25 +360,25 @@ At the sheer ferocity of it, Aldebaran raised his one hand, saying, “Whoa, who
 
 The instant Aldebaran tilted his head, the man seized him by the collar as if done wasting breath, hauled him to his feet by force, and shoved him out the tavern door.
 
-Feeling the sharp prick of a blade pressed against his back, Aldebaran tried saying, “You don’t gotta do that, I’m coming,” but the guy wasn’t listening.
+Feeling the sharp prick of a blade pressed against his back, Aldebaran tried saying, “You don’t gotta do that, it’s fine,” but the guy wasn’t listening.
 
 Not that he could blame him. —From the man’s point of view, the object of his deepest longing was sitting right in front of him.
 
-“Oh, Al-sama came out. …Why are you looking like a hostage?”
+“Oh, Al-sama came out. …Why do you look like a hostage?”
 
-“Guess the blood’s gone straight to his head. Don’t provoke him, either. I’m the one in danger here.”
+“Looks like way too much blood’s gone to his head. Don’t you go provoking him too. I’m the one in danger here.”
 
-“Oh, come ooon, saying things like that. No matter what you do, you never die anyway, Al-sama~”
+“Oh, come ooon, there you go again. You never die no matter what, Al-sama~”
 
 Waving a hand breezily at Aldebaran with a sword at his back was a girl in a maid outfit with a red base and Japanese touches.
 
-The girl, with her capricious, catlike air, said it lightly enough. Aldebaran thought the reality was nothing nearly so carefree, but he kept his mouth shut.
+The girl, with her capricious, catlike air, was free to say it so casually. Aldebaran thought the reality was nothing nearly so carefree, but he kept his mouth shut.
 
 Saying it would be pointless, and she above all must never find out.
 
 Anyway—
 
-“Sure is one bloodbath after another, me.”
+“Sure is one ugly scene after another, me.”
 
 “Don’t talk like it’s somebody else’s problem, me.”
 
@@ -392,7 +392,7 @@ Then he turned all the way around—
 
 —Heinkel Astrea, the Kingdom’s self-confessed and widely acknowledged *freeloader*.
 
-—Yae Tenzen, Crimson Sakura, the female *shinobi* who had once targeted the Sun Princess’s life.
+—Yae Tenzen, Crimson Sakura, the female shinobi who had once targeted the Sun Princess’s life.
 
 —Such was the full roster of Aldebaran’s *accomplices* as he made an enemy of the world.
 
@@ -420,19 +420,19 @@ Pressing in with a look like he might slash at any second, Heinkel aimed his swo
 
 Strictly speaking, the point was aimed at the Dragon’s chest—at the heart pulsing inside the dragon husk, where the Dragon’s Blood was stored.
 
-—The Dragon’s Blood brings abundance to the earth and cures even every manner of malady in an instant.
+—The Dragon’s Blood brings abundance to the earth and cures any malady at all in an instant.
 
-That was a tale handed down in the Kingdom of Lugunica since antiquity, said to be one of the three supreme treasures the Divine Dragon bestowed upon the Kingdom when the Three Great Heroes once drove back the Witch of Envy.
+That was a tale handed down in the Kingdom of Lugunica since antiquity, and the blood was said to be one of the three supreme treasures the Divine Dragon bestowed upon the Kingdom when the Three Great Heroes once drove back the Witch of Envy.
 
 And it was the final drop of lifeblood pumped by the heart of a mighty Dragon—something with few legitimate ways left to obtain now that almost all Dragons had departed the earth.
 
-The chance to obtain that Dragon’s Blood was right before his eyes. —That fact scorched the soul of Heinkel Astrea, who had chased a miracle for more than ten years.
+The chance to obtain that Dragon’s Blood was right before his eyes. —That fact ceaselessly scorched the soul of Heinkel Astrea, who had chased a miracle for more than ten years.
 
 “At last—at last, Louanna…!”
 
 “…That your wife’s name?”
 
-“Yes. My wife… Louanna, who’s been sleeping this whole time—the Dragon’s Blood has to be able to wake her up. That’s why I cooperated with you!”
+“Yes. My wife… Louanna, who’s been asleep all this time, all this time—the Dragon’s Blood has to be able to wake her up. That’s why I cooperated with you!”
 
 “Yeah, I know you did your part, and I give you credit for it. Truth is, having you as insurance is what let me pin your son down.”
 
@@ -442,9 +442,9 @@ Rather than a back-and-forth, it was more accurate to say Heinkel was too worked
 
 Quietly updating his matrix here too, Aldebaran tried to choose his next words to calm Heinkel down, when—
 
-“Uuum, sorry to interrupt your chat. Mind if I ask a quick question~?”
+“Uuum, sorry to interrupt your lovely chat. Mind if I ask a quick question~?”
 
-“What is it, maid?! I’m in the middle of an important talk with this bastard—”
+“What is it, maid?! I’m in the middle of an important talk with this bastard…”
 
 “That flashing and booming going on over by the dunes—could that maybe be your son, Heinkel-sama?”
 
@@ -458,11 +458,11 @@ Having apparently had eyes only for the Divine Dragon he’d dreamed of, Heinkel
 
 “Just what you’re thinking. The Sword Saint and the Witch of Envy.”
 
-“—Tch! Why… why the hell is that happening?!”
+“—Hk! Wh-why… why the hell is that happening?!”
 
 Eyes snapping wide in shock, Heinkel glared toward the sea of sand where his son and the *Witch* were clashing. Then, his shoulders trembling violently—
 
-“That’s not what I heard! Use me to stop him—that was the deal… Stop it, stop it right now! The Witch of Envy?! That’s insane…!”
+“That’s not what I heard! Use me to stop him—that was the deal… Right now, make him stop right now! The Witch of Envy?! That’s insane…!”
 
 “Sorry, can’t grant that request. Your pay, old man, is the Dragon’s Blood. Stopping things here wasn’t part of the original deal. I can’t give you both.”
 
@@ -478,9 +478,9 @@ Watching that weakness of will, Aldebaran felt nothing but pity for him. —Alde
 
 He too was a clay doll toyed with by fate, saddled with a family far beyond his measure.
 
-Oblivious to what was going through Aldebaran’s head, the tip of Heinkel’s sword rose and fell over and over, until—
+Oblivious to what was going through Aldebaran’s head, Heinkel let the tip of his sword rise and fall over and over, until—
 
-“Heinkel-sama, I really, really don’t want to get dragged down with you, so could you please stop throwing a tantrum and dragging your feet like that?”
+“Heinkel-sama, I absolutely do not want to get caught in the fallout with you, so could you please stop dithering and throwing a tantrum like that?”
 
 Unable to stand watching any longer, Yae hit him with a bone-chilling line.
 
@@ -488,9 +488,9 @@ Aldebaran clapped his hand to his forehead, and Heinkel glared daggers at her. T
 
 Then, staring straight at Heinkel with eyes that didn’t match the smile on her lips at all—
 
-“Going back and forth whining after you already agreed to do it is pathetic, you know. If the things you want are in two different places, you can’t reach for one while you’re reaching for the other—that’s just obvious. You’re not a child.”
+“Whining and wavering after you already agreed to do it just shows you don’t know when to give up. If the things you want are in two different places, you can’t reach for one while you’re reaching for the other—that’s just obvious. You’re not a child.”
 
-“—Tch, no matter how old he gets, he’s still my kid!”
+“—Hk, no matter how old he gets, he’s still my kid!”
 
 “Oh boy, there’s no talking to him~. —Al-sama?”
 
@@ -512,9 +512,9 @@ The next instant, *Aldebaran*’s foreleg came crashing down from directly above
 
 “You’re acting all cool and brooding, but didn’t Heinkel-sama just die? That hit looked like it would’ve put even me at death’s door.”
 
-“He ain’t dead. Didn’t hold back… at all, really, and he’s still not dead. Always figured the old man was weirdly tough, and huh, look at that.”
+“He won’t die. I held back… well, no, I didn’t, but he won’t die. Always figured the old man was weirdly tough, but now I get it.”
 
-“…I haven’t really asked properly yet, but what’s the deal with this Divine Dragon-sama talking just like you, Al-sama?”
+“…I haven’t really asked properly yet, but what’s the trick behind this Divine Dragon-sama talking kinda like you, Al-sama?”
 
 “I’ll tell you later. No time to waste right now.”
 
@@ -522,7 +522,7 @@ Answering Yae’s demand for an explanation like that, Aldebaran crouched beside
 
 “Whoa.”
 
-A hand clamped onto his outstretched wrist, making Aldebaran catch his breath. The one grabbing him was Heinkel—who had just taken what sounded like an unrestrained blow from the Dragon.
+A hand clamped onto his outstretched wrist, making Aldebaran catch his breath. The one grabbing him was Heinkel—who had just taken what was apparently an unrestrained blow from the Dragon.
 
 Heinkel’s eyes couldn’t seem to focus, yet he glared up at Aldebaran with a terrifying intensity. Reading what was in that gaze, Aldebaran let out a breath.
 
@@ -540,7 +540,7 @@ Then, spotting Yae raising her heel as if to deliver a kick to Heinkel—
 
 “You don’t. It’s an order. You carry him.”
 
-“Boo~, Al-sama’s a brute~, fine, fiiine~”
+“Boo~, Al-sama’s a brute~, fine, fiiine.”
 
 Sticking her tongue out with a *bleh*, Yae crouched down and started digging up the buried Heinkel. Beside her as she worked, Aldebaran glanced up at *Aldebaran*.
 
@@ -550,19 +550,19 @@ Sticking her tongue out with a *bleh*, Yae crouched down and started digging up 
 
 “…With the old man’s position and personality, that sounds like a life full of misery. Poor guy.”
 
-He felt sorry for putting him through this, so he hoped Heinkel would live as strongly as he could.
+He felt sorry that it had come to this, but he hoped Heinkel would live as strongly as he could.
 
 Rough as his lot was, Heinkel’s misfortune wasn’t the worst in the world. Not that he expected the guy to listen to a canned platitude like that.
 
-“Besides, whatever kind of relationship could’ve taken that sort of comfort just ended anyway.”
+“Besides, the kind of relationship where that sort of comfort gets through probably just ended.”
 
-He had neither the right to feel sorry about that, nor the standing to wish he could make it up to him.
+He had neither the standing to regret that, nor the right to wish he could make it up to him.
 
 Knowing that much, Aldebaran stopped any further airing of his feelings. Instead, he called out “Yae” to the girl still working.
 
 “Money.”
 
-“Out of context, that’s the worst line ever. Heere you go~”
+“Out of context, that’s the worst line ever. Heeere you go.”
 
 Yae fished inside her clothes and tossed him a leather pouch; Aldebaran caught it. Pulling out a single gold coin, he flicked it with his thumb—
 
@@ -580,17 +580,17 @@ Beside *Aldebaran* sat an empty water barrel; the man had actually filled the or
 
 “Your unhinged shinobi stories never miss.”
 
-She probably meant she wouldn’t fold over something like this after surviving that kind of hell, yet all that came across to Aldebaran was how crazy shinobi were—plus a depressing reminder of the awful time he’d been put through by the craziest shinobi in the empire.
+She probably meant she wouldn’t fold over something like this after surviving that kind of hell, yet all that came across to Aldebaran was how crazy shinobi were—plus corroboration for his depressing memories of the awful time he’d been put through by the craziest shinobi in the empire.
 
 Anyway—
 
-“W-wait! …No, please wait!”
+“W-wait! …No, I mean, please wait.”
 
 Just as Aldebaran and his group turned to leave, the proprietor called out to stop them.
 
 Given what a freak show they were—plus that violent strike from the Dragon just moments ago—speaking up must have taken real courage. Swallowing hard as Aldebaran and the others looked back, the proprietor spoke.
 
-“Please… please stop that calamity happening at the Pleiades Watchtower! You are Divine Dragon Volcanica-sama, aren’t you?!”
+“That… could you please stop that calamity happening at the Pleiades Watchtower? You are Divine Dragon Volcanica-sama, aren’t you?!”
 
 “Ah…”
 
@@ -608,7 +608,7 @@ However—
 
 “—!”
 
-“Sword Saint-san’ll hold it back out of sheer stubbornness, sure, but there’s no guarantee the shockwaves won’t reach this far. Better leave town for a few days.”
+“Sword Saint-san oughta stop it out of sheer stubbornness, but even so, there’s no guarantee the shockwaves won’t reach this far. Better leave town, just for a few days.”
 
 “A few days… how long, exactly…?”
 

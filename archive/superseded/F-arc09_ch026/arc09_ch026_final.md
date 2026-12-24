@@ -1,0 +1,437 @@
+# Chapter 26 — The Sword Demon vs. Crimson Sakura
+
+A fierce sword-aura filled the room to the brim, raising goosebumps on her skin—no joke.
+
+Her mind was trained to stay unshaken through most crises, yet even amid a string of the unexpected and the unforeseen, a turn like this stood out as an anomaly among anomalies.
+
+“—Wilhelm Trias.”
+
+Rolling the offered name around in her mouth, Yae Tenzen quietly tightened her guard.
+
+They had exchanged only a single clash, yet she had taken his opening kick right off the bat, leaving her on the back foot.
+
+Even after leaping backward to bleed off the impact, the kick’s heavy ache lingered through Yae’s slender frame. Had she not given ground, it carried enough force to punch a boot-shaped hole straight through her stomach. Delivering that to a woman without holding back—just as he had claimed himself, he was no gentleman.
+
+A far more fitting name for this aging swordsman had been ready and waiting in this kingdom for over forty years.
+
+Namely—
+
+“—The Sword Demon-san himself making an appearance! I’m just thrilled~ to meet a celebrity. That tale of how you avenged your late wife—truly the pride of the Kingdom’s blade, right~?”
+
+“————”
+
+“Oh? Though if I remember right, I heard you had an unexpected reunion with your wife afterward, too! What happened in the Water Gate City must have been dreadfully painful for you, wasn’t it? You have my deepest sympathies—boo-hoo-hoo.”
+
+“————”
+
+Pressing a finger beneath her eye in mock tears, Yae watched the man’s every move.
+
+Beneath her crimson gaze, the old swordsman—Wilhelm—stood poised without the faintest tremor, a keen sword-aura coursing through the twin blades in his hands as he fixed his eyes on her.
+
+From the quiet light in those blue eyes, Yae understood at once: her brazen attempt to trample on his heart and throw him off balance had misfired, leaving her doing nothing more than playing the part of a spiteful woman.
+
+“…Going by what I’d heard, I figured you were much more of a hothead~”
+
+Apparently, even that could not be relied on.
+
+Her source of information had been none other than Heinkel himself; if his word on his own father could not be trusted, what on earth was she supposed to expect from the man? She would have been better off leaving him to babysit Felt rather than the Dragon.
+
+Then, if Heinkel had let Felt slip away, she might have gained a pretext to dispose of the girl and cut Heinkel loose all at once.
+
+And the reason Yae’s thoughts had wandered there was—
+
+“Aside from the old village chief, there shouldn’t be many people who can see through my concealment—Felt-sama, did you perhaps get up to some mischief?”
+
+“Now that’s a load of crap if I ever heard one. You know damn well I can’t move a muscle in here.”
+
+“————”
+
+“I ain’t done a thing except jaw with you. That’s every ounce of what I’ve got left right now.”
+
+With a trace of self-directed frustration in her voice, Felt answered from the corner of the room where she had retreated.
+
+She did not have the temperament to pull off an act of anger that deftly. If she had acting chops refined enough to control even the tremor in her voice, Yae would have had to applaud the skill it took to fool her this far.
+
+So Yae contented herself with a light tug on the steel thread looped around Felt’s neck, just enough to remind her it was there.
+
+“Please don’t go thinking of running away, all right? I’d hate to force Felt-sama’s adorable little head and body into a tearful parting.”
+
+“That’s one more smack to your ass. And not that I’m one to talk, but—”
+
+“Yes?”
+
+“You ain’t got time to look away right now, do ya?”
+
+Sticking her tongue out with a sharp *bleh*, Felt was almost endearing in how unendearing she was. Still, Yae needed no reminding; she had not taken her guard off Wilhelm for a single instant. Standing in the exact same spot as before, Wilhelm had yet to commit to a move against her unfamiliar steel-thread arts. That much was only natural.
+
+—Most of a *shinobi*’s arts were specialized for striking into an opponent’s blind spots.
+
+That was precisely why, unlike a warrior’s combat techniques meant for fighting, the techniques of a shinobi—meant for killing—were called arts. Yae’s steel-thread arts were the pinnacle of the craft.
+
+The more battle-hardened the warrior, the more cautiously they approached a fight. And using that very caution to lay trap after trap, tenfold and twentyfold like a spider’s web, was a shinobi’s true calling—
+
+“—Four moves.”
+
+“—? Excuse me?”
+
+Unable to read the meaning of the words that slipped from Wilhelm’s lips, Yae knitted her brows.
+
+To her question, Wilhelm gave no spoken reply. Yet an answer came all the same—his eyes narrowed a fraction, and a razor-sharp sword-aura burst forth, threatening to flay Yae’s whole body.
+
+“—!”
+
+The instant she sensed him coming, Yae mobilized all ten fingers without hesitation, hurling a slaughterous barrage of steel threads at the Sword Demon—not to subdue, but to kill. Al’s order against killing only mattered in the outcome. If he somehow survived an attack meant to kill him, all the better; an attack held back to spare him would never work on an opponent like this.
+
+From all four quarters and eight directions, subdivided further into sixteen and thirty-two, an inescapable crushing net of steel threads closed in—and against it, Wilhelm flashed the twin blades in his hands—
+
+“Oooooh—!!”
+
+The wind whipped up by his twin swords literally swept the murderous barrage of steel wire aside.
+
+At that sheer speed, the clash of steel on thread rang out as a single sound, and the sparks struck between them gave Yae the illusion that her eyes were being seared. Her opening volley had been turned aside by overwhelming blade-pressure, yet her steel-thread arts did not falter.
+
+Giving slack to the steel threads spun from her rings, she prepared a still finer volley—and in that split second, right before Yae’s eyes, the room’s *floor* was sliced loose and flipped upward.
+
+—What rose into the air was a section of floorboards, carved free and stomped at one edge so it reared up like a wall. A slab of *floor* the size of a lavish bed blotted Wilhelm from Yae’s sight.
+
+“————”
+
+With a thunderous stomp, he kicked that *floor* straight at Yae.
+
+With nowhere to dodge inside the cramped room, Yae shifted the angle of the threads controlled by her left hand to meet the hurtling *floor*—not slicing it, but binding it, catching its momentum, and hurling it right back.
+
+Riding the full rebound of his own kick, the returned *floor* tore back faster and deadlier than it had come, barreling straight at the Sword Demon to blow him away.
+
+And then—
+
+“Huh?”
+
+A sharp, piercing report echoed through the room, and Yae’s eyes went wide at the sight of the *floor* pinned dead in midair.
+
+Its speed had accelerated, its force doubled by its sheer weight. Yet the Sword Demon had met the rebellious *floor*’s dead center of mass with his blade-tip, without a hair’s breadth of error, canceling its entire momentum to a dead stop in midair.
+
+It was a feat of divine mastery beyond the reach of human hands.
+
+Yae knew it well, having spent much of her own life praised as a prodigy beyond ordinary mortals. Even in old age, the Sword Demon’s swordsmanship still stood firmly inside the realm of the divine.
+
+“Three moves.”
+
+Beyond the *floor* suspended in midair, Wilhelm murmured into Yae’s breathless stillness.
+
+Hidden behind a *floor* of decent width and generous length, Wilhelm was out of her line of sight. Yet the advantage of steel threads lay in delivering attacks where eyes could not see and blades could not reach.
+
+She routed her threads around the *floor* to flush the Sword Demon out to either the left or the right.
+
+And on both sides where he might emerge, threads were already strung—
+
+—An instant later, a blade-tip burst straight through the suspended *floor*, lunging toward Yae’s nose.
+
+Steel rang against steel, launching the sword with the velocity of a heavy bow. He had struck the pommel of the blade embedded in the *floor*, driving it clean through.
+
+Faced with a projectile not merely unexpected but beyond all reason, Yae abandoned trying to snare the sword with her threads, nudged its course by a fraction, and tilted her slender neck to evade a fatal blow. The blade-tip sheared past her throat and buried itself with a sharp thud in the wall right beside her.
+
+She had dodged. And even in that heartbeat, Yae had not taken her eyes off the Sword Demon.
+
+Which was why she realized her blunder the very next instant.
+
+The sword had sunk deep into the wall immediately to the right of her neck—sealing off her escape to anything but the left.
+
+And right into that space—
+
+“Ryaaaah—!!”
+
+Vaulting off the *floor* and kicking against the ceiling for speed, the Sword Demon’s downward slash fell upon her.
+
+The straight vertical cleave aimed dead-on for her life, biting deep into Yae’s left shoulder.
+
+***
+
+Wilhelm van Astrea—no, Wilhelm Trias—had been staying in the Royal Capital in search of a way to heal his liege, Crusch Karsten.
+
+During the battle against the Witch Cult in Priestella, the Water Gate City, the Sin Archbishop of Lust had poured a foul poison into Crusch’s body that gnawed at flesh and mind alike, leaving her gasping in curse-like agony ever since.
+
+Not even Ferris, who held the title of Blue as the finest healer in the Kingdom, had been able to ease her torment—until, at long last, a ray of hope had broken through only recently.
+
+Crusch’s condition had not dramatically improved. Rather, word had arrived of a means that might open the door to a cure: a path to the Pleiades Watchtower had been forged.
+
+If they could borrow the power of one of the Kingdom of Lugunica’s Three Great Heroes—the Sage Shaula, said to be all-knowing and all-powerful—they might find a way to purge the foul poison tormenting Crusch.
+
+“If it’s to save Crusch-sama, we have no choice but to cling to anything—even if we have to bite into stone.”
+
+Wilhelm had no words to admonish Ferris for seizing upon that news in desperation.
+
+Ever since the Witch Cult had stolen Crusch’s *memories* the previous year, leaving her a vastly different person from who she had been, Ferris had supported and tended to her with unwavering devotion. Rebuilding his relationship with Crusch from scratch must have brought Ferris no small share of anguish and bewilderment of his own.
+
+After nearly a year of that struggle, a bond of trust—different from before, yet no less unshakable for being different—had finally taken root between the two of them.
+
+And the Sin Archbishop of Lust, Capella Emerada Lugunica, had ruined it all.
+
+Crusch’s agony since then needed no repeating, and the sight of Ferris staying faithfully at her side through it all had been almost unbearable to watch.
+
+So when word came that Subaru and his companions, who had set out for the Pleiades Watchtower, had succeeded in reaching it, a searing hope burned through Wilhelm and Ferris far more fiercely than mere admiration.
+
+It had felt odd that Subaru’s group had not brought the news back themselves, yet they could hardly pry too deeply into another camp’s affairs.
+
+Still, they had heard that trial passages were being run to ensure reliable travel to and from the tower. Unable to sit still, Wilhelm and Ferris had come to the Royal Capital to learn whether those efforts had succeeded—and, if at all possible, to plead for a place in the next party heading for the tower.
+
+And there, in a chamber of the Royal Guest Hall reserved for visiting dignitaries—
+
+“—There is something I must bring to your attention, and a matter in which I must ask for your cooperation.”
+
+From the young man who served as the Emilia Camp’s internal affairs officer, Wilhelm was told the outline of a calamity that threatened to shake the Kingdom’s very foundations—along with two names that gave him reason to take up his swords.
+
+“Ryaaaah—!!”
+
+Kicking off the ceiling, he drove a straight downward cleave into the red-haired girl—a shinobi of formidable skill.
+
+Her hair-thin wire weapons were far too versatile, scattering lethal threats along erratic trajectories. Judging that a drawn-out fight would only raise the odds of a fatal slip, he had forced a short, decisive clash.
+
+The biting strike cut into her left shoulder and should have sliced straight through to her right flank in a diagonal cleave, severing her life in two—
+
+“—!”
+
+In that instant, the girl clenched her teeth hard and sank into the floor—no, she did not sink. The floor itself was shredded to pieces by her threads. The girl plummeted first into the underground cavity below, and Wilhelm went dropping right after her.
+
+Shooting out a hand on reflex, he wrenched the sword that had pinned her movement free from the wall, reclaiming both blades.
+
+He had fallen short of severing her left shoulder, yet the wound was undeniably deep. The true terror of a shinobi was that the moment they vanished from sight, they became five or ten times deadlier than when they stood in plain view.
+
+Which meant—
+
+“—I’ll finish this here.”
+
+Without any prior arrangement, Wilhelm’s voice and the girl’s overlapped as one.
+
+Plunging into the gaping, pitch-black pit beneath them, Wilhelm caught a fleeting glint of reflected light in the gloom—revealing a lethal riot of threads stretched across the shaft like a spider’s web.
+
+***
+
+Falling backward into the depths, Yae bound her left shoulder tightly with steel thread to stanch the bleeding.
+
+She had let the blade bite rather deeply into a maiden’s soft skin, yet her life’s virtue remained intact, so she called it safe out of pure sore-loser pride—while marveling all the same at the sheer terror of the Sword Demon’s bladework.
+
+One move to turn aside her opening barrage; a second to kick the carved-up *floor* at her; a third to pin the rebounding *floor* in midair; and a fourth to drive his sword straight through it as a decoy and rush in for the kill—just as he had declared at the start, she had nearly been killed in four moves.
+
+“Why is it always nasty old men…!”
+
+The closest to home, that worst-tempered of all, the Wicked Elder; the giant-kin elder who had pushed Al to the brink out on the plains; and now the Sword Demon, standing at the summit of the sword with no mind for his age—every old-timer Yae could think of on the spot had never learned how to mellow out.
+
+In the first place, it was the way of this world that the flame of one’s life could snuff out at any moment. Which meant that simply surviving to old age in a world like this proved an elder had won the culling of life.
+
+“That’s why ya gotta watch out for old geezers and hags. Folks who think the elderly are weak and brittle end up under the sod long before they ever grow old themselves. Course, comin’ from a freak of nature like me—a shinobi who actually lived to old age—maybe that’s rich, eh?”
+
+Recalling the booming laugh of the village chief, who had survived an especially brutal path, made Yae’s cheek twitch.
+
+Stealing an enemy’s eyes, clouding their mind, sealing their feet, and claiming their life—that was the essence of the shinobi. Even Yae, an honor student in the arts of mind-clouding, knew she could not match the chief’s seasoned years on that front.
+
+Yae probably was not quite that twisted in temperament, nor did she expect to live long enough to become so. In fact, she had already come within a hair’s breadth of being killed by Al once.
+
+She did not expect that kind of luck to hold forever—a miracle like the whim of a tenderhearted monster.
+
+“————”
+
+Having yanked his sword from the wall, Wilhelm dropped down the shaft right after her.
+
+Seeing the conviction in the Sword Demon’s movements—clearly backed by real combat experience against shinobi—Yae harbored an endless grudge against the Vollachian Empire for doubtless dispatching shinobi after him in the past, and against those predecessors for failing to kill Wilhelm while they had the chance.
+
+Compressing all of it into a single breath and exhaling, a switch clicked inside Yae—and her field of vision expanded, letting her peer through the subterranean dark as clearly as in broad daylight.
+
+It was a form of bodily manipulation honed through training for the dark of night, adjusting the blood flow around her eyeballs to alter how she saw.
+
+As the Sword Demon’s white silhouette rose clear against a world shifted from black to gray, Yae spread her hands, having finally dragged him onto her own turf—
+
+“—I’ll finish this here.”
+
+Their unlikely words rang out in unison, yet neither showed a smile or a flicker of surprise.
+
+Both had decided to kill the other. Now that psychological attacks had proven pointless, she would cast aside every mind-clouding art and devote herself wholeheartedly to reaching his life.
+
+This was the killing field of Crimson Sakura, prepared by Yae for that very purpose.
+
+—The cavernous hollow beneath the Barielle villa had not been built by Priscilla when she remodeled the manor, but was a parting gift left behind by its former owner, Leip Barielle.
+
+Priscilla’s late husband, said to have nursed a pathological distrust and paranoia toward everyone around him, had built contingency plans not only into his Capital villa, but into his domain mansion and hideouts alike.
+
+This shaft leading underground was one such precaution. Originally meant to serve as a secret escape route to the outside, Yae had sealed off the exit beforehand lest it become an entry point for enemies, leaving only the deep, plunging pit intact since it was already there.
+
+Yae had never met the man, and she felt nothing but visceral disgust for Leip—who had forced a young, beautiful bride like Priscilla into marriage and tried to use her as a puppet to seize state power—yet she could sympathize with his urge to prepare for every calamity, and had gladly ridden his coattails here.
+
+An execution ground of slaughter strung thick with steel threads, where only Yae could dart freely through the air.
+
+Even her infiltration of the Royal Capital so she could rush to Al’s aid at a moment’s notice, and her choice to keep Felt—whom she had been hauling around under surveillance—in that specific room, had all been arranged so this contingency could be sprung.
+
+Therefore—
+
+“—From here on, no holding back my feet either.”
+
+Saying so, Yae tucked her knees and slipped her shoes cleanly off her feet, stretching out toes clad in black undergarments—then spread all ten toes and loosed steel threads from the rings fitted to them.
+
+Literally not holding back a foot, let alone a hand—skillfully working all twenty digits of her hands and feet, Yae Tenzen’s perfected arts of slaughter ran rampant through the dark—
+
+“————”
+
+Both of them wanted a quick finish; on that much, they were of one mind.
+
+Mid-fall, Yae hooked a knee over one of her strung threads, killing her downward momentum to flip around, and used the wire’s tension to spring off inside the great well-like cylindrical shaft and launch her assault.
+
+Wielding an acrobat’s lightness of body, Yae danced like cherry petals caught in the wind.
+
+Her graceful dance trailed silver threads that lured all who gazed upon them to their deaths, and wherever she danced, blossoms of blood bloomed from those she entertained—hence, Crimson Sakura.
+
+A beautiful, cruel crimson cherry tree blooming lush on the blood drained from fallen corpses.
+
+“—!”
+
+A fury worthy of that dreaded epithet struck without mercy, slicing across Wilhelm’s body as he fell in free descent and scattering flesh and blood into midair from beneath his fine clothes.
+
+As the wind of his twin blades lashed at her stray locks even while he fell, Yae felt almost exasperated by the Sword Demon’s sheer sharpness of eye.
+
+Unlike steel threads, a sword could only reach as far as the arm swinging it. On this prepared execution ground, Wilhelm had no choice but to stay purely on the defensive.
+
+Naturally, Yae had no intention of ever closing in on Wilhelm while gravity held him helpless, not when she could flit freely through the dark on her threads.
+
+Maintaining a mid-range distance his blades could never hope to reach, she poured on a one-sided barrage of steel threads—before her dance reached its final bar, before the Sword Demon hit the bottom and regained his footing.
+
+Yae’s arm rose with unhurried grace. Blood spurted.
+
+Yae’s slender leg traced the wall and empty air. Blood spurted.
+
+Yae’s lithe body twisted, arching to its utmost limit. Blood spurted.
+
+With every step that brought Yae’s dance nearer to completion, the Sword Demon took threads he could not fully parry, dyeing himself in blood.
+
+Across his legs, his torso, his shoulders, his neck, his cheek, his forehead—the razor-sharp steel threads licked open wound after wound, bleeding the Sword Demon toward death.
+
+Yet—
+
+“—What naaasty eyes.”
+
+The gaze housing that terrifyingly clear sword-aura had not clouded its fighting spirit by a single shade.
+
+“————”
+
+On top of the steel threads Yae wielded from both hands and feet, there were already threads stretched taut throughout the pit.
+
+Needless to say, if he devoted all his focus to Yae and carelessly brushed a taut wire with a limb, it would come right off; if his neck or torso hit one, it was farewell to his life.
+
+By now, for Wilhelm, this great pit was no different from the jaws of a Witchbeast he had leapt into without thinking—his flesh pared by its fangs, his blood lapped by its tongue, left only to drop into its belly and dissolve. Yet his eyes were not those of a man thrashing in futile defiance against despair.
+
+“Still, there isn’t much you can do, is there?”
+
+Even setting that gaze aside, Yae did not underestimate the Sword Demon enough to think it would end here. Having long since tossed Heinkel’s assessment of Wilhelm out the window as worthless, Yae judged him solely by what her own eyes had verified in this clash of lives.
+
+Accordingly, against the Sword Demon falling helplessly through the air, she stayed alert for two possible attacks.
+
+One was kicking off the shaft wall to unleash a sword-strike on par with the one that had driven her underground. The other, just as he had done above, was hurling a blade straight for her life.
+
+And which of those two choices it would be came faster than a blink.
+
+“—Hss.”
+
+The instant her extended black toes traced a circle and carved three gashes across Wilhelm’s cheek, the Sword Demon swung his twin blades straight down to bat her threads away—and his sturdy leg coiled, pressing a boot sole against the wall.
+
+A slight bend of the knee was all it took to gather leg strength enough to rocket through midair—and an instant before he launched, both raised arms hurled his two swords, sending them streaking straight for Yae’s life.
+
+Two streaks of silver light tore through the air toward her, and Yae evaded them within the seamless flow of her dance.
+
+Somersaulting off a strung thread, she let the blades graze hair-thin past her inner thighs and arched back, escaping unscathed. Then she slammed the steel threads of both feet into the Sword Demon rushing in behind his blades.
+
+Empty-handed and with no way to parry the threads, Wilhelm twisted midair, shielding his head to slip through the mesh with minimal damage. Yet Yae was already gone from his line of charge, rebounding away on her threads far out of the unarmed Sword Demon’s reach.
+
+She had successfully fended off both moves she had been guarding against—yet it was still far too soon to breathe easy.
+
+“—Oooooh!”
+
+Having kicked off the wall and come up empty against Yae, Wilhelm reached the opposite wall of the cylindrical shaft—where his two thrown swords were already embedded. Snatching them free, he kicked off the wall once more.
+
+Chasing Yae as she fled diagonally upward, Wilhelm shot upward like a bullet. From there, he kicked off the opposite wall, leapt to the wall across from it, and repeated the maneuver again and again, closing the gap on the dancing, ascending Yae in one explosive surge.
+
+“You’ve got to be kidding…!”
+
+Chased down by sheer brute force, Yae felt shock tremble deep in her throat.
+
+Kicking off walls to climb in rebounding leaps—Yae could do that much herself. That alone was nothing to marvel at. What defied belief was that the space Wilhelm was rebounding through was strung thick with countless steel threads laid by Yae’s own hands.
+
+Normally, leaping through without time to inspect the space meant risking being sliced to ribbons on the wires.
+
+Yet Wilhelm showed no fear of that. Why? Because during his single fall through that space, he had mapped where the threads were strung—and was leaping upward through the gaps without touching a single one.
+
+It was a terrifyingly bold gamble born from freakish combat instincts, keen eyes, and the nerve to stake his life without hesitation on what those eyes had verified.
+
+Watching the Sword Demon plunge fearlessly into her storm of silver threads as she fluttered upward, Yae decided she had no choice and reached for her trump card—
+
+“—Hup, yah!”
+
+Bouncing off a thread to soar high, Yae stretched out all four limbs upside down, entangling the steel threads shot from all twenty digits with the threads already strung across the shaft, and yanked her limbs inward.
+
+Yae’s deft steel-thread arts could use how the wires tangled and the objects around them to bind over a hundred ruffians at once in a forest skirmish. Even for her, she poured in enough strength to feel every bone and muscle in her body nearly tear apart, wrenching the steel threads taut all at once.
+
+In that instant, snapped steel threads whipped wildly and unpredictably through the cylindrical shaft.
+
+Using a trick like slicing sausage with twine combined with the recoil of taut steel wire snapping under tension, it was a slashing storm of threads whose paths and strikes even Yae could not fully predict—tearing apart the entire space at once.
+
+And on top of that—
+
+“—A capable maid always adds one extra touch!”
+
+Looking down on the space being crushed by countless lashing wires, Yae drew the rings on both hands to her lips and kissed them. Instantly, fire raced down the threads extending from her rings—and a beat later, an explosive inferno erupted.
+
+A raging tempest of slicing threads paired with scorching hellfire that burned everything to ash—turning over two trump cards at once, Yae’s merciless shinobi arts engulfed the Sword Demon in crimson light and scorched him whole.
+
+“Just as I thought—”
+
+She had not been able to keep to the no-killing order, Yae reflected with a tinge of regret at the outcome of the fight.
+
+Still, she had known it from the very instant they began. He was not an opponent you could beat while trying not to kill him. He was the sort of opponent where only going in for the kill even earned you the right to decide who lived and who died.
+
+So—
+
+“Let’s keep this a secret from Heinkel-sama—”
+
+“—No need. He too ought to know that I am here.”
+
+In that split second, a flash of steel burst straight out of the roaring flames and swept across Yae in midair.
+
+“—Ugh!”
+
+Her torso cleaved by the honed flash of a blade, unable to bleed off the blow’s force, Yae spun through the air spraying blood in a way altogether unlike her dance, her eyes flying wide as she groaned in disbelief at what had just happened.
+
+What had happened was plain enough. Her enemy had survived both that storm of steel threads and the follow-up inferno. The question was how he had pulled it off.
+
+Wilhelm’s final leap had been straight up—a completely different trajectory from his earlier diagonal wall-rebounds. And to make that jump inside this shaft, there was only one method, the same one Yae herself used: kicking off the steel threads as footholds.
+
+“How did you use my threads…?”
+
+“You showed me often enough—your threads are fearsomely sharp weapons, yet at a certain angle and with the right pressure, they can bind without cutting.”
+
+Wilhelm’s answer proved he had seen straight through the exact nature of her steel threads.
+
+What was absurd was that he had seen through it in the middle of a brief fight—and once again made the split-second decision to stake his life on something unproven.
+
+And even more baffling—
+
+“Then what about the fire?”
+
+“I cut it.”
+
+At that brutally terse, impossible answer, Yae let out an exasperated sigh.
+
+He probably was not lying. His tone was just that matter-of-fact. And the moment she accepted it, a certain remark floated back to a corner of her mind.
+
+Words she had once tossed far aside as useless—
+
+“—My old man’s strong. Absurdly strong. You and that Aldebaran bastard might be something else too, sure, but even so, my old man scares me more. That’s what the Sword Demon is.”
+
+Twisted up as he was, Heinkel’s assessment had been right on the mark.
+
+She would not admit he was stronger or scarier than Al, yet at the very least, he was far more terrifying than Yae.
+
+—At that moment, there was one miscalculation Yae Tenzen had made in admitting as much.
+
+It was that, coming from Heinkel, she had taken his information with a grain of salt. And more than anything, Wilhelm’s skill had grown sharper than in the records Yae had studied—the battle against the White Whale, the subjugation of Sloth, the defense of the Water Gate City. Unknown to Yae, he was closing in once more on the peak of his active prime—the era when he had bested the Sword Saint.
+
+And so, the battle between Crimson Sakura and the Sword Demon that began in the Barielle villa—
+
+“—Zuaaaah!!”
+
+—went to the Sword Demon, whose flashing blade cut short the dance’s completion and dyed the true form of the crimson cherry blossom in blood.

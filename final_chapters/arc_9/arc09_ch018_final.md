@@ -1,10 +1,10 @@
 # Chapter 18 — A Hundred Times the Trouble
 
-—What was spoken of were days of solitary struggle and ineffaceable remorse.
+—What was recounted were days of solitary struggle and ineffaceable remorse.
 
-A story of history that had been resolved to be treated with care, with gravity, with reverence.
+A story of history that, by firm resolve, had to be treated with care, with gravity, with reverence.
 
-And even after pouring it all out, the posture of still looking forward, refusing to let go, was so fragile.
+And even after it had all been poured out, that stance of still facing forward, insisting it must not be let go, was so fragile.
 
 “Payment, you know.”
 
@@ -18,7 +18,7 @@ The first time, she had ordered oblivion; this second time, what would she decre
 
 As if mocking me for instinctively stiffening, the Witch—trailing the scent of flowers—touched her fingertip to a white handkerchief fluttering in the wind.
 
-—Trimmed in gold along its white cloth, embroidered with a great spirit in the form of a gray cat, it was.
+—Its white cloth edged in gold, embroidered with the great spirit in the form of a gray cat, that was—
 
 “The handkerchief Petra gave me before we left for the Sanctuary…?”
 
@@ -34,25 +34,25 @@ So even if I screamed *stop, stop* in my heart and tried to throw my very soul i
 
 “I have duly collected the price for the tea party. I await your next attendance from the bottom of my heart.”
 
-Showing its worth as payment, and the relief and faint happiness that spread there.
+Its worth as payment made plain, and the relief and faint happiness that had spread there.
 
-Far more than any pride that I had been the one to bring that about, the fact that it had caught the Witch’s eye was far—far, far—far, far, far—more terrifying.
+Beside the pride of having been the one to bring that about, the fact that it had caught the Witch’s eye was far—far, far—far, far, far—more terrifying.
 
-Unable to comprehend what on earth I had just become complicit in.
+Unable to comprehend what on earth I had become complicit in.
 
 “So Echidna kept her promise, huh. This tea party didn’t get wiped from my memory, either.”
 
-With a white light, the dream world ended, returning from illusion to a dark, cold space.
+With a white light, the dream world ended; back from illusion, a dark, cold space.
 
 Back in that place, going over the encounter with the Witch—he noticed something was wrong.
 
 “…Emilia, where are you?”
 
-At the absence of the girl who should have been there, his heart raced and impatience flooded his chest.
+At the absence of the girl who should have been there, his heart raced and agitation flooded his chest.
 
 Overflowing anxiety and a seeping sense of wrongness—for one forced to *repeat* over and over again, a deviation from the order of things that must never happen.
 
-Driven by a rising premonition of dread, he hurried out of that place—out of the tomb.
+Driven by a rising sense of foreboding, he hurried out of that place—out of the tomb.
 
 And the instant he stepped outside the tomb, beneath the moonlight, what met his eyes was—
 
@@ -64,57 +64,57 @@ No matter how I screamed *stop*, rejected it, lamented it, resisted it, it would
 
 Because this was the indelible history of his steps, something that had truly happened.
 
-—Inside all of that, what had I been complicit in?
+—In the midst of all that, what did I become complicit in?
 
 ***
 
 —“Helmet Bastard.” The voice hurled at him unmistakably recognized Aldebaran.
 
-The presence of an ambush Yae had sensed, and a brash, familiar voice. Even without thinking too deeply, it was obvious that his all-out feint—having gone to the trouble of splitting off his main force—had ended in failure.
+The presence of an ambush Yae had sensed, and a brash, familiar voice. Even without thinking too deeply, it was obvious that his all-out feint, for which he had gone to the trouble of splitting off his main force, had ended in failure.
 
-Knowing that, the problem awaiting Aldebaran was—
+With that understood, the problem awaiting Aldebaran was—
 
-“Hey! That voice just now—that’s the blond brat! Reinhard’s master! What the hell is she doing here… Weren’t we supposed to stay hidden?!”
+“Hey! That voice just now—that’s the blond brat! Reinhard’s master! What the hell is she doing here… I thought we weren’t supposed to be found?!”
 
 A panicked Heinkel thoughtfully summed up the chaos of the situation.
 
-His flustered outburst mirrored Aldebaran’s own feelings inside, yet because the man had made a scene first, Aldebaran managed to keep his own head.
+His flustered outburst mirrored what Aldebaran felt inside, but because the man had made such an undignified scene first, Aldebaran actually managed to keep his own head.
 
 Even so, the situation was anything but bright.
 
-“…I just updated the matrix fifteen seconds ago.”
+“…I went and updated the matrix fifteen seconds ago.”
 
-Regular matrix updates to guard against surprise attacks or ambushes—a cautious measure meant to avoid risk, now backfiring completely.
+Regular matrix updates to guard against surprise attacks or ambushes—meant as a cautious measure to avoid risk, they had ended up backfiring.
 
 Fifteen seconds back from the present moment; that was the entire window Aldebaran had to retry.
 
 It meant he could no longer avoid the enemy’s ambush. —For Aldebaran, an ambush was a worse tactic to face than a surprise attack.
 
-Whether by sharp eyes or sheer gut instinct, they had struck at the exact worst possible timing.
+Whether it was a sharp eye or a wild hunch, either way, they had sprung it with unerringly nasty timing.
 
 “If she’s the Sword Saint’s master, that would be the rumored Felt-sama, right~? …Could it already be time for Heinkel-sama’s turn as a human sacrifice, maybe~?”
 
-“—Tch, if you think you’re breaking through with me as a hostage, forget it! Those people want Reinhard to inherit House Astrea. Being seen with you right now puts me in a terrible spot… If they’ve got a righteous excuse, they’ll try to kill me without a second thought!”
+“—Tch, if you think you’re breaking through with me as a hostage, forget it! Those people want Reinhard to inherit House Astrea. Being with you people right now puts me in a bad spot… If they’ve got a righteous excuse, they’re bound to come after my life without mercy!”
 
 “Uuum… in that case, wouldn’t that make you even more suited for the role of human sacrifice?”
 
-“I’m telling you, this isn’t the time for jokes!”
+“I’m telling you, this is no damn time for jokes!”
 
 Chances were, she hadn’t been joking in the slightest. Giving the shouting Heinkel an exasperated look, Yae shrugged at Aldebaran with a “What’ll we do~?”
 
-Unlike the two shaken middle-aged men, Yae took the crisis in front of her with cool detachment. Perhaps it was the fruit of her shinobi training, but that iron nerve of hers was genuinely admirable.
+Unlike the two shaken middle-aged men, Yae took the crisis in front of her with cool detachment. Perhaps the fruit of her shinobi training, that hard-tempered nerve of hers was genuinely admirable.
 
-It was a state of mind Aldebaran didn’t think he could reach even if he died millions of times—
+It was a state of mind the likes of Aldebaran seemed unlikely ever to reach, however many millions of times he died—
 
 “Either way, offering up the Old Man would be pointless.”
 
-If it was Felt and her crew waiting outside the woods, then just as Heinkel gloomily realized, he had next to no value as a hostage. In fact, there was a strong chance they’d gladly trample his life underfoot and finish it off with “Here lies the respected Heinkel Astrea” carved onto a gravestone.
+If it was Felt and her crew waiting outside the woods, then just as Heinkel had sadly recognized, he had next to no value as a hostage. In fact, there was a strong chance it would end with them seizing the opportunity to trample his life underfoot and carving “Here lies our beloved and respected Heinkel Astrea” onto a gravestone.
 
 Then again, the only reason nothing but pessimistic pictures came to mind was a lack of material to paint an optimistic one.
 
 “Yae, Old Man, hold tight here. I’ll go take a look first.”
 
-“Wh—Are you out of your mind?! This woman’s a shinobi, isn’t she? Shouldn’t she be the one going first?! Tell him yourself!”
+“Wh—Are you out of your mind?! This woman’s a shinobi, isn’t she? Shouldn’t she be the one going first?! You tell him so too!”
 
 “—. Al-sama, that really is the best move, then?”
 
@@ -128,19 +128,19 @@ When he gave a clipped reply and dipped his chin, Yae backed down smoothly with 
 
 At Yae’s covering fire, Heinkel reluctantly swallowed his words.
 
-Leave it to the Divine Dragon’s prestige—even when the dragon himself was senile, it worked wonders in all sorts of ways. Even in a situation where they’d been completely outplayed, it made people blindly trust that Aldebaran wouldn’t go down empty-handed.
+Leave it to the Divine Dragon’s prestige—even when the dragon himself was senile, it worked wonders in all sorts of ways. Even in a situation where they’d been completely outplayed, it made people blindly trust that Aldebaran wouldn’t take a fall without coming up with something in hand.
 
-Unfortunately, despite Yae’s certainty, having no plan at all was pretty much the exact truth.
+Unfortunately, the very thing Yae had declared impossible was true: he had no plan whatsoever.
 
 “Now then—will it be a demon or a serpent?”
 
-Either way, it made his stomach sink. Hiding that grim state of mind inside his helmet, Aldebaran left the two behind and walked straight out of the woods.
+Either way, it made his heart sink. Hiding that grim state of mind inside his helmet, Aldebaran left the two behind and walked straight out of the woods.
 
-What he wanted for judgment material was confirmation of who he was up against, and the size of their force—
+What he wanted, to base his judgment on, was confirmation of who he was up against, and their fighting strength—
 
-“—Heh? Marching right out in the open—you’ve got your mind made up nice and clean, huh?”
+“—Oh? Marching right out in the open—you’ve got your mind made up nice and clean, huh?”
 
-The view blocked by tall trees abruptly opened up, and a plain stretched out before Aldebaran’s eyes.
+His view, blocked by tall trees, abruptly opened up, and a plain stretched out before Aldebaran’s eyes.
 
 Across that plain, standing tall and bold with a grin baring her white canines, was a girl with distinctive blond hair and red eyes—the exact opponent he had deduced from the voice and words: Felt.
 
@@ -150,7 +150,7 @@ After already going through an encounter battle with Reinhard, seeing her here w
 
 On top of that, from the moment he had guessed it was Felt, Aldebaran had already begun estimating her camp’s combat strength. —As things stood, their two headline pieces, the Sword Saint and the Gray, were already off the board.
 
-Going by the Water Gate City of Priestella, the core of her camp was the trio of ex-thugs, Flam’s as-yet-unseen younger sister, and the old giant who had stormed the royal castle. Felt’s own strength was still an unknown, true, but there was no way she came anywhere close to Priscilla.
+Going by what had happened in the Water Gate City of Priestella, the core of her camp was presumably the trio of ex-thugs, Flam’s as-yet-unseen younger sister, and the old giant who had stormed the royal castle. Felt’s own strength was still an unknown, true, but there was no way she came anywhere close to Priscilla.
 
 And even if it were Priscilla, in a one-on-one fight she couldn’t beat Aldebaran.
 
@@ -166,25 +166,25 @@ After all, his original estimate had been five or six people at most. Instead, r
 
 ***
 
-—Raised in the slums, Felt couldn’t shake her scrappy habits even after her station changed.
+—Raised in the slums, Felt couldn’t shake the habits of poverty even after her station changed.
 
 Nowadays she never had to worry about food, clothes, or a bed, yet none of those things belonged to Felt herself—they were all attached to Reinhard’s House Astrea.
 
 Sure, Reinhard was Felt’s knight, but Felt had no intention of getting so full of herself as to think that made his belongings hers too.
 
-Therefore, even though the food was delicious, the quality of her clothes was night and day, and she could sleep soundly till morning without a care, she had zero intention of letting her own original *cards* rot away.
+And so, delicious as the food was, vastly better as her clothes were, and soundly as she could sleep till morning without a care, she had zero intention of letting her own original *cards* rot away.
 
 Felt’s *cards*—put simply, the array of skills she had honed to *live strong*.
 
-The eye for spotting marks and the quick feet she had trained in the slums, the nerve not to flinch in any situation, and her gut instinct when things turned ugly—all of them were things she had kept sharpening even between her higher-education lessons for the Royal Selection, knowing after that run-in with the Bowel Hunter that had brought her together with Reinhard that they wouldn’t cut it otherwise.
+The eye for spotting marks and the quick getaway feet she had trained in the slums, the nerve not to flinch in any situation, and her gut instinct when things turned ugly—convinced by the affair with the Bowel Hunter, the one that had led to her running into Reinhard, that none of it would cut it unless honed sharper, she had kept polishing it all even between her higher-education lessons for the Royal Selection.
 
-In truth, every one of her *cards* had grown far sharper than before. —Though even so, she still hadn’t once managed to give Reinhard the slip.
+In truth, every one of her *cards* had become far more useful than before. —Though even so, she still hadn’t once managed to give Reinhard the slip.
 
 Be that as it may, by continuing to hone her old *cards*, Felt prided herself on having widened her vision enough to see things her past self never could.
 
 And that pride wouldn’t let her overlook a faint, nagging sense of wrongness.
 
-—It was the same when word of a dire crisis reached the Royal Capital from Flam, whom they had left at the Pleiades Watchtower, relayed to her twin sister Grassis through the Divine Protection of Telepathy.
+—It was the same when word of a dire crisis reached the Royal Capital from Flam, whom they had left at the Pleiades Watchtower, relayed to her younger twin sister Grassis through the Divine Protection of Telepathy.
 
 “—Felt-sama, I will make haste for the Augria Sand Dunes. Depending on the circumstances, it may come to a battle with Divine Dragon Volcanica. Outside the sea of sand, the collateral damage would be far too great.”
 
@@ -202,21 +202,21 @@ That proposal was—
 
 “Felt-sama, that is…!”
 
-“You mean to tell me you’re about to do something reckless, and you won’t let me do the same? Knock off the arrogance already. Everybody else besides you has the right to do everything they can, too.”
+“You mean to tell me you’re about to do something reckless, and you won’t let me do the same? Knock off the arrogance already. Everybody besides you has the right to do everything they can, too.”
 
 “————”
 
-Falling silent, at a loss for how to argue back—Felt could pretty much guess what was going through Reinhard’s head.
+Reinhard had fallen silent, at a loss for how to argue back, and Felt could pretty much guess what was going through his head.
 
-After all, their opponent had not only shut down Ezzo and Flam completely, he had even brought Divine Dragon Volcanica along. It was easily one of the gravest crises the Kingdom had ever faced.
+After all, their opponent had reportedly not only shut down Ezzo and Flam completely, but had even brought Divine Dragon Volcanica along. It was easily one of the gravest crises the Kingdom had ever faced.
 
 Truly, a massive job fit for the Sword Saint to resolve.
 
-“Doesn’t sit right with me.”
+“Doesn’t add up.”
 
-“What does not sit right?”
+“What does not add up?”
 
-“Even if he didn’t know about Flam’s Divine Protection, dragging out the Divine Dragon is gonna get noticed right away. Once it’s out, anyone can see you’re gonna come flying in. And Helmet Bastard went and did it anyway.”
+“Even if he didn’t know about Flam’s Divine Protection, dragging out the Divine Dragon is gonna get noticed right away. Once word’s out, anyone can see you’re gonna come flying in. And Helmet Bastard went and did it anyway.”
 
 “…Meaning, Felt-sama, you believe Al-dono is acting with that already accounted for?”
 
@@ -236,7 +236,7 @@ When she gave that order to Reinhard, who was kneeling as he spoke to her, the r
 
 Reinhard stared in frozen astonishment, completely ruining the handsome face that had people swooning in the streets.
 
-“Idiot, I told you I ain’t stopping you, didn’t I? Take the bastard’s bait. Cut loose with that ridiculous strength of yours and raise hell. —And we’ll pick up whatever’s left over.”
+“Idiot, I told you I ain’t stopping you, didn’t I? You go ahead and take the guy’s bait. Cut loose with that ridiculous strength of yours and raise hell. —And we’ll pick up whatever’s left over.”
 
 “—Ah.”
 
@@ -246,7 +246,7 @@ Standing there were familiar faces, completely out of breath—
 
 “Talk about good timing. How’d it go?”
 
-“Hah, hah… y-you sure ask the impossible…”
+“Hah, hah… y-you never ask for anything but the impossible…”
 
 “A sturdy dragon carriage we don’t mind wrecking—why couldn’t we just use our own, Missy?!”
 
@@ -254,9 +254,9 @@ Standing there were familiar faces, completely out of breath—
 
 “Dragon carriage procurement, complete.”
 
-Shoulders pressed together as the trio squeezed through the doorway, with sleepy-eyed Grassis following behind.
+The trio squeezed through the doorway shoulder to shoulder, with sleepy-eyed Grassis following behind.
 
-Looking over the noisy crowd that had barged in, Reinhard once again widened his eyes in surprise. At that face—looking a touch younger than his years—Felt snorted a sharp “Hmph.”
+Looking over the noisy crowd that had barged in, Reinhard once again widened his eyes in surprise. At that face—looking a touch younger than his years—Felt snorted, “Hmph.”
 
 “You oughta put a few more miles on that face of yours.”
 
@@ -264,7 +264,7 @@ Looking over the noisy crowd that had barged in, Reinhard once again widened his
 
 “Don’t get so full of yourself thinking you can do everything alone, Reinhard. By yourself, you can’t even hold hands with all three of these guys at the same time, can ya?”
 
-When she shrugged as she said it, Reinhard blinked his wide eyes. Then he drew a deep breath, slowly letting the emotion in his gaze settle into calm, and—
+When she shrugged as she said it, Reinhard blinked his wide eyes. Then he drew a deep breath, quietly, slowly letting the emotion in his gaze settle into calm, and—
 
 “—Yes. I am a Sword Saint who cannot even hold hands with the three of them at once.”
 
@@ -286,7 +286,7 @@ Because Helmet Bastard’s countermeasure for Reinhard turned out to be far nast
 
 —It was less than half an hour after sending him off that they learned the Witch of Envy had appeared in the sand dunes, and that Reinhard had stayed behind to hold her back.
 
-“Never thought I’d hear of the Witch of Envy… Even in my prime, I wouldn’t have pulled a stunt like that. I don’t know this Helmet Bastard fellow, but was he really that far gone in the head?”
+“Never thought it’d be the Witch of Envy, of all things… Even in my prime, I wouldn’t have set up a trick like that. I don’t know this Helmet Bastard fellow, but was he really that far gone in the head?”
 
 Rubbing his bald pate with a massive palm, Old Man Rom let out a heavy sigh at the report from their lookout.
 
@@ -294,9 +294,9 @@ Old Man Rom, who had linked up with them at the domain’s mansion, was one of t
 
 “From what I saw, Helmet Bastard wasn’t that unhinged. Sure, his looks and the way he talked were weird, but he wasn’t much different from the cat-ears over at Big Sis Crusch’s place or the black-haired guy with Big Sis Emilia.”
 
-Toward Al, who had triggered this whole mess and turned enemy, Felt actually held neither a particularly good impression nor a bad one. —Only that, just like the other knights, beneath his flippant manner he had possessed a solid loyalty to the master he served.
+Toward Al, who had triggered this whole mess and turned enemy, Felt actually held neither a particularly good impression nor a bad one. —Only, she figured that, just like the other knights, he had possessed, contrary to his flippant manner, at least a solid loyalty to the master he served.
 
-Which meant—
+Which was why—
 
 “—So that princess went and died, and that made him go off the deep end?”
 
@@ -308,9 +308,9 @@ To be honest, she hadn’t been able to process it when she first heard, and eve
 
 That was just how overflowing with vitality—how utterly removed from death—the woman named Priscilla had been.
 
-“…Ain’t nobody who never dies. Outsiders like us can force ourselves to swallow that. But Helmet Bastard wasn’t having it.”
+“…Ain’t nobody who never dies. Outsiders like us can force ourselves to swallow that. But not that Helmet Bastard.”
 
-“Still, even if that’s the case, what is he scheming? According to Flam’s report, he’s got the Divine Dragon in tow—is he throwing his life away on some grand suicide meant to drag the whole world down with him?”
+“Still, even if that’s the case, what is he scheming? According to Flam’s report, he’s got the Divine Dragon in tow—is he lashing out in despair, with some grand suicide that drags the whole world down with him?”
 
 “I wouldn’t say there’s zero chance of that, but…”
 
@@ -322,7 +322,7 @@ If Al’s goal really were a straightforward death wish like that, then the sing
 
 “Whoa, what’s this, Lachins? Sensei’s not around, so you’re playing chief advisor in his place?”
 
-“Don’t mess with me. Look, if you ask me, my honest gut says to haul ass and run right now. A mess where even the Witch of Envy shows up? Way out of our league, way out.”
+“Don’t mess with me. Look, if you ask me, what I honestly want is to haul ass and run right now. A situation where even the Witch of Envy shows up? Way out of our league, way out.”
 
 Flicking his long tongue out for show, Lachins snapped back at Felt.
 
@@ -334,7 +334,7 @@ Beside him stood Gaston and Camberley as well, both chiming in with panicked fac
 
 “Yeah. Gotta take care of that part, too.”
 
-“See? She says—wait, did you just say ‘that part’?”
+“See? She says—wait, did you just say ‘that part, too’?”
 
 Gaston, who had looked relieved for a split second at Felt’s answer, blinked in surprise. At the big man’s reaction, Felt grinned and nodded back: “Yep, sure did.”
 
@@ -344,13 +344,13 @@ Gaston, who had looked relieved for a split second at Felt’s answer, blinked i
 
 “Doesn’t your girlfriend get called something pretty similar?”
 
-“Toto gets called the Wicked Poison Woman, and she’s cute when it’s just me, so it’s totally fine!”
+“Toto gets called the Wicked Poison Woman, and she’s cute around me, so it’s totally fine!”
 
 “Quit screwing around! We’re getting off track!”
 
 Cutting in between Felt and Camberley as they spat back and forth, Lachins sharpened his white-ringed eyes and slapped a hand down onto the map spread across the table. “Listen up, okay?”
 
-“We don’t even have a conversation until we decide our plan. Felt, what are we doing?”
+“We can’t even start talking till we decide on a plan. Felt, what are we doing?”
 
 “Hmph, if we put it to a vote, running’s obviously winning by a landslide. Still…”
 
@@ -380,11 +380,11 @@ And she declared:
 
 Far off at the eastern edge, the battle between Reinhard and the Witch of Envy raged on.
 
-And they had accurately tracked Al—the one who had surely triggered it—leaving the battlefield and emerging from the sea of sand with the Divine Dragon in tow.
+And Al, who had surely triggered it, had left the battlefield and emerged from the sea of sand with the Divine Dragon in tow—up to that point, they had been able to track their opponent’s movements accurately.
 
 The problem was—
 
-“We’ve got eyewitness reports that the Divine Dragon headed north. Take that at face value, and Helmet Bastard ought to be moving with it. …Which would put his destination to the north, but.”
+“We’ve got eyewitness reports that the Divine Dragon headed north. Take that at face value, and Helmet Bastard ought to be moving with it. …Which would put his destination to the north, but…”
 
 “If you’re saying ‘at face value,’ that means there’s a twisted way to read it too?”
 
@@ -392,13 +392,13 @@ The problem was—
 
 “’Cause he wanted to drill into everybody’s heads that he’s got the Dragon, right?”
 
-“Exactly—he wanted to make an impression. —Which means the Divine Dragon heading north might well be flying at an altitude where the naked human eye is meant to spot it.”
+“Exactly—he wanted to make an impression. —Which means the Divine Dragon heading north might well be flying at a height where people can spot it with the naked eye.”
 
-Having prefaced it as twisted, Old Man Rom’s deduction certainly came from a sharp angle.
+As promised by the “twisted” preamble, Old Man Rom’s deduction certainly came from an unexpected angle.
 
 Most things had a straightforward reading and a crooked reading, and more often than not, taking the straightforward view landed you on the right answer.
 
-Yet here too, a small snag caught at Felt’s instincts and held her back.
+Yet here too, a small snag tugged at Felt’s mind and held her back.
 
 “Showing off the Dragon heading north on purpose—what for?”
 
@@ -412,7 +412,7 @@ Yet that flatly contradicted the diplomatic missive concerning future relations 
 
 Of course, there was still the possibility of a simple act of vengeance against the Empire with no intention of dragging the Kingdom in, but—
 
-“That’d be no different from blowing himself up and taking the world with him. Which leaves…”
+“That wouldn’t be much different from blowing himself up and taking the world with him. Which leaves…”
 
 “—Which leaves?”
 
@@ -428,9 +428,9 @@ To be blunt, the Astrea domain didn’t maintain many troops. That too was a sid
 
 That was fine. Their strength was meant for protecting. What was needed right now wasn’t that—
 
-“—I knew it. You really do have a screw loose, girl.”
+“—As I thought, you must have a screw loose, girl.”
 
-“Now, now, I wouldn’t say that. Personally, I find such decisiveness quite admirable. When the need arises, she does not hesitate to drag men of violence like us into the fray. As a backer, it makes me quite proud.”
+“Now, now, I wouldn’t say that. Personally, I find such decisiveness quite admirable. When the need arises, she does not hesitate to drag devotees of violence like us into the fray. As a backer, I can hold my nose high with pride.”
 
 “Where exactly is that nose you’re holding so high, I wonder? Those tattoos all over your face are screaming so loudly for attention that I can’t make out your features at all.”
 
@@ -438,9 +438,9 @@ Speaking their minds one after another were the representatives of the forces ga
 
 One was a towering pig-folk man, rivaling Old Man Rom in size and clad in thick armor of muscle.
 
-One was a bizarre eccentric whose entire face was covered in blue tattoos of scales.
+One was a bizarre eccentric whose entire face was covered in blue tattoos of balance scales.
 
-One was a mature beauty dressed in provocative attire wholly unsuited to the occasion, draping herself in allure.
+One was a beauty in the bloom of womanhood, alluringly adorned in provocative attire wholly unsuited to the occasion.
 
 —The Black Silver Coin, the Scales, and the Flower Prison Garden.
 
@@ -452,7 +452,7 @@ Every last one was a villain with plenty to hide, yet at the same time a necessa
 
 “Hah! Now that’s a sight! Gotta hand it to you guys for showing up in numbers like this.”
 
-Shading her eyes with a hand, Felt raised her voice to the five hundred ruffians arrayed in a long line.
+Shading her eyes with a hand, Felt raised her voice to the five hundred villains arrayed in a long line.
 
 Truth be told, when she’d thought of borrowing the Flanders crew’s muscle, she would’ve counted herself lucky if even a tenth of this number showed up. Instead, she’d gotten ten times that.
 
@@ -460,13 +460,13 @@ Truth be told, when she’d thought of borrowing the Flanders crew’s muscle, s
 
 If it were possible, she wanted to rub it right in the absent Reinhard’s face.
 
-That even in a situation beyond Reinhard’s reach, there were this many people who wouldn’t tuck tail and run, who’d swagger right up to help clean up the mess.
+That even in a situation beyond Reinhard’s reach, there were this many people who, instead of hauling ass out of there, would come trooping in to wipe his ass for him.
 
 “Well, I bet there’s a few like Camberley who just got roped in too deep to back out.”
 
 Muttering that, Felt cracked her neck and turned around with her allies at her back.
 
-Ahead of her gaze, directly in front of the wide-stretched ranks, stood a large stretch of woods—facing it, Felt filled her small frame with as much air as she could, and—
+Where her gaze fell, directly in front of the ranks lined up abreast, stood a large patch of woods—facing it, Felt filled her small frame with as much air as she could, and—
 
 “—Hey! You can hear me, right? I know you’re in there, Helmet Bastard!”
 
@@ -480,31 +480,31 @@ With that, she fired off the declaration of war that would kick off the battle.
 
 It was a development that threw Aldebaran’s calculations so thoroughly off course he couldn’t help letting out a dry smile.
 
-A hundred times what he’d expected—he had to hand it to them. Truly, a staggering turn of events.
+A hundred times what he’d expected—he had to hand it to them. Truly, a situation where he had to hand it to them.
 
-Lined up across the plain, the mob lacked any visual uniformity whatsoever, yet they were a ragged steel army locked tightly onto a single shared target of hostility.
+Lined up across the plain, the mob lacked visual uniformity, yet they were a ragged steel army locked tightly onto a single shared target of hostility.
 
 “————”
 
 Keeping that dry smile on his face, Aldebaran was completely at a loss.
 
-Getting rattled this easily by something outside his expectations was the exact difference between himself and Yae, whom he had just been admiring moments ago.
+Getting rattled this easily by something outside his expectations was precisely the difference between himself and Yae, who had so impressed him just moments ago.
 
-Even the reason Yae held him in high regard was nothing more than a fiction pried loose by the cheat code of an Authority.
+Even the reason Yae held him in high regard was nothing more than a fiction wrested with a cheat called an Authority.
 
 In any case—
 
 “You really are something else, little Miss Felt.”
 
-Felt, standing at the center of this shock, was the mastermind behind Aldebaran’s miscalculation.
+It was Felt, standing at the center of this surprise, who had played the leading role in upending Aldebaran’s expectations.
 
-Her bearing left no room for doubt, having grown sharper still in just the three months or so since he’d last seen her. True to form for the prodigy who had made Priscilla recognize her as a rival in a single year.
+Her bearing left no room for doubt, having grown sharper still in just the three months or so since he’d last seen her. Just what one would expect of the prodigy who had made Priscilla acknowledge her as an adversary in a single short year.
 
 Her weight in this world was fundamentally different from Aldebaran’s. —Even so, his own resolve wasn’t cheap enough to back down over that.
 
 “Thanks for the warm welcome. Though, you sure you’ve got time to mess with me? Even as we’re standing here, your Sword Saint over there is—”
 
-“—Sorry ’bout this, but,”
+“—Sorry ’bout this, but—”
 
 “————”
 
@@ -512,13 +512,13 @@ For starters, Aldebaran tried to drag things into a war of words to fish out eve
 
 And then—
 
-“First thing is to shut your mouth—that’s the unanimous verdict from me and Old Man Rom.”
+“First thing is to get that mouth of yours shut—that’s the shared opinion of me and Old Man Rom.”
 
 “—!”
 
-In an instant, a surge of dread made Aldebaran’s whole body tense. Too late.
+In an instant, a surge of dread made Aldebaran’s whole body tense. But too late.
 
-Faster than he could react to that chill, a petite shadow that had been lying in wait at the edge of the woods darted out, and a slender knife-edge kick drove hard into the side of Aldebaran’s neck.
+Faster than he could react to that chill, a petite shadow that had been lying in wait at the edge of the woods darted out, and the edge of a slender foot drove hard into the side of Aldebaran’s neck.
 
 “Ghk, kh…!”
 
@@ -526,7 +526,7 @@ A brutal impact rattled his brain, and the strength drained from Aldebaran’s k
 
 At the edge of his vision, the one who had delivered the blow landed lightly on the grass, twin-tailed pink hair swaying as sleepy eyes looked down at Aldebaran.
 
-A face that closely resembled a familiar face—her identity was clear.
+A familiar face—or rather, a girl whose face closely resembled one. Who she was—
 
 “Vengeance for Flam.”
 
@@ -542,7 +542,7 @@ Swallowing the lethal poison hidden behind his back molar was the maneuver Aldeb
 
 This alone was Aldebaran’s one-of-a-kind specialty, something not even Sword Saint Reinhard van Astrea could interfere with.
 
-In this entire world, there was no one better at killing Aldebaran than Aldebaran himself, and yet—
+In this entire world, there was no one better at killing Aldebaran than Aldebaran himself, so—
 
 ***
 
@@ -550,20 +550,20 @@ In this entire world, there was no one better at killing Aldebaran than Aldebara
 
 The sensation of lethal poison burning through his brain cut off, and immediately after, what jolted his consciousness awake was a brash voice brimming with refreshing hostility.
 
-The redefined matrix—Aldebaran had looped back to the exact moment of Felt’s declaration of war, and in his head he began the count at one.
+The redefined matrix—Aldebaran had looped back to the exact moment of Felt’s declaration of war, and in his head he marked the first count.
 
-“Hey! That voice just now—that’s the blond brat! Reinhard’s master! What the hell is she doing here… Weren’t we supposed to stay hidden?!”
+“Hey! That voice just now—that’s the blond brat! Reinhard’s master! What the hell is she doing here… I thought we weren’t supposed to be found?!”
 
-Out of the corner of his eye, watching a panicked Heinkel and Yae egging him on under the guise of soothing him, Aldebaran updated the battlefield picture in his head with the intel he had just picked up.
+Watching out of the corner of his eye the exchange between a panicked Heinkel and Yae, who was soothing him in a way that egged him on, Aldebaran updated the battlefield picture in his head with the intel he had just picked up.
 
-An update to his prior estimate of the Felt camp’s combat strength—and a massive one at that.
+An update to his prior estimate of the Felt camp’s combat strength—and a massive one at that—was needed.
 
-After all, his original estimate had been five at most: the trio of ex-thugs, the old giant, and Flam’s younger sister. Instead, roughly a hundred times that—a welcoming committee of over five hundred—had him ambushed.
+After all, his original estimate had been five at most: the trio of ex-thugs, the old giant, and Flam’s younger sister. Instead, roughly a hundred times that—a welcoming committee of over five hundred—had been lying in wait for him.
 
 “She’s sure got one troublesome brain backing her up.”
 
-It was a worst-case scenario for Aldebaran of a completely different stripe from his showdown with Sword Saint Reinhard van Astrea—
+It was a worst-case scenario for Aldebaran of a different stripe from his showdown with Sword Saint Reinhard van Astrea—
 
-“…You really went straight for the tactic I hate most, didn’t you, little Miss Felt.”
+“…You’re seriously hitting me with the tactic I hate most, little Miss Felt.”
 
 —And so began Aldebaran’s unavoidable battle against an enemy coming at him with sheer numbers.

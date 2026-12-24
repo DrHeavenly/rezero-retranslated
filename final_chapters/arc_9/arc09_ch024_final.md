@@ -2,9 +2,9 @@
 
 —Return by Death.
 
-An Authority that rewinds time in exchange for one’s life, granting the right to redo time that should already have been spent.
+An Authority that rewinds time in exchange for one’s life, granting the right to redo time one should already have lived through once.
 
-Even under the interference of that terrifying Witch of Envy, Natsuki Subaru had spent his life to remove every anguish and obstacle before him, repeating Return by Death over and over again.
+Even under the interference of that terrifying Witch of Envy, Natsuki Subaru had expended his life to remove every anguish and obstacle he faced, repeating Return by Death over and over again.
 
 And not by any quaint number like two or three times.
 
@@ -56,21 +56,21 @@ What killed Natsuki Subaru more than even a shapeless malice like fate—
 
 “*Come on, I don’t think you need to beat yourself up that much over it.*”
 
-“…Even if you say that, Subaru, I can’t just brush it off at all.”
+“…Even if you put it like that, Subaru, I can’t make peace with it one bit.”
 
 Holding the reins on the driver’s seat of the racing dragon carriage, Petra glanced at the *Natsuki Subaru* resting his chin in his hand beside her and let out a melancholy sigh.
 
 The *Subaru* sitting next to Petra right now was not the real Subaru.
 
-He was, so to speak, an illusion her own brain was showing her on its own—an imaginary Subaru. As proof, he was slightly translucent, and compared to the latest Subaru in Petra’s mind, his features seemed to hold a faint trace of boyishness.
+He was, so to speak, an illusion her own brain was showing her on its own—Imaginary Subaru. As proof, he was slightly translucent, and compared to the latest Subaru in Petra’s mind, his features seemed to hold a faint trace of boyishness.
 
-That was probably because the Tome of the Dead that Petra had ended up reliving came from a timeline about a year and a half ago—back during those tumultuous few days when Petra had only just become a maid.
+That was probably because the Tome of the Dead that Petra had ended up reliving came from a point in the timeline about a year and a half ago—back during those tumultuous few days when Petra had only just become a maid.
 
 “A lot has happened to both me and Subaru since then…”
 
 Thinking of all the time that had passed since those days, it was only natural that both of them had grown, for better or worse.
 
-Simply in terms of height and hair length, Petra had grown, and she prided herself on having made remarkable strides both as a maid and as a young woman. Meanwhile, Subaru too had been charting an upward curve—getting along closely with Beatrice, being noisy with Otto and Garfiel, and walking in heartening lockstep with Emilia—gradually realizing a very gallant, rugged image of a man.
+Simply in terms of height and hair length, Petra had grown, and she prided herself on having made remarkable strides both as a maid and as a young woman. Meanwhile, Subaru too had been charting an upward curve—getting along closely with Beatrice, being noisy with Otto and Garfiel, and walking in heartwarming lockstep with Emilia—steadily becoming the picture of a very gallant, rugged man.
 
 So it couldn’t be helped that the *Subaru* from back then looked somewhat younger than he did now.
 
@@ -86,9 +86,9 @@ It was fine; she could keep herself under control. After all, this was hardly th
 
 She was an old hand at picturing all sorts of scenarios from illustrated romance tales and love poems, casting herself and Subaru as the characters, and feeling her cheeks and chest burn hot.
 
-If she thought of all that as rehearsal, then the imaginary Subaru right in front of her was just a bit more tangible, a bit more vivid, and lacking nothing in realism.
+If she thought of all that as rehearsal, then the Imaginary Subaru right in front of her was simply more tangible than that, more lifelike, and lacking nothing in realism.
 
-“*Doesn’t that already go way past the bounds of imagination—like, past the level where willpower can fix it?*”
+“*Doesn’t that already go way past the bounds of imagination—like, past the level where self-control can do anything about it?*”
 
 “It’s fine, it’s just a matter of mindset. More importantly, stop peeking into my head.”
 
@@ -96,7 +96,7 @@ If she thought of all that as rehearsal, then the imaginary Subaru right in fron
 
 “————”
 
-Shot back at by a wide-eyed *Subaru*, Petra involuntarily caught her breath. Seeing her reaction, *Subaru* scratched his cheek with a finger, as if reflecting that he had gone too far.
+At that retort from a wide-eyed *Subaru*, Petra involuntarily caught her breath. Seeing her reaction, *Subaru* scratched his cheek with a finger, as if reflecting that he had gone too far.
 
 The way his eyes softened when he was being considerate of someone else—that clumsy, unmistakably Subaru reaction—made Petra feel all over again how dear he was to her.
 
@@ -116,7 +116,7 @@ Having left his homeland behind, all alone—what feelings he had carried when h
 
 Because she could scarcely believe that Subaru, saddled with such a tragic destiny, had never once used that Authority after the record in the Tome of the Dead she had picked up.
 
-Surely, time and again after that too, Subaru had tasted that sensation of his soul being torn away, his heart gouged out, his life trampled underfoot—enduring, enduring, and enduring all the way to today.
+Surely, time and again after that too, Subaru had tasted that sensation of his soul being torn away, his heart clawed to shreds, his life trampled underfoot—enduring, enduring, and enduring all the way to today.
 
 “————”
 
@@ -126,7 +126,7 @@ Probably, likely, needless to say, her mind had been deeply wounded, her mental 
 
 She was exchanging words with a figment of the boy she loved, who had died yet was not dead, and even in a situation like this, her spirits rose and fell on every word he said. By now, her mind was completely unhinged.
 
-“Even so, I don’t care.”
+“But that’s all right.”
 
 Love is blind; love is a fever. Petra Leyte had been eaten away by love, and she had lived right up to this very day.
 
@@ -144,13 +144,13 @@ If she didn’t sort through them very, very carefully, she would end up slippin
 
 “*Wait, my main weapon is a whip? Isn’t that a little too edgy? And it sounds like I’m weirdly clingy with Beatrice, too—I can’t keep up with this generation gap…*”
 
-“By the way, everyone punished the Master, Garf-san reflected on his *chūnibyō* phase, Otto-san hasn’t been sleeping, and Emilia nee-sama is doing wonderfully and trying her very best.”
+“By the way, we all taught the Master a lesson together, Garf-san regrets his *chūnibyō* phase too, Otto-san hasn’t been sleeping, and Emilia nee-sama is doing wonderfully and trying her very best.”
 
 “*I see, so Roswaal was the mastermind behind everything… huh? Why was that guy forgiven?*”
 
 “Go talk that one out with Emilia nee-sama yourself…”
 
-For the record, Petra still hadn’t forgiven Roswaal to this day, so while she hadn’t gone all the way to opposing Subaru and Emilia’s decision back then, she certainly hadn’t agreed with it. Of course, starting with his moves in the Empire, there had been plenty of times Roswaal’s presence had saved them. Still, that was one thing and this was another; Petra intended to go her whole life without forgiving him.
+For the record, Petra still hadn’t forgiven Roswaal to this day, so while she hadn’t held out in opposing Subaru and Emilia’s decision back then, she certainly hadn’t agreed with it. Of course, starting with his moves in the Empire, there had been plenty of times Roswaal’s presence had saved them. Still, that was one thing and this was another; Petra intended to go her whole life without forgiving him.
 
 And yet, right now, there was someone she could forgive even less than Roswaal—
 
@@ -158,9 +158,9 @@ And yet, right now, there was someone she could forgive even less than Roswaal�
 
 “…No matter what you say, I can’t.”
 
-To escape *Subaru*’s double blow—a quiet, gentle tone paired with an earnest gaze that forcibly made Petra forget how to breathe and how her heart beat—she had no choice but to look away like a child.
+To escape *Subaru*’s double blow—a quiet, gentle tone paired with an earnest gaze, which forcibly made Petra forget to breathe and her heart forget to beat—she had no choice but to look away like a child.
 
-As if ignoring the shameless pounding clamoring deep inside her chest, Petra turned her awareness straight ahead, toward the sea of sand stretching endlessly before them.
+As if ignoring the appeals of the shameless heart pounding on and on deep inside her chest, Petra turned her awareness straight ahead, toward the sea of sand that seemed to stretch on forever before them.
 
 —At present, Petra and the others’ dragon carriage had left the Pleiades Watchtower behind and was hurtling straight ahead to cut across the Augria Sand Dunes.
 
@@ -176,7 +176,7 @@ Sharing her thoughts as she brooded, *Subaru* voiced the reason for their haste.
 
 They had been driving the dragon carriage with reckless abandon for hours now—yet despite putting considerable distance between themselves and the Pleiades Watchtower, that pressure still refused to release their souls.
 
-It was the terrifying Witch who ought to have been sealed in her shrine, ceaselessly reaching out her hand to punish Petra for reading a Tome of the Dead and stepping into forbidden territory. That great tidal wave of black-shadowed hands, capable of invading and destroying the world, was currently being held back by a single hero.
+It was the terrifying Witch who ought to have been sealed in her shrine, ceaselessly reaching out her hand to punish Petra for reading a Tome of the Dead and stepping into forbidden territory. That great tidal wave of sinister black-shadow hands, capable of invading and destroying the world, was currently being held back by a single hero.
 
 —The Sword Saint, Reinhard van Astrea.
 
@@ -202,7 +202,7 @@ Yet the instant Petra even thought such a thing—
 
 Told that straight to her face by *Subaru*, Petra found any counterargument sealed off.
 
-She had known for a long time that Subaru cherished her. Of course, there were Emilia and Beatrice. Rem, too. She wasn’t so presumptuous as to think she was treated more specially than them, yet she had still been sure of it. —That she had a proper place on the shelf Natsuki Subaru had built in his heart to treasure the things precious to him.
+She had known for a long time that Subaru cherished her. Of course, there were Emilia and Beatrice. Rem, too. She wasn’t so conceited as to think she got special treatment compared to them, yet she had still been sure of it. —That she had a proper place on the shelf Natsuki Subaru had built in his heart to treasure the things precious to him.
 
 Yet until today, she had never known. How much weight lay behind the words “even if it kills me,” spoken by this Subaru puffing out his chest in jest.
 
@@ -210,25 +210,25 @@ Because Natsuki Subaru really was someone who would protect what was precious to
 
 “—Yeah, I know. I don’t want to die either. …Al-san has something prepared to stop the Witch, right?”
 
-“*Yeah. Even he’s not an idiot. There’s no telling how much of the world would get wrecked. He’s definitely got something lined up to call it off before it gets that far.*”
+“*Yeah. He’s not an idiot, either. There’s no telling how much of the world would get wrecked. He’s definitely got something lined up to call it off before it gets that far.*”
 
 “Yeah, definitely.”
 
-“*For sure.*”
+“*Absolutely.*”
 
 Petra nodded back at *Subaru*, who clenched his fist and declared it with force.
 
 Catch up to Al, who had left the tower, and force him to spill whatever plan he had to rein in the Witch. Laying out the steps required was enough to make her head spin, yet how reassuring *Subaru*’s words were. —Sadly, however, the same thing as before applied not only to *Subaru*’s side, but to Petra’s as well.
 
-Sharing her awareness with *Subaru*, every thought and anxiety in Petra’s mind was completely transparent to him.
+To *Subaru*, who shared Petra’s awareness, her every thought and anxiety was completely transparent.
 
-And to Petra, sharing awareness with *Subaru*, every thought and anxiety in *Subaru*’s mind was completely transparent to her.
+And to Petra, who shared *Subaru*’s awareness, his every thought and anxiety was completely transparent, too.
 
 “If Al-san wants to end the world…”
 
-Then the certainty Petra and *Subaru* had just affirmed would fall apart.
+Then the absolute certainty Petra and *Subaru* had just affirmed would fall apart.
 
-In the worst case, Al might have no method prepared to stop the Witch of Envy at all—he might be intending to let the world break apart and drag it down alongside his own dying heart.
+In the worst case, Al might have no method prepared to stop the Witch of Envy at all—he might be intending to leave the world to break apart and take his own dying heart down with it.
 
 Having lost Priscilla Barielle, his deeply respected master—or rather than mere respect, someone toward whom he held a far deeper affection—it wouldn’t be strange at all if Al hated the world.
 
@@ -236,7 +236,7 @@ Still, it was also a fact that she couldn’t help clinging to a slender thread 
 
 “Me, Meili-chan, Garf-san and everyone—we’re all alive.”
 
-Having brought even Divine Dragon Volcanica to his side, Al had held the power of life and death over Petra and everyone else in the tower. And rather than exercising the right to take their lives, he had exercised the right not to.
+Having brought even Divine Dragon Volcanica to his side, Al had held the right of life and death over Petra and everyone else in the tower. And rather than exercising the right to take their lives, he had exercised the right not to.
 
 Was she overthinking things to believe that was a single remaining sliver of a sign inside Al?
 
@@ -248,11 +248,11 @@ Beside Petra, who murmured with a finger to her lips, *Subaru* gave an exaggerat
 
 She didn’t know how much *Subaru* was influencing the way she thought right now.
 
-There was no way the Tome of the Dead’s effect was nothing more than a neat bonus perk for Petra that just let her see an imaginary Subaru.
+After all, there was no way the Tome of the Dead’s effect was nothing more than a neat bonus perk for Petra that just let her see Imaginary Subaru.
 
 “I have to be careful…”
 
-Petra loved Subaru dearly, but she didn’t want to become Subaru. Nor should she become someone who scattered kindness indiscriminately everywhere like Subaru did.
+Petra loved Subaru dearly, but she didn’t want to become Subaru. Nor should she become someone who scattered kindness indiscriminately like Subaru did.
 
 Petra admired kind people and always wanted to be kind herself, yet as for people like Subaru and Emilia, having Subaru and Emilia themselves was enough.
 
@@ -260,7 +260,7 @@ Petra wanted to be someone who didn’t take kind people’s kindness for grante
 
 For that reason, she must not step too deeply into Natsuki Subaru’s shoes.
 
-“—Petra-chan, I’ll take over soon~”
+“—Petra-chan, it’s about time I took over~”
 
 Just as she had that thought, the small window of the dragon carriage slid open and a voice called to the back of her head.
 
@@ -272,7 +272,7 @@ It was Meili, who had been resting in the passenger cabin. At her offer to switc
 
 Shrugging her shoulders, Meili wore deep fatigue on her face; one look was enough to tell she hadn’t been able to relax her nerves even while in the cabin. In truth, with the Witch’s presence looming in the distance, they were constantly like frogs pinned under a snake’s glare—anyone who could rest calmly in that state would have to be out of their mind.
 
-For all her air, Meili had a surprisingly strong sense of responsibility, which would have made resting harder still.
+Despite how she came across, Meili had a surprisingly strong sense of responsibility, which would have made resting harder still.
 
 “What about Flam-chan? Is she still asleep?”
 
@@ -282,15 +282,15 @@ For all her air, Meili had a surprisingly strong sense of responsibility, which 
 
 Meili’s listless reply overlapped with *Subaru*’s shuddering commentary at her presence. Setting his reaction aside, Petra turned her thoughts to Flam, who had just come up, and to her Divine Protection.
 
-Flam’s Divine Protection of Telepathy allowed her to convey words to her twin sister once a day. Though it was only a single back-and-forth, a means of transmitting intent regardless of distance occupied a position so vital right now that nothing could be traded for it.
+Flam’s Divine Protection of Telepathy allowed her to convey words to her twin sister once a day. Though it was only a single back-and-forth, a means of transmitting intent regardless of distance occupied a position so vital right now that no price would be too high to pay for it.
 
-The *once a day* condition of that Divine Protection apparently depended closely on how much time she spent asleep, so the greater the emergency, the more urgently they needed her to sleep.
+What counted as *once a day*, the condition of that Divine Protection, was apparently closely tied to the time she spent asleep, so the greater the emergency, the more they needed her to sleep.
 
 Though the method Flam had chosen to achieve that had gone far beyond Petra’s imagination.
 
 “I never imagined she’d suddenly strangle herself until she passed out…”
 
-“She was so worried about Sword Saint-san that she probably couldn’t rest normally~. Still, being able to commit to something like that really makes her feel like someone connected to Sword Saint-san~. Even though she’s even smaller than me or Petra-chan, she’s a girl who’s a long way from normal~”
+“She was so worried about Sword Saint-san that she probably couldn’t rest normally~. Still, being able to commit to something like that really makes her feel like someone connected to Sword Saint-san~. Even though she’s, if anything, smaller than me or Petra-chan, she’s a girl who’s a long way from normal~”
 
 “I don’t think she’d want to hear that from you, Meili-chan.”
 
@@ -306,7 +306,7 @@ And it was probably thanks to steadying their minds like that and charging forwa
 
 A sudden, shrill cry rang out from the one who had been giving her all more desperately than Petra, than Meili, than Flam, than anyone else thus far—Patrasche.
 
-Having grasped the urgency alongside Petra and the others after everything at the Pleiades Watchtower, Patrasche’s cry announced the arrival of their destination—the end of the sea of sand.
+Patrasche had shared Petra and the others’ sense of urgency after everything at the Pleiades Watchtower, and her cry announced the arrival of their destination—the end of the sea of sand.
 
 There, the town nearest the sand sea, Mirula, came into view.
 
@@ -320,7 +320,7 @@ Patrasche, who had checked back on them for only a split second, had already ret
 
 “*I love you, Patrasche.*”
 
-The incorporeal imaginary Subaru offered words of gratitude and love that could never reach Patrasche.
+The incorporeal Imaginary Subaru offered words of gratitude and love that could never reach Patrasche.
 
 Watching an intangible hand stroke the earth dragon’s neck, Petra unfolded inside her small head the roadmap of everything that would be required once they reached Mirula.
 
@@ -346,25 +346,25 @@ At a tiny shadow that darted across the edge of her vision, Felt pulled a huge s
 
 Their shape, their color, their sheen—everything about them provoked visceral revulsion. She had shared her sleeping quarters with them in the slums ever since she could remember, yet she felt not a shred of camaraderie or familiarity toward them.
 
-Felt had even slept hugging giant rats to ward off the cold, yet she balked at making friends with even a single Zodda bug.
+Felt had even slept hugging giant rats to ward off the cold, yet she balked at making friends with even a single zodda bug.
 
 It was truly a loathsome creature worthy of being called humanity’s natural enemy.
 
-“Seriously, Zoddas are freakin’ everywhere…”
+“Seriously, zoddas are freakin’ everywhere…”
 
-With their preposterous vitality, Zodda bugs carved out a habitat anywhere and everywhere. You most often spotted them in unsanitary places, sure, but that was hardly a strict requirement.
+With their preposterous vitality, zodda bugs carved out a habitat anywhere and everywhere. You most often spotted them in unsanitary places, sure, but that was hardly a strict requirement.
 
-In fact, the place where Felt had just caught sight of a Zodda bug at the edge of her vision was a reasonably well-kept, well-tended building—a mansion in the noble quarter of Royal Capital Lugunica.
+In fact, the place where Felt had just caught sight of a zodda bug at the edge of her vision was a reasonably well-kept, well-tended building—a mansion in the noble quarter of Royal Capital Lugunica.
 
 Opulent and extravagant, packed with paintings and ornaments whose value was lost on Felt, the place remained just as lavish as ever even now that it had lost its owner.
 
-“Oi, that thread of yours shoots way out there, right? Can’t ya use it to wipe out the Zodda real quick?”
+“Oi, that thread of yours shoots way out there, right? Can’t ya use it to wipe out the zodda real quick?”
 
-“Sigh~ Now listen here, Felt-sama. The steel-thread art I use is an ultra-rare skill whose practitioners only show up once in a century, you know? Combine that skill with the custom steel-thread rings crafted by Groovy Gumlet the Cursed-Tool Artisan, and only then does Yae-chan’s mastery as a *shinobi* maid truly shine. You’ve got someone like me right in front of you, and of all things, you want me to go after a Zodda bug?”
+“Sigh~ Now listen here, Felt-sama. The steel-thread technique I use is an ultra-rare skill that went without a single practitioner for centuries, you know? Combine that skill with the custom steel-thread rings crafted by Groovy Gumlet the Cursed-Tool Artisan, and only then does Yae-chan’s mastery as a shinobi maid truly shine. You’ve got someone like me right in front of you, and of all things, you want me to go after a zodda bug?”
 
 “That was way too long, I missed like half of it. So what’s the bottom line?”
 
-“I don’t wanna get my favorite threads dirty with somethin’ gross, so nooo way.”
+“I don’t wanna get my favorite threads dirty with something icky, so nooo way.”
 
 With that, Yae tucked both ring-clad hands behind her back and turned her face away, and Felt replied with a half-hearted “Yeah, yeah.” Glancing around to track the shadow from earlier—right, left—she seemed to have lost sight of it. Which was unpleasant in its own right.
 
@@ -376,13 +376,13 @@ With that, Yae tucked both ring-clad hands behind her back and turned her face a
 
 Mentally, resignation or despair felt closer to the mark than acceptance.
 
-Either way, while the glimpse of a Zodda bug had unexpectedly sprouted a point of common ground with Yae, Felt looked around the interior of the mansion once more—the Barielle villa in the Royal Capital.
+Either way, while the glimpse of a zodda bug had unexpectedly sprouted a point of common ground with Yae, Felt looked around the interior of the mansion once more—the Barielle villa in the Royal Capital.
 
 Some Lugunican nobles who lived outside the Royal Capital kept a townhouse in the noble quarter for stays in the city. The Astrea mansion where Reinhard had first kidnapped and confined Felt was one, and this mansion—the one Priscilla Barielle had built—had been erected for the same purpose.
 
-“Knowin’ that princess, she must’ve had this place kept up even when she wasn’t livin’ here, so havin’ Zodda bugs crawlin’ around is pathetic. Or did the maids lose all motivation the second their master died?”
+“Knowin’ that princess, she must’ve had this place kept up even when she wasn’t livin’ here, so havin’ zodda bugs crawlin’ around is pathetic. Or did the maids lose all motivation the second their master died?”
 
-“Whoa there, even if you’re just trying to provoke me, it’s better not to say things like that where Al-sama can hear you~? It makes you sound like someone with a really nasty personality, and I don’t exactly feel great hearing people badmouth the Mistress either~?”
+“Whoa there, even if you’re just trying to provoke me, it’s better not to say things like that where Al-sama can hear you~? It makes you sound like someone with a really nasty personality, and I don’t exactly feel great hearing people badmouth Madam either~?”
 
 “Oh? Tellin’ me not to piss off Helmet Bastard?”
 
@@ -390,9 +390,9 @@ Some Lugunican nobles who lived outside the Royal Capital kept a townhouse in th
 
 Dropping her voice a fraction, Yae tilted her head at the end of the exchange. Instantly, Felt felt a faint tension against her throat, sensing with her very life the presence of a nearly invisible thread.
 
-The steel thread Yae had hesitated to use on a Zodda bug was once again coiled around Felt’s neck.
+The steel thread Yae had hesitated to use on a zodda bug was once again coiled around Felt’s neck.
 
-“Wouldn’t Helmet Bastard blow his top if you hurt me, too?”
+“Wouldn’t Helmet Bastard blow his top at you hurtin’ me, too?”
 
 “Maybe so. Still, letting Felt-sama run her mouth however she pleases would be a bit of a problem for an all-purpose, ever-helpful maid who clears every obstacle from her master’s path, wouldn’t it?”
 
@@ -426,11 +426,11 @@ Felt always squared her debts in full. Whether a favor or a grudge, she made no 
 
 “Even so, makin’ Reinhard’s old man babysit the Divine Dragon is in pretty rotten taste, if you ask me.”
 
-“Heinkel-sama wants the Dragon’s Blood so badly he’s practically reaching for it with two or three hands out of his throat. I sure hope he doesn’t get ahead of himself and accidentally take a swing at Vol-sama.”
+“Heinkel-sama wants the Dragon’s Blood so badly he looks ready to sprout two or three hands from his throat to grab it. I sure hope he hasn’t jumped the gun and accidentally taken a swing at Vol-sama.”
 
 Pressing a finger to her lips, Yae smiled mischievously, though there was nothing cute about what she was saying.
 
-In truth, as far as Yae was concerned, even if that scenario came to pass—meaning a reckless Heinkel got killed by the Divine Dragon—it wouldn’t be much of a problem. Including that attitude toward Heinkel, who was nominally an ally, it really was a mean-spirited way to split up the group.
+In truth, as far as Yae was concerned, even if that scenario had already come to pass—meaning a reckless Heinkel had gotten himself killed by the Divine Dragon—it wouldn’t be much of a problem. Including that attitude toward Heinkel, who was nominally an ally, it really was a mean-spirited way to split up the group.
 
 Of course, the Divine Dragon stood out far too much to bring anywhere near the Royal Capital, and since they didn’t want to leave him together with Felt, who could sway his heart, a lopsided pairing couldn’t be helped.
 
@@ -442,7 +442,7 @@ Of course, the Divine Dragon stood out far too much to bring anywhere near the R
 
 “Yeah. Honestly, I can’t stand the way he’s goin’ about it.”
 
-She had said as much straight to Heinkel’s face while he was making excuses.
+She had said as much straight to Heinkel’s face while he was droning on with his excuses.
 
 Felt didn’t like the way he was doing it. Still, she also felt it was out of line for an outsider to flatly reject what someone directly involved had thought through, acted on, and decided for themselves.
 
@@ -454,7 +454,7 @@ Slouched lazily on the parlor sofa, Felt noticed Yae staring intently at her and
 
 At Felt’s reaction, Yae shook her head with a “No, nothing~” and said,
 
-“I was just surprised, is all. That Felt-sama would actually be thinking about waking up Heinkel-sama’s wife… meaning the Sword Saint-sama’s mother.”
+“I was just surprised, is all. That Felt-sama would actually be thinking about waking up Heinkel-sama’s wife… meaning Sword Saint-sama’s mother.”
 
 “…When we all eat together, that bastard sits right next to me.”
 
@@ -478,7 +478,7 @@ Turning her face away from Yae, who puffed out her lips in complaint, Felt answe
 
 Being used to being a hostage was nothing to be proud of, yet the trick to keeping your mental composure in that spot was not blabbing everything you were thinking.
 
-Having kept the person holding the line waiting just enough—
+And as she kept the one who had hooked this fish in suspense for a decent while—
 
 “All right, all right, sorry if I soured your mood. For now, here you go.”
 
@@ -486,7 +486,7 @@ Saying so, Yae gently held out a silver tray; on it sat a light meal of grilled 
 
 Yae let out a small laugh at the sound.
 
-“Could there be a Zodda bug in there, too?”
+“Could there be a zodda bug in there, too?”
 
 “Those things are everywhere, right? Even inside my gut… hey, don’t put nasty pictures in my head! Hand it over already.”
 
@@ -506,15 +506,15 @@ At any rate, she was relieved that even a hostage in her position was getting pr
 
 Still, that left the problem of what Aldebaran, who wasn’t here right now, was actually doing.
 
-Acting separately from Felt and Yae, the place Aldebaran had headed was—
+Aldebaran was acting separately from Felt and Yae, and the place he had headed was—
 
 “—Is Helmet Bastard seriously plannin’ on bustin’ out a Sin Archbishop?”
 
-If they were talking in terms of believing him, then she would have to believe that declaration too—that he had gone to free the Sin Archbishop of Gluttony locked up in the Royal Capital’s prison tower.
+If they were talking in terms of believing him, then she would have to believe that declaration too—that he had gone to free the Sin Archbishop of Gluttony locked up in the Royal Capital’s Prison Tower.
 
 At present, the Kingdom of Lugunica held two Sin Archbishops in custody: Wrath and Gluttony. Felt had clashed directly with Sin Archbishops in Priestella too, and had been thoroughly impressed by their menace and sheer inhumanity—wondering how people so completely beyond help could even exist in this world.
 
-“In Priestella, I ran into Gluttony… the locked-up guy’s older brother or younger brother, or whatever, and his little sister. And I tagged along with Reinhard to escort Wrath, too. Comin’ from me, what Helmet Bastard’s tryin’ to pull ain’t the act of a sane man.”
+“In Priestella, I ran into Gluttony… the locked-up guy’s older brother or younger brother, or whatever, and his little sister. And I tagged along with Reinhard to escort Wrath, too. Speakin’ as someone who’s done all that, what Helmet Bastard’s tryin’ to pull ain’t the act of a sane man.”
 
 “Well, I suppose not~. Great deeds are never accomplished by the sane, after all. Isn’t everything Al-sama has done up to now completely off the rails?”
 
@@ -540,7 +540,7 @@ In any case—
 
 Held captive, forced into helplessness, Felt refused to let her soul bend.
 
-That was Felt’s philosophy of life—*live strong*—taught to her by Old Man Rom, who had surely driven Aldebaran into a corner every bit as hard as Reinhard had.
+That was Felt’s philosophy of life—*live strong*—taught to her by dependable Old Man Rom, surely the one person in this world who had driven that Aldebaran into a corner every bit as hard as Reinhard had.
 
 “Chomp.”
 
@@ -550,7 +550,7 @@ So long as she didn’t stop thinking, didn’t stop moving her feet, a gap woul
 
 Beside her—
 
-“…Whoa, it really is a Zodda bug. It’s only been a few days since we let the caretaker go, how gross~”
+“…Whoa, it really is a zodda bug. It’s only been a few days since we let the caretaker go, how gross~”
 
 Whether it was the same one Felt had spotted earlier or a different one, Yae—having apparently sighted humanity’s natural enemy—wrinkled her face in disgust and let out that grumble.
 
@@ -558,11 +558,11 @@ Whether it was the same one Felt had spotted earlier or a different one, Yae—h
 
 —It was a cramped, dark, suffocating place.
 
-Even calling it a solitary cell was putting it mildly; it was a space with no trace of intent to keep whatever was locked inside alive. Yet nothing could be more perverse than bundling that space and the thing isolated within it under words like cruel or heartless.
+Even calling it a solitary cell was putting it mildly; it was a space with no trace of intent to keep whatever was locked inside alive. Yet there could hardly be anything more violent than bundling that space and the thing isolated within it under words like cruel or heartless.
 
 After all, what had been imprisoned there was a rare blasphemer who had committed countless atrocities across the world.
 
-Even the manner of his imprisonment was worlds apart from the ordinary: a Black Coffin that required neither breath nor heartbeat, sealing and severing an existence from the world. Consequently, the space needed no provisions to honor life.
+Even the manner of his imprisonment was worlds apart from the ordinary: the Black Coffin, where neither breath nor heartbeat was needed, which severed an existence from the world and sealed it in. Consequently, the space needed no provisions to honor life.
 
 Which was precisely why the place could not have been more fitting for cursing each other’s lives.
 
@@ -598,11 +598,11 @@ Still lying face-down, Roy fixed his gleaming eyes on Aldebaran against the wall
 
 “Unfortunately for you, I’ve got no duty to raise a rotten brat like you. Back in the Shōwa era, they say even the neighbors pitched in to discipline kids, but this is Lugunica and the era ain’t Shōwa. Well, after beatin’ you up this bad, if you call it abuse, I can’t exactly deny it.”
 
-Reaching up to flick the metal fittings of his helmet with a sharp clink, Aldebaran drew a cheerful “Haha!” from Roy.
+Reaching up to click the metal fittings of his helmet again and again, Aldebaran drew a cheerful “Haha!” from Roy.
 
-Keeping up that attitude after receiving a thorough discipline that left both arms and legs snapped in two—he really was a creepy little brat. Even in the Shōwa era, when corporal punishment was par for the course, discipline on this level would never have flown.
+Keeping up that attitude after being disciplined by having both arms and legs thoroughly snapped—he really was a creepy little brat. Even in the Shōwa era, when corporal punishment was par for the course, discipline on this level would never have flown.
 
-Still, before Roy Alphard was a creepy little brat, he was a Sin Archbishop, so he’d just have to forgive this much risk hedging.
+Still, before Roy Alphard was a creepy little brat, he was a Sin Archbishop, so Aldebaran hoped this much risk hedging could be considered within acceptable limits.
 
 “Well, I didn’t figure things’d go smoothly anyway.”
 
@@ -612,13 +612,13 @@ That number, needing no explanation by now, was the number of attempts it had ta
 
 “Never thought I’d be forced into trial-and-error like I was with Reinhard…”
 
-Roy Alphard, who claimed the title of the Bizarre Eater, wielded an Authority of Gluttony with the power of Eclipse—reproducing the techniques and capabilities of those he had devoured. Thus, Roy practically held a stockpile of countless warriors within himself, instantly abandoning any tactic that failed to work and pulling out a new method on the spot—a way of fighting reminiscent of Reinhard sprouting whatever Divine Protection suited the moment.
+Roy Alphard, who had made the name of the Bizarre Eater his own, wielded an Authority of Gluttony with the power of Eclipse—reproducing the techniques and capabilities of those he had devoured. Thus, Roy practically held a stockpile of countless warriors within himself, instantly abandoning any tactic that failed to work and pulling out a new method on the spot—a way of fighting reminiscent of Reinhard sprouting whatever Divine Protection suited the moment.
 
 Fortunately, Aldebaran already had over a hundred and thirty thousand runs of experience from fighting Reinhard, so against a similar anomaly, he had pulled off the feat of handling him in the four-digit range.
 
 “Still, I hear you got caught right after fightin’ at the tower. If you didn’t get any decent treatment after that, I’d say you put up a pretty good fight.”
 
-“Huh? Having every single thing we tried shut down from top to bottom was a first for us too, and now you’re comfortin’ us, mister? In that case, the best way to comfort us is…”
+“Huh? Having every single thing we tried shut down from top to bottom was a first for us too, and now don’t tell me you’re comfortin’ us, mister? In that case, the best way to comfort us is…”
 
 “Binge-eatin’ hits you hard the next day. Just hearin’ about it makes the stomach shrink for us middle-aged guys who’re startin’ to struggle digestin’ greasy food.”
 
@@ -632,7 +632,7 @@ He had no desire to feel sympathy for it. Just like the Witches, the Sin Archbis
 
 “Good grief… Want me to explain the situation?”
 
-“Ooh, you will? What, what, you snapped a kid’s arms and legs and suddenly felt sorry for him? Makes sense, though. No decent adult could go snap-crack-pop on an innocent little kid’s limbs and stay calm about it! Course, whether an old guy wearin’ a helmet on his head like that counts as a decent adult is up for debate.”
+“Ooh, you will? What, what, you snapped a kid’s arms and legs and then felt sorry for him? Makes sense, though. No decent adult could go snap-crack-pop on an innocent little kid’s limbs and stay calm about it! Course, whether an old guy who looks like that and goes around wearin’ a helmet on his head counts as a decent adult is up for debate.”
 
 “You sure run your mouth. …This is the Royal Capital of Lugunica, a long way from the Pleiades Watchtower where you got caught. Your other half—”
 
@@ -648,11 +648,11 @@ He had no desire to feel sympathy for it. Just like the Witches, the Sin Archbis
 
 Making a lewd sound as he licked his lips, Roy spoke breezily of his counterpart’s death. His attitude left Aldebaran momentarily taken aback.
 
-Not only had he accepted the death of his brother and counterpart, Lye Batenkaitos, without blinking, but his testimony that there was still room to sense the outside world while sealed inside that Black Coffin—a seal of the same lineage as Ol Shamak—caught Aldebaran by surprise.
+There was the way he had accepted the death of his brother and counterpart, Lye Batenkaitos, without blinking, but his testimony that there was still room to sense the outside world while sealed inside that Black Coffin—a seal of the same lineage as Ol Shamak—caught Aldebaran by surprise as well.
 
 Ignoring Aldebaran’s surprise, Roy flipped himself over with a “Hup,” rolling onto his back so that he took in Aldebaran’s figure upside-down.
 
-“Aaah, that was suffocating. This is way better… So? From our *memories*, mister, you were one of the people tied to the Royal Selection, right? And yet here you are, freein’ us, a Sin Archbishop—won’t that give your precious princess a bad name—”
+“Aaah, that was suffocating. At least this is better… So? From our *memories*, mister, you were one of the people tied to the Royal Selection, right? And yet here you are, freein’ us, a Sin Archbishop—won’t that give your precious princess a bad name—”
 
 “You’re supposed to have taken in all kinds of ways of thinkin’, not just ways of fightin’, right? If you don’t wanna look like an incompetent fool who’s got all the tools and can’t do a thing with ’em, use your head before you ask.”
 
@@ -664,17 +664,17 @@ Roy’s wickedly grinning face contorted wildly as Aldebaran stomped hard onto h
 
 He was dealing with a Sin Archbishop. He had known it going in, of course, yet from the standpoint of getting things to go according to plan, this was the worst possible partner. Having him bare his fangs the instant the seal was undone had been expected, yet it was hardly the kind of prediction he felt happy to see come true.
 
-If a Sin Archbishop weren’t a necessary factor in the plan, he was the sort of vermin Aldebaran would have gladly left sealed in his coffin and tossed off the Great Waterfall.
+If a Sin Archbishop weren’t a necessary factor in the plan, he was the sort Aldebaran would have gladly left sealed in his coffin and tossed off the Great Waterfall.
 
 And yet—
 
-“…Tch, you need us even after all that. Rough life you’ve got, mister.”
+“…Ngh, so you need us badly enough to go that far. Rough life you’ve got, mister.”
 
 “Guy never shuts up. Makes me wanna ask your parents how to get you to pipe down.”
 
-“Birth parents? Or foster parents? If it’s the first ones, she died draggin’ our little sister down with her when she gave birth to us, and if it’s the second, well, I bet you wouldn’t get along with ’em, mister.”
+“Birth parent? Or foster parent? If it’s the first, she died draggin’ our little sister down with her when she gave birth to us, and if it’s the second, well, I bet the two of you wouldn’t get along, mister.”
 
-“Either way, I get that they were no good. —Can’t be helped.”
+“Either way, I get that they sound like no good. —Can’t be helped.”
 
 Miraculously enough, they were managing a conversation, yet nothing of value came from the back-and-forth. Empty verbosity was a hallmark of the Sin Archbishops, and Gluttony lived up to the title in that regard.
 
@@ -710,7 +710,7 @@ Savoring the tickle as the bloodied finger traced over his body, Roy bared his f
 
 That slimy gaze, that tone, the air he gave off—all of it urged Aldebaran to put into words the part he had left unspoken.
 
-Annoyed that answering felt like playing into the bastard’s hands, he answered anyway.
+Annoyed that answering felt like playing into the other’s hands, he answered anyway.
 
 The reason Aldebaran had freed Roy Alphard was—
 
@@ -718,7 +718,7 @@ The reason Aldebaran had freed Roy Alphard was—
 
 “Hmm? Well, makes sense. You’re lettin’ us loose, after all. What else could it be?”
 
-Tilting his head as he lay there, Roy twisted his cheek at Aldebaran’s demand.
+Tilting his head as he lay there, Roy let his cheeks twist at Aldebaran’s demand.
 
 Aldebaran couldn’t tell whether that smile carried agreement or refusal. Whichever it was, Roy’s own will didn’t matter.
 
@@ -730,11 +730,11 @@ The means to force him to swallow it had just been inscribed onto Roy Alphard’
 
 “And the terms of the vow?”
 
-“If you eat anyone without my permission, your soul burns to ash and you die.”
+“If you eat anyone without my permission, then burn, soul and all, and die.”
 
 Stating it tersely, Aldebaran hoisted Roy’s body over his shoulder without looking at his face.
 
-For a blasphemer who had gorged himself on whatever he pleased as the Bizarre Eater, his body was light. Since Aldebaran had snuck into the prison tower where Roy was sealed, lighter was a huge help.
+For a blasphemer who had gorged himself on whatever he pleased as the Bizarre Eater, his body was light. Since Aldebaran had snuck into the Prison Tower where Roy was sealed, lighter was a huge help.
 
 He had knocked out all the guards along the way, yet it couldn’t hurt to stay careful on the way back too.
 
@@ -746,7 +746,7 @@ It was a mansion where traces of Priscilla’s favored designs lingered in every
 
 So he wanted to pick up Yae and Felt quickly, and rejoin *Aldebaran* and the others outside the Royal Capital.
 
-“Come to think of it, we mentioned this a minute ago, didn’t we?”
+“Come to think of it, we did mention this a minute ago, but…”
 
 As Aldebaran thought that to himself, Roy, slung over his shoulder, suddenly spoke up. Glancing sideways, Aldebaran saw Roy, his arms and legs dangling limp, staring down at the floor.
 
@@ -758,37 +758,37 @@ There—
 
 “—Huh?”
 
-“A Zodda bug somehow got in here—pretty unusual, wouldn’t you say?”
+“A zodda bug somehow got in here—pretty unusual, wouldn’t you say?”
 
 Roy’s slimy words matched the tiny insect that entered Aldebaran’s field of vision.
 
-Crawling across the cold floor, with its eerie, revolting form, it was the bug everyone in this world loathed—a Zodda bug. It was the equivalent of a cockroach that turned up anywhere, so there was nothing strange about finding one in the prison tower. —Or so Aldebaran could not bring himself to think.
+Crawling across the cold floor, with its eerie, revolting form, it was the bug everyone in this world loathed—a zodda bug. It was the equivalent of a cockroach that turned up anywhere, so there was nothing strange about finding one in the Prison Tower. —But Aldebaran could not bring himself to think so.
 
 “—Tch, I screwed up!”
 
-Unable to contain the panic surging in his chest, Aldebaran forgot all consideration for the broken-limbed Roy slung over his shoulder and bolted out of the solitary cell, out of the prison tower.
+Unable to contain the panic surging in his chest, Aldebaran forgot all consideration for the broken-limbed Roy slung over his shoulder and bolted out of the solitary cell, out of the Prison Tower.
 
-If he didn’t escape this instant, his infiltration was already blown wide open—
+He had to escape, and fast; his infiltration was already blown wide open—
 
 “—That’s far enough.”
 
-The instant he stepped outside the prison tower, that voice struck Aldebaran’s eardrums.
+The instant he stepped outside the Prison Tower, that voice struck Aldebaran’s eardrums.
 
 At the same moment, he felt a numbing plunge in temperature against his skin and heard the outside of his helmet creak from the sudden chill compared to the tower’s interior. White powdery snow fluttered sparsely through the air around him; the arrival of this unseasonable cold snap shook Aldebaran’s mind harder than it would a farmer imagining ruined crops.
 
 A familiar voice, like silver bells.
 
-Treading across the thin layer of snow fallen over the sprawling garden surrounding the prison tower, she came briskly forward, her long silver hair gleaming against the snowy scene.
+Treading across the thin layer of snow fallen over the sprawling garden surrounding the Prison Tower, she came briskly forward, her long silver hair gleaming against the snowy scene.
 
 Those lovely violet-blue eyes ordinarily held a calm, gentle light. —Yet they did not now. Those violet-blue eyes were blazing unmistakably with fire.
 
-It was none other than her sheer anger—
+It was, beyond any doubt, her anger itself—
 
 “—Give Subaru and Beatrice back.”
 
 A quiet, commanding declaration of will—a bearing permitted only to a certain kind of sovereign.
 
-Standing there, she was so beautiful, so radiant, so noble that even for a moment, one could almost mistake her for just that.
+Standing there, she was so beautiful, so radiant, so noble that, if only for a moment, one could mistake her for just that.
 
 “————”
 

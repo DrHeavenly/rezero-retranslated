@@ -2,17 +2,17 @@
 
 “And so it is that my sister will become His Excellency the Emperor-kun’s wife. Naturally, that has brought us siblings a massive leap closer to the goal we’ve been hoping to achieve!”
 
-“Goal… you mean the revenge you spoke of before?”
+“Goal… By that, do you mean what you spoke of before, your… revenge?”
 
 “Yes! Revenge upon the world!”
 
-Clapping his hands together with sparkling eyes, the gentle-featured blond man—Flop O’Connell—gave his answer, and the Shudraq woman facing him, Taritta, widened her eyes slightly.
+Clapping his hands together, his eyes sparkling, the gentle-featured blond man—Flop O’Connell—gave his answer, and the Shudraq woman facing him, Taritta, widened her eyes slightly.
 
 She seemed surprised less by the answer itself than by the sheer vigor with which Flop delivered it, yet her lips soon softened into a smile. To hear a word as ominous as revenge and smile like that—one would expect no less from a formidable woman of the People of Shudraq, pride of the Vollachia Empire.
 
-And Flop, who could dye even that formidable woman’s atmosphere in his own colors, was quite something in his own right.
+And Flop, who could color even that formidable woman’s mood to match his own, was quite something in his own right.
 
-Watching the exchange between the two below from the fortress’s connecting walkway, her chin propped on the railing, Ram appraised Flop and Taritta each in turn.
+Watching the exchange between the two below from the fortress’s connecting walkway, her elbow on the railing and her chin in her hand, Ram appraised Flop and Taritta each in this way.
 
 She had only happened to pass by, yet what an amusing coincidence she had stumbled upon.
 
@@ -20,7 +20,7 @@ She had only happened to pass by, yet what an amusing coincidence she had stumbl
 
 By and large, the only people in the Vollachia Empire whom Ram could bring herself to regret parting with were them and Serina, who stood in a rather delicate position with Roswaal between them.
 
-She was also grateful to Rem’s friend Kachua, of course—
+She was also grateful to Rem’s friend Katya, of course—
 
 “—Ram, what are you doing in a place like this?”
 
@@ -30,21 +30,21 @@ She was also grateful to Rem’s friend Kachua, of course—
 
 Saying that, the striking beauty with intense eyes—Mizelda—stepped up beside Ram as she leaned on the railing.
 
-Taritta’s own elder sister narrowed her eyes at the sight of her younger sibling conversing with Flop below. Catching a hint of concern on her profile, Ram narrowed her pale-pink eyes as well.
+Taritta’s own elder sister narrowed her eyes at the sight of her younger sibling conversing with Flop below. Catching a hint of concern in her profile, Ram narrowed her pale-pink eyes as well.
 
 “Worried about your sister? That’s not like you.”
 
-“Don’t tell me what is or isn’t like me. How long have you and I even known each other? Barely a few days.”
+“Bold of you, saying it’s not like me. How long have you and I even known each other? Barely a few days.”
 
-“Do we need time? Ram, or you?”
+“Is time necessary? For the likes of Ram and you?”
 
 “Hahaha, fair point.”
 
-At Ram’s question, delivered with a slight upturn at the corner of her mouth, Mizelda opened her mouth and laughed heartily. After laughing, Mizelda slowly shook her head.
+At Ram’s question, delivered with a slight upturn at the corner of her mouth, Mizelda opened her mouth and laughed heartily. Then, her laughter spent, Mizelda slowly shook her head.
 
-“The word ‘worried’ feels weak. So I’ll say I’m concerned for her.”
+“The word ‘worried’ feels weak. So I’ll say I’m anxious for her.”
 
-“I see. That’s only natural, though. You’re Taritta’s older sister. Ram is always worried about Rem, too. Or, to put it your way, Ram is always concerned for Rem.”
+“I see. That’s only natural, though. You’re Taritta’s older sister. Ram is always worried about Rem, too. Or, to put it your way, Ram is always anxious for Rem.”
 
 “Still, Subaru is undeniably a good man. Pity about his eyes, though.”
 
@@ -56,9 +56,9 @@ Ram lowered her tone slightly, and Mizelda laughed again at that. Casting a side
 
 “No, Flop is a good man too. His features are a bit too soft, yet he’s undeniably a feast for the eyes. Taritta must know that much as well.”
 
-It was an answer that mixed character and looks together, phrased in a way that risked subtly missing the point. Even so, Ram felt she could understand what was troubling Mizelda.
+It was an answer that mixed character and looks together, phrased in a way that risked subtly missing the point. At any rate, Ram felt she could understand what was troubling Mizelda.
 
-And it was neither something an outsider like Ram could meddle in, nor something even a blood-related older sister could dictate to the ones involved.
+And it was not something an outsider like Ram could meddle in, much less something anyone, even an older sister bound by blood, could dictate to the ones involved.
 
 A classic case of the younger sister not knowing the elder’s heart, one might say.
 
@@ -66,7 +66,7 @@ A classic case of the younger sister not knowing the elder’s heart, one might 
 
 “Is that so. If you were a man, I’d have made you my husband.”
 
-Two older sisters, each with plenty to say about their younger sister’s love life.
+Two older sisters, each with plenty to say about her own younger sister’s love life.
 
 Standing side by side in both body and mind, Ram and Mizelda looked down as the conversation between Flop and Taritta continued.
 
@@ -78,21 +78,21 @@ Flop raised an outstretched hand toward the sky, opening and closing his palm as
 
 “And that’s why His Excellency the Emperor and Medium are marrying… Is Medium truly okay with it?”
 
-“Of course! …Is what I’d like to say, but with marriage on the table, it did stir up quite the storm, I can tell you! One might call it the biggest argument in the history of my sister and me! However—”
+“Of course! …Or so I’d like to say, but with marriage on the table, it did stir up quite the storm, I can tell you! One might call it the biggest argument in the history of my sister and me! However—”
 
 “However?”
 
-“Putting revenge upon the world ahead of the happiness of my own dear family would be putting the cart before the horse. In that sense, I made sure never to propose anything Medium would genuinely refuse.”
+“If I prioritized revenge upon the world and neglected the happiness of the family close to me, that would be putting the cart before the horse. In that sense, I believe I haven’t proposed anything Medium would genuinely refuse.”
 
 “————”
 
-Flop softened the corners of his eyes, and Taritta lowered her long, slender gaze.
+The corners of Flop’s eyes softened, and Taritta lowered her own long, narrow ones.
 
-The marriage of Vincent Vollachia and Medium O’Connell—proposed by Flop and accepted by the Emperor—was already common knowledge among those in the know.
+That the marriage under discussion, between Vincent Vollachia and Medium O’Connell, had been proposed by Flop and accepted by the Emperor was common knowledge among those concerned.
 
 More than that, the rumor had spread quite widely among the common folk as well.
 
-In all likelihood, spreading the word that Vincent was taking an Empress was a strategy orchestrated by the likes of Berstetz and Serina. Though the afterglow of victory in repelling the Great Disaster remained, most of the reports coming in from across the Empire were grim. Yet people’s hearts needed hope.
+In all likelihood, spreading the word that Vincent had taken a consort was a strategy orchestrated by the likes of Berstetz and Serina. Though the afterglow of victory in repelling the Great Disaster remained, as things stood, many of the reports coming in from across the Empire told of misfortune. Yet people’s hearts needed hope.
 
 A celebration to provide it—one that touched every citizen of the Empire alike—was ideal.
 
@@ -102,11 +102,11 @@ Ram had no way of knowing how far ahead Flop had thought when he made that propo
 
 Still, having chosen to push when the moment called for pushing, there must have been calculation behind it. And the same went for Vincent, who accepted, and the senior figures who gave their assent after the fact.
 
-The one saving grace, just as Flop said, was that Medium—made into a political pawn—was genuinely fond of Vincent.
+The one saving grace, just as Flop said, had to be that Medium—made into a political pawn—was genuinely fond of Vincent.
 
-Factoring even that in, Flop had been remarkably sharp in proposing this match. —She wished a certain internal affairs officer, who smeared cynicism over himself like ointment to keep fooling himself, would learn a thing or two from him.
+Factoring even that in, Flop had been remarkably sharp in proposing this match. —She wished a certain internal affairs officer, who slathered himself in a pretense of villainy like ointment and got by on fooling himself, would learn a thing or two from him.
 
-Looking on as a bystander to their exchange, Ram suddenly glanced at the profile beside her.
+Looking on as a bystander to their exchange, Ram happened to glance at the profile beside her.
 
 “Come to think of it, do you have no feelings of your own about Emperor Vincent?”
 
@@ -130,7 +130,7 @@ In the frustratingly slow exchange between the two, Flop had just declared he ha
 
 “Eh… Did I say something strange?”
 
-“Yes, you did. Because the reason I was able to muster the courage to make a decision like this was, originally, from following your example, Miss Taritta!”
+“Yes, you did. Because if I was able to muster the courage to make a decision like this, it was, in the first place, by following your example, Miss Taritta!”
 
 “————”
 
@@ -148,7 +148,7 @@ As proof of it, she grabbed the finger Flop had thrust in front of her face, ref
 
 “Yes, your mindset. That is precisely what impressed me most about you.”
 
-Waving his twisted arm vigorously, Flop smiled at Taritta. Yet Taritta, on the receiving end of that smile, had no idea what he meant and looked thoroughly bewildered.
+Vigorously shaking the arm she had twisted, Flop smiled at Taritta. Yet Taritta, on the receiving end of that smile, had no idea what he meant and looked thoroughly bewildered.
 
 Flop watched her reaction with an affectionate, wry smile.
 
@@ -162,17 +162,17 @@ Flop raised one finger on his left hand, and then one finger on his right. At hi
 
 Taking in her murmur, Flop lowered both raised hands with a theatrical flourish.
 
-“This day called today will never come again. That day called tomorrow is by no means guaranteed to arrive. Through this war, I came to recognize anew what I had only thought I understood. I give thanks to the kind soul who placed a flame within these eyes, and to the kind soul who created this moment. And—”
+“The day called today will never come again. The day called tomorrow is by no means guaranteed to arrive. Through this war, I came to recognize anew what I had only thought I understood. I give thanks to some kind soul who placed a flame within these eyes, and to some kind soul who created this moment. And—”
 
 “————”
 
-“Miss Taritta, I hold your way of being and your way of thinking in the highest affection. To put it more plainly, I very much want to be with you! So, won’t you try becoming Taritta O’Connell?”
+“Miss Taritta, I am very fond of your way of being and your way of thinking. To put it more plainly, I very much want to be with you! So, won’t you try becoming Taritta O’Connell?”
 
 “——Ah.”
 
-“If it’s to obtain what you desire, you must never let an opportunity slip away. This, too, is a faithful practice of what I was taught and learned from you, I can assure you.”
+“To obtain what you desire, you must never let an opportunity slip away. Every bit of this is putting into practice what I was taught and learned from you, I can assure you.”
 
-Smiling and winking one eye, Flop’s words were an unmistakable marriage proposal.
+Spoken with a smile and a wink, Flop’s words were an unmistakable marriage proposal.
 
 To Taritta, it must have been a shock as though the sky itself were falling. Yet at the same time, it must also have been a joy like flowers bursting into bloom across the earth.
 
@@ -180,7 +180,7 @@ As a fellow woman, even Ram felt the urge to applaud the blessing that had visit
 
 However—
 
-“—But, I…”
+“—But I…”
 
 Seeing Taritta spill those words in anguish, Ram narrowed her pale-pink eyes.
 
@@ -188,11 +188,11 @@ What lay at the root of Taritta’s reaction had, by sheer coincidence, just bee
 
 By Shudraq custom, a husband had to be taken back to the forest settlement.
 
-Yet as the older brother of Medium, who was to become Empress, Flop’s duties and work in the imperial capital would only grow dramatically from here on. Casting all of that aside and leaving Medium behind in the imperial capital—now that would be truly irresponsible.
+Yet as the older brother of Medium, who was to become consort, Flop would surely see the duties and work he had to carry out in the imperial capital grow dramatically from here on. Casting all of that aside and leaving Medium behind in the imperial capital—now that would be truly irresponsible.
 
 Because Taritta understood that too, hesitation crushed her joy.
 
-The very succession to Shudraq chieftain that had given Flop courage—the catalyst that had brought their hearts together—now stood as the obstacle keeping them apart.
+The very succession as Shudraq chieftain that Flop said had given him courage—the catalyst that had brought their hearts together—would become the obstacle keeping them from being united.
 
 Just as Taritta was about to accept that absurdity out of her fierce, fierce sense of responsibility—that was the moment.
 
@@ -214,7 +214,7 @@ And then—
 
 “No, I won’t wait! The Shudraq have no need for a little sister with a pathetic face like yours!”
 
-Having declared that forcefully, Mizelda lowered her leg from the railing and turned her back. Striding heavily away with mismatched footsteps left and right, Mizelda departed along the walkway.
+Having declared that forcefully, Mizelda lowered her leg from the railing and turned her back. Striding heavily, her left and right footsteps sounding different, Mizelda departed along the walkway.
 
 Ram let out a sigh at Mizelda’s retreating back.
 
@@ -224,9 +224,9 @@ Ram let out a sigh at Mizelda’s retreating back.
 
 “How revolting.”
 
-Presented with a topic she had zero desire to hear, Ram twisted her cheek and replied.
+Told something she had no desire to hear, Ram gave that answer with her face twisted.
 
-Deciding it would be tactless to linger, Ram was about to follow after Mizelda’s back when—
+Deciding it would be tactless to linger, Ram too was about to follow Mizelda’s retreating back when—
 
 “Miss Mizelda! You have my deepest gratitude! Is there anything I can do for you?”
 
@@ -238,7 +238,7 @@ In place of the frozen Taritta, Flop called out to the back of Mizelda, who had 
 
 Between Mizelda and Flop, a settlement had been reached right over the head of the principal party.
 
-And Ram could tell that the party whose head had been jumped over was about to reach her own settlement immediately as well.
+And Ram could tell that the one whose head had been jumped over would reach her own settlement right away as well.
 
 “——Hk.”
 
@@ -254,19 +254,19 @@ At the far end of the walkway, waving their hands breezily, stood two women of S
 
 “So? Did Taritta finally get honest with herself?”
 
-“Indeed. For my own sister, she’s quite a handful.”
+“Indeed. My own little sister, and yet what a handful she is.”
 
-“But still, you can’t help thaaat. ’Cause she’s the chieftain’s little sisteeer.”
+“But, but, you can’t help thaaat. ’Cause she’s the chieftain’s little sisteeer.”
 
 “Technically, till we talk it over with everyone, Taritta’s still chieftain… Ah, whatever, doesn’t matter. I got no problem with Mizelda takin’ chieftain back. The rest of ’em won’t either, probably.”
 
 Watching Kuna and Holly each return a knowing smile, Ram caught a glimpse of just how deeply Taritta loved her kin—and was loved in return.
 
-With that understanding, Ram folded her arms around her elbows.
+With that understanding, Ram hugged her own elbows.
 
-“Even if it was by chance, it was well worth Ram’s trouble playing spectator.”
+“Even if it was by chance, Ram’s hard work playing spectator was well worth it.”
 
-“Put it like that and it sounds super aaawful.”
+“If you only hear that part, it sounds super aaawful.”
 
 “Without the chieftain there, the whole picture would’ve looked awful too. What a ridiculous mess.”
 
@@ -274,25 +274,25 @@ Ram’s single remark drew a two-pronged assault from Holly and Kuna. Beside Ram
 
 Gazing up at a sky so clear it was almost hateful—
 
-“Ever since losing her soul sister… Mariuli, Taritta has been closed off. You two would know better than anyone how much that weighed on her.”
+“Ever since losing her soul sister… Mariuli, Taritta has been sunk in gloom. You two would know better than I do how much that weighed on her.”
 
 “…Yeaaah.”
 
 “Yeah, I bet.”
 
-“The time has come for that to change. —I’ll call this a blessing Taritta won for herself.”
+“The time has come for that to change. —I’ll take that as a blessing Taritta won for herself.”
 
 A term unfamiliar to Ram was spoken, understood only among the three Shudraq women.
 
 She could at least gather that it meant a bond unrelated to blood—one that likely described the relationship between Kuna and Holly. Considering how strong the tie between those two was, it wasn’t hard to imagine how immense the bond Taritta had lost must have been.
 
-And Ram knew all too well that what was lost could never be filled.
+And Ram, too, knew all too well that the void left by something lost could never be filled.
 
 “————”
 
 The Empire had won. Yet far too much had been lost in exchange. Even among those closest to Ram, the wounds suffered by Rem, Emilia, and Subaru were deep.
 
-Simply staying by their side and speaking to them could never serve as a miracle cure for such wounds. That was a terribly cruel, inescapable, and unreasonable law—
+Even staying by their side and continuing to speak to them could never serve as a miracle cure for such wounds. That was a terribly cruel, inescapable, and unreasonable law—
 
 “—To the oath of our forebears, and the pride of our ancestral spirits, our gratitude.”
 
@@ -300,7 +300,7 @@ Simply staying by their side and speaking to them could never serve as a miracle
 
 For Taritta, who had found the one way to defy it a step ahead of the rest, Mizelda, Kuna, and Holly offered their blessing in the manner of the People of Shudraq.
 
-Following their example, Ram closed her eyelids too and joined in a small part of that prayer.
+Following their example, Ram closed her eyes too and joined in a small part of that prayer.
 
 And she thought.
 
@@ -308,7 +308,7 @@ And she thought.
 
 “My gratitude.”
 
-Speaking those words to her own oath and pride, different from those of the Shudraq.
+Speaking those words to the oath and pride within her, different from those of the Shudraq.
 
 ***
 
@@ -316,7 +316,7 @@ Clatter, clatter—the wheels of the wheelchair turned.
 
 It was a sound Rem had grown thoroughly used to hearing, yet the occasional catching noise mixed in came from the crumbled bits of rubble and cracks in the passageways—remnants of that turmoil that hadn’t yet been fully repaired.
 
-Uneasy about letting Kachua go through such places alone, Rem had volunteered for the role of pushing her wheelchair from behind.
+Uneasy about letting Katya go through such places alone, Rem had volunteered for the role of pushing her wheelchair from behind.
 
 “So apparently, protecting His Excellency the Emperor earned him a ton of credit. They say my brother’s going to be given the post of an independent General, tasked with guarding His Excellency at his side.”
 
@@ -324,11 +324,11 @@ Uneasy about letting Kachua go through such places alone, Rem had volunteered fo
 
 “You look like you’ve got something to say. …No, don’t say it. Whatever you’re thinking, I’m pretty much thinking the exact same thing.”
 
-Without turning around, Kachua gripped the braid resting by her shoulder, her voice trembling as she spoke.
+Without turning around, Katya gripped the braid resting by her shoulder, her voice trembling as she spoke.
 
-Rem hadn’t said much, yet she suspected Kachua’s guess was right on the mark. So, abiding by her request, she kept her thoughts on Jamal to herself.
+Rem hadn’t said much, yet she suspected Katya’s guess was right on the mark. So, abiding by her request, she kept her thoughts on Jamal to herself.
 
-No matter what, he was the blood brother she had sent off despite being so sick with worry. Even the prickly Kachua must have been relieved that he had returned safely.
+No matter what, he was a brother of her own blood, one she had sent off despite being so sick with worry. Even Katya, never honest about her feelings, must have been relieved that he had returned safely.
 
 Yes—returning safely mattered above all else.
 
@@ -338,7 +338,7 @@ The moment she let her guard down, a wave of sentiment tightened around her ches
 
 As Rem lowered her pale-blue eyes, what rose behind her lids was a beautiful woman like a flame draped in vivid crimson—the Sun Princess, who had kept Rem at her side for just a brief span of time.
 
-With her unshakable way of being, spreading the heat she wore and burning everything down to cinders, Priscilla had drawn her own curtain with a decisiveness so utterly like her that it allowed no one else to intervene.
+With her unshakable way of being, spreading the heat she wore as if to burn everything down to cinders, Priscilla had drawn her own curtain with a resolute grace so like her, one that let no one else come near.
 
 Not a single word exchanged in that final conversation—one Rem hadn’t known would be the last—could ever be forgotten.
 
@@ -354,59 +354,59 @@ Yet now she no longer understood. Because Priscilla was gone.
 
 “Eh?”
 
-Startled when the wheelchair she was pushing was abruptly halted, Rem looked down. Kachua had clamped her hands tightly onto the wheels, forcing them to a stop.
+Startled when the wheelchair she was pushing was abruptly halted, Rem looked down. Katya had clamped her hands tightly onto the wheels, forcing them to a stop.
 
-Doing something like that had to hurt Kachua’s slender hands.
+Doing something like that had to hurt terribly, with hands as slender as Katya’s.
 
-“Kachu—”
+“Katy—”
 
 “I’m fine. Forget my hands right now. More importantly, I’m talking about you.”
 
 “About me…”
 
-“You don’t have to stick around with me like this—you’ve got your older sister, and the people who knew the old you, and even that noisy guy—”
+“You don’t have to stick around with me like this—you’ve got your older sister, and the people who knew the old you, and even that noisy guy…”
 
 “—That will not do, you know.”
 
-Staring straight at Rem, Kachua—who had been speaking faster and faster—cut off with a muffled “mgh.” Having interrupted her, Rem shook her head while feeling grateful for her consideration.
+Staring straight at Rem, Katya—who had been speaking faster and faster—fell silent with a muffled “mgh.” Having interrupted her, Rem shook her head while feeling grateful for her consideration.
 
-Ram, as well as Frederica and Petra, would surely be pillars Rem could lean on. Yet even they couldn’t fill the hole left by Priscilla’s absence. They didn’t know the days and hours Rem had spent with Priscilla.
+Ram, as well as Frederica and Petra, would surely be pillars Rem could lean on. Yet even they couldn’t fill the hole left by Priscilla’s absence. After all, they didn’t know the days and hours Rem had spent with Priscilla.
 
-And as for the last person Kachua had been about to name, Subaru—
+And as for the last person Katya had been about to name, Subaru—
 
 “I do not wish to lean on him as he is now.”
 
 “…You mean you can’t count on him?”
 
-“That is not it, you know. …I do not want to count on him. I hate the thought of settling into being just one of the many people he takes care of like that.”
+“That is not it, you know. …I do not want to count on him. I hate it. The idea of settling into being just one of the many people he has like that.”
 
 “————”
 
-Speaking almost over Kachua’s question, Rem surprised even herself a little. Kachua’s eyes went wide at Rem’s answer too, which was only natural.
+Speaking almost over Katya’s question, Rem surprised even herself a little. Katya’s eyes went wide at Rem’s answer too, which was only natural.
 
 Rem herself hadn’t really understood the shape of her own feelings until she put them into words.
 
 Yet once she spoke them aloud, it clicked—so that was it.
 
-“Somehow, you only ever seem to see my worst sides, Kachua-san, do you not.”
+“Somehow, you only ever seem to see my worst sides, Katya-san, do you not.”
 
-“I don’t think that’s all I see, and if we’re talking about being pathetic, I’m plenty bad myself… Wait, don’t make me think about that, don’t remind me! When I think about the trouble I cause people just by being alive, it makes me want to di—it hurts!”
+“I don’t think that’s all I see, and if we’re talking about shame, I’ve got plenty of it myself… Wait, don’t make me think about that, don’t remind me! When I think about the trouble I cause people just by being alive, it makes me want to di—it hurts!”
 
 Out of consideration for Rem’s feelings, she must have held back from saying “makes me want to die.”
 
-At Kachua’s slightly imperfect thoughtfulness, Rem relaxed the corner of her mouth just a fraction. Neither coddling her excessively nor hovering over her, Kachua’s presence—speaking to her like this—was a real comfort.
+At Katya’s slightly imperfect thoughtfulness, Rem relaxed the corner of her mouth just a fraction. Neither coddling her excessively nor hovering over her, Katya’s presence—speaking to her like this—was a real comfort.
 
 And yet here she was, asking whether it was okay for Rem to stay with her.
 
-“Being beside Kachua-san puts me at ease. You immediately raise a noisy fuss and draw my attention, after all.”
+“Being beside you puts me at ease, Katya-san. You immediately raise a noisy fuss and draw my attention, after all.”
 
 “Is that a compliment? Are you trying to compliment me? If so, you’ve got zero talent for it, you know?”
 
-Having meant to express sincere gratitude, Rem felt rather aggrieved to be met with Kachua’s deadpan glare. And it was in just that sort of mood that Rem and Kachua were making their way through the fortress.
+Having meant to express sincere gratitude, Rem felt rather aggrieved to be met with Katya’s sullen glare. And it was in just that sort of mood that Rem and Katya were making their way through the fortress.
 
 Hearing someone’s voice call out “Oooh my,” Rem raised her head. There stood a gray-haired young man, waving at them with a loose, breezy grin.
 
-Rem didn’t recognize him, but Kachua let out an “Ah.”
+Rem didn’t recognize him, but Katya let out an “Ah.”
 
 “Is he someone you know?”
 
@@ -416,15 +416,15 @@ Rem didn’t recognize him, but Kachua let out an “Ah.”
 
 “Hooold on, hold on, myself, I find being remembered like that rather hurtful. Well, at that point in time, it wasn’t far off the mark, though, was it?”
 
-Not quite flustered, the young man leisurely set about correcting Kachua’s impression. Somewhat wary as he approached, Rem tightened her grip on the wheelchair’s handles.
+Not quite flustered, the young man leisurely set about correcting Katya’s impression. Somewhat wary as he approached, Rem tightened her grip on the wheelchair’s handles.
 
 Seeing Rem’s reaction, the young man raised both hands and stopped in his tracks.
 
-“Please don’t worry. Myself, I’m noooot the sort of person who could harm anyone. I’m just a pathetic fellow who’s lost his one redeeming trait and is slinking away with his tail between his legs.”
+“Please don’t worry. Myself, I’m noooot the sort of person who could harm anyone. I’m juuust a pathetic fellow who’s lost his one redeeming trait and is slinking away with his tail between his legs.”
 
 “Slinking away… You’re going somewhere? Slacking off again? At a time like this, when everyone’s having a rough time and helping each other out?”
 
-“Thaaat’s why I said you’ve got it wrong. Though I do agree the situation is what it is.”
+“Like I saaaid, you’ve got it wrong. Though I do agree the situation is what it iiis.”
 
 Giving a wry smile, the young man looked behind him—out over the fortress city where reconstruction had only just begun—and spread his slender arms wide to either side.
 
@@ -432,45 +432,45 @@ Giving a wry smile, the young man looked behind him—out over the fortress city
 
 “…I don’t get it. What kind of declaration is that?”
 
-“I’m paying my respects, young lady. I had no guarantee I’d get to see you, though perhaps it’s one last stylish favor from the stars.”
+“I’m paying my respects, young lady. I had no guarantee I’d get to see you, thouuugh. Perhaps this is one last stylish favor from the stars.”
 
-At the young man’s elusive phrasing, Kachua kept her dubious expression. Meanwhile, though Rem’s guard remained up, it seemed certain this young man bore Kachua neither malice nor hostility.
+At the young man’s elusive phrasing, Katya kept her dubious expression. Meanwhile, though Rem’s guard remained up, it seemed certain this young man bore Katya neither malice nor hostility.
 
-On the contrary, just as he himself had said, she could sense something like respect for Kachua.
+On the contrary, just as he himself had said, she could sense something like respect for Katya.
 
-Whether that had anything to do with Kachua calling him a slacker, she couldn’t tell.
+Whether that had anything to do with Katya calling him a slacker, she couldn’t tell.
 
-“Young lady, you saved the Vollachia Empire. Both the dazzle of that rising sunlight and the human lives bustling below are things you wrested away from the *heavenly command*.”
+“Young lady, you saved the Vollachia Empire. Both the dazzle of that rising sunlight and the lives people are leading within sight of here are things you wrested away from the *heavenly command*.”
 
 “…Are you making fun of me?”
 
-“No, no, nooo, truly, not in the slightest, not at all. Myself, I acted here and there in accordance with the *heavenly command*, yet being surprised by His Excellency the Emperor or First General Chisha never once got to me. Thaaat’s why it’s only you.”
+“No, no, nooo, truly, not in the slightest, not at all. Myself, I went about doing this and that in accordance with the *heavenly command*, yet being surprised by His Excellency the Emperor or First General Chisha never once got to me. Thaaat’s why it’s only you.”
 
 “I seriously have no idea what you’re talking about. It just feels like you’re holding a grudge because I told you off for slacking. Still—”
 
-Facing the young man, who smiled wryly at her answer, Kachua paused her words there. She worked her mouth for a moment, then pointed back at Rem behind her.
+Facing the young man, who smiled wryly at her answer, Katya paused her words there. She worked her mouth for a moment, then pointed back at Rem behind her.
 
-“The only reason I was even there was because Rem dragged me along. And the only reason I met her in the first place was at the Chancellor’s mansion, and that was because Todd… agh, anyway!”
+“The only reason I was even there was because Rem here dragged me along. And where I met her in the first place was the Chancellor’s mansion, and that was because Todd… agh, anyway!”
 
-With a sharp snap, Kachua redirected the finger she had pointed at Rem straight at the young man.
+With a sharp snap, Katya redirected the finger she had pointed at Rem straight at the young man.
 
 And then—
 
-“I’m not gonna get a big head over praise that makes no sense and has no rhyme or reason! Calling a woman with bad legs ‘amazing’ or ‘special’ is sketchy as hell to begin with! What could I ever do all by myself?! It’s all thanks to other people!”
+“Praise me with logic and reasons I can’t make out, and I’m still not gonna get a big head. Calling a woman with bad legs ‘amazing’ or ‘special’ is sketchy as hell to begin with! What could I ever do all by myself?! It’s all thanks to other people!”
 
-“K-Kachua-san, is that not going a bit too far…”
+“K-Katya-san, is that not going a bit too far…”
 
 “Huh? Even right now, you’re the one pushing my wheelchair, aren’t you? Just let one wheel sink into a hole in the floor. I’d turn into a pile of bones right there!”
 
-Rem found herself completely overwhelmed by Kachua raising her voice with such bold conviction.
+Rem found herself completely overwhelmed by Katya raising her voice with such bold conviction.
 
-Even as she recognized that this exquisite balance of self-deprecation and trust in those around her was one of the best things about how Kachua thought—
+Even as she recognized that this exquisite balance of self-deprecation and trust in those around her was one of the best things about how Katya thought—
 
 “Pfft, haha, haaahahaha!”
 
-Just as Rem thought that, the young man clutched his stomach and burst into loud laughter. Kachua’s shoulders jumped at his reaction and she stammered in a panic, “Wh-What?”, yet Rem felt she vaguely understood why the young man had started laughing.
+Just as Rem thought that, the young man clutched his stomach and burst into loud laughter. Katya’s shoulders jumped at his reaction and she stammered in a panic, “Wh-What?”, yet Rem felt she vaguely understood why the young man had started laughing.
 
-Caught between Rem’s vague understanding and Kachua’s utter bewilderment, the young man wiped a tear from the corner of his eye with a finger.
+Caught between Rem’s vague understanding and Katya’s utter bewilderment, the young man wiped a tear from the corner of his eye with a finger.
 
 “Haaah, I’m glad we could talk. If you tell me something like that is what turned back the *heavenly command*, then myself, I haven’t a single word left to say.”
 
@@ -482,27 +482,27 @@ Caught between Rem’s vague understanding and Kachua’s utter bewilderment, th
 
 Rem found herself asking the young man as he shouldered a small bundle from by his feet.
 
-He was someone whose name she didn’t even know, a young man she had no reason to stop—yet still, she didn’t want misfortune to befall someone who had thought so highly of Kachua.
+He was someone whose name she didn’t even know, a young man she had no reason to stop—yet still, she didn’t want misfortune to befall someone who had thought so highly of Katya.
 
 At Rem’s question, the young man pointed toward Mount Gildray, rising behind the fortress.
 
 “For now, outside the Empire. Weeell then, take care.”
 
-Answering only that, he turned his back and walked away, leaving neither Rem nor Kachua with any words to call him back. They could only wish him well on his road, seeing how bright and unburdened he looked.
+Answering only that, he turned his back and walked away, leaving neither Rem nor Katya with any words to call him back. They could only wish him well on his road, seeing how bright and unburdened he looked.
 
-That he could walk away with his back straight like that was all thanks to Rem, to Kachua, to so many other people—and above all, to her, who had carved open the future with her dazzling way of life.
+That he could walk away with his back straight like that was all thanks to Rem, to Katya, to so many other people—and above all, to her, who had carved open the future with her dazzling way of life.
 
 “All thanks to other people…”
 
 “Wh-What, you got a complaint or something? Sure, I kinda thought I was taking it to an extreme myself, but…!”
 
-“No. I thought it was very much like you, Kachua-san, and quite wonderful. I also wish never to delude myself into thinking that I am standing on my own.”
+“No. I thought it was very much like you, Katya-san, and quite wonderful. I also wish never to delude myself into thinking that I am standing on my own.”
 
-Responding to Kachua, who kept glancing back at her, Rem stroked her own legs. Watching that gesture, Kachua lowered her eyes.
+Responding to Katya, who kept glancing back at her, Rem stroked her own legs. Watching that gesture, Katya lowered her eyes.
 
-“Before I knew it, you’d gotten so you can walk normally again, huh.”
+“Somewhere along the way, you got so you can walk normally, huh.”
 
-“It seems the cause was that the mana supposed to flow through my body was not circulating properly… It might have an effect on your legs as well, Kachua-san, might it not.”
+“It seems the cause was that the mana supposed to flow through my body was not circulating properly… Correcting that might have an effect on your legs as well, Katya-san, might it not.”
 
 “…I’m fine as I am. My brother or somebody can push my wheelchair for me. Besides—”
 
@@ -510,24 +510,24 @@ Responding to Kachua, who kept glancing back at her, Rem stroked her own legs. W
 
 “—You’ll still push it for me for a little while longer, won’t you?”
 
-At Kachua asking that so timidly, Rem widened her eyes slightly, then immediately softened her gaze and nodded, “Yes.”
+Hearing Katya ask that so timidly, Rem widened her eyes slightly, then immediately softened her gaze and nodded, “Yes.”
 
-Both Rem and, of course, Kachua understood full well that “a little while longer” wouldn’t be very long at all—and that understanding lay beneath their exchange.
+Both Rem and, of course, Katya understood full well that “a little while longer” wouldn’t be very long at all—and that understanding lay beneath their exchange.
 
-The parting with Kachua that would surely come before too long—when Rem returned to where she had originally been, together with Ram and the others who had come for her, and with Subaru—would be painfully sharp.
+The parting with Katya that would surely come before too long—when Rem returned to where she had originally been, together with Ram and the others who had come for her, and with Subaru—would be painfully sharp.
 
-Yet parting with Kachua and the people of this land was a parting that left behind the hope of meeting again. What had taught her the sting and bitterness of a parting that did not was her final—
+Yet parting with Katya and the people of this land was a parting that left behind the hope of meeting again. What had taught Rem the pain and anguish of a parting without that hope was her final—
 
-“Was that kindness? Or was it cruelty, Priscilla-san?”
+“Was that kindness? Or were you being mean, Priscilla-san?”
 
 *“Rem, follow your own heart. Your heart is rippling, yet those ripples are by no means unsightly.”*
 
-Through the mind of Rem as she murmured, the final words Priscilla had cast to her drifted past.
+As Rem murmured, the final words Priscilla had cast her way drifted through her mind.
 
 A rippling heart—surely that meant the weakness inside Rem that would keep rising like bubbles, now and forevermore, threatening to disturb her calm.
 
-Yet she didn’t want to be someone who frantically rejected it, clinging to the wish to push it away.
+Yet she didn’t want to be someone who made a point of rejecting it, wishing with clinging desperation to push it far away.
 
 Because Priscilla—that flame-like woman who had illuminated Rem for just a brief time, a woman who never mistook what was true—had told Rem that her *ripples* were not unsightly.
 
-—So please, surely you will forgive this heart of mine for rippling at the reality that you have vanished. Until the day those ripples finally settle, and I can think of you without tears.
+—So please, be sure to forgive this heart of mine for rippling, too, at the reality that you have vanished. Until the day those ripples in time settle, and I can think of you without tears.

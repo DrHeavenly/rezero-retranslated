@@ -20,7 +20,7 @@ All roman, Title Case, not italicized, unless noted.
 - **Capital/Kingdom:** the Loot House, the Shopper's Lane, the Dragonblade, the Royal Selection, the Forbidden Library (never "Forbidden Archive"), **That Person** (Beatrice's awaited one), Door Crossing, Magic Hour Crystal, the Black Crystal, Divine Protection of Soul Language, Elior Forest, the Four Great Nations, the Four Great Spirits (Muspel the Boulder, Odglass the Spirit Beast, the Slasher), the Witch of Glaciation (Emilia), the Beast of the End (Puck), Nii-cha (Beatrice's name for Puck), Ol Shamak / Al Shamak.
 - **Cross-section calls:** 『薄紅』 / 薄紅 → **pale pink**; 魔境 → **demon realm**; 『一の騎士』 → **First Knight**.
 - **Arc 8:** **Pleiades Battalion**, **Sacrament of the Immortal King**, **Rite of Imperial Selection**, **Minya**; **windhorse** is a lowercase common noun.
-- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First-Class General / Second-Class General** in this historical rank system. The raw establishes nine simultaneous First-Class General posts, so do not collapse 一将 into the singular First General used for the later Divine Generals.
+- **Arc 9:** **Yang Sword**; 一将 / 二将 → **First General / Second General**, the same ranks as in Arcs 7–8 (*First-Class General* retired 2026-12-24). The nine First General posts are those of the Nine Divine Generals.
 - **Arc 10:** **Zodda bug** is a lowercase common noun.
 - **Romanized Japanese common nouns** — *hikikomori, zori, kiseru, kunai, shinobi, kata*: italicize on first appearance per chapter/story. *Kimono* stays roman (naturalized).
 
