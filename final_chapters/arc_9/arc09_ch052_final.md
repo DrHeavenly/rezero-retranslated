@@ -10,9 +10,9 @@ He might remember how many times he had retried a single situation, yet he had n
 
 Even so, if you asked whether Aldebaran’s mind, having passed through all that time, had reached the same plane as an ageless elf who had lived for hundreds of years, the answer was no.
 
-If the human spirit matured from immaturity and eventually ripened into serene detachment, that happened because a person experienced the bitter and the sweet over the years and was given room to grow.
+If the human spirit grew from immaturity to maturity and eventually ripened into serene detachment, that happened because a person experienced the bitter and the sweet over the years and was given room to grow.
 
-By contrast, all the time Aldebaran had spent outside real time was a string of stagnant moments spent breaking through whatever obstacle lay right in front of him. In practice, it was a few seconds—a few minutes at the longest—and no matter how many countless times you repeated such a sliver of time, you could not expect a human being to grow from it.
+By contrast, all the time Aldebaran had spent outside real time was, so to speak, a string of stagnant moments devoted to breaking through whatever obstacle lay right in front of him. In practice, it was a few seconds—a few minutes at the longest—and even if you repeated that mere sliver of time countless times over, you could not expect a human being to grow from it.
 
 Accordingly, Aldebaran regarded the time piled up through his Authority’s loops as barren time that did nothing to make him grow, only wore down his mind.
 
@@ -24,7 +24,7 @@ Mind you, if Aldebaran were to say he didn’t remember all that time and didn�
 
 A Witch who claimed not to understand emotion, yet was a master at putting on performances that bent others to her will. Even knowing that, Aldebaran could not go against the Witch’s words or demeanor.
 
-Trained and remade to be that way—putting it like that, it might have given the inhumanity of the *shinobi* village he’d heard just a snippet of from Yae a real run for its money.
+Trained and remade to be that way—putting it like that, it might have given the inhumanity of the shinobi village, which he’d heard only the briefest mention of from Yae, a real run for its money.
 
 In that case, it was a toss-up whether the shinobi village was crazy for being put in the same bracket as the Witch, or whether the Witch was too unhinged for going toe-to-toe all by herself with the entire history of the shinobi village.
 
@@ -46,13 +46,13 @@ Even if the Witch called herself incapable of understanding emotion, she surely 
 
 At the very least, in all the time Aldebaran had spent with her, there were moments he thought of her as a Witch who didn’t understand the human heart, but never as a Witch who didn’t have one.
 
-Between *not having* and *not understanding*, an entirely different landscape stretched out.
+*Not having* and *not understanding* looked out on entirely different landscapes.
 
 Hadn’t that shown itself in the form of the Witch’s questions? And if so, had the Witch hesitated as many times as she had asked?
 
 Had she worried over the harsh road she was going to make Aldebaran walk, and struggled with wanting to respect his own will and let him choose his life?
 
-If—just if, by some one-in-ten-thousand, one-in-a-hundred-million chance—the Witch had harbored feelings like that, then ironically, that very thing became the reason Aldebaran would never go back on his resolve.
+If, just if, by some one-in-ten-thousand, one-in-a-hundred-million chance, the Witch had harbored feelings like that—then, ironically, that very thing became the reason Aldebaran would never go back on his resolve.
 
 And so—
 
@@ -62,9 +62,9 @@ To Aldebaran’s always-unchanging answer, the Witch’s reaction was always the
 
 Maybe he was being fooled.
 
-From the day Aldebaran was born until the day that moment arrived, maybe the Witch had taken her sweet time brainwashing him. Maybe the Witch had none of the guilt or hesitation Aldebaran hoped she did.
+From Aldebaran’s birth until that day came, maybe the Witch had taken her sweet time brainwashing him. Maybe the Witch had none of the guilt or hesitation Aldebaran hoped she did.
 
-Maybe she really was that wicked a Witch.
+Maybe she was that kind of wicked Witch.
 
 Yet even if you put that question to her straight, the Witch would simply wear that beautiful black-and-white smile and say,
 
@@ -78,25 +78,25 @@ Battered by roaring wind, Aldebaran was locked in a high-speed glide.
 
 Spreading wings fashioned of stone from his back to catch the air as he flew must have looked ridiculous, but he couldn’t afford to care about appearances.
 
-While Yae was still holding them up, he had to put as much distance between them as possible and erase the difference in altitude.
+While Yae was still holding them up, he had to gain as much distance as he could and erase the difference in altitude.
 
-“No way they were snipin’ straight for my *territory*, right?”
+“No way they actually meant to snipe my *territory*, though.”
 
 Aldebaran muttered the complaint, though most of his focus was consumed by shaping and controlling the stone wings on his back.
 
-Forming stone wings demanded an exquisite balance, requiring delicate adjustments to both size and hardness. Too large and the wind tossed him around; too small and they couldn’t do their job at all. Hardness and density tied directly into weight, so shaving off too much or too little alike meant an unavoidable crash.
+Forming stone wings demanded an exquisite balance, requiring delicate adjustments to both size and hardness. Too large and the wind tossed him around; too small and they couldn’t do their job at all. Hardness and density tied directly into weight, so shaving off too much or too little meant an unavoidable crash.
 
 “Mad respect to Icarus for nailin’ it on the first try…!”
 
-Speaking of flying through the sky on artificial wings, his great predecessor Icarus with his wings of wax came to mind—and setting aside how that ended, Aldebaran had to genuinely admire the guy for not only gliding on fake wings, but flapping them all the way up toward the sun.
+When it came to flying through the sky on artificial wings, his great predecessor Icarus with his wings of wax came to mind—and setting aside how that ended, Aldebaran had to genuinely admire the guy for not only gliding on fake wings, but flapping them all the way up toward the sun.
 
-As for Aldebaran, how many times had he plummeted because of shoddy wings? Telling himself that falling would play right into the enemy’s hands, he had finally arrived at these stone wings after retry upon retry.
+As for Aldebaran, how many times had he plummeted because of shoddy wings? —Telling himself that falling would play right into the enemy’s hands, he had finally arrived at these stone wings after retry upon retry.
 
 Even this was a stunt that only held together through extreme concentration and meticulous care, yet—
 
 “Couldn’t just keep fallin’ like that.”
 
-That fact, and the panic behind it, was the biggest reason Aldebaran had frantically leveled his stone wings from level one up to at least flyable—Aldebaran prided himself on holding an invincible Authority, yet his *territory* wasn’t completely free of weaknesses.
+That fact, and the panic it brought, was the biggest reason Aldebaran had frantically leveled his stone wings from level one up to at least flyable—Aldebaran prided himself on holding an invincible Authority, yet his *territory* wasn’t completely free of weaknesses.
 
 This ambush by the enemy had inadvertently struck two of those weaknesses at once. Or, strictly speaking, it had attacked the same weakness from two different angles.
 
@@ -106,7 +106,7 @@ The teleportation triggered by the ambush had thrown Aldebaran outside the area 
 
 As a result, Aldebaran had fallen at breakneck speed, killing himself before he could shoot out past the edge of his *territory*, only to restart mid-fall over and over. Through those repetitions, he’d judged it impossible to break the situation open while plummeting helplessly from such extreme height, and after testing various other measures, he’d finally turned to escaping on stone wings.
 
-At the very least, this slowed his drop in altitude and made keeping his *territory* intact comparatively easier. And right as Aldebaran had finally untangled one of the snarled knots—
+At the very least, this slowed his drop in altitude and made keeping his *territory* intact comparatively easier. And right as Aldebaran had somehow finished untangling one of the snarled knots—
 
 “—Al!!”
 
@@ -114,7 +114,7 @@ A voice like silver bells rang out sharply, calling to Aldebaran as he fought de
 
 Glancing back with just a turn of his neck, he could clearly see an angel—no, Emilia—flying through the air from a much lower altitude, heading in the exact same direction.
 
-Bearing wings of ice upon her slender back, she was using the exact same method as Aldebaran, yet she was closing the gap fast while crushing him in sheer visual appeal.
+Bearing wings of ice upon her slender back, she was using the exact same method as Aldebaran, yet even as she opened up an overwhelming gap in sheer visual appeal, she was rapidly closing the gap between them.
 
 “Unbelievable.”
 
@@ -122,29 +122,29 @@ He hoped people wouldn’t blame him for letting out a stunned, half-admiring gr
 
 Just how hard Aldebaran had struggled to put together even these clumsy stone wings had already been established. That struggle was the very reason he felt respect for Icarus and his wings of wax.
 
-Yet seeing Emilia pull off artificial wings on her very first try just like the mythical Icarus—matching the result Aldebaran had reached only after countless failures—left him feeling less respect than a decisive gulf, even a sense of defeat.
+Yet the talent that let Emilia pull off artificial wings on her very first try, just like the mythical Icarus, and match the result Aldebaran had reached only after countless failures left him feeling less respect than a decisive gulf, even a sense of defeat.
 
-“It’s hopeless that ‘I’m just a scrub who crashed over six hundred times’ sounds better than ‘the kid’s a genius.’”
+“When ‘I’m a scrub who crashed over six hundred times’ is a less depressin’ theory than ‘the kid’s a genius,’ there’s just no hope.”
 
 The strength of Aldebaran’s *territory* lay in a war of attrition, using infinite attempts to hang on until even a single sliver of a winning opening appeared. His greatest advantage was being able to keep flipping cards until the opponent slipped up and the board tilted in his favor.
 
-Still, just as in his fight with Reinhard, there were rare beings in this world who always drew the right answer. What that right answer looked like varied with each person’s abilities and goal, yet what they all shared—unlike Aldebaran—was being loved by fate.
+Still, just as in his fight with Reinhard, there were rare beings in this world who always drew the right answer. What that right answer looked like varied with each person’s abilities and what victory meant to them, yet what they all shared—unlike Aldebaran—was being loved by fate.
 
 —Aldebaran was hated by fate.
 
 Whether Aldebaran had hated fate first or fate had hated him first was beyond knowing now, yet that much was an unshakable truth. Regardless of what else loved or hated him, fate was Aldebaran’s absolute enemy.
 
-That was why he had to kill it. Even if it meant making an enemy of the entire world, he would kill fate.
+That was why he had to kill it. —Even if it meant making an enemy of the entire world, he would kill fate.
 
 And because fate didn’t want that, it kept sending its favorites after him as assassins, one after another. Right here and now, those favorites were Emilia and Rem.
 
 “—Cruel twist of fate.”
 
-Who on earth had suggested picking Rem as the opening piece for the ambush?
+Who on earth had suggested picking Rem to go first in the ambush?
 
-Whoever had proposed it, when it came to creating a blind spot in Aldebaran, she was the single best person for the job. Back when she was a victim of the Authority of Gluttony, Aldebaran—under its influence himself—had failed to notice how anomalous Rem’s existence was, and had inadvertently built a normal relationship with her.
+Whoever had proposed it, when it came to putting a blank in Aldebaran’s mind, she was the single best person for the job. Back when she was a victim of the Authority of Gluttony, Aldebaran—under its influence himself—had failed to notice how anomalous Rem’s existence was, and had inadvertently built a normal relationship with her.
 
-Because of that, at the flashbang moment of restored memory when he realized Priscilla was dead and Rem too had been freed from Gluttony’s yoke, he had taken a bigger blindside than anyone else.
+Because of that, at the flashbang moment of restored memory when he realized Priscilla was dead and Rem too had been freed from Gluttony’s yoke, he had been dealt a bigger blank than anyone else.
 
 —Because he had come face-to-face with someone who wasn’t supposed to be here, someone who by all rights should have been dead.
 
@@ -158,29 +158,29 @@ And yet—even so—he hadn’t saved Priscilla Barielle.
 
 “—If that’s how you’re gonna play it, then I’m not holdin’ back either.”
 
-The tears he’d shed, the fists he’d bruised on himself, the care he’d tried to offer—none of it meant a thing.
+The tears he’d shed, the fists he’d beaten himself with, the care he’d shown in trying to be there—none of it meant a thing.
 
-What Aldebaran had wanted wasn’t tears, or wounds, or comfort. It was one single life.
+What Aldebaran had wanted wasn’t tears, or wounds, or comfort. It was one single person’s life.
 
 “—Ngh.”
 
 Inside his helmet, clenching his teeth until he tasted blood, Aldebaran twisted around to look behind him. At the same time, he reshaped the angle and thickness of his wings to keep the loss of speed and control to a minimum, locking eyes midair with Emilia as she closed in on him.
 
-Emilia looked right at home with her gorgeous wings of ice, yet no matter how lovely and angelic she was, you couldn’t flap artificial wings to gain speed or altitude. Her initial burst of speed had come from the recoil of Rem smashing the ice slab, yet her climb after that used a different trick—
+Emilia looked right at home with her gorgeous wings of ice, yet no matter how lovely and angelic she was, you couldn’t flap artificial wings to gain speed or altitude. Her initial burst of speed had come from the recoil of Rem smashing the ice slab, yet the way she had gained on him since then was a different trick—
 
 “Yah! Tah! Tei!”
 
-Emilia’s battle cries were just as goofy as when she attacked, yet every time one rang out, her speed and altitude jumped up another notch, and another. The method was dead simple: she conjured pillars of ice in midair with magic, then kicked off them to keep building speed and momentum.
+Emilia’s battle cries were just as goofy as when she attacked, yet every time one rang out, her speed and altitude jumped up another notch, and another. The method was dead simple: she used magic to conjure pillars of ice in midair as footholds, then kicked off them to keep building speed and momentum.
 
-Each ice pillar hung in place for a split second before Emilia’s leg strength kicked it plunging toward the canyon floor, where it swiftly dissolved back into mana in the air, only to be reborn as another foothold. Kicking off it again to gain momentum—repeating that over and over, she was catching right up to Aldebaran.
+Each ice pillar hung in place for a split second before Emilia’s leg strength sent it plunging toward the canyon floor, yet it soon scattered into mana, returned to the air, and was reborn as a new foothold. She kicked off that one too and gained momentum. Repeating that over and over, she was closing in on Aldebaran.
 
-“That’s ridiculous…!”
+“That’s damn ridiculous…!”
 
 It was a brute-force solution made possible only by extraordinary magical talent and a bottomless pool of mana to burn.
 
 Thanks to his link with *Aldebaran*, Aldebaran himself could borrow power from an external mana tank in the form of the Divine Dragon, yet if you told him to do what Emilia was doing, he couldn’t pull it off in a million years.
 
-It wasn’t a matter of mana capacity; the gap in talent and physical ability was simply too wide. Talent could be bridged through infinite retries, but the gap in physical ability could not.
+It wasn’t a matter of mana capacity; the gap in talent and physical ability was simply too wide. —Talent could be bridged through infinite retries, but the gap in physical ability could not.
 
 The canyon stretched on long and vast, and the sheer rock walls flanking the two flyers ran just as far. So long as they were headed in the same direction, Emilia’s pursuit wouldn’t let up.
 
@@ -188,7 +188,7 @@ As Aldebaran took that in, Emilia kicked off another fresh ice pillar, still at 
 
 “—Al! Please, let’s talk! I’ll listen properly!”
 
-“Easy for you to say. You’re tryin’ to freeze me solid without a word or an ounce of mercy. If I’d fallen all the way to the bottom, you were gonna freeze the whole river and haul me in, weren’t ya?”
+“You’ve got some nerve sayin’ that, when you’re tryin’ to freeze me solid, no questions asked—or more like no holdin’ back. If I’d fallen all the way to the bottom, you were gonna freeze me along with the river and haul me in, weren’t ya?”
 
 “But! That plan already failed!”
 
@@ -196,17 +196,17 @@ As Aldebaran took that in, Emilia kicked off another fresh ice pillar, still at 
 
 Sitting on his hands and dropping to the canyon floor was the route that walked straight into their trap.
 
-To escape it, he’d gambled everything on breaking off the ice slab’s fall path, and if nothing else, he supposed he should be glad he’d split Emilia and Rem apart instead of taking them both at once.
+To escape it, he’d taken the all-or-nothing gamble of breaking away from the ice slab’s path of descent, and if nothing else, he supposed he should be glad he’d split Emilia and Rem apart instead of taking them both at once.
 
-As for the answer to whether that was enough—
+As for the answer—
 
-“You’re gettin’ it right now. —My stance hasn’t changed since the Royal Capital!”
+“Comin’ right up. —My stance hasn’t changed since the Royal Capital!”
 
 Holding out his hand to shake off the pursuing Emilia, Aldebaran conjured chunks of stone in midair and drove her straight into a barrage of flying rocks.
 
 Unexpectedly, a scene straight out of a real-life bullet-hell shooter unfolded, and Emilia, met by that storm of stone projectiles, let her ice wings gleam as she shouted,
 
-“I’ll say it as many times as it takes, too! I don’t want to cry over anyone else, telling myself there was nothing we could do about losing them!!”
+“I’ll say it as many times as it takes, too. I don’t want to cry over anyone ever again, telling myself there was nothing we could do about losing them!!”
 
 So Emilia cried out at the top of her lungs as she plunged into the barrage, and the shrill scream of shattering ice and freezing air echoed across Aguzad Canyon.
 
@@ -214,7 +214,7 @@ So Emilia cried out at the top of her lungs as she plunged into the barrage, and
 
 —Aldebaran had never agonized much over his reason for existing as the Following Star.
 
-Everyone apparently went through a phase in adolescence where they wondered why they were born, where life came from and where it went, or felt a baseless urge to rebel against their parents, yet all of those were pretty distant propositions for Aldebaran.
+Everyone apparently went through a phase in adolescence where they wondered why they were born, where life came from and where it vanished to, or felt a baseless urge to rebel against their parents, yet all of those were fairly remote questions for Aldebaran.
 
 In Aldebaran’s case, it was hard to even decide who counted as the parent he was supposed to rebel against, and given the nature of his Authority, he couldn’t really feel the reality of a lost life vanishing in the first place. He had been handed a clear answer for what purpose he was born, and as for why he was born, he figured he could tentatively answer *love*.
 
@@ -222,7 +222,7 @@ So Aldebaran had never grappled with the questions one was supposed to face in a
 
 He didn’t think of that as a failure, nor as a missed opportunity.
 
-There was apparently a notion in the world that you should go out of your way to buy hardship while you’re young, yet he saw no value in experiences that would only make you cringe with embarrassment once you grew up. Experiences you didn’t need to have, you were better off without—just as anyone only needed to die once, at the very end of life.
+There was apparently a notion in the world that you should take on hardship while you’re young even if you have to pay for it, yet he saw no value in experiences that, once you grew up, would only be an embarrassing past to cringe at. If you didn’t need to have an experience, you didn’t need to have it. —Just as anyone only needed to die once, at the very end of life.
 
 “I see—so I cannot expect adolescent emotions or impulses from you. That is a little disappointing. I had been thinking up all sorts of ways to respond to whatever form your rebellious phase might take.”
 
@@ -232,13 +232,13 @@ She was the Witch with whom Aldebaran had spent the longest stretch of time sinc
 
 Worse yet, in most cases, it was in the nature of Witches to have no brakes on those desires.
 
-Aldebaran had also met Witches other than her, and though it varied by degree, the way none of them could resist that nature felt deeply blasphemous.
+Aldebaran had also met Witches other than her, and though it varied by degree, the way none of them could resist that one part of their nature felt deeply blasphemous.
 
-So when the Witch looked unsatisfied waiting for Aldebaran’s adolescence to arrive, he could see how part of it couldn’t be helped—it came from an irresistible nature. Even so, putting on an act of adolescence just to please the Witch made no sense to him. Though in a way, he supposed that contrarian pushback itself felt a bit like an adolescent impulse.
+So when the Witch looked unsatisfied waiting for Aldebaran’s adolescence to arrive, he could see how part of it couldn’t be helped—it came from an irresistible nature. Even so, putting on an act of adolescence just to please the Witch made no sense to him. —Though in a way, he supposed that contrarian pushback itself felt a bit like an adolescent impulse.
 
-“I suppose it was too convenient to think someone who is not even a parent could trace the surface of a parent’s experience. …If the other one created Beatrice, I wonder if she was able to experience it.”
+“I suppose it is asking too much for me, when I am not even a parent, to try tracing just the surface of a parent’s experience. …If the other one created Beatrice, I wonder if she was able to experience it.”
 
-Listening to the Witch muse to herself like that, the loneliness Aldebaran felt was something else entirely, unrelated to adolescence. Still, it was hard to pin down what shape it took, and their relationship was far too tangled for that.
+The loneliness Aldebaran felt toward the Witch as she questioned herself like that was, he thought, something else entirely, unrelated to adolescence. Still, it was hard to pin down what concrete shape it took, and their relationship was too tangled for that.
 
 So, just as the Witch herself had defined it, the relationship between Aldebaran and her was—
 
@@ -262,11 +262,11 @@ After all, by this time, the only surviving Witch besides the one right in front
 
 He could only meet them in a limited space prepared by the Witch. The ones he met there were already dead—beings reduced to collected souls alone.
 
-And under the Witch’s instruction, the one who had reduced them to that state—
+And under the Witch’s instruction, Aldebaran was to take the one who had reduced them to that state and—
 
 “—I need you to kill her.”
 
-That was the reason for existing handed to Aldebaran, the Following Star, before he ever reached adolescence—the guiding star of his life, to be fulfilled even if it meant dying a million times.
+That was the reason for existing handed to Aldebaran, the Following Star, before he ever reached adolescence—the guidepost of his life, to be fulfilled even if it meant dying a million times.
 
 To make Aldebaran into this, the Witch had been condemned by the other Witches and had parted ways with her companions as well, so her resolve was absolute.
 
@@ -296,7 +296,7 @@ Back then, he had borrowed *Aldebaran*’s power to drop a massive boulder, forc
 
 In that sense too, dropping him into a huge canyon showed they had taken the lessons of the last fight to heart.
 
-“I don’t have the luxury to be grateful for your growth here!”
+“I don’t have the luxury of bein’ thankful for that growth!”
 
 Unfortunately, Aldebaran’s heart wasn’t generous enough to celebrate his own growth or an enemy’s. For an instant, he felt a pang of resistance at defining Emilia as an enemy, yet he squeezed his eyes shut against it.
 
@@ -304,23 +304,23 @@ That resolve, after all, was something he had made long ago—even before he eve
 
 Strictly speaking, even if the target of Aldebaran’s resolve wasn’t the Emilia right in front of him—
 
-“Even a recycled resolve works fine as papier-mâché!”
+“Even a recycled resolve’s good for papier-mâché, at least.”
 
 Holding up that resolve, fully aware it was papier-mâché, he moved to cut off Emilia’s pursuit.
 
 Straight ahead, Emilia charged boldly into the storm of fist-sized rock fragments, her ice wings gleaming.
 
-It had been an attack meant to slow her down even a little by forcing her to dodge or deflect, yet just as his bad feeling warned him, Emilia took the shortest line straight down the middle—maintaining her ice wings on her back and her ice-pillar footholds, firing ice stakes to counter the barrage, and even batting aside the stones that slipped past her interception with twin ice swords gripped in both hands.
+It had been an attack meant to slow her down even a little by forcing her to dodge or deflect, yet just as his bad feeling had warned him, Emilia took the shortest line straight down the middle—maintaining her ice wings on her back and her ice-pillar footholds, firing ice stakes to counter the barrage, and even batting aside the stones that slipped past her interception with twin ice swords gripped in both hands.
 
 The Witch had taught him that casting multiple spells simultaneously was difficult even for a seasoned mage.
 
-Even within the same attribute, it required the skill to hold a pen in each hand and write prose with the right while drawing an illustration with the left. When it came to different attributes, it was apparently an insane feat akin to installing extra brains for the job—and Aldebaran had once seen the Witch wield five attributes at the same time. Honestly, he’d seriously wondered if that head of hers, smaller than an ordinary person’s, had five tiny brains crammed inside it.
+Even within the same attribute, it required the skill to pull off an impossible demand like holding a pen in each hand and writing prose with the right while drawing an illustration with the left. When it came to different attributes, it was apparently an insane feat akin to installing extra brains for the job—and Aldebaran had once seen the Witch wield five attributes at the same time. Honestly, he’d seriously wondered if that head of hers, smaller than an ordinary person’s, had five tiny brains crammed inside it.
 
 Setting aside an anomaly like her, even if they were all fire-attribute magic, maintaining wings, ice pillars, ice stakes, and twin swords—four distinct spells at once—was already an extraordinary feat.
 
 And on top of that, she was displaying athletic prowess beyond an Olympic athlete to pull off her absurd pursuit technique, leaving him feeling like he’d already burned through his entire quota of surprise points for the day.
 
-“So I’ll welcome ya with a little less shock value this time!”
+“So here’s your welcome, now with less freakin’ out!”
 
 Against the storm of stones, Emilia had chosen to break through with courage and brute strength. Fair enough—courage aside, how would she handle a threat brute strength couldn’t smash through?
 
@@ -338,7 +338,7 @@ Swinging her arm to brush off the clinging sand, Emilia let out a startled cry.
 
 Every grain that touched her limbs and white clothes clumped together with the grains around it, weighing her down and hardening to hinder her movement. It was the same debuff attack he’d used on Reinhard in the Sand Sea—Reinhard had torn it off with sheer supersonic momentum, yet even Emilia couldn’t pull that off.
 
-And moreover—
+What was more—
 
 “My wings—”
 
@@ -356,19 +356,19 @@ For that exact reason, Aldebaran pressed the attack to keep her from deploying h
 
 With a thunderous roar, colossal arms of stone jutted out from the canyon walls, reaching sideways to snatch Emilia out of the air. If they killed her momentum, then even if Emilia made a second pair of wings, she’d never catch an Aldebaran whose speed hadn’t dropped.
 
-Better yet, there weren’t just one or two giant arms barring Emilia’s way. Carved straight out of the rock walls, the stone arms thrusting out numbered close to several hundred.
+Better yet, there weren’t just one or two giant arms barring Emilia’s way. —Carved straight out of the rock walls, the stone arms thrusting out numbered close to several hundred.
 
-“Less ‘respect for the Thousand-Armed Kannon’… more like the back of a haunted house, huh.”
+“Respect to the Thousand-Armed Kannon… or nah, more like behind the scenes at a haunted house, huh.”
 
 The visual was close to that haunted-house staple where hands shoot out all at once from a paper sliding door. Except unlike a cheap scare, these giant arms were genuinely out to grab Emilia.
 
 If even a single one caught her leg, this chase was completely over—the make-or-break moment that would seal Aldebaran’s escape—
 
-“Think you can—” “—I’ll give it everything I’ve got!!”
+“Think you can—” “—I’ll do my best!!”
 
 His attempt to ask if she could get past this was drowned out by sheer grit.
 
-He hadn’t built it to be the kind of problem you could solve just by trying your best, yet the terrifying thing about Emilia was that she looked like she might actually pull it off anyway.
+He hadn’t meant it to be the kind of problem you could solve just by doing your best, yet the terrifying thing about Emilia was that she looked like she might actually solve it by doing her best.
 
 Wingless, Emilia unleashed that terrifying quality in full—spinning the ice sword in her hand, she sheared off the fingers of the first giant arm, then used the neutralized hand as a springboard to vault high into the air.
 
@@ -394,11 +394,11 @@ Then what kind of wish was embodied by the sight right in front of Aldebaran’s
 
 The pit of his stomach churned. Not metaphorically, either—literally, genuinely sick to his stomach.
 
-Aldebaran channeled that surging wave of revulsion into his next attack.
+Aldebaran channeled those negative feelings welling up inside him into his next attack.
 
 It was—
 
-“—Sorry to recycle the bit, but here comes the trump card again.”
+“—Sorry to recycle the bit, but it’s the return of the trump card.”
 
 Above Aldebaran’s head as he spoke—and above Emilia and the others—a colossal, overwhelming mass of rock the full width of Aguzad Canyon came plummeting straight down.
 
@@ -418,7 +418,7 @@ Yet when the moment finally came for that meaning to be tested, the resolve he w
 
 “—No one can defeat the you I created.”
 
-Those words given to him by the Witch had been the guiding star of Aldebaran’s life.
+Those words given to him by the Witch had been the guidepost of Aldebaran’s life.
 
 So long as he could believe in them, no obstacle standing in his way could stop him. And the idea that he could ever stop believing in the Witch—he would never say it to her face, never let her hear it, yet he had believed it was impossible.
 
@@ -432,7 +432,7 @@ He had thought it absurd to count, yet he had counted because he’d been told t
 
 Still, *death* in the truest sense—he felt he had tasted that on that day, in that moment.
 
-It had been the Witch’s dearest wish, to the point of creating Aldebaran himself to set up a single, once-in-a-lifetime battle he was absolutely forbidden to lose.
+It had been the Witch’s dearest wish, one for which she had gone so far as to create Aldebaran himself, and he had been given a single, once-in-a-lifetime battle he absolutely must not lose.
 
 And yet—
 
@@ -500,7 +500,7 @@ Without saying much more to an Aldebaran who stood frozen in a daze, the Witch r
 
 The Witch’s face—the face he had looked upon more often and for longer than any other in his life—wore an expression he had never seen before.
 
-“—The stars were simply against you.”
+“—Your stars were bad, that is all.”
 
 Realizing she meant it wasn’t Aldebaran’s fault—
 

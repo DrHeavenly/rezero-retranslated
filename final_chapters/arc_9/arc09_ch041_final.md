@@ -8,25 +8,25 @@
 
 The moment Petra declared that in the mountains from which Al had vanished, the tension swelled all at once and burst.
 
-In an instant, the remaining members of Al’s faction—whose guard had shot up at Petra and the others’ sudden appearance—Divine Dragon Volcanica, Roy Alphard of Gluttony, and Heinkel all sprang into motion at once.
+In that instant, the remaining members of Al’s faction, whose guard had gone up at the appearance of Petra and the others—Divine Dragon Volcanica, Roy Alphard of Gluttony, and Heinkel—all sprang into motion at once.
 
 Yet there was zero coordination among the three of them; their actions were completely scattered.
 
 “————”
 
-Seeing them start to move, Petra’s first stratagem—no, the first stratagem had been Flash Remnade, using Rem’s presence to rob Al of his focus, so this was the second arrow in her quiver.
+Petra watched them start to move as her first stratagem—no, the first stratagem had been Flash Remnade, which used Rem’s presence to steal Al’s attention, so this was the one that served as her second arrow.
 
-It was a stratagem to make Al’s faction—every member of which was a formidable foe not to be underestimated—fall apart in midair into a disorganized rabble.
+It was a stratagem to make Al’s faction, each member of which was a formidable foe not to be underestimated, come apart into a disorderly rabble.
 
 “First we cut Al-san out of the group and give the ones left behind the shock of their lives. And when we do—”
 
 “Ready, set, go, and everyone starts doing whatever they want!”
 
-Before Petra and Imaginary Subaru, whose voices chained seamlessly together, the Dragon, the Sin Archbishop, and Heinkel each acted purely on their own individual judgment.
+Before the eyes of Petra and Imaginary Subaru, their voices following one upon the other, the Dragon, the Sin Archbishop, and Heinkel all acted on their own individual judgment.
 
 Mobilizing their forces in full from the very first move had been meant to scatter those choices as widely as possible.
 
-Of course, the plan carried a huge risk of them all being wiped out in one swoop by the Divine Dragon, but—
+Of course, the plan carried a huge risk of them all being wiped out in one fell swoop by the Divine Dragon, but—
 
 “—I bet the way Al-san got the Divine Dragon on his side is the exact same as mine.”
 
@@ -38,29 +38,29 @@ Just as Petra had lodged Natsuki Subaru into a part of her own consciousness via
 
 Petra gambled on that—on Al and Volcanica sharing the *no-kill* vow.
 
-“—Ghh!”
+“—Hkk!”
 
-The first to make a move was the Divine Dragon, whose massive frame surged forward with startling agility.
+The first to make a move was the Divine Dragon, who sprang nimbly into motion for all his massive frame.
 
 The Dragon’s mighty jaws opened, and the breath unleashed was not a light of ruin reducing all things to nothing—but a mist of fresh water conjured from the Dragon’s immense mana. It swallowed Petra and the rest of the Royal Selection coalition, the Aldebusters, in a single sweep, soaking every one of them to the skin.
 
-For a split second, confusion rippled through them, unsure what the Divine Dragon was aiming for, but that doubt was dispelled at once.
+For a split second, not knowing what the Divine Dragon was aiming for threw them into confusion, but that doubt was dispelled at once.
 
 “————”
 
-The sound of creaking air struck their eardrums, impeding their reflex to brace themselves. Looking down, a thin sheen of frost was already forming over their drenched bodies, freezing Petra and the others solid in the blink of an eye—
+The sound of creaking air struck their eardrums, and their reflexive move to brace themselves was impeded. Looking down, they saw a thin layer of frost settling over their drenched bodies, and in the blink of an eye Petra and the others were being frozen solid—
 
 “—Ul Goa.”
 
 In the next instant, crimson flames washed back over the forest that had just begun to mist over in white.
 
-Through sheer force, the expanding blaze—filling their entire field of vision—crushed the deep-fog freeze the Divine Dragon had aimed for, instantly melting the ice and even drying their soaked bodies in a single flash.
+With an expansion of flame that seemed to blanket their entire field of vision, it subdued by sheer force the freezing the Divine Dragon had aimed for with his dense fog, melting the ice at once and even drying their soaked bodies in an instant.
 
-The one who had done it—standing at the center of the group with a single finger raised, thwarting the Divine Dragon’s ploy with one incantation—was the rare, peerless mage of the worst personality and the finest skill in the kingdom: Roswaal L. Mathers.
+The one who had done it—standing at the center of the group with a single finger raised, thwarting the Divine Dragon’s ploy with one incantation—was an extraordinary mage with the worst of personalities but the finest skill in the kingdom: Roswaal L. Mathers.
 
 Needless to say, the higher the tier of magic, the more delicate the control it demanded.
 
-To respond instantaneously with an Ul-class spell that not just anyone could easily cast, undo the freezing on everyone present, and even dry their clothes without leaving a single burn—that was truly a feat of the gods.
+To respond instantaneously with an Ul-class spell that not just anyone could easily cast, undo the freezing on everyone present, and even dry their clothes without leaving a single burn—that was truly a godlike feat.
 
 Even the Divine Dragon, who had lived since ancient times, was struck with astonishment at Roswaal pulling that off in a single breath.
 
@@ -68,15 +68,15 @@ And into that opening—
 
 “What you ought to be paying attention to is over here. Attention.”
 
-That quiet, immaculate voice was accompanied by an unimaginable blow.
+That quiet, impeccably proper voice was accompanied by an unimaginable blow.
 
-Leaping with a light spring off the ground, Clind swung his long leg and delivered a ferocious kick straight across the side of the motionless Dragon’s face. The force of that kick rivaled even Garfiel’s—like a cannonball—sending the off-balance Dragon planting a hand onto the earth as a cloud of dust billowed up.
+Leaping with a light spring off the ground, Clind swung his long leg and delivered a ferocious kick straight across the side of the motionless Dragon’s face. The force of that kick was like a cannonball’s, no less than even Garfiel’s, and the Dragon, knocked off balance, planted a hand on the ground as a cloud of dust billowed up.
 
 The Divine Dragon’s opening move had been shut down head-on by the duo of Roswaal and Clind.
 
 Meanwhile, bursting straight through that cloud of dust with bared fangs came the Sin Archbishop of Gluttony—
 
-“Haha! Lining up all these tasty-looking necks in a row—this has gotta be love already, right?!”
+“Haha! Lining up all these tasty-looking heads in a row—this has gotta be love already, right?!”
 
 Diving into their ranks practically drooling, Roy—unlike the Divine Dragon, who had tried to stop all of the Aldebusters at once—pounced in a single bound upon one clearly chosen target.
 
@@ -86,7 +86,7 @@ In contrast to his feral motive of appetite, Roy closed in on his prey with an e
 
 His outstretched hand touched something unseen to the eye, setting the table for his meal.
 
-Calling her name, Roy grinned wide; having her name called, Ram met his gaze with an icy expression—and the next instant, the Sin Archbishop ostentatiously licked the palm that had touched her.
+Calling her name, Roy gave a leering grin; having her name called, Ram met his gaze with an icy expression—and the next instant, the Sin Archbishop ostentatiously licked the palm that had touched her.
 
 The Authority of Gluttony activated, and a new tragedy took root—except it did not.
 
@@ -102,7 +102,7 @@ Ram’s rising knee drove brilliantly up into the Sin Archbishop’s jaw.
 
 While the Divine Dragon and Gluttony had each chosen to attack, however different their aims, the last remaining one—Heinkel—made a different choice.
 
-Choosing neither the Dragon’s frigid breath nor the Sin Archbishop’s *Bizarre Eating*, Heinkel held his drawn sword forward to keep them in check while leaping not forward, but backward. He likely meant to put distance between them and hope that someone other than himself would turn the tide of battle.
+Making a choice unlike either the Dragon’s frigid breath or the Sin Archbishop’s *Bizarre Eating*, Heinkel held his drawn sword out to ward off what lay before him and leapt not forward, but backward. He likely meant to go on opening up the distance and hope that someone other than himself would turn the tide of battle for him.
 
 However—
 
@@ -110,41 +110,41 @@ However—
 
 “Head of the House, truthfully, I’ve wanted to do this for a long time.”
 
-Right there, the twin sisters who had been lying in wait in the treetops ever since *compression* swooped down.
+Right then, the twin sisters who had been lying in wait in the treetops since right after the *compression* swooped down.
 
-Flam and Grassis—the twins who served House Astrea—slammed a pincer of kicks into his back and torso from front and behind, striking, ironically enough, the very man who was head of the house they served.
+Flam and Grassis—the twins who served House Astrea—slammed a pincer of kicks into his back and torso from behind and in front, striking, ironically enough, the very man who was head of the house they served.
 
 “Guh…!”
 
 The kicks of the sisters, who had mastered the Flow Method, produced an explosive crack unthinkable from such petite girls.
 
-Under an impact that felt like his innards were being wrung dry, Heinkel’s eyes rolled back as he let out a dying groan of agony—three clashes unfolding nearly simultaneously, and their opening advantage went just as planned.
+Under an impact that felt as if it were squeezing his innards out, Heinkel’s eyes rolled back as he let out an agonized groan like a dying man’s—three clashes had broken out almost simultaneously, and their opening advantage was just as planned.
 
-And on top of that—
+All that was left was, on top of that—
 
 “—Game change.”
 
-The snap of Imaginary Subaru’s fingers, audible only to Petra, rang out loud and clear. At that signal, the battlefield shifted.
+The snap of Imaginary Subaru’s fingers, audible only to Petra, rang out loud and clear. At that signal, the state of the battle shifted.
 
-—Yet another splitting via *compression* tore Al’s faction even further apart.
+—Another division by *compression* had torn Al’s faction apart still further.
 
 ***
 
-—Petra Leyte recognized the terror of Al’s faction even more keenly than their results alone suggested.
+—Petra Leyte was keenly, keenly aware of how terrifying Al’s faction was, even beyond what its results showed.
 
-Ever since his betrayal at the Pleiades Watchtower, Al had brought the Divine Dragon to his side, evaded Reinhard and Felt’s camp, and in the Royal Capital pulled off the jailbreak of the Sin Archbishop of Gluttony.
+Ever since his betrayal at the Pleiades Watchtower, Al had brought the Divine Dragon to his side, evaded Reinhard and the Felt camp, and in the Capital pulled off the jailbreak of the Sin Archbishop of Gluttony.
 
-In everything that had unfolded so far, the roles played by the accomplices acting alongside Al were each substantial, yet the single greatest threat was still none other than Al himself.
+In everything that had unfolded so far, the roles played by the accomplices acting alongside Al were each no doubt substantial, yet the single greatest threat was still none other than Al himself.
 
-When told the true nature of Al’s extraordinary command of fate—his power to pull in whatever outcome he sought—everything clicked into place for Petra with utter certainty.
+When she was told the true nature of Al’s extraordinary command of fate—his power to draw in the outcomes he sought—it made such sense to Petra that it could not have made more.
 
 That was, of course, because of the truth about Natsuki Subaru she had learned by reading the Tome of the Dead.
 
 “If Al’s got a leaping ability too… then I know better than anyone how nasty that is. Plus, unlike me with my pathetic personal combat stats, Al’s the type who can actually fight on his own, so we’re basically up against a straight-up superior version of me.”
 
-“…Even you, Subaru, when you’re with Beatrice-chan, you’re super reliable. And when it comes to cheap tricks and dirty schemes, you don’t lose to Otto-san either.”
+“…You’re super reliable too, Subaru, when you’re with Beatrice-chan. And when it comes to cheap tricks and dirty schemes, even Otto-san can’t beat you.”
 
-“Yeah, well, the original me got captured right along with Beatrice, and ‘cheap tricks and dirty schemes’ isn’t exactly a skillset a strong guy gets to brag about…”
+“Yeah, well, the original me got captured right along with Beatrice, and ‘cheap tricks and dirty schemes’ isn’t exactly the kind of skillset a strong guy proudly shows off…”
 
 Imaginary Subaru sounded lacking in confidence, yet setting aside her feelings for him or any sympathy for the underdog, Petra did not for a second think Subaru was inferior to Al, much less a lesser version of him.
 
@@ -154,7 +154,7 @@ On that point, she had also heard an intriguing analysis from Old Man Rom, who h
 
 “If it really were the exact same power as yours, Subaru, he should’ve been able to avoid running into Felt-sama and Grandpa Rom and the others before it ever happened, right?”
 
-“Still, we can’t get overconfident about that either. There’s plenty of chance his restart point just happened to land somewhere he couldn’t avoid Felt and the rest. Even I couldn’t completely stop Petelgeuse from attacking Emilia-tan and everyone.”
+“Still, we can’t get overconfident about that either. It’s plenty possible his restart point just happened to land at a moment when he couldn’t avoid Felt and the rest. It’s not like I managed to completely stop Petelgeuse from attacking Emilia-tan and everyone, either.”
 
 “I think that was practically a shutout, though—”
 
@@ -166,7 +166,7 @@ Subaru had done everything he possibly could. That was Petra’s judgment, yet h
 
 It tied heartbreakingly into Natsuki Subaru’s low opinion of himself, and to Petra that was unbearably frustrating, yet—
 
-“Put that off just for now… It’s not just the outrageous Al-san we’re up against, it’s also the Divine Dragon helping him, the *shinobi* maid, a Sin Archbishop, and Heinkel-san too.”
+“That goes on hold, just for now… It’s not just the outrageous Al-san we’re up against, it’s also the Divine Dragon helping him, the *shinobi* maid, a Sin Archbishop, and Heinkel-san too.”
 
 “Hearing it all laid out again, what a ridiculous lineup. A Dragon, a ninja, a Sin Archbishop, and Reinhard’s old man—he’s *that* Reinhard’s father, after all, so he’s gotta be no pushover.”
 
@@ -180,7 +180,7 @@ Only Garfiel had bothered with him at all, and if Garfiel found out what Heinkel
 
 The Emilia camp was the kind of camp where everyone got furious as one against anyone who hurt one of their own.
 
-“Phew… I need to calm down. Garf-san’s feelings won’t mean anything unless Garf-san resolves them himself, so we’ve got to pave the way for him.”
+“Phew… I need to calm down. Garf-san’s feelings are something Garf-san has to work through himself or there’s no point, so we’ve got to pave the way for him.”
 
 “Easy to say ‘pave the way,’ but where do we even start…?”
 
@@ -188,13 +188,13 @@ The Emilia camp was the kind of camp where everyone got furious as one against a
 
 At *Subaru*’s look of helplessness, Petra smiled mischievously and turned around. Drawn by her movement, *Subaru* turned his eyes in the same direction.
 
-There stood everyone who was here with them—brought together by the results Natsuki Subaru, for all his habit of bottling things up, for all his stumbling and falling and repeated failures, had still managed to achieve.
+There were all the people who were here with them—there because Natsuki Subaru, who tended to shoulder everything himself, had shown results even as he stumbled and fell and failed time and time again.
 
 “————”
 
 “Sure, Al-san and the others are really tough, and I think they’re people we wouldn’t stand a chance against if we fought them normally—but we’re pretty far from normal ourselves, y’know?”
 
-Closing one eye in a wink, putting on one of the cutest faces in her entire life, Petra smiled at Imaginary Subaru’s wide-eyed profile and said so.
+Closing one eye in a wink, Petra put on one of the cutest faces in her personal history, smiled at Imaginary Subaru’s wide-eyed profile, and said just that.
 
 And so, together with her far-from-normal, dependable comrades, she drew up their plan—
 
@@ -208,7 +208,7 @@ And so, together with her far-from-normal, dependable comrades, she drew up thei
 
 —The Authority granted by the Witch Factor of Melancholy, *compression*, was by no means omnipotent.
 
-The phenomena brought about by *compression* were strictly the compression of events that were already achievable—shortening the travel time to a destination within reachable range being its most representative specification.
+The phenomena brought about by *compression* were strictly the compression of achievable events—shortening the time it took to travel somewhere within reachable range was a representative example of how it worked.
 
 Flipping that around, it also meant that an event impossible to accomplish even given time could not be realized through *compression*.
 
@@ -220,25 +220,25 @@ Its weakness was that unless *compression* was activated on a target who consent
 
 The Royal Selection coalition, the Aldebusters, overcame that weakness with a rapid-fire barrage of gambits.
 
-Unsettling Heinkel through sheer force of numbers, exploiting Volcanica’s fixation on *non-killing*, and turning Roy Alphard’s Gluttony away at the door while he was absorbed in his feast.
+They unsettled Heinkel with their advantage in numbers, exploited Volcanica’s fixation on *non-killing*, and turned Roy Alphard’s Gluttony away at the door while he was absorbed in the feast before him.
 
-Every one of them was a gambit with no guarantee of success until it was actually executed—yet no plan in this world came with one hundred percent certainty.
+Every one of them was a gambit with no certainty of success until it was actually executed—yet no plan in this world came with one hundred percent certainty.
 
-All that existed was the effort to bring it as close to one hundred percent as possible, and the heart that believed one had done the absolute utmost.
+All that existed was the effort to bring it closer to one hundred percent, and the heart to believe that effort had been made to the utmost.
 
 And the spirit of those able to water that sprout of possibility was—
 
 “Ah, how wonderfully invigorating. Admiration.”
 
-Nodding thus, Clind touched down on the earth and fixed his gaze straight ahead upon Divine Dragon Volcanica.
+With those words and a nod, Clind touched down on the earth and fixed his gaze straight ahead upon Divine Dragon Volcanica.
 
-Supporting his off-balance frame with one hand, Volcanica met Clind’s stare head-on. In the Dragon’s narrowed golden eyes, the unmistakable stirring of a distinct will could be felt.
+Supporting his off-balance frame with one hand, Volcanica met Clind’s stare head-on. In the Dragon’s narrowed golden eyes, the budding of a distinct will could be felt.
 
 Just as Petra had surmised, another consciousness resided within the Divine Dragon’s dragon husk.
 
 “————”
 
-Naturally, Clind’s strike a moment ago had done almost nothing to Volcanica, who glared down at them. It might have succeeded in startling him, yet it was far from a blow capable of cornering him.
+Naturally, Clind’s strike a moment ago had done almost nothing to Volcanica, who glared down at them. It had likely succeeded in at least startling him, yet it was far from a blow capable of cornering him.
 
 Even so, the objective of their initial ambush had been achieved—in the combat zone facing the Divine Dragon’s dragon husk, only two members of the Aldebusters stood opposite the usurper.
 
@@ -250,11 +250,11 @@ Pushing himself upright with the hand planted on the ground, the Divine Dragon m
 
 The Dragon swept his golden eyes over their surroundings, taking note that they had been moved far away from the mountains where they had been moments ago, onto an open plain.
 
-It was proof that transport by *compression* had taken effect, succeeding in isolating their most troublesome foe.
+It was proof that transport by *compression* had taken effect, succeeding in isolating a troublesome foe.
 
 However—
 
-“Clind, was it? I thought no way, but… looks like there’s no mistake you’re the holder of the Witch Factor of Melancholy.”
+“Clind, was it? I figured it couldn’t be, but… looks like you’re the holder of the Witch Factor of Melancholy, no mistake.”
 
 “——. Where did you obtain that information? Inquiry.”
 
@@ -264,7 +264,7 @@ Shrugging his shoulders in an absurdly human gesture, the Divine Dragon let the 
 
 If the usurper could draw out even the dragon husk’s knowledge, there would be nothing strange in his knowing that. Yet if that were the case, his words and actions up to this point did not quite add up.
 
-To reconcile both sides, it would mean that while the usurper had not fully mastered the dragon husk, someone had told him of Clind’s circumstances—
+For both of those to make sense, it would mean that the usurper, while not in full command of the dragon husk, had been told of Clind’s circumstances by someone—
 
 “When the two of you reach an understanding all by yourselves like that, it makes me feel quite left oooout.”
 
@@ -274,13 +274,13 @@ To reconcile both sides, it would mean that while the usurper had not fully mast
 
 “The plan, huh.”
 
-At Roswaal’s admonishment of Clind, the usurper spread the wings on his back wide. That alone whipped up a violent gust, sending Clind’s and Roswaal’s hair streaming back in the wind.
+As Roswaal admonished Clind, the usurper spread wide the wings on his back. That alone whipped up a violent gust, sending Clind’s and Roswaal’s hair streaming back in the wind.
 
-“Not really my place to say, and never mind my own allies like Roy or the old man, but separating yourselves from your buddies wasn’t a blunder?”
+“Not really my place to say, but my own allies like Roy and the old man aside, wasn’t splitting off from your buddies a blunder?”
 
 “Oh? Now isn’t thaaaat an interesting opinion. Might I hear the details?”
 
-“You already know, don’t ya? With a whole crowd in range, there’s a higher chance I’d hold back and make things easier for you. With this huge body and all this overflowing *power*, going easy ain’t exactly a walk in the park.”
+“You already know, don’t ya? With a whole crowd in range, there’s a higher chance I’d hold back and make things easier for you. With this huge body and all this overflowing powah, going easy ain’t exactly a walk in the park.”
 
 “I see, an understandable point. If we were aiming for a situation in which you could not display your full performance, that would indeeeed be the way to go, however…”
 
@@ -292,13 +292,13 @@ The usurper of the dragon husk, who had implicitly warned them not to prepare an
 
 Surrounding the Divine Dragon without a single gap, lights of every color had floated into being.
 
-At a glance, they looked as pale and resplendent as a gathering of quasi-spirits materializing over a mana pool, yet anyone moderately versed in magic could sense that each faint gleam was an enormous mass of mana—the glimmer of grand magic of terrifying destructive power.
+At a glance, they looked as pale and resplendent as a gathering of lesser spirits materializing over a mana pool, yet anyone moderately versed in magic could sense that each faint gleam was an enormous mass of mana—the glimmer of grand magic of terrifying destructive power.
 
 Needless to say, their source was none other than the strongest mage, unparalleled in all of history—
 
 “Please refrain from praising me like that, won’t you? Having you, who know Teacher, appraise me in such a manner is a dreadfully, dreadfully heart-wrenching mistaaaake, after all.”
 
-Glancing over as though reading his inner thoughts, Roswaal spoke; if he intended to unleash his true capability at maximum firepower, any allies nearby would only get in the way.
+Roswaal said this with a glance, as though he had read Clind’s inner thoughts; if he meant to unleash his true capability at maximum firepower, any allies around him would only get in the way.
 
 And the same held—
 
@@ -310,9 +310,9 @@ At that instant, the air trembled faintly; that faint tremor gradually expanded,
 
 It was not as though the monocle itself were anything special.
 
-What was needed was a shift in mindset—a single step of resolve to return to the self he had sealed away in the past—by refusing to take that step, Clind had continued forcing himself to remain a bystander.
+What was needed was a shift in mindset, a single step of resolve to return to the self he had sealed away in the past—and by not taking that step, Clind had gone on forcing himself to remain a bystander.
 
-Having that melancholy and gloom pointed out by a girl with a radiant soul, Clind had felt shame for himself.
+Having that melancholy and gloom pointed out by a girl with a radiant soul, Clind had felt ashamed of himself.
 
 Having received that final push, he could no longer keep standing still.
 
@@ -320,11 +320,11 @@ Therefore—
 
 “…Hey, hey.”
 
-With the sound of creaking bone, two black horns pushed forth from Clind’s blue-haired head. They were neither the horns that marked the Oni clan nor the horns borne by mabeasts—neither of those; there was only one race in this world that grew pitch-black horns.
+With the sound of creaking bone, two black horns pushed forth from Clind’s blue-haired head. They were neither the horns that marked the Oni clan nor the horns borne by witchbeasts—they were neither of those, and there was only one race in this world that grew pitch-black horns.
 
 Beings whose numbers had dwindled so far they were thought to have gone extinct—Dragonkin.
 
-The next generation of mighty Dragons, a new race that had cast off their dragon husks and chosen to take human form. Clind, too, was one of those Dragonkin, an existence holding special meaning to the world.
+The next generation of mighty Dragons, a new race that had cast off their dragon husks and chosen to take human form. Clind, too, was one of those Dragonkin, a being who held special meaning for the world.
 
 Because—
 

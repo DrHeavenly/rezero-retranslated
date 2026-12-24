@@ -82,8 +82,9 @@ Read the relevant note before translating a character's lines. Voice notes descr
 - Wrath IF's broken utterance `――ぇむ` → “Rem…”. The attacker is supplied as **Ram** because the raw identifies her by her pale-pink eyes.
 - Arc 6 ch. 37 ends on the garbled/truncated `硬いしょうげ` before a scene break. It is retained as “A hard shōge”; do not invent a completion.
 
+- **微精霊 → lesser spirit**, **準精霊 → quasi-spirit**, **魔獣 → Witchbeast** (always capitalized; the majority form in the finals, settled 2026-12-24).
+
 ## Open questions, recorded rather than settled
 - **剣奴孤島** — `glossary/arc_6.md` prints "the Gladiator Island"; Sasageru IF is internally consistent in lowercase. Decide whether it is a proper name or descriptive.
 - **ニードナットゥノウ** — scope: fixed across all stories, or local to Azamuku IF?
-- **微精霊** — lesser vs. minor spirit (Pride IF).
 - **オコーネル兄妹 → "the O'Connell siblings"** (Sasageru IF) — own romanization, no KB form.

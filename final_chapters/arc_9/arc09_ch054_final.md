@@ -1,6 +1,6 @@
-# Chapter 54 — Fiend vs. Witch
+# Chapter 54 — Devil vs. Witch
 
-“I’m a flawed girl, just like you.”
+“I’m a flawed girl myself, flawed just as you are.”
 
 Aldebaran would never forget the languid expression on the Witch’s face when she spoke those words.
 
@@ -8,73 +8,73 @@ He had wondered then.
 
 Even this Witch—wearing a face as though she knew every law of this world, carrying herself as though she had sunk roots of knowledge into its farthest corners, bearing the air of one versed in all creation—even she had moments when she wished to lament her own inadequacy?
 
-“Of course I do. In a manner of speaking, your very existence… the fact that you are here like this is itself proof of what I lack.”
+“Of course I do. In a manner of speaking, your very existence… the fact that you are here like this is itself something like proof of what I lack.”
 
 Hearing her put it that way left Aldebaran’s feelings tangled.
 
-To Aldebaran, the Witch’s presence was vast—he hated to admit it, but great. Though he had few others to measure her against, she was someone who would feel immense no matter what she was compared to.
+To Aldebaran, the Witch’s presence was vast and, much as he hated to say it, great. Though he had few others to measure her against, she was someone who would feel immense no matter what she was compared to.
 
 Hearing such a Witch call herself flawed was not a pleasant thing.
 
-Yet without that self-admission from the Witch, the relationship Aldebaran had with her now would never have existed. If the Witch had been in a position where she never needed to acknowledge her own inadequacy—
+Yet without that admission on the Witch’s part, the relationship Aldebaran had with her now would never have existed. If the Witch had been in a position where she never needed to admit that she was flawed—
 
-“Then both you and I would simply have stayed where we belonged. You are free to let your thoughts wander to a future that never came to pass, though regrettably, you drew the worst fate of all. I do apologize, since for me it turned out to be a stroke of good fortune.”
+“Then both you and I would simply have stayed where we belonged. You are free to let your thoughts wander to a future that never came to pass, but unfortunately, you drew the worst fate of all. Though I’m sorry to say that for me, it was a stroke of good fortune.”
 
-In that perversely cynical turn of phrase, the Witch’s own brand of humor and her own true feelings seemed mixed in equal measure. He could not tell for certain.
+In that turn of phrase, which made her out to be the villain, the Witch’s own brand of humor and her own true feelings seemed mixed in equal measure. He could not tell for certain.
 
-For the Witch who was always claiming she did not understand the human heart kept her own true mind vague and elusive even to Aldebaran, long as they had known each other.
+After all, the Witch was forever professing not to understand the human heart, and her own true mind was vague and elusive even to Aldebaran, who had known her for so long.
 
 Still, if what the Witch said was true, it was a strange thing.
 
 After all, though his current lot was supposedly the worst turn of the stars he could have drawn, Aldebaran did not think of his days with the Witch as unhappy.
 
-True, she had subjected him to a million deaths under the name of trials, and called him by a name he disliked even when he refused it—an environment far removed from ordinary happiness, no doubt.
+True, she had put him through the experience of being killed a million times in the name of trials, and called him by a name he disliked no matter how he objected. It was without doubt an environment far removed from ordinary happiness.
 
 “Finding worth in a life alongside a defective Witch—you really are a pitiable child.”
 
 It was a complicated murmur, part self-mockery and very much mockery of him as well.
 
-Yet Aldebaran did not miss the unmistakable gentle note that lingered beneath it, impossible to hide.
+Yet Aldebaran did not miss the gentle note in it that she could not quite hide.
 
 However slight, however easy to mistake, however hard to read, the Witch truly did have feelings. Hunting down the traces that let him believe so had become Aldebaran’s pastime.
 
 He did not know what the truth really was. It might be nothing more than assumption or misunderstanding.
 
-What mattered was how Aldebaran felt; the Witch’s true intent belonged to the Witch. The truth for Aldebaran belonged to Aldebaran.
+What mattered was how Aldebaran felt; the Witch’s true intent belonged to the Witch—and the truth for Aldebaran belonged to Aldebaran.
 
-“That ability to draw a clean line is remarkably alike. Influence really isn’t something to take lightly, after all.”
+“There’s a strong resemblance in that ability to draw such a clean line. Influence really isn’t something to be taken lightly.”
 
-Narrowing her dark eyes and twirling her white bangs around her fingers, the Witch spoke those words.
+Narrowing her black eyes and toying with her white bangs, the Witch spoke those words.
 
-It was a reflection murmured as she looked past Aldebaran at someone else, and at herself reflected in Aldebaran’s eyes.
+It was a private thought of the Witch’s, murmured as she looked through Aldebaran at someone, and at herself reflected in Aldebaran’s eyes.
 
 Influence—of course there would be influence. In birth, and in upbringing.
 
 For Aldebaran, and for the Witch alike.
 
-Flawed, insufficient, incomplete. Was that a shameful past to the Witch?
+Flawed, insufficient, incomplete—was that, to the Witch, a past to be ashamed of?
 
-Was it a curse to think that only because she had been so did his days with the Witch exist?
+Was it a curse to think that it was thanks to her being so that he had his days with the Witch?
 
 If there was just one thing he could say—
 
 “Aldebaran.”
 
-Ten years for Aldebaran, and four hundred years for the other—when they reunited inside that familiar scene, and the Witch he beheld there—no, the Witch of Greed—denied the very flaw she had spoken of that day, what Aldebaran tasted was an unbearable sense of loss and despair.
+In their reunion amid a familiar scene, after ten years for Aldebaran and four hundred for the other, when the figure of the Witch he beheld there—no, the Witch of Greed—was a denial of the very flaws she had spoken of that day, what Aldebaran tasted was an unbearable sense of loss and despair.
 
 ***
 
 Clicking the metal clasp of his black helmet with his fingers, Aldebaran surveyed the situation.
 
-Directly before him stood a massive anchor of ice—almost divine in presence—and arrayed around it as a beacon was a full lineup of faces confronting Aldebaran head-on.
+Before his eyes stood a massive anchor of ice that felt almost divine, and the full lineup of faces that had gathered with it as their landmark was boldly confronting Aldebaran.
 
 Opposing him was a force centered on Filore—no, Felt—and Aldebaran did not bother asking what it meant that they had all managed to gather here.
 
-He did not need to ask to know. Roy and Heinkel had been defeated.
+He knew without asking—Roy and Heinkel had been defeated.
 
 He could hardly believe *Aldebaran* had lost as well, yet since the Dragon was not rushing to this spot, even *Aldebaran* had apparently been held up somehow.
 
-Honestly, even with the twin restrictions of the Authority and *non-killing*, defeating the Sin Archbishop of Gluttony and even preparing a countermeasure for the Divine Dragon went beyond anything he had imagined.
+Honestly, even with the twin restrictions of the Authority and non-killing, defeating the Sin Archbishop of Gluttony and even preparing a countermeasure for the Divine Dragon went beyond anything he had imagined.
 
 What sort of scheme they had cooked up, they probably wouldn’t tell him even if he asked—
 
@@ -82,39 +82,39 @@ What sort of scheme they had cooked up, they probably wouldn’t tell him even i
 
 Two hundred forty-six.
 
-“Seriously, taking in a Witch Factor is way too much resolve, little Miss Petra.”
+“Come on, a Witch Factor’s taking resolve way too far, little Miss Petra.”
 
 “—!”
 
 At Aldebaran’s blunt remark, tension snapped through Felt and the others.
 
-Naturally, the one whose cheek stiffened most was Petra herself, the one he had just named. From their side, Petra’s Authority must have been their trump card, a top-secret weapon.
+Naturally, the one whose cheek stiffened most was Petra herself, the one he had just named. As far as they were concerned, Petra’s Authority must have been their trump card, and top secret.
 
 Indeed, that policy had been thoroughly shared among all their allies.
 
-Still, no matter how iron a heart someone possessed, no one could stay completely expressionless against an unexpected thrust.
+Still, not even someone with a heart of iron could show no reaction at all to an unexpected stab.
 
-At Aldebaran’s probe, everyone tried to school their faces and feelings, yet even the slightest flicker of gaze or awareness gave him a thread to test and trace over and over. And at the end of those minute reactions stood the exact answer Aldebaran wanted, holding its ground with pluck. Though he had been plenty shocked to discover it was Petra, having taken a Witch Factor into herself.
+At Aldebaran’s question, everyone put on a front over their faces and feelings, but if a gaze or a mind stirred even slightly, all he had to do was test and trace where it pointed, over and over. And at the end of that trail of tiny reactions, the answer Aldebaran wanted was standing there bravely—though he had been plenty shocked that it turned out to be Petra, with a Witch Factor taken into herself.
 
-“In my book, after reading that thing, little Miss Petra or little Miss Meili shouldn’t have been able to make it back to the front lines at all.”
+“The way I had it figured to begin with, whichever one of you read that thing, little Miss Petra or little Miss Meili, was never supposed to be able to make it back to the front lines.”
 
 After sealing Natsuki Subaru and Beatrice at the Pleiades Watchtower and driving back Garfiel and Ezzo, Aldebaran had let Petra and the others go unharmed.
 
-Not only had there been no need to eliminate them—it had been a move looking ahead to what came next.
+It was not just that there had been no need to eliminate them; it had also been a move that looked ahead to what came next.
 
 To stall Reinhard, manifesting the Witch of Envy had been indispensable.
 
-As the agent to trigger that by reading Natsuki Subaru’s Tome of the Dead, Aldebaran had singled out Petra and her companions. In fact, Aldebaran’s fight with Reinhard had been called off by the Witch of Envy’s intrusion, successfully removing the greatest obstacle to his plan.
+The trigger for that was Natsuki Subaru’s Tome of the Dead, and Aldebaran had singled out Petra and the others as the ones who would be made to read it. And indeed, Aldebaran’s fight with Reinhard had been broken off by the Witch of Envy’s intrusion, and the greatest obstacle to his plan had been successfully removed.
 
 And yet—
 
-“…Just reading one ordinary volume of somebody’s book is enough to wreck a person’s mind, and you’re telling me she withstood Natsuki Subaru’s Tome of the Dead?”
+“…Even just reading some regular person’s volume could give you a mental breakdown, and you’re telling me she withstood Natsuki Subaru’s Tome of the Dead?”
 
 There was precedent. Aldebaran himself had more than enough firsthand knowledge of it, yet even so, the absoluteness of the concept of *death* made it impossible to believe someone else could do the same.
 
-Depending on the circumstances, Natsuki Subaru’s Tome of the Dead was a special-grade cursed object capable of serving as a trump card to topple far stronger foes. Hardly anyone ought to keep their mind unbroken against it.
+Depending on the circumstances, Natsuki Subaru’s Tome of the Dead was a special-grade cursed object that could well become a trump card for toppling stronger foes. Hardly anyone ought to keep their mind unbroken against it.
 
-“…Well, underestimating other people is a bad habit of mine.”
+“…Then again, underestimating other people is a bad habit of mine.”
 
 Whatever Aldebaran thought, the fact remained that Petra was standing right here.
 
@@ -124,9 +124,9 @@ Not only had her mind survived the shock of reading the Tome of the Dead, she ha
 
 The Witch’s words flashing across his mind were meant to steel Aldebaran, never to make him arrogant and trip him up.
 
-If he mistook that, Aldebaran would truly lose the Witch this time. The Witch who had devolved into the Witch of Greed, truly losing the heart she had once possessed—this time for good.
+If he got that wrong, Aldebaran would truly lose the Witch this time—the Witch who had been reduced to the Witch of Greed, who had truly lost the heart that had certainly been there. This time, for real.
 
-“Guess it really does come down to not leaving fate in someone else’s hands.”
+“Guess in the end, you can’t go leaving fate in other people’s hands.”
 
 Sinking the sentimentality that had crept into his chest down to the depths with a deep breath, Aldebaran faced forward.
 
@@ -136,7 +136,7 @@ In that instant—
 
 “Raaagh!!”
 
-A golden tiger’s iron fist, blazing with rage, drove fiercely straight into Aldebaran’s head.
+The mighty fist of a golden tiger blazing with rage drove ferociously into Aldebaran’s head.
 
 ***
 
@@ -146,23 +146,23 @@ God, Buddha, Od Laguna. I swear I will never join in a celebration for as long a
 
 Sixty-one in total.
 
-That was the genuine full strength of the Aldebusters—the Emilia Camp and Felt Camp combined—reorganized after settling things with Roy Alphard of Gluttony for the final showdown against Al.
+These were the Aldebusters, reorganized for the final battle with Al once the fight with Roy Alphard of Gluttony had been settled—the genuine full strength of the Emilia Camp and the Felt Camp.
 
-Petra could not help feeling gratitude and admiration that so many had stayed with a team reformed without a moment to catch their breath right after that fierce battle. Yet that was in no way meant to belittle those who could not keep up with the reorganized unit.
+Petra could not help feeling gratitude and admiration that so many had stayed with a team reorganized without a moment to catch their breath right after that fierce battle. Yet that was in no way meant to belittle those who could not keep up with the reorganized unit.
 
 “Can’t push Otto or Meili any harder than we already have, after all.”
 
 Just as Imaginary Subaru said, Otto and Meili—both of whom had been decisive in the fight against Gluttony—were inevitably out of the fight: Otto, of course, having had his *memories* eaten, and Meili severely drained from overusing her Divine Protection to stop the Black Serpent.
 
-Nor were they the only ones. The same went for those whose minds had been ground down to their limits by Roy’s last-ditch trump card, the Authority of Gluttony forcing them to relive past pain. Unlike bodily wounds, spiritual exhaustion could not simply be undone even with Petra’s *compression*. Even so, Meili had kept insisting on having her recovery time *compressed* so she could jump right back into the fight—
+Nor were they the only ones. The same went for those whose minds had been ground down to their limits by Roy’s last-ditch trump card, the Authority of Gluttony forcing them to relive past pain. Unlike wounds of the body, wear on the mind could not simply be undone even with Petra’s *compression*. Even so, Meili had kept insisting on having her recovery time *compressed* so she could jump right back into the fight—
 
-“Even if you borrow against your own life, Subaru wouldn’t be happy about it, you know?”
+“Subaru won’t be happy if you go borrowing against your own life, you know?”
 
 Persuaded by Petra’s words, she had reluctantly—truly reluctantly—accepted stepping back from the front lines.
 
-Honestly, seeing Meili give in the moment Subaru’s name was invoked had set off a slight snag in Petra’s girlish circuits, though since she was the one who had used it, she wouldn’t say much about it.
+Honestly, the way Meili let herself be persuaded once Subaru was brought up had snagged ever so slightly on Petra’s maiden circuits, but since that was her own doing, she wouldn’t say much about it.
 
-Besides, Meili also had the task of keeping watch for the Black Serpent that Gluttony had summoned and that had vanished after the battle. Petra felt sorry that she couldn’t even let her get complete rest.
+Besides, Meili also had the task of keeping watch for the Black Serpent that Gluttony had summoned and that had vanished after the battle. Petra felt sorry that she couldn’t go so far as to let her rest completely.
 
 “All we can do is have whoever can cover a spot cover it. Though there’s also that crazy guy jumping into a war zone even without his memories.”
 
@@ -176,9 +176,9 @@ In any case, Gluttony had done a thorough job whittling down their precious figh
 
 Even so—
 
-“We’re going to win, Subaru.”
+“We’re the ones who are going to win, Subaru.”
 
-“Yeah, let’s go take it. So none of everything we’ve built up to this point goes to waste.”
+“Yeah, let’s go win this. So that nothing we’ve built up to this point goes to waste.”
 
 ***
 
@@ -186,9 +186,9 @@ God, Buddha, Od Laguna. I swear I will never speak of dreams with anyone for as 
 
 ***
 
-“Guess it really does come down to not leaving fate in someone else’s hands.”
+“Guess in the end, you can’t go leaving fate in other people’s hands.”
 
-Spoken with throwaway words yet resolve hidden in his tone, Al’s remark became the signal.
+Careless in its content, with resolve hidden in its tone, that remark of Al’s became the signal.
 
 “Raaagh!!”
 
@@ -200,17 +200,17 @@ Using the ice anchor Emilia had driven in as a landmark, Petra had brought the A
 
 Honestly, the fact that Emilia and Rem were nowhere to be seen—and that Al’s attendant *kunoichi*, who had been dragged out unexpectedly, was missing too—remained an unavoidable source of anxiety, yet—
 
-“Al’s got no reason to lift his *no-kill* rule.”
+“Al’s got no reason to lift his no-kill rule.”
 
-Taking comfort in that leaned a bit too heavily on their opponent’s ability and creed.
+Taking comfort in that meant expecting a little too much of their opponent’s ability and creed.
 
-Still, considering how Al, wielder of the Authority of *time reversal*, had fought up to now, that was their basis. Precisely because his Authority was so overwhelmingly strong, Al had in a sense been allowed to hold back all this way.
+Still, considering how Al, wielder of the Authority of *time reversal*, had fought up to now, that was their basis. Precisely because his Authority was so overwhelmingly strong, Al had, in a sense, been able to get away with toying with his opponents all this way.
 
 And that premise had not fundamentally changed even now that they had stripped him of his allies.
 
 “Gah!”
 
-Straight ahead, Garfiel—who had lunged in without a telegraph—let out a grunt of pain.
+Straight ahead, Garfiel—who had lunged in without telegraphing it—let out a grunt of pain.
 
 The reason was a slab of stone that had sprung out of nowhere directly across his path. Smashed in the face by an ambush slab that had completely read his opening strike, Garfiel flipped backward in midair. Slipping directly underneath him, Al moved to intercept the next wave following the golden tiger.
 
@@ -222,15 +222,15 @@ Coming next were three fighters: Ram, along with Flam and Grassis.
 
 Thirty-seven.
 
-Meeting Garfiel’s opening rush with a stone slab, he slipped beneath him as he somersaulted backward.
+Meeting Garfiel’s opening rush with a stone slab, he slipped beneath the backward somersault that followed.
 
-The timing was surprisingly strict. Insert the slab too early and it got swept aside; too late and it missed Garfiel altogether. He had learned the exact instant it met his face with his own body, and put it into practice.
+The timing was surprisingly strict. Insert the slab too early and it got swept aside; too late and it missed Garfiel altogether. The exact instant it would meet Garfiel’s face—he had learned that with his own body, and he put it into practice.
 
 “Gah!”
 
 Hearing the pained grunt behind his head, Aldebaran faced forward as shadows closed in from three directions.
 
-Flam and her sister from left and right, paired with Ram swooping slightly from above in seamless coordination. Twin-level synergy elevated further by Ram’s freakish knack for syncing with them on the very first try.
+Flam and her sister from left and right, and Ram from slightly above, all in perfectly timed coordination. It was teamwork that threw Ram’s freakishness into relief as she matched, on the very first try, a precision only twins could have.
 
 Into that—
 
@@ -238,9 +238,9 @@ Into that—
 
 “She is not. Do not underestimate the sisterly love between Ram and Rem.”
 
-The poison of his words was neutralized by the sisters’ synesthesia and failed to take effect.
+The poison of his words was neutralized by the sisters’ Synesthesia and failed to take effect.
 
-Since she hadn’t flinched, there was no lie in Ram’s claim. Picking up that it meant Rem was safe and Yae’s fate unknown, the poison actually worked back on him instead.
+Since she hadn’t flinched, there was no lie in Ram’s claim. He picked up that this meant Rem was safe and Yae’s fate was unknown, and if anything, the poison worked on him instead.
 
 Even so—
 
@@ -248,11 +248,11 @@ Even so—
 
 Drawing on the mana flowing through his link with the Dragon, Aldebaran ringed himself with stone blades. Dodging the sword tips and spear points erupting one after another from the earth forced the twins into wide evasive leaps, opening a split-second lag that reduced the three-way assault to Ram’s solo attack.
 
-Against the isolated Ram, he slammed the Stone Dragon Blade he had snatched up in the flow of motion straight down—
+He slammed the Stone Dragon Blade he had picked up in the flow of motion head-on at the now-isolated Ram—
 
 “Nice. I’ll borrow that.”
 
-Scooping the blade up with wind magic, Ram swung it straight through his jaw from the side.
+Ram, swinging a blade she had scooped up with wind magic, smashed clean through his jaw from the side.
 
 ***
 
@@ -260,13 +260,13 @@ Ninety-one.
 
 “Nice. I’ll borrow—no, never mind.”
 
-Tossing the words aside, Ram let the stone sword she had pulled in with the wind sail past; the blade crumbled brittlely beside her, and Aldebaran’s strike drove straight into her now that she had missed her weapon.
+With that curt remark, Ram let the stone sword she had pulled in with the wind go by; it slipped past her side and crumbled to pieces, and Aldebaran’s strike homed in on her, left without the weapon she had failed to pick up.
 
-Ram caught it on her wind-wreathed staff, deftly manipulating the currents to generate leverage even in midair and force him back in the clash. Grabbing Ram’s leg with his prosthetic arm of rock, he hurled her behind him even as wind blades slashed back at him.
+Ram caught it on her wind-wreathed staff, deftly manipulating the currents to generate pressure even in midair as she tried to push through the deadlock of their weapons. Grabbing Ram’s leg with his prosthetic arm of rock, he hurled her behind him even as wind blades slashed back at him.
 
 “—!”
 
-Leaving Ram’s grit teeth behind him, Aldebaran pressed forward—only for Flam and her sister, Grassis apparently, delayed by the earlier disruption, to pounce together.
+Leaving Ram gritting her teeth behind him, Aldebaran pressed forward—only for Flam and her sister, apparently named Grassis, both delayed by the earlier disruption, to pounce at once.
 
 Meeting a nimbleness too sharp to let their youth lull him, Aldebaran flung out his real right arm and artificial left arm, raising a surging wave of sand that swept a full hundred and eighty degrees across his field of view.
 
@@ -274,7 +274,7 @@ The billowing torrent of sand swallowed the girls, becoming a cage that dragged 
 
 “Yin Six, Warrior! Wind Five, Mage! Flower Eight, King!”
 
-Blindsided straight on by a sudden burst of pressure, he was blasted backward into the sea of blades he himself had conjured.
+Slugged head-on by a pressure that sprang up out of nowhere, he fell on his back into the sea of blades he himself had made.
 
 ***
 
@@ -296,13 +296,13 @@ One hundred forty-six.
 
 “Ul Goa!!”
 
-Pinning the twins and the big man down in sand, he deliberately held back a half-step against the incoming fireball. Taking the direct hit of flames in his stead was a shoddy earthen doll Aldebaran had thrown together on the fly—a knockoff of the ice magic Emilia used to recreate Natsuki Subaru.
+Pinning the twins and the big man down in sand, he deliberately lagged a step behind as the fireball bore down on him. Taking the direct hit of flames in his stead was a shoddy earthen doll Aldebaran had thrown together on the fly—an inferior version of the magic Emilia had used to recreate Natsuki Subaru in ice.
 
-Fired to clamp down on Aldebaran as he sprang out, the fireball took the bait of the crude earthen dummy in the split-second judgment of combat.
+Fired to clamp down on Aldebaran as he sprang out, the fireball fell for the flawed earthen doll completely, in a battle that demanded split-second judgment.
 
 “Wha—?!”
 
-Its caster—a scrawny, shifty-eyed guy with a tongue piercing—gasped at Aldebaran’s counter.
+Its caster—a scrawny, mean-eyed guy with a tongue piercing—gasped at Aldebaran’s counter.
 
 Unless you were a seasoned mage, you couldn’t fire off Ul-tier spells back-to-back. Flipping his prosthetic middle finger at that stunned face, Aldebaran pushed forward for real this time—
 
@@ -316,13 +316,13 @@ One hundred forty-seven.
 
 “Blast to bits!!”
 
-Spinning toward the fierce battle cry, Aldebaran saw that the culprit was Felt, baring her snaggletooth in a bold grin, and that the light poured from the magic staff gripped in her hands.
+Spinning toward the valiant battle cry, Aldebaran saw that the culprit was Felt, her snaggletooth bared and her face gallant, and that the light poured from the magic staff gripped in her hands.
 
-That was the Metia called the Star Staff, which the Witch in life had boasted had even made the Divine Dragon weep—in other words, his Teacher’s own mess left behind.
+That was the Metia called the Star Staff, which the Witch, in life, had boasted had once made even the Divine Dragon cry—in other words, it was his mentor’s own blunder.
 
-“Having Teacher get in my way here is way too buggy.”
+“Teacher getting in my way here? That’s way too buggy.”
 
-The wall he had to climb on this long, relentless gauntlet turning out to be handmade by the very Witch who had shown Aldebaran the way left a melancholy taste in his mouth.
+That the wall he had to overcome in this tireless challenge, with so far still to go, was the handiwork of the very Witch who had shown Aldebaran the way stirred a melancholy feeling in him.
 
 The white light swallowed Aldebaran without mercy.
 
@@ -334,7 +334,7 @@ One hundred forty-eight.
 
 “Blast to bits!!”
 
-This incoming glare of white light—just how the hell was he supposed to beat it?
+This incoming glare of white light—just how was he supposed to beat it?
 
 ***
 
@@ -342,7 +342,7 @@ God, Buddha, Od Laguna. I swear I will never give a gift for as long as I live.
 
 ***
 
-“What kind of power is the Authority of Melancholy, anyway?”
+“What can the Authority of Melancholy actually do, anyway?”
 
 ***
 
@@ -382,7 +382,7 @@ God, Buddha, Od Laguna. I swear I will never lament a rainy sky for as long as I
 
 ***
 
-“She’s squashing and closing up the thinking time they don’t have, huh? Still, a Witch Factor…”
+“She’s squashing time to make up for the thinking time they’re short on, huh? Still, a Witch Factor…”
 
 ***
 
@@ -392,9 +392,9 @@ God, Buddha, Od Laguna. I swear I will never look up at a rainbow with anyone fo
 
 “A Witch Factor isn’t something that convenient, is it?”
 
-In that instant, hearing the words of Al—who had broken straight through the Aldebusters’ encirclement to reach right in front of her—a chill raced up Petra’s spine.
+In that instant, as she heard those words from Al, who had broken through the Aldebusters’ encirclement and closed in until he was right in front of her, a chill raced up Petra’s spine.
 
-Hidden behind his iron helmet, Al’s eyes could not be seen. Yet their eyes met. Feeling as though he had seen straight into her chest, anxiety gripped Petra’s heart.
+Hidden behind his iron helmet, Al’s eyes could not be seen—yet their eyes met. The certainty of it made her feel as though he had seen straight into her heart, and panic gripped Petra.
 
 Somehow, Al knew Witch Factors even better than Petra did.
 
@@ -404,19 +404,19 @@ Somehow, Al knew Witch Factors even better than Petra did.
 
 “—!”
 
-As the desperate, raspy bark of an order overlapped with the shout of the one she loved inside her mind, Petra *compressed* the hesitation born within her, slipping beneath Al’s reaching hand so he couldn’t grab her and *compressing* the process of putting distance between them—leaping far away in a single instant.
+As the desperate, raspy bark of an order overlapped with the shout of the one she loved inside her mind, Petra *compressed* the hesitation born within her, then *compressed* the whole process of slipping under Al’s reaching arm so that he couldn’t catch her and putting distance between them—getting far away in a single instant.
 
 “Hey, hey, you can squash your own spacing too…!”
 
 With Petra vanishing right before his eyes, Al came up empty and spun back around with a click of his tongue.
 
-His shoulders heaving, Al stood back at square one with the distance between them reset. Between the two glaring at each other stood the Aldebusters comrades Al had fought so desperately to break through. To reach Petra again, he would have to clear every one of those same hurdles all over again.
+His shoulders heaving, Al stood back at square one with the distance between them reset. Between the two, as they glared at each other, stood her comrades of the Aldebusters, whom Al had fought so desperately to break through. To reach Petra again, he would have to clear every one of those same hurdles all over again.
 
 Yet Petra felt no sense of triumph whatsoever.
 
 “Petra, what Al just said…”
 
-“I know. …He really is redoing things.”
+“I know. …He really is able to redo things.”
 
 Narrowing her eyes, Petra nodded at Imaginary Subaru’s words as he hovered beside her.
 
@@ -424,7 +424,7 @@ Not that she had doubted it this late in the game, yet witnessing Al’s *time r
 
 Garfiel’s opening strike, the coordinated assault of Ram with Flam and Grassis, the three-way trap sprung via *compression* by Gaston, Lachins, and Felt, and the interference of fifty people moving on Old Man Rom’s orders—Al had handled every single one of them flawlessly.
 
-All of it by threading the one and only optimal path through.
+And all of it by threading the one and only optimal path there was.
 
 “Our thought compression can pull off kinda similar results, sure, but…”
 
@@ -432,13 +432,13 @@ All of it by threading the one and only optimal path through.
 
 “…By rights, I oughta be this strong too, huh.”
 
-Scratching his head, *Subaru* hung his head as though feeling pathetic. Petra did not think so at all.
+*Subaru* scratched his head, then hung it at how pathetic he was. But Petra did not think so at all.
 
 Subaru had faced his own Authority head-on in his own way, holding on to so many things that should have been lost, and saving Petra and the others. There was not a single pathetic thing about him.
 
 Even as she thought that—
 
-“…How many times did you redo it just to reach out a hand toward me?”
+“…How many times did you redo it before you could reach out a hand toward me?”
 
 As far as Petra knew, Al’s strength as a fighter was only passable—nowhere near Ram or Garfiel, and probably not even a match for Heinkel. Despite that, Al had toyed with the Aldebusters single-handedly and nearly put them in check.
 
@@ -446,43 +446,43 @@ As far as Petra knew, Al’s strength as a fighter was only passable—nowhere n
 
 “…It might be even more than that.”
 
-Against *Subaru*’s generous estimate, Petra pictured ten or twenty times that number.
+Against *Subaru*’s overly optimistic estimate, Petra pictured the possibility of ten or twenty times that number.
 
-In fact, if Petra were the one trying to outmaneuver the Aldebusters, even with an Authority that let her know what came next, she had no confidence she could clear it in a hundred tries. Worse still, even if Al had borrowed the Dragon’s power, he had a track record of dodging even Reinhard.
+In fact, if Petra were the one trying to outmaneuver the Aldebusters, even with an Authority that let her know what came next, she had no confidence she could clear it in a hundred tries. What was more, even if Al had borrowed the Dragon’s power, he had a track record of dodging even Reinhard.
 
 To accomplish something like that, how far could a person kill their own heart and keep trying?
 
-If Al’s *time reversal* truly was, as Petra and the others suspected, a power traded for *death* just like Natsuki Subaru’s, then standing before them was a terrifying Fiend masquerading behind flippancy.
+If Al’s *time reversal* truly was, as Petra and the others suspected, a power traded for *death* just like Natsuki Subaru’s, then standing before them was a terrifying Devil masquerading behind flippancy.
 
 Al had already overcome the fear and sense of loss of *death*—no, no human being could overcome that. If anything, it was not overcoming, but numbness.
 
-A being who had numbed even the living instinct to fear *death* and keep it at bay—that was the secret of Al’s strength, tied directly to his absoluteness as a Fiend.
+A being who had numbed even the living instinct to fear *death* and keep it at bay—that was the secret of Al’s strength, tied directly to his absoluteness as a Devil.
 
 To surpass that absoluteness, they too had to pay a commensurate price.
 
 “Petra.”
 
-“I’m all right, Subaru. …I’m going to be all right.”
+“It’s all right, Subaru. …I’m all right.”
 
-He was the presence dwelling inside her head.
+He was, after all, a presence who had taken up residence inside her head.
 
 Imaginary Subaru alone knew Petra’s secret—the one she had told no one in the Aldebusters, no one in the Emilia Camp.
 
-It was the very thing the Fiend before her, well-versed in Witch Factors, had just pointed out.
+It was the very thing the Devil before her, well-versed in Witch Factors, had just pointed out.
 
-Fortune did not smile conveniently on one who claimed the title of Witch of Melancholy.
+No convenient fate would smile upon a thing that called itself the Witch of Melancholy.
 
-“Even so, that’s no reason for me to stop.”
+“Even so, a thing like that’s no reason for me to stop.”
 
 Deceiving even herself, Petra Leyte—the Witch of Melancholy—invoked her Authority.
 
-No matter how precious or irreplaceable the futures stripped away from her own existence in exchange for meddling with the laws of the world, the new Witch did not hesitate.
+In exchange for interfering with the laws of the world, futures would go on being lost from her very existence—and no matter how precious and irreplaceable they were, the new Witch did not hesitate.
 
 ***
 
 Seven thousand eleven.
 
-“Even so, that’s no reason for me to stop.”
+“Even so, a thing like that’s no reason for me to stop.”
 
 Watching Petra’s lips form those words from afar, Aldebaran tipped his hat to her. He didn’t actually take his helmet off, of course, though he felt like doing so.
 
@@ -496,7 +496,7 @@ At any rate, through the clash with the Aldebusters so far, he had unraveled mos
 
 As in any fight, gathering plenty of accurate intel on the opponent was crucial.
 
-That went double against Sin Archbishops and Witches; face them without grasping what their Authority did, and getting killed one-sidedly was common enough. Being able to break past those blindside killers was the very strength of Aldebaran and Natsuki Subaru.
+That went double against Sin Archbishops and Witches; face them without grasping what their Authority did, and getting killed one-sidedly was common enough—and being able to break through that kind of first-encounter kill was one of the strengths of Aldebaran and Natsuki Subaru.
 
 Putting that strength to full use, Aldebaran had pinned down the Authority of Melancholy, and its specs were downright absurd. Crushing intervals and time—the power of *compression*—was second to none in versatility and sheer nastiness.
 
@@ -510,27 +510,27 @@ And after all that, he had still let the crucial target, Petra, slip away. Now t
 
 Among the Aldebusters stood Valga Cromwell, who had already given him grief enough.
 
-That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, pressing Aldebaran by spitting out the single optimal move every time.
+That monster of strategy who made zero use of his towering frame was being handed unlimited free thinking time, and he pressed Aldebaran by producing the one and only optimal solution.
 
 It was a nightmarish pairing, like handing an iron club to an ogre.
 
-If he danced in the palm of Valga’s hand, he risked getting shut down completely all over again. Therefore, even if his own thinking time was inevitably stolen, he wouldn’t give them many chances for trial and error.
+If he danced in the palm of Valga’s hand, he risked getting shut down completely all over again. Therefore, even if they would seize time to think whether he liked it or not, he wouldn’t give them many chances for trial and error.
 
 More than that, letting her keep using the Authority of Melancholy was not what Aldebaran wanted either.
 
 Because—
 
-“The Witch Factor of Melancholy is a defective piece. A one-of-a-kind article prepared for the Hero, incompatible with anyone else. Put the other way around, you could say it is compatible with anyone so long as they pay the compensation. People are creatures capable of selling off far too much in exchange for resolve, after all.”
+“The Witch Factor of Melancholy is a defective piece. A one-of-a-kind article prepared for the Hero, incompatible with anyone else. Put the other way around, you could say it is compatible with anyone so long as they pay the price. People are creatures capable of selling off far too much of themselves, piece by piece, in exchange for resolve, after all.”
 
 Information about the Witch Factor of Melancholy he had once heard from the Witch.
 
-Perhaps she had strong feelings about them, for the Witch had been reluctant to speak much about the two extra Witch Factors, yet once he wore her down, her explanation had been loquacious enough.
+Perhaps she had strong feelings about them, for the Witch had been reluctant to speak much about the two Witch Factors that might be called extras, though for someone who had finally been worn down, she had explained them volubly.
 
 Distilled down from that rambling lecture, the key points were these.
 
 The Witch Factor of Melancholy activated its Authority in exchange for the wielder’s will.
 
-The compensation for using the Witch Factor of Melancholy could be paid by no one but the wielder.
+The price for using the Witch Factor of Melancholy could be paid by no one but the wielder.
 
 “Natsuki Subaru.”
 
@@ -540,7 +540,7 @@ Naturally, Aldebaran did not think his own plan to make her read the Tome of the
 
 Given the relationship between Aldebaran and Natsuki Subaru, he had every right to say that much.
 
-The great shadow cast over Petra’s life had started with Natsuki Subaru. He wouldn’t say—and didn’t think—there had been malice in it, yet his influence was undeniably vast. Not stopping at Petra, it was a kind of force of destiny that had been exerted over the Aldebusters—no, over countless scenes even before this battle. “—Co” Even so, calling it a force of destiny was ironic. When Natsuki Subaru and Aldebaran, of all people, stood in the position to hate destiny more than anyone, “—m” it was no exaggeration to say their actions were what decided destiny. “—p” At that thought, what flashed across Aldebaran’s mind were her vivid, crimson-bright words. That “—re” praise she had spoken in her final moments tried to scorch Aldebaran’s heart. Deliberately, he looked away and stopped his ears against it. “—ss” The time to look back on his own deeds was long past. What sustained Aldebaran now was not the woman he had lost, but his vow with Teacher. “—A” Why Aldebaran had been born, what he had been made Aldebaran to do—the culmination of it all was about to be tested. Which left no time to stop his feet and think—wait, wait, wait, wait. Isn’t this too long? Just one breath, the span of a single deep exhale, and the fight resumes. “—go” That was how it should be. They didn’t want to give him room to catch his breath. He didn’t want to give them much time either. “—n” They were supposed to be on the same page about that, so why was Aldebaran able to think at such a leisurely pace—“—y”.
+The great shadow cast over Petra’s life had started with Natsuki Subaru. He wouldn’t say—and didn’t think—there had been malice in it, yet his influence was undeniably vast. Not stopping at Petra, it was something like a power over fate, one that had been exerted over the Aldebusters—no, over countless scenes even before this battle. “—Co” Even so, calling it a power over fate was ironic. Natsuki Subaru and Aldebaran, of all people, were in a position to say they hated fate more than anyone, and yet “—m” it was no exaggeration to say their actions were what decided fate. “—p” At that thought, what flashed across Aldebaran’s mind were her vivid, crimson-bright words. That “—re” praise she had spoken in her final moments tried to scorch Aldebaran’s heart. Deliberately, he looked away and stopped his ears against it. “—ss” The time to look back on his own deeds was long past. What sustained Aldebaran now was not the woman he had lost, but the vow he had made with Teacher. “—A” Why Aldebaran had been born, what he had been made Aldebaran to do—the culmination of it all was about to be tested. For that very reason, he had no time to stop and think—wait, wait, wait, wait. Isn’t this too long? Just one breath, a gap long enough to breathe in deep, and the fight resumes. “—go” That was how it should be. They didn’t want to give him room to catch his breath. He didn’t want to give them much time either. “—n” They were supposed to be on the same page about that, so why was Aldebaran able to think at such a leisurely pace—“—y”.
 
 Bad. Wrong. What is this? What did she say? Far off, he saw Petra’s lips move. Sound by sound, he picked up what those lips were spinning out. Grabbing what had been tossed into the gaps of his thoughts, gathering it up. Slow. Maddening. Way too slow. Grab the meaning, grab the sense, grab the intent. —. ——. ——. Impossible. He couldn’t shut his thoughts up. Fine, think while doing it. *Compress*? Squash, huh? Squash what? *Agony*? Pain? Suffering? Anguish… anguish? Agonizing, thinking, unraveling. Damn it, she got him. He’d been *compressed*.
 
@@ -554,9 +554,9 @@ God, Buddha, Od Laguna. I swear I will never reveal a cherished secret for as lo
 
 “Compress Agony.”
 
-The *compression* of thought through the Authority of Melancholy—a powerful buff that accelerated allies’ thinking, skipped the need for discussion, and let everyone play the single best move—inflicting that very effect on Al was one of the countermeasures Petra had prepared for him.
+The *compression* of thought through the Authority of Melancholy—a powerful buff that accelerated allies’ thinking, skipped the need for discussion, and let everyone make the best, most thoroughly considered move—bestowing that very effect on Al was one of the countermeasures Petra had prepared for him.
 
-“When you have too much to think about, your head’s going to blow, isn’t it?”
+“When you’ve got lots to think about, your head ends up bursting, doesn’t it?”
 
 Presumptuous though it was, Petra prided herself on now knowing more about the *time reversal* called Return by Death than anyone in the world save Subaru and Al.
 
@@ -564,9 +564,9 @@ From that knowledge, and from the experience of reliving the agony of *death* Su
 
 Mental overload through accelerated thought.
 
-Once, right when the Royal Selection had begun, Subaru had ended up parting on bad terms with Emilia in the Royal Capital, his mind worn completely raw by heavy stress and mental strain.
+Once, right when the Royal Selection had begun, Subaru had ended up parting on bad terms with Emilia in the Capital, his mind worn completely raw by heavy stress and mental strain.
 
-He had unexpectedly found the spark to get back on his feet through Rem’s devotion and his fury at a Sin Archbishop, yet it remained a fact that, if only for a time, he had lost the will to fight and become an empty shell. She would recreate that.
+He had unexpectedly found the spark to get back on his feet through Rem’s devotion and his fury at a Sin Archbishop, yet it remained a fact that, if only for a time, he had lost the will to fight and become an empty shell—and she would recreate that.
 
 Al, whose fear of *death* had gone numb, might no longer have his spirit broken no matter how many *deaths* he piled up.
 
@@ -584,7 +584,7 @@ Heavy strain weighed on his mind, yet this state was a double-edged sword. The o
 
 Which meant the battle from here on was, in the truest sense, the Aldebusters’ decisive moment—
 
-“Everyone! Here we go! Don’t let your guard down!”
+“Everyone! This is where it really starts! Don’t let your guard down!”
 
 “Yeah!!”
 
@@ -614,13 +614,13 @@ His eyes snapping wide in stark shock, Old Man Rom froze, seized by a turmoil th
 
 Old Man Rom had heard Petra’s plan using the Authority of Melancholy.
 
-A strategy to accelerate Aldebaran’s thoughts, load his mind with strain, and wear him down all at once. Old Man Rom himself had judged it a necessary step to defeat Aldebaran and his *time reversal*, and had promised his cooperation.
+A strategy to accelerate Aldebaran’s thoughts, load his mind with strain, and wear him down all at once. Old Man Rom himself had judged it a necessary step to defeat Aldebaran and this so-called *time reversal* of his, and had promised his cooperation.
 
-He had held misgivings about speeding up Aldebaran’s thinking, yet since their side was also *compressing* thought down to the optimal move, he had accepted it as a contest to close out with combined strength. A big part of it was believing that under that plan, Old Man Rom himself could lend his strength.
+He had held misgivings about speeding up Aldebaran’s thinking, yet since their side was also *compressing* thought down to the optimal move, he had swallowed his doubts and accepted that this was the point to close things out with their overall strength. A big part of it was believing that under that plan, Old Man Rom himself could lend his strength.
 
 And in fact, in the battle against Aldebaran, Old Man Rom’s calculations had hit the mark.
 
-Moving their comrades swiftly, they had succeeded in cornering Aldebaran. Yet what stunned Old Man Rom and bred that turmoil came right after.
+Moving their comrades swiftly, they had succeeded in cornering Aldebaran—yet what stunned Old Man Rom and bred that turmoil came right after.
 
 “Territory expansion, matrix redefinition.”
 
@@ -634,19 +634,19 @@ Sweeping his gaze around, Old Man Rom forced the words out heavily amid the exac
 
 Not a single soul besides Old Man Rom sensed anything amiss in this situation.
 
-“Everyone! Here we go! Don’t let your guard down!”
+“Everyone! This is where it really starts! Don’t let your guard down!”
 
 “Yeah!!”
 
-As proof, everyone except Old Man Rom answered Petra’s spirited call to take the helm.
+As proof, everyone except Old Man Rom answered Petra’s voice as she valiantly took the helm.
 
 And together, they charged straight at Aldebaran.
 
 “Old Man Rom! Give us orders!”
 
-Unaware of his turmoil, Felt—Star Staff in hand—sought her firing position. Beyond Felt, allies holding decisive techniques raced forward, waiting for Old Man Rom’s command.
+Unaware of his turmoil, Felt—Star Staff in hand—sought her firing position. Besides Felt, other allies with decisive techniques were running too, waiting for Old Man Rom’s command.
 
-Swallowing bitter saliva at their backs, Old Man Rom shouted a different order than before—
+Swallowing bitter saliva, Old Man Rom shouted at their backs a different order than before—
 
 “Territory expansion, matrix redefinition.”
 

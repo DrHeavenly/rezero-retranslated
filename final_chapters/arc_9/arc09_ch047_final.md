@@ -6,13 +6,13 @@
 
 Where this was, when it was, who I was, what was happening—I didn’t understand a single thing.
 
-I couldn’t see. I couldn’t hear. I couldn’t move my hands or my feet. My feet weren’t even on the ground. I couldn’t breathe properly, utterly helpless and constrained—and yet, I felt *voices*.
+I couldn’t see. I couldn’t hear. I couldn’t move my hands or my feet. My feet weren’t even on the ground. I couldn’t breathe properly; I was hopelessly constrained in every way—and yet, the one thing I did feel was *voices*.
 
 “————”
 
 Sight, smell, touch, taste, and above all hearing were all sealed away, and still there were *voices*.
 
-Showered helplessly by many, numerous, countless *voices*, I was like a powerless infant tossed into a cradle of hell.
+Helplessly showered with many, numerous, countless *voices*, I was like a powerless infant tossed into a cradle of hell.
 
 “————”
 
@@ -24,13 +24,13 @@ Just as a defenseless babe beaten by the rain would, I too nearly drowned in the
 
 —. ——. A loud *voice* reached me.
 
-Amid the myriad, countless *voices*, a *voice* I felt was unmistakably directed at me. I couldn’t do a thing. Even so, I could tell—when a strong *voice* was aimed straight at me.
+Amid the myriad, countless *voices*, a *voice* I felt was unmistakably directed at me. I couldn’t do a thing. Even so, this much I could make out—a strong *voice*, aimed at me.
 
 And so—
 
 “*—Otto-nii, grit your teeth.*”
 
-At that *voice*, a sensation of weightlessness washed over me, a tremendously violent sound—a sound other than a *voice*—rattled my eardrums, and as my tightly shut eyes regained the means to take in light, I was finally able to come face to face with the *voices* directed at me and the ones to whom those *voices* belonged.
+I heard that *voice*, a sensation of weightlessness washed over me, a tremendously violent sound—a sound other than a *voice*—rattled my eardrums, and when my tightly shut eyes regained the means to take in light, I was finally able to come face to face with the *voices* directed at me and with the owners of those *voices*.
 
 “‘Really sorry for gettin’ here so late. It’s all ’cause I’m too damn weak.’”
 
@@ -40,7 +40,7 @@ Standing there were a blond boy and a massive ground dragon with pale-blue hide.
 
 The ground dragon pressed close to me where I sat on the ground, while the boy gripped my shoulders with fierce strength.
 
-“‘Ya don’t know a damn thing right now, right? Still, it’s fine. We’re gonna get it all back together. Whatever I can’t cover on my own, I’ll have everyone lendin’ a hand…!’”
+“‘Ya don’t know a damn thing right now, right? Still, it’s fine. We’re all gonna go get it back. Whatever I can’t cover on my own, I’ll have everyone lendin’ a hand…!’”
 
 “————”
 
@@ -50,7 +50,7 @@ The ground dragon pressed close to me where I sat on the ground, while the boy g
 
 Apparently, the boy in front of me knew who this empty self of mine was, and was trying to do something about it. Most likely, he also knew the reason I was empty.
 
-I wanted to know, wanted to ask. That urge was certainly there.
+I wanted to know, wanted to get it out of him. That urge was certainly there.
 
 It was, and yet—
 
@@ -64,15 +64,15 @@ Above all—
 
 “‘—When people come at you with voices this earnest, it makes you want to answer them, doesn’t it?’”
 
-“‘Yeah, well…’”
+“‘Yeah, that’s…’”
 
-At my words, the boy and the ground dragon, eyes round with surprise, matched their breath and *voices* as they spoke.
+At my words, the boy and the ground dragon, who had been staring round-eyed, spoke with their breath and *voices* in unison.
 
 “‘—That’s just like the Young Master.’”
 
 “‘That’s Otto-nii for ya.’”
 
-At those *voices*, picturing the self I had been before becoming empty, a laugh spilled out of me.
+At those *voices*, as I thought of the self I had been before becoming empty, a laugh spilled out of me.
 
 —If there was someone who had done this to me, then “gotcha.”
 
@@ -80,19 +80,19 @@ At those *voices*, picturing the self I had been before becoming empty, a laugh 
 
 “—Hiyaaah!!”
 
-A high, silver-bell cry drove home a kick whose power stood in stark contrast to its lightness.
+A high, silver-bell cry drove home a kick whose power stood in stark contrast to the lightness of that voice.
 
-Rem watched that decisive result unfold, her fingers tight around the handle of her morning star.
+Rem watched that eminently satisfying result unfold, her fingers tight around the handle of her morning star.
 
 It was the fruit of using magic-formed ice footholds for both combat and distraction, drawing the enemy’s attention upward while dedicating herself to backing Emilia up.
 
-Of course, if she could have settled the fight with the iron ball of love that Subaru had kept polished for her, she would have loved to, but she mustn’t get greedy. Even in the Empire, Subaru had properly taken things one step at a time with Rem. If Subaru had been impatient and pressed himself on Rem with an all-about-me attitude—
+Of course, if she could have settled the fight with the iron ball of love that Subaru had kept polished for her, she would have loved to, but she mustn’t get greedy. Subaru, too, had properly taken things one step at a time with Rem back in the Empire. If Subaru had been impatient and pressed himself on Rem with an all-about-me attitude—
 
-“Back then, I might have broken not just his fingers, but his arms and legs too.”
+“In that case, I might have broken not just his fingers, but his arms and legs too.”
 
-Now that her memories had returned, the mere thought of inflicting such violence on Subaru was enough to make her faint, yet she knew that in the state of mind she’d been in back then, she very well might have done it.
+Now that her memories had returned, the mere thought of inflicting such violence on Subaru was enough to make her faint, yet she herself thought that, in the state of mind she’d been in back then, she very well might have done it.
 
-That was why proper steps and sequence mattered in everything. Just like cooking. Though she was reasonably good at cooking, in her own way, skipping those steps in anything other than cooking was a bad habit of Rem’s.
+That was why proper steps and sequence mattered in everything. Just like cooking. Though she was, after a fashion, reasonably good at cooking, a tendency to skip those steps in anything other than cooking was a bad habit of Rem’s.
 
 And speaking of bad habits, there was one more—
 
@@ -100,7 +100,7 @@ And speaking of bad habits, there was one more—
 
 Becoming convinced too soon that a blow had landed and letting up was a failure of imagination.
 
-It was Priscilla—who had guided an empty-minded Rem and taught her how to set her heart—who had preached that ceasing to think was a sin. Even though she had passed away, her teachings lived on. For as long as those teachings kept Rem alive, they always would.
+The one who had preached to her that ceasing to think was a sin was Priscilla, who had guided a Rem empty of memories and taught her how to set her heart—even though she had passed away, her teachings lived on. For as long as those teachings kept Rem alive, they always would.
 
 And so—
 
@@ -108,9 +108,9 @@ And so—
 
 Even when Emilia cried out in astonishment, Rem’s thoughts did not stop.
 
-Below them, Emilia had kicked up from directly underneath Al and his partner’s blind spot; delivered with feet clad in boots of ice, that single blow should have slammed into Al with enough force to snap his spine.
+Below her, Emilia had kicked up from directly underneath, the blind spot of Al and his partner; delivered with feet clad in boots of ice, that single blow should have slammed into Al with force that could well have snapped his spine.
 
-Yet Al had blocked it—by encasing themselves inside a box of rock.
+Yet Al had blocked it—by encasing the two of them inside a box of rock.
 
 “So that’s what Rom-sama was talking about—”
 
@@ -118,19 +118,19 @@ The effect of *time reversal*, Rem judged.
 
 As a split-second defensive call, encasing their entire bodies like that was far too thorough. Using magic required both a mental image of the outcome and the construction of the spell. If either was lacking, the magic wouldn’t form, and the more complex the result, the longer it took to picture.
 
-Al’s image had been far too solidified against a surprise attack from his blind spot.
+For an answer to a surprise attack from a blind spot, Al’s image had been far too solidly formed.
 
 “————”
 
 Though she understood the principle in her head, Rem bit the inside of her cheek anew at such a cheat of a technique.
 
-From the start, it had already been proven that Al’s Authority could evade even Reinhard. If they kept attacking like this, wouldn’t every single blow simply be parried aside—just as that negative thought began to creep in—
+It had already been proven, after all, that Al’s Authority could evade even Reinhard. If they kept attacking like this, wouldn’t every single blow simply be parried aside—just as that negative thought began to creep in—
 
 “—Rem!!”
 
 That unhealthy spiral of thought was shattered to pieces by Emilia’s call.
 
-Across the box of rock suspended in midair, Rem’s and Emilia’s gazes met. Unlike Rem, who had nearly been cowed by the threat of the Authority, the light in Emilia’s violet-blue eyes was strong. It gave her courage.
+Across the box of rock suspended in midair, Rem’s and Emilia’s gazes met. Where Rem had nearly been cowed by the threat of the Authority, the light in Emilia’s violet-blue eyes was strong. It gave her courage.
 
 “————”
 
@@ -144,9 +144,9 @@ Aguzad Canyon, a colossal cleft in the earth within the Kararagi City-States, dr
 
 “—We’re just getting started!!”
 
-Emilia’s and Rem’s voices overlapped as they resumed their assault with borrowed courage and surging strength.
+Emilia’s and Rem’s voices overlapped as they resumed their assault with courage received and strength welling up.
 
-Rem arched her body far back, while Emilia twisted and conjured ice hammers in both hands. In the next instant, the morning star shot forward with the force of a cannonball at the same moment the ice hammers whipped out wrapped in a roaring gale, smashing fiercely into the rock box holding Al and his companion—and amid the thunderous roar and flying shards of stone, their foes split above and below, charging ferociously at Rem and Emilia.
+Rem arched her body far back, while Emilia twisted and conjured ice hammers in both hands. In the next instant, the morning star shot forward with the force of a cannonball at the same moment the ice hammers were loosed, wrapped in a sideways-lashing gale, smashing fiercely into the rock box holding Al and his companion—and amid the thunderous roar and flying shards of stone, their foes split above and below, charging ferociously at Rem and Emilia.
 
 Al headed for Emilia, while toward Rem came the red-haired shinobi—
 
@@ -166,11 +166,11 @@ Looking closely, Rem saw she had connected herself to Al with a thread cast behi
 
 Sensing the imminent threat on her skin, Rem guarded her vitals with an ice collar formed on pure reflex. The instant the thread caught on the collar, she slipped her head free, escaping decapitation. Having saved her own life with a split-second call, Rem aimed the iron ball she’d hauled back straight at the back of Yae, whose brows had risen slightly.
 
-However, Yae evaded the iron ball coming from behind with an accuracy as if she had eyes in the back of her head, and as they crossed paths, she stuck her tongue out at the surprise on Rem’s face as Rem caught her returning iron ball.
+However, Yae evaded the iron ball coming from behind as accurately as if she had eyes in the back of her head, and stuck her tongue out at the surprise of Rem, who caught the iron ball as it flew past Yae and back to her hand.
 
 “It’s reflected in your eyes, you know?”
 
-For an instant, Rem nearly flared up at the provocation, only to be scolded by the Kachua in her mind. Nodding back at the imagined Kachua yelling like a cat—“Idiot, idiot, you’re playing right into her hands!”—Rem acknowledged the skill of a foe who could use the reflection in her opponent’s eyes, and said,
+For an instant, Rem nearly flared up at the provocation, only to be scolded by the Katya in her mind. Nodding back at the imagined Katya yelling like a cat—“Idiot, idiot, you’re playing right into her hands!”—Rem admired the skill of a foe who could use the reflection in her opponent’s eyes, and said,
 
 “In that case, please do look closely!”
 
@@ -178,37 +178,37 @@ With that, she wrapped the retrieved iron ball of her morning star in ice, and w
 
 “Did my provocation work a little too well?!”
 
-Her voice cracking at the roar of the ice mass plunging down as it slew the wind, Yae whipped both hands furiously, slicing, slicing, slicing the morning-ice-block star, splitting, splitting, splitting its mass to kill its momentum.
+Her voice cracking at the roar of the ice mass bearing down as it killed the wind, Yae whipped both hands furiously, slicing, slicing, slicing the morning-ice-block star, splitting, splitting, splitting its mass to kill it.
 
 And once she had finally stripped away all the ice down to the bare iron ball alone, she caught it right in front of her chest with a web of threads to disperse the impact, and was knocked flying downward with tremendous force.
 
 Down where she was falling—
 
-“This time! Unlike in the Royal Capital! I’m not letting you! Get away!”
+“This time! Unlike in the Capital! I’m not letting you! Get away!”
 
-“Normally! After pulling! That off! I’d get to take the win! And run!”
+“Normally! When I pull! That off! I win and walk away! Don’t I!”
 
 Clashing in midair, Emilia and Al traded both words and weapons. Floating freely around the two of them were armaments fashioned of ice and stone, and each grabbed whatever weapon happened to be nearest without distinguishing whose was whose, swinging and clashing nonstop.
 
-“Yah! Hiyah! Ei! Uyah! Toryah! Tei-tei-tei-tei-tei-tei!”
+“Yah! Hiyah! Ei! Uyah! Toryah! Tei-tei-tei-tei-tei!”
 
 Contrary to her cute battle cries, Emilia’s offensive was relentless, leaving no room to breathe. Yet Al kept meeting the raining swords, spears, and axes with axes, spears, and swords of his own, holding out against the storm.
 
-Against Emilia’s acrobatic assault, Al interposed his weapons along the shortest possible paths to block her. In all likelihood, that too was the fruit of *time reversal*. Take a hit once, rewind to before it landed, and put a weapon where the strike would fall—over and over again.
+Against Emilia’s acrobatic assault, Al interposed his weapons along the shortest possible paths to block her. In all likelihood, that too was the fruit of *time reversal*. Take a hit once, rewind to before it landed, and put a weapon where it had struck—over and over again.
 
 “—Al-sama!”
 
-Yae, knocked down by Rem, caught up to that give-and-take battle. *Not good*—with a temporary two-on-one taking shape, Rem started to make a foothold to accelerate her own fall—no,
+Yae, knocked down by Rem, caught up to that give-and-take battle. *Not good*—with a temporary two-on-one taking shape, Rem, too, started to make a foothold to accelerate her fall—no,
 
 “Emilia-sama!”
 
 In a split-second decision, rather than chasing after them herself, Rem adjusted the angle of the iron ball she had struck downward.
 
-Still falling at the same speed as Yae even after she had dispersed its impact, the iron ball—as if imbued with the spirit of Subaru who had polished it—darted straight toward Emilia in her pinch. Before Al and Yae’s simultaneous strike could reach her, it let Emilia catch hold of the chain.
+Still falling at the same speed as Yae even after she had dispersed its impact, the iron ball—as if imbued with the spirit of Subaru who had polished it—darted straight toward the hard-pressed Emilia. Before Al and Yae’s simultaneous strike could reach her, it let Emilia catch hold of the chain.
 
 “U—yaaaaah!!”
 
-Using the foothold she had conjured just a moment before not to kick off, but to brace herself, Rem reeled in Emilia like a single-line catch on the chain—yanking her straight up through the gap between the nearly reunited Al and Yae, separating the two pairs into upper and lower air as each regrouped.
+Using the foothold she had conjured just a moment before, not to kick off from but to brace herself, Rem hauled in Emilia, who had hold of the chain, like a fish on a line—yanking her straight up through the gap between the nearly reunited Al and Yae, separating the two pairs into upper and lower air as each regrouped.
 
 “Thank you! They’re reaaally tough!”
 
@@ -266,7 +266,7 @@ The ice disk caught the wind in proportion to its vast surface, slowing its fall
 
 Barefoot, Yae wore ten rings on her pale toes as well—
 
-“—Magic really is a pain all over again~. I owe a debt of gratitude to the old man back at the village for his teachings.”
+“—I’m reminded all over again what a pain magic is~. I owe a debt of gratitude to the old man back at the village for his teachings.”
 
 “Thank you for the compliment. My instructor was a wonderful person.”
 
@@ -274,23 +274,23 @@ Barefoot, Yae wore ten rings on her pale toes as well—
 
 “That’s the same educational policy they used on me back at the village, so you must be the natural-genius type too, Emilia-sama.”
 
-Shrugging with a wry smile, Yae looked back and forth between Rem and Emilia closing in from either side, then prefaced with an “Um, you see,”
+Shrugging with a wry smile, Yae looked back and forth between Rem and Emilia, who had her boxed in front and back, then prefaced her words with an “Um, you see,”
 
-“The moment I showed up here, your plan failed… Vol-sama will be rushing over soon too, so why not skip the pointless back-and-forth and surrender?”
+“The very fact that I’m here means your plan has failed… Vol-sama will be rushing over soon too, so why not skip the pointless back-and-forth and surrender?”
 
 “Nuh-uh, no way. I was definitely shocked out of my boots that you were with him too, but…”
 
 “Rem and the others aren’t playing games either. Besides, if you’re counting on the Divine Dragon, he won’t be coming—our master is keeping him busy.”
 
-“…Their opponent is the Divine Dragon, you know? Aren’t you expecting a bit too much?”
+“…The opponent is the Divine Dragon, you know? Aren’t you expecting a bit too much?”
 
 “Then you don’t expect anything from Al?”
 
-Tilting her head, Yae seemed to take Emilia’s question straight to the mark. Catching her breath with a clipped “Ngh,” Yae exhaled it, flexed her pale fingers and toes, and took her stance.
+Yae had tilted her head, and that question of Emilia’s seemed to stab straight into her. Her breath caught with a “Mm,” and then, letting that caught breath out, Yae wriggled her pale fingers and toes and took her stance.
 
-Rem drew her iron ball back into her hand as well, and Emilia gripped a pair of gleaming twin ice swords. Glancing beneath the ice disk, they saw Al falling unimpeded by the wind, the distance between them widening rapidly.
+Rem drew her iron ball back into her hand as well, and Emilia gripped beautiful twin swords of ice in her hands. Glancing beneath the ice disk, they saw Al falling unimpeded by the wind, the distance between them widening rapidly.
 
-And Al had told Yae to buy him time.
+And Al had set Yae to buying him time, after all.
 
 “Emilia-sama, Al-san is…”
 
@@ -300,7 +300,7 @@ At how easily they understood each other in so few words, Rem felt an out-of-pla
 
 That she and Emilia could ever be this in sync was something she never could have imagined before—that was what she thought.
 
-Leaving Rem’s private feelings aside, the three on the ice quietly raised their fighting spirit—
+Heedless of Rem’s private feelings, the three on the ice quietly raised their fighting spirit—
 
 “—Yae Tenzen, Crimson Sakura.”
 
@@ -310,7 +310,7 @@ Leaving Rem’s private feelings aside, the three on the ice quietly raised thei
 
 Having exchanged their names, Rem and Emilia kicked off the ice in unison and closed in on Yae.
 
-From the hands of Yae, crouched low with bent knees, twenty strands of thread danced outward; swatting them aside with chain and magic, Rem charged into Crimson Sakura blocking their path in order to reach Al below the ice.
+From the hands of Yae, crouched low with bent knees, twenty strands of thread danced outward; swatting them aside with chain and magic, Rem took on Crimson Sakura, who stood in the way, in order to reach Al below the ice.
 
 “Yaaaah!!”
 
@@ -318,7 +318,7 @@ Roaring as she charged, Rem wasn’t putting on a brave front or bluffing—she 
 
 That Ram and the others would handle Gluttony and company, and that Roswaal and his group would handle the greatest threat of all, the Divine Dragon—that each of them would fulfill their role.
 
-For that sake, right here and now, she would defeat Yae before her and reach Al. Another mark flashed past—fifty seconds left until the bottom of Aguzad Canyon—
+To that end, right here and now, she would defeat Yae before her and reach Al. Another mark flashed past—fifty seconds left until the bottom of Aguzad Canyon—
 
 —Watching that fierce, beautiful clash atop the ice as he plummeted beneath it, Al kept his gaze fixed upward,
 
@@ -334,7 +334,7 @@ The battles against the villains who risked pulling the trigger on the world’s
 
 Naturally, the same held true for the third battle, predicted to be the harshest of all.
 
-Through the Authority of the newly born Witch of Melancholy in this world, the battlefield had been shifted to a rocky wasteland where collateral damage to the surroundings need not be feared, where the usurper who bent to his will the mighty dragon husk of Divine Dragon Volcanica, known as the Kingdom’s guardian, faced off against the rightful Dragonkin.
+Through the Authority of the Witch of Melancholy newly born into this world, the battlefield had been shifted to a rocky wasteland where collateral damage to the surroundings need not be feared, and there, the usurper who bent to his will Divine Dragon Volcanica, known as the Kingdom’s guardian—that mighty dragon husk—faced off against the rightful Dragonkin.
 
 In the clash between beings each wielding overwhelming power, the rocky wilderness—which had never held anything but stone and sand to begin with—grew ever more ravaged, driving all human presence farther away.
 
@@ -344,11 +344,11 @@ And yet—
 
 “—Ugh.”
 
-His vision blurred, his consciousness swam, and the ringing in his ears went past deafening into sheer silence. His limp arms and legs felt so numb he couldn’t even tell whether either pair was still properly attached to his torso.
+His vision blurred, his consciousness swam, and the ringing in his ears went past deafening into sheer silence. As for his arms and legs, which had no strength in them, he couldn’t tell whether each of the two pairs was still properly attached to his torso.
 
-Every shallow breath sent a jolt like lightning from the crown of his head to the tips of his toes—most likely proof that broken bones were stabbing into his insides here and there.
+Every shallow breath brought pain like being struck by lightning, from the crown of his head to the tips of his toes—most likely proof that broken bones were damaging his insides here and there.
 
-Thinking that far, he realized he was lying face-down on the hard, rocky earth.
+Having thought that far, he realized he was lying face-down on the hard, rocky earth.
 
 “——!”
 
@@ -360,12 +360,12 @@ The violent trembling of the earth, the sensation of the sky bursting open, the 
 
 The exact answer to his unspoken question was delivered, yet he lacked even the strength left to twitch his lips into a wry smile.
 
-Nor had the other expected a reply—no, the situation wasn’t one where he could expect one. The trembling earth, the bursting sky, the upheaval in the air—all of it stemmed from him and his opponent.
+Nor had the speaker expected a reply—no, most likely he wasn’t in a situation where he could expect one. The trembling earth, the bursting sky, the upheaval in the air—all of it stemmed from that speaker and the opponent he faced.
 
 The battle between the Dragon and the Dragonkin was violently, forcefully reshaping the world like a cataclysm. And beside that battle, he lay not merely half-dead, but more like nine-tenths dead to one-tenth alive.
 
 “————”
 
-He could no longer even properly hear a voice.
+He could no longer even hear a voice properly.
 
 —The life of Roswaal L. Mathers was a candle flame flickering in the wind.

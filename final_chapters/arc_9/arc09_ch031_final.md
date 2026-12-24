@@ -2,25 +2,25 @@
 
 —With a roar and spectacle fit to split the heavens, a colossal mass of rock fell.
 
-Indeed, there was ample room to doubt whether it could fairly be called a mere *mass of rock*.
+Whether it could fairly be described as a mere *mass of rock*, however, was very much open to doubt.
 
 After all, it was a lump of stone easily more than a hundred meters across. Rather than a mass of rock, it was far better described as a craggy mountain suspended in the sky.
 
-Cracks raced across that mountain of stone; the hundred-meter bulk shattered apart, raining down upon the ground as countless smaller—yet still five- to ten-meter—stone projectiles.
+Cracks raced across that mountain of stone; the hundred-meter bulk shattered apart, raining down upon the ground as any number of small—though still five- to ten-meter—stone projectiles.
 
 Beneath the impact zone lay the streets of the Royal Capital; at a conservative estimate, the casualties would number between a thousand and ten thousand.
 
-To commit a massacre on that scale, the only ones who could rival that kill rate in the modern era would be Cecilus Segmunt, the Blue Lightning, or the Sin Archbishops of Greed and Sloth.
+Were one to carry out a massacre on that scale, the only ones in the modern era with a kill rate to match would be Cecilus Segmunt, the Blue Lightning, or the Sin Archbishops of Greed and Sloth.
 
 Though—
 
-“If you don’t limit it to this era, there were plenty back in the day, huh.”
+“If you don’t limit it to the present, I guess there were quite a few back in the day.”
 
 Letting exasperation seep into a voice thick with exhaustion, Aldebaran watched it from atop the city walls.
 
 Plan B—the tactic of dropping that mountain of rock—was a despicable ploy Aldebaran had used when cornered to manufacture an opening to escape.
 
-Given the circumstances that had forced him to rely on it, Aldebaran ought not to have lingered leisurely; he should have tucked tail and bolted without looking back, ignoring the pandemonium and fleeing the Royal Capital.
+Given the circumstances that had forced him to rely on it, Aldebaran ought not to have been standing around at his leisure; he should have tucked tail and bolted without looking back, ignoring the pandemonium and fleeing the Royal Capital.
 
 Yet Aldebaran could not do that.—He had a responsibility to see it through.
 
@@ -28,19 +28,19 @@ Yet Aldebaran could not do that.—He had a responsibility to see it through.
 
 At the sight reflected in the narrowed dark eyes behind his helm, Aldebaran let slip a hoarse murmur of praise.
 
-With a scream of the world and an overwriting every bit as flamboyant as the sound and spectacle of the rock mountain’s descent, a beautiful tower of ice shot up from the ground, catching the countless boulders one after another.
+The world screamed and was overwritten, every bit as flamboyantly as the sound and spectacle when the rock mountain had begun its plunge from the heavens, and a beautiful tower of ice stretching up from the ground caught the countless boulders one after another.
 
 Despite its cold, frozen appearance, it was a hand of salvation filled with warm mercy and affection. At the same time, gleaming pale blue in the light, the tower of ice seemed also to express its caster’s profound sorrow.
 
-“Ooor something—thinking like that’s a little too poetic, isn’t it, Mister?”
+“Or sooomething like that. Thinking that way’s a little too poetic, isn’t it, Mister?”
 
 Roy, slung over Aldebaran’s shoulder, mocked him as he gazed upon the scene.
 
-Though his limbs had been snapped to render him immobile, Roy had deftly arched his back to lift his upper body, watching the cataclysm striking the Royal Capital over Aldebaran’s shoulder.
+Though his limbs had been snapped to render him immobile, Roy had deftly arched his back to lift his upper body, taking in the show over Aldebaran’s shoulder as cataclysm struck the Royal Capital.
 
-Unable to lift a finger, yet still running his slick mouth about this and that—Aldebaran was already fed up with him.
+For someone who couldn’t do a thing, he sure ran his glib mouth about this and that, Aldebaran thought wearily.
 
-“Look who’s talking—your tongue’s getting way too carried away narrating my inner monologue, Mr. Poet. Not that I know much about it, but wasn’t that kind of flair more up the alley of your dead other half who played the Gourmet, rather than you, the Bizarre Eater?”
+“Look who’s talking—your tongue’s getting so carried away describing my feelings that you’ve gone all poetic yourself. Not that I know much about it, but wasn’t that kind of flair more up the alley of your dead other half who fancied himself the Gourmet, rather than you, the Bizarre Eater?”
 
 “Haha! Taking verbal swings at our dead family? Didn’t anyone teach you manners? Really, though, Lye was the one who liked critiquing everything he ate, not us. Funny, isn’t it? Whether it’s us or us, everything we eat ends up in the same *stomach of the soul* anyway, y’know.”
 
@@ -48,21 +48,21 @@ Unable to lift a finger, yet still running his slick mouth about this and that�
 
 “Aw, don’t call us a thief, now! All we want is to eat just a tiny bit more than a full belly… just a cute little epicurean whim like that.”
 
-An answer for everything. Backed by the capabilities of his Authority of Gluttony, the richness of vocabulary and sharpness of tongue of the ever-lippy Bizarre Eater ranked not merely among the Sin Archbishops, but among the foremost in the entire world.
+An answer for everything. Backed by the capabilities of his Authority of Gluttony, the richness of vocabulary and sharpness of tongue of the ever-lippy Bizarre Eater ranked among the foremost not merely of the Sin Archbishops, but of the entire world.
 
-It was easy to be thrown off by his childlike appearance and speech that laid bare his rotten nature, yet Aldebaran could not forget his vigilance toward the thing slung over his shoulder—a monster of collective intelligence that had devoured countless stores of knowledge and experience.
+It was easy to be thrown off by his childlike appearance and speech that laid bare his rotten nature, yet Aldebaran must never forget to stay on guard against the thing slung over his shoulder—a monster of collective intelligence that had devoured countless stores of knowledge and experience.
 
-That was precisely why he had given up on persuasion by words and chosen to force compliance through violence and a curse mark.
+That was precisely why he had given up on persuasion by words and chosen to force compliance through violence and a curse seal.
 
 “…Anyway, business here is done. Let’s go.”
 
-“No need to step in and help the big sis if she dropped a rock anymore, huh? Mister, don’t people tell you a lot that you’re a weirdo—or more like a freak?”
+“Guess there’s no more need to step in and help the big sis if a rock slips past her, huh? Mister, don’t you get called a weirdo a lot—or more like a freak?”
 
-“Thanks for the summary review of my last couple days.”
+“Thanks for the overall review of my last two or three days.”
 
-To Roy, who had guessed the reason Aldebaran had stayed behind without a word of explanation and tacked on an unnecessary remark at the end, Aldebaran gave a flat reply, no longer bothering to engage him seriously.
+Without being told a thing, Roy had hit on the reason Aldebaran had stayed behind, only to tack on an unnecessary remark at the end; no longer in any mood to engage him seriously, Aldebaran gave him that reply.
 
-And so, after confirming that the Royal Capital had been spared thanks to Emilia—aside from a single corner of the Noble District that had been flattened completely—Aldebaran hurried on his way once more.
+And so, after a check of the Royal Capital, where the damage had been held back thanks to Emilia—and of the Noble District, one corner of it completely flattened—Aldebaran hurried on his way once more.
 
 ***
 
@@ -72,7 +72,7 @@ Even now, his conviction that no one could defeat him had not wavered.
 
 However, he had also admonished himself that in order to forge that conviction into something unshakable, he must never rest on the laurels of his Authority and stop thinking.
 
-For that reason, during the operation to sneak into the Royal Capital and break Gluttony out of prison, he had refused easy do-overs, throwing himself into each and every Aldebaran-life as hard as he could with the thoroughness of squeezing a tube of toothpaste down to the very last drop—and thereby closed out the count at six thousand seven hundred twenty-four.
+For that reason, during the operation to sneak into the Royal Capital and break Gluttony out of prison, he had refused easy do-overs, throwing himself into each and every Aldebaran-life as hard as he could with the thoroughness of squeezing a tube of toothpaste down to the very last drop—and thereby managed to close out the count at six thousand seven hundred twenty-four.
 
 —Whether one considered that many or few was a matter of perspective, but fundamentally Aldebaran regarded any count as *appropriate*.
 
@@ -86,43 +86,43 @@ Therefore, whatever the count might be, so long as he obtained the desired outco
 
 The prearranged rendezvous point—some distance from the Royal Capital—was a long-abandoned quarry, ideal as a gathering place for villains wishing to stay out of sight.
 
-There in the quarry, leaning her back against a crumbling stone wall to greet Aldebaran with that acerbic call, was Felt, her red eyes blazing with anger and hostility.
+There in the quarry, her back against a crumbling stone wall, the one who greeted Aldebaran with that acerbic call, her red eyes blazing with anger and hostility, was Felt.
 
 Twisting her lips to flash a sharp snaggletooth, she stood with arms crossed, making no effort to hide her contempt for Aldebaran. His nickname had even been downgraded from *Helmet-bastard* to *shitty Helmet-bastard*.
 
 Felt jerked her slender chin toward the distant Royal Capital.
 
-“How many people d’ya think would’ve died if Big Sis Emilia hadn’t stopped a boulder like that?! What happened to your whole policy of not killin’ anybody? You gonna bend your own rules every time you get backed into a corner? Pathetic doesn’t even cover it.”
+“How many people d’ya think would’ve died if Big Sis Emilia hadn’t stopped a huge boulder like that? What happened to your whole policy of not killin’ anybody? You gonna go bendin’ what you decided every time you lose your nerve? Pathetic doesn’t even cover it.”
 
 “…Fair point. I’m relieved to see you’re safe too, little lady Felt.”
 
 “Huh?”
 
-“It’s a joke. Or a wisecrack, or a gag that bombed flat.”
+“It’s a joke. Or if not that, a wisecrack, or a gag that totally bombed.”
 
 Aldebaran answered weakly as Felt’s tone grew sharper at his response. Perhaps taking his attitude as insincere, Felt leaned forward as if to snap at him—only for Roy, atop his shoulder, to pipe up with, “Hey now, Felt-chan,”
 
-“We’d love to say ‘keep it up, keep it up,’ but if you’re gonna nag Mister to death, we already finished the prep work on our end. So if you’re gonna do it anyway, how ’bout switching up the seasoning for a change of flavor?”
+“We’d love to say ‘that’s it, keep it up,’ but if it’s needling Mister you’re after, we’ve already finished the prep work on our end. So while you’re at it, how ’bout a different seasoning, for a change of flavor?”
 
-“Change of flavor my ass. …So you’re the Gluttony they had locked up. Big brother? Little brother? Either way, you’ve got the same punchable mug as your sibling.”
+“Change of flavor my ass. …So you’re the Gluttony they had locked up. Big brother? Little brother? Either way, you’ve got the same punchable mug as your brother.”
 
-“Oh, you know about us too? Well, of course you do, right? We heard from Louis, y’know! That Lye got food poisoning because of you, Felt-chan!”
+“Oh, you know about us too? Well, of course you do, right? We heard from Louis too, y’know? That Lye got food poisoning because of you, Felt-chan!”
 
 “You talkin’ about when he tried pickin’ a fight over my name or whatever? Served him right.”
 
-Felt’s tongue only grew sharper; Aldebaran had heard she had once encountered Gluttony—Lye Batenkaitos—in Priestella. Even though her gibe mocked his dead brother, just as with Aldebaran, Roy merely chuckled “Haha!” in high spirits at the barb.
+Felt’s tongue only grew sharper; Aldebaran had heard she had once encountered Gluttony—Lye Batenkaitos—in Priestella. Her gibe was about that very encounter, and mocked his dead brother at that, but just as he had with Aldebaran, Roy merely met the barb with a high-spirited, sneering “Haha!”
 
-“By the way, between us, we don’t actually know which of us was the oldest brother, y’know. Sometimes we felt like being the oldest, and sometimes we felt like being the second oldest, so maybe that’s why!”
+“By the way, between us, we don’t actually know which of us was the oldest brother, y’know. Sometimes we felt like being the oldest, and sometimes we felt like being the second oldest, so maybe that’s why, y’see?”
 
 “Quit spinnin’ nonsense I can’t make heads or tails of. Birth order between siblings ain’t somethin’ you decide by mood. Give it up or take it—pick before someone’s gone.”
 
-“Hahaa! Both Mister and Felt-chan figure you can say whatever you want to a hated Sin Archbishop, right? Fine, fine, that’s everybody’s consensus anyway, isn’t it!”
+“Hahaa! Both Mister and Felt-chan figure you can say whatever you want to a hated Sin Archbishop, right? Fine, fine, that’s everybody’s consensus anyway, isn’t it?”
 
-“Hey, shitty Helmet-bastard, I ain’t got any intention of chattin’ happily with this creep. Gag his saw-toothed mouth already and answer my question.”
+“Hey, shitty Helmet-bastard, I ain’t got any intention of chattin’ happily with this guy. Gag his saw-toothed mouth already and answer my question.”
 
 “I’m with you on him being noisy, but hold off on the Q&A for a sec. Before that…”
 
-Cutting off Felt’s demand, Aldebaran turned his head to survey the area. Catching the intent behind his glance around the quarry, Felt clicked her tongue—“Tch”—and jerked her chin. At the back of the quarry stood a ramshackle shack that barely kept its shape, drawing Aldebaran’s gaze—
+Cutting off Felt’s demand, Aldebaran turned his head to survey the area. Catching the intent behind his glance around the quarry, Felt clicked her tongue with a “Tch” and jerked her chin. Aldebaran’s gaze was led to the back of the quarry, to a crude shack just barely holding its shape—
 
 “—Al-sama.”
 
@@ -138,21 +138,21 @@ At a single glance, Aldebaran sensed the difference from her usual breezy, elusi
 
 Her custom-made maid uniform with its *wasō* styling was torn in places, and strands of her red hair—which she never neglected to keep neat even on a battlefield—hung loose. Above all, it was her expression.
 
-Solemn, perhaps—an air stripped of her usual playful levity robbed her most of what made her herself.
+Solemn, perhaps one should call it—an air lacking her childlike playfulness marred what made her herself more than anything else.
 
 As proof of it—
 
 “…Thank goodness.”
 
-Resting a hand gently against her chest, Yae murmured that at Aldebaran’s arrival.
+Resting a hand gently against her chest, Yae murmured that at Aldebaran having rejoined them.
 
 Slightly discomfited by the color of emotion in her voice, yet making sure never to remark on it, Aldebaran shrugged with a “Hey, hey.”
 
-“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. To leave you unable to back me up, what kind of surprise guest were you getting cozy with?”
+“That’s not like our all-purpose handy maid Yae-san, looking all meek like that. To leave you unable to back me up, what kind of surprise guest were you getting frisky with?”
 
-“—. ‘Getting cozy’ makes it sound awful, Al-sama. As you well know, Yae-chan’s heart is completely under Al-sama’s thumb.”
+“—. ‘Getting frisky’ makes it sound awful, Al-sama. When, as you well know, Yae-chan’s heart is completely under Al-sama’s control.”
 
-Brushing away the brief hesitation in her reply, Yae’s demeanor returned to business as usual. Lightly smoothing her fingers down her chest, she went on with a “Still, still,”
+Erasing the momentary hesitation in her reply, Yae answered with a demeanor that was business as usual. Lightly smoothing her fingers down her chest, she went on with a “Still, still,”
 
 “It’s true I spent some passionate time with a gentleman~. The one who came to the mansion was the Sword Devil, Wilhelm van Astrea… no, Wilhelm Trias-sama.”
 
@@ -168,13 +168,13 @@ Or perhaps the reason for that sharpness was—
 
 “The old man moping over there ain’t unrelated, is he?”
 
-Where Aldebaran steered the conversation, beside the shack on an abandoned chopping-block stump, sat a red-haired man hunched forward with one knee drawn up—Heinkel.
+Where Aldebaran had steered the conversation, on an abandoned chopping-block stump beside the shack, sat a red-haired man hugging one knee with his head bowed—Heinkel.
 
 With his head hanging limp, Heinkel hadn’t even wiped off the red blood staining him from head to toe. Whether it was his own blood or someone else’s splatter, Aldebaran couldn’t tell from here.
 
 “What happened?”
 
-“…My consciousness was hazy, so I didn’t see it clearly with my own eyes, but…”
+“…I was only hazily conscious, so I didn’t properly see it with my own eyes, but…”
 
 “But?”
 
@@ -206,11 +206,11 @@ They were the ones who had dragged him in to use him. Asking if he was all right
 
 “Whoa?!”
 
-Jerking his shoulders at the sudden voice, Aldebaran glanced frantically around. Yet *Aldebaran*, who ought to be the speaker, was nowhere to be seen. It was the Divine Dragon’s dragon husk—hardly a size you could overlook—or so he thought.
+Shoulders jumping at the sudden voice, Aldebaran looked this way and that. Yet *Aldebaran*, who ought to be the speaker, was nowhere to be seen. This was the Divine Dragon’s dragon husk they were talking about. It was hardly a size he could overlook, and yet—or so he was just thinking.
 
 “*My bad, my bad. Turning off optical camouflage for a sec.*”
 
-No sooner were the words spoken than in the space where nothing had been—resting his jaw atop the stone wall Felt leaned against, slumped heavily against it—the dragon’s massive frame materialized. Watching the hazy air gradually take on color, Aldebaran widened his eyes with an “Ooh.”
+No sooner were the words spoken than, in the space where there should have been nothing—there appeared the dragon’s massive frame, his jaw resting atop the stone wall Felt leaned against, slumped limply against it. At that entrance, like hazy air gradually taking on color, Aldebaran widened his eyes with an “Ooh.”
 
 “Optical camouflage means you turned invisible by refracting light? You can pull that off?”
 
@@ -224,19 +224,19 @@ In fact, because even *Aldebaran* had struggled to pull it off, Aldebaran had ha
 
 “If you’ve gotten to where you can do that… sounds like it was one hell of a fight.”
 
-“*Every bit as rough as yours. Honestly, if the old man hadn’t landed that backstab, I had a weak moment wondering if I might actually lose.*”
+“*Every bit as rough as yours. Honestly, I had a weak moment there, thinking I might’ve kinda lost if not for the old man’s backstab.*”
 
 “A backstab, huh…”
 
-Shaking his head slowly from side to side, Aldebaran processed two separate shocks at once.
+Shaking his head slowly from side to side, Aldebaran processed two separate shocks with those words.
 
-One was the terror of the Sword Devil who had made *Aldebaran* entertain the thought of defeat. Even if the software loaded inside was different, the hardware specs were unmistakably those of the Divine Dragon; reaching that level after a consecutive bout with Yae made him a downright monster.
+One was the terror of the Sword Devil who had made *Aldebaran* entertain the thought of defeat. Even if the software loaded inside was different, the hardware specs were unmistakably those of the Divine Dragon; for the Sword Devil to reach that level fighting straight on from his bout with Yae, he was a downright monster.
 
 And the other, of course, was the manner of Heinkel’s intervention in that fight—
 
 “It’s not like winning head-on would’ve magically fixed things, sure, but ending it with a backstab? The old man’s head must be a total wreck.”
 
-“Well, no doubt about that~. After all, ever since we escaped the Royal Capital, he hasn’t spoken a single word to us.”
+“Well, no doubt about that~. In the end, from when we fled the Royal Capital until now, he hasn’t talked to us even once.”
 
 “I see…”
 
@@ -254,7 +254,7 @@ His restart point updated; with this, the events in the Royal Capital were fixed
 
 Which meant the tears that had fallen from her violet-blue eyes could never be undone.
 
-“Still, that’s fine. The moment I decided to betray everything, there was no convenient deal where I’d make an exception for just one person.”
+“Still, that’s fine. The moment I decided to betray everything, anything as convenient as making an exception for just one person was off the table.”
 
 No compromise. No wavering allowed. One slip, and everything would be ruined.
 
@@ -262,9 +262,9 @@ To conclude that every pain tasted in body and soul had meant something, Aldebar
 
 “Yae, if you’ve got food ready, hand it over. I’m starving.”
 
-“I couldn’t bring any provisions out of the mansion, so I stole from a shop we passed along the way. I made a note of which store I took what from, so please pay them back later.”
+“I couldn’t bring any provisions out of the mansion, so I stole from shops we passed along the way. I made a note of which store I took what from, so please pay them back later.”
 
-“Resourceful as ever… Got it. Also, this guy.”
+“Don’t miss a trick, do you… Got it. Also, this guy.”
 
 “You want him tied up and strung up? In that case, I already took care of it.”
 
@@ -272,9 +272,9 @@ As Yae spoke and smoothly flicked her raised fingers, Aldebaran’s shoulder sud
 
 “Hey, hey, this treatment again? Well, better than being hung upside down, I guess.”
 
-“Stay like that for a while. Once I decide how to train you, I’ll fix your arms and legs. Just remember—”
+“Stay like that for a while. Once I decide how to train you, I’ll fix your arms and legs. But—”
 
-“Don’t forget the curse mark, right? Sure, why not? We’d never swear we aren’t plotting anything even if you slit our mouths open, but for a while we’ll behave and size up the fare.”
+“‘Don’t forget the curse seal,’ right? Sure, why not? We’d never say we aren’t plotting anything, not even if our mouths split open, but for a while we’ll be good and just size up the fare for you.”
 
 “Size up the fare, huh.”
 
@@ -290,7 +290,7 @@ The owner of his same ego dipped his great jaw, promising not to take his eyes o
 
 “Origin?”
 
-“*Calling each other ‘the other me’ is getting confusing, right? So I figured Origin, like the founder. How about Direct-Line for me?*”
+“*Calling each other ‘the other me’ is starting to get confusing by now, right? So I figured Origin, like the founder. How about Direct-Line for me?*”
 
 “Founder and Direct-Line… sounds like Iekei ramen.”
 
@@ -300,29 +300,29 @@ Felt still stood with her arms folded, her eyes burning with undiminished fury�
 
 “Good call figuring out it was little lady Emilia who caught that boulder.”
 
-“Huh? You takin’ me for an idiot? Nobody besides Big Sis Emilia would pull a stunt that stupid.”
+“Huh? You takin’ me for an idiot? Nobody besides Big Sis Emilia would pull an idiotic stunt like that.”
 
-“Way you put it, I’m not sure which of us you’re calling an idiot… though you’re right. I dropped the rock counting on little lady Emilia catching every piece of it.”
+“Way you put it, makes me wonder which of us is the one taking someone for an idiot… but yeah, that’s how it is. I dropped the rock counting on little lady Emilia catching every piece of it.”
 
 “…A kick in the ass ain’t gonna cut it for you.”
 
-Correctly grasping Aldebaran’s despicable ploy to escape, Felt twisted her lips further and delivered that threat. Sensing that her slums-bred menace was her own maximal expression of rage, Aldebaran felt another pang of realization at the same time.
+Correctly grasping Aldebaran’s despicable ploy to escape, Felt twisted her lips further and delivered that threat. Aldebaran sensed that the threat, its back-street flavor still clinging to it, was her own way of expressing the utmost anger; yet at the same time, something else struck him too.
 
-Aldebaran’s methods and Emilia falling right into his trap, plus breaking Gluttony out of prison—all of that was a lineup guaranteed to make Felt furious.
+Aldebaran’s methods, and Emilia falling right into his trap. The very act of breaking Gluttony out of prison, too, belonged to a lineup Felt had every reason to be angry about.
 
-Yet the way Felt’s anger was spilling over seemed to have another reason behind it—
+Yet the way Felt’s anger was spilling over seemed to have other reasons behind it as well—
 
 “…What happened between the old man and the Sword Devil gramps isn’t your fault, Felt-chan.”
 
-“I don’t think it’s my fault! It’s definitely your—your lot’s fault, and Reinhard’s dad and granddad’s fault. Even so, it ticks me off, and just thinkin’ about the face that idiot’s gonna make when he finds out ticks me off even more.”
+“I don’t think it’s my fault. No question, it’s your… your whole lot’s fault, and Reinhard’s dad and granddad’s fault. Even so, it ticks me off, and just thinkin’ about the face that idiot’s gonna make when he finds out ticks me off even more.”
 
 “————”
 
-“The second I made him my knight, there’s no way anything tied to him gets to be none of my business. Remember that, shitty Helmet-bastard.”
+“The second I made him my knight, it stopped makin’ any sense to call anything tied to him, whatever it is, none of my business. Remember that, shitty Helmet-bastard.”
 
 “…Remember what?”
 
-“Even if you think you’re shoulderin’ all the blame yourself, there’s no chance in hell you don’t get lumped together with that princess. What you’re doin’ is kicking a corpse.”
+“Even for stuff you do meanin’ to take the responsibility yourself, there’s no chance in hell folks don’t talk about you and that princess as a set. What you’re doin’ is kickin’ a corpse.”
 
 Felt’s glare and sharp tongue corroded Aldebaran deeper than any venom spat at him so far.
 
@@ -332,9 +332,9 @@ Having it thrust before him anew, he tasted a fresh, vivid bitterness and pain. 
 
 “Princess isn’t anywhere anymore. There isn’t even a corpse left.”
 
-“—Tch, that’s not what I—!”
+“—Ngh, that’s not what this is about…!”
 
-“That is what it is. To me, that’s what a life is.”
+“That is what this is about. To me, that’s what a life is.”
 
 His dry answer silenced Felt’s flaring anger.
 
@@ -354,7 +354,7 @@ With that, Aldebaran turned his back on Felt, abandoning the exchange. Without p
 
 “————”
 
-Hunched over, Heinkel neither raised his face nor glanced Aldebaran’s way. He was conscious, though. His breathing and the taut edge across his whole body registered Aldebaran’s presence.
+Hunched over, Heinkel neither raised his face nor glanced Aldebaran’s way. He was probably conscious, though. His breathing and his whole bristling body were registering Aldebaran’s presence.
 
 His frayed state of mind was easy enough to imagine. Aldebaran hesitated briefly over what to say, then spoke.
 
@@ -364,21 +364,21 @@ His frayed state of mind was easy enough to imagine. Aldebaran hesitated briefly
 
 What Heinkel needed right now was neither comfort nor apology, but a guarantee of a guarantee.
 
-At Aldebaran’s words, Heinkel drew a sharp breath; the next instant, a hand shot out, seizing the hem of Aldebaran’s coat and yanking him forward. Dropping instinctively to one knee, Aldebaran felt cold steel pressed against his throat, his eyes meeting Heinkel’s inches away.
+At the words Aldebaran spoke with that in mind, Heinkel drew a sharp breath; the next instant, a hand shot out, seizing the hem of Aldebaran’s coat and yanking him forward. Dropping instinctively to one knee, Aldebaran felt cold steel pressed against his throat, his eyes meeting Heinkel’s inches away.
 
-Blood splattered across his face, Heinkel glared with bloodshot blue eyes.
+Blood splattered across his face as well, Heinkel glared with bloodshot blue eyes.
 
 “You swear it…!”
 
 “————”
 
-“Swear you’ll keep your promise! The Dragon’s Blood, no matter what… and the Witch of Envy too…!”
+“Swear you’ll keep your promise. The Dragon’s Blood, no matter what… and the Witch of Envy too…!”
 
 “I know. I’ve got no intention of ending the world. That’s what Gluttony’s for.”
 
-Feeling a sharp sting against his neck, Aldebaran answered calmly. At the same time, he lifted a hand slightly to wave back Yae, who had started to react to Heinkel’s outburst.
+Feeling a sharp sting against his neck, Aldebaran answered calmly. At the same time, he lifted a hand slightly to wave back Yae, who had started to react to Heinkel’s violence.
 
-For a while, Aldebaran and Heinkel glared at each other at point-blank range—
+For a while, Aldebaran and Heinkel stayed like that, glaring at each other at point-blank range.
 
 “Damn it!”
 
@@ -388,7 +388,7 @@ Watching him, Aldebaran toyed with the metal fittings of his helm and let out a 
 
 For the moment, he had a grasp on everyone’s condition.
 
-There was no denying that before and after storming the Royal Capital, for better or worse, everyone had taken a toll; still, he wanted to call it even on the strength of losing nobody and securing Roy.
+There was no denying that everyone had been worn down, for better or worse, before and after marching into the Royal Capital; still, he wanted to count losing nobody and recovering Roy as enough to cancel that out.
 
 He knew full well he wasn’t cut out for it, honestly, yet he had to steer this ship somehow.
 
@@ -396,13 +396,13 @@ He knew full well he wasn’t cut out for it, honestly, yet he had to steer this
 
 Snapping his fingers in place of clapping his hands, Aldebaran drew everyone’s attention to himself.
 
-Yae and Heinkel, who had been with him from the start, had been marching practically three days straight without sleep or rest. He intended to take some time to let them recover.
+Yae and Heinkel, who had been with him from the start, had been marching practically three days straight without sleep or rest. He had intended to take some time, partly to let them recover.
 
-—Had a massive boulder not plunged straight down from overhead, cutting Aldebaran’s words short.
+—If only a massive boulder had not been dropped from the sky above, as if to cut Aldebaran’s words short.
 
 “Wha—”
 
-The instant he thought a thin cloud had cast a shadow, Aldebaran was crushed beneath immense weight.
+The instant after he thought thin clouds had cast a shadow, Aldebaran was crushed beneath immense weight.
 
 Only, in the distance, he thought he heard the buzzing of insects’ wings.
 
@@ -410,7 +410,7 @@ Only, in the distance, he thought he heard the buzzing of insects’ wings.
 
 —Otto Suwen was furious.
 
-He resolved that he must, without fail, do away with that wicked, tyrannical king.—Otto was so furious that even the nonsense Subaru had once called the stock opening line for getting angry flashed across his mind.
+He resolved that he must, without fail, do away with that wicked, tyrannical king.—Otto was so furious that even the nonsense Subaru had once called the customary stock phrase for when you’re angry flashed across his mind.
 
 Neither the trigger nor the target of that fury required explanation any longer.
 
@@ -420,37 +420,37 @@ Yet what enraged Otto above all else was that he had made enemies of Otto’s ow
 
 Otto was well aware that he was a pacifist.
 
-By nature he disliked conflict, and his creed was to avoid any trouble that could be avoided. Indeed, back during his light-footed travels as a peddler with just Frufoo for company, aside from being dragged into things against his will, he had scarcely ever stuck his neck into disputes or opted for violent solutions.
+By nature he disliked conflict, and his creed was to avoid any trouble that could be avoided. Indeed, back during his light-footed travels as a peddler with just Frufoo for company, aside from being dragged into things against his will, he had scarcely ever stuck his nose into disputes of his own accord or opted for violent solutions.
 
 Once he joined the Emilia Camp and assumed the post of Internal Affairs Officer, however, circumstances changed.
 
-Though he was hardly pleased when Subaru teased him as a combat-oriented Internal Affairs Officer, a policy of pacifism and gentle resolution could no longer take top priority in his current position.
+Though he did not accept Subaru’s teasing talk of a combat-oriented Internal Affairs Officer, a policy of pacifism and gentle resolution could no longer take top priority in his current position.
 
 Compared to his carefree peddler days, the quality and sharpness of the malice directed at them were on a different plane entirely; muddling along with passive half-measures would never let him protect what he meant to protect.
 
-At the same time, he exercised self-restraint, refusing to let go of the warning that came with being heavily relied upon by a Royal Selection candidate.
+At the same time, he also exercised self-restraint: the awareness that one of the Royal Selection candidates placed great trust in him was a warning he could not let go of.
 
 As the camp’s Internal Affairs Officer and someone involved in administering the Mathers Domain, Otto wielded status and authority unimaginable to his former self. Lest he grow drunk on that power and lose sight of his place, Otto disciplined himself every day.
 
-All of those self-imposed restraints snapped off the instant someone laid a hand on his own.
+Those restraints, born of Otto’s own efforts, came off the instant someone laid a hand on his own people.
 
 “Everyone has their circumstances, I am sure. Even so, I will show no consideration for someone who has neither the intention nor the readiness to sit at the negotiating table.”
 
-If someone wanted pity, they would give pity. If someone wanted charity, they would give charity.
+Had pity been wanted, they would have given pity. Had charity been wanted, they would have given charity.
 
 Everyone in the camp, starting with Emilia, possessed that kind of compassion and kindness. Accordingly, Otto respected the soundness of their hearts to the utmost.
 
 If, even then, an opponent chose to trample on them and exploit them, so be it.
 
-If they wanted mercy, they would give mercy. If they wanted support, they would give support.
+Had generosity been wanted, they would have given generosity. Had support been wanted, they would have given support.
 
-And if they wished to be enemies, then Otto would be their enemy to his heart’s content.
+And if they wished to be enemies, then Otto would simply be their enemy in turn, to his heart’s content.
 
-“Thanks to Emilia-sama, the city suffered no casualties. The evacuation of the Noble District was completed in advance as well. The knights of the Royal Capital are certainly capable.”
+“Thanks to Emilia-sama, the city came through without damage. The evacuation of the Noble District was completed in advance as well. The knights of the Royal Capital are certainly capable.”
 
 Organizing the damage report of what had transpired, Otto clenched his fist.
 
-Because he needed his head clear to grasp the situation and track developments, he could not indulge in outrage. Deep in his chest sat nothing but bitter mortification—at his own pathetic display.
+Because he needed his head clear to grasp the situation and track developments, he could not indulge in outrage. Deep in his chest sat nothing but bitter mortification.—At his own pathetic, disgraceful display.
 
 When the initial weight of events crashing into motion had struck him like a blow to the head, Otto had disgracefully bemoaned his own powerlessness and, of all things, been comforted by Emilia. It was completely backwards. That should never have happened. Otto was the one whose job it was to ease Emilia’s anxiety.
 
@@ -468,15 +468,15 @@ If you were going to push through a storm of relentless lightning, you had to be
 
 Stripping away as many factors as possible that luck could overturn, and forcing his opponent to march through that thunderstorm.
 
-That was the essence of how an enraged Otto Suwen fought by any means necessary—and for that end, he would play even cards cruel enough to earn him curses as heartless without a moment’s hesitation.
+That was the essence of how an enraged Otto Suwen fought by any means necessary—and to that end, he could play even the kind of cards that would get him reviled as heartless, without a moment’s hesitation.
 
 The proof of it—
 
-“We cannot muster martial might surpassing Reinhard-san, nor forces surpassing Felt-sama, while we are here in the Royal Capital. In the first place, by the time it came around to our turn, raw strength and numbers could never be an absolute measure for stopping them.”
+“We cannot muster martial might surpassing Reinhard-san, nor forces surpassing Felt-sama’s, while we are here in the Royal Capital. In the first place, once things had come far enough for our turn to arrive, raw strength and numbers could never be an absolute measure for stopping them.”
 
 By whatever means, Aldebaran had slipped past Reinhard, the Sword Saint, brought along Divine Dragon Volcanica, and even brushed aside Felt’s forces to reach the Royal Capital.
 
-Against Aldebaran’s baffling execution, Otto and his companions—freshly returned from the Vollachian Empire and acting separately from the rest of their allies—had no direct counter.
+Against Aldebaran’s baffling ability to get things done, Otto and his companions—freshly returned from the Vollachian Empire and acting separately from the rest of their allies—had no direct counter.
 
 Hence, sending Emilia out with orders to capture him alive, and reaching out to Wilhelm and his group who happened to be staying at the Royal Guest Hall, had never been aimed at a decisive blow.
 
@@ -492,17 +492,17 @@ And with that hundred percent, what Otto Suwen could do was—
 
 At the report delivered on buzzing wings, Otto marked the map and narrowed his eyes. Pressing a bloodstained handkerchief to his nose, he tapped the side of his head as dizziness crept in.
 
-Overheating his Divine Protection—remembering how Garfiel’s eyes had sparkled at the mysterious ring of those words when Subaru had coined them for overuse exhaustion, Otto’s lips relaxed.
+An overheated Divine Protection—remembering how Garfiel’s eyes had sparkled at the mysterious ring of the word when Subaru gave that name to the exhaustion of overuse, Otto felt his lips relax.
 
 “Overheating? By all means. Even if my head splits open, I will not stop…”
 
 Murmuring that as his nose bled, Otto snapped his fingers at the gathering hum of wings—the zodda bugs—issuing orders for their next move and continued surveillance.
 
-Zodda bugs were good-natured and possessed little sense of individual self. Sharing their directives as a swarm, persuading a single bug achieved the same effect as persuading the entire swarm. And what they asked in return for a favor was almost always *a safe home*.
+Zodda bugs were good-natured and possessed little sense of individual self. Because they shared their course of action as a swarm, persuading a single bug achieved the same effect as persuading the entire swarm. And what they asked in return for a favor was almost always *a safe home*.
 
 Otto would use his position as Internal Affairs Officer to secure that reward for them. In exchange, they would follow orders that endangered individual lives and carry out reckless tasks no human could perform.
 
-—Clinging to the fleeing Divine Dragon to pinpoint their rendezvous, pooling a swarm of over a hundred thousand to drop a boulder onto the enemy’s head, retrieving every last message left behind by the captive Felt—anything and everything.
+—Clinging to the fleeing Divine Dragon to pinpoint their rendezvous, using the strength of a swarm of over a hundred thousand to drop a boulder onto the enemy’s head, retrieving every last message left behind by the captive Felt—anything and everything.
 
 “…Mogolade Great Crater.”
 
@@ -512,8 +512,8 @@ Bearing nothing more than the name of a place in the Kararagi City-States, it wa
 
 Wherever they went, however they hid, in exchange for ringing ears and streaming blood, Otto would keep watch over Aldebaran and his gang’s every single move.
 
-“Do not think you will ever sleep again.—The entire world is now your enemy.”
+“Please do not think you will be able to sleep anymore.—The entire world is now your enemy.”
 
 He had no power to claim victory. All he could do was keep whittling away at the enemy’s strength.
 
-Different from the Sword Saint and the Grand Strategist alike, that was Otto Suwen’s way of fighting as the Emilia Camp’s Internal Affairs Officer—pouring out one hundred percent of everything he had.
+Different from the Sword Saint and the Grand Strategist alike, that was Otto Suwen’s way of fighting as the Emilia Camp’s Internal Affairs Officer—pouring out one hundred percent of his own strength.

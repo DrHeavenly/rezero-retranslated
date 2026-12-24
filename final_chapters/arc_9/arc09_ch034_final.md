@@ -16,7 +16,7 @@ She had meant it out of consideration, worried Flam might panic if no one proper
 
 Still, from Subaru’s memories shared through the Tome of the Dead, Petra knew how Reinhard had blown away a building with a single swing of his sword and sent Meili’s older sister flying, so Flam’s utter familiarity with the absurd made plenty of sense to her.
 
-“Even if Flam-chan’s okay~, I hope sleeping Sensei-san doesn’t get dizzy~. The first time Steward-san sent us flying, little Red Scorpion-chan panicked so much~”
+“Even if Flam-chan’s okay~, I hope sleeping Sensei-san doesn’t get dizzy~. The first time Mr. Steward sent us flying, little Red Scorpion-chan panicked so much~”
 
 “Come to think of it, is there such a thing as teleportation sickness? Even in Vollachia, it seemed like some people handled Spica-chan’s *teleportation* fine and some really couldn’t.”
 
@@ -42,7 +42,7 @@ She felt like she could almost understand what *Subaru* was getting at, too, but
 
 Feeling she couldn’t even spare the time to entertain that wish, much less fulfill it, Petra urged Clind on.
 
-The lens of his monocle glinted as Clind nodded with a “Yes. Timely.” Considering the phenomenon he was about to trigger, his casual ease was almost absurdly reassuring.
+The lens of his monocle glinted as Clind nodded with a “Yes. Timely.” Considering the phenomenon he was about to trigger, his manner was so overly casual that it was reassuring.
 
 Just as Petra was admiring that, Meili tugged on her sleeve with a “Hey~” and said,
 
@@ -56,7 +56,7 @@ Just as Petra was admiring that, Meili tugged on her sleeve with a “Hey~” an
 
 Petra blinked at the words of Meili, who looked as though she didn’t quite know what to do with her own feelings.
 
-Her friend’s straightforward concern, paired with Clind’s appraisal of the compensation—the emotions that passed through Petra’s chest in that moment reached an extreme of rich, intricate color.
+Her friend’s straightforward concern, paired with Clind’s appraisal of the compensation—the emotions that came and went in Petra’s chest in that moment were as intricate and as rich in color as emotions could be.
 
 Bearing all of it, Petra smiled at Meili.
 
@@ -64,9 +64,9 @@ Bearing all of it, Petra smiled at Meili.
 
 “…If you’re lying, that’s really mean~”
 
-Petra nodded with a smile at the clumsiness of that threat, squeezed out after hard thought.
+Petra nodded, still smiling, at the clumsiness of that threat, squeezed out after hard thought.
 
-Clutching the sleeve Meili’s fingers had gently released close to her chest, Petra then looked around for *Subaru*. It wasn’t as though a phantom could be left behind, of course, but it was a matter of feeling.
+Hugging to her chest, like something precious, the sleeve Meili’s fingers had gently released, Petra then looked around for *Subaru*. It wasn’t as though a phantom could be left behind, of course, but it was a matter of feeling.
 
 When she spotted his translucent back, *Subaru* was gazing out over the Sea of Sand in the distance.
 
@@ -80,11 +80,11 @@ Worrying for his friend, *Subaru* made no mention of the exchange Petra had just
 
 Taken to its logical extreme, since he existed inside Petra’s head, there shouldn’t be any way to hide things from him; if he truly wanted to, he could lay bare the very information she had made him cover his ears against.
 
-Yet Imaginary Subaru didn’t do that. Whether that stemmed from *Subaru*’s own decency and consideration, or from Petra’s own will bending him to her wishes—with self-consciousness, affection, and memories all tangled together inside her, Petra couldn’t tell.
+Yet Imaginary Subaru didn’t do that. —Whether that stemmed from *Subaru*’s own decency and consideration, or from Petra’s own will bending him to her wishes—with her sense of self, her affection, and the memories all tangled together inside her, Petra couldn’t tell.
 
-Still, whichever it was, Petra thought.
+Still, whichever it was, this was how Petra saw it.
 
-Whether it was his consideration or the result she herself wished for, the way *Subaru* existed drew directly from how the real Natsuki Subaru looked through Petra Leyte’s eyes.
+Whether it was his consideration or the result she herself wished for, the way *Subaru* existed drew on how the real Natsuki Subaru looked through Petra Leyte’s eyes.
 
 And so—
 
@@ -120,11 +120,11 @@ Resolutely bracing herself anew—
 
 “Ack, shut your traps! What’s all the racket—wh-where’d you lot pop out from?!”
 
-At their *compression* destination, they were met with a welcome so loud and chaotic it practically poured cold water on Petra’s resolve.
+At their *compression* destination, they were met with a grand welcome, one so loud and restless it practically poured cold water on Petra’s resolve.
 
 “*Huh?! Old Man Rom I get, but Tom, Dick, and Harry?! That’s Tom, Dick, and Harry! Why are they together?! Why, oh why?!*”
 
-It should also be added that *Subaru*, the very first to react to that grand welcome, raised his voice in equal shock at the unexpected surprise.
+It should be added, in closing, that *Subaru*, the very first to react to that grand welcome, had likewise raised his voice at so unexpected a surprise.
 
 ***
 
@@ -146,15 +146,15 @@ Up until now, the biggest effect of the Tome of the Dead had unquestionably been
 
 Frankly speaking, an overdose of Emiliase might actually be life-threatening—
 
-“What kind of nonsense am I even saying…!”
+“Stop talking such nonsense, me…!”
 
-Nearly losing half her consciousness on the spot, Petra figuratively hauled herself back by the scruff of her own collar and somehow kept her feet planted in reality.
+With about half her consciousness suddenly on the verge of being swept away, Petra forcibly grabbed the self she had nearly lost sight of by the scruff of the neck and somehow kept her feet planted in reality.
 
 She had known it already, of course, but the sheer, unabashed outpouring of love for Emilia was just too much.
 
-That alone stirred up a murky pang of jealousy in her, yet even more than that, Petra herself was thrilled to see Emilia again—and having her own cherished feelings for Emilia shoved aside was something Petra officially objected to.
+That alone stirred up a murky pang of jealousy in her, yet even more than that, Petra herself was thrilled to see Emilia again—and having her own cherished feelings for Emilia shoved aside was, from where Petra stood, grounds for an objection.
 
-So Petra fought down the urge to think *E.M.T.* as Emilia spotted them and ran over with tears brimming in her breathtakingly lovely face, and threw her arms open wide.
+So, as Emilia spotted them and ran over, tears welling up in her breathtakingly lovely face, Petra fought down the urge to think *E.M.T.* and threw her arms open wide.
 
 And then—
 
@@ -164,25 +164,25 @@ And then—
 
 Her tongue slipped spectacularly, startling Emilia right on the verge of their tearful reunion.
 
-She had nearly blurted out “Emilia-tan,” and her split-second attempt to course-correct hadn’t quite made it in time. Truly, a blunder most unlike Petra.
+She had nearly blurted out “Emilia-tan,” and her split-second attempt to course-correct hadn’t quite come off. Truly, a blunder most unlike Petra.
 
 At any rate—
 
-“Still, I’m so glad… That you both really came to see me.”
+“Still, I’m so glad… You both really came to see me.”
 
 “Yes. I’m just relieved to see you safe as well, Emilia nee-sama.”
 
 Pulled into an embrace by an overwhelmed Emilia, Petra wrapped her arms around her in return and answered.
 
-On Petra’s other side, Meili, hugged just as tightly, muttered a contrary “I can’t breathe~…” while gingerly resting her hands on Emilia’s back.
+On the opposite side from Petra, Meili, hugged just as tightly, muttered a contrary “I can’t breathe~…” while gingerly putting her arms around Emilia’s back.
 
 “*Whoa! Seeing Emilia-tan safe and sound is such a massive relief! Wait, huh? Did she get even cuter while we were apart for a bit? Isn’t her growth potential insane?*”
 
 Floating in midair, *Subaru* gazed at Emilia hugging Petra and Meili from every angle, overcome with emotion. Way too excited. Still, it couldn’t be helped.
 
-After all, given the point in time the Tome of the Dead came from, the last Emilia *Subaru* knew was how she had been at her lowest ebb in the Sanctuary.
+After all, given the point in time the Tome of the Dead came from, the last Emilia *Subaru* knew was the one who had been at her lowest ebb in the Sanctuary.
 
-Back then, Petra hadn’t been as close to Emilia as she was now, so she hadn’t been able to help her. Even Petra felt bitter about that, so *Subaru*’s frustration, having watched it up close, must have been beyond comparison.
+Back then, Petra hadn’t been as close to Emilia as she was now, so she hadn’t been able to help her. Even Petra felt bitter about that, so the frustration *Subaru* had tasted right up close must have been beyond comparison.
 
 “*Ah! This is huge, Petra! Look! Emilia-tan is walking around all full of energy!*”
 
@@ -196,17 +196,17 @@ There was only one reason for that relief—that she had been able to look at Em
 
 “The last sight I saw in the Tome of the Dead…”
 
-The Sanctuary sinking into shadow, and Natsuki Subaru—trapped by an inescapable obsession, clinging to a spiteful tool left by the Witch—taking his own life.
+The Sanctuary sinking into shadow, and Natsuki Subaru—trapped by an inescapable obsession, clinging to a means the Witch had provided as if out of spite—taking his own life.
 
-In that final instant, Petra-as-Subaru had seen it. That the terrifying Witch of Envy wore the exact same face as the person they loved most.
+In that final instant, Petra-as-Subaru had seen it. —That the terrifying Witch of Envy wore the same face as the person they loved so dearly.
 
 “————”
 
 Whenever she tried to think deeply about why, her thoughts refused to take proper shape, like reaching out into a haze. Even so, the vivid emotion seared into her refused to peel away.
 
-That was why she had been afraid of seeing Emilia again. No—more precisely, she had been afraid she might never be able to look at Emilia the same way again.
+That was why she had been afraid of seeing Emilia again. —No. More precisely, she had been afraid she might not be able to look at Emilia the same way as before.
 
-“I’m glad it didn’t turn out like that. …Though my heart’s racing in a different way from before.”
+“But I’m glad it didn’t turn out like that. …Though my heart’s racing in a different way from before.”
 
 “Huh? Petra-chan, is something wrong?”
 
@@ -220,13 +220,13 @@ Just then—
 
 A low, raspy voice cut in, drawing a startled “Ah!” from Emilia.
 
-At the doorway Emilia had left hanging open when she burst in stood a massive silhouette, rapping on the frame and peering inside.
+At the doorway Emilia had left hanging open when she burst in stood a massive silhouette, knocking on the door and peering inside.
 
 That figure was—
 
 “Felt-chan’s grandpa!”
 
-Emilia blinked wide-eyed at the sight of the old man, Old Man Rom, ducking awkwardly through the doorway. Hearing her call him that, Old Man Rom rubbed his bald head with a wry smile.
+Emilia blinked wide-eyed at the sight of the aged figure squeezing in through the doorway, Old Man Rom. Hearing her call him that, Old Man Rom rubbed his bald head with a wry smile.
 
 “Way you put it, sounds like you really think we’re blood kin… Folks around me just call me Old Man Rom. Guess this is the first time we’ve had a proper talk, eh?”
 
@@ -238,7 +238,7 @@ As Emilia responded to Old Man Rom’s greeting while worrying over Meili in her
 
 That exchange had touched on the link between Emilia and Old Man Rom—specifically, that Meili’s older sister Elsa had been involved back when Felt stole Emilia’s insignia, her qualification for the Royal Selection.
 
-Come to think of it, these three shared quite a strange bond of fate. Count *Subaru* in, and it was four. Add Reinhard to the mix, and there’d be no end to it.
+Come to think of it, these three shared an unexpectedly strange bond of fate. Count *Subaru* in, and it was four. Add Reinhard to the mix, and there’d be no end to it.
 
 “Suppose callin’ you ‘little miss’ ain’t quite right, given your station now. Mind if I call you Emilia?”
 
@@ -252,11 +252,11 @@ Watching Emilia and Old Man Rom shake hands with a polite greeting, Petra couldn
 
 Sure, it carried a certain poignancy, but the way he put it made it sound as if they were witnessing a reunion between two people who hadn’t spoken in over a decade.
 
-Setting *Subaru*’s sentimentality aside for the moment, however—
+Setting *Subaru*’s rapture aside for the moment, however—
 
 “I’ve heard about Felt-chan, too. You and the others must have had a hard time, Old Man Rom.”
 
-“Hmph, that we did. We ought to get our stories lined up on that front. Petra.”
+“Mm, that we did. I’d like to compare notes on that front. Petra.”
 
 “Right. I think it’ll take a little longer before Clind nii-sama gets back, so we should go ahead and start without him. …We’re racing against the clock, after all.”
 
@@ -266,7 +266,7 @@ Yes—a race against the clock. That was the entire reason Petra and the others 
 
 —At present, the place where Petra’s group had gathered was the Royal Guest Hall in the Royal Capital Lugunica.
 
-Among the scattered members of the Emilia camp, her whereabouts had been clear—and more than that, if they were going to rally around anyone, it could only be Emilia.
+With the members of the Emilia camp scattered and each acting separately, it was partly that Emilia’s whereabouts had been clear—but beyond that, if they were going to gather around anyone, it could only be her.
 
 Thinking so, Petra had used Clind’s *compression* to link up with Old Man Rom and the others, then hurried straight to the Royal Capital, only to find—
 
@@ -276,7 +276,7 @@ Thinking so, Petra had used Clind’s *compression* to link up with Old Man Rom 
 
 Meili chimed in from where she was gazing out the window, piggybacking on the words of Old Man Rom, who stood with his thick arms folded.
 
-Unlike the two who knew the city, this was Petra’s first time in the Royal Capital. Fortunately, the Loot House she had just remembered had stood in the Capital’s slums, so relying on those memories, Petra too could compare the Royal Capital as it had been in its prime with how it looked now.
+Unlike the two who knew the city, this was Petra’s first time in the Royal Capital. Fortunately, the Loot House she had just remembered had stood in the Capital’s slums, so relying on those memories, Petra too could compare the Royal Capital as it had been when still intact with how it looked now.
 
 Certainly, the Royal Capital in those memories hadn’t had flashy towers of ice jutting up all over the place, nor had the Noble District, lined with grand estates, been such a wreck.
 
@@ -294,23 +294,23 @@ Finding her flustered fluttering endearing, Petra worked together with Old Man R
 
 “…Yeah. Because I couldn’t stop Al, the whole city ended up a total mess.”
 
-“It’s not your fault at all, Emilia nee-sama. Even those ice towers—if you hadn’t put them up, the people of the Capital would’ve been in terrible trouble… So you’re E.M.G.—Emilia-tan is Maji a Guardian Angel!”
+“It’s not your fault at all, Emilia nee-sama. Even those ice towers—if you hadn’t put them up, the people of the Capital would’ve been in terrible trouble… So you’re E.M.G.—Emilia-tan Maji Guardian Angel!”
 
 “Mm, thanks, Petra-chan… Wait, huh? What did you just say?”
 
 Petra shook her head vigorously, rejecting Emilia’s self-blame.
 
-Hearing that Al and Volcanica were behind the devastation that had struck the Royal Capital Lugunica, Petra was the one who felt responsible. If only they had managed to stop Al’s scheme back at its starting point, the Pleiades Watchtower.
+Hearing that Al and Volcanica had been involved in the devastation that had struck the Royal Capital Lugunica, too, Petra was, if anything, the one who felt responsible. If only they had managed to stop Al’s scheme back at its starting point, the Pleiades Watchtower.
 
 “If you start talking like that, there’ll be no end to it~. Everybody got outsmarted by that Helmet-san a little bit~. The ones at fault are Helmet-san and his pals, right~?”
 
-“That’s the truth of it. Reflectin’ on where you fell short so you can patch it up is one thing, but mopin’ over your own weakness does nobody any good. Take an old man’s word for it.”
+“That’s the truth of it. Reflectin’ on where you fell short so you can patch it up is a fine thing, but mopin’ over your own weakness does nobody any good. Take an old man’s word for it.”
 
 “—Yes, I think you’re both right. Al’s the one who did something awful, and Al’s the one who has to answer for it. We can’t afford to waste time moping either!”
 
 Spurred by Meili’s and Old Man Rom’s words, Emilia firmed her cheeks and pulled herself together. Letting out a small breath at her reaction, Petra put fresh strength into her own belly as well.
 
-Just as everyone said, faintheartedness dressed up as reflection was a bad habit. The only path lay forward.
+Just as everyone said, faintheartedness dressed up as reflection was a bad habit. The path only ever lay forward.
 
 “*Al’s probably thinking the exact same thing. …Otherwise he wouldn’t cross the line by breaking a Sin Archbishop out of prison. Seriously, what the hell is that guy thinking?*”
 
@@ -330,7 +330,7 @@ Looking at it all over again, the sheer number and gravity of Al’s—no, Al’
 
 At a glance, it looked like someone hell-bent on committing every evil deed in the world, yet Petra believed it wasn’t desperation at all, but something built on a plan.
 
-Yes—Al had a proper plan. He was simply carrying out the steps required for it, and those steps just happened to be one crime of the century after another.
+Yes—Al had a proper plan. He was simply carrying out the steps required for it, and those steps just happened to be, one after another, things bordering on the crime of the century.
 
 “Shouldn’t you rethink any plan that needs a Sin Archbishop right from the start~?”
 
@@ -374,9 +374,9 @@ Even then, it had been forced on him by war—a situation where holding back was
 
 “I’m surprised how much Petra-chan’s impression sounded like him~”
 
-Putting aside Emilia’s and Meili’s surprise, it was all too easy to picture Otto and Garfiel throwing themselves into recklessness for the exact same reason.
+Putting aside Emilia’s and Meili’s surprise, it was all too easy to picture Otto and Garfiel eager to do something reckless for that sort of reason.
 
-Garfiel was still unconscious, left in the care of a healing house in the Royal Capital, so once he woke up, they would have to be very careful to keep him from blaming himself or hurting himself unnecessarily.
+Garfiel was still unconscious, left in the care of a treatment clinic in the Royal Capital, so once he woke up, they would have to be very careful to keep him from needlessly blaming himself or trying to get himself hurt.
 
 “I just hope Frufoo-chan manages to calm Otto-san down.”
 
@@ -398,11 +398,11 @@ Right as her thoughts reached that point, Petra suddenly remembered something.
 
 “Mm? What is it, Petra-chan?”
 
-“You might not have any idea what it was, Emilia nee-sama, but actually, on our way here, Meili-chan and I suddenly got really sick to our stomachs…”
+“You might not have any idea what it was, Emilia nee-sama, but actually, on our way here, Meili-chan and I suddenly started feeling really sick…”
 
-The question Petra brought up concerned what had happened right after Flam used her Divine Protection of Telepathy with her sister Grassis to pinpoint Old Man Rom’s group’s coordinates, right as they linked up and were discussing jumping to the Royal Capital next—out of nowhere, goosebumps had erupted all over Petra’s body, and a shock had hit her as if her very heart were being churned up.
+The question Petra brought up concerned something that had happened just after they had linked up with Old Man Rom’s group, whose coordinates Flam had pinpointed through the Divine Protection of Telepathy she shared with her sister Grassis, and had talked over jumping to the Royal Capital next—out of nowhere, goosebumps had erupted all over Petra’s body, and a shock had hit her as if her very heart were being churned up.
 
-At the sheer dread of it, Petra had wondered if it was a side effect of the Tome of the Dead, or an omen that Reinhard had lost and the Witch of Envy was descending on her—until she realized Meili had felt the exact same thing, leading her to conclude it was neither.
+At the sheer dread of it, Petra had wondered if it was a side effect of the Tome of the Dead, or an omen that Reinhard had lost and the Witch of Envy was descending on her—until she realized Meili had felt the exact same thing, leading her to conclude it was apparently neither.
 
 “Still, given the situation, right? Flam-chan and Grandpa Rom’s group were fine, but Meili-chan and I felt it, and Clind nii-sama said he did too. So I thought maybe it wasn’t unrelated to Al-san… Emilia nee-sama?”
 
@@ -410,7 +410,7 @@ It was a strange phenomenon that even talking it over with Meili and Clind hadn�
 
 Petra broke off sharing that potentially dangerous piece of information as she saw Emilia’s reaction. Emilia’s lovely violet-blue eyes had gone wide, and her cheeks had stiffened.
 
-It was unmistakably the reaction of someone who knew exactly what she meant.
+It was unmistakably the reaction of someone for whom it rang a bell.
 
 “…That reaaally awful, sick feeling… I think it’s probably the Sin Archbishop of Gluttony’s doing.”
 
@@ -438,7 +438,7 @@ At Emilia’s answer, Petra glanced over at Old Man Rom; the brains of the Felt 
 
 “*Including present-day me, what a trio of idiots with terrible timing…*”
 
-Al’s involvement was just as Petra had suspected, yet with Gluttony unexpectedly tied into it, the gravity of their unease over this unidentified attack jumped by orders of magnitude. Just a little, leaving Spica behind in the Empire started to feel like a mistake.
+Al’s involvement was just as Petra had suspected, yet with Gluttony unexpectedly tied into it, the gravity of their unease over this unidentified attack jumped by orders of magnitude. —Just a little, it started to feel like a mistake to have left Spica behind in the Empire.
 
 After all, for all the twists and turns along the way, Spica too was one of the Sin Archbishops of Gluttony, and—
 
@@ -446,7 +446,7 @@ After all, for all the twists and turns along the way, Spica too was one of the 
 
 What someone could or couldn’t do, whether they were useful or useless.
 
-If she started judging people’s worth by that yardstick, she’d start turning into Roswaal in no time. Sharpening her powers of observation was fine, but the moment her humanity started drying up, she needed to watch herself.
+If she started judging people’s worth by that yardstick, she’d start turning into Roswaal in no time. Sharpening her powers of observation as much as she liked was fine, but the moment her humanity started drying up, she needed to watch herself.
 
 “For now, all we can do about Gluttony’s trick is keep it in mind. Now then, accordin’ to your camp’s civil officer, their destination is…”
 
@@ -472,7 +472,7 @@ Even so, answering what Old Man Rom actually wanted to know was just like Emilia
 
 It felt frustrating that *Subaru*, pulled out partway through resolving the crisis in the Sanctuary, couldn’t properly grasp how this amazing side of Emilia had been cultivated.
 
-She wanted to tell him. That the Emilia standing here now had been forged side by side with Subaru, like in a three-legged race.
+She wanted to tell him. —That the Emilia standing here now had been forged side by side with Subaru, like in a three-legged race.
 
 “No, Beatrice-chan’s there too, so a four-legged race… If that logic holds, I want in too, and Garf-san’ll probably sulk if we leave him out. What about you, Meili-chan?”
 
@@ -494,17 +494,17 @@ Truthfully, they had no idea what was waiting there, yet—
 
 Shrugging his broad shoulders, Old Man Rom showed understanding even for Clind’s Authority, which hadn’t been explained in detail.
 
-Through the *compensation* Petra had proposed, the restrictions on Clind’s Authority of *compression* had been lifted, yet even that wouldn’t hold up indefinitely depending on the number of jumps and people moved. First they would prepare the ground with the minimum number of people, and commit their full force only once they had sized things up.
+Through the *compensation* Petra had proposed, the restrictions on Clind’s Authority of *compression* had been lifted, yet depending on the number of jumps and people moved, even that would cease to cover the cost. First they would prepare the ground with the minimum number of people, and commit their full force only once they had sized things up.
 
 Thanks to Otto, currently in the middle of his reckless pursuit, a ray of light had appeared for those preparations as well.
 
-All that remained was gathering as much information as possible on what lineup Al’s group planned to bring by the time they reached their final destination.
+Beyond that, the more information they could get, before reaching the final destination, on what lineup Al’s group meant to go with, the better.
 
 And then—
 
 “—The means for that are already in our hands. Opportunity.”
 
-At the voice that arrived on perfect cue, Petra and the others spun around in unison. Receiving every gaze at once and offering a bow was the very man they had just been talking about—Clind.
+At the voice that arrived on perfect cue, Petra and the others spun around in unison. Receiving every gaze at once and offering a bow was the very man they had just been wanting to talk to—Clind.
 
 At timing so crisp it seemed he had been waiting for his cue, Emilia’s face lit up with a “Clind-san!”
 
@@ -520,9 +520,9 @@ True, considering what *compression* could do, Clind’s return to the Royal Gue
 
 Was it just the perfectionism of a capable man? Thinking that, Petra looked at Clind, who opened his mouth with a “No. Denial.”
 
-“As for the reason for my delay, rather than explaining in words, experiencing it directly would be the swiftest and surest aid to your understanding. Realization.”
+“As for the reason for my delay, rather than my explaining in words, I believe experiencing it directly would be the swiftest and surest aid to your understanding. Realization.”
 
-“*Directly…*”
+“*Directly*”
 
 “Experience it?”
 
@@ -536,7 +536,7 @@ Then, with all of them watching, Clind stepped aside from the doorway, and—
 
 Striding into the room with regal poise, shoulders cutting the air, was a pink-haired maid whose imperious bearing suited her down to the ground—none other than Ram.
 
-Having come here with Clind to join them, she was wearing her maid uniform for the first time in a while, and as a fellow maid, Petra felt a wave of nostalgia at how long it had been since she’d seen that outfit.
+Having come here with Clind to join them, she was wearing the maid uniform Petra hadn’t seen in quite some time, and Petra, a maid herself, felt a wave of nostalgia at how long she too had been away from her uniform.
 
 And yet—
 
@@ -552,11 +552,11 @@ At the sudden turn, Petra ought to have worried for her—yet she couldn’t. Be
 
 “What is this—”
 
-The instant she laid eyes on Ram, an incomprehensible, wordless, massive tremor surged up inside her.
+The instant she laid eyes on Ram, an incomprehensible, massive turmoil beyond words surged up inside her.
 
 Petra felt that this bewildering, overwhelming sensation bore a resemblance to the sickness from Gluttony they had just been discussing. Yet whereas that sickness had carried a fierce malice, this sensation held none at all.
 
-This wasn’t anything like that—it was something else entirely, a strong, strong gravitational pull: the sensation of something being violently drawn out of her simply by seeing Ram in her maid uniform.
+This wasn’t anything like that; it was something else entirely, a strong, strong gravitational pull—the sensation of something being powerfully drawn out of her by the sight of Ram in her maid uniform.
 
 And the answer to that gravitational pull appeared immediately from behind Ram.
 
@@ -568,13 +568,13 @@ Speaking those words, stepping up beside Ram in the exact same maid uniform and 
 
 Of course, it was a face she knew. Yet as far as Petra knew her, she shouldn’t have been in any condition to wear that maid uniform with such ease or carry out flawless etiquette. —No, that was wrong too.
 
-Again, and again, and again, her understanding rewrote itself.
+Anew, and anew, and anew, her understanding was made new.
 
 Wrong. Yes, that was wrong. The idea that she lacked a maid’s knowledge or manners was absurd. Because in this world, before anyone else, she was the one who had first shown Natsuki Subaru—and Petra, back when she was still a village girl—what a proper maid truly was.
 
 Through that gravitational pull, Petra Leyte remembered.
 
-Standing right there, in other words, was—
+In other words, standing there was—
 
 “To bring that person… Subaru-kun back, Rem will devote every ounce of her humble strength.”
 

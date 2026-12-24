@@ -20,19 +20,19 @@ Therefore, the reason Petra was selected as the Witch Factor’s holder over Ram
 
 “—That bastard Roy, the Sin Archbishop of Gluttony… He wasn’t kidding about eating everything in sight—his bag of tricks is insane. What do we do?” “Handling close, mid, and long range all at once is what makes him troublesome.” “Unfair. Just like the Young Master.” “If he were on Reinhard’s level, nobody could beat him!” “Don’t go shouting at the top of your lungs! Grassis, don’t say reckless things like that. You’ll make me faint.” “Hah! How cozy. If you’re already feeling victorious, won’t you share that feeling with Ram?” “What a sarcastic girl…” “Still, I get where the maid’s coming from. Got a plan?” “Fundamentally, we keep doing what we’re doing. True, he holds cards for every range, but…” “But?” “No matter how many cards he holds, he only has one head to choose them with. If we keep up the wave attacks, he’s bound to play the wrong card.” “Even without that, his wounds are deep. Once he loses patience, he’ll want to force the situation. Not bad at all, for Rom-sama.” “Heh, my Old Man Rom’s awesome, right?” “Indeed, Rom-sama is most reliable.” “Clap, clap, Rom-sama.” “We are in the middle of a fight for our lives!” “Sooorry to interrupt when you’re all having so much fun, but I’ve got loads of things to tell the Starving Horse King-chans tooo, and my head’s about to split open heeere?” “—We’re sorry!!”
 
-As though they had huddled face-to-face to hash it all out thoroughly, Petra used the Authority of Melancholy to subject that strategy meeting to *compression*, turning it into a single instant.
+Using the Authority of Melancholy, Petra subjected the contents of that strategy meeting—as good as if they had huddled face-to-face to hash it all out thoroughly—to *compression*, turning it into the event of a single instant.
 
-Layering atop it the *compression* of the entire process by which each of them racked their brains until they hit on their best idea.
+And layered atop it was the *compression* of the entire process by which each of them racked their brains until they hit on their own best idea.
 
 “*If you can compress travel distance and time like Clind-san did, then you can compress thinking time and discussion time too… That’s the shift in perspective that always comes with conceptual abilities!*”
 
-“Clind nii-sama used it the exact same way for so long, his head got way too stiff.”
+“Clind nii-sama used it the exact same way for sooo long, his head got way too stiff, huh.”
 
 Focusing on fine-tuning the Authority’s effect, Petra traded banter with the translucent Imaginary Subaru.
 
 They were in the middle of battle. Normally one might complain that it was distracting, yet for Petra right now, these exchanges with *Subaru* were a tremendous help.
 
-The little box housing the Witch Factor of Melancholy—tucked against her chest after she inherited it from Clind—kept letting Petra feel in her very soul the terrifying pull this power exerted.
+With the little box housing the Witch Factor of Melancholy—the one she had inherited from Clind—tucked against her chest, Petra had been feeling in her very soul, without letup, the terrifying pull this power exerted.
 
 “I know I’m the one saying it, but calling it a gravitational pull fits way too well.”
 
@@ -40,7 +40,7 @@ Likening that irresistible sensation of being dragged in to gravity, Petra kept 
 
 Drop her focus for even a single second, and the Witch Factor would immediately tempt her—“You can do this too,” “You can do that too”—working to undo the vital shackles that kept her human.
 
-Left to itself, she felt as though she might sway forward and surrender to that suction, like peering down over a cliff’s edge—
+With nothing to stop her, she felt as though she might sway forward and surrender to the sensation of being sucked in, like peering down over a cliff’s edge—
 
 “Nope, not happening.”
 
@@ -62,7 +62,7 @@ And yet—
 
 Struck in the eardrums of her heart by that bold, boyish voice, Petra activated the Authority—subjecting the thought processes and communication of Lachins and Gaston to *compression* as they agonized over how to respond to the raining filth and sweeping scythes of blood, letting them choose the optimal move.
 
-The two switched which incoming attack each handled: Gaston caught the blood scythes with Flow Method while Lachins blasted the filth aside with a gatling barrage of fireballs, weathering the assault cleanly.
+The two switched which incoming attack each handled: Gaston caught the blood scythes with *Flow Method* while Lachins blasted the filth aside with a gatling barrage of fireballs, weathering the assault cleanly.
 
 At that, *Subaru* gave a thumbs-up, and Petra returned one of her own.
 
@@ -78,11 +78,11 @@ Because—
 
 “I don’t want Subaru to hate me.”
 
-Laugh at her vanity if you liked. Point a finger and mock Petra all you wanted.
+If you would laugh at that vanity, then laugh. Point a finger and mock Petra all you want.
 
-If she needed noble pretexts, she could line up as many as she pleased. This was a battle to save the world. She had to rescue the countless people living in the Kingdom from fear. She had to protect the grand stage of the Royal Selection. She bore everyone’s expectations on her shoulders.
+If she needed pretexts, she could line up as many as she pleased. This was a battle to save the world. She had to rescue the countless people living in the Kingdom from their anxiety. She had to protect the grand stage of the Royal Selection. She bore everyone’s expectations on her shoulders.
 
-And she had plenty of reasons beyond pretexts, too. Even Ram nee-sama, who usually tried to slack off on everything, was fighting hard. Frederica nee-sama, holding down the fort, was praying for them. Otto-san always pushed himself too far. Dancing to the Master’s tune was genuinely infuriating. She wanted to show Emilia nee-sama and Rem nee-sama her best side. She’d roar and growl enough for Garf-san’s share, too. Meili-chan, don’t make such a worried face. Beatrice-chan, I’ll definitely save you, so don’t cry.
+And she had plenty of reasons beyond pretexts, too. Even Ram nee-sama, who usually tried to slack off on everything, was fighting hard. Frederica nee-sama, holding down the fort, was praying for them. Otto-san always pushed himself too far. She really hated being made to dance to the Master’s tune. She wanted to show Emilia nee-sama and Rem nee-sama her best side. She’d roar and growl enough for Garf-san’s share, too. Meili-chan, don’t make such a worried face. Beatrice-chan, I’ll definitely save you, so don’t cry.
 
 Every single one of those things was precious, and without a doubt a reason Petra was giving it her all—yet none of them was number one.
 
@@ -90,11 +90,11 @@ Number one was you.
 
 I don’t want you to see me looking uncool. I don’t want you to see me looking pathetic. Because I don’t want the me reflected in your eyes to let her guard down for even a single second.
 
-If getting you—whose heart is always stolen by people who sparkle and shine—to turn and look at me means I have to keep up a sparkling, shining front at all times, then fine, that’s what I’ll do.
+If getting you—whose heart is stolen by people who are always sparkling and shining—to turn and look at me means I have to put up a front of always sparkling and shining, then fine, that’s what I’ll do.
 
-I’ve already been pulled in by gravity and fallen long ago.
+I was pulled in by gravity and fell a long, long time ago.
 
-The Witch Factor doesn’t even stand a chance.—All of me is made of love and longing.
+I’ve got no use for some Witch Factor.—All of me is made of love and longing.
 
 “So I’m A-okay.”
 
@@ -108,7 +108,7 @@ So long as she held this love in her heart, neither Gluttony nor the Black Serpe
 
 ***
 
-The true resilience of the Aldebusters—no, of the group that deserved to be called the Witch of Melancholy and her apostles—far exceeded Roy’s expectations and imagination.
+The deep reserves of strength in the Aldebusters—no, in the group that deserved to be called the Witch of Melancholy and her apostles—far exceeded Roy’s expectations and imagination.
 
 “Good, maybe good, pretty good, ain’t it good, gotta be good, nothing but good, that’s what good means, precisely because you can call it good, precisely because you can praise it as good! Guzzling! Gluttony!”
 
@@ -118,21 +118,21 @@ Only that she was squeezing every last drop out of the Authority she held, openi
 
 In the fighting itself, Felt and the others were not achieving results beyond their actual abilities.
 
-Their upper limits were simply being drawn out to the absolute brim and spent continuously. And what made that possible was the effect of the Authority of Melancholy.
+The upper limits of their abilities were simply being drawn out to the absolute maximum and put to use at all times. And what made that possible was the effect of the Authority of Melancholy.
 
 However—
 
-“It sure ain’t convenient enough to use all you want, y’know.”
+“It shouldn’t be so convenient you can just use it all you want, y’know.”
 
 As mentioned before, Roy had heard from Mother’s own lips about the defect built into the Witch Factor of Melancholy.
 
 A Witch Factor compatible with no one ought to be a flawed piece of goods—one that granted its holder immense power to meddle with the world’s rules while demanding a price in return.
 
-In other words, even the seemingly flawless responsiveness of the Witch of Melancholy would eventually hit its limit. When that limit arrived would depend on how far she could keep paying the price, of course.
+In other words, even the seemingly flawless responsiveness of the Witch of Melancholy would eventually hit its limit. When that limit arrived would presumably depend on how far she could keep paying the price, though.
 
-“We get it, we totally get it, Petra-chan just loves Natsuki-san so much, right?”
+“We get it, we totally get it. Petra-chan does love Natsuki-san so much, after all.”
 
-Tracing the freshest *memories* stored in his *stomach of the soul*—the treasure vault of everything Roy had devoured—the earnest devotion of this newly born *Witch* struck his chest with a poignant ache.
+As he traced the freshest *memories* stored in his *stomach of the soul*—the treasure vault of everything Roy had devoured—the earnest devotion of this newly born *Witch* struck his chest with a poignant ache.
 
 She was a young, immature girl, yet for the sake of her burning love she would not begrudge even her life.
 
@@ -142,7 +142,7 @@ And indeed, that was exactly what she was doing.—Still, no stockpile was infin
 
 “Now it’s just a question of who runs dry first.”
 
-Just as the Witch of Melancholy had a limit, Roy too had an hourglass running out on his life.
+Just as the Witch of Melancholy had a limit, Roy too had a time limit on his life.
 
 The reason he deliberately left his gushing wounds untreated was that he was reshaping even that flowing blood into armaments to fulfill his aim, wielding it as a weapon of defiance.
 
@@ -152,33 +152,33 @@ Truly, this battle had now stepped onto the razor’s edge of eat or be eaten.
 
 “Hahaah.”
 
-Exhaling a hot, feverish breath, Roy gave thanks for the hunger setting his soul alight.
+Exhaling a hot, feverish breath, Roy gave thanks for the hunger that set his soul leaping.
 
-Until now, as the Bizarre Eater, Roy had gorged indiscriminately on anything and everything. Devouring, licking clean, wolfing down and chewing through countless lives with Eclipse—all of it had been in search of something to fill the hunger Roy Alphard had carried since birth.
+Until now, as the Bizarre Eater, Roy had gorged indiscriminately on anything and everything. Devouring, licking clean, wolfing down and chewing, Eclipsing a great many lives—all of it had been in search of something to fill the hunger Roy Alphard had carried since birth.
 
 To that end, Roy had brute-forced his way across the world until he found the flavor he craved—carrying on his feasting with that mindset, eating only to be disappointed, eating only to be let down, eating only to come up empty, endlessly ruled by a starvation that Eclipse after Eclipse could never fill.
 
-A change had been born in that lifelong feasting.
+A change had been born in the feasting he had carried on until then.
 
 And its cause was—
 
 “*C’mon, give it a try. Let’s see if you can chew through me—live or die, yeah? Come on, you.*”
 
-Inside that tower soaring over the sea of sand, being driven mad by the owner of an overwhelming soul that had nearly burst the vessel called Roy Alphard had been the turning point.
+Inside that tower soaring over the sea of sand, being driven mad by the owner of an overwhelming soul that had nearly burst the vessel called Roy Alphard had played a large part.
 
 —Reid Astrea.
 
 Touching the soul of the man called the first Sword Saint had wrought a massive transformation in Roy.
 
-Calling himself the Bizarre Eater and throwing himself into his feasting everywhere he went, Roy had secretly despaired.—Perhaps the hunger lodged inside the being called himself could never be satisfied.
+Calling himself the Bizarre Eater and throwing himself into his feasting everywhere he went, Roy had been troubled.—That perhaps the hunger lodged inside the being called himself could never be satisfied.
 
-“*Not like that makes you anything special, you know? Me and every other bastard out there—every, single, one of us is begging for a love that never fills us up. Tell you what, I’ll help you find that nameless little thing you’re after. In exchange, you know what I want… don’t you?*”
+“*Not like that makes you anything special, you know? Me and every other bastard out there—every, single, one of us is begging for a love that never fills us up. Tell you what, I’ll help you find that nameless thing you’re after. In exchange, what I want is… you damn well know, don’t you?*”
 
 Saying so with a sultry, sadistic cackle, the monster had declared she would become Roy’s mother.
 
 Neither opening his heart nor depending on her, Roy had used Mother in hopes of a possibility he could not find on his own. Most likely, the feeling was mutual.
 
-Yet no matter how much he devoured, no matter how tightly he took that love-stained hand, he never obtained what he wanted.
+Yet no matter how much he devoured, even when he took that love-stained hand, he never obtained what he wanted.
 
 Lye sought a way to fill his hunger by finding worth in each individual meal, and Louis had apparently held a concrete vision of what she wanted to satisfy hers.
 
@@ -202,9 +202,9 @@ Therefore—
 
 Since his opponents were pushing past their limits, he had to answer in kind.
 
-Leaving a feast prepared right before his eyes unfinished would put the name of Gluttony to shame.
+Leaving a feast so kindly prepared for him unfinished would put the name of Gluttony to shame.
 
-“Come on, come on, come on, come on, dig right in and have a taste!”
+“Come on, come on, come on, come on, step right up and eat, step right up and taste!”
 
 In exchange for limbs growing cold from blood loss, the voltage in his heart surged to its peak.
 
@@ -212,7 +212,7 @@ Twisting his spilled blood into barbed legs shaped like an insect’s, Roy spran
 
 “————”
 
-With a thunderous roar of wind, the miasmic venom plummeted bluntly upon the forest.
+With a thunderous roar of wind, the pestilent venom plummeted upon the forest without a shred of subtlety.
 
 What arose was a deeply blasphemous tidal wave of poison that seemed impossible to block. Literally swallowing the battlefield in black, it bore down to sicken and slaughter every living thing.
 
@@ -222,11 +222,11 @@ Yet—
 
 “—Strong!!”
 
-That single-minded battle cry and its chorus became the opening arrow of an all-out counterattack.
+That battle cry and its chorus, like the only trick a fool ever learned, became the opening arrow of a counterattack that bound all their strength together.
 
 Ram’s rending gales sliced through the black wave, and the pack of beasts led by the Starving Horse King under Meili’s command tore open a breach. The burly men following behind—newly summoned ones included—acted as one, their iron-hammer blows shattering the earth to raise a rampart against the foul venom.
 
-It was a mighty force born solely from combining those who individually fell short—a battle in which a patchwork effort of life beat back the oncoming verdict of death.
+It was a mighty force born solely from combining those who individually fell short—a battle in which a patchwork effort of life beat back the onrushing outcome of death.
 
 “From the looks of it, Petra-chan’s Authority is something like shortening events, ain’t it?”
 
@@ -288,13 +288,13 @@ Of course, hurling *memories of pain* at someone did not act upon them directly.
 
 Then what happened?—It simply triggered a chain reaction, forcing them to recall similar *memories* of their own.
 
-“—a.”
+“—a”
 
 At first, a faint sound leaked from within the group.
 
 Until that very moment, they had been true warriors—raising brave shouts, bearing courage and resolve on their faces, harboring the spirit to meet every obstacle head-on.
 
-From their lips leaked neither a war cry nor one another’s names, only a thin, high-pitched sound.
+From their lips leaked neither a war cry nor one another’s names, only a high-pitched sound.
 
 “Ah—a, ah, aaaahhh—!!”
 
@@ -328,17 +328,17 @@ Throwing her chin back in a spasm, forced to taste even the multitude of agonies
 
 “*—Petra!!*”
 
-Hearing Imaginary Subaru’s desperate shout, Petra felt relieved that he—a phantom she herself was seeing—at least did not have to taste this pain… no, she did not.
+Hearing Imaginary Subaru’s desperate shout, and gathering that he, a phantom she herself was seeing, had been spared the taste of this pain, Petra felt relieved—no, she did not.
 
 She could not. No such margin existed for Petra Leyte as she tasted the agony of *death*.
 
 “—a”
 
-A rasping breath leaked out. It hurts. It hurts. It hurts it hurts it hurts. It hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts—
+A rasping breath leaks out. It hurts. It hurts. It hurts it hurts it hurts. It hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts it hurts—
 
 “—i”
 
-Her slashed-open belly hurts. Her crushed eye hurts. Her pierced chest hurts. Her back slashed in a random street attack hurts. The finger she nicked clumsily handling a knife hurts. Her chapped hands from cold-water chores hurt. Her head smashed in without warning hurts. Her body tortured to the clinking of chains hurts. Her throat gouged out by the wind hurts. The jagged rocks she slammed into after jumping off hurt. Beaten black and blue from head to toe, body and soul both hurt. Her arms and legs hurt from training where she put on a brave front while they went easy on her. Her frozen, snapped-off fingers and ankles hurt. Her licked eyeball feels sickening and hurts. Her wrists hurt from frozen shackles being shattered. Kneeling on the frigid ground, every inch of her creaks and hurts. Her body hurts from being shoved off by a panicked Otto. Running ragged afterward while chased by the White Whale, pathetic and humiliated, hurts. Frozen solid in the bitter cold, her soul hurts. Having her lifeline forced to run wild to make someone deliver the coup de grâce hurts. Having her chest pierced for that mercy kill hurts. Having her heart seized for confessing Return by Death hurts. Being gripped by the relentlessly pursuing Authority of Sloth hurts. Stabbing her own throat in terror of losing Rem hurts. Having her belly sliced open again after months makes it hurt. Pummeled all over by rubble, arms hacked to shreds, and finally devoured from head to toe—it hurts. Toyed with by a ferocious beast, bitten to pieces all over again—it hurts. Finally plunging a blade into her own throat once more—it hurts, it hurts, it hurts it hurts it hurts.
+Her slashed-open belly hurts. Her crushed eye hurts. Her pierced chest hurts. Her back slashed in a random street attack hurts. The finger she nicked clumsily handling a knife hurts. Her chapped hands from cold-water chores hurt. Her head smashed in without warning hurts. Her body tortured to the clinking of chains hurts. Her throat gouged out by the wind hurts. The jagged rocks she slammed into after jumping off hurt. Beaten black and blue from head to toe, body and soul both hurt. Her arms and legs hurt from training where she put on a brave front while they went easy on her. Her frozen, snapped-off fingers and ankles hurt. Her licked eyeball feels sickening and hurts. Her wrists hurt from frozen shackles being shattered. Kneeling on the frigid ground, every inch of her creaks and hurts. Her body hurts from being shoved off by a panicked Otto. Running ragged afterward while chased by the White Whale, pathetic and humiliated, hurts. Frozen solid in the bitter cold, her soul hurts. Having her lifeline forced to run wild to force the decision for the mercy kill hurts. Having her chest pierced for the mercy kill hurts. Having her heart seized for confessing Return by Death hurts. Being gripped by the relentlessly pursuing Authority of Sloth hurts. Stabbing her own throat in terror of losing Rem hurts. Her belly, sliced open for the first time in months, hurts. Pummeled all over by rubble, arms hacked to shreds, and finally devoured from head to toe—it hurts. Toyed with by a ferocious beast, bitten to pieces all over again—it hurts. Finally plunging a blade into her own throat once more—it hurts, it hurts, it hurts it hurts it hurts.
 
 “—u”
 
@@ -346,7 +346,7 @@ Her slashed-open belly hurts. Her crushed eye hurts. Her pierced chest hurts. He
 
 Pain takes over her head. She was supposed to have filled the inside of her body, the inside of her head, the inside of her heart, every bit of it with ■■■, yet pain paints over everything.
 
-From the crown of her head to the tips of her toes, there is not a single place in her body that does not hurt. Everywhere, everything that makes up herself becomes pain, as though she exists only to taste pain, made of pain, pain hurting, hurting hurting hurting hurt hurt hurt hurt hurt hurt hurt hurt hurt hurt hurt—
+From the crown of her head to the tips of her toes, there is not a single place in her body that does not hurt. Everywhere, everything that makes up herself becomes pain, as though she exists only to taste pain, made of pain, pain hurting, the hurting hurthurthurthurthurthurthurthurthurthurthurthurthurt-t-t-t-t—
 
 “—e”
 
@@ -358,7 +358,7 @@ Even as pain paints over ■■■ ■■■ inside and out, wholly and complete
 
 “—o”
 
-Every bit of the pain she has tasted connects to the memories of ■■■ ■■■—of N■■■ S■b■■■—of Na■■ki Sub■ru—of Natsuki Subaru’s remorse, bound up with an overwhelming sense of loss.
+That every bit of the pain she has tasted connects to the memories of ■■■ ■■■—of N■■■ S■b■■■—of Na■■ki Sub■ru—of Natsuki Subaru’s remorse, bound up with an overwhelming sense of loss.
 
 “————”
 
@@ -378,9 +378,9 @@ So—
 
 “—Who do you think I am?”
 
-■■■ ■■■—■■tra ■■yte—Pe■ra L■yte—Petra Leyte is a fast learner, brimming with talent, a bundle of potential with a bright, promising future.
+■■■ ■■■—■■tra ■■yte—Pe■ra L■yte—Petra Leyte is a fast learner, brimming with talent, a bundle of potential with great prospects, and her future is bright.
 
-That person, and all those people, believe that about Petra.—Then fine, that’s what I’ll be.
+That person, and all those people, believe that about Petra.—Then fine, that’s what I’ll do.
 
 “I can do it.”
 
@@ -388,11 +388,11 @@ You can do it, right, Petra Leyte?
 
 If it’s so I don’t turn everyone who told me I could into liars.
 
-Or are you telling me everyone’s a liar who believed in a weak, pathetic Petra who can’t do anything?
+Or is everyone a liar, for believing in a weak, pathetic Petra who can’t do anything?
 
 “Like heck they are.”
 
-I can do it. I know I can. If I say I can, I won’t just talk—I’ll do it. Do it. Do it right now. I can. Do it now. Right now. Now! Come on, do it, do it—do it!!
+I can do it. I know I can. If I say I can, I won’t just talk—I’ll do it. I will. Do it. I can. Do it now. Do it right away. Now! Come on, do it, do it—I’ll do it!!
 
 “Compression… no.”
 
@@ -408,7 +408,7 @@ Tiny, sharp, or dull, time spent enduring pain always felt long.
 
 Apply *compression* to that time—where a second felt like ten, an hour like half a day, a day like eternity.
 
-“Everyone, grit your teeth.”
+“Everyone, grit your teeth, okay?”
 
 “*Gh—it’ll only last a second, but it’s gonna hurt a hundred times worse—!!*”
 
@@ -442,17 +442,17 @@ Who on earth would want to watch beloved things writhe and shriek in agony? That
 
 “We’d never pull anything that awful, y’know.”
 
-Through Eclipsing Binary, triggering a chain reaction of *memories of pain*, his prey’s movements had been severed.
+Through Eclipsing Binary, which triggered a chain reaction of *memories of pain*, his prey’s actions had been cut off.
 
-All that remained was the downpour of the Black Serpent’s filth—since this head was in charge of the Suffering of Aging, it would not even take their lives. It would seal their thoughts and actions, holding them endlessly at the very water’s edge of death. Once there, it was just like a wine cellar: simply wait for them to mature until the prime vintage arrived to uncover their true names.
+All that remained was the downpour of the Black Serpent’s filth—since this head was in charge of the Suffering of Aging, it would not even take their lives. It would seal their thoughts and actions, holding them endlessly at the very water’s edge of death. Once there, it was just like a wine cellar: simply wait for them to mature until they were ready to drink, ready to have their true names uncovered.
 
 He had heard that the water’s edge where they were held offered no escape, with suffering and darkness stretching on without end, yet in the end every last drop of their agony would be gathered inside Roy and vanish, so what was the harm? Savoring, licking clean, and relishing that bitterness was part of feasting too.
 
 “Aaah, staring at ripe fruit when you can’t eat it right away is—”
 
-About to say “torture,” Roy’s words were cut short.
+He was about to say “torture” when his words were cut short.
 
-Not by a counterattack. Rather, the opposite. Louder and sharper than anything before, his prey let out a heart-rending shriek of sheer anguish—at a volume one could easily mistake for their dying breaths.
+Not by a counterattack. Rather, the opposite. Louder and sharper than anything before, his prey let out a heart-rending shriek of sheer anguish—at a volume one could easily mistake for their death cries.
 
 For a split second, Roy’s eyes widened, only to read it as further proof of his ploy’s success—
 
@@ -478,7 +478,7 @@ She had no idea what had happened.—No, she did. Petra had done something.
 
 “Some tough little shrimp…”
 
-Felt quietly praised the grit of the girl who was barely any shorter than herself.
+Felt quietly praised the grit of the girl who was hardly any different from her in height.
 
 Through all those insanely packed-together discussions up to now, she could tell Petra had been coordinating their mixed force hand-in-glove with Old Man Rom. That was amazing. After all, Old Man Rom was the smartest, most dependable guy in the world, which meant Petra was definitely a genius.
 
@@ -492,9 +492,9 @@ Unlike Gaston, who had been in the fight from the start, and Lachins, who had jo
 
 And yet—
 
-“—Zero luck, and totally the best.”
+“—Zero luck, but you’re the best.”
 
-From Camberley, tears leaking from the corners of his eyes, Felt snatched up what he held in his hands.—The Star Staff, their camp’s trump card.
+From Camberley, tears leaking from the corners of his eyes, Felt snatched up what he held in his hands.—The Star Staff, which could be their camp’s trump card.
 
 She was going to fire it. Scraping together every ounce of strength in her body, pouring every last bit she had into it.
 
@@ -512,7 +512,7 @@ All that remained was—
 
 “Shtroooong—!!”
 
-A shriek and roar thundered out so fiercely one could no longer tell which side was the Witchbeast, and the Black Serpent’s body—a bundle of a thousand calamities—was blown back by a shockwave from directly below.
+A shriek and roar thundered out so fiercely one could no longer tell which side was the Witchbeast, and the Black Serpent’s body—like a thousand calamities bundled together—was driven back by a blast from directly below.
 
 Torrents of light and darkness raged across the battlefield, and a sky-splitting impact seared Roy from head to toe with astonishment.
 
@@ -534,13 +534,13 @@ That ought to be humanity’s absolute, indestructible, unshakable, indivisible 
 
 Even for Roy—no, even for Lye, even for Louis, even for the Sin Archbishops, even for villains and criminals—that ought to be the one unchanging, absolute prayer.
 
-It was what people lived for. Yet to create this situation, she would have had to cast it aside.
+It was what people lived for. Yet without casting it aside, this situation would…
 
 “————”
 
 Drying his joy-moistened eyes with a single blink, Roy watched Felt snatch a white staff from an ally.
 
-If a small-folk who looked barely capable of fighting had gone out of his way to bring it onto the field at this eleventh hour, it was bound to be a prized secret weapon.
+If one of the small-folk who looked barely capable of fighting had gone out of his way to bring it onto the field at this eleventh hour, it was bound to be a prized secret weapon.
 
 Which meant—
 
@@ -550,19 +550,19 @@ Rainbow butterflies danced, spears of flame and ice rained down, blood scythes l
 
 “Protect Felt!!”
 
-Wind sliced every butterfly to ribbons, magic bolts of ice and fire shattered the spears of flame and ice, thick muscles caught the blood scythes even as they bled, a twin flash pierced the earth closing in from front and back, and the massive frames of an old man and a pig-man blocked the cursed song that rotted flesh and blood.
+Wind sliced every butterfly to ribbons, magic bolts of ice and fire shattered the spears of flame and ice, thick muscles caught the blood scythes even as they bled, a split-second twin strike pierced the earth closing in from front and back, and the massive frames of an old man and a pig-man blocked the cursed song that broke down flesh and blood.
 
 “Bravo! Buuut—”
 
 Even with his wave of attacks blocked by ironclad teamwork, Roy did not falter.
 
-Activating *teleportation*, which he had held in reserve until now, Roy’s figure popped instantly into the dead center of Felt’s group, aiming not for Felt—
+*Teleportation*, which he had held in reserve until now, was activated, and in the blink of an eye Roy’s figure popped into the dead center of Felt’s group. His target was Felt—or rather, not her but—
 
 “These two over here are keystones too, right?”
 
 Among the defenders, he went for the backs of two girls who had no strength left even to stand.
 
-The Witch of Melancholy and the Witchbeast Master—both indispensable pillars keeping the battle against Gluttony and the Black Serpent balanced. Nobody could reach Roy in time as he stood behind them.
+The Witch of Melancholy and the Witchbeast-user—both indispensable pillars keeping the battle against Gluttony and the Black Serpent balanced. Nobody could reach Roy in time as he stood behind them.
 
 Licking his lips, Roy channeled the Fist King into his right hand and Snow-Eater into his left, gently—
 
@@ -586,13 +586,13 @@ Not magic. He had felt no wavelength of mana.
 
 Then the Witch of Melancholy again?—No, even she did not have eyes in the back of her head.
 
-What had occurred was a sudden upheaval of the ground. Without omen, without signal, it had sprung upward.
+What had occurred was an upheaval of the ground. And what had sprung up, without omen, without signal, was…
 
 “—Sheesh, my pals are just way too damn reliable, huh.”
 
 Heard out of nowhere, it was a sharp voice that rang far too many bells in his *memories*.
 
-Answering the earth through the soles of his feet, becoming an unbreakable wall so long as he stood on solid ground—a voice that should never have been heard precisely because it was too dependable.
+It belonged to one who answered the earth through the soles of his feet and became an iron wall that lost to no one so long as he stood on the ground—a voice that should never have been heard, precisely because it was too dependable.
 
 Spinning head over heels into the air, Roy took in the inverted earth below and urged the writhing plague-Witchbeast to rampage.
 
@@ -650,7 +650,7 @@ In the span before direct impact, what could he still do? He thought, and a spar
 
 “Sore loser? Nobody on our side went down. Pretty pathetic for a Sin Archbishop.”
 
-“No match at all for the Witch of Melancholy. Still, sacrifice ain’t just about lives. I’m talking about your future, your hopes, your possibilities—that kind of stuff. We’re genuinely worried from the bottom of our hearts that Petra-chan’s long, long life ahead is gonna be awfully lonely.”
+“We just can’t save face against the Witch of Melancholy. Still, sacrifice ain’t just about lives. It’s the future, hopes, possibilities—that kind of stuff. We’re genuinely worried from the bottom of our hearts that Petra-chan’s long, long life ahead is gonna be awfully lonely.”
 
 Four coins’ width left.
 
@@ -668,9 +668,9 @@ At Roy’s vicious feasting, Petra blinked and wore a blank look. Surely she cou
 
 Three coins’ width left.
 
-Not in those exact words. Yet that very determination had been in the *memories*.
+He had not been told so directly. Yet that kind of determination had been in the *memories*.
 
-Considering Aldebaran’s deeds and the damage he had wrought, it had been a fair enough framing. Surely it had been nothing more and nothing less than that.
+Considering Aldebaran’s deeds and the damage he had wrought, it had been a fair enough framing. But surely it was supposed to be nothing more and nothing less than that…
 
 “No way…”
 
@@ -678,13 +678,13 @@ Considering Aldebaran’s deeds and the damage he had wrought, it had been a fai
 
 Two coins’ width left.
 
-Inside stretched-out perception, he could not afford the luxury of catching his breath, yet Roy gulped with the throat of his mind and stared at her smiling softly, just like a *Witch*.
+Inside stretched-out perception, he could not afford the luxury of a gulp, yet with the throat of his mind Roy gave a gulp of the mind and stared at her smiling softly, just like a *Witch*.
 
 The girl who should not have been compatible with the Witch Factor was, without a shadow of a doubt, the Witch of Melancholy.
 
 Because—
 
-“Anyone can use the Witch Factor of Melancholy as long as they pay the compensation, and anyone can pay in your place as long as the compensation balances out.—So everyone in the Royal Capital is paying it together.”
+“Anyone can use the Witch Factor of Melancholy as long as they pay the compensation, and anyone can pay in your place as long as the compensation balances out.—So everyone in the Capital is paying it together.”
 
 “————”
 

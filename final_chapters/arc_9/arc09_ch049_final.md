@@ -10,11 +10,11 @@ Even as his options were whittled away, Clind kept the Dragon’s aim fixed squa
 
 “You have exceeded my expectations. Astonishment.”
 
-Dodging, parrying, and meeting head-on the Dragon’s rampaging fury—every single blow of which threatened to reshape the terrain—Clind could not help marveling at the usurper’s handling of the dragon husk.
+Dodging, parrying, and canceling out head-on the Dragon’s rampaging fury—every single blow of which threatened to reshape the terrain—Clind could not help marveling at the usurper’s handling of the dragon husk.
 
 As noted before, the usurper had not truly mastered the Divine Dragon’s dragon husk—it was like giving a newborn infant the body of the Sword Saint. It had been an impossible proposition from the start.
 
-Accordingly, Clind had admired not the usurper bringing out the Divine Dragon’s true potential, but rather his voracious resolve to wield even the dragon husk as a mere tool for victory, once again respecting that facet of the strength belonging to weak human beings.
+Accordingly, what Clind admired was not any display of the Divine Dragon’s true potential, but the usurper’s voracious readiness to make even the dragon husk a tool for victory, and he once again respected this facet of the strength of weak human beings.
 
 Yet as the battle began to drag on past his projections, he realized something—the usurper was also adapting to the dragon husk far faster than Clind had anticipated, and continuing to grow at the very same time.
 
@@ -26,7 +26,7 @@ Through repeated clashes against formidable foes whom even the Divine Dragon’s
 
 How laughable it was, the way the Dragon boasted of being a perfected existence.
 
-Why had the Dragon been able to stride across the surface as the strongest living creature, acting as though it owned the world? Its loud, unceremonious footsteps were the answer, Clind thought. Overbearing in its presence, impossible for anyone to ignore or leave alone—that was what had allowed the Dragon to act like the grandest being on earth.
+Why had the Dragon been able to stride across the surface as the strongest living creature, acting as though it owned the world? —Its loud, unceremonious footsteps were the answer, Clind thought. Overbearing in its presence, impossible for anyone to ignore or leave alone—that was what had allowed the Dragon to act like the grandest being on earth.
 
 And that was why the Dragon had lost its place on this surface and vanished beyond the Great Waterfall.
 
@@ -40,9 +40,9 @@ It was said that those who remained on the surface that day were stragglers or e
 
 The Dragon had been able to stand as an apex creature because its life was designed to be the strongest. Then a Dragon ought to keep learning and growing forever, so as never to surrender that throne.
 
-Was the very birth of the Dragonkin not proof of that way of being for a Dragon?
+Was the very birth of the Dragonkin not proof that such was the Dragon’s way of being?
 
-“More than anything, have you still not noticed? —Laughable.”
+“Above all, are you unable to notice it? —Laughable.”
 
 Turning the violet lightning around him into roaring thunderbolts, Clind shattered hundreds of rock masses and ice chunks filling the sky, drawing the Dragon’s focus to himself as he looked down at the ground.
 
@@ -56,13 +56,13 @@ Down there—
 
 “A simple matter. You merely set the convergence pressure itself as the core. The formula’s imbalance born of their mutual interference can be corrected by aligning the third type with fire if it is water, or with wind if it is earth.”
 
-“You’re using spiral interference between affinities?! Absurd—if you collide opposite-phase affinities, the formulas cancel each other out, blowing right past the gate’s critical deviation and… apex compression?!”
+“You’re using spiral interference between affinities?! Absurd—if you collide opposite-phase affinities, the formulas cancel each other out, blowing right past the gate’s critical deviation and… It’s apex compression!”
 
 “Oh? To arrive at that on your own—you are more capable than I expected. From the look of it, your formula construction is novel and appears self-taught… Wait, looking closer, isn’t that the foundational formula left behind by my house’s predecessor two generations back?”
 
 “Ngh…!”
 
-“Nowadays, *equilibrium circulation*, which treats the mana flowing through the body as a ring, is the mainstream, and that older foundation was supposed to have been discarded as worthless… The records were lost quite some time ago, yet don’t tell me you—”
+“Nowadays, *equilibrium circulation*, which treats the mana flowing through the body as a ring, is the mainstream, and that older foundation was supposed to have been discarded as worthless… The records were lost quite some time ago, yet don’t tell me it was you?”
 
 “M-mastering the path of magic demands resolve, great or small! To begin with, those texts were sitting in a street stall gathering dust! From them, I discovered *integrated circulation* and dramatically improved mana efficiency during spell activation!”
 
@@ -72,25 +72,25 @@ Down there—
 
 “————”
 
-“Don’t suddenly go quiet! In the first place, even granting a hundred steps, that wasn’t your achievement—it was the great accomplishment of your predecessor two generations ago, Lady Roswaal J. Mathers!”
+“Don’t suddenly go quiet! In the first place, even at my most generous, that wasn’t your achievement—it was the great accomplishment of your predecessor two generations ago, Lady Roswaal J. Mathers!”
 
 “Which is much the same as saying it was me. —Let us return to the matter at hand. I had never considered *integrated circulation*. If you understand the flaw in the *dual-affinity cross-formula*, I trust I need not explain why *tripod center-of-gravity control* is ill-suited to a *multi-affinity cross-formula*?”
 
 “Are you taking me for a fool? Add a single affinity to simultaneous activation, and the disruption of spiral interference multiplies. You can fire up to three affinities at once with *tripod center-of-gravity control*, but beyond that… No, just a moment ago, you achieved simultaneous control of five affinities. How on earth did you do it?”
 
-“I see. You wish to hear the answer? Very well, I shall reveal it. Verifying the true essence of the abyssal magical arts through one’s own spirit of inquiry is the real thrill of magic, I should think, yet if your passion only goes that far—”
+“I see. You wish to hear the answer? Very well, I shall reveal it. Putting both one’s own spirit of inquiry and the true essence of the fathomless magical arts to the test is the real thrill of magic, I should think, yet if that is the extent of your passion—”
 
 “Wait, wait, wait, wait—shut up…! Five affinities, spiral interference, apex compression… No, his formula uses *equilibrium circulation*… I’ve got it! Parallel superposition of *tripod center-of-gravity control*!”
 
 “——!”
 
-“In other words, you ran two sets of three-affinity simultaneous activations in parallel, superimposed via *tripod center-of-gravity control*! Out of that second triad, you used the activated Yang affinity to reinforce your own gate, then set the convergence pressure born of spiral interference as the core, pulling off apex compression of three affinities and two affinities to make that happen…”
+“In other words, you used *tripod center-of-gravity control* to run two sets of three-affinity simultaneous activations, superimposed on each other! Out of that second triad, you used the activated Yang affinity to reinforce your own gate, then set the convergence pressure born of spiral interference as the core, establishing apex compression of the three affinities and the two affinities, making that thing a reality…”
 
 “Yes, yes indeed! That is the breakthrough proving the existence of the *quintuple resonance point*!”
 
 “Are you insane?! One move, one instant, a single hair’s breadth! Slip by even a fraction anywhere and it triggers a spiral collapse—and that’s the end of it! You’d carve out a second Aguzad Canyon right where you’re standing?!”
 
-“And yet, it did not. —That is the lofty, distant summit of the magical path.”
+“And yet, it did not come to that. —That is the lofty, distant summit of the magical path.”
 
 “————”
 
@@ -98,13 +98,13 @@ Down there—
 
 “Yes, terrified. Of my own heart for desiring it, Roswaal L. Mathers.”
 
-—Indeed, down on the ground, two mages were clashing and sharpening the fruits of their lifelong study against one another.
+—Indeed, down on the ground, two mages were pitting the fruits of their diligent study against one another, each honing the other.
 
-“What wonderfully lively expressions. Unexpected.”
+“What wonderfully lively expressions. Unhoped-for.”
 
-He had been entrusted with his original role. That was why fighting at the forefront against the Dragon, wreathed in violet lightning, was a duty Clind had gladly taken upon himself.
+There was the role he had been entrusted with from the start. That was why fighting fiercely on the front line against the Dragon, wreathed in violet lightning, was something Clind had willingly taken upon himself.
 
-Yet even had that role never been entrusted to him, Clind would have followed his own convictions and chosen to cross violet lightning with his former dragon husk just like this.
+Yet even had that role never been entrusted to him, Clind would have followed his own convictions and chosen to cross violet lightning like this with the dragon husk that had once been his own.
 
 Human and human, honing and tempering one another, were on the verge of giving birth to a new *something*.
 
@@ -118,13 +118,13 @@ Roswaal knew almost nothing about Ezzo Cadner, who now stood beside him.
 
 He had heard the name. A new addition to the Felt camp, a domestic affairs officer whose competence had quickly made him one of the camp’s central figures—that was the extent of his awareness.
 
-He had also heard, in passing, that the man was a mage, though he had pegged him as a self-styled amateur out in the wilds with no known master or lineage—and since the man really was self-taught, that assessment had not been far off the mark.
+He had also heard, in passing, that the man was a mage, though he had pegged him as some unaffiliated pseudo-mage, with no telling whom he had studied or trained under—and since the man really was self-taught, that assessment had not been far off the mark.
 
 However, that dismissal of him as a mere pseudo-mage was overturned the instant Roswaal stood face to face with the real Ezzo and witnessed his theory of spell construction. —He was the real thing.
 
 And between two who recognized each other as the real thing, many words were unnecessary.
 
-“Rest a moment and catch your breath. I’m going to need you to pull off one more reckless stunt.”
+“Rest a moment and catch your breath. I’m going to need you to pull off at least one more reckless stunt.”
 
 With those words, Ezzo leaped down from the foothold he had built to match Roswaal’s eye level, stepped a pace forward onto the battlefield, and looked up at the sky.
 
@@ -138,17 +138,17 @@ Even after Roswaal had fallen short and gone down, Clind continued to fulfill hi
 
 “…What did you say?”
 
-“Do you think a mage can’t mingle with others? No—harmony is our true calling!”
+“Do you think a mage can’t mingle with others? No—harmony is where we truly shine!”
 
-Before Roswaal’s widening eyes, countless spheres of water floated into being around Ezzo.
+Before Roswaal’s widening eyes, countless spheres of water floated into being around Ezzo as he spoke.
 
 Each water sphere held several shattered chunks of rock suspended within it, and carrying those stones inside them, they surged upward all at once—plunging straight into the escalating battle between Clind and the Divine Dragon.
 
-“What is that—”
+“Those are—”
 
 Not reckless so much as pointless—Roswaal could not fathom Ezzo’s intent.
 
-Even if it was single-affinity water control, the sheer skill to manipulate nearly a hundred spheres effortlessly was impressive; still, water spheres of that caliber would not even draw the Dragon’s attention, rocks and all.
+Even if it was single-affinity water control, the sheer skill to manipulate nearly a hundred spheres effortlessly was impressive; still, water spheres of that caliber would not even draw the Dragon’s attention if they struck it, rocks and all.
 
 If anything, they risked disrupting the tactics of Clind, who was holding his own against the Divine Dragon single-handedly.
 
@@ -170,19 +170,19 @@ Roars and shockwaves reached all the way to the ground, buffeting Roswaal with w
 
 “————”
 
-“Roswaal, fighting alongside someone isn’t the same as trusting them and leaving them to fend for themselves on everything. It’s leaving what should be left to them, and covering what needs to be covered. Your way might let a hundred and a hundred stay out of each other’s way to make two hundred, but it’ll never let a hundred and a hundred elevate each other into a thousand.”
+“Roswaal, fighting alongside someone isn’t the same as trusting them and giving no thought to anything at all. It’s leaving what should be left to them, and covering what needs to be covered. Your way might let a hundred and a hundred stay out of each other’s way to make two hundred, but it’ll never let a hundred and a hundred elevate each other into a thousand.”
 
 Even as he voiced his philosophy, Ezzo never slackened his support for the battle overhead.
 
-This was a rocky wasteland with no shortage of boulders to lift. Even as Clind consumed the water spheres as footholds faster than the eye could follow, new ones multiplied at a rate that overwhelmed the pace, threatening to fill the sky.
+This was a rocky wasteland with no shortage of boulders to lift. Even as Clind consumed the water spheres as footholds faster than the eye could follow, they multiplied far faster still, with a momentum that threatened to fill the sky.
 
 “Tch, figured someone was getting cute, and it’s Mr. Professor?!”
 
-Spotting Ezzo as the source of the footholds being used against him, the Divine Dragon snarled roughly. Dragon claws smashed a hundred water spheres in a single sweep, and a breath attack was loosed straight toward the mages on the ground—
+Spotting Ezzo as the source of the footholds being used against him, the Divine Dragon bellowed roughly. Dragon claws smashed a hundred water spheres in a single sweep, and a breath attack was loosed straight toward the mages on the ground—
 
-“I do not recommend looking away—as demonstrated. Proven.”
+“I do not recommend looking away, as you can see. Proven.”
 
-Both of Clind’s feet slammed straight up from below into the Dragon’s jaw. The unreleased breath detonated inside the Dragon’s maw, and fangs could be seen flying out from the impact.
+Clind leaped, and both his feet slammed into the Dragon’s jaw from directly below. The breath it had failed to release detonated inside the Dragon’s maw, and fangs could be seen flying out from the impact.
 
 “Y-you… hk!”
 
@@ -192,17 +192,17 @@ Clind, who could raise a barrier of violet lightning, and the Divine Dragon, who
 
 “—In that case, we simply detonate it in the sky.”
 
-Fortunately, there was a profusion of stray mana and countless water spheres built upon *integrated circulation*, which he had just had the pleasure of observing up close right beside him. —He cut into the structure of that magic and rewrote its properties.
+Fortunately, there was a profusion of stray mana and countless water spheres built upon *integrated circulation*, which he had been able to observe at length right beside him. —He cut into the structure of that magic and rewrote its properties.
 
 “You—that’s my magic?!”
 
-“Magic belongs to no one. The path is always open—so my teacher taught me.”
+“Magic belongs to no one. The path is always open. —So my teacher taught me.”
 
 In that instant, he bundled the hijacked water spheres, drew in the surrounding mana for apex compression—and wedged his own interpretation into the great magic the Divine Dragon was trying to form, deliberately botching its completion.
 
-What ensued was the spiral collapse Ezzo had dreaded—a cataclysmic auroral detonation that shattered the already repeatedly broken sky once again.
+What ensued was the spiral collapse Ezzo had dreaded—a massive auroral detonation in which the sky, already broken time and again in this battle, collapsed once more.
 
-Searing heat and bitter cold raced in alternating waves; rocks hanging in the air melted, froze, and shattered to dust. Bolts of lightning incinerated even the remnants, while gale-force blasts blew ash and grit kilometers away in utter devastation.
+Searing heat and bitter cold raced in alternating waves; rocks hanging in the air melted, froze, and shattered to dust. Bolts of lightning incinerated even the remnants, while gale-force blasts blew ash and grit several kilometers away in utter devastation.
 
 “Are you out of your mind?! You nearly obliterated your own ally along with it?!”
 
@@ -238,13 +238,13 @@ An underhanded way to put it, Roswaal brazenly admitted to himself. —For no on
 
 —In the midst of constructing the formula, Ezzo Cadner found himself, without realizing it, on the verge of tears.
 
-“Fool, fool, fool—damn these ridiculous tear ducts. Don’t do your job now; slack off.”
+“Fools, fools, fools, you ridiculous tear ducts. Don’t work now; slack off.”
 
 Scolding his own bodily functions, he tightened his cheeks to hold back the tears threatening to spill.
 
 Ezzo hated slacking off. That was because small-folk were blessed neither with physical prowess nor superior gates, forcing most of his kin to strive harder than other races just to achieve their goals. Their sole racial trait was a greater likelihood of receiving a Divine Protection, yet unlike Camberley in the same Felt camp, Ezzo had drawn a blank in that lottery as well—a textbook have-not.
 
-Ezzo hated slacking off. Not because a harsher way of life had been forced upon him than upon others. It was because being looked down on with an “Ah, figures” on account of his small-folk birth was, well, something he simply could not stand.
+Ezzo hated slacking off. That was because he had been forced to live a harsher life than others—or rather, it was not. It was because being looked down on with an “Ah, figures” on account of his small-folk birth was, well, something he simply could not bear.
 
 Even if Ezzo failed to reach a goal he had set, it would not be because he was small-folk.
 
@@ -252,15 +252,15 @@ He knew all too well that the moment you allow yourself a single excuse in life,
 
 For that matter, that was exactly how his older brothers and sisters were. Ezzo was the youngest of ten siblings, and every single one besides him had received a Divine Protection, coasting on it to revel in a thoroughly slack way of life.
 
-He would not call that wrong. Those were his brothers’ and sisters’ lives. He wanted to call it wrong, yet he did not. He held his tongue.
+He would not call that wrong. Those were his brothers’ and sisters’ lives. He wanted to call it wrong, yet he did not. He bore it.
 
-He simply could not bear the thought of that becoming his own life.
+But if that were to become his own life, he could not bear it.
 
 That was why, when Ezzo Cadner discovered those dust-covered magical texts tucked away at the back of a street peddler’s crate, he vowed to devote his life to that thrill and never make a single excuse.
 
 “You’re the same, aren’t you, Roswaal? …I can tell just by looking.”
 
-Holding the post of Court Mage of the Kingdom and bearing the title of Colored for mastering magical affinities, yet infamous for neither teaching, guiding, nor associating with others—Roswaal. Competent as a Margrave, perhaps, yet his standing as a mage must have been bought with lineage and political clout. —The past in which Ezzo had suspected Roswaal in just that way and challenged him was a dark chapter he could never forget.
+Holding the post of Court Mage of the Kingdom and bearing the title of Colored for mastering magical affinities, yet well known for neither teaching, guiding, nor associating with others—Roswaal. Competent as a Margrave, perhaps, yet his standing as a mage must have been bought with lineage and political clout. —The past in which Ezzo had suspected Roswaal in just that way and challenged him was a dark chapter he could never forget.
 
 Yet when he actually beheld the economy of Roswaal’s spell construction, the sheer beauty of the formulas he wove, Ezzo had felt ashamed to the very core of his being.
 
@@ -268,7 +268,7 @@ Ezzo and Roswaal were of the same generation.
 
 And Ezzo had arrogantly believed that no one of his generation had worked harder than he had. He had fancied that by pouring every waking hour of his life into it, he had touched a piece of what magic truly was. Not even close. —Between Roswaal and Ezzo, it felt as though more than a hundred years separated their pursuit and mastery of magic.
 
-An absolute truth that could not be blamed on talent, race, or birth—and that was why Ezzo Cadner was so happy he felt like crying.
+An absolute truth that could not be blamed on talent, race, or birth—and that was why Ezzo Cadner was so happy he was on the verge of tears.
 
 “——Hk.”
 
@@ -324,7 +324,7 @@ And so, he offered the great mage the very same gratitude that Ezzo Cadner himse
 
 The color had already drained from the sky.
 
-Blue had vanished from the clear vault above, leaving only a faded curtain of ash-white stretched across the heavens, as though the very substance of the atmosphere were thinning, fading ephemerally away.
+Blue had vanished from the clear vault above, leaving only a faded curtain of ash-white stretched across the heavens, as though the value of the atmosphere itself were waning, fading ephemerally away.
 
 A flash of light sliced through that bleached sky. Clind raced like lightning, trailing violet sparks like ribbons—no longer “leaping” so much as kicking straight through the sky itself.
 
@@ -334,7 +334,7 @@ Opposing him was the towering silhouette of the faintly glowing dragon husk, shi
 
 There was no spare breath for speech. Only violet lightning rang out.
 
-Then dragon wings beat, and countless spheres of light fired amid the squall flashed across the sky. Scattered like stardust across the gray heavens, they carved ferocious arcs as they bore down on Clind—closer, closer, closer. —Roaring thunder flashed, piercing through the rain of hundreds of beams and painting the desolate sky with myriad glitters. The blast’s aftershock diffused upward, not a single shard of starlight reaching the two mages on the ground.
+Then dragon wings beat, and countless spheres of light fired amid the squall flashed across the sky. Scattered like stardust across the gray heavens, they carved ferocious arcs as they bore down on Clind—closer, closer, closer. —Roaring thunder flashed, piercing through the rain of hundreds of beams and painting the desolate sky with countless glints of light. The blast’s aftershock spread mostly upward, not a single fragment of those stars reaching the two mages on the ground.
 
 “————”
 
@@ -348,7 +348,7 @@ An especially fierce bolt of violet lightning erupted, a chain of thunderbursts 
 
 “————Hkk!!”
 
-The Divine Dragon’s breath surged forth as an incandescent torrent that scorched the heavens, yet its aim turned neither toward the Dragonkin above nor the mages below, flying instead toward the distant horizon.
+The Divine Dragon’s breath surged forth as an incandescent torrent that scorched the heavens, yet it turned on neither the Dragonkin above nor the mages below, flying instead toward a distant land.
 
 Exploding violet lightning mingled with the Dragon’s roar, and the star shattered at the edge of the sky blazed fiercely, fiercely, blindingly illuminating the faded heavens and earth—
 
@@ -356,11 +356,11 @@ Exploding violet lightning mingled with the Dragon’s roar, and the star shatte
 
 The incantation shook the horizon, and the sky held its breath.
 
-All the mana shaping the world was assigned six distinct colored roles, and the unleashed forces crossed and fused. Interference that by all rights ought to have collapsed in an instant instead struck a single rhythm, using the colorless world itself as its medium to form a radiant ring.
+All the mana shaping the world was assigned six distinct colored roles, and the unleashed forces crossed and fused. Interference that by all rights ought to have collapsed in an instant instead struck a single rhythm, using the colorless world itself as its medium to form a beautiful ring.
 
 Before long, the six-colored torrent converged into one, becoming a pillar that severed the boundary between heaven and earth.
 
-Leaning toward none of the six hues, the pillar chose for its color only the aurora manifested by the very root of *magic* itself, and the pillar of light was reduced to a force that swallowed all.
+Leaning toward none of the six hues, the pillar chose for its color only the aurora in which the very root that was *magic* made itself manifest, and the pillar of light steadily resolved into a force that swallowed all.
 
 —Caught at the heart of that pillar of light was the towering silhouette of the Divine Dragon.
 
@@ -374,7 +374,7 @@ The light stretching skyward pierced the cloudless heavens, illuminating the far
 
 Echoing far too faintly in a world stripped of sound, that utterance was a woefully modest tribute compared to the event that had just unfolded.
 
-Yet it was more than enough to bring certainty. —Here and now, the Divine Dragon’s dragon halo had been shattered.
+Yet it was enough to bring certainty. —Here and now, the Divine Dragon’s dragon halo had been shattered.
 
 And then—
 
@@ -388,11 +388,11 @@ His target was the reverse scale—the sole vital spot carved upon the Divine Dr
 
 “My gratitude. —Gratitude.”
 
-Like a comet trailing its tail, the violet lightning punched straight through the barrier of sound and the defense of dragon scales alike, driving a fist home.
+Like a comet trailing its tail, the violet lightning punched straight through the sound barrier and the protection of the dragon scales alike, driving a fist home.
 
 The pillar’s brilliance and the torrent of violet lightning overlapped; shockwaves shook the void, and with the sound of shattering, bands of light raced across the Dragon’s entire body.
 
-An all-out strike joined with the pinnacle of an unprecedented magical miracle, and now, at last, pierced the *heart-core* sleeping in the deepest depths of the Divine Dragon’s dragon husk.
+An all-out strike joined with the pinnacle of an unprecedented magical miracle, and now it pierced the *heart-core* sleeping in the deepest depths of the Divine Dragon’s dragon husk.
 
 “————”
 

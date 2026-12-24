@@ -4,13 +4,13 @@
 
 “No, Rem is the one who should thank you. Having someone cry with joy for me like that made me just as happy as when Nee-sama did it… Ah.”
 
-Petra bowed her head over and over, apologizing for the unsightly mess she’d made of herself losing her composure. Trying to comfort her, Rem stiffened her cheeks as she realized she’d said something she shouldn’t have, and glanced over at Ram.
+Petra bowed her head over and over, apologizing for the unsightly mess she’d made of herself losing her composure. Rem, who had been trying to comfort her, realized she’d said something she shouldn’t have; her cheeks tensed, and she glanced over at Ram.
 
 Meeting Rem’s gaze, Ram smiled gently and said, “It’s quite all right.”
 
 “After all, Ram is a pathetic older sister who cannot even keep her composure at a touching reunion. It can’t be helped if Rem goes around calling her a crybaby.”
 
-“Th-That isn’t what I meant at all! Calling Nee-sama a crybaby is a complete misunderstanding! Besides, I was truly happy that Nee-sama cried for me!”
+“Th-That isn’t what I meant at all! Calling Nee-sama a crybaby is a complete misunderstanding! Besides, I was happy that Nee-sama cried for me!”
 
 “That’s right, Ram. I mean, you finally remembered Rem after all this time. Even if you ended up crying over it, nobody’s going to think you’re a crybaby. Cheer up!”
 
@@ -38,17 +38,17 @@ Emilia and Rem’s eyes went wide as Petra steadied her voice enough to admonish
 
 “Amaaazing. She didn’t humble herself at all, and she still got off the hook just by acting spoiled~”
 
-Despite showing not a shred of remorse, Ram’s high-handedness was easily forgiven by Rem and Emilia, leaving Meili to mutter in exasperation at the spectacle. Petra shared Meili’s exasperation completely. It was very much like Ram, sure, but she was getting a bit too carried away.
+Though Ram showed not a shred of remorse, her high-handedness was easily forgiven by Rem and Emilia, leaving Meili to mutter in exasperation at the spectacle. Petra shared Meili’s exasperation completely. It was very much like Ram, sure, but she was getting a bit too carried away.
 
-“I want to throw a celebration for Rem… for Rem nee-sama too, y’know, but things are really serious right now, so please behave yourself, Ram nee-sama.”
+“I want to throw a victory party for Rem… for Rem nee-sama as much as anyone, y’know, but things are really serious right now, so please behave yourself too, Ram nee-sama.”
 
 “Behave myself, is it. A sensible-sounding opinion at first glance, yet what about you, Petra?”
 
 “—? What do you mean? I’m reflecting on how I acted earlier, too.”
 
-“I have no intention of blaming you for losing your composure. What catches my eye is something else entirely. —Namely, how naturally you’ve nestled yourself right between Rem and Emilia-sama.”
+“I have no intention of blaming you for losing your composure. What catches my eye is something else entirely. —Namely, how naturally you’ve been nestled right between Rem and Emilia-sama all this while.”
 
-At the remark from Ram, who had one eye closed, Petra blinked wide and let out a “Huh?” Then she looked to her left and right, taking in Emilia’s and Rem’s profiles on either side of her.
+At the remark from Ram, who had one eye closed, Petra’s eyes went wide, and she let out a “Huh?” Then she looked to her left and right, taking in Emilia’s and Rem’s profiles on either side of her.
 
 The three of them were currently sitting side by side on the long sofa, with Petra right in the middle. Petra had her arms wrapped around both of theirs, holding on tight as if refusing to ever let go.
 
@@ -70,7 +70,7 @@ With her arm still held by Petra, Rem blushed faintly and smiled shyly.
 
 From Rem’s own perspective, her interactions with Petra and the village kids had peaked around the start of the Royal Selection—that single month after Subaru was brought to the mansion—and before that they had barely been more than passing acquaintances.
 
-So shyly smiling Rem wasn’t wrong in how she remembered it. The reason Petra held such overwhelming feelings for Rem owed less to Petra’s own emotions and more to *Subaru*’s influence.
+So shyly smiling Rem wasn’t wrong in how she remembered it. That Petra held such overwhelming feelings for Rem owed less to Petra’s own emotions and more to *Subaru*’s influence.
 
 Still, even so, she couldn’t help thinking it.
 
@@ -94,11 +94,11 @@ If she stayed sandwiched between Emilia and Rem any longer, her heart felt like 
 
 “*That’s way too cruel to a guy who can’t even touch Emilia-tan or Rem!*”
 
-Having somehow torn herself away from her lingering attachment, Petra directed her pent-up irritation at Imaginary Subaru. Holding a handkerchief to dab at his tears, *Subaru* was twirling in circles around the parlor to express his explosive emotions over Rem regaining her memories, earning a deep sigh from Petra.
+Having somehow cut off her pathetic, lingering attachment, Petra directed her pent-up anger at Imaginary Subaru. Holding a handkerchief to dab at his tears, *Subaru* was twirling in circles around the parlor to express his explosive emotions over Rem regaining her memories, earning a sigh from Petra.
 
 And then—
 
-“I know I’ve caused quite a stir, but it would help if we could settle things here for now. —Let’s talk about him.”
+“I know Rem has caused quite a stir, but it would help if we could settle down here for now. —Let’s talk about him.”
 
 “————”
 
@@ -120,7 +120,7 @@ Ram’s assessment was heavy, sinking deep into everyone’s chests.
 
 They had already confirmed it before Ram and Rem rejoined them, yet facing the sheer scale of the damage wrought by Al’s actions still made one want to look away.
 
-“Even so, beating ourselves up overmuch won’t get us anywhere. At the end of the day, responsibility for this mess lies squarely with the one who caused it. That was our conclusion.”
+“Even so, beating ourselves up overmuch won’t get us anywhere. At the end of the day, responsibility for this mess lies squarely with the one who caused it. That’s our conclusion.”
 
 “As a mindset for us, perhaps. Yet matters are not so simple. Am I wrong?”
 
@@ -160,7 +160,7 @@ As Emilia voiced that decisive possibility, Old Man Rom gave a grim nod. Hearing
 
 In the first place, the Royal Selection to choose the next ruler of the Kingdom of Lugunica rested on the covenant with the Dragon and the prophecies of the Dragon Tablet needed to uphold it. In a sense, it was a rite that depended on the mighty power of Divine Dragon Volcanica—without the Divine Dragon, the Royal Selection could not even exist.
 
-“That’s why we need it, no exceptions. A resolution where the Royal Selection candidates themselves stop Aldebaran, the man who led the Divine Dragon astray.”
+“That’s why we need it, no exceptions. A resolution where the Royal Selection candidates themselves stop Aldebaran, the man who led the Divine Dragon astray, with their own hands.”
 
 That was the absolute prerequisite for settling this calamity and keeping the Royal Selection alive.
 
@@ -174,21 +174,21 @@ Once the fighting was over, there had to be—
 
 “Rem…”
 
-Emilia gazed at Rem, who had murmured those words after listening to Old Man Rom. Meeting her gaze with pale-blue eyes brimming with resolve, Rem replied, “Because isn’t that right?”
+Emilia gazed at Rem, who had murmured those words after listening to Old Man Rom. Meeting her gaze with pale-blue eyes brimming with a sense of mission, Rem replied, “After all, isn’t that so?”
 
 “That’s what he did for me. Rem’s room in the mansion was kept just the way it used to be… Because Subaru-kun held on to me so strongly in his heart, Rem was able to remember everything she had forgotten. All thanks to this morning star that Subaru-kun polished for me every single day…!”
 
-So declaring, Rem held up her spiked iron ball and chain—her morning star—with fierce conviction. Overwhelmed by the gallant clanking of the chain and Rem’s sheer intensity, Emilia tilted her head.
+So declaring, Rem held up her iron ball on a chain—her morning star—with fierce conviction. Overwhelmed by the gallant clanking of the chain and Rem’s sheer intensity, Emilia tilted her head.
 
 “…Thanks to the morning star?”
 
-“Yes. It may surprise you, but it happened the very instant I touched this morning star. All my memories up to then came rushing back all at once… I had thought it was just some obsessive fixation of his, but I was completely mistaken. …There are so many things I need to apologize to him for.”
+“Yes. It may surprise you, but it happened the very instant I touched this morning star. My memories up to then came rushing back all at once… I had thought it was just some obsessive fixation of his, but I was mistaken. …There are so many things I want to apologize to him for.”
 
-Lowering her eyes as if ashamed of herself, Rem began recounting how her memories had returned. Confronted with Rem’s impassioned appeal, Emilia was completely thrown by it, waving her hands helplessly in a fluster.
+Lowering her eyes as if ashamed of herself, Rem began recounting how her memories had returned. Confronted with Rem’s impassioned appeal, Emilia was completely thrown, waving her hands helplessly in a fluster.
 
-It was probably just a matter of timing. —Whatever Gluttony, whom Al had taken from the Prison Tower, had done was almost certainly connected to the return of Rem’s *memories* and *name*. And that had happened at the exact same moment Rem touched her morning star back at the mansion.
+It was probably just a matter of timing. —Whatever Gluttony, whom Al had taken from the Prison Tower, had done was most likely connected to the return of Rem’s *memories* and *name*. And that had happened at the exact same moment Rem touched her morning star back at the mansion.
 
-Which was why Rem had become convinced that the morning star itself had awakened her.
+Which was why Rem had convinced herself that the morning star itself had awakened her.
 
 “Um, Rem, I need you to calm down and listen for a second…”
 
@@ -206,7 +206,7 @@ At any rate, they needed to share what they knew about Gluttony with Rem and the
 
 And then—
 
-“Clind nii-sama still hasn’t brought the Master and the others back yet… but we don’t have time. You and your camp are working together with us, right, Grandpa Rom?”
+“Clind nii-sama still hasn’t brought the Master and the others back… but we don’t have time. You and your camp are working together with us, right, Grandpa Rom?”
 
 “—. Right, no mistake about it. Keeping the Royal Selection going is the consensus of us all.”
 
@@ -222,7 +222,7 @@ At Petra’s urging, Old Man Rom gave his bald head a couple of light slaps.
 
 “It’s fine. I trust you, Grandpa Rom. Seriously enough that it’d probably surprise you if you knew.”
 
-“…You’re more than unusual enough yourself, Petra.”
+“…You’re a mighty peculiar girl yourself, Petra.”
 
 Thinking she was just paying him lip service, Old Man Rom lowered his brows and muttered in wry exasperation.
 
@@ -232,13 +232,13 @@ So the hurdle of trust that Old Man Rom had been worrying over had already been 
 
 Unaware of Petra’s particular circumstances, Old Man Rom glanced over at Emilia and Rem, who were still trying to get on the same page, before speaking.
 
-“I’ll tell Emilia and the others later as well, but… that Aldebaran fellow is almost certainly using one of those cheat tricks called an Authority.”
+“I’ll tell Emilia and the others later as well, but… that Aldebaran fellow is most likely using a cheat of a trick called an Authority.”
 
 “*—An Authority.*”
 
 Before Petra could react to Old Man Rom’s carefully chosen words, *Subaru* responded first.
 
-Halting his midair pirouettes, *Subaru*’s face went stiff as he stared intently at Old Man Rom. Imaginary Subaru’s reaction was only natural. As it happened, they had just heard the word from Clind as well, yet both Petra and *Subaru* knew the word Authority in an even worse sense.
+Halting his midair pirouettes, *Subaru* stared intently at Old Man Rom, his face stiff. Imaginary Subaru’s reaction was only natural. As it happened, they had just heard the word from Clind as well, yet both Petra and *Subaru* knew the word Authority in a far worse sense.
 
 It was the word spoken by the Sin Archbishop of Sloth, and by the Witch of Greed sleeping in the Tomb.
 
@@ -252,7 +252,7 @@ And the reason Old Man Rom had judged that Al was wielding such a power was—
 
 —When it came right down to it, what was it she actually had to do?
 
-That *proposition*, which had been dogging her endlessly ever since she was small and scrawny, was still tagging along after Felt in a chummy sort of way even now, while she was being dragged around by Aldebaran’s gang.
+That *proposition*, which had been dogging her endlessly ever since she was small and weak, was still tagging along after Felt in a chummy sort of way even now, while she was being dragged around by Aldebaran’s gang.
 
 “Tch, ain’t this just a pain in the ass.”
 
@@ -262,7 +262,7 @@ Felt knew well enough that feelings like helplessness and resignation didn’t d
 
 “—Tch.”
 
-Clicking her tongue, Felt sank her teeth into the dried meat she’d been handed for dinner and tore a strip off. Feeling an unmistakable gripe over how overly salty it was, she shook her head at how spoiled she’d gotten.
+Clicking her tongue, Felt sank her teeth into the dried meat she’d been handed for dinner and tore a strip off. Distinctly dissatisfied with how overly salty it was, she was exasperated at herself for how spoiled she’d gotten.
 
 It had only been two and a half days since she’d been separated from them, and already she missed Flam and Grassis’s cooking.
 
@@ -270,7 +270,7 @@ Even the heavily seasoned guy-food Ezzo, Lachins, and the others occasionally pu
 
 Unfortunately, Felt’s and Old Man Rom’s own cooking skills were catastrophic—it was a miracle they’d spent nearly ten years hanging around the Loot House without dying of food poisoning. Come to think of it, maybe that was why Felt hadn’t grown as much as other kids her age.
 
-Camp kitchen affairs aside, though—
+The state of her camp’s cooking aside, though—
 
 “I sure as hell can’t cook. So what *can* I do?”
 
@@ -280,15 +280,15 @@ Lightly licking a grain of salt off her fingertip, Felt narrowed her red eyes as
 
 However, the rest they needed while waiting for that moment was going anything but smoothly—they were under relentless sabotage from a ruthless pursuer by the name of Otto Suwen.
 
-“That ain’t just talking to bugs—that’s one crazy-ass Divine Protection. …Or rather, it ain’t the Divine Protection that’s crazy, it’s that zodda-bug guy himself who’s a lunatic.”
+“That ain’t just talking to bugs—that’s one crazy-ass Divine Protection. …Or rather, it ain’t the Divine Protection that’s crazy, it’s that zodda-bug guy who’s the crazy one, I guess.”
 
 Otto might wear a mild, goofy-looking face, yet underneath it he was apparently someone you had to watch like a hawk.
 
-Ultimately, any Divine Protection was just a tool. No matter how fine a sword you were handed, if you lacked the arm strength to swing it, the chance and drive to learn how to use it, and the guts to draw it when it counted, a sword was nothing more than a fancy ornament.
+Ultimately, any Divine Protection was just a tool. No matter how fine a sword you were handed, if you lacked the arm strength to swing it, the chance and drive to learn how to use it, and the guts to draw it when it counted, a sword was nothing more than a fine ornament.
 
 Otto had the strength, the chance, the drive, and the guts. —And Felt had to prove she had them too, even without a sword in her hands.
 
-“That guy’s whole playbook is wearing ’em down nonstop… What a nasty piece of work.”
+“That guy’s whole playbook is wearing ’em down nonstop… The stuff he comes up with is downright nasty.”
 
 Thanks to Otto, who seemed to have recruited insects, birds, and fish alike with his Divine Protection of Soul Language, Aldebaran’s gang wasn’t allowed a single moment’s peace and was constantly forced to deal with one nuisance after another.
 
@@ -300,19 +300,19 @@ Still, Felt had already factored this much collateral misery in as cute little s
 
 That alone wasn’t enough—she’d learned that much from the battle between the Divine Dragon and the Sword Devil in the Royal Capital.
 
-Even if Felt’s presence shaved ten percent off the Divine Dragon’s strength, the remaining ninety percent was still more than enough for Divine Dragon Volcanica to unleash disaster-grade power—and thinking ahead to the chance that Old Man Rom, beaten once, might come back to challenge Aldebaran and the others to a rematch, the way things stood now wouldn’t cut it.
+Even if Felt’s presence shaved ten percent off the Divine Dragon’s strength, unleashing disaster-grade power with just the remaining ninety was exactly what made Divine Dragon Volcanica what it was—and thinking ahead to the chance that Old Man Rom, beaten once, might come back to challenge Aldebaran and the others to a rematch, the way things stood now wouldn’t cut it.
 
 For the moment, that was the *proposition* the captive Felt had to wrestle with.
 
 “Nah, guess there’s one more.”
 
-Muttering that, Felt turned her eyes toward the other *proposition* facing her from where she sat.
+Muttering that, Felt turned her eyes toward the other *proposition* she had to face from her position.
 
 “————”
 
 Directly across from her, with a crackling campfire between them, sat a man facing her. —No, “facing her” wasn’t quite right. After all, the guy had his head hung low and hadn’t spared her a single glance.
 
-Clutching his sheathed sword to his chest and crouched as still as a corpse was a red-haired man radiating gloom in every direction—Heinkel.
+Clutching his sheathed sword to his chest and huddled as still as a corpse was a red-haired man radiating gloom in every direction—Heinkel.
 
 At the mouth of a natural cavern in the rocky terrain, Felt and Heinkel were alone together, passing a dismal stretch of time while waiting for the others who had gone off to secure the perimeter and clear out the sabotage.
 
@@ -330,7 +330,7 @@ At the very least, acting like a hollow while still alive got a solid “hate it
 
 “You hear me, don’t ya? Don’t go ignoring me—whoa, hey!”
 
-Figuring there was no point starting off picking a fight, she’d tried using the dried meat as a conversation starter—only to have it hurled right at her as if to tell her to shut up. She scrambled to catch it, yet Heinkel didn’t even look her way.
+Figuring she shouldn’t come at him spoiling for a fight right from the start, she’d tried using the dried meat as a conversation starter—only to have it hurled right at her as if to tell her to shut up. She scrambled to catch it, yet Heinkel didn’t even look her way.
 
 All at once, holding back her fist felt downright stupid, so Felt called out “Hey” again.
 
@@ -346,7 +346,7 @@ Heinkel stayed dead silent, yet the fact that he’d thrown the dried meat meant
 
 “————”
 
-“So if *you* jumped in the middle of it, that means the Divine Dragon was in trouble. Which is crazy enough on its own, except something doesn’t add up. —If what you’re after is Dragon’s Blood, then Granddad being about to win should’ve been the golden chance you were waiting for.”
+“So if *you* jumped in the middle of it, that means the Divine Dragon was in trouble. Which is crazy enough on its own, except something doesn’t add up. —If what you’re after is Dragon’s Blood, then Granddad being about to win should’ve been your golden chance.”
 
 “————”
 
@@ -358,19 +358,19 @@ Just as she’d said, interfering in the battle between the Divine Dragon and th
 
 In other words, in that fight, Heinkel hadn’t wanted the Divine Dragon to die, nor had he wanted the Sword Devil to die.
 
-“It’s way too backwards. Just what the hell are you—”
+“It doesn’t line up one bit. Just what the hell are you—”
 
 —thinking, she was about to add. —That was the exact instant she found herself slammed onto the hard ground, a drawn blade pressed against her throat.
 
 “You talk too damn much, brat.”
 
-Right in front of her eyes were Heinkel’s bloodshot blue ones. He must have bitten the inside of his mouth, because his breath reeked of blood as it washed over her, making Felt grimace. Even as she did, Heinkel slid the blade along her skin as if to intimidate her further.
+Right in front of her eyes were Heinkel’s bloodshot blue ones. Maybe he’d bitten through the inside of his mouth; the breath that washed over her smelled of blood, making Felt grimace. Even as she did, Heinkel slid the blade along her skin as if to intimidate her further.
 
 “If you don’t want to get hurt, keep your big mouth—gwah?!”
 
 Right into the gap in his threat, Felt drove her fist without a second’s hesitation, punching Heinkel square in the nose.
 
-“U-Uh?” Completely thrown more by the shock of being hit than by the pain, Heinkel reeled. Using the momentum of springing back up, Felt kicked him hard in the chest and looked down as he landed flat on his rear.
+“U-Uh?” Heinkel was completely thrown, more by the shock of being hit than by the pain. Using the momentum of springing back up, Felt kicked him hard in the chest and looked down as he landed flat on his rear.
 
 “Like I’m gonna get scared of you at this point.”
 
@@ -388,27 +388,27 @@ If luck went her way, Yae wanted to dump both Felt and Heinkel in one go. Even j
 
 At the mention of Reinhard’s name, Heinkel flinched hard all over again.
 
-Seeing a man more than twice her age cowering and twitching at every word out of Felt’s mouth was pathetic beyond belief. Still, Felt wanted to know the reason behind that pathetic display.
+Seeing a man more than twice her age cowering and twitching at everything Felt said and did was pathetic beyond belief. Still, Felt wanted to know the reason behind that pathetic display.
 
 Even if it ended up leaving a horribly bitter taste in Felt’s own mouth.
 
-“Same as before—you don’t gotta answer a thing. I’ll talk on my own, and I’ll pick up the pieces on my own.”
+“Same as before—you don’t gotta answer a thing. I’ll talk on my own, and I’ll pick up what I need on my own.”
 
-Brushing the dirt off her clothes from getting knocked down, Felt didn’t wait for a reply and looked up at the sky. Through the gap in the rocky overhang, a scattering of stars shone absurdly bright across the night sky.
+Brushing the dirt off her clothes from getting knocked down, Felt didn’t wait for a reply and looked up at the sky. Through the gap in the rocky overhang, a scattering of stars shone incongruously bright across the night sky.
 
-Glaring up at that ironic stretch of beauty, Felt began with “Truth is—”
+Glaring up at the ironic beauty of that sky, Felt began with “Truth is—”
 
-“Everything I just said about the fight between the Divine Dragon and Granddad is what’s been bugging me. You want Dragon’s Blood, yet everything you do looks backwards. And there’s one more thing that looks backwards. —Gluttony.”
+“What I said before is all that’s been bugging me about the fight between the Divine Dragon and Granddad. You want Dragon’s Blood, yet what you’re doing doesn’t look like it lines up. And there’s one more thing that doesn’t look like it lines up. —Gluttony.”
 
 “————”
 
-“Setting aside for a second that the guy’s got the worst personality imaginable and a mouth that never shuts up. Even without that, there’s no way anyone’s gonna welcome a piece of trash like a Sin Archbishop… Still, if we’re talking reasons to hate that bastard, you’ve got way more of one than I do, don’t ya?”
+“Set aside for a second that the guy’s got the worst personality imaginable and a mouth that never shuts up. Even without that, there’s no way anyone’s gonna welcome a piece of trash like a Sin Archbishop… Still, if we’re talking reasons to hate that bastard, you’ve got way more of one than I do, don’t ya?”
 
-Silent and unresponsive as he’d been, Heinkel’s breath hitched at that question. Narrowing her eyes at a man whose reactions gave him away even without a word, Felt pressed on.
+Heinkel, who had stayed silent and given no answer, caught his breath at that question. Felt narrowed her eyes at a man whose reactions gave him away all too easily, even without a word.
 
 Freed from the Prison Tower and brought along because Aldebaran needed him for his plan, Roy Alphard—there were endless reasons to despise and loathe a Sin Archbishop who had spawned so many tragedies, yet Heinkel ought to have an even clearer, absolute reason for hostility.
 
-Because the affliction of the woman who was Reinhard’s mother and Heinkel’s wife—the endlessly sleeping Louanna Astrea—bore a striking resemblance to the victims of Gluttony.
+Because the affliction of the woman who was Reinhard’s mother and Heinkel’s wife—the endlessly sleeping Louanna Astrea—bore a striking resemblance to that of Gluttony’s victims.
 
 “Told you once already, I know about your… about Reinhard’s family situation. That your wife’s been asleep for over ten years, and nobody’s found a way to wake her up. Sure, maybe Dragon’s Blood’ll fix that part… but what about settling the score?”
 
@@ -426,11 +426,11 @@ Naturally, word of that must have reached Heinkel’s ears too. And yet, up unti
 
 Or else—
 
-“If that bastard really isn’t even on your radar, then why?”
+“If you’re seriously not even looking at that bastard, then why?”
 
 “W-Wait… what are you…”
 
-“Don’t need an answer. Told you, didn’t I? I’ll talk on my own, and I’ll pick up the pieces on my own.”
+“Don’t need an answer. Told you, didn’t I? I’ll talk on my own, and I’ll pick up what I need on my own.”
 
 Hands trembling around the hilt of his sword, Heinkel stared at Felt with an ashen face. Locking her red eyes straight onto those Astrea blue ones, Felt found her certainty.
 
@@ -438,7 +438,7 @@ Deep in the back of Heinkel’s eyes was a faint, terribly fragile ember that no
 
 “————”
 
-Heinkel Astrea looked like a hopeless, despicable excuse for a man—self-destructive, self-centered, selfish, clueless of his own limits, and spineless to the core. —If that tiny flicker of warmth glimpsed at the very bottom of him was always behind some piece of what he did, then…
+Heinkel Astrea looked like a hopeless, despicable excuse for a man—self-destructive, self-centered, selfish, blind to his own limits, and wavering to the core. —If that tiny flicker of warmth glimpsed at the very bottom of him was always behind some piece of what he did, then…
 
 “The reason you don’t even look at Gluttony is ’cause you *know* Gluttony had nothing to do with your wife falling asleep. You know you’d be barking up the wrong tree, so you don’t even draw your sword on him. Only—”
 

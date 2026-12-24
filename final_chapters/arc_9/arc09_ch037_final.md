@@ -32,27 +32,27 @@ When the Royal Selection began, Emilia and Priscilla had stood as rivals, yet th
 
 He already had Emilia’s own words—that she had wanted to become friends with Priscilla once the Royal Selection was over—so a touch of embellishment fell well within ordinary bounds.
 
-For that reason, Roswaal had reluctantly sent Subaru and the others off to the Pleiades Watchtower and chosen instead to accompany Schult back to the Barielle Domain. —And that had been a blunder.
+For that reason, Roswaal had reluctantly sent Subaru and the others off to the Pleiades Watchtower and chosen instead to accompany Schult back to the Barielle Domain. —But it had been a blunder.
 
 “Subaru-sama and Beatrice-sama… Then what of Garf? What happened to Garf? Garf went with them specifically to protect Subaru-sama and the others.”
 
-“Regrettably, Garfiel was defeated by Aldebaran’s stratagem and suffered severe injuries. Unconscious. One would hope for the effect of the Divine Protection of Earth Spirits, but because he was wounded in the Augria Sand Dunes—a land saturated with miasma—the effect is weaker than expected. Feeble.”
+“Regrettably, Garfiel was defeated by Aldebaran’s stratagem and suffered severe injuries. Unconscious. One would hope for the effect of the Divine Protection of Earth Spirits, but he had the misfortune to be wounded in the Augria Sand Dunes… a land saturated with miasma, and the effect is weaker than expected. Feeble.”
 
 “Garf…”
 
 Beside the brooding Roswaal, Frederica, who had accompanied him to the Barielle Domain, hung her head in frustration upon hearing from Clind of the condition of Garfiel, who had been with Subaru and the others.
 
-What showed in her profile was not disappointment or dismay at Garfiel for failing to fulfill the role expected of him, but rather relief that he was alive and deep anxiety imagining his pain.
+What showed in her profile was not disappointment or dismay at Garfiel for failing to fulfill the role expected of him, but rather relief that he was alive and deep concern as she imagined his pain.
 
 Roswaal, too, felt relief at Garfiel’s survival, and yet—
 
-“…I can’t quiiite make sense of it. To begin with, Al-dono’s true ability should fall far short of Garfiel’s. Of course, Garfiel is still mentally immature, so the possibility that his mind was attacked and an opening exploited is ceeertainly there, though.”
+“…I can’t quiiite make sense of it. To begin with, Al-dono’s true ability should fall far short of Garfiel’s. Of course, Garfiel is still mentally immature, so I suppose it’s pooossible that his mind was attacked and the opening exploited, though.”
 
 “…With Garf, that is the most likely explanation. That boy is far too soft.”
 
 “Kindness is not something to be reproached. Even for the sake of self-discipline, there is no need to choose harsh words deliberately. Observation.”
 
-“Honestly, a man like you, only at times like this…”
+“Honestly, what a man you are. Only at times like this do you…”
 
 At Clind’s considerate words, Frederica ground her fangs with a complicated expression.
 
@@ -60,7 +60,7 @@ The acquaintance between these two went back more than ten years, to when Freder
 
 At first, Frederica had adored Clind like an older brother, trailing after him at every turn calling “Nii-sama, Nii-sama,” but around the time Frederica began to grow taller, their relationship had changed completely.
 
-Knowing the circumstances behind what had triggered it, Roswaal sympathized with Clind’s side, but Frederica, having been abruptly pushed away, could not accept it. Seeing her continue to loathe him endlessly like a viper because of that left Roswaal with little to say.
+Knowing the circumstances behind what had triggered it, Roswaal sympathized with Clind’s side, but Frederica, having been abruptly pushed away, could not accept it. And since that was why she went on endlessly loathing him like a viper, there was little Roswaal could say.
 
 Be that as it may—
 
@@ -76,7 +76,7 @@ Be that as it may—
 
 At Clind’s words, Roswaal narrowed his eyes and sank into thought.
 
-Roswaal’s state of mind was roughly the same as Frederica’s, who stood with her emerald eyes wide in disbelief, unable to swallow the torrent of information. Where he differed from her was that, even while exposed to this flood of news enough to leave anyone stunned, Roswaal still had a choice.
+Roswaal’s state of mind was roughly the same as Frederica’s, who stood with her emerald eyes wide in disbelief, unable to swallow the torrent of information. Where he differed from her was that, even while exposed to a flood of information that would naturally leave anyone stunned, Roswaal still had a choice.
 
 Namely, whether this had already reached the stage where he ought to fulfill his promise to Subaru.
 
@@ -90,7 +90,7 @@ If Natsuki Subaru swore to keep picking up *everything*, then should he ever let
 
 Whether Priscilla counted among the *everything* Subaru spoke of had been a thorny question.
 
-Yet judging that the death of Priscilla—his ultimate political rival—would serve as a tailwind for Emilia in winning the Royal Selection, Roswaal had deemed her death outside the bounds of their pact. —More than that, from everything he had heard of Priscilla’s death, he felt it ought not to be overturned.
+Yet judging that the death of Priscilla—a political rival, in the end—would serve as a tailwind for Emilia in winning the Royal Selection, Roswaal had deemed her death outside the bounds of their pact. —More than that, from everything he had heard of Priscilla’s death, he felt it ought not to be overturned.
 
 Priscilla Barielle’s death was the result of Priscilla Barielle’s own choice.
 
@@ -110,9 +110,9 @@ In Beatrice, who had reportedly been captured alongside Subaru, Roswaal harbored
 
 It was not because Beatrice was a Great Spirit who had mastered the Yin affinity, nor because she was a supreme being created by the world’s greatest mage, the Witch of Greed, Echidna, nor even because, as Subaru’s contracted spirit, she would surely try to protect him with fierce devotion and resolve.
 
-To Roswaal, it was a thoroughly incomprehensible and indigestible feeling, utterly devoid of any basis.
+To Roswaal, it was a thoroughly incomprehensible and indigestible feeling, but there was no basis for it.
 
-The fact that Roswaal simply found himself wanting to believe in Beatrice.
+No basis for how Roswaal found himself wanting to believe in Beatrice.
 
 “—Lord Margrave, please go, sir.”
 
@@ -122,7 +122,7 @@ Seated with them in the mansion’s parlor to discuss the future of the Barielle
 
 At Clind’s sudden appearance via *compression* teleportation and the report that followed, Schult had repeatedly let out startled “Eh?” and “Awah” sounds, yet from the young boy’s face as he now spoke those words to Roswaal, much of his former frailty had been pared away—no, concealed.
 
-That untouchable makeup laid over weakness is what people call courage and resolve.
+That concealing, untouchable makeup is what people call courage and resolve.
 
 “I apologize in Al-sama’s place for what he has done, sir. And on top of that, I beg you not to let Al-sama do anything more dangerous, sir.”
 
@@ -144,7 +144,7 @@ Not understanding what it meant, Frederica’s confusion only deepened, but Rosw
 
 Roswaal had thought that no matter how many words he spent, Clind would never make that decision again. Meeting Roswaal’s gaze, Clind faintly relaxed his lips and said,
 
-“I was kicked in the back by the radiance of a soul far too dazzling, telling me to remain a bystander no longer. Envy.”
+“The radiance of a soul far too dazzling kicked me in the back and told me to remain a bystander no longer. Envy.”
 
 ***
 
@@ -160,9 +160,9 @@ Meanwhile, Ram wore an unmistakably skeptical look, and Meili tilted her head wh
 
 “I don’t really get what you’re saying at aaall,”
 
-blurting out a reaction much like Emilia’s.
+letting slip the sort of comment Emilia might make.
 
-If Clind had been present, perhaps someone would have taken Old Man Rom’s report a little more calmly, but having just brought Rem and Ram here, they had already asked him to go fetch Roswaal and the others, so his reaction was nowhere to be seen.
+If Clind had been present, perhaps someone would have taken Old Man Rom’s report a little more calmly, but he had only just brought Rem and Ram here when they had asked him to go fetch Roswaal and the others, so there was no seeing his reaction.
 
 Still, not having to hear this alongside Roswaal before bracing herself might have been a small mercy.
 
@@ -172,11 +172,11 @@ Still, not having to hear this alongside Roswaal before bracing herself might ha
 
 Beside Petra, whose voice trembled faintly, *Subaru* crossed his arms and muttered those words.
 
-Petra drew her chin back at that, though naturally she had no room to let her heart flutter just because she and the boy she loved had reached the same answer.
+Petra dipped her chin at those words, though even she had no room to let her heart flutter at having reached the same answer as the boy she loved.
 
 The extraordinary power—the Authority—wielded by Al, deduced by Old Man Rom after clashing with him once.
 
-Repelling Garfiel and Ezzo at the Pleiades Watchtower; holding his own against Reinhard in the Augria Sand Dunes, even with the Divine Dragon’s help; breaking through the five hundred members of the Felt camp under Old Man Rom’s command with just three people; and finally dodging a thoroughly furious Emilia who wasn’t holding back at all to spirit Roy Alphard of Gluttony out of the Royal Capital.
+Repelling Garfiel and Ezzo at the Pleiades Watchtower; holding his own against Reinhard in the Augria Sand Dunes, albeit with the Divine Dragon’s help; breaking through, with a party of just three, the five hundred members of the Felt camp under Old Man Rom’s command; and finally dodging a hopping-mad Emilia who wasn’t holding back at all to spirit Roy Alphard of Gluttony out of the Royal Capital.
 
 How Al had managed to pull off that whole string of outrageous crimes—at last, the dots connected.
 
@@ -218,7 +218,7 @@ Ram and Old Man Rom—the two sharpest minds here—were about to race ahead wit
 
 “I am the same as Emilia-sama. Turning back time, did you say? Nee-sama, what on earth does that…”
 
-“Indeed. Rom-sama’s explanation was inadequate for Rem, who has only just awakened and isn’t yet back in form. —Look closely at this.”
+“Indeed. Rom-sama’s explanation was inadequate for Rem, who has only just awakened and isn’t yet back in form. —Take a look at this.”
 
 “Is that a holy gold coin?”
 
@@ -236,11 +236,11 @@ Before the holy gold coin could hit the floor, however, Emilia moved swiftly and
 
 The expression on Ram’s face as she accepted the holy gold coin was truly something to behold.
 
-“*Wait, Ram was trying to show it falling so she could say, ‘I dropped it because I didn’t know, but if I’d known it would fall, I wouldn’t have dropped it,’ right?*”
+“*Wait, Ram was trying to show it falling so she could say something like, ‘It fell because I didn’t know it would, but if I’d known, I could’ve kept from dropping it,’ right?*”
 
-“Probably. Still, this works out nicely—let’s leave explaining things to Emilia nee-sama and Rem nee-sama up to Ram nee-sama. I can’t afford to get caught up enjoying a chat with the two of them right now.”
+“Probably. Still, this works out nicely—let’s leave explaining things to Emilia nee-sama and Rem nee-sama up to Ram nee-sama. This is no time for me to be getting my fill of chatting with the two of them.”
 
-Sorry to Ram, but leaving the lecture to her until Emilia and Rem caught up, Petra racked her brains over the problem ahead—specifically, how to deal with Al.
+She felt bad for Ram, but Petra left the lecture to her until Emilia and Rem caught up, and racked her brains over the problem beyond that—specifically, how to deal with Al.
 
 She wanted to know a little more about the details of Al’s Authority. And if she could disprove *Subaru*’s earlier guess—
 
@@ -280,9 +280,9 @@ And among the things she had been able to learn, there was unmistakably somethin
 
 Even if, once everything was over, this brain of hers boiled over.
 
-“And besides, I have a thought.”
+“And besides, I’ve been thinking.”
 
-“…A thought about whaaat?”
+“…Thinking whaaat?”
 
 “If what Grandpa Rom says is right, and Al-san’s Authority works the way I’m imagining…”
 
@@ -298,7 +298,7 @@ What she said was—
 
 “—So the one who put Reinhard’s mother to sleep was Reinhard, that bastard?”
 
-Felt felt a bitter pang at how uncharacteristically she had hesitated to say those words aloud.
+It left Felt bitter with herself that, so unlike her, she had hesitated to say those words aloud.
 
 It wasn’t because it involved Reinhard. No—in a sense, it was.
 
@@ -336,7 +336,7 @@ Ezzo, who frequently weighed in on the management of the Astrea estate, often he
 
 And naturally, the person in all the world who tore Reinhard down the hardest, insulted him the most, and smeared mud across his title as the ideal, greatest knight was Felt herself.
 
-All those varied words and actions from the people of his camp—Reinhard simply took them in stride.
+All those varied words and actions from the people of his camp—Reinhard had always taken them in.
 
 And what did he do as he took them in? —He laughed.
 
@@ -346,15 +346,15 @@ In those moments alone, as if he hadn’t given up on a single thing.
 
 “Even if the bastard can hide how he really feels, nobody can fake a laugh like that.”
 
-That was Felt’s conclusion—a thought only someone who saw Reinhard for what he was, unlike the fools who piled excessive expectations on him, could ever arrive at.
+That was Felt’s conclusion—a thought only someone who saw Reinhard for what he was, unlike the types who were so eager to pile excessive expectations on him, could ever arrive at.
 
 Which was why the only ones besides Felt who would describe Reinhard that way were the people of their camp, the knights who were Reinhard’s close friends, and—
 
-“Gotta add another reason why I figure the bastard can’t keep secrets—’cause he’s your brat.”
+“Kinda makes me wanna add another reason why I figure the bastard can’t keep secrets—’cause he’s your brat.”
 
 Scratching her head, Felt looked down at Heinkel right in front of her. Punched square in the nose, he had dropped to one knee on the spot, gripping the sword she had tossed back to him, his face drained completely pale.
 
-He was squeezing the hilt so hard his fingers and hand had gone white and were trembling violently.
+He was squeezing the hilt so hard his fingers and hand had gone white and were trembling with a rattle.
 
 That the emotion driving him was neither anger, nor fear, nor sorrow came through to Felt vividly from Heinkel’s wavering blue eyes.
 
@@ -362,7 +362,7 @@ If one word best captured that emotion, it was despair.
 
 The unavoidable, inescapable despair of someone whose secret—the one thing that must never be known—had been exposed. Etched deeply into him, it bound Heinkel’s entire body and drove him into a corner.
 
-He looked so utterly pathetic that for a moment Felt had the illusion despair itself might pluck Heinkel’s life away.
+He looked so utterly pathetic that Felt was half fooled into thinking despair itself might pluck Heinkel’s life away.
 
 Still, Heinkel probably couldn’t die that easily. If despair overwhelming him were enough to take his life, it would have happened long ago.
 
@@ -374,7 +374,7 @@ Narrowing her red eyes at his reaction beneath the starry sky looking down on th
 
 —Having decided to enter the Royal Selection, Felt had taken Reinhard as her knight.
 
-To Felt, Reinhard was the world’s strongest knight, known as the Sword Saint, and at the same time the culprit who had separated Felt from Old Man Rom—and furthermore, the infuriating guy who had tried to force manners, dresses, and high-heeled shoes onto an unwilling Felt.
+To Felt, Reinhard was the world’s strongest knight, known as the Sword Saint, and at the same time the culprit who had separated Felt from Old Man Rom—and furthermore, the infuriating guy who had tried to force culture, dresses, and high-heeled shoes onto an unwilling Felt.
 
 With that as her starting point, she had never gone out of her way to pry into Reinhard’s affairs—yet things reached her ears whether she wanted them to or not.
 
@@ -382,9 +382,9 @@ How Reinhard was treated within House Astrea, and how the world at large viewed 
 
 Most common among the tales were the various rumors surrounding the death of the previous Sword Saint, Theresia van Astrea; the incident that had led to Reinhard, having inherited the Divine Protection of the Sword Saint, being formally recognized as the Sword Saint—when, at the age of eight, he had thwarted an invasion of the Kingdom engineered by schemers from the three nations; and the indelible stain that, up until around the time he joined the knights, he had been completely under Heinkel Astrea’s thumb.
 
-Reinhard himself had never spoken much of any of those, and Felt had never pressed him on them, yet now nothing but contradictions kept piling up.
+Reinhard himself had never spoken much of any of those, and Felt had never pressed him on them, yet now her sense that something was off only kept growing.
 
-The biggest of them was the claim that Reinhard had been Heinkel’s puppet.
+What felt most off was the claim that Reinhard had been Heinkel’s puppet.
 
 If that were true, then what on earth had all of Heinkel’s desperate struggles been for?
 
@@ -410,13 +410,13 @@ If his wife mattered more to him than anything else, nothing placed on the oppos
 
 And if so—
 
-“Your… the way you care about people is twisted all to hell.”
+“You bastard, your… the way you care about people is twisted all to hell.”
 
 “—!”
 
-In an instant, the cowering Heinkel clenched his back teeth, and a flash of light tore through the air.
+In that instant, the cowering Heinkel clenched his back teeth, and a flash of light tore through the air.
 
-Feeling the wind of swelling sword aura a beat later, Felt only just realized that the glint she had seen was Heinkel’s strike—that his blade had been drawn in the blink of an eye—from the coldness of the sword’s tip now pressed against her throat.
+A beat later, Felt sensed wind in the swelling sword aura, and she finally understood that the glint she had seen was Heinkel’s strike—that his blade had been drawn in the blink of an eye—from the coldness of the sword’s tip now pressed against her throat.
 
 “Stop… blabbering on… about things that don’t… concern you.”
 
@@ -424,7 +424,7 @@ Feeling the wind of swelling sword aura a beat later, Felt only just realized th
 
 “Don’t move!”
 
-At the roar of Heinkel, his eyes bloodshot and foam gathering at the corners of his mouth, Felt bit the inside of her cheek, regretting her blunder in pushing him too far.
+At the roar from Heinkel, his eyes bloodshot and foam gathering at the corners of his mouth, Felt bit the inside of her cheek, regretting her blunder in pushing him too far.
 
 Unlike the obvious intimidation from earlier when she had been able to punch him back, the intensity radiating from Heinkel now carried unmistakable *killer intent*.
 
@@ -438,17 +438,17 @@ Before Felt as she tensed her body, Heinkel’s blue eyes shook violently.
 
 “—Shut up!”
 
-Catching on the edge of Heinkel’s words, Felt couldn’t help cutting in. The very next instant, as another violent tremor crossed Heinkel’s face, he snapped.
+Something at the edge of Heinkel’s words caught at Felt, and she couldn’t help cutting in. The very next instant, as another violent tremor crossed Heinkel’s face, he snapped.
 
-Drawn back for a split second, the tip of the sword surged forward with greater speed, thrusting a step deeper—or so it seemed in that fraction of a moment.
+The tip of the sword drew back for an instant, then came again, faster this time, about to plunge a full step deeper—or so it seemed, in that very split second.
 
 “Do me a favor and don’t set the old man off.”
 
 “Gah?!”
 
-A figure leaped smoothly in, and with the stone sword in hand—the Stone Dragon Blade—ruthlessly walloped the kneeling Heinkel on the side of the head, sending him sprawling to the ground.
+A figure came hopping in, and with the stone sword in hand—the Stone Dragon Blade—ruthlessly walloped the kneeling Heinkel on the side of the head, sending him sprawling to the ground.
 
-Collapsed on his side, Heinkel’s eyes rolled back white. Standing beside him and shrugging with an exasperated air was Aldebaran, who had stepped in at the critical moment.
+Heinkel collapsed on his side, his eyes rolling back white. Standing beside him and shrugging with an exasperated air was Aldebaran, who had stepped in at the critical moment.
 
 At Aldebaran’s entrance, Felt gave a small snort.
 
@@ -466,7 +466,7 @@ He was the Sword Saint, apparently the cause of his mother’s sleep, and on top
 
 “Guess it’s getting pretty irresponsible of me to keep saying I won’t ask a thing until he speaks up.”
 
-“Now that’s a fine declaration of intent. You do realize what situation we’re in?”
+“Now that’s a fine declaration of intent. You do get the situation here, right?”
 
 “From what you’ve said, you don’t mean to hurt me, and once all your business is wrapped up, you want the Royal Selection to start back up, right? Personally, I hope you lose, but right now, win or lose, what I’ve gotta do from here on out doesn’t change.”
 

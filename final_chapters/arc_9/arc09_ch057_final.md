@@ -1,6 +1,6 @@
 # Chapter 57 — The Final Service
 
-—The reason Ferris cooperated with the Aldebusters was, of course, none other than for the sake of his liege, Crusch Karsten.
+—Ferris had, of course, cooperated with the Aldebusters for no other reason than the sake of his liege, Crusch Karsten.
 
 Originally, Ferris had come to the royal capital with Wilhelm to petition the royal castle directly, hoping to join the expedition setting out along the newly opened road to the Pleiades Watchtower.
 
@@ -8,7 +8,7 @@ Aldebaran and his accomplices’ assault on the royal capital—the breakout of 
 
 “—There is something I would like to bring to your attention, and something for which I must ask your cooperation.”
 
-It was Otto, the Emilia Camp’s Internal Affairs Officer, who had laid out the situation to them and requested their aid. Hearing from him about Al—about Aldebaran’s outrages and Reinhard’s entry into the fray—Ferris, unlike Wilhelm who had leaned eagerly into the fight, had not been all that inclined to offer his full cooperation.
+It was Otto, the Emilia Camp’s Internal Affairs Officer, who had laid out the situation to them and requested their aid. Hearing from him about Al—about Aldebaran’s outrages and Reinhard’s entry into the fray—Ferris, unlike Wilhelm, who was raring to go, had not been all that inclined to offer his full cooperation.
 
 In ordinary times, as a member of the Royal Guard, he certainly felt anger toward anyone who disrupted the peace of the Kingdom. Yet what could he possibly do, when he was powerless in outright combat and even his healing magic—what was supposed to be his sole strength—could do nothing to save his most precious master?
 
@@ -18,7 +18,7 @@ Yet something happened that would not let even Ferris keep his head bowed.
 
 “It has been a long time, Felix-sama.”
 
-Coming face to face with the maid who bowed and curtsied to him—Rem—memories of speaking with her and fighting alongside her came rushing back to Ferris, and he learned that the Authority of Gluttony could be peeled away.
+When he came face to face with the maid who bowed and curtsied to him—Rem—memories of speaking with her and fighting alongside her came rushing back to Ferris, and he learned that the Authority of Gluttony could be peeled away.
 
 That meant she was nothing less than living proof that one of the two curses Crusch bore—her *memories* and the Dragon’s Blood—could be undone.
 
@@ -34,7 +34,7 @@ Even so—
 
 Battered by violent plumes of dust, howling winds, and pelting rain, Ferris pressed a hand over his mouth to keep out the grit and reflected on the unlikely role that had been thrust upon him.
 
-Using Petra’s power of *compression*—an ability that could relocate a target or bring a discussion to its conclusion in the blink of an eye—the Aldebusters had clung to their formidable foe by repeating the sheer cheat of shuttling the wounded to Ferris, having him heal them, and sending them straight back to the battlefield.
+Using Petra’s power of *compression*—an ability that could relocate a target or bring a discussion to its conclusion in the blink of an eye—the Aldebusters had clung to their formidable foe by resorting, over and over, to the outright cheat of shuttling the wounded to Ferris, having him heal them, and sending them straight back to the battlefield.
 
 That job alone had been a tall enough order, so being entrusted with the decisive move against Aldebaran and his outrageous power was something he had never dreamed of.
 
@@ -62,7 +62,7 @@ Once, there had been someone who spoke of Ferris’s power like that, and took p
 
 Both then and now, Ferris’s power still fell short of the title of Blue. Even so, he wanted to believe there had been meaning in refusing to regard it as a curse and continuing to hone it.
 
-For that sake—
+To that end—
 
 “—Roy!! If you’re out there, come! Eat me… eat my *name*!!”
 
@@ -70,7 +70,7 @@ From deep within the blinding dust, a voice carried through the roaring wind and
 
 Ferris’s healing magic had clearly worked as their trump card. Aldebaran’s violent agitation and this desperate shout were proof enough of that.
 
-Yet their opponent had not given up. —Ferris, too, drew up his slender knees and thought.
+Yet their opponent still had not given up. —Ferris, too, got a slender knee up under him and thought.
 
 “What else can I do for the person precious to me?”
 
@@ -90,13 +90,13 @@ Enduring an agony like an unseen file scraping at his soul each time it left his
 
 Natsuki Rigel. —Aldebaran’s true name, from before he called himself the Following Star.
 
-“—Ngh.”
+“—Hk.”
 
-It didn’t feel real at all. Only an irritating itch clung to the corner of his mind.
+It didn’t feel real at all. Only a nagging irritation clung to the corner of his mind.
 
-To Aldebaran, the name Aldebaran—which the Witch had called him over and over—sounded far more familiar than a name given by parents who had never once called him by it directly. Even that name had turned into a wound the moment the Witch sank into becoming the Witch of Greed.
+To Aldebaran, the name Aldebaran—which the Witch had called him over and over—sounded far more familiar than a name given by parents who had never once called him by it directly. Even that name had turned into a wound from the moment the Witch was reduced to being the Witch of Greed.
 
-By now, he didn’t even know who he had *originally* been. —Not that his own self-image mattered. What mattered was how Od Laguna recorded this pitiful life.
+By now, he didn’t even know who he had *originally* been. —But how he identified himself didn’t matter. What mattered was how Od Laguna recorded this pitiful life.
 
 So—
 
@@ -104,7 +104,7 @@ So—
 
 Though claiming it filled him with nothing but loathing, Aldebaran acknowledged it as himself.
 
-No matter how much you rejected it, resented it, or hated it, you couldn’t choose your life or your parents.
+No matter how much you rejected it, resented it, or hated it, you couldn’t choose your life or your parents, after all.
 
 “————”
 
@@ -116,7 +116,7 @@ As things stood, nobody else here should have been able to move. Still, this was
 
 “Damn it…!”
 
-He’d thought of at least forcing his *territory* onto Ferris, if nothing else, but no good. That sensation he’d almost grasped—of controlling the bug at will—had slipped away again when the Witch of Melancholy shut it down. Even setting that aside, the targeting was far too random. If it hit the Witch of Melancholy again, it would be a disaster. On top of that, Ferris’s healing magic—the spell continuously mending Aldebaran—sustained itself by drawing the mana needed for activation from Aldebaran himself.
+He’d hoped to force his *territory* onto Ferris, at least, but it was no good. That sensation he’d almost grasped—of controlling the bug at will—had slipped away again when the Witch of Melancholy shut it down. Even setting that aside, the targeting was far too random. If it hit the Witch of Melancholy again, it would be a disaster. On top of that, Ferris’s healing magic—the spell continuously mending Aldebaran—sustained itself by drawing the mana needed for activation from Aldebaran himself.
 
 And right now, because he was linked to *Aldebaran*, that supply was virtually bottomless.
 
@@ -134,7 +134,7 @@ Just as he had against Reinhard, he would bring them to bear and force a way thr
 
 With violent dizziness and a ringing in his ears, Aldebaran let out a “Huh?” and nearly dropped to one knee. Wondering if someone had attacked him, he whipped his gaze around, but nobody was there. —And then he realized.
 
-What had just made his head spin was an abnormal, crushing pressure.
+What had just made his head spin was a pressure far out of the ordinary.
 
 The pressure of not being allowed to make the wrong choice was crushing Aldebaran’s nerve in its fist.
 
@@ -142,7 +142,7 @@ The pressure of not being allowed to make the wrong choice was crushing Aldebara
 
 Looking down at his trembling right hand, Aldebaran was struck speechless.
 
-In the thick of this firefight, on the razor’s edge of everything he had done coming to nothing, his body in peak condition thanks to that infuriating healing magic, in a situation demanding the fastest and sharpest judgment possible—to get cold feet and have his brain freeze up was a sick joke.
+In the heat of this battle, on the razor’s edge of everything he had done coming to nothing, his body in peak condition thanks to that infuriating healing magic, in a situation demanding the fastest and sharpest judgment possible—to get cold feet and have his brain freeze up was a sick joke.
 
 Yet reality was no joke. Nightmarish as it was, it was fact.
 
@@ -162,9 +162,9 @@ Walking a path with no guarantee of the right answer was the same as groping bli
 
 Aldebaran couldn’t walk a road with no certainty of payoff. —Because without his Authority to lean on, Aldebaran was a hopeless good-for-nothing.
 
-Neither of the two Witches, nor the woman he loved—that good-for-nothing hadn’t been able to save any of them.
+Not the two Witches, not the woman he loved—that good-for-nothing hadn’t been able to save any of them.
 
-“—Tch.”
+“—Hk.”
 
 Once he started thinking, nothing but bad thoughts raced through his head.
 
@@ -188,7 +188,7 @@ In stark contrast to that searing heat—fierce enough to burn on contact, to sc
 
 “Stoooop it—!!”
 
-Forced to confront what he had avoided facing only by covering his ears, averting his eyes, and shoving it down into the deepest pit of his heart, Aldebaran screamed.
+On the verge of being forced to confront what he had avoided facing only by covering his ears, averting his eyes, and shoving it down into the deepest pit of his heart, Aldebaran screamed.
 
 Rejecting the voice he heard, rejecting the smile he saw, rejecting the heat seeping into him, he bared his teeth. —In that instant, his eyes forced wide caught a faint afterimage beyond the dust cloud.
 
@@ -198,11 +198,11 @@ Out of this surging regret—no, out of the worst-case disaster closing in aroun
 
 “—Roy! I’m right here! Eat me! Eat my *name*!!”
 
-The hesitation faltering in his stride, the cowardice groping for a way to die, the weakness looking to flee into another scheme, the sloth doubting his own choice—all of it shattered under the force of his foot kicking off the earth.
+The hesitation over which foot to step out on, the cowardice groping for a way to die, the weakness looking to flee into another scheme, the sloth doubting his own choice—all of it shattered under the force of his foot kicking off the earth.
 
 In that moment, Aldebaran chose to flee from the thing he feared most by throwing himself single-mindedly into seizing the option that had dropped right in front of him.
 
-—Until now, Aldebaran had used the power of his Authority to keep looking away from the singular chance to *choose*. And so, he had not known.
+—Until now, Aldebaran had used the power of his Authority to keep looking away from the once-only chance to *choose*. And so, he had not known.
 
 That when one *chooses* a single path, a choice driven solely by the desperate urge to run away from where one stands can never carve open a future for the better.
 
@@ -232,7 +232,7 @@ As long as she couldn’t figure out the trick by which Rem had nullified her fl
 
 Therefore, Yae’s aim lay elsewhere. —In pouring every last scrap of her soul into her final service.
 
-As expected of Rem, she stayed on guard against a counterattack, keeping her healing magic to the bare minimum—just enough to seal the bleeding wounds and halt the countdown to death. On top of that, she bound the unresisting Yae’s limbs with chains, thoroughly ensuring she could serve no role beyond hostage or prisoner. —Even so, Yae had to say her understanding of shinobi was still naive.
+Even Rem, naturally, was on guard against a counterattack, keeping her healing magic to the bare minimum—just enough to seal the bleeding wounds and halt the countdown to death. On top of that, she bound the unresisting Yae’s limbs with chains, thoroughly ensuring she could serve no role beyond hostage or prisoner. —Even so, Yae had to say Rem’s understanding of shinobi was still naive.
 
 So long as it wasn’t instant death, a shinobi did their job even if their head went flying.
 
@@ -250,7 +250,7 @@ A tremendous shockwave violently swallowed Aguzad Canyon and the surrounding ear
 
 Slipping away from Rem as she tried to shield Yae from the impact, escaping the canyon, and reaching the top of the cliff—there, Yae was forced to feel to the bone just how inadequate Al’s accomplices, herself included, had been.
 
-Amid a cloud of dust vast enough to blanket the entire sprawling canyon, Al had not only failed to reach the Mogolade Great Crater, he had been pinned down by the enemy right after climbing out.
+With her view filled by a cloud of dust vast enough to blanket the entire sprawling canyon, Al, far from having reached the Mogolade Great Crater, had been pinned down by the enemy right after climbing out.
 
 It was an ordeal he would never have had to endure if Yae, *Aldebaran*, Roy Alphard, and Heinkel—the accomplices Al had gathered—had done their jobs.
 
@@ -262,7 +262,7 @@ Her sight was scrambled by dust, sound by the rumbling earth, scent by the swirl
 
 In all likelihood, no one could make fuller use of these conditions than a shinobi. Feeling grateful for the first time in her life that she had been abducted to the shinobi village, Yae sped briskly toward her target.
 
-This time, no matter what, to be of use to him—
+This time, no matter what, to lend him her strength—
 
 “—Roy! I’m right here! Eat me! Eat my *name*!!”
 
@@ -270,11 +270,11 @@ This time, no matter what, to be of use to him—
 
 “—Al-sama.”
 
-Bursting through the hanging dust, she caught the man’s lunging body head-on in her arms. Feeling the warmth of his body, its weight, the pulse of his life against her skin, Yae was genuinely bewildered by her own action.
+As the man came bursting out through the hanging dust, she caught his body head-on in her arms. Feeling the warmth of his body, its weight, the pulse of his life against her skin, Yae was genuinely bewildered by her own action.
 
 “—Ya… e?”
 
-Stopped short and pitching forward, Al peered down at Yae’s profile right beside him and murmured her name as if he were seeing something impossible.
+Forcibly stopped and pitching forward, Al peered down at Yae’s profile right beside him and murmured her name as if he were seeing something impossible.
 
 What trembled in his voice was astonishment and confusion, yet Yae felt the exact same way. —No, considering her resolve up until a split second ago, Yae was even more bewildered than Al.
 
@@ -282,7 +282,7 @@ What trembled in his voice was astonishment and confusion, yet Yae felt the exac
 
 She had a rough grasp of the situation Al was in.
 
-Cornered by some means, he was trying to find a way out amid this chaos. To do that, he needed to use Gluttony, and helping him reach the Sin Archbishop in the dust was the best—and final—service Yae could perform to let Al achieve his goal.
+Cornered by some means, he was trying to find a way out amid this chaos. To do that, he needed to use Gluttony, and rushing to the Sin Archbishop in the dust was the best—and final—service Yae could perform to let Al achieve his goal.
 
 Knowing all that, Yae had blocked Al’s path. Thrown her whole body into him and held him back.
 
@@ -292,7 +292,7 @@ Why? She asked her own stunned self. —Yae was terrified of Al, which was why s
 
 “*—It is love.*”
 
-The image of Rem, who had stated that without hesitation in answer to the question, flashed through her mind, and Yae’s breath caught.
+At the question rising in her, the image of Rem, who had declared that without hesitation, flashed through her mind, and Yae’s breath caught.
 
 No, absolutely not. They might both be maids trying to see their masters’ goals fulfilled, but Yae and Rem were driven by completely different things at their core. She wasn’t any kind of reference.
 
@@ -306,13 +306,13 @@ And yet—
 
 “—It seems I can’t bear the thought of forgetting you, Al-sama.”
 
-—She didn’t want to lose him for all eternity.
+—It wasn’t that I wanted to lose you for all eternity.
 
 ***
 
 “————”
 
-At Yae, holding him in her arms and voicing that reason, a blank emptiness fell over Aldebaran.
+As Yae held him fast in her arms and voiced her reason for it, Aldebaran went blank.
 
 He didn’t understand. He didn’t understand. There was far too much he didn’t understand. —Aldebaran’s *territory* had broken Yae’s mind, and she was supposed to have become his absolute collaborator on the condition of his death.
 
@@ -320,7 +320,7 @@ That self-serving trust in Yae had been betrayed at the most critical moment of 
 
 Had she been lying in wait all along, counting down to the single best moment to betray him?
 
-He didn’t understand. He didn’t understand. Only, now that his feet had stopped, Aldebaran was caught up to. —By the voice he had tried to outrun most of all, the one he had covered his ears against, looked away from, and shoved to the bottom of his heart.
+He didn’t understand. He didn’t understand. Only, now that his feet had stopped, something caught up with Aldebaran. —The voice he most wanted to escape, the one he had covered his ears against, looked away from, and was supposed to have shoved to the bottom of his heart.
 
 “*—Look there, once again, mine is the victory.*”
 
@@ -332,11 +332,11 @@ He stood here now atop a drift of ashes—regrets piled high from failing to acc
 
 “What…”
 
-What was a victory about it, Priscilla?
+What about that was a victory, Priscilla?
 
-You died. You died, didn’t you? Dying means losing. Dying means never getting to see your wish come true. The only ones in this world who don’t end when they die are me and Natsuki Subaru. So you weren’t one of them.
+You died. You died, didn’t you? You died, and that means you lost. You died, and that means you can’t fulfill your wish anymore. The only ones in this world who don’t end when they die are me and Natsuki Subaru. So that wasn’t you.
 
-So what on earth are you calling a victory? You were the last woman in the world who’d ever be a sore loser, so did you turn into one at the very, very end?
+And yet, what on earth about that was supposed to be a victory? No woman in this world was less suited to being a sore loser, and yet were you one at the very, very end?
 
 Why did you smile at the end, Priscilla?
 
@@ -356,7 +356,7 @@ An earnest brilliance—the very same light the Witch had once held—kindled in
 
 It wasn’t Aldebaran’s fault.
 
-“—Tch, how could it not—”
+“—Hk, how could it not—”
 
 —be? A sudden surge of violent emotion boiled up inside him.
 
@@ -372,7 +372,7 @@ A voice like silver bells, one not even the clouds of dust could get in the way 
 
 Springing to her feet and hurrying up out of the canyon in a leap, Emilia was stunned by the sight.
 
-“I thought that was a reaaally big shake, and…”
+“Here I thought it was a reaaally big shake, and now…”
 
 Dust thick enough to swallow her whole field of view, the unceasing roar of the wind, and a trembling in the earth that was only growing stronger instead of fading—things had gotten completely out of hand while she was knocked out.
 
@@ -392,9 +392,9 @@ Rem was supposed to have been holding Yae back. If Yae was here, that made her w
 
 “Right away—”
 
-She would catch up and make her talk—and the very instant she kicked hard off the ground, something huge came pushing aside the dust from beyond the embracing Al and Yae in Emilia’s line of sight.
+She would catch up and get an answer out of her—it was the very instant she kicked hard off the ground with that in mind. —In Emilia’s field of view, from beyond the embracing Al and Yae, a great change came, pushing the dust aside.
 
-It was the true source of the tremors that had never stopped beneath her soles, the endless shriek of the earth. Surging forward while violently shaking the ground was a massive flash flood.
+It was the true source of the tremors that had never stopped beneath her soles, and of the endless shriek of the earth. Surging forward while violently shaking the ground was a massive flash flood.
 
 Seeing it bear down to sweep away the battlefield and everything on it without mercy, Emilia pushed off the ground even faster without a second thought,
 
@@ -440,17 +440,17 @@ Emilia called herself the Witch of Glaciation, and indeed, she wielded power wor
 
 Just as she had shielded Aldebaran from the boulder trap he’d set in the canyon, if Emilia was exerting her power right now to protect Aldebaran as well—
 
-Thinking that, he finally realized it, far too late. —Emilia had been properly looking at Aldebaran, and she had been trying to talk to him, too.
+Thinking that, he finally realized it, far too late. —Emilia really had been looking at Aldebaran, and she had been trying to talk to him, too.
 
 “I—”
 
 A hoarse voice leaked from his throat, and nothing came after it.
 
-Only, he felt as though there had been a huge, huge, irreversible crossed wire between them. —From even before his Authority was sealed, a missed connection that could no longer be redone or taken back.
+Only, he felt as though there had been a huge, huge crossed wire between them, a huge one past all taking back. —From even before his Authority was sealed, a crossed wire that could no longer be redone, could no longer be taken back.
 
 “*—Look there, once again, mine is the victory.*”
 
-What was a victory about it? In the end, he still didn’t know.
+What about that was a victory? In the end, he still didn’t know.
 
 Still, Priscilla, saying that and smiling in triumph—you really were—
 

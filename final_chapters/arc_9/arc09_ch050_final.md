@@ -22,7 +22,7 @@ Roswaal laughed at the sight of Ezzo making that bold boast even as tears stream
 
 There was neither exasperation nor irony in it. —Yes, that was precisely what it meant to be a mage.
 
-In magic, imagination was everything. Whatever one could envision, magic could make real.
+In magic, imagination was vital. Anything you could imagine, magic could do.
 
 “Isn’t that right, Teacher.”
 
@@ -38,7 +38,7 @@ At the very last instant, that cool voice and a pair of strong arms saved both R
 
 Looking at Clind, who was supporting him, Roswaal let out a breath.
 
-The all-purpose steward who had soared into the far reaches of the sky during the battle, shattered a star, and returned. At some point he had fitted his monocle back over his eye and retracted the black horn on his head, returning to his usual state. Still, it seemed he had not managed to restore his customary impeccable grooming, leaving him in the rare sight of disheveled clothes.
+The all-purpose steward who had soared into the far reaches of the sky during the battle, even shattered a star, and returned. At some point he had fitted his monocle back over his eye and retracted the black horn on his head, returning to his usual state. Still, it seemed he had not managed to restore his customary impeccable grooming, and with his clothes in disarray, he made for a rare sight.
 
 “Even so, coming away practically unscathed aside from your butler’s uniform—being a Dragonkin really iiis cheating, isn’t it.”
 
@@ -54,7 +54,7 @@ Sprawled forward on the ground and unable to get up, Ezzo offered that sore-lose
 
 “In that case, allow me to return those exact same words to you. Returned. —Were you not the one who was supposed to devote himself to being a clever, underhanded, mediocre mage, Master? Confirmation.”
 
-Narrowing his eyes behind his monocle, Clind hit the mark on Roswaal’s thoughts with pinpoint accuracy.
+Narrowing his eyes behind his monocle, Clind put Roswaal’s thinking into words with pinpoint accuracy.
 
 That had certainly been his intention. And yet Roswaal had been unable to stick to it.
 
@@ -70,7 +70,7 @@ At Roswaal’s answer, Clind fell silent. For some reason, so did Ezzo.
 
 “‘For some reason’ is a bit too disingenuous, perhaaaaps?”
 
-Clind had known him for ages, of course, and with Ezzo, their minds had come to the very brink of mingling when they cast that super-magic moments ago.
+Clind had known him for ages, of course, and as for Ezzo, his mind and Roswaal’s had come to the very brink of mingling when they cast that super-magic moments ago.
 
 The feelings and prayers Roswaal held within could scarcely have been hidden from him.
 
@@ -104,11 +104,11 @@ After watching the Dragonkin ascend into the heavens to intercept the falling st
 
 Not a shred of the arrogance that would assume certain victory existed within the Divine Dragon at that moment.
 
-And so the Dragon, following the conviction of the personality dwelling within its dragon husk, chose one of the two—and with the breath it unleashed, took aim at the colossal hole in the earth far removed from the battlefield.
+And so the Dragon, following the conviction of the personality dwelling within its dragon husk, chose one of the two—and with the breath it unleashed, took aim and struck the colossal hole in the earth far removed from the battlefield.
 
 Why Aldebaran’s band had been heading for that place remained unknown.
 
-Yet the Divine Dragon’s action could not possibly be unrelated to their objective, and it had prioritized that breath-strike upon that hole even knowing it meant its own defeat.
+Yet the Divine Dragon’s action could not possibly be unrelated to their objective, and it had prioritized that breath-strike upon that hole, fully prepared to be struck down for it.
 
 What that meant would surely be proven from here on.
 
@@ -122,13 +122,13 @@ All that remained was—
 
 That was the part expected of her, and the role she had to fulfill, Rem told herself.
 
-Al had used an Authority beyond all standard—*time reversal*—to break through every obstacle that had stood in his path thus far. What was needed to stop him was an irregular.
+With *time reversal*, an Authority beyond all standard, Al had broken through every obstacle that had stood in his path thus far—and what was needed to stop him was an irregular.
 
-“Certainly, that helmet bastard’s Authority is a fearsome thing. By and large, even in all my years, I’ve rarely run into a power so far outside the bounds of reason. —Still, no matter how strong a power is, it’s nothing more than a human being who wields it.”
+“Certainly, that helmet bastard’s Authority is a fearsome thing. By and large, even in all my years, I’ve rarely run into a power so far outside the bounds of reason. —Still, no matter how strong a power is, the one who wields it is nothing but a human being.”
 
 “Pile countless unforeseen twists onto him, and keep forcing the helmet bastard to use his Authority. There’s a limit to how far back he can turn time. Stack them, stack them, and stack them till he’s buried.”
 
-“Once you’ve whittled away all his margin to spare, even that helmet bastard will make an irrecoverable slip. —That’s how you seize a chance at victory against him.”
+“Once you’ve whittled away the last of his reserves, even that helmet bastard will make an irreparable slip. —That’s how you seize a chance at victory against him.”
 
 Such had been the proposal of Old Man Rom, who had once driven Al to within a single step of defeat.
 
@@ -154,7 +154,7 @@ With a roar, Rem put everything she had into a full swing, and the iron ball tra
 
 Straight ahead in the spinning spiked iron ball’s sights stood the red-haired shinobi, Yae Tenzen—the battle that had been raging mid-fall down the five-thousand-meter Aguzad Canyon had now shifted into its next stage against this formidable shinobi.
 
-A disk of ice conjured in midair, serving as the footing for a contest of sheer strength.
+A disk of ice conjured in midair, serving as the footing for a contest of raw ability.
 
 Even that had been the result of Rem working together with Emilia to force an irregular onto the enemy, yet she could not help feeling frustrated at having been dragged into this situation in the first place.
 
@@ -164,7 +164,7 @@ Al and his side were not the only ones who had an irregular thrust upon them. So
 
 Roaring as it killed the wind, the strike was heavy and sharp.
 
-The threat of that spiked iron mass was not something that could be deflected by bundling thin threads, no matter how keen the technique. It surged straight toward Yae, the irregular in their way.
+The threat of that spiked iron mass was not something that could be deflected by bundling thin threads, no matter how keen the technique. It surged straight toward Yae, the irregular herself.
 
 “——Hk!”
 
@@ -176,9 +176,9 @@ A sharp, oddly carefree shout met the iron ball with a ringing crack.
 
 It was the crisp sound of Emilia, positioned on the far side of Yae, kicking the oncoming iron ball away with a foot clad in an ice boot. Emilia’s long, slender leg swept around, hurling the iron ball back by sheer force—sending it chasing after Yae’s slim figure as she cartwheeled clear.
 
-Unrelentingly, the iron ball sank its teeth toward Yae’s flank—
+And with that, the iron ball mercilessly sank its teeth into Yae’s flank—
 
-“Not going to happen.”
+“Except it doesn’t.”
 
 The instant she spoke, steel threads peeled up the surface of the ice disk where Yae’s hands had touched down during her cartwheel, wrapping around her to form a shield that caught the pursuing iron ball.
 
@@ -228,9 +228,9 @@ The instant she answered the grimacing Yae, six figures burst out from behind Em
 
 Each of them moved with rich individuality, as if possessing a will of its own, pulling free the deflected weapons stuck into the ice disk and lunging all at once at Yae as she ran along the chain. If even one of those icy fingertips reached her, it would be the foothold they needed to corner the nimble Yae—
 
-“Unfortunately, fighting multiple opponents is my best specialty.”
+“Unfortunately, fighting multiple opponents is what I’m best at.”
 
-In an instant, twenty dancing steel threads bound the lunging ice Natsuki Subarus. The steel threads looped around necks, torsos, and limbs pulled taut, mercilessly slicing all six to pieces.
+In an instant, twenty dancing steel threads bound the lunging ice Natsuki Subarus. The steel threads caught around their necks, torsos, and limbs drew tight, and all six were gruesomely sliced to pieces.
 
 “Subaru—!!”
 
@@ -238,17 +238,17 @@ In an instant, twenty dancing steel threads bound the lunging ice Natsuki Subaru
 
 Rem’s and Emilia’s cries overlapped at the pitiful wreckage of the ice Natsuki Subarus.
 
-Beyond the scattering shards of the ice statues, Yae kept running along the chain straight toward Rem. Making a split-second decision, Rem let go of the morningstar’s handle, depriving Yae of her foothold’s anchor. Ready to drive a full-body spinning back kick into the shinobi as she flailed in midair—
+Beyond the scattering shards of the ice statues, Yae kept running along the chain straight toward Rem. Making a split-second decision, Rem let go of the morningstar’s handle, depriving Yae of her foothold’s anchor. Rem twisted her body hard, ready to drive a back kick into the shinobi, who would surely be left flailing in midair—
 
 “I’d really rather not take a direct hit from an oni’s kick.”
 
-At the edge of her vision, Yae let the tension drop from her knees, matching the slackening chain.
+At the edge of Rem’s vision, Yae let the tension drop from her knees, matching the slackening chain.
 
 Dropping her hips without losing her balance in midair, Yae flicked a lethal thread from her fingertips that looped around Rem’s neck. An instant before her head was severed or her breath cut off—beneath Yae’s feet, the chain snapped taut, overturning her expectations.
 
 “Wha—”
 
-Wide-eyed, Yae instantly flicked off the chain with her toes to leap clear—an impressive reflex, if nothing else. Her eyes locked squarely onto what had pulled the morningstar’s chain in Rem’s place.
+Wide-eyed, Yae instantly flicked off the chain with her toes to leap clear—a reflex that could only be called impressive. Her eyes locked squarely onto what had pulled the morningstar’s chain in Rem’s place.
 
 It was the first ice Natsuki Subaru, the one who had fallen with a stone sword through his chest. —Even after falling, the ice Natsuki Subaru who refused to give up the fight had saved Rem.
 
@@ -272,7 +272,7 @@ Inside Yae, her assessment of Al as a capricious, terrifying monster remained un
 
 “When both sides are at full strength, there’s gaps you just can’t do nothin’ about. So what we do to close that gap bit by bit is those sneaky little tricks we’ve been polishin’ all this time.”
 
-“Strip away your opponent’s full strength, and even a chance to slit a superior’s throat comes walkin’ right up to you. —That’s our bloody way of gettin’ by in this world.”
+“Strip away your opponent’s full strength, and even a chance to slit a superior’s throat comes walkin’ right up to you. —That’s our blood-soaked way of gettin’ by in this world.”
 
 Such had been the counsel of the Wicked Elder, the village chief who had drilled the shinobi way of life and its arts into Yae.
 
@@ -312,7 +312,7 @@ Swallowing her bitter feelings, Yae murmured while keeping an unruffled look on 
 
 In truth, the blow had hurt considerably, but she could not let that show. A shinobi never gave the enemy information. If she let them take any, it was false information meant to lead them astray.
 
-With a solid impact like that, both Rem and Emilia watching would judge that Yae had taken heavy damage. If Yae looked completely unfazed despite that, human nature would make them hesitate to press the attack.
+With a solid impact like that, Rem, of course, and Emilia too, who had been watching, would judge that Yae had taken heavy damage. If Yae looked completely unfazed despite that, human nature would make them hesitate to press the attack.
 
 “Emilia-sama!”
 
@@ -326,13 +326,13 @@ She would not call them thoughtless. They were desperate, throwing everything th
 
 “In that case, I’ll answer with my own bad habits of hand and foot!”
 
-Countering them, Yae spread the toes of both feet wide, manipulating twenty steel threads together with both hands.
+Countering them, Yae spread the toes of both feet wide and, using them together with both hands, manipulated twenty steel threads.
 
 Tangling her threads around the numerous ice and stone blades stuck into the ice disk beneath them, she sent them dancing through the air to meet the charging Rem and Emilia head-on.
 
 Guided by her deft fingerwork, wind-slicing blades and invisible, soundless steel threads formed a twofold assault of heavy and light, whipping up a shredding gale across the ice designed to throw off their timing.
 
-If they tracked the blades with their eyes, the steel threads would snag their limbs and rob them of their ability to fight. Al had ordered no-kill, yet even if she lopped off a finger or two—or all four limbs—so long as their lives remained intact, she could count the order fulfilled. With that thought, Yae let her cutting intent surge.
+If they tracked the blades with their eyes, the steel threads would snag their limbs and rob them of their ability to fight. Al had ordered her not to kill, yet even if she lopped off a finger or two—or all four limbs—so long as their lives remained intact, she could count the order fulfilled. With that thought, Yae let her cutting intent surge.
 
 However—
 
@@ -340,9 +340,9 @@ However—
 
 “Yah! Tei! Tah!”
 
-Roaring Rem and fierce Emilia met Yae’s assault head-on, batting every last attack aside.
+With Rem roaring and Emilia raging, the two met Yae’s assault head-on, batting every last attack aside.
 
-A combination play with Rem blocking the blades and Emilia fending off the steel threads. Wrapping the chain of her prized iron ball tight around her arm as makeshift gauntlets, Rem handled the swords, while Emilia reshaped her twin blades into a massive halberd, the two of them shutting down Yae’s barrage with wordless precision.
+A combination play with Rem blocking the blades and Emilia fending off the steel threads. Wrapping the chain of her favored iron ball in short coils around her arm as a makeshift gauntlet, Rem handled the swords, while Emilia reshaped her twin blades into a massive halberd, the two of them shutting down Yae’s barrage with wordless precision.
 
 “How are they…”
 
@@ -370,7 +370,7 @@ A wave of heat that pushed back even the freezing gale; in exchange for abandoni
 
 “Please join me for a dance of flames!”
 
-Whipping her flame-wreathed steel threads wildly, unleashing scorching lashes of thread, the dance of Crimson Sakura unfolded. Into that fiery dance illuminating the canyon bright, the pair bringing crisp ice and snow—no, nine shadows in all, counting the seven ice statues—leapt straight in.
+Whipping her flame-wreathed steel threads wildly, unleashing scorching lashes of thread, the dance of Crimson Sakura unfolded. Into that fiery dance brightly illuminating the canyon, the pair bringing crisp ice and snow—no, nine shadows in all, counting the seven ice statues—leapt straight in.
 
 “I’ll gladly accept your invitation!”
 
@@ -382,11 +382,11 @@ Alongside Emilia’s shifting tempo of offense, Rem’s choice—charging straig
 
 “Aaaaaahhhh!!”
 
-Roaring like a beast, Rem left both hands empty and unleashed a flurry of pale fists.
+Roaring like a beast, Rem, both hands now empty, unleashed a flurry of pale fists.
 
-A storm of blows deserving the name of a barrage rained down, and Yae twisted, ducked, arched back, stepped over, and slipped under again and again, evading by hair’s breadths in a seamless chain of dance.
+A storm of blows deserving the name of a barrage rained down, and Yae twisted, ducked, arched back, stepped over, and slipped under again and again, evading by a hair’s breadth each time in a seamless chain of dance.
 
-“If it’s just bare-handed fighting, you’ll never catch me in a million years.”
+“If it’s just bare-handed fighting, you could go on forever and never catch me.”
 
 Even with an oni’s physical prowess, so long as four limbs extended from a torso, the flow of force running through the muscles was plain to see, and Yae’s eyes never missed it. Rem’s oni strength was formidable, yet it did not surpass Yae’s reaction speed the way the Sword Demon had.
 
@@ -410,7 +410,7 @@ Deciding this footing would not do, Yae parried Rem’s flurry, slipped past Emi
 
 The result—
 
-“I’ll change the situation. Was this part of your calculations too?”
+“I’ll change the situation. Is this part of your calculations too?”
 
 In answer to Yae’s full-bodied effort, the battlefield atop the ice disk transformed—the disk spun like a top, subjecting everyone on the ice to ferocious centrifugal force.
 
@@ -420,9 +420,9 @@ The battle had shifted into its next stage.
 
 —*Irregular*.
 
-It meant something completely unexpected, and piling those up was their weapon right now, Emilia rallied herself.
+It meant something completely unexpected, and piling those up was their weapon right now, Emilia told herself, rallying her spirits.
 
-When taken by surprise out of nowhere, Emilia herself could not immediately start her next move or thought either. The same went for Al. Al must have thought through so many things in planning all this, yet he could not read all the way inside Emilia’s and Rem’s heads. That was what *irregular* was for.
+When taken by surprise out of nowhere, Emilia herself could not immediately start her next move or thought. The same went for Al. Al must have thought through so many things in planning all this, yet he could not read all the way inside Emilia’s and Rem’s heads. That was what *irregular* was for.
 
 “When you’re in a pinch, Lia, you always try to muscle through everything with sheer force, right? And when that doesn’t work, that’s when you finally start wondering what to do… Still, stopping in your tracks isn’t like you, and I don’t think it suits you either.”
 
@@ -446,7 +446,7 @@ Because—
 
 Emilia knew full well that saying this aloud was cruel to Al.
 
-Even now, when Emilia thought of Priscilla and spoke her name, her chest ached and the corners of her eyes threatened to well up. She wanted Al to let those feelings out.
+Even now, when she thought of Priscilla and spoke her name, Emilia too felt her chest ache and the corners of her eyes threaten to well up. She wanted Al to let those feelings out.
 
 Once, Al had saved Emilia. Even setting that aside, Emilia wanted to help him. Not only because they shared the same pain, but out of something else—an instinctive feeling that she wanted to save him.
 
@@ -454,9 +454,9 @@ That was why—
 
 “—Hk, Subaru!”
 
-With a fierce roar, heat-laden wind spiraled as the ice disk spun with Yae at its center.
+Heat-laden wind spiraled ferociously as the ice disk spun with Yae at its center.
 
-Atop the ice disk now spinning as briskly as a balanced plate, unable to withstand the centrifugal force pressing on them, the ice soldiers shaped like Subaru lost their footing and went flying off.
+Atop the ice disk now spinning as briskly as a plate on a juggler’s stick, unable to withstand the centrifugal force pressing on them, the ice soldiers shaped like Subaru lost their footing and went flying off.
 
 Helplessly flung from the disk, or worse, smashing into the canyon walls and shattering, they met their end. Yet before they did, they had caught Emilia’s hand as the spin nearly swept her off her feet, keeping her from falling—a deed she would not forget.
 
@@ -476,7 +476,7 @@ With the disk’s rotation and the force of Yae’s kick, there was no way to st
 
 “—No looking away allowed.”
 
-The instant she kicked off the ice, Yae’s feint lanced straight at the spot.
+The instant she kicked off the ice, Yae’s attack lanced straight in to check her.
 
 A strike from the Stone Dragon Blade snared in burning steel threads, followed a beat later by a lash of threads—a two-stage attack across a wide area demanding a two-step evasion. Emilia tried to think—then abandoned thought, recalling the reassuring words of Subaru and Puck.
 
@@ -486,7 +486,7 @@ Trusting sensation over thought, Emilia flew toward the tumbling Rem. —Literal
 
 Staring wide-eyed in stunned silence, Yae was completely taken aback by the astonishing sight.
 
-It was the first truly wide-open gap she had shown, yet unfortunately, Emilia had no spare attention to direct her way right then. She simply flew straight down to Rem, scooped her up just before she was flung off the disk, and climbed back upward.
+It was the first truly wide-open gap she had shown, yet unfortunately, Emilia had no spare attention to direct her way right then. She simply flew straight to Rem, scooped her up just before she was flung off the disk, and climbed back upward.
 
 —Emilia, bearing wings fashioned of ice upon her back.
 
@@ -498,7 +498,7 @@ Answering the rescued Rem’s question, Emilia softened her cheeks in a smile.
 
 Of course, these were only imitation wings mimicking the shape. They could not flap like a real bird’s, so catching the wind to glide was the best they could do.
 
-Even that was a rare magical success that could only work in a special situation like this. Subaru would probably be thrilled if she showed him, though for that he would have to fall five thousand meters alongside her.
+Even that was a very rare magical success that could only work in a special situation like this. Subaru would probably be thrilled if she showed him, though for that he would have to fall about five thousand meters alongside her.
 
 For that sake as well—
 
@@ -540,7 +540,7 @@ If anything, Emilia was the one who had to be careful not to slip.
 
 “Where is she…”
 
-Atop—or beneath—the wildly tumbling ice disk, striving desperately not to be thrown off, Emilia searched for Yae, her violet-blue eyes blinking.
+Atop—or beneath—the wildly tumbling ice disk, striving desperately not to be thrown off, Emilia searched for Yae, whom she had to chase down, her violet-blue eyes blinking.
 
 There she was. Yae remained at the exact center, where the disk’s horizontal and vertical centrifugal forces were weakest. Even so, she still ought to be getting tossed around, Emilia thought, tensing her legs to spring—and noticed.
 
@@ -572,7 +572,7 @@ Therefore—
 
 “—Priscilla-san.”
 
-The name her lips shaped belonged to the woman who bore one of the reasons Rem was standing here and had been led this far.
+The name her lips shaped belonged to the woman who was one of the reasons that had gotten Rem on her feet and led her this far.
 
 And she was the benefactor who had left behind the very sign that let Rem keep her life in this moment.
 
@@ -588,7 +588,7 @@ And Rem, drawing ambient mana through her horn in her oni state, was perceiving 
 
 She had not been able to feel it. —No, it was a sensation she had felt without realizing.
 
-There were many factors behind her finally coming to perceive it. Having regained herself, and carrying the sense of mission to bring Subaru back. Yet the greatest reason lay elsewhere.
+There were many factors behind her finally coming to perceive it. There was having regained herself, and there was the sense of mission she carried to bring Subaru back. Yet the greatest reason lay elsewhere.
 
 The greatest reason was the influence of the days she had once spent alongside Priscilla in the fortified city of Guaral.
 
@@ -604,7 +604,7 @@ That made her sad. Lonely. It made her chest ache.
 
 She murmured, closing her eyes. And when she opened them, Rem’s talent as an oni awakened.
 
-What she perceived with razor clarity was the faint hostility, killing intent, and will to strike mingled into the mana—into the space that seemed tinged with color, Rem brought her iron ball down without a hair’s breadth of error.
+What she perceived with razor clarity was the faint hostility, killing intent, and will to strike mingled into the mana—and to the place where they seemed tinged with color, Rem brought her iron ball without a hair’s breadth of error.
 
 Aiming to bisect both her and Emilia, the flaming silver flash came rushing in; Rem slammed her morningstar into the exact spot to sweep it aside in a single swing, overwriting the unleashed killing stroke into a non-lethal one.
 
@@ -618,9 +618,9 @@ A raging storm of countless silver flashes—sensing them race through the air a
 
 For several instants—fractions of a second that felt nearly simultaneous—Yae’s attacks were turned aside by Rem.
 
-Ah, a breath escaped inside her chest.
+Ah, she sighed in her heart.
 
-Ah, so this was the view that a true oni saw. —The moment Rem, more than ten years late, finally hooked her fingertips onto the edge of the realm Ram had reached from birth.
+Ah, so this was the view that a true oni saw. —It was the moment that Rem, more than ten years late, finally hooked her fingertips onto the edge of the realm Ram had reached from birth.
 
 “—Rem!!”
 
@@ -640,11 +640,11 @@ Al, who ought to have slipped beneath the ice disk where he had no choice but to
 
 Where—the instant she wondered, realization struck Rem like lightning. —She strained her eyes toward the distant sky.
 
-Across the vast chasm of Aguzad Canyon as they fell, far away from Rem and the others plunging downward, a receding shadow was visible.
+In Aguzad Canyon as they fell, on the far side of that long, vast rift splitting the earth, a receding shadow was visible, far away from Rem and the others plunging downward.
 
 Just like Emilia moments before, it was the figure of Al gliding away at ferocious speed, catching the wind on wings—wings fashioned of stone upon his back.
 
-In an instant, what flashed through Rem’s mind was the kick she and Emilia had landed on the ice disk. It had sent the footing spinning vertically, shifting the fight with Yae into another dimension—and he had turned it to his own use.
+In an instant, what flashed through Rem’s mind was the kick she and Emilia had landed on the ice disk. It had sent the footing spinning vertically, shifting the fight with Yae into the next dimension—and he had turned it to his own use.
 
 “He timed it with when Emilia-sama and I kicked the footing—”
 
@@ -654,7 +654,7 @@ At that moment, Al had clung to the back of the ice disk and used the momentum o
 
 If Al escaped like this, the plan would collapse.
 
-They would never reach the trump card they had to slam into him after piling on irregulars and whittling down his margin to spare. Knowing that could not be allowed, a split-second judgment was made—and Rem’s and Emilia’s gazes met.
+They would never reach the trump card they had to slam into him after piling on irregulars and whittling down his reserves. Knowing that could not be allowed, a split-second judgment was made—and Rem’s and Emilia’s gazes met.
 
 “—Rem.”
 
@@ -662,7 +662,7 @@ Emilia’s will, which ought to have been inaudible, reached Rem through the man
 
 What an oni’s horn sensed was not only traces of hostility. By taking in unwavering trust and expectation as well, it granted Rem boundless strength. So much so that she almost felt carrying those feelings, rather than drawing in mana, was the true source of her power.
 
-Yes—because she had truly been given that strength—
+Yes—because that strength had truly been shared with her—
 
 “—I’m off!”
 

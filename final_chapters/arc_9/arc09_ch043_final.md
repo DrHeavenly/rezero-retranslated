@@ -12,9 +12,9 @@ Clind was incompatible with the Witch Factor, and as a result, he had to pay com
 
 Because of that, the special-sounding duo of the Devil Natsuki Subaru, bearer of the Authority of Return by Death, and the Witch Petra Leyte assisting him had broken up before it could even form. Truth be told, while she had felt relieved, she had also felt a twinge of disappointment.
 
-From there, the matter of the Witch Factor of Melancholy had been set aside from the agenda, settled on the understanding that Clind would use *compression* to bring their allies together and plunge into the decisive battle against the enemy—yet once Al’s Authority of *time reversal* came to light and they began hammering out a plan to stop Al and his group for certain, the spotlight fell on the Authority of Melancholy once again.
+From there, the matter of the Witch Factor of Melancholy had been placed outside the agenda, settled on the understanding that Clind would use *compression* to bring their allies together and plunge into the decisive battle against the enemy—yet once Al’s Authority of *time reversal* came to light and they began hammering out a plan to stop Al and his group for certain, the spotlight fell on the Authority of Melancholy once again.
 
-Clind had told Petra and the others that, because of his incompatibility with the Witch Factor, it was impossible to wield the Authority without paying compensation. Turned inside out, however—
+Clind had told Petra and the others that, because of his incompatibility with the Witch Factor, it was impossible to wield the Authority without paying compensation. Look at it the other way around, however—
 
 “—If someone can pay the compensation, then even someone other than Clind nii-sama can use *compression*, right?”
 
@@ -24,23 +24,23 @@ That only convinced Petra all the more that her guess was right. If he had genui
 
 “To deal with Al-san and the others, splitting them all up is an absolute must. Aside from Al-san, the toughest opponent is the Divine Dragon-sama… but Clind nii-sama can handle that, right?”
 
-“On that point, I can vouch for him myself. Clind is the key person who can serve as our trump card against the Divine Dragon Volcanica, yooou see. Did I use that right?”
+“On that point, I too can vouch for him. Clind is a key person who can serve as our trump card against the Divine Dragon Volcanica, yooou see. Did I use that right?”
 
 “—. You did.”
 
 During the strategy meeting, it was Clind who had boldly declared that he could hold down the Divine Dragon.
 
-Honestly, between the Witch Factor of Melancholy and everything else, part of her was exasperated at how many secrets he and Roswaal had been hiding together, though being dependable was never a bad thing. Still, just because he was dependable didn’t mean they could dump everything on Clind and lean on him for every little thing.
+Honestly, between the Witch Factor of Melancholy and everything else, part of her was exasperated at how many secrets he and Roswaal had been hiding together, though the more dependable he was, the better. Still, just because he was dependable didn’t mean they could dump everything on Clind and lean on him for every little thing.
 
-“But if Clind nii-sama has his hands full with the Divine Dragon-sama, then you won’t be able to move people in and out with *compression*, will you?”
+“But if Clind nii-sama has his hands full with the Divine Dragon-sama, then we won’t be able to move people in and out with *compression*, will we?”
 
-“I will not deny it. Affirmation. Naturally, I shall exhaust every ounce of my strength to deliver everyone to the battlefield, yet…”
+“I will not deny it. Affirmation. Naturally, I shall exhaust every ounce of my strength and deliver everyone to the battlefield without fail, yet…”
 
 “No. I think that’d waste what makes *compression* so strong. The biggest point of *compression* is being able to pull fighters in and out or swap them around, like teleporting.”
 
 The vow Clind made—quiet in expression, yet carrying unmistakable heat—was surely no lie.
 
-Delivering their full fighting force squarely into enemy territory was already an extraordinary feat. Yet if this was a battle where they could ask for more, they ought to ask for as much as they possibly could.
+Being able to deliver their full fighting force into enemy territory without fail was already an extraordinary feat. Yet if they could ask for more than that, this was also a battle where they ought to ask for as much as they possibly could.
 
 “So that brings us to handin’ off the Authority, eh? Before we even weigh the plan, I’d like to make sure it’s actually doable.”
 
@@ -50,27 +50,27 @@ Delivering their full fighting force squarely into enemy territory was already a
 
 “————”
 
-“Right now is when we’re supposed to talk through what cards everyone’s holding and how much we can use each one. So no keeping secrets.”
+“I think right now is when we’re supposed to talk through what cards everyone’s holding and how much we can use each one. So no keeping secrets.”
 
 To Clind, who faltered, Petra stated her demand plainly.
 
-She understood why he didn’t want to speak, and why he was torn over withholding the information. She understood—yet this discussion was a council to save the Kingdom, the world—Natsuki Subaru and the others.
+She understood why he didn’t want to speak, and why he was torn over whether to withhold the information. She understood—yet this discussion was a council to save the Kingdom, the world—Natsuki Subaru and the others.
 
-That Meili was glaring at Petra for saying “no keeping secrets” was just part of the charm.
+That Meili was glaring at Petra for saying “no keeping secrets” was best laughed off.
 
 “…If the question is whether it is possible or impossible, it is possible. Acknowledgment. The Witch Factor of Melancholy is not compatible with me either; I merely hold it in my possession. Responsibility.”
 
-“Then it’s just a matter of changing owners? Hah! How awfully casual to handle. If Clind ever misplaced it, it would be a catastrophe.”
+“Then it’s just a matter of changing owners? Hah! What an awfully easy thing to handle. If Clind ever misplaced it, it would be a catastrophe.”
 
-“Misplacing it, yes, and it’s frightening to think of someone stealing it or taking it away, too. …In that sense as well, it makes total sense that Clind was the one entrusted with keeping it.”
+“There’s misplacing it, yes, but it’s also frightening to think of someone stealing it or taking it away. …In that sense as well, it makes total sense that Clind was the one entrusted with keeping it.”
 
-It seemed the Witch Factor of Melancholy had been kept in a far more precarious state than anyone had imagined.
+It seemed the Witch Factor of Melancholy had been kept in a more precarious state than expected.
 
-Petra agreed that it made complete sense for Clind to have been put in charge of it. Always brisk, always tactful and composed in every situation, Clind must have been the ideal custodian.
+Petra agreed that it made complete sense for Clind to have been put in charge of it. Always brisk, handling anything and everything adroitly, Clind must have been the ideal custodian.
 
 However—
 
-“Maybe it’s better if you hand that role over to someone else this time, too.”
+“Maybe that role, too, is better handed over to someone else this time.”
 
 “Someone else… But Witch Factors are reaaally dangerous things. I saw one before, at the Sanctuary. It wasn’t something anyone could handle safely at all.”
 
@@ -96,7 +96,7 @@ Meili alone had already shaken Petra’s resolve quite a bit.
 
 If a one-two punch from Frederica and Beatrice had been piled on top of that, even Petra might have been knocked out cold. What if Garfiel and Otto had been here? Garfiel would have gotten mad and yelled, while Otto, she felt, would probably have understood.
 
-Besides, Otto was the one pushing himself the hardest in the whole camp right now anyway, so he had no right to lecture Petra about anything.
+Besides, the one being the most reckless in the whole camp, even now, was Otto, so she didn’t think he had any right to go on at Petra about anything.
 
 Holding fast to that awareness of what a happy, well-loved girl she was, Petra spoke—
 
@@ -104,11 +104,11 @@ Holding fast to that awareness of what a happy, well-loved girl she was, Petra s
 
 ***
 
-—God, Buddha, Od Laguna. For as long as I live, I swear I will never visit a place of my memories.
+—God, Buddha, Od Laguna. For as long as I live, I swear I will never visit a place that holds memories for me.
 
 ***
 
-Pressing lightly to feel the square box tucked tight against her chest, Petra focused on the Witch Factor of Melancholy she had talked everyone around into letting her hold.
+Feeling for the square box tucked tight against her chest, Petra focused on the Witch Factor of Melancholy, which, by playing with words and talking everyone around, she had succeeded in having entrusted to her.
 
 “—I have to concentrate.”
 
@@ -116,7 +116,7 @@ By putting it into words, Petra sternly disciplined herself to keep her sanity. 
 
 Reading a Tome of the Dead hadn’t broken her mind, and even when the one she loved wouldn’t look her way at all, she had never once thought of giving up on making him turn around. For her age, she knew she had been through more than her share of bloodbaths and tight corners.
 
-Even for a Petra like that, the destructive sense of omnipotence radiating from the Witch Factor made her head spin.
+The destructive sense of omnipotence the Witch Factor brought with it left even a Petra like that with her head spinning.
 
 “No, no, get it together… Subaru, cheer me on.”
 
@@ -128,7 +128,7 @@ Having the boy she loved cheer her on inside her own head to steady her nerves f
 
 What was a Witch Factor before a heart in love?
 
-A tug-of-war with a Witch Factor was ultimately a battle of the mind, so it was only natural that the power of her feelings would be the silver bullet. —And Petra, whom those very feelings had kept from remaining an ordinary village girl, knew better than anyone how potent that medicine was.
+A tug-of-war with a Witch Factor was ultimately a battle of the mind, so it was only natural that the power of love would be a wonder drug. —And Petra, whom that very love had kept from remaining an ordinary village girl, knew better than anyone how potent that medicine was.
 
 Therefore—
 
@@ -158,7 +158,7 @@ Without letting a shred of her wariness over Roy’s sharp intuition show, Petra
 
 Claiming that title was, in almost every case, unwelcome.
 
-Calling oneself by it was unthinkable, and being called it by others was even worse. Regardless of resolve, it was a curse-like epithet loathed by everyone in the world.
+Calling oneself by it was unthinkable, and being called it by others was even worse. Whether or not one was resolved to it, it was a curse-like epithet loathed by everyone in the world.
 
 Yet Petra proclaimed it proudly, boldly, as if it were something to boast of.
 
@@ -180,21 +180,21 @@ At Petra’s declaration naming herself so, Roy Alphard felt a rush of ecstasy�
 
 Taking in a Witch Factor and willingly becoming an Authority-bearer—one of those called a Witch, a Devil, or a Sin Archbishop—was beyond sanity. In their willingness to make so unhinged a choice, Roy sensed their ruthless thoroughness—that is to say, the affection that was the very spirit of hospitality—so fiercely, deeply, vastly, hotly that it overwhelmed him.
 
-“The beeest…! I’m so glad I came out to plaaay!”
+“The beeest…! I’m so glad I came ooout!”
 
 Throwing his arms wide, Roy choked on his own rapture, giving thanks for this hospitality and this encounter.
 
 Since she had called herself the Witch of Melancholy, Roy’s deduction that the enemy’s Authority stemmed from Pride had missed the mark. Still, Roy had heard from the monster who called herself his mother that the Witch Factor of Melancholy was a special, defective thing compatible with no one. The Witch Factor of Melancholy was one of the things that mother wanted, so she would surely be thrilled to hear where it was.
 
-Not that he had the slightest intention of giving his mother even a single bite of such an extraordinary feast.
+Not that he had the slightest intention of giving his mother even a single bite of such a special feast.
 
 “It’s just a starving child’s cute little whim, so she’ll definitely let it slide, riiight?”
 
-This was his mother—the very incarnation of a craving for validation, who loved nothing more than being revered.
+This was his mother—the very incarnation of a craving for validation, who loved nothing more than being respected.
 
 He could already picture what sort of tantrum she would throw if she found out Roy had put himself ahead of her.
 
-Once, Roy had found his mother’s selfishness endlessly irritating, yet now he felt a little differently than before—as though he could even cherish his mother’s selfish, self-absorbed, pathological narcissism as an irreplaceable quirk.
+Once, Roy had found his mother’s selfishness endlessly irritating, yet now he felt a little differently than before—as though he could even cherish his mother’s selfish, self-absorbed, pathological narcissism as irreplaceable individuality.
 
 “Earth Six, Queen! Yang Six, Hunter! Yin Five, Noble!”
 
@@ -208,13 +208,13 @@ That timing was plain as day from the glint in Petra’s eyes.
 
 “Yes, yes, pardon the intrusion!”
 
-A hair’s breadth before the blows landed, Roy clapped his hands together in front of his chest. —Instantly, the earth surged upward like a mound of sand squeezed tight from left and right, cutting off Ram’s and the pigman’s line of sight to Roy. Leaving those two to the wall, Roy focused on the loudest wailing infant.
+A hair’s breadth before the blows landed, Roy clapped his hands together in front of his chest. —Instantly, the earth surged upward like a mound of sand squeezed tight from left and right, cutting off Ram’s and the pigman’s line of sight to Roy. Leaving those two to the wall, Roy focused on the cries of the noisiest baby.
 
 Without even turning around, a view from the back of his head flashed into his mind: the bone spear of the Starving Horse King carrying Meili—and, sent flying alongside it, the monstrous arm of a Guiltylowe swinging in.
 
 Leaning deep, dodging, dodging, dodging again, Roy licked his lips.
 
-Figdol the Presser was an assassin specializing in burying targets alive with a bizarre power that crushed everything from the edges of his vision to the center, and Ielna the Thousand-Faced Saint possessed a wide field of view and heart spanning three hundred and sixty degrees up, down, left, and right, never missing the tears of the grieving weak. —Yet the abilities of Meili, the Queen of Witchbeasts, stood second to none beside them.
+Figdol the Presser was an assassin specializing in burying targets alive with a bizarre power that crushed everything from the edges of his vision to the center, and Ielna the Thousand-Faced Saint possessed a wide field of view and heart spanning three hundred and sixty degrees up, down, left, and right, never missing the tears of the grieving weak. —Yet the abilities of Meili, the Queen of Witchbeasts, were every bit a match for theirs, if not better.
 
 “————!!”
 
@@ -228,11 +228,11 @@ A pack of Wolgarms, the Starving Horse King of the sand sea, and the Guiltylowe 
 
 Glaring at Roy as he slurped his drool while nimbly dodging the Starving Horse King’s bone spear and the Guiltylowe’s razor claws, Meili pulled down an eyelid and stuck out her tongue in a face full of hostility and disgust.
 
-“Just like all that talk about love earlier, though~, what really matters in the end isn’t what gets said, it’s who says it, y’know~!”
+“It’s the same with all that talk about love earlier~. In the end, what really matters is less what gets said than who says it, y’know~!”
 
 Faced with so unassailable a truth, Roy let out a “Tahaaa!” with no comeback at all.
 
-Behind Roy, the pigman shattered the earthen wall, while from overhead Ram—having vanished and reappeared once more—dropped down. Front, back, and above: hemmed in three-dimensionally, the space beneath Roy’s legs and to both his flanks warped, activating the magic art of Yaldrei the Spell-Bender, buried in history’s shadows and devoured at last—spears of flame, ice, and earth conjured by magic, locking on in an instant.
+Behind Roy, the pigman shattered the earthen wall, while from overhead Ram—having vanished and reappeared once more—dropped down. Front, back, and above: with Roy hemmed in three-dimensionally, the space between his legs and at both his sides warped, activating the magic art of Yaldrei the Spell-Bender, who had been buried in history’s shadows and, in the end, devoured—spears of flame, ice, and earth were conjured by magic, locking on in an instant.
 
 His targets were Meili, the pigman, and Ram—except she wasn’t there.
 
@@ -252,11 +252,11 @@ His targets were Meili, the pigman, and Ram—except she wasn’t there.
 
 —The Presser × The Thousand-Faced Saint × The Spell-Bender.
 
-Even the combined powers of these new outliers had been outdone by the three closing in from every angle, and knowing whose hand lay behind it, Roy’s throat rang out high.
+Even the combined powers of these new outliers had been outdone by the three closing in from every angle, and Roy, knowing whose hand lay behind it, let a high cry ring from his throat.
 
 What made his voice tremble wasn’t anger. It was glee. His heart hammered wildly with exhilaration and wouldn’t stop.
 
-Riding that wild pounding, Roy redirected the three elemental spears he had already aimed, slamming them into one another; the resulting blast and scalding steam would force Ram and the others to break off and reset the field—
+Riding that wild pounding, Roy redirected the three elemental spears he had already aimed, slamming them into one another; the resulting blast and steam would force Ram and the others to break off and reset the field—
 
 “—Wha—”
 
@@ -264,7 +264,7 @@ Riding that wild pounding, Roy redirected the three elemental spears he had alre
 
 The searing steam meant to blind them and force a *teleportation* via the Authority of Melancholy was torn apart by sheer force, and out from behind it burst the owner of those pale-pink eyes.
 
-Caught off guard by someone plunging headfirst into a heat wave guaranteed to burn—having dismissed the option of willingly taking injury from his mind—Roy had an instant option open to him: use the Leaper’s *teleportation* to forcibly reset the fight on his own terms. —Yet,
+Roy, who had dismissed from his mind the option of willingly taking injury, was caught off guard by the way she plunged headfirst into a heat wave guaranteed to burn. Instantly, an option arose: use the Leaper’s *teleportation* to forcibly reset the fight on his own terms. —Yet,
 
 “—The beeest!”
 
@@ -286,7 +286,7 @@ Even so, the name “Ram” had failed to satisfy Eclipse’s activation conditi
 
 “—A change of true name!”
 
-What Eclipse required was the means to pluck a target from the ledger of souls maintained by Od Laguna. Therefore, the target’s name had to be the one inscribed by Od Laguna itself.
+What Eclipse required was the means to snatch a target from the ledger of souls maintained by Od Laguna. Therefore, the target’s name had to be the one inscribed by Od Laguna itself.
 
 In most cases, that came from the vow made at one’s naming upon birth—when that prayer reached it, the true name was inscribed upon what might be called the great hollow head, Od Laguna.
 
@@ -306,7 +306,7 @@ Certain this was it, Roy triggered Eclipse upon the soul of Ram—no, Ram Mather
 
 The next instant, Roy’s eyes bulged as if filth had been crammed straight into his open mouth.
 
-It was the unmistakable sign of Eclipse’s failure. His whole body convulsed with violent revulsion, his readiness to welcome a feast shredded from within, and Roy’s mind was overrun by absurd, frantic questions.
+It was the unmistakable sign of Eclipse’s failure. His whole body convulsed with violent revulsion, his readiness to welcome a feast shredded from within, and Roy’s mind was overrun by absurd questions.
 
 Why, how, understanding, marriage, Ram, true name, devoted to her sister, terrible taste, Margrave, single-minded, mean-spirited, capable, reliable, only her taste is terrible, mean-spirited too, marriage, passion—.
 

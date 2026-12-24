@@ -20,17 +20,17 @@ Right now, inside her head, Garfiel seemed to be quite busy bawling like a child
 
 “I… suppose so. Garf will be overjoyed if you go to check on him, Nee-sama…”
 
-At Ram’s nonchalant shrug of her slender shoulders, a complex bitterness ran through Rem’s chest.
+At Ram’s exasperated shrug of her slender shoulders, a complex bitterness ran through Rem’s chest.
 
-Regaining her memories had reminded her that, originally, Rem and Garfiel had been rivals over Ram. She had disliked Garfiel for harboring feelings for Ram since childhood without knowing his place, and the two of them had argued countless times.
+Regaining her memories had reminded her that, originally, Rem and Garfiel had been rivals over Ram. Since they were little, she had disliked Garfiel for not knowing his place in having feelings for Ram, and the two of them had argued countless times.
 
-Even so, recalling how hard Garfiel had fought in the Empire and the conversations they had shared on the journey home, treating him according to her old impression weighed heavily on her conscience.
+Even so, when she recalled how hard Garfiel had fought in the Empire and the conversations they had shared on the journey home, going on treating him according to her old impression weighed heavily on her conscience.
 
 All the more so now, when Garfiel had failed in his duty to protect Subaru, Beatrice, and the others. Once he woke up, he was bound to sink into deep despair and blame himself.
 
-“Kicking Garf while he’s down would be far too cruel… Very well. Rem will yield this time. Right now, we need Garf back on his feet as soon as possible so he can lend his strength to rescuing him.”
+“Kicking Garf while he’s down would be far too cruel… Very well. Rem will yield this time. Right now, we need Garf back on his feet as soon as possible so he can lend his strength to rescuing that person.”
 
-“True enough. Still, I don’t exactly mind being bound by your possessiveness, Rem. If you dislike the idea, I don’t mind putting Garf off until later.”
+“True enough. Still, I don’t exactly mind being bound by your possessiveness, Rem. If you dislike the idea, the likes of Garf can always wait until later, you know?”
 
 “You know very well I won’t tell you not to go, Nee-sama.”
 
@@ -38,19 +38,19 @@ All the more so now, when Garfiel had failed in his duty to protect Subaru, Beat
 
 Rem let out a soft sigh at the dazzling poise of Ram’s faint smile and crisp reply.
 
-How much of Ram’s thoughtfulness and care had she wasted in vain across those two stretches of time—first while she slept, and then while she had no memories?
+How much of this thoughtfulness and care had she made Ram spend in vain across those two stretches of time—first while she slept, and then while she had no memories?
 
 Of course, Ram wasn’t the only one Rem had worried.
 
 She had caused trouble for everyone in the camp, and for people outside it as well.—Fortunately, if one could call it that, Rem had had zero acquaintances outside those directly connected to her to begin with, so the damage in that respect had been minimal.
 
-“In fact, I feel like the me who had lost her memories actually got along better with Kachua-san, Mizelda-san, and everyone else than I ever did before my memories came back…”
+“If anything, I feel like the me who had lost her memories actually got along better with Katya-san, Mizelda-san, and everyone else than the me before that ever did…”
 
 Looking back over the record of her life that had come rushing home, that was the impression Rem was left with.
 
-Even if circumstances had forced her to adapt in order to survive after being flung into the Vollachian Empire, what did it say about her that an adrift, amnesiac Rem had been better with people?
+Granted, the course of events had flung her into the Vollachian Empire, where the need to survive had pressed her into it, but what did it say about her that Rem had been better with people when she had no one to turn to?
 
-And on top of that, thinking of how she had pushed Subaru away over and over again while he stayed devotedly by her side despite her refusal to open her heart made her want to wring her own neck.
+And on top of that, when she thought of how she had pushed Subaru away over and over again, even as he devotedly tried to stay by the side of a Rem who wouldn’t open her heart to him at all, she wanted to wring her own neck.
 
 “If only Subaru-kun had looked Rem straight in the eye when he spoke… Ah, no, Rem was the one who refused to let him, ugh…!”
 
@@ -60,11 +60,11 @@ Either way, the fact remained that Rem had caused immense trouble for everyone a
 
 “First, we resolve this crisis safely. After that, to show Subaru-kun Rem’s remorse, I’ll break my own finger… Yes, that’s it.”
 
-“…Doing something like that wouldn’t make Subaru happy at all—he’d probably die of shock, so please don’t ever do that.”
+“…Far from making Subaru happy, doing something like that might shock him to death, so please don’t ever do it.”
 
 “Ah, Petra-san…”
 
-Hearing her private resolution overheard, Rem turned to find Petra looking at her with troubled brows. Thinking she shouldn’t have let anyone hear that, Rem raised a palm toward her and said, “No—”
+Her private resolution overheard, Rem turned to find Petra looking at her with troubled brows. Thinking she shouldn’t have let anyone hear that, Rem raised a palm toward her and said, “No—”
 
 “Please don’t stop me. Rem… Rem is so terribly sorry to Subaru-kun. If I don’t punish myself for my own inadequacy, I could never face Subaru-kun again…”
 
@@ -72,7 +72,7 @@ Hearing her private resolution overheard, Rem turned to find Petra looking at he
 
 “I didn’t mean it like that…”
 
-“Even if you didn’t mean it like that, that’s all it would amount to. Listen—what Subaru wants from you, Rem nee-sama, isn’t for you to be punished. He wants you to receive all the happiness you missed out on while you were asleep.”
+“Even if you didn’t mean it like that, that’s all it would amount to. Listen—what Subaru wants from you, Rem nee-sama, isn’t for you to be punished. He wants you to receive the happiness you missed out on while you were asleep.”
 
 “————”
 
@@ -94,7 +94,7 @@ At Rem’s question, Petra’s cheeks stiffened slightly. Her gaze flickered ove
 
 From what Rem had heard, she was a girl who had joined the camp while Rem was asleep, and had done her part in the Kingdom even while Emilia and the others were fighting in the Empire. Rem had a vague feeling she had seen her somewhere before, yet she couldn’t tell why Petra seemed so mindful of her right now.
 
-“Ahem. Anyway, please stop talking about hurting yourself, Rem nee-sama. If anything were to happen to your precious, slender white fingers, the whole world would be plunged into pitch darkness.”
+“Ahem. Anyway, please don’t do anything that would hurt yourself, Rem nee-sama. If anything were to happen to your precious, slender white fingers, the whole world would be plunged into pitch darkness.”
 
 “Petra-san…”
 
@@ -104,7 +104,7 @@ From what Rem had heard, she was a girl who had joined the camp while Rem was as
 
 Rem’s voice pitched up in alarm as Petra clenched her small hand into a determined fist. At that reaction, Petra broke into a mischievous smile and continued, “So—”
 
-“You absolutely mustn’t do anything like that, okay?”
+“You mustn’t do anything like that, okay?”
 
 “—Yes… I understand.”
 
@@ -112,7 +112,7 @@ Pressed by Petra, Rem gave a timid nod.
 
 Part of it was yielding to Petra’s earnestness, certainly, but more than that, the distinctly Subaru-like impression Petra gave off had left her unable to argue back.
 
-She had already reminded Rem of Subaru a moment ago, and the way she had just stopped her—throwing an extreme of her own at a headstrong Rem to cancel it out—was uncannily like him.
+She had already reminded Rem of Subaru a moment ago, and the way she had just stopped her—meeting a Rem on the verge of doing something rash with an extreme of her own, to cancel it out—was uncannily like him.
 
 “————”
 
@@ -140,7 +140,7 @@ For example, a thick scent of miasma always clung to Subaru.
 
 For example, that miasma frequently grew even denser, as if wrapping itself around him.
 
-For example, Subaru perceived crises with inexplicable insight and led everyone to their solutions.
+For example, Subaru perceived situations with inexplicable insight and worked out how to resolve them.
 
 For example, countless deaths had been averted because Subaru was there—and Rem herself was one of them.
 
@@ -148,7 +148,7 @@ Taken one by one, each of those details sounded like little more than nitpicking
 
 And yet, if by any chance Rem’s intuition was right, then the boy named Natsuki Subaru possessed a power without equal, and still—
 
-“He has only ever used it for someone else’s sake. …What a terribly selfless fool he is.”
+“He has only ever used it for someone else’s sake. …How can one person shortchange himself so badly?”
 
 If one could redo any moment in time and revise it to suit oneself, one could act as selfishly as one pleased, even reshaping the world to one’s own desires.
 
@@ -170,11 +170,11 @@ Refusing to hear another word of it, Petra shut Rem’s enthusiasm down on the s
 
 Setting the finger-breaking aside, however, Rem’s conviction that Subaru possessed an Authority of the same kind as Aldebaran’s only grew stronger. Yet even after hearing about *time reversal*, Ram, Emilia, and the others didn’t appear to have arrived at the same thought.
 
-That wasn’t because Rem understood Subaru more deeply than they did—no.
+Was that because Rem understood Subaru more deeply than they did?—No.
 
 “…Rather, it’s the exact opposite.”
 
-Unlike Rem, the reason Emilia and the others didn’t reach that conclusion was that everyone except the sleeping Rem had witnessed Subaru’s daily, relentless effort throughout the days since.
+The reason Emilia and the others, unlike Rem, didn’t arrive at this idea was that everyone except Rem, who had been asleep, knew how hard Subaru had worked throughout the days until now.
 
 From what she had heard, during the more than a year that Rem had slept, Subaru had contracted with Beatrice and worked ceaselessly to become worthy of being Emilia’s knight. Precisely because they knew how hard Subaru had striven, it never occurred to them to suspect some other factor behind the results he had achieved.
 
@@ -186,7 +186,7 @@ Above all, the very fact that he had fallen into his current predicament proved 
 
 Even now, there were still things left that Rem could do to be Subaru’s strength.
 
-“Once that’s settled… Nee-sama!”
+“Now that I know that… Nee-sama!”
 
 A captive Subaru was calling out for help.—Reaching that certainty in her own mind, Rem moved at once to share her theory with Ram and the others, hoping to add to what they had to work with.
 
@@ -198,13 +198,13 @@ Thinking so, Rem was just about to speak to Ram and the others as they turned ar
 
 It happened in that exact instant.
 
-In the blink of an eye, two men appeared in the hall of the Royal Guest Hall where Rem and the others had gathered. One was a sharp-featured, handsome man wearing a monocle—Clind. And the man Clind had brought with him was the master to whom Rem had long owed a profound debt—
+In the blink of an eye, two men appeared in the hall of the Royal Guest Hall where Rem and the others had gathered. One was a handsome man with a keen, intelligent air, wearing a monocle—Clind. And the man Clind had brought with him was the master whom Rem, too, had known for so long and to whom she owed a profound debt—
 
 “Roswaal! You came!”
 
-“Yeees, I’ve heard the circumstances from Clind. Hearing of Subaru-kun and Beatrice’s predicament—and of a crisis shaking the very foundations of the Royal Selection—I hardly have time to claim suuuch things as travel fatigue from the Empire, dooo I?”
+“Yeees, I’ve heard the circumstances from Clind. Hearing of Subaru-kun and Beatrice’s predicament—and of a crisis shaking the very foundations of the Royal Selection—I can hardly go on about how weary I am from my travels in the Empire… or aaanything of the sort, now caaan I?”
 
-“Mm, that’s reaaally reassuring. Let’s get straight to everyone’s discussion… Wait, before that.”
+“Mm, that’s reaaally reassuring. Let’s get straight to everyone’s discussion… But before that.”
 
 “——?”
 
@@ -222,7 +222,7 @@ At Rem’s words of thanks and greeting upon her return, a faint sound caught in
 
 “Ah, no, I’m fine, I’m fine. …It was just so sudden, I nearly drowned in the flood of information, thaaat’s all.”
 
-When Ram stepped in at once to steady him, Roswaal answered with a wry smile.
+When Ram, at his side, moved at once to steady him, Roswaal answered with a wry smile.
 
 The *memories* must have come rushing back now that Rem’s *name* had been spat back out.
 
@@ -248,17 +248,17 @@ Before she could, however, someone gave a quick tug on her sleeve from behind—
 
 When Petra frowned on learning that Frederica hadn’t returned with them, Clind serenely vowed to rise to the occasion.
 
-Beside their exchange, Rem gazed at Petra’s profile—the one who had tugged her sleeve—and couldn’t help tilting her head with a “Petra-san?”
+Beside their exchange, Rem gazed at the profile of Petra, who had tugged her sleeve, and couldn’t help tilting her head with a “Petra-san?”
 
 Petra had clearly interrupted Rem just now to bring up a different topic. Frederica’s whereabouts were certainly worth asking about, of course, but the gesture had been pointed.
 
-Beyond Rem’s puzzlement, Emilia was introducing Old Man Rom to Roswaal and beginning to explain that they needed a plan crossing camp lines. Petra watched them for a moment, then glanced back at Rem and gave a small beckoning wave.
+Across from where Rem stood puzzling over this, Emilia was introducing Old Man Rom to Roswaal and beginning to explain that they needed a plan crossing camp lines. Petra watched them for a moment, then glanced back at Rem and gave a small beckoning wave.
 
 And then—
 
-“…Could it be that you figured it out about Subaru too, Rem nee-sama?”
+“…Could it be that you’ve figured things out about Subaru too, Rem nee-sama?”
 
-“—! The way you say that, Petra-san, you know about Subaru-kun’s Authority—”
+“—! The way you say that, Petra-san, you’ve noticed Subaru-kun’s Authority too—”
 
 “Don’t say another word about it out loud. …The Witch might hear.”
 
@@ -266,7 +266,7 @@ And then—
 
 As Petra raised a finger to her own lips and said that, Rem shut her mouth on reflex.
 
-Petra hadn’t stated it outright, yet her phrasing and tone had hit the bull’s-eye on Rem’s private thoughts—proof that Petra, too, believed Subaru possessed an Authority of *time reversal*. And from what she had added afterward, Rem could tell she held even more information than Rem did.
+Petra hadn’t stated it outright, yet her phrasing and tone had matched Rem’s private thoughts exactly—proof that Petra, too, believed Subaru possessed an Authority of *time reversal*. And from what she had added afterward, Rem could tell she held even more information than Rem did.
 
 Being heard by the Witch sounded like a rather wild way to put it, and yet—
 
@@ -274,9 +274,9 @@ Being heard by the Witch sounded like a rather wild way to put it, and yet—
 
 “Yeah, it’s tied to that too. I can’t say I’m one hundred percent certain, but I think it’s better not to speak of it out loud.—Because I never want to go through anything like that again.”
 
-Petra’s quiet murmur carried a terrifyingly vivid sense of reality, weighted as though she had personally experienced the fallout of speaking that taboo aloud.
+Petra’s heartfelt murmur was filled with a frighteningly vivid sense of reality, and it carried a weight as though she had personally experienced the fallout of speaking that taboo aloud.
 
-Naturally, Rem swallowed the words she had been about to form at Petra’s hushed plea. Yet that also meant giving up the chance to reveal Subaru’s true achievements up until now—
+At Petra’s hushed plea, Rem found herself swallowing back the words she had been about to form. Yet that also meant giving up the chance to reveal Subaru’s true achievements up until now—
 
 “…He wouldn’t care about something like that, would he.”
 
@@ -298,21 +298,21 @@ Sensing something like Subaru yet again in that earnestness, Rem gave a quiet no
 
 Beneath that question, Rem sensed Petra saying, *I can.*
 
-It wasn’t out of any rivalry. Yet it took Rem less than a single second to think.
+It wasn’t that this stirred any rivalry in her. Even so, she took less than a single second to think.
 
 “Yes, of course.—Because I am Subaru-kun’s Rem.”
 
-Answering that required no hesitation from Rem whatsoever.
+After all, answering that required no hesitation from Rem whatsoever.
 
 ***
 
 —Moment by moment, Aldebaran felt the exhaustion piling up.
 
-“Food we can scrounge on the spot, water I can get by licking ice cooled out of the air… but getting my sleep carved away is seriously rough.”
+“Food we can scrounge on the spot, water I can get by licking ice cooled out of the air… but the one thing that’s seriously rough is getting my sleep carved away.”
 
-The relentless sabotage being thrown at them wore Aldebaran’s party down without end.
+The relentless sabotage being thrown at them tormented Aldebaran’s party without end.
 
-What made it truly nasty was that most of the interference wasn’t severe enough to inflict real injuries or force anyone out of the fight—it stopped squarely at bleeding their stamina dry. And then, just when you thought that was all, it would mix in something on the level of the rockslide first sprung on them at the quarry, leaving them no room to drop their guard for even a second.
+What made it truly nasty was that most of the interference wasn’t severe enough to inflict real injuries or force anyone out of the fight—it stopped squarely at bleeding their stamina dry. And then, just when you thought that was all, it would mix in something on the level of the rockslide first sprung on them at the quarry, and the sheer malice of a method that never once let them drop their guard stood out all the more.
 
 The biggest problem at the moment was that there was no way to block it completely.
 
@@ -322,19 +322,19 @@ The Emilia camp’s internal-affairs officer, Otto Suwen, was a mild-mannered pr
 
 His place in the camp was the butt of jokes and the buffer between everyone else—indispensable in daily life, sure, but not someone you needed to watch out for in a real scrape.—That assumption had been dead wrong.
 
-Aldebaran had badly underestimated the fact that the guy could talk to any living creature. Now he was being made to pay the tab for it in unbelievable tempo and sheer volume.
+Aldebaran had badly underestimated the fact that the guy could talk to any living creature. Now he was being made to pay the tab for it with unbelievable momentum and sheer volume.
 
-“And the sneaky bureaucrat ain’t even the only problem… There’s the old man and Felt-chan too.”
+“And the underhanded internal-affairs officer ain’t even the only problem… There’s the old man and Felt-chan too.”
 
 On top of the sabotage, what gave Aldebaran an even bigger headache was the discord that had flared up inside his own traveling party—the sprouting of a seed of trouble he couldn’t afford to ignore.
 
 Felt had never been part of Aldebaran’s original roster, yet having to drag her along because of *Aldebaran* had now come back to deal him a heavy blow.
 
-Specifically, the problem of Felt poking right at the raw nerve driving Heinkel’s instability.
+Specifically, the problem of Felt touching the core of what threw Heinkel’s emotions into turmoil.
 
 Apparently, Felt had touched the one spot Heinkel could least bear to have touched.
 
-While his own son Reinhard was busy holding down the Witch of Envy in the Augria Sand Dunes, Heinkel had personally stabbed his own father, Wilhelm, when the old man stood in their way. Felt had nearly paid with her life for poking carelessly at a mind already on the verge of shattering.—No, in truth, she *had* paid with her life several times over.
+While his own son Reinhard was busy holding down the Witch of Envy in the Augria Sand Dunes, Heinkel had personally stabbed his own father, Wilhelm, when the old man stood in their way. Felt had nearly paid with her life for carelessly touching a mind already on the verge of shattering.—No, in truth, she *had* paid with her life several times over.
 
 If Aldebaran hadn’t redone it with his *territory*, Felt’s death would have been sealed.
 
@@ -342,13 +342,13 @@ That would have provoked *Aldebaran*’s wrath and driven Heinkel into an even t
 
 That was why Aldebaran had forcibly cut off the conversation between Heinkel and Felt, yet—
 
-“It’s nothing more than a stopgap. Leave the old man and Felt-chan alone together for a second and it’s plain as day there’ll be bloodshed again. Still, leaving that bastard Roy’s restraints to anyone other than Yae is flat-out impossible… Dammit, I’m not playing that river-crossing riddle with the wolf and the goat here. And I sucked at that one anyway.”
+“It’s nothing more than a stopgap. Slip up and leave the old man and Felt-chan alone together, and it’s plain as day there’ll be bloodshed again. Still, leaving that bastard Roy’s restraints to anyone other than Yae is flat-out impossible… Dammit, I’m not playing that river-crossing riddle with the wolf and the goat here. And on top of that, I suck at that one.”
 
-A logic puzzle, they called it—and he was stuck in something uncomfortably close to one.
+It was what people called a logic puzzle—and he had been put in a situation close to one.
 
 Having his brain drained by an unnecessary battle of wits was far from ideal, and yet—
 
-“—You could just cut loose either Heinkel-sama or Felt-sama whenever you like, and things would get ever so much easier, wouldn’t they?”
+“—Heinkel-sama or Felt-sama, just cut loose whichever you like and things would get easier for you, you know?”
 
 “—I told you a hundred times I ain’t doing that.”
 
@@ -362,11 +362,11 @@ Hands clasped behind her back, strolling up with a dancing step, was Yae. Seeing
 
 “…Doesn’t mean there ain’t holes in that setup.”
 
-“True enough. Still, still, right now the biggest hole about to tear open is right where you are, Al-sama~?”
+“True enough. But, but, right now the biggest hole about to tear open is right where you are, Al-sama~?”
 
-Saying so, Yae crouched down right in front of Aldebaran, who was sitting with one knee drawn up. Peered into by her catlike crimson eyes, Aldebaran felt a prickle of discomfort.
+As she spoke, Yae crouched down right in front of Aldebaran, who was sitting with one knee drawn up. With her catlike crimson eyes peering in at him, Aldebaran felt a prickle of discomfort.
 
-No matter how gruffly he answered, her assessment was dead on.—Without a doubt, the one wearing down fastest in the group was Aldebaran himself.
+No matter how gruffly he answered, her assessment was dead on.—Without a doubt, the one most heavily worn down in the group was Aldebaran himself.
 
 “Well, that’s only natural. The goals I’m trying to pull off are the biggest and the most numerous. So me carrying the heaviest load is just—”
 
@@ -378,7 +378,7 @@ No matter how gruffly he answered, her assessment was dead on.—Without a doubt
 
 “I already told you, that’s—!”
 
-“—Why do you insist on keeping your methods clean, Al-sama?”
+“—Why do you have to insist on clean methods, Al-sama?”
 
 Resting her chin on her hands atop her folded knees, Yae drove the question in like a blade.
 
@@ -386,9 +386,9 @@ Her eyes, narrowed to threads, slid slightly open, and as every trace of playful
 
 Seizing on his silence, Yae pressed on.
 
-“The other side isn’t holding anything back. Naturally, right? You stole their ally away, Al-sama, hurt them, and on top of that, the fate of the world is on the line. Of course they’re going to fight like mad~. Fighting fair and square from the front, while not hesitating to use underhanded tricks either.”
+“The other side isn’t worrying about appearances. Naturally, right? You stole their allies away, Al-sama, and hurt them, and on top of that, the fate of the world is on the line. Of course they’re going to fight like mad~. Fighting fair and square from the front, while not hesitating to use underhanded tricks either.”
 
-“…I know I’ve been putting you through hell. Getting harassed nonstop like this is one thing, and back in the Royal Capital you even had to run into the Sword Devil—”
+“…I like to think I know how rough I’ve been making it for you. Getting harassed nonstop like this is one thing, and back in the Royal Capital you even had to clash with the Sword Devil—”
 
 “No. I’m not trying to air grievances. …Though I suppose, in a way, you could call it a grievance after all~”
 
@@ -396,25 +396,25 @@ Seizing on his silence, Yae pressed on.
 
 *Planning to say?*—The rest of the sentence never came out.
 
-Unable to dodge Yae’s hand shooting straight forward, Aldebaran took a push to the forehead and toppled flat onto his back. Before he could do more than blink, Yae—who had pushed him down—glided smoothly over him, straddling his chest.
+Unable to dodge Yae’s hand as it suddenly reached straight for him, Aldebaran took a push to the forehead and toppled flat onto his back. And as he blinked in surprise, Yae, who had pushed him down, slid smoothly over him, covering his body with hers.
 
 “————”
 
 Inches apart, Aldebaran’s and Yae’s gazes locked.
 
-In that instant, Aldebaran’s tongue flicked immediately toward the poison capsule tucked in his back tooth, moving to kill himself and redo this very second—
+In that instant, Aldebaran immediately prodded the poison capsule tucked in his back tooth with the tip of his tongue, moving to kill himself and redo this very second—
 
-“—Madam is dead, Al-sama.”
+“—Madam has passed away, Al-sama.”
 
 “—!”
 
-“She is dead. You’ve said so yourself, over and over again, haven’t you?”
+“She has passed away. You’ve said so yourself, over and over again, haven’t you?”
 
 A hair’s breadth from biting down on the poison, hearing those words from Yae close enough to feel her breath, Aldebaran’s throat bobbed.
 
 She didn’t need to tell him. Priscilla Barielle was dead. That was the premise behind everything. It was the reason Aldebaran had made this choice, its cause, and his final shackle.
 
-Because she was gone, Aldebaran had cast off every chain binding him, made enemies of every living thing, and set this in motion knowing full well it would plunge the world into chaos.
+Because she was gone, Aldebaran had cast off every chain binding him, made enemies of everyone and everything, and set this in motion knowing full well it would plunge the world into chaos.
 
 “Really?”
 
@@ -426,19 +426,19 @@ Under the barrage of questions, Aldebaran couldn’t move.
 
 Even now, one flick of his tongue could erase this moment. With that as insurance—no, even without that insurance, Aldebaran might not have moved.
 
-Yae’s words and the force in her gaze bound him tighter than any steel thread.
+That was how powerfully Yae’s words and the force in her gaze bound him, tighter than any steel thread.
 
 *Really?* she asked. What answer was she even looking for?
 
 *Really?* she asked. Of course it was true. What else could he say?
 
-*Really?* she asked, putting the truth of Aldebaran’s resolve on trial.
+*Really?* she asked. She was asking whether Aldebaran’s resolve was right or wrong.
 
-“The result may be crazy. The damage you’ve caused may be unbelievable. Yet I think this as well.—Your methods have been clean, so very clean, all along.”
+“The result may be crazy. The damage you’ve caused may be unbelievable. But I also think this.—Your methods have been clean, so very clean, all along.”
 
 “Clean…?”
 
-“Facing them head-on, outsmarting their plans to get past them, exploiting their weaknesses when you’re short on strength yet never letting anyone die. Your resolve is clean, Al-sama. That’s why you’ve ended up backed into a corner this badly.”
+“Facing them head-on, outsmarting their plans to get past them, exploiting their weaknesses when you’re short on strength yet never letting anyone die. Your resolve is clean, Al-sama. That’s why you’ve ended up so terribly, terribly cornered like this.”
 
 “————”
 
@@ -448,17 +448,17 @@ Sliding smoothly forward, Yae’s hands cupped both sides of Aldebaran’s helme
 
 That touch, and the whispered words, shackled Aldebaran’s soul and froze him in place.
 
-—Stop yearning for the sun.
+—To stop yearning for the sun.
 
 “Let’s crawl in the dirt, cover ourselves in mud, stop looking up at the sky, and bathe in blood instead. It’s all right. I am already soiled—I don’t mind bathing in mud and blood right beside you.”
 
 “—Whatever you say, I…”
 
-“You don’t need to give up what you can’t give up. Just—if that’s what you truly want, stop trying to stay clean. If you’ll only let go of wanting to stay clean—”
+“You don’t need to give up what you can’t give up. But if that’s what you want, please don’t try to stay clean. Trying to stay clean—if you’ll let go of even that—”
 
 Cutting off there, Yae’s lips curved into a loose half-moon.
 
-Tinted with a flush of blood, Yae’s smile looked terribly fragile, overlapping with someone else’s smile.
+Seeming to blur into the color of blood, Yae’s smile looked terribly fragile, overlapping with someone else’s smile.
 
 “—No one can beat my Al-sama.”
 
@@ -466,13 +466,13 @@ Tinted with a flush of blood, Yae’s smile looked terribly fragile, overlapping
 
 “————”
 
-To Yae—smiling that blood-tinted smile so close to him, clinging, cherishing, lamenting, pleading, threatening, fading—Aldebaran let out a long breath.
+To Yae—who wore a blood-tinted smile and had told him this from so close, as if clinging, as if cherishing, as if lamenting, as if pleading, as if threatening, as if despairing—Aldebaran let out a long breath.
 
 And then—
 
 “—Territory expansion, matrix redefinition.”
 
-So that he would not lose the one thing he truly could not bear to let go, he decided to let himself be soaked in blood and mud.
+So that he would not let go of what he truly could not bear to let go of, he made up his mind to be covered in blood and mud.
 
 ***
 
@@ -486,17 +486,17 @@ As a result, maintaining his Divine Protection in a half-open state, Otto had be
 
 “…It seems Emilia-sama has linked up with the Margrave and the others.”
 
-Nothing compared to his tracking of Aldebaran’s group, of course, but to keep tabs on his own camp’s movements as well, Otto had deployed animals as scouts both ahead of and behind himself.
+Nothing compared to his tracking of Aldebaran’s group, of course, but to keep tabs on his own camp’s movements as well, Otto had, so to speak, deployed animals as scouts both ahead of and behind himself.
 
 Part of why he wasn’t making active contact with Emilia and the others was that he didn’t want his concentration broken, but the biggest reason was to keep them from stopping his recklessness.
 
-By any stretch of the imagination, if Emilia and the others found out Otto had already bled more than a cupful from nosebleeds, they would never let him keep going.
+No matter how he looked at it, if Emilia and the others found out Otto had already lost more than a cupful of blood from his nose, they would never let him keep going.
 
 “Still, it has to be done.”
 
-Before long, Aldebaran and his group would reach the Mogolade Great Crater in the City-States of Kararagi and attempt to achieve whatever their goal was there. That, most likely, was the limit.
+Before long, Aldebaran and his group would reach the Mogolade Great Crater in the Kararagi City-States and attempt to achieve whatever their goal was there. That, most likely, was the limit.
 
-It was nothing more than Otto’s intuition, yet he was certain that letting them accomplish it was their defeat condition—and the final brink for getting Natsuki Subaru and Beatrice back.
+It was nothing more than Otto’s intuition, yet he was certain that letting them accomplish it was their defeat condition—and the very last point at which they could get Natsuki Subaru and Beatrice back.
 
 Therefore, they had to stop it. Yet Otto himself didn’t hold the decisive blow.
 
@@ -512,21 +512,21 @@ All Otto Suwen could do was provide covering fire for that someone.—And so, in
 
 Otto gave a wry smile at Frufoo, his beloved earth dragon, who was putting on the airs of someone who knew him inside and out.
 
-While Otto was mostly operating separately from the rest of the camp, he had kept Frufoo with him both as his means of transport and as someone to talk to in a pinch—so that he wouldn’t sink too deeply into the words and thoughts of other creatures through the Divine Protection of Soul Language and fail to find his way back.
+While Otto was, for the most part, operating separately from everyone in the camp, Frufoo alone traveled with him, both as his means of transport and as someone to talk to in a pinch—so that he wouldn’t sink too deeply into the words and thoughts of other creatures through the Divine Protection of Soul Language and fail to find his way back.
 
-True to a companion who had been with him since childhood, Frufoo seemed to see right through Otto’s thoughts and actions, and that dependability had saved him more times than he could count.
+True to a companion who had been with him since childhood, Frufoo seemed to see right through Otto’s thoughts and actions, and that dependability often saved him.
 
-Especially when operating deep in the mountains, far from any human settlement, like this.
+Especially at times like this, when he was operating in the mountains, far from any human settlement.
 
 “*Don’t know how much good it’ll do, but why not get a little sleep? From what you said earlier, they’re taking a break too… Wouldn’t you be able to rest right now without worrying about losing them?*”
 
-“What are you saying? If they’re taking a break, I have to get in their way. On the contrary, now is peak business hours!”
+“What are you saying? If they’re taking a break, I have to get in their way. If anything, these are peak business hours.”
 
 “*Calling a situation like this ‘peak business hours’—your bad habit is showing, Young Master.*”
 
 Frufoo shook his thick neck in exasperation. His unhurried tone and manner might have seemed far too leisurely given the circumstances, yet knowing it was deliberate ease meant to keep Otto from panicking, Otto couldn’t even be annoyed.
 
-In fact, while talking with Frufoo, Otto’s stamina recovered little by little.—Thanks to that, he felt he could manage one more push.
+In fact, while talking with Frufoo, Otto’s willpower recovered little by little.—Thanks to that, he felt he could manage one more push.
 
 “*Can’t say I’m doing it on purpose, though.*”
 
@@ -534,15 +534,15 @@ In fact, while talking with Frufoo, Otto’s stamina recovered little by little.
 
 “*Oh, you’re such a smooth talker, Young Master!*”
 
-A smile slipped out at Frufoo’s disgruntled low rumble, and Otto took a deep breath. Then he turned his mind back to the channels, resuming his calls to the flocks of birds, insects, and shoals of fish tracking Aldebaran’s party to pick up as much of their movement as he could.
+A smile slipped out at Frufoo’s disgruntled low rumble, and Otto took a deep breath. Then he turned his mind back to the channels, resuming his calls to the flocks of birds, swarms of insects, and shoals of fish tracking Aldebaran’s party to pick up as much of their movement as he could.
 
 Naturally, because he had to exchange words with the animals, Otto’s tracking lagged slightly behind real time.
 
-Even so, the reason he had kept up the pursuit without losing Aldebaran’s group or letting up for a moment owed hugely to the zodda bugs. Most animals were terrified of the presence of the Divine Dragon accompanying the enemy and refused to venture closer than a certain distance no matter how earnestly he pleaded.
+Even so, the fact that he could keep up the pursuit without losing Aldebaran’s group or easing off did indeed owe a great deal to the zodda bugs. Most animals were terrified of the presence of the Divine Dragon accompanying the enemy and refused to venture closer than a certain distance no matter how earnestly he pleaded.
 
 Zodda bugs, however, were different. Valuing the survival and future of the swarm above any individual, they were consummate professionals who approached even the Divine Dragon without fear and brought back intelligence. Once this was over, he would have to treat them as handsomely as possible, including the peaceful sanctuary he had promised them.
 
-“*If you favor those zodda bugs too much, Miss Frederica and Miss Petra are going to give you even sourer looks.*”
+“*If you favor those zodda bugs too much, Miss Frederica, Miss Petra, and the others are going to give you even sourer looks.*”
 
 “I know women tend to dislike zodda bugs for some reason. Still, once they hear about their achievements this time, maybe they’ll see them in a different light.”
 
@@ -556,24 +556,24 @@ Never mind the women—even Garfiel still seemed to harbor some lingering aversi
 
 “————”
 
-In that instant, a voice brushed against Otto’s ear—not an insect’s, not a small animal’s, and not Frufoo’s. The very next second, before he could finish his gasp, Otto’s body was yanked straight into the air.
+In that instant, a voice brushed against Otto’s ear—not an insect’s, not a small animal’s, and not Frufoo’s. He caught his breath, and the very next second, Otto’s body was abruptly hoisted into the air.
 
 “*Young Master!!*”
 
 Without a dragon carriage, Otto had been riding directly on Frufoo’s back; the moment his weight vanished, Frufoo let out a frantic cry.
 
-Frufoo’s shout went unanswered as Otto hung suspended from a scrawny mountain tree, kicking his legs in midair while thin strands coiled tight around his hands and throat, choking him.
+Frufoo’s shout was in vain; Otto hung suspended from a scrawny mountain tree, kicking his legs in midair while thin strands coiled tight around his hands and throat, choking him.
 
 He barely managed to wedge his fingers between the cord and his neck to keep from suffocating at once, yet—
 
 “Ghk, kh…!”
 
-“You don’t look like a combatant, so reacting that fast was mighty impressive. Is that what they call staying ever ready for battle? Mister, you might’ve made quite a name for yourself as a *shinobi*!”
+“You don’t look like a combatant, so reacting that fast was mighty impressive. Is that what they call staying ever ready for battle? Mister, you might’ve made quite a name for yourself as a shinobi too, you know?”
 
 Below Otto, swaying helplessly from the branch, a slender silhouette stepped into view. A girl with crimson hair and a servant’s uniform incorporating elements of *waso*—the description matched.
 
-One of Aldebaran’s accomplices—an enemy Otto was supposed to be wearing down—
+One of Aldebaran’s accomplices—an enemy Otto had to wear down—
 
-“See? Didn’t I tell you, Al-sama?—Nobody can beat you.”
+“See? Didn’t I tell you, Al-sama?—No one can beat you.”
 
 —The crimson shinobi, Yae Tenzen, looked up at the suspended Otto with flushed cheeks.

@@ -12,7 +12,7 @@ And yet—
 
 “Say, ain’t it like this with you? Just like me, you’re too damn good at everything, so livin’ like that’s gotta leave life feelin’ pretty dull, eh? Ain’t it fine to keep just one thing in your heart?”
 
-Yae still remembered how inexplicably infuriating she had found the village chief when he said that, opening his mouth—which still had surprisingly neat teeth for his age—to laugh, making her wonder where on earth the iron rule of the shinobi had gone.
+Yae still remembered how inexplicably infuriating it had been when the village chief said that and laughed, his open mouth still remarkably full of teeth for his age, and how she had wondered where on earth the iron rule of the shinobi had gone.
 
 —Along with how fiercely she had thought that she could never live like that.
 
@@ -20,13 +20,13 @@ Yae still remembered how inexplicably infuriating she had found the village chie
 
 —Crimson Sakura, Yae Tenzen, was a once-in-a-generation genius shinobi.
 
-That was an unshakable fact, and one that Yae herself, however reluctantly, acknowledged.
+That was an unshakable fact, and one that even Yae herself, with all due modesty, acknowledged.
 
 Those around her praised her as the possessor of the greatest talent since the founding of the Shinobi Village, loudly extolling that her latent potential might even rival that of the Admirer from the City-States of Kararagi.
 
 Honestly, Yae herself earnestly wished they would stop comparing her to such an outrageous figure, yet paying no mind to her own feelings, the people of the village went wild over Yae’s natural gifts.
 
-Indeed, if talent was something that arrogantly shortcutted the bulk of the hardship in a given field, then Yae undeniably possessed a heaven-sent talent for being a shinobi.
+Indeed, if talent was something that let one shortcut, to a downright arrogant degree, much of the hardship in a given field, then Yae undeniably possessed a heaven-sent talent for being a shinobi.
 
 In contrast to those appraisals from everyone around her, however, Yae deeply detested being treated as *special*.
 
@@ -44,7 +44,7 @@ Of course, since that very fact was part of why everyone around her treated her 
 
 —Now, to begin with, the path of a shinobi was steep and not one easily attained.
 
-The bar was so narrow that it was said one in a thousand apprentices became a genin, one in a thousand genin became a chunin, and one in a thousand chunin at last became a jonin. Incidentally, every time Yae heard that metaphor, she thought to herself: as if there could ever be a billion shinobi hopefuls.
+The bar was so high, the gate so narrow, that it was said one in a thousand apprentices became a genin, one in a thousand genin became a chunin, and one in a thousand chunin at last became a jonin. Incidentally, every time Yae heard that metaphor, she thought to herself: as if there could ever be a billion shinobi hopefuls.
 
 Well, it was a good thing that senior shinobi were self-aware enough to recognize how grueling the path was—so grueling it made them want to use such a ridiculous exaggeration. With any torture, it was only human nature to prefer the torturer to act with firm conviction—“There’s meaning in targeting this exact spot”—rather than doing it while wondering, “What’s the point of this anyway?”
 
@@ -54,11 +54,11 @@ Since shinobi training began around the age a child first became aware of the wo
 
 First, as for candidates to be shinobi apprentices, they were mostly children abducted from elsewhere.
 
-As mentioned earlier, shinobi training began in early childhood, and because it imposed inhumane, unreasonable drills, they died off relentlessly, one after another. For efficiency’s sake, therefore, rather than infants, they abducted toddlers who were already at the right age to begin training from the start. Skipping the most labor-intensive baby stage like that showed off the sheer inhumanity of shinobi in a truly nasty way.
+As mentioned earlier, shinobi training began in early childhood, and because it imposed inhumane, unreasonable drills, they died off relentlessly, one after another. For efficiency’s sake, therefore, they skipped babies and from the outset abducted toddlers of the right age to begin training. Bypassing the most labor-intensive baby stage like that showed the sheer inhumanity of shinobi in a truly nasty way.
 
 And the very first thing an abducted child underwent, before anything else, was memory processing.
 
-Some said the method involved drugs or suggestion, others that it was a technique directly affecting memory, though nothing was certain. Either way, through this, the abducted children forgot their families and homelands completely, wiped clean. Yae neither remembered her parents’ faces nor knew her own real name. The name Yae was given to her later; until then, paired with her hair color, she had been called Red Eight.
+Some said the method involved drugs or suggestion, others that it was a technique directly affecting memory, though nothing was certain. Either way, through this, the abducted children forgot their families and homelands completely, wiped clean. Yae neither remembered her parents’ faces nor knew her own real name. The name Yae was given to her later; until then, in keeping with her hair color, she had been called Red Eight.
 
 Those lacking aptitude stumbled right here at memory processing. Either the memory erasure took poorly, or conversely it worked too well and left them useless wrecks—a dismal mess right from the gate.
 
@@ -66,7 +66,7 @@ And Yae forgot her past so cleanly and effortlessly that even she thought hersel
 
 It dropped away so smoothly and without resistance that Fujiro Tenzen, who had been in charge of the memory processing, was left dumbfounded—or so he himself told her later. —Incidentally, this Fujiro was the man who would later name Yae and the previous Tenzen from whom she inherited her family name.
 
-Though calling him her godfather made it sound warm, what existed between them was closer to an obligatory, loveless relationship between a drill instructor and his pupil than anything parental. To Yae as well, Fujiro left little more impression than someone who had simply given her a name and whom she happened to interact with more frequently than most in the village.
+That said, namer or not, what lay between them was too dutiful to be called a parent-child bond, and closer to the loveless relationship between a drill instructor and his pupil. To Yae as well, Fujiro left little more impression than someone who had simply given her a name and whom she happened to interact with more frequently than most in the village.
 
 At any rate, once a child’s emotional anchor had been forcibly stripped away, leaving behind a blank white canvas—a young child wiped clean of their past, ready to be painted over however one liked with the black brush of a shinobi—the true hallmark of the inhuman-making institution known as the Shinobi Village began: not physical conditioning, but human body modification.
 
@@ -74,19 +74,19 @@ Breaking and resetting bones to master superhuman contortion and acrobatics; poi
 
 Peers who had gone cold without seeing the next morning were often left lying around, denied burial as teaching materials for training to grow accustomed to death, and one after another, children lost their sanity, their minds broken by the rotting remains and the stench of decay worsening day by day.
 
-All those supposedly horrifying drills, Yae handled without difficulty. —No, saying “without difficulty” was admittedly a lie. Yae struggled in her own way. Yet she felt as though her own hardship was some tiny fraction—one ten-thousandth—of what her peers were enduring.
+All those supposedly horrifying drills, Yae handled without difficulty. —No, saying “without difficulty” was admittedly a lie. Yae struggled in her own way. Yet she felt as though her own hardship was only one part in some tens of thousands of what her peers were enduring.
 
 If that was what talent meant, then talent it must have been.
 
 For bone-breaking and resetting, she flipped a switch on her own sense of pain; even through the agony of poison that felt like her melting innards were being churned, she kept her bloody urine and stool to a minimum; touch a shinobi tool once and she wielded it like a partner of ten years; experience a martial technique once and she used it thereafter to beat down opponents larger than herself, never taking the hit a second time. The stench of corpses was the one thing that was genuinely tough, yet even to that she eventually grew used.
 
-One way or another, young Yae became the first one-in-a-thousand at unprecedented speed.
+One way or another, young Yae cleared the first one-in-a-thousand hurdle at unprecedented speed.
 
 “—From this day forward, call yourself Yae Tenzen.”
 
 That was the day Fujiro named her, when she was recognized as qualified to be a genin.
 
-Unfortunately, she felt no particular emotion. After all, even back when she was Red Eight, she had been treated differently from her peers, so having a name or not had no special effect on Yae’s sense of self. She only found being treated as *special* itchy and bothersome.
+Unfortunately, she felt no great emotion. After all, even back when she was Red Eight, she had been treated differently from her peers, so having a name or not had no particular effect on Yae’s sense of self. She only found being treated as *special* itchy and bothersome.
 
 —Why Fujiro had named her Yae, she still did not know to this day.
 
@@ -142,7 +142,7 @@ Instead, having steeled themselves with the misguided resolve to repeat the *kod
 
 To the very end as he collapsed saying those words, Fujiro died believing in Yae’s potential.
 
-Onto the corpses of her namer—his throat gouged out after repeating his grating insistence—and his foolish comrades lying in pools of blood, petals of snow-white cherry blossoms, blooming with ironic beauty, fluttered gently down.
+Onto the corpses of her namer—gouged through the throat that had kept repeating its grating insistence—and his foolish comrades, lying in pools of blood, petals of snow-white cherry blossoms, blooming with ironic beauty, fluttered gently down.
 
 Yae remembered those petals staining red with blood alongside an indescribable sense of futility.
 
@@ -154,11 +154,11 @@ She did not want to harbor the cynical suspicion that the reason the higher-ups 
 
 “So, they all dead?”
 
-Not because of that cynical suspicion, Yae lied to the village chief’s question.
+It was not because of that cynical suspicion, but Yae lied in answer to the village chief’s question.
 
 The cause of Fujiro and the others’ displeasure—the peer who had begged for his life and whom Yae had spared. —She concealed the fact that she had let him slip away not just from the *kodoku*, but from the Shinobi Village itself.
 
-Her peer had suggested, “Uh, if you want, wanna leave together?”—which Yae had flatly refused. It was not that she wanted to stay in the village; she simply did not want to stand beside him.
+Her peer had suggested, “Ahh, if you want, pal, wanna get out of here together?”—which Yae had flatly refused. It was not that she wanted to stay in the village; she simply did not want to stand beside him.
 
 In both skill and talent, Yae was far superior. And yet her instincts had screamed at her. —If Yae were ever to meet her death, it would be the moment she stood side by side with him.
 
@@ -166,13 +166,13 @@ In both skill and talent, Yae was far superior. And yet her instincts had scream
 
 From the peer who had walked away leaving those words behind, she had sensed a desire to erase everyone who knew he was alive, yet thanks to him being rational enough to abandon that goal, only Yae and that peer survived this *kodoku*.
 
-Thinking to herself that merely not being the sole survivor might thin out her *specialness* at least a little.
+All the while wondering whether merely not ending up the sole survivor might thin out her *specialness* at least a little.
 
-“Well then, let’s head back. —Crimson Sakura.”
+“Welp, let’s be headin’ back, then. —Crimson Sakura.”
 
 Turning his back, the village chief called Yae by an epithet she had never heard before.
 
-Why Fujiro had named her Yae, she never learned to the end. Yet why the village chief called her that, she understood without needing to be told.
+Why Fujiro had named her Yae, she never did learn, right to the end. Yet why the village chief called her that, she understood without needing to be told.
 
 —Because on a night when far too many shinobi died, the snow-white cherry blossoms in full bloom had been lavishly dyed crimson with blood.
 
@@ -200,7 +200,7 @@ Therefore, Yae deliberately distanced herself from the image of the shinobi in w
 
 The polar opposite of the shinobi ideal Fujiro Tenzen and his comrades had staked their lives to complete—a flippant attitude, an elusive manner of speech and action, an approachable demeanor that never truly grew close to anyone.
 
-As the possessor of such a frivolous, shallow personality, the persona of Yae Tenzen was formed.
+It was as someone with just such a frivolous, shallow character that the persona of Yae Tenzen was formed.
 
 She wanted to state clearly, lest anyone misunderstand, that this was the natural conclusion for Yae, who loathed being *special*, and was most certainly not modeled after the village chief’s personality.
 
@@ -228,7 +228,7 @@ Obeying orders without asking much was the essence of a shinobi, and Yae was fin
 
 Even so, it had been an unreasonable and baffling mission.
 
-The basics were surveillance of the target and reporting her movements; she had received no instructions for sabotage or disruption to speak of, nor was it a matter of swiftly assassinating her. Granted, since Yae had been specifically requested for the assignment, it was surely with her skill and ability to make it back alive in mind, yet after slipping into the mansion, days as an ordinary maid simply went on, plain and uneventful. —If she might say so herself, it felt like nothing but a waste of the genius shinobi Crimson Sakura.
+The basics were surveillance of the target and reporting her movements; she had received no instructions for sabotage or disruption to speak of, nor was it a matter of swiftly assassinating her. Granted, since Yae had been specifically requested for the assignment, it was surely with her skill and ability to make it back alive in mind, yet for quite some time after she slipped into the mansion, days as an ordinary maid simply went on, plain and uneventful. —If she might say so herself, it felt like nothing but a waste of the genius shinobi Crimson Sakura.
 
 In fact, the heaven-sent talent Yae had been blessed with was versatile enough to handle most anything smoothly, not just shinobi work. So for Yae, who performed maid duties without a hitch, the infiltration of the Barielle estate was an easy job, just like all her missions before it.
 
@@ -248,7 +248,7 @@ One could call it a fondness for danger that did not even begrudge her own life,
 
 Either way—how unfortunate, Yae had thought, pitying the *special* Priscilla.
 
-Not only her peerless beauty, but her bearing, her speech and conduct, even the way she exhaled harbored a bewitching allure that captivated others; whether she wished it or not, her *specialness* ensured she would touch every person’s eyes, life, and emotions.
+Not only her peerless beauty, but her bearing, her speech and conduct, even the way she exhaled harbored a bewitching allure that captivated others; whether she wished it or not, her *specialness* ensured she would come before every person’s eyes, touch their lives, and touch their emotions.
 
 Countless people would place expectations on her, harbor hope in her, and be ruled by unsavory wishes and feelings. —Even this pity Yae felt was something brought about by her *specialness*.
 
@@ -276,7 +276,7 @@ Nor the reason Fujiro had named her Yae, nor the intent behind the village chief
 
 To avoid being treated as *special* by others, she kept her ears plugged and her eyes averted.
 
-—Because that was Yae Tenzen’s life philosophy, so as neither to wish for *special* nor to be wished *special* by anyone.
+—Because that was Yae Tenzen’s life philosophy, meant to keep her from wishing for *special* and from having *special* wished of her.
 
 ***
 
@@ -298,17 +298,17 @@ That was the sole reason Yae was cooperating, as though staking her life, with t
 
 Spinning wildly at high speed without regard for up, down, left, or right, the disk of ice nonetheless served as Yae’s foothold as she constructed her battlefield and met the charging oni girl—Rem—head-on.
 
-The steel threads shot from her right hand sliced vertically, while those from her left swept a snared blade horizontally—two kinds of slashing light, an inescapable pinpoint ambush clamping Rem between front and back.
+The steel threads shot from her right hand sliced vertically, while those from her left swept a snared blade horizontally—two kinds of slashing light, a pinpoint attack all but impossible to evade, clamping Rem between front and back.
 
 —Through her opponents’ coordination, Yae had let Emilia escape the battlefield.
 
 With wings of ice sprouted from her back, Emilia rode the wind and the momentum of the struck, spinning ice disk, accelerating steadily as she pursued Al flying off into the distant sky. That retreating back, pulling away from Yae who could only plummet straight down, finally slipped beyond the reach of her steel threads.
 
-It was not yet impossible to hurl shards of rock or blades using thread-assisted long throws, yet—
+It was still not impossible to hurl shards of rock or blades using thread-assisted long throws, yet—
 
 “No looking away!”
 
-Interrupted right after the dual strike by Rem—who parried the blade with her chain and ducked under the steel threads—Yae had even that chance slip through her fingers.
+Interrupted by Rem—who had met the dual strike by parrying the blade with her chain and ducking under the steel threads—Yae had even that chance slip through her fingers.
 
 Gritting her teeth at the blunder, Yae used a launched steel thread as an anchor to swing wide and escape the lunging Rem, circling around to the opposite side of the ice disk.
 
@@ -318,21 +318,21 @@ Gritting her teeth at the blunder, Yae used a launched steel thread as an anchor
 
 “…I really shouldn’t have asked!”
 
-Chasing Yae as she rounded to the far side of the ice disk, Rem smashed straight through the ice by brute force. The savagery of the oni girl, her vitality surging as the horn on her brow shone—trying to bring the fight back to her preferred mid-range, Yae dodged the swinging mighty arm and iron ball with deft footwork, clinging to the spinning platform as she slipped behind Rem.
+Chasing Yae as she rounded to the far side of the ice disk, Rem smashed straight through the ice by brute force. It was a savage act by an oni girl whose vitality surged as the horn on her brow shone—and from there, trying to bring the fight into her own preferred mid-range, Yae dodged the swinging mighty arm and iron ball with deft footwork, clinging to the spinning platform as she slipped behind Rem.
 
-Though the speed was fast and the ice disk’s spin around its axis was random in pitch and yaw, its rotational velocity itself kept a steady rhythm. Once she grasped that, there was no risk of losing her footing; Yae bounded freely across the ice as though dancing.
+Fast though it was, and random in pitch and yaw as the ice disk’s spin around its axis was, its rotational velocity itself kept a steady rhythm. Once she grasped that, there was no risk of losing her footing; Yae bounded freely across the ice as though dancing.
 
 In stark contrast to Yae’s graceful mastery of the ice disk, Rem’s movements were plain and direct—
 
 “I will not let you…!”
 
-Declaring this fiercely, Rem drove her spear-hand, her toes, and the short-held iron ball into the ice, piercing it as wedges to anchor herself while pursuing Yae with beast-like motion.
+Declaring this fiercely, Rem drove her spear-hand, her toes, and the iron ball held on a short length of chain into the ice, piercing it as wedges to anchor herself while pursuing Yae with beast-like motion.
 
 It was a rough, ferocious carnivore’s hunting style, far removed from polish or elegance—and yet she was fast. She closed the distance on the dancing, evading Yae in the blink of an eye.
 
 “Isn’t throwing away all appearances rather unbefitting of a maid?”
 
-“Unfortunately, the one quality our master asks of a maid is a single thing—giving it our all!”
+“Unfortunately, our master asks just one quality of a maid—giving it her all!”
 
 Lifting her face, Rem twisted her body with three of her four limbs planted, using minimal movement to hurl a strike of the iron ball powered by the ice disk’s spin. Mobilizing her steel threads to deflect its force and fling it right past her side, Yae clicked her tongue inwardly.
 
@@ -340,7 +340,7 @@ A championship match to decide the best maid of both camps—Yae had no leeway t
 
 She surpassed Rem in skill and could easily claim to be not one but three levels above her in ability, yet Yae and Rem were simply a terrible matchup. The morning star Rem wielded was a weapon of sheer mass, and heavy blows aimed at a one-hit kill were the single hardest kind of armament to block with steel threads.
 
-Bundled and twisted together, steel threads had the strength to block any attack, yet doing so required proper spacing and a sufficient number of strands. To safely guard against one of Rem’s blows, Yae had to commit seven fingers across both hands.
+The strength of steel threads was that, bundled and twisted together, they could potentially block any attack, yet doing so required proper spacing and a sufficient number of strands. To safely guard against one of Rem’s blows, Yae had to commit seven fingers across both hands.
 
 If she did not like that, the answer was to dodge, except—
 
@@ -356,7 +356,7 @@ And as if that were not enough, the terrifying combat specs of the oni race were
 
 Planting all four limbs into the ice disk, Rem roared as red steam burst from her entire body.
 
-It was the result of the freezing air at an altitude falling thousands of meters, the oni racial trait activating the mana surging through her body, and the rapid healing of the steel-thread lacerations Yae had carved into her.
+It was the result of the freezing air at an altitude that left them thousands of meters to fall, the oni racial trait activating the mana surging through her body, and the rapid healing of the steel-thread lacerations Yae had carved into her.
 
 Up to this point, while dodging Rem’s lethal blows, Yae had carved numerous wounds into her aimed at incapacitating her. Yet none of them could outpace an oni’s regeneration.
 
@@ -364,7 +364,7 @@ And above all—
 
 “Sh—!”
 
-Kissing her ring, her steel threads were once again swallowed in flames.
+She kissed her ring, and her steel threads were once again swallowed in flames.
 
 In that instant, blanketing Rem’s vision in fire, Yae snapped her drawn arm forward at the neck of the enemy beyond the heatwave—a beheading strike loosed with steel threads at a speed approaching sound.
 
@@ -376,7 +376,7 @@ Not once, either, but twice.
 
 On its first unveiling, she had gotten greedy and aimed for Rem and Emilia together.
 
-Having had it thwarted then, this time she had aimed not for the neck, lest Rem duck her head out of the way, but for the chest. The whistle cutting the wind convinced her no fluke dodge was possible—therefore, Rem’s evasion was neither miracle nor coincidence. It was inevitable.
+Having had it thwarted then, this time she had aimed not for the neck, lest Rem duck her head out of the way, but for the chest. The whistle as it cut the wind convinced her no fluke dodge was possible—therefore, Rem’s evasion was neither miracle nor coincidence. It was inevitable.
 
 Rem was seeing right through Yae’s steel-thread arts.
 
@@ -384,7 +384,7 @@ There was no longer any ice mist around them, so this was a different method fro
 
 “I won’t let you.”
 
-Dropping the pointless pretense of a smile, Yae hardened the corner of her mouth and murmured.
+No longer keeping up an expression there was no point in keeping up, Yae hardened the corner of her mouth and murmured.
 
 She would not let them. Would not let them go. Would not let them stop him. —Both Rem and Emilia, Yae would stop them.
 
@@ -392,11 +392,11 @@ She would not let them. Would not let them go. Would not let them stop him. —B
 
 Spreading wings of stone, Al had fled into the sky without waiting for the outcome of this battle.
 
-Yae did not think of it as being left behind or abandoned. The possibility that he had written her off was not zero, yet Al was a stingy man. He could not easily discard either his cards or his pieces.
+Yae did not think of it as being left behind or abandoned. The possibility that he had written her off was not zero, yet Al was a hoarder by nature. He could not easily discard either his cards or his pieces.
 
-So Yae took Al’s departure as entrusting this to her. She interpreted it as an order to stop the two pursuing them, no matter what it took.
+So Yae took Al’s departure to mean that he was entrusting this to her. She interpreted it as an order to stop the two pursuing them, no matter what it took.
 
-Therefore, Al had entrusted it to Yae. —A license to kill.
+Therefore, this was what Al had entrusted to Yae. —A license to kill.
 
 “—Even if I have to kill you, I’ll stop you.”
 
@@ -418,7 +418,7 @@ The daily maid duties, teasing the cute apprentice butler, trading banter with t
 
 Yet once an order came down, Yae’s personal feelings were irrelevant. Fulfill the duty and vanish without a trace.
 
-And so, when she tried to slip into Priscilla’s bedroom to carry out the sudden assassination order, that man stopped her in the dark corridor of the mansion.
+And so, when she tried to steal up on Priscilla in her bedroom to carry out the sudden assassination order, that man stopped her in the dark corridor of the mansion.
 
 Met with an interference that brooked no excuses, as though he had already known, Yae fought a battle to the death with the man—Al.
 
@@ -466,7 +466,7 @@ Merely coming to know terror was not enough for Al—for the man, for the monste
 
 Even after her mind was shattered beyond repair, the monster’s ruthlessness did not end.
 
-She had not even kept count. There was no one else in this world who had killed and been killed with Yae as much as this monster.
+She had not even kept count. There was no one in this world with whom Yae had killed and been killed as much as with this monster.
 
 Countless times Yae had killed him, and more times than she ever wanted to count, Yae had been killed by him.
 
@@ -508,7 +508,7 @@ Even so, the gap in strength between Rem and Yae was vast, and the reason Rem wa
 
 It was the culmination of many forces that had doggedly hung on, trying to stop Yae—to stop Al and his side.
 
-Starting from the Pleiades Watchtower, the clash with the Felt camp, the offensive and defensive battle in the royal capital, Otto’s relentless pursuit, and now this dividing attack—by piling up both the irregular and the steady, they had bound Al and his ally tight in inescapable chains of attrition.
+Starting from the Pleiades Watchtower, the clash with the Felt camp, the offensive and defensive battle in the royal capital, Otto’s relentless pursuit, and now this dividing attack—by piling up both the irregular and the steady, they had bound Al and his side tight in inescapable chains of attrition.
 
 The reason the gap between Rem and Yae had temporarily closed was the weight of those chains. Added to that, an ironic turn of fortune had become a tailwind at Rem’s back.
 
@@ -518,13 +518,13 @@ That was—
 
 Yae gritted her teeth as her fingers danced, and the steel threads she loosed tore through the air to descend upon Rem.
 
-Countless flashes of slashing light rained down, and Rem sensed them acutely through her horn, chaining dodge into dodge into complete dodge, preserving a life that ought to have been severed as she clung to the battlefield.
+Countless flashes of slashing light rained down, and Rem sensed them acutely through her horn, stringing together evasion, evasion, perfect evasion, preserving a life that ought to have been severed as she clung to the battlefield.
 
 The secret to that divinely—no, demonically inspired evasion was a single thing.
 
 “—Killing intent.”
 
-She could see it. Feel it. Receive it. —Through her oni horn, her opponent’s will.
+She could see it. Feel it. It came through to her. —Through her oni horn, her opponent’s will.
 
 Dodging, tracing, and striking back against those lines of death that appeared colored to her senses, Rem closed in on Yae.
 
@@ -548,7 +548,7 @@ And Rem knew where that sense of mission welled up from.
 
 “Because I… Rem, too, am the same.”
 
-Sprouting a horn on her brow, wounded all over her body, plummeting headlong from five thousand meters in the sky, the reason Rem could still stand here like this was also a sense of mission.
+Even as she plummeted headlong from five thousand meters in the sky, a horn sprouting from her brow and wounds all over her body, the reason Rem could still stand here like this was also a sense of mission.
 
 A wish that had to be fulfilled and a prayer she desperately wanted to see through granted Rem extraordinary strength, giving her the resolve to throw everything away to save one single person.
 
@@ -558,7 +558,7 @@ It was—
 
 “—Love!!”
 
-“One-trick parrot…!”
+“Like a fool who knows only one word…!”
 
 Irritation edged Yae’s voice as she answered Rem’s roar.
 
@@ -618,9 +618,9 @@ When the monster—when the man, when Al—spoke those words, it was always when
 
 —It’s not your fault.
 
-Ah, no.
+Ah, she hated this.
 
-No, no. She truly hated this.
+Hated it, hated it. She truly hated it.
 
 She had never wanted to realize something like that.
 
@@ -644,9 +644,9 @@ An impact—yes, there had been an impact.
 
 The disk of ice had been struck from directly below by something, and the shock of the shattering ice had pierced right through Yae as well.
 
-By what, she wondered, glancing down at the edge of her awareness—what had shattered the ice disk was the floor of the canyon thousands of meters down, and the peak of a colossal mountain of ice jutting up from it. The great river flowing along the canyon floor had been frozen solid, forming a terrifyingly massive spire of ice that had lain in wait for the falling disk.
+By what, she wondered, and glancing down with the edge of her awareness, she saw that what had shattered the ice disk was the peak of a mighty mountain of ice jutting up from the canyon floor, thousands of meters down—the great river flowing along that floor had been frozen solid, and the terrifyingly huge block of ice formed there had lain in wait for the falling disk.
 
-From the speed of the fall, the wind, and the seconds elapsed, the drop was roughly five thousand meters—fitting that geography, Aguzad Canyon, the world’s largest canyon, came to mind, and at the brute feat of freezing the great river flowing at its bottom, Yae was made to realize how far outside the norm Emilia’s magic truly was.
+From the speed of the fall, the wind, and the seconds elapsed, the drop was roughly five thousand meters—Aguzad Canyon, the world’s largest canyon, came to mind as a place that fit, and at the brute feat of freezing the great river flowing at its bottom, Yae was made to realize how far outside the norm Emilia’s magic truly was.
 
 Yet what was driven home to her most of all was—
 
@@ -656,9 +656,9 @@ In her spinning field of view, amid a breathtaking scene where shards of the sha
 
 At the moment of collision, having leaped into the air to escape the shock, Rem was using the scattered ice chunks as footholds to accelerate, diving straight toward Yae while she was still airborne.
 
-Five seconds to impact, and she had been thrown off by that cry of ten seconds.
+With five seconds to impact, she had been misled into thinking there were ten.
 
-Losing her composure was a disgrace unbefitting a shinobi. Falling behind was folly unbefitting a maid. Failing the role entrusted to her was unbefitting Crimson Sakura—
+Losing her composure was a disgrace unbefitting a shinobi. Falling behind was folly unbefitting a maid. Betraying the role entrusted to her was unbefitting Crimson Sakura—
 
 “—Your stars… were bad, you know.”
 
@@ -668,7 +668,7 @@ With the exact same meaning the monster himself carried when he spoke those word
 
 “—Ah.”
 
-Her entire body creaked from the blow’s impact, and Yae could not even tell if her limbs were still attached. Yet what of numbness? She had overcome numbness in poison-resistance training. What of feeling in her limbs? She had had every bone in her body broken in torture drills. What of a clear head? She had survived training where massive amounts of blood were drained from her body to fight on the brink of death. It infuriated her to feel as if she could hear the village chief’s wily laughter at how every bit of it was serving her now.
+Her entire body creaked from the blow’s impact, and Yae could not even tell if her limbs were still attached. But so what if she was numb? She had overcome numbness in poison-resistance training. So what if she couldn’t feel her limbs? She had had every bone in her body broken in torture drills. So what if her head wasn’t clear? She had survived training where massive amounts of blood were drained from her body to fight on the brink of death. It infuriated her to feel as if she could hear the village chief’s wily laughter at how every bit of it was serving her now.
 
 It infuriated her, and yet—
 
@@ -682,7 +682,7 @@ Even if seventy percent of her life had already spilled out of this body, the fi
 
 “—Aaaah!”
 
-Drawing back her outstretched arms and legs, in an instant the ice chunks bound by steel threads tore furiously through the air.
+She drew back her outstretched arms and legs, and in that instant the ice chunks bound by steel threads tore furiously through the air.
 
 Fragments of the ice disk shattered by the impact, snared in threads, whirled ferociously through the sky in rhythm with Yae’s entire body and slammed sideways into the charging Rem.
 
@@ -710,7 +710,7 @@ Her trajectory was dead straight, without twist, without trick, a straight line 
 
 “————”
 
-Diving of her own accord into the birdcage of steel threads meant to shred her body to ribbons, countless lacerations opened across Rem’s pale skin, poised to slice her into hundreds of pieces of meat.
+Rem dove of her own accord into the birdcage of steel threads meant to shred her body to ribbons, and countless lacerations opened across her pale skin, poised to slice her into hundreds of pieces of meat.
 
 Yet an instant before that could come to fruition, Rem’s lips spun a faint incantation.
 
@@ -724,11 +724,11 @@ Yet it was unnecessary. There was no surprise attack. The ice appeared right bef
 
 The resistance of the steel threads that should have carved Rem’s body to pieces came to a halt. Looking closely, the steel threads biting into her flesh had been stopped by red ice—frozen blood.
 
-The instant that understanding reached her, a kiss lit flames along the steel threads, explosive heat melting the frozen blood to resume that lethal slicing strike. Yet it was too late.
+The instant that understanding reached her, a kiss lit flames along the steel threads, and the explosive heat melted the frozen blood, seeking to resume that lethal thread strike. Yet it was too late.
 
 “Yaaaah—!!”
 
-Not missing that single instant of slack in the threads, the roaring Rem swung her fist toward Yae.
+Not missing that single instant of slack in the threads, the roaring Rem raised her fist against Yae.
 
 It was a blow packed with the will to end this fight and all the strength needed to make it so; Yae gauged that power directly from the blood-stained white fist.
 
@@ -774,15 +774,15 @@ There was no point having someone else fulfill your dreams for you. Therefore, w
 
 ***
 
-The flash of her trump card—the steel thread extending from the ring hooked on the tip of her tongue raced forth, unerringly reaping the slender neck of the charging oni girl and severing the connection between head and torso.
+The flash of her trump card—extending from the ring hooked on the tip of her tongue, the steel thread raced forth, unerringly reaping the slender neck of the charging oni girl and severing the connection between head and torso.
 
 Lifting the restriction of non-killing, she had accomplished the elimination of the obstacle standing in the way of Al’s objective.
 
-Thinking of that fact, and of how Al would react when he learned of it, Yae felt a creaking ache deep in her chest—
+At that fact, and at the thought of how Al would react when he learned of it, there was a creaking deep in her chest that Yae—
 
 “—Huh?”
 
-An instant before she could taste that pang, Yae’s eyes flew wide, doubting herself at the sight before her.
+An instant before she could taste the pang of it, Yae’s eyes flew wide, and she doubted herself at the sight before her.
 
 Without a doubt, Yae’s steel thread had severed Rem’s slender neck. She had felt the sensation of slicing through prey’s life, and she had certainly heard the wind-whistle of blood, flesh, bone, and a life being cut short.
 
@@ -792,13 +792,13 @@ And yet—
 
 Yae’s crimson eyes and Rem’s pale blue eyes locked. Those eyes had not lost their light.
 
-And the red line of death that had unmistakably been carved across her neck slowly vanished. —She had neither blocked it nor dodged it; she had canceled out a strike that had certainly taken her life.
+And the red line of death that had unmistakably been carved across her neck slowly vanished. —It had been neither blocked nor dodged; a strike that should certainly have taken her life had been canceled.
 
-It was an impossible miracle that could not be explained by oni regeneration alone. In all the wide world, the only one capable of healing magic of that caliber—
+It was a miracle that should never exist, one that could not be explained by oni regeneration alone. In all the wide world, the only one capable of healing magic of that caliber—
 
 “—Al-sama.”
 
-Even if they made an enemy of the world, she had wanted to lend her strength to the monster who would never lose.
+She had wanted to lend her strength to the monster who, even if he made an enemy of the world, would surely never lose.
 
 Wanting, by doing so, to erase the *special* that had taken root in her own heart.
 

@@ -1,8 +1,8 @@
 # Chapter 40 — Flash Remnade
 
-—At the hands of Roy Alphard of Gluttony, Otto Suwen was unceremoniously knocked out of the fight.
+—At the hands of Roy Alphard of Gluttony, Otto Suwen was all too easily knocked out of the fight.
 
-As the bearer of the Divine Protection of Soul Language, the man who had mastered it more thoroughly than anyone in history fought just as he had vowed, branding Aldebaran’s band enemies of the world and tormenting them mercilessly.
+As the bearer of the Divine Protection of Soul Language, the man who had mastered it more thoroughly than anyone in history fought just as he had vowed, branding Aldebaran’s band enemies of the world and causing them tremendous grief.
 
 Precisely for that reason, the end of his solitary battle came through an utterly ruthless lockdown—thorough, inescapable, leaving not the slightest opening for a counterattack.
 
@@ -12,7 +12,7 @@ Even for Otto, when Aldebaran’s band came at him in dead earnest and threw eve
 
 Unable to predict that his foes would counterattack, much less where they would spring their ambush, he could not even set up one of the trap zones his prized Divine Protection excelled at.
 
-Thus, once ambushed, Otto Suwen had no play left to make—his final measure was nothing more than a *desperate last-ditch ploy* prepared against the chance he was taken out.
+Thus, once ambushed, Otto Suwen had no play left to make—his final measure was nothing more than a *desperate last-ditch ploy* prepared in case he was attacked.
 
 —All he had done was leave instructions for the zodda bugs to take flight all at once the moment he fell, so his allies would know where it happened.
 
@@ -26,7 +26,7 @@ Seeing *Subaru* sitting cross-legged in midair with his arms folded and a sour l
 
 That had been back when Subaru made a catastrophic blunder at the castle and was frantically trying to salvage it.
 
-Even to Petra’s eyes, Subaru’s meltdown was pretty awful, though not quite enough to disillusion her; Subaru himself, however, had it seared into his memory as a humiliation so mortifying he writhed just thinking about it. In truth, everyone present must have frowned at his outburst, so aside from Petra, the only person who could have come away undeterred was Rem, who had already been blindly devoted to him even back then.
+Even to Petra’s eyes, Subaru’s meltdown was pretty awful, though not quite enough to disillusion her; Subaru himself, however, had it seared into his memory as a humiliation so mortifying he writhed just thinking about it. In truth, everyone present must have frowned at his outburst, so aside from Petra, the only person who could have come away without being disillusioned was Rem, who had already been blindly devoted to him even back then.
 
 In any case, trapped in that spiral of negative emotions, Subaru had visited Priscilla’s mansion looking for a way to save Emilia from the Witch Cult’s attack.
 
@@ -46,7 +46,7 @@ The exact reason remained a mystery, yet—
 
 *Subaru* snapped his fingers without a sound and winked; Petra gave him a thumbs-up right back.
 
-Truth be told, she felt a bit uneasy about treating Rem like a flash grenade, but Petra and the others had already experienced firsthand that there was no defense against that backlash of returning *memories*.
+Truth be told, she did have qualms about treating Rem like a flash grenade, but Petra and the others had already experienced firsthand that there was no defense against that backlash of returning *memories*.
 
 Those with deeper ties and stronger feelings—like Petra-in-Subaru or Ram—tended to take a heavier shock, yet even the slightest opening was still an opening.
 
@@ -60,13 +60,13 @@ All that remained was to seize that opening and—
 
 Wielding his Bizarre Eater nature and the Authority of Gluttony that had spawned so many tragedies, Roy had completely neutralized Otto Suwen, the man who had plagued Aldebaran’s band. That Eclipse did not merely incapacitate Otto; it chewed through the entirety of his twenty-two years of life, lumping joy, anger, sorrow, and everything else together onto one plate and licking it clean in a single breath.
 
-His throat rumbling as he finished his intangible meal, Roy savored Otto Suwen’s life with a precision and freshness surpassing any Tome of the Dead, and rendered his verdict: a decent share of trials and tribulations, a fair medley of bitter and sweet—a bit heavy on the seasoning, two stars.
+His throat rumbling as he finished his intangible meal, Roy savored Otto Suwen’s life with a precision and freshness surpassing any Tome of the Dead, and rendered his verdict: a decent share of trials and tribulations overcome, a fair medley of joys and sorrows tasted—a bit heavy on the seasoning, two stars.
 
 The very act of grading what he devoured carried a whiff of his late brother Lye Batenkaitos’s Gourmet spirit, though setting that aside, eating someone’s *memories* meant gaining access to their mindset, their philosophy, and—in the middle of a battle—even what they had been plotting and planning.
 
 Under normal circumstances, therefore, even lingering in the afterglow and satisfaction of defeating Otto, Roy should have effortlessly sensed the ambush scheduled to follow right on its heels.
 
-Yet he did not. —Because Otto had never been told what his comrades would specifically do once he fell.
+Yet he did not. —Because Otto and his comrades had shared no plan for what, specifically, they would do once he fell.
 
 Otto Suwen had simply believed.
 
@@ -88,7 +88,7 @@ That fact alone was enough to rob battle-hardened fighters of a split second, ye
 
 A phenomenon that spared Yae, who had no acquaintance with her; Roy, who lay outside his own Authority’s reach; and *Aldebaran*, who shared the *memories* yet possessed a different soul.
 
-As the black-dyed *memories* carved into his brain and soul were jolted awake, something once excised was crammed forcibly back in, and Aldebaran’s consciousness bleached pure white.
+As the black-dyed *memories* carved into his brain and soul were jolted awake, it felt as though something once excised were being crammed forcibly back in, and Aldebaran’s consciousness bleached pure white.
 
 As someone had put it, it was a flash grenade of *memories*.
 
@@ -110,7 +110,7 @@ Re-establishing the *territory* that had been violently severed, Aldebaran groun
 
 He had played right into the enemy’s hands and been forced to update his matrix. —Now he could no longer return to the moment before the ambush hit.
 
-Yet had he hesitated even a beat to update it, Aldebaran would have lost without a fight.
+Yet had he hesitated even a beat to update it, Aldebaran would have lost, powerless to do a thing.
 
 Aldebaran’s Authority was invincible, yes—but only inside his designated *territory*. Die outside it, and he got no second chance, same as any other mortal life.
 
@@ -118,7 +118,7 @@ Aldebaran’s Authority was invincible, yes—but only inside his designated *te
 
 Swallowing the hand he had been dealt, Aldebaran pulled his awareness back into reality.
 
-Now that he had been forced to update his matrix, everything from this point onward was his treasure and his curse, his tailwind and his headwind, his blessing and his bane.
+Now that he had been forced to update his matrix, everything from this point onward was his treasure and his curse, his tailwind and his headwind, his good and his evil.
 
 “The sky…!”
 
@@ -150,7 +150,7 @@ He saw Yae’s crimson eyes go wide, her face freezing in sudden shock as she st
 
 “I’ll hear you out later.”
 
-Spilling bloody foam from the corner of his mouth, tasting iron rust as it mercilessly fouled the inside of his helm, Aldebaran felt his consciousness shredded by the wind—
+Bloody foam spilled from the corner of his mouth, and as he felt it mercilessly foul the inside of his helm along with the taste of rusted iron, Aldebaran’s consciousness was tossed and battered by the wind—
 
 ***
 
@@ -162,9 +162,9 @@ Opening his closed eyelids again, he met the same hateful glare of the sun—he 
 
 “Gotta be kidding me.”
 
-Teleportation, instant travel, warping. —Call it whatever you liked, the effect was the same, and because it acted on space, it fell under Yin magic—a super-tier spell demanding every conceivable condition.
+Teleportation, instant travel, warping. —Call it whatever you liked, the effect was the same, and because it acted on space, it fell under Yin magic—super-magic demanding every conceivable condition.
 
-If you meticulously constructed a spell formula and carved it into a prepared field of your own, a limited warp linking door to door inside that space was achievable. Or even without prep, if you could picture the destination coordinates and wrote a formula willing to burn out your own gate to send a target away, you might manage a one-time, one-way ticket.
+If you meticulously constructed a spell formula and carved it into a prepared field of your own, a limited warp linking door to door inside that space was achievable. Or even without prep, if you could picture the destination coordinates and constructed a formula to send the target away, fully prepared to burn out your own gate in the process, you might manage a one-time, one-way ticket.
 
 ***
 
@@ -200,7 +200,7 @@ Of course, nothing about reality had changed—not being tossed into the sky, no
 
 Still, so long as he didn’t die for real, it was dirt cheap. That was what Aldebaran’s life was worth.
 
-Trading a throwaway life to let his head, body, and nerves catch their breath was a bargain.
+Trading a throwaway life to let his head, his body, and his heart catch their breath was a bargain.
 
 “—Al-sama.”
 
@@ -214,7 +214,7 @@ To do that—
 
 “Nah, that’s my line.”
 
-Yae moved with fierce resolve to act on her own mid-fall, and Aldebaran thwarted her by yanking her hard against his chest. Since that occupied his right arm, he rapidly conjured the prosthetic arm of stone he was getting used to making and threw it overhead—the very next instant, a savage impact slammed down onto the stone limb from directly above, accelerating their plunge.
+Yae moved with fierce resolve to act on her own mid-fall, and Aldebaran thwarted her by yanking her hard against his chest. Since that occupied his right arm, he rapidly conjured the prosthetic arm of stone he was getting used to making and raised it overhead—the very next instant, a savage impact slammed down onto the stone limb from directly above, accelerating their plunge.
 
 It was a vicious strike from a massive hunk of iron, its dead weight reverberating even through a conjured arm. A menace trailing behind the rattle of a chain that danced like a writhing snake through the howling wind.
 
@@ -230,7 +230,7 @@ Yet to Aldebaran, who had just remembered her existence, it meant something more
 
 Namely—
 
-“First off, the whole story’s off the rails from the fact that little Miss Rem is even alive!!”
+“First off, little Miss Rem even being alive ain’t how the story’s supposed to go!!”
 
 ***
 
@@ -244,7 +244,7 @@ As for the all-important timing, Otto—who had been dogging Al’s band with gu
 
 Because that signal was synonymous with the exact instant Al’s band brought down a formidable foe in Otto and let their tension slacken by even a fraction.
 
-“Priscilla-san treated me with great kindness. As one of those who holds Priscilla-san dear, I cannot overlook Al-san’s reckless actions any longer.”
+“Priscilla-san treated me with great kindness. As one of those who hold Priscilla-san dear, I cannot overlook Al-san’s reckless actions any longer.”
 
 Those were the words Rem had spoken to declare her resolve when objections were raised against sending her into a direct confrontation with Al.
 
@@ -256,15 +256,15 @@ In any event, with that resolve, Rem’s place on the direct-assault team agains
 
 Partly because they could not picture a role where Rem would be uniquely useful on the other fronts, but also because beyond the initial shock to his *memories*, there was a very real chance Rem was super-effective against Al.
 
-And that exact chance was—
+And that chance was precisely—
 
-“First off, the whole story’s off the rails from the fact that little Miss Rem is even alive!!”
+“First off, little Miss Rem even being alive ain’t how the story’s supposed to go!!”
 
 The instant she brought her iron ball crashing down from above, Al blocked the heavy blow with a prosthetic arm of stone and barked those words up at her as he locked eyes on Rem.
 
 Tossed about by the roaring wind yet reaching her ears clear and straight, his shout convinced Rem that the link between Al and herself—one Petra had told her about, though Rem herself knew nothing of it—had hit home.
 
-“Slow-witted as Rem is, Rem cannot recall any connection to Al-san, however…”
+“Inept as Rem is, Rem cannot recall any connection to Al-san, however…”
 
 She had checked with Ram as well, and apparently Ram’s only contact with Al had been a single brief exchange in the Royal Capital before the Royal Selection began in earnest. Ram said it had not been substantial enough to stick in her memory, leaving even what they talked about vague.
 
@@ -284,7 +284,7 @@ A surge of self-loathing washed over her for stooping to the lowest, most underh
 
 “————”
 
-Rather than roaring back at Rem’s provocation, Al chose a sealed silence.
+Rather than roaring back at Rem’s provocation, Al chose to lock his voice away in silence.
 
 Inside his pitch-black iron helm, his expression behind the faceguard was hidden, the light in his eyes unreadable. She could not even tell how much pain her words had dealt him.
 
@@ -324,7 +324,7 @@ More than capable of pulverizing a human body on direct impact, it surged from R
 
 At the very instant of impact, that iron ball of love was ensnared head-on by countless threads.
 
-Looking closer, the one who had done it was the crimson *shinobi* inside Al’s embrace, twisting around to glare at Rem—the peerless thread-user at Al’s side.
+Looking closer, the one who had done it was the crimson shinobi inside Al’s embrace, twisting around to glare at Rem—the peerless thread-user at Al’s side.
 
 Held from behind by Al, the shinobi had spread threads from both outstretched hands into a woven net, catching the iron ball softly, like a cushion.
 
@@ -368,7 +368,7 @@ The ice foothold she had tried to anchor onto disappeared as if it had been a dr
 
 That was the vast difference within the very same Huma: Emilia’s style, where once frozen it stayed frozen, versus Rem’s style, where she froze only when she wanted and cleaned it up effortlessly.
 
-“To put it simply, Rem’s is more aggressive.”
+“To put it simply, Rem is the more aggressive one.”
 
 Right before Rem’s eyes, having lost the anchor for the force she meant to put in, the shinobi lost her balance.
 
@@ -396,7 +396,7 @@ Without that trust and resolve, no plan to stop Aldebaran’s band could hold to
 
 Swinging his limp, dangling arms back and forth as he spoke, Roy Alphard, Sin Archbishop of Gluttony, scanned his surroundings with a sadistic grin.
 
-Around him, appearing one after another the instant Aldebaran and Yae were sent flying, stood a ring of figures—warriors gathered to bring down Aldebaran’s band.
+Around him, appearing one after another as if to take their place the instant Aldebaran and Yae were sent flying, stood a ring of figures—warriors gathered to bring down Aldebaran’s band.
 
 Every single gaze met a Sin Archbishop without flinching a step, and Roy could not help licking his lips.
 
@@ -406,31 +406,31 @@ Every single gaze met a Sin Archbishop without flinching a step, and Roy could n
 
 “Besiiides, are Witchbeast-chans even in your strike zone, I wooonder? If they’re nooot… I think I might just be your natural enemy, you knooow.”
 
-Among the warriors, a figure clasping her own elbow and a figure smoothing her braid answered in turn. Even faced with their unmistakable hostility, Roy made no attempt to hide the shiver of delight at the feast he anticipated.
+Among the warriors, a figure clasping her own elbow and a figure smoothing her braid answered in turn. Even faced with their unmistakable hostility, Roy made no attempt to hide his smile as he shivered in anticipation of a feast.
 
-“Y-You gotta be kidding me… Can’t you bastards see the Divine Dragon standing right here?! After what happened to the Royal Capital… you don’t stand a damn chance!”
+“Y-You gotta be kidding me… Can’t you bastards see the Divine Dragon standing right here?! After how badly the Royal Capital got torn up… you don’t stand a damn chance!”
 
 In stark contrast to Roy’s elation, Heinkel’s face was pale and his voice trembled.
 
-True to his words, leaning on the majesty of the Divine Dragon while standing right at its feet, he glared back at the hostile gazes arrayed against them and forced his voice loud with a hateful scowl.
+True to his words, he relied on the majesty of the Divine Dragon, standing right at its feet as he strained to raise his voice, his face twisted with hatred, against the hostile glares fixed on them.
 
 He was the very picture of *a man borrowing the Dragon’s might*, yet as a matter of fact, Heinkel’s claim was not wrong. Anyone foolish enough to block the path of the almighty Divine Dragon without a plan would find only merciless ruin and an abrupt end waiting for them.
 
 “Only if one comes without a plan, I should think.”
 
-“—Tch, you giant geezer.”
+“—Hk, you giant geezer.”
 
 “This giant geezer remembers the Demi-Human War. I do not grant mercy twice to wretches who bare their fangs at me. —You will be giving Felt back.”
 
 Facing Heinkel, whose breath hitched and whose eyes darted wildly, a hulking figure stroked his bald head and made his declaration. Heinkel’s cheeks stiffened at the giant’s words, yet another shadow stirred as well.
 
-None other than the Dragon itself, singled out by name.
+None other than the Dragon itself, singled out for attack.
 
 “Hate to say it, but I’m kinda stunned how badly we’re getting walked over here. Really starting to feel what it means to make an enemy of the whole world.”
 
 Wearing that awe-inspiring form, the Dragon raised a hand to its head in an eerily human gesture.
 
-Radiating a presence so overwhelming that most citizens of the Dragon Kingdom would fall prostrate at the mere sight or proximity of it, it nonetheless felt utterly, unmistakably like something else entirely.
+Radiating a presence so overwhelming that many who lived in the Dragonfriend Kingdom would fall prostrate merely at seeing it or being near it, it nonetheless felt utterly, unmistakably like something else entirely.
 
 At the very least, to the eyes of anyone who knew the true Divine Dragon, the wrongness was plain to see.
 
@@ -438,11 +438,11 @@ At the very least, to the eyes of anyone who knew the true Divine Dragon, the wr
 
 “No, Master, there is no need for concern. Groundless worry. For me to wax lyrical over a past I have already cast aside would be quite ludicrous. Feebleness.”
 
-Looking down at those who stood unafraid before the dragon husk that fit neither his stature nor his soul, *Aldebaran* narrowed his golden eyes.
+Looking down at those who stood unafraid before a dragon husk ill-suited to the stature not of his body but of his heart, *Aldebaran* narrowed his golden eyes.
 
 His focus settled on a small shadow stepping slowly forward from among those blocking their path. Naturally, Roy and Heinkel turned their attention to that same figure as well.
 
-He had no idea how she had come to stand in such a position, yet strangely, it needed no words to understand. —She was the voice of everyone gathered here.
+He had no idea how she had come to stand in such a position, yet strangely, it was clear without being put into words. —She was the one who represented the will of everyone gathered here.
 
 Drawing all eyes upon herself, she—Petra Leyte—pointed a finger to the sky and declared:
 

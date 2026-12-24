@@ -3,22 +3,22 @@
   "kind": "production",
   "policy": "compact-source-review-v1",
   "revoked": false,
-  "accepted_utc": "2026-11-23T07:03:18.658648+00:00",
+  "accepted_utc": "2026-12-24T22:39:57.490075+00:00",
   "source_path": "raws_jp/arc_9/arc09_ch051_jp.md",
   "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
   "final_path": "final_chapters/arc_9/arc09_ch051_final.md",
-  "output_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
-  "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
+  "output_sha256": "4c03a43e7732b217cf5e2aab4733c11201ea81d7763500bdb6c4c8998cfdb5e5",
+  "reference_sha256": "645d4783e8e03bc0f0d2e125d5209a41ad7df6917d90dfd304422fdc39166136",
   "profile_sha256": {
-    "01_translating.md": "f0fbf854f48216aacf21afb3b4e30f220a82ec99938cf96ee254444c61611ab3",
-    "02_revising.md": "fe4c8ff44ec85ccbe0441e7fb1625af792cc3931c553e1701878c3b6c2ad0ad9",
+    "03_final_pass.md": "d396f2ed3bf29c3b305a2444f9d720d47e9f091c90e28dd087f7952f765271a3",
+    "03_final_check.md": "891255df376ea8c6735e026678b1572e205729a476b03959facad9474548fb78",
     "output.md": "3f899a3516f20f1100fb49aefe1bf22f6758ccd734385624f3e3a3063965b7d4"
   },
   "evidence": {
-    "run": "translations/work/arc09-ch051-neon-tasks-resume-20261123",
+    "run": "translations/work/F-arc09_ch051",
     "review_scope": "complete-source-review",
     "checks": "passed",
-    "check_record_sha256": "a459595047909705beeb4706211235e54446c2e6f82d92cdf9a46ffc86a87cc1",
+    "check_record_sha256": "bf5acc622cbccd909bcaee8a626140d88a276324f5e811d27d3ac251ecddb7f8",
     "writer": {
       "role": "writer",
       "agent": "gemini-tasks-c_c1f67bc4dc3bbf82",
@@ -33,16 +33,26 @@
     },
     "reviewer": {
       "role": "reviewer",
-      "agent": "gemini-tasks-c_2343023c9daa0e3e",
-      "model": "Gemini 4 Neon (native Tasks selector; underlying ID unverified)",
-      "effort": "not exposed in Gemini Tasks",
-      "scope": "complete-source-review",
-      "completed_utc": "2026-11-23T07:02:52.284858+00:00",
+      "agent": "claude-task-6d3146e9",
+      "model": "claude-opus-5-6",
+      "effort": "low",
+      "completed_utc": "2026-12-24T22:39:51.972462+00:00",
       "source_sha256": "212ab521803609b43863f356c9c8550a186311e9208299e3a05c26dd68def4f5",
-      "reference_sha256": "eae577dec72569db409e5d463a70beb91457cbec4ea155961d14a151a3251675",
-      "output_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+      "reference_sha256": "645d4783e8e03bc0f0d2e125d5209a41ad7df6917d90dfd304422fdc39166136",
+      "draft_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
       "unresolved_material_issues": 0,
-      "draft_sha256": "c3aa2d19c6718bbeccf85d7d94eb757fc3289eff6d11ca9c71bdc88b90c49b9c"
+      "scope": "complete-final-pass-review",
+      "output_sha256": "4c03a43e7732b217cf5e2aab4733c11201ea81d7763500bdb6c4c8998cfdb5e5",
+      "report_sha256": "cc257e1e2a8cc28a2e3d14bae71b79c4a28f23275656c47fb90b59ee45118eaa",
+      "changes_reported": 61,
+      "unresolved_listed": 1
+    },
+    "checker": null,
+    "final_pass": {
+      "seed_final_sha256": "c2f928916f425e273f2c817b183b331b48fffec2d6b94edae4935b380e03b11f",
+      "prior_receipt_sha256": "775f6dd3405a5c97182b18f6f565fce2591367b94d73bf2869432c75886c3aaf",
+      "prior_run": "translations/work/arc09-ch051-neon-tasks-resume-20261123",
+      "checker_skipped": true
     }
   }
 }

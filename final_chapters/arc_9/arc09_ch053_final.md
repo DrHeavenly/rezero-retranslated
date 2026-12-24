@@ -4,11 +4,11 @@
 
 The instant he declared it, an ultra-massive boulder plummeted straight down from directly overhead.
 
-At Aldebaran’s stratagem—one he was fully prepared to hear jeered as a rehash—Emilia’s expression shifted as she flew forward, weaving past the giant stone arms thrusting out from the canyon walls.
+At Aldebaran’s stratagem—one he was fully prepared to hear jeered as a rehash—Emilia’s expression shifted as she flew toward him, weaving past the giant stone arms thrusting out from the canyon walls.
 
 “————”
 
-First her eyes went wide at the sheer size of the boulder; next, regret for having let Aldebaran slip cleanly through her fingers in the Royal Capital rose to her cheeks and the corners of her eyes; then she squeezed her eyes shut so that sense of defeat wouldn’t break her spirit, and when she opened them onto the falling rock, a flicker of faltering—“Can I do it…?”—crossed her face, only for her to fire herself up as if shouting, “I just have to!” and lock her gaze firmly ahead with a sharp, resolute strength even greater than before—all of it played out across a hundred expressions in barely a single second, an astonishingly fast recovery.
+First her eyes went wide at the sheer size of the boulder; next, regret for having let Aldebaran slip cleanly through her fingers in the Royal Capital rose to her cheeks and the corners of her eyes; then she squeezed her eyes shut so that sense of defeat wouldn’t break her spirit, and when she opened them onto the falling rock, a flicker of faltering—“Can I do it…?”—crossed her face, only for her to fire herself up as if to say, “I just have to do it!” and look firmly ahead, her gaze sharp with even more strength than it had held before she faltered. —All those changing faces took barely a second or so, which made for a remarkably quick recovery.
 
 “Spirit alone ain’t gonna cut it, though.”
 
@@ -22,7 +22,7 @@ With the wall shattered, the ice lid could no longer wedge flush across the cany
 
 The moment she saw her ice lid fail to catch the rock, Emilia pivoted straight to her next move.
 
-Once more she bore the wings of ice she had once purged, an angel reborn as she folded her long legs. Pressing the soles of her boots against the kicking feet of the ice soldiers stationed right behind her—she took the full force of leg strength the original Natsuki Subaru could never have produced, and shot forward in a single burst.
+She took back onto her shoulders the wings of ice she had purged earlier, an angel come again as she folded her long legs. Pressing the soles of her boots against the kicking feet of the ice soldiers stationed right behind her—she took the full force of leg strength the original Natsuki Subaru could never have produced, and shot forward in a single burst.
 
 “————”
 
@@ -48,17 +48,17 @@ And she was undoubtedly executing that aerodynamic maneuver on sheer natural ins
 
 Even after barrel-rolling to dodge, Emilia barely lost any speed.
 
-The distance between them melted away as she cried out. At this pace, she would even make it out of the falling boulder’s blast zone in time. Even the move he had meant as his trump card had been effortlessly dodged, leaving Aldebaran hanging by a thread—that was the exact moment both of the principals themselves must have reached the same conclusion.
+The distance between them melted away as she cried out. At this pace, she would even make it out of the falling boulder’s blast zone in time. Even the move he had meant as his trump card had been effortlessly dodged, leaving Aldebaran truly hanging by a thread—at that instant, this should have been the view shared by none other than the two of them.
 
 “—!”
 
-Emilia’s violet-blue eyes flew wide, her large twin orbs flooding with shock.
+Emilia’s large, violet-blue eyes flew wide, flooding with shock.
 
 In her field of view, Aldebaran wasn’t doing anything special at all. He kept firing his barrage of stones that never landed, but there was no new magic being cast, no superhuman maneuver to evade her.
 
-It was the same even against her accelerated flight off the ice soldiers’ boost; at this rate, she would overtake him in the air, and he wouldn’t be able to dodge her freezing fingertips.
+The same went for his response to Emilia’s flight, its momentum boosted with the ice soldiers’ help; at this rate, she would overtake him in the air, and he wouldn’t be able to dodge her freezing fingertips.
 
-Which meant Emilia would satisfy her victory condition right here and now—and yet, there was neither triumph nor satisfaction in Emilia’s eyes.
+Which meant Emilia would satisfy her victory condition for this fight—and yet, there was neither triumph nor satisfaction in Emilia’s eyes.
 
 Because—
 
@@ -70,7 +70,7 @@ So, no matter how unoriginal it might look, he was running the exact same play t
 
 “—Al!!”
 
-Crying out, Emilia’s hand reached desperately toward Aldebaran—toward the only other soul caught in the falling boulder’s path.
+As she cried out, Emilia’s hand reached desperately toward Aldebaran—toward the only other soul caught in the falling boulder’s path.
 
 ***
 
@@ -80,9 +80,9 @@ The rough welcome and praise were indistinguishable from a string of curses.
 
 Listening to the crude, vulgar cheers swallow the arena in the wake of that welcome, Aldebaran dropped to his knees, leaning against a massive corpse.
 
-What he slumped against, drained of strength, was the carcass of the Witchbeast Guiltylowe, dead with a sword driven deep into its thick neck. Having lost both its right foreleg and hind leg, the Guiltylowe wore an expression of confusion and bewilderment even greater than its pain as its life had been taken.
+What he slumped against, drained of strength, was the carcass of the Witchbeast Guiltylowe, dead with a sword driven deep into its thick neck. Having lost both its right foreleg and hind leg, the Guiltylowe wore the expression of a creature whose life had been taken amid confusion and bewilderment even greater than its pain.
 
-At that pitiable dead face, Aldebaran—shoulders heaving with ragged breaths—felt a heavy pang of sorrow—though he immediately found himself loathsome for how thoroughly hypocritical that pity was.
+At that pitiable dead face, Aldebaran, shoulders heaving with ragged breaths, felt a heavy pang of sorrow—though he immediately found himself loathsome for how thoroughly hypocritical that pity was.
 
 “You actually survived, huh. Color me surprised.”
 
@@ -98,17 +98,17 @@ Aldebaran himself couldn’t hide his astonishment at being alive.
 
 Unfamiliar surroundings, unfamiliar people, poorly explained rules—to Aldebaran, it was truly uncharted territory, as though he had been thrown into a whole new world.
 
-The only things certain were that he had lost his reason to exist, and that he had even lost the one person who might have mourned the loss of that worth.
+The only things certain were that he must have lost the worth of his existence, and that he must have lost even the one person who would have mourned the loss of that worth.
 
 And so—
 
 “All that talk about wanting to die, and you were all mouth after all.”
 
-The man’s words, equal parts venom and sarcasm, carved straight into Aldebaran’s heart.
+The man’s words, equal parts venom and sarcasm, cut Aldebaran’s heart to ribbons.
 
 When he realized he had lost his first battle and somehow survived the end he was supposed to meet, Aldebaran had been consumed by endless loss and self-reproach, wanting to die from the bottom of his heart. For an Aldebaran like that, Sparka—the trial for newcomers on the Gladiator Island—had been convenient.
 
-The offhand explanation had been horribly unhelpful, yet the gist was simple enough: those who couldn’t become gladiators had no choice but to die, forced into a life-or-death test of skill.
+The offhand explanation had been horribly unhelpful, but what it came down to was this: a forced test of skill with your life on the line, where those who couldn’t become gladiators had no choice but to die.
 
 For an Aldebaran desperate to die, it was almost too convenient.
 
@@ -124,11 +124,11 @@ And yet—
 
 The instant those words flashed through his mind, Aldebaran had deployed his *territory*.
 
-Compared to the opponent he had challenged hundreds of millions of times and still failed to beat, a Sparka he could turn around and win in three hundred and four tries wasn’t even painful to Aldebaran.
+Compared to the opponent he had challenged hundreds of millions of times and still failed to beat, a Sparka where he had managed to kill his killer in three hundred and four tries was no agony to Aldebaran.
 
-Because the real agony came afterward—in the self-interrogation that followed having survived.
+Because the real agony came afterward—in the self-interrogation after he had gone and survived.
 
-—Why, for what, with what intention had he refused to die?
+—Why, for what reason, with what intention had he not died?
 
 “Hm? You wanna know about the outside? Even if you ask me, I’ve been stuck here a long time myself…”
 
@@ -146,7 +146,7 @@ The Witch of Envy, who had nearly destroyed the world and been sealed away by th
 
 No other Witch existed in the lore of this world; no record of the Witches of Sin remained anywhere. Worse still, hearing that it had all happened nearly four hundred years ago drove Aldebaran to despair.
 
-Could four hundred long, endless years erase every trace of the Witches of Sin from the world—even the existence of the Witch who had cast everything aside to keep a promise?
+Could four hundred long, long years erase every trace of the Witches of Sin from the world, and make it forget even the existence of the Witch who had tried to keep a promise though it meant casting everything aside?
 
 Yet even more cruelly—
 
@@ -168,7 +168,7 @@ That was how he broke with his very first benefactor after being cast into this 
 
 What did make his blood boil, however, was being lumped in with some incomprehensible bunch called the Witch Cult.
 
-From what he heard, they were a pack of fanatics proclaiming the Witch’s resurrection and committing terrorist-like atrocities everywhere. Flying into another rage over being equated with people like that only made his reputation worse.
+From what he heard, they were a bunch who championed the Witch’s resurrection and did nothing but commit terrorist-like misdeeds everywhere. Again he went on a rampage over being equated with people like that, and again his reputation got worse.
 
 “…A Witch-crazed lunatic like you ain’t gonna die a good death.”
 
@@ -192,7 +192,7 @@ So he used his *territory*, swallowing hundreds of deaths every time he crossed 
 
 And then—
 
-“—Well survived. I take my hat off to your rotten luck, winning even against a superior foe.”
+“—Well done surviving. I take my hat off to that devil’s own luck of yours, winning even against a superior foe.”
 
 At Aldebaran’s victory—having seized even the slimmest sliver of a chance to kill a stronger opponent—the governor offered praise caught somewhere between exasperation and admiration.
 
@@ -214,7 +214,7 @@ True. Those words were true. Indeed, no one could kill Aldebaran.
 
 Over those ten years, he had been dragged out into the Gladiator Island’s Sparka time and again, crossing countless lines between life and death in the arena, killing masters and inhuman monsters he had no business ever matching.
 
-After one upset after another, outrageous deathmatches had been arranged more than once or twice specifically to get Aldebaran killed—and each time, a promising gladiator ended up dead instead, until Aldebaran gradually came to be treated as something untouchable.
+As the upsets piled up, outrageous deathmatches had been arranged more than once or twice specifically to get Aldebaran killed—and each time, a promising gladiator ended up dead instead, until Aldebaran gradually came to be treated as something untouchable.
 
 “*—No one can beat the you I created.*”
 
@@ -234,7 +234,7 @@ The despair of questioning whether the Witch had ever truly existed at all.
 
 If he closed his eyes, he could certainly hear that voice. He remembered being told those words.
 
-And yet—had it really, truly happened?
+But, even so, had that, really, ever happened?
 
 “*—No one can beat the you I created.*”
 
@@ -258,7 +258,7 @@ Sometimes, he felt an uncontrollable urge to destroy his own existence.
 
 At times like those, Aldebaran would deliberately release his *territory* and step into a deathmatch, letting an opponent fighting for their life hack him to pieces so he could peer over the brink of death—no, not just peer over it; he would even think about just letting himself fall off the cliff.
 
-Yet only at times like those, his *territory* would save Aldebaran in an unexpected way.
+Yet it was precisely at times like those that his *territory* would save Aldebaran in an unexpected way.
 
 “*—No one can beat the you I created.*”
 
@@ -266,7 +266,7 @@ As if to prove the words of that Witch whose very existence he doubted, opponent
 
 Each time he watched an opponent’s eyes roll back as they lost both sanity and the will to fight, Aldebaran felt something unseen forcing him to stay alive, and took their head with an unbearable heaviness in his chest.
 
-Even after ten years, the meaning of why he had been kept alive remained unknown.
+Even after ten years, the meaning Aldebaran sought in having been kept alive remained unknown.
 
 Worse still, he doubted whether anyone had ever tried to keep him alive in the first place.
 
@@ -274,21 +274,21 @@ Worse still, he doubted whether anyone had ever tried to keep him alive in the f
 
 He was simply terrified.
 
-Consumed by the self-interrogation that everything which had shaped him was a sham, that neither the Witch’s care nor her words had ever really existed, that Aldebaran truly was just a madman bewitched by a Witch—sleepless nights stretched on for years.
+Was everything that had shaped him a sham, had none of the care the Witch had taken over him or the words she had given him ever really existed, was Aldebaran truly a madman bewitched by the Witch—with that self-interrogation eating away at his heart, the sleepless nights stretched on for years.
 
 “*—No one can beat the you I created.*”
 
 The very words he had clung to so desperately, the foundation that had defined who he was, now terrified him beyond measure.
 
-To keep doubting whether all of it was the product of delusion—whether the mission Aldebaran bore, and the meetings and partings that should have been, had never existed at all.
+To keep suspecting that all of this was the product of delusion—that the mission Aldebaran had borne, and the meetings and partings that should have been, had never existed at all.
 
 “*—No one can beat the you I created.*”
 
 An endless spiral of self-interrogation.
 
-The sensation of sinking not just to the waist, but up to the chest, immobilized in a swamp of unanswered, bottomless despair.
+The sensation of having sunk not just to the waist, but up to the chest, and being held immobile in a swamp filled with black despair that yielded no answers.
 
-That stretch of time where the only thing he couldn’t decide was how to die would go on forever—until one day, abruptly, Aldebaran’s stagnant days met a turning point.
+That stretch of time where the only thing he couldn’t decide was how to die would go on endlessly from here, too. —Then, one day, abruptly, those stagnant days of Aldebaran’s met a turning point.
 
 That turning point was—
 
@@ -330,7 +330,7 @@ All that remained was to confirm whether the thing inside Aldebaran was real. An
 
 “—Why, pray tell, is your existence nowhere inscribed within the Gospel?”
 
-To the Sin Archbishop of the Witch Cult who tilted his head at an unnatural angle as he asked that, Aldebaran—though he had a rough idea of the reason—fiddled with the clasp of his helm and dodged the question.
+To the Sin Archbishop of the Witch Cult who tilted his head farther than necessary as he asked that, Aldebaran—though he had a rough idea of the reason—fiddled with the clasp of his helm and dodged the question.
 
 The jet-black iron helm he had started wearing back then was a parting souvenir lifted from the Gladiator Island, prized for its sturdiness and its full-face design that hid his face.
 
@@ -342,7 +342,7 @@ Honestly, fighting that Sin Archbishop was one of the hardest battles of Aldebar
 
 Not that he had many fights he’d ever won without dying at least once, mind you, yet even so, this was a formidable foe against whom scraping together a path to victory was brutal work. In the end, he met his victory condition, but he never actually beat him.
 
-Even compared to the Witches of Sin—whose own existence was just as suspect as the Witch’s—this guy hadn’t fallen short in sheer viciousness.
+Even compared to the Witches of Sin—whose existence was just as suspect as the Witch’s—this was an opponent who, he felt, hadn’t fallen short in sheer viciousness.
 
 At any rate—
 
@@ -350,15 +350,15 @@ At any rate—
 
 Having gotten the information he wanted, Aldebaran figured he’d at least lived up to those words—if he wanted to verify the Witch’s existence, the group most likely to hold the information he needed was the heretical cult he had heard about time and again even on the Gladiator Island: the Witch Cult.
 
-Normally, nobody had any clue where they hid, yet that was only if you tried to hunt them down; luring them out wasn’t all that difficult—spread a rumor about the Witch of Envy whom the Witch Cult worshiped, and someone would come dashing right over.
+Normally, or so he heard, nobody had any clue where they hid, yet that was only if you tried to hunt them down; luring them out wasn’t all that difficult—spread a rumor about the Witch of Envy whom the Witch Cult worshiped, and someone would come dashing right over.
 
 Of course, if you couldn’t handle whoever came dashing over, all that awaited was the most foolish death in the world, having your life snuffed out miserably.
 
-“Cease at once! It is sacrilege! Satella! To speak of any Witch other than Satella—other than the Witch of Envy! It is the height of blasphemy! The sole being worthy of descending once more into this world is she, and she alone, who bestows her favor upon me!!”
+“Cease at once! It is sacrilege! Satella! Of any other than Satella! To speak of any Witch other than the Witch of Envy! It is the height of sacrilege! The sole being worthy of descending once more into this world is she, and she alone, who bestows her favor upon me!!”
 
 How much stock one could put in the words of a Sin Archbishop who piled deranged behavior and unhinged ranting upon itself without end, Aldebaran didn’t know.
 
-Yet even if that madman’s outburst meant nothing to anyone else, it meant everything to Aldebaran.
+Yet even if that madman’s outburst held no meaning for anyone else, it did for Aldebaran.
 
 “*—No one can beat the you I created.*”
 
@@ -390,9 +390,9 @@ And at its center sat a beautiful being rendered in just two colors, black and w
 
 The Castle of Dreams, reached again at long last after so many twists and turns.
 
-Doubting his own sanity, Aldebaran had almost come to believe she was a phantom.
+Doubting his own sanity, Aldebaran had almost come to believe even in the possibility that it was all a phantom.
 
-This reunion with her pupil—more than ten years in the making for him, four hundred years for her—the Witch who truly existed—no, the Witch of Greed—celebrated with a bloodless smile.
+And on that reunion with her pupil, the first in more than ten years for him and four hundred years in coming for her, the Witch who truly existed—no, the Witch of Greed—smiled a bloodless smile and gave her blessing.
 
 ***
 
@@ -428,7 +428,7 @@ Every foolish Aldebaran who tried another plan had failed to escape a future of 
 
 That excuse, spoken to no one, was childish enough that not even Emilia would forgive it.
 
-Having shielded Aldebaran and taken a grazing blow from the boulder’s mass completely unguarded, Emilia had suffered heavy impacts across her whole body and finally lost consciousness. At a glance, there were no injuries likely to leave lasting aftereffects—probably just a nasty concussion—he had adjusted things carefully so it would turn out that way.
+Having shielded Aldebaran and taken a grazing blow from the boulder’s mass completely unguarded, Emilia had suffered heavy impacts across her whole body and finally lost consciousness. At a glance, there were no injuries likely to leave lasting aftereffects; it was probably just a nasty concussion. —He had adjusted things carefully so it would turn out that way.
 
 “Got dragged way off course, huh. …Waiting for Yae probably ain’t a smart play.”
 
@@ -450,9 +450,9 @@ He needed *Aldebaran*’s power for that objective, though in the worst case, it
 
 So even if it had to be after the objective was accomplished, he had to regroup with them somehow and make them follow orders.
 
-“Wouldn’t do much good to prevent secondary damage only to cause tertiary and quaternary damage.”
+“There’d be no helping me if I set out to prevent secondary damage and went and caused tertiary and quaternary damage instead.”
 
-Grumbling that, Aldebaran tilted the wings of stone on his back, keeping his speed steady as he touched down gently on the canyon floor beside the great river running through it—a lie. He blew himself up six times while holding Emilia and finally nailed the landing on the seventh try.
+Grumbling that, Aldebaran tilted the wings of stone on his back, keeping his speed steady as he slowly, somehow, made a good landing on the canyon floor beside the great river running through it. —That was a lie. He crashed and burned six times with Emilia in his arms, and finally succeeded in landing on the seventh try.
 
 “If I can’t even stand up here, I’d be a laughingstock.”
 
@@ -488,7 +488,7 @@ Whenever he closed his eyes, those words rose in the back of Aldebaran’s mind.
 
 Leaning on them, Aldebaran—
 
-“*—Look there, again*”
+“*—There, you see, again*”
 
 “————”
 
@@ -526,7 +526,7 @@ Yet with the damage she’d taken, it should have been hours before Emilia regai
 
 “What insane tenacity…”
 
-Still, considering that if Aldebaran had climbed off the cliff five seconds earlier he would have been crushed beneath that ice pillar, you could say he’d dodged a tragedy in more ways than one.
+Still, considering that if Aldebaran had climbed up over the cliff edge five seconds earlier, he would have been crushed beneath that ice pillar, you could say he’d dodged a tragedy in more ways than one.
 
 Naturally, even if it had hit him dead-on, Aldebaran would have undone it with his Authority and pulled in an outcome where he never took the blow; even so, both for Emilia’s sake and for Aldebaran’s own sanity, it was far better never to give her a chance to kill him.
 
@@ -544,13 +544,13 @@ Emilia’s parting shot just now was the same, her resolve to stop Aldebaran no 
 
 About to praise her willpower, Aldebaran caught his breath.
 
-Right before his eyes, the ice pillar driven into the earth just grazing past him—it was a huge, massive spear of ice, the sort a giant out of myth might wield. Yet as an attack meant to finish Aldebaran off, it was way too excessive.
+Right before his eyes, the ice pillar that had plunged into the earth, just grazing past him—it was a huge, huge spear of ice, the very sort a giant out of myth might swing around. Yet as an attack meant to finish Aldebaran off, it was far too excessive by any measure.
 
 Something this huge—it was almost like—
 
 “—An anchor.”
 
-The very instant he let that slip out—using the spear of ice Emilia had driven into the earth as a beacon, new assassins were sent straight at Aldebaran on his way to Mogolade Great Crater.
+It was right after he let that slip out. —With the spear of ice Emilia had driven into the earth as a beacon, new assassins were sent in against Aldebaran on his way to Mogolade Great Crater.
 
 They were—
 

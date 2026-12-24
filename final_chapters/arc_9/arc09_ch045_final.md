@@ -10,13 +10,13 @@ The *insurance* he had set was no ordinary *insurance*.
 
 Felt knew its threat well enough, and a careless move carried a high chance of bringing catastrophic harm not only upon her own life, but upon everyone around her as well.
 
-So, galling as it was, she had meant to go along with Roy’s scheme—play the part of Filore Lugunica and watch for an opening against Aldebaran and the others. Naturally, she had also planned to outmaneuver Roy while he was busy trying to outmaneuver them.
+So, galling as it was, she had meant to go along with Roy’s scheme—play the part of Filore Lugunica and watch as best she could for an opening against Aldebaran and the others. Naturally, she had also planned to outmaneuver Roy while he was busy trying to outmaneuver them.
 
 Yet that resolve of Felt’s was soon forced to change course.
 
 “—Felt!!”
 
-Released from the sealed space, feeling the cold steel pressed against her throat, Felt poured her whole mind into grasping the situation. First came acting the part of Filore to keep the *insurance*—something that risked triggering whether Roy was watching or not—from going off. On top of that, she searched for the right chance to take Aldebaran and the rest of them down a peg.
+Released from the sealed space, feeling the cold steel pressed against her throat, Felt poured her whole mind into grasping the situation. First came acting the part of Filore to keep the *insurance*—something that risked triggering whether Roy was watching or not—from going off. On top of that, she searched for the right chance to take Aldebaran and every last one of the others there down a peg.
 
 All of those preparations nearly cracked the instant a familiar voice called her name.
 
@@ -32,23 +32,23 @@ Not Old Man Rom’s. The pale-blue eyes of the girl perched on his shoulder.
 
 “——Ugh.”
 
-As Felt blinked her red eyes, a torrent raged inside her, sparing not a single second.
+As Felt blinked her red eyes, a torrent raged inside her, as though it could not spare a single second.
 
-Right in the middle of a battle, Aldebaran and Yae and the Divine Dragon absent, an all-out fight on a field where only Roy and Heinkel remained, divide-and-ambush tactics, her Old Man Rom commanding it all as expected, Reinhard still tied up with the Witch, and more, and more, and mo—
+Apparently right in the middle of a battle, Aldebaran and Yae and the Divine Dragon absent, an all-out fight on a field where only Roy and Heinkel remained, divide-and-ambush tactics, my Old Man Rom commanding it all, just like him, Reinhard still tied up with the Witch, and more, and more, and mo—
 
 “—Old Man Rom! Pull Gaston and the others back! That thing’s coming!!”
 
-Swimming through the relentless flood of information, Felt shouted what she judged to be the best move.
+Having swum clear across the relentless flood of information, Felt shouted what she judged to be the best move.
 
-Even if she stayed cowed by the *insurance* and kept up the Filore act, once Roy was cornered in battle he was more than likely to break his promise to turn the tables. He was a Sin Archbishop to begin with. Trusting someone like that to keep his word was a mistake in itself.
+Even if she stayed cowed by the *insurance* and kept up the Filore act, there was a high chance that Roy, once cornered in battle, would break his promise in order to change the situation. He was a Sin Archbishop to begin with. Trusting someone like that to keep his word was a mistake in itself.
 
-In fact, Roy had been lying from the very start. —Conspiring with Felt to catch Aldebaran and his allies off guard and escape was a bald-faced lie. From the very beginning, Roy had only ever meant to devour everyone—Felt included, along with Aldebaran, Yae, Volcanica, and Heinkel.
+For that matter, Roy had been lying from the very start. —Conspiring with Felt to catch Aldebaran and his allies off guard and escape was a bald-faced lie. From the very beginning, Roy had only ever meant to devour everyone—Felt included, along with Aldebaran, Yae, Volcanica, and Heinkel.
 
 So—
 
 “—It’s coming out of my shadow!!”
 
-She felt not a shred of hesitation or doubt in turning the tables on Roy like this.
+She felt not a shred of hesitation or doubt in outmaneuvering Roy like this.
 
 If there had been one fear, it was the chance they could not handle the *insurance*—but the faces gathered here, and above all the presence of Old Man Rom, swept that fear away.
 
@@ -74,11 +74,11 @@ Harming all of humanity was the basic nature of the Witchbeast kind, yet the rea
 
 —The White Whale of the fog, which had met countless subjugation forces from every nation and erased the greater part of them from existence.
 
-—The Great Rabbit of ravenous plague, whose disaster-like appetite devoured countless livelihoods and swallowed even tragedy whole.
+—The Great Rabbit of ravenous plague, whose appetite, like a natural disaster, devoured countless livelihoods and swallowed even tragedy whole.
 
-Like the Black Serpent, the terror of those two members of the Three Great Witchbeasts needed no explaining. Yet even compared to the White Whale and the Great Rabbit, the Black Serpent was something alien and monstrous.
+As with the Black Serpent, the terror of those two members of the Three Great Witchbeasts needed no explaining. Yet even compared to the White Whale and the Great Rabbit, the Black Serpent was something alien and monstrous.
 
-As noted, the Three Great Witchbeasts were beings that inflicted devastation dwarfing all other Witchbeasts. —By that standard strictly applied, the Black Serpent ought not to be called one of the Three Great Witchbeasts, but the sole Great Witchbeast.
+As noted, the Three Great Witchbeasts were beings that inflicted devastation dwarfing all other Witchbeasts. —If one held strictly to that criterion, the Black Serpent ought not to be called one of the Three Great Witchbeasts, but the one and only Great Witchbeast.
 
 For the lives claimed by the Black Serpent—which had once destroyed a great power and reduced the Five Great Nations to the Four Great Nations—far outnumbered those taken by the White Whale or the Great Rabbit.
 
@@ -86,15 +86,15 @@ For the lives claimed by the Black Serpent—which had once destroyed a great po
 
 Warned of the Black Serpent’s emergence, Old Man Rom was forced to let out a cry of shock at the sight that followed.
 
-In that instant, what erupted from the shadow beneath Felt’s feet was a mass of miasma so dark and dense its substance could be seen with the naked eye—looking for all the world as though the shadow itself had raised its head, it was the manifestation of an unmatched, vicious menace that made every living thing instinctively think of *death*.
+In that instant, what erupted from the shadow beneath Felt’s feet was a mass of miasma so dark and dense its substance could be seen with the naked eye—what looked for all the world as though the shadow itself had raised its head was the manifestation of an unmatched, vicious menace that made every living thing instinctively think of *death*.
 
 And yet—
 
 “Bah, what’s with those eyes…!”
 
-She had to be feeling the dreadful Witchbeast’s presence right beside her, yet the fact that Felt’s eyes held no terror—only trust—as she looked at him set Old Man Rom’s blood boiling.
+She had to be feeling the dreadful Witchbeast’s presence right beside her, yet the fact that Felt’s eyes held no terror—only trust—as she looked at him sent a surge through Old Man Rom’s heart.
 
-It made him want to crush the survival instinct that was an old man’s luxury and answer those expectations.
+It made him want to crush the instinct to cling to life, too great a luxury for an old man, and answer those expectations.
 
 “Petra!”
 
@@ -108,15 +108,15 @@ A sudden lurch, as though leaving the world behind, shook Old Man Rom’s soul.
 
 If this power had existed in the many battles Old Man Rom—Valga Cromwell—had fought until now, the tactics, the victories and defeats, even history itself would have been turned completely upside down.
 
-Merely witnessing the power of an Authority and feeling a Witch Factor nearby made it impossible not to imagine such *what-ifs*. That, most likely, was the very reason those chosen by a Witch Factor became enthralled by its might, drowned in that sense of omnipotence, strayed from the path, and fell into abominable beings.
+Merely witnessing the power of an Authority and feeling a Witch Factor nearby made it impossible not to imagine such *what-ifs*. That, most likely, was the very reason those chosen by a Witch Factor became enthralled by its might, drowned in that sense of omnipotence, strayed from the path, and degenerated into abominable beings.
 
-And yet—
+And that—
 
 “——Hk.”
 
-Clenching her back teeth tightly, Petra endured it with a stout heart.
+Clenching her back teeth tightly, Petra was enduring with a stout heart.
 
-Even for a short span, there was no doubt the Witch Factor was placing a heavy toll on her. He wanted to free her from it at once, yet reality demanded she wield its power all the same. It infuriated Old Man Rom that he himself could be nothing more than one piece of that hateful reality.
+Even for a short span, there was no doubt the Witch Factor was taking a heavy toll on her. He wanted to free her from it at once, yet reality demanded she wield its power all the same. It infuriated Old Man Rom that he himself could be nothing more than one piece of that hateful reality.
 
 Which was precisely why—since he was forcing this upon her—he would at least bring back the finest result possible.
 
@@ -126,7 +126,7 @@ The sensation of his thoughts exploding came at the exact same moment his thick 
 
 Following Old Man Rom’s command, Petra acted with swift judgment, using *compression* to pull back Flam, Grassis, and Gaston and fling them to the rear of the battlefield.
 
-In exchange, Old Man Rom leaped forward the exact same distance, wrenching Felt free by brute force from Heinkel’s hold, and aimed to disengage once more.
+Trading places with them, Old Man Rom leaped forward the exact same distance, wrenching Felt, still pinned from behind by Heinkel, free by brute force, and aimed to disengage once more.
 
 However—
 
@@ -138,7 +138,7 @@ When Old Man Rom groaned at the burning pain that followed a beat later, his eye
 
 Roy, who should have suffered fatal wounds from Ram and the others’ coordinated assault moments before, bared his fangs at them still, his battered little frame drenched crimson in blood.
 
-“You bastard—Old Man Rom…!”
+“You bastard! To Old Man Rom…!”
 
 “We warned you, didn’t we? These guys won’t even listen to us properly, you know!”
 
@@ -150,15 +150,15 @@ Neither bluff nor bluster: the ominous legend known as the Black Serpent was tru
 
 “——Nngh!”
 
-Enduring the agony of his gouged flank, Old Man Rom’s thoughts blazed white-hot.
+As Old Man Rom endured the agony of his gouged flank, his thoughts blazed white-hot.
 
-Trying to deal with it here was the worst of all bad moves. Before anything else, they had to escape the reach of the Black Serpent’s wicked tongue. Yet Roy would naturally interfere, making escape via *compression* difficult. Did Roy have a way to avoid the Black Serpent’s blight, or was this a suicidal ploy to drag them all down with him? Squeeze out the best countermove, squeeze it out, squeeze it out—
+Trying to deal with it here was the worst of all bad moves. Before anything else, they had to escape the reach of the Black Serpent’s wicked tongue. Yet Roy would naturally interfere, making escape via *compression* difficult. Did Roy have a way to avoid the Black Serpent’s blight, or was this a suicidal ploy to drag them all down with him? The best move to stop it—squeeze it out, squeeze it out, squeeze it out—
 
 “—Protect Ford’s daughter!”
 
-Even Old Man Rom did not know why the endpoint of his fevered thoughts had arrived at that conclusion. Only that the chain of thought leading there had been pressed to its absolute limit, and he had shouted it.
+Even Old Man Rom did not know why the endpoint of his fevered thoughts had arrived at that conclusion. Only that the thought process leading there had been compressed to its absolute limit, and he had shouted it.
 
-To that blood-curdling cry of Old Man Rom’s, one man answered.
+To that cry of Old Man Rom’s, wrenched out as though he were coughing up blood, one man answered.
 
 “U-Uaaah—!”
 
@@ -170,13 +170,13 @@ The crisp gleam of that silver arc stunned even the man who had swung it, and to
 
 “——Hk!”
 
-Staring blankly back at the wide-eyed Felt, Heinkel gritted his teeth and thrust out his hands. They went straight not for Felt, but for Old Man Rom’s massive body as he clutched her close. Struck by an unexpectedly fierce shove, Old Man Rom’s frame was sent flying by the momentum.
+Staring fixedly back at the wide-eyed Felt, Heinkel gritted his teeth and thrust out his hands. They shoved straight ahead—not at Felt, but at the massive body of Old Man Rom, who had pulled her close. Struck by an unexpectedly fierce shove, Old Man Rom’s frame was sent flying by the momentum.
 
 And right before the eyes of Old Man Rom and Felt as they were pushed away—
 
 “Filore-sama, I—”
 
-Who could ever have put a name to that expression, tangled as it was with confusion, regret, love, and hate? The words forming on those inscrutably conflicted lips—what feelings had they been trying to convey?
+Who could ever have put a name to that expression, tangled as it was with confusion, regret, love, and hate? The words taking shape on those lips, twisted beyond all understanding—what feelings had they been trying to convey?
 
 No one would ever know. —For before the answer could take shape, Heinkel Astrea was swallowed headfirst by the cascading filth of the Black Serpent and vanished.
 
@@ -192,7 +192,7 @@ And Heinkel, who had taken that filth straight over his head, was of course no e
 
 “Ahh, what a waste!”
 
-At that sight, Felt and Roy’s reactions of frustration ironically overlapped.
+At that sight, Felt’s and Roy’s frustrated reactions, ironically, coincided.
 
 Yet Old Man Rom, the other party to it, had no right to lament. He was all too aware that Heinkel’s desperate act just now had been sparked by his own shout.
 
@@ -216,25 +216,25 @@ A roar and a desperate curse overlapped as the beast’s claws caught Roy dead-o
 
 Meili’s thunderous command slammed an irresistible compulsion into the Witchbeast.
 
-At once, the filth that had been creeping along the ground, threading through shadows, and starting to branch out faltered in its motion, letting Old Man Rom and the others leap back in exchange with the ferocious beast and slip out of the Black Serpent’s reach. Escaping, drawing breath again, turning only their heads back, they finally took in the filth’s full form—and were struck dumb.
+At once, the filth that had been creeping along the ground, threading through shadows, and starting to branch out faltered in its motion, letting Old Man Rom and the others leap back as the ferocious beast took their place and slip out of the Black Serpent’s reach. Escaping, drawing breath again, turning only their heads back, they finally took in the filth’s full form—and were struck dumb.
 
 “————”
 
-It was no cute living creature like a Witchbeast, but the phenomenon of *death* itself.
+It was nothing so endearing as a living creature like a Witchbeast, but the phenomenon of *death*.
 
 The filth overflowing from the forest shadows converged into a serpentine outline. Yet that outline was neither flesh nor scales—merely countless lesions that happened to form that shape.
 
-Scale-like growths covering the serpent’s body swelled and burst, scattering pitch-black droplets like pus, and wherever a single drop touched, it rotted away without a sound. At the tip of the outline that could barely be called a head, it split open like flower petals, revealing countless thread-thin projections writhing like tongues, or tentacles, or a swarm of parasites.
+Scale-like growths covering the serpent’s body swelled and burst, scattering pitch-black droplets like pus, and whatever a single drop touched rotted away without a sound. The tip of the outline, which could just barely be called a head, split open like flower petals, revealing countless thread-thin projections writhing like tongues, or tentacles, or a swarm of parasites.
 
 It was truly a being that sounded life’s alarm bell, worthy of the name *the worst of the Witchbeasts*.
 
-If the White Whale devoured history from the sky and the Great Rabbit consumed life’s labors upon the earth, then the Black Serpent was ruin’s very calamity, sickening and rotting the world itself.
+If the White Whale devoured history from the sky and the Great Rabbit consumed life’s labors upon the earth, then the Black Serpent was the very calamity of ruin, sickening and rotting the world itself.
 
-“Dead—on—correct—!”
+“That read of yours is dead—on—correct—!”
 
-Within the shuddering Old Man Rom’s field of vision, Roy cheered loudly from the earth tainted by the Black Serpent’s filth.
+Before the eyes of a shuddering Old Man Rom, Roy cheered loudly from the earth tainted by the Black Serpent’s filth.
 
-At the same instant, blood burst from across the massive, long-tailed Witchbeast’s body as it took a palm strike from directly beneath and was blasted high into the sky.
+At the same instant, blood burst from the entire body of the massive Witchbeast, a trail drawn high behind it, as it took a palm strike from directly beneath and was blasted high into the sky.
 
 “Shadow Lion-chan—!”
 
@@ -256,7 +256,7 @@ Rainbow butterflies of every size danced through the air, and amidst the hanging
 
 “Sorry, but my blood’s made of slum water and bread. Doesn’t matter who my parents were—I don’t need the kind of meekness that’d cry over double-crossing the likes of you.”
 
-Felt fired back boldly at the jeering Roy, her gaze flicking for a moment toward the coiling filth of the Black Serpent—toward the spot where Heinkel had been swallowed by the black torrent. Seeing the Guiltylowe’s fate just moments before, it took no effort to imagine the end Heinkel had met.
+Felt fired back boldly at the jeering Roy, her gaze flicking for a moment toward the coiling filth of the Black Serpent—toward the spot where Heinkel had been swallowed by the black torrent. Given the Guiltylowe’s fate just moments before, it took no effort to imagine the end Heinkel had met.
 
 He had not been a man Old Man Rom or anyone in the camp could think fondly of. Yet he was Reinhard’s father. And Felt, while held hostage, had likely spoken with him too.
 
@@ -272,9 +272,9 @@ The one who had hurled that merciless strike into the Black Serpent was a newly 
 
 “Hey, Felt! If you’re back in one piece, give the order already! That’s your job!”
 
-Having tossed in a flashy blow by way of greeting, Lachins barked out his spur.
+Having tossed in a flashy blow by way of greeting, Lachins goaded her on.
 
-He must have pushed himself hard, already panting for breath the moment he joined the fray. Yet his spur worked like a charm. Felt’s eyes widened slightly before she tightened her cheeks with fierce resolve—
+He had apparently pushed himself quite hard, already panting for breath the moment he joined the fray. Yet his goading worked like a charm. Felt’s eyes widened slightly before her face firmed at once with gallant resolve—
 
 “Old Man Rom, get us the win.”
 
@@ -296,7 +296,7 @@ As though finding reassurance in Old Man Rom’s demeanor, Felt slapped both che
 
 At Felt’s spirited command, a roar went up, led by Lachins and Gaston.
 
-Facing a Sin Archbishop and the Black Serpent—threats worthy of the world’s worst—his comrades did not flinch, instead raising their spirits higher; feeling proud of them, Old Man Rom slapped both his own cheeks as well.
+Facing a Sin Archbishop and the Black Serpent—threats truly worthy of being called threats to the world—his comrades did not flinch, instead raising their spirits higher; feeling proud of them, Old Man Rom slapped both his own cheeks as well.
 
 “Ahh—”
 
@@ -310,13 +310,13 @@ Bathing in the hostile glares turned upon him, Roy wrapped his arms around himse
 
 ***
 
-To eat with joy.
+He wanted to eat with joy.
 
-To eat with gratitude.
+He wanted to eat with gratitude.
 
-To eat with love.
+He wanted to eat with love.
 
-Not with anger, not with sorrow, not with fear, not with hostility, not with unease, not with disgust, not with hatred, not with resentment, not with lamentation, not with mockery, not with contempt, not with curses, not with malice—just to eat.
+Not with anger, not with sorrow, not with fear, not with hostility, not with unease, not with disgust, not with hatred, not with resentment, not with lamentation, not with mockery, not with contempt, not with curses, not with malice—he wanted to eat.
 
 —From the bottom of his heart, Roy Alphard, the Bizarre Eater, wanted to eat every single person here.
 
@@ -324,9 +324,9 @@ Not with anger, not with sorrow, not with fear, not with hostility, not with une
 
 Shrugging off his tattered clothes and baring his wounded skin to the wind, Roy licked his lips.
 
-The misfire of Eclipse and the hospitality Ram and the others had dealt him in the wake of it had caused massive damage; truth be told, Roy had nowhere near the margin to act as relaxed as he pretended. He was patching his heavy bleeding with the Blood-Tear Fiend’s magic and recycling the Witchbeast and forest creatures killed by the Black Serpent’s filth into rainbow butterflies with the Rainbow-Phantom Lord’s power, yet bound under Aldebaran’s curse mark, Roy did not even have the freedom to flee the battlefield.
+The misfire of Eclipse, and the hospitality Ram and the others had seized the chance to show him, had caused massive damage; truth be told, Roy had nowhere near as much leeway as he was pretending to have. He was patching his heavy bleeding with the Blood-Tear Fiend’s magic and recycling the Witchbeast and forest creatures killed by the Black Serpent’s filth into rainbow butterflies with the Rainbow-Phantom Lord’s power, yet bound under Aldebaran’s curse seal, Roy did not even have the freedom to flee the battlefield.
 
-Not that the option of fleeing had even crossed the mind of Roy, the Bizarre Eater, with a feast like this laid out before him.
+Not that, even were it otherwise, the option of fleeing would have so much as crossed the mind of Roy, the Bizarre Eater, with a feast like this laid out before him.
 
 “We’re not like Lye the Gourmet, see.”
 
@@ -346,19 +346,19 @@ A change of true name—there was no mistaking it. Yet if even her own kin’s l
 
 “Makes you wonder how much to buy that ‘Witch of Melancholy, Petra Leyte’ bit, too.”
 
-Even announcing it so loudly for him to hear now smelled like an oversized trap.
+Even the way she had announced it, so pointedly for him to hear, now smelled like an oversized trap.
 
-As things stood, the only one on this battlefield Roy still had a real shot at reaching was Felt, who was almost certainly Filore Lugunica—and even that wasn’t a sure thing.
+As things stood, about the only one on this battlefield Roy still had a real shot at reaching was Felt, who was almost certainly Filore Lugunica—and even that wasn’t a sure thing.
 
 If by some chance he came up empty on Felt too and triggered Eclipse’s “blegh” gag reflex, his foes would seize the opening and that really would be the end of the line for Roy.
 
-Therefore, with a heavy heart, Roy made a decision unbecoming of Gluttony—
+Therefore, with gut-wrenching reluctance, Roy made a decision unbecoming of Gluttony—
 
 “—Eating goes on hold for now.”
 
 Right this second, pinpointing the feasts’ true names and devouring them one after another was impossible.
 
-To polish off every last one of them, the top priority here was preparing preserved food. Fortunately, the Black Serpent obeying Roy was one of the heads that excelled at just that. —Which was why, ideally, he had wanted to manifest the Black Serpent where far more people were gathered, and including that, Felt’s timing in betraying him had been exquisitely awful for Roy.
+To polish off every last one of them, the top priority here was preparing preserved food. Fortunately, the Black Serpent obeying Roy was one of the heads that excelled at just that. —Which was why, ideally, he had wanted to manifest the Black Serpent where far more people were gathered, and on that count too, Felt’s decision to betray him had come at an exquisitely awful time for Roy.
 
 “But that’s! What! Makes you! Worth! Eating!”
 
@@ -366,17 +366,17 @@ On the brink of bleeding out, massive damage, hunger of hungers, maximum starvat
 
 Clapping his hands before his chest, he yanked the world together all at once from both edges of his sight to the center.
 
-Deep-rooted trees snapped like twigs, and earth packed solid by nature itself was torn up indiscriminately by the Presser’s power, moving to seal off every escape route for the prey who had pulled back to safety.
+Deep-rooted trees snapped, and earth packed solid by nature itself was torn up indiscriminately by the Presser’s power as he moved to seal off every escape route for the prey who had pulled back to safety.
 
 “Gaston! Doltero!”
 
-Two hulking men threw their brute strength against the rising earthen wall to stop it. The deadlock lasted an instant; the resistance to the compression rebounded into his clasped hands, forcing Roy’s palms apart—and flames swirled right before his eyes.
+Two hulking men threw their brute strength against the rising earthen wall to stop it. The deadlock lasted an instant; the resistance to the pressing rebounded into his clasped hands, forcing Roy’s palms apart—and flames swirled right before his eyes.
 
 “Lachins! Maid lady!”
 
 The fireball from the man with sanpaku eyes combined with the wind conjured by Ram, birthing a tornado of flame. Roy consumed three of his dancing butterflies to meet it with the Spell-Bender’s lances of water.
 
-Butterflies hatched from the mana lingering in corpses packed destructive power on their own, and could also be siphoned as external mana tanks for magic. For Roy, who wanted to save his own mana to maintain his *Flow Method* in his battered body, they were automatic reinforcements replenished with every life the Black Serpent claimed.
+Butterflies hatched from the mana lingering in corpses packed destructive power on their own, and could also be siphoned as external mana tanks for magic. For Roy, who wanted to save his own mana to maintain his *Flow Method* in his half-dead body, they were automatic reinforcements replenished with every life the Black Serpent claimed.
 
 “Flam! Grassis!”
 
@@ -384,7 +384,7 @@ The fire tornado collided with an iceberg, and steam blanketed their vision with
 
 White sky, black earth—bursting through a world painted in two colors, the twins’ wild, relentless assault rained down, paying no heed to Roy’s wish to catch his breath.
 
-Taking it head-on with the Carnivore’s tough hide, he returned the favor with an aggressive combo—the Fist King in his right hand, the Snow-Eater in his left—smashing both twins down toward the filth-stained ground.
+Deliberately taking it with the Carnivore’s tough hide, he returned the favor with an aggressive combo—the Fist King in his right hand, the Snow-Eater in his left—smashing both twins down toward the filth-stained ground.
 
 Yet the instant before the lethal wicked tongue could swallow them, the Starving Horse King’s bone spear shot in, scooping the girls up and pulling them clear of fatal range. Roy shattered a second thrusting bone spear along with its wielder’s arm using the Tragic-Love Bard’s singing voice, his stomach churning with hunger pangs at how little he had to show for it.
 
@@ -394,7 +394,7 @@ And then—
 
 Directly behind Roy, the Black Serpent, having stretched its body high into the sky, toppled slowly forward like a felled tree—straight toward where the prey were clustered.
 
-Touch it and you died; a mass of annihilating intent for which even the term killing intent felt lukewarm, the Black Serpent’s hunt was, to put it bluntly, crude and artless—the conduct of a born conqueror. Simply scattering its mass killed its foes, so it had no need for any further refinement.
+Touch it and it was over; the hunting of the Black Serpent, a mass of annihilating intent for which even the term killing intent felt lukewarm, was, to put it unkindly, crude and artless—the conduct of a born conqueror. Simply scattering its mass killed its foes, so it had no need for any further refinement.
 
 It crashed down relentlessly over Felt and the others’ heads—
 
@@ -440,7 +440,7 @@ To begin with, the Black Serpent was a Witchbeast that expanded its devastation 
 
 “Sit, now~…”
 
-Clinging to the Starving Horse King with her slender arms, Meili was impeding the Black Serpent’s movement in a trembling voice.
+Clinging to the Starving Horse King with her slender arms, Meili was impeding the Black Serpent’s movement with her trembling voice.
 
 Eyes bloodshot red, the girl was overdriving the Divine Protection she had been granted, and the backlash had to be racking her with the sensation of her blood burning and her soul being scorched.
 
@@ -456,21 +456,21 @@ Deadly filth where a single touch meant game over. If the Black Serpent’s main
 
 Of course, even Roy at ground zero would be in mortal danger if the filth touched him. That was why he had coated himself in an armor of blood, completely shielded from the flying splatter.
 
-Outside a handful of exceptions, no human could dodge the rain. And there was no way everyone on this feast platter was an exception—the Black Serpent’s filth bombs should have dyed the battlefield mercilessly black. There was a limit to how much the prey could shield one another. Ideally Meili would be knocked out of action, and yet—
+Outside a handful of exceptions, no human could dodge the rain. And there was no way everyone on this feast platter was an exception—the Black Serpent’s filth bombs should have dyed the battlefield mercilessly black. There was a limit to how much the prey could shield one another. Ideally Meili would be knocked out of action, but—
 
 “Huh?”
 
-Pulling back his blood faceguard, a dumbstruck sound slipped from Roy’s throat.
+As Roy pulled off his blood faceguard, a dumbstruck sound slipped from his throat.
 
 Ahead of him, in the middle of a forest rotting away under the scattered filth, was a clean pocket spared from the damage—the feasts gathered in one spot, backs pressed together, having blocked every last bit of the deadly buckshot.
 
 “No way.”
 
-The unblockable scales of the swarming rainbow butterflies were intercepted by a wild volley of earthen shrapnel.
+The unblockable wing scales of the swarming rainbow butterflies were intercepted by a wild volley of earthen shrapnel.
 
 “No way, right?”
 
-The compression meant to crush his field of view from edges to center was checked at the outset, its activation cut short.
+The pressing meant to crush his field of view from edges to center was checked at the outset, its activation cut short.
 
 “Come on, no way.”
 
@@ -478,7 +478,7 @@ The shrieking song aimed at piercing eardrums to pin them down was drowned out b
 
 “No way—there’s no way, and precisely because there’s no way—!”
 
-Turning his *stomach of the soul* inside out, wielding everything he could grab without restraint, he unleashed cataclysm after cataclysm with the powers of outliers whose very feared existence had been erased.
+Turning his *stomach of the soul* inside out, wielding everything he could grab without restraint, he unleashed cataclysm after cataclysm with the powers of outliers for whom even the fact that they had once been feared had vanished.
 
 Yet even so, the Aldebusters centered around Felt countered every single one with precision, moving in unison as though they were all one living organism, answering with optimal play after optimal play.
 
@@ -498,15 +498,15 @@ And yet, against every single attack, Felt and the others kept playing the singl
 
 Roy knew this feeling. It was Aldebaran, whom he had fought at the Prison Tower.
 
-Having undone the captive Roy’s seal, Aldebaran had beaten Roy black and blue to show the gulf in their strength. That baffling sensation of being completely shut down without getting a hand or foot in—it was the same as that. Close, yet different. That had been the abnormality of Aldebaran alone. This was the abnormality of every single enemy.
+Having undone the captive Roy’s seal, Aldebaran had beaten Roy black and blue to show the gulf in their strength. This was the same bafflement as back then, when he had been completely shut down without being able to lift a finger—close, yet different. That had been the abnormality of Aldebaran alone. This was the abnormality of every single enemy.
 
 —Plainly, something was out of joint.
 
 “—Ahh, we misread this.”
 
-Defying common sense as an anomaly, defying reason as an outlier, defying discussion as an absurdity.
+An anomaly beyond the reach of common sense, an outlier beyond the reach of reason, an absurdity beneath all discussion.
 
-Hit with those impossible developments, his empty belly nearly stuffed full of doubt, Roy hit upon an utterly obvious fact and sneered at himself.
+Hit with those impossible developments, his empty belly nearly stuffed full of doubt, Roy arrived at an utterly obvious fact and sneered at himself.
 
 What with the spirited rallying cry, he had been led to believe Felt was the core of the enemy.
 
@@ -528,6 +528,6 @@ At once, that mastermind blinked with an “Ah”—
 
 ***
 
-“—Could it be you finally noticed?”
+“—Could it be you’ve finally noticed?”
 
 So replying, the Witch of Melancholy—who had *compressed* the thought processes of every ally on the field, along with the discussions needed to share them—closed one eye and winked.

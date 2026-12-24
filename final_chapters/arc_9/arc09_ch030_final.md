@@ -2,11 +2,11 @@
 
 “—When you talk to me, look right at me!!”
 
-The instant the ferocious kick landed, an alarm blared inside Aldebaran’s skull. The alert stemmed from the kick itself—and from all the various factors surrounding it.
+The instant the ferocious kick landed, an alarm blared inside Aldebaran’s skull. The alarm stemmed from the kick itself—and from all the various factors surrounding it.
 
-First, the sheer power of the kick had dealt massive damage, and on top of that, he’d been caught off guard by how absurdly long the leg that sent him flying was—the kind that made you go, “Wait, it’s all leg from here to there?!” Nor could he ignore the dire predicament of the ice boot’s toe punching through and shattering his stone breastplate, leaving frost starting to spread across his chest where his sternum had been wrenched creaking inward.
+First, the sheer power of the kick had dealt massive damage, and on top of that, he’d been caught off guard by how absurdly long the leg that sent him flying was—the kind that made you go, “Wait, it’s all leg from here to there?!” Nor could he leave out the dire predicament behind the stone breastplate her ice boot’s toe had pierced and shattered: ice was starting to form over his chest, its sternum left creaking by the blow.
 
-Yet the biggest reason for that ear-splitting alarm was, sure enough, having her hit the nail right on the head with a remark he had no excuse for.
+Yet the biggest reason for that ear-splitting alarm had to be, after all, that she’d hit the nail right on the head with a remark he had no excuse for.
 
 —Look right at me, she’d said. And before that, that he looked lonely when he talked to her.
 
@@ -14,19 +14,19 @@ Yet the biggest reason for that ear-splitting alarm was, sure enough, having her
 
 Honestly, it surprised him that she had picked up on the complicated feelings Aldebaran harbored.
 
-Not that he’d been vain enough to think he was hiding them well, but he’d gone and assumed she was dense when it came to subtleties like that. Come to think of it, though, she was only bad at trading malice with people; she was plenty sensitive to malice directed at her. Having been born into this world as a silver-haired half-elf, that was only natural.
+Not that he’d been vain enough to think he was hiding them well, but he’d gone and assumed she was dense when it came to subtleties like that. Come to think of it, though, she was only bad at trading malice with people; she was plenty sensitive to malice directed at her. —Having been born into this world as a silver-haired half-elf, that was only natural.
 
-“That lesson cost me an arm and a leg…”
+“That lesson came with some steep tuition…”
 
 Right beneath where the ice had begun eating into Aldebaran’s gut as he ground out the words in pain, a man made of ice—modeled after a guy he couldn’t stand—was clinging to him.
 
-Aldebaran grabbed the head of the ice man who’d gotten in his way with the stone left arm he’d conjured through magic and tore it off without mercy. A shriek of “Aah!” went up from its maker as the headless ice man’s body shattered miserably, scattering into a spray of ice.
+With the stone left arm he’d conjured through magic, Aldebaran grabbed the head of the ice man who’d so kindly hampered his movements and tore it off without mercy. A shriek of “Aah!” went up from its maker as the headless ice man’s body shattered pitifully, scattering into a spray of ice.
 
 It didn’t just look like the original—it died just as easily, too.
 
 “Here, catch!”
 
-“Kyaa! Honestly, that’s awful!”
+“Eek! Honestly, that’s awful!”
 
 Unlike its shattered body, the severed head stayed intact and tried to bite him, so he hurled the ice man’s head straight back at her—at Emilia—just as she was moving in to follow up. Watching out of the corner of his eye as Emilia caught the head square against her chest like a dodgeball, Aldebaran looked down at his own belly.
 
@@ -40,11 +40,11 @@ He didn’t need advice from a Sin Archbishop. Without needing to be told, Aldeb
 
 His vision swam crimson with pain while Roy’s grating, genuinely delighted laugh—“Ahaha! That’s it, that’s the stuff!”—rang against his eardrums.
 
-“—To put yourself through something so painful.”
+“—To bear it in such a painful way.”
 
-“Hey, hey, you’re the one who forced the two choices on me. If you don’t like pain, sit still and get frozen solid. You oughta realize that’s what your attacks do, little lady.”
+“Hey, hey, that’s not fair when you’re the one who forced the two choices on me. If you don’t like pain, sit still and get frozen solid. You oughta realize that’s what your attacks come down to, little lady.”
 
-“—. You’re right. I think so too. Still, Al, don’t you get the wrong idea.”
+“—. You’re right. I think so too. But you’re the one who shouldn’t get the wrong idea, Al.”
 
 “Wrong idea?”
 
@@ -64,15 +64,15 @@ That pointlessly provocative energy was so faithful to the original it was genui
 
 “That’s the exact same compliment Ram gave me. Everyone at the mansion says he looks reaaally just like him.”
 
-“Huh. Bet the guy himself made a sour face, though.”
+“Huh. Bet the guy himself was the only one making a sour face, though.”
 
 “How did you know?”
 
 “Course I know. It’s the last face I’d ever wanna look at.”
 
-At his answer to her artless question, Emilia’s eyes went wide and the corners of them sharpened in anger. She might have thought he was making fun of him, but it was simply Aldebaran’s candid opinion.
+At his answer to her artless question, Emilia’s eyes went wide, then sharpened at the corners in anger. She might have thought he was making fun of him, but it was what you’d call Aldebaran’s candid opinion.
 
-In the first place, if she was going to sculpt someone out of ice, she could have picked a more dependable, tough-looking model—someone like Garfiel—so why on earth Natsuki Subaru?
+In the first place, if she was going to sculpt someone out of ice, she could have picked a more dependable, tough-looking model—someone like Garfiel—so why Natsuki Subaru, of all people?
 
 Thanks to that, though, Aldebaran didn’t feel the slightest hesitation about smashing the ice man to bits.
 
@@ -82,9 +82,9 @@ Thanks to that, though, Aldebaran didn’t feel the slightest hesitation about s
 
 “…Right. Shouldn’t have asked.”
 
-Sticking his tongue out inside his helmet, Aldebaran felt like he’d bitten straight into a mouthful of bile.
+Sticking his tongue out inside his helmet, Aldebaran felt like he’d bitten down hard on something horribly bitter.
 
-Bad as the damage from getting kicked away was, for Aldebaran, the mental damage of talking face-to-face with Emilia like this was far harder to stomach.
+Bad as the damage from getting kicked away was, for Aldebaran, the mental damage of talking face-to-face with Emilia like this was harder to take.
 
 Mental stability was indispensable for maintaining Aldebaran’s Authority—his *territory*. Yet Emilia was a textbook hard counter, able to shake Aldebaran’s composure effortlessly.
 
@@ -96,9 +96,9 @@ After returning from Vollachia, Aldebaran had manipulated the roster heading to 
 
 “…Where it all started going sideways was little Miss Felt.”
 
-To intercept Reinhard in the worst possible environment—the Augria Sand Dunes—Aldebaran had deliberately let Flam, back at the tower, use her Divine Protection to alert her younger sister to his betrayal. As a result, Reinhard had shown up at the dunes and Felt’s group had ambushed him—yet Felt hadn’t kept that information bottled up among her own people.
+To intercept Reinhard in the worst possible environment—the Augria Sand Dunes—Aldebaran had deliberately let Flam, back at the tower, use her Divine Protection to alert her younger sister to his betrayal. As a result, Reinhard had shown up at the dunes, and Aldebaran had brought an ambush by Felt’s group down on himself besides—yet Felt hadn’t kept that information bottled up among her own people.
 
-With allies left injured at the Pleiades Watchtower and even the Divine Dragon meant to protect the Kingdom turning traitor, it was impressive that she’d kept a cool enough head to make that call. He wondered if it had been that Valga Cromwell putting ideas in her head, then shook his head.
+With the allies she’d left at the Pleiades Watchtower injured, and even the Divine Dragon meant to protect the Kingdom gone over to the enemy, it was impressive that she’d kept a cool enough head to make that call in such an emergency. He wondered if that, too, had been that Valga Cromwell feeding her ideas, but shook his head at the thought.
 
 Felt had been recognized as an enemy by Priscilla. Her caliber as a ruler deserved honest praise.
 
@@ -112,9 +112,9 @@ Directly ahead, Emilia wore gauntlets of ice over both hands, standing beside th
 
 Her violet-blue eyes radiated fierce determination not to lose no matter what Aldebaran pulled, though even without her being so on guard, there wasn’t all that much Aldebaran could do.
 
-He’d been mimicking her Ice Brand Arts with what he called Earth Brand Arts to fight back with stone swords, but the precision of the weapons they produced was night and day. Their durability wasn’t even in the same league, and Aldebaran certainly couldn’t sculpt a dependable soldier out of clods of dirt.
+Mimicking her Ice Brand Arts, he’d been fighting back with stone swords under the name of Earth Brand Arts, but the precision of the weapons they produced was night and day. Their durability wasn’t even in the same league, and Aldebaran certainly couldn’t sculpt a dependable soldier out of clods of dirt.
 
-On top of that, his conscience recoiled not just from harming Emilia, but from so much as scratching her. —That much was a fatal flaw built into his very existence from the start.
+On top of that, his conscience recoiled not just from harming Emilia, but from so much as scratching her. —This was nothing short of a fatal flaw, built into his very existence from birth.
 
 To make matters worse, Emilia’s techniques, specialized for capturing foes alive, were the absolute worst matchup against Aldebaran’s Authority.
 
@@ -122,9 +122,9 @@ Therefore, now that he had eliminated Natsuki Subaru and Reinhard—whom he had 
 
 “Whatever the case—”
 
-No matter how he sorted out the situation, he couldn’t find a single bright spot, enough to make him want to cry—yet whining had never once broken anyone out of a dead end.
+No matter how he sorted out the situation, he couldn’t find a single bright spot, and it made him want to cry—yet whining had never once broken anyone out of a dead end.
 
-If he couldn’t land a decisive blow on his own against an opponent who countered him without even trying, then he’d just have to rely on outside help for that decisive blow. —Or so he thought, right as he was about to play his trump card.
+If he couldn’t land a decisive blow on his own against an opponent who countered him without even meaning to, then he’d just have to rely on outside help for that decisive blow. —With that thought, he was just about to play his trump card.
 
 —That was when he saw the Dragon pierce the clouds and descend upon the Noble Quarter.
 
@@ -140,35 +140,35 @@ Given that *Aldebaran* had intervened immediately, Yae’s odds of survival were
 
 “Are you kidding me…”
 
-Repeating the same words, Aldebaran felt the situation sink even lower than before.
+Repeating the same words, Aldebaran was painfully aware that the situation was even worse than a moment ago.
 
-He could use his Authority to redo things and call *Aldebaran* here before Yae’s group needed it. If he did that, though, Yae would be left without backup and lose to an unidentified enemy.
+He could use his Authority to redo things and call *Aldebaran* here before it went to Yae’s group. If he did that, though, Yae would be left without backup and most likely lose to the unidentified enemy.
 
 Neither Yae nor Felt could be called indispensable to Aldebaran’s objective.
 
-They weren’t, and yet—
+They couldn’t be, and yet—
 
 “Damn it!”
 
 Passing up his chance to swallow the poison in his mouth, Aldebaran cursed.
 
-Against Emilia, who was bringing the entire field under her sway with snow, his trump card—Plan A—had been to have *Aldebaran* blow away the cold snap with its dragon aura and make a clean break from the battlefield. Now that it was off the table, he had no choice but to execute Plan B immediately.
+Against Emilia, who was bringing the entire field under her sway with snow, his trump card—Plan A—had been to have *Aldebaran* swiftly blow away the cold snap with its dragon aura and make a clean break from the battlefield. Now that it was off the table, he had no choice but to execute Plan B immediately.
 
 And to execute Plan B, he had to hurry up and think of a Plan B.
 
 Even while he did—
 
-“Did you see that, little lady! At this rate, my partner’s gonna tear the Royal Capital apart—”
+“Did you see that, little lady! At this rate, my partner’s gonna go on a rampage in the Royal Capital—”
 
 “I was told worrying about that side isn’t my job!”
 
 As Aldebaran tried to buy time to think, Emilia charged straight in without flinching.
 
-Sensing the descent of *Aldebaran*—the Divine Dragon—just beyond the wall, yet trusting her allies enough to ignore it completely, Emilia’s nerve went well beyond ordinary courage. It must have been proof of how deeply she trusted whoever had drawn up the plan, but that wasn’t something just anyone could pull off on command.
+That Emilia could sense the descent of *Aldebaran*—the Divine Dragon—beyond the wall, yet trust her allies and ignore it, took nerve beyond all reason. It must have been proof of how deeply she trusted whoever had drawn up the plan, but that wasn’t something you could do just because you were told to.
 
 And because it was the optimal move against Aldebaran, it was downright maddening.
 
-“Hyah! Hah! Toh-toh! Hyaah!”
+“Hyah! Hah! Hup, hup! Hyaah!”
 
 As if remembering her original plan, Emilia abandoned conversation and unleashed a furious barrage.
 
@@ -184,27 +184,27 @@ The air was bludgeoned to death by that spirited, freezing blow, and the instant
 
 Unable to let out a groan, a scream, or any sound at all, Aldebaran went sailing through the air.
 
-The earth sheathing him had kept the ice from biting in, but as actual defense it was no better than stuffing a handkerchief between himself and a deadly weapon. His vision spun round and round; flung without even knowing which way was up, he slammed into something solid and dropped to the ground.
+The earth sheathing him had kept the ice from biting in, but as actual defense it was scant comfort, no better than slipping a handkerchief between himself and a deadly weapon. His vision spun round and round; flung without even knowing which way was up, he slammed into something solid and dropped to the ground.
 
 “Whoa, that looked like it hurt. Talk about a hopeless situation, huh, old man?”
 
-Planting a hand in the snow beginning to pile up, he heard the spectator’s gleeful voice floating down from above and realized he’d crashed into the earth pillar where Roy was crucified. Knocked flying a dozen-odd meters, every bone in his body creaked with pain. He didn’t even have the breath to snap back.
+Planting a hand in the snow beginning to pile up, he heard the spectator’s gleeful voice floating down from above and realized he’d crashed into the earth pillar where Roy was crucified. He’d been knocked flying a dozen-odd meters, and every bone in his body ached as if it were creaking. He didn’t even have the breath to snap back.
 
 “Damn it…”
 
-Dragging this out any longer was the last thing Aldebaran wanted.
+Dragging this out any longer was undesirable for Aldebaran.
 
-Emilia’s way of fighting—steadily driving down the surrounding temperature—was a hellish setup where debuffs piled up like snow the longer it dragged on, and enemy reinforcements might show up while he dawdled.
+Emilia’s way of fighting—relentlessly driving down the surrounding temperature—was a hellish setup where debuffs piled up like snow the longer it dragged on, and enemy reinforcements might show up while he dawdled.
 
 He’d already learned the hard way in his fight with Felt and her crew that the more opponents there were, the more the difficulty of clearing the stage spiked exponentially. —And there was no guarantee his *natural enemy* wouldn’t be among them.
 
-“Can’t see too well through the snow, but sounds like things are getting pretty crazy out in the city, too. Wanna yell your lungs out and beg for help? Old man?”
+“Can’t see too well through the snow, but sounds like things are getting pretty crazy out in the city, too. How about giving it your all and crying out, ‘Heeelp!’ or something? Old man?”
 
 “Shut… up. You just keep your mouth closed and stay—”
 
-How thoughtful of upside-down Roy to rub Aldebaran’s already frayed nerves the wrong way.
+How thoughtful of upside-down Roy to rub the cornered Aldebaran’s nerves the wrong way.
 
-Anger flared, tempting him to throw away one pointless death just to punch that smug grin off his face—and beyond that irritation, Aldebaran glimpsed the ray of light for Plan B.
+Anger flared, tempting him to die one pointless death just to punch that smug grin off his face—and beyond that irritation, Aldebaran glimpsed a ray of hope for Plan B.
 
 “If that guy’s me…”
 
@@ -212,7 +212,7 @@ Far off, a tremor shook the white-misted air, telling him *Aldebaran* was locked
 
 As far as Aldebaran knew, there weren’t many candidates capable of fighting *Aldebaran* to the death, but he had no choice except to trust in the Dragon’s victory and leave that side to it.
 
-And he wasn’t just trusting in the Dragon’s victory—he was trusting that *Aldebaran*, realizing it couldn’t come to his aid, had already laid the groundwork for an unseen Plan B.
+And he wasn’t just trusting in the Dragon’s victory—he was trusting that *Aldebaran*, realizing it couldn’t come to his aid, had already laid the groundwork for an unknown Plan B.
 
 To bring that unconfirmed Plan B to life—
 
@@ -232,13 +232,13 @@ Hearing the sheer disbelief packed into her tone, Aldebaran was surprised to fin
 
 He was used to being hated by Emilia. —That was a lie.
 
-The truth was, long before being hated, he’d been in a position where she didn’t even spare him a thought.
+Because the truth was, being hated didn’t even come into it: he’d been in a position where she didn’t so much as spare him a thought.
 
 “Why, you—!”
 
 At Aldebaran’s reply, Emilia’s anger mingled with sorrow as she conjured stakes of ice in midair.
 
-Capable of fighting like a proper mage outside of icy close-quarters combat, Emilia aimed the floating ice stakes at Aldebaran and Roy and rained them down like a carpet bombing. It was a clear show of resolve to stop whatever mischief they were up to—yet Aldebaran met her frantic barrage by ripping the ground up like a rug with magic, flipping it up like a tatami mat to catch the volley.
+Capable of fighting like a proper mage outside of icy close-quarters combat, Emilia aimed the floating ice stakes at Aldebaran and Roy and rained them down like a carpet bombing. It was a clear show of resolve to stop whatever mischief they were up to—yet Aldebaran met her frantic barrage by peeling the ground up like a carpet with magic, flipping it like a tatami mat to catch the volley.
 
 “You say cooperate, buuut…”
 
@@ -262,15 +262,15 @@ Roy’s eyes went round at the proposal, and then he immediately broke into a na
 
 “If I’d raised brats like you, I’d be too ashamed to face the world and keep living.”
 
-Their relationship was one of binding him with a curse mark and forcing obedience. Aldebaran had zero intention of getting chummy—yet Roy licked his lips and welcomed that attitude anyway.
+Their relationship was one of binding him with a curse seal and forcing obedience. Aldebaran had zero intention of getting chummy—yet Roy licked his lips and welcomed that attitude anyway.
 
-This was Roy Alphard, who had claimed the name of Gluttony—and the Bizarre Eater at that. What kind of verdict had a glutton who would put any bizarre filth in his mouth passed on Aldebaran? —Whatever it was, the answer was bound to be nothing good, and he had no time to ask.
+This was Roy Alphard, who had made the name of Gluttony—and of the Bizarre Eater at that—all his own. What kind of verdict had a glutton who would put any bizarre filth in his mouth passed on Aldebaran? —Whatever it was, the answer was bound to be nothing good, and he had no time to ask.
 
 “—Stop that!”
 
-In that instant, what smashed straight through the earthen shelter was a massive boomerang of ice—a dead ringer for the winged blade used by the Empire’s Madelline Eschart—hurled inside, and through the shattered breach of ice came Emilia charging in.
+In that instant, what smashed straight through the earthen shelter was a massive boomerang of ice—a dead ringer for the winged blade used by the Empire’s Madelline Eschart came hurtling in, and through the gap in the shattered ice, Emilia charged in at them.
 
-Aldebaran blocked Emilia’s path with a stone prosthetic sculpted a size larger than usual. Bringing a palm shaped like a baseball mitt down over her, he softly, firmly cut off her advance.
+Aldebaran blocked Emilia’s path with a stone prosthetic sculpted a size larger than usual. Bringing a palm shaped like a baseball mitt down over her, he gently but surely barred her way.
 
 Yet—
 
@@ -286,7 +286,7 @@ The ice man soared over Aldebaran’s head and closed in on the earthen pillar. 
 
 Having apparently cranked up its ice density—not bone density—the ice man’s sturdy new body bounced the rocks right off.
 
-Ignoring the interference, the ice man reached toward the crucified Roy, closing in to disrupt whatever they were planning—and in a split second, its head parted ways with its torso.
+Ignoring the interference, the ice man reached toward the crucified Roy, closing in to disrupt whatever they were planning—and in that instant, its head parted ways with its torso.
 
 “What?!”
 
@@ -294,17 +294,17 @@ Having sliced through the rock mitt with an ice sword, Emilia cried out as she s
 
 She couldn’t possibly know what had destroyed the reinforced ice man. —That it was a steel thread extending from the ring on Aldebaran’s right ring finger.
 
-A silver thread glinting through the icy mist had pierced the ice man’s defenses and taken off its head. A single finger’s worth of steel-thread art, picked up in the middle of his fight with Felt and the others.
+A silver thread glinting through the icy mist had pierced the ice man’s defenses and taken off its head. It was a single finger’s worth of steel-thread arts, picked up in the middle of his fight with Felt and the others.
 
 A skill learned always comes in handy. Right after proving that adage—
 
-“—If we’re gonna do it, this one looks the most fun.”
+“—If we’re gonna do it anyway, I guess this one looks the most fun.”
 
 A voice brimming with dark delight rang out, and Aldebaran—no, the world itself—screamed.
 
 ***
 
-In an instant, what hit Aldebaran was a wave of nausea straight to the soul.
+In that instant, what hit Aldebaran was a nausea of the soul.
 
 “Urk.”
 
@@ -322,7 +322,7 @@ As proof—
 
 “—Ah.”
 
-Letting out a hoarse breath, Emilia dropped the ice javelin from her hand. Poised to be thrown, it fell limply and dissolved back into mana before it even hit the ground.
+Letting out a hoarse breath, Emilia dropped the ice javelin from her hand. Poised to be thrown, it fell limply and, unable to hold its shape, returned to mana before it even hit the ground.
 
 Her wide violet-blue eyes shook with violent agitation, and without meaning to, she sank to her knees on the spot. Watching her, Aldebaran ground his back teeth together and leaped backward.
 
@@ -332,7 +332,7 @@ The sickness churning inside him was fierce—yet not enough to buckle his knees
 
 The impact of *rumination* varied from person to person. Naturally. Everyone’s emotional attachment was different. Aldebaran and Emilia didn’t have the same degree of investment in that *memory*.
 
-Hateful as it was, Roy’s choice was spot-on. He had pinpointed a *memory* that would hit Emilia hard while affecting Aldebaran far less.
+Hateful as it was, Roy’s choice was unerring. Unerringly, he had picked a *memory* that would hit Emilia hard and Aldebaran not all that much.
 
 And so—
 
@@ -346,9 +346,9 @@ The icy mist still veiled everything in white, keeping him from getting a proper
 
 In that fight, sharing the ego of the same human, Aldebaran and *Aldebaran* had cast magic through a shared magic crest—Aldebaran borrowing *Aldebaran*’s mana to trigger the spell. This time, it was the reverse.
 
-Tracing the magic crest, Aldebaran poured his own mana instead into Plan B—a spell formula *Aldebaran* had prepared above the clouds, lying dormant and waiting to be triggered—taking on the role of flipping the switch.
+Into the Plan B that *Aldebaran* had prepared above the clouds—a spell formula waiting to be triggered—Aldebaran, tracing the magic crest, poured mana in the other’s stead, taking on the role of flipping the switch.
 
-Born of the exact same thought because they shared the exact same ego, the nonexistent Plan B activated—
+Arrived at through the same idea precisely because they shared the same ego, the Plan B that had never existed activated—
 
 “—Urk.”
 
@@ -360,9 +360,9 @@ The full scope of Plan B was—
 
 Sensing the violent torrent of mana, Emilia’s lips trembled as she remained on her knees.
 
-Still unable to stand, she lifted her face anyway, and her violet-blue eyes caught sight of it. —Floating in the sky above the Royal Capital, a colossal mass of rock a hundred meters across.
+Still unable to stand, she lifted her face anyway, and her violet-blue eyes caught sight of it. —Floating in the sky above the Royal Capital, a colossal mass of rock some hundred meters across.
 
-Its sheer scale looked as if someone had ripped an entire small mountain out of the earth somewhere and floated it aloft. Aldebaran had never run into it himself, yet he thought people overwhelmed by something mighty looming in the sky when seeing the rumored White Whale up close might taste the exact same feeling.
+It was on such a scale that it looked as if someone had ripped an entire small mountain out of the earth somewhere and floated it aloft. Aldebaran had never run into it himself, but perhaps people who saw the rumored White Whale up close, overwhelmed by something so mighty being up in the sky, tasted this same feeling.
 
 Either way, *Aldebaran*’s aim in floating that rock mass into the sky was obvious—
 
@@ -370,13 +370,13 @@ Either way, *Aldebaran*’s aim in floating that rock mass into the sky was obvi
 
 The next moment, a sound like the sky itself cracking echoed far and wide, and anyone who noticed the anomaly overhead could tell it came from countless fissures racing across the rock mass.
 
-That mountain-sized boulder split into ten, twenty projectiles of stone, plummeting straight toward the ground—
+That mass of rock the size of a small mountain split into ten, twenty projectiles of stone, and straight toward the ground they—
 
 “No…!!”
 
-Foreseeing what would happen, Emilia drove her trembling knees to stand.
+Foreseeing what would happen, Emilia urged on her trembling knees and rose to her feet.
 
-She had to know. Even shattered into pieces, if boulders more than ten meters wide and heavy to match came crashing down, the city would suffer massive devastation and countless casualties.
+She must have understood. Even shattered into pieces, if boulders more than ten meters wide and heavy to match came crashing down, the city would suffer heavy damage and a great many casualties.
 
 And to stop it, the one who could stop it had no choice but to go stop it.
 
@@ -384,7 +384,7 @@ And to stop it, the one who could stop it had no choice but to go stop it.
 
 “—Al!”
 
-“I’m counting on you not to let a single one of those hit the city.”
+“I’m trusting you not to let a single one of those hit the city.”
 
 Shoving that one-sided, selfish wish onto her, Aldebaran ignored Emilia’s voice, pitched high with fury, and sprinted to the earthen pillar to secure Roy.
 
@@ -400,7 +400,7 @@ Without looking back at Emilia, with whom he’d been trading blows just moments
 
 He heard Emilia’s heartrending plea, yet no attack came to stop his feet. Naturally. Every ounce of her power was being poured into saving people right now.
 
-If she could have thrown caution to the wind and aimed straight at Aldebaran here, life would be so much easier for her. Having the kind of nature that could do that would surely have been salvation for both Emilia and Aldebaran.
+If she could take aim at Aldebaran here without a thought for the consequences, life would be easier for her. Had hers been the kind of nature that could do that, it would surely have been a salvation for both Emilia and Aldebaran.
 
 Yet Emilia couldn’t be selfish; she would use her magic to save people and let Aldebaran slip away.
 
@@ -410,13 +410,13 @@ As if answering that surge of emotion, the loud sound of the sky freezing over r
 
 Aldebaran thrust the ground up beneath his feet, using it as a foothold to vault the wall enclosing the Prison Tower, escaped the white battlefield Emilia had made, and still without breaking stride, ran, ran, ran.
 
-“She’s crying, that lady.”
+“She’s crying, y’know, that lady.”
 
 What he could have ignored if nobody pointed it out, the detestable Sin Archbishop deliberately pointed out.
 
 His heart shredded by that tearful voice, Aldebaran kept running without stopping. For now, praying only that every last one of his accomplices would be waiting at the rendezvous point, he kept running.
 
-The masses of rock plunging toward the Royal Capital were held back one after another by towering spires of ice conjured to meet them, sparing the city from ruin.
+The masses of rock plunging toward the Royal Capital were held back by towers of ice conjured one after another, and the damage to the city was kept in check.
 
 Neither the culprit who had caused it, nor the hero who had stopped it, took any joy in that.
 

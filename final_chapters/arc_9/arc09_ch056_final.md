@@ -1,14 +1,14 @@
 # Chapter 56 — Petra Leyte
 
-—Petra Leyte was a country girl from Earlham Village, a single small village in the Kingdom of Lugunica.
+—Petra Leyte was a country girl from Earlham, a village in the Kingdom of Lugunica.
 
-She had been born blessed with uncommon looks and a natural dexterity, yet aside from that there had been nothing especially remarkable about her; by rights, she should have had no room to get mixed up in events carved into history, and would likely have lived out her days as an ordinary villager, dreaming of the city to the very end.
+She had been born blessed with uncommon looks and a natural dexterity, yet aside from that there had been nothing especially remarkable about her; by rights, she should have had no room to get mixed up in events carved into history, and would likely have lived out her days as an ordinary villager, still dreaming of leaving for the city.
 
 Therefore, the Petra of the present—who had strayed from her *original* route and become entangled in one history-making upheaval after another—was something warped by interference.
 
 Petra herself was well aware that her fate had been distorted.
 
-*Originally*, Petra had been a cringeworthy girl who was full of herself over her own cuteness, deluding herself into thinking she could wrap every adult and child around her little finger. Surely that *original* Petra would never have had that delusion corrected, spending her days doing as she pleased while playing ruler of her tiny little world.
+*Originally*, Petra had been a cringeworthy girl who was full of herself over her own cuteness, deluding herself into thinking she could wrap all the adults and children in her life around her little finger. Surely that *original* Petra would never have had that delusion corrected, spending her days doing as she pleased while playing ruler of her tiny little world.
 
 She didn’t think of that as a bad life, necessarily. In its own way, she supposed, it would have been fun and happy.
 
@@ -22,7 +22,7 @@ No Subaru. No Frederica. No Emilia. No Beatrice. No Meili. No Ram. No Rem. No Ry
 
 If never meeting the people she loved so dearly was the *original* her, and the her standing here was the result of some collision of fates, then she was truly glad she had strayed off course.
 
-As a result of coming down a route that wasn’t the *original*, she had been hit with one painful, agonizing, sad, and bitter experience after another—things that felt like dying, and things that made dying seem preferable.
+As a result of coming down a route that wasn’t the *original*, she had been hit with one painful, agonizing, sad, and bitter experience after another—things that nearly killed her, and things that made dying seem preferable.
 
 Even so, far more than all those awful things she had suffered, there were things she had been given, and things she had grasped.
 
@@ -30,9 +30,9 @@ And so Petra Leyte could say it from the bottom of her heart.
 
 “Even if I could redo my life over and over again, I’d still stray from the *original*.”
 
-And she wanted to meet you again, as many times as it took, and tell you this.
+And she wanted to meet you, time after time, and tell you this.
 
-Because that person, who knows the same suffering as you, looks up at the stars as though it hurts, as though it’s unbearable.
+Because that person, who knows the same suffering as you, looks to the stars as though it hurts, as though it’s unbearable.
 
 Petra Leyte—
 
@@ -46,7 +46,7 @@ Petra Leyte—
 
 Exhaling sharply, she kicked off the hard rocky ground and ran with everything she had.
 
-Correcting her form, leaning forward, she got off to an ideal start she could admire herself, and ran faster than she ever had in her life—she ran, and ran, and ran, and ran.
+Correcting her form, leaning forward, she got off to a start so ideal that even she could admire it, and running faster than she ever had in her life, she ran, and ran, and ran, and ran.
 
 Listening to the loud throb of blood rushing through her body, her heart pounding against the inside of her chest as if it might burst, leaving her own ragged breath behind, she ran.
 
@@ -68,7 +68,7 @@ This brief stretch of time began with that declaration of his, and within her fi
 
 ““—Yeah!!””
 
-Centered on the bold girl’s battle cry, the group’s morale surged to its peak and exploded. Riding that momentum, they charged the iron helmet all at once. —No, it was no good.
+Centered on the bold girl’s battle cry, the group’s morale surged to its peak and exploded. Riding that momentum, they charged the iron helmet all at once. —But it was no good.
 
 The outcome was already decided. No matter what they did, their outstretched hands would never reach him.
 
@@ -102,7 +102,7 @@ Hearing his lips call her Petra made her breathe a sigh of relief.
 
 That’s right. She was Petra Leyte—she still hadn’t let go of that.
 
-In that case, so, if that’s true, then, therefore, since that was the case—
+In that case, so, if that’s true, then, therefore, since that was the case.
 
 “—Play ball.”
 
@@ -132,7 +132,7 @@ Yet it was by no means a mistake, nor was she mishearing someone else’s voice.
 
 Because in this place—
 
-“It’s only me, and those people, and that man, and Subaru’s voice.”
+“The only voices are mine, and those people’s, and that man’s, and Subaru’s.”
 
 Plopping down onto the ground, Petra pressed her forehead to her drawn-up knees and grumbled.
 
@@ -144,15 +144,15 @@ Honestly, it was insane. Why couldn’t they understand?
 
 Look, they got beaten again. One after another, everyone toppled over.
 
-An all-too-familiar sight—more ridiculous than the villains getting beaten by the hero of justice over and over on a morning TV hero show.
+An all-too-familiar sight—a ridiculous spectacle she had now seen more often than the villains she had watched endlessly being beaten by heroes of justice in the hero time slot on morning TV.
 
-Again, and again, and again and again and again, again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again—
+Again, and again, and again and again and again, again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again and again—
 
 “—How stupid.”
 
 There were supposed to be smart people mixed in among them, so why, how could they show no ingenuity at all? They’d been beaten so many times already—why didn’t they try a different way?
 
-She knew why. They had no awareness that they had been beaten over and over. They didn’t know they had been beaten before, and they didn’t know they were about to be beaten over and over again.
+She knew why. They had no awareness that they had been beaten over and over. They didn’t know they had been beaten over and over, and they didn’t realize they were going to be beaten over and over from here on, either.
 
 Since they didn’t know what was coming, it couldn’t be helped that they were swallowed by a foregone conclusion. This was just taking her frustration out on them. Unreasonable. Absurd. She knew that. She knew, and yet—
 
@@ -180,7 +180,7 @@ At Petra’s bizarre outburst of sudden shrieking, the behavior of everyone abou
 
 Voices flew her way. Worried for Petra as she shrieked under whatever abnormality had struck her, everyone tried to rush to her side with fresh, in-the-moment voices and words.
 
-It made her happy. Thank you. I love you all. Really. Truly. But no.
+It made her happy. Thank you. I love you all. Really. Truly. But I don’t want it.
 
 “…I already know all of it, y’know?”
 
@@ -188,13 +188,13 @@ I know what everyone says to me when I lose my mind like this.
 
 I know everyone racks their brains with me when I desperately try to explain the loop.
 
-I know you listen when I suggest using my *compression* to let everyone scatter and run.
+I know everyone listens when I suggest using my *compression* to let us all scatter and run.
 
-I know. I know all of it. I’ve seen it, heard it, talked about it, told you, explained it, consulted you, thought about it, agonized over it, tried it, improvised, challenged it, given up on it, picked it back up, and thrown it away again.
+I know. I know all of it. I’ve seen it, heard it, talked about it, told them, explained it, consulted them, thought about it, agonized over it, tried it, improvised, challenged it, given up on it, picked it back up, and thrown it away again.
 
 “Say something different. Show me something different. Be different. Do something different from just now, from before, from next time, from the time after thaaat…!”
 
-Her face crumpled, utterly hideous, her voice cracking pathetically, clawing at the ground until her fingernails tore off as she let out incoherent cries—everyone stared at Petra in stunned silence, immediately identified the cause, and bared their fangs in fury at the man in the iron helmet.
+Her face crumpled and utterly hideous, her voice cracking pathetically, Petra clawed at the ground until her fingernails tore off and let out incoherent cries, and everyone stared at her in stunned silence, immediately identified the cause, turned their fury on the man in the iron helmet, and bared their fangs.
 
 “Petra, stand up. Ram will lend you a shoulder.”
 
@@ -202,7 +202,7 @@ Breaking away from the group lunging at the iron helmet, one of them held a hand
 
 So kind. Even in a situation like this, even with a stern voice and face, the touch of her hand was gentle. I love her.
 
-“And yet…”
+“But, y’know.”
 
 “—Play ball.”
 
@@ -212,7 +212,7 @@ So kind. Even in a situation like this, even with a stern voice and face, the to
 
 There we go—the crumpled face, the torn fingernails, the shredded voice, all back to normal.
 
-The concern they showed her, the righteous anger that welled up, the worry for their little sister—all reset. —Reset, so let’s enjoy another fresh beginning and ending with a brand-new state of mind.
+The concern they showed her, the righteous anger that welled up, the worry for their honorary little sister—all reset. —Reset, so let’s enjoy another fresh beginning and ending with a brand-new state of mind.
 
 “Let’s do this, you bastards!!”
 
@@ -220,7 +220,7 @@ The concern they showed her, the righteous anger that welled up, the worry for t
 
 Good for all of you. Getting to shout so cheerfully again with such a fresh state of mind.
 
-She couldn’t do it. She just couldn’t. She’d tried to fight alongside them—she’d tried over a hundred times. Yet nothing changed, and everyone collapsed first, rolling their eyes back on their own. That wasn’t fair.
+She couldn’t do it. She just couldn’t. She’d tried to fight alongside them, and she had fought alongside them, over a hundred times. Yet nothing changed, and everyone just went and collapsed first, eyes rolled back, without a thought for her. That was cheating, wasn’t it?
 
 “Maybe I’ll cheat too, then.”
 
@@ -232,7 +232,7 @@ While she was at it, everyone had already gone night-night before she knew it, a
 
 Slowly, the man reached out toward Petra with the hand that had been fiddling with those clasps.
 
-Come to think of it, did he actually take proper care of that helmet? You had to oil it, wipe it dry, do maintenance on it, right? He seemed like the type who’d been fighting nonstop without even washing up, so having him reach out a hand like that was kind of gross. Still, bear with it. Bear with it, bear with it, and wait for that outstretched hand to reach you. Would it make it awkward for him if she stared? Okay, I’ll close my eyes, so catch me while they’re shut. Here we go, ooone, twooo, threeee…
+Come to think of it, does he actually take proper care of that helmet? You have to oil it, wipe it dry, do maintenance on it, right? I get the feeling he’s been fighting nonstop without even bathing, so a hand reaching out from someone like that kind of puts me off. Still, bear with it. Bear with it, bear with it, and wait for that outstretched hand to reach me. Would it make it awkward for him if I stared? Okay, I’ll close my eyes, so catch me while they’re shut. Here we go, ooone, twooo, threeee…
 
 ***
 
@@ -262,7 +262,7 @@ The presence of that *Subaru*, along with Old Man Rom’s message that she had s
 
 “Grandpa Rom went through the exact same thing I’m in right now.”
 
-Four vertical lines crossed by one horizontal line—a counting method called *tally marks*, the kind usually written with the five-stroke kanji for “correct.”
+Four vertical lines crossed by one horizontal line—a counting method called *tally marks*, which, in kanji, is usually done with the five-stroke character for “correct.”
 
 By scratching that into the ground, Old Man Rom had told Petra what situation he had been placed in.
 
@@ -280,11 +280,11 @@ That is, within the repeating time, Old Man Rom’s mind had been worn down to n
 
 It was the very tactic Petra and the Aldebusters had used against Al, now turned right back on them as if in retaliation.
 
-She didn’t think Al had necessarily aimed for that irony, but either way, had she been dragged into this situation without any mental preparation, Petra too might have met the same fate as Old Man Rom.
+She didn’t think Al had necessarily been aiming for that retaliation, but either way, had she been dragged into this situation without any mental preparation, Petra too might have met the same fate as Old Man Rom.
 
 “No, it’s not just Old Man Rom. From the look of things, it’s Ram and the others too.”
 
-“…Right. Al-san used his Authority the same way on everyone charging at him… Wait, they’re still conscious when the loop starts, aren’t they?”
+“…Right. Al-san used his Authority the same way on everyone charging at him… But at the moment the loop starts, everyone’s conscious too, aren’t they?”
 
 “Yeah. …Even though the situation’s repeating, could real-time events outside the loop be bleeding into it? Like whoever gets taken down drops out? If so—”
 
@@ -312,7 +312,7 @@ Put simply, if she applied *compression* to one of Petra’s days, a day’s wor
 
 “—Yeah, I think it’s super amazing. Maybe we can do it.”
 
-“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who fell back on their feet. Otherwise he’ll rush you all at once.”
+“Right? So first, burn it into your head. The very first thing you do once you break out of the loop is get everyone who fell back on their feet. Otherwise we’ll get overwhelmed in one push.”
 
 She nodded back at *Subaru*, who was looking ahead to what came after the loop broke.
 
@@ -350,13 +350,13 @@ Honestly, she respected how Subaru—as she had seen in the Tome of the Dead—h
 
 In this repeating world, inside a loop that went on and on, she was the only one who could carry those feelings forward, so just as *Subaru* said, she would remember them properly.
 
-Even if Al didn’t know what Petra and the others had been put through once she broke out of the loop, she would never forgive him. She would shove every bit of how much she had suffered right in his face.
+Once she broke out of the loop, even if Al didn’t know what Petra and the others had been put through, she would never forgive him. She would shove every bit of how much she had suffered right in his face.
 
 Holding that vow in her chest, Petra exchanged a nod with *Subaru* and faced forward.
 
 “The stars. —Your stars were bad.”
 
-Then, glaring straight at Al as he stepped right in front of her—
+Then, locking glares head-on with Al, who had come right up in front of her—
 
 “—Play ball.”
 
@@ -408,9 +408,9 @@ It made her furious how cheerfully they shouted when they couldn’t do anything
 
 “Shut up shut up shut up shut up shut up…!”
 
-Right, left, up, down, front, back, past, future, present, today, tomorrow, yesterday, the day after tomorrow, the day before yesterday, last year, this year, next year, past life, this life, next life, all of it, everything, the whole lot, all and everything, shut up.
+Right and left and up and down and front and back and past and future and present and today and tomorrow and yesterday and the day after tomorrow and the day before yesterday and last year and this year and next year and past life and this life and next life and all of it everything the whole lot all everything shut up.
 
-“—About what number is this now?”
+“—About how many times has it been now?”
 
 Shut up. Go die. Or maybe I should kill you.
 
@@ -446,13 +446,13 @@ It had felt as though everything were fading, thinning out, slipping beyond her 
 
 Her face a mess, tears spilling over in an instant to streak her cheeks, she ran to him. She threw herself at him. Reflexively, he held out both arms to catch Petra. —He couldn’t.
 
-She passed right through him. Without breaking her fall, she slammed into the empty ground. It hurt. She hit her face. Subaru—no, *Subaru*—hadn’t caught Petra. Of course. It was always like that. *Subaru*’s hands were always already full with someone else.
+She passed right through him. Without breaking her fall, she slammed into the empty ground. It hurt. She hit her face. Subaru—no, *Subaru*—hadn’t caught Petra. Of course. It was always like that. Because *Subaru*’s hands were always full of someone else.
 
 “Then don’t hold your hands out to me!!”
 
 “Petra…”
 
-“Back then… you should’ve just left me alone back then and let me die! In the village, you should’ve done nothing and let the witchbeasts kill me…!”
+“Back then… you should’ve just left me alone back then and let me die! In the village, you should’ve done nothing and let the Witchbeasts kill me…!”
 
 She knew. If Natsuki Subaru hadn’t done anything, Petra would have been dead long ago.
 
@@ -494,7 +494,7 @@ Oh, no, wait? I didn’t mean Subaru, okay? The one who’s stupid is me.
 
 Aaah, I don’t need a head like this anymore, right? Bye-bye.
 
-Thinking that, a white light went *bang* from her finger gun—
+With that thought, a white light went *bang* from her finger gun—
 
 ***
 
@@ -566,7 +566,7 @@ Every single strategy meeting of the Aldebusters, the time she hurled Al into Ag
 
 She suspected that the more precious the thing she offered, the greater the effective capacity of the Authority of Melancholy became.
 
-It seemed to be an influence on the world that came in exchange for weakening Petra’s own capacity to interact with the world. Simply put, if Petra were to offer up her entire life, the Witch Factor of Melancholy would likely yield an even mightier power.
+It was an influence on the world, and at the same time, it seemed to be a response to the weakening of Petra’s own power, as the one exerting that influence, to intervene in the world. Quite simply, if Petra were ever to offer up her entire life, the Witch Factor of Melancholy would likely yield an even mightier power.
 
 “I’m not doing that, though.”
 
@@ -626,9 +626,9 @@ It doesn’t end. Doesn’t end. Won’t end for me. Won’t let me end it. Even
 
 ““—Yeah!!””
 
-Cry, scream, thrash, curse—the same thing over and over.
+Cry, scream, make a scene, curse—the same thing over and over.
 
-Amazing. I had the wrong idea. I actually got full of myself thinking I might be able to do something. My dependable—dependable? When they don’t do a single thing? Whatever. Those dependable comrades of mine, who were they again? That lady and the others were so strong, so why couldn’t they get past this?
+Amazing. I had the wrong idea. I actually got full of myself thinking I might be able to do something. My dependable—dependable? When they don’t do a single thing? Whatever. Those dependable comrades of mine, who were they again? That lady and the others were so amazing, so why couldn’t they get past this?
 
 “The stars. —Your stars were bad.”
 
@@ -666,15 +666,15 @@ Why? How come?
 
 “Having your heart break, or dying yourself—that’s just a scratch.”
 
-Why? How can you still say something like that?
+Why? How come? How can you still say something like that?
 
 “Because—”
 
-Why? How can you still say something like that? What comes next?
+Why? How come? How can you still say something like that? What comes next?
 
 “Because—”
 
-Why? How can you still say something like that? What comes next? What comes next—?
+Why? How come? How can you still say something like that? What comes next? What comes next—?
 
 “—We’ve still got plenty of fight left in us. Piece of cake.”
 
@@ -704,7 +704,7 @@ I knew it.
 
 ***
 
-—Petra Leyte was a country girl from Earlham Village, a single small village in the Kingdom of Lugunica.
+—Petra Leyte was a country girl from Earlham, a village in the Kingdom of Lugunica.
 
 The *original* Petra was never a girl who would take part in a battle deciding the fate of the world.
 
@@ -718,7 +718,7 @@ Yes, that’s right. Straying from the *original*, Petra would always come right
 
 And she wanted to say it—to you, who pulled Petra off the *original* path and saved her.
 
-To you, who with a pained look and clumsy lies desperately tried to take her hand, she would say:
+To you, who with a pained look and clumsy lies desperately tried to lead her by the hand, she would say:
 
 “—It’s thanks to the stars that I can be here.”
 
@@ -740,11 +740,11 @@ So I pulled myself back up. On my own. His comfort and encouragement weren’t a
 
 Because look, I stood up. Because Petra stood up, Subaru wasn’t a liar.
 
-The repeating world had been agonizing. Pulling a heart that had nearly died back together wasn’t easy at all. In fact, it had been the hardest, most exhausting thing in her entire life. Even so, she stood. She stood up. Because right there, someone believed in even the newest, weakest, most pathetic version of Petra.
+The repeating world had been agonizing. Pulling a heart that had nearly died back together wasn’t easy at all. In fact, it had been the hardest, most exhausting thing in her entire life. Even so, she stood. She stood up. Because right there, there was someone who always believed in the very latest Petra, hopeless and feeble as she was.
 
-“There’s not a single thing wrong with my stars.”
+“There’s not a single thing bad about my stars.”
 
-Amazing. Having to try so hard was exhausting. Even though I’m supposed to be the dexterous type. Even though I can usually pick up anything right away, living up to this person’s expectations was really tough. Still, even in a hell so awful that anyone’s heart would be crushed flat—being forced to do the same thing hundreds, thousands, tens of thousands of times—this person believed without a shred of proof, “Petra won’t lose!” So what else could she do?
+Amazing. Having to try so hard was exhausting. Even though I’m supposed to be the dexterous type. Even though I can usually pick up anything right away, living up to this person’s expectations was really tough. Still, even in a hell so awful that anyone’s heart would be crushed and they wouldn’t be able to stand—being forced to do the same thing hundreds of times, thousands of times, tens of thousands of times—this person believed without a shred of proof, “Petra won’t lose!” So what else could she do?
 
 If Natsuki Subaru believed Petra Leyte was a girl tough enough that her heart wouldn’t break even through tens of thousands of loops, then fine—she would be.
 
@@ -758,7 +758,7 @@ To Al, who had fallen silent after his usual line about blaming the stars was cu
 
 This wasn’t bravado or a bluff, but Petra’s true conviction—even if he repeated this stretch of time not just tens of thousands of times, but hundreds of millions or trillions of times, he could never wear Petra down.
 
-Not for some fairy-tale reason like a girl’s love being infinite.
+Because a girl’s love is infinite—no, it wasn’t some fairy-tale solution like that, either.
 
 “This is a loop that keeps repeating until your enemy’s heart is completely worn away, right, Al-san?”
 
@@ -806,7 +806,7 @@ She applied *compression* to the trauma Al carried and rammed it straight into h
 
 Making his brain boil, his blood flow backward, ripping the scab off that unhealed wound—joy and grief, happiness and misery alike—and rubbing not salt, but trauma into it.
 
-The jolt of trauma that would have wet his cheeks every time he remembered it—tens, hundreds, thousands of times over the rest of his life—she forced him to taste in this single instant, concentrated thousands of times over.
+The jolt of trauma that would have wet his cheeks every time he remembered it—time and again, dozens, hundreds, thousands of times over the rest of his life—she forced him to taste in this single instant, concentrated thousands of times over.
 
 “—Ah.”
 
@@ -886,7 +886,7 @@ The possibilities were—
 
 When he considered what fighting strength wasn’t here yet and could be prepared by the Witch of Melancholy, those were the names that surfaced first. Rem ought to be right in the middle of fighting Yae, yet since Ram had shown no distress, the taste of defeat hadn’t come through their synesthesia. It was hard to believe Yae of all people had lost, yet this was a juncture where he had to consider it.
 
-Meili with a horde of witchbeasts in tow, or Roswaal—a monster of firepower who had done as he pleased even in the Empire—were both strong possibilities as well.
+Meili with a horde of Witchbeasts in tow, or Roswaal—a monster of firepower who had done as he pleased even in the Empire—were both strong possibilities as well.
 
 Yet every one of them was merely strong, merely formidable.
 
@@ -904,7 +904,7 @@ If the Witch of Melancholy was summoning someone here, it had to be someone with
 
 “—No way!”
 
-Gritting his teeth, his eyes went wide. In that instant, as if having watched the spark fire across Aldebaran’s synapses, the Witch of Melancholy swung her hand up and brought it down. —In a heartbeat, *compression* occurred.
+He gritted his teeth, and his eyes went wide. In that instant, as if having watched the spark fire across Aldebaran’s synapses, the Witch of Melancholy swung her hand up and brought it down. —In a heartbeat, *compression* occurred.
 
 What dropped onto the spot, right between Aldebaran and the Witch of Melancholy, was—
 
@@ -990,7 +990,7 @@ When Old Man Rom’s testimony revealed that Al’s Authority was a looping powe
 
 Of course, she hadn’t been certain at the time.
 
-She needed to confirm with the person himself whether that method was possible, and aside from their connection through the Tome of the Dead, Petra had virtually no connection to her—no, to him.
+She needed to confirm with the person in question whether that method was possible, and aside from their connection through the Tome of the Dead, Petra had virtually no connection to her—no, to him.
 
 Still, thinking if it was possible, she had made contact before the Aldebusters’ operation and secured a promise for him to take the mound as their trump card when they had truly, utterly cornered Al to the very limit.
 
@@ -1074,7 +1074,7 @@ A tremendous, cataclysmic shockwave erupted in the distance, swallowing Aldebara
 
 When the battlefield had been shifted, as it battled the original owner of the dragon husk, and its dragon halo had been pierced by the miraculous super-magic realized by two mages, the Divine Dragon made a great choice.
 
-Not its immediate victory in that moment, but prioritizing the fulfillment of the goal, the wish, the cherished longing begun by its other half—by the two of them.
+It prioritized not its own immediate victory in that moment, but the fulfillment of the goal, the wish, the cherished longing begun by its other half, its other self—by the two of them.
 
 “————!!”
 
@@ -1086,7 +1086,7 @@ Right onto the battlefield of Aldebaran and the Witch of Melancholy, at the very
 
 “————”
 
-Without even knowing why, swallowed by violently gushing water and billowing plumes of dust, Aldebaran stared wide-eyed at a once-in-a-lifetime opening—an opening that had arrived in the truest sense of the word.
+Knowing none of this, swallowed by violently gushing water and billowing plumes of dust, Aldebaran stared wide-eyed at a once-in-a-lifetime opening—an opening that had arrived in the truest sense of the word.
 
 There was no doubt this was an unhoped-for opportunity granted to Aldebaran, and his very last chance.
 

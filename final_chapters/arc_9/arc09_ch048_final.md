@@ -6,17 +6,17 @@ That remark from Emilia had been the deciding word during a scene in the Aldebus
 
 Emilia’s judgment in entrusting the battlefield to them without asking for a detailed explanation was not thoughtless recklessness, but a matter of firm trust—and Roswaal felt both admiration and gratitude toward her for it.
 
-Given the circumstances, he had half resigned himself to the likelihood that, even if it threw his long-laid plans somewhat askew, this would be the moment he had to reveal Clind’s true identity. —The truth of the Divine Dragon’s Dragonkin.
+Given the circumstances, he had half resigned himself to the likelihood that, even if it threw his long-laid plans somewhat askew, this would be the moment he had to reveal Clind’s origins. —His true identity, as the Divine Dragon’s Dragonkin.
 
 “Still, if we speak of that, it will mean touching upon the matter of our contract as well.”
 
 Naturally, Roswaal had taken Clind into House Mathers as a servant knowing full well whose Dragonkin he was. Needless to say, that was not because he had valued Clind’s extraordinary abilities as a steward, but because he had judged his very existence useful.
 
-An indispensable asset for the long-cherished ambition Roswaal had to fulfill.
+For the long-cherished ambition Roswaal had to fulfill—an indispensable asset.
 
 “Even were we to tell them, I doubt anyone’s attitude would change. Counsel.”
 
-Knowing the circumstances, Clind offered that suggestion to Roswaal as he kept them concealed.
+Clind, who knew the circumstances, offered that suggestion to Roswaal, who was keeping them concealed.
 
 There was no reason to stubbornly deny it. In fact, Roswaal shared his view. Even if he were to lay bare his own circumstances, the attitude of the camp—of Emilia and the others—would likely remain unchanged.
 
@@ -26,13 +26,13 @@ Roswaal could not face others unless he held the upper hand. He wanted to grasp 
 
 The accumulation of years in which failure was never permitted had molded Roswaal into a cowardly villain.
 
-And so, even knowing that Subaru, Emilia, and the rest were an absurdly good-natured bunch, Roswaal could not open up about his true intentions.
+And so, even knowing that Subaru, Emilia, and the rest were an absurdly good-natured bunch, Roswaal could not open up about his true feelings.
 
 “Not that I expect it to prove any sort of hiiindrance.”
 
 What mattered was not baring everything, but demonstrating the full measure of one’s worth in keeping with one’s abilities.
 
-On that score, Roswaal prided himself on falling behind none of his comrades. Rather, precisely because he carried the quiet guilt of hiding his true feelings, he felt all the more compelled to deliver results.
+On that score, Roswaal prided himself on falling behind none of his comrades. Rather, precisely because he carried the guilt of hiding his true feelings, he felt all the more compelled to deliver results.
 
 “…Guilt? I, the disciple of the Witch?”
 
@@ -64,17 +64,17 @@ In an instant, the breath unleashed became a white beam of searing heat, catchin
 
 A Dragon’s breath is a pure torrent of mana, raw power given none of the directionality of magic. Yet just as a harmless drop of water, gathered in vast enough quantity, becomes a flood that sweeps away a nation, mana imbued with overwhelming momentum carves away the physical world with ease—
 
-“—Rather lacking in finesse for an opening greeting. Amateurish.”
+“—Rather lacking in finesse for an opening greeting. Clumsy.”
 
 With a downward knife-hand strike, Clind cleaved that city-leveling white beam straight down the middle.
 
-Split right down its center, the breath parted past him to escape behind his back. In his stead, the scorched earth peeled away, shattering rock fragments turning to sand, and even that melting into a viscous crimson flow.
+Split right down its center, the breath streamed away behind him as though to avoid hitting him head-on. In his stead, the scorched earth peeled away, shattered fragments of rock turned to sand, and even that melted into a viscous red flow.
 
 Leaving it behind, Clind’s advancing body vaulted high into the air, closing in on the Dragon in the sky.
 
 “Tch, cheeky bastard!”
 
-Roaring, the Dragon twisted his body and swung his thick, mighty tail. Whipping around as it bludgeoned the wind to death, the tail sweep caught Clind with nowhere to run—and a clap of thunder rang out.
+Roaring, the Dragon twisted his body and swung his thick, mighty tail. Whipping around as it bludgeoned the wind to death, the tail sweep caught Clind, with nowhere to run, head-on—and a clap of thunder rang out.
 
 A flash of violet lightning brighter than the rest lit the sky, and an instant later, it was the Dragon’s tail that was knocked back.
 
@@ -94,7 +94,7 @@ Just as before, the bursts of violet lightning beneath his soles kept Clind alof
 
 “————”
 
-Dodging the sweeping dragon claws by a hair’s breadth, he drove lightning-wreathed strikes into the face of a foe who dwarfed him in both size and reach, triggering peak lightning detonations at the point of impact. A two-stage assault of blow and thunderbolt—not once or twice, but ten and twenty times stacked in the blink of an eye.
+Dodging the sweeping dragon claws by a hair’s breadth, he drove lightning-wreathed strikes into the face of a foe who dwarfed him in both size and reach, and there, at the point of impact, the lightning detonated at its full intensity. A two-stage assault of blow and thunderbolt—not once or twice, but stacked ten and twenty times over in the blink of an eye.
 
 “Damn it—!”
 
@@ -114,7 +114,7 @@ Releasing huge bubbles in shock, the Divine Dragon found his massive body engulf
 
 As the water pressure groaned around him, the Divine Dragon trapped inside the watery cage widened his golden eyes.
 
-“How cooold of you, getting so worked up and forgetting all about me.”
+“How cooold of you, having such a grand time and forgetting all about me.”
 
 Far below the Dragon, Roswaal—who had sealed the Dragon within the sphere of water—wore a smile.
 
@@ -134,19 +134,19 @@ Violet lightning with nowhere left to go tore across the battlefield, a storm of
 
 “————”
 
-The violent detonation unleashed carried enough force to wipe an entire small town off the map.
+The violent detonation they had set off carried enough force to wipe an entire small town off the map.
 
 Even with a Dragonkin’s assistance, it was destructive power no lone mage ought to be permitted to wield—hammered home without holding back, and even the Dragon—
 
 “—Ah, damn, that cooled my head off.”
 
-Dragon wings sliced through the white steam, and at the center of the sky that had been ground zero, the Divine Dragon muttered those words. —Yes, muttered. Had he taken any wound, great or small, that mutter would have been a curse.
+Dragon wings sliced through the white steam, and at the center of the sky that had been ground zero, the Divine Dragon grumbled. —Yes, grumbled. Had he taken any wound, great or small, that grumble would have been a curse.
 
-In other words, the Dragon hovering in midair was unharmed. —No, completely unscathed.
+In other words, the Dragon hovering in midair was still going strong. —No, he was unscathed.
 
 “…Even knowing it beforehand, seeing it with my own eyes is raaather disheartening.”
 
-Looking up from the ground at that unscathed survival, Roswaal closed one eye, leaving only his blue eye open.
+Looking up from the ground at the Dragon who had survived it all unscathed, Roswaal closed one eye, leaving only his blue eye open.
 
 Not a shred of damage to the Divine Dragon from all that firepower. It was not that Roswaal’s magic was weak, nor that the Dragon had improvised some supreme defense on the spot. —The truth lay closer to the latter, yet the reality was far more hopeless, and overwhelmingly unfair.
 
@@ -208,21 +208,21 @@ Of course, talking about a weapon not in their hands was empty and did nothing t
 
 Long years together cut both ways, it seemed.
 
-At Clind’s shameless addendum, Roswaal knew full well it was calculated—and yet a fire lit squarely in his chest all the same.
+Roswaal knew full well that Clind’s shameless addendum was calculated—and yet a fire was lit squarely in his heart all the same.
 
 Naturally, even now Roswaal was not so arrogant as to think he had reached his teacher’s heights, yet—
 
 “A pupil simply cannot bring shame upon his teeeacher, after all.”
 
-The karma he was bound to fulfill and the ardent wish he longed to realize breathed fresh vigor into Roswaal’s scarred soul, filling the eyes fixed upon the problem before him with strength.
+The fated burden he had to fulfill and the ardent wish he longed to fulfill breathed fresh vigor into Roswaal’s scarred soul, filling the eyes fixed upon the problem before him with strength.
 
-The history of magic was an endless cycle of trial and error, and Roswaal’s life had been no different.
+The history of magic was a repeating cycle of trial and error, and Roswaal’s life had been no different.
 
 Solve one problem and the next immediately loomed before him, driving him to search for its solution and challenge it again. Yet it was precisely because he had solved every one of those problems that he stood here today.
 
-Ever since losing his teacher, just as it had always been—alone.
+Just as he always had, ever since losing his teacher—alone.
 
-“From the very start, there is no human being with greater potential than I.”
+“There is no human being with greater potential than I to begin with.”
 
 Let him make the claim outright. Roswaal was, without question, the strongest mage of the present age.
 
@@ -242,7 +242,7 @@ With those words of resolve, Roswaal once more began weaving in the sky a spell 
 
 —What a truly troublesome position being a *Dragonkin* is, Clind reflected.
 
-To begin with, a Dragonkin was strictly the next-generation form of a Dragon, not strictly identical to the Dragon that served as their archetype. Even so, they inherited much of the Dragon’s memories, experiences, and emotions, carrying a mingled psyche that made it difficult to draw a clean line and call themselves a separate being.
+To begin with, a Dragonkin was only ever the next-generation form of a Dragon, not strictly identical to the Dragon that served as their archetype. Even so, they inherited much of the Dragon’s memories, experiences, and emotions, carrying a mingled psyche that made it difficult to draw a clean line and call themselves a separate being.
 
 Clind was no exception, and the influence of his time as Volcanica remained deeply reflected in who he was now. —Most representative of all was his fierce envy of immature potential.
 
@@ -252,7 +252,7 @@ That disposition carried over even now that he had become a Dragonkin, and at pr
 
 This nature of Clind’s, inherited from what might be called a previous life, was something Frederica and others seemed to gravely misunderstand. Still, because there were other Dragonkin matters he wished to keep hidden from Frederica, he had deliberately refrained from clearing up that misunderstanding, both with her and with those around her.
 
-“Even so, being kept away from Annerose-sama, Petra, Beatrice-sama, Meili, and Emilia-sama is a little regrettable. Dissatisfaction.”
+“Even so, being kept away from Annerose-sama, Petra, Beatrice-sama, Meili, and Emilia-sama is a little unwarranted. Dissatisfaction.”
 
 In any case, not just for Clind, there existed an inseparable bond between a Dragon and their Dragonkin.
 
@@ -268,13 +268,13 @@ That spirit-housing into a dragon husk which she was said to have performed was 
 
 Normally, for a Dragonkin to house their spirit in their Dragon, merely touching the dragon husk was enough. Yet Clind’s first homecoming of the soul in some forty years had failed, and the dragon husk lay in the hands of a usurper.
 
-“It is not as though I had never considered the possibility… Regret.”
+“It is not as though I had no concerns about this… Regret.”
 
-Mighty though the Dragon race might be, the means to hijack an empty vessel were not zero.
+Mighty though the Dragon race might be, the means to hijack an empty vessel were not nonexistent.
 
-Why, among the evil spirits Clind knew, there was one who possessed the power to possess the bodies of others, and he had once spoken among companions of how such a power could even steal a dragon husk. —It had been a very long time since he had last seen that evil spirit named Geuse.
+Why, among the evil spirits Clind knew, there was one who held the power to possess the bodies of others, and he had once spoken among companions of how such a power could even steal a dragon husk. —It had been a very long time since he had last seen Geuse, as that evil spirit had been named.
 
-“Idle thoughts for now. Sentimentality.”
+“There is no use dwelling on it now. Sentimentality.”
 
 In any event, Clind knew it was possible for a Dragon to have their dragon husk stolen, and that reclaiming it required striking the *heart-core*. —The problem was that the one whose dragon husk had been stolen was the Divine Dragon, with the dragon scales and dragon halo standing in the way of the *heart-core*.
 
@@ -282,13 +282,13 @@ In any event, Clind knew it was possible for a Dragon to have their dragon husk 
 
 The *heart-core* guarded behind the Divine Dragon’s absolute defenses, the dragon scales and dragon halo—striking it was the victory condition of the battlefield entrusted to Clind and Roswaal.
 
-Fortunately, he already had a prospect for breaching the dragon scales. —The pale old scar carved into the neck at the end of a fight to the death with the Sword Saint, Reid Astrea, was the sole opening in that absolute defense.
+Fortunately, he already had in sight a way to breach the dragon scales. —The old white scar carved into the neck at the end of a fight to the death with the Sword Saint, Reid Astrea, was the sole opening in that absolute defense.
 
 “It is infuriating that, in a roundabout way, that boor’s blow should become our opening. Indignation.”
 
-That dragon-meat-eating lunatic had demanded his tail, demanded to eat his guts, and had even tried to gouge out his heart in the end. What had he taken a traveling companion for?
+That dragon-meat-eating lunatic had demanded his tail, demanded to eat his guts, and had even tried to gouge out his heart in the end. What on earth did he think a traveling companion was?
 
-Ending in a fight to the death—regardless of how the scar came to be, the breakthrough against the dragon scales was already there.
+And, to top it all off, a fight to the death—regardless of how the scar came to be, a way through the dragon scales already existed.
 
 Hence, the path to victory came down to whether Roswaal could surmount the wall of the dragon halo.
 
@@ -296,13 +296,13 @@ Hence, the path to victory came down to whether Roswaal could surmount the wall 
 
 For four hundred years, Roswaal had honed his craft. Now it was being put to the test. —Standing witness to that ultimate trial, Clind once again admonished himself that being a *Dragonkin* was indeed a troublesome thing.
 
-Because the way a life that had begun in immaturity—the life called Roswaal—burned, its sheer radiance, struck Clind as something irresistibly precious, dear, and worthy of cherishing.
+Because the way that life called Roswaal burned, having begun in immaturity—the sheer radiance of it—could not but strike Clind as something precious, dear, and worthy of cherishing.
 
 “——!!”
 
 Making the heavens flinch, making the earth cower, a roar from the Divine Dragon that threatened the world itself thundered across the sky.
 
-The voice of power sent vibrations rippling through heaven and earth, a sky-splitting boom surging forward as a torrent to swallow Clind whole. Caught in that tearing sound, Clind’s body was on the verge of being ripped apart and blown to pieces—when, a hair’s breadth before, he plunged clad in violet lightning into a massive bank of mist that had sprung up, and the heavenly roar literally dissipated into fog.
+The voice of power sent vibrations rippling through heaven and earth, a sky-splitting boom surging forward as a torrent to swallow Clind whole. Caught in that tearing sound, Clind’s body too was about to be ripped apart and blown to pieces—but an instant before that, he plunged, clad in violet lightning, into a massive bank of mist that had sprung up, and the heavenly roar literally dissipated into mist.
 
 Countless fine water particles gave the sound a path to pass through, drastically attenuating the catastrophic shockwave.
 
@@ -310,23 +310,23 @@ Countless fine water particles gave the sound a path to pass through, drasticall
 
 Vaulting past Clind as he ran on lightning through the mist, a brilliance of three colors closed in on the Dragon.
 
-Red, blue, and green—three kinds of light resonated vividly, and in an instant, the swelling radiance seared the sky. —A hundred-meter blast wave and fireball erupted, ice and flame raging within a tempest to engulf the Dragon, painting the clear sky of the battlefield in the hellish hues and scenery of the world’s end.
+Red, blue, and green—three kinds of light resonated vividly, and in an instant, the swelling radiance seared the sky. —A hundred-meter blast wave and fireball erupted, ice and flame raging within a tempest to engulf the Dragon, as hues and scenery like those of the world’s end repainted the clear sky of the battlefield into hell.
 
-“Hmph—!”
+“Hah—!”
 
 Straight into that hell, racing through the air alongside lightning, Clind hurled himself.
 
-The end of the world, a battlefield sky turned to hell—surviving even in a space of certain death and wielding one’s power as proof of one’s existence was the mark of the mighty who had lived through the era of the Witches.
+The end of the world, a battlefield sky turned to hell—surviving even in a space of certain death and wielding one’s power as though to prove one’s very existence was the mark of the mighty who had lived through the era of the Witches.
 
 “—Welcome!!”
 
-Gathering the chaotic, motley colors painted across the sky, the Divine Dragon roared loudly in proof that he remained unscathed.
+Gathering up the sky with its chaotic, motley patterns of color, the Divine Dragon, proven to be still going strong, roared loud and clear.
 
 Behind the Dragon with his wings spread wide floated colossal arms fashioned of rock—twelve in all, roaring fiercely as if in a triumphant cheer of welcome as their mighty fists surged forward to greet Clind.
 
 “—Sealing Shackle, Second Release.”
 
-A split second before colliding with those giant stone arms, the glow radiating from the black horns on Clind’s head intensified by a full stage.
+A split second before he collided with those giant stone arms, the glow radiating from the black horns on Clind’s head intensified by a full stage.
 
 Clad in surging violet lightning, Clind temporarily gained protection on par with a Dragon. Turning that solidity to both offense and defense, he made his entire body an indestructible weapon to meet the Divine Dragon’s assault.
 
@@ -336,7 +336,7 @@ In a single flash of roaring thunder, an explosion of violet lightning that made
 
 “We’re both way past the stage of picking a pretty way to win. My personal villain trend lately is a guy who’s genuinely strong and still doesn’t hesitate to pull dirty tricks!”
 
-Smashing one colossal arm, then two, then three, Clind nodded in quiet agreement with that answer.
+Smashing one colossal arm, then two, then three, Clind nodded at that answer: quite so.
 
 Self-praise was not to his taste, yet the one who could handle Divine Dragon Volcanica’s dragon husk best and at its strongest was still Clind himself. No matter how mighty the vessel, if the occupant differed, its true potential could not be drawn out in full.
 
@@ -344,11 +344,11 @@ To make up for what was lacking, the usurper had not tried to coax out the drago
 
 And the scope of those petty tricks had reached a decidedly uncharming level, cornering Clind.
 
-“—Guh.”
+“—Ahgm.”
 
 Unleashing a storm of twelve giant arms, dragon claws, and tail sweeps, the Divine Dragon built a roaring vortex of light deep in his throat.
 
-It was a torrent of flame and water kneaded together simultaneously and compressed inside the Dragon’s maw—no ordinary mutual cancellation of fire and water. Trapped together, immense heat and moisture sought an outlet for their force and burst—and in that instant, Clind generated a shockwave of violet lightning directly in front of himself, blasting straight backward to escape the Divine Dragon’s aim.
+It was a torrent of flame and water kneaded together simultaneously and compressed inside the Dragon’s maw—no ordinary mutual cancellation of fire and water. Trapped together, immense heat and moisture sought an outlet for their force and burst—and in that instant, Clind generated a shockwave of violet lightning directly in front of himself, blasting himself straight backward in an attempt to escape the Divine Dragon’s aim.
 
 “—Tch!”
 
@@ -362,13 +362,13 @@ A heatwave that scorched everything it touched and a shockwave that tore the wor
 
 “…Ngh.”
 
-Clenching his back teeth hard, Clind released the barrier of violet lightning covering his body. He had reflexively excited his black horns and raised a barrier at maximum violet-lightning output to rival a dragon halo. Even so, had he taken that attack head-on, not even Clind would have escaped a mortal wound.
+Clenching his back teeth hard, Clind released the barrier of violet lightning covering his body. He had reflexively energized his black horns and raised a barrier at maximum violet-lightning output to rival a dragon halo. Even so, had he taken that attack head-on, not even Clind would have escaped a mortal wound.
 
 Yes—had he taken it head-on.
 
 “—Al Quartet.”
 
-The voice came from behind Clind: Roswaal, chanting grand magic beyond the giant stone arms now scorched away and crumbling out of all shape.
+The voice came from behind Clind: Roswaal, who had chanted grand magic from beyond the giant stone arms now scorched away and crumbling out of all shape.
 
 Having risen into the sky with flight magic to join the aerial battle between Clind and the Divine Dragon, Roswaal had canceled out that monstrous detonation through the astonishing feat of activating four elements simultaneously.
 
@@ -388,7 +388,7 @@ Murmuring those feeble words, Roswaal swayed, lost control, and plummeted headlo
 
 “Master! Haste.”
 
-Kicking off the air to catch up with the falling Roswaal, Clind’s eyes widened.
+Kicking off the air, Clind caught up with the falling Roswaal, and his eyes widened.
 
 From the mere aftermath of the detonation he had canceled, Roswaal’s body had been shredded to ribbons; his right arm, worst hit of all, was a gruesome, charred lump of blackened red flesh.
 
@@ -402,7 +402,7 @@ Yet the Divine Dragon showed no mercy to Clind as he cradled the wounded Roswaal
 
 As wind-whipping dragon wings closed in like blades of light, Clind fled, fled, and kept fleeing across the sky with lightning-bursting strides. Ashamed of his own failure in letting Roswaal be wounded, he kicked apart blades of wind, caught a sweeping dragon wing with his own body, and detonated lightning there—blasted backward by the shockwave.
 
-Forcing open some distance and righting his posture—in that very instant, the Dragon’s tail came crashing down.
+With that, he forced open some distance and righted his posture—and in that very instant, the Dragon’s tail came crashing down.
 
 “—!”
 
@@ -436,7 +436,7 @@ The rocky wasteland that had stretched out before the battle began was filled wi
 
 “————”
 
-In the sense that it shattered the balance of the world, it was magic rivaling the forbidden arts erased from existence by Od Laguna. The sole reason it had never been obliterated as a forbidden art was that there had been no need to forbid it—no one existed who could cast it.
+In the sense that it shattered the balance of the world, it was magic rivaling the many forbidden arts erased from existence by Od Laguna. The sole reason it had never been obliterated as a forbidden art was that there had been no need to forbid it—no one existed who could cast it.
 
 In all history, only two had ever realized this same grand magic—no, super-magic: the Witch of Greed, Echidna, and the First Mage, Myonmyon.
 
@@ -454,7 +454,7 @@ He was simply overwhelmed. To think a human being could pile up this much.
 
 —Clind loved human potential.
 
-Born weak, fragile, and incomplete, what they aimed for and what they sought never ceased to fascinate him. By that measure, Roswaal came close to holding the highest score of all.
+They were born weak, fragile, and incomplete, and what they aimed for and what they sought never ceased to fascinate him. By that measure, Roswaal came close to holding the highest score of all.
 
 So far as Clind knew, no one else had ever clung so pathetically to a distant possibility and kept struggling for it as Roswaal had.
 
@@ -464,15 +464,15 @@ So far as Clind knew, no one else had ever clung so pathetically to a distant po
 
 Being neither, all Roswaal possessed was an obsession beyond all sanity.
 
-That was why Clind respected his way of being, affirmed his path, and lent him his strength.
+That was why Clind respected his way of being, affirmed his path, and had lent him his strength all this time.
 
 “That prayer still shines its light within me. —Vow.”
 
-Speaking that oath, Clind gently laid Roswaal down upon the ground.
+Speaking that oath, Clind slowly laid Roswaal down upon the ground.
 
 Weeping tears of blood, his whole body convulsing from extreme overuse of his gate, this mage without peer deserved better than so bleak a bed of sand for his achievement—yet for now, he would have to endure it.
 
-—High in the sky, having taken the absolute pinnacle of a mage’s art, the Divine Dragon remained unscathed and still standing.
+—For high in the sky, having taken the absolute pinnacle of a mage’s art, the Divine Dragon remained unscathed and still standing.
 
 ***
 
@@ -492,7 +492,7 @@ The problem lay in—
 
 “My own sorry showing, is it.”
 
-The pathetic spectacle of himself, having stepped into a battle between a Dragon and a Dragonkin only to end up at death’s door in the blink of an eye. It wasn’t that he had underestimated his foe, yet he had believed he could do more.
+The pathetic spectacle of himself, having barged into a battle between a Dragon and a Dragonkin only to end up at death’s door in the blink of an eye. It wasn’t that he had underestimated his foe, yet he had believed he could do more.
 
 “————”
 
@@ -524,7 +524,7 @@ That was—
 
 *“You’re the one who said you’d do it, Master, so don’t you go backing down, okay! …I don’t like you, Master, not at all, but I really do think you won’t lose to anyone.”*
 
-*“Fortune in battle, Roswaal-sama. —And by all means, indulge yourself to your heart’s content.”*
+*“Fortune in battle, Roswaal-sama. —And please, have at it to your heart’s content.”*
 
 “…Oh my.”
 
@@ -560,4 +560,4 @@ A truly pointless waste of magic—Roswaal didn’t dislike it.
 
 Paying no mind to Roswaal’s private thoughts, the green-haired small-folk clad in black crossed his arms—
 
-“I’ll carve who I am into your memory all over again so you can never forget it. —I, Ezzo Cadner the Gray, will overcome the Divine Dragon ahead of you!”
+“I’ll carve who I am into your memory all over again so you can never forget it. —By overcoming the Divine Dragon ahead of you, as I, Ezzo Cadner the Gray, shall!”

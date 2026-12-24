@@ -10,7 +10,7 @@ As a phenomenon, it had precedent. For instance, the Witches of Sin, having once
 
 On that score, the Witch had speculated that a Witch Factor was a key that opened the door to the right to interfere with the world—and that once a door had been opened, perhaps it stayed open even if the key was lost.
 
-That would explain the Witches of Sin, though it left Aldebaran and the Witch herself unaccounted for; for that, she favored an inheritance theory.
+That would explain the Witches of Sin, though it left Aldebaran and the Witch herself unexplained; on that point, she favored an inheritance theory.
 
 Perhaps a deep-rooted connection to someone compatible with a Witch Factor had caused the door to the right to interfere with the world—an Authority—to stand open from birth.
 
@@ -22,7 +22,7 @@ The smug look on the Witch’s face when she said that must have been because sh
 
 Certainly, if the door had been swung all the way open, the air would have flowed through a lot better.
 
-With poor ventilation, he was peering through a half-open door and sticking his hand through the gap. That was why the door blocked him, pinched his hand, and hit him with unintended accidents.
+With poor ventilation, he was peering through a half-open door and sticking his hand through the gap. That was why he got blocked by the door, got his hand caught in it, and ran into accidents he never intended.
 
 Maybe it would have been better if he could have resolved never to open the door, the way the Witch had. To do that, however, Aldebaran was far too mediocre and far too powerless.
 
@@ -34,11 +34,11 @@ Consequently, Aldebaran’s Authority—that half-open door—had plenty of opaq
 
 Combining how it felt in use, rules of thumb from experience, and the Witch’s guesses, he had a handle on maybe eighty percent of the whole picture. Even so, it did not hinder his use of the Authority, and Aldebaran did not hesitate to use it.
 
-That might sound risky, but it was the same as how not knowing how a cell phone worked did not put your life in danger when you used one. Granted, Aldebaran’s Authority was bound up closely with life and death, so the circumstances might be a little different from a cell phone.
+That might sound risky, but it was the same as with a cell phone: not knowing how one worked did not put your life in danger when you used it. Granted, Aldebaran’s Authority was bound up closely with life and death, so the circumstances might be different from those of a cell phone.
 
 In any case, though it was an Authority he had lived with long enough to stretch his perceived lifespan more than tenfold, the *territory* still had plenty of black boxes. —The bug that cropped up from time to time was the foremost of them.
 
-A bug in the *territory* was a phenomenon in which control over the established matrix shifted away from Aldebaran and onto another target placed within that same matrix.
+A bug in the *territory* was a phenomenon in which the holder of the initiative over the established matrix shifted from Aldebaran to another target placed within that same matrix.
 
 Ordinarily, Aldebaran created the *territory* of his own will and was permitted infinite attempts solely within that fixed span of time and space. Throughout it, Aldebaran always retained his memories, testing a different approach on every attempt to search for a breakthrough—that was the standard arrangement.
 
@@ -58,11 +58,11 @@ It had happened when he challenged the Witch of Greed, who had welcomed Aldebara
 
 “That was quite a rare experience. I see, so that is the world you look upon. Indeed, if one had no clue what was causing the phenomenon, it would be enough to drive them mad.”
 
-He had slashed at the altered Witch of Greed, demanding she give back the Witch he knew.
+He had slashed at a Witch of Greed changed beyond recognition, demanding she give back the Witch he knew.
 
 When he attacked from every conceivable angle and none of his trial-and-error or ingenuity worked at all, suspicion toward his own Authority took root inside Aldebaran—and as if to prove it, the bug occurred.
 
-“Doubt in the absoluteness of your Authority, and a mutation born from it… It is a power derived from weakness. A pity that its effect does not work on those who dwell in madness. True of her, and true of me.”
+“Doubt about the absoluteness of your Authority, and a change born from it… It is a power derived from weakness. A pity that its effect does not work on those who dwell in madness. True of her, and true of me.”
 
 To a bewildered Aldebaran, the Witch of Greed recounted the details of the hell she had tasted.
 
@@ -72,13 +72,13 @@ Was it, as the Witch of Greed herself had said, because she was not sane that sh
 
 “When you exercise your Authority, in most cases you are the weaker party. Clinging to the *territory* to uncover a microscopic chance of victory, pry it open, and at last seize it—a victim, so to speak. And if we call the opponent who forces the *territory* upon you the aggressor, then this is an exchange of initiative between victim and aggressor.”
 
-Watching the Witch of Greed gleefully lay bare the true nature of that hell, Aldebaran felt the blood drain cold through his entire body, and understood that this nightmare was none other than his own making.
+Watching the Witch of Greed gleefully lay bare the true nature of that hell, Aldebaran felt the blood run cold through his entire body, and understood that this nightmare was none other than his own making.
 
 Turning the Castle of Dreams into a nightmare, and the bug born within the *territory*—both were caused by Aldebaran’s weakness, a punishment born of the unforgivable sin of being weak.
 
 “The plan is still alive. The primary objective has foundered, yet the secondary objective remains intact. Merely the best we can scrape together… That is why both you and I are here like this now. Isn’t it?”
 
-That cross of sin—a cross so heavy he felt ready to cast it down because he could not bear it alone—the Witch of Greed mocked him with a smile, saying she would drag it alongside him.
+That cross of sin—a cross so heavy he felt ready to cast it down because he could not bear it alone—she would drag it alongside him, the Witch of Greed told him with a mocking smile.
 
 Facing that smile—one he had wanted to see, and never wanted to see—Aldebaran made up his mind.
 
@@ -146,19 +146,19 @@ Because in most cases, the bug shattered the minds of those caught in it.
 
 “On Gladiator Island, with Old Man Leip, with Yae too…”
 
-Every last person who had confronted Aldebaran, been swallowed by the *territory*’s bug, and trapped in an inescapable loop of *death* had suffered a breakdown of the mind.
+Every last person who had confronted Aldebaran, been swallowed by the *territory*’s bug, and been trapped in an inescapable loop of *death* had suffered a breakdown of the mind.
 
-The gladiators whose minds broke had their heads lopped off by Aldebaran; Leip Barielle, driven out of his wits, forgot his long-cherished ambitions; and Yae Tenzen, broken by terror, became a loyal servant.
+The gladiators whose minds broke had their heads lopped off by Aldebaran; Leip Barielle, driven out of his wits, forgot his long-cherished ambitions; and Yae Tenzen, having succumbed to terror, became a loyal servant.
 
-Twisting the very shape of a person’s mind, the *territory*’s bug brought an outcome virtually synonymous with *death* for Aldebaran, who had imposed a non-killing condition on the execution of his plan.
+The *territory*’s bug, which twisted the very shape of a person’s mind, brought nothing but outcomes virtually synonymous with *death* in the eyes of Aldebaran, who had imposed a non-killing condition on the execution of his plan.
 
-Therefore, Aldebaran could not welcome this resolution. —Truly?
+Therefore, Aldebaran could not rejoice at this resolution. —Truly?
 
 “*—Nobody can beat the you I created.*”
 
 He heard the voice, the expectations, the ideals of the Witch he had once betrayed.
 
-By fearing, guarding against, and resenting his opponents’ tenacity, their strategy, their unity—the one-in-ten-thousand, one-in-a-hundred-million, one-in-a-trillion chance—the *territory* had met the conditions for a bug. —In other words, it was for no other reason than that Aldebaran had doubted his Authority, himself, and the Witch.
+Because he had feared, guarded against, and resented his opponents’ tenacity, their strategy, their unity—the one-in-ten-thousand, one-in-a-hundred-million, one-in-a-trillion chance—the *territory* had met the conditions for a bug. —In other words, it was for no other reason than that Aldebaran had doubted his Authority, himself, and the Witch.
 
 “*—Nobody can beat the you I created.*”
 
@@ -210,7 +210,7 @@ If the Authority of Melancholy had been putting an excessive strain on him, or i
 
 “*What about the not-funny theory that spamming the Authority used up the rest of Old Man Rom’s lifespan?*”
 
-“Rejected because that’s really not funny… No, I don’t think it’s my Authority. Al-san did something to Grandpa Rom.”
+“Rejected because that’s really not funny… I still don’t think it’s my Authority. Al-san did something to Grandpa Rom.”
 
 “*Yeah, but what?*”
 
@@ -228,17 +228,17 @@ With her back turned to Petra, Felt flat-out overruled her priorities.
 
 As Petra blinked in surprise, Felt—holding the Star Staff—flashed her sharp canine tooth.
 
-“If we don’t figure out what just happened, we’re all gonna get taken out the exact same way.”
+“If we can’t do somethin’ about what just happened, we’re all gonna get taken out the exact same way.”
 
-Felt ground her teeth in frustration, and as if to prove her words, the ranks of the Aldebusters who had been surrounding and cornering Al were thinning. Looking closely, several people left behind by the raging battle lay collapsed on the ground.
+Felt ground her teeth in frustration, and as if to prove her words, the ranks of the Aldebusters who were supposed to be surrounding and cornering Al were thinning. When Petra looked, several people left behind by the raging battle lay collapsed on the ground.
 
 From the way Felt put it, the reason they had fallen was the same as Old Man Rom’s—
 
-“Old Man Rom wouldn’t go down for nothin’! Look! There’s gotta be somethin’!”
+“Old Man Rom wouldn’t go down for nothin’! Start lookin’! There’s gotta be somethin’!”
 
 Having spent only a few seconds on the exchange with Felt, Petra looked at Old Man Rom’s huge frame.
 
-Old Man Rom was shrewd, and someone who lived up to Felt’s expectations. So if Felt believed there was something there, then there surely was.
+Old Man Rom was shrewd and, Petra thought, also someone who lived up to Felt’s expectations. So if Felt believed there was something there, then there surely was.
 
 “*Even so, if he got slammed with an Authority outta nowhere, how’s he supposed to leave anything behind…!*”
 
@@ -280,15 +280,15 @@ Which meant that right before his consciousness was taken from him, Old Man Rom�
 
 At how galling that fact was, a curse leaked through Aldebaran’s clenched teeth.
 
-The first to fall had been Valga Cromwell, the Aldebusters’ strategist. That they had regrouped at once despite losing their command center must have been the effect of Petra’s Authority. Yet if that effect was to crush the intervals between moments, then recovering emotionally came down to each individual’s own strength.
+The first to fall had been Valga Cromwell, the Aldebusters’ strategist. That they had regrouped at once despite losing their command center was perhaps the effect of Petra’s Authority. Yet if that effect was to crush the intervals between moments, then recovering emotionally came down to each individual’s own strength.
 
 Every time he felt the strength of their individual hearts, Aldebaran’s own weakness was thrown into sharper relief.
 
 “Damn it…!”
 
-The instant he thought of his own inadequacy, another member dropped out of the Aldebusters. A thug hoisting a heavy cleaver collapsed from the knees, spewed yellow bile, and passed out.
+The instant he thought of his own inadequacy, another member dropped out of the Aldebusters. A thug hoisting a heavy cleaver crumpled at the knees, spewed yellow bile, and passed out.
 
-Aldebaran was not counterattacking. He could not. As their baseline tactic, they kept shoving Garfiel—whose raw physical stats were on an entirely different level—to the front, leaving him unable to strike back. And yet his opponents’ numbers were steadily eroding, all as a result of a bug Aldebaran had never intended.
+Aldebaran was not counterattacking. He could not. As their baseline tactic, they kept shoving Garfiel—whose raw physical stats were on an entirely different level—to the front, leaving Aldebaran unable to strike back as he wished. And yet his opponents’ numbers were steadily eroding, all as a result of a bug Aldebaran had never intended.
 
 “*—Nobody can beat the you I created.*”
 
@@ -308,7 +308,7 @@ That was why Aldebaran did not want an unwilling settlement through the *territo
 
 From beyond the wall of Aldebusters, Felt glared at Aldebaran as he carved out a gap and tried to pry open a breakthrough. What dwelt in her sharp crimson gaze was unfeigned, fierce contempt and anger toward him.
 
-It was a fury she had not shown when he abducted her, nor even when he ordered Roy to devour her *memories*, and he could not tell what up to now had truly provoked her wrath.
+It was a fury she had not shown when he abducted her, nor even when he ordered Roy to devour her *memories*, and he could not tell what, out of everything up to now, had truly provoked her wrath.
 
 Not the fall of the giant who was like family to her, nor nearly having the path she had walked stolen away—the source of the anger Felt was aiming at Aldebaran right now was—
 
@@ -322,7 +322,7 @@ Saying he had no self of his own—there was a limit to how outrageous an insult
 
 Indignation burned through his guts, even sending a familiar ache down the arm missing below the upper arm.
 
-He ought to toss away such useless fury. He was supposed to be good at that—cutting his losses, sneering, mocking it as a nuisance, and throwing it aside. Refusing to face real, raw emotion on the grounds that getting bogged down in such things and losing sight of his goal would have everything backward was Aldebaran’s specialty—no, a kind of survival skill he had picked up over the eighteen years since being freed from that black sphere.
+He ought to toss away such useless fury. He was supposed to be good at that—cutting his losses, sneering, mocking it as a nuisance, and throwing it aside. Refusing to face real, raw emotion on the grounds that getting bogged down in such things and losing sight of his goal would defeat the whole purpose was Aldebaran’s specialty—no, a kind of survival skill he had picked up over the eighteen years since being freed from that black sphere.
 
 So this time, too, just the same—
 
@@ -352,7 +352,7 @@ In that instant, a thick, black, scalding impulse overflowed from inside Aldebar
 
 At the words spun from Aldebaran’s voice, hoarse with fury, Felt bared her teeth.
 
-Even though she did not resemble her in the slightest—not at all, not by a shred, a speck, or a single millimeter—it looked like the exact same kind of smile Priscilla Barielle wore.
+Even though Felt should not have resembled her in the slightest—not at all, not by a shred, a speck, or a single millimeter—it looked like the exact same kind of smile Priscilla Barielle wore.
 
 It was a nightmare. —He would end it.
 
@@ -414,7 +414,7 @@ And no wonder. After all, it had been just a second ago that the Aldebusters had
 
 Ram, and Garfiel. Felt, Flam and Grassis, Lachins and Gaston, Camberley and Doltero—not only the main fighters, but every last one of the other Aldebusters as well lost all strength, not a single one left standing. Some collapsed unconscious, some stared with unfocused eyes in severe exhaustion, and some froze stiff like dolls, unable to move.
 
-Every single one of them. —No, there was just one person still standing.
+All of them, every single one of them. —No, there was just one person still standing.
 
 “—The stars.”
 
@@ -424,7 +424,7 @@ Hearing him, Petra felt as though part of her brain had gone numb and could not 
 
 “Your stars were bad, that’s all.”
 
-As he spoke, Al’s hand left his helmet and reached out toward Petra, who stood frozen in place.
+As he spoke, still walking toward her, Al let his hand leave his helmet and reached out toward Petra, who stood frozen in place.
 
 She needed a response, a countermeasure, a plan right now—
 
@@ -464,7 +464,7 @@ Yet—
 
 Aghast, Imaginary Subaru, floating beside her, voiced his bewilderment. Even knowing his bewilderment felt the same as hers brought no comfort to Petra’s heart.
 
-Overwhelmed by shock, before she could even voice a word to stop them, the situation moved.
+She was simply overwhelmed by shock, and before she could even voice a word to stop them, the situation moved.
 
 “—Ugh.”
 

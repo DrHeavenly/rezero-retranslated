@@ -39,7 +39,7 @@
 - **『最初の魔法使い』 → the First Mage** for the marked title. **フジロウ・テンゼン → Fujiro Tenzen** and **『赤の八番』 → Red Eight** for Yae’s designation before naming.
 - **夢の城 → Castle of Dreams** for the Witch’s named setting in Aldebaran’s memories.
 - **カララギ都市国家 → the Kararagi City-States**, **『三英傑』 → the Three Great Heroes**, and **剣奴孤島 → the Gladiator Island** for the Arc 9 referents.
-- **『魔人』 → Fiend** for Aldebaran’s marked epithet in Chapter 54. **ナツキ・リゲル → Natsuki Rigel** where the source supplies the full name.
+- **『魔人』 → Devil**, the male counterpart of a Witch: **『憂鬱の魔人』 → the Melancholy Devil** (Hector), Petra’s 『魔人』 for Subaru in Chapters 33 and 43, and Aldebaran in Chapter 54, whose title is *Devil vs. Witch*. *Fiend* is kept for 鬼 epithets. **ナツキ・リゲル → Natsuki Rigel** where the source supplies the full name.
 - **『青』のフェリス → Ferris the Blue** and **『青』のフェリックス・アーガイル → Felix Argyle the Blue** for the marked Arc 9 title. Use **Blue** where the title stands alone.
 - **ペトラ・バウマン → Petra Baumann** where the source supplies that name. **フリューゲルの大樹 → Flugel’s Great Tree** and **大図書館プレアデス → Great Library Pleiades** follow the established forms for Flugel and the library.
 
@@ -100,5 +100,5 @@
 - Petra’s **ロムお爺さん / ロム爺さん → Grandpa Rom**. The familiar **ロム爺 → Old Man Rom** follows the knowledge base. Preserve other forms where supplied.
 - In Petra’s address, **レム姉様 → Rem nee-sama**, **ラム姉様 → Ram nee-sama**, and **フレデリカ姉様 → Frederica nee-sama**. **ガーフさん → Garf-san** follows the Arc 7 glossary.
 - In Yae’s address, **ボル様 → Vol-sama**, **アル様 → Al-sama**, and **奥様 → Madam** for her mistress.
-- Clind’s **報告 → Report.** when used as his short speech tag. Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
+- Clind’s **報告 → Report.** when used as his short speech tag. His **納得 → Understood.** (理解 is *Understanding.*). Garfiel’s **オットー兄ィ → Otto-nii** follows the Arc 7 glossary.
 - In Aldebaran’s address to the Witch, **先生 → Teacher**. For **星が悪かったんだよ**, preserve the reference to stars and adjust the register for the speaker. Use **Your stars were bad** where the person is clear and **The stars were bad** where the referent is withheld, as in Chapter 59.

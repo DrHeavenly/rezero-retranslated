@@ -4,7 +4,7 @@
 
 —Roy Alphard had certainly heard that cry of the soul, shouted at full throat.
 
-It was an earnest, desperate plea, brimming with emotion enough to strike the heart of anyone who heard it. Surely Lye Batenkaitos the Gourmet, who loved the ghastly, violent emotion of human beings and their bittersweet, desperate longings, would have gladly lent an ear to that wish and granted the request while licking his lips.
+It was an earnest, desperate plea, brimming with emotion enough to strike the heart of anyone who heard it. Surely Lye Batenkaitos the Gourmet, who loved the harrowing, violent emotion of human beings and their bittersweet, desperate longings, would have gladly lent an ear to that wish and granted the request while licking his lips.
 
 “Still, it wasn’t Lye who was here—it was us, y’know?”
 
@@ -18,13 +18,13 @@ Yet he had never lamented that difference in palate. Rather, it was something to
 
 So even if he pitied his little sister when she complained of hunger, that was just the hunger of a stranger close at hand.
 
-Even when he was told Lye had perished fleetingly at the sand tower, that too was just a failed meal belonging to a stranger close at hand.
+Even when he was told Lye had met his fleeting end at the sand tower, that too was just a failed meal belonging to a stranger close at hand.
 
-He didn’t particularly think it served him right, nor did he grieve or lament the way that meal had ended. The only thing he felt was one thought—what a waste.
+He didn’t particularly think it served him right, nor did he grieve or lament the way that meal had ended. Just one thing had come to mind—the feeling of what a waste it was.
 
 “Aah, from the standpoint of Lye’s *gastronomy*, always-starving types like us were probably failures, rejects, total washouts… though as Bizarre Eater, we wouldn’t have minded eating Lye, y’know.”
 
-Strangely, realizing he had excluded Lye and Louis from his menu made Roy find it amusing that his own familial affection wasn’t entirely worthless after all. To think that Bizarre Eater, who swept clean whatever caught his eye without discrimination, had actually been picking and choosing his plates.
+Strangely enough, noticing that he had been leaving Lye and Louis off his menu, Roy was amused to find that his own familial love wasn’t so worthless after all. To think that Bizarre Eater, who swept clean whatever caught his eye without discrimination, had actually been picking and choosing his plates.
 
 “Aah, we really missed out, huh?”
 
@@ -34,25 +34,25 @@ Sadly, Lye was already dead. As for Louis, ever since the time spent at that san
 
 No matter how ugly or loathsome a thing was, once he wanted to devour it, he couldn’t keep from extending his tongue.
 
-Even fare the Gourmet wouldn’t spare a glance for, and Satiety would push away on the plate, he would devour without leaving a scrap.
+Even fare that the Gourmet wouldn’t spare a glance, and that would have Satiety pushing away the plate, he would devour without leaving a scrap.
 
 —Above all, giving up on something he had once desired to devour was unthinkable.
 
 “——!!”
 
-Aldebaran, shouting from beyond the dust cloud, was in a hopeless bind—no, by being forced into the exact opposite state, he had somehow fallen into an even tighter corner. Remembering Roy’s existence there and trying to flip the board by having him eat his *name*—Roy was impressed at how sharp that was.
+Aldebaran, shouting from beyond the dust cloud, was in mortal peril—no, it seemed that being put into the exact opposite state had, for some reason, only driven him into a tight corner instead. To remember Roy’s existence at that point and try to flip the board by having him eat his *name*—that was pretty sharp, Roy thought, impressed.
 
 Activating the curse seal he had carved in order to drag Roy around at his beck and call, Aldebaran was desperately summoning him. A bizarre pain, as if his untouchable soul were being scorched, assailed Roy, making his body twitch and jerk on the ground. It was abuse inflicted upon the soul, threatening him through agony to obey if he wanted to escape the torment.
 
 “We get it, we get it, of course we get it, we said we get it, we totally get it, even if we get it, we can’t help getting it, right?! And precisely because we get it! Binge drinking! Binge eating!”
 
-He understood what Aldebaran wanted to say. He understood what he wanted him to do. He understood that he was cornered, too.
+He understood what Aldebaran wanted to say. He understood what he wanted him to do. He understood that Aldebaran was cornered, too.
 
 Honestly, even with his soul nearly being burned like this, Roy was grateful to Aldebaran. —Thanks to being brought out of the Prison Tower, he had come upon a chance to eat that might never have arrived again. He didn’t care for eating on someone else’s orders, yet not being picky about what he devoured was Roy’s virtue, so that must have been convenient for Aldebaran as well.
 
 “Still, y’know, we can’t have you getting the wrong idea.”
 
-Because he was grateful, he didn’t mind playing along. —Yet that was strictly within what Roy was willing to yield; outside of that, he would do as he pleased.
+Because he was grateful, he didn’t mind doing as he was told. —Yet that was strictly within what Roy was willing to yield; outside of that, he would do as he pleased.
 
 That was, for instance—
 
@@ -64,13 +64,13 @@ His appetite: anyone he decided he wanted to devour even at the cost of his life
 
 “Rigel. —It’s Natsuki Rigel!!”
 
-That cry, as though coughed up with blood, reached the Witch of Melancholy’s ears clearly as well.
+That cry, as though its owner were coughing up blood, had reached the Witch of Melancholy’s ears clearly as well.
 
-It came just as she had somehow managed to push herself up after being tossed about by the shockwave that had flattened the earth, the blast and violent pressure that had surged in from outside her awareness inflicting heavy damage across the battlefield.
+The blast and violent pressure that had surged in from outside her awareness had done heavy damage to the battlefield, and the cry came just as she had somehow managed to push herself up after being tossed about by a shockwave that seemed to level the earth itself.
 
 *“—Petra! Are you okay?! Dammit, what the hell was that out of nowhere?! Is everyone all right?!”*
 
-Even with a shrill ringing dominating the inside of her skull, Imaginary Subaru’s voice worrying over her came through clearly, independent of her eardrums. Right as *Subaru* was panicking and fretting over their fallen companions, Al’s opening shout arrived.
+Even with a shrill ringing dominating the inside of her skull, Imaginary Subaru’s voice worrying over her came through clearly, independent of her eardrums. Right as *Subaru* was panicking and fretting over their fallen companions, that initial shout of Al’s reached her.
 
 “————”
 
@@ -78,7 +78,7 @@ Spitting out the grains of sand that had gotten into her mouth amid the billowin
 
 One was the way Al had chosen to use the Authority of Gluttony to break open this situation. And the other was the name Al had just shouted as his true name.
 
-Natsuki Rigel. —That ring to it was unmistakably connected to Natsuki Subaru.
+Natsuki Rigel. —The sound of it was clearly not unrelated to Natsuki Subaru.
 
 “If he’s from another world like Subaru, it was obvious Aldebaran was a fake name, but…”
 
@@ -100,7 +100,7 @@ The Witch of Melancholy was not such a child as to prioritize an unsolvable myst
 
 What took priority above all else at this moment wasn’t the new riddle Al had tossed out, but a countermeasure against Al himself, who still held a way to overturn the board even after playing nearly every card in his hand.
 
-If Al’s gambit of having his own *name* eaten were carried out, there would be no way to stop it. —Forgetting Rem and then remembering her had already proven its effectiveness.
+If Al’s gambit of having his own *name* eaten were carried out, there would be nothing they could do about it. —Forgetting Rem and then remembering her had already proven its effectiveness.
 
 “So I’m going to do it, Subaru.”
 
@@ -122,9 +122,9 @@ Sticking out the tip of her tongue, the Witch of Melancholy apologized to *Subar
 
 The fact that *Subaru* wouldn’t just do whatever she wanted here—the Witch of Melancholy felt almost proud of it, taking it as proof of the nobility of her own feelings.
 
-Having the person you love turn out just the way you imagined would be nice, sure, yet complicated.
+Having the person you love turn out just the way you want them to is nice, but it’s complicated.
 
-“Because I fell in love with the Subaru who taught me I was an idiot.”
+“I mean, I fell in love with the Subaru who taught me I was an idiot.”
 
 *“…Well, that’s a real honor. I’m one ridiculously lucky big idiot.”*
 
@@ -142,7 +142,7 @@ And so, held within those arms—
 
 A sticky voice sounded right nearby, and a threat closed in from beyond the plume of smoke.
 
-It was the Sin Archbishop of Gluttony, Roy Alphard, who had come rushing fiercely toward the white light released from the fingertip the Witch of Melancholy had aimed overhead as a beacon.
+It was the Sin Archbishop of Gluttony, Roy Alphard, who had come rushing in fiercely, taking as his beacon the white light released from the fingertip the Witch of Melancholy had pointed overhead.
 
 Roy bared his fangs, and his gaze locked with the Witch of Melancholy’s.
 
@@ -166,7 +166,7 @@ Smiling, the maiden who had offered every price to become the Witch of Melanchol
 
 ***
 
-Setting it on his tongue, activating Eclipse, a numbness shot through his entire body from the fulfillment that soaked in the instant he devoured it.
+He set it on his tongue, activated Eclipse, and a numbness shot through his entire body from the fulfillment that soaked into him the instant he devoured it.
 
 “Nngh—!”
 
@@ -188,11 +188,11 @@ Truly, truly, truly truly truly, he had lived for this single flavor.
 
 In the *memories* flooding into him, the reason Louis had craved this was laid out in plain sight. Unfortunately, unlike his little sister, what Roy’s taste buds found sweetest of all was a young girl’s prayer.
 
-A Witch who had loved a single dish this deeply had splendidly surpassed every expectation he had held before tasting her.
+A Witch who had loved just one single dish this deeply had splendidly surpassed every expectation he had held before tasting her.
 
 Therefore, the Sin Archbishop of Gluttony, Roy Alphard, laughed in mockery.
 
-Burning in the blue flames that proved he had broken the curse seal, he laughed.
+Burning in the blue flames that proved he had broken the curse seal, he laughed in mockery.
 
 “—Thank you for the meal!”
 
@@ -200,7 +200,7 @@ And in the very instant he was about to be burned to nothing, soul and all, by t
 
 “—That is enough.”
 
-Crimson flames that erupted across the battlefield without warning cleaved cleanly through those blue flames without mercy.
+Crimson flames that had erupted on the battlefield without warning cut mercilessly through those blue flames in a single flash.
 
 ***
 
@@ -208,15 +208,15 @@ Crimson flames that erupted across the battlefield without warning cleaved clean
 
 However, anyone who knew Reinhard’s absurdity more intimately also knew that the sheer multitude of Divine Protections he possessed was part of what had made his name known as the strongest Sword Saint in history.
 
-In the past, when he had crossed blades with one of the strongest beings in history—the Sin Archbishop of Greed, Regulus Corneas—Natsuki Subaru, who had been present and fought alongside him, had called the Divine Protection of the Phoenix in particular out of bounds among all the many Divine Protections Reinhard held.
+In the past, when he had crossed blades with one of the strongest beings in history—the Sin Archbishop of Greed, Regulus Corneas—Natsuki Subaru, who had been present and fought alongside him, had judged that, among all the many Divine Protections Reinhard held, the Divine Protection of the Phoenix in particular was off the scale.
 
-To begin with, despite being an existence whose overwhelming strength made taking his life even once extraordinarily difficult, possessing the power of the Divine Protection of the Phoenix to revive even after death was nothing short of cheating.
+To begin with, when his overwhelming strength already made him a being whose life was difficult to take even once, the power of the Divine Protection of the Phoenix to come back even after death was nothing short of cheating.
 
-Yet had Natsuki Subaru known the true, out-of-bounds nature of the Divine Protection of the Phoenix he had judged with exasperation to be a cheat ability, his assessment would have been overturned even further.
+Yet had Natsuki Subaru known just how far off the scale the Divine Protection of the Phoenix, which he had judged with exasperation to be a cheat ability, truly was, his assessment would have been overturned even further.
 
 “—Divine Protection of the Phoenix.”
 
-Because it had been used once during the battle against that Sin Archbishop of Greed, strictly speaking this was the newly granted next Divine Protection of the Phoenix, yet the phenomenon that occurred was identical; the distinction held no meaning.
+Because it had been used once during the battle against that Sin Archbishop of Greed, strictly speaking this was the next Divine Protection of the Phoenix, newly granted to him, yet the phenomenon that occurred was identical; the distinction held no meaning.
 
 What mattered was that when this Divine Protection activated, the lost life of its bearer, Reinhard van Astrea, was restored, and at the same time every wound—fatal injuries included—was completely healed.
 
@@ -224,9 +224,9 @@ Thus, at this moment, every injury Reinhard had suffered during the three days a
 
 That included the wounds Aldebaran had inflicted upon Reinhard in cooperation with the Divine Dragon, rendering both of his arms unusable, and even the exhaustion of fighting without sleep was burned away by the flames of vitality.
 
-That alone was more than enough to prove the out-of-bounds might of the Divine Protection of the Phoenix, yet the true value for which Reinhard had relied on it lay beyond that.
+That alone was more than enough to prove the off-the-scale might of the Divine Protection of the Phoenix, yet the true value for which Reinhard had relied on it lay beyond that.
 
-The threat of the Witch of Envy, revived in the present day through some mechanism engineered by Aldebaran. The instant it met a sudden disappearance, just as suddenly as it had appeared, Reinhard recognized the end of that battle—and immediately reached the decision to inflict a fatal wound upon himself.
+The threat of the Witch of Envy, revived in the present day through some mechanism engineered by Aldebaran. The instant it suddenly vanished, just as it had suddenly appeared, Reinhard recognized the end of that battle—and immediately reached the decision to inflict a fatal wound upon himself.
 
 Had his sole purpose been merely to heal his own injuries, Reinhard would not have gone out of his way to harm himself; he would simply have waited for his wounds to mend naturally.
 
@@ -234,17 +234,17 @@ In other words, what Reinhard sought from the Divine Protection of the Phoenix w
 
 “————”
 
-—Clad in crimson flames, in an instant, Reinhard revived right in the middle of the battlefield.
+—Clad in crimson flames, in that instant, Reinhard revived right in the middle of the battlefield.
 
-That was one facet of the out-of-bounds effect held by the Divine Protection of the Phoenix: the flames of resurrection that let the slain bearer be reborn in the place he desired.
+That was one facet of the off-the-scale effect held by the Divine Protection of the Phoenix: the flames of resurrection that let the slain bearer be reborn in the place he desired.
 
-In the battle against Regulus Corneas, it had been a power that revived him right before Natsuki Subaru, with whom he had fought side by side; where Reinhard revived at this moment needed no saying.
+In the battle against Regulus Corneas, it had been a power that revived him right before Natsuki Subaru, with whom he had fought side by side; as for where Reinhard had revived at this moment, it went without saying.
 
 At the side of his liege, who ought to be fighting Aldebaran to clean up Reinhard’s mess.
 
 “————”
 
-Emerging onto the battlefield from within flames whipping against the wind, Reinhard took in at a glance that this was an abnormal space struck by cataclysm.
+Emerging onto the battlefield from within flames swirling and surging in the wind, Reinhard took in at a glance that this was an abnormal space struck by cataclysm.
 
 Even Reinhard could not help being startled by the sight, yet—
 
@@ -258,9 +258,9 @@ Recognizing at a glance that something was gravely wrong, Reinhard moved to rush
 
 “————”
 
-Faster than Reinhard could step forward, that weak, raspy voice was spun out.
+Before Reinhard could step forward, that weak, raspy voice came threading out.
 
-Amid the dust, wrapped in the pale radiance Ferris emitted—Felt, receiving concentrated healing light on her head, slowly lifted her face, her gaze blurring out of focus again and again, and still caught her First Knight in her red eyes.
+Amid the dust, wrapped in the pale radiance Ferris emitted, was Felt—receiving concentrated healing light on her head, she slowly lifted her face, her gaze blurring out of focus again and again, and still she caught her First Knight in her red eyes.
 
 Then, scraping together every last bit of strength in her body, she formed a single phrase.
 
@@ -282,7 +282,7 @@ In an instant, he grasped the positions of the presences scattered across the ar
 
 “—Thank you for the meal!”
 
-What had been burning Roy Alphard as he laughed like that were inextinguishable blue flames fueled by his own soul. Therefore, Reinhard delivered a swift mercy stroke so he would not suffer long.
+What had been burning Roy Alphard as he laughed like that was a blue fire that would never go out, kindled from his own soul. Therefore, Reinhard delivered a swift mercy stroke so he would not suffer long.
 
 And then—
 
@@ -296,11 +296,11 @@ And then, against the now-defenseless Aldebaran, Reinhard drew his arm back once
 
 “—That is my role.”
 
-—In that instant, the Sword Saint’s earnest blow struck Aldebaran’s torso.
+—In that instant, a blow from the Sword Saint in full earnest struck Aldebaran’s torso.
 
 ***
 
-Far off beyond the dust, blue flames scattered, and the very next moment he registered that, he was watching Yae’s slender back collapse right before his eyes.
+Far off beyond the dust, blue flames scattered, and the very next moment after he registered that, he was watching Yae’s slender back collapse right before his eyes.
 
 What sort of impulse had made him start to reach out to her as she fell? Either way, Aldebaran’s hand didn’t make it in time. It never did.
 
@@ -334,7 +334,7 @@ And if the Witch of Envy had withdrawn, it could only mean there was no longer a
 
 Had the Sin Archbishop really thrown away even his own life just to get back at him for forcing him to obey? One thing was certain—Aldebaran had, by his own hand, severed the possibility of breaking out of this situation.
 
-“—Tch.”
+“—Hk.”
 
 The possibility called Gluttony had slipped right through his fingers.
 
@@ -342,17 +342,17 @@ Accepting that fact, Aldebaran gnashed his teeth and sparked his thoughts into o
 
 Not a breath, not a heartbeat, not a single drop of sweat dripping from a fingertip could be wasted.
 
-Even as he sternly admonished his own soul like that, Aldebaran caught the collapsing Yae in his arm. —Caught Yae in his arm?
+Even as he sternly admonished his own soul like that, Aldebaran clutched the collapsing Yae to him. —Clutched Yae to him?
 
 “—Huh?”
 
-He had just finished deciding what he needed to do a moment ago.
+Aldebaran had only just now settled on what he had to do.
 
-He was supposed to have made up his mind to spend even a fraction of a fraction of an instant from here on to survive this crisis, so why had he reached out to Yae and gathered her into his arm?
+He was supposed to have made up his mind to spend even a fraction of a fraction of an instant from here on to get through this unforeseen turn, so why had he reached out to Yae and gathered her into his arm?
 
-She had no consciousness left, and there was zero chance it was her trademark playing dead. Lifting Yae up wouldn’t break open the situation.
+She was unconscious, and there was zero chance this was her trademark trick of playing dead. Lifting Yae up wouldn’t break open the situation.
 
-So why had Aldebaran—
+And yet, why had Aldebaran—
 
 “You know it yourself. —That this is as far as it goes.”
 
@@ -360,9 +360,9 @@ To Aldebaran, standing stunned to his core without even understanding the meanin
 
 This is as far as it goes, give up—Reinhard made it sound so easy.
 
-He made it sound so easy.
+He made it sound—so easy.
 
-“Sure, I bet the Sword Saint’s got plenty on his own shoulders, but… I didn’t start this with resolve cheap enough to just let it slide and walk away.”
+“Sure, I bet the Sword Saint’s got plenty on his own shoulders, but… I didn’t start this with resolve cheap enough to just let it slide and walk away, either.”
 
 “————”
 
@@ -370,15 +370,15 @@ He made it sound so easy.
 
 Putting on a bold front, Aldebaran glared at Reinhard.
 
-By overwhelming his opponent in spirit at least, he wanted something—anything—he could get a fingerhold on. Yet to Aldebaran’s bluster, Reinhard answered by raising the hand with which he had swung that knife-hand strike.
+By at least surpassing his opponent in sheer spirit, he hoped to gain something, even just one thing, he could hook a finger on. Yet to that vehemence of Aldebaran’s, Reinhard responded by raising the hand that had swung the knife-hand strike.
 
 The Sword Saint’s hand, which had bisected Aldebaran once, was gripping something tight.
 
-—A black sphere woven of magic that had no business being there.
+—A black sphere woven of magic that must never be there.
 
 “Even with this?”
 
-Eyes widening in stunned silence, speechless, Aldebaran realized that the Sword Saint’s slash just now hadn’t been aimed at his life, but specifically at cutting his torso open.
+Eyes wide and staring, speechless, Aldebaran realized that the Sword Saint’s slash just now hadn’t been aimed at his life, but precisely at cutting his torso in two.
 
 Reinhard had done it on purpose. —Trusting in Blue’s power, he had literally split his belly open.
 
@@ -394,9 +394,9 @@ It was a forbidden art devised by the Witch to seal away without fail one who ha
 
 And no matter what happened, Aldebaran would never undo that seal—
 
-“No, it is Subaru who is sealed inside here, is it not? —In that case, it will draw.”
+“No, it is Subaru who is sealed inside here, is it not? —In that case, it can be drawn.”
 
-In an instant, the air trembled from an extraordinary torrent of power, and the world itself gave a distinct shudder.
+In that instant, the air trembled from an extraordinary torrent of power, and the world itself gave a distinct shudder.
 
 That was how momentous an event the drawing of that sword was—so great the world itself could not ignore it.
 
@@ -404,7 +404,7 @@ It was—
 
 “—Dragon Sword Reid.”
 
-An impossible flash of light cleaved the small magical orb in the Sword Saint’s hand clean in two.
+An impossible flash of light cleaved the small magic orb in the Sword Saint’s hand clean in two.
 
 ***
 
@@ -418,9 +418,9 @@ So had said the Sun Princess, who gave Aldebaran a meaning other than the Follow
 
 “————”
 
-Foolish, powerless Aldebaran had lost both, and despite being an existence who possessed an Authority meant to correct mistaken choices, in the end he had kept choosing the most half-baked path of all.
+Foolish, powerless Aldebaran had lost both, and despite being one who possessed an Authority meant to correct mistaken choices, in the end he had kept choosing the most half-baked path of all.
 
-Simply not to give birth to the Witch who would end the world. —Every step had been for that alone.
+Simply to keep the Witch who would end the world from ever coming into being. —Every step had been for that alone.
 
 Receiving the Witch’s teachings, he had tried to kill the Witch just as she wished. —He failed.
 
@@ -436,13 +436,13 @@ A phenomenon brought about by power outside reason was severed by power equally 
 
 And then—
 
-“—”
+“—Hh.”
 
 A faint breath that he should never have been able to hear scratched against Aldebaran’s awareness.
 
 It belonged to the silver-haired girl behind them, who had been wielding her power against the surging floodwaters, unleashing tremendous cold to keep the battlefield from being swallowed by the muddy torrent.
 
-If it had been a groan of defeat as the water overwhelmed her, he could have borne it.
+If it had been a groan of despair as her strength fell short and the water overwhelmed her, he could have borne it.
 
 If it had been a sigh of relief at Reinhard’s arrival, he could have borne it.
 
@@ -480,7 +480,7 @@ Rem didn’t think her feelings were anything so convenient.
 
 Rather, a prickly, suspicious woman who didn’t open her heart easily—that was how Rem saw herself. Even she shuddered at what an unapproachable girl she was.
 
-Worlds apart from the candid, merciful Ram, or the adorable Kachua whose true feelings showed right through her sharp tongue.
+Worlds apart from the candid, merciful Ram, or the adorable Katya whose true feelings showed right through her sharp tongue.
 
 Yes, the *original* Rem was hard to get along with—an ill-tempered girl with an ugly personality.
 
@@ -492,7 +492,7 @@ And those who had become that way, and those who would become that way, were onl
 
 “Still, even among all of them, it doesn’t change the fact that Rem was the very first.”
 
-The first one to understand Natsuki Subaru’s goodness was Rem.
+The first one to understand Natsuki Subaru’s goodness was none other than Rem.
 
 Emilia might put up a good fight, perhaps, yet in depth and weight, Rem would insist she was first. That too was unshakable. —Something precious, bound up with Natsuki Subaru.
 
@@ -506,7 +506,7 @@ The road that Rem, who had begun to love Natsuki Subaru after losing her *memori
 
 “What came before, what is now, and what is to come.”
 
-The road that Rem, who had fallen in love with Natsuki Subaru anew now that she had regained her *memories*, would walk with him.
+The road that Rem, who had fallen in love with Natsuki Subaru all over again now that she had regained her *memories*, would walk with him.
 
 Even Rem knew well enough, without needing Yae to tell her over and over, that lumping all of that together under the single word *love* was crude.
 
@@ -520,13 +520,13 @@ Because of love, Rem could wish for the same future as Natsuki Subaru.
 
 *“—Rem nee-sama, please let me ask you just one thing.”*
 
-It was an exchange she had shared before heading into battle with a young girl who, just like Rem, loved Natsuki Subaru.
+It was an exchange she had shared, before heading into battle, with a young girl who, just like Rem, loved Natsuki Subaru.
 
-She could tell that she too was someone who had met Natsuki Subaru and strayed from her *original* self. Someone who counted that as happiness and had resolved to walk the thorny road alongside him.
+Rem could tell that this girl, too, was someone who had met Natsuki Subaru and strayed from her *original* self. Someone who counted that as happiness and had resolved to walk the thorny road alongside him.
 
 Someone who knew his eyes were fixed straight upon another, and still could not help wishing for that loving gaze to turn her way.
 
-*“Rem nee-sama, if it’s to save Subaru, can you do anything?”*
+*“Rem nee-sama, if it’s to save Subaru, would you be able to do anything at all?”*
 
 Looking back later, Rem wondered.
 
@@ -564,19 +564,19 @@ Straight, in a single unbroken line, Rem’s gaze met that of the boy she adored
 
 “————”
 
-Her eyes locked with the black eyes of the boy—desperate, yet unable to wipe away his innate gentleness.
+Her eyes locked with the black eyes of the boy—steeled to face death, yet unable to wipe away his innate gentleness.
 
 Swallowing the thousand words she wanted to say, the ten thousand feelings she wanted to confess, the hundred million prayers she wanted to offer, Rem spoke.
 
 “Please let the me I am now… let Rem fall in love with you all over again.”
 
-In that instant, she swung her arm with all her might. —The iron ball shot straight across the sky in a single unbroken line.
+In that instant, she swung her arm with all her might. —The iron ball shot, straight, in a single unbroken line, across the sky.
 
 ***
 
 —The sound of chains rings out.
 
-In that moment, his own scream that sounded like coughing up blood, the upheaval of earth unleashed in a frenzy of grand magic, the supreme slash of the Sword Saint that clove the freezing air and negated even cataclysm itself, the fact that the man who had appeared cradling a spirit seemed to have used the Authority of Greed to grasp the situation, the fact that he had unknowingly tightened his grip around the warm body of the woman in his arm—none of it mattered to Aldebaran anymore.
+In that moment, his own scream that sounded like coughing up blood, the upheaval of earth from the grand magic he had unleashed in a frenzy, the supreme slash of the Sword Saint that clove the freezing air and negated even cataclysm itself, the fact that the man who had appeared cradling a spirit seemed to have used the Authority of Greed to grasp the situation, the fact that he had unknowingly tightened his grip around the warm body of the woman in his arm—none of it mattered to Aldebaran anymore.
 
 He simply reached out desperately. —No, he tried to reach out. He couldn’t.
 
@@ -586,11 +586,11 @@ Instead—
 
 “—Al.”
 
-He heard the man who had drawn the attention of everyone there gaze at him and call his name.
+He heard the man who had drawn the attention of everyone there, gazing at him, call his name.
 
-The emotion dwelling in those black eyes—that color of Natsuki Subaru, looking as though he wanted to save even Aldebaran if he could—was the thing he hated most, most, most of all—
+The emotion dwelling in those black eyes—that color of Natsuki Subaru, looking as though he wanted to save even Aldebaran if he could—was the one thing he most, most, most—
 
-“I hate you, dammit—”
+“I hate you, you damn o—”
 
 —The sound of chains rang out.
 
