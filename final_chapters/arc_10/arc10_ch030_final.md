@@ -8,13 +8,13 @@ Which was why, spotting an unusual face among them, Subaru raised an eyebrow wit
 
 “Rare to see Black Hound here. You never show up to these meetings.”
 
-“Kuhahaha, it’s not like I’m eager or chomping at the bit, either. Buuut I keep getting nagged left and right to attend the strategy meetings from now on. Just the hardships of working for the man.”
+“Kuhahaha, it’s not like I’m eager or chomping at the bit, either. Buuut I keep getting nagged left and right to show up for the meeting on where we go from here. Just the hardships of working for the man.”
 
 Cackling as he spoke was Black Hound, propped with his back against the wall at the edge of the hall, legs stretched out across the floor. Just like Subaru had changed out of his dress, he too had shed his waiter’s uniform and was back in his usual mask and robe.
 
 Subaru thought he was a handsome enough guy that there wasn’t much reason to hide his face, though he supposed everyone felt differently about that sort of thing.
 
-“Anyway, hearing a chronic slacker complain about the hardships of working for the man doesn’t exactly ring true. If you don’t pull your weight, White Sheep-chan’s gonna be buried under the workload.”
+“Anyway, hearing a chronic slacker complain about the hardships of working for the man doesn’t exactly land. If you don’t pull your weight, White Sheep-chan’s gonna be buried under the workload.”
 
 “Whoa, whoa, give your fickle, shameless wandering eye a rest already. A half-devil, a duchess, and the little shrimp you’ve got tagging along—how many do you have to hoard before you’re satisfied, Romeo?”
 
@@ -24,23 +24,23 @@ Subaru thought he was a handsome enough guy that there wasn’t much reason to h
 
 As Black Hound drew a thumb across his throat while spouting his barbs, Subaru and Beatrice answered in unison with thumbs-down booing gestures.
 
-The hand signs themselves were a bit aggressive, sure, but this still counted as the amicable rapport they’d built over the past two months. Subaru had been the one to teach it to him, and Black Hound seemed surprisingly fond of it.
+The hand signs themselves were menacing enough, sure, but this still counted as the amicable communication they’d built over the past two months. Subaru had been the one to teach it to him, and Black Hound seemed surprisingly fond of it.
 
 “Gray Star-san, Librarian-san, I’m sorry for Black Hound. He doesn’t mean any… well, I think he means a little harm, actually, but there’s no real malice in it. Probably. Really.”
 
 Acting as Black Hound’s chaperone, White Sheep apologized in his stead.
 
-Smiling wryly with a “No, no,” Subaru gratefully accepted the two teacups she held out to him—one for himself, one for Beatrice.
+Smiling wryly with a “No, no,” Subaru gratefully accepted the two teacups she held out in both hands—one for himself, one for Beatrice.
 
 “It’s nothing for you to apologize for, White Sheep-chan. He’s a grown man; let him clean up his own mess. …Oh, this is good. Knew you had my tastes down.”
 
-“Thank you for saying so! Though I wasn’t the one who blended the tea—Blue Snake helped out and adjusted it for you.”
+“Thank you for being so considerate! Oh, and the tea’s flavor wasn’t my doing—Blue Snake was helping me and matched it to your tastes.”
 
 “Mgh, Ferri… Blue Snake did?”
 
 Barely catching himself before blurting out the real name, Subaru looked toward the center of the room.
 
-There stood a simple low table, where Crusch—who had played a major part in the recent operation—sat resting with her arms folded and her eyes closed. When a cup was set down in front of her, the eye not covered by her eyepatch opened, meeting the gaze of Felix, who had placed it there.
+There stood a simple little table, where Crusch—who had played a major part in the recent operation—sat resting with her arms folded and her eyes closed. When a cup was set down in front of her, the eye not covered by her eyepatch opened, meeting the gaze of Felix, who had placed it there.
 
 Felix, who had probably hoped to set it down unnoticed, let out a resigned sigh.
 
@@ -50,11 +50,11 @@ Felix, who had probably hoped to set it down unnoticed, let out a resigned sigh.
 
 “How is your body holding up?”
 
-“I wouldn’t say I’m in peak condition, though the power no longer throws me around the way it used to. I’ll simply have to manage it as best I can.”
+“I wouldn’t say I’m in peak condition, though the power no longer throws me around the way it used to. I’ll simply have to keep coaxing it along.”
 
-“I see. I’ve let the tea cool slightly.”
+“I see. I’ve let the tea cool to lukewarm.”
 
-“Have you? I’m not fond of scalding drinks. Much appreciated.”
+“Is that so. I don’t do well with hot drinks. Much appreciated.”
 
 “I know.”
 
@@ -74,7 +74,7 @@ Subaru only knew the bare outline of how things had gotten this way, and he was 
 
 “Since he’s not here, I’ll praise him straight up: that guy really pulls off some amazing stuff sometimes. How do you even picture a way to get a tangled-up relationship like that back to normal?”
 
-“It doesn’t look like locking those two in a box the way it worked for you and Emilia is going to solve anything, I suppose.”
+“It doesn’t sound like things will work out if we just lock those two in a box, the way they did for you and Emilia, I suppose.”
 
 “Right now, if you shoved those two in a box, they’d just sit there in awkward silence the whole time…”
 
@@ -88,15 +88,15 @@ Even for tonight’s operation, Subaru had originally suggested having Felix pla
 
 “He flat-out refused, insisting he would never wear a dress, in fact.”
 
-“Right? Man, what would’ve happened to the operation if Natsumi hadn’t been around? Never mind Lachins—there’s no way Black Hound could pull off a dress.”
+“Right? Man, what would’ve happened to the operation if Natsumi hadn’t been around? Lachins is one thing, but there’s no way Black Hound could pull off a dress.”
 
-“…There wasn’t actually a rule saying someone had to cross-dress, I suppose.”
+“…There wasn’t actually a rule saying someone absolutely had to cross-dress, I suppose.”
 
 “Yeah, well, it caught the fake viscount completely off guard, and we got to hide Beako inside the pannier too. That’s not just two birds with one stone, that’s three—instant results, plus a proven track record back in the Empire. No reason not to do it.—Q.E.D.”
 
-“That logic feels like I’m being steamrolled into agreeing, in fact…?”
+“With logic like that, I feel like I’m somehow being steamrolled into agreeing, in fact…?”
 
-Subaru patted the head of Beatrice, who was puffing her lips out with the face of a young lady burdened by many cares. Just then, Russell and the others—who had apparently been talking in another room—arrived late to the gathering.
+Subaru patted the head of Beatrice, who was pouting with the face of a girl at that worry-filled age. Just then, Russell and the others—who had apparently been talking in another room—arrived late to the gathering.
 
 “Pardon me for interrupting your pleasant chat. Now then, let us discuss our course of action going forward.”
 
@@ -112,17 +112,17 @@ Speaking as he took a teacup from White Sheep, Russell stepped into the hall. Su
 
 “Yeah, I think that’s kinda why.”
 
-“Huh?” Lachins shot back, seemingly oblivious to his own fretful nature—though there was no doubt that very temperament was what had made Russell take such a shine to him.
+“Huh?” Lachins shot back, seemingly oblivious to his own fretful nature—though there was no doubt that very temperament was the reason Russell saw so much use in him.
 
-His mouth might be foul, but underneath it, he was probably the earnest civil-servant type. Subaru hadn’t heard the full story, but he wondered if that surprising detail about Lachins actually coming from a prestigious family had something to do with it.
+His mouth might be foul, but underneath it, he was probably the earnest civil-servant type. Subaru hadn’t heard the full story, but he wondered if that surprising bit of backstory about Lachins actually coming from a prestigious family had something to do with it.
 
 In any case—
 
-“—We’ve received word from Peach Rabbit. It looks like we can expect a breakthrough against the Beloved Children.”
+“—We’ve received word from Peach Rabbit. It looks like we can expect progress against the Beloved Children.”
 
-At that report from Russell, who set his hands on the low table, the air in the room snapped taut.
+At that report from Russell, who set his hands on the small table, the air in the room snapped taut.
 
-Naturally, Subaru sat down with Beatrice settled on his lap, and Russell watched with satisfaction as everyone except Black Hound—still sprawled on the floor—gathered around the table.
+Subaru, too, naturally took a seat with Beatrice settled on his lap, and Russell watched with satisfaction as everyone except Black Hound—still sitting on the floor—gathered around the table.
 
 “Having worked alongside us these past days, Jade Beauty and the rest of you surely understand by now how dangerous the Beloved Children are. Unless we root them out completely, the collapse of the Kingdom is inevitable.”
 
@@ -136,15 +136,15 @@ If this went unresolved, then even if Emilia won the crown, there would be no wa
 
 “So, Peach Rabbit-chan, was it? What’s she saying? Did she get her hands on a roster of the Beloved Children, or find their headquarters?”
 
-“I understand your hopes, but no such roster exists. Their mother alone holds all the information… keeping them isolated and preventing them from sharing information is part of how she trains them, isn’t it?”
+“I understand your hopes, but I doubt any such roster exists. Their mother alone holds all the information… keeping them isolated and preventing them from sharing information is part of how she trains them, isn’t it?”
 
-“Um, yes. That’s the kind of person she was.”
+“Um, yes. That’s the kind of person she… was.”
 
-Touched by memories that must have been painful even to recall, White Sheep lowered her brows slightly.
+At this mention of memories that must have been painful even to recall, White Sheep lowered her brows slightly.
 
-It only piled more hatred onto the head of the Beloved Children—Capella of Lust—yet Felix’s hopes weren’t far off from Subaru’s own. If they were going to make progress against the Beloved Children, you naturally wanted to jump at any chance to sweep them all up in one net.
+It only piled more hatred onto the head of the Beloved Children—Capella of Lust—yet Felix’s hopes weren’t far off from Subaru’s own. If they were going to make progress against the Beloved Children, he wanted to jump at any chance to sweep them all up in one net.
 
-“If it’s not that, then what kind of information did we get?”
+“But if it’s not that, then what kind of information did we get?”
 
 “—Word that it may be possible to restore those who have fallen victim to the Authority of Lust, including the *replacement dolls*, back to their original selves.”
 
@@ -152,23 +152,23 @@ It only piled more hatred onto the head of the Beloved Children—Capella of Lus
 
 In an instant, the sharp scrape of a chair rang out as Felix shot to his feet.
 
-Planting his hands on the low table, he stared wide-eyed, his lips trembling.
+Planting his hands on the small table, he stared wide-eyed, his lips trembling.
 
 “Restore them… you mean cure them? All of those people, every last one?”
 
 “It is only a possibility—no more than a lead. Calm yourself, Blue Snake.”
 
-“How could I possibly stay calm?! Because if there’s a way to do that—”
+“How could I possibly stay calm?! Because if there’s a way to do that…”
 
 Felix looked down mid-sentence, and Subaru knew the rest of what he couldn’t say.
 
-Probably this: *If a method like that existed, I never would’ve turned to the Church of the Divine Dragon. And if I hadn’t turned to the Church of the Divine Dragon, Crusch would still be—*
+It was probably this.—If a method like that existed, he never would have turned to the Church of the Divine Dragon. And if he hadn’t turned to the Church of the Divine Dragon, then even now, Crusch would—
 
 Yet—
 
-“Regretting the past yields nothing but a sense of helplessness. Reflection has its place, but clinging to it will never produce a good result.”
+“Regretting the past yields nothing but a sense of helplessness. Reflection has its place, but I cannot possibly see clinging to it producing a good result.”
 
-Felix’s remorse was cut down by none other than Crusch herself.
+Felix’s remorse was rejected by none other than Crusch herself.
 
 Seeing Felix’s cheeks go painfully stiff, Subaru glanced toward Crusch. But with even her uncovered eye now shut, there was no sign she would give them the answer they wanted.
 
@@ -176,7 +176,7 @@ Seeing Felix’s cheeks go painfully stiff, Subaru glanced toward Crusch. But wi
 
 “As things stand, while my Divine Protection of Wind Indication can tell the genuine from the counterfeit, it cannot save the victims of the Authority. Looking back at my own case, it isn’t as though no means exist, however—”
 
-“—To speak plainly, I wish to avoid relying on the sacrament of the Church of the Divine Dragon as much as possible.”
+“—To be honest, I wish to avoid relying on the sacrament of the Church of the Divine Dragon as much as possible.”
 
 Russell’s quiet yet brooking-no-argument tone made Subaru pull up short.
 
@@ -186,7 +186,7 @@ Russell’s quiet yet brooking-no-argument tone made Subaru pull up short.
 
 Stepping in for the hesitating Subaru, Crusch spoke for herself as the one who had lived it.
 
-At that question, Russell stroked his beard and cast a brief glance at White Sheep. Receiving it, White Sheep gave a small nod.
+At that question, Russell stroked his beard and cast a brief glance at White Sheep. Taking her cue from it, White Sheep gave a small nod.
 
 “I know Filore too. Putting aside whether she’s suited to be a Royal Selection candidate, there’s no doubt the Church of the Divine Dragon isn’t an organization you can trust completely. …Back when I was one of the Beloved Children, I was a member of the Church myself. I’m sure there are others—”
 
@@ -196,7 +196,7 @@ At that question, Russell stroked his beard and cast a brief glance at White She
 
 At Subaru’s brief glance, Crusch nodded and spoke Tiga’s name.
 
-Tiga—who had fought Crusch at Miklotov’s mansion and afterward apparently reported even Subaru, who’d fled with her, as an accomplice to Miklotov’s assassination. Judging from the circumstances, the odds that he was cooperating with the Beloved Children were sky-high.—There was even a chance he was a Beloved Child himself.
+Tiga—who had fought Crusch at Miklotov’s mansion and afterward apparently reported even Subaru, who’d fled with her, as an accomplice to Miklotov’s assassination. Judging from the circumstances, the odds that he was cooperating with the Beloved Children were quite high.—There was even a chance he was a Beloved Child himself.
 
 “I really thought I could’ve been friends with that guy… well, no use crying over it now. Point is, the Church of the Divine Dragon isn’t a solid, unbroken front, and the Beloved Children have definitely slipped inside. So we can’t just recklessly lean on the sacrament, right?”
 
@@ -210,31 +210,31 @@ At Subaru’s repeated call, White Sheep answered in a fluster.
 
 Yet rather than simply spacing out, she had looked to Subaru as if she were enduring some pain, or thinking of something far away—and that nagged at him.
 
-Before he could press her on it, though, Russell’s quiet cough cut in.
+Before he could press her on it, though, Russell cut him off by clearing his throat.
 
 “Even setting that aside, I believe it is healthy for the royal castle and the Church of the Divine Dragon to maintain a certain distance. Regardless of the new Royal Selection candidate’s intentions, I have no desire to take steps that let the Church’s influence grow too large.”
 
-“Hah, you think we’re in any position to get picky about our options? If the country goes under while you’re humming and hawing, Six Tongues’ll have egg on its face twice over.”
+“Hah, you think we’re in any position to be all high and mighty about our methods? If the country goes under while you’re being picky, Six Tongues’ll have egg on its face twice over.”
 
-“Naturally, I have no intention of mistaking our priorities. If we run out of options, we will have no choice but to rely on the sacrament of the Church of the Divine Dragon. Though even that can hardly be called a realistic plan unless we first identify the enemies within the Church.”
+“Naturally, I have no intention of mistaking our priorities. If we run out of options, we will have no choice but to rely even on the sacrament of the Church of the Divine Dragon. Though even that can hardly be called a realistic plan unless we first identify the enemies within the Church.”
 
-“—So this and that and the other, yeah? Let’s hear this realistic, practical plan of yours already.”
+“—So this and that and the other, yeah? Let’s hear this realistic, realizable plan of yours already.”
 
-Jumping in to needle Russell after he’d taken over the explanation from White Sheep was Black Hound. Still lounging with his long legs stretched across the floor, Black Hound laughed “What, what’s with the stares?” as every eye turned on him.
+Jumping in to needle Russell after he’d taken over the explanation from White Sheep was Black Hound. Still lounging with his long legs stretched across the floor, Black Hound laughed, “What, what’s with the stares?” as every eye turned on him.
 
-“I just ran out of patience with a talk that ain’t goin’ nowhere, thaat’s aaall. Come on, come on, spill it! Otherwise… I’m seriously about to hit my limit on sleepiness and patience!”
+“I just ran out of patience with a talk that won’t move and won’t go on, thaat’s aaall. Come on, come on, talk, talk, spill your guts! Otherwise… I’m seriously at my limit too, for drowsiness and doggedness both!”
 
 “—As I said, if we can just understand the mechanism behind the Authority of Lust, we may find a path to a countermeasure without the sacrament. However, that requires a certain body of knowledge.”
 
 “A certain body of knowledge?”
 
-“Yes. Which brings me to a request for you, Gray Star.”
+“Yes. Which brings me to something I’d like to consult you about, Gray Star.”
 
-Clearly displeased at having been prodded by Black Hound, Russell pressed on anyway, and Subaru pointed at himself, tilting his head.
+Though not entirely satisfied at having been prodded by Black Hound, Russell pressed on, and Subaru pointed at himself, tilting his head.
 
-What on earth could Russell want to consult *him* about in this conversation?
+What on earth could Russell want to consult *him* about at this point in the conversation?
 
-“If it’s something I can help with, sure, whatever you need—what’s the request?”
+“If it’s something I can help with, sure, whatever you need—but consult me about what?”
 
 “—I want to get in touch with Roswaal. I need his knowledge. So, do you happen to know any way of contacting him while he’s in hiding?”
 
@@ -242,21 +242,21 @@ What on earth could Russell want to consult *him* about in this conversation?
 
 Hearing that name, Beatrice knitted her brows suspiciously.
 
-Just like Emilia and the others detained at the castle, and Rem and the others who had fled the Royal Capital, Roswaal too had vanished—along with Frederica, the Ryuzu who’d been at Roswaal Manor along with her clone sisters the Meyers, Sylphy, and the rest.
+Just like Emilia and the others detained at the castle, and Rem and the others who had fled the Royal Capital, Roswaal too had vanished—along with Frederica, the Ryuzu who’d been at Roswaal Manor, her clone sisters the Meyers, Sylphy, and the rest.
 
-From what Subaru had heard, Roswaal had ignored the summons to the royal castle and skipped town, landing himself squarely on the wanted list.—In other words, the entire camp was now made up of fugitives.
+From what Subaru had heard, Roswaal had ignored the summons to the royal castle and skipped town, landing himself squarely on the outlaw route.—In other words, every last member of the camp was now a wanted criminal.
 
 “Look, outside of Emilia and Ram supposedly being in the castle, we don’t know where anybody is either. Roswaal’s no exception. You know that much too, Russe… Silver Fox.”
 
-“Yes, that was what I heard. At least, according to the reports I received.”
+“Yes, that was the story. At least, as it was reported to me.”
 
 “—In other words, you suspect Betty and Subaru of hiding a way to contact Roswaal and the others behind your backs, I suppose.”
 
-“Even if you did, that would be nothing more than prudent caution and preparation. I wouldn’t blame you for it.”
+“Even if you did, that would be nothing more than perfectly natural caution and preparation. I wouldn’t blame you for it.”
 
-“You’re the one who wouldn’t look strange having a way or two to reach your little friend, in fact.”
+“If anything, you’re his little friend, so it would be no surprise if you had a way or two to reach him, in fact.”
 
-“Unfortunately, all three or four of those seem to have been cut off. We were never able to plant Six Tongues agents around Roswaal in the first place, so his whereabouts truly are unknown.”
+“Unfortunately, the three or four I had seem to have been shut down as well. We were never able to plant Six Tongues agents around Roswaal in the first place, so his whereabouts truly are unknown.”
 
 Beatrice fixed a sharp glare on Russell as he shrugged.
 
@@ -270,7 +270,7 @@ Of course, Russell’s side had probably thought it through thoroughly before se
 
 At Subaru’s question, Russell narrowed his eyes slightly.
 
-“—Research done by a Witch.”
+“—About a Witch’s research.”
 
 “Huh…?”
 
@@ -282,11 +282,11 @@ Ignoring Subaru’s reaction, Russell gave a nod—
 
 ***
 
-—A Witch’s research could serve as a counter to the Authority of Lust.
+—A Witch’s research would serve as a counter to the Authority of Lust.
 
 “Talk about a blind spot. Actually, we’re dealing with the Witch Cult here, so the fact that the word ‘Witch’ even caught me off guard is weird in the first place. Those guys just never talk about Witches.”
 
-By some twist of fate, Subaru had run into every one of the six Sin Archbishop seats except Pride, yet Petelgeuse was about the only one who’d actually gone on and on about “the Witch”; he couldn’t remember any of the others bringing up Witches at all.
+By some twist of fate, Subaru had run into every one of the Sin Archbishop seats—six in all, supposedly—except Pride, yet Petelgeuse was about the only one who’d actually gone on about “the Witch this” and “the Witch that”; he couldn’t remember any of the others bringing up Witches at all.
 
 “Wait, I think Sirius said something too. Though that felt more like a bitter rant about having Petelgeuse stolen from her…”
 
@@ -294,9 +294,9 @@ By some twist of fate, Subaru had run into every one of the six Sin Archbishop s
 
 Hearing the weakness in Beatrice’s voice and the distracted way she answered his muttering, Subaru sat down beside her on the bed, drew her head in, and held her against his chest.
 
-They had wrapped up the meeting in the main hall and retired to one of the rooms in the hunting cabin. Luxuriously enough, it was a private room just for Subaru and Beatrice, so they could speak freely here without worrying about eavesdroppers.
+They had wrapped up the meeting in the main hall and retired to one of the rooms in the hunting cabin. Luxuriously enough, it was a private room just for Subaru and Beatrice, so here they could relax and speak from the heart.
 
-“Not that I’m keeping secrets out there with everyone else, either.”
+“Not that I’m keeping any secrets when everyone’s around, either.”
 
 Unfortunately, at least where Russell was concerned, that openness didn’t seem to be getting through.
 
@@ -308,9 +308,9 @@ Naturally, the topic went without saying—
 
 “—The Witch who researched the alteration of the soul, huh.”
 
-“…Do you think that’s Mother too, Subaru, I suppose?”
+“…Do you, too, think that’s Mother, Subaru, I suppose?”
 
-“When you say Mother, you mean the Echidna who’s close to you and Roswaal, right?”
+“When you say Mother, you mean the Echidna with the deeper ties to you and Roswaal, right?”
 
 “I do, in fact.”
 
@@ -332,13 +332,13 @@ Subaru had seen that Echidna sleeping in the coffin with his own eyes, so there 
 
 “Wh-What kind of name is that to call her, I suppose…! Even if it’s you, Subaru, Betty will not forgive you for treating Mother so flippantly, in fact…!”
 
-“Whoa, whoa, sorry! I get how you feel! I get it, I just don’t know how else to explain it.”
+“Whoa, whoa, sorry! I get how you feel! I get it, I’m just not sure how to explain it.”
 
-For what it was worth, Subaru did have a hypothesis to untangle the mess.—Namely, that the Echidna he’d met in the tomb was her younger self, and that as she grew up and learned to carry herself like an adult, she developed the maternal disposition of Beatrice’s Momdna.
+For what it was worth, Subaru did have a hypothesis to untangle the mess.—Namely, that the Echidna he’d met in the tomb was her younger self, and that the result of her growing up and learning to carry herself like an adult was Momdna, with a temperament fit for Beatrice’s mother.
 
-In that case, the Echidna inside the tomb might have shed every ounce of common sense she’d worked so hard to acquire when her soul reverted to its youth.
+In that case, the Echidna inside the tomb might, by growing young again in soul form, have shed every ounce of common sense she’d worked so hard to acquire.
 
-“That’d actually explain why she’s such a monstrous witch… maybe. Either way, I doubt that’s a possibility you want to think about, Beako.”
+“That’d actually explain why she’s such a monstrous Witch… maybe. Either way, I doubt that’s a possibility you want to think about, Beako.”
 
 “Betty doesn’t think you’re lying, Subaru, I suppose. Still, it’s undeniably hard to believe, in fact. And Betty is skeptical about that Russell fellow’s idea as well, I suppose.”
 
@@ -346,9 +346,9 @@ In that case, the Echidna inside the tomb might have shed every ounce of common 
 
 “No, in fact.—Even if Mother’s research could provide a clue, Betty has never seen a single book related to it in the Forbidden Library, I suppose. Not even one, in fact.”
 
-As Beatrice lowered her gaze, Subaru felt a complicated ache he couldn’t quite put into words.
+At the words Beatrice spoke with lowered gaze, Subaru was left with complicated feelings he couldn’t quite put into words.
 
-The four hundred years Beatrice had spent in the Forbidden Library had been a mission entrusted to her by her mother, yet at the same time a stretch of loneliness far too long to bear. And over those four hundred years, Beatrice had read every single book in the Forbidden Library.
+The four hundred years Beatrice had spent in the Forbidden Library had been a mission entrusted to her by her mother, yet at the same time a stretch that forced far too long a loneliness on her. And over those four hundred years, Beatrice had, she said, read every single book in the Forbidden Library.
 
 And nowhere among them had she found anything about the *soul* that Russell was after.
 
@@ -356,7 +356,7 @@ Still—
 
 “There’s zero doubt Echidna was researching the *soul*, though.”
 
-In the tomb, Echidna had told Subaru herself that she’d conducted research aimed at immortality, and Sphinx—a failed prototype from a line of research along the lines of transferring a *soul* into another vessel—had actually existed.
+In the tomb, Echidna had told Subaru herself that she’d conducted research aimed at immortality, and Sphinx—a failure from an approach that amounted to something like transferring a *soul* into another vessel—had actually existed.
 
 So the Witch who’d researched the *soul* was definitely Echidna. The question was why not a single piece of that research material had been in the Forbidden Library.
 
@@ -372,11 +372,11 @@ Thinking back on the other Witches of Sin besides Echidna—Minerva, Sekhmet, Da
 
 “…So Echidna really was the one who did the research, which means there’s a reason she didn’t put those materials in the Forbidden Library. Maybe they weren’t forbidden enough?”
 
-“Even if it was called the Forbidden Library, not every book in there was a forbidden tome, I suppose. There was even a meat-pie recipe book Ryuzu taught Mother, in fact.”
+“Even if it was called the Forbidden Library, not every book in there was a forbidden tome, I suppose. There was even a recipe book for the meat pies Ryuzu taught Mother to make, in fact.”
 
 “Hey, if it’s a secret family recipe, that totally counts as forbidden—”
 
-Mid-chuckle, Subaru suddenly caught his breath. Seeing his reaction, Beatrice looked up at him with round eyes and a “Subaru?”
+Midway through saying so with a wry chuckle, Subaru suddenly caught his breath. Seeing his reaction, Beatrice looked up at him with round eyes and a “Subaru?”
 
 For a split second, a possibility had flashed through his mind. It was impossible to imagine from the Youngdna in Subaru’s memories, yet entirely plausible from the Momdna he’d heard about from Beatrice.
 
@@ -392,7 +392,7 @@ The reason she hadn’t placed forbidden-level research inside Beatrice’s Forb
 
 Beatrice’s eyes went wide, the distinctive patterns in her pupils trembling with intense agitation.
 
-A friend from her days in the Sanctuary whom Beatrice had once confided in him about—the original behind all the Ryuzu clones, a girl named Ryuzu Meyer.
+A friend from Beatrice’s days in the Sanctuary, whom she had once told him about in confidence—the original behind all the Ryuzu clones, a girl named Ryuzu Meyer.
 
 The girl who had become a sacrifice to the Sanctuary’s system had been Beatrice’s first friend, and losing her had played a huge part in why Beatrice had chosen solitude.
 
@@ -400,29 +400,29 @@ And he’d heard that the Sanctuary’s system itself was an application of the 
 
 “Maybe your mother didn’t want to leave materials lying around where you’d see them, if they were just going to remind you of that.”
 
-“Mo… ther did…?”
+“Mo… ther did…”
 
 “—!”
 
-It wasn’t even a proper hunch—just conjecture stacked on conjecture until it was practically wishful thinking. Seeing Beatrice’s eyes glisten at such an unverified notion, Subaru panicked.
+It wasn’t even a proper hunch—just conjecture stacked on conjecture until it was nothing short of delusion. Seeing Beatrice’s eyes glisten at such an unverified notion, Subaru panicked.
 
-Her feelings and memories of her mother were precious things tucked away inside Beatrice’s heart’s treasure chest. Had he just stomped all over them without thinking? He scrambled for something to say to smooth it over.
+Her feelings and memories of her mother were precious things tucked away in the treasure chest of Beatrice’s heart. Had he just stomped all over them without thinking? He scrambled for something to say to smooth it over.
 
-Instead, Beatrice pressed her head even more firmly against Subaru’s chest.
+But Beatrice, there in his arms, pressed her head even more firmly against him.
 
 “If that were true, I’d be happy, I suppose.”
 
 “Beatrice…”
 
-“I don’t know anymore who That Person was that Mother told Betty to wait for, in fact. Or what she was thinking when she entrusted that to me… but if she was thinking of Betty like that before leaving that place—the Forbidden Library—in my care, then I’d be happy, I suppose.”
+“I don’t know anymore who That Person was that Mother told Betty to wait for, in fact. Or what she was thinking when she entrusted that to me… but if that was how she felt before leaving that place—the Forbidden Library—in Betty’s care, then I’d be happy, I suppose.”
 
 “…Yeah. Yeah, you’re right. I’m sure she was.”
 
-Hesitantly, uncertain as it was, Beatrice was asking to take joy in the possibility of her mother’s love.
+Hesitantly, uncertain as it was, Beatrice was telling him she wanted to take joy in the possibility of her mother’s love.
 
-Stroking her back, Subaru took that rotten line Youngdna had once fed him—about wanting to know who Beatrice would choose as That Person—and tossed it straight in the trash as just another bit of spite aimed at him. No, not just tossed it; he stomped it flat for good measure.
+Stroking her back, Subaru took that load of crap Youngdna had once fed him—“I want to know who Beatrice will choose as That Person,” or some such notion—and tossed it aside as probably just another bit of spite aimed at him. No, not just tossed it; he stomped it flat for good measure.
 
-That gave Beatrice’s heart a little solace, and made Subaru feel a touch better too.
+That brought Beatrice’s heart solace, and gave Subaru a little satisfaction too.
 
 “Still, even if we settle the mystery of why the books weren’t in the Forbidden Library with that heartwarming theory, it doesn’t actually solve our problem.”
 
@@ -442,13 +442,13 @@ Pulling her face back from the stunned Subaru’s chest, Beatrice briskly wiped 
 
 “So you mean… Beako’s family home?”
 
-“Family home… yes, one could certainly call it that, I suppose.”
+“Family home… yes, one might indeed call it that, I suppose.”
 
-Thrown completely by the unexpected revelation, Subaru stared in disbelief.
+At this unexpected revelation, Subaru was, naturally, thrown completely.
 
 He’d somehow just assumed on his own that Beatrice was from the Sanctuary, though now that he thought calmly about it, the place where your friend lived wasn’t your house—it was somewhere you visited. The fact that Beatrice had a family home of her own came as a fresh surprise.
 
-“So that’d basically be a Witch’s house, right? Where is it?”
+“So that’d be what you’d call a Witch’s house, right? Where is it?”
 
 “You can’t reach it by ordinary means, in fact. That place is set up so you can only get there through Door Crossing from fixed locations, I suppose.”
 
@@ -480,10 +480,10 @@ Hearing it, Subaru blinked rapidly and held up a single finger with a “Say tha
 
 At Beatrice’s bold declaration, crisply raising a finger to match his own, Subaru was hit with a double shock and fell silent for a long moment.
 
-As everyone knew, Flugel’s Great Tree had been snapped in half. Since that was arguably Subaru’s own handiwork, they’d definitely need to check whether the port was still alive.
+As you well know, Flugel’s Great Tree had been snapped in half. Since that was arguably Subaru’s own handiwork, they’d definitely need to check whether the port was still alive.
 
 And as for the other shock—
 
 “‘Kugelschreiber’ means ‘ballpoint pen’ in German, you know.”
 
-It was an exasperated retort aimed at Beatrice’s family home—and whoever on earth had been thinking whatever they’d been thinking when they named it.
+It was an exasperated retort aimed at Beatrice’s family home, named by who knew whom, with who knew what in mind.

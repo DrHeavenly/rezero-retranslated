@@ -10,9 +10,9 @@ When Flugel’s name came up next, though, things suddenly turned a whole lot fi
 
 Not only did Subaru learn that the achievements of Shaula—originally celebrated as one of the Three Great Heroes of Lugunica and famed as the Sage—were actually ones Flugel had foisted onto her, Shaula also kept insisting for some reason that Subaru was that very Master-sama. —In the end, the truth behind all that remained unresolved, leaving Subaru with complicated feelings about Flugel.
 
-You could call him a benefactor who gave them the final push to bring down the White Whale, or you could call him an outrageously heartless bastard who left Shaula cooped up in the watchtower for ages. Selfish as it might be, if that was the kind of guy Flugel was, Subaru wanted to claim the title of Shaula’s Master-sama for himself.
+You could call him a benefactor who gave them the final push to bring down the White Whale, or you could call him an outrageously heartless bastard who left Shaula cooped up in the watchtower for ages. Utterly selfish as it might be, if that was the kind of guy Flugel was, Subaru wanted to insist that the title of Shaula’s Master-sama was his.
 
-“God, I’m being pathetic, aren’t I. …Still, hearing ‘Flugel’ right after ‘Castle Kugelschreiber’ makes me think that one’s a nod to German too…”
+“God, how pathetic can I get? …Still, hearing ‘Flugel’ right after ‘Castle Kugelschreiber’ makes me think that one’s a nod to German too…”
 
 If *Kugelschreiber* meant “ballpoint pen” in German, then *Flügel* had to mean “wing” in German too. There’d been a phase where Subaru went hunting for insanely cool-sounding words and landed on German himself. Classic teenage rite of passage.
 
@@ -24,9 +24,9 @@ If *Kugelschreiber* meant “ballpoint pen” in German, then *Flügel* had to m
 
 “Even Betty doesn’t know how the castle got its name, I suppose. Still, with Mother, it wouldn’t surprise me no matter who she happened to know, in fact.”
 
-Hearing Beatrice’s words from his arms, Subaru shifted his hold on her and let out a heavy sigh with a grim expression. “Yeah, fair point.”
+Hearing Beatrice’s words from his arms, Subaru shifted his hold on her and let out a heavy sigh with a pensive frown. “Yeah, fair point.”
 
-If he remembered right, back at the tea party in the Sanctuary, Echidna—Youngdna, that is—had said something about people from all over the world coming to see her in search of knowledge. At the time, Subaru hadn’t had anything in particular he wanted to ask her and had let it slide, but now he was starting to feel like he’d missed out.
+If he remembered right, back at the tea party in the Sanctuary, Echidna—Youngdna, that is—had said something about all kinds of people from all over the world flocking to see her in search of knowledge. At the time, Subaru hadn’t had anything in particular he wanted to ask her and had let it slide, but now he was starting to feel like he’d missed out.
 
 “Well, who knows how much of what Youngdna says you can actually trust, but she did seem to take real pride in showing off what she knew. Maybe I should’ve asked her for the truth of the world or something?”
 
@@ -34,29 +34,29 @@ If he remembered right, back at the tea party in the Sanctuary, Echidna—Youngd
 
 “Well, yeah, I guess.”
 
-He’d only tossed the idea out on a whim, and honestly, even if he knew the truth of the world, he wouldn’t know what to do with it.
+He’d only tossed the idea out on a whim, and sure enough, even if he did know the truth of the world, he probably wouldn’t know what to do with it.
 
-Right now, what he wanted was a way to make sure his friends were safe and get in touch with them, a way to save the Kingdom, and a way to keep their enemies out of the picture for good—stuff like that. There really wasn’t much room for the truth of the world to shine.
+Right now, what he wanted was his friends’ safety and a way to get in touch with them, a way to save the Kingdom, and a way to keep their enemies out of the picture for good—stuff like that. There really wasn’t much room for the truth of the world to shine.
 
 In any case—
 
 “—Still can’t believe the trip to Flugel’s Great Tree got approved so easily.”
 
-Muttering that, Subaru gazed out at the solitary sight in the distance: the very Flugel’s Great Tree in question—or rather, its massive, massive stump.
+Muttering that, Subaru gazed out at the lone shape visible in the distance: the much-discussed Flugel’s Great Tree—or rather, its massive, massive stump.
 
-The trunk they’d felled during the White Whale subjugation had later been hauled off and, since it was there, put to use as auspicious timber for the Kingdom’s resources. Odds were it was out there right now, serving as buildings made from Flugel’s Great Tree in various places.
+The trunk they’d felled during the White Whale subjugation had apparently been hauled off afterward and, since it would’ve been a shame to waste it, put to use among the Kingdom’s resources as miraculously blessed timber. Odds were it was out there right now, hard at work all over the place as buildings made from Flugel’s Great Tree.
 
-The stump left behind had become a prized tourist attraction and was apparently fairly bustling, which left Subaru and the others currently waiting for the area to be cleared of onlookers.
+The stump left behind had apparently become a prized tourist attraction and was drawing decent crowds, which left Subaru and the others currently waiting for the area to be cleared of onlookers.
 
-“Before all that, nobody gave it a second glance because it was just a really big tree, and now look—everyone’s so fickle, honestly.”
+“Before all that, nobody gave it a second glance because it was just a really big tree, and now look—eeeveryone’s so fickle, honestly.”
 
 The one calling out to him was Ferris, just as idle as they were.
 
 Leaning his back against the dragon carriage beside Subaru and Beatrice as they watched the site of the Great Tree, he narrowed his yellow eyes and grumbled about the state of affairs around it. Subaru couldn’t disagree—evening had already passed and night was creeping across the sky, yet the stream of visitors still hadn’t let up.
 
-The stump business had to be an unexpected side effect of taking down the White Whale.
+You could probably call the stump business an unexpected by-product of taking down the White Whale.
 
-“Still, I’m surprised I’d ever end up coming back to Flugel’s Great Tree with you again, Subaru-kun.”
+“Still, what a surprise. I never thought I’d end up coming back to Flugel’s Great Tree with you again, Subaru-kun.”
 
 “Didn’t think this place was gonna get another turn in the spotlight either. If I’d known it used to be treated as a landmark for a Witch way back when, I would’ve suggested a different plan against the White Whale.”
 
@@ -68,9 +68,9 @@ The stump business had to be an unexpected side effect of taking down the White 
 
 Hit with a delivery that clearly didn’t mean a word of it, Subaru gave a wry smile and glanced sideways at him.
 
-They’d already been operating together for two months, yet Subaru still hadn’t gotten used to seeing Ferris dressed in men’s clothes. Purely in terms of hours spent together, he’d seen Ferris like this way longer than in women’s clothes, too.
+They’d already been operating together for two months, yet Subaru still hadn’t gotten used to seeing Ferris dressed in men’s clothes. And that was even though, purely in terms of hours, he’d spent way longer with him like this than in women’s clothes.
 
-He didn’t think it was just because the old look had suited him so well. —Though Subaru couldn’t quite put into words why that lingering knot still wouldn’t go away.
+He didn’t think the reason was that the old look had suited him that well. —Though Subaru couldn’t quite put into words why that lingering knot still wouldn’t go away.
 
 “Ferris, are you really coming along too, I suppose?”
 
@@ -82,19 +82,19 @@ He didn’t think it was just because the old look had suited him so well. —Th
 
 Ferris lightly tapped the nose of Beatrice, still cradled in Subaru’s arms. As Beatrice’s eyes went round, the corners of Ferris’s eyes softened just a touch.
 
-“Going somewhere you don’t know what’s waiting is exactly when you want me around. Even if your head gets lopped off, I can save you as long as it’s within a second.”
+“The less you know about what’s waiting where you’re going, the more you want me around. With me, even if your head gets lopped off, I can save you as long as it’s within a second.”
 
-“…Betty is a spirit, so ordinary healing magic barely works on her, in fact.”
+“…Betty is a spirit, so ordinary healing magic doesn’t work very well on her, in fact.”
 
 “Yep, I know. That’s why I made suuure to update it over the last two months.”
 
 “—Seriously, I suppose?”
 
-“Seriously, seriously. —In front of me, I won’t let even someone who wants to die actually die, okay?”
+“Seriously, seriously. —In front of me, even people who want to die don’t get to, okay?”
 
 Maybe that really was an outrageous feat, because Beatrice’s throat bobbed with a tiny swallow, as if her mouth had gone dry. From Subaru’s perspective, though, it was seriously reassuring.
 
-Ever since they’d started fighting the Beloved Children, the air had been crackling with the kind of tension that felt like a blade held at your throat around the clock.
+After all, ever since they’d started fighting the Beloved Children, the air had been crackling with the kind of tension that felt like being watched by a blade around the clock.
 
 “Also, there’s something I’ve been meaning to say for a while…”
 
@@ -104,7 +104,7 @@ Ever since they’d started fighting the Beloved Children, the air had been crac
 
 “Ferris?”
 
-Subaru tilted his head at Ferris, who had broached the subject himself only to clam up. For a few moments, Ferris opened and closed his mouth before finally speaking.
+Subaru tilted his head at Ferris, who had broached the subject himself only to clam up. For a while, Ferris kept opening and closing his mouth before finally speaking.
 
 “—You don’t need to keep tiptoeing around things between me and Crusch-sama.”
 
@@ -130,21 +130,21 @@ Mercilessly cutting things off right after saying his piece, Ferris noticed acti
 
 “Nah, nothing at all, Crusch-san… whoops, my bad. Jade Beauty, Jade Beauty.”
 
-Catching himself slipping on the codename the moment he let his guard down, Subaru clapped a hand over his mouth in contrition. Crusch’s lips softened slightly, and she followed with, “Pay it no mind.”
+The codenames tended to slip his mind whenever he let his guard down, and Subaru hastily clapped a hand over his mouth in contrition. Crusch’s lips softened slightly, and she followed with, “Pay it no mind.”
 
 “So long as no other ears are present, I will answer to either. I am rather fond of the ring of ‘Jade Beauty’ that you chose for me, as well.”
 
-“Well, if you like it yourself, I’m glad I didn’t overstep. I mean, getting stuck with something that’s practically an insult like Long Tongue would’ve been a total misread of the character.”
+“Well, if you like it yourself, I’m glad I didn’t overstep. I mean, you getting stuck with something that’s practically an insult, like Long Tongue, would’ve been a total misread of the character.”
 
 “A misread of the character…”
 
 “It’s one of Subaru’s bizarre fixations, in fact. Just an ailment that flares up now and then, so don’t mind it, I suppose. More importantly, I take it clearing the crowds was White Sheep’s doing again, in fact.”
 
-“Yes, indeed. As ever, White Sheep’s negotiation is remarkable. There is none of the slick cunning of a silver-tongued schemer about her, yet one naturally finds oneself wanting to hear her out.”
+“Yes, indeed. As ever, White Sheep’s skill at negotiation is remarkable. There is none of the slick cunning of a silver-tongued schemer about her, yet one naturally finds oneself wanting to hear her out.”
 
 “The kind of natural charm only a fragile-looking beauty can pull off, huh.”
 
-Come to think of it, there were plenty of stunners around Subaru, yet starting with Emilia, there was hardly anyone who actually fit the “fragile” label.
+Come to think of it, there were plenty of stunners around Subaru, yet starting with Emilia, there might be hardly anyone who actually fit the “fragile” label.
 
 “Wait, now that I think about it, everyone around me is the high-energy kind of gorgeous. Hold on, am I the most mopey, fragile one here…?”
 
@@ -166,7 +166,7 @@ And—
 
 Crusch looked uneasily at Subaru and Beatrice, who had let out matching gasps. At her reaction, Subaru and Beatrice shook their heads together, going “No, no.”
 
-“It’s just that, literally a minute ago, yeah.”
+“It’s not that. It’s just, literally a minute ago, y’know…”
 
 “Ferris was saying the exact same thing as you right before he left, in fact.”
 
@@ -176,9 +176,9 @@ Her raised brow lasted only an instant before Crusch nodded in understanding.
 
 Naturally, if Subaru, Crusch, and Ferris came to this place together, the first thing on all their minds was the battle against the White Whale. —And Wilhelm, the star of that fight, was another one who had vanished from the Royal Capital, his whereabouts still unknown.
 
-“Word is Wilhelm-san’s with my lot. I’m worried, sure, but…”
+“Word is Wilhelm-san’s with our guys. I’m worried, sure, but…”
 
-“No, if it is Wilhelm, he will weather a measure of hardship. If I am to worry, I am far more anxious about my father. Being the worrier he is, this must be weighing heavily on his mind.”
+“No, if it is Wilhelm, he will weather a measure of hardship. If I am to worry, I am far more anxious about my father. He is such a worrier that I must be causing him considerable distress.”
 
 “————”
 
@@ -190,17 +190,17 @@ Trusting in the inner strength of her separated retainer and family, Crusch gave
 
 “Hey, nothing to worry about. After all, this place is our lucky spot. We’ve never once failed an operation we ran at Flugel’s Great Tree.”
 
-“That is… heh, true enough.”
+“That is… heh, only to be expected.”
 
 At Subaru’s lighthearted quip and shrug, the tension left Crusch’s shoulders and she smiled. Winking back at her, Subaru silently vowed not to let that quip end as just a quip.
 
-They were all just as worried about their friends, and if saving the Kingdom was the answer, then they’d put it in checkmate as fast as humanly possible.
+Subaru and the others were just as worried about their friends, and if the solution was to save the Kingdom, then they’d get themselves one move away from it as fast as humanly possible.
 
 To that end—
 
 “—Let’s go! Visiting Beako’s family home!”
 
-“Putting it like that gives me an indescribably itchy feeling, in fact!”
+“Putting it like that gives me a vaguely itchy feeling, somehow, in fact!”
 
 ***
 
@@ -214,15 +214,15 @@ To that end—
 
 At Subaru’s utterly unconvincing defense, Russell pulled an unmistakably sour face.
 
-Subaru really wanted to believe human relationships weren’t built purely on profit-and-loss ledgers, though judging the head of Six Tongues by ordinary common sense was a tall order.
+Subaru really wanted to believe human relationships weren’t built purely on profit-and-loss ledgers, though measuring the values of the Director of Six Tongues by ordinary common sense was a tall order.
 
 “Especially when the other guy’s Roswaal… You can never tell what yardstick he’s using to size people up anyway, so I kinda feel like he’s got no room to complain about how folks look at him.”
 
 Subaru actually thought Roswaal’s surprisingly human side was part of his flavor, too—the problem was how brazenly he’d trample right over that humanity with his ironclad sense of purpose.
 
-Setting the question of Roswaal and Russell’s friendship to the back of his mind, Subaru asked,
+Keeping the question of Roswaal and Russell’s friendship in a corner of his mind, Subaru asked,
 
-“Still, is this really okay? We’ve been laying as low as possible so the enemy won’t spot us, and now we’re clearing tourists out of a famous landmark.”
+“Still, is this really okay? We’ve been lying as low as possible so the enemy won’t spot us, and now we’re clearing tourists out of a famous landmark.”
 
 “Naturally, the situation is far from ideal. No matter how thorough our measures, rumors seep out like raindrops. Which means we will likely have only a single night to settle this.”
 
@@ -252,7 +252,7 @@ Even from afar the stump had looked like a small hill, and up close its sheer, o
 
 She had to be relieved to have found what she was looking for, yet Beatrice’s adorable smug look didn’t let a hint of it show as she beckoned them over. The rest of the group jogged up to join them.
 
-“Nicely done,” “Amazing!” “Guess you aren’t all talk and attitude after all,” “…Impressive”—showered with praise from every side, a thoroughly pleased Beatrice cleared her throat with an “Ahem.”
+“Nicely done,” “Amazing!” “Guess you aren’t all talk and attitude after all,” “…Amazing, huh”—showered with praise from every side, a thoroughly pleased Beatrice cleared her throat with an “Ahem.”
 
 “Honestly, there was a chance the port had been anchored to the Great Tree itself, so I figured the odds were fifty-fifty, I suppose. It’s completely intact, though, in fact. Just asleep, I suppose.”
 
@@ -288,7 +288,7 @@ Suddenly, the stump pulsed. —No, the empty air right in front of it reacted.
 
 There wasn’t an actual sound.
 
-Yet everyone standing there probably felt the surge of mana through their Gates.
+Yet everyone standing there probably felt a great wave of mana through their Gates.
 
 Before long, a streak of pale purple light ran through the responding air, slowly tracing an outline in midair as if drawing a picture in light.
 
@@ -298,15 +298,15 @@ Before long, a streak of pale purple light ran through the responding air, slowl
 
 Crusch voiced the conclusion beyond their awe. Just as she said, the purple light extending from Beatrice’s outstretched hand traced through the air and formed a single door of light—a port.
 
-Unmistakably, it was the spitting image of an entrance to a hidden dungeon.
+Beyond any possible doubt, it was a perfect entrance to a hidden dungeon.
 
 “What is its condition?”
 
-“It’s stable, in fact. It just took some doing to wake it up; once it’s awake, it should hold for a while, I suppose. Even if Betty lets go… just like this, in fact.”
+“It’s stable, in fact. It just took some doing to wake it up; once it’s awake, it should hold for a while, I suppose. Even if Betty lets go… it’s as you see, in fact.”
 
-Matching Beatrice as she drew her hand back, Subaru took a step back as well. Even so, the port before them didn’t waver or vanish out from under them.
+Matching Beatrice as she drew her hand back, Subaru took a step back as well. Even so, the port before them showed no change, nor did it begin vanishing from the base up.
 
-Seeing that, Russell gave a crisp “Very well” and nodded.
+Seeing that, Russell said “Very well” and nodded.
 
 “—Black Hound.”
 
@@ -316,7 +316,7 @@ Seeing that, Russell gave a crisp “Very well” and nodded.
 
 “Kuhaha! I’m so touched and so miserable I could cryyy!”
 
-Waving a hand loosely and tossing out barbed remarks as he stepped forward, Black Hound reached for the port, ready to push straight through without a shred of hesitation.
+Waving a hand loosely and tossing out barbed remarks as he stepped forward, Black Hound reached for the port, ready to throw it wide open without a shred of hesitation.
 
 Behind him, White Sheep called out “Black Hound” in a tight, high voice.
 
@@ -330,9 +330,9 @@ In any case—
 
 “————”
 
-With everyone watching, Black Hound laid a hand on the port—and smoothly, his figure was swallowed into the space beyond. There really was an entrance to an unseen space hanging right there in midair.
+With everyone watching, Black Hound laid a hand on the port—and with a slippery ease, his figure was swallowed into the space beyond. There really was an entrance to an unseen space hanging right there in midair.
 
-Rather than passing out the other side of the port, Black Hound’s body had reached somewhere connected across space. Several seconds ticked by as Subaru and the others waited with bated breath—and then slowly, only his hand emerged back on their side, giving a firm thumbs-up.
+Rather than passing out the other side of the port, Black Hound’s body had reached somewhere connected across space. A little while passed as Subaru and the others waited with bated breath—and then slowly, only his hand emerged back on their side, giving a firm thumbs-up.
 
 “What is that…”
 
@@ -342,7 +342,7 @@ Rather than passing out the other side of the port, Black Hound’s body had rea
 
 “Getting along… Would you call it getting along? Well, figuring out he doesn’t bite is progress, I guess.”
 
-He hadn’t meant to, yet the whole hand-signal bit made him realize just now that he’d been treating Black Hound like an actual dog to match his codename. Though a huge, standoffish hound like that was way too dangerous to ever keep near Beatrice.
+He hadn’t been aiming for it, but with the whole finger-signal bit, he belatedly got the feeling he’d been treating Black Hound like a dog, just as his codename suggested. Though a huge, standoffish hound like that was way too dangerous to ever keep near Beatrice.
 
 Either way—
 
@@ -356,9 +356,9 @@ Prompted by Russell, White Sheep hesitated a moment before timidly taking Black 
 
 “Do not grumble, Long Tongue. Your quick wits are dependable. Felt has found herself a fine retainer.”
 
-“Shut up! I’m no damn retainer! I’m just tagging along by circumstance, circumstance!”
+“Shut up! I’m no damn retainer! I’m just a buddy who ended up along for the ride, a buddy!”
 
-With that, Lachins—who apparently was tagging along all the way through the Royal Selection by sheer circumstance—and a completely fearless Crusch stepped into the port. Just before following them, Ferris glanced back Subaru’s way, probably checking on how drained he’d looked a moment ago.
+With that, Lachins—who had apparently ended up along for the ride all the way to the Royal Selection—and a seemingly fearless Crusch stepped into the port. Just before following them, Ferris glanced back Subaru’s way, perhaps out of concern over how drained he’d been a moment ago.
 
 “I’m fine, fit as a fiddle. You look light enough I could even carry you if you want.”
 
@@ -372,19 +372,19 @@ Leaving just those words behind, Ferris stepped through the port too. Watching h
 
 Seeing the others file into the port one after another, Subaru looked at Russell, the last one remaining.
 
-As the head of Six Tongues, Russell held an irreplaceable position. Subaru had assumed he wouldn’t readily head into the field himself, so he was surprised when Russell shook his head.
+As the Director of Six Tongues, Russell held an irreplaceable position. Subaru had asked thinking he couldn’t very well go heading into the field himself, but to his surprise, Russell shook his head.
 
-“Ideally, I would prefer to confine myself to giving orders, but when examining the research of a Witch, there is no reason not to make use of these eyes.”
+“Ideally, I would prefer to confine myself to giving orders, but when examining the research of a Witch, there is no reason not to make use of the value of these eyes.”
 
 “Ah, the Divine Protection of Appraisal, right?”
 
-“Indeed. Where a Witch’s research is concerned, we must expect matters beyond an ordinary man’s comprehension. Yet even for things I cannot understand, these eyes can judge whether they hold value—and how much.”
+“Indeed. Where a Witch’s research is concerned, we must be prepared for matters beyond an ordinary man’s comprehension. Yet even for things I cannot understand, these eyes can judge whether they hold value—and how much.”
 
 “Gotcha… Put like that, it really is an essential skill for a dungeon raid.”
 
-In dungeon-crawling hack-and-slash games, it was par for the course to haul back unidentified items without knowing if they were worth anything until you checked them back on the surface, whereas Russell’s Divine Protection could tell their value right on the spot.
+In dungeon-crawling hack-and-slash games, it was par for the course to haul back unidentified items without knowing if they were worth anything until you checked them back on the surface, whereas Russell’s Divine Protection could at least tell their value right on the spot.
 
-Being spared from grabbing things at random or wasting effort for nothing was a huge help.
+Not having to grab things at random or break their backs for nothing was a huge help.
 
 “Therefore, I shall leave securing this perimeter to the other personnel and accompany you.”
 
@@ -396,13 +396,13 @@ They appeared to be signals unique to Six Tongues; Subaru had seen them used her
 
 “Black Hound seemed to take a liking to Subaru’s hand signs, so maybe it’s a problem with how you teach them, in fact. Or a problem with the teacher, I suppose.”
 
-“Good grief. —Then, if you will excuse me.”
+“Good grief. —Then, I shall go on ahead.”
 
-As if plugging his ears to an inconvenient truth, Russell stepped through the port first and crossed to the other side.
+As if plugging his ears to an inconvenient subject, Russell stepped through the port first and crossed to the other side.
 
 Now only Subaru and Beatrice remained in front of the stump. They could head straight in after the others right away, but—
 
-“—Four hundred years is a bit much, but wanna take three hundred or so to get your head straight?”
+“—Four hundred years is more than I can manage, but want me to wait three hundred or so until you’ve sorted out your feelings?”
 
 “…Good grief, you worry too much, in fact. I’m only a tiny bit nervous, I suppose.”
 
@@ -418,19 +418,19 @@ For a split second, there was the faint sensation of passing through a thin veil
 
 “————”
 
-Under his landing feet was the feel of a stone floor.
+As he landed, he felt a stone floor beneath the soles of his feet.
 
 Directly behind them, the port linking back to the Great Tree’s stump stood open just as on the entry side, and the six who had gone ahead were standing a short distance off, looking around.
 
 It was dark, with no light source in sight. The only reason they could see their companions at all was that Black Hound and Lachins each had a flame lit at their fingertips for makeshift illumination.
 
-Was this really a castle? The air carried a peculiar weight, though whether that came from being a Witch’s house or from four hundred years of silence, there was no telling.
+Was this really a castle? Still, the air seemed to carry a peculiar weight, though whether that came from being a Witch’s house or from four hundred years of silence, there was no telling.
 
 “So this is…”
 
 “Castle Kugelschreiber, I suppose.”
 
-Subaru muttered gingerly and gently set Beatrice down on the floor when she tapped his shoulder.
+Subaru muttered nervously and gently set Beatrice down on the floor when she tapped his shoulder.
 
 Setting her own feet on the castle floor, Beatrice walked forward. Her footsteps echoed through the interior, and the walls and pillars buried in gloom—along with the long corridors stretching left and right—carried the sound far away.
 
@@ -440,11 +440,11 @@ Almost as if welcoming a resident home after four hundred years.
 
 Closing her eyes, Beatrice took in the castle’s air with her whole small body.
 
-Grateful to the others for staying quiet out of consideration for her feelings, Subaru spoke in place of the silent castle, resting a hand gently on Beatrice’s head.
+Grateful to the others for staying quiet, perhaps out of consideration for her feelings, Subaru stood in for the silent castle and gave Beatrice’s head a light pat.
 
 And—
 
-“Welcome home, Beako.”
+“Welcome back, Beako.”
 
 “—. I’m home, in fact.”
 
@@ -452,7 +452,7 @@ As if answering that greeting, the castle’s walls suddenly began to emit a pal
 
 Raising a hand to steady the others as they caught their breath, Subaru looked around and recognized that faint luminescence—remembering how the inside of the Tomb in the Sanctuary had glowed the very same way.
 
-Sure enough, for a place bearing the name of the Witch of Greed’s castle, the similarities ran unusually deep.
+Sure enough, as you’d expect of a place calling itself the Witch of Greed’s castle, it seemed to have an unusual number of things in common with the Tomb.
 
 A castle. —This was unmistakably a castle.
 
@@ -462,17 +462,17 @@ Except—
 
 Light pushed back the darkness, illuminating the castle’s interior more clearly than moonlight. —And the interior thus revealed was, to put it mildly, in no state to receive guests.
 
-After all, walls were caved in as though crushed by a colossal palm, and thick pillars had been forcibly bent halfway up. The ceiling was gouged wide open, and shattered stonework had been compressed together and inexplicably rolled into spheres left strewn about. One of the corridors leading deeper into the castle had collapsed halfway down; doors, windows, and even the floor failed to hold their proper shapes.
+After all, walls were caved in as though crushed by a colossal palm, and some of the thick pillars had been forcibly bent halfway up. The ceiling had been massively gouged, and shattered stonework had been compressed together and inexplicably rolled into spheres left strewn about. One of the two corridors leading deeper into the castle had been crushed partway along; doors, windows, and even the floor failed to hold their proper shapes.
 
-“That’s not the kind of mess you get from leaving a place alone for a long time. Unless she was just hopelessly bad at cleaning up, could this be why Beako and Mother left the castle?”
+“That’s not the kind of mess you get from leaving a place alone for a long time. Unless she was just hopelessly bad at cleaning up, could this be why Beako left the castle along with her mother?”
 
 “You’ve got it right, I suppose. It’s true Mother wasn’t very good at tidying up, but this is nothing like that, in fact. —This was the Melancholy Devil’s doing, I suppose.”
 
-“The Melancholy Devil… Wait, I’m pretty sure I’ve heard that name.”
+“The Melancholy… Devil? Wait, if I remember right…”
 
 It was a name he’d heard before from Ryuzu Shima, the former caretaker of the Sanctuary.
 
-The being who had triggered the creation of the barrier around the Sanctuary—and caused Beatrice’s parting from her very first friend. —An extra sin, hidden away from history.
+The being who had triggered the creation of the barrier around the Sanctuary, and who had also caused Beatrice’s parting from her very first friend. —An extra Deadly Sin, hidden away in history.
 
 “It seems Subaru heard about him from Ryuzu too, in fact. —Hector, the Melancholy Devil, was a longtime enemy of Betty, Mother, and—oh, Roswaal too, I suppose. He was obsessed with Mother and hounded her endlessly, in fact.”
 
@@ -482,7 +482,7 @@ The being who had triggered the creation of the barrier around the Sanctuary—a
 
 “————”
 
-Hit with that, Subaru sucked in a breath at the sheer shock. His hand flew to his chest, his fingers brushing the black orb hanging from his neck, and he closed his fist around it without thinking.
+Hit with that, Subaru sucked in a breath at the unexpected shock. His hand flew to his chest, his fingers brushing the black orb hanging from his neck, and he closed his fist around it without thinking.
 
 —Hector, the Melancholy Devil, was the father of Echidna, the Witch of Greed.
 
@@ -494,30 +494,30 @@ Hit with that, Subaru sucked in a breath at the sheer shock. His hand flew to hi
 
 “A Witch, I suppose. —Pandora, the Witch of Vainglory. That was Mother’s mother, in fact.”
 
-Saying it as though it were nothing at all, Beatrice trotted off down the hall.
+Saying it as though it were nothing at all, Beatrice pattered off.
 
 Honestly, Subaru was pretty floored by this brand-new revelation.
 
 “Her father was Melancholy, and her mother was Vainglory…”
 
-Both were sins of humanity once counted among the old sins, before the Seven Deadly Sins took their current form.
+Both were sins of humanity once counted among the old Deadly Sins, before the Seven Deadly Sins took their current form.
 
-He’d heard there were beings who bore those past sins, but to think both of them were tied to Echidna—that she was the child of a Witch and a Devil—made a strange kind of sense.
+He’d heard there had been those who bore those past sins, but he’d never have guessed both of them were tied to Echidna—though her being the child of a Witch and a Devil did make sense, in a way.
 
 Come to think of it, back at the tea party, Echidna had seemed unusually fixated on what it meant to be a Witch. Whether that had anything to do with her own lineage, there was no knowing, yet—
 
-“…Yeah, I really should’ve talked with you a little more.”
+“…Yeah, it wouldn’t have hurt to talk with you a little more.”
 
 Regretting an opportunity that would never come again, Subaru muttered that to himself.
 
 Leaving Subaru to his thoughts, Beatrice walked on to a spot where a particularly huge hole gaped in the floor, and White Sheep was nervously peering down into it.
 
-“White Sheep, it won’t be a laughing matter if you peek too far and fall in, so be careful, I suppose.”
+“White Sheep, it won’t be a laughing matter if you carelessly peek in and fall, so be careful, I suppose.”
 
-Standing beside White Sheep, Beatrice kicked a loose pebble at her feet down into the hole. —Yet no sound ever came back of the stone hitting bottom.
+Standing beside White Sheep, Beatrice kicked a chip of stone at her feet down into the hole. —Yet the sound of it hitting the bottom never came.
 
 As not only White Sheep but everyone else went wide-eyed at that, Beatrice planted her hands on her hips and turned back to the group.
 
-“This is Castle Kugelschreiber… a Witch’s house floating in the sky of another dimension, in fact. If you fall, you can never come back, so everyone had better watch their step, I suppose.”
+“This is Castle Kugelschreiber… a Witch’s house floating in the sky of another dimension, in fact. If you fall, you can absolutely never come back, so everyone had better watch their step, I suppose.”
 
 And thus, she lectured them on how to walk through her family home after four hundred years away.

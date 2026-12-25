@@ -2,7 +2,7 @@
 
 “—So it’s not like she used Yin magic to create an entire alternate space from scratch, huh?”
 
-“If she could do that, Mother would be able to birth worlds as she pleased, in fact. Even for Mother, there wouldn’t be nearly enough mana for that, I suppose.”
+“If she could do that, Mother would be able to birth worlds as she pleased, in fact. Even for Mother, no amount of mana would ever be enough for that, I suppose.”
 
 “Oh, a mana issue? You mean if she cleared that hurdle, she could pull off creator-god stuff?”
 
@@ -122,7 +122,7 @@ Hearing that, Subaru also looked over at Beatrice.
 
 “Bad memories… Well, when you’re that smart or that strong, all kinds of stuff happens, huh.”
 
-Come to think of it, there was a gap in mindset between Youngdna, who had boasted about people seeking her advice, and the Momdna Beatrice talked about. You could feel the passage of time there—as if Youngdna had gone through bitter experiences that changed her values, turning her into Momdna—
+Seen in that light, there was a gap in mindset between Youngdna, who had boasted about people seeking her advice, and the Momdna Beatrice talked about. You could feel the passage of time there—as if Youngdna had gone through bitter experiences that changed her values, turning her into Momdna—
 
 “These experimental instruments are certainly intriguing, but ideally we would like to find documents and records we can decipher. Librarian, do you have any idea where they might be?”
 
@@ -146,11 +146,11 @@ And crammed wall to wall inside a room that size were books, bundles of paper, a
 
 “I wish she’d kept it within reason. Think of posterity.”
 
-Picking up two books lying at his feet right by the door, Subaru felt a wave of despair on realizing both were untitled and had neither connection nor continuity with each other.
+Picking up two books lying at his feet right by the door, Subaru felt a wave of despair on realizing both were untitled and, by the look of it, had neither connection nor continuity with each other.
 
 “First the Forbidden Library, then the Pleiades Watchtower…”
 
-Natsuki Subaru had never had much luck with other people’s libraries, and this one looked set to earn a spot in the exact same category of memories—a truly troublesome archive.
+Natsuki Subaru had no good memories of other people’s libraries in general, and this one, too, looked set to earn a spot in the same category of memories—a truly troublesome archive.
 
 ***
 
@@ -184,7 +184,7 @@ Still—
 
 “Aah, ugh! Finished, all cleaned up! What a tiring, grueling day! I’ve decided! From now on, anyone who looks like they read a lot of books, I’m killing them before they buy a lot of books!”
 
-“It is not as though one often has occasion to inspect the archive of someone who owns a great many books.”
+“One does not necessarily have occasion to inspect the archive of everyone who owns a great many books.”
 
 “There’s no point telling him, Jade Beauty-sama. That’s just Black Hound-kun’s usual banter.”
 
@@ -198,7 +198,7 @@ Flopping his body onto a workbench, Black Hound whined like an overgrown child. 
 
 “Not as far as Betty knows, in fact. If there were a perk like that, this castle might’ve survived in slightly better shape… though with Melancholy involved, even that’s doubtful, I suppose.”
 
-Time and neglect had surely taken their toll, yet most of the castle’s ruin owed to the power of the Melancholy Devil who had rampaged here. It must have been a clash between Witch and Devil far beyond anything you could call a simple family squabble.
+Time and neglect had surely taken their toll, yet most of the castle’s ruin owed to the power of the Melancholy Devil who was said to have rampaged here. It must have been a clash between Witch and Devil far beyond anything you could sum up as a mere parent-child quarrel.
 
 “Let us take our findings back and review them there. Librarian, are there any records outside this room?”
 
@@ -220,13 +220,13 @@ Subaru understood how desperate Ferris’s feelings were, yet Beatrice’s coope
 
 Before Subaru could say a word, however, Ferris bent at the waist to meet Beatrice’s eyes.
 
-“You haven’t been back here in aaaaages, right? Plus, even while Silver Fox was checking over the documents just now, you kept glancing toward the outside of the room.”
+“You haven’t been back here in aaaaages, right? Plus, even while Silver Fox was comparing the documents just now, you kept glancing toward the outside of the room.”
 
 “Huh? I-Is that true, Beako?”
 
 “Ngh… I-It’s nothing, in fact. Both Subaru and Ferris are overthinking it, I suppose.”
 
-With Subaru and Ferris peering into her face, Beatrice flusteredly waved her hands. It was a cute bit of resistance, yet—
+With Subaru and Ferris peering into her face, Beatrice waved her hands with a flustered look. It was a cute bit of resistance, yet—
 
 “—The wind of lies is blowing.”
 
@@ -240,7 +240,7 @@ Caught out, Beatrice tried to hold her ground for a moment with a “Grrr, in fa
 
 “I can get along without it, I suppose. …Still, it was a present from Mother, in fact.”
 
-Lowering her eyes, Beatrice ended on that wistful note.
+Lowering her eyes, Beatrice ended on that touching note.
 
 Even as his chest tightened at the sight of her, Subaru felt a pang of frustration too—at his own uselessness for letting Ferris notice Beatrice’s lingering regret before he did.
 
@@ -256,15 +256,15 @@ Still, moping over it would be even stupider.
 
 When a sound argument pushed Subaru back, it was once again Ferris who stepped in to help. Hearing him speak up for Beatrice, Russell turned a slightly sharper gaze his way.
 
-“—. Surely you do not mean to retaliate, Blue Snake?”
+“—. Surely this is not meant as retaliation, Blue Snake?”
 
-“Of course not. Still, don’t forget, okay? Gray Star-kun and Librarian-chan aren’t your subordinates. Even though they have people they want to see, the two of them have still gone along with you for two whole months. You could show them a little sincerity, couldn’t you?”
+“Of course not. Still, don’t forget, okay? Gray Star-kun and Librarian-chan aren’t your subordinates. Even though they have people they want to see, the two of them have still gone along with you for two whole months. You could stand to show them a little, couldn’t you? Sincerity, I mean.”
 
 “You…”
 
 His sharp tongue hadn’t dulled one bit, and when the point of it was aimed at someone else instead of him, Subaru felt both moved and bewildered at how dependable it sounded.
 
-He couldn’t figure out why Ferris was going this far to stick up for them. Of course, no matter how sharp-tongued he was, Subaru trusted the basic goodness of a man who had mastered the healing arts.
+He couldn’t figure out why Ferris was going this far to stick up for them. Of course, no matter how sharp Ferris’s tongue was, Subaru trusted the basic goodness of a man who had mastered the healing arts.
 
 “Don’t look at me like that. I just think if there’s something left behind you can get back, it’s better to get it back.”
 
@@ -280,7 +280,7 @@ Turning his face away with a huff, Ferris left Subaru scratching his cheek with 
 
 “Gray Star-san and the others are in a different position from Black Hound and me. Even you can’t force them. You already know that, don’t you?”
 
-Setting her cheeks firmly, even White Sheep lent Subaru and Beatrice covering fire.
+Her cheeks drawn tight, even White Sheep laid down covering fire for Subaru and the others.
 
 Kind-hearted as she was, speaking up against her superior Russell must have taken real courage. Not that Subaru thought Russell was actually moved by the display—
 
@@ -296,7 +296,7 @@ After Russell closed his eyes for a brief moment, they succeeded in drawing a co
 
 Leaving behind Russell, who put work first, and the unsociable Lachins, the rest of the group set off through Castle Kugelschreiber toward Beatrice’s private room.
 
-Unexpectedly, quite a few of them had offered to come along with Subaru and Beatrice, leaving Lachins alone with Russell—and sending them off with a look that clearly said he’d miscalculated.
+Unexpectedly, quite a few of them had offered to come along with Subaru and Beatrice, leaving Lachins alone with Russell—and reduced to seeing them off with a look that clearly said he’d miscalculated.
 
 “Still, I didn’t expect you to come along too.”
 
@@ -320,7 +320,7 @@ Usually White Sheep felt like the caretaker between them, but right now the role
 
 At White Sheep’s uncertain reply, Subaru knitted his brows. He had assumed White Sheep and Black Hound had ended up in Six Tongues from the exact same circumstances.
 
-“Whoa there, lie or truth, truth or lie! This do-gooder-faced woman is actually, truthfully a nasty little liar who looooves tricking you guys!”
+“Whoa there, lie or truth, truth or lie! This hypocrite-faced woman is actually, truthfully a nasty little liar who looooves tricking you guys!”
 
 “The wind of lies is blowing. Your words are false; White Sheep’s words are true.”
 
@@ -386,7 +386,7 @@ Pushed back by the spirit of yoga, Beatrice yielded the role of first penguin to
 
 Ducking his head, Subaru squeezed his body into the gap beside the pillar and slipped through to the far side. Luckily, neither the snag he’d feared nor an instant pitfall trap greeted him; the hallway continued on ahead without hitting a dead end.
 
-“All clear. We can keep going. Watch out so your hair and dress don’t catch.”
+“All clear. We can keep going. Careful not to snag your hair or dress.”
 
 Brushing dust from the knees of his tracksuit, Subaru called back to Beatrice on the other side of the pillar. Crouching down, he waited for Beatrice to slip through the gap—
 
@@ -418,15 +418,15 @@ Unable to stand still, Subaru called his companions’ names one after another. 
 
 “What the hell is… Wait, Echidna?!”
 
-This was the Witch of Greed’s castle, and the moment they’d found that hidden archive, he’d had a bad feeling there might be some kind of trap.
+This was the Witch of Greed’s castle, and the moment they’d found that hidden library—or records room, rather—he’d had a bad feeling there might be some kind of trap.
 
-Only, Beatrice hadn’t mentioned anything of the sort, and up until now, whether it was the Trials or the Tests, there had always been a clear trigger before anything happened.
+Only, Beatrice hadn’t mentioned anything of the sort, and up until now, whether it was the Trials or the Examinations, there had always been a clear trigger before anything happened.
 
 So his guard had gradually slipped—
 
 “Am I an idiot? No, I *am* an idiot… Letting my guard down around Echidna!”
 
-Biting hard on his lip, he used the pain to scold himself. There was no time to waste beating himself up. He had to find Beatrice and the others immediately—or else regroup with Russell’s pair.
+Biting hard on his lip, he used the pain to scold himself. There was no time to waste beating himself up. He had to find the vanished Beatrice and the others immediately—or else regroup with Russell’s pair.
 
 And figure out how to beat whatever trick Castle Kugelschreiber had sprung—
 
@@ -464,7 +464,7 @@ So—
 
 It was a flimsy lifeline, only wedged into a crack in the floor.
 
-So it wouldn’t slip free, he wrapped the whip around his wrist, bit by bit yet desperately hurrying, carefully hauling himself up, hauling up, hauling up—
+So it wouldn’t slip free, he wrapped the whip around his wrist, bit by bit yet still hurrying, carefully hauling himself up, hauling up, hauling up—
 
 “Huh?”
 
@@ -478,19 +478,19 @@ Mercilessly, the lifeline holding Subaru’s body lost its taut tension, hurling
 
 “A-Aaaaaaaaah—!!”
 
-Screaming, Subaru’s body spun over and over, head over heels, tumbling backward until up and down ceased to exist, shooting away from the corridor—no, from Castle Kugelschreiber itself.
+Screaming, Subaru’s body spun over and over, head over heels, tumbling backward until he could no longer tell heaven from earth or up from down, shooting away from the corridor—no, from Castle Kugelschreiber itself.
 
 Farther, farther, farther away, falling. Literally plummeting into a pitch-black abyss.
 
 “I… saw…”
 
-Battered all over by howling wind, tossed by tremendous force, a voice leaked from his throat.
+As howling wind battered his whole body and tremendous force tossed him about, a voice leaked from his throat.
 
 He saw it. With his own eyes, he saw it. In the instant the whip came loose and threw him clear, he saw it. —The tip of the whip that had snapped free from the corridor bore a brand-new, razor-sharp cut.
 
 Someone had sliced Subaru’s whip and severed his lifeline.
 
-Severed, falling, falling, falling, falling, falling, falling, falling, fall, fall, fall, fall, fall, fall, f-f-f-f-f-f-f-f-f-f—
+Severed, falling, falling, falling, falling falling falling falling falling fall fall fall fall fall fall f-f-f-f-f-f-f-f-f-f-f—
 
 “————”
 
@@ -538,7 +538,7 @@ Only, his falling body never stopped spinning, and the disrupted blood flow made
 
 His stomach screamed with hunger, his wet lower half had lost all feeling, and his eyes had long since stopped working.
 
-Even so, Natsuki Subaru was alive. He had gone on living.
+Even so, Natsuki Subaru was alive. He had, to his misery, gone on living.
 
 “—Aaaaaah.”
 
@@ -582,17 +582,17 @@ From the very bottom of his body, the deepest, deepest depths, wringing it out a
 
 Faster—even a single second faster—to wring himself dry and die.
 
-There was nothing else he could do. —No, there was. Something besides groaning. Making a vow. Swearing it hard in his heart, deciding it, and making sure he carried it out.
+There was nothing else he could do. —No, there was. Something besides groaning. Deciding. Making a firm vow in his heart, deciding, and carrying it out without fail.
 
-Don’t let go of her hand. Never let go. Never let go of Beatrice.
-
-“—Aaaaaah.”
-
-No matter what happens, never, ever let go.
+I won’t let go of her hand. I’ll never let go. I won’t let go of Beatrice.
 
 “—Aaaaaah.”
 
-Swearing that hard in his heart, Natsuki Subaru kept forcing it out.
+No matter what happens, I will never, ever, let go.
+
+“—Aaaaaah.”
+
+Making that firm vow in his heart, Natsuki Subaru kept forcing it out.
 
 Drop by drop, wringing himself down to the very last drop—
 
